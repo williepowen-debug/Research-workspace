@@ -1,0 +1,9 @@
+
+Open this URL in YOUR browser (where you are logged into X), approve, done:
+
+  https://x.com/i/oauth2/authorize?response_type=code&client_id=MUxTVHo5M25kcGd5OFFCbFktbXY6MTpjaQ&redirect_uri=http%3A%2F%2Flocalhost%3A8723%2Fcallback&scope=tweet.read+users.read+bookmark.read+offline.access&state=S5AFZ9PBtShJyX46rt18NA&code_challenge=t8e7com4cJaoGWd41vAzMsXutMM_lZwJM06Gk1IIQkA&code_challenge_method=S256
+
+Waiting up to 5 min for the redirect to http://localhost:8723/callback ... (Ctrl-C to abort)
+gio: https://x.com/i/oauth2/authorize?response_type=code&client_id=MUxTVHo5M25kcGd5OFFCbFktbXY6MTpjaQ&redirect_uri=http%3A%2F%2Flocalhost%3A8723%2Fcallback&scope=tweet.read+users.read+bookmark.read+offline.access&state=S5AFZ9PBtShJyX46rt18NA&code_challenge=t8e7com4cJaoGWd41vAzMsXutMM_lZwJM06Gk1IIQkA&code_challenge_method=S256: Operation not supported
+
+✅ Re-authorized. Tokens refreshed in /home/willi/Research-workspace/AGENTS/WALTER/.env. Your seen-set and any staged bookmarks are untouched — nothing waiting to be routed was consumed. Authorization only: no bookmark scan performed.

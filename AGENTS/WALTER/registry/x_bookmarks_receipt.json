@@ -1,35 +1,69 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-10T23:52:21Z",
-  "items": 3,
+  "checked_at": "2026-12-11T16:23:33Z",
+  "items": 11,
   "scan": {
-    "checked_at": "2026-12-10T23:50:17Z",
-    "head_checked_at": "2026-12-10T23:50:17Z",
+    "checked_at": "2026-12-11T16:20:44Z",
+    "head_checked_at": "2026-12-11T16:20:43Z",
     "head_checked_this_run": true,
     "incomplete": false,
     "attempts": 2
   },
   "review_recorded": true,
   "read_counts": {
-    "fully_read": 3
+    "partly_read": 4,
+    "fully_read": 7
   },
   "dispositions": {
+    "FOLD": 8,
+    "NOTE": 1,
     "DISPATCH": 1,
-    "DUP": 1,
-    "FOLD": 1
+    "DUP": 1
   },
   "follow_ups": [
     {
-      "id": "2131079991840412112",
-      "ref": "BOARD/SIG-W-20261210-020-Hormuz-tanker-analyst-Dec-10-laden-VLCCs-dark-over-3-days-at-2026-high-Gulf-flows-down-about-4-mbd-from-Nov-peak-CENTCOM-shipowner-meeting-hearsay-not-found-BRENT.md"
+      "id": "2131143962908033156",
+      "ref": "BOARD/SIG-W-20261211-008-Small-items-Dec-11-bookmarks-Athene-AMAPS-claim-CRED-iQ-steps-Steno-regime-QQQ-death-cross-BCA-capex-bust.md"
     },
     {
-      "id": "2131029920927113696",
-      "ref": "BOARD/SIG-W-20261210-021-Small-items-Dec-10-night-Austin-home-values-down-4.1pct-yy-Zillow-relay-Oracle-CDS-405-repeat-flood-re-read.md"
+      "id": "2131404382625214808",
+      "ref": "BOARD/SIG-W-20261211-008-Small-items-Dec-11-bookmarks-Athene-AMAPS-claim-CRED-iQ-steps-Steno-regime-QQQ-death-cross-BCA-capex-bust.md"
     },
     {
-      "id": "2131040490409587040",
-      "ref": "BOARD/SIG-W-20261210-021-Small-items-Dec-10-night-Austin-home-values-down-4.1pct-yy-Zillow-relay-Oracle-CDS-405-repeat-flood-re-read.md"
+      "id": "2131228984444592543",
+      "ref": "BOARD/SIG-W-20261211-007-Principal-outage-five-Item-5-04-blackout-8-Ks-Amex-McCormick-Caseys-FNF-First-Community-PFG-down-vs-peers.md"
+    },
+    {
+      "id": "2131221074784489778",
+      "ref": "BOARD/SIG-W-20261211-007-Principal-outage-five-Item-5-04-blackout-8-Ks-Amex-McCormick-Caseys-FNF-First-Community-PFG-down-vs-peers.md"
+    },
+    {
+      "id": "2131197093096145396",
+      "ref": "AGENTS/WALTER/research/2026-12-11_walter-day/carry-next-small-items.md"
+    },
+    {
+      "id": "2131166605593731578",
+      "ref": "BOARD/SIG-W-20261211-007-Principal-outage-five-Item-5-04-blackout-8-Ks-Amex-McCormick-Caseys-FNF-First-Community-PFG-down-vs-peers.md"
+    },
+    {
+      "id": "2130943148901773741",
+      "ref": "BOARD/SIG-W-20261211-008-Small-items-Dec-11-bookmarks-Athene-AMAPS-claim-CRED-iQ-steps-Steno-regime-QQQ-death-cross-BCA-capex-bust.md"
+    },
+    {
+      "id": "2131135128625709193",
+      "ref": "BOARD/SIG-W-20261211-008-Small-items-Dec-11-bookmarks-Athene-AMAPS-claim-CRED-iQ-steps-Steno-regime-QQQ-death-cross-BCA-capex-bust.md"
+    },
+    {
+      "id": "2131016623633084575",
+      "ref": "BOARD/SIG-W-20261211-008-Small-items-Dec-11-bookmarks-Athene-AMAPS-claim-CRED-iQ-steps-Steno-regime-QQQ-death-cross-BCA-capex-bust.md"
+    },
+    {
+      "id": "2130824663706275888",
+      "ref": "BOARD/SIG-W-20261211-008-Small-items-Dec-11-bookmarks-Athene-AMAPS-claim-CRED-iQ-steps-Steno-regime-QQQ-death-cross-BCA-capex-bust.md"
+    },
+    {
+      "id": "2130961393725981022",
+      "ref": "BOARD/SIG-W-20261211-008-Small-items-Dec-11-bookmarks-Athene-AMAPS-claim-CRED-iQ-steps-Steno-regime-QQQ-death-cross-BCA-capex-bust.md"
     }
   ],
   "requests": []

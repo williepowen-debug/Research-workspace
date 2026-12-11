@@ -1,0 +1,11 @@
+read 2026-12-11T16:21:19Z efts full-text search, forms 8-K, 2026-12-03..2026-12-11, Item 5.04 only
+query "blackout period" total hits 14
+query "Principal Financial" blackout total hits 6
+query recordkeeper blackout total hits 8
+query "security incident" blackout total hits 3
+2026-12-10 AMERICAN EXPRESS CO  (AXP)  (CIK 0000004962) 0000004962-26-000450
+2026-12-10 CASEYS GENERAL STORES INC  (CASY)  (CIK 0000726958) 0001999371-26-027429
+2026-12-10 FIRST COMMUNITY BANKSHARES INC /VA/  (FCBC)  (CIK 0000859070) 0001437749-26-039378
+2026-12-10 MCCORMICK & CO INC  (MKC, MKC-V)  (CIK 0000063754) 0000063754-26-000355
+2026-12-11 Fidelity National Financial, Inc.  (FNF)  (CIK 0001331875) 0001331875-26-000160
+distinct Item 5.04 8-Ks: 5

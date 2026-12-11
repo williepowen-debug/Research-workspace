@@ -1,0 +1,61 @@
+X-BOOKMARK scan — Will's new bookmarks
+================================================================
+
+Fetched 11 new bookmark ID(s) in this scan segment; see the review/coverage receipt below.
+
+[media] 6 image(s) saved under /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache (gitignored; open them to read charts)
+
+[NEW bookmarks to ROUTE — 11]  source: x-bookmark  (Will-originated — do not kill on Novelty without reading the body)
+
+  1. 2131143962908033156  @rdubitsk  2026-12-10T21:48:10.000Z  [DIG: link]
+     │ Athene's Iowa insurer holds $15B of Apollo's AMAPS, nearly 4x its surplus. AA ratings built on Apollo's inflated ratings and valuations, interest deferrable until 2052, and Apollo on every side of the deal. Where are the Iowa regulators?   https://t.co/KX6bNcgETz
+     🔗 https://roddubitsky.substack.com/p/athenes-dangerous-bet-on-apollos
+
+  2. 2131404382625214808  @cred_iq  2026-12-11T15:02:59.000Z  [DIG: media, link]
+     │ CRED iQ re-sized $118B of multifamily loans in Agency and CMBS deals maturing through 2028 at current coupons plus both 2026 hikes. 35% of the balance, $40.9B, could not refinance without new equity.  Research: https://t.co/hELqCrP1pA The CRED Thread: https://t.co/rqqMUigJVr https://t.co/0VP0K7H7f1
+     🖼  photo: https://pbs.twimg.com/media/HZRE9XrXAAAHG8y.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-11/2131404382625214808_1.jpg
+     🔗 https://cred-iq.com/blog/?utm_medium=email&_hsenc=p2ANqtz-9sDZTpA8hYbmFKCDOADgXEyIWH--JMiYTtBKCnb10AbMzsAR9X3qO9kZTiLAOtyOrJdYMe_2VN_Kgn2fds56BnocnF6g&_hsmi=453930885&utm_content=453930885&utm_source=hs_email
+     🔗 https://pages.cred-iq.com/credthread
+
+  3. 2131228984444592543  @KobeissiLetter  2026-12-11T03:26:00.000Z
+     │ BREAKING: The system outage at Principal Financial, $PFG, one of the largest retirement plan providers in the US, hits its 9th consecutive day after the company detected "suspicious activity."  Principal Financial administers ~$1.8 trillion in assets and oversees $625 billion in workplace retirement assets across 11.3 million participants.  Affected customers have been unable to access their 401(k) accounts, withdraw funds, or adjust their investments.  The company's stock is now down -13% this week.
+
+  4. 2131221074784489778  @KalshiAI  2026-12-11T02:54:35.000Z
+     │ Staff at American Express and at McCormick can't get into their 401(k) accounts, and neither company knows when access will return, according to filings cited by Bloomberg. The lockout follows Principal Financial shutting down systems last week over a security incident
+
+  5. 2131197093096145396  @KobeissiLetter  2026-12-11T01:19:17.000Z
+     │ Investors beware:  Over the last 5 weeks, something appears to have changed in the way headlines are being framed by the media.  Headlines are increasingly being spun in a way that makes them seem far more negative than they would've been prior to the Nvidia, $NVDA, situation and the US Midterm Elections.  For example, today, Bloomberg and several large X accounts reported that Texas delayed 18 AI projects, "fueling data center anxiety."  What the headlines do not mention is that 344 out of 362 projects, or 95%, qualified to proceed to the next stage of ERCOT's review.  This represents a massive 180 gigawatts of projected electricity demand. Why was that not mentioned?  Imagine if the headline instead read, "95% of Texas power projects clear initial review amid unprecedented electricity demand."  Same underlying data, entirely different narrative.  This trend has been amplified several times over in headlines involving Nvidia.  We have increasingly noticed this phenomenon over the last 5 weeks, particularly with headlines surrounding AI.  In a market where hundreds of billions of dollars in market cap can be moved in seconds based on a single headline, context has never been more important.  Read beyond the headline.
+
+  6. 2131166605593731578  @megasigler  2026-12-10T23:18:08.000Z
+     │ Update: it just got bigger. American Express filed an 8-K today — its employees' retirement plan is frozen in the Principal outage. Blackout since Dec. 4, no end date, no withdrawals, no loans, no investment changes. Amex execs can't even trade company stock until Feb. 2, 2027. Day 9, still no firm date to get 401(k)s back. One vendor, 42,000 employer plans — how many more big names are quietly locked out too?
+
+  7. 2130943148901773741  @AndreasSteno  2026-12-10T08:30:12.000Z  [DIG: media]
+     │ Gung Ho is now the MOST likely US regime. Somebody tell the Fed.. https://t.co/9c3TRumVlW
+     🖼  photo: https://pbs.twimg.com/media/HZKhgG4XMAAm3Wi.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-11/2130943148901773741_1.jpg
+
+  8. 2131135128625709193  @Barchart  2026-12-10T21:13:03.000Z  [DIG: media]
+     │ Nasdaq 100 $QQQ facing imminent Death Cross ☠️ Could form early next week 👀 https://t.co/SFGVTA4alj
+     🖼  photo: https://pbs.twimg.com/media/HZNQGx1X0AAz0Qo.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-11/2131135128625709193_1.jpg
+
+  9. 2131016623633084575  @jimdelisle  2026-12-10T13:22:10.000Z  [DIG: media, quote]
+     │ If you read nothing else today… https://t.co/MP274Rq1VQ https://t.co/HbXTOC97gR
+     🖼  photo: https://pbs.twimg.com/media/HZLkUwcWIAA8caJ.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-11/2131016623633084575_1.jpg
+     ↳ QUOTING @PeterBerezinBCA  2026-12-10T00:39:23.000Z  (2130824663706275888)
+       │ My latest market note looks at the indicators I am tracking to time a possible AI capex bust. Lots of jaw-dropping charts in this one.  Clients can read it here:  https://t.co/Pl2mFAf3EW https://t.co/jKPpFOMmLe
+       🖼  photo: https://pbs.twimg.com/media/HZI1uqoaQAAlwWW.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-11/2131016623633084575_quoted_1.jpg
+       🔗 https://www.bcaresearch.com/reports/timing-ai-capex-bust-beware-deadly-9s-09-12-2026/227799
+
+  10. 2130824663706275888  @PeterBerezinBCA  2026-12-10T00:39:23.000Z  [DIG: media, link]
+     │ My latest market note looks at the indicators I am tracking to time a possible AI capex bust. Lots of jaw-dropping charts in this one.  Clients can read it here:  https://t.co/Pl2mFAf3EW https://t.co/jKPpFOMmLe
+     🖼  photo: https://pbs.twimg.com/media/HZI1uqoaQAAlwWW.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-11/2130824663706275888_1.jpg
+     🔗 https://www.bcaresearch.com/reports/timing-ai-capex-bust-beware-deadly-9s-09-12-2026/227799
+
+  11. 2130961393725981022  @GavMcCracken  2026-12-10T09:42:42.000Z
+     │ EIA oil data   Crude +2.4 million Gasoline +4.4 million  Distillates +5.9 million  SPR -3.4mil Total crude draw -1mil barrels
+
+
+Bookmark receipt — 2026-12-11T16:20:45Z
+Fetched 11 item(s); review is not yet recorded.
+Returned traversal complete through its recorded head check; this is not owner consumption or a remote snapshot guarantee.
+Latest head check: 2026-12-11T16:20:43Z
+After routing: create --review-template <new-file.json>, fill read states/dispositions, then --mark --review <file.json>.

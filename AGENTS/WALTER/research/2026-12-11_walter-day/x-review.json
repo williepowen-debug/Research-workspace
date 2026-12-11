@@ -1,0 +1,84 @@
+{
+ "schema": 2,
+ "staged_at": 1797006045.4562683,
+ "items": [
+  {
+   "id": "2131143962908033156",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261211-008-Small-items-Dec-11-bookmarks-Athene-AMAPS-claim-CRED-iQ-steps-Steno-regime-QQQ-death-cross-BCA-capex-bust.md",
+   "ask_user": null
+  },
+  {
+   "id": "2131404382625214808",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261211-008-Small-items-Dec-11-bookmarks-Athene-AMAPS-claim-CRED-iQ-steps-Steno-regime-QQQ-death-cross-BCA-capex-bust.md",
+   "ask_user": null
+  },
+  {
+   "id": "2131228984444592543",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261211-007-Principal-outage-five-Item-5-04-blackout-8-Ks-Amex-McCormick-Caseys-FNF-First-Community-PFG-down-vs-peers.md",
+   "ask_user": null
+  },
+  {
+   "id": "2131221074784489778",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261211-007-Principal-outage-five-Item-5-04-blackout-8-Ks-Amex-McCormick-Caseys-FNF-First-Community-PFG-down-vs-peers.md",
+   "ask_user": null
+  },
+  {
+   "id": "2131197093096145396",
+   "disposition": "NOTE",
+   "read_state": "fully_read",
+   "follow_up": "AGENTS/WALTER/research/2026-12-11_walter-day/carry-next-small-items.md",
+   "ask_user": null
+  },
+  {
+   "id": "2131166605593731578",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261211-007-Principal-outage-five-Item-5-04-blackout-8-Ks-Amex-McCormick-Caseys-FNF-First-Community-PFG-down-vs-peers.md",
+   "ask_user": null
+  },
+  {
+   "id": "2130943148901773741",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261211-008-Small-items-Dec-11-bookmarks-Athene-AMAPS-claim-CRED-iQ-steps-Steno-regime-QQQ-death-cross-BCA-capex-bust.md",
+   "ask_user": null
+  },
+  {
+   "id": "2131135128625709193",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261211-008-Small-items-Dec-11-bookmarks-Athene-AMAPS-claim-CRED-iQ-steps-Steno-regime-QQQ-death-cross-BCA-capex-bust.md",
+   "ask_user": null
+  },
+  {
+   "id": "2131016623633084575",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261211-008-Small-items-Dec-11-bookmarks-Athene-AMAPS-claim-CRED-iQ-steps-Steno-regime-QQQ-death-cross-BCA-capex-bust.md",
+   "ask_user": null
+  },
+  {
+   "id": "2130824663706275888",
+   "disposition": "DUP",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261211-008-Small-items-Dec-11-bookmarks-Athene-AMAPS-claim-CRED-iQ-steps-Steno-regime-QQQ-death-cross-BCA-capex-bust.md",
+   "ask_user": null
+  },
+  {
+   "id": "2130961393725981022",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261211-008-Small-items-Dec-11-bookmarks-Athene-AMAPS-claim-CRED-iQ-steps-Steno-regime-QQQ-death-cross-BCA-capex-bust.md",
+   "ask_user": null
+  }
+ ],
+ "stage_id": "0b1a6a3a2a744f4085656456de9ab93c"
+}
