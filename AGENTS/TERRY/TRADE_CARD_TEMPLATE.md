@@ -9,6 +9,12 @@ Copy this into `setups/YYYY-MM-DD_<ticker>_<structure>.md` for every actionable 
 **Thesis owner:** [NEXUS / domain agent / Will]
 **Thesis reference:** [file/path + date, or Will prompt]
 **Terry verdict:** [CLEAN / CONDITIONAL / BAD STRUCTURE / NO TRADE]
+**Recommendation (RISK_SCORING.md § 1b):** [ACT / WAIT / PASS + reasons]
+- Cause:
+- Why it deserves consideration + gradeable claim:
+- Cost:
+- How it can lose:
+- Held on the same bet: [contracts; combined dollars at risk with this piece; gain of held lines on the named move; or "unknown"]
 **Confidence in trade structure:** High/Medium/Low
 **Data freshness:** [prices as-of; option chain as-of; broker position truth as-of]
 
@@ -93,7 +99,7 @@ Copy this into `setups/YYYY-MM-DD_<ticker>_<structure>.md` for every actionable 
 - **Review cadence:** [daily/weekly/event-driven]
 
 ## 8. Why not / counter-trade
-[Best reason this is bad timing or bad structure. Include `NO TRADE` reason if edge, liquidity, timing, or invalidation is insufficient.]
+[Best reason this is bad timing or bad structure. Include the PASS reason (RISK_SCORING.md § 1b) if cost, liquidity, timing or invalidation is insufficient.]
 
 ## 8b. Trigger forecast — REQUIRED for future cards with a dated falsifier (WQ-493 A)
 Write all four fields BEFORE the outcome:
