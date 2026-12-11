@@ -26,6 +26,10 @@
 - Forward view on the wire event (unscored outlook): ~70% Choice restored by 12/18 with no loss stated; ~20% longer or a fraud/compromise cause stated or a third bank named; ~10% an 8-K-sized loss or a regulator action.
 - No new site stop: every host answered.
 
+## Addendum (PROME's fold-in ask on WALTER SIG-W-20261211-007)
+
+Already folded at 11:23 ET (commit c952813d86 era, 107 Notes; card filed 9732ed01f7/85e1886808): the five Item 5.04 blackout 8-Ks are on CYB-INC-107 as the first disclosed downstream effects. Limit now stated on the row and in STATUS: the Amex and Casey's filings do not name their recordkeeper; McCormick, FNF and First Community name Principal. First Community is a plan sponsor, not a bank compromise (row 3 NOT-FIRED).
+
 ## COMPLETION
 
 STATUS: ✅ DONE (one-touch; all 8 assignment items worked; item 5 partly reached, named below)
