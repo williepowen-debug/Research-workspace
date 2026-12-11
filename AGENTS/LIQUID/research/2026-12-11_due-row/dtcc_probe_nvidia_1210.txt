@@ -1,0 +1,20 @@
+/tmp/claude-1000/s/600412998866/scratchpad/dtcc UNAVAILABLE (HTTP Error 404: Not Found): cancels or corrections it carries are NOT applied
+2026-12-10: 4456 SEC credit rows
+'NVIDIA': 17 live trades after corrections and cancels (0 cancelled); 0 BATCH (excluded); files read: 2026-12-10
+  2026-12-10T07:56Z exp 2031-12-20   4,000,000 | spread 605600bp (disseminated) | NVIDIA Corporation | file 2026-12-10
+  2026-12-10T15:32Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 1.32pts ~par 131bp (approx) | NVIDIA CORP | file 2026-12-10
+  2026-12-10T16:01Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 1.11pts ~par 126bp (approx) | NVIDIA Corporation | file 2026-12-10
+  2026-12-10T16:03Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 1.15pts ~par 127bp (approx) | NVIDIA Corporation | file 2026-12-10
+  2026-12-10T16:03Z exp 2031-12-20   5,000,000 | cpn 100 upfront 1.28pts ~par 130bp (approx) | NVIDIA Corporation | file 2026-12-10
+  2026-12-10T16:05Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 1.28pts ~par 130bp (approx) | NVIDIA Corporation | file 2026-12-10
+  2026-12-10T16:21Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 1.28pts ~par 130bp (approx) | NVIDIA Corporation | file 2026-12-10
+  2026-12-10T16:51Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 1.32pts ~par 131bp (approx) | NVIDIA Corporation | file 2026-12-10
+  2026-12-10T17:05Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 1.24pts ~par 129bp (approx) | NVIDIA Corporation | file 2026-12-10
+  2026-12-10T17:34Z exp 2031-06-20  5,000,000+ | cpn 100 upfront 0.72pts ~par 118bp (approx) | NVIDIA CORP | file 2026-12-10
+  2026-12-10T17:52Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 1.32pts ~par 131bp (approx) | NVIDIA CORP | file 2026-12-10
+  2026-12-10T18:59Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 1.36pts ~par 132bp (approx) | NVIDIA CORPORATION | file 2026-12-10
+  2026-12-10T19:01Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 1.32pts ~par 131bp (approx) | NVIDIA CORP | file 2026-12-10
+  2026-12-10T20:27Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 1.45pts ~par 134bp (approx) | NVIDIA Corporation | file 2026-12-10
+  2026-12-10T20:40Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 1.41pts ~par 133bp (approx) | NVIDIA CORPORATION | file 2026-12-10
+  2026-12-10T20:49Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 1.32pts ~par 131bp (approx) | NVIDIA Corporation | file 2026-12-10
+  2026-12-10T21:18Z exp 2031-12-20  5,000,000+ | cpn 100 upfront 1.45pts ~par 134bp (approx) | NVIDIA Corporation | file 2026-12-10

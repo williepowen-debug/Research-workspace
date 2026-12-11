@@ -1,0 +1,45 @@
+Source: https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details
+Fetched 2026-12-11 11:14:46 ET, HTTP 200, 189,027 bytes, client name research-bot/1.0, sha256 a7131d4e7263b6b65f29d5789b1fed7f8490faa4793079db304e989f635ed8f5 (full page not kept; this is the Operation Period Details table, raw HTML)
+tails-table"></div> -->
+            <div>
+                <table class="nyfed-table" id="pagination-table">
+                <thead>
+                    <tr>
+                        <th width="13%">Period</th>
+                        <th width="46%">Planned Operation Amount</th>
+                        <th>Tentative Schedule</th>
+                        <th>Results</th>
+                        <th>Next Schedule Release</th>
+                     </tr>
+                 </thead>
+                 <tbody id="data-container">
+
+	 <tr>
+                 	  <td>11/16/2026 -<br>12/11/2026</td>
+                 	  <td>The Desk plans to conduct approximately $14.0 billion in reinvestment purchases and no reserve management purchases over the noted monthly period.</td>
+                 	  <td><a class="open-tab" href="#current-schedule">Schedule</a></td>
+                 	  <td></td>
+                 	  <td>&nbsp;</td>
+               	  </tr>
+
+
+	 <tr>
+                 	  <td>10/15/2026 -<br>11/13/2026</td>
+                 	  <td>The Desk plans to conduct approximately $14.6 billion in reinvestment purchases and no reserve management purchases over the noted monthly period.</td>
+                 	  <td><a class="pdf" href="/medialibrary/media/markets/treasury-securities-schedule-past/HTPC_1015_1113_2026.pdf">Schedule</a></td>
+                 	  <td><a class="excel" href="https://markets.newyorkfed.org/api/tsy/all/results/details/search.xlsx?startDate=10/15/2026&endDate=11/13/2026&securityType=treasury">Results</a></td>
+                 	  <td>&nbsp;</td>
+               	  </tr>
+
+	 <tr>
+                 	  <td>9/15/2026 -<br>10/14/2026</td>
+                 	  <td>The Desk plans to conduct approximately $15.6 billion in reinvestment purchases and no reserve management purchases over the noted monthly period.</td>
+                 	  <td><a class="pdf" href="/medialibrary/media/markets/treasury-securities-schedule-past/HTPC_0915_1014_2026.pdf">Schedule</a></td>
+                 	  <td><a class="excel" href="https://markets.newyorkfed.org/api/tsy/all/results/details/search.xlsx?startDate=09/15/2026&endDate=10/14/2026&securityType=treasury">Results</a></td>
+                 	  <td>&nbsp;</td>
+               	  </tr>
+
+	 <tr>
+                 	  <td>8/14/2026 -<br>9/14/2026</td>
+                 	  <td>The Desk plans to conduct approximately $17.0 billion in reinvestment purchases and no reserve management purchases over the noted monthly period.</td>
+                 	  <td><a class="pdf" href="/medialibrary/media/markets/treasury-securities-schedule-past/HTPC_0814_0914_20
