@@ -1,6 +1,6 @@
 # SHADE SCRATCH — restart handoff
 
-## Wake — 2026-12-10 22:51 ET to ~23:10 ET (PROME prome-59 one-touch session on WALTER SIG-W-20261211-002, PRIORITY, Will's request; Claude Code, Opus 5.5; the launch message is the closeout ask; no pull, no push)
+## Wake — 2026-12-10 22:51 ET to 23:03 ET (PROME prome-59 one-touch session on WALTER SIG-W-20261211-002, PRIORITY, Will's request; Claude Code, Opus 5.5; the launch message is the closeout ask; no pull, no push)
 
 **WHAT I DID** (record `research/PRINCIPAL_DAY8_AND_INBOX_2026-12-10.md`; STATUS §0aj):
 - Principal Financial day 8, answered for Will: RIS fees ($472.0M Q3 2026) accrue on invested assets, so the cost is make-whole, the Culp ERISA suit (S.D. Iowa 4:26-cv-00537), data if confirmed and 2027 attrition; absorbable vs Principal Life C&S $4,802.3M and PFG equity $11,850.3M. No 8-K (03:52Z 12/11); no peer 8-K since 12/1. PFG -10.02% vs life basket -11.34% 12/2→12/10: no outage discount. No card.
