@@ -1,0 +1,49 @@
+# PROME dashboard pull for the HEARTBEAT 52nd base: 2026-12-11 17:31:36 EST (`date`), PROME session prome-5b (context 5e0aca56, desktop)
+
+
+  ══════════════════════════════════════════════════════════
+   PROME Market Stress Dashboard
+   2026-12-11 22:31:55 UTC
+  ══════════════════════════════════════════════════════════
+
+  TIER 1 — DECISION DRIVERS
+  ┌──────────────────┬────────────────────┬────────────────────────┬────────────┬──────────┐
+  │ Series           │ Value              │ As-of                  │ Zone       │ Agent    │
+  ├──────────────────┼────────────────────┼────────────────────────┼────────────┼──────────┤
+  │ HY OAS           │ 376bps (+11.00)    │ [12/10]                │ 🔴 red      │ REGINALD/LIQUID │
+  │ CCC OAS          │ 1381bps (+12.00)   │ [12/10]                │ 🔴 red      │ LIQUID   │
+  │ Brent (BZG27 Feb) │ $84.49 (-5.69)     │ [12/11]                │ 🟢 green (🟡→🟢) │ HENRY    │
+  │ Gas (wkly)       │ 3.46 (-0.04)       │ [12/7]                 │ 🟢 green    │ HENRY/CARL │
+  │ USD/JPY          │ 161.37 (-0.24)     │ [12/11]                │ 🔴 red      │ SAM      │
+  │ Init Claims      │ 193,000 (+12,000)  │ [12/5]                 │ 🟢 green    │ LABOR    │
+  │ Cont Claims      │ 1,661,000 (-51,000) │ [11/28]                │ 🟢 green    │ LABOR    │
+  │ SOFR             │ 4.15 (+0.24)       │ [12/10]                │ 🔴 red      │ LIQUID   │
+  │ 10Y Yield        │ 4.93 (+0.01)       │ [12/10]                │ 🔴 red      │ LIQUID   │
+  │ CP-TBill Spread  │ 0.11 (+0.21)       │ [12/10]                │ 🟢 green    │ LIQUID   │
+  │ SOFR-IORB        │ 0.00 (-0.01)       │ [12/10]                │ 🟢 green    │ LIQUID   │
+  │ Cushing          │ 24.49 (-0.53)      │ [12/4]                 │ 🟡 yellow   │ BRENT    │
+  └──────────────────┴────────────────────┴────────────────────────┴────────────┴──────────┘
+
+  TIER 2 — POSITION MONITORING
+  ┌──────────────────┬────────────────────┬────────────────────────┬────────────┬──────────┐
+  │ Series           │ Value              │ As-of                  │ Zone       │ Agent    │
+  ├──────────────────┼────────────────────┼────────────────────────┼────────────┼──────────┤
+  │ KRE              │ $62.54 (-1.21)     │ [12/11]                │ 🟡 yellow   │ LIQUID   │
+  │ APO              │ $110.85 (-1.39)    │ [12/11]                │ 🟡 yellow   │ BROCK    │
+  │ ARES             │ $129.74 (+1.49)    │ [12/11]                │ 🟡 yellow   │ BROCK    │
+  │ OZK              │ $43.86 (-0.45)     │ [12/11]                │ 🟡 yellow   │ REGINALD │
+  │ WAL              │ $61.65 (-1.37)     │ [12/11]                │ 🔴 red      │ REGINALD │
+  │ TLT              │ $81.78 (+0.23)     │ [12/11]                │ 🔴 red      │ LIQUID   │
+  │ BIZD             │ $11.81 (+0.07)     │ [12/11]                │ 🔴 red      │ BROCK    │
+  │ ARCC             │ $18.45 (+0.16)     │ [12/11]                │ 🟡 yellow   │ BROCK    │
+  │ FSK              │ $10.82 (-0.01)     │ [12/11]                │ 🔴 red      │ BROCK    │
+  │ OBDC             │ $10.20 (-0.02)     │ [12/11]                │ 🔴 red      │ BROCK    │
+  │ VIX              │ 23.25 (-2.98)      │ [12/11]                │ 🟡 yellow   │ REGINALD │
+  │ MOVE             │ 87.59 (+1.50)      │ [12/11]                │ 🟢 green    │ VIOLET/HENRY │
+  └──────────────────┴────────────────────┴────────────────────────┴────────────┴──────────┘
+
+  SUMMARY: 10🔴  7🟡  7🟢  │  🔴 CRITICAL (score 15)
+
+  ZONE CHANGES:
+    🟡→🟢  Brent (BZG27 Feb)
+
