@@ -2,7 +2,7 @@
 
 **State: RE-CUT 2026-12-11 14:0x ET. The 640-700 range view (12/04) is WRONG by its own line:** the 12/10 close 632.60 was under 640 and the high-yield spread widened that day, 365 to 376 bp (FRED, posted 12/11). Prior views verbatim in `archive/INSTRUMENT_VIEW_history.md`. Yahoo daily bars, unadjusted, regular session, unless named. Odds are set in `THESIS.md` (v5, 12/11 close), restated here.
 
-**Page line (UNSCORED, 2026-12-11 14:0x ET):** the range is gone. QUBE now reads QQQ as a broken range that more likely than not re-tests the 11/20 low (608.45) by late February, on a two-way path: at this volatility, sharp bounces along the way are normal (QQQ was +1.64% at 642.96 at 13:56 ET 12/11, intraday).
+**Page line (UNSCORED, dated 2026-12-11 16:5x ET):** the range is gone. QUBE reads QQQ as a broken range that more likely than not re-tests the 11/20 low (608.45) by late February (55%), on a two-way path: at this volatility, sharp bounces along the way are normal (12/11 close 640.57, +1.26%, still under the flip ~656-659).
 
 **Implies.** A lean down to a re-test, not a crash call. Credit joined on 12/10: 376 bp is level with 2026's highs (377 on 11/25-11/26). Odds (THESIS v5 on the 12/11 close 640.57 at ^VXN 31.02): <=608.45 by 12/31 30% (QUB-03), by 2/25 55% (QUB-05); >=672.16 by 12/31 30% (QUB-04); 1/15 >=650 50% (QUB-01); 1/12 under 632.60 45% (QUB-06, anchor 36%, history 33.7%). 12/11: +1.26% to 640.57, inside its band; the VIX curve un-inverted (VIX3M/VIX 1.04); the stack fell back to 2 of 4. Alternative: VIOLET's record reads the inverted VIX curve as a peak marker; a snap-back to the flip (~657) with credit easing is the meaningful other path.
 
