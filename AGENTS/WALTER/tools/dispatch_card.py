@@ -49,6 +49,12 @@ Refusals (nothing is written for ANY card in the batch if one card is refused):
     lines; a label on the line that belongs to another claim on it. Fixed 2026-12-10 after PROME's reader:
     ordinary words ("reported", "killed", "unverified") no longer pass a line. Measured after the fix on the 280 BOARD cards
     of 11/26 to 12/10: 52 cards (67 lines) would have been refused (33 and 39 before the fix).
+    Second read (PROME, bounded to cb39cdc452, 2026-12-10 19:02 ET): no blocking issue. Residue LEFT, not
+    fixed: rare false passes (ordinary 'not read'/'unread'/'summary only'/'title only' wording; 'Model S only';
+    a word mark beside an ordinary '(P)'; a 1-2 digit first cell that is the figure; 'web search' is not a
+    mark; odd bracket forms) and false refusals ('page-not-read', 'page not yet read', '[S] only', 'S-only';
+    S variants beside P variants). Full table: inbox/processed/2026-12-10_from-PROME_wq889-second-read-no-blocking.md.
+    Cheapest candidates for an ordinary touch: 'web search' as a word mark; the honest label variants.
 After writing, every handoff's body is re-read and must equal the BOARD card's body, and the exact paths to commit
 are printed (new files for git add; modified logs; BOARD/INDEX.md after gen_board_index).
 Doorbell prompt (WQ-757 A item 5, Will 2026-11-27 16:02 ET; the only check that ruling added): after --check
