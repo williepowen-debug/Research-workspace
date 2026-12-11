@@ -3,7 +3,7 @@
 **Status:** 🟠 **RISING_VOL** on Cboe History 12/04 to 12/10 (12/10 VIX **26.23**). **12/10: a correlation-led spike that credit joined modestly (HY +11bp to 376); 12/11 the fade started (VIX 23.25 TICK, −11.4%).**
 **Domain:** Volatility term structure, tail pricing and credit-to-vol timing.
 **Thesis version:** v4.1.15 (12/11). No live gate moved.
-**As of:** 2026-12-11 16:4x ET (from `date`) | **STATUS commit:** `3492f58ebc`.
+**As of:** 2026-12-11 16:37 ET (from `date`) | **STATUS commit:** `3492f58ebc`.
 Canonical numbers: [STATUS](STATUS.md). KB-VIO-435. 12/11 figures are vendor TICK (VX settle same-day) until Cboe History posts.
 
 ## CROSS-DOMAIN
