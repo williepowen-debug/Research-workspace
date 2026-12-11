@@ -64,7 +64,7 @@ If any gate is missing, output `CONDITIONAL` or `NO TRADE`, not `PROPOSED`, and 
 | No horizon, or no statement of what would change the view | The trigger has not fired |
 | An event date not taken from the issuer or a primary source | The owning desk is silent |
 | No two-sided market on the named legs | The book already holds the same bet |
-| The only reason offered is that the price agrees | |
+| The only reason offered is that the price agrees, and no earlier dated view is on the record (Follow-through, below) | |
 
 **Not fired.** A NOT-FIRED card carries a recommendation like any other and may recommend ACT. Approving it is Will's per-card exception to the fired-trigger rule (`STATUS.md` standing rules), and the card says so on its face. ACT is a recommendation, never permission to execute, and approving the exception waives no other guard: X1 and a size above the $500 default stay separate per-card choices (`RISK_RULES.md` durable finding 1, October 20 amendment).
 
@@ -72,6 +72,12 @@ If any gate is missing, output `CONDITIONAL` or `NO TRADE`, not `PROPOSED`, and 
 1. A held position on the same bet is never by itself a reason to PASS.
 2. The card states the held contracts, the combined dollars at risk on the shared bet with the new piece added (one number, § 2b), and what the held lines gain on the move the idea names, with the basis of that figure. A figure that is not known is written "unknown"; the Position truth gate is then unanswered, and the card asks Will for the figure (`CLAUDE.md` Mode 4), never a PASS for that reason.
 3. When the owning desk's odds or evidence have strengthened since the held lines were bought, the card says so and brings the add to Will as a priced choice. Construction rule #23 (no add without a named driver) limits what the card's evidence supports and what TERRY recommends on an add; it never stops a priced add from reaching Will (Delivery, below).
+
+**Follow-through: an earlier view being proven right.** Will, 2026-12-11 16:51 ET, WILL_QUEUE row 898 option C, verbatim: "ok 898 C". Record: `PROME/proposals/2026-12-11_wq898-RULED.md`. His description, verbatim: "What I meant by momentum is seeing that we are right and that our trade is working or would have been working if we made it." The rule, as he was shown it, verbatim: "momentum means a view we wrote down BEFORE the move is being proven right. Test, both parts: a dated earlier view is on our record (a desk forecast, a TERRY card or worth-a-look row, a paper-book row, or your own stated view), and since then the price has moved its way (the held or paper position is in profit, or the desk has raised its odds). When both hold, TERRY must bring a priced follow-through choice that session and may not pass on the ground that only the price agrees. A moving price with no earlier view on record stays as in A." Option A's sentence, verbatim: "Price alone stays a reason TERRY may recommend a pass; the idea still reaches you priced, with the pass beside it." The four sentences below are PROME's reading in the ruling record, not Will's words.
+1. A follow-through card ends in ACT, WAIT or PASS like any card. Cost against payoff, a missing exit line and the other reasons in the left column above remain grounds, with the numbers shown; the card prices what is left of the payoff after the move.
+2. "That session" is the TERRY session in which both parts are first seen to hold, or the first TERRY session after they hold.
+3. "Your own stated view" is Will's view as recorded, with its date, before the move (a card, a queue row, a ruling record or a desk file quoting him).
+4. Whether the earlier view was acted on does not matter.
 
 **Delivery.** The recommendation goes to PROME in that session's memo for the next brief. A file is the record, not the delivery (USER.md, 2026-10-31: Will's only window is the chat).
 
