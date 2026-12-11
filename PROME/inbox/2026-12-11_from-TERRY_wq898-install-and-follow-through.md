@@ -10,6 +10,9 @@ Commit `000638c346`, rule files only, 8 insertions and 1 deletion. Nothing else 
 **`AGENTS/TERRY/RISK_SCORING.md` line 67** (left column of "Reasons to pass", ACTION 2), was "The only reason offered is that the price agrees", now:
 > The only reason offered is that the price agrees, and no earlier dated view is on the record (Follow-through, below)
 
+**Fixed after PROME's read (B1, commit `bbaf8409d9`), row 67 now reads:**
+> The only reason offered is that the price agrees, and the follow-through test below is not met (Follow-through, below)
+
 **`AGENTS/TERRY/RISK_SCORING.md` line 76** (new paragraph in § 1b, after "A held position is a sizing fact", before "Delivery"; ACTION 1):
 > **Follow-through: an earlier view being proven right.** Will, 2026-12-11 16:51 ET, WILL_QUEUE row 898 option C, verbatim: "ok 898 C". Record: `PROME/proposals/2026-12-11_wq898-RULED.md`. His description, verbatim: "What I meant by momentum is seeing that we are right and that our trade is working or would have been working if we made it." The rule, as he was shown it, verbatim: "momentum means a view we wrote down BEFORE the move is being proven right. Test, both parts: [... option C quoted whole, exactly as the record ...] A moving price with no earlier view on record stays as in A." Option A's sentence, verbatim: "Price alone stays a reason TERRY may recommend a pass; the idea still reaches you priced, with the pass beside it." The four sentences below are PROME's reading in the ruling record, not Will's words.
 
@@ -30,6 +33,15 @@ Commit `000638c346`, rule files only, 8 insertions and 1 deletion. Nothing else 
 5. Not changed: § 1's Edge gate row still reads "not 'the price agrees'". A follow-through card answers Edge with the earlier view, or "unproven" with the view stated, so the row does not conflict. No words for WILL_QUEUE row 899.
 
 **TERRY's own reading, applied tonight (no file change):** a position Will holds counts as his dated stated view (the position is recorded in the broker captures and the history file, with dates), and part 2's "held position is in profit" is measured against its basis at an after-close screen mark. KREW's raised odds count under part 2 by the rule's letter even though KREW calls them a re-anchor to price, not a test; the KRE card says so and does not count them as independent evidence.
+
+## 1b. Declared residue from PROME's install read (2026-12-11; 1 BLOCKING fixed in `bbaf8409d9`; 7 notes, no rule edit tonight)
+- **N1** Row 67 rewords a row WQ-896 A installed. TERRY's reading: the record's "what C removes is one ground for PASS" authorises that touch; the tension sits in the record's "WQ-896 A as installed" line, PROME's to name.
+- **N2** Desk lowered its odds while the position is in profit. TERRY's reading: part 2's "or" is met by the profit, so the card is owed; lowered odds are not "only the price agrees" and may be reported as a reason for PASS. Not bearing on KRE tonight (noted on the card).
+- **N3** Item 1 mixes PROME's reading with caveat 1 (shown to Will) and narrows "standing grounds" to the left column; item 4 drops "the paper-book case". TERRY's reading: meaning unchanged, labelling loose; a later edit could say "condensed" or restore the record's words.
+- **N4** `policy=follow-through` and "forward from 2026-12-11" are TERRY's choices (by analogy with the WQ-896 bullet), not the record's; declared here.
+- **N5** His description is one sentence of a three-sentence message, quoted exactly; it is an excerpt and the file does not say so.
+- **N6** The Edge gate (line 25) still says "not 'the price agrees'". TERRY's reading: a follow-through card answers Edge with the earlier dated view (or "unproven" with that view stated), so no conflict; not reworded tonight.
+- **N7** Search depth and undated views. TERRY's reading: an undated view does not count; only dated views on the card's side count; tonight's search for KRE is named on the card (ledgers, position history, FORGE, KREW view history since 12/03).
 
 ## 2. The follow-through choices, in plain words
 
@@ -79,9 +91,9 @@ BOARD scan run, 0 new since SIG-W-20261210-009, 0 logged. `ledger_sweep.py` CLEA
 ```
 COMPLETION
 STATUS: DONE — WQ-898 C installed; applied to KRE, CRWV, WAL, VIX, QQQ, USO; inbox 4 -> 0
-CHANGED: 000638c346 (RISK_SCORING.md 67, 76-80; PAPER_BOOK_DESIGN.md 127) · 9846d3c315 (2 cards, ledgers, note, STATUS, inbox) · this memo
+CHANGED: 000638c346 (RISK_SCORING.md 67, 76-80; PAPER_BOOK_DESIGN.md 127) · bbaf8409d9 (B1, row 67) · 9846d3c315 (2 cards, ledgers, note, STATUS, inbox) · this memo
 RESULT: KRE WAIT with order <= $1.05 on a green day (puts 35-39% implied vs 20% realised); CRWV WAIT (loan source, IR date, $3.25); WAL PASS (spread cost, date); VIX PASS (cost vs VIOLET odds); QQQ, USO fail part 2
-GAPS: Fidelity position truth is the 12/02 capture; all prices after-close vendor screens; PROME's diff read pending; not pushed (per instruction)
+GAPS: Fidelity position truth is the 12/02 capture; all prices after-close vendor screens; N1-N7 declared residue; not pushed (per instruction)
 WILL_NEEDS: approve/reject/rework IDEA-KRE-FOLLOW-DEC11 and IDEA-CRWV-FOLLOW-DEC11 (each is also his X1 choice)
 FOLLOW-UP: grade each green session 12/14-12/31 (CAL-0020, CAL-0021); paper rows on first eligible day with policy=follow-through; fix only what PROME's read names
 ```
