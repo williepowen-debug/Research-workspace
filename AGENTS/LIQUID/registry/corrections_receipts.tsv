@@ -100,3 +100,4 @@ receipt_date	correction_id	action	note
 2026-12-09T16:15Z	COR-20261208-24	NO-OP	scope=LIQUID holds no record of card 20261208-019 figures, Kingdom Tower casualties touch no LIQUID gate, funding line or dated war-risk quote; 
 2026-12-11T16:17Z	COR-20261210-05	NO-OP	scope=LIQUID records never carried the Anthropic-termination line of card 20261209-016, KB-LIQ-176 logs the pause and backstop only, nothing to correct; 
 2026-12-11T16:17Z	COR-20261210-17	NO-OP	scope=LIQUID records carried neither the best-efforts line of 005 nor the termination line of 012, the termination right stays UNKNOWN in my reading, nothing to correct; 
+2026-12-11T21:07Z	COR-20261211-09	NO-OP	scope=LIQUID desk tree grepped 2026-12-11 16:06 ET: no file carried the withdrawn weeks-not-days inference, the 007 log row carries only the filing date, KB-LIQ-178 unchanged; 
