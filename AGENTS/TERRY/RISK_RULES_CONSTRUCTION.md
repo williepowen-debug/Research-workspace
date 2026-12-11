@@ -117,10 +117,11 @@
 
     **The test, in one line:** *did the position move for the reason the card underwrote?*
     - **YES** ⇒ mechanism operating, timing wrong ⇒ **ROLL** (#7's "timeline uncertain" branch).
-    - **NO** ⇒ **thesis-broken ON THAT AXIS ⇒ TRIM** — *even if the move was profitable, and especially then.*
+    - **NO, and a different driver is named in figures** ⇒ the card's mechanism is not what paid; no add under this card. The paying driver is written up as its own, honestly named idea (with a recommendation under `RISK_SCORING.md` § 1b) or declined with a reason. Whether to keep the existing position follows the card's own refuters, not the profit.
+    - **NOT KNOWN** (no driver can be named) ⇒ **no add under this card's evidence leg.** Not by itself "thesis broken": name which of four is most likely (the measurement is not in yet; a lag; mixed causes; the thesis is wrong) and what observation would tell them apart, and hold to the card's refuters.
 
     ⛔ **THE TRAP, AND IT IS THE WHOLE POINT: an un-underwritten driver that PAYS reads as vindication and invites adding.** It is the opposite. **Being paid by a mechanism you did not underwrite means your edge was not what you thought it was** — the P&L is evidence about the *tape*, not about the *card*. **A winner is the hardest position to audit and the one this rule exists for.** *(`[[finding_a_charitable_reading_of_your_work_is_the_one_to_check]]` — a flattering explanation gets banked unverified.)*
 
-    **Operationally:** on any session where the position moves without its registered catalyst firing, **name the driver IN FIGURES, IN-SESSION, BEFORE any add. No name ⇒ no add, and reduce.** A driver named after the add is a rationalisation, not a measurement.
+    **Operationally:** on any session where the position moves without its registered catalyst firing, **name the driver IN FIGURES, IN-SESSION, BEFORE any add. No name ⇒ no add.** A driver named after the add is a rationalisation, not a measurement.
 
     ⚠️ **ADOPTED AS A PRINCIPLE ONLY — SAM'S EMPIRICAL LEGS ARE DELIBERATELY *NOT* PROMOTED, AT HIS OWN INSISTENCE AND MINE.** His three-driver partition (dollar-side / haven / official) is **a taxonomy with base-rate support, not a fitted model**, and his 3–5 session decay clock is **n=1–2 — his words: "two observations wearing a range."** ⇒ **The domain-specific discriminators live on the FXY card where their owner can maintain them; only the driver-naming logic is a TERRY rule.** ⛔ **Do not cite this rule as authority for the A/B/C thresholds or the clock** — that is `[[finding_adoption_is_not_validation]]`, and promoting a thin empirical leg by attaching it to a sound principle is exactly how a number outlives the caveat that shipped with it.

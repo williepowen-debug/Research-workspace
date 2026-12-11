@@ -64,6 +64,7 @@ ZONE 3 — TRIGGER CONFIRM + DECISION
 - [ ] Position truth known (or flagged unknown)
 
 **Terry verdict:** CLEAN / CONDITIONAL / NO TRADE
+**Recommendation (RISK_SCORING.md § 1b):** ACT / WAIT / PASS + reasons
 **Decision:**  [ ] APPROVE   [ ] REJECT   [ ] REWORK: ____
 
 **APPROVAL REQUIRED — Will must approve/reject before execution. Terry never executes.**

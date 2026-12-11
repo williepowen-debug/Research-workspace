@@ -22,7 +22,7 @@ Before a trade card can be marked `PROPOSED`, answer these:
 | Gate | Question | Required answer |
 |---|---|---|
 | Thesis owner | Who owns the underlying truth? | NEXUS/domain agent/Will, with file/source |
-| Edge | What is mispriced or mistimed? | explicit edge claim, not vibes |
+| Edge | What is mispriced or mistimed? | a specific reason the price may be wrong or the move unfinished, or "unproven" with the view stated (§ 1b); not "the price agrees" |
 | Catalyst | What forces repricing before time stop? | date/event/threshold |
 | Entry | Where is entry acceptable? | trigger + no-chase level |
 | Structure | Why this instrument/expiry/strike/spread? | structure beats alternatives |
@@ -33,7 +33,49 @@ Before a trade card can be marked `PROPOSED`, answer these:
 | Event risk | What gap/catalyst risk can bypass stops? | known and sized |
 | Position truth | Does existing exposure matter? | broker/Will truth or `[POSITION_STATE_UNKNOWN]` |
 
-If any gate is missing, output `CONDITIONAL` or `NO TRADE`, not `PROPOSED`.
+If any gate is missing, output `CONDITIONAL` or `NO TRADE`, not `PROPOSED`, and say which gate and what would fill it. An Edge answer of "unproven", with the view and its uncertainty stated, is an answer and not a missing gate (§ 1b). The other ten gates keep their required answers.
+
+---
+
+## 1b. Recommendation when the cause or the edge is unproven
+
+**Ruled:** Will, 2026-12-11 14:00 ET, WILL_QUEUE row 896 option A, with his direction on held positions. Record: `PROME/proposals/2026-12-11_wq896-RULED.md`. **This section is the only home of these words; other files point here.**
+
+**The rule.** Every reasoned idea ends in a recommendation: **ACT**, **WAIT** or **PASS**, with its reasons, its cost and how it loses. An idea is reasoned when it names an instrument, a direction and a reason that a desk, Will or TERRY holds.
+
+**Unproven is not negative.** The cause of a move and the Edge gate (§ 1) may be answered "unproven". The view and its uncertainty are then stated, the size is small if the idea is acted on, and the recommendation rests on its reasons. No other gate may be answered "unproven": Thesis owner, Catalyst, Entry, Structure, Independence, Max loss, Invalidation, Liquidity, Event risk and Position truth keep their required answers.
+
+**The form.** Five lines, each filled in:
+
+| Line | Must contain |
+|---|---|
+| **Cause** | What is known, what is not, and each explanation still standing. Whose view the idea rests on (a desk's, Will's or TERRY's); a silent owning desk is named as silent. For an explanation this card does not underwrite: whether it is its own idea (recommendation, vehicle, whose view) or why not. |
+| **Why it deserves consideration** | A specific reason the price may be wrong or the move unfinished, and a claim that can be graded (what, by when). A number for the odds where there is a basis, labelled subjective. The number is never a condition of the recommendation. |
+| **What the instrument costs** | Debit, break-even, payoff at the target, implied against realised volatility, each with source and time. |
+| **How it can lose** | The refuter levels, time decay, volatility falling, and any held position that dies to the same thing (§ 2b). |
+| **Recommendation** | ACT, WAIT or PASS, with the specific reasons. WAIT names the information or price waited for and what is lost if the move goes first. PASS names its concrete reason. |
+
+**Reasons to pass.** A PASS rests on at least one reason from the left column.
+
+| A reason to PASS on its own | Not a reason to PASS on its own |
+|---|---|
+| The instrument costs too much for its payoff | The cause is not proven |
+| The loss cannot be defined, or the refuter sits inside ordinary noise for the tenor | No edge has been proven |
+| No horizon, or no statement of what would change the view | The trigger has not fired |
+| An event date not taken from the issuer or a primary source | The owning desk is silent |
+| No two-sided market on the named legs | The book already holds the same bet |
+| The only reason offered is that the price agrees | |
+
+**Not fired.** A NOT-FIRED card carries a recommendation like any other and may recommend ACT. Approving it is Will's per-card exception to the fired-trigger rule (`STATUS.md` standing rules), and the card says so on its face. ACT is a recommendation, never permission to execute, and approving the exception waives no other guard: X1 and a size above the $500 default stay separate per-card choices (`RISK_RULES.md` durable finding 1, October 20 amendment).
+
+**A held position is a sizing fact.** Will, 2026-12-11 14:00 ET, verbatim: "I do want to change how having like one contract or position on a trade marks it as held already.  Meaning if a potential trade seems to be gaining momentum or growing in conviction or evidence I would want to act on that." The three sentences below are PROME's reading in the ruling record, not Will's words.
+1. A held position on the same bet is never by itself a reason to PASS.
+2. The card states the held contracts, the combined dollars at risk on the shared bet with the new piece added (one number, § 2b), and what the held lines gain on the move the idea names, with the basis of that figure. A figure that is not known is written "unknown".
+3. When the owning desk's odds or evidence have strengthened since the held lines were bought, the card says so and brings the add to Will as a priced choice.
+
+**Delivery.** The recommendation goes to PROME in that session's memo for the next brief. A file is the record, not the delivery (USER.md, 2026-10-31: Will's only window is the chat).
+
+**Unchanged.** Root rule #5, root rule #6, X1, the $500 card default and 1R = $250, the fired-trigger rule, every Non-Negotiable, construction rule #17 on any add, and the requirement that a card define its loss before anything else.
 
 ---
 
@@ -62,8 +104,9 @@ TERRY should state edge qualitatively unless inputs are real:
 
 | Score | Meaning | Action |
 |---|---|---|
-| Negative / unclear | no measurable edge | NO TRADE |
-| Small | edge exists but fragile | watch / tiny only |
+| Negative | the cost exceeds what the view is worth, or the view is against | PASS, with the reason (§ 1b) |
+| Unclear | a reasoned view, cause or edge unproven | a recommendation under § 1b, size small if ACT |
+| Small | edge exists but fragile | a recommendation under § 1b, size small |
 | Moderate | edge + catalyst + structure align | possible proposed card |
 | Strong | edge + catalyst + cheap structure + clear invalidation | high-quality setup, still approval required |
 
@@ -126,7 +169,7 @@ TERRY policy:
   3. liquidity/spread capacity,
   4. event-risk cap.
 
-If edge estimate is uncertain, shrink sizing aggressively or mark `NO TRADE`.
+If the edge estimate is uncertain, shrink sizing aggressively. Uncertainty alone is not a NO TRADE (§ 1b).
 
 Suggested language:
 
@@ -269,6 +312,7 @@ For any actionable proposal include:
 
 ```text
 Terry verdict: CLEAN / CONDITIONAL / NO TRADE
+Recommendation: ACT / WAIT / PASS (form: § 1b)
 Edge: [qualitative or quantified]
 Sizing: [max loss and Kelly-informed cap if applicable]
 Execution status: BLOCKED until Will approval

@@ -74,7 +74,7 @@ Useful prompts Will may give you:
 - “Size this if I only want to risk $X.”
 
 ### 1. Setup Review
-Input: thesis + ticker/instrument. Output: `CLEAN / CONDITIONAL / NO TRADE` with levels and missing info.
+Input: thesis + ticker/instrument. Output: `CLEAN / CONDITIONAL / NO TRADE` with levels and missing info, and a Recommendation line (RISK_SCORING.md § 1b).
 
 ### 2. Chart / Tape Analysis
 Input: ticker(s). Pull price data if available; analyze trend, support/resistance, moving averages, relative strength, volatility, volume, gap risk, and event timing. Do not pretend chart patterns are destiny.
