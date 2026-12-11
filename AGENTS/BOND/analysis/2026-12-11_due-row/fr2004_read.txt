@@ -1,0 +1,23 @@
+# FR2004 long-end dealer positions ($B) | series break SBN2024 (resolved at runtime)
+as-of            7-11Y    11-21Y      >21Y    LONG-END      w/w
+2026-09-16       35.1B     68.5B     40.8B      144.4B       --
+2026-09-23       34.2B     68.5B     37.8B      140.5B     -3.8
+2026-09-30       38.6B     57.0B     37.5B      133.1B     -7.5
+2026-10-07       38.5B     57.8B     38.8B      135.1B     +2.0
+2026-10-14       40.7B     59.7B     51.0B      151.4B    +16.3
+2026-10-21       37.5B     60.7B     39.8B      138.0B    -13.4
+2026-10-28       37.7B     67.7B     41.5B      146.9B     +8.9
+2026-11-04       37.3B     71.4B     42.0B      150.8B     +3.8
+2026-11-11       37.4B     70.8B     42.2B      150.4B     -0.3
+2026-11-18       30.2B     67.5B     42.2B      139.9B    -10.5
+2026-11-25       33.5B     73.4B     46.9B      153.8B    +13.8
+2026-12-02       32.9B     70.7B     45.4B      148.9B     -4.9
+
+# 11-21Y : peak 73.4B (2026-11-25) -> 70.7B (2026-12-02) = -2.8B (-3.8%)
+# LONG-END: peak 153.8B (2026-11-25) -> 148.9B (2026-12-02) = -4.9B (-3.2%)
+
+# READ: dealer absorption is a STOCK vector -- benign auction takedowns do NOT
+# refresh it, only this series does. A drawdown is ambiguous on its own:
+#   BENIGN distribution  -> falling inventory WITH firm indirect demand at auction
+#   FORCED de-risking    -> falling inventory WITH weak auctions and/or SOFR-IORB positive
+# Check those two before scoring the vector in either direction.

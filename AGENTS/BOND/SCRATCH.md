@@ -1,40 +1,45 @@
-# BOND SCRATCH — 2026-12-10 THURSDAY DUE-ROW WAKE BY PROME (D:L1500), bounded session
+# BOND SCRATCH — 2026-12-11 FRIDAY DUE-ROW WAKE BY PROME (D:L1598), one-touch session
 
-> STATE AT WRITING: Composite **18/35** (unchanged). Clean-nominal counter **4** (7Y 11/25, 3Y 12/7, 10Y-R 12/8, 30Y-R 12/10); auction health 3; HY function VX-BND-02 **4**; credit-equity VX-BND-07 2; dealers VX-BND-04 2; VX-BND-13 3 (steps down about 12/24 with no new below-MIN print). OPEN predictions 3 (BND-35 to 37, earliest 12/17). Position **FLAT**. Treasury par 12/09 2Y/10Y/30Y 4.78/4.92/5.31; vendor intraday 12/10 13:19 ET 10Y 4.92, 30Y 5.30. ICE 12/08 HY 360. FR2004 long end $153.8B [as-of 11/25]. Custody $2,528.067B [12/02]. THESIS v1.2.13, token unchanged.
+> STATE AT WRITING: Composite **18/35** (unchanged). Clean-nominal counter **4**; auction health 3; HY function VX-BND-02 **4** (HY 376 [12/10], five closes above 350); credit-equity VX-BND-07 2; dealers VX-BND-04 **2 held** (FR2004 long end $148.9B [as-of 12/02], −4.9, no second build); VX-BND-08 held 2; **VX-BND-17 1 → 2** (PMMS 231bp, outside composite). Custody $2,522.420B [12/09]. Treasury par 12/10 2Y/10Y/30Y 4.78/4.93/5.30. OPEN predictions 3 (BND-35 to 37, earliest 12/17). Position **FLAT**. THESIS v1.2.13, token unchanged.
 
-Prior SCRATCH (12/09) is in git: `git log -p -- AGENTS/BOND/SCRATCH.md`.
+Prior SCRATCH (12/10) is in git: `git log -p -- AGENTS/BOND/SCRATCH.md`.
 
-## WHAT I DID (12/10)
+## WHAT I DID (12/11)
 
-- **30Y-R `912810UY2` $22B REGISTERED CLEAN** on bars frozen 12/03: indirect 70.78 vs I′ 63.89, dealer 8.13 (max 14.74), cover 2.57 (min 2.30), high yield 5.300. My arithmetic from the TA_WS record matches the grader. Counter 3 → 4; score held 3. Unscored 12/09 view clean about 70%: clean happened (squared error 0.09). KB-BND-670; VX-BND-01; evidence `analysis/2026-12-10_auction-day/`.
-- **FOMC 12/09 verified at the Fed statement** (+1/4 to 4 to 4-1/4 percent, 12-0). KB-BND-671. The curve read on the decision was done 12/09 (KB-BND-665, 667).
-- **Oracle Treasury-leg ask (Will 12/08):** already answered 12/09 (KB-BND-664; memo PROME/inbox/processed/2026-12-09_from-BOND_fomc-curve-and-oracle-treasury-leg.md). Not redone.
-- **WALTER lane 3 → 0:** 20261209-012 (KB-BND-674), 20261210-003 CPI (KB-BND-672), 20261210-006 Japan CGPI (KB-BND-673); board_log rows written.
-- **TERRY:** packet, no investment implication, four-part line.
-- STATUS, THESIS (evidence leg 2, channel row 1), TRADE (auctions line), AUCTION_HEALTH, NEXUS_BRIEF, docket rows updated. No version, token, gate, threshold, score or prediction change.
+- **FR2004 as-of 12/02** graded by VX-BND-04's rule ("two consecutive weekly BUILDS on long-end TOTAL"): fell −4.9 (three buckets) and −4.2 (two buckets), NOT MET, held 2. KB-BND-675. BND-36 now needs +$7.9B.
+- **H.4.1 custody 12/09:** $2,522.420B, −$5.647B vs the $2,528.067B baseline; ordinary. KB-BND-676.
+- **Credit:** HY 365 [12/09], 376 [12/10]; VIX 26.23 [12/10]; VX-BND-02 stays 4, VX-BND-07 stays 2. KB-BND-677.
+- **Curve:** official 12/10 unmoved on the S&P's −2.91%; 12/11 intraday rally policy-path led; unscored two-week forward view in STATUS. KB-BND-678.
+- **VX-BND-17 1 → 2** on PMMS 7.23 − 10Y 4.92 = 231bp (written yellow line >230). KB-BND-679. HOMER packet.
+- **Funding deadline** read with D:L1507 (HAWK's outcome). KB-BND-680.
+- **VX-BND-08 state cell** refreshed (was 11/25): December prints 70 to 73 above its 60 line; held 2 (no written step-down rule).
+- **Docket:** FRN-R `91282CRS2` CUSIP added to the 12/23 row (docket_check MISSING → 0). H.4.1 row closed.
+- **WALTER lane 2 → 0** (KB-BND-681; board_log rows).
+- **FR2004 vintage drift** repaired by pattern on STATUS, NEXUS_BRIEF, SCRATCH, THESIS (evidence only), DEALER_CAPACITY, AUCTION_HEALTH, CATALYSTS row 3.
+- Packets: TERRY (no new implication; one construction fact; one condition half met), HOMER (VX-BND-17).
 
 ## NOT DONE (PENDING, with times)
 
-- **H.4.1 as-of 12/09:** not posted at 13:19 ET (Fed page = 12/03 release; FRED WMTSECL1 newest 12/02). Release 16:30 ET 12/10. Re-read at the next BOND session: custody vs $2,528.067B (KB-BND-648).
-- **FR2004 as-of 12/02:** not posted at 13:19 ET (`fr2004_fetch.py` newest 11/25). Usual release Thursday about 16:15 ET. A second long-end build fires VX-BND-04's upgrade leg; BND-36 needs ≥$156.8B on as-of 12/9 (resolves about 12/17).
-- Closeout runner `--tier standard` ran 13:23 ET: every mechanical step RAN after one fix (a `re-test:` trigger on STATUS's no-tail sentence); 1c consumer_check NOT-APPLICABLE (no superseded figure declared); FLOW.tsv nudge advisory, no channel learned today. Judgement steps: STATUS written back, SCRATCH has STATE AT WRITING, THESIS evidence only (no version or token move), CATALYSTS and the STATUS twin match, NEXUS_BRIEF rewritten (a figure changed), RECEIPT overwritten, no promotion (no new durable lesson).
+- **HY weekly count, week to 12/11:** CAM's post not up at 11:14 ET (last week's 13:33 ET Friday); one news search, nothing. Read at the next BOND session; write the row in `monitors/CREDIT_PRIMARY_MARKET.md`. A second week under $3B would move VX-BND-02 to 5.
+- **Funding outcome:** HAWK grades it after midnight (D:L1507). If a lapse starts 12/12, re-check the CONDITIONAL rows (KB-BND-659).
+- **Closeout runner:** not edited (third read, D:L1321, due 12/16).
 
 ## NEXT (dated)
 
-1. **Thu 12/10 after 16:30 ET or Fri 12/11:** H.4.1 custody and FR2004 as-of 12/02 (above).
-2. **Fri 12/11** HY weekly count (CAM); funding deadline (DOCKET line 1507): if a lapse starts 12/12, re-check the CONDITIONAL rows (KB-BND-659).
-3. 12/17 freezes (20Y-R 12/22, 5Y TIPS-R 12/23), BND-36, ECB; 12/18 BOJ; 12/27 FOMC calendar re-record.
-4. VX-BND-08 (indirect bid %) state cell still reads 11/25; three December prints at 70 to 73 sit above its 60 yellow line. Refresh the state cell; any score move only by its written rule.
+1. Mon 12/14: HY weekly count (week to 12/11); funding outcome consequences for the 12/17 announcement.
+2. Thu 12/17: FR2004 as-of 12/9 resolves BND-36 (needs ≥$156.8B); H.4.1 as-of 12/16; freezes for 20Y-R 12/22 and 5Y TIPS-R 12/23; ECB; BOJ 12/17–18.
+3. 12/27: re-record the FOMC calendar. 12/31: BND-35, BND-37.
+4. VX-BND-17 re-arm review on the spread leg (HOMER/REGINALD coordination).
 
 ## FORWARD VIEW (unscored; not registered)
 
-VX-BND-02: a return to 3 needs two closes at or below 350 from 360; about 15% before 12/11. Oracle marks: about 60% that 20–30Y yields close 12/31 within ±15bp of 12/07 (5.41 / 5.37). Next long-end auction (20Y-R 12/22, if no lapse): clean more likely than not; the haven bid that helped December can leave if equities settle.
+Two weeks to 12/22: 10Y official 4.80–5.00 about 55%; back to 5.00 or higher about 30%; credit-led rally (HY above 400 with pulled deals) about 15%. VX-BND-02 back to 3 needs two closes at or below 350 from 376: under 10% before 12/18.
 
 ## OPEN THREADS
 
-- WQ (offered, not opened, do not act): whether two consecutive refunding I′ fires should move the auction-health score.
-- KB-BND-619 non-month-end repo-draw leg; FR2004 financing legs; true CDX and the pulled-deal census (GAP).
-- ORACLE's January-futures-gap question (front-end basis, carried).
+- VX-BND-04 instrument cell wording (two buckets named, 7–11Y key cited, three-bucket column used): to PROME.
+- WQ (offered, not opened): whether two consecutive refunding I′ fires should move the auction-health score; whether VX-BND-08 should have a written step-down.
+- KB-BND-619 non-month-end repo-draw leg; true CDX and the pulled-deal census (GAP).
 
 ## POSITION
 
@@ -42,4 +47,4 @@ FLAT on this thesis. BOND executes nothing; no expiry reminders.
 
 ## MAIL
 
-Inbox 0 top-level, WALTER 0 (from 3). Packets out today: TERRY (30Y-R clean, no card), PROME (delivery memo).
+Inbox 0 top-level, WALTER 2 → 0. Packets out today: TERRY, HOMER, PROME (delivery memo).

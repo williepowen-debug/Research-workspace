@@ -59,9 +59,11 @@
 | Basis trade leverage | CFTC/SEC/Fed reports / market research | Monthly/event | Hidden duration/funding fragility |
 | SOFR/repo pressure | LIQUID | Daily | Funding consequence, not BOND-owned |
 
-## Current Read — 2026-12-05 (as-of 11/25; the next line below it is history, prior: read)
+## Current Read — 2026-12-11 (as-of 12/02; the lines below it are history, prior: read)
 
-PRIMARY NY Fed, series break SBN2024, as-of 2026-11-25 (read 12/3 16:16 ET via fr2004_fetch): long-end total $153.8B (+$13.8B w/w from $139.9B [11/18]); 7–11Y $33.5B (+3.3), 11–21Y $73.4B (+5.9), >21Y $46.9B (+4.7); 3–6Y $49.050B (+3.119), the POST cell of the WQ-291 window for the 11/24 5Y fire: NOT MET (+$3.119B vs the +$8.6B step; KB-BND-641). Highest of the 12 weeks from 9/9, below the $175.739B series max [2/25]: one build, VX-BND-04 held 2 (KB-BND-642). BND-36 needs ≥$156.8B at as-of 12/9.
+PRIMARY NY Fed, series break SBN2024, as-of 2026-12-02 (read 12/11 11:15 ET via fr2004_fetch): long-end total $148.9B (−$4.9B w/w from $153.8B [11/25]); 7–11Y $32.9B (−0.6), 11–21Y $70.7B (−2.8), >21Y $45.4B (−1.5); 11–21Y + >21Y $116.1B (−4.2); 3–6Y $50.564B (+1.514, WALTER 3dp). No second build: VX-BND-04's upgrade leg (two consecutive weekly builds) NOT MET on either reading of long-end TOTAL; held 2 (KB-BND-675). Discriminator: falling inventory WITH firm indirect demand (3Y 12/7, 10Y-R 12/8, 30Y-R 12/10 clean at 70–73% indirect) = BENIGN distribution, not forced de-risking. BND-36 needs ≥$156.8B at as-of 12/9 (+$7.9B in one week).
+
+Prior: PRIMARY NY Fed, series break SBN2024, as-of 2026-11-25 (read 12/3 16:16 ET via fr2004_fetch): long-end total $153.8B (+$13.8B w/w from $139.9B [11/18]); 7–11Y $33.5B (+3.3), 11–21Y $73.4B (+5.9), >21Y $46.9B (+4.7); 3–6Y $49.050B (+3.119), the POST cell of the WQ-291 window for the 11/24 5Y fire: NOT MET (+$3.119B vs the +$8.6B step; KB-BND-641). Highest of the 12 weeks from 9/9, below the $175.739B series max [2/25]: one build, VX-BND-04 held 2 (KB-BND-642). BND-36 needs ≥$156.8B at as-of 12/9.
 
 Prior: PRIMARY NY Fed, series break SBN2024, as-of 2026-11-18 (read 11/29 via fr2004_fetch): long-end total $139.9B (−$10.5B w/w from $150.4B [11/11]); 7–11Y $30.2B (−7.2), 11–21Y $67.5B (−3.3), >21Y $42.2B (0.0); 3–6Y $45.931B (−10.27), the PRE cell of the WQ-291 window for the 11/24 5Y fire (MET iff as-of 11/25 ≥ $54.531B). First print after the 11/16 refunding settlement: inventory cut, not built, with SOFR−IORB +1 to +4bp and no composition failure at the refunding, so the rubric reads BENIGN distribution; one week cannot separate it from reduced capacity. Upgrade leg (two consecutive builds) not met; VX-BND-04 holds at 2. KB-BND-604.
 

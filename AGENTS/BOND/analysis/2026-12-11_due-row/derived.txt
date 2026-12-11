@@ -1,0 +1,7 @@
+run 2026-12-11T11:16 method: FRED as currently published (not first-published vintage), 2026 calendar-year scan
+BAMLH0A0HYM2 latest ('2026-12-10', 3.76) 2026 max ('2026-11-26', 3.77) n2026 248 closes >= latest: 4 ['2026-11-20', '2026-11-25', '2026-11-26', '2026-12-10']
+  consecutive closes >350bp ending latest (maximal trailing run): 5
+BAMLH0A3HYC latest ('2026-12-10', 13.81) 2026 max ('2026-11-26', 14.17) n2026 248 closes >= latest: 7 ['2026-11-24', '2026-11-25', '2026-11-26', '2026-11-27', '2026-12-10']
+BAMLC0A0CM latest ('2026-12-10', 0.97) 2026 max ('2026-11-26', 0.99) n2026 248 closes >= latest: 7 ['2026-11-24', '2026-11-25', '2026-11-26', '2026-11-27', '2026-12-10']
+WMTSECL1 weekly changes since 2023 n= 199 latest -5647.0 $M; weeks with a fall at least this large: 82 pct 41.2
+two-week change -21121.0 ; two-week falls at least this large: 48 of 198
