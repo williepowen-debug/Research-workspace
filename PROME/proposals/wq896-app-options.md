@@ -6,19 +6,19 @@ Question, options, context and conditions are decision terms. Queue Notes are op
 {
   "schema_version": "decisions-options/3",
   "wq_id": "896",
-  "queue_terms_sha256": "7701d32d92fe7e4376c8cee491bbdebf32a6df2d1ac04da86266175069bc81f6",
+  "queue_terms_sha256": "c2a07e0ea815b4b0ba62a0acf78af4e7e1463bf865375948270b5afd6ad7b6d6",
   "choices": [
     {
       "id": "A",
-      "label": "The recommendation change and the paper book, now",
-      "meaning": "Every reasoned idea ends in act, wait or pass with its reasons, its cost and how it loses; an unproven cause is stated, not used as a stop. Cards stopped before their trigger get a paper entry, closed on the card's own exits.",
-      "consequence": "TERRY replaces the wording at nine places in its own files, one of them more than wording: its 'name the driver' rule would no longer say an unexplained move means the idea is broken and the position is reduced. Small ideas reach you as priced cards you approve one by one. No new dollar limits."
+      "label": "The recommendation change and the paper book, with CATO's qualifications",
+      "meaning": "Every reasoned idea ends in act, wait or pass with its reasons, its cost and how it loses. An unproven cause or edge is stated, not used as a stop. Cards stopped before their trigger get a paper entry, closed on the card's own exits.",
+      "consequence": "TERRY replaces the wording at nine places in its own files. Qualifications: only the cause and the edge may be answered 'unproven'; maximum loss, liquidity, the exit lines and position facts stay required. Each idea carries a claim that can be graded (what, by when); a number for the odds where the desk has a basis, never as a condition. One piece is more than wording: the 'name the driver' rule would no longer say an unexplained move means the idea is broken and the position is reduced. No new dollar limits."
     },
     {
       "id": "B",
-      "label": "A, plus the starter trial with limits you set",
+      "label": "A, plus the starter trial (not ready to rule today)",
       "meaning": "As A, and a card with an evidence condition may carry a smallest-size first piece you can approve without that condition, inside a capped trial.",
-      "consequence": "You set five limits (TERRY suggests 250 dollars a starter, 500 open at once, 1,000 of cumulative loss at which the trial stops and returns to you, one starter per shared bet, ending after 10 closed starters or 2027-03-31) and say whether TERRY's sizing gate binds the starter. Only 5 of the 11 proof-blocked cards fit 250 dollars."
+      "consequence": "Two things in the draft are unresolved. An order placed late on a green day can still fill after the stock turns red, so the draft either needs an order type that prevents that or an open change to the green-day rule. And the 1,000 dollar boundary is a stopping point, not a hard cap: with 950 lost and a 250 starter open, losses could reach 1,200. You would choose stopping point or hard cap."
     },
     {
       "id": "C",
@@ -34,14 +34,14 @@ Question, options, context and conditions are decision terms. Queue Notes are op
     }
   ],
   "recommended_choice_id": "A",
-  "context": "You said on 12/11 that for months trades were held back for lack of proof and that mistakes are acceptable because the operation learns from them. CATO reviewed the first draft and TERRY revised it. The defect both agree on: the September regional-bank card stopped when the bank-credit cause was not established and ended without a recommendation, although it had named another explanation. The revision gives the replacement wording, offers the starter as a separate optional trial, and re-works its own example honestly.",
+  "context": "You said on 12/11 that for months trades were held back for lack of proof and that mistakes are acceptable because the operation learns from them. CATO reviewed TERRY's first draft, TERRY revised it, and CATO read the revision and supports A with qualifications. The defect all three agree on: the September regional-bank card recommended waiting for bank-credit evidence and never assessed, as a trade of its own, the other explanation it had itself named.",
   "conditions": [
-    "The money case got weaker when checked. Taken through the card's own stop line, a small September KRE put would have been stopped out on 10/29 (KRE closed 72.86 against a 72.74 line) for a loss of roughly 75 to 110 dollars, five weeks before the fall. That is a model estimate: no real option quote survives for the entry or the exit.",
-    "The first audit's totals assumed every idea was held to today. On the cards' own exits the cost of the proof conditions falls from about 2,440 dollars to about 870 to 980, and whether waiting for proof cost more than it saved is not established either way.",
+    "The earlier claim that waiting missed a profit on the September KRE idea is withdrawn. If no earlier exit occurred, the card's own stop line (KRE closed 72.86 on 10/29 against 72.74) would have produced a modelled loss of roughly 75 to 110 dollars. No real option quote survives; the profit-taking line is inferred from stock closes; an earlier exit on the bank earnings reports was not checked. The opposite claim is not proven either.",
+    "On the cards' own exits, whether waiting for proof cost more than it saved is not established either way.",
     "The whole record is one falling market of 14 weeks, about two independent bets.",
     "The recommendation change means more cards and more decisions for you, and a recommendation is only as good as its reasoning.",
-    "Under A or C nothing new reaches you on banks unless a view exists to build on: no desk registered a price call on KRE from 2/23 to 12/03. PROME brings a separate proposal on what desks must say when no cause is known.",
-    "PROME checked the KRE closes, the stop line and the current wording of two of the nine places; it did not check the model estimates or the other citations. CATO has not read the revision.",
+    "Under A or C nothing new reaches you on banks unless a view exists to build on: no desk registered a price call on KRE from 2/23 to 12/03. PROME brings a separate proposal on what desks say when no cause is known.",
+    "TERRY has not yet written CATO's qualifications into the draft; it does so at its closing-bell session today, and PROME checks the encoded text against them.",
     "No trade is placed by this ruling. Every card still needs your approval."
   ],
   "confirmation": {
