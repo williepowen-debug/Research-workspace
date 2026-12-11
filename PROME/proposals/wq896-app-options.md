@@ -6,7 +6,7 @@ Question, options, context and conditions are decision terms. Queue Notes are op
 {
   "schema_version": "decisions-options/3",
   "wq_id": "896",
-  "queue_terms_sha256": "a353ec2c7285cf6fd84acc22c8f4381cf80329d36373c5238d2882b3df558978",
+  "queue_terms_sha256": "2755f1c8314a1bf5bf3673107e202d5d92ca28c01643c687ac9b94414e38935e",
   "choices": [
     {
       "id": "A",
@@ -30,8 +30,9 @@ Question, options, context and conditions are decision terms. Queue Notes are op
   "recommended_choice_id": "B",
   "context": "You said on 12/11 that for months trades were held back for lack of proof, and that mistakes are acceptable because the operation calibrates from them. TERRY audited its record since 9/1: 28 cards written, 8 approved by you, 5 reached their trigger, 1 filled on the card's own terms. The bearish cards required the cause to show first (a credit spread, a credit-protection price, bank-credit evidence); prices fell first and the cards never went on. TERRY's diagnosis: with one spread costing 300 to 490 dollars against a 500 dollar limit, every entry was all-or-nothing, so every card waited for certainty.",
   "conditions": [
+    "PROME's recommendation changed at 2026-12-11 12:33 ET: hold this ruling for TERRY's revised draft, due about 14:15 ET on 12/11. CATO's independent review supports B's direction and found five fixable defects in B as drafted; it prefers fixing the ordinary recommendation first, with the starter as an optional bounded trial.",
     "The whole sample is one falling market of 14 weeks, about two independent bets. In a rising or choppy market the proof conditions would likely have looked right, and B would lose 250 dollars at a time.",
-    "In plain dollars waiting came out about even on cards: about 3,870 forfeited on 9 cards against 3,550 to 4,320 avoided on 15, mostly bullish ideas in a falling market.",
+    "In plain dollars waiting came out about even on cards (about 3,870 forfeited on 9 cards against 3,550 to 4,320 avoided on 15), but these are hold-to-today comparisons at assumed fills that ignore each card's own harvest, kill and time-stop lines: hypothetical, not profits the rules prevented.",
     "The option values are vendor screen prices at 12:13 ET on 12/11, not closes and not your broker's marks. PROME checked ten underlying closes against its own pull; it did not check the option values, the counts or the back-test.",
     "B would not have touched the largest blocks that were not proof conditions: your own declines and TERRY's pass on an October S&P put spread.",
     "B adds a rule, and you have asked for fewer. You can already take a starter by hand at any size; B mainly changes what TERRY's cards say.",
