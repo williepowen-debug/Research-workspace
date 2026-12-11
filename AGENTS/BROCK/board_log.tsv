@@ -610,3 +610,9 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-09T17:11:35-05:00	SIG-W-20261209-009	info-only	INBOX_WALTER	Broadcom VULCAN's; HY 3.60 vs LIQUID 3.76 marker LIQUID's; close scan read, nothing fired
 2026-12-09T17:32:13-05:00	SIG-W-20261209-012	noted	INBOX_WALTER	rows 1, 9, 10, 11 -> KB-BRK-601 (BDC table matches my 12/09 file; Rowan claim unverified, SHADE owns insurer solvency); rest other desks'
 2026-12-09T20:30:23-05:00	SIG-W-20261209-016	acted	INBOX_WALTER	Nscale Monarch pause graded on the AI-lender map -> KB-BRK-602; GPU Financing Facility = Blue Owl loan (S-1/A primary); no score moved; forward view 35->45%; TERRY packet
+2026-12-11T11:15:44-05:00	SIG-W-20261210-005	noted	INBOX_WALTER	Nscale termination correction; superseded by -017; my KB-BRK-602 never carried the 016 line as fact -> KB-BRK-611; receipt COR-20261210-05 NO-OP
+2026-12-11T11:15:44-05:00	SIG-W-20261210-007	noted	INBOX_WALTER	PNC Demchak pay-on-delivery paraphrase -> KB-BRK-612 (combo:ai-financing-repricing); GIBBS owns PNC book
+2026-12-11T11:15:44-05:00	SIG-W-20261210-011	acted	INBOX_WALTER	Huang ownership plan: new GPU collateral question on covered borrowers -> KB-BRK-611; no score moved
+2026-12-11T11:15:44-05:00	SIG-W-20261210-012	acted	INBOX_WALTER	Nscale bridge/backstop/Monarch sale (FT relayed, S) -> KB-BRK-611; forward view held ~45%
+2026-12-11T11:15:44-05:00	SIG-W-20261210-017	acted	INBOX_WALTER	financing-period exit NOT REFUTED, right UNKNOWN -> KB-BRK-611; receipt COR-20261210-17 APPLIED
+2026-12-11T11:15:44-05:00	SIG-W-20261210-019	noted	INBOX_WALTER	row 1 Alceon (AU) redemption freeze claim -> KB-BRK-613 combo:wrapper-gates-outside-register; rest other desks'

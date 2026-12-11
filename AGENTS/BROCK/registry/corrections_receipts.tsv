@@ -65,3 +65,5 @@ receipt_date	correction_id	action	note
 2026-12-04T15:01Z	COR-20261203-03	NO-OP	scope=BROCK never cited Bank OZK short interest, basis or rank (grep 12/04 10:01 ET), OZK is REGINALD's; 
 2026-12-07T18:42Z	COR-20261205-08	NO-OP	scope=BROCK holds no Citizens Property Insurance board-meeting date in STATUS, CATALYSTS, NEXUS_BRIEF or SCRATCH (grep 2026-12-07 13:42 ET), CORAL item; 
 2026-12-07T18:42Z	COR-20261207-05	NO-OP	scope=BROCK holds no Jensen Huang hearing date in STATUS, CATALYSTS, NEXUS_BRIEF or SCRATCH (grep 2026-12-07 13:42 ET), VULCAN item; 
+2026-12-11T16:16Z	COR-20261210-17	APPLIED	artifact=AGENTS/BROCK/workbook/KB.tsv#KB-BRK-611; validation_ref=NONE; 
+2026-12-11T16:16Z	COR-20261210-05	NO-OP	scope=BROCK never carried card 016's financing-termination line as fact. KB-BRK-602 and the 12/09 Nscale note already said a financing-condition right was NOT FOUND in the S-1/A. The 005 overstatement is superseded by -017, receipted APPLIED at KB-BRK-611; 

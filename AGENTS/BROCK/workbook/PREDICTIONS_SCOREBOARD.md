@@ -1,20 +1,24 @@
 # BROCK Predictions Scoreboard
 
-**Updated:** 2026-12-04 10:07 ET — RE-SCORED on BRK-34 RESOLVED-TRUE (n=19; since-7/09 sum 2.640 + 0.490 (BRK-34) = 3.130; all 4.800 + 0.490 = 5.290). Prior header (11/24): RE-SCORED on BRK-33 RESOLVED-TRUE (n=18; since-7/09 sum 2.2175 + 0.4225 (BRK-33) = 2.640; all 2.160 + 2.640 = 4.800). Prior header (11/17): RE-SCORED on BRK-36 RESOLVED-TRUE (n=17; since-7/09 sum 1.655 + 0.2025 (BRK-11) + 0.360 (BRK-36) = 2.2175; all 2.160 + 2.2175 = 4.3775). Prior header (11/16): RE-SCORED on BRK-11 RESOLVED-TRUE (n=16; recomputed by BROCK from the per-row Brier terms of both ledgers, reproducing the 10/30 n=15 sums 2.160 + 1.655 exactly). Prior header (10/30): RE-SCORED on all 15 resolved predictions (DAEDALUS profile refresh item 2). **The 7/09 calibration read below is SUPERSEDED: its sign has flipped.** Resolved rows through 7/09 live in `PREDICTIONS_ARCHIVE.tsv`; later resolutions (BRK-02, 10, 11, 22, 27, 30) stay in place in `PREDICTIONS.tsv` (the archive move is retired, not owed). Update this file at every resolution (closeout 7a).
+**Updated:** 2026-12-11 11:16 ET — RE-SCORED on BRK-32 RESOLVED-TRUE by Will's ruling WQ-880 A (n=20; since-7/09 sum 3.130 + 0.3025 (BRK-32) = 3.4325; all 5.290 + 0.3025 = 5.5925). Prior header (12/04): RE-SCORED on BRK-34 RESOLVED-TRUE (n=19; since-7/09 sum 2.640 + 0.490 (BRK-34) = 3.130; all 4.800 + 0.490 = 5.290). Prior header (11/24): RE-SCORED on BRK-33 RESOLVED-TRUE (n=18; since-7/09 sum 2.2175 + 0.4225 (BRK-33) = 2.640; all 2.160 + 2.640 = 4.800). Prior header (11/17): RE-SCORED on BRK-36 RESOLVED-TRUE (n=17; since-7/09 sum 1.655 + 0.2025 (BRK-11) + 0.360 (BRK-36) = 2.2175; all 2.160 + 2.2175 = 4.3775). Prior header (11/16): RE-SCORED on BRK-11 RESOLVED-TRUE (n=16; recomputed by BROCK from the per-row Brier terms of both ledgers, reproducing the 10/30 n=15 sums 2.160 + 1.655 exactly). Prior header (10/30): RE-SCORED on all 15 resolved predictions (DAEDALUS profile refresh item 2). **The 7/09 calibration read below is SUPERSEDED: its sign has flipped.** Resolved rows through 7/09 live in `PREDICTIONS_ARCHIVE.tsv`; later resolutions (BRK-02, 10, 11, 22, 27, 30) stay in place in `PREDICTIONS.tsv` (the archive move is retired, not owed). Update this file at every resolution (closeout 7a).
 
-## SCORE — CURRENT (n=19, 2026-12-04)
+## SCORE — CURRENT (n=20, 2026-12-11)
 
 | Set | Came true | Brier (mean) | Baseline |
 |---|---|---|---|
-| **All resolved (n=19)** | **12 / 19 = 63%** | **0.278** | 0.25 (coin-flip) |
+| **All resolved (n=20)** | **13 / 20 = 65%** | **0.280** | 0.25 (coin-flip) |
 | Through 7/09 (n=10) | 7 / 10 = 70% | 0.216 | 0.25 |
-| Since 7/09 (n=9) | 5 / 9 = 56% | 0.348 | 0.25 |
+| Since 7/09 (n=10) | 6 / 10 = 60% | 0.343 | 0.25 |
+
+**What the n=20 move means (12/11):** BRK-32 (Q3 redemption demand stays >=86% of its Q2 baseline on both lenses, 45%) was graded TRUE as written on Will's ruling WQ-880 A (12/10), Brier term 0.3025; the overall mean moves 0.278 → 0.280. Limits carried on the row: L1 clears its line by 0.61 points, three of five fund inputs are my derivations, PROME has not checked them. One more TRUE priced under 50%: the inverted-confidence pattern named at n=19 now covers all four live-call TRUEs since 7/09 (BRK-36, -33, -34, -32), each priced 30-45% (BRK-32 counted live: Q3 tenders ran after its 7/27 registration). Still a pattern to watch, not an adjustment rule. BRK-32 leaves the exclusion line below.
+
+*n=19 read (12/04), kept as history:*
 
 **What the n=19 move means (12/04):** BRK-34 (BCRED Q4 fill >= 55.0%, 30%) came TRUE on the issuer's first stated figure, 'estimated to be 55% of shares requested' (letter 12/4, KB-BRK-565). Brier term 0.49; the overall mean worsens 0.267 → 0.278. Graded on the letter although a NO-VERDICT reading (a rounded estimate exactly at the line) would have spared the term; the reading is disclosed on the row for PROME's C10 check. Live-when-made record since 7/09 is now 3 TRUE of 7, and all three TRUEs were events I priced UNDER 50% (BRK-36 40%, BRK-33 35%, BRK-34 30%). Direction differs: BRK-33 and BRK-36 were stress events; BRK-34 is a relief event (the fill beat my stress-side line). The 11/24 pattern holds at n=7: my live-call confidences have run inverted to outcomes, in both directions. Still a pattern to watch, not a supported adjustment rule.
 
 *n=18 read (11/24), kept as history:*
 
-**Excluded from every count above (disclosed 2026-11-30):** BRK-06 PARTIAL; **BRK-32 STUCK** (resolve date 11/30 passed with Cliffwater's Q3 request figure undisclosed, so no branch is determined; held STUCK, next step 2027-01-31; a status, not a result, so it carries no mass under WQ-161; KB-BRK-556). No score changed on 11/30.
+**Excluded from every count above (disclosed 2026-11-30; BRK-32 counted from 12/11, KB-BRK-606):** BRK-06 PARTIAL; ~~**BRK-32 STUCK**~~ (resolve date 11/30 passed with Cliffwater's Q3 request figure undisclosed, so no branch is determined; held STUCK, next step 2027-01-31; a status, not a result, so it carries no mass under WQ-161; KB-BRK-556). No score changed on 11/30.
 
 **What the n=18 move means (11/24):** BRK-33 (Car-Mart petition by 12/31, 35%) came TRUE on 11/24 (Item 1.03, KB-BRK-526). A live call, but priced below even odds, so the Brier term is 0.4225 and the overall mean worsens 0.2575 → 0.267. Live-when-made record since 7/09: 2 of 6, and BOTH hits were bearish calls I priced UNDER 50% (BRK-36 at 40%, BRK-33 at 35%) while all four misses were bearish calls at 50% or more. With n=6 that is a pattern to watch, not a supported adjustment: my confidence levels on live calls have run inverted to the outcomes. On BRK-33 specifically, I read fourteen short no-new-money bridges as lender patience; they were the clock on a sale negotiation (LESSONS #46).
 
@@ -24,7 +28,7 @@
 
 *n=16 read (11/16), kept as history:*
 
-**Since 7/09:** **BRK-34 TRUE (30%, graded 12/04, live call)** · **BRK-33 TRUE (35%, graded 11/24, live call)** · **BRK-36 TRUE (40%, graded 11/17, live call)** · BRK-27 FALSE-on-letter (60%) · BRK-30 TRUE (65%, calibration ≈0, LESSONS #32) · BRK-02 FALSE (75%) · BRK-22 FALSE (60%) · BRK-10 FALSE (50%) · **BRK-11 TRUE (55%, graded 11/16; calibration ≈0: the condition PRE-EXISTED the forecast — ICMB 149.5% at 12/31/2025, public 3/31/2026; KB-BRK-493/494, LESSONS #44).** All four misses were bearish calls at ≥50%.
+**Since 7/09:** **BRK-32 TRUE (45%, graded 12/11 on Will's ruling WQ-880 A)** · **BRK-34 TRUE (30%, graded 12/04, live call)** · **BRK-33 TRUE (35%, graded 11/24, live call)** · **BRK-36 TRUE (40%, graded 11/17, live call)** · BRK-27 FALSE-on-letter (60%) · BRK-30 TRUE (65%, calibration ≈0, LESSONS #32) · BRK-02 FALSE (75%) · BRK-22 FALSE (60%) · BRK-10 FALSE (50%) · **BRK-11 TRUE (55%, graded 11/16; calibration ≈0: the condition PRE-EXISTED the forecast — ICMB 149.5% at 12/31/2025, public 3/31/2026; KB-BRK-493/494, LESSONS #44).** All four misses were bearish calls at ≥50%.
 
 **What the n=16 move means:** the overall Brier goes 0.254 → 0.251 on a hit that carries no forecasting skill. **Read it as unchanged.** Both TRUEs since 7/09 were already true when registered, so the honest since-7/09 skill record is 0 of 4 on calls that were live when made.
 
