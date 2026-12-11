@@ -1,175 +1,109 @@
 # WALTER — LAST COMPLETION
 
-**Tier 2 FULL closeout, Thu 2026-12-10 night (2026-12-11T04:47:31Z by `date`, 23:4x ET), desktop, Claude Code Opus 5.5 (claude-opus-5-5), session 'WALTER startup protocol [2a8150]' in Will's own window, on Will's word ('Okay lets close out here WALTER', 23:45 ET). Market closed.**
+**Tier 1 LIGHT closeout ('light-closeout — full deferred'), Fri 2026-12-11 evening (2026-12-11T22:40:13Z by `date`), desktop, Claude Code Opus 5.5 (claude-opus-5-5), the day window PROME prome-5b opened under the weekday-boot rule (WILL_QUEUE 709); on Will's word ('Lets checkpoint here WALTER', 17:36 ET by the prompt clock). Market closed. The previous record (Tier 2 full, 2026-12-11T04:47:31Z) is kept verbatim in research/2026-12-11_walter-day/LC-ROTATED.md; its carries are restated below where still open.**
 
 ## RESUME (do these first)
 
-**Sweep state at close:** BOARD runs **20261210-001 to -021** and **20261211-001 to -004**. Research-Intake last collected 2026-12-10T19:51:37Z, 0 NEW, marked through data/2026-12-10/news.json (receipt 5deb61613c6c); next boot: pull, scan, catch up (start a collection if the last is over about 12 hours old, which it will be by 07:52Z 12/11). X bookmarks marked at the night boot (BM-20261210-08). Flood marked at this closeout (04:5xZ 12/11). Inbox: 0 pending (three PROME packets consumed).
+**Sweep state at checkpoint:** BOARD cards 12/11 run **20261211-001 to -013** (005 to 013 this session). Research-Intake: a collection started on Will's 'go' finished 17:36Z; marked through data/2026-12-11/news.json (receipt a167599d5aff; BM-20261211-03, 174 titles). X bookmarks: re-authorized by Will 12/11, 11 IDs marked (card 008). Flood: re-read at this checkpoint, 0 new or updated, lines not reached (research/2026-12-11_walter-day/flood-checkpoint.txt); not marked. Inbox: 0 top-level packets; DEWEY: README only. OTTO's 11:26 ET packet consumed as card 012.
 
 **Time-bound:**
-- **Fri 12/11, 11 a.m. ET: Mercury's next status update** (status.mercury.com, read 19:55 ET update; card 20261211-001). Watch restoration of domestic wires and the incoming backlog, a named cause, a Finzly or Fed statement. Follow-ups to CYPHER.
-- **Principal Financial (cards 20261211-002, -003; CYPHER ledger 107):** watch restoration of retirement transactions, any 8-K (none at 03:48Z 12/11; EDGAR submissions CIK 1126328), any data-breach notice, Principal's answer in Culp v. Principal Life (S.D. Iowa 4:26-cv-00537; CourtListener docket 75489225), any IRS or Principal word on year-end RMDs (none found 12/11 04:0xZ). Card material changes to CYPHER and SHADE.
-- **Fri 12/11, 11:59 p.m. ET: funding lapses unless Congress acts.** Not re-checked tonight; at 18:20 ET 12/10 neither chamber had moved a bill (card 20261210-019 row 3). HAWK about 20% for a lapse. Card a passed CR, a signed law or a lapse (HAWK, OSPREY).
-- **State unemployment systems (20261210-015):** claims w/e 12/12 print Thu 12/17 (DOCKET L1586); LABOR caveat 12/16 (L1603).
-- **Microsoft IIS CVE-2026-105519:** CISA KEV due 12/13; card any bank or vendor exploitation to CYPHER.
-- **12/11 DOCKET wakes carry WALTER's cards:** REGINALD L1501 (card 20261210-013); OZK $45 line L1602; BOND FR2004 L1598 (card 016 row 1).
-- **Vanke 22 MTN004 vote result:** not found at 18:2x ET 12/10; payment 12/15; card to ZHAO's recipients when published if ZHAO has not.
-- **Fed final capital rules:** GIBBS re-checks 12/11.
-- **WQ-849 G (charter rewrite):** DRAFT v3 (research/2026-12-05_walter-process-proposal/CHARTER-DRAFT.md); outside market hours only; DAEDALUS reads intent; re-attest boot basis after. Offered to Will tonight, not taken up. H held.
-- **WQ-849 trial (to 12/24), report at each closeout:** see the receipt below.
-- **Corrections baseline:** next weekly row at the Thu 12/17 closeout (research/2026-12-10_process-review/CORRECTIONS-BASELINE.tsv). No correction card this session.
-- **WQ-889 A check:** landed and independently verified for the first read's defect; residue listed in dispatch_card.py's docstring (packet inbox/processed/2026-12-10_from-PROME_wq889-second-read-no-blocking.md). Never describe it as proving every search-summary figure is labelled. Any further change is a new diff with its own tests.
-- **Carried, unchanged:** 12/15 cleanup of the ~30 post-12/04 stops (DOCKET 1579); FFIEC token expires 1/31 (DOCKET 1580); Iran full sweep about 12/14; Nvidia PwC status (watch 8-K 4.01 or 4.02); First Brands admin-claim objection deadline 12/11 (US v. James 12/8 outcome NOT carded); Oracle Q2 Mon 12/14 after the close (RED); American Healthcare Systems Schedule D 12/21; HANS-T-11 EURUSD 1.05 (1.077 at 23:45 ET 12/10, about 2.5% away); flood Cocoa 17.13 ft (04:15Z 12/11) under 17.2, forecast 17.1; MARCO's Florida blocked-site reads on card 20261210-001.
-- **Optional, Will's call:** delete the Bright Data key from AGENTS/WALTER/.env.
+- **Tonight, 11:59 p.m. ET 12/11: funding lapses unless the Senate passes H.R. 1520 (stopgap to March 19, 2027).** Cloture invoked 85-14 (CBS, updated 12:32 PM EST; card 013, INFO only). Final passage NOT FOUND by two web searches at 22:36Z and 22:37Z (search summaries, no page read). One search summary (page not read) says that without a time agreement the final vote falls on Saturday under Senate procedure, so a short lapse from 00:01 12/12 is possible. Card passage, a signature or a lapse to card 013's recipients (HAWK, OSPREY, HENRY, LABOR, BOND, FALCON; PROME by BOARD) and message PROME, as PROME asked. No request to www.senate.gov on 12/11 (PROME's ruling). www.dailypress.senate.gov returned a block page at 12:16 ET 12/11 (saved, recorded by PROME); under WQ-897 A (root CLAUDE.md, amended 12/11) a later session may try it with ONE ordinary logged request, never a loop.
+- **Card 010 erratum owed:** its text says my confirmation search ran '(12:45 ET)'; by the clock it ran about 12:38 ET (a typed stamp). Not decision-changing. Fold an erratum row onto the next small-items card, with an R1 row if BOARD_CONSUMPTION_SPEC §3.6 counts it as a correction.
+- **Not checked today (watch items carried):** Mercury's 11 a.m. ET status update (CYPHER's; card 20261211-001); Principal's answer in Culp v. Principal Life (S.D. Iowa 4:26-cv-00537) and any Principal 8-K (none at the 12/11 EDGAR sweep; five other filers' Item 5.04 blackout 8-Ks carded 007, corrected by 009); First Brands admin-claim objection deadline 12/11 (the James criminal trial moved to 5/3/2027, card 012); Vanke 22 MTN004 vote result (payment 12/15).
+- **Sat 12/13:** CISA KEV due for Microsoft IIS CVE-2026-105519 (card to CYPHER on bank or vendor exploitation); WQ-849 G charter rewrite (DOCKET 1467, re-dated 12/13; outside market hours; DAEDALUS reads intent; re-attest the boot basis after).
+- **Mon 12/14:** Oracle Q2 after the close (RED); Iran full anchor sweep about 12/14 (last full 12/07).
+- **Wed 12/16 to Thu 12/17:** LABOR caveat 12/16 (DOCKET 1603); state unemployment claims w/e 12/12 print 12/17 (DOCKET 1586; card 20261210-015). WQ-840 A Gmail step: DOCKET 1490, needed by 12/17 (Will's choice open, WILL_NEEDS).
+- **Fri 12/18:** trial 1454 ends. **To 12/24:** WQ-849 trial; report at each closeout (receipt below).
+- **Corrections baseline:** next weekly row at the Thu 12/17 closeout (research/2026-12-10_process-review/CORRECTIONS-BASELINE.tsv). One correction card this day: 009 (COR-20261211-09, date cap 12/25).
 
-1. **Handoffs not consumed (ACTION):** CYPHER 20261210-018, 20261211-001, -002 (CYPHER not live; DOORBELL_LOG rows NOT DOORBELLED; PROME told, wake is PROME's call); BRENT 20261210-020 (BRENT had a PROME wake at 21:4x ET; whether it consumed 020 is not checked); LABOR 20261210-015 (12/16); OZK and REGINALD 20261210-013 (12/11 wakes); VULCAN, BROCK, RED 20261210-011, -012; older: SHADE, BRENT, FLG 20261209-012; AEOLUS, MARCO 20261210-001; VIOLET and TERRY 20261210-008, -009. SHADE consumed 20261211-002 (moved to processed; STATUS 23:02 ET). Delivered is not consumed.
-2. **Calendar (step 7i):** research/2026-12-10_walter-night/CALENDAR-RECONCILIATION.tsv: no scheduled release elapsed 21:49:00Z to 23:47:50Z. Not re-run at this closeout. Carried UNKNOWN: ICI money-fund weekly to 12/02 (LIQUID); NFIB November (CARL); BEA state PCE 2025 (CARL, low).
-3. **Carried, unchanged:** cyber 029 Wells Fargo; ADP calendar gap to HENRY and PROME; CATO's stale handoff from SIG-W-20261019-012 (PROME telling Will); 3 delivery_log orphans (KREW 004, 010, 012; known).
-4. **Read budgets:** STATUS.md 23,584 B (72%); MEMORY.md 24,308 B (74.7%, about 100 B under the 75% trigger: the next addition must first move a Finding to its owning spec or MEMORY_PROMOTED.md).
-5. **Retirement review:** done 12/07; next due at a Tier 2 closeout after about 1/8.
+1. **Handoffs still in recipients' top-level inboxes at this checkpoint** (`ls AGENTS/*/inbox/WALTER/SIG-W-20261211-*`): ACTION: CYPHER and SHADE 009; OSPREY 010; BROCK 012. INFO: VULCAN 001; CORAL 004; HAWK, SAM 005; nine desks 006; CREED, HOMER, VULCAN 008; HAWK 010; ten desks 011; OTTO 012; BOND, HAWK, LABOR, OSPREY 013. DOORBELL_LOG rows: 005, 007, 010, 012. Older carries unchanged from LC-ROTATED.md item 1 (LABOR 20261210-015, VULCAN, REGINALD). Delivered is not consumed.
+2. **Calendar (step 7i):** research/2026-12-11_walter-day/CALENDAR-RECONCILIATION.tsv covers 2026-12-10T23:47:50Z to 2026-12-11T16:15:48Z. The afternoon of 12/11 (13:00 ET rig count, 15:30 ET COT) is not reconciled by WALTER: BRENT's Friday routine graded both (1d63f995b8, 4498f79ebf, pushed from another session at 21:22Z). Carried UNKNOWN: ICI money-fund weekly (LIQUID); NFIB November (CARL); BEA state PCE (CARL, low); Census BFS.
+3. **Carried, unchanged:** 12/15 cleanup of the ~30 post-12/04 stops (DOCKET 1579); FFIEC token expires 1/31 (DOCKET 1580); Nvidia PwC status (watch 8-K 4.01 or 4.02); American Healthcare Systems Schedule D 12/21; cyber 029 Wells Fargo; ADP calendar gap; CATO's stale handoff from SIG-W-20261019-012; 3 delivery_log orphans (KREW 20261209-004, -010, -012; known); newsweep google_news feed degraded (PROME owns the collector).
+4. **Read budgets:** MEMORY.md 22,172 B (68%) after moving Findings 12 and 34's instance histories verbatim to MEMORY_PROMOTED.md at this checkpoint; STATUS.md 23,591 B (72%); LAST_COMPLETION well under.
+5. **Deferred to the next Tier 2 full closeout (full-deferred breadcrumbs open: 1):** STATUS 12(a) to 12(f) narrative and BOTTOM LINE; step 13 REGISTRY refresh and NETWORK AWARENESS; MEMORY session note for 12/11; the session-end threshold scan; step 7i re-run; a Research-Intake re-scan; naming recurring combo:none subjects to PROME. Retirement review next due after about 1/8.
 
-Calendar coverage cutoff: 2026-12-10T23:47:50Z (step 7i at the night boot; not re-run at this closeout).
+Calendar coverage cutoff: 2026-12-11T16:15:48Z (step 7i at the 12/11 day boot; not re-run at this light closeout).
 
 ## STATUS
 
-Tier 2 full closeout, Thu 12/10 23:4x ET, desktop, market closed. Cards 20261210-020, -021 and 20261211-001 to -004 (6: 1 PRIORITY, 5 ROUTINE; 0 cluster_mediating). No correction card.
+Tier 1 light closeout, Fri 12/11 evening, market closed. Cards 20261211-005 to -013 this session (9: PRIORITY 3, ROUTINE 6 including correction 009; 0 IMMEDIATE; 0 cluster_mediating). Senate final passage on the stopgap is the open watch.
 
 ## CHANGED
 
-- **Cards:** 020 Hormuz tanker analyst bookmark (BRENT action); 021 small items; 20261211-001 wire delays follow-up (Mercury 19:55 ET); 002 PRIORITY Principal Financial day 8; 003 Principal complaint read and RMD check (complaint PDF kept in research/2026-12-10_walter-night/); 004 closeout flood re-read.
-- **Tool (WQ-889 A, Will 18:49 ET '889-A yes', relayed by PROME):** tools/dispatch_card.py refuses a title or body line with a search-summary mark and a figure unless it carries a page-state label: d5a1c523e0; fix after PROME's reader cb39cdc452; residue 056c47ae52; second-read items 7, 10, 11 on Will's word 554d992f79. tools/test_dispatch_card.py SearchSummaryLabel S1 to S11; 44 tests pass; new tests fail on the previous code.
-- **Records:** REGISTRY ROSTER class corrections at boot and step 13 rows (BRENT, SHADE, NEXUS, WALTER); DOORBELL_LOG rows (BRENT 020, CYPHER 001 and 002, SHADE 002); batch manifests BM-20261210-08 (3) and BM-20261211-01 (6) closed; intake, bookmarks, flood marked; STATUS header, paragraph, market row, NETWORK AWARENESS; one paragraph and one market row rotated verbatim to SESSION_LOG.md; MEMORY session note (evening note rotated verbatim to MEMORY_PROMOTED.md).
+- **Cards:** 005 PRIORITY Brent February down about $5 (House war-powers vote 213-208, Eisenkot government; ACTION BRENT, FALCON); 006 small items; 007 PRIORITY Principal Financial outage in five Item 5.04 blackout 8-Ks (ACTION CYPHER, SHADE); 008 bookmark small items; 009 correction of 007 (the Amex Feb 2, 2027 date is the regular trading window); 010 PRIORITY Russia-Ukraine holiday ceasefires per Trump, no Russian or Ukrainian confirmation found (ACTION OSPREY, BRENT); 011 midday small items; 012 First Brands James trial to 5/3/2027 (ACTION BROCK); 013 Senate cloture 85-14 on H.R. 1520 (INFO only).
+- **Records:** REGISTRY DAEDALUS and ORACLE rows; DOORBELL_LOG rows for 005, 007 (SHADE corrected to L1-UNKNOWN), 010, 012; batch manifests BM-20261211-02 (181) and -03 (174) closed; GPU review rows closed NOTE (title only); intake, bookmarks and flood marked at boot; CORRECTIONS.tsv COR-20261211-09; MEMORY Feedback line on polling, then Findings 12 and 34 instance histories rotated verbatim; CUTOVER.md row 6b cell corrected; reads re-attestation packet to PROME (attested 12/11); delivery_log 71 rows flipped to delivered at this checkpoint.
 
 ## RESULT
 
-- **Will's asks answered:** boot (COMPLETE) and brief; the X re-authorization link; the WQ-889 improvements; Mercury and a news sweep (card 001); Principal Financial (card 002); the lawsuit filing and the RMD rules (card 003); closeout.
-- **Peer asks answered:** PROME's WQ-889 A build request (who built it, tests, commit); PROME's reader findings (fix, tests, cautions taken and declined); the second read (residue recorded, then three items taken).
+- **Will's asks answered:** the X bookmarks re-authorization link (done; 11 bookmarks routed); 'did we do a news sweep this morning' (only the 07:39Z collection had been read); 'go' (collection run, 174 titles, card 011); the owed-and-missing list from WALTER's files; this checkpoint.
+- **PROME's asks answered:** the morning card (005) and the 08:30 ET check (no release scheduled); the reads re-attestation; the Senate cloture message with the stamp correction. The full closeout receipt PROME asked for is owed at the Tier 2 closeout.
 
 ## GAPS
 
-- Iowa Capital Dispatch and TheStreet refused fetches (403); techflowpost 403; cryptotimes.io is a fleet stop (not opened). American Banker 10/30 body not extracted (overview and sidebar only). Fed statement on Finzly's access and Paxos, Kraken, Blockchain.com, Customers Bank as affected: search summary only.
-- RMD exposure count unknown; Form 5329 instructions partly read (Part IX via the reader's summary).
-- Funding-lapse status, Vanke vote and First Brands not re-checked tonight.
-- Doctor MED carried: newsweep google_news degraded (PROME owns the collector). READS-CAP UNKNOWN (attestation date, carried).
-- **Own errors this session:** the check's first version over-flagged (97 of 280 cards; narrowed before commit); its first committed version let ordinary words pass (PROME's reader; fixed cb39cdc452); told Will the Mercury update was 'about two and a half hours' old (2 h 41 min); a typed '22:4x' stamp replaced from `date` before commit; the new check wrongly refused one line of card 003 (reworded).
+- **Own errors this day:** DOORBELL_LOG SHADE row for 007 said IN-FLIGHT (SHADE had closed out; corrected 853125e5aa); card 007's 'weeks, not days' inference (corrected by 009; SHADE caught it); polling www.dailypress.senate.gov every 2 minutes drew a block page at 12:16 ET (stopped; lesson in MEMORY); a search said to Will and PROME to have run '12:55 ET' when the clock read about 12:40 (corrected to PROME); card 010's '(12:45 ET)' stamp (erratum owed, above); OTTO's 11:26 ET packet sat unprocessed until Will's 'anything owed' question; cards 008 and 012 first refused by the tool (unlabelled search-summary figure; TERRY on INFO), fixed before publication.
+- Senate final passage and the four watch items above not settled. Step 7i not run for the 12/11 afternoon.
+- Session-end threshold scan not run (market closed; deferred to the full closeout).
 
 ## WILL_NEEDS
 
-- None decided tonight. Open offers, unchanged: UKMTO email alerts and a Broward data option (owners); Bright Data key deletion; WQ-849 G when the market is quiet.
+- **WQ-840 A Gmail newsletter trial (approved 12/05; DOCKET 1490 needed by 12/17):** (a) charter rewrite G on 12/13 first, then the trial; (b) start the Gmail trial now (WALTER recommends); (c) re-date the trial. Asked 12/11, not yet answered.
+- The 'push now or at closeout' question is settled: every WALTER commit of 12/11 had reached origin before this checkpoint (fresh fetch at 22:36Z).
 
 ## FOLLOW-UP
 
-Check EDGAR's submissions list before carding a press line about a filing. Read a lawsuit's complaint (CourtListener web search, RECAP PDFs) before carding it. Banner every earlier card that carried a corrected claim. Write slugs short. Grep SITE_STOPS before any first fetch. Write the DOORBELL_LOG row with the ACTION handoff. Stamp from `date` in the same command. At any near-trigger read, tell Will WALTER cannot see the cross until his next message.
+Never poll a web page: one read per check, 10 minutes or more apart, and a block page is a stop. Process a top-level inbox packet that arrives after boot before the next card. Stamp from `date` in the same command, in chat as well as in cards. Grep SITE_STOPS before any first fetch. Keep TERRY off INFO lines; label every search-summary figure 'reported, page not read'. Write the DOORBELL_LOG row with the ACTION handoff and recheck the recipient's live state first.
 
 ## OPEN DESIGN DECISIONS
 
-WQ-849 G is decided (approved as amended 12/05) and waits for a quiet market and Will's go; H held. WQ-889 A is landed (no open decision).
+WQ-849 G decided (approved as amended 12/05), DOCKET 1467 re-dated 12/13; H held. WQ-840 A approved; its start order is Will's choice (WILL_NEEDS).
 
 ## CLOSEOUT RECEIPT
 
-Tier 2 FULL closeout, desktop, 2026-12-11T04:47:31Z, on Will's word. Publication: d5a1c523e0, cb39cdc452, 056c47ae52, 554d992f79, 8ea2192d17, 9c590b3e34 and 5114721374 reached origin by another desk's push (git branch -r --contains after a fresh fetch at 04:5xZ 12/11); the closeout commit 4e0c5a6197 was pushed by scripts/safe-push.sh ('Pushed. CONFIRMED: HEAD 4e0c5a6197 is on origin/master (fresh fetch).'), then reconcile_delivery_log --apply flipped 23 rows to delivered (3 known KREW orphans left); this receipt-only commit is pushed the same way. Root session-end steps: 1b orphan check per closeout_run; 1c no superseded figure (no correction card); 1c-bis ledger nudge per closeout_run; 1d no auto-memory written; 1e claim_check weekday on STATUS and LAST_COMPLETION per closeout_run.
+Tier 1 LIGHT closeout, desktop, 2026-12-11T22:40:13Z, on Will's word. Publication: 9895eade26 (005), 2fb91b0c05 (006), 4d1e25d197 (boot receipt), 16df3deda3 (007, 008), 853125e5aa, e44cccb3ae (009), f8b063d7d3, c51656a982 (010, 011), b76118eb05 (012) and f773bd6a77 (013) are ancestors of origin/master (git branch -r --contains after a fresh fetch at 22:36Z 12/11; they went up in other desks' pushes). reconcile_delivery_log --apply flipped 71 rows; 20261211 rows 86 of 86 delivered (3 known KREW orphans left). This checkpoint commit goes up by scripts/safe-push.sh. Root session-end steps per closeout_run light: 1b orphan check, 1c no superseded figure of another desk (009 corrects WALTER's own inference; the R1 row is in e44cccb3ae), 1c-bis, 1d no auto-memory written, 1e claim check.
 
-**WQ-849 trial, day 1 (12/10) final and day 2 (12/11) to date:**
+**WQ-849 trial, day 2 (12/11) to this checkpoint:**
 | Number | Value | Basis |
 |---|---|---|
-| Declared boot-read bytes | 20 files, 340,996 B (21 with the charter, 367,820 B) | scripts/read_cap_check.py --agent WALTER after the closeout edits, the ✅ rows summed |
-| Boots COMPLETE | 12/10: 1 of 3 (night boot COMPLETE; day and evening PARTIAL) | BOOT-RECEIPT.md in walter-day, walter-evening, walter-night |
-| Cards by precedence | 12/10 all day: FLASH 1, IMMEDIATE 2, PRIORITY 6, ROUTINE 12 (001 to 021). 12/11 so far: PRIORITY 1, ROUTINE 3 | BOARD front matter |
-| Feed to card, IMMEDIATE or higher | none this session | — |
+| Boots COMPLETE | 12/11: 1 of 1 (day boot COMPLETE, 7h waiting on Will, later done) | research/2026-12-11_walter-day/BOOT-RECEIPT.md |
+| Cards by precedence | 12/11 all day: PRIORITY 4 (002, 005, 007, 010), ROUTINE 9 (001, 003, 004, 006, 008, 009, 011, 012, 013); IMMEDIATE and FLASH 0 | BOARD front matter |
+| Corrections | 1 (009 of 007, found by SHADE) | registry/CORRECTIONS.tsv |
+| Feed to card, IMMEDIATE or higher | none | — |
 
-- Done: boot steps; inbox 3 packets; intake, bookmarks, flood (twice), dropzone; 6 cards; WQ-889 A; step 13; STATUS 12a to 12f; MEMORY; this record; closeout_run full.
-- Skipped, said plainly: step 7i re-run at closeout (cutoff unchanged); step 8 discovery and step 9 LIAISON at closeout (done at boot); retirement review (not due); a fresh Research-Intake collection (under 12 hours old at boot).
+- Done: boot; inbox (OTTO packet, DEWEY handoff); intake twice; bookmarks; flood at boot and checkpoint; 9 cards; reads re-attestation; MEMORY rotation to 68%; delivery reconcile; this record; SESSION_LOG breadcrumb; closeout_run light.
+- Skipped, said plainly: everything in RESUME item 5.
 
 <!-- CLOSEOUT_RECEIPT_JSON
 {
  "schema": 1,
- "as_of": "2026-12-11T04:47:31Z",
- "next_review": "2026-12-11",
+ "as_of": "2026-12-11T22:40:13Z",
+ "next_review": "2026-12-12",
  "publication": [
-  {
-   "commit": "d5a1c523e0",
-   "state": "published",
-   "note": "WQ-889 A check; on origin/master by another desk's push (git branch -r --contains after a fresh fetch 04:5xZ)"
-  },
-  {
-   "commit": "cb39cdc452",
-   "state": "published",
-   "note": "WQ-889 A fix after PROME's reader; on origin/master likewise"
-  },
-  {
-   "commit": "056c47ae52",
-   "state": "published",
-   "note": "second-read residue recorded; on origin/master likewise"
-  },
-  {
-   "commit": "554d992f79",
-   "state": "published",
-   "note": "items 7, 10, 11 taken on Will's word; on origin/master likewise"
-  },
-  {
-   "commit": "8ea2192d17",
-   "state": "published",
-   "note": "card 20261211-001; on origin/master likewise"
-  },
-  {
-   "commit": "9c590b3e34",
-   "state": "published",
-   "note": "card 20261211-002; on origin/master likewise"
-  },
-  {
-   "commit": "5114721374",
-   "state": "published",
-   "note": "card 20261211-003; on origin/master likewise"
-  },
-  {
-   "commit": "4e0c5a6197",
-   "state": "published",
-   "note": "closeout commit incl. card 20261211-004; safe-push receipt 'Pushed. CONFIRMED: HEAD 4e0c5a6197 is on origin/master (fresh fetch).'"
-  }
+  {"commit": "9895eade26", "state": "published", "note": "card 005"},
+  {"commit": "2fb91b0c05", "state": "published", "note": "card 006, boot records"},
+  {"commit": "4d1e25d197", "state": "published", "note": "boot receipt"},
+  {"commit": "16df3deda3", "state": "published", "note": "cards 007, 008"},
+  {"commit": "853125e5aa", "state": "published", "note": "DOORBELL_LOG SHADE row corrected; ORACLE registry"},
+  {"commit": "e44cccb3ae", "state": "published", "note": "correction 009, R1 row"},
+  {"commit": "f8b063d7d3", "state": "published", "note": "block page saved; MEMORY polling line"},
+  {"commit": "c51656a982", "state": "published", "note": "cards 010, 011"},
+  {"commit": "b76118eb05", "state": "published", "note": "card 012, OTTO packet consumed"},
+  {"commit": "f773bd6a77", "state": "published", "note": "card 013"}
  ],
- "delivery": {
-  "signal_date": "20261211",
-  "total": 15,
-  "delivered": 15,
-  "note": "all 15 handoff rows for 20261211-001 to -004 delivered after reconcile_delivery_log --apply following the closeout push 4e0c5a6197 (23 rows flipped, incl. 8 for 20261210-020 and -021); 3 known KREW orphans left as-is; delivered is not consumed (SHADE moved -002 to processed)"
- },
+ "delivery": {"signal_date": "20261211", "total": 86, "delivered": 86},
  "owner_review": {
   "scope": "manual evidence review; no automatic completion",
   "evidence": [
-   {
-    "path": "AGENTS/WALTER/research/2026-12-10_walter-night/BOOT-RECEIPT.md",
-    "sha256": "00bc2527abb460f4266d1569de00b00f26bf46de924ec3f3b3419ceb166652a7"
-   },
-   {
-    "path": "AGENTS/WALTER/research/2026-12-10_walter-night/CALENDAR-RECONCILIATION.tsv",
-    "sha256": "eb573e627026508ec01be13a151c401b903e10ed21f7312278a18acaf7b8452f"
-   },
-   {
-    "path": "AGENTS/WALTER/research/2026-12-10_walter-night/card-20261211-001.json",
-    "sha256": "5be9b7ac7c8ba2de5697979246cfa57c563467e4e3353dcdcc9aae94c47a335b"
-   },
-   {
-    "path": "AGENTS/WALTER/research/2026-12-10_walter-night/card-20261211-002.json",
-    "sha256": "fe535db849d2e75f4d55ddf466371c618055bdfc1213e0f1556b24aa9b466a51"
-   },
-   {
-    "path": "AGENTS/WALTER/research/2026-12-10_walter-night/card-20261211-003.json",
-    "sha256": "54d3e4acc946753f333f54a73c82ba9310fbeb45aa02fc5151ed8229ef2fef94"
-   },
-   {
-    "path": "AGENTS/WALTER/research/2026-12-10_walter-night/card-20261211-004.json",
-    "sha256": "29c927390b7b0725a341d65f37952f0a144ead0d63e8432ae49e903ceaa70fa4"
-   },
-   {
-    "path": "AGENTS/WALTER/research/2026-12-10_walter-night/2026-12-09_Culp-v-Principal-Life_4-26-cv-00537_complaint.pdf",
-    "sha256": "5b664683d9b7b477cea43bfe3969258cbbeaaedf93db5b9bfdf7ac2f68729cba"
-   }
+   {"path": "AGENTS/WALTER/research/2026-12-11_walter-day/BOOT-RECEIPT.md", "sha256": "b7e07e0c748ceb8ff578644d824060698077a955f9717ba3801100ff8c593f53"},
+   {"path": "AGENTS/WALTER/research/2026-12-11_walter-day/CALENDAR-RECONCILIATION.tsv", "sha256": "f46b899df6c7ca8174c6f753df407c626917f167810820936e9ff74b2c764050"},
+   {"path": "AGENTS/WALTER/research/2026-12-11_walter-day/card-20261211-010.json", "sha256": "904428b2591a05f7e6a9f1aaaf6b0f100512412b446378d3105a620fabf1bc7c"},
+   {"path": "AGENTS/WALTER/research/2026-12-11_walter-day/card-20261211-012.json", "sha256": "cc907ca9f0b12d22e328ae02ff85232fde2e1cdb2c02ae2a142d2da3cc4d24a3"},
+   {"path": "AGENTS/WALTER/research/2026-12-11_walter-day/card-20261211-013.json", "sha256": "ef29adf28c02a5d6353c074aa48f0e7eddcaa313e8ab662c5f4ac6f435ae34fa"}
   ]
  },
  "procedure": {
-  "tier": "full",
-  "boot": "desktop, Will's own window, COMPLETE, Opus 5.5",
-  "session": "night boot routing (cards 020, 021), WQ-889 A build, fix and residue, Will's sweep (20261211-001), Principal Financial (002, 003), closeout flood re-read (004), full closeout on Will's word"
+  "tier": "light",
+  "boot": "desktop, PROME-opened day window, COMPLETE, Opus 5.5",
+  "session": "day routing (cards 005 to 013), bookmarks re-authorized, intake collection on Will's go, owed list for Will, checkpoint on Will's word; full closeout deferred"
  }
 }
 END_CLOSEOUT_RECEIPT -->
