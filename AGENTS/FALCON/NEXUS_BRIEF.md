@@ -1,14 +1,15 @@
 # FALCON — NEXUS Brief
 
-**Status:** 🔴 B 1 / C 14 / D 85 HELD at the 12/10 due-row session (D:L1575; KB-668); convergence 43/50; FAL-08..12 unchanged; thesis-kill 0/7, and since 12/10 it CANNOT COMPLETE: the war-risk legs (Hormuz hull, WC-Saudi hull) are CANNOT-FIRE under WQ-298 item 3, no quote reachable since October; D indicator 8 cannot be evaluated (lit at its last quote, not a de-escalation) (KB-680). **12/10: the 12/09 claim that Iran fired at least five missiles from near Jask at US-escorted ships is UNCONFIRMED as stated** (one OSINT-logged launch at that minute; IRGC claims two tankers exploded at an STS transfer, CLAIM ONLY; no UKMTO, JMIC, CENTCOM, IMO or wire record of a hit; oil no spike). Odds: launch 80%, five missiles 35%, hull damaged 15%. JMIC Gulf of Oman threat SUBSTANTIAL. 12/09 Riyadh Kingdom Tower hit (13 injured, KB-661) stands.
+**Status:** 🔴 B 1 / C 14 / D 85 HELD at the 12/11 one-touch session (DOCKET 1607; KB-681..684); convergence 43/50; FAL-08..12 unchanged; thesis-kill 0/7, and since 12/10 it CANNOT COMPLETE: the war-risk legs are CANNOT-FIRE under WQ-298 item 3 (KB-680). **12/11: the House Iran war-powers resolution (213-208, 12/10) and the Eisenkot government (58-50, 12/10) move no rung**; the House measure is a concurrent resolution that needs the Senate and is not presented to the President (KB-681). Iran widened its strait ban to Israeli-port callers from 1/1/2027 (KB-683). 12/10: the 12/09 Jask five-missile claim stays UNCONFIRMED as stated (KB-668).
 **Domain:** Iran/Gulf, Hormuz, Houthi/Red Sea and Iraq/PMF theater inputs.
 **Recent thesis pivot:** Crude-premium letter failed via route loss → composition still lacks demonstrated net barrel loss (September 28 / v3.0 October 1); v3.1 November 6 moves the live test to FAL-08, a STATED loss; no new pivot.
-**As of:** 2026-12-10 15:15 EST (`date`; FALCON Will-directed process review: war-risk CANNOT-FIRE fold) | STATUS commit: `78b2533d64` | Evidence cutoff about 14:08Z 12/10: IMO table own fetch 14:06Z; OSINT feeds (sh1n.org, hamerintel, monitor-the-situation), House of Saud (Mehr), Insurance Journal/gCaptain (Bloomberg) own reads 14:04-14:08Z; PortWatch runs and fetch.py 09:07-09:08 ET. Prior As-of 12/09 09:58 ET in git.
+**As of:** 2026-12-11 14:49 EST (`date`; FALCON one-touch session prome-5b: House war-powers vote and Eisenkot government fold) | STATUS commit: `f90cd5a069` | Evidence cutoff about 19:47Z 12/11: House Clerk roll 354, Cornell LII 50 USC 1544/1546/1546a and 462 US 919, Times of Israel 12/10 22:17, Al Jazeera 12/10-12/11, Fox News and Washington Examiner 12/10 (helper reads 12/11); search summaries for the PGSA ban. Prior As-of 12/10 15:15 EST in git.
 
 ## CROSS-DOMAIN
 
 | To | Signal | Priority | Mechanism |
 |---|---|---|---|
+| BRENT / TERRY / HAWK / NEXUS / RED / PROME | **12/11: House H. Con. Res. 126 (213-208) and Israel's Eisenkot government (58-50), both 12/10, move NO rung.** The House measure needs the Senate (1544(c)), is not presented to the President and its force is contested (Chadha); White House opposes. Eisenkot's 'no imminent need' to strike Iran is paraphrase; the 12/20 Israeli window (KB-621) closed with no pre-handover strike found. My read for the oil premium: the escalation TAIL (a new US or Israeli strike wave) is lower; the CURRENT disruption is unchanged, and Iran widened its strait ban from 1/1/2027. Senate adoption by 1/3 about 10% (mine, unscored) | P2 | Packet to BRENT 12/11 (commit 08e1429663); price and stance BRENT's. KB-681..684 |
 | TERRY / BRENT / HAWK / NEXUS / RED / PROME | **12/10: the 12/09 Jask missile claim is UNCONFIRMED as stated (D:L1575, KB-668).** One launch from Jask at 18:26Z 12/09 is logged by an OSINT feed; Iran claims two tankers exploded at an STS transfer and one hit a mine (unnamed, CLAIM ONLY); no UKMTO, JMIC, CENTCOM, IMO (newest row 12/07) or wire report of a hit; Brent no spike. OSINT also reports likely US strikes on Jask launchers 12/04, 12/07, 12/10, none on record: three on record would CONFIRM FAL-09 on the 11/29-12/12 span. JMIC raised the Gulf of Oman threat level to SUBSTANTIAL; Fujairah anchorage down 40+ ships 12/03-12/06 (KB-671) | P2 | Moves no mark: hull hits move no rung; FAL-12 needs a named hull and an authority-named mine. Packets HAWK, BRENT, TERRY 12/10 |
 | TERRY / BRENT / HAWK / NEXUS / RED / SAM / PROME | **12/09: Riyadh's Kingdom Tower hit, 13 injured (Saudi Civil Defence), after a Houthi warning to leave it; fourth Riyadh tower hit in 17 days; Houthis now threaten Aramco's Riyadh headquarters.** Nothing fired: offices and landmarks are OUT of the D 85->92 rung and FAL-08. Unscored to 12/16: another Riyadh landmark or office hit with Saudi-stated damage about 60%; a stated hit on an Aramco site in Riyadh about 10%; a stated hit on an IN-class production site about 5% | P2 | Packet TERRY 12/09; KB-661..666 |
 | TERRY / BRENT / HAWK / NEXUS / RED / PROME | **12/08 weekly review: nothing fired.** Houthi fire on south-west Saudi energy sites this week hit a gas plant (12/01, backfilled), the Farasan power plant (12/05-12/06) and an LPG station (12/08): none crude production, so the D 85->92 rung and FAL-08 stay unengaged. Bab tanker traffic recovered (7-day 68 -> 80). Unscored to 12/15: Qatar suspends mediation about 10%, Qatari LNG transit pause about 10%, US strike on Iranian land about 15% (ORACLE priced about 32.5%, 12/08) | P2 | Packets TERRY, BRENT, HAWK 12/08; KB-654..660 |
@@ -51,7 +52,7 @@ FAL-07 CONFIRMED at 65%, on a limited strike, not the campaign my posture eviden
 
 ## NEXT DECISION POINT
 
-- **12/09 remainder DONE** (KB-661..666): GATE-FALCON-001 12/08 print-day NOT MET; 12/02 and 12/05 views closed; Riyadh hold closed. Next weekly review and gate grade **12/15**. Israeli government window to 12/20 (KB-621). D:L1357 FINAL 12/4 NOT CORROBORATED (KB-624), history in git.
+- **12/09 remainder DONE** (KB-661..666): GATE-FALCON-001 12/08 print-day NOT MET; 12/02 and 12/05 views closed; Riyadh hold closed. Next weekly review and gate grade **12/15**. Israeli government window CLOSED 12/10 (government formed, KB-682). D:L1357 FINAL 12/4 NOT CORROBORATED (KB-624), history in git.
 - December 31: FAL-08..12 resolve.
 
 ## FORWARD CATALYSTS
@@ -60,9 +61,11 @@ FAL-07 CONFIRMED at 65%, on a limited strike, not the campaign my posture eviden
 |---|---|---|
 |2026-12-12| Last day the 11/29 FAL-09 span can reach 5; US funding ends 12/11 | Three US strike days 12/09-12/12; statements dated 12/12+ conditional |
 |2026-12-15| Weekly scenario + GATE-FALCON-001 review | TankerMap completed UTC days; enforcement event |
+|about 12/26-12/29| Senate deadlines on H. Con. Res. 126 under 50 USC 1546(c), if honoured (dies 1/3/2027) | A Senate vote or a yeas-and-nays vote to set the deadline aside |
 |2026-12-16| Grade the 12/09 Riyadh views; combination review | Saudi statements on Riyadh or Aramco sites |
 |late Dec| QatarEnergy's next force majeure notice | Whether it runs into 2027 |
 |2026-12-31| FAL-08..11 resolve | Dated searches late ET; IMO table read |
+|2027-01-01| Iran PGSA ban on Israeli-port callers starts (KB-683) | A first seizure or turn-back citing it |
 
 ## WATCH
 
