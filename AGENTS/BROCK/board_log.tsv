@@ -616,3 +616,4 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-11T11:15:44-05:00	SIG-W-20261210-012	acted	INBOX_WALTER	Nscale bridge/backstop/Monarch sale (FT relayed, S) -> KB-BRK-611; forward view held ~45%
 2026-12-11T11:15:44-05:00	SIG-W-20261210-017	acted	INBOX_WALTER	financing-period exit NOT REFUTED, right UNKNOWN -> KB-BRK-611; receipt COR-20261210-17 APPLIED
 2026-12-11T11:15:44-05:00	SIG-W-20261210-019	noted	INBOX_WALTER	row 1 Alceon (AU) redemption freeze claim -> KB-BRK-613 combo:wrapper-gates-outside-register; rest other desks'
+2026-12-11T11:20:05-05:00	SIG-W-20261211-006	acted	INBOX_WALTER	row 6 (MS private credit fund requests -20%, title only) read at primary: North Haven Q4 prelim ~55.0% -> KB-BRK-614, register row; R2 latched, no rescore; rest other desks'
