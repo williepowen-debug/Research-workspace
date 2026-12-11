@@ -268,3 +268,7 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-11T16:21Z	SIG-W-20261210-004	logged	WALTER	Row 2 (FT title: Ukraine postwar defence up to $900bn) logged KB-389 (e), title only, scores nothing. Others other desks.
 2026-12-11T16:21Z	SIG-W-20261210-016	logged	WALTER	Row 10 (jet-fuel export ban extended to March 2027; Russian oil exports to Turkey halve, LSEG) logged KB-389 (a), titles only. Others other desks.
 2026-12-11T16:21Z	SIG-W-20261211-006	logged	WALTER	Row 4: CREA wartime-low title KB-389 (d); Novorossiysk '12/10' strike = the 8/12 attack resurfaced, no December report found (KB-391 a, not rowed); Taganrog 12/09 14 killed, no oil asset (KB-391 b). Senate stopgap note -> KB-388. Others other desks. Arrived mid-session.
+2026-12-11T16:22Z	2026-12-10_from-YURI_gerasimov-zaporizhzhia-and-strike-report	filed	YURI	Integrated and committed (a41d8a9b29) before filing; git mv to processed.
+2026-12-11T16:22Z	SIG-W-20261210-004	filed	WALTER	Integrated and committed (a41d8a9b29) before filing; git mv to processed.
+2026-12-11T16:22Z	SIG-W-20261210-016	filed	WALTER	Integrated and committed (a41d8a9b29) before filing; git mv to processed.
+2026-12-11T16:22Z	SIG-W-20261211-006	filed	WALTER	Integrated and committed (a41d8a9b29) before filing; git mv to processed.
