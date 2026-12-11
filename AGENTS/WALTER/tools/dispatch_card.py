@@ -49,12 +49,14 @@ Refusals (nothing is written for ANY card in the batch if one card is refused):
     lines; a label on the line that belongs to another claim on it. Fixed 2026-12-10 after PROME's reader:
     ordinary words ("reported", "killed", "unverified") no longer pass a line. Measured after the fix on the 280 BOARD cards
     of 11/26 to 12/10: 52 cards (67 lines) would have been refused (33 and 39 before the fix).
-    Second read (PROME, bounded to cb39cdc452, 2026-12-10 19:02 ET): no blocking issue. Residue LEFT, not
-    fixed: rare false passes (ordinary 'not read'/'unread'/'summary only'/'title only' wording; 'Model S only';
-    a word mark beside an ordinary '(P)'; a 1-2 digit first cell that is the figure; 'web search' is not a
-    mark; odd bracket forms) and false refusals ('page-not-read', 'page not yet read', '[S] only', 'S-only';
-    S variants beside P variants). Full table: inbox/processed/2026-12-10_from-PROME_wq889-second-read-no-blocking.md.
-    Cheapest candidates for an ordinary touch: 'web search' as a word mark; the honest label variants.
+    Second read (PROME, bounded to cb39cdc452, 2026-12-10 19:02 ET): no blocking issue. Taken 2026-12-10 22:32 ET
+    (Will 'lets do the improvements'): 'web search'/'WebSearch' is a word mark (item 7); hyphen, any space, 'yet',
+    "wasn't", '[S] only' and 'S-only' are the label (items 10-11); a dot before 'S only' ('U.S only') no longer
+    passes. Cost on the 280 cards: 54 cards (70 lines), up from 52 (67). Residue LEFT: rare false passes (ordinary
+    'not read'/'unread'/'summary only'/'title only' wording; 'Model S only', 'Class S-only', 'Data [S] only covers';
+    a word mark beside an ordinary '(P)'; a 1-2 digit first cell that is the figure; odd bracket forms) and false
+    refusals (S variants beside P variants; 'no article body ... read'; a figure beside a web search that found
+    nothing). Full table: inbox/processed/2026-12-10_from-PROME_wq889-second-read-no-blocking.md.
 After writing, every handoff's body is re-read and must equal the BOARD card's body, and the exact paths to commit
 are printed (new files for git add; modified logs; BOARD/INDEX.md after gen_board_index).
 Doorbell prompt (WQ-757 A item 5, Will 2026-11-27 16:02 ET; the only check that ruling added): after --check
@@ -173,13 +175,18 @@ def weekday_problems(card):
 # Bracket marks are the P/S grade itself (CHECKLIST Phase 1.5 field 2): case-sensitive, so a plural "(s)" is not
 # one; variants {S}, [ S ], [S1] and full-width brackets count. Word marks name a search summary in prose.
 SEARCH_BRACKET = re.compile(r"[\[\{(（［]\s*S\d*\s*[\]\})）］]")
-SEARCH_WORDS = re.compile(r"\bsnippets?\b|\bsearch[- ](?:summar(?:y|ies|i[sz]ed)|results?)\b", re.I)
+SEARCH_WORDS = re.compile(r"\bsnippets?\b|\bsearch[- ](?:summar(?:y|ies|i[sz]ed)|results?)\b"
+                          r"|\bweb[\s-]?search(?:es|ed|ing)?\b", re.I)  # "web search", "WebSearch" (2nd read item 7)
 # Fix 2026-12-10 (PROME's reader on d5a1c523e0): only page-state phrases pass. Ordinary words ("reported",
 # "killed", "unverified") and a bare "s only" (the possessive in "Moody's only") no longer switch the check off.
+# 2nd read items 10-11: hyphens, any whitespace, "yet", "wasn't", "[S] only" and "S-only" are the same label.
 SEARCH_LABEL = re.compile(
-    r"\b(?:pages?|articles?|statements?|text) not (?:read|opened)\b|\bnot read\b|\bunread\b"
-    r"|\b(?:snippets?|summary|summaries|titles?)[- ]only\b", re.I)
-SEARCH_LABEL_S_ONLY = re.compile(r"(?<![\w'’])\**S\**\s+only\b")  # "**S** only" / "S only", case-sensitive
+    r"\b(?:pages?|articles?|statements?|text)(?:[\s-]+(?:was|were|is|has|have|had|been))*"
+    r"(?:[\s-]+(?:not|never)|n[’']t)[\s-]+(?:yet[\s-]+)?(?:been[\s-]+)?(?:read|opened)\b"
+    r"|\bnot[\s-]+(?:yet[\s-]+)?read\b|\bunread\b"
+    r"|\b(?:snippets?|summary|summaries|titles?)[\s-]+only\b", re.I)
+# "**S** only", "S only", "[S] only", "S-only", "(S-only)"; case-sensitive; not after a letter, apostrophe or dot
+SEARCH_LABEL_S_ONLY = re.compile(r"(?<![\w'’.])[\[\{(]?\**S\**[\]\})]?[\s-]+only\b")
 SEARCH_IGNORE = re.compile(
     r"SIG-W-\d{8}-\d{3}|[\[\{(（［]\s*[SP]\d*\s*[\]\})）］]|\b\d{4}-\d\d-\d\dT[\d:]+Z"
     r"|\b\d{1,2}:\d[\dx](?::\d\d)?\s*(?:Z|ET|UTC|EST)?"

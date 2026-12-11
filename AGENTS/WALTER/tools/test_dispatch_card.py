@@ -466,6 +466,29 @@ class SearchSummaryLabel(Base):
         rc, out = self.run_cards([card(body="Oracle CDS 405 [P]; Moody's cut reported 12/7 [S]")], "--check")
         self.assertEqual(rc, 2, out)
 
+    def test_S10_web_search_is_a_mark(self):
+        """Second read item 7, taken: 'web search' / 'WebSearch' mark a line; beside a [P] they pass like other words."""
+        for body in ("WebSearch results: CDS 405", "per web search: CDS 405", "Two web searches put CDS at 405", "web searching gives 405",
+                     "CDS 405 (web-search)"):
+            rc, out = self.run_cards([card(body=body)], "--check")
+            self.assertEqual(rc, 2, (body, out))
+        for body in ("per web search: CDS 405, reported, page not read", "CDS 405 per filing [P]; web search found more",
+                     "A web search found no report of an outage"):
+            rc, out = self.run_cards([card(body=body)], "--check")
+            self.assertEqual(rc, 0, (body, out))
+
+    def test_S11_honest_label_variants_pass(self):
+        """Second read items 10 and 11, taken: hyphen, any space, 'yet', "wasn't", '[S] only' and 'S-only'."""
+        for body in ("CDS 405 [S], page-not-read", "CDS 405 [S], page not yet read", "CDS 405 [S], page  not read",
+                     "CDS 405 [S], page not read", "CDS 405 [S]; the page wasn't read", "CDS 405 [S]; page has not been read",
+                     "CDS 405 [S] only", "CDS 405, S-only", "CDS 405 (S-only)", "CDS 405 {S} only", "Ransomware S-only, 12 firms"):
+            rc, out = self.run_cards([card(body=body)], "--check")
+            self.assertEqual(rc, 0, (body, out))
+        for body in ("the U.S only added 50K jobs [S]", "Moody's only cut 12 [S]", "page read; CDS 405 [S]",
+                     "CDS 405 [S]; pages not yet in the index"):
+            rc, out = self.run_cards([card(body=body)], "--check")
+            self.assertEqual(rc, 2, (body, out))
+
     def test_S6_one_unlabelled_card_blocks_the_batch(self):
         before = self.files()
         rc, out = self.run_cards([card(1), card(2, body="Oracle CDS 405 [S]")])
