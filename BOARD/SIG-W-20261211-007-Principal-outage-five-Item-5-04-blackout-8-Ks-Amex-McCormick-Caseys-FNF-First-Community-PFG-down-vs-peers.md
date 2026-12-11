@@ -21,6 +21,8 @@ dispatch_note: "PRIORITY leg (3): owner state it could change: CYPHER's ledger r
 event_window: "open"
 follows: ["SIG-W-20261211-002", "SIG-W-20261211-003"]
 ---
+> **⚠️ CORRECTED 2026-12-11 by `SIG-W-20261211-009`:** the 'Why it matters' inference that the Amex officer trading bar to Feb 2, 2027 'means the outage is expected to run for weeks, not days' is WITHDRAWN: Feb 2 is Amex's regularly scheduled trading window; outage length UNKNOWN. The five 5.04 filings, Principal's page and the price read all HOLD.
+
 # Principal outage now in five public companies' Item 5.04 blackout 8-Ks (EDGAR, 12/10 to 12/11): American Express (officers barred to Feb 2, 2027), McCormick, Casey's, Fidelity National Financial, First Community Bankshares; PFG -5.3% intraday 12/11 vs life peers -1.2% to -2.4%
 
 # Principal outage reaches public companies' filings: five Item 5.04 blackout 8-Ks (American Express, McCormick, Casey's, Fidelity National Financial, First Community Bankshares); PFG -5.3% today vs life peers -1.2% to -2.4%
