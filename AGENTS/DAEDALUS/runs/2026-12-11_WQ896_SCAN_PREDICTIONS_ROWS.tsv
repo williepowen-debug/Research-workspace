@@ -1,0 +1,405 @@
+desk	id	made	status	class	confidence	note
+AEOLUS	AEO-01	2026-06-28	HIT	D	H	NHC ACE statistic
+AEOLUS	AEO-02	2026-06-28	OPEN	D	H	NOAA ONI
+AEOLUS	AEO-03	2026-06-28	OPEN	D	L	reinsurance ROL index published by broker (price-like, not a tradeable security)
+AEOLUS	AEO-04	2026-06-28	HIT	E	H	ACP restriction announcement
+AEOLUS	AEO-05	2026-08-03	HIT	D	H	gauge reading
+AEOLUS	AEO-06	2026-08-03	HIT	D	H	USBR elevation
+AEOLUS	AEO-07	2026-08-12	OPEN	D	H	NCEI temperature
+AEOLUS	AEO-08	2026-08-12	OPEN	E	H	PJM alert posting
+AEOLUS	AEO-09	2026-08-13	HIT	E	L	NIFC outlook designation removed (agency product content)
+AEOLUS	AEO-10	2026-08-13	OPEN	D	H	USBR elevation
+AEOLUS	AEO-11	2026-08-13	HIT	D	H	gauge reading
+AEOLUS	AEO-12	2026-08-21	OPEN	E	L	ACP advisory draft limit (regulatory action with a value)
+AEOLUS	AEO-13	2026-10-10	OPEN	D	H	USDA PSD production
+AEOLUS	AEO-14	2026-11-06	MISS	D	H	CPC AO index
+AEOLUS	AEO-15	2026-11-06	HIT	D	H	gauge reading
+AEOLUS	AEO-16	2026-11-06	MISS	D	H	USBR 24-month study projection
+AEOLUS	AEO-17	2026-11-06	OPEN	D	H	CPC RONI
+AEOLUS	AEO-18	2026-11-24	OPEN	E	H	MWD board vote
+AEOLUS	AEO-19	2026-11-24	OPEN	D	H	NCEI precipitation
+BROCK	BRK-02	2026-02-23	RESOLVED-FALSE	D	H	industry non-accrual rate
+BROCK	BRK-04	2026-02-23	OPEN	D	L	reported BDC sector exposure share; no criteria text
+BROCK	BRK-06	2026-02-23	PARTIAL	E	H	credit event
+BROCK	BRK-07	2026-02-23	OPEN	D	L	aggregate reported write-down
+BROCK	BRK-10	2026-02-23	RESOLVED-FALSE	D	H	reported NAV
+BROCK	BRK-11	2026-02-23	RESOLVED-TRUE	D	L	reported asset coverage ratio
+BROCK	BRK-12	UNKNOWN	REMOVED	O	H	REMOVED placeholder row, no forecast text
+BROCK	BRK-13	UNKNOWN	REMOVED	O	H	REMOVED placeholder row, no forecast text
+BROCK	BRK-15	UNKNOWN	SUPERSEDED	O	H	DELETED/SUPERSEDED placeholder row, no forecast text
+BROCK	BRK-16	2026-02-23	OPEN	D	H	reported NAV
+BROCK	BRK-17	UNKNOWN	REMOVED	O	H	REMOVED placeholder row, no forecast text
+BROCK	BRK-18	2026-02-23	OPEN	E	L	disclosure-forces-revaluation event; vague
+BROCK	BRK-19	UNKNOWN	REMOVED	O	H	REMOVED placeholder row, no forecast text
+BROCK	BRK-20	UNKNOWN	REMOVED	O	H	REMOVED placeholder row, no forecast text
+BROCK	BRK-22	2026-03-17	RESOLVED-FALSE	E	H	dividend cut
+BROCK	BRK-23	2026-03-17	OPEN	D	H	statutory ratio in annual filing
+BROCK	BRK-25	2026-05-01	OPEN	E	L	loan transaction at a price below 90c (private loan, not a listed security)
+BROCK	BRK-26	2026-05-01	OPEN	E	H	SEC enforcement action
+BROCK	BRK-27	2026-05-01	RESOLVED-FALSE-LETTER	D	H	10-Q NAV markdown
+BROCK	BRK-30	2026-06-26	RESOLVED-TRUE	E	L	fund redemption gating/pro-ration action
+BROCK	BRK-31	2026-07-27	OPEN	E	L	bank disclosure of reserve build or named counterparty migration (bank set incl. WAL, OZK)
+BROCK	BRK-32	2026-07-27	RESOLVED-TRUE	D	H	reported tender demand figures
+BROCK	BRK-33	2026-11-05	RESOLVED-TRUE	E	H	bankruptcy filing
+BROCK	BRK-34	2026-11-05	RESOLVED-TRUE	D	H	issuer-stated tender satisfaction pct
+BROCK	BRK-35	2026-11-05	OPEN	D	H	KBRA default rate
+BROCK	BRK-36	2026-11-05	RESOLVED-TRUE	D	H	reported NAV
+BROCK	BRK-37	2026-11-06	OPEN	E	H	refinancing agreement filed
+BROCK	BRK-38	2026-11-06	OPEN	E	H	going-concern statement in 10-K
+CORAL	CORAL-01	2026-11-06	OPEN	D	H	Parcl Motivated Seller Index (data index, not traded)
+CORAL	CORAL-02	2026-11-06	RESOLVED	D	H	Florida Realtors sales stats
+CORAL	CORAL-03	2026-11-06	OPEN	D	H	OIR insured loss total
+CORAL	CORAL-04	2026-11-06	OPEN	E	L	FEMA cost-share determination in Federal Register
+CREED	PRED-CREED-001	2026-07-27	RESOLVED-TRUE	D	H	Trepp delinquency
+CREED	PRED-CREED-002	2026-07-27	OPEN	D	H	Trepp special servicing
+CREED	PRED-CREED-002a	2026-07-04	RESOLVED-TRUE	D	H	Trepp SS (retrospective row)
+CREED	PRED-CREED-003	2026-07-27	RESOLVED-FALSE	D	H	FDIC QBP
+CREED	PRED-CREED-004	2026-07-27	RESOLVED-TRUE	E	H	REIT dividend cut/strategic action
+CREED	PRED-CREED-005	2026-07-27	RESOLVED-TRUE	E	H	shareholder vote
+CREED	PRED-CREED-006	2026-07-27	RESOLVED-FALSE	D	H	MBA debt outstanding
+CREED	PRED-CREED-007	2026-07-27	RESOLVED-TRUE	P1	H	VNQ vs SPY relative performance
+CREED	PRED-CREED-008	2026-07-27	OPEN	D	H	KREF reported office share
+CREED	PRED-CREED-009	2026-07-27	RESOLVED-TRUE	D	H	Trepp composition
+CREED	PRED-CREED-010	2026-07-27	RESOLVED-PARTIAL	D	H	Athene 10-Q mortgage loans
+CREED	PRED-CREED-011	2026-11-05	NO-VERDICT	D	H	RC book value per share
+CREED	PRED-CREED-012	2026-11-05	RESOLVED-FALSE	D	H	ACRE book value per share
+CREED	PRED-CREED-013	2026-11-05	RESOLVED-TRUE	D	H	Trepp SS
+CREED	PRED-CREED-014	2026-11-05	RESOLVED-FALSE	D	H	Trepp delinquency
+CREED	PRED-CREED-015	2026-12-03	OPEN	E	H	ABR default/forbearance disclosure
+CRUISE	CRU-01	2026-07-02	CONFIRMED	D	H	company guidance vs consensus at earnings
+CRUISE	CRU-02	2026-07-02	FAILED	D	H	reported interest coverage
+CRUISE	CRU-03	2026-07-02	FAILED	P1	H	Brent sustained level (futures)
+CRUISE	CRU-04	2026-07-02	CONFIRMED	D	H	reported yield/guidance
+CRUISE	CRU-05	2026-08-14	FAILED	P1	L	mixed: conditional on Brent; decides on RCL vs NCLH tape dispersion
+CRUISE	CRU-06	2026-08-14	CONFIRMED	D	H	8-K guidance/yields
+CRUISE	CRU-07	2026-09-02	CONFIRMED	D	H	reported fuel cost per ton
+CRUISE	CRU-08	2026-09-02	CONFIRMED	D	H	fuel-attributable EPS hit (reported)
+CRUISE	CRU-09	2026-09-20	FAILED	E	H	management statement content
+CRUISE	CRU-10	2026-09-20	CONFIRMED	D	H	reported net yield
+CRUISE	CRU-11	2026-10-02	FAILED	P1	H	NCLH vs RCL total return
+CRUISE	CRU-12	2026-11-05	OPEN	D	H	FY27 guidance figure
+CRUISE	CRU-13	2026-11-05	OPEN	D	H	balance sheet line
+CRUISE	CRU-14	2026-11-05	OPEN	D	H	balance sheet line
+CYPHER	CYP-01	2026-10-22	OPEN	E	L	count of 8-K Item 1.05 filings (event count)
+CYPHER	CYP-02	2026-10-22	OPEN	E	H	confirmed compromise
+CYPHER	CYP-03	2026-10-23	OPEN	E	H	confirmed incident statement
+CYPHER	CYP-04	2026-10-23	OPEN	E	H	CISA KEV addition
+CYPHER	CYP-05	2026-11-05	OPEN	E	H	provider named on record
+CYPHER	CYP-06	2026-11-05	OPEN	E	H	second institution statement
+CYPHER	CYP-07	2026-11-05	OPEN	E	H	confirmed compromise
+CYPHER	CYP-08	2026-11-05	OPEN	E	L	count of KEV additions (event count)
+FERT	FERT-01	2026-03-20	HIT	D	L	vague phase claim; graded retroactively on DTN retail urea price survey
+FERT	FERT-02	2026-03-20	VOID (unfalsifiable-as-written)	O	L	VOID, no instrument named (inventory drawdown); unclassifiable as written
+FERT	FERT-03	2026-03-20	HIT (partial — offshore only)	E	L	allocation crisis; graded on India tender event
+FERT	FERT-04	2026-03-20	MISS	D	L	planting disruption; graded on USDA planting progress
+FERT	FERT-05	2026-03-20	MISS (so far — Q4 still open)	D	H	food CPI
+FERT	FERT-06	2026-03-20	VOID (broken-as-instrument)	D	L	urea NOLA physical price assessment (arguably P1); VOID
+FERT	FERT-07	2026-03-20	HIT (direction) / MISS (magnitude)	D	H	CF reported EBITDA
+FERT	FERT-08	2026-03-20	MISS	E	L	capacity destroyed claim; graded on QatarEnergy disclosure magnitude
+FERT	FERT-09	2026-03-20	MISS	E	H	China export policy
+FERT	FERT-10	2026-03-20	HIT	E	H	India emergency purchasing
+FERT	FERT-11	2026-09-05	HIT	D	H	World Bank Pink Sheet commodity price
+FERT	FERT-12	2026-09-05	MISS	D	H	DTN retail survey price
+FERT	FERT-13	2026-10-28	HIT	D	H	DTN retail survey price
+FERT	FERT-14	2026-11-05	MISS	D	H	World Bank Pink Sheet commodity price
+FERT	FERT-15	2026-11-05	OPEN	D	L	India tender lowest offer price (tender result)
+FERT	FERT-16	2026-11-05	OPEN	D	H	DTN retail survey price
+FERT	FERT-17	2026-11-05	OPEN	D	H	China customs exports
+FLG	FLG-01	2026-08-28	OPEN	D	H	10-K non-accrual roll-forward
+FLG	FLG-02	2026-08-28	HIT	D	H	10-Q coverage ratio
+FLG	FLG-03	2026-08-28	HIT	D	H	10-Q multifamily balance
+FLG	FLG-04	2026-12-05	OPEN	D	H	Call Report nonaccrual
+GIBBS	GIB-01	2026-11-19	OPEN	E	L	disclosure (absence) of NBFI-attributed losses across 16 large banks
+GIBBS	GIB-02	2026-12-09	OPEN	E	L	disclosure of AI-infra attributed loss across 16 large banks
+HANS	HNS-01	2026-03-04	RESOLVED	E	H	ceasefire
+HANS	HNS-02	2026-07-16	RESOLVED	E	H	ECB decision
+HANS	HNS-03	2026-07-16	RESOLVED	D	H	PMI print
+HANS	HNS-04	2026-07-16	RESOLVED	P1	H	TTF futures closes
+HANS	HNS-05	2026-08-28	RESOLVED	E	H	ECB decision
+HANS	HNS-06	2026-08-28	HIT	D	H	PMI print
+HANS	HNS-07	2026-08-28	MISS	D	H	EU gas storage statistic
+HANS	HNS-08	2026-08-28	OPEN	P2	H	Bund 10Y yield
+HANS	HNS-09	2026-08-28	HIT	D	L	European bank reported results (NII, cost of risk); vague
+HANS	HNS-10	2026-10-21	MISS	P2	H	OAT-Bund spread
+HANS	HNS-11	2026-10-21	OPEN	P2	H	OAT-Bund spread
+HANS	HNS-12	2026-11-06	OPEN	D	H	AGSI storage fill
+HANS	HNS-13	2026-11-06	OPEN	E	H	ECB decision
+HANS	HNS-14	2026-11-06	HIT	E	H	S&P rating action
+HANS	HNS-15	2026-11-06	OPEN	D	H	AGSI storage fill
+HANS	HNS-16	2026-11-19	OPEN	P1	H	TTF futures close
+HENRY	HEN-04	UNKNOWN	CONFIRMED	E	H	FOMC decision
+HENRY	HEN-07	UNKNOWN	CONFIRMED	P1	L	'bull trap' on index rally (graded 'rally faded'); vague
+HENRY	HEN-08	UNKNOWN	CONFIRMED	P2	H	VIX
+HENRY	HEN-09	UNKNOWN	CONFIRMED	P1	H	Brent level
+HENRY	HEN-10	UNKNOWN	CONFIRMED	P1	H	SPX level
+HENRY	HEN-11	UNKNOWN	CONFIRMED	P1	L	'bull trap' on index rally; vague
+HENRY	HEN-12	UNKNOWN	CONFIRMED	P1	L	'bull trap' on index rally; vague
+HENRY	HEN-13	UNKNOWN	CONFIRMED	D	L	mixed: PCE + claims prints
+HENRY	HEN-14	UNKNOWN	CONFIRMED	P2	H	VIX
+HENRY	HEN-15	UNKNOWN	CONFIRMED	O	L	'window dressing masks positioning'; no resolvable criterion
+HENRY	HEN-16	UNKNOWN	CONFIRMED	P1	L	'bull trap' on index rally; vague
+HENRY	HEN-17	UNKNOWN	EXPIRED	P1	H	Brent level
+HENRY	HEN-18	UNKNOWN	EXPIRED	P2	H	VIX
+HENRY	HEN-19	UNKNOWN	CONFIRMED	D	H	ISM print
+HENRY	HEN-20	UNKNOWN	EXPIRED	P2	L	'volatility catalyst' graded on VIX
+HENRY	HEN-21	UNKNOWN	CONFIRMED	P2	L	market repricing of Fed cuts (rate futures pricing)
+HENRY	HEN-22	UNKNOWN	CONFIRMED	D	L	mixed: CPI print + VIX band; graded mainly on CPI
+HENRY	HEN-23	UNKNOWN	CONFIRMED	D	L	weekly retail gasoline price statistic
+HENRY	HEN-24	UNKNOWN	RESOLVED-DEFER	P1	L	mixed: OZK provision/reclass leg, decided by stock gap down >5%
+HENRY	HEN-25	UNKNOWN	CONFIRMED-DIRECTIONAL	P1	L	mixed: WAL disclosure leg, decided by stock gap down >5%
+HENRY	HEN-26	UNKNOWN	PARTIAL	P1	L	USD/JPY move (FX rate; could read as P2)
+HENRY	HEN-27	UNKNOWN	CONFIRMED	D	H	PCE print
+HENRY	HEN-28	UNKNOWN	NOT-FIRING-HEADLINE	D	H	jobless claims
+HENRY	HEN-29	UNKNOWN	PARTIAL-DISCONFIRM-REPLACED	P1	L	mixed: OZK/WAL results leg, decided by stock squeeze + KRE + HY OAS
+HENRY	HEN-30	UNKNOWN	REFRAMED-DIRECTION-FLIPPED	P2	H	HY OAS
+HENRY	HEN-31	UNKNOWN	EXPIRED	P2	H	vol/spread composite (VVIX, VIX9D, SKEW, HY OAS, CCC, 10Y)
+HENRY	HEN-32	UNKNOWN	MISS	P2	L	mixed: CPI condition -> 10Y move
+HENRY	HEN-33	UNKNOWN	MISS	P2	L	mixed: dot plot condition -> 10Y move
+HENRY	HEN-34	UNKNOWN	CONFIRMED-HAWKISH-BRANCH	D	H	core PCE print
+HENRY	HEN-35	UNKNOWN	RESOLVED-MISS	P2	H	VIX sustained
+HENRY	HEN-36	UNKNOWN	RESOLVED-CONFIRMED	D	L	mixed: hyperscaler reported FCF + DRAM supply
+HENRY	HEN-37	UNKNOWN	RESOLVED-SURPRISE-RIGHT-EXPRESSION-MUTED	D	H	NFP
+HENRY	HEN-38	UNKNOWN	RESOLVED-DEMOTE	D	H	CPI
+HENRY	HEN-39	UNKNOWN	RESOLVED-BENIGN-BASE-CASE	P2	L	auction-driven 10Y move
+HENRY	HEN-40	UNKNOWN	GRADED-MIXED	P1	L	mixed: 10Y move + gated on Brent sustain test
+HENRY	HEN-41	UNKNOWN	RESOLVED	D	L	mixed: CPI headline and/or 10Y breakeven
+HENRY	HEN-42	UNKNOWN	MISS	P2	H	2s10s curve
+HENRY	HEN-43	UNKNOWN	RESOLVED-NOT-WITHDRAWN	O	L	meta 'withdrawal test' on an 8-row gate table
+HENRY	HEN-44	2026-09-02	RESOLVED-CONFIRM	D	H	CPI legs
+HENRY	HEN-45	2026-09-02	RESOLVED-CONFIRM	D	L	SEP dot plot values
+HENRY	HEN-46	2026-09-11	RESOLVED-NO-VERDICT-AS-WRITTEN	P1	L	mixed: HO-CL crack spread futures + airline fuel cost line; NO-VERDICT
+HENRY	HEN-47	2026-09-25	RESOLVED-PREMIUM-ABSORPTION	P2	L	term premium decomposition verdict rule (meta)
+HENRY	HEN-48	2026-10-04	RESOLVED-HIT	D	H	ISM
+HENRY	HEN-49	2026-10-04	RESOLVED-HIT	D	H	ISM
+HENRY	HEN-50	2026-10-04	RESOLVED-HIT	D	H	ISM
+HENRY	HEN-51	2026-10-04	RESOLVED-MISS	D	H	ISM
+HENRY	HEN-52	2026-10-04	RESOLVED-HIT	D	H	ISM
+HENRY	HEN-53	2026-10-04	RESOLVED-HIT	D	H	ISM
+HENRY	HEN-54	2026-10-04	RESOLVED-MISS	D	H	ISM
+HENRY	HEN-55	2026-10-04	RESOLVED-HIT	D	H	ISM
+HENRY	HEN-56	2026-10-04	RESOLVED-HIT	D	H	ISM
+HENRY	HEN-57	2026-10-29	RESOLVED-HIT	D	H	CPI
+HENRY	HEN-58	2026-10-29	RESOLVED-HIT	D	H	PPI
+HENRY	HEN-59	2026-10-29	RESOLVED-MISS	D	H	NFP
+HENRY	HEN-60	2026-11-06	RESOLVED-HIT	P1	H	SPX vs 200d average
+HENRY	HEN-61	2026-11-06	OPEN	P1	H	SPX record close
+HENRY	HEN-62	2026-11-06	RESOLVED-HIT	P2	H	2Y Treasury yield
+HENRY	HEN-63	2026-11-06	RESOLVED-HIT	E	H	FOMC decision
+HENRY	HEN-64	2026-11-19	RESOLVED-HIT	P1	H	SPX close
+HENRY	HEN-65	2026-11-21	RESOLVED-MISS	P1	H	SPX close
+HENRY	HEN-01	2026-02-01	RESOLVED-HIT	D	H	NFP
+HENRY	H1	2026-02-18	RESOLVED-NO-VERDICT-AS-WRITTEN	P1	L	mixed: SPX break -> CTA flows
+HENRY	H4	2026-02-27	RESOLVED-NO-VERDICT-AS-WRITTEN	P1	L	mixed: SPX vs HY OAS sequencing
+HENRY	H5	2026-02-18	RESOLVED-MISS	P1	H	PLTR price
+HENRY	H7	2026-02-18	RESOLVED-NO-VERDICT-AS-WRITTEN	P1	L	XLK breadth (price-derived)
+HENRY	HEN-02	2026-03-04	RESOLVED-MISS	D	H	ISM
+HENRY	HEN-03	2026-03-04	RESOLVED-HIT	D	H	ISM
+HENRY	HEN-05	2026-03-04	RESOLVED-MISS	D	L	Beige Book qualitative report
+HENRY	HEN-66	2026-12-08	OPEN	E	H	FOMC decision
+KREW	KRW-01	2026-12-03	HIT	P1	H	KRE close level
+KREW	KRW-02	2026-12-03	OPEN	P1	H	KRE close level
+KREW	KRW-03	2026-12-03	OPEN	P1	H	KRE close level
+LABOR	LAB-01	2026-02-18	RESOLVED	D	H	temp help YoY (BLS)
+LABOR	LAB-02	2026-02-18	RESOLVED	D	H	U-3 rate
+LABOR	LAB-03	2026-02-18	RESOLVED	D	H	jobless claims
+LABOR	LAB-04	2026-02-18	REHOMED→CORAL	D	H	FL foreclosure statistic (rehomed to CORAL)
+LABOR	LAB-05	2026-02-18	RESOLVED	D	H	KFRC reported earnings vs expectations
+LABOR	LAB-06	2026-02-18	RESOLVED	D	H	ISM employment
+LABOR	LAB-07	2026-02-18	RESOLVED	D	L	cumulative federal separations (OPM/press counts)
+LABOR	LAB-08	2026-02-18	OPEN	D	H	BLS benchmark revision
+LABOR	LAB-09	2026-02-18	RESOLVED	D	L	shadow payroll gap; graded on NFP revision
+LABOR	LAB-10	2026-02-18	RESOLVED	D	L	cohort reported revenue growth (7 named firms)
+LABOR	LAB-11	2026-02-18	RESOLVED	O	L	'AI narrative shield breaks'; no instrument; VOID
+LABOR	LAB-12	2026-05-04	OPEN	D	H	U-3 rate
+LABOR	LAB-18	2026-09-04	RESOLVED	D	H	EPOP
+LABOR	LAB-19	2026-09-04	RESOLVED	D	H	labor force MoM
+LABOR	LAB-13	2026-05-04	RESOLVED	D	H	NFP healthcare
+LABOR	LAB-14	2026-05-04	RESOLVED	D	H	NFP
+LABOR	LAB-15	2026-06-02	RESOLVED	D	H	NFP
+LABOR	LAB-16	2026-06-02	RESOLVED	D	H	JOLTS hires rate
+LABOR	LAB-17	2026-07-02	RESOLVED	D	H	claims 4-wk MA
+LABOR	LAB-20	2026-11-05	RESOLVED	D	H	Challenger report
+LABOR	LAB-21	2026-11-05	RESOLVED	D	H	JOLTS revision
+LABOR	LAB-22	2026-11-05	RESOLVED	D	H	claims
+LABOR	LAB-23	2026-11-05	RESOLVED	D	H	FL unemployment rate
+LABOR	LAB-24	2026-11-06	RESOLVED	D	H	NFP revision
+LIQUID	LIQ-01	2026-02-26	ACHIEVED	P2	H	HY OAS
+LIQUID	LIQ-02	2026-02-26	MISS	P2	L	mixed: HY OAS velocity + forced selling; graded on OAS
+LIQUID	LIQ-03	2026-02-26	ACHIEVED	P2	H	CLO AAA spread
+LIQUID	LIQ-04	2026-07-01	OPEN	P2	H	CLO AAA new-issue spread
+LIQUID	LIQ-05	2026-07-08	VOID	P2	H	conditional HY OAS (VOID)
+LIQUID	LIQ-06	2026-07-11	ACHIEVED	P2	H	HY OAS band
+LIQUID	LIQ-07	2026-09-25	RESOLVED-S2	P2	L	mixed: HY rating-bucket spread trigger + funding leg branches
+LIQUID	LIQ-08	2026-11-05	OPEN	P2	H	HY OAS
+LIQUID	LIQ-09	2026-11-05	OPEN	P2	H	HY OAS
+LIQUID	LIQ-10	2026-11-05	OPEN	P2	H	SOFR99 minus IORB
+LIQUID	LIQ-11	2026-11-05	OPEN	D	H	NY Fed standing repo usage statistic
+LIQUID	LIQ-12	2026-12-08	OPEN	D	H	NY Fed standing repo usage statistic
+MIDAS	MIDAS-01	2026-07-11	HIT	P1	H	gold futures close (conditioned on real yield)
+MIDAS	MIDAS-02	2026-07-11	HIT	P1	L	mixed: copper futures level + LME inventory
+MIDAS	MIDAS-03	2026-07-12	HIT	P1	L	mixed: gold same-day move sign vs real-yield direction
+MIDAS	MIDAS-04	2026-07-12	NO-FIRE	P1	L	mixed: China GDP condition -> copper futures move
+MIDAS	MIDAS-05	2026-07-17	NO-FIRE	P1	L	mixed: LPR cut condition -> copper futures move
+MIDAS	MIDAS-06	2026-08-07	HIT	P1	H	gold futures close
+MIDAS	MIDAS-07	2026-08-07	INDETERMINATE	D	H	CFTC COT positioning report
+MIDAS	MIDAS-08	2026-09-02	INDETERMINATE	D	H	CFTC COT positioning report
+MIDAS	MIDAS-09	2026-09-25	RESOLVED-c	P1	H	GLD/SLV price ratio
+MIDAS	MIDAS-10	2026-09-25	RESOLVED-c	P1	H	PPLT/PALL price ratio
+MIDAS	MIDAS-11	2026-10-20	HIT	P1	H	GLD return
+MIDAS	MIDAS-12	2026-10-20	OPEN	P1	H	GLD return
+MIDAS	MIDAS-13	2026-10-23	HIT	P1	H	GLD close
+MIDAS	MIDAS-14	2026-10-23	HIT	P1	H	SLV vs 200d SMA
+MIDAS	MIDAS-15	2026-10-23	HIT	P1	H	PALL vs 200d SMA
+MIDAS	MIDAS-16	2026-10-23	HIT	D	H	CFTC COT
+MIDAS	MIDAS-17	2026-10-23	MISS	P1	L	mixed: GLD return net of real-yield-implied move
+MIDAS	MIDAS-18	2026-11-06	OPEN	D	H	GLD issuer-reported tonnes held
+MIDAS	MIDAS-19	2026-11-06	OPEN	P1	H	SLV vs 200d SMA
+MIDAS	MIDAS-20	2026-11-06	HIT	D	H	WPIC market balance forecast print
+MIDAS	MIDAS-21	2026-11-06	MISS	D	H	CFTC COT
+MIDAS	MIDAS-22	2026-11-06	OPEN	D	H	LME copper stocks
+MIDAS	MIDAS-23	2026-12-04	OPEN	D	H	CFTC COT
+OZK	OZK-01	2026-02-23	RESOLVED	D	H	OZK reported charge-offs
+OZK	OZK-02	2026-04-22	OPEN	D	H	OZK reported RESG mix
+OZK	OZK-03	2026-04-22	OPEN	D	H	OZK reported NCO
+OZK	OZK-04	2026-04-22	OPEN	D	H	OZK problem-credit ratio from disclosures
+OZK	OZK-05	2026-07-04	RESOLVED	D	H	OZK reported NCO
+OZK	OZK-06	2026-07-04	RESOLVED	D	H	OZK past-due loans
+OZK	OZK-07	2026-07-04	RESOLVED	D	H	OZK classified/criticized vs commitments
+OZK	OZK-08	2026-07-04	RESOLVED	E	L	OZK books a specific reserve (disclosure event)
+OZK	OZK-09	2026-07-04	OPEN	E	L	mixed: IQHQ maturity resolution with loss recognition >=$140M
+OZK	OZK-10	2026-10-22	RESOLVED	D	H	Call Report charge-offs
+OZK	OZK-11	2026-10-22	OPEN	D	H	OZK OREO balance
+OZK	OZK-12	2026-10-22	OPEN	D	H	OZK NCO ratio
+QUBE	QUB-01	2026-12-02	OPEN	P1	H	QQQ close
+QUBE	QUB-02	2026-12-08	HIT	P1	H	QQQ close
+QUBE	QUB-03	2026-12-08	OPEN	P1	H	QQQ close
+QUBE	QUB-04	2026-12-08	OPEN	P1	H	QQQ close
+QUBE	QUB-05	2026-12-09	OPEN	P1	H	QQQ close
+QUBE	QUB-06	2026-12-10	OPEN	P1	H	QQQ close
+RED	RED-01	2026-04-02	RESOLVED	P1	L	puts (HYG, IWM, SOFI, KRE) expire before thesis plays out; graded on underlyings vs strikes
+RED	RED-02	2026-04-02	RESOLVED	D	H	NFP
+RED	RED-03	2026-04-02	RESOLVED	E	H	deadline extension
+RED	RED-04	2026-04-02	RESOLVED	E	H	policy rescue action
+RED	RED-05	2026-04-02	RESOLVED	D	H	staffing firms reported results
+RED	RED-06	2026-04-02	RESOLVED	P2	H	CDX vs cash HY spread divergence
+RED	RED-07	2026-04-02	RESOLVED	D	H	OZK/WAL earnings vs expectations
+RED	RED-08	2026-04-02	RESOLVED	P1	H	Brent level
+RED	RED-09	2026-04-02	RESOLVED	E	H	BOJ decision
+RED	RED-10	2026-04-02	RESOLVED	P2	H	HY OAS
+RED	RED-11	2026-04-18	RESOLVED	D	H	WAL/OZK reported results + guidance
+RED	RED-12	2026-04-18	RESOLVED	P2	H	SOFR vs IORB
+RED	RED-13	2026-04-18	RESOLVED	P2	H	HY OAS
+RED	RED-14	2026-04-18	RESOLVED	P1	H	Brent futures sustained close
+RED	RED-15	2026-04-18	RESOLVED	D	H	regional bank cohort earnings vs headline consensus
+RED	RED-16	2026-04-30	RESOLVED	P2	H	VIX
+RED	RED-17	2026-04-30	RESOLVED	P1	L	Dated Brent physical assessment (treated as Brent price)
+RED	RED-18	2026-04-30	RESOLVED	P1	H	Brent Dec-26 futures
+RED	RED-19	2026-04-30	RESOLVED	D	H	rig count
+RED	RED-20	2026-07-24	RESOLVED	E	H	FOMC decision substance branch
+RED	RED-21	2026-07-24	RESOLVED	D	H	CPI energy component
+RED	RED-22	2026-08-27	RESOLVED	D	H	BLS benchmark revision
+RED	RED-23	2026-09-06	RESOLVED	D	H	CES payroll average
+RED	RED-24	2026-09-14	RESOLVED	P2	H	CBOE SKEW index
+RED	RED-25	2026-10-01	ACTIVE	O	H	internal statistical test result (meta)
+RED	RED-26	2026-11-05	ACTIVE	P1	H	SPX record close
+RED	RED-27	2026-11-05	ACTIVE	P2	H	HY OAS
+RED	RED-28	2026-11-05	RESOLVED	D	H	core CPI
+RED	RED-29	2026-11-06	RESOLVED	P2	H	VIX closes
+RED	RED-30	2026-11-06	ACTIVE	E	H	financing pulled/cut event
+RED	RED-31	2026-11-06	ACTIVE	E	H	capacity cancellation disclosure
+RED	RED-32	2026-12-04	ACTIVE	E	H	NVIDIA filing content
+REGINALD	REG-01	2026-02-23	OPEN	D	H	Office CMBS delinquency
+REGINALD	REG-02	2026-02-23	EXPIRED-UNGRADEABLE	E	L	a deep-discount office sale occurs in Phoenix (transaction event); EXPIRED-UNGRADEABLE
+REGINALD	REG-03	2026-02-23	OPEN	E	L	'recognition wave' event; vague, no instrument in row
+REGINALD	REG-04	2026-02-23	RETIRED-UNINSTRUMENTED	D	H	FHLB advances statistic
+REGINALD	REG-05	2026-02-23	RETIRED-UNINSTRUMENTED	D	H	FHLB advances statistic
+REGINALD	REG-06	2026-02-23	OPEN	E	H	bank capital raise (EGBN, WAL)
+REGINALD	REG-07	2026-02-23	VOID	D	H	SSB NPL migration (VOID)
+REGINALD	REG-08	2026-02-23	CONFIRMED	P1	H	KRE price below $65
+REGINALD	REG-09	2026-02-23	RESOLVED	D	H	Tier 2 regional bank earnings misses (VLY, CFG, ZION)
+REGINALD	REG-10	2026-02-23	CONFIRMED	E	H	dividend cut
+REGINALD	REG-11	2026-02-23	CONFIRMED	E	H	dividend cut
+REGINALD	REG-12	2026-02-23	EXPIRED-UNGRADEABLE	D	H	BDC sector PIK share
+REGINALD	REG-13	2026-02-23	CONFIRMED	O	H	internal framework meta ('convergence channels fire')
+REGINALD	REG-14	2026-02-23	EXPIRED-UNGRADEABLE	P1	L	relative performance of multi-channel banks (WAL, VLY, ZION) vs pure-play; EXPIRED-UNGRADEABLE
+REGINALD	REG-15	2026-02-23	TRANSFERRED-TO-WAL	D	H	WAL Memo3/C&I ratio (Call Report)
+REGINALD	REG-17	2026-02-23	RETIRED-PREDICATE-DISSOLVED	E	H	bank capital event
+REGINALD	REG-18	2026-02-23	FROZEN-FAILED	E	L	hidden-CRE bank failure pattern replicates
+REGINALD	REG-19	2026-02-23	EXPIRED-UNGRADEABLE	D	L	Chicago office loss severity average
+REGINALD	REG-20	2026-03-05	CONFIRMED	E	L	mixed: WAL stress event (earnings miss, capital raise or regulatory action)
+REGINALD	REG-26	2026-07-10	RESOLVED	D	H	WAL NCO and charge-off
+REGINALD	REG-27	2026-10-21	OPEN	D	H	SSB NPL ratio
+REGINALD	REG-28	2026-10-22	OPEN	D	L	EGBN named loans still bank-held at year-end (filing disclosure)
+REGINALD	REG-29	2026-10-22	OPEN	D	H	regional bank cohort NCO vs Q3
+REGINALD	REG-30	2026-10-22	OPEN	D	H	VLY non-accrual
+REGINALD	REG-31	2026-11-05	RESOLVED	D	H	PFBC 10-Q aging
+REGINALD	REG-32	2026-11-05	RESOLVED	D	H	BKU 10-Q cells
+REGINALD	REG-33	2026-11-05	OPEN	P1	H	WAL stock settled closes
+REGINALD	REG-34	2026-11-05	RESOLVED	P2	H	HY OAS
+REGINALD	REG-35	2026-11-06	OPEN	D	H	VLY Call Report memo items
+REGINALD	REG-36	2026-11-19	VOID	P2	H	HY OAS (VOID)
+REGINALD	REG-37	2026-11-19	RESOLVED	P2	H	HY OAS
+REGINALD	REG-38	2026-12-03	OPEN	P1	H	regional bank preferred basket price drop
+VIOLET	VIO-FOMC-0916-L1	2026-09-02	VOID	P2	L	row holds only a resolution summary; graded on VIX close clause (VOID); claim text off-ledger
+VIOLET	VIO-FOMC-0916-L2	2026-09-02	KILLED	P2	H	VIX change
+VIOLET	VIO-FOMC-0916-L3	2026-09-02	RESOLVED_MISS	P2	L	mixed: vol ratios (VIX term ratio, VVIX, MOVE) branch map; summary-only row
+VIOLET	VIO-FOMC-0916-L4	2026-09-02	KILLED	P2	H	MOVE vs VIX change
+VIOLET	VIO-FOMC-0916-L5	2026-09-02	HELD_WITH_DEFECT	P2	L	matched Oct/Nov futures pair change (likely VIX futures); summary-only row
+VIOLET	F-B	2026-09-11	HELD	P2	H	realized vs implied vol
+VIOLET	VIO-PRED-07	2026-11-06	CONFIRMED	P2	H	VIX3M/VIX ratio
+VIOLET	VIO-PRED-08	2026-11-06	CONFIRMED	P2	H	VIX close
+VIOLET	VIO-PRED-09	2026-11-06	CONFIRMED	P2	H	CBOE SKEW
+VIOLET	VIO-PRED-10	2026-11-06	CONFIRMED	P2	H	VVIX
+VIOLET	VIO-PRED-11	2026-11-21	OPEN	P2	H	VIX close
+VIOLET	VIO-PRED-12	2026-12-04	OPEN	P2	H	VIX close
+VIOLET	VIO-PRED-13	2026-12-04	OPEN	P2	H	VIX close
+VULCAN	VULCAN-08	2026-07-17	OPEN	E	H	useful-life change disclosed in filing
+VULCAN	VULCAN-10	2026-07-22	OPEN	D	H	hyperscaler capex guidance growth
+VULCAN	VULCAN-189	2026-11-05	OPEN	P1	L	Mag-7 weight in SPY (price-derived share)
+VULCAN	VULCAN-190	2026-11-05	OPEN	D	H	Micron gross margin guide vs actual
+VULCAN	VULCAN-192	2026-11-16	OPEN	E	H	collateral/financing/regulatory events
+VULCAN	VULCAN-193	2026-11-19	OPEN	E	H	BIS listing or AMD disclosure
+VULCAN	VULCAN-18	2026-12-09	OPEN	D	H	NVDA 10-K guarantee exposure figure
+VULCAN	VULCAN-195	2026-12-10	OPEN	E	H	project financing signed/closed
+WAL	WAL-01	2026-04-24	RESOLVED-INVALIDATED	D	H	WAL office classified loans
+WAL	WAL-02	2026-04-24	RESOLVED-INVALIDATED	D	H	WAL NCO rate
+WAL	REG-15	2026-02-23	RESOLVED-FAILED	D	H	WAL Memo3/C&I ratio (same ID REG-15 also in REGINALD ledger)
+WAL	WAL-03	2026-11-16	OPEN	D	H	WAL NCO rate
+WAL	WAL-04	2026-11-16	OPEN	D	H	WAL HFF nonaccruals
+WAL	WAL-05	2026-11-16	OPEN	D	H	WAL OREO count
+WAL	WAL-06	2026-11-16	OPEN	D	H	WAL deposit costs line
+WAL	WAL-07	2026-11-16	OPEN	E	L	WAL discloses charge-off/specific reserve on named credit
+WATT	WATT-08	2026-08-04	OPEN	E	H	FERC-filed tariff mechanism content
+WATT	WATT-09	2026-08-04	HIT	E	H	PJM filing content
+WATT	WATT-13	2026-10-29	OPEN	D	H	PJM forced outage data
+WATT	WATT-14	2026-11-05	OPEN	D	L	PJM capacity auction clearing price (auction result, not a traded security)
+WATT	WATT-15	2026-11-05	OPEN	D	H	PJM BRA shortfall
+WATT	WATT-16	2026-11-05	OPEN	D	L	mixed: RT LMP >= $1000 (power price, not a security) AND emergency posting
+WATT	WATT-17	2026-11-05	OPEN	E	H	ERCOT/PUCT statement
+ZHAO	ZHA-01	2026-03-03	OPEN	P1	L	USD/CNY level (FX rate; could read as P2)
+ZHAO	ZHA-02	2026-03-03	CONFIRMED	P2	H	10Y yield direction on risk-off
+ZHAO	ZHA-03	2026-03-06	RESOLVED NO — window expired	D	H	TIC holdings
+ZHAO	ZHA-04	2026-03-06	RESOLVED YES — FIRED	D	H	TIC holdings
+ZHAO	ZHA-05	2026-03-06	STUCK	D	H	China (not US) regional bank NPL ratio; STUCK
+ZHAO	ZHA-06	2026-03-06	OPEN	E	L	count of small-bank consolidations (China)
+ZHAO	ZHA-07	2026-03-06	STUCK	E	L	liquidity crunch forcing UST sales; vague
+ZHAO	ZHA-08	2026-03-09	FALSIFIED	D	L	Gulf recycling flows (derived from TIC/flow data)
+ZHAO	ZHA-09	2026-03-09	RESOLVED NO	D	H	TIC holdings
+ZHAO	ZHA-10	2026-03-09	STUCK	D	L	cumulative petro-yuan settlement volume; STUCK, no instrument
+ZHAO	ZHA-11	2026-07-09	RESOLVED YES — China NOT a long-duration buyer in the auction month (indirect test)	D	L	auction indirect-bid attribution, resolved via holdings data
+ZHAO	ZHA-12	2026-07-16	RESOLVED YES — branch (i) on both legs	P1	L	mixed: BoK hike succeeds, decided by won level <=1,500 (FX) + BoK leg
+ZHAO	ZHA-13	2026-07-16	RESOLVED NEUTRAL	D	H	TIC holdings
+ZHAO	ZHA-14	2026-07-16	RESOLVED	E	H	PBOC LPR decision
+ZHAO	ZHA-15	2026-07-16	RESOLVED NO — STEADY-COURSE	E	H	Politburo stimulus signal
+ZHAO	ZHA-16	2026-09-02	RESOLVED NO — branch B via the declared residual (official PRC statement of an agreed 2027-01-10 extension, NO instrument)	E	H	summit tariff extension
+ZHAO	ZHA-17	2026-09-02	RESOLVED NO — boundary zone (continued but decelerating)	D	H	TIC flows
+ZHAO	ZHA-18	2026-09-18	RESOLVED NO — branch B (LT -$4,828M; run broke; $172M inside the boundary, threshold did the work)	D	H	TIC flows
+ZHAO	ZHA-19	2026-10-29	RESOLVED YES — branch A (FR 2026-22793 on public inspection 11/05 and published 11/09, inside the window)	E	H	Federal Register document
+ZHAO	ZHA-20	2026-10-29	RESOLVED YES — branch A (商务部、海关总署公告2026年第58号 posted 11/09 16:00 Beijing, inside the window)	E	H	MOFCOM announcement
+ZHAO	ZHA-21	2026-10-29	RESOLVED NO — branch B (session closed 11/06; closing list carries no budget adjustment, debt quota or special treasury bond)	E	H	NPC budget adoption
+ZHAO	ZHA-22	2026-11-06	RESOLVED YES — branch A (LT -$3,457M, below 0)	D	H	TIC flows
+ZHAO	ZHA-23	2026-11-06	RESOLVED YES — branch A (NBS manufacturing PMI 49.4, below 50.0)	D	H	NBS PMI
+ZHAO	ZHA-24	2026-11-06	VOID (premise-mismatch)	E	H	PBOC rate cut
+ZHAO	ZHA-25	2026-11-06	OPEN	D	H	HKMA daily liquidity figure
+ZHAO	ZHA-26	2026-11-06	OPEN	E	H	PBOC rate cut
+ZHAO	ZHA-27	2026-12-02	OPEN	E	H	Vanke bond default
