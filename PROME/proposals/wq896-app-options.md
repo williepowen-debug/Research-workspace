@@ -6,7 +6,7 @@ Question, options, context and conditions are decision terms. Queue Notes are op
 {
   "schema_version": "decisions-options/3",
   "wq_id": "896",
-  "queue_terms_sha256": "c2a07e0ea815b4b0ba62a0acf78af4e7e1463bf865375948270b5afd6ad7b6d6",
+  "queue_terms_sha256": "7c114bf066cd3bbb9d93b46c07a0e095ec7964010f4761638e98fcd05004d16d",
   "choices": [
     {
       "id": "A",
@@ -40,7 +40,9 @@ Question, options, context and conditions are decision terms. Queue Notes are op
     "On the cards' own exits, whether waiting for proof cost more than it saved is not established either way.",
     "The whole record is one falling market of 14 weeks, about two independent bets.",
     "The recommendation change means more cards and more decisions for you, and a recommendation is only as good as its reasoning.",
-    "Under A or C nothing new reaches you on banks unless a view exists to build on: no desk registered a price call on KRE from 2/23 to 12/03. PROME brings a separate proposal on what desks say when no cause is known.",
+    "A would not have produced a bank trade this December. The KRE desk gave TERRY odds of 50%, 70% then 80% on a close at or under 65 dollars by 12/31, and TERRY passed on 12/08 and 12/09 for reasons A keeps: you already held the bet, the odds reflected the price getting closer and not new evidence, and it was a red day. Under A that pass would have reached you in chat with its reasons and the price of the small alternative; it went to PROME as a verdict instead.",
+    "In December the green-day rule was the block: KRE closed lower nine sessions running to 12/10. Neither A nor B changes that rule. The rule allows a break when the option is shown to be cheaper than on the last green day; TERRY had no such price to compare. Whether TERRY keeps a daily price for the instruments you trade is being put to it today.",
+    "Before the KRE desk existed (created 12/02), no desk registered a price call on KRE from 2/23. PROME brings a separate proposal on which other instruments get such a view.",
     "TERRY has not yet written CATO's qualifications into the draft; it does so at its closing-bell session today, and PROME checks the encoded text against them.",
     "No trade is placed by this ruling. Every card still needs your approval."
   ],
