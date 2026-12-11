@@ -1,8 +1,10 @@
 # QUBE STATUS
 
-**Last Updated: 2026-12-10 16:3x EST (PROME launch prome-82, D:L1551: the 12/10 close work).** Prior: 2026-12-09 17:0x EST (Will's window, Fed-day close). Settled close 632.60 (-3.23%). Prior headers: `archive/STATUS_history.md` and `git log -p -- AGENTS/QUBE/STATUS.md`.
+**Last Updated: 2026-12-11 14:0x EST (Will's window, boot and the credit print).** Prior: 2026-12-10 16:3x EST (PROME launch prome-82, D:L1551: the 12/10 close work). Settled close 632.60 (-3.23%). Prior headers: `archive/STATUS_history.md` and `git log -p -- AGENTS/QUBE/STATUS.md`.
 
 ## Current judgment
+
+**12/11 14:0x ET: the 640-700 range view is WRONG by its own line.** FRED posted the 12/10 HY spread at 376 bp (+11 from 365; level with 2026's highs, 377 on 11/25-11/26): a close under 640 with spreads widening (OBS-QUB-117). View re-cut (`INSTRUMENT_VIEW.md`, THESIS v4, range call retired as RC-1): **a broken range that more likely than not re-tests 608.45 by 2/25, on a two-way, high-volatility path.** Changes toward repair on two closes over ~657 with VIX3M/VIX over 1.00 and HY back under 365; lower than the view on a close under 600.41. Odds unchanged until today's settled close. TERRY told (packet 2026-12-11). QQQ 642.96 (+1.64%) at 13:56 ET, intraday. The 50-day crosses under the 200-day about 12/14-12/15 by arithmetic (OBS-QUB-119). The 12/10 block below is kept as written; where it conflicts, this paragraph governs.
 
 **12/10: QQQ closed 632.60 (-3.23%) [Yahoo daily bar, settled], at its low, under the 640 range floor and the 11/25 higher low (633.93). A broad, chip-led slide on no new event found (WALTER SIG-W-20261210-009): SPY -2.93%, RSP -2.75%, SMH -5.11%, Nvidia -5.46%; Treasuries up (10-year 4.93), HYG -0.51%; ^VXN 34.14, VIX curve inverted (VIX3M/VIX 0.985); VIOLET reads a correlation shock (OBS-QUB-113).** 12/09: 653.69 (+0.61%).
 
@@ -96,8 +98,8 @@ Build-time asks (TERRY and HENRY seam answers, Will's precedence ruling WILL_QUE
 
 ## Next trigger
 
-**Written 2026-12-10 16:3x EST:**
-- **12/11 morning:** FRED HY OAS for 12/10: above 365 bp = the range view is wrong by its own line; re-cut INSTRUMENT_VIEW and tell TERRY the same session. Also the 12/10 VXN bar (34.45 at 16:15 ET, 34.14 appended 16:31) re-checked.
+**Written 2026-12-10 16:3x EST; first item done 2026-12-11 14:0x EST:**
+- ✅ **12/11 morning item DONE:** HY OAS 12/10 376 bp, range view WRONG, view re-cut, TERRY told; ^VXN 12/10 34.14 confirmed on FRED VXNCLS.
 - **12/11 after the close:** grade the 12/11 DAY bands; WEEK bands; reconstitution announcement (4A grade); routine and odds as usual.
 - **After 12/21 (reconstitution effective), before the next `--refresh-members` run:** re-pull the member list (DAEDALUS item 3).
 - QUB-03, -04 2026-12-31; QUB-06 2027-01-12; QUB-01 2027-01-15; QUB-05 2027-02-25. Proof test: `PROME/DOCKET.tsv` line 1389, dated 2027-01-04.
