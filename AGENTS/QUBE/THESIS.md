@@ -2,9 +2,9 @@
 
 **Scope:** QQQ as a traded instrument: direction, horizon, levels, odds. The AI-cycle, market-structure, volatility, rates and funding theses stay with their research desks; construction stays TERRY's. **Created 2026-12-07 13:2x ET on Will's word in QUBE's window, 13:15 ET, verbatim: *"I think QUBE should have predictions and track QQQ's price action.  Take a look at how KREW handles KRE?"*** It follows KREW's `THESIS.md` (v4, 2026-12-04) section by section. **This file owns the odds and the rules that move them; `INSTRUMENT_VIEW.md` and `STATUS.md` restate them and never set them.**
 
-## 1. Base case (v3, re-anchored 2026-12-10 16:3x ET on the settled 12/10 close by § 2's rule v1; v2 was 12/09 19:0x ET, v1 12/08 22:3x ET, v0 12/08 09:16 ET)
+## 1. Base case (v4, 2026-12-11 14:0x ET: the call re-cut after its invalidator was met, odds unchanged from v3; v3 re-anchored 2026-12-10 16:3x ET on the settled 12/10 close by § 2's rule v1; v2 was 12/09 19:0x ET, v1 12/08 22:3x ET, v0 12/08 09:16 ET)
 
-**The call in words (from `INSTRUMENT_VIEW.md` 12/04):** a range of about $640 to $700 to 2027-01-15, the lower half more likely while Nvidia's overdue 10-Q is open; QQQ trading as a chip fund (P4, SEEN). Will's view, that the rally cannot keep up, is the meaningful alternative. **⚠️ 2026-12-10: the 12/10 close 632.60 is under the range's 640 floor; whether the view is wrong by § 3 waits on the 12/10 high-yield spread (FRED, posts 12/11). See § 3.**
+**The call in words (v4, `INSTRUMENT_VIEW.md` 2026-12-11):** a broken range that more likely than not re-tests the 11/20 low ($608.45) by 2027-02-25, on a two-way, high-volatility path; credit joined the fall on 12/10. The meaningful alternative is VIOLET's peak-marker reading of the inverted VIX curve: a snap-back toward the flip (~657) with credit easing. **Retired 2026-12-11 (§ 5):** the 12/04 call, a range of about $640 to $700 to 2027-01-15, WRONG by its own § 3 line (the 12/10 close 632.60 under 640 with the high-yield spread +11 bp to 376).
 
 **Odds lines** (chosen before any anchor was computed: `collection/odds/LINES.md`, commit 734b53323c). Through Thu 2026-12-31 (16 sessions from the 12/08 close); "reaches" = at least one regular-session close at or beyond the level.
 
@@ -46,9 +46,9 @@ Anchor columns: the rule-v1 mean, then (unconditional / volatility-matched / mod
 
 ## 3. Regime and invalidators
 
-- **Regime now (2026-12-10):** a broad equity de-risking led by chips on no new event found (WALTER SIG-W-20261210-009; VIOLET 12/10 14:35 ET: implied correlation 15 to 26, a correlation shock, rates and rates-vol calm): QQQ −3.23%, SPY −2.93%, RSP −2.75%, SMH −5.11%, Nvidia −5.46%; 10-year 4.93, Treasuries up; HYG −0.51%. Not the chip-only fall the 12/09 pre-event read described (graded: direction RIGHT, mechanism WRONG, `collection/events/pre-event/2026-12-09_GRADE.md`). Dealers short gamma (QUBE's free-chain read, 12/09). Prior regime line (12/09) in `git log -p -- AGENTS/QUBE/THESIS.md`.
-- **Invalidator state at the 12/10 close:** a close under $640: MET (632.60). The 10-year over 5.10%: NOT MET (^TNX 4.93). High-yield spreads widen: **PENDING**, FRED BAMLH0A0HYM2 for 12/10 posts 12/11 (12/09 365 bp, 12/08 360); INFERRED likely MET (HYG −0.51% while Treasuries rose). If the 12/10 spread is above 365 bp, the view is wrong by this line and QUBE re-cuts `INSTRUMENT_VIEW.md` and tells TERRY. ⚠️ The line names no size of widening: one basis point would meet it as written; the wording is not changed here (a change is a new version, written before use).
-- **The view is wrong if:** a close under $640 on a day the 10-year is over 5.10% or high-yield spreads widen (before the Fed); any close under $608.45 (line B).
+- **Regime now (2026-12-10; credit added 2026-12-11):** credit joined on 12/10: HY OAS 376 bp, +11 (FRED, posted 12/11; VIOLET's "credit calm" at 12/10 14:35 ET came before that print). Before it, a broad equity de-risking led by chips on no new event found (WALTER SIG-W-20261210-009; VIOLET 12/10 14:35 ET: implied correlation 15 to 26, a correlation shock, rates and rates-vol calm): QQQ −3.23%, SPY −2.93%, RSP −2.75%, SMH −5.11%, Nvidia −5.46%; 10-year 4.93, Treasuries up; HYG −0.51%. Not the chip-only fall the 12/09 pre-event read described (graded: direction RIGHT, mechanism WRONG, `collection/events/pre-event/2026-12-09_GRADE.md`). Dealers short gamma (QUBE's free-chain read, 12/09). Prior regime line (12/09) in `git log -p -- AGENTS/QUBE/THESIS.md`.
+- **Invalidator state (v4, 2026-12-11 14:0x ET):** the 12/04 range call's down-line, a close under $640 on a day high-yield spreads widen, is **MET**: the 12/10 close 632.60 and FRED BAMLH0A0HYM2 3.76% [12/10] vs 3.65% [12/09], +11 bp, level with 2026's highs (3.77% on 11/25-11/26). The 10-year leg: NOT MET (^TNX 4.93 [12/10]; FRED DGS10 12/10 unposted at 13:56 ET 12/11). The range call is retired (§ 5). The 12/10 text of this line, with its PENDING state and its no-size caveat, is in `git log -p -- AGENTS/QUBE/THESIS.md`.
+- **The v4 view changes if:** toward repair (the re-test lean wrong): two closes over ~$657 (the positioning flip) with VIX3M/VIX back over 1.00 and the HY spread back under 365 bp; lower than the view: a close under $600.41 (the bottom of support zone CM-QUB-006), and the view is re-cut. A close under $608.45 is line B and D resolving HIT, not the view failing. Each line names its size: two closes, a level, a stated spread.
 - **Suspends the odds** (the view then says they do not cover it): a market-wide halt (HENRY); a change to the fund or a Nasdaq-100 special rebalance (QUBE); a funding or credit break named by LIQUID or BOND.
 
 ## 4. Inputs, named (never restated as QUBE's own)
@@ -59,7 +59,7 @@ VULCAN (Nvidia 10-Q, KB-VULCAN-535, 12/04); HENRY's QQQ and NDX map (11/19); VIO
 
 | ID | Claim | Retired | Why |
 |---|---|---|---|
-| — | none yet | | |
+| RC-1 | QQQ trades in a range of about $640 to $700 to 2027-01-15, the lower half more likely (`INSTRUMENT_VIEW.md` 12/04 to 12/10) | 2026-12-11 | WRONG by its own § 3 line: the 12/10 close 632.60 under $640 with the HY spread +11 bp to 376 (FRED, posted 12/11; OBS-QUB-117). Unscored as a line (the call had no registered odds); its registered pieces grade on their own rows |
 
 ## 6. Version log
 
@@ -72,6 +72,7 @@ VULCAN (Nvidia 10-Q, KB-VULCAN-535, 12/04); HENRY's QQQ and NDX map (11/19); VIO
 | **v1** | 2026-12-08 22:3x ET | **55% / 25% / 55% / 60%** | re-anchored at the 12/08 settled close 649.73, ^VXN 30.50, 16 and 26 sessions (anchor 56.1 / 25.0 / 52.8 / 57.7); no new test. Every line moved 5 points or more (new version by the rule). **Late:** the re-anchor was due at the 12/08 close and was missed at the 20:4x closeout; found and run at 22:31 ET while writing the 12/09 pre-event read. QUB-01..04 re-marked (WQ-112 field form) |
 | **v2** | 2026-12-09 19:0x ET | **50% / 20% / 55% / 60%**; D 45% | re-anchored at the 12/09 settled close 653.69, ^VXN 28.87, 15, 25 and 52 sessions (anchor 48.3 / 20.7 / 56.2 / 60.4; D 43.8); no new test. A, B and D moved 5 points (new version by the rule); C and QUB-01 unchanged. Nvidia's 10-Q (adverse by the pre-event read's terms) moves no line (rung 4). QUB-02, -03, -05 re-marked (WQ-112 field form) |
 | **v3** | 2026-12-10 16:3x ET | **A HIT / 40% / 25% / 45%**; D 60% | line A (QUB-02) RESOLVED HIT on the 12/10 settled close 632.60; the rest re-anchored at that close, ^VXN 34.14, 14, 24 and 51 sessions (anchor 41.5 / 25.7 / 43.2; D 62.3); no new test. Every open line moved 15 points or more (new version by the rule). QUB-01, -03, -04, -05 re-marked (WQ-112 field form) |
+| **v4** | 2026-12-11 14:0x ET | A HIT / 40% / 25% / 45%; D 60% (unchanged) | the call and its invalidators changed: the 12/04 range call WRONG by § 3 (12/10 close 632.60 under 640, HY +11 bp to 376, FRED posted 12/11) and retired (RC-1); new call a broken range that more likely than not re-tests $608.45 by 2/25, with new change-lines. No line re-anchored (no settled close since 12/10); the next re-anchor is the 12/11 settled close. Odds rows not re-marked |
 
 ## 7. Grading (how this file learns)
 
