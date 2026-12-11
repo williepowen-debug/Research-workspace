@@ -1,0 +1,10 @@
+sigma 0.60: zero-drift p=0.392 value=3.248
+sigma 1.00: zero-drift p=0.489 value=4.414
+sigma 1.30: zero-drift p=0.537 value=4.991
+p=0.30  value@60%=2.446  @100%=2.628  @130%=2.704  median CRWV 2/19 @60%=42.04
+p=0.40  value@60%=3.322  @100%=3.562  @130%=3.656  median CRWV 2/19 @60%=39.22
+p=0.50  value@60%=4.235  @100%=4.523  @130%=4.630  median CRWV 2/19 @60%=36.75
+p=0.60  value@60%=5.190  @100%=5.513  @130%=5.626  median CRWV 2/19 @60%=34.44
+debit 3.25: odds needed @60%=0.392 @100%=0.367 @130%=0.358
+debit 4.0: odds needed @60%=0.475 @100%=0.446 @130%=0.436
+debit 4.14: odds needed @60%=0.490 @100%=0.460 @130%=0.450
