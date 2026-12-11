@@ -293,7 +293,7 @@ kl_bits = ORACLE dislocation / attention score
 tradeable_edge = edge - spread_cost - fee_cost - liquidity_discount - resolution_risk_discount - model_uncertainty_discount
 ```
 
-If `tradeable_edge <= 0`, the recommendation is PASS, the reason being cost against payoff (§ 1b). Where there is no basis for `p_model`, the formula is not computed and the card is judged under § 1b (a number for the odds is never compulsory). KL bits can prioritize review, but cannot make a trade executable by itself.
+If `tradeable_edge <= 0`, the recommendation is PASS, the reason being cost against payoff (§ 1b). KL bits can prioritize review, but cannot make a trade executable by itself.
 
 Entropy / anomaly guardrail:
 
