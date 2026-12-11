@@ -1,0 +1,58 @@
+{
+ "asof": "2026-12-11",
+ "qqq_close": 640.57,
+ "depth_vs_252_high": -0.1568,
+ "price": {
+  "family": "DOWN",
+  "trend": "DOWN",
+  "close": 640.57,
+  "sma200": 686.11,
+  "sma50": 688.7,
+  "sma50_10ago": 705.73,
+  "leadership": "DOWN",
+  "smh_qqq_vs_50d": -0.0898,
+  "smh_qqq_20d": -0.0856,
+  "flows": "DOWN",
+  "vol_down_over_up_20d": 1.276
+ },
+ "positioning_vol": {
+  "family": "NEUTRAL",
+  "gamma": "NEGATIVE",
+  "gamma_src": "QUBE positioning 12/11 close run 16:49 ET (collection/positioning/2026-12-11_close/), free-chain proxy, sign only: NEGATIVE both horizons, flip ~656 14d / ~659 35d",
+  "vix_asof": "2026-12-11",
+  "vix": 23.25,
+  "vix3m": 24.22,
+  "vix3m_over_vix": 1.042
+ },
+ "credit": {
+  "family": "NEUTRAL",
+  "hy_oas_bp": 376.0,
+  "hy_asof": "2026-12-10",
+  "hy_10obs_change_bp": -1.0,
+  "hy_10obs_ago": "2026-11-26",
+  "ten_year": 4.93,
+  "ten_asof": "2026-12-10"
+ },
+ "events": {
+  "family": "DOWN",
+  "src": "VULCAN STATUS 2026-12-09 17:13 ET (dd90d4d019, KB-561..564): Nvidia 10-Q graded adverse (four material weaknesses, no restatement), inside the past 5 sessions; VULCAN 2026-12-10 17:03 ET (59dad2dd1a): no score, band or letter moved (Nscale, cited beside)"
+ },
+ "votes": {
+  "PRICE": "DOWN",
+  "POSITIONING_VOL": "NEUTRAL",
+  "CREDIT": "NEUTRAL",
+  "EVENTS": "DOWN"
+ },
+ "stack": "2 of 4 DOWN, 0 of 4 UP",
+ "state": "NONE",
+ "prev_state_used": "FIRE_DOWN",
+ "prev_state_source": "2026-12-10",
+ "fire": false,
+ "baseline": {
+  "bucket": "15-20",
+  "n_days": 413,
+  "share_down": 0.337,
+  "share_up": 0.663,
+  "median_21d": 0.0277
+ }
+}

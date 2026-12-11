@@ -1,0 +1,5 @@
+Fri Dec 11 16:49:52 EST 2026
+spot 640.57 (12/11 regular-session close, Yahoo daily bar)
+097d904f73
+277503f0f99aa30f70feedee4a144acd0f6047fbb87673c10a05dae14ced39c7  AGENTS/HENRY/scripts/gamma_flip.py
+chain: Yahoo (yfinance), pulled after the 12/11 close; open interest = OCC's prior-session figure (12/10 trading), not verified per contract; Cboe not contacted (blocked since 11/20). QUBE's read, not HENRY's; free-tier proxy, flip and sign only
