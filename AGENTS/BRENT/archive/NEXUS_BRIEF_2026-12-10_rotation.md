@@ -10,3 +10,22 @@ PAYLOAD RULE: the four lines below, verbatim, joined by single newlines (lines 8
 Second payload, the As-of line as it stood (one line, verbatim): UTF-8 BYTES 60; crc32 b536b56b.
 
 **As of:** 2026-12-08 21:4x ET | STATUS commit: `e51a11c0f4`
+
+
+## Rotation 2026-12-10 21:4x EST (night-13 wake, PROME prome-59): four lines replaced, verbatim before-images
+
+Payload, the As-of as it stood (one line, verbatim): UTF-8 BYTES 60; crc32 d5728a25.
+
+**As of:** 2026-12-10 09:1x ET | STATUS commit: `e2e605f2f0`
+
+Payload, the Scope as it stood (one line, verbatim): UTF-8 BYTES 761; crc32 63f565b2.
+
+**Scope — SCOPED-PARTIAL (2026-12-10 09:1x EST, night-12 wake, PROME prome-82, D:L1446, D:L1565, D:L1430):** re-verified this session: the night-12 count (two FIRMS pulls 14:04Z 12/10, nights 6–11 reproduced), BZG27 vendor intraday read (90.35, `fetch.py` 09:05 EST, 12/10 session), BZH27 88.42, CLG27 81.84, EIA week 12/04 on the v2 API (lines 1–3, 5, 6), the SPR series check, the CATALYSTS grade rows cited below. Changed: the Ghawar SENDING row (night 11 replaced by night 12), the Ghawar WAITING-FOR row, the key-dates line. NOT re-verified: official CME or ICE settlements (IP-blocked), JWC listing, insurance quotes, COT #17, every row not named here. Prior As-of, Scope and replaced lines → [archive](archive/NEXUS_BRIEF_2026-12-10_rotation.md).
+
+Payload, the Ghawar SENDING row as it stood (one line, verbatim): UTF-8 BYTES 1144; crc32 a7288c2d.
+
+| PROME / HAWK / FALCON / TERRY | **December 10 morning (D:L1446):** **Ghawar night 12 (UTC 12/09) ELEVATED in both boxes**: Uthmaniyah 878.2 MW (70.8×, the episode high, up three nights running), **whole Ghawar 1,824.7 MW (30.8×, NOAA-20 23:05Z), the twelfth unbroken night, the longest run in the 2012–2026 archive** (September 2019: 9 elevated, 7 unbroken); fourth-highest whole-field night on record; peak still night 6 (1,991.0 on 12/03). Read through modeled high cloud only (86% at 22Z, 53% at 23Z; no low cloud), so floors. The episode cannot end before nights 13 AND 14 are both non-elevated (earliest settle Sat 12/12 07:00 ET). No Aramco, ministry or SPA statement; no feedstock force majeure found; Sidi Kerir loadings reported resuming (Bloomberg 12/08 headline). BG-02 not met. BZG27 90.35 at 09:05 ET 12/10 (intraday) [vendor, not a settle]; Brent−WTI February about 8.51, narrower. SPR 267.072M (week 12/04): lowest weekly reading on record, NOT an all-time low (lower until end-June 1982 on the monthly series). No investment implication; no TERRY packet → [night-12 note](research/2026-12-10_ghawar-night12/NOTE.md). |
+
+Payload, the key-dates line as it stood (one line, verbatim): UTF-8 BYTES 838; crc32 2c6bb3f7.
+
+**Ordered next steps with times: [SCRATCH](SCRATCH.md) § NEXT SESSION (the one list).** Key dates: Ghawar night 13 check-by Fri 12/11 07:00 ET, night 14 Sat 12/12 07:00 ET, the earliest settle (D:L1446). IEA December OMR 12/11; COT #18 Fri 12/11 (as-of 12/08). Federal funding ends 12/11: EIA and CFTC prints from 12/12 are CONDITIONAL on a lapse (PROME 12/08); WPSR week 12/11 Wed 12/16 (CONDITIONAL; an SPR draw of 2.931M or more goes under the June 1982 month-end 264.141M). OPEC MOMR 12/14 (Will's copy; no automated opec.org request). OPEC+ next production decision 6 June 2027 or earlier. EIA legacy weekly files retire 2027-01-13 (D:L1430; `eia_weekly.py` reads the v2 API and is unaffected). Daily: Yanbu loading statement (BRT-32 letter, BG-02 R1). Prior key-dates line → [archive](archive/NEXUS_BRIEF_2026-12-10_rotation.md).
