@@ -1,6 +1,6 @@
 # SHADE STATUS
 
-**Last Updated:** 2026-12-10T23:05-05:00 — PROME prome-59 one-touch session (WALTER SIG-W-20261211-002, PRIORITY, Will's request): **Principal Financial day 8 (§0aj):** retirement-account transactions frozen since 12/3, no 8-K, no outage discount in PFG vs life peers; not a PE-insurer wrapper event, no card. **Fitch cut Delaware Life to BBB+ (Negative Watch) 12/9, verified at the issuer page: second agency, ladder rung (2).** Nothing moves. Prior header 12/9 17:27 (§0ai) → `git show a6cd768ca0:AGENTS/SHADE/STATUS.md`.
+**Last Updated:** 2026-12-10T23:02-05:00 — PROME prome-59 one-touch session (WALTER SIG-W-20261211-002, PRIORITY, Will's request): **Principal Financial day 8 (§0aj):** retirement-account transactions frozen since 12/3, no 8-K, no outage discount in PFG vs life peers; not a PE-insurer wrapper event, no card. **Fitch cut Delaware Life to BBB+ (Negative Watch) 12/9, verified at the issuer page: second agency, ladder rung (2).** Nothing moves. Prior header 12/9 17:27 (§0ai) → `git show a6cd768ca0:AGENTS/SHADE/STATUS.md`.
 **Prior sessions:** 10/21 L726/L727 proposals; 10/15 L673 first grade; 10/10 L0 drain; 10/1 W1/ARI; 8/28 Delaware Life pause. Historical chain → `archive/STATUS_PRE-ROTATION_2026-10-01.md` (32,462 B, crc32 `8f171d07`, `tail -n +5`) / `archive/STATUS_PRE-ROTATION_2026-08-28.md`.
 
 **Signal Status:** 🟠 **STRUCTURAL / LATENT INSURER-WRAPPER STRESS, ONE vector FIRING (single-name Delaware Life).** 🆕 **12/2: S&P cut Delaware Life A- → BBB+, CreditWatch Negative (governance); 🆕 **Fitch A- → BBB+ Negative Watch as of 12/9 (issuer table, read 12/11 04:00Z); AM Best A- negative outlook (7/31) unchanged. SHD-03 HIT 12/2 (no regrade); basis change, score at max.** 🔴 **`T-SHADE-01` MET at the 12/07 close (read 12/8, §0ag):** level MET (HY 355 [12/04], 348 [12/03], LIQUID); sign 9/24→12/07 RAW wrappers −2.64% vs managers +3.81% ⇒ WQ-756 A branch, ADJ wrappers −0.63% ⇒ MET. Thin (BIZD carries it). **Dig executed 12/8 (§0ah, archived 12/9): AAIA is an ADS CREDITOR ($526.6M par notes, 12.83% of surplus at 12/31/2025), not an owner by name; AGL $110.2M (0.88%); F&G and Brighthouse schedules unreachable.** No score moves; X1 unchanged. 12/04 close was NOT MET. 10/10 owner fire stays PROVISIONAL. HY environment band RED 11/19 to 12/01 (377 peak [11/25]); **348 [12/02] YELLOW**. 11/26: Athene bought ~$2.4B of AI-linked paper in Q3 at AAIA. SHADE tests how insurers absorb, hide, finance or amplify fund stress; no cohort cascade proven.
@@ -22,7 +22,7 @@
 
 ---
 
-## 0aj. 2026-12-10 23:05 — PRINCIPAL FINANCIAL DAY 8; FITCH CUTS DELAWARE LIFE
+## 0aj. 2026-12-10 23:02 — PRINCIPAL FINANCIAL DAY 8; FITCH CUTS DELAWARE LIFE
 
 **Record:** `research/PRINCIPAL_DAY8_AND_INBOX_2026-12-10.md` (PFG 10-K FY2025 and 10-Q Q3 2026 read at the SEC; principal.com page; IRS RMD, loan and rollover FAQs; 29 CFR 2510.3-102). Inbox 2+9 → 0+0. No score, band, X1 state, threshold or prediction moved.
 
@@ -127,7 +127,7 @@
 
 ## BOTTOM LINE
 
-**[2026-12-10 23:05] Principal Financial's eight-day freeze on retirement-account transactions is an operational and legal problem for a strong insurer, not a crack in the insurer wrappers SHADE watches.** Its retirement fees keep accruing because the money stays invested; the costs are making customers whole, a small lawsuit that could grow, and any data loss not yet confirmed, all absorbable against about $11.9 billion of equity. The real deadline is December 31: retirees 73 and older who have not taken this year's required withdrawal from a Principal-run 401(k) cannot take it elsewhere, and face a 25% tax unless the IRS waives it on application. The stock has fallen no more than other life insurers. Separately, Fitch cut Delaware Life to BBB+ on 12/9, matching S&P.
+**[2026-12-10 23:02] Principal Financial's eight-day freeze on retirement-account transactions is an operational and legal problem for a strong insurer, not a crack in the insurer wrappers SHADE watches.** Its retirement fees keep accruing because the money stays invested; the costs are making customers whole, a small lawsuit that could grow, and any data loss not yet confirmed, all absorbable against about $11.9 billion of equity. The real deadline is December 31: retirees 73 and older who have not taken this year's required withdrawal from a Principal-run 401(k) cannot take it elsewhere, and face a 25% tax unless the IRS waives it on application. The stock has fallen no more than other life insurers. Separately, Fitch cut Delaware Life to BBB+ on 12/9, matching S&P.
 
 Prior bottom line 12/09 17:27 (Athene's xAI GPU loans about $2.07 billion, an estimate rolled forward from quarterly schedules, not a printed balance) → `git show a6cd768ca0:AGENTS/SHADE/STATUS.md`.
 
