@@ -7,6 +7,7 @@
 
 ---
 ## Feedback
+- [2026-12-11 12:16 ET, own error, PROME recorded the stop] **Never poll a web page in a loop; one read per check, 10 minutes or more apart.** A 2-minute loop on www.dailypress.senate.gov (waiting on a cloture tally) drew an Akamai block page after about 7 reads: stopped for good (SITE_STOPS). A block or challenge on any read is a stop for good. For a pending vote or release, use news search, or a single read on a timer. www.senate.gov: single reads only from the next session, none today.
 - [2026-12-09 17:33 ET, PROME finding by artifact] **Search the stop list before any first fetch.** `PROME/registry/SITE_STOPS.md` holds the fleet's stopped hosts; grep it for the host before a helper, WebFetch or curl touches a site, and put "do not open <stopped hosts>" in every Rule 9 helper brief. WALTER hit centcom.mil (stopped since 12/05) twice on 12/9 and called it a new stop (corrected by SIG-W-20261209-013).
 - [2026-12-10 00:14 ET, own error, PROME caught] **Check existing rulings before an ask.** Read WALTER's own ACCEPTANCE/design ladder and the dated WQ ruling before putting a tool or source decision to Will; a stale MACHINE_LOCAL row sent a ruled decision (WQ-708 A) back to him on 12/9.
 - [2026-12-03 21:46 ET, Will direct] **Correct your own errors without asking.** A found error on a WALTER card gets its correction card, banner and R1 row at once (step 11, §3.6); Will is told after, never asked first. → `[[feedback_correct_own_errors_without_asking]]`
