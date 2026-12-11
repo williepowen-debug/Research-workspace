@@ -25,6 +25,8 @@
 
 **For PROME (wording, not decision-relevant today):** VX-BND-04's instrument cell names two buckets in words, cites the 7-to-11-year key, and every grade since 8/20 used the three-bucket column; WALTER flagged the same split. Both readings fell this week. Whether aligning the words to practice is class C1 or Will's is PROME's call; BOND recommends the three-bucket column as the stated instrument because every registered grade and BND-36 use it.
 
+**Closeout receipt (added 11:26 ET after the desk closeout; D:L1321 evidence):** the runner (unedited) ran `--tier standard --superseded VX-BND-17=1 VX-BND-17=2` and returned rc 0 at 11:25 ET, every mechanical step RAN, with consumer_check cross and `--self` both RAN rc 0 on a declared superseded figure, and `--verify` FREEZE MATCH. Two earlier runs that hour FAILED on closeout_check only (a stale SOFR cell on STATUS, then a PENDING word beside an old cell), both fixed in STATUS. That looks like the first clean end-to-end run row 1321 was waiting for; PROME judges whether it closes the row. Transcript `AGENTS/BOND/registry/closeout_runs/2026-12-11.transcript.md`; closeout commit 6fc37fe0a6. Also: CATALYSTS rotated under the read cap (nine fired rows verbatim to archive); SOFR 4.15 [12/10], SOFR minus IORB 0bp.
+
 ```
 STATUS: ⚠️ PARTIAL
 CHANGED: AGENTS/BOND/{STATUS,SCRATCH,NEXUS_BRIEF,RECEIPT}.md, thesis/THESIS.md, monitors/{DEALER_CAPACITY,AUCTION_HEALTH}.md, docket/CATALYSTS.tsv, workbook/{KB,VX}.tsv, board_log.tsv, analysis/2026-12-11_due-row/, archive/2026-12-11_STATUS_rotation.md; packets TERRY, HOMER; this memo
