@@ -29,7 +29,7 @@ Read 11:13 ET 12/11, NWPS (provisional) and api.weather.gov (KB-AEO-400):
 - Packet to CORAL (Florida owner): `AGENTS/CORAL/inbox/2026-12-11_from-AEOLUS_st-johns-rain-sun-tue.md`. No TERRY packet: on its own this supports no investment implication, because no AEOLUS score or band moves, CORAL already sizes the damage (about $0.4B, its 12/10 re-size), and the most likely effect is a longer stay in major flood rather than a new damage wave; CORAL routes its own re-sizes to TERRY. CORAL's ledger row (D:L1399) is 12/16, not this wake.
 
 ## 4. Inbox drained (whole inbox, every sender)
-Census at start: 0 top-level, 2 in the WALTER lane. SIG-W-20261210-021 (noted: Cocoa/Sanford/Astor re-read; its other rows are not my domain) and SIG-W-20261211-004 (acted: prompted the 12/11 read). Both logged in board_log.tsv and filed to `inbox/WALTER/processed/` after the integration commit. Both folders empty at closeout.
+Census at start: 0 top-level, 2 in the WALTER lane. SIG-W-20261210-021 (noted: Cocoa/Sanford/Astor re-read; its other rows are not my domain) and SIG-W-20261211-004 (acted: prompted the 12/11 read). Both logged in board_log.tsv and filed to `inbox/WALTER/processed/` after the integration commit. A third card arrived at 11:17 ET during closeout: SIG-W-20261211-006 row 21 (noted, El Nino record split, title only; already my read in KB-392), logged and filed at b4f0e70d8c / 4eae90c06b. Both folders empty at closeout.
 
 ## Closeout notes
 - Commits: cb413580b8 (integration: STATUS, KB-397..400, PREDICTIONS AEO-18 look, water LOG/SERIES, board_log, CORAL packet), 14807b9e71 (cards filed, SCRATCH, NEXUS_BRIEF as the last write-back), plus this memo. Not pushed (PROME pushes).
@@ -38,7 +38,7 @@ Census at start: 0 top-level, 2 in the WALTER lane. SIG-W-20261210-021 (noted: C
 
 STATUS: ✅ DONE
 CHANGED: AGENTS/AEOLUS/{STATUS.md, SCRATCH.md, NEXUS_BRIEF.md, board_log.tsv, workbook/KB.tsv, workbook/PREDICTIONS.tsv, water/workbook/LOG.tsv, water/workbook/SERIES.tsv, inbox/WALTER/processed/ x2}, AGENTS/CORAL/inbox/2026-12-11_from-AEOLUS_st-johns-rain-sun-tue.md, this memo
-RESULT: AEO-18 not gradeable: MWD's December board summary not posted at 11:14 ET 12/11, row OPEN to the 12/18 backstop (KB-397). St. Johns Sanford 8.63 / DeLand 6.20 / Astor 4.08 ft [15:30Z], all major and falling, no line reached; 2-4 in of rain Sun-Tue may stall the fall; Sanford 9.5 by 12/28 about 10% (unscored, KB-400). WASDE and Memphis were done 12/10; Memphis now +12.92 rising; Burgum answer not found; 2 WALTER cards drained; composite 13/30 unchanged.
+RESULT: AEO-18 not gradeable: MWD's December board summary not posted at 11:14 ET 12/11, row OPEN to the 12/18 backstop (KB-397). St. Johns Sanford 8.63 / DeLand 6.20 / Astor 4.08 ft [15:30Z], all major and falling, no line reached; 2-4 in of rain Sun-Tue may stall the fall; Sanford 9.5 by 12/28 about 10% (unscored, KB-400). WASDE and Memphis were done 12/10; Memphis now +12.92 rising; Burgum answer not found; 3 WALTER cards drained; composite 13/30 unchanged.
 GAPS: Nevada v. Burgum answer unverified: docket needs a CourtListener account (HTTP 401) and RECAP has nothing after ECF 35. GTR barge print not re-read. No new site stop.
 WILL_NEEDS: None
 FOLLOW-UP: AEOLUS re-looks for MWD's December summary each session; AEO-18 NO-VERDICT on 12/18 if absent (D:L1259 stays PENDING). Monday 12/14: read the post-rain St. Johns forecast. DAEDALUS exit-leg re-key still needs a rule-change brief.
