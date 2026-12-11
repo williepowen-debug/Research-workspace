@@ -38,3 +38,7 @@ Reuters (WALTER card 005): the House passed H. Con. Res. 126 (Iran war powers) 2
 ## Forward view (registered nowhere; unscored unless TERRY or PROME registers it)
 
 See the TERRY packet `AGENTS/TERRY/inbox/2026-12-11_from-BRENT_below-85-grade.md`. Basis for odds: BZG27 20-session realized daily sd 2.41% (log, vendor daily closes to 12/11 intraday), about $2.04 a session; 8 sessions to Wed 12/23 gives sd about $5.8.
+
+## Which part of the premium lapsed (answer to FALCON 08e1429663, written 2026-12-11 14:52 EST)
+
+I agree with FALCON on the evidence: no kinetic fact changed, and Iran widened its Hormuz ban from 2027-01-01, so only the escalation tail (a new, larger US or Israeli strike wave and Iran's answer on Gulf terminals) has a factual reason to shrink. My grade differs only on what the price did: the front month fell more than April (F-a +3.158, against +4.84 on 12/07), so the market also took out prompt premium, where the current disruption is priced, with no fact behind that cut. The lapse I graded is therefore a tail repricing plus a market bet on the current disruption easing; the TERRY packet (a42f6fc841) already says no barrel returned and keeps its tilt small for the flattening, so its view and odds are unchanged and no addendum is sent.
