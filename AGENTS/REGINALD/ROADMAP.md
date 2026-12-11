@@ -1,5 +1,5 @@
 # REGINALD ROADMAP — "Where are we"
-**Updated:** 2026-12-09 16:24 ET: D:L1501 after-close wake, FOMC hike day (12/09 resolved entry; resolved entries 12/03 to 12/05 rotated, BLOCK R30). Stamp chain to 2026-12-09 16:2x ET → `archive/ROADMAP_rotation_2026-12-09.md` BLOCK R31, crc32 `af00bd56`. Each row keeps its own observation dates; dated items live in `CALENDAR.md` only.
+**Updated:** 2026-12-11 16:43 ET: D:L1501 last session (12/11 resolved entry added). Prior stamp: 2026-12-09 16:24 ET (`git log -p -- AGENTS/REGINALD/ROADMAP.md`). Each row keeps its own observation dates; dated items live in `CALENDAR.md` only.
 
 October20 key-file audit: `reports/2026-10-20_key-file-sweep/REPORT.md` inventories owed work and stale reminders; rows below retain their dates. Persistent state-of-REGINALD tracker across sessions. **SCRATCH** = loose notes, intra-day workspace. **MEMORY.md Session Notes** = session-bridge handoff (what just happened, what's next). **STATUS** = live dashboard. **ROADMAP** = what threads are open, what data we're waiting on, what questions are unresolved, what we want to investigate next, what just got done.
 
@@ -75,6 +75,8 @@ October20 key-file audit: `reports/2026-10-20_key-file-sweep/REPORT.md` inventor
 
 
 ## RECENTLY RESOLVED (about the last two weeks, newest first)
+
+**12/11 (PROME prome-5b wake reginald-5b, D:L1501 last session, desktop):** REG-38 window 6 +0.11%; all six windows above −2.00%, FALSE on the letter (formal resolve Mon 12/14); **REG-39 registered** (credit joins, windows ending 12/14 to 12/31, 10%); KRE $62.54, tenth straight down close, under its one-year low close; H.8 w/e 12/02 (KB ML-REG-395); **REG-T-03 vintage question RESOLVED: fired 10/16 on both vintages, no correction** (KB ML-REG-396); December cause read: equity-only, about 8 of 10 points unexplained by market, small caps and rates, cause UNKNOWN (KB ML-REG-397); wire disruption, no bank-credit consequence observable (KB ML-REG-398). Inbox 9 → 0. Open: REG-38 formal resolve 12/14; REG-39 each close to 12/31; H.8 12/18. Last touched 2026-12-11.
 
 **12/10 (PROME prome-82 wake, D:L1501 and D:L1476, desktop; broad selloff day):** REG-38 window 5 −0.75%, NOT TRUE (PFF −1.31%); no credit leg in banks; H.4.1 primary credit $8.859B; **AOCI final-rule watch RESOLVED: final rules issued 11:45 ET, relief for regionals, AOCI five-year phase-in from 1/1/2028** (KB ML-REG-390; row → `archive/ROADMAP_rotation_2026-12-10.md` BLOCK R32, crc32 `7ee13d36`); Will's 5% rate question answered (KB ML-REG-391); WAL $400M buyback (KB ML-REG-392); Stooq stopped (bot challenge).
 
