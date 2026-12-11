@@ -2319,6 +2319,33 @@
         "2026-12-11"
       ],
       "closed": "2026-12-11T16:16:13Z"
+    },
+    "gpu:34ecfb062147": {
+      "title": "CoreWeave GPU-Backed Loan: Rate Relief and NAV Upside - Enverus",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; on small items SIG-W-20261211-011 (CoreWeave loan repeat of 20261204-003; Broadcom 125B title unchecked, VULCAN)",
+      "days": [
+        "2026-12-11"
+      ],
+      "closed": "2026-12-11T17:39:46Z"
+    },
+    "gpu:1af801e22b81": {
+      "title": "Broadcom Raises FY 2027 AI Guidance to $125 Billion as XPUs Take Share - The Futurum Group",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; on small items SIG-W-20261211-011 (CoreWeave loan repeat of 20261204-003; Broadcom 125B title unchecked, VULCAN)",
+      "days": [
+        "2026-12-11"
+      ],
+      "closed": "2026-12-11T17:39:46Z"
+    },
+    "gpu:72599641b724": {
+      "title": "Broadcom Raises Its AI Chip Sales Forecast - Brief IA",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; on small items SIG-W-20261211-011 (CoreWeave loan repeat of 20261204-003; Broadcom 125B title unchecked, VULCAN)",
+      "days": [
+        "2026-12-11"
+      ],
+      "closed": "2026-12-11T17:39:46Z"
     }
   }
 }

@@ -1171,3 +1171,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-11	FALCON	SIG-W-20261211-005	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: not in ListAgents 16:14Z (only PROME, busy); no FALCON row in ORCH_INFLIGHT 12/11 spawns; PRIORITY; PROME told by message	NA	NA		
 2026-12-11	CYPHER	SIG-W-20261211-007	NONE	IN-FLIGHT	NO	NOT DOORBELLED: CYPHER spawned by PROME 12/11 (ORCH_INFLIGHT, in-process, not in my ListAgents); PRIORITY; PROME told by message	NA	NA		
 2026-12-11	SHADE	SIG-W-20261211-007	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: CORRECTED 2026-12-11 11:27 ET, first written IN-FLIGHT from a 12/10 ORCH_INFLIGHT touch, wrong: SHADE's 12/10 session closed out 23:03 ET (PROME). PRIORITY; PROME launched shade-5b about 11:25 ET with 006-008	NA	NA		
+2026-12-11	OSPREY	SIG-W-20261211-010	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: OSPREY spawned by PROME today (in-process, not in my listing); whether still live unknown; PRIORITY; PROME told by message	NA	NA		
+2026-12-11	BRENT	SIG-W-20261211-010	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: PROME wakes BRENT after the settle (about 14:40 ET) with cards 005 and 010; PRIORITY	NA	NA		
