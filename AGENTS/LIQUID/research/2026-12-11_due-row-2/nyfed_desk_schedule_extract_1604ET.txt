@@ -1,0 +1,35 @@
+Source: https://www.newyorkfed.org/markets/domestic-market-operations/monetary-policy-implementation/treasury-securities/treasury-securities-operational-details
+Fetched 2026-12-11 16:04:25 ET (one look), HTTP 200, 189,715 bytes, client name research-bot/1.0, sha256 c73ea60ed3222038b7002e5f928572b018d4c555f644ea942443b80e9e8f8253 (full page not kept; this is the Operation Period Details table head, raw HTML, first two rows). The per-operation tentative schedule is rendered by script and is not in the static page; not fetched (one look only).
+
+id="pagination-table">
+                <thead>
+                    <tr>
+                        <th width="13%">Period</th>
+                        <th width="46%">Planned Operation Amount</th>
+                        <th>Tentative Schedule</th>
+                        <th>Results</th>
+                        <th>Next Schedule Release</th>
+                     </tr>
+                 </thead>
+                 <tbody id="data-container">
+
+	 <tr>
+                 	  <td>12/14/2026 -<br>1/14/2027</td>
+                 	  <td>The Desk plans to conduct approximately $12.4 billion in reinvestment purchases and an additional approximately $10 billion in reserve management purchases over the noted monthly period.</td>
+                 	  <td><a class="open-tab" href="#current-schedule">Schedule</a></td>
+                 	  <td></td>
+                 	  <td>&nbsp;</td>
+               	  </tr>
+
+
+	 <tr>
+                 	  <td>11/16/2026 -<br>12/11/2026</td>
+                 	  <td>The Desk plans to conduct approximately $14.0 billion in reinvestment purchases and no reserve management purchases over the noted monthly period.</td>
+                 	  <td><a class="pdf" href="/medialibrary/media/markets/treasury-securities-schedule-past/HTPC_1116_1211_2026.pdf">Schedule</a></td>
+                 	  <td><a class="excel" href="https://markets.newyorkfed.org/api/tsy/all/results/details/search.xlsx?startDate=11/16/2026&endDate=12/11/2026&securityType=treasury">Results</a></td>
+                 	  <td>&nbsp;</td>
+               	  </tr>
+
+
+	 <tr>
+                 	  <td>

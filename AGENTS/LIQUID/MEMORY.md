@@ -2,7 +2,13 @@
 
 ## Session Notes
 
-### CURRENT SESSION — 2026-12-11 11:24 ET, start 11:12 ET, PROME prome-5b wake on D:L1533 (Tier 1, C6), desktop, Claude Code / Opus 5.5
+### CURRENT SESSION — 2026-12-11 16:08 ET, start 16:03 ET, liquid-5b-2, PROME prome-5b wake on D:L1617 after the close (Tier 1, C6), desktop, Claude Code / Opus 5.5
+
+- **Context:** spawned from `PROME/`, one-touch; four boot files read with the bounded reader to eof (root 4 pages, AGENTS 1, USER 3, charter 4). No pull (other desks' work in the tree), no push (PROME pushes). Inbox 0 + 2 → 0 + 0. COR-20261211-09 receipted NO-OP.
+- **Delivered:** NY Fed Desk schedule POSTED (one look 16:04 ET): reserve-management purchases RESTART, about $10B for 12/14/2026 to 1/14/2027 plus $12.4B reinvestment; my morning no-restart view (about 85%, unscored) was wrong; funding read now "calendar squeeze, with the Desk treating reserves as near the floor of ample" (unscored); 12/31 ≥ $25B about 45%. 076 W1 as-of 12/08 NOT MET (net −2,360,060, w/w +92,670) read from CFTC Socrata because www.cftc.gov is a site stop; W3 12/11 NOT MET. KB-LIQ-179, -180. Catalyst row resolved in both twins. No TERRY packet (neither read touches the CoreWeave packet of the morning). → `research/2026-12-11_due-row-2/NOTE.md`.
+- **Lesson:** my own W1 tool (`cftc_tff_rates.py`) points at a host the fleet closed on 12/09; I only learned it by searching SITE_STOPS before the fetch. Search SITE_STOPS for every host a script of mine calls, not only for hand fetches.
+
+### EARLIER SESSION — 2026-12-11 11:24 ET, start 11:12 ET, PROME prome-5b wake on D:L1533 (Tier 1, C6), desktop, Claude Code / Opus 5.5
 
 - **Context:** spawned from `PROME/` as a one-touch session; four boot files read with the bounded reader to eof (root 4 pages, AGENTS 1, USER 3, charter 4). No pull (other desks' work in the tree), no push (PROME pushes). Inbox 3 + 14 → 0 + 0 (two more WALTER cards arrived mid-session, both logged and filed). Corrections COR-20261210-05 and -17 receipted NO-OP. WQ-884 A done (4 + 4 masked, count 0).
 - **Delivered:** credit followed the 12/10 stock selloff, funding did not: HY 376 (+11), BB 227, CCC 1,381 [12/10, first-published]; SOFR 4.15 = IORB, 99th +8, facility $0.003B; reserves $2,992.3B (+$86.9B, as-of 12/09). REKILL 0 of 2; 069 L1/L4 not fired on 12/09 and 12/10 (BB above 220 but CCC not flat); 076 1 of 3, W2 as-of 12/02 NOT MET; 079 not armed. Desk schedule 12/12 to 1/13 NOT POSTED at 11:14 ET. DTCC CoreWeave 5Y 1,192 clean [12/10] (TERRY packet 49ccc7d703); Oracle and NVIDIA flat. KB-LIQ-177, -178 (new theme: payment-plumbing operational incidents). Packets to VULCAN and CYPHER (347f76896c). NEXUS_BRIEF rotated. → `research/2026-12-11_due-row/NOTE.md`.
@@ -23,7 +29,7 @@
 
 ### NEXT SESSION
 
-**STATUS §3 is the list.** First: the NY Fed Desk schedule for 12/12 to 1/13 (NOT POSTED at 11:14 ET 12/11; one look at the Desk page; RMPs restart?). Wed 12/16 wake recommended for 069, 076 (window closed 12/14: W1 as-of 12/08 from CFTC 12/11 15:30 ET, W3 closes 12/11 and 12/14) and 079 together, with LIQ-12 resolving on the 12/16 13:30 ET operation; the 12/11 to 12/15 FRED cells (the 12/11 cell is a checkpoint) and DTCC 12/11 to 12/15 files. Funding lapse from Sat 12/12 (Senate cloture about 11:45 ET 12/11, outcome not read) keeps TIC 12/15 and CFTC after 12/11 CONDITIONAL. WQ-864 watch: two lines only. PREDICTIONS.tsv rotation likely at LIQ-12's grade (LIQ-04 Kernel-pinned). Prior block: git history of this file.
+**STATUS §3 is the list.** The Desk schedule is read (RMPs restart, 16:04 ET 12/11). Wed 12/16 wake recommended for 069, 076 (window closed 12/14: only the W3 close of 12/14 left) and 079 together, with LIQ-12 resolving on the 12/16 13:30 ET operation; the 12/11 to 12/15 FRED cells (the 12/11 cell is a checkpoint) and DTCC 12/11 to 12/15 files. Funding lapse from Sat 12/12 (Senate cloture about 11:45 ET 12/11, outcome not read) keeps TIC 12/15 and CFTC after 12/11 CONDITIONAL. Repoint `cftc_tff_rates.py` to publicreporting.cftc.gov before the next 076 window (new episode, own read); until then read W1 by hand there. WQ-864 watch: two lines only. PREDICTIONS.tsv rotation likely at LIQ-12's grade (LIQ-04 Kernel-pinned). Prior block: git history of this file.
 
 ### EARLIER SESSION — 2026-12-09 11:19 ET (start 11:13 ET), PROME prome-e4 wake on D:L1527 (Tier 1, C6), desktop, Claude Code / Opus 5.5
 
