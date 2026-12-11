@@ -107,6 +107,7 @@ Other CoreWeave tenors 12/10: 4-year 1,065 to 1,076; 3-year 1,059 to 1,109 (afte
 | -021 Oracle CDS 405 repeat | noted | my 12/10 read about 392 is newer |
 | 20261211-002, -003 Principal Financial | info-only | recordkeeper outage, not a funding event at my resolution; KB-LIQ-178 member |
 | 20261211-006 small items (arrived about 11:2x ET) | noted | nothing in my lanes to act on; the Senate stopgap cloture vote (about 11:45 ET, not landed at the card) bears on my funding-lapse CONDITIONAL rows |
+| CYPHER 12/11 11:24 ET, wire disruption day 4 (arrived during closeout) | acted | Customers side restored, Choice still down, a new Coinbase wire incident (link unknown); nothing at my aggregate changes; KB-LIQ-178 updated; no reply (nothing new for CYPHER beyond my 12/11 packet 347f76896c) |
 | 20261211-007 Principal in five Item 5.04 blackout 8-Ks (arrived about 11:2x ET) | info-only | recordkeeper outage now in listed employers' filings; no funding read at my resolution; KB-LIQ-178 theme; SHADE and CYPHER own |
 
 ## 7. Other owner items
