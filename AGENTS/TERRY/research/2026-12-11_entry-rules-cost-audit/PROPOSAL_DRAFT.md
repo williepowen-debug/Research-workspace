@@ -1,3 +1,5 @@
+> ⛔ **SUPERSEDED 2026-12-11 12:43 EST by `PROPOSAL_DRAFT_v2.md` (after CATO's review, UT1 to UT6).** Kept unchanged below as the record, including the addendum written 12:2x ET and committed in the v2 session. Its KRE starter example, its "half of QQQ-DATED and ORCL" estimate, its 10% line and its single-fact loss test are withdrawn (v2 § 9).
+
 # DRAFT — for Will's ruling. Nothing here is in force. RISK_RULES.md, the standing rules in STATUS.md and every card stay exactly as they are until Will rules.
 
 **Written:** 2026-12-11, 12:2x ET (`date`), TERRY, PROME spawn prome-5b. Evidence: `AUDIT.md` in this folder. **$0. No rule, card, gate or threshold changed.**
@@ -54,3 +56,36 @@ It keeps the evidence legs where they earn their keep (sizing up) and stops them
 **On the other proof-blocked cards (ESTIMATE, not measured):** a $250 starter would have caught roughly half of the +$1,496 (QQQ-DATED) and +$618 (ORCL), about +$1,050, and would have bought two starters that lost: NVDA (price and colour met on 11/18 to 11/20 with the evidence leg failed; about −$250) and TLT-QRA (about −$90). Net about **+$700 to +$900** over the stretch, against about +$2,440 forgone under A. Under C, about +$1,950 net on the same cards, with every loss doubled.
 
 **APPROVAL REQUIRED — Will must approve/reject before execution.** (This is a rule proposal, not a trade; no order follows from any option.)
+
+---
+
+## Addendum: designing for learning as well as return (added 2026-12-11 12:2x ET on Will's 12:11 ET words, relayed by PROME: *"mistakes are OKAY because eventually we will callibrate and learn over time. However if we never make a move due to fear or safety we will never have that opportunity to either win or learn from said mistakes."* Relayed words, not an approval.)
+
+### What a small real position teaches that a paper forecast does not
+
+| Lesson | Paper forecast (CALIBRATION.tsv) | Shadow book (PAPER_BOOK.tsv) | Small real position |
+|---|---|---|---|
+| Was the direction right by the date? | yes | yes | yes |
+| Was the timing right for an option, after time decay? | no | partly (marks only) | yes |
+| What does the broker actually fill at, against the screen? (the screen read about 10% optimistic on 9/11, durable finding 5b) | no | no: fills are modelled | yes |
+| Were the harvest, kill and time-stop lines executable and followed under real money? | no | no | yes |
+| How does the operator actually act on a card (placed, late, changed, skipped)? Of 5 approved cards that fired, 1 filled on its terms and 3 were done Will's own way | no | no | yes |
+
+The forecast grades the view; only a position grades the whole card: entry, structure, exit and execution.
+
+### How a loss inside the starter size is recorded and graded
+
+Every closed starter gets a `POSTMORTEMS.md` entry with one of two labels, decided by a fixed test: **was every fact on the card true when the order went in?**
+- **Judgment miss under uncertainty (expected, counted, not a fault):** the facts were right and the view or the timing was wrong. Tags `THESIS_WRONG`, `THESIS_RIGHT_BAD_TIMING` or `GOOD_PROCESS_BAD_OUTCOME`. The loss is at most $250 by construction. It is tallied in the starter record (count, dollars, odds locked at entry, Brier score) and changes no rule on its own. One loss never moves size or a threshold; only the tally does, at a review.
+- **Factual error (stays unacceptable):** a stale or wrong price, a wrong strike, expiry or date, a hard guard broken, a number not taken from its source. Tags `STALE_DATA`, `NO_INVALIDATION`, `EVENT_MISALIGNED` or a new plain note. Fixed at once and reported to Will the same day whether or not it lost money (a factual error on a winning starter is still an error).
+- **Review:** after 10 closed starters, TERRY reports to Will: hit rate, dollars, how many lost on timing with the direction right, against the odds locked at entry. Any size change after that is Will's word (construction rule #17: the size-increasing branch carries the higher burden). Nothing scales automatically.
+
+### Should declined ideas be tracked as if taken? Yes, for cards, through the control that already exists
+
+The shadow book (`PAPER_BOOK.tsv`, built 7/19) was designed for exactly this: its `will_decision = PASSED` rows are the "ghost" counterfactual. **Two defects found by this audit:** (1) it books only cards that reached their trigger, so every card stopped by a proof leg never entered it; that is why the cost of waiting had to be reconstructed by hand today; (2) it has drifted: the 12/09 QQQ bounce put trigger and the 12/05 Ghawar trigger have no rows (`grep` of PAPER_BOOK.tsv: SEARCH-NOT-FOUND; last attention line 10/31).
+
+**Proposed for the same ruling (part of B; it also works under A or C):** extend the existing fill rule so that every card that reaches Will gets a shadow row on its first eligible day, fired or not, approved or not, filled at the ask with the existing wide-spread penalty and carried to the card's own exits. The cost of not acting is then counted beside the cost of acting, every week, from the record. No new checker: the existing book, its existing mark script and its existing closeout step. **Not** for bare NO CARD verdicts: they carry no structure, size or horizon, so a shadow row would be invented (the census showed 169 of them in 14 weeks; their direction-only tally stays a periodic look-back, not a ledger). The two missing rows are owed at the close session regardless of the ruling.
+
+### The best case against, kept and sharpened
+
+Many small long-option entries lose on timing even when the direction is right. This audit shows it: KRE fell 8.2% from 9/30 and a one-contract Dec-18 65P starter is up only about $58; CoreWeave fell about 16% from the 12/02 order day and its 40/30 spread (worth up to $1,000) is up only about $117 to $153; the QQQ capitulation call spread was right on direction (+4.0%) yet worth $0 at the 12/10 close after being in the money for two weeks. A stream of $250 starters bought into rich implied volatility (KRE today: 33% implied against 14% to 18% realised) can bleed even in a good-direction year. That is why every starter carries the card's harvest line (durable finding #9) and why the 10-starter review counts timing losses separately: if most starter losses are timing losses with the direction right, the answer is a different structure (longer tenor, spreads, or shares where the book allows), not a bigger starter.
