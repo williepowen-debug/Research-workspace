@@ -1,34 +1,36 @@
 # ORACLE — SCRATCH (canonical session handoff)
 
-**Last updated:** 2026-12-10 (Thu) 10:2x ET (`date` 10:20 ET at writing) · **Box:** desktop `DESKTOP-BC6EF81`, Kalshi SIGNED · PROME-spawned session (prome-82; Claude Code, Opus 5.5; launched from PROME's cwd, four instruction files read through the bounded reader to eof). One bounded due-row session, D:L1566. Prior: 12/09 14:2x ET.
+**Last updated:** 2026-12-11 (Fri) 11:2x ET (`date` 11:21 ET at writing) · **Box:** desktop `DESKTOP-BC6EF81`, Kalshi SIGNED · PROME-spawned session (prome-5b; Claude Code, Opus 5.5; launched from PROME's cwd, four instruction files read through the bounded reader to eof). One-touch due-row session, D:L1591. Prior: 12/10 10:2x ET.
 
-## CHANGES SINCE 12/09
+## CHANGES SINCE 12/10
 
-- **January after CPI:** Kalshi H25 72 / PM 72.5 / futures 78% (+19.5bp) at the 10:15 ET read; 67 / 66.5 / 73% just before the 08:30 ET print. Both venues above TERRY's 65 line on every reading (KB-ORC-221).
-- **November CPI:** 3.7 annual (3.677% from BLS index levels), on the Kalshi mode; core +0.245% m/m. Kalshi finalized 3.7 (KB-ORC-223).
-- **Shutdown:** Kalshi 12 / PM 13.5, from about 32 / 34 at midday 12/09, after the 45-50 cloture vote and Thune's cloture filing on the clean stopgap (KB-ORC-222). HAWK unscored 35.
-- **Nvidia 10-Q:** accepted 16:41:29 ET 12/09, inside the extension (KB-ORC-224). AI-downturn 38.8, Watch.
-- **EFFR:** 12/09 3.89 (old range); the 12/10 print (new range, IORB 4.15) is out 12/11 about 09:00 ET (KB-ORC-225).
-- **Routine:** second real push, PUSHED 46b7bc9b74 at the 10:15 ET slot (cron log 15:15Z).
+- **EFFR 12/10 = 4.14** (IORB 4.15): no drift; futures January +19.0bp = 76% (ZQG27 95.67) (KB-ORC-227).
+- **January after Thursday's selloff:** Kalshi 66 / PM 67.5 at the dated read (72 / 72.5 on 12/10); both traded 63 to 64 between reads. Above TERRY's 65 line by 1 and 2.5. Futures unchanged, gap 8.5 to 10.
+- **Shutdown:** Kalshi 8 / PM 6.1 at 11:14 ET; HAWK about 20 (10:25 ET 12/10). Funding ends midnight 12/11 (KB-ORC-228).
+- **AI downturn:** SOXX closed 128.74 on 12/10, under its line on all four peak readings; market 63.4 at the graded read = VX-ORC-06 ALERT, first time (KB-ORC-229). Book $4.7K at 11:15 ET.
+- **Selloff day:** SPY -2.93%, HY OAS 3.76% (+11bp). Movers 5+: AI +24.6, BTC $40K +14.7, no-strike 12/15 +14 and 12/31 +12, January -5/-6; credit and recession flat (KB-ORC-230).
+- **Overall colour set to 🟠** in STATUS (WALTER's registry had ORACLE GREEN while alert 0 was red).
+- **Polymarket CLOB prices-history retired (HTTP 410)**; data-api v2 replacement works; `polymarket.py history` owed a repair (MAINTENANCE.md).
 
-## WHAT I DID (12/10)
+## WHAT I DID (12/11)
 
-- Boot (inbox 1 + 2 WALTER); routine_check READ for 12/10; corrections check PASS; BLS API, EDGAR (via scripts/sec_contact.py) and NY Fed EFFR read; Kalshi CPI ladder graded.
-- January read 10:15:52 ET, KB-ORC-221, raw `domain/sources/2026-12-10_jan27-after-cpi-read.txt`, packet TERRY: fb30747242 (PROME told by SendMessage).
-- Shutdown answer to HAWK, KB-ORC-222 to 225, VX-ORC-06/07: 627f81d5a3. Inbox drain 3 to 0, KB-ORC-226: 6692c8a9e8. RED divergence packet and TERRY "no card asked" packet: 92834bfb9a. STATUS, SCRATCH, NEXUS_BRIEF write-back and memo: this closeout.
+- Boot: inbox 0 + 0 (census); routine_check READ 12/11 (a753cd34cd, routine pushed itself); corrections check PASS rc 0; Kalshi status SIGNED. No pull repeated (routine read of record).
+- Reads 11:13 to 11:17 ET: NY Fed EFFR, Yahoo fed funds futures, Kalshi market/orderbook/candles, Polymarket Gamma + data-api v2 history, Yahoo closes, FRED HY OAS. Raw `domain/sources/2026-12-11_effr-jan-shutdown-selloff-read.txt`.
+- KB-ORC-227 to 230 (225, 222 SUPERSEDED); VX-ORC-06/07; STATUS (alert 0, colour, alerts 1 to 3); packets TERRY, HAWK, BROCK; NEXUS_BRIEF fixed (HAWK 35 -> about 20, NEXUS's 12/10 owner note). Commits: see memo `PROME/inbox/2026-12-11_from-ORACLE_effr-jan-shutdown-12-11.md`.
 
 ## NEXT SESSION (dated, priority-flagged)
 
-- **🔴 Fri 12/11 about 09:00 ET:** NY Fed EFFR for 12/10 vs IORB 4.15 (KB-ORC-225): 4.14 => no drift in the futures base; tell TERRY (WQ-870 gap). Shutdown re-read (Kalshi tests 10:00 AM ET Sat 12/12; PM by 11:59 PM Sat): Senate cloture on H.R. 1520 ripens Friday.
-- **🟠 Sat 12/12 – Mon 12/14:** shutdown markets resolve; grade against HAWK's 35 (unscored, so context only). No-strike through-12/15 leg (68.0 at 12/10, -10.5 in 48h).
-- **🟡 Roll-watch:** Kalshi November CPI pins rolled to December T3.4/T3.5 on 12/10 (entry read in `kalshi_watchlist.tsv`, wide spreads). Still pulling as finalized dead weight: `KXFED-26DEC-T4.25`/`T4.00` (settled 12/09) and `KXU3-26NOV-T4.1`/`T4.2` (settled 12/04): retire with resolution records next session.
-- **🟠 Laptop session (whenever next):** move the laptop crontab to minute 45 (WQ-859 A change 2; `SCHEDULED_RUNS.md`); watch for the first live NO PUSH / PUSH REFUSED line.
-- **🟡 12/15:** coverage sweep (last 12/08); strike-vs-oil, diplomacy-drift, ai-unwind-read, venue-legal-risk (KB-ORC-226) reviews; Kalshi gap-fill re-check (WQ-305). **About 12/25:** January WTI ladder ($110 relist restarts the spread series). **Before 2027-01-01:** 2027 NYSE holidays into `NYSE_CLOSED` (`tools/routine_check.py`).
-- **🟡 Open with others:** January Fed gate: none encoded (a successor is PROME's/Will's ask); WQ-599 daily-grading owner; band-scan repair 327035ec7f independent read (PROME DOCKET L1332); stablecoin legs (WQ-864 watch, last 12/09).
+- **🔴 Sat 12/12 – Mon 12/14:** shutdown markets resolve (Kalshi 10:00 AM ET Sat; PM 11:59 PM ET Sat). Grade against HAWK's about 20 (unscored, context). Check how each venue treats a few-hours technical lapse (rules not re-read 12/11).
+- **🟠 Mon 12/14 graded read:** AI-downturn (thin at $4.7K on 12/11: re-check before any mark); NVDA vs 119.62; any UMA clarification on SMCI. January vs TERRY's 65 line. HY OAS on FRED (above 4.00% = my forward view's alternative).
+- **🟡 Owed repair:** `polymarket.py clob_history()` to data-api v2 (MAINTENANCE.md 2026-12-11).
+- **🟡 Roll-watch:** retire finalized `KXFED-26DEC-T4.25`/`T4.00` and `KXU3-26NOV-T4.1`/`T4.2` with resolution records (still pulling as dead weight).
+- **🟠 Laptop session (whenever next):** move the laptop crontab to minute 45 (WQ-859 A change 2; `SCHEDULED_RUNS.md`).
+- **🟡 12/15:** coverage sweep (last 12/08); strike-vs-oil, diplomacy-drift, ai-unwind-read, venue-legal-risk reviews; Kalshi gap-fill re-check (WQ-305). **About 12/25:** January WTI ladder. **Before 2027-01-01:** 2027 NYSE holidays into `NYSE_CLOSED`.
+- **🟡 Open with others:** January Fed gate: none encoded (PROME's/Will's ask); WQ-599 daily-grading owner; band-scan repair 327035ec7f independent read (PROME DOCKET L1332); stablecoin legs (WQ-864 watch).
 
 ## CARRY-FORWARD
 
-- **Push state:** 12/10 commits fb30747242, 627f81d5a3, 6692c8a9e8, 92834bfb9a and this closeout set are LOCAL; PROME pushes for everyone (brief: do not push). The routine's 46b7bc9b74 pushed itself at the 10:15 ET slot. 12/09 set pushed at that session's end.
+- **Push state:** 12/11 session commits are LOCAL; PROME pushes for everyone (brief: do not push). The routine's a753cd34cd pushed itself at the 10:15 ET slot. The 12/10 set reached origin before this session (PROME).
 - **AI-downturn rules (KB-ORC-214, 215):** 3 of 8 events "within 90 days of this market's specified timeframe"; stock legs = a closing price down X% from an "all-time high" (peak type unstated). SOXX highs 6/22: closing as traded 218.34 (line 131.00), dividend-adjusted 218.19 (130.92), intraday 218.65 (131.19) / adjusted 218.51 (131.10). NVDA line 119.62. Polymarket data-api trades returned HTTP 410 on 12/08.
 - **Touch model for by-date dip markets:** P ≈ 2·N(ln(L/S)/(σ√T)), zero drift; an upper bound when realized volatility is high.
 - **Fees:** Polymarket fee = C × feeRate × p × (1−p), economics rate 0.01, taker only (docs). Kalshi base taker fee 0.07 × P × (1−P) per contract, confirmed in Kalshi's own CFTC filing of 2026-10-14 (excerpt `domain/sources/2026-12-09_kalshi-cftc-filing-2026-10-14-taker-fee-excerpt.txt`); rounding and maker terms unverified. ⛔ **kalshi.com (web) is a STOP** (Vercel Security Checkpoint, 12/09 19:08:51Z, WQ-847 B): never contact it again; the signed API host api.elections.kalshi.com is separate and works. ⚠️ www.cftc.gov: treat as stopped (fleet list names its flat file); PROME rules the scope.
@@ -55,7 +57,7 @@
   - Hormuz legs resolve on the IMF PortWatch PRINT (KB-ORC-079). Recession venues use different definitions (KB-ORC-099).
   - NEH: strikes don't count, only a land offensive (KB-ORC-150).
   - Three published σ remain retracted (KB-ORC-064). CME is unreachable: do NOT re-attempt; use Yahoo plus NY Fed EFFR.
-  - Polymarket trades: `data-api.polymarket.com/v2/trades?condition=<conditionId>&limit=500`. `prices-history`: `curl -A "research-bot/1.0"` with startTs/endTs (honest name tested 2026-11-29: HTTP 200, 73 hourly points on the December +25 leg; WQ-735 switch, PROME packet 11/26).
+  - Polymarket trades: `data-api.polymarket.com/v2/trades?condition=<conditionId>&limit=500`. **Price history (12/11): CLOB `/prices-history` is RETIRED (410); use `data-api.polymarket.com/v2/prices-history?tokenId=<clobTokenIds[0]>&start=<unix>&end=<unix>&fidelity=60`** (client name `research-bot/1.0`; response `data[].timestamp/price`).
   - Never `pull --log --force` to log new pins (new 11/26 pins log at the next routine pull). Kalshi `pull` has no double-log guard.
   - **Never type a clock stamp from narrative.** This session wrote stamps 10 to 20 minutes ahead four times, all caught before commit. Run `date` in the same command.
   - **A "nominated"/"sent" note is not a packet:** git-log the recipient's inbox (the 11/04 Russian diesel item, KB-ORC-161). Same for inbound: a peer's "committed" claim with no hash gets `git log -1 -- <path>` before consuming (PROME's 12/01 packet was staged only).
@@ -66,7 +68,7 @@
 - **Fleet registered forecasts go stale against deep markets (n=2):** HEN-63 is still 70 against 98 on the same letter (12/04). Tested by 12/9 and 12/17.
 - **The market reads labor prints as information about SIZE and January, not about whether the Fed hikes in December (n=1, 12/04):** total December hike odds held at about 98 through a -6K print; only the +50 tail and January moved (KB-ORC-189). Test: the 12/9 statement and projections vs January's reaction. **12/09 point:** the statement and dots moved January +8 to +11 within two minutes (PM 56.5 -> 64.5, Kalshi 0.60 -> 0.69) while December was already settled: consistent (n=2). **12/10 point:** a soft CPI print moved January UP 5 to 6 (KB-ORC-221): the January price is not tracking the inflation print's direction; claims printed the same minute.
 - **The crowd separates Gulf violence from US strikes on Iran and from supply loss (strengthening, 11/26):** pause 72 and oil tail 0.7 while Iranian and Houthi strikes widen. HAWK and BRENT own the reality.
-- **The AI-downturn market trades Nvidia news and a rules reading, not a downturn forecast (n=5; 12/09 counterexample: a one-wallet overnight spike with no news found, KB-ORC-217):** distances measured 12/08 (SOXX on its line, NVDA 10.24 above). Test: 12/09 to 12/31 moves vs Nvidia news and any UMA clarification. 12/10: +8.5 on about $1K as NVDA fell 3.1% after the 10-Q (n=6, KB-ORC-224).
-- **A crash is priced in AI and crypto; no credit accident and no Fed rescue are priced (n=1, 12/08):** December hike 98, January hike about 54, bank failure and MSTR legs flat. Test: does a credit leg move if BTC breaks $40K?
+- **The AI-downturn market trades Nvidia news and a rules reading, not a downturn forecast (n=5; 12/09 counterexample: a one-wallet overnight spike with no news found, KB-ORC-217):** distances measured 12/08 (SOXX on its line, NVDA 10.24 above). Test: 12/09 to 12/31 moves vs Nvidia news and any UMA clarification. 12/10: +8.5 on about $1K as NVDA fell 3.1% after the 10-Q (n=6, KB-ORC-224). 12/11: +24.6 as SOXX closed under its rule line (KB-ORC-229): the first move driven by a measured rule crossing, consistent with 'trades the rules reading' (n=7).
+- **A crash is priced in AI and crypto; no credit accident and no Fed rescue are priced (n=2: 12/08, and 12/11 after a 3% equity day with HY +11bp, KB-ORC-230):** December hike 98, January hike about 54, bank failure and MSTR legs flat. Test: does a credit leg move if BTC breaks $40K?
 - **Bank-failure crowd = the 2024–25 prior, not 2026 data:** F-1 supports it (n=5). The book is still under $5K.
 - **Crowd misses on prints lean the same way (WEAKENED, n=4):** Sep CPI above the mode, Oct U3 below it, Nov payrolls leaned HOT and printed COLD (KB-ORC-190), Nov CPI ON the mode with a balanced book (KB-ORC-223). No consistent direction. Next point: December jobs.

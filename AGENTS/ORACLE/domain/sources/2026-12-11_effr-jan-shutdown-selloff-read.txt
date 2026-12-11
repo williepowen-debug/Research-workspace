@@ -1,0 +1,132 @@
+# ORACLE 2026-12-11 read (D:L1591): EFFR 12/10, January FOMC futures + venues, shutdown by 12/12, AI-downturn and selloff. Raw outputs. Session reads 11:13-11:17 ET (16:13-16:17Z).
+## NY Fed EFFR API markets.newyorkfed.org/api/rates/unsecured/effr/last/3.json read 11:13:54 ET
+12/10 EFFR 4.14 (p1 4.11 p25 4.13 p75 4.15 p99 4.20; range 4.00-4.25; vol $103B) | 12/09 3.89 (range 3.75-4.00; vol $100B) | 12/08 3.89
+## Yahoo 1-minute last trades (yfinance), read 11:14:04 ET
+ZQZ26 95.9325 (11:02 ET) | ZQF27 95.835 (11:01 ET) | ZQG27 95.67 (11:01 ET) | ZQH27 95.60 (11:03 ET)
+daily closes ZQG27: 12/07 95.685, 12/08 95.68, 12/09 95.67, 12/10 95.67, 12/11 95.67 (so far); ZQF27 12/09-12/11 95.835
+EFFR-anchored: Feb avg 4.33 - 4.14 = +19.0bp = 76%. Joint (Jan avg = b + 4/31 m; Feb avg = b + m): m = (4.33-4.165)*31/27 = 18.9bp (76%), b = 4.141. December check: (31*4.0675 - 9*3.89)/22 = 4.140.
+## Kalshi signed API (k.py)
+UTC 2026-12-11T16:14:44.336367Z
+KXFEDDECISION-27JAN-H25 bestYESbid ['0.6500', '56772.49'] bestNObid ['0.3400', '9334.32']
+KXFEDDECISION-27JAN-H0 bestYESbid ['0.3200', '4257.07'] bestNObid ['0.6700', '614.00']
+KXGOVTSHUTDOWN-26DEC12 bestYESbid ['0.0600', '4626.15'] bestNObid ['0.9200', '15048.78']
+H25 hourly
+  12-10T15:00Z close 0.7400 bid 0.7300 ask 0.7400 vol 14224.47 oi 367714.72
+  12-10T16:00Z close 0.7400 bid 0.7300 ask 0.7400 vol 5955.46 oi 373655.89
+  12-10T17:00Z close 0.7100 bid 0.7000 ask 0.7100 vol 9632.69 oi 383201.87
+  12-10T18:00Z close 0.7200 bid 0.7100 ask 0.7200 vol 7186.33 oi 388551.28
+  12-10T19:00Z close 0.7100 bid 0.7000 ask 0.7100 vol 374.90 oi 388790.81
+  12-10T20:00Z close 0.6900 bid 0.6800 ask 0.6900 vol 12197.77 oi 400605.11
+  12-10T21:00Z close 0.6900 bid 0.6800 ask 0.6900 vol 189.99 oi 400724.18
+  12-10T22:00Z close 0.6600 bid 0.6500 ask 0.6600 vol 2881.38 oi 403571.05
+  12-10T23:00Z close 0.6400 bid 0.6300 ask 0.6400 vol 836.56 oi 404385.37
+  12-11T00:00Z close 0.6300 bid 0.6300 ask 0.6500 vol 1258.33 oi 405563.48
+  12-11T01:00Z close 0.6600 bid 0.6400 ask 0.6500 vol 432.76 oi 405920.09
+  12-11T02:00Z close 0.6700 bid 0.6500 ask 0.6700 vol 20530.97 oi 426139.87
+  12-11T03:00Z close 0.6600 bid 0.6500 ask 0.6600 vol 2152.38 oi 426967.18
+  12-11T04:00Z close 0.6500 bid 0.6500 ask 0.6600 vol 6232.85 oi 430453.43
+  12-11T05:00Z close 0.6500 bid 0.6400 ask 0.6600 vol 20237.24 oi 450675.67
+  12-11T06:00Z close 0.6600 bid 0.6400 ask 0.6600 vol 304.93 oi 450937.93
+  12-11T07:00Z close 0.6600 bid 0.6500 ask 0.6600 vol 14.79 oi 450952.72
+  12-11T08:00Z close None bid 0.6500 ask 0.6600 vol 0.00 oi 450952.72
+  12-11T09:00Z close 0.6600 bid 0.6500 ask 0.6600 vol 168.99 oi 451121.71
+  12-11T10:00Z close 0.6500 bid 0.6400 ask 0.6500 vol 4883.78 oi 451560.47
+  12-11T11:00Z close 0.6400 bid 0.6400 ask 0.6500 vol 0.66 oi 451559.81
+  12-11T12:00Z close 0.6500 bid 0.6400 ask 0.6500 vol 1792.85 oi 453149.30
+  12-11T13:00Z close 0.6500 bid 0.6400 ask 0.6500 vol 165.67 oi 453314.97
+  12-11T14:00Z close 0.6400 bid 0.6400 ask 0.6500 vol 32.97 oi 453331.53
+  12-11T15:00Z close 0.6600 bid 0.6500 ask 0.6600 vol 21348.17 oi 474598.43
+  12-11T16:00Z close 0.6600 bid 0.6500 ask 0.6600 vol 1630.76 oi 474754.66
+SHUT hourly
+  12-10T15:00Z close 0.1400 bid 0.1300 ask 0.1400 vol 46377.79 oi 1586902.07
+  12-10T16:00Z close 0.0800 bid 0.0800 ask 0.0900 vol 132082.42 oi 1589524.80
+  12-10T17:00Z close 0.1100 bid 0.1000 ask 0.1100 vol 151012.92 oi 1658849.53
+  12-10T18:00Z close 0.1200 bid 0.1000 ask 0.1200 vol 105693.08 oi 1724976.24
+  12-10T19:00Z close 0.1200 bid 0.1000 ask 0.1200 vol 78969.06 oi 1767040.68
+  12-10T20:00Z close 0.0600 bid 0.0600 ask 0.0700 vol 73006.47 oi 1789714.97
+  12-10T21:00Z close 0.0800 bid 0.0800 ask 0.0900 vol 104321.82 oi 1854379.37
+  12-10T22:00Z close 0.1100 bid 0.0900 ask 0.1100 vol 109961.84 oi 1944745.44
+  12-10T23:00Z close 0.0900 bid 0.0800 ask 0.0900 vol 81657.36 oi 1994334.94
+  12-11T00:00Z close 0.1000 bid 0.0900 ask 0.1000 vol 56782.91 oi 2025406.42
+  12-11T01:00Z close 0.1000 bid 0.0900 ask 0.1000 vol 45640.38 oi 2062489.49
+  12-11T02:00Z close 0.0900 bid 0.0900 ask 0.1000 vol 40116.24 oi 2082736.35
+  12-11T03:00Z close 0.0900 bid 0.0900 ask 0.1000 vol 37092.14 oi 2097976.27
+  12-11T04:00Z close 0.1000 bid 0.0900 ask 0.1000 vol 38682.78 oi 2122267.06
+  12-11T05:00Z close 0.0800 bid 0.0900 ask 0.1000 vol 67416.69 oi 2140974.94
+  12-11T06:00Z close 0.1000 bid 0.0800 ask 0.1000 vol 31556.22 oi 2154002.17
+  12-11T07:00Z close 0.0900 bid 0.0900 ask 0.1100 vol 26745.80 oi 2174590.60
+  12-11T08:00Z close 0.0800 bid 0.0800 ask 0.0900 vol 21439.49 oi 2177300.12
+  12-11T09:00Z close 0.0900 bid 0.0800 ask 0.0900 vol 9102.93 oi 2181733.94
+  12-11T10:00Z close 0.0800 bid 0.0800 ask 0.0900 vol 8910.82 oi 2186709.81
+  12-11T11:00Z close 0.0800 bid 0.0700 ask 0.0900 vol 8357.09 oi 2191276.34
+  12-11T12:00Z close 0.0700 bid 0.0700 ask 0.0800 vol 30735.21 oi 2197070.28
+  12-11T13:00Z close 0.0800 bid 0.0700 ask 0.0800 vol 42443.08 oi 2225161.54
+  12-11T14:00Z close 0.0700 bid 0.0500 ask 0.0700 vol 57472.31 oi 2254757.26
+  12-11T15:00Z close 0.0500 bid 0.0500 ask 0.0700 vol 74266.90 oi 2305898.55
+  12-11T16:00Z close 0.0600 bid 0.0600 ask 0.0700 vol 82027.95 oi 2378596.40
+kalshi.py market 11:14:25 ET: H25 66.0 bid/ask 0.65/0.66 vol 845.9K OI 474.9K; H0 33.0 0.33/0.34 OI 398.9K; H26 3.0 OI 244.0K; KXGOVTSHUTDOWN-26DEC12 8.0 bid/ask 0.06/0.08 vol 4.7M OI 2.4M
+## Polymarket Gamma (polymarket.py market) 11:14:29-11:16:01 ET
+Jan hike 25 67.5 (bid/ask 0.67/0.68) Δ1d -3.0 liq $307.2K vol $3.2M | Jan no change 30.5 Δ1d +4.0 liq $312.7K
+Shutdown by 12/12 6.1 (bid/ask 0.056/0.066) Δ1d -1.9 vol $765.7K liq $70.1K vol24 $146.4K | by 12/31 6.0 liq $34.4K | by 3/20/27 37.5 | by 12/31/27 59.0 | duration event $855 total (thin, not marked)
+AI bubble burst 62.8 (bid/ask 0.617/0.639) Δ1d +21.9 liq $4.7K THIN vol24 $81.4K (11:15:46 ET) | BTC dip 40K 39.6 liq $111.0K | US recession 2026 1.6 liq $156.5K
+## Polymarket data-api v2 prices-history (tokenId, start/end, 5-minute bars; CLOB /prices-history answered HTTP 410 'retired' at 11:16 ET), hourly points:
+read 2026-12-11T16:16:46Z
+# ai-industry-downturn-by-december-31-2026-857 200 315 res 300
+  12-10T14:00Z 0.286
+  12-10T15:00Z 0.302
+  12-10T16:00Z 0.4135
+  12-10T17:00Z 0.4465
+  12-10T18:00Z 0.4795
+  12-10T19:00Z 0.4755
+  12-10T20:00Z 0.4595
+  12-10T21:00Z 0.5495
+  12-10T22:00Z 0.657
+  12-10T23:00Z 0.627
+  12-11T00:00Z 0.6715
+  12-11T01:00Z 0.665
+  12-11T02:00Z 0.6645
+  12-11T03:00Z 0.671
+  12-11T04:00Z 0.6575
+  12-11T05:00Z 0.6585
+  12-11T06:00Z 0.668
+  12-11T07:00Z 0.6685
+  12-11T08:00Z 0.6675
+  12-11T09:00Z 0.6715
+  12-11T10:00Z 0.6625
+  12-11T11:00Z 0.6585
+  12-11T12:00Z 0.641
+  12-11T13:00Z 0.6385
+  12-11T14:00Z 0.635
+  12-11T15:00Z 0.634
+  12-11T16:00Z 0.6225
+# will-the-fed-increase-interest-rates-by-25-bps-after-the-jan 200 315 res 300
+  12-10T14:00Z 0.695
+  12-10T15:00Z 0.71
+  12-10T16:00Z 0.705
+  12-10T17:00Z 0.685
+  12-10T18:00Z 0.705
+  12-10T19:00Z 0.685
+  12-10T20:00Z 0.685
+  12-10T21:00Z 0.685
+  12-10T22:00Z 0.655
+  12-10T23:00Z 0.635
+  12-11T00:00Z 0.645
+  12-11T01:00Z 0.645
+  12-11T02:00Z 0.665
+  12-11T03:00Z 0.665
+  12-11T04:00Z 0.675
+  12-11T05:00Z 0.665
+  12-11T06:00Z 0.665
+  12-11T07:00Z 0.665
+  12-11T08:00Z 0.665
+  12-11T09:00Z 0.665
+  12-11T10:00Z 0.665
+  12-11T11:00Z 0.665
+  12-11T12:00Z 0.665
+  12-11T13:00Z 0.665
+  12-11T14:00Z 0.665
+  12-11T15:00Z 0.675
+  12-11T16:00Z 0.665
+## Equities, Yahoo daily closes (auto_adjust False), read 11:15 ET
+SOXX 12/08 130.95, 12/09 135.55, 12/10 128.74 (low 128.56), 12/11 132.24 intraday | NVDA 12/09 132.82, 12/10 125.57, 12/11 125.73 intraday (low 123.88) | SPY 12/09 724.75 -> 12/10 703.50 (-2.93%) | QQQ 653.69 -> 632.60 (-3.23%) | VIX 20.73 -> 26.23 | BTC-USD 12/09 50,420 -> 12/10 46,877 -> 12/11 46,573
+## FRED BAMLH0A0HYM2 (fredgraph.csv, 11:16:57 ET): 12/02 3.48, 12/03 3.48, 12/04 3.55, 12/07 3.63, 12/08 3.60, 12/09 3.65, 12/10 3.76
