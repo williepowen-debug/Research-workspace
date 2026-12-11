@@ -1620,3 +1620,17 @@ Why the break wins: the buckets ask whether the 7,000 floor failed and what drov
 ## ROT-12/10c — verbatim from STATUS.md at the 12/10 due-row session (read-cap rotation; the yen row of § WED 12/09 CLOSE). Payload 121 B · crc32 aa4c7f52. USD/JPY stays live in § ACTIVE THRESHOLDS.
 
 | Yen | USD/JPY 161.10 (vendor last, +0.5%) | Dollar up against the yen, as A said; 2-day move far under SAM's 2% line |
+
+## ROT-12/11a — verbatim from STATUS.md at the 12/11 due-row session (D:L1599; read-cap rotation; the § WED 12/09 CLOSE block). Payload 2768 B · crc32 85a247d9. Still live from it: 12/02 order graded RANGE (FRED SP500 12/09 7,258.07 confirms); VIX 12/09 settles 20.73 (FRED VIXCLS).
+
+## WED 12/09 CLOSE — THE 12/02 GRADING ORDER GRADES RANGE; THE BOND MARKET DID NOT BELIEVE THE DOTS (vendor closes read 16:20–16:26 ET; Treasury par 12/09 CSV; FRED 12/09 posts 12/10)
+
+| Item | Close [source] | So what |
+|---|---|---|
+| **12/02 grading order** (§ ROT-12/09b) | No close under 7,000 from 12/02 to 12/09 (low 7,222.54, 12/07, FRED); **12/09 S&P 7,258.07** (vendor; under the 7,450 repair line by 192), RSP 218.26 (under 218.59) | **RANGE.** Final on FRED SP500 12/09 (no plausible revision crosses 7,000 or 7,450; the HY cell is not needed because two repair legs already fail). My last DISCRETIONARY odds were range 80 / credit-led 5 / break without credit 10 / repair 5 (unscored) |
+| Rates (Treasury par) | **2Y 4.78 (−5bp), 5Y 4.78 (−7), 10Y 4.92 (−9), 30Y 5.31 (−7)**; 2s10s 18 → 14bp | **Branch A's tape did NOT follow its dots:** A predicted the 2Y up 5–15bp; it fell. Curve flatter as A said, but a bull flattener, not a bear one. Read: the market took the guidance-free statement and "no January promise" over the dots |
+| Fed funds futures (vendor last trades 16:20 ET) | ZQF27 95.835, **ZQG27 95.665 (4.335)**; ~~about 68%~~ **about 78% (corrected 12/10: Feb − Jan = 17bp ÷ 21.77bp; my netting double-subtracted the hike days)**, ZQH27 95.585 | February slightly MORE hawkish than at 14:0x (~~60%~~ about 69%, corrected 12/10), while the 2Y fell: the front end and the 2Y disagree. January odds stay DISCRETIONARY 0.55 until CPI |
+| Stocks, vol | S&P +0.01%, SMH **+3.0%** (435.76), IWM +0.7%, KRE **−0.73% (65.15, over $65 on the close)**, VIX **20.66** (−1.17) | Relief, led by chips; banks lagged on a flatter curve, as A said for banks |
+| VIX close, three reads (17:05 ET) | 20.66 (my vendor daily bar, 16:20 ET) → **20.73** (same bar re-read 17:05 ET); VIOLET 21.08 (vendor tick, via PROME) | Unsettled to 0.42; all under the 23 line, no band moves. **FRED VIXCLS 12/09 settles it** (12/10); MARKET_DATA and the dashboard carry 20.66 PROVISIONAL until then |
+| Nvidia 10-Q filed 16:41:29 ET (WALTER SIG-W-20261209-008, IMMEDIATE; VULCAN grades) | Material weaknesses, PwC control opinion not to be relied on, **no restatement**; Q3 revenue $115.8B; new risk wording: neoclouds face delays in planned capital raising. After hours NVDA 134.98 (+1.6% over the 132.82 close, thin), SMH 438.34, S&P futures about 7,268 (vendor 5-minute bars 17:05 ET) | **Cascade: no change.** The delay overhang is gone without a restatement, so the chip-led binary risk eases; the neocloud wording is LIQUID's and BROCK's credit read, not a HENRY line. **Thursday: CPI at 08:30 ET is the driver**; spot sits about 100 under the unpublished gamma flip (about 7,355), so dealer hedging amplifies the CPI move in either direction |
+
