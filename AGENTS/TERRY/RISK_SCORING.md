@@ -64,7 +64,7 @@ If any gate is missing, output `CONDITIONAL` or `NO TRADE`, not `PROPOSED`, and 
 | No horizon, or no statement of what would change the view | The trigger has not fired |
 | An event date not taken from the issuer or a primary source | The owning desk is silent |
 | No two-sided market on the named legs | The book already holds the same bet |
-| The only reason offered is that the price agrees, and no earlier dated view is on the record (Follow-through, below) | |
+| The only reason offered is that the price agrees, and the follow-through test below is not met (Follow-through, below) | |
 
 **Not fired.** A NOT-FIRED card carries a recommendation like any other and may recommend ACT. Approving it is Will's per-card exception to the fired-trigger rule (`STATUS.md` standing rules), and the card says so on its face. ACT is a recommendation, never permission to execute, and approving the exception waives no other guard: X1 and a size above the $500 default stay separate per-card choices (`RISK_RULES.md` durable finding 1, October 20 amendment).
 
