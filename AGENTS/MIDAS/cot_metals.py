@@ -66,6 +66,7 @@ from datetime import date, datetime
 import io
 import sys
 import time
+import urllib.parse
 import urllib.request
 
 URL = "https://www.cftc.gov/dea/newcot/deafut.txt"
@@ -92,12 +93,13 @@ TSV_HEADER = ("report_date", "metal", "code", "open_interest", "nc_long", "nc_sh
               "net_nc_long", "net_over_oi_pct")
 
 
-def fetch(url=URL):
-    req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        if r.status != 200:
-            raise RuntimeError(f"HTTP {r.status} from {url}")
-        return r.read().decode("utf-8", errors="replace")
+# Source order and challenge guard: see cot_gold.py (fetch_flat_or_socrata, 12/11). Flat file
+# first; a challenge records cot_gold.STOP_FILE and falls back to Public Reporting.
+def fetch(url=None):
+    import cot_gold  # same directory; shared source order, stop record and Socrata reader
+    if url is None:  # every contract in CONTRACTS (gold for cross-check)
+        return cot_gold.fetch_flat_or_socrata(tuple(c for c, _ in CONTRACTS.values()), URL)
+    return cot_gold._get(url)
 
 
 def parse(text):

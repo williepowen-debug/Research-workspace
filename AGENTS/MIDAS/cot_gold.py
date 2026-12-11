@@ -36,8 +36,11 @@ import argparse
 import csv
 from datetime import date, datetime
 import io
+import json
 import sys
 import time
+import urllib.error
+import urllib.parse
 import urllib.request
 
 URL = "https://www.cftc.gov/dea/newcot/deafut.txt"
@@ -54,12 +57,136 @@ F_TOT_LONG, F_TOT_SHORT = 13, 14
 F_NONREPT_LONG, F_NONREPT_SHORT = 15, 16
 
 
-def fetch(url=URL):
+# Source order (12/11, session midas-5b). www.cftc.gov was on the fleet stop list from 12/09
+# and this desk's boot contacted it at 16:03 ET 12/11 unaware; Will reopened the host the same
+# day, 16:16 ET (WQ-897, PROME/proposals/2026-12-11_wq897-RULED.md: "If we are able to access
+# the sites I want them to keep using them if it is useful to us"). So: fetch() reads the flat
+# file first (it posts ahead of Socrata, finding_cftc_cot_raw_file_beats_socrata_lag). The guard
+# stops on a CHALLENGE, never on the host name (root CLAUDE.md § Data Hygiene, Blocked sites,
+# WQ-897 A): a 403/429/503, or an HTML body where the CSV should be, ends that request with no
+# retry and appends a "stop" row to STOP_FILE (the log); for the rest of that day (this desk's
+# session unit) the flat file is not contacted again, and on a later day it gets ONE ordinary
+# logged try ("try" row; "answered" on success). The same call falls back to
+# publicreporting.cftc.gov (dataset 6dca-aqww,
+# legacy futures-only, a separate host). Each Socrata row is rebuilt into the flat file's
+# short-format layout, so every guard below (code-keyed, exact name, totals reconciliation,
+# reportable identity, --expect) runs unchanged on either source. The 12/01 and 12/08 rows
+# agree exactly across the two. Socrata can lag the 15:30 ET release: a stale vintage is
+# caught by --expect (exit 3) and by boot's consumed-ledger comparison, never graded as new.
+STOP_FILE = __import__("pathlib").Path(__file__).resolve().parent / "sources" / "CFTC_FLATFILE_STOP.txt"
+CHALLENGE_STATUS = {403, 429, 503}
+SOCRATA_URL = "https://publicreporting.cftc.gov/resource/6dca-aqww.json"
+# Socrata field -> legacy short-format index (field names as served 2026-12-11).
+SOCRATA_FIELDS = {
+    "market_and_exchange_names": F_NAME, "report_date_as_yyyy_mm_dd": F_DATE_YMD,
+    "cftc_contract_market_code": F_CODE, "open_interest_all": F_OI,
+    "noncomm_positions_long_all": F_NC_LONG, "noncomm_positions_short_all": F_NC_SHORT,
+    "noncomm_postions_spread_all": F_NC_SPREAD,  # sic: the dataset's own spelling
+    "comm_positions_long_all": F_COM_LONG, "comm_positions_short_all": F_COM_SHORT,
+    "tot_rept_positions_long_all": F_TOT_LONG, "tot_rept_positions_short": F_TOT_SHORT,
+    "nonrept_positions_long_all": F_NONREPT_LONG, "nonrept_positions_short_all": F_NONREPT_SHORT,
+}
+
+
+def socrata_to_legacy_text(records, codes):
+    """Keep the newest row per requested code; rebuild each in the flat-file layout.
+    A missing field raises: a renamed column must fail loud, never read as zero."""
+    newest = {}
+    for rec in records:
+        code = str(rec.get("cftc_contract_market_code", "")).strip()
+        if code in codes and (code not in newest or rec["report_date_as_yyyy_mm_dd"]
+                              > newest[code]["report_date_as_yyyy_mm_dd"]):
+            newest[code] = rec
+    out = io.StringIO()
+    w = csv.writer(out)
+    for code in codes:
+        if code not in newest:
+            continue  # extraction's exactly-one-row guard reports the absence
+        rec, row = newest[code], [""] * (F_NONREPT_SHORT + 1)
+        for field, idx in SOCRATA_FIELDS.items():
+            if field not in rec:
+                raise RuntimeError(f"Public Reporting row for {code} lacks field {field!r}")
+            row[idx] = str(rec[field]).strip()
+        row[F_DATE_YMD] = row[F_DATE_YMD][:10]
+        w.writerow(row)
+    return out.getvalue()
+
+
+def fetch_socrata(codes, url=SOCRATA_URL):
+    q = urllib.parse.urlencode({
+        "$where": "cftc_contract_market_code in(%s)" % ",".join(f"'{c}'" for c in codes),
+        "$order": "report_date_as_yyyy_mm_dd DESC", "$limit": str(4 * len(codes))})
+    text = fetch(f"{url}?{q}")
+    return socrata_to_legacy_text(json.loads(text), tuple(codes))
+
+
+class Challenge(RuntimeError):
+    """The site refused or challenged this request: a stop, never a retry."""
+
+
+def _get(url):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=60) as r:
-        if r.status != 200:
-            raise RuntimeError(f"HTTP {r.status} from {url}")
-        return r.read().decode("utf-8", errors="replace")
+    try:
+        with urllib.request.urlopen(req, timeout=60) as r:
+            status, body = r.status, r.read().decode("utf-8", errors="replace")
+    except urllib.error.HTTPError as e:
+        if e.code in CHALLENGE_STATUS:
+            raise Challenge(f"HTTP {e.code} from {url}") from e
+        raise
+    if status != 200:
+        raise RuntimeError(f"HTTP {status} from {url}")
+    if body.lstrip()[:1] == "<" and not url.endswith(".json"):
+        raise Challenge(f"HTML where data was expected from {url}")
+    return body
+
+
+def _log(event, detail):
+    with open(STOP_FILE, "a", encoding="utf-8") as fh:
+        fh.write(f"{datetime.now().astimezone().isoformat(timespec='seconds')}\t{event}\t"
+                 f"{detail}\tclient {UA}\n")
+
+
+def _stop_state():
+    """none | stopped-today | stopped-earlier | open, from the LAST row of STOP_FILE."""
+    if not STOP_FILE.exists():
+        return "none"
+    rows = [r.split("\t") for r in STOP_FILE.read_text(encoding="utf-8").splitlines() if r.strip()]
+    if not rows:
+        return "none"
+    stamp, event = rows[-1][0], rows[-1][1]
+    if event == "answered":
+        return "open"
+    if event in ("stop", "try") and stamp[:10] == datetime.now().astimezone().date().isoformat():
+        return "stopped-today"
+    return "stopped-earlier"
+
+
+def fetch_flat_or_socrata(codes, url=URL):
+    """One flat-file request unless STOP_FILE exists; on a challenge, record the stop and
+    read Public Reporting instead. A plain network failure also falls back, without a stop."""
+    state = _stop_state()
+    if state != "stopped-today":
+        if state == "stopped-earlier":
+            _log("try", "one ordinary logged try after an earlier stop")
+        try:
+            body = _get(url)
+            if state == "stopped-earlier":
+                _log("answered", "open again (WQ-897 A)")
+            return body
+        except Challenge as e:
+            _log("stop", f"{e}; no retry; tell PROME/Will (SITE_STOPS)")
+            print(f"  ⚠️ CFTC flat file challenged ({e}); stop logged in {STOP_FILE.name}; "
+                  "reading Public Reporting instead. Report it to PROME.", file=sys.stderr)
+        except (urllib.error.URLError, TimeoutError, OSError) as e:
+            print(f"  CFTC flat file unreachable ({e}); reading Public Reporting instead.",
+                  file=sys.stderr)
+    return fetch_socrata(codes)
+
+
+def fetch(url=None):
+    if url is None:
+        return fetch_flat_or_socrata((GOLD_CODE,))
+    return _get(url)
 
 
 def extract_gold(text):
@@ -175,7 +302,7 @@ def main():
             return 3
 
         print("=" * 72)
-        print("  CFTC COT — LEGACY FUTURES-ONLY — COMEX GOLD (raw deafut.txt)")
+        print("  CFTC COT — LEGACY FUTURES-ONLY — COMEX GOLD (flat file, or Public Reporting on a challenge)")
         print("=" * 72)
         report(d, verified=bool(a.expect))  # True only if --expect ran and matched
         return 0
