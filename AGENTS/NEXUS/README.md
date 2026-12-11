@@ -1,8 +1,6 @@
 # NEXUS
 
-**Latest pass November 6:** [AI-funding read](research/2026-11-06_ai-funding-read/READ.md), [record](research/2026-11-06_ai-funding-read/RECORD.md). M-01/M-05 closed neither. Earlier: [November 4 owner integration](research/2026-11-04_credit-equipment-consumer.md), [registrar closeout](research/2026-11-04_session-closeout.md).
-
-**Latest catch-up:** [November4 report](research/2026-11-04_catchup/REPORT.md) and [source/grade record](research/2026-11-04_catchup/RECORD.md); [dated workbook](workbook/README.md). L16 UP graded; M07 DOWN graded; L13 and remaining future resolvers retain their conditions. November2 report below is historical.
+**Latest pass December 10:** [brief read, all 31 briefs](research/2026-12-10_brief-read/RECORD.md), on top of the same day's cross-desk pass (summary in [STATUS.md](STATUS.md) under NARRATIVE GAP). Earlier passes are dated folders under `research/`; the November 2 and November 4 reports named below are historical.
 
 Cross-domain synthesis: convergence, contradictions, transmission and falsifiers. Domain desks retain ownership of their evidence and grades.
 
