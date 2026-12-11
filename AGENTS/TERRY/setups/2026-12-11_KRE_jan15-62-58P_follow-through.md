@@ -102,6 +102,24 @@ Follow through on our earlier bearish regional-bank views now that the price has
 - **Resolution basis:** `chain_fetch.py KRE 2027-01-15 --legs 62,58 --no-cache` during the session, or Will's broker screen; KRE colour from `fetch.py price KRE` at the same minute.
 - **Probability:** **0.45, subjective** (TERRY): a green session within 13 is near certain, but the cap needs KRE about $63.00–63.30 on a session where the 62P's ask spread is normal; KREW's odds put more weight on lower prices.
 
+## 8c. Addendum 2026-12-11 17:4x EST: what the spread is worth at stated odds (no term of this card changes)
+*Added by TERRY on PROME's packet `inbox/processed/2026-12-11_from-PROME_daedalus-notes-row900-value-table.md` (DAEDALUS note 1), so Will can set the cap from his own conviction. The cap ($1.05), entry zone, size, exits and the WAIT recommendation above are unchanged.*
+
+| Odds KRE closes at or under $60.95 on Fri 2027-01-15 | Whose odds | Worth per spread, KRE moving like its last 20 sessions (20% vol) | Worth per spread, KRE moving as the options price it (37% vol) | Highest debit that still pays at those odds |
+|---|---|---|---|---|
+| 28% | REGINALD-consistent (its about 25% for a close under $60 by 12/31) | $0.83 | $0.94 | about $0.83 to $0.94 |
+| 33% | TERRY's card figure | $1.01 | $1.13 | about $1.00 to $1.13 |
+| 35% | KREW-consistent (its 30% for a close under $60 by 12/31) | $1.09 | $1.23 | about $1.09 to $1.23 |
+| 40% | higher | $1.25 | $1.39 | about $1.25 to $1.39 |
+| 50% | higher | $1.61 | $1.78 | about $1.61 to $1.78 |
+
+- **Read backwards:** the after-close mid ($1.31) is a fair price at about 38% to 42% odds; the worst cross ($1.71) at about 48% to 53%. The $1.05 cap is fair at about 31% to 34%.
+- **Method, one line:** KRE's 1/15 close is taken as lognormal from $62.54 over 23 sessions at a fixed volatility, its drift set so the stated odds hold, and the spread's payoff (62 minus KRE, between $0 and $4) averaged; no discounting (under $0.01). The desk-consistent odds use the same model, its drift set to give that desk's 12/31 figure for a daily close under $60 (400,000 paths), then read at 1/15. Script and output: `research/2026-12-11_follow-through/value_at_odds.py` and `_OUTPUT.txt`.
+- **"Highest debit that still pays"** = the spread's average payoff at those odds: paying it means zero expected gain, before the broker's fill and commission. The figures depend only on the odds held for the 1/15 close, not on the day the order fills.
+- **Card's 33% and $1.06, reconciled:** the card's $1.06 (§ 6a, zero drift at 20%) is 34.6% on this method; "about 33%" was that figure rounded. At exactly 33% the value is $1.01.
+- ⚠️ **Fill-level caveat (affects the 0.45 fill odds in § 8b, not a term):** at the 12/11 screen implied volatilities (62P 39.0%, 58P 42.9%), the spread's mid reaches $1.05 at about KRE $63.65, not the $62.80 to $63.30 written in § 4. § 4's range holds if put implied volatility falls about 4 points on the green day, which is usual but not measured. A broker net debit (ask minus bid) sits above the mid. Script: `research/2026-12-11_follow-through/cap_to_kre_level.py`.
+- Prices: KRE $62.54, 12/11 regular-session close (Yahoo, read 17:41 EST); 62P 2.38/2.78, 58P 1.07/1.46 (vendor screen read 17:41 EST, after the close, no quote timestamp; screening marks, durable finding 5b). Stored as the first row of `OPTION_MARKS.tsv`.
+
 ## 9. Decision
 - [ ] APPROVE NOT-FIRED: ×1 (or ×2), limit ≤ $1.05, on a green KRE session 12/14–12/31 with KRE $61.00–$64.50, broker re-price first
 - [ ] REJECT
