@@ -1,9 +1,9 @@
 # ZHAO — NEXUS Brief
 
-**Status:** 🟠 **29/60 ELEVATED (unchanged since 11/06).** ★ **12/10 — for NEXUS: three of four waits resolved, none moves the score.** (1) November PPI −0.3% m/m (+5.3% YoY), consumer goods at the factory gate −0.4%: FLOW-13 letter met on the consumer-goods leg, logged not scored; ⚠️ the fall is mostly mining/oil while purchase prices rose +0.4% m/m, a margin squeeze, not aggregate deflation (NBS primary, KB-348). (2) Nvidia's 10-Q names Commerce and DOJ as investigating export-control compliance ⇒ enforcement branch by ZHAO's letter; no dollar figure, no self-report; H200 shipments to China stopped in November (EDGAR primary, KB-349). (3) Central Economic Work Conference held 12/09–10; full readout not out at 09:29 ET, no RMB figure yet (KB-350). (4) **Vanke 22 MTN004 vote closed 12/10 04:00 ET; result not published at 09:27 ET** (cninfo, KB-351): ZHA-27 (12%) waits. LGFV AA(2) 3Y spread 88.8bp (12/10, ChinaBond, YELLOW, flat), CGB 10Y 1.5245%. Second Vanke note (RMB 2.2B, due 12/28) votes by 12/23 (KB-342). **12/10 late morning, file review (Will):** V8 energy shock re-measured, HELD 4 (TTF €80.20 ORANGE; 4→5 closed, 4→3 not indicated; KB-354) · ZHA-07 and ZHA-10 STUCK, no measurable letter, no mass (KB-355) · land-sale revenue Jan–Oct −25.8% (narrower than H1 −31.5%; KB-357). Older status text → `archive/NEXUS_BRIEF_COLD_20261210.md`.
+**Status:** 🟠 **29/60 ELEVATED (unchanged since 11/06).** ★ **12/11 — for NEXUS: the last two waits resolved, neither moves the score.** (1) **Vanke 22 MTN004 (RMB 1.199B, due 12/15): extension FAILED (0% for, 80.07% against); a 30-business-day grace period PASSED (90.01%, bar >90%), to 2027-01-27** (Vanke notices 2026-106/107, cninfo primary, KB-358) ⇒ **branch B, delay not default; V4 holds 2.** ZHA-27 (12%, default by 12/31) stays open; grace runs past its window. Next test: MTN005 (RMB 2.2B, vote 12/23, due 12/28): extension ~25% / grace ~60% / default path ~15%, unscored. (2) **Central Economic Work Conference full readout (Xinhua primary): no RMB figure;** deficit wording 'appropriate' (was 'necessary'); RRR and rate cuts named, no timing; 'strive to stabilise' property; 'ensure financing platforms exit on time'; standard yuan line (KB-359). (3) BRENT/HAWK answered the Gulf ask; V10/V11 HELD 2/2 for want of a written letter, inputs read worse than July (KB-360). LGFV AA(2) spread 88.5bp (12/11, YELLOW, flat), CGB 10Y 1.5173%. 12/10 items (PPI, Nvidia 10-Q, V8, ZHA-07/10 STUCK) → `archive/NEXUS_BRIEF_COLD_20261210.md`.
 **Domain:** China macro → U.S. transmission — SAFE-reported Treasury-line selling (Belgium proxy falsified 8/21), PBOC/CNY, property·LGFV·fiscal, HK peg, trade war, Taiwan (econ), Korea contagion, India oil. Edges: **→LIQUID** (UST demand hole), **→SAM** (Korea/Asia flows), **→HAWK/BRENT** (energy), **→HENRY** (10Y/term premium), **→HANS** (Euroclear custody).
 **Thesis framing:** China-macro-transmission (no version stamp; no position — research/signal agent). **Pivot history 2026-07-04→08-21 (superseded figures) → `archive/NEXUS_BRIEF_PIVOT_HISTORY_20260919.md`; the `Status:` line above is canonical.**
-**As of:** **2026-12-10 10:55 ET (by `date`)** — file review and fixes (KB-354..357), after the 09:33 ET due-row session (PROME message, D:L1473): November CPI/PPI (KB-348), Nvidia 10-Q export layer (KB-349), CEWC (KB-350), Vanke result check (KB-351), ChinaBond and live set (KB-352), inbox (KB-353). | STATUS commit: NONE (folded in the same commit as STATUS) || Prior as-of: 2026-12-08 09:28 ET.
+**As of:** **2026-12-11 11:20 ET (by `date`)** — due-row session (PROME prome-5b, D:L1473): Vanke vote graded (KB-358), CEWC readout (KB-359), Gulf answers (KB-360), export-control cards (KB-361), live set (KB-362), inbox (KB-363). | STATUS commit: NONE (folded in the same commit as STATUS) || Prior as-of: 2026-12-10 10:55 ET.
 
 ---
 
@@ -56,7 +56,7 @@
 | From | Input | Expected by | Why it matters |
 |------|-------|-------------|----------------|
 | **Treasury TIC** | October print, about mid-December (date unconfirmed) | ~2026-12-17 | fifth month of China coupon selling or a stop; residual cause |
-| **BRENT · HAWK** | Current Gulf inputs (export volumes, Hormuz status, infrastructure outages): V10/V11 rest on 7/04 values (packet 12/10) | next BRENT/HAWK session | re-measure or freeze 4 points of the score |
+| **ZHAO (own)** | A written V10/V11 scoring letter: BRENT/HAWK inputs answered 12/10 (KB-360), no rule maps them | a later ZHAO session | 4 points of the score held, not re-measured |
 | **VULCAN** | Does your entity/supply map resolve **0.1% materials content**, or only ownership? (open since 11/10) | next VULCAN session | Decides whether the map is wrong in a 2nd independent way on 11/10 |
 | **LIQUID** | ⚠️ **RE-POINTED 9/19 — the JUNE split this ask was built on REVERSED in July.** June: official −$45.4B / private +$23.2B (private absorbing). **July: official +$25.5B / private −$29.1B — official sector NET BOUGHT coupons while private sold.** ⇒ the live question is **whether the absorbing bid is now OFFICIAL, not private** — the opposite structure from the one asked | next LIQUID session | ⛔ **Do not answer the June-shaped question; it is stale. China sold inside a bucket that net BOUGHT** · KB-149 |
 
@@ -64,7 +64,7 @@
 
 ## NEXT DECISION POINT
 
-- **What:** ✅ November CPI/PPI graded 12/10 (FLOW-13 letter met, logged) → ✅ Nvidia 10-Q graded 12/10 (enforcement branch) → **Vanke MTN004 result notice (12/10 evening ET or 12/11)** → CEWC full readout (RMB figure or wording only) → NBS November activity 12/15 → October TIC ~12/17.
+- **What:** ✅ Vanke MTN004 graded 12/11 (branch B) → ✅ CEWC readout 12/11 (wording only) → NBS November activity 12/15 → Vanke MTN005 terms by 12/16 → October TIC ~12/17 → MTN005 vote 12/23, due 12/28 → MTN004 grace end 2027-01-27.
 - **What would change my view:** a MOFCOM 公告 withdrawing or changing 公告2026年第58号, or a deal text before the 1/10 cluster. ⛔ Statements re-date nothing. **HKMA market activity < 0** ⇒ the peg channel wakes (V7 rescore, LIQUID, ZHA-25).
 - **Standing kill-lines (re-specified 10/29, KB-219):** thesis killed only when **F** China 6-month TIC net ≥ +$2B on 2 consecutive releases (now −$50.2B) AND **L** China >$700B ×3 consecutive (now $563.9B) AND **S** fiscal >5% GDP with LGFV backstop. Noise tripwire: China >$680B ×2.
 
@@ -84,12 +84,12 @@
 | ✅ Fri Nov 27 | 46号 clause 2 EXTENDED to 2027-01-27 (公告2026年第59号) | KB-293 |
 | ✅ Mon Nov 30 | NBS November PMI: mfg 49.4 ⇒ ZHA-23 YES; construction new orders 45.5 ⇒ V5 holds | KB-309 |
 | ✅ Wed Dec 2 | s.301 answer watch: NOT FIRED (MOFCOM 12/01 Q&A, no measure) | KB-321 |
-| Thu Dec 10 17:00 Beijing (closed; result not out at 09:27 ET) | Vanke 22 MTN004 vote (meeting opened 12/08), RMB 1.199B due 12/15; result 12/10–11 | branch C (extension and grace both rejected) ⇒ V4 2→3, route PROME/TERRY; ZHA-27 12% (KB-332) |
+| ✅ Fri Dec 11 (cninfo) | Vanke 22 MTN004 vote result | BRANCH B: grace to 2027-01-27; V4 holds 2; ZHA-27 open (KB-358) |
 | ✅ Wed Dec 9 (NBS) | November CPI/PPI: PPI −0.3% m/m, consumer goods −0.4% ⇒ FLOW-13 toward supported, logged; margin squeeze | KB-348 |
 | ✅ Wed Dec 9 16:41 ET (EDGAR) | Nvidia 10-Q: agency named ⇒ enforcement branch; packet VULCAN/TERRY | KB-349 |
 | ~Dec 17 (estimated) | October TIC | Vector 1 letter: hold 5 if China total ≤ −$10B or LT ≤ −$5B; 4 if both fade; 3 if both ≥ 0 |
-| Dec 9–10 (held, Xinhua) | Central Economic Work Conference | full readout pending: RMB figure for new demand support (unscored ~15%) or wording only (KB-350) |
-| Wed Dec 23 17:00 Beijing (primary) | Vanke 22 MTN005 vote closes, RMB 2.2B due 12/28 | rejection with no grace ⇒ 12/28 tests the Shenzhen backstop (logged; not ZHA-27) (KB-342) |
+| ✅ Dec 10 (Xinhua, read 12/11) | Central Economic Work Conference | no RMB figure, wording only; figures wait for the March 2027 NPC (KB-359) |
+| Wed Dec 23 17:00 Beijing (primary) | Vanke 22 MTN005 vote closes, RMB 2.2B due 12/28 | rejection with no grace ⇒ 12/28 tests the Shenzhen backstop (logged; not ZHA-27) (KB-342, 358) · MTN004 grace ends 2027-01-27 |
 | Jan 5 / Jan 25 | US s.301 comments / hearing | 40% branch or Chinese numbered measure ⇒ HAWK, HENRY (KB-290) |
 
 ⚠️ **ONE UNPRICED BINARY (VULCAN/HAWK):** a BIS Entity-List package naming CXMT / YMTC / SMIC subsidiaries is reportedly prepared but unpublished since June 2026. Re-checked **12/10 at the Federal Register: still unpublished** (three BIS Entity-List rules since 11/01, none names them; the 11/25 rule lists 7 entities in Malaysia, Singapore, Thailand; KB-357). It would invalidate every published CXMT capacity forecast. Full text → `archive/NEXUS_BRIEF_COLD_20261029.md`.
