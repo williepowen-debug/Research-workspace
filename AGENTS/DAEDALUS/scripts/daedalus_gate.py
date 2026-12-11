@@ -9,7 +9,8 @@ CHECK_STANDARD §14(b)), its NATIVE rc is kept, and rc → class uses THAT child
 documented contract. It never commits, pushes, regenerates or rotates. It writes only:
   · a receipt JSON + per-step logs in the receipt dir (scratchpad; not committed)
   · one appended row in AGENTS/DAEDALUS/runs/GATE_LOG.tsv (the committed trace) — boot and closeout only;
-    the post-push `verify` and `candidate-verify` write no tree file (2026-12-09)
+    the post-push `verify` and `candidate-verify` write no tree file (2026-12-09). Append only: the runner
+    never rewrites a row. Since 2026-12-10 each row has a 7th cell, not_clean (see not_clean_cell)
 
 Classes (kept distinct — DUE is neither clean nor failed):
   CLEAN · DUE · ADVISORY · BLOCKING · UNKNOWN · NOT-APPLICABLE · ENUMERATED · DECLARED
@@ -715,6 +716,23 @@ def verify_candidate(path, root, review=None, commit=None, delivery=False):
 
 
 # ---------------------------------------------------------------- runner
+LOG_HEADER = "date_utc\tmode\thead\trc\tcounts\treceipt_sha8\tnot_clean\n"
+NOT_CLEAN_CLASSES = (DUE, ADVISORY, BLOCKING, UNKNOWN)
+
+
+def not_clean_cell(results, candidate_errors=False, fingerprint_missing=False):
+    """The run log's 7th cell (2026-12-10): every step whose class is DUE, ADVISORY, BLOCKING or UNKNOWN,
+    in run order, as '<id> <class>' joined by ' · '; then 'candidate UNKNOWN' and 'fingerprint UNKNOWN', each
+    whenever its run-level cause is present (each raises rc to 2; both may appear). 'none' when nothing qualifies, so a
+    recorded clean run never reads like a row written before the column existed (those rows have 6 cells)."""
+    parts = [f"{r['id']} {r['class']}" for r in results if r["class"] in NOT_CLEAN_CLASSES]
+    if candidate_errors:
+        parts.append("candidate UNKNOWN")
+    if fingerprint_missing:
+        parts.append("fingerprint UNKNOWN")
+    return " · ".join(parts) or "none"
+
+
 def run(mode, steps, ctx, receipt_dir, log_row=True):
     root = ctx["root"]
     os.makedirs(os.path.join(receipt_dir, "logs"), exist_ok=True)
@@ -773,11 +791,22 @@ def run(mode, steps, ctx, receipt_dir, log_row=True):
         rc = 2
     if log_row:
         lp = os.path.join(root, AGENT_DIR, "runs", "GATE_LOG.tsv")
-        new = not os.path.exists(lp)
+        new = not os.path.exists(lp) or os.path.getsize(lp) == 0  # an empty file gets the header too
+        nc = not_clean_cell(results, bool(candidate and candidate["errors"]), fp is None)
+        lead = ""
+        if not new:  # read the last byte only: a file not ending in a newline would glue our row onto its last one
+            try:
+                with open(lp, "rb") as f:
+                    f.seek(0, os.SEEK_END)
+                    if f.tell():
+                        f.seek(-1, os.SEEK_END)
+                        lead = "" if f.read(1) == b"\n" else "\n"
+            except OSError:  # unreadable but writable: append as before this change rather than log nothing
+                lead = ""
         with open(lp, "a", encoding="utf-8") as f:
             if new:
-                f.write("date_utc\tmode\thead\trc\tcounts\treceipt_sha8\n")
-            f.write(f"{stamp}\t{mode}\t{head[:9] if head else '?'}\t{rc}\t{summary}\t{rsha}\n")
+                f.write(LOG_HEADER)
+            f.write(f"{lead}{stamp}\t{mode}\t{head[:9] if head else '?'}\t{rc}\t{summary}\t{rsha}\t{nc}\n")
         print(f"  logged: {lp} (the only tree write this runner makes)")
     return rc
 
@@ -1404,9 +1433,98 @@ def selftest():
         bad = vreg["V2"].fn(ctx)
         if bad[0] != BLOCKING:
             fails.append(f"A12: diverged origin should be BLOCKING, got {bad[:2]}")
+        # L1-L5 run log (2026-12-10): 7th cell not_clean, append only. Own fresh repo so A3/A12 above are untouched.
+        lrepo = os.path.join(td, "logrepo")
+        os.makedirs(os.path.join(lrepo, AGENT_DIR, "runs"))
+        subprocess.run(["git", "init", "-q", "-b", "master", lrepo], check=True)
+        subprocess.run(["git", "-C", lrepo, "config", "user.email", "t@t"], check=True)
+        subprocess.run(["git", "-C", lrepo, "config", "user.name", "t"], check=True)
+        open(os.path.join(lrepo, AGENT_DIR, "f.txt"), "w").write("a\n")
+        subprocess.run(["git", "-C", lrepo, "add", "-A"], check=True)
+        subprocess.run(["git", "-C", lrepo, "commit", "-q", "-m", "init"], check=True)
+        lctx = {"root": lrepo, "today": "2026-01-01", "args": None}
+        lp = os.path.join(lrepo, AGENT_DIR, "runs", "GATE_LOG.tsv")
+        ldir = os.path.join(td, "lrcpt")
+        run("selftest-log", steps, lctx, ldir, log_row=True)
+        lines = open(lp, encoding="utf-8").read().split("\n")
+        if lines[0] != "date_utc\tmode\thead\trc\tcounts\treceipt_sha8\tnot_clean":  # literal, not LOG_HEADER
+            fails.append(f"L1: new log header should be the 7-column header, got {lines[0]!r}")
+        cells = lines[1].split("\t")
+        if len(cells) != 7 or cells[3] != "2" or cells[6] != "T1 DUE · T2 UNKNOWN · T3 BLOCKING · T4 UNKNOWN":
+            fails.append(f"L1: not-clean run should name T1 T2 T3 T4 in order in a 7th cell, got {cells}")
+        before = open(lp, "rb").read()
+        run("selftest-log", [steps[0]], lctx, ldir, log_row=True)
+        after = open(lp, "rb").read()
+        last = after.decode("utf-8").rstrip("\n").split("\n")[-1].split("\t")
+        if not after.startswith(before) or after.count(b"\n") != before.count(b"\n") + 1:
+            fails.append("L2: second run must append exactly one line and leave earlier bytes unchanged")
+        if len(last) != 7 or last[6] != "none" or last[3] != "0":
+            fails.append(f"L2: clean run should log rc 0 and not_clean 'none', got {last}")
+        with open(lp, "ab") as f:
+            f.write(b"20260101T000000Z\tboot\tabc\t0\tCLEAN 1\tdeadbeef")  # an old 6-cell row with no final newline
+        before = open(lp, "rb").read()
+        run("selftest-log", [steps[0]], lctx, ldir, log_row=True)
+        after = open(lp, "rb").read()
+        tail = after[len(before):].decode("utf-8")
+        if not after.startswith(before) or not tail.startswith("\n") or tail.count("\n") != 2 or len(tail.strip("\n").split("\t")) != 7:
+            fails.append(f"L3: a log without a final newline should get one before our row, nothing glued, got {tail!r}")
+        nogit = os.path.join(td, "nogit")
+        os.makedirs(os.path.join(nogit, AGENT_DIR, "runs"))
+        if fingerprint(nogit)[0] is not None:  # TMPDIR inside a git work tree: git is readable, the case cannot be built
+            print("  L4 SKIPPED: the temp dir is inside a git work tree, so the git-unreadable case cannot be built here")
+        else:
+            ngrc = run("selftest-log", [steps[0]], {"root": nogit, "today": "2026-01-01", "args": None},
+                       os.path.join(td, "ngrcpt"), log_row=True)
+            ngrow = open(os.path.join(nogit, AGENT_DIR, "runs", "GATE_LOG.tsv"), encoding="utf-8").read().split("\n")[1].split("\t")
+            if ngrc != 2 or len(ngrow) != 7 or ngrow[3] != "2" or ngrow[6] != "fingerprint UNKNOWN":
+                fails.append(f"L4: git unreadable should log rc 2 and 'fingerprint UNKNOWN', got rc {ngrc}, row {ngrow}")
+        # L6 an existing EMPTY log gets the header and one row, no exception
+        open(lp, "w").close()
+        run("selftest-log", [steps[0]], lctx, ldir, log_row=True)
+        el = open(lp, encoding="utf-8").read().split("\n")
+        if el[0] != "date_utc\tmode\thead\trc\tcounts\treceipt_sha8\tnot_clean" or len(el) != 3 or el[2] != "":
+            fails.append(f"L6: an empty existing log should get the header and exactly one row, got {el}")
+        # L7 run() with a stubbed candidate: no errors -> no token; errors -> 'candidate UNKNOWN' with rc 2
+        g = globals()
+        saved = (g["start_candidate"], g["finish_candidate"])
+
+        class CA:
+            candidate = "scope.json"; no_superseded = True; superseded = []; no_memory = True; slug = []
+            rule_declared = "none"; complete_since = None
+        cctx = {"root": lrepo, "today": "2026-01-01", "args": CA()}
+        try:
+            for errs, want_rc, want_cell in (([], "0", "none"), (["boom\tx\ny"], "2", "candidate UNKNOWN")):
+                g["start_candidate"] = lambda *a, **k: {"errors": [], "boundary_sha256": "0" * 64}
+                g["finish_candidate"] = lambda root, c, errs=errs: c["errors"].extend(errs)
+                run("selftest-log", [steps[0]], cctx, ldir, log_row=True)
+                row = open(lp, encoding="utf-8").read().rstrip("\n").split("\n")[-1].split("\t")
+                if len(row) != 7 or row[3] != want_rc or row[6] != want_cell:
+                    fails.append(f"L7: candidate errors={errs!r} should log rc {want_rc} and '{want_cell}', got {row}")
+        finally:
+            g["start_candidate"], g["finish_candidate"] = saved
+        # L8 a log that is writable but not readable: the last-byte read fails, the row is still appended
+        if os.geteuid() == 0:
+            print("  L8 SKIPPED: running as root, so a mode-0200 file is still readable")
+        else:
+            with open(lp, "w", encoding="utf-8") as f:
+                f.write("h\n")
+            os.chmod(lp, 0o200)
+            try:
+                l8rc = run("selftest-log", [steps[0]], lctx, ldir, log_row=True)
+            except OSError as e:
+                l8rc = f"raised {e!r}"
+            finally:
+                os.chmod(lp, 0o600)
+            l8 = open(lp, encoding="utf-8").read().split("\n")
+            if l8rc != 0 or l8[0] != "h" or len(l8) != 3 or len(l8[1].split("\t")) != 7:
+                fails.append(f"L8: an unreadable log should still get one appended row, got rc {l8rc}, lines {l8}")
+        mixed = [{"id": i, "class": c} for i, c in
+                 (("S1", CLEAN), ("S2", ADVISORY), ("S3", NA), ("S4", DECL), ("S5", ENUM), ("S6", DUE))]
+        if not_clean_cell(mixed, candidate_errors=True) != "S2 ADVISORY · S6 DUE · candidate UNKNOWN":
+            fails.append(f"L5: class filter or run-level token wrong, got {not_clean_cell(mixed, candidate_errors=True)!r}")
     # First real run 2026-09-17: the hot-conservation regex missed PAT-074b (letter-suffixed ID) and this
     # selftest verified receipts against the CWD repo, not the fixture — both fixed; PAT-146 in the author's own hand.
-    print("\nSELFTEST " + ("PASS — A1 A3 A4 A5 A8 A12 + class map exercised (fixtures; §3e real cases are in the build record)" if not fails else "FAIL:\n  " + "\n  ".join(fails)))
+    print("\nSELFTEST " + ("PASS — A1 A3 A4 A5 A8 A12 L1-L8 + class map exercised (fixtures; §3e real cases are in the build record)" if not fails else "FAIL:\n  " + "\n  ".join(fails)))
     candidate_rc = candidate_selftest()
     return 1 if fails or candidate_rc else 0
 

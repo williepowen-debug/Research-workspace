@@ -86,3 +86,13 @@ Record all dimensions, including maintenance UNKNOWN/DUE; rc0 may mean WITH-DEBT
 On scope/dependency changes, recapture and obtain applicable review; no subject/tip equality substitute.
 
 Later delivery-only facts name the frozen revision in a separately scoped follow-up; they neither expand its review nor contain their own eventual commit hash.
+
+## 9. Run log columns: `not_clean` added 2026-12-10 23:36 EST (`date`)
+
+Will's word for R3: "okay go ahead", 2026-12-10 18:20 ET (`runs/2026-12-10_CLOSEOUT_PROCESS_REVIEW.md` § 7); built in its small form (§ 8 of that record), asked for again by Will 2026-12-10 evening ("closeout-log change").
+
+- `runs/GATE_LOG.tsv` gains a 7th cell, `not_clean`: each step whose class is DUE, ADVISORY, BLOCKING or UNKNOWN, in run order, as `<id> <class>` joined by ` · `; then `candidate UNKNOWN` and `fingerprint UNKNOWN`, each written whenever its run-level cause is present (each raises rc to 2; the token is written even when a step UNKNOWN already made rc 2, and both can appear). A run with none of these writes `none`.
+- Append only, as before: the runner never reads, folds or rewrites a row. Its one read is the file's last byte, so that a file not ending in a newline gets one before the new row instead of having the row glued onto its last line; if that read fails (a file writable but not readable), it appends as it did before this change. A missing or empty file gets the 7-column header first.
+- Header: line 1 was edited once by hand in the commit that added the column. Rows before it keep 6 cells; a missing 7th cell means **not recorded**, never clean. The file stays at its path because about 50 records cite `runs/GATE_LOG.tsv` for its earlier rows; rolling it to `archive/` would break those citations.
+- One row per attempt stays (PROME 12/10: the attempt count is what measured F6), with one pre-existing exception: a `--candidate` closeout whose `start_candidate` raises prints `CANDIDATE UNKNOWN` and returns 2 before any row, so that attempt is not in the log. `candidate UNKNOWN` in the cell therefore comes only from errors found later, at `finish_candidate`.
+- Selftest L1 to L8. Thirteen mutants: twelve caught by a named case; one (dropping the empty-file guard on the last-byte read) is equivalent, because an empty file now takes the new-file path and the OSError fallback covers a truncation race. Independent Opus reader, two passes: ACCEPT-WITH-RESIDUE both times, every finding folded in; residue: two simultaneous runs on an empty log can put the header after the other run's row (no byte altered), and a directory at the log path still raises, as before (record `runs/2026-12-10_SESSION_EVENING.md`).
