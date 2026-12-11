@@ -1165,3 +1165,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-10	CYPHER	SIG-W-20261210-018	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: CYPHER PROME session returned (ORCH_LOG 2-RECEIPT after the 16:58 ET spawn); PRIORITY follow-up to 014; PROME told by message	NA	NA		
 2026-12-10	BRENT	SIG-W-20261210-020	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: not in ListAgents 23:4xZ; BRENT drained 9 on 12/10 (ORCH_INFLIGHT); ROUTINE context card, no deadline; PROME sees it on the BOARD	NA	NA		
 2026-12-11	CYPHER	SIG-W-20261211-001	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: not in ListAgents 03:45Z; ROUTINE follow-up to 014 and 018, no deadline; 018 still unconsumed; PROME told by message	NA	NA		
+2026-12-11	CYPHER	SIG-W-20261211-002	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: not in ListAgents 03:50Z; PRIORITY, no deadline tonight (CYPHER 12/11 wake row already lists Principal 107); PROME told by message	NA	NA		
+2026-12-11	SHADE	SIG-W-20261211-002	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: not in ListAgents 03:50Z; PRIORITY, no deadline tonight (CYPHER 12/11 wake row already lists Principal 107); PROME told by message	NA	NA		
