@@ -73,7 +73,7 @@ Q2 2026 10-Q, Item 5 repurchase table (`0001803498-26-000048`), read directly:
 ## 🟡 NAMED-GAP DISPOSITION — L116 / MFIC Q2 (open since 8/7, overdue-annotated 8/28)
 **The gap, stated exactly:** *"8/6 MFIC + FSK CALL transcripts never pulled — all five 8/7 grades are off the FILED record only."*
 
-**Attempted 2026-09-02, and the PATH is now audited rather than the attempt merely repeated** (`[[finding_rejecting_an_instrument_is_an_audit_of_it]]`): the transcript endpoint available to this desk is the **Quartr MCP surface**, and it returns **`subscription_required` — "A Quartr Pro subscription is required"** for account `williepowen@gmail.com`, plan `none`. **VERIFIED negative on the instrument, not a search miss.**
+**Attempted 2026-09-02, and the PATH is now audited rather than the attempt merely repeated** (`[[finding_rejecting_an_instrument_is_an_audit_of_it]]`): the transcript endpoint available to this desk is the **Quartr MCP surface**, and it returns **`subscription_required` — "A Quartr Pro subscription is required"** for account `[address removed, WQ-884]`, plan `none`. **VERIFIED negative on the instrument, not a search miss.**
 
 ⇒ **RE-DATED, with the reason on the row rather than carried silently:**
 - **The five 8/7 grades STAND on the filed record** — 10-Q/8-K primaries, which is the stronger basis anyway. **Nothing is pending on them.**
