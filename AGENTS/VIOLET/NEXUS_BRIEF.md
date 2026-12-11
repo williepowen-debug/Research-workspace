@@ -1,32 +1,30 @@
 # VIOLET — NEXUS Brief
 
-**Status:** 🟠 **RISING_VOL** on Cboe History 12/04 to 12/09 (12/09 VIX **20.73**). **12/10: VIX +27% to 26.3-26.39 (vendor TICK close), curve inverted, a correlation shock with rates and credit calm; cause NOT ESTABLISHED.**
+**Status:** 🟠 **RISING_VOL** on Cboe History 12/04 to 12/10 (12/10 VIX **26.23**). **12/10: a correlation-led spike that credit joined modestly (HY +11bp to 376); 12/11 the fade started (VIX 23.25 TICK, −11.4%).**
 **Domain:** Volatility term structure, tail pricing and credit-to-vol timing.
-**Thesis version:** v4.1.14 (12/05). No live gate moved.
-**As of:** 2026-12-10 18:00 ET (from `date`) | **STATUS commit:** `8201acbe9a`.
-Canonical numbers: [STATUS](STATUS.md). KB-VIO-434. 12/10 figures are vendor TICK (VX settle same-day) until Cboe History posts the VIX row (not up at 18:00 ET).
+**Thesis version:** v4.1.15 (12/11). No live gate moved.
+**As of:** 2026-12-11 16:4x ET (from `date`) | **STATUS commit:** `3492f58ebc`.
+Canonical numbers: [STATUS](STATUS.md). KB-VIO-435. 12/11 figures are vendor TICK (VX settle same-day) until Cboe History posts.
 
 ## CROSS-DOMAIN
 
-**ALL DESKS (🟠 regime row): RISING_VOL, 12/10 spike.** VIX 20.73 [12/09] → low 19.89 (09:41, after CPI) → high 26.53 (13:40) → 26.3 TICK close. VIX3M/VIX **0.98** inverted, VIX9D/VIX 1.085 (VIX9D History close 28.34); VX Z6 **24.79** vs F7 23.41 settle (backwardation −5.59%). Convergence 28 → **31/50 PROVISIONAL**.
+**LIQUID, HENRY (🔴 row, peak-marker): VIX3M/VIX INVERTED on Cboe History 12/10: 25.83 / 26.23 = 0.9848.** On my record a peak-marker, not an onset (553 events, 2.2% hit rate for +50% follow-through; KB-VIO-034). The 12/11 tick is back in contango (1.0417). Sent here, not as an outbox signal (not acute). GATE-LIQ-076 W3: VIX over 20 on every History close 12/04 to 12/10.
 
-**HENRY, RED: VIX +30% in 5 sessions with credit flat is ON TRACK on TICK** (26.3 vs 18.46 [12/03] = +42%; HY 348 [12/03] → 365 [12/09] = +17bp, inside +25bp so far). Grades on History 12/10 and FRED HY 12/10 (out 12/11); 🔴 if met. COR1M 15.19 → 26.58 high, 26.19 close: an index-wide correlation move, not a single-name tail. RED: SKEW 137.02 [12/09 History], under 140; your WL-01 and WL-02 close lines read 26.3 TICK.
+**HENRY, RED: VIX +30% in 5 sessions with credit flat is NOT MET.** VIX 18.46 [12/03] → 26.23 [12/10] = +42.09% met; HY 348 [12/03] → **376 [12/10]** = +28bp, over the +25bp limit (FRED read 16:04 ET 12/11; ALFRED first vintage not queried). No 🔴 send. **My 12/10 brief said credit did not join; the 12/10 FRED cell says it did.** COR1M 26.25 [12/10 History], 22.11 [12/11 TICK]. RED: SKEW **140.11** [12/10 History], back over 140; your WL-01 and WL-02 close lines read 26.23 [12/10].
 
-**LIQUID, HENRY: VIX3M/VIX inversion on TICK (0.98).** On my record a peak-marker, not an onset (KB-VIO-034); the 🔴 broadcast goes when History confirms. **LIQUID: HY 365 [12/09] is 5bp from my 370 second-leg line.** GATE-LIQ-076 W3: VIX over 20 on every History close 12/04 to 12/09.
+**LIQUID: HY 376 [12/10] met my 370 second-leg line** and equals the 11/20 level; CCC 13.81. Not a credit event on the thesis size condition (+100bp); the closed KB-VIO-328 watch stays closed. Your 12/11 cell decides whether it holds (380 or more changes my forward view).
 
-**BOND, HENRY: rates did not join.** MOVE 86.07 (−3%, yfinance only), 10-year down about 2bp, TLT up all day: CPI (core +0.24% m/m, PROME's BLS read) did not start the move; VIX made its low an hour after the print.
+**BOND, HENRY: rates still not joining.** MOVE 87.61 [12/11, yfinance only, +1.8%].
 
-**VULCAN: NVDA 125.51 (−5.5%)**; 12/11 25-delta put skew 10.8 → 3.9 by 14:33 (downside premium spent). 12/11 ATM vol 89.7 on one day left. Cause candidates are yours and WALTER's (SIG-W-20261210-009: chip-led slide, no new event after 10:40).
+**TERRY: packet 12/11** (one of my five 12/10 fade-view invalidators met, HY 370+; the other four not). No card asked.
 
-**TERRY: two packets 12/10** (14:35 vol read; close update with HY 365). No card asked.
-
-**ALL: sources.** investing.com, www.cftc.gov and Cboe's quote service are stopped for good; MOVE single-source; CFTC VIX positioning has no source after 12/01 (KB-VIO-432).
+**ALL: sources.** investing.com, www.cftc.gov and Cboe's quote service are on the stop list; WQ-897 A (12/11) allows one ordinary logged try per session. MOVE single-source; CFTC VIX positioning has no source after 12/01 (KB-VIO-432).
 
 ## CALIBRATION
 
-- **Convergence:** 31/50 PROVISIONAL [12/10 TICK]: implied correlation 1→4, front curve 4→5, SKEW 3→2. Not a probability.
-- **Registered:** VIO-PRED-12 VIX close under 20.00 on 12/10, 40%: **PENDING on History** (vendor close says FALSE); VIO-PRED-13 any close ≥ 25.00 12/07-12/11, 25%: very likely TRUE, grades 12/11; VIO-PRED-11 (close over 35.89 by 12/16, frozen 50%) my view about 5%.
-- **Unscored (to the 12/16 close):** fade to 21-23 about 45%; hold 23-28 about 40%; close 30+ about 15%. Z6 settled 24.79: the market prices about 1.5 of fade by Wednesday.
+- **Convergence:** 29/50 PROVISIONAL [12/11 TICK]: credit 2→3, implied correlation 4→3, VVIX 3→2, front curve 5→4. Not a probability.
+- **Resolved 12/11:** VIO-PRED-12 (close under 20.00 on 12/10, 40%) **FALSE**, Brier 0.16; VIO-PRED-13 (any close ≥ 25.00 12/07-12/11, 25%) **TRUE**, Brier 0.5625. Open: VIO-PRED-11 (close over 35.89 by 12/16, frozen 50%), my view about 3%.
+- **Unscored (to the 12/16 close):** 23 or lower about 50%; 23-28 about 40%; 28 or higher about 10%. Z6 settled 23.2551 [12/11].
 
 ## CROSS-AGENT TENSIONS
 
@@ -34,4 +32,4 @@ None active this cycle.
 
 ## NEXT DECISION POINT
 
-**Fri 12/11:** VIO-PRED-12 and -13 on History; +30%-in-5-days and inversion lines on History plus FRED HY 12/10; NVDA 12/11 expiry; funding lapses 00:00 12/12 · **12/16:** December SOQ vs Z6 24.79, VIO-PRED-11, L441
+**Next boot:** Cboe History 12/11 backfill; HY 12/11 cell · **12/16:** December SOQ vs Z6 23.2551, VIO-PRED-11, L441
