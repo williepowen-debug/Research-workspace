@@ -27,3 +27,6 @@ report_date	metal	code	open_interest	nc_long	nc_short	net_nc_long	net_over_oi_pc
 2026-12-01	silver	084691	107794	35221	20694	14527	13.4766	2026-12-04	MIDAS	KB-MIDAS-308: -0.1100pp; 27.98th pct frozen ref. Context only.
 2026-12-01	platinum	076651	108726	30996	26603	4393	4.0404	2026-12-04	MIDAS	KB-MIDAS-308: -1.9020pp; 6.65th pct frozen ref. Context only.
 2026-12-01	palladium	075651	28620	10713	23839	-13126	-45.8630	2026-12-04	MIDAS	KB-MIDAS-308: -3.5396pp; 8.37th pct frozen ref (29.67th of 2022+); MIDAS-21 MISS. Context only.
+2026-12-08	silver	084691	114547	34714	22087	12627	11.0234	2026-12-11	MIDAS	KB-MIDAS-325: read at publicreporting.cftc.gov (www.cftc.gov then on the stop list, reopened 16:16 ET, KB-MIDAS-326); -2.4532pp; 20.87th pct frozen ref (14.63th of 2022+). Context only.
+2026-12-08	platinum	076651	113192	31878	28368	3510	3.1009	2026-12-11	MIDAS	KB-MIDAS-325: read at publicreporting.cftc.gov (www.cftc.gov then on the stop list, reopened 16:16 ET, KB-MIDAS-326); -0.9395pp; 5.85th pct frozen ref (10.98th of 2022+). Context only.
+2026-12-08	palladium	075651	27347	10264	22503	-12239	-44.7545	2026-12-11	MIDAS	KB-MIDAS-325: read at publicreporting.cftc.gov (www.cftc.gov then on the stop list, reopened 16:16 ET, KB-MIDAS-326); +1.1085pp; 8.60th pct frozen ref (30.49th of 2022+); MIDAS-23 line -40.0000 (as-of 2027-01-05). Context only.

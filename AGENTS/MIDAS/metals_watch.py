@@ -127,7 +127,16 @@ ETF_PROXIES = {"GLD": "Gold ETF", "SLV": "Silver ETF", "CPER": "Copper ETF",
 #      Review was overdue since 11/20; the old review script (curl_cffi) was not run.
 #      SETTLED 2026-12-05 by WQ-839 A (below): the GSR reads its own pair, GSR_PAIR, so the
 #      GC/SI rows here no longer bind the ratio. Rolling them is the next weekly map review.
-FRONT_MONTHS = {"GC=F": "GCZ26.CMX", "SI=F": "SIZ26.CMX", "HG=F": "HGH27.CMX",
+#      REVIEW + ROLL 2026-12-11 (MIDAS midas-5b; FORGE fetch.py volumes, prior row 12/10,
+#      bundle shared/sources/2026-12-11_rail_1211/map_review_output.txt): GCZ26 935 vs GCG27
+#      208,138 · SIZ26 123 vs SIH27 67,909 · HGH27 44,250 vs HGK27 7,000 (6.3x, stays) ·
+#      PLF27 23,545 vs PLJ27 5,545 (4.2x, stays; January platinum's lead is narrowing, and its
+#      first notice falls at the end of December, so recheck PL at the next review) · PAH27
+#      6,303 vs PAM27 143 (stays). ROLLED GC -> GCG27 (the $4,050 rule's month since 12/04,
+#      WQ-769 A) and SI -> SIH27 (silver's busiest month, the GSR_PAIR silver leg). December
+#      gold and silver last trade 12/29; after this roll no watch row reads them. GSR_PAIR is
+#      unchanged (March gold and silver, WQ-839 A).
+FRONT_MONTHS = {"GC=F": "GCG27.CMX", "SI=F": "SIH27.CMX", "HG=F": "HGH27.CMX",
                 "PL=F": "PLF27.NYM", "PA=F": "PAH27.NYM"}
 # --- Gold/silver ratio pair (WQ-839 A, Will 2026-12-05 23:29 ET, PROME/WILL_QUEUE.md
 # § RECENTLY DONE): both legs on the March contracts, rolled whenever silver's busiest
@@ -136,7 +145,7 @@ FRONT_MONTHS = {"GC=F": "GCZ26.CMX", "SI=F": "SIZ26.CMX", "HG=F": "HGH27.CMX",
 # the prior settled vendor row, never the newest row); the 85/90/95 lines unchanged.
 # February gold stays the $4,050 rule's contract (WQ-769 A); that is not this pair.
 GSR_PAIR = {"GC=F": "GCH27.CMX", "SI=F": "SIH27.CMX"}
-FRONT_MONTHS_REVIEW_ON = "2026-12-04"  # chosen weekly maintenance date, not an expiry
+FRONT_MONTHS_REVIEW_ON = "2026-12-18"  # chosen weekly maintenance date, not an expiry
 MAX_PRIOR_BAR_AGE_DAYS = 7  # source freshness bound, not a market alarm level
 # A pointer carrying under this share of the explicit month's volume is DYING.
 DYING_VOL_SHARE = 0.05

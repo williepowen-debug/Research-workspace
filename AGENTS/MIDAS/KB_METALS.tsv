@@ -320,3 +320,13 @@ KB-MIDAS-319	gold	WQ-847 B disposition of the Yahoo client item.
 KB-MIDAS-320	gold	WQ-854 B encode: the $4,050 rule governs while its condition holds.
 KB-MIDAS-321	gold,silver	WQ-839 A encode: March pair for the gold/silver ratio.
 KB-MIDAS-322	gold	Treasury old CSV link correction, NO-OP check.
+KB-MIDAS-325	gold,silver,platinum,palladium	COT as-of 12/08, all four metals.
+KB-MIDAS-326	gold,silver	Host-stop guard on the COT pullers; GC/SI map roll to GCG27/SIH27.
+KB-MIDAS-327	gold,silver,platinum,palladium	Funding lapse: CONDITIONAL rows.
+KB-MIDAS-328	copper	ZHAO China November PPI, sign for copper.
+KB-MIDAS-329	gold	PBOC 25th month, official gold bid.
+KB-MIDAS-330	gold	Gulf attacks, no haven bid.
+KB-MIDAS-331	platinum,palladium,copper	Theme reviews owed 12/07.
+KB-MIDAS-332	gold	DAEDALUS L5 confirm-read, step 4b action.
+KB-MIDAS-323	gold	Weekly rail 11/20 -> 12/11 met; M1 stays 2 under WQ-854 B.
+KB-MIDAS-324	shared	Bands re-graded on the 12/11 closes, all metals.

@@ -69,7 +69,7 @@ class InputTests(unittest.TestCase):
         self.assertIn("GOLD/SILVER RATIO: 70.00", out)
         self.assertIn("current benign", out)
         self.assertNotIn("GOLD/SILVER RATIO: 150.00", out)
-        self.assertIn("GCZ26.CMX", out)
+        self.assertIn(watch.FRONT_MONTHS["GC=F"], out)
         self.assertEqual(err, "")
 
     def test_genuine_named_contract_crossing_is_still_reported(self):
@@ -86,9 +86,11 @@ class InputTests(unittest.TestCase):
         self.assertIn("GSR not graded", err)
 
     def test_ratio_reads_the_ruled_march_pair_not_the_front_map(self):
-        # WQ-839 A: a move in December silver must not move the ratio; March silver must.
+        # WQ-839 A: a move in a non-pair month must not move the ratio; March silver must.
         self.assertEqual(watch.GSR_PAIR, {"GC=F": "GCH27.CMX", "SI=F": "SIH27.CMX"})
+        self.assertNotEqual(watch.FRONT_MONTHS["GC=F"], watch.GSR_PAIR["GC=F"])
         self.data["SIZ26.CMX"] = history(40.)
+        self.data[watch.FRONT_MONTHS["GC=F"]] = history(9000.)  # February gold, the $4,050 month
         _, out, _ = self.run_watch()
         self.assertIn("GOLD/SILVER RATIO: 70.00", out)
         self.assertIn("GCH27.CMX/SIH27.CMX", out)
@@ -112,18 +114,20 @@ class InputTests(unittest.TestCase):
     def test_pointer_failure_keeps_named_price_but_requires_review(self):
         self.data["GC=F"] = {"error": "pointer absent"}
         primary, _, flags = self.snapshot()
-        self.assertEqual(watch.primary_gsr(primary), 70.)
+        self.assertEqual(primary["GC=F"]["price"], 4200.)
         self.assertIn("GC=F", flags)
+        gsr = watch.read_gsr_snapshot(history=self.data, today=date(2026, 10, 12))
+        self.assertEqual(watch.primary_gsr(gsr), 70.)
 
     def test_different_dates_block_the_ratio(self):
-        self.data["SIZ26.CMX"]["history"][-2]["date"] = "2026-10-11"
-        primary, _, _ = self.snapshot()
+        self.data[watch.GSR_PAIR["SI=F"]]["history"][-2]["date"] = "2026-10-11"
+        primary = watch.read_gsr_snapshot(history=self.data, today=date(2026, 10, 12))
         with self.assertRaisesRegex(ValueError, "dates disagree"):
             watch.primary_gsr(primary)
 
     def test_different_delivery_months_block_the_ratio(self):
-        primary, _, _ = self.snapshot()
-        primary["SI=F"]["contract"] = "SIH27.CMX"
+        primary = watch.read_gsr_snapshot(history=self.data, today=date(2026, 10, 12))
+        primary["SI=F"]["contract"] = "SIK27.CMX"
         with self.assertRaisesRegex(ValueError, "delivery months"):
             watch.primary_gsr(primary)
 
@@ -142,15 +146,15 @@ class InputTests(unittest.TestCase):
         self.assertEqual(watch._prior_vendor_bar(raw["SIZ26.CMX"])["close"], 61.048)
 
     def test_zero_volume_and_bad_close_are_unknown(self):
-        self.data["SIZ26.CMX"] = history(60., 0)
+        self.data[watch.FRONT_MONTHS["SI=F"]] = history(60., 0)
         primary, _, _ = self.snapshot()
         self.assertIn("error", primary["SI=F"])
-        self.data["SIZ26.CMX"] = history(float("nan"))
+        self.data[watch.FRONT_MONTHS["SI=F"]] = history(float("nan"))
         primary, _, _ = self.snapshot()
         self.assertIn("error", primary["SI=F"])
 
     def test_duplicate_dates_are_not_silently_deduplicated(self):
-        self.data["SIZ26.CMX"]["history"][-2]["date"] = "2026-10-09"
+        self.data[watch.FRONT_MONTHS["SI=F"]]["history"][-2]["date"] = "2026-10-09"
         primary, _, _ = self.snapshot()
         self.assertIn("error", primary["SI=F"])
 

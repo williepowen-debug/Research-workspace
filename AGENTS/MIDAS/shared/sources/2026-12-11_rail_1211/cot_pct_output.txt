@@ -1,0 +1,4 @@
+gold key net_over_oi_pct n 868 pct 83.64
+silver n 872 pct 20.87 | 2022+ n 246 pct 14.63
+platinum n 872 pct 5.85 | 2022+ n 246 pct 10.98
+palladium n 872 pct 8.6 | 2022+ n 246 pct 30.49
