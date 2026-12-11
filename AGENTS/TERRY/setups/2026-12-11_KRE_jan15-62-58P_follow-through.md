@@ -1,0 +1,110 @@
+# TRADE IDEA — KRE Jan-15-2027 62/58 put spread — follow-through on an earlier view being proven right (WQ-898 C)
+**Date:** 2026-12-11 (written 16:59 to 17:0x EST, from `date`; session terry-5b-898, PROME prome-5b wake)
+**Setup ID:** `IDEA-KRE-FOLLOW-DEC11`
+**Thesis owner:** KREW for KRE direction (`AGENTS/KREW/INSTRUMENT_VIEW.md`, dated 2026-12-11 16:50 ET, THESIS v10). REGINALD for bank credit and funding (packet 2026-12-11 16:40 ET). The earlier dated views this card follows are listed in § 1. TERRY owns only the construction.
+**Terry verdict:** CONDITIONAL — NOT FIRED (a follow-through choice under `RISK_SCORING.md` § 1b, Follow-through; WQ-898 C, Will 2026-12-11 16:51 ET).
+**Recommendation (RISK_SCORING.md § 1b):** **WAIT, with an order Will can approve tonight that only fills at the price waited for.** Buy ×1 (or ×2, Will's choice) on the first green KRE session from Mon 12/14 through Thu 12/31, only at a net debit of $1.05 or less. Reasons below; this is not a PASS, and price agreeing is not offered as the reason for anything.
+- **Cause:** Known (REGINALD 12/11, VERIFIED at the bars): KRE −11.1% from $70.35 [11/27] to $62.54 [12/11], ten straight down closes; large banks −8.9%; a market, small-cap and 10-year model explains about 2.2 of 9.9 points since 11/30. No credit leg (bank preferreds held, high-yield up on 12/11) and no funding leg seen yet. Not known: why. Explanations standing: credit, funding (first data H.8 Fri 12/18), rates and policy (partial), market-wide (about 2.2 points), something else (fund selling, the bank-technology and wire scare, tax-loss selling). Whose view: KREW (direction, no edge beyond the base rate), REGINALD (no view on direction), Will (his held KRE puts). No owning desk is silent.
+- **Why it deserves consideration + gradeable claim:** the earlier dated views below are being proven right (§ 1). KREW puts a close under $60 by 12/31 at 30% (was 20% on 12/10; 8% on 12/03); REGINALD about 25% (unscored). Gradeable claim: KRE closes at or under $60.95 (this spread's break-even at the cap) on Fri 2027-01-15. TERRY's odds, subjective, from 20% realised volatility (consistent with KREW's 30%): about 33%. The number is not a condition of the recommendation.
+- **Cost:** Jan-15-2027 62P 2.38/2.78, 58P 1.07/1.46 (vendor screen, fetched 16:55 EST 12/11, after the close; screening marks, not fill prices, durable finding 5b): mid $1.31, worst-case cross $1.71. Width $4. At the $1.05 cap, ×1: max loss $105, max gain $295, break-even $60.95 at expiry. Implied volatility 35% to 39% on the strikes against KRE's realised volatility of 20.1% (20 sessions, zero-mean) and 21.8% (10 sessions): **the puts cost about double what KRE has actually been moving.** That is the cost of following through after the move.
+- **How it can lose:** KRE stops falling (most likely path on KREW's odds: 70% no close under $60 by 12/31); KRE bounces on any of the "something else" explanations fading (fund flows, a January reversal); implied volatility falls back toward realised while KRE is flat; time decay over 23 sessions. Every held regional-bank put dies to the same thing (§ 6a).
+- **Held on the same bet:** Will's KRE lines as last captured (Fidelity 12/02 intraday, Robinhood 12/10; `[POSITION_STATE_INCOMPLETE]` for Fidelity since 12/02): Dec-18-2026 60P ×5, Dec-31-2026 65P ×2, Robinhood Mar-19-2027 60P ×1 and Jan-15-2027 25P ×1. After-close vendor mids 12/11: about $335 + $740 + $313 + $1 = **about $1,389** (forward risk = the remaining mark, construction rule #20(d)). Will's WAL Dec-18-2026 65P ×4 and 70P ×2 (12/02 capture) are the same bet (TERRY's 10/24 view): at WAL $61.65 their intrinsic value alone is **at least $3,010**. **Combined dollars at risk on the shared bet with this piece: about $4,504 (×1) or $4,609 (×2), if every line is still held.** What the held KRE lines gain if KRE is at $58 at their expiries: about +$1,500 (intrinsic for the two December lines, +$660 and +$665; the March line about +$200 by estimate). Will to confirm the Fidelity lines; the card does not wait on that figure.
+**Confidence in trade structure:** Medium.
+**Data freshness:** KRE $62.54, the 12/11 regular-session close (Yahoo via `fetch.py`/`snapshot.py`, read 16:55 EST; KREW and REGINALD quote Nasdaq $62.52). Option quotes: vendor screen 16:55 EST 12/11, after the close, no quote timestamp (finding 5b). **Everything must be re-priced on the broker chain in the session of any order** (root rule #4).
+
+## 0. Missing inputs / hard caveats
+- [x] Live price checked: the 12/11 close (market closed).
+- [x] Option chain checked, screening only (after the close; 6 of 18 Jan-15 rows NONMONO; the two legs chosen carry the strip's largest open interest, 82,847 and 70,873).
+- [ ] Existing position truth: Fidelity lines are the 12/02 capture; whether Will sold the Dec-18 60P ×5 after TERRY's 12/03 card is not shown. `[POSITION_STATE_INCOMPLETE]`; does not block the card.
+- [x] Catalyst dates: H.8 Fri 12/18 (Federal Reserve schedule, REGINALD); Q4 bank results from mid-January (REGINALD; no single issuer date is this card's catalyst; construction rule #18 does not bind: the short strike is 7.3% out, inside the measured envelope, and the spread sells the deeper wing).
+- [x] Thesis owner current: KREW 16:50 ET and REGINALD 16:40 ET, 12/11.
+
+## 0b. Construction habits
+- Checkable entry conditions only: green session, KRE level, debit at or under the cap: all readable from any quote screen and the broker chain. ✅
+- Window reaches the time stop: **not met, on purpose.** The entry window ends at the 12/31 close (the horizon of KREW's and REGINALD's odds); the time stop is 1/14. Past 12/31 a Jan-15 spread is a different trade.
+- Cap from a priced chain: the $1.05 cap is **deliberately below** the after-close mid ($1.31). It is the spread's fair value on KREW's own odds (20% volatility, § 6); at the cap the spread is bought at about fair, not at the 37% implied.
+- Tight exits: the $65.00 refuter is $2.46 above the close, 4.6 normal daily moves ($0.54 median, 20 sessions). Not tight.
+
+## 1. One-line setup, and the two-part test
+Follow through on our earlier bearish regional-bank views now that the price has moved their way, but buy the follow-through on a green day at fair value rather than pay double-volatility on the tenth straight red day.
+
+**WQ-898 C test, both parts, by TERRY's reading:**
+| Part | Holds? | Evidence (dated, before the move) |
+|---|---|---|
+| A dated earlier view is on our record | ✅ | (1) Will's own: KRE Dec-31-2026 65P ×2 bought 9/30 at $1.68 (broker activity, `PROME/data/2026-09-30_broker-capture-TRANSCRIPTION.md`), Robinhood Mar-19-2027 60P ×1 first shown 12/10, his management ask 12/03 (`setups/2026-12-03_KRE_held-puts_management-card.md`). (2) A paper-book row: PB-0004, TRY-FIRE-001 KRE Dec-18 68P ×2, filled 7/30 at $2.11 (KRE $76.44). (3) TERRY's TRY-COND-KREADD (9/30, CONDITIONAL, never filled). |
+| Since then the price has moved its way | ✅ | KRE $62.54. PB-0004 marked $5.175 (12/11 16:12), +145% on paper. The 65P ×2: vendor mid $3.70 against $1.69 basis. The Robinhood 60P: mid $3.13 against $1.97. KREW raised its under-$60 odds 8% (12/03) → 20% (12/10) → 30% (12/11). |
+
+⚠️ **Right on price, not yet on cause (construction rule #23):** the earlier views were bets on bank **credit** transmission (PB-0004's thesis line; the puts were bought for regional-bank credit stress). REGINALD's instruments say the fall is equity-only, cause unknown. Under #23 the driver is NOT KNOWN, so this card does not rest on the credit thesis and does not size up on it (construction rule #17). It rests on KREW's odds, stated as unproven edge (§ 1b). Which of the four it is (the measurement is not in yet; a lag; mixed causes; the thesis is wrong) is told apart by the H.8 on 12/18, REG-39 (bank preferreds −2% in 3 sessions) and the Q4 releases.
+
+⚠️ **KREW's raised odds are a re-anchor to the lower price, not a test** (KREW 12/11: "re-anchor only, no test"). They count under part 2 by the rule's letter; they are not independent evidence (§ 6a).
+
+## 2. Preconditions
+- **Tape precondition:** a **green** KRE session (KRE above its prior regular-session close at the time of the order), Mon 12/14 through Thu 12/31. Root rule #6: puts on green days. 12/11 was red (−1.90%); no break of root rule #6 is offered: the break test needs a measurement showing the structure cheaper than on the last green day, and the last green KRE close is before 11/30 with no comparable chain on record.
+- **Price precondition:** KRE between $61.00 and $64.50 at the order; broker net debit at or under **$1.05**.
+- **Do NOT trade if:** KRE trades under $60.00 at the order (REG-T-01 territory: a different situation, REGINALD's to grade; re-price from scratch); a bank, credit or funding event is named by REGINALD or LIQUID (the odds no longer cover it, KREW's invalidator; re-price, the card is void); the broker shows no two-sided quote on either leg.
+
+## 3. Chart / tape read
+| Item | Read |
+|---|---|
+| Current price | $62.54, 12/11 close (−1.90%; SPY +0.25%) |
+| Trend | down: ten straight down closes, −11.1% from $70.35 [11/27]; −13.15% over 30 days vs SPY −6.67% (`snapshot.py`, 30 bars each) |
+| Key support | $62.62 2026 low close broken (KREW CM-KRW-005, confirmed on a close under $61.99 or held if none by 12/18); $61.66 [2025-11-24]; $60 (HENRY band, REG-T-01) |
+| Key resistance | $65 (HENRY band, lost 12/10); 20-day average $68.33 |
+| Vol / gap risk | implied 35–39% (Jan-15) vs realised 20.1% (20 sessions) and 21.8% (10 sessions); VIX 23.25 (−11.4%) |
+| Liquidity | Jan-15 62P OI 82,847, 26,189 traded 12/11; 58P OI 70,873; after-close spreads 15.5% and 30.8% of mid |
+
+## 4. Entry
+- **Trigger:** a green KRE session, 12/14 to 12/31, KRE $61.00 to $64.50.
+- **Preferred entry zone:** the spread at or under $1.05. By Black-Scholes at the screen's volatilities that is about KRE $62.80 to $63.30 or higher on Monday (mid $1.02 at $63.00).
+- **Do not chase:** above $1.05 there is no order, whatever KRE does. Under $60.00, no order.
+- **If missed:** if KRE falls to $60 without a green day at the cap, the follow-through is missed: that is the cost of waiting (§ 8).
+
+## 5. Structure
+- **Instrument:** KRE Jan-15-2027 62/58 put debit spread (buy 62P, sell 58P), ×1 default, ×2 Will's option.
+- **Figures at the $1.05 cap, ×1:** max loss **$105.00**; max gain **$295.00** at KRE ≤ $58 on 1/15; break-even **$60.95**. ×2: $210 and $590 (`risk_calc.py`: 2 units fit 1R = $250).
+- **Alternatives considered:** Jan-15 60P outright (ask $1.90, break-even $58.10, expected value $0.54 at 20% volatility: worse); Mar-19-2027 60/55 (worst $2.25, mid $1.53; doubles Will's existing Mar-19 60P line and pays the same double-volatility for longer); shares short (undefined loss, not this desk's form).
+- **Why this expression:** buys the at-the-money put and sells the 7% wing, so half the volatility premium is sold back; both legs at the chain's deepest open interest; expiry inside the 23-session horizon of the odds plus the H.8 and the first Q4 releases.
+
+## 6. Risk / scoring
+
+### 6a. EFFECTIVE-N
+| Field | Entry |
+|---|---|
+| Claimed corroborating legs | 5 (Will's held puts; PB-0004; KREW 30%; REGINALD 25%; TRY-COND-KREADD) |
+| Shared antecedent | the 12/01–12/11 price fall itself: every leg is "right" because of the same ten sessions; both desks' odds are re-anchored to that price |
+| **N_eff** | **1** |
+| Sizing reference | ×1 ($105), ×2 at most ($210, under 1R). Not more: the book already holds about $4,400 of the same bet (header), and #17 puts the burden on the size-increasing branch. |
+
+- **Risk unit / max loss:** $105 (×1); $210 (×2); 1R = $250; $500 card default untouched.
+- **Edge estimate:** unproven. Expected value at the cap, simulated (zero drift, 400,000 paths): $1.06 at 20% volatility, $1.37 at 30%, $1.54 at 39%, against a $1.05 debit. At the after-close worst cross ($1.71) every case is negative; at the mid ($1.31) only the 30% and 39% cases are positive. **That is why the cap sits at $1.05.**
+- **Kelly reference:** not applicable (no measured edge).
+- **Invalidation:** KRE close at or above $65.00 (HENRY's band) or a named bank, credit or funding event (re-price; § 2).
+- **Stop / exit rule:** sell at the bid on the first session after a KRE close at or above $65.00.
+- **Gap/event risk:** a Q4 print gap in mid-January cuts both ways; max loss is the debit.
+- **Liquidity:** acceptable on these two strikes; after-close spreads must be re-checked live.
+- **Execution block:** green session; KRE $61.00–$64.50; broker debit ≤ $1.05; both legs two-sided on the broker chain; Will's approval.
+
+## 7. Target / management
+- **Target / harvest:** sell when the spread's broker bid is $2.50 or more (KRE about $59.50 or lower in late December); ×2: sell one at $2.50, the other at $3.40.
+- **Roll rule:** none.
+- **Time stop:** sell by Thu 2027-01-14 15:00 ET whatever the mark.
+- **Review cadence:** each KRE close while the order window is open; then each close while held; the H.8 on 12/18.
+
+## 8. Why not / counter-trade
+- **WAIT costs this:** KREW's base case after a ten-day fall leans to more of the same in the short run (30% under $60 by 12/31). If KRE goes straight to $60 without a green day under the cap, the spread is about $1.62 and the order never fills: the follow-through is missed. TERRY accepts that: paying $1.71 tonight is paying double volatility on the tenth red day, and root rule #6 forbids the order until a green session anyway.
+- **Best case for PASS:** the cause is not the one our views were written for (credit); construction rule #23 says profit from an un-underwritten mechanism is evidence against the card. TERRY does not pass on it, because C's test is met and the cost is controlled by the cap, but the card is sized as an unproven idea and says so.
+
+## 8b. Trigger forecast
+- **Trigger event:** on a regular session from Mon 2026-12-14 through Thu 2026-12-31 that is green for KRE at the time, with KRE between $61.00 and $64.50 and no bank, credit or funding event named by REGINALD or LIQUID, the KRE Jan-15-2027 62/58 put spread is offered at a net debit at or under $1.05 (ask on the 62P minus bid on the 58P, vendor screen or broker).
+- **Deadline:** 2026-12-31 16:00 ET.
+- **Resolution basis:** `chain_fetch.py KRE 2027-01-15 --legs 62,58 --no-cache` during the session, or Will's broker screen; KRE colour from `fetch.py price KRE` at the same minute.
+- **Probability:** **0.45, subjective** (TERRY): a green session within 13 is near certain, but the cap needs KRE about $63.00–63.30 on a session where the 62P's ask spread is normal; KREW's odds put more weight on lower prices.
+
+## 9. Decision
+- [ ] APPROVE NOT-FIRED: ×1 (or ×2), limit ≤ $1.05, on a green KRE session 12/14–12/31 with KRE $61.00–$64.50, broker re-price first
+- [ ] REJECT
+- [ ] REWORK with changes: [what]
+
+Approving is Will's per-card exception to the fired-trigger rule (`RISK_SCORING.md` § 1b, Not fired). X1 is CLOSED (`PROME/STATUS.md` § Restrictions): an approval of this card would be Will's X1 choice for this card only. Paper book: this card gets a row on its first eligible day, `notes` carrying `policy=unfired-ACT` and `policy=follow-through` with its earlier views (PB-0004, 7/30; the 65P ×2, 9/30) (`PAPER_BOOK_DESIGN.md` § 1 OPEN).
+
+**APPROVAL REQUIRED — Will must approve/reject before execution.**
