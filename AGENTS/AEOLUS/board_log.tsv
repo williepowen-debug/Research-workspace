@@ -192,3 +192,5 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-10T18:21ET	SIG-W-20261210-010	noted	INBOX_WALTER	Row 5 St. Johns re-read: Cocoa 17.12 ft [19:15Z] under its 17.2 line; Sanford 8.74, Astor 4.07; no new warning type. FL specifics = CORAL; C4 flood read unchanged.
 2026-12-10T18:21ET	SIG-W-20261210-016	noted	INBOX_WALTER	Row 13 St. Johns re-read: Cocoa 17.14 [21:15Z] under 17.2; no new alert. Unchanged.
 2026-12-10T18:21ET	SIG-W-20261210-019	noted	INBOX_WALTER	Row 6 St. Johns re-read: Cocoa 17.15 [22:15Z] vs 17.2; Sanford 8.72, Astor 4.08; no new alert. Unchanged.
+2026-12-11T11:16ET	SIG-W-20261210-021	noted	INBOX_WALTER	Row 3 St. Johns re-read 12/10 night: Cocoa 17.14 [23:15Z] vs 17.2, Sanford 8.72, Astor 4.08; no new alert. Superseded by own 12/11 read (KB-400). Rows 1-2 (Austin homes, Oracle CDS) not AEOLUS domain.
+2026-12-11T11:16ET	SIG-W-20261211-004	acted	INBOX_WALTER	Warnings reissued 19:50-21:20 ET 12/10, no new record; Cocoa 17.13 under 17.2, Sanford 8.71, Astor 4.09. Prompted the 12/11 gauge + alert + AFD read (KB-400); warnings reissued again 10:44-10:52 ET 12/11.

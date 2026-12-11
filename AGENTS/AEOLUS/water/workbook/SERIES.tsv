@@ -1707,3 +1707,7 @@ date	instrument	value	unit	source	pulled_at	notes
 2026-12-07	emmerich_q	1109.5	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
 2026-12-08	emmerich_q	1073.8	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
 2026-12-09	emmerich_q	1056.8	m3_s	WSV-PEGELONLINE-EMMERICH-Q	2026-12-10 16:54 ET	DAILY_MEAN of 15-min, Europe/Berlin calendar day, n=96; unrounded to 0.1; REST window P31D
+2026-12-11	sanford_stage	8.63	ft	NWPS-SNFF1	2026-12-11 11:13 ET	15:30Z provisional; fc (15:15Z) 8.4 from 12/13; major 8.0
+2026-12-11	deland_stage	6.20	ft	NWPS-DLAF1	2026-12-11 11:13 ET	15:30Z provisional; fc 6.0 from 12/14; major 5.3
+2026-12-11	astor_stage	4.08	ft	NWPS-ASTF1	2026-12-11 11:13 ET	15:30Z provisional; fc 4.0 from 12/12; major 4.0; homes line 4.5
+2026-12-11	memphis_stage	12.92	ft	NWPS-MEMT1	2026-12-11 11:14 ET	15:00Z provisional; fc crest 15.4 on 12/14 (fc 15:41Z 12/10)
