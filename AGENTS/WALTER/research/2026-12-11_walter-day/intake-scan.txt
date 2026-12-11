@@ -1,0 +1,57 @@
+RESEARCH-INTAKE scan — 2026-12-11 16:11Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-11T07:39:16Z (0 missed weekday runs, 0 calendar days)
+  MED  feed newsweep status=degraded
+  OK   news search items saved: 153 (trailing median 76 over 10 batches)
+  OK   data/2026-12-11/news.json: 4 of 181 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+
+[news batches scanned — 1: 2026-12-11..2026-12-11]  (catch-up from last_marked_batch data/2026-12-10/news.json)
+
+[NEW breaches to ROUTE — 6]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  PRIORITY  ACTION -> (per-item agents field)  [4 NEW_ALERT]
+      4 NEW_ALERT item(s) — read data/2026-12-11/news.json
+  ROUTINE   INFO   -> (per-item agents field)  [5 NEW_WATCH]
+      5 NEW_WATCH item(s) — read data/2026-12-11/news.json
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO']]
+      Nvidia Pays Colette Kress $20.25 Million For Eleven Days As Interim CEO - MarketForces Africa
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 11 days before collection]]
+      What 11 Days as Interim CEO Mean for Nvidia CFO Colette Kress (NVDA) - Bloomberg
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia CEO steps down'] [STALE: pubDate 28 days before collection]]
+      Jensen Huang steps down as CEO of NVIDIA amid personal scandal - WRAL
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 27 days before collection]]
+      Colette Kress, new interim CEO of Nvidia, is a graduate of SMU - WFAA
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 5 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:a6c2ab3c4400  1 row(s), 2026-12-11..2026-12-11
+      Talking Dishwashers Hold the Key to AI Loan Risks - Bloomberg.com
+      https://news.google.com/rss/articles/CBMiuAFBVV95cUxQZFhWa29KZHlMZXU2WjQ3Mkx1VnZTZVlaRENiUUszUHJYV3o5VnJLdm81elpSRmQwVVJVVThUYmgyUXJvQUNrSzRqR0liQnNBZkI4N0Y4VnA1VGFKNjA2Q3ZtM2w1bzZVbDNtWXktOWxFNTUzYjAwcUI0MmU3SGRPRHliV195Q19oYXRhdVpNOVZ4b3M2WW82dEFKOGVxajZKZXBHcG5PTjN0S3RsZm5uMm56R1FxNlBT?oc=5
+  gpu:23b94b42af28  1 row(s), 2026-12-11..2026-12-11
+      Why is IREN stock sliding today? By Investing.com - Investing.com India
+      https://news.google.com/rss/articles/CBMilwFBVV95cUxOQUpETVcyYURhSllESTdBZ1ZZVmt1RVJ4SVpXR0MwMlE1dVZrRHBDekp2NTkwS3pVa1l3WlVPWFgyTVMyeEVYWGw3QUNzU3Q3MnFBWGpFUlhhb19BMmcxRkpib09qNHlid1VrRHAzS0hvX0h0SGwwRWt1cUsxOVlFLVhoQUFac3M4YWktMXZhbTkzRzB6OURj?oc=5
+  gpu:be4d39173511  1 row(s), 2026-12-11..2026-12-11
+      CoreWeave Prices $4.3 Billion GPU-Backed Loan as Shares Fall - TOKENPOST
+      https://news.google.com/rss/articles/CBMiWEFVX3lxTE82c1BlaXQ3RHFIZXhyQXNpNjBsaDBOTGY5dldzR2NhSkdydk5RZUUyMnZaNXF3TTFYNWxNdHd5Znk5U082VzFEbjNhMU05Nk5tU0luWWttbnA?oc=5
+  gpu:b6dcba2ecd1d  1 row(s), 2026-12-11..2026-12-11
+      VinFast VF MPV7 demonstrates its long-distance family driving capability - Manila Bulletin
+      https://news.google.com/rss/articles/CBMiowFBVV95cUxObGt1RWtzQ3RKY3VrcURMTGt0eXZhSl84RWROOUcta005TnJrTkpiTkFvV1gwRndEc0dlS3BnY1RPZkJ4Q3VyUVRIQmc0YTJ6YjkxOGtNcGhQUFp3WlZRUXpkT19ZbjJCMkFyNDNYTjFxQk9IMzg3MmdrcTcwamR5QUQ5VUstTlY0a3VHenpSdF9XeHFtOUtCU0VRWFpHSjVwMTk4?oc=5
+  gpu:fb2d2758498d  1 row(s), 2026-12-11..2026-12-11
+      Broadcom Revenue Rises 97% to $35.4bn, Beating Forecasts on AI Chip Demand - Wisevoter
+      https://news.google.com/rss/articles/CBMiggFBVV95cUxOLTNYWFdIcFdUYTAzbHc1bjQycm1ZZzVMSWEtWll3akRUb1RJMWYwT3ZGRmdaZEg2eVp3aXRMN3lPV0xjc2pycmRTTXByNVA1TE9SM1JKeXdzSUxFM0oyTGtoTmdrNHRQTVVITUJYWDcxeTM0djVRdi1tQzhjQWlfUVVR?oc=5
+
+[suppressed — still-true, already seen — 5]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.23 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=365.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=365bps [red] >280 X1-trigger reading (strictly abo)
+  edgar:META_2026_12_08_5_02_  (META 2026-12-08 ['5.02'])
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-11/news.json  ec06353bc5dd
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-11/news.json --receipt ede9e5f149bd

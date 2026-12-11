@@ -1,0 +1,8 @@
+release	period	scheduled	source_row	outcome	evidence
+BLS/BEA/Census 08:30 ET	-	2026-12-11 08:30 ET	HENRY ECON_CALENDAR; BLS 2026 schedule (helper read)	NO RELEASE SCHEDULED	HENRY lists none for 12/11; BLS schedule lists none for 12/11-12/12 (helper [P]); Census calendar not readable (helper), so a Census release today is UNKNOWN
+IEA Oil Market Report	December	2026-12-11 morning	not on a fleet calendar (found by the Brent helper)	CARDED	SIG-W-20261211-005 table row (Reuters via Yahoo 07:42 ET [P]; iea.org 403)
+UK GDP monthly	October	2026-12-11 02:00 ET (ONS pattern)	not on HANS's calendar file as read	PUBLISHED, UNREVIEWED -> small items (title only)	Research-Intake 12/11 title 'UK economy sees no growth in October'; HANS action
+Census Business Formation Statistics	November	2026-12-11	CARL workbook/CATALYSTS.tsv	UNKNOWN	not checked; CARL row says POP read only, no CARL letter
+NY Fed Desk Treasury schedule 12/12-1/13	-	about 2026-12-11	DOCKET LIQUID wake row; LIQUID CATALYSTS	OWNER-COMPLETED OR PENDING: LIQUID spawned by PROME 12/11 (ORCH_INFLIGHT)	no WALTER check
+EFFR for 12/10	-	2026-12-11 09:00 ET	DOCKET ORACLE wake row	OWNER: ORACLE routine ran 10:15 ET (a753cd34cd)	no WALTER check
+Federal funding expiry / Senate stopgap vote	-	2026-12-11, cloture about 11:45 ET; lapse 23:59 ET	HENRY calendar; DOCKET row 12/12	PENDING	not elapsed at 2026-12-11T16:15:48Z

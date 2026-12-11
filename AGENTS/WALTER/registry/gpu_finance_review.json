@@ -2274,6 +2274,51 @@
         "2026-12-10"
       ],
       "closed": "2026-12-10T21:54:38Z"
+    },
+    "gpu:a6c2ab3c4400": {
+      "title": "Talking Dishwashers Hold the Key to AI Loan Risks - Bloomberg.com",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed. Bloomberg 12/10 'Talking Dishwashers Hold the Key to AI Loan Risks': opinion-shaped title, no figure, no named lender; logged on small items 20261211-006",
+      "days": [
+        "2026-12-11"
+      ],
+      "closed": "2026-12-11T16:16:11Z"
+    },
+    "gpu:23b94b42af28": {
+      "title": "Why is IREN stock sliding today? By Investing.com - Investing.com India",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed. IREN slide, pubDate 12/04, repeat of IREN items carded 12/07 (20261207-009)",
+      "days": [
+        "2026-12-11"
+      ],
+      "closed": "2026-12-11T16:16:12Z"
+    },
+    "gpu:be4d39173511": {
+      "title": "CoreWeave Prices $4.3 Billion GPU-Backed Loan as Shares Fall - TOKENPOST",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed. CoreWeave $4.3B GPU-backed loan, pubDate 12/06, repeat (carded 20261201-027 and later)",
+      "days": [
+        "2026-12-11"
+      ],
+      "closed": "2026-12-11T16:16:12Z"
+    },
+    "gpu:b6dcba2ecd1d": {
+      "title": "VinFast VF MPV7 demonstrates its long-distance family driving capability - Manila Bulletin",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed. VinFast MPV7 car review: not GPU finance (keyword false match)",
+      "days": [
+        "2026-12-11"
+      ],
+      "closed": "2026-12-11T16:16:12Z"
+    },
+    "gpu:fb2d2758498d": {
+      "title": "Broadcom Revenue Rises 97% to $35.4bn, Beating Forecasts on AI Chip Demand - Wisevoter",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed. Broadcom revenue +97% to $35.4bn (Wisevoter relay): earnings, not GPU finance; VULCAN's lane, Broadcom results already public 12/10",
+      "days": [
+        "2026-12-11"
+      ],
+      "closed": "2026-12-11T16:16:13Z"
     }
   }
 }
