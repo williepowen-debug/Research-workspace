@@ -1,0 +1,63 @@
+
+== A card Jan15 62/58P debit (pay at expiry)  cost/credit basis=cap 1.05; mid 1.31; worst 1.71
+  zero drift 20% (KRE's own recent movement): fair value=1.061  P(win: s<=60.95)=0.346
+  KREW-consistent 20% (30% under $60 by 12/31): fair value=1.092  P(win: s<=60.95)=0.355
+  options' own pricing, zero drift 37%: fair value=1.510  P(win: s<=60.95)=0.431
+
+== B2 Jan15 65/68 call spread (seller's liability)  cost/credit basis=credit mid 0.77, worst 0.35
+  zero drift 20% (KRE's own recent movement): fair value=0.461  P(win: s<=65.70)=0.801
+  KREW-consistent 20% (30% under $60 by 12/31): fair value=0.444  P(win: s<=65.70)=0.808
+  options' own pricing, zero drift 37%: fair value=0.822  P(win: s<=65.70)=0.690
+
+== B2' Jan15 68/65P debit (parity sibling)  cost/credit basis=mid 1.95, worst 2.75
+  zero drift 20% (KRE's own recent movement): fair value=2.539  P(win: s<=66.05)=0.825
+  KREW-consistent 20% (30% under $60 by 12/31): fair value=2.556  P(win: s<=66.05)=0.831
+  options' own pricing, zero drift 37%: fair value=2.178  P(win: s<=66.05)=0.707
+
+== B5 Jan15 65/61P debit  cost/credit basis=mid 1.98, worst 2.48
+  zero drift 20% (KRE's own recent movement): fair value=2.226  P(win: s<=63.02)=0.562
+  KREW-consistent 20% (30% under $60 by 12/31): fair value=2.263  P(win: s<=63.02)=0.572
+  options' own pricing, zero drift 37%: fair value=2.188  P(win: s<=63.02)=0.549
+
+BS at screen IVs, KRE 62.54: 62/58P 1.314  65/61P 1.985  65/68C 0.786
+B1 62/58P at KRE 61.5 20 sessions left, screen IV +0.00: mid 1.506
+B1 62/58P at KRE 61.5 20 sessions left, screen IV +0.04: mid 1.541
+   fair from 61.5 [zero drift 20% (KRE's own recent movement)]: 1.393  P(<=BE at cap 1.45 -> 60.55)=0.402
+   fair from 61.5 [KREW-consistent 20% (30% under $60 by 12/31)]: 1.424  P(<=BE at cap 1.45 -> 60.55)=0.411
+   fair from 61.5 [options' own pricing, zero drift 37%]: 1.709  P(<=BE at cap 1.45 -> 60.55)=0.461
+B1 62/58P at KRE 60.75 20 sessions left, screen IV +0.00: mid 1.668
+B1 62/58P at KRE 60.75 20 sessions left, screen IV +0.04: mid 1.690
+   fair from 60.75 [zero drift 20% (KRE's own recent movement)]: 1.707  P(<=BE at cap 1.45 -> 60.55)=0.488
+   fair from 60.75 [KREW-consistent 20% (30% under $60 by 12/31)]: 1.741  P(<=BE at cap 1.45 -> 60.55)=0.497
+   fair from 60.75 [options' own pricing, zero drift 37%]: 1.892  P(<=BE at cap 1.45 -> 60.55)=0.508
+B3 Mar19 60/55P at KRE 62.54, IV +0.00: 1.718
+B3 Mar19 60/55P at KRE 62.54, IV +0.05: 1.833
+B3 Mar19 60/55P at KRE 60.0, IV +0.00: 2.114
+B3 Mar19 60/55P at KRE 60.0, IV +0.05: 2.188
+B4 KRE 60.0: Dec18 60Px5 at expiry $0; Dec31 65Px2 at expiry $1000; Mar19 60P valued 12/31 (IV 37.7%) $464; Jan15 25P ~$0 -> total $1464
+   card spread x1 at 1/15 expiry: value $200, P/L vs 1.05 cap $95
+B4 KRE 58.0: Dec18 60Px5 at expiry $1000; Dec31 65Px2 at expiry $1400; Mar19 60P valued 12/31 (IV 37.7%) $563; Jan15 25P ~$0 -> total $2963
+   card spread x1 at 1/15 expiry: value $400, P/L vs 1.05 cap $295
+FILL card order [zero drift 20% (KRE's own recent movement)] greenIVshift +0.00 cap 1.05: P(fill by 12/31)=0.506
+FILL card order [zero drift 20% (KRE's own recent movement)] greenIVshift +0.00 cap 1.25: P(fill by 12/31)=0.784
+FILL card order [zero drift 20% (KRE's own recent movement)] greenIVshift -0.04 cap 1.05: P(fill by 12/31)=0.644
+FILL card order [zero drift 20% (KRE's own recent movement)] greenIVshift -0.04 cap 1.25: P(fill by 12/31)=0.844
+P(a close under 61.99 by 12/31) [zero drift 20% (KRE's own recent movement)] = 0.725;  P(a close under 60 by 12/31) = 0.295
+FILL card order [KREW-consistent 20% (30% under $60 by 12/31)] greenIVshift +0.00 cap 1.05: P(fill by 12/31)=0.479
+FILL card order [KREW-consistent 20% (30% under $60 by 12/31)] greenIVshift +0.00 cap 1.25: P(fill by 12/31)=0.779
+FILL card order [KREW-consistent 20% (30% under $60 by 12/31)] greenIVshift -0.04 cap 1.05: P(fill by 12/31)=0.634
+FILL card order [KREW-consistent 20% (30% under $60 by 12/31)] greenIVshift -0.04 cap 1.25: P(fill by 12/31)=0.844
+P(a close under 61.99 by 12/31) [KREW-consistent 20% (30% under $60 by 12/31)] = 0.732;  P(a close under 60 by 12/31) = 0.303
+
+--- appended
+B3 Mar19 60/55P from KRE 60 on 12/18 [zero drift 20% (KRE's own recent movement)]: fair 1.771  P(<=57.80)=0.371
+B3 Mar19 60/55P from KRE 60 on 12/18 [KREW-consistent 20% (30% under $60 by 12/31)]: fair 1.842  P(<=57.80)=0.385
+B3 Mar19 60/55P from KRE 60 on 12/18 [options' own pricing, zero drift 37%]: fair 2.215  P(<=57.80)=0.455
+FILL breakdown order [zero drift 20% (KRE's own recent movement)] cap 1.45: P(fill by 12/31)=0.459
+FILL breakdown order [zero drift 20% (KRE's own recent movement)] cap 1.6: P(fill by 12/31)=0.555
+FILL breakdown order [KREW-consistent 20% (30% under $60 by 12/31)] cap 1.45: P(fill by 12/31)=0.455
+FILL breakdown order [KREW-consistent 20% (30% under $60 by 12/31)] cap 1.6: P(fill by 12/31)=0.558
+
+--- appended 2 (same paths)
+[zero drift 20% (KRE's own recent movement)] card 1.05: 0.493 | card 1.25: 0.780 | breakdown 1.45: 0.465 | card OR breakdown: 0.760 | both: 0.198 | KRE under 60 with neither filled: 0.152 | under 60 with card125 unfilled: 0.183
+[KREW-consistent 20% (30% under $60 by 12/31)] card 1.05: 0.487 | card 1.25: 0.780 | breakdown 1.45: 0.456 | card OR breakdown: 0.749 | both: 0.195 | KRE under 60 with neither filled: 0.150 | under 60 with card125 unfilled: 0.178

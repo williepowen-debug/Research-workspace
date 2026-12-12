@@ -120,6 +120,11 @@ Follow through on our earlier bearish regional-bank views now that the price has
 - ⚠️ **Fill-level caveat (affects the 0.45 fill odds in § 8b, not a term):** at the 12/11 screen implied volatilities (62P 39.0%, 58P 42.9%), the spread's mid reaches $1.05 at about KRE $63.65, not the $62.80 to $63.30 written in § 4. § 4's range holds if put implied volatility falls about 4 points on the green day, which is usual but not measured. A broker net debit (ask minus bid) sits above the mid. Script: `research/2026-12-11_follow-through/cap_to_kre_level.py`.
 - Prices: KRE $62.54, 12/11 regular-session close (Yahoo, read 17:41 EST); 62P 2.38/2.78, 58P 1.07/1.46 (vendor screen read 17:41 EST, after the close, no quote timestamp; screening marks, durable finding 5b). Stored as the first row of `OPTION_MARKS.tsv`.
 
+## 8d. Addendum 2026-12-12 14:4x EST: alternatives priced for Will (no term of this card changes)
+*Added by TERRY on PROME's prome-ce6 wake, answering Will's 14:27 ET question ("What ideas do you have?"). The cap ($1.05), entry zone, size, exits, the registered 0.45 fill forecast and the WAIT above are unchanged. Full comparison: `PROME/inbox/2026-12-12_from-TERRY_row900-alternatives.md`; model: `research/2026-12-12_row900-alternatives/`.*
+- **Rule or judgment:** the green-day condition is root rule #6; the $1.05 cap is TERRY's price judgment, and the cap, not the colour, is what makes a fill less likely than not (a $1.05 fill needs KRE about $63.30 to $63.65, an up day almost by construction). The break test has no green-day mark to compare against until the first green session from 12/14 is recorded.
+- **TERRY's recommendation beside this card (a separate order, Will's choice):** add ×1 of this same spread at ≤ $1.45 on the first green session after a KRE close under $61.99, KRE $60.00 to $61.99, through 12/31, with this card's exits. Both orders filled = $250, the same as this card's ×2. Model fill odds of at least one: about 0.75, against about 0.49 for this order alone (screening marks, Fri 12/11 after-close; crude model, not registered).
+
 ## 9. Decision
 - [ ] APPROVE NOT-FIRED: ×1 (or ×2), limit ≤ $1.05, on a green KRE session 12/14–12/31 with KRE $61.00–$64.50, broker re-price first
 - [ ] REJECT
