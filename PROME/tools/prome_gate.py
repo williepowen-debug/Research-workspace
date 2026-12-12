@@ -1116,6 +1116,45 @@ def check_desk_catalyst_summons(today=None):
 
 # ----------------------------------------------------------------------- modes
 
+DECISIONS_APP = "AGENTS/CATO/prototypes/decisions/mvp/app.py"
+
+
+def summarize_decisions_app(body, rc):
+    """DOCKET line 1595 (acceptance: tests/ACCEPTANCE_gate_decisions_app_L1595_2026-12-12.md). Reads the app's OWN
+    `--check` JSON: `acceptance` is "" when replies are on, else the app's reason. Anything unreadable raises
+    ValueError, which run_script prints as UNKNOWN: never clean."""
+    try:
+        data = json.loads(body)
+    except ValueError:
+        raise ValueError("the app's --check printed no single JSON object; replies state not established, read the log")
+    if not isinstance(data, dict) or not isinstance(data.get("acceptance"), str) or not isinstance(data.get("errors"), list):
+        raise ValueError("the app's --check JSON lacks a text `acceptance` or a list `errors`; replies state not established")
+    reason, errors = data["acceptance"], data["errors"]
+    bits = []
+    if reason != "":  # ANY non-empty text is the app's refusal, a blank one included (read 1, ❌1: never strip to clean)
+        bits.append(f"REPLIES OFF: {(reason.strip() or '(blank reason)')[:200]}")
+    if errors:
+        bits.append(f"{len(errors)} card error(s), first: {str(errors[0])[:160]}")
+    if not bits and rc != 0:
+        raise ValueError(f"the app's --check returned rc={rc} with no reason and no card error; read the log")
+    if bits:
+        return False, " · ".join(bits)
+    return True, f"replies ON · {data.get('cards', '?')} card(s) · no card errors"
+
+
+def check_decisions_app():
+    """ADVISORY. The app refuses Will's replies when any pinned file differs from PROME/decisions/app-acceptance.json;
+    from 2026-11-14 to 2026-12-10 it did so and no surface said it. One implementation: the app's own check."""
+    name = "Decisions app replies (the app's own --check, DOCKET line 1595)"
+    owner = ("REPLIES OFF after PROME changed a pinned file ⇒ PROME re-pins PROME/decisions/app-acceptance.json and names it "
+             "in the closeout report as a PROCESS change; a fault in the app itself ⇒ packet to CATO; the gate edits nothing")
+    if not (ROOT / DECISIONS_APP).is_file():
+        record(ADVISE, name, False, f"UNKNOWN: {DECISIONS_APP} not found; replies state not established", owner)
+        return False
+    return run_script(ADVISE, name, [sys.executable, "-B", DECISIONS_APP, "--check"], owner,
+                      ok_rc=(0, 1), summarize=summarize_decisions_app, preview=False)
+
+
 def check_byte_budgets():
     """Declared read coverage (READ_CAP). MEMORY.md is measured by check_memory_length (WQ-578 batch 2)."""
     run_script(ADVISE, "declared read budgets", [sys.executable,
@@ -1663,6 +1702,7 @@ def mode_boot(advance_board=True):
     # launch is the same-minute Desk-spawn preflight in PROME/CLAUDE.md. The tool stays for on-demand use.
     guard(check_byte_budgets)
     guard(check_memory_length)      # early warning; the closeout measurement is CLOSEOUT step 6, before the freeze
+    guard(check_decisions_app)      # DOCKET line 1595: replies were off 11/14 to 12/10 and nothing said so
 
 
 def mode_closeout(tier=None, memory=None, superseded=None):
