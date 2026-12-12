@@ -13,7 +13,7 @@ Written 2026-12-12 17:44 ET (`date`), DAEDALUS session daedalus-7f (7f31a23f), W
 | PROME's packet to TERRY (f998f4a667) and the correction block in `PROME/proposals/2026-12-12_wq900-RULED.md` (b26eca45a8) | whether Will's broker supports price alerts or conditional orders |
 | KREW's charter boot lines and `AGENTS/KREW/STATUS.md` § RESUME HERE | |
 
-## State of the thread at 17:45 ET 12/12
+## State of the thread when this was written (the stamp above)
 
 CATO's six findings stand at the files I read: the script admits order 2 under `61.99*1.01` (lines 81 and 94), the gains quoted are expiry maxima, the card twice calls $250 the same as two units at $1.05 ($210), and neither KREW nor QUBE has read its watch packet (both sit in `inbox/`, no desk commit since 12/11). PROME verified the script lines, corrected the ruling record, withdrew its recommendation of order 2 until TERRY's corrected figures are in, and gave TERRY five ACTION lines for the Monday 12/14 wake (DOCKET line 1622). That routing is right and needs nothing from DAEDALUS.
 
