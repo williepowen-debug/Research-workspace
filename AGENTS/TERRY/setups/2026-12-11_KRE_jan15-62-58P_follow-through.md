@@ -1,6 +1,7 @@
 # TRADE IDEA — KRE Jan-15-2027 62/58 put spread — follow-through on an earlier view being proven right (WQ-898 C)
 **Date:** 2026-12-11 (written 16:59 to 17:0x EST, from `date`; session terry-5b-898, PROME prome-5b wake)
 **Setup ID:** `IDEA-KRE-FOLLOW-DEC11`
+**State:** **APPROVED NOT-FIRED, two ×1 orders. NO ORDER EXISTS.** WILL_QUEUE 900 RULED F: Will, 2026-12-12 15:08 ET in PROME's chat (prompt-hook clock), verbatim, the whole message: "Okay  lets go with F if that is what you recomend". PROME answered his condition in the same turn (it recommends F); record `PROME/proposals/2026-12-12_wq900-RULED.md`, ruling packet `inbox/processed/2026-12-12_from-PROME_RULING-wq900-F.md`. **Order 1** = this card's order as written (§ 2, § 4): ×1 at ≤ $1.05, green KRE session, KRE $61.00 to $64.50, Mon 12/14 to Thu 12/31. **Order 2** = § 8e: ×1 at ≤ $1.45, first green session after a KRE close under $61.99, KRE $60.00 to $61.99, through 12/31. The card's exits for both. Both filled: max loss $250. X1 is CLOSED: this is Will's exception on this card only. Each order is Will's hand at the broker after a live re-price of both legs (root rules #4 and #5). Trigger log: § 9b. Registered fill forecast CAL-0020 (0.45, order 1) not re-scored.
 **Thesis owner:** KREW for KRE direction (`AGENTS/KREW/INSTRUMENT_VIEW.md`, dated 2026-12-11 16:50 ET, THESIS v10). REGINALD for bank credit and funding (packet 2026-12-11 16:40 ET). The earlier dated views this card follows are listed in § 1. TERRY owns only the construction.
 **Terry verdict:** CONDITIONAL — NOT FIRED (a follow-through choice under `RISK_SCORING.md` § 1b, Follow-through; WQ-898 C, Will 2026-12-11 16:51 ET).
 **Recommendation (RISK_SCORING.md § 1b):** **WAIT, with an order Will can approve tonight that only fills at the price waited for.** Buy ×1 (or ×2, Will's choice) on the first green KRE session from Mon 12/14 through Thu 12/31, only at a net debit of $1.05 or less. Reasons below; this is not a PASS, and price agreeing is not offered as the reason for anything.
@@ -125,11 +126,35 @@ Follow through on our earlier bearish regional-bank views now that the price has
 - **Rule or judgment:** the green-day condition is root rule #6; the $1.05 cap is TERRY's price judgment, and the cap, not the colour, is what makes a fill less likely than not (a $1.05 fill needs KRE about $63.30 to $63.65, an up day almost by construction). The break test has no green-day mark to compare against until the first green session from 12/14 is recorded.
 - **TERRY's recommendation beside this card (a separate order, Will's choice):** add ×1 of this same spread at ≤ $1.45 on the first green session after a KRE close under $61.99, KRE $60.00 to $61.99, through 12/31, with this card's exits. Both orders filled = $250, the same as this card's ×2. Model fill odds of at least one: about 0.75, against about 0.49 for this order alone (screening marks, Fri 12/11 after-close; crude model, not registered).
 
+## 8e. Order 2, approved 2026-12-12 (WILL_QUEUE 900 F): its terms as Will was shown them
+*Source of every term: TERRY's memo `PROME/inbox/processed/2026-12-12_from-TERRY_row900-alternatives.md` § (c) and alternative 1, relayed as row 900 option F. Written 2026-12-12 15:1x EST (`date`), TERRY, PROME prome-ce6 second wake. No term of order 1 (§ 2, § 4 to § 7) changes; no term of order 2 is changed here.*
+
+| Term | Order 2 |
+|---|---|
+| Instrument | one more KRE Jan-15-2027 62/58 put debit spread (buy the 62 put, sell the 58 put), ×1 |
+| Price | net debit $1.45 or less (62P ask minus 58P bid, or the broker's net) |
+| When | the first green KRE session after a KRE regular-session close under $61.99 (KREW's confirmation level, CM-KRW-005), through Thu 2026-12-31 (the 16:00 ET close) |
+| KRE at the order | between $60.00 and $61.99 |
+| Do not trade | the card's § 2 lines: KRE under $60.00 at the order; a bank, credit or funding event named by REGINALD or LIQUID (void; TERRY re-prices); no two-sided broker quote on either leg. Before a fill, a KRE close at or above $65.00 is the card's invalidation (§ 6): no order; TERRY re-prices |
+| Exits | the card's: sell at the bid on the first session after a KRE close at or above $65.00; sell when the spread's broker bid is $2.50 or more; time stop Thu 2027-01-14 15:00 ET whatever the mark |
+| Figures at the cap | max loss $145; max gain $255 at KRE ≤ $58 on 1/15; break-even $60.55; before commissions |
+| With order 1 | independent: either may fill without the other. Both filled: max loss $250 (= 1R, the same as the card's ×2 choice), max gain $550 |
+
+- **How the "When" line reads at an order (arithmetic, not a new term):** "green" means KRE above its prior regular-session close at the order (§ 2). If KRE is green and at or under $61.99, its prior close was under $61.99, so that session is the first green session after a close under $61.99. Every moment that meets the colour line and the range line therefore meets the "after a close under $61.99" line. So: order 2 cannot be eligible on Mon 12/14 (the 12/11 close, $62.54, is over $61.99, so a green Monday trades over $62.54); and a green session that misses (debit over $1.45, or KRE out of the range) does not end order 2, because any later green session inside $60.00 to $61.99 follows its own close under $61.99. ⚠️ A stricter reading of the words (one chance only, on the green session after the FIRST close under $61.99) is possible. TERRY's model priced the reading above (`research/2026-12-12_row900-alternatives/alternatives.py`, the `broke_before` mask), and the row says "through 12/31". If Will meant one chance only, his word narrows it; nothing else moves.
+- **The card's ×2 harvest split does not apply.** § 7's "×2: sell one at $2.50, the other at $3.40" belonged to the ×2 choice (row 900 option B), which Will did not choose. Under F each order is ×1 and carries the ×1 exits above, as the memo wrote them for order 2 (harvest at a broker bid of $2.50).
+- **Fill odds:** TERRY's model, not registered (Friday 12/11 after-close screens; crude): order 2 alone about 0.46; at least one of the two orders about 0.75. CAL-0020 (0.45, order 1) stands and is not re-scored. No calibration row is written for order 2.
+- **Rules:** root rule #6 holds (bought only on a green session). Construction rule #23: the cause is still unknown, so this unit is added on price alone, as the memo said. Construction rule #17: 1R in total, no more than the card's ×2.
+
 ## 9. Decision
-- [ ] APPROVE NOT-FIRED: ×1 (or ×2), limit ≤ $1.05, on a green KRE session 12/14–12/31 with KRE $61.00–$64.50, broker re-price first
+- [x] **APPROVE NOT-FIRED, option F** (WILL_QUEUE 900; Will 2026-12-12 15:08 ET in PROME's chat, verbatim "Okay  lets go with F if that is what you recomend"; PROME answered the condition in the same turn, it recommends F; record `PROME/proposals/2026-12-12_wq900-RULED.md`). **Order 1:** ×1, limit ≤ $1.05, on a green KRE session 12/14–12/31 with KRE $61.00–$64.50. **Order 2 (§ 8e):** ×1, limit ≤ $1.45, on the first green KRE session after a KRE close under $61.99, with KRE $60.00–$61.99, through 12/31. The card's exits for both; broker re-price of both legs first. Both filled: max loss $250. Fresh capital against X1, by Will's choice on this card only. (Was offered 12/11: ×1 or ×2 at ≤ $1.05.)
 - [ ] REJECT
 - [ ] REWORK with changes: [what]
 
-Approving is Will's per-card exception to the fired-trigger rule (`RISK_SCORING.md` § 1b, Not fired). X1 is CLOSED (`PROME/STATUS.md` § Restrictions): an approval of this card would be Will's X1 choice for this card only. Paper book: this card gets a row on its first eligible day, `notes` carrying `policy=unfired-ACT` and `policy=follow-through` with its earlier views (PB-0004, 7/30; the 65P ×2, 9/30) (`PAPER_BOOK_DESIGN.md` § 1 OPEN).
+Approving is Will's per-card exception to the fired-trigger rule (`RISK_SCORING.md` § 1b, Not fired). X1 is CLOSED (`PROME/STATUS.md` § Restrictions): this approval is Will's X1 choice for this card only. Paper book: each order gets its own row on its own first eligible day, `notes` carrying `policy=unfired-ACT` and `policy=follow-through` with its earlier views (PB-0004, 7/30; the 65P ×2, 9/30) (`PAPER_BOOK_DESIGN.md` § 1 OPEN).
+
+## 9b. Trigger log (both orders; one row per KRE session, 12/14 to 12/31; mirrored at PROME's GATES row)
+| Session | KRE close (vs prior) | Colour | Order 1 eligible in the session? (green, $61.00–$64.50, debit ≤ $1.05) | Close under $61.99? | Voids (close ≥ $65.00; named event) | Result |
+|---|---|---|---|---|---|---|
+| Fri 12/11 (reference, before the approval) | $62.54 (−1.90%; Yahoo via `fetch.py`, re-read 15:13 EST Sat 12/12, flagged stale: market closed) | red | n/a (before the window) | No, $0.55 over | none | NO ORDER EXISTS. Order 2 cannot be eligible on Mon 12/14 (§ 8e). |
 
 **APPROVAL REQUIRED — Will must approve/reject before execution.**

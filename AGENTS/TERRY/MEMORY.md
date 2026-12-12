@@ -4,7 +4,11 @@
 Activity detail lives in commit messages, daytrading/JOURNAL.md, and `memory/auto/`.
 Keep this load-bearing: append a Durable Finding only when it survives the episode.
 
-## Current pickup — 2026-12-11 12:2x EST
+## Current pickup — 2026-12-12 15:1x EST
+
+Claude Code, Opus 5.5, PROME prome-ce6 second wake (one-touch, no push) on WILL_QUEUE 900 RULED F. **Done:** KRE follow-through card IDEA-KRE-FOLLOW-DEC11 APPROVED NOT-FIRED with two ×1 orders of the Jan-15-2027 62/58P (order 1 ≤ $1.05, green, KRE $61.00–$64.50, 12/14–12/31; order 2 ≤ $1.45, first green session after a close under $61.99, KRE $60.00–$61.99, to 12/31; card § 8e); ledgers, order steps and GATES text (packet `PROME/inbox/2026-12-12_from-TERRY_wq900-F-encoded.md`). **Next:** grade every KRE session on card § 9b from 12/14; order 2 cannot be eligible before 12/15; neither order rests at the broker (Day limit on an eligible up session only); paper row per order on first eligible day; first green 62/58 mark to `OPTION_MARKS.tsv`. Retirement assessment not done this session.
+
+## Prior pickup — 2026-12-11 12:2x EST
 
 Claude Code, Opus 5.5, PROME spawn prome-5b (C9, Will's 12/11 'we have resisted placing more trades' words); one-touch, no push. **Done:** entry-rules cost audit (`research/2026-12-11_entry-rules-cost-audit/`): 28 cards since 9/01, 8 approved, 5 fired, 1 filled; waiting about even on cards, proof-of-cause legs about $2,440 forfeited vs $1,525 avoided; DRAFT A/B/C starter proposal for Will (rec B); KRE today NO CARD; inbox 22 → 13 (9 filed). **Next:** the 16:02 ET close wake: QQQ 12/11 close log, CRWV lapse + CAL-0010, Robinhood read, 13 packets. If Will rules B, encode it in STATUS standing rules and RISK_RULES durable finding #1 exactly as drafted. Read STATUS CURRENT STATE first.
 
