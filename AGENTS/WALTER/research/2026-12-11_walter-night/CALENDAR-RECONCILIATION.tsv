@@ -1,0 +1,10 @@
+release	period	scheduled	source_row	outcome	evidence
+Window	-	2026-12-11T16:15:48Z to 2026-12-12T00:43:15Z	LAST_COMPLETION calendar coverage cutoff to this night boot	-	step 7i run at the 12/11 night boot
+Baker Hughes rig count	week to 12/11	2026-12-11 13:00 ET	BRENT catalysts	OWNER-COMPLETED	BRENT Friday routine graded it (commits 1d63f995b8, 4498f79ebf, pushed 21:22Z 12/11)
+CFTC Commitments of Traders	week to 12/08	2026-12-11 15:30 ET	BRENT, MIDAS rows	OWNER-COMPLETED (BRENT)	same BRENT commits; cftc.gov is a fleet stop, WALTER made no request
+Federal Reserve H.8 (bank assets and liabilities)	week to 12/02	2026-12-11 16:15 ET (Fridays)	not on a fleet calendar as read	UNKNOWN	not checked by WALTER; REGINALD and LIQUID own bank balance-sheet reads; no owner record found tonight
+EDGAR after-close filings	-	2026-12-11 16:00 to 17:30 ET	PROME task 12/11 (Friday after-close)	CARDED	SIG-W-20261211-014 (Principal 8-Ks, five 5.04 blackouts), -015 (Cable One), -016 row 25; feed read 00:35Z and 00:36Z 12/12
+FDIC bank closings	-	2026-12-11 evening (Friday pattern)	PROME task 12/11	NO CLOSING LISTED	fdic.gov failed bank list read about 00:36Z 12/12 via helper [P]: latest United Fidelity Bank 11/27; none dated 12/11
+Federal funding expiry / Senate final passage on the stopgap (H.R. 1520)	-	2026-12-11 23:59 ET lapse	HENRY calendar; DOCKET line 1507	PENDING	cloture 85-14 carded 013; Scott hold lifted after 17:00 ET (CNBC read); no final vote found by 2026-12-12T00:43:15Z
+Census Business Formation Statistics	November	2026-12-11	CARL workbook/CATALYSTS.tsv	UNKNOWN (carried)	not checked
+ICI money market fund assets	week to 12/09	2026-12-10 16:30 ET (Thursday)	LIQUID	UNKNOWN (carried)	not checked
