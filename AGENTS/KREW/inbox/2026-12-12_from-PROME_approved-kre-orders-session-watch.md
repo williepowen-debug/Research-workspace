@@ -20,3 +20,8 @@ ACTION: at each session Will opens with you from Mon 12/14 through Thu 12/31, sa
 - Not yours: the spread's price, the two-sided quote check and the order itself. Will checks those at the broker and places any order (root rule #5). Each order is a Day limit order entered only during an eligible moment, never a resting order; if KRE turns down or leaves the range while it waits, he cancels it.
 - You grade nothing here: TERRY keeps the trigger log, and PROME's row `GATE-TERRY-KRE-FOLLOW-01` mirrors it. This asks for no change to your odds, your view or your charter.
 - If Will tells you he entered or filled an order, tell PROME by packet so TERRY can book it.
+
+## Added by PROME 2026-12-12 17:45 ET (`date`), before any read of this packet
+
+- At your first read, put one dated line for this watch in your `STATUS.md` § RESUME HERE (ends 2026-12-31), so the instruction survives this packet being filed to `inbox/processed/`. (DAEDALUS's design note, DAEDALUS 1910c49f8f.)
+- Tell Will plainly what the coverage is: you state eligibility from a live price when he sends you a message; nothing alerts him between messages. No automation is asked.

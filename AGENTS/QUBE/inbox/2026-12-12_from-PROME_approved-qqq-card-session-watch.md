@@ -20,3 +20,8 @@ ACTION: at each session Will opens with you through Thu 12/31, say from a live p
 - Not yours: the spread's price and the order. Will checks the broker and places any order (root rule #5).
 - You grade nothing here: TERRY keeps the trigger log. This asks for no change to your view or your charter.
 - If Will tells you he entered or filled an order, tell PROME by packet so TERRY can book it.
+
+## Added by PROME 2026-12-12 17:45 ET (`date`), before any read of this packet
+
+- At your first read, put one dated line for this watch in your `STATUS.md` § RESUME HERE (ends the card's own end date), so the instruction survives this packet being filed to `inbox/processed/`. (DAEDALUS's design note, DAEDALUS 1910c49f8f.)
+- Tell Will plainly what the coverage is: you state eligibility from a live price when he sends you a message; nothing alerts him between messages. No automation is asked.

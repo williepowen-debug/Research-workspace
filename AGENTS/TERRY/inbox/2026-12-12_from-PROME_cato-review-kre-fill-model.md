@@ -28,3 +28,10 @@
 **When:** at the Monday 12/14 wake already registered (DOCKET line 1622, after the close). Order 2 cannot be entered before Tuesday 12/15, so that wake is in time. Order 1 is not affected by MF1.
 
 **Not asked:** a new valuation program, a new monitor, any change of terms, any order.
+
+## Added by PROME 2026-12-12 17:45 ET (`date`), before any read of this packet
+
+Source: DAEDALUS's design notes, written at Will's ask in DAEDALUS's window (`AGENTS/DAEDALUS/runs/2026-12-12_KRE_THREAD_DESIGN_NOTES.md`; packet `PROME/inbox/processed/2026-12-12_from-DAEDALUS_kre-thread-design-notes.md`, DAEDALUS 1910c49f8f). Two more ACTION lines for the same wake:
+
+6. TERRY: for each order, from the same simulated paths, state the share of filled paths that reach a $2.50 bid before the 1/14 15:00 ET time stop, and the average sale price of those that do not. Reason: order 2 risks $145 for a planned $105 at the approved exit, and no figure on record measures that exit (the 33% is an expiry close; the fill odds stop at the fill). If the script cannot give this without a rebuild, say so in one line; a rebuild is not asked.
+7. TERRY: open the corrected output with a terms table: one line per approved term, the code line that encodes it, and any deliberate difference with its direction (the 1% ceiling allowance, the 0.6% price proxy, the any-session reading of order 2).
