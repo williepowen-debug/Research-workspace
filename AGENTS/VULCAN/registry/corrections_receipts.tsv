@@ -57,3 +57,4 @@ receipt_date	correction_id	action	note
 2026-12-07T15:09Z	COR-20261205-08	NO-OP	scope=Citizens Property Insurance board date (CORAL and WALTER card 20261205-007 row 3) - no VULCAN record cites it; 
 2026-12-08T17:15Z	COR-20261207-05	APPLIED	artifact=AGENTS/VULCAN/workbook/KB_GENERAL.tsv#KB-VULCAN-542; validation_ref=NONE; 
 2026-12-10T22:02Z	COR-20261210-05	APPLIED	artifact=AGENTS/VULCAN/workbook/KB_GENERAL.tsv#KB-VULCAN-574; validation_ref=AGENTS/VULCAN/workbook/KB_GENERAL.tsv#KB-VULCAN-571; 
+2026-12-12T00:38Z	COR-20261210-17	APPLIED	artifact=AGENTS/VULCAN/workbook/KB_GENERAL.tsv#KB-VULCAN-574; validation_ref=AGENTS/VULCAN/LESSONS.md#L-151; 
