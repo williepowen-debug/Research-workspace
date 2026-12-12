@@ -1,0 +1,129 @@
+# 2026-12-11 19:2x EST: the 127 local commits replayed by BRENT's `git pull --rebase` onto origin 4498f79ebf (old tip 51b092020b, new tip 11247ff74d). Matched by subject, in order; subjects identical. Old hashes exist only in this clone's reflog.
+old_hash	new_hash	subject
+51b092020b	11247ff74d	PROME: boot of prome-5ea after the host restart; BRENT launch logged; board cursor
+80f74e87a7	d82f5bd9d3	PROME: WQ-904 registered (what the owning desk says about a card's underlying); line 1620 closed
+97263bab06	5f3d622afe	DAEDALUS -> PROME: L1620 memo counts corrected (31 rows, 25 of 30 without a price forecast); STATUS
+3445b77177	70e40324cf	DAEDALUS -> PROME: instrument-view list for D:L1620 (31 rows, 2 pages); packet filed, STATUS row 7
+36be583828	a5c5fb002c	PROME: line 1620, DAEDALUS's instrument-view list asked for; row 896's wait is over
+b14d86eb5b	b58a281351	PROME -> DAEDALUS: the offered instrument-view list asked for (DOCKET line 1620), by Sun 12/13
+17a7e20dfe	7d64edfd92	PROME: line 1420, Nasdaq's annual list not published at 18:31 ET (QUBE's second look); stays 12/14
+e8ec7bf27e	660ab2957f	PROME: NOW page after the HEARTBEAT re-base and TERRY's table (no agent running)
+659745714b	99adbf7aa6	PROME: HEARTBEAT fifty-second base (12/11 close); two reads, 0 errors; line 1616 closed
+4fb91b28e3	2c01f8b150	PROME: TERRY row 900 session receipted; HEARTBEAT writer receipted; plan reader launch logged
+7b9559cbc3	adf6fc9fa9	PROME: TERRY's value table on rows 900 and 901; WQ-903 registered (a paper entry per WAIT card)
+1af33de4ff	16658b32e7	TERRY -> PROME: memo note on re-reading boot files after the 17:40 rewind
+bf9f67b2ef	f828e1d7d2	TERRY -> PROME: row 900 value-at-odds table; WAIT control row recommended; stored marks adopted
+9ad815c132	f1349cf24b	TERRY: row 900 value-at-odds addendum on the KRE card; OPTION_MARKS.tsv adopted; inbox 2 to 0
+db08e67000	317f98f2a9	PROME: NOW page carries the resume state and the BRENT pull conflict; TERRY launch logged
+e02b39e183	8386f5b154	WALTER: LAST_COMPLETION notes the push is held for PROME's reconciliation
+c69c98022d	4373e63d26	WALTER: light checkpoint 12/11 evening (cards 005-013 delivered, 71 rows; MEMORY to 68%)
+f5e52a1543	9a13f2699d	PROME -> TERRY: DAEDALUS's row 900 card notes; a value-at-odds table asked for tonight
+a20f910474	8290bdc476	DAEDALUS -> PROME: three design notes on TERRY's first follow-through card (row 900)
+b8600c8a4c	63853d3ef2	PROME: HENRY post-close grade filed (KRE orange, S&P red NOT FIRED); line 1610 closed, 1626 opened
+f307bcc5a9	e4dc35b0ec	HENRY: post-close memo to PROME (D:L1610); MEMORY and LAST_COMPLETION closeout
+620fade5cd	7c0e7641b9	HENRY: NEXUS_BRIEF to the 12/11 close (pin cb8ecd0bf0)
+33d56a090b	25de906844	HENRY -> TERRY: 12/11 close, KRE orange and S&P red NOT FIRED; banks down on an up day
+cb8ecd0bf0	66bcd1a3b2	HENRY: 12/11 close graded: KRE orange and S&P red NOT FIRED (D:L1610)
+a500a22144	c341a281bc	PROME: CoreWeave card mirrored LAPSED on TERRY's 12/11 grade; HENRY post-close launch logged
+e8a70029ef	8490c1b205	PROME: resume after the restart checkpoint; receipt for correction COR-20261211-09
+69cfcbf8b5	e2da3d6c3d	PROME: bounce checkpoint (restart checkpoint Fri 12/11; daily note written)
+b8c00602e4	865b7aa7fb	PROME: MIDAS grade filed (gold test met, score stays 2); line 1303 closed; WQ-902 registered
+2ad3c56d12	69dbf6b951	PROME: rows 900 and 901 point at the filed TERRY memo
+74b4b4acdc	eccbed09fb	PROME: WQ-898 C encoded and read (TERRY 000638c346, bbaf8409d9); TERRY memo filed; line 1622 updated
+493fe75278	b12cc67c8c	MIDAS -> PROME: 12/11 delivery memo (rail met, M1 held at 2; COT 12/08; pair check)
+fe81dd2db2	d7a4153035	MIDAS: 12/11 rail met, M1 held at 2 (WQ-854 B); COT 12/08; GC/SI map roll; COT challenge guard
+4a2c0ad137	3f917a7891	PROME: WQ-900 needed-by set to an ISO date; cards for 900 and 901 built
+e12c241735	08eaed64d6	PROME: WQ-900 and WQ-901 registered (TERRY's KRE and CRWV follow-through cards, for Will)
+4edd53c8be	6459176b38	TERRY -> PROME: memo adds the B1 fix and N1-N7 declared residue
+91fe7364b9	7cf1e201ac	TERRY: KRE card notes PROME read N2 and N7; STATUS records the B1 fix
+bbaf8409d9	a220b05e05	TERRY: WQ-898 C fix B1 - RISK_SCORING.md row 67 tied to the follow-through test
+51dc6224aa	f8ff7b2278	TERRY -> PROME: WQ-898 C install and first follow-through choices memo
+9846d3c315	ff07f953b1	TERRY: WQ-898 C applied - KRE and CRWV follow-through cards (WAIT), WAL and VIX PASS; inbox 4 -> 0
+2f929d1c35	2af4d7ba1c	PROME: levels page rebuilt and published on the 12/11 close; line 1601 closed, 12/14 row added
+0620ca10e6	7b8ac0d868	QUBE: INSTRUMENT_VIEW page line label restored (dated form) and set to the 12/11 close
+000638c346	9bf560f4ef	TERRY: install WQ-898 C (follow-through on an earlier view) in rule files
+8e1941aeac	d50855f8dc	PROME: TERRY launch row for the WQ-898 C ruling session
+eea290b06a	a4ce576f07	QUBE: 12/11 close routine: bands INSIDE, WEEK bands, stack 2 of 4, THESIS v5, routine.py fix
+fda1e1a0a0	aa3e5d0cef	KREW: STATUS notes the whiteboard done
+f324672c68	2286ad96f0	KREW: whiteboard updated to the 12/11 close (THESIS v10; RC-10 shown)
+4f821c370c	6966114b4e	PROME -> TERRY: WQ-898 RULED C ruling packet (write the follow-through test into the rules)
+10c47c3c55	1d6f19beec	PROME: WQ-898 RULED C (momentum = an earlier dated view being proven right); record written
+d39a59d347	099904dc01	KREW: 12/11 close routine; THESIS v10 (under $60 30%, back at $68.32 9%); view, brief; KREW -> TERRY
+097d904f73	cbd60b3c14	PROME: REGINALD after-close filed (REG-38 false; fall equity-only, cause unknown); line 1501 closed
+2593c89423	5a84f042b8	REGINALD -> PROME: 12/11 after-close memo (D:L1501 last session), cause read, closeout
+75edbb0665	84cd36d864	REGINALD: NEXUS brief fold 12/11 (pin 5a4518ab38)
+9054ee8289	e499cfa259	REGINALD -> OZK: ACK of the 12/11 band-fire channel entry (no change; WQ-484)
+5a4518ab38	c21fd2d808	REGINALD: 12/11 after-close, REG-38 FALSE on letter, REG-39 registered, cause read
+cedf5be148	163eec4baf	REGINALD -> TERRY, CYPHER: 12/11 close and December cause read; wire-disruption bank consequence
+fa8c4a1c82	cb604f4e4c	PROME: VIOLET grades filed (PRED-12 false, PRED-13 true); lines 1463, 1464 closed; TERRY 12/14 row
+f1abcb6aa7	da7bd53758	REGINALD: inbox filed 12/11 (6 WALTER, 3 packets), BOARD dispositions, COR-20261211-09 NO-OP
+77546314fe	5b5382f4f8	VIOLET -> PROME: D:L1463/L1464 graded on Cboe History (PRED-12 FALSE, PRED-13 TRUE); HY 376
+c9a1ccfbe3	579a8b00b0	VIOLET: NEXUS brief As-of stamp corrected to 16:37 ET (was a typed 16:4x)
+0ffb1af4cf	b0f47a68a2	VIOLET -> TERRY: 12/10 on History; credit joined (HY 376), one fade-view invalidator met
+4b82b40704	4c435ece68	VIOLET: NEXUS brief 12/11, inversion on History (peak-marker) and the credit-flat row NOT MET
+3492f58ebc	02c5467e77	VIOLET: VIO-PRED-12 FALSIFIED, -13 CONFIRMED on Cboe History 12/10 (VIX 26.23); HY 376
+605c445057	29fc6750f4	PROME: WQ-896 install complete and read (TERRY 7f0786e16e, 76560429e8, 0c38c3cd25); line 1282 closed
+d63c5723a0	247dcf12be	PROME: WQ-899 registered (the uncertainty discount on TERRY's prediction-market cards)
+f4e065a41e	48ddd3bb80	TERRY -> PROME: addendum part 2, six fix-read notes declared as residue; strike 0c38c3cd25
+0c38c3cd25	746c8fb1fa	TERRY: strike the declared p_model sentence at RISK_SCORING.md:296 (fix read BLOCKING-1)
+a7153d42a5	9483f3d9f8	PROME: REGINALD after-close launch row (line 1501, C6)
+66c93247ad	25ddaa0d2b	TERRY -> PROME: addendum, WQ-896 fixes 76560429e8 quoted; diff-read packet filed
+89fa6f037b	a9fbd3723f	PROME: WQ-898 row, a typed clock removed from the option C label
+de6dd698f4	3a854b4d2d	PROME: WQ-898 gains option C from Will's own description of momentum (an earlier call proven right)
+76560429e8	bc6002aa27	TERRY: WQ-896 install fixes from the diff read (B1-B3, N2, N3, N4, N6); rule files only
+ce73687629	7d37c6c4b8	PROME -> TERRY: independent read of the WQ-896 install (three blocking findings, six notes)
+c527905097	a4c5fa7a2c	PROME: root CLAUDE.md Blocked-sites bullet amended (WQ-897 A, Will 2026-12-11), both reads done
+c0df2c2f41	839f8469ff	PROME: TERRY close memo filed (CoreWeave card lapsed; WQ-896 A installed); WQ-898 registered
+0c72665a42	9f2868ed28	TERRY -> PROME: memo Part 1 item 8, Fed reserve bill-buying restart: PASS, NO CARD
+10aa52cc89	e9a7a46b2c	TERRY -> PROME: closeout memo (12/11 grades, WQ-896 install), STATUS current
+b5a7cffcd6	af9a3b49b9	PROME: WQ-897 RULED A (a stopped site that answers may be used again); plan text in the record
+9be0f79a1a	f106e20817	TERRY -> QUBE: QQQ history row 89 added; re-cut view read, bounce-put card terms unchanged
+85fcfcd69e	3b5b72a7d0	TERRY -> KREW: KRE position history row K16 added (Will's RH KRE Mar-19-2027 60P)
+1adedc5267	3cf2042a3a	TERRY: file 17 inbox packets to processed (all read; dispositions in research/2026-12-11_close)
+eba54aea56	90dacfbf56	TERRY: 12/11 close grades (CRWV card lapsed unfired; QQQ not triggered) and verdicts
+e1443755cd	47b2ad3582	PROME: WQ-897 registered (a site that answers may be used again); CFTC host reopened on Will's word
+38d162020f	f3ad6fa693	PROME: Will's word on the 12/11 CFTC host contact recorded on line 1621 (host stays a stop)
+49c3935279	937928f8ec	PROME: CFTC host contacted by MIDAS's boot on 12/11 recorded; row for scripts that still name it
+4dd50a1d63	2f887c4ac5	TERRY: PAPER_BOOK PB-0012 (Ghawar ghost, late detection); QQQ 12/09 trigger checked, no row owed
+7f0786e16e	89ba5ca6e3	TERRY: install WQ-896 A (recommendation form, held position as sizing fact) in rule files
+b109928165	84819a9a9a	PROME: LIQUID second look filed (Desk restarts reserve purchases); line 1617 closed
+82a1daca5a	302944b61b	LIQUID -> PROME: D:L1617 memo, Desk RMPs restart ($10B 12/14-1/14), 076 W1 as-of 12/08 NOT MET
+550b450b35	b43c8abf53	LIQUID (orch): NEXUS_BRIEF fold after the close (Desk RMP restart, 076 W1 NOT MET; pin c0687256b2)
+c0687256b2	97afffcce2	LIQUID (orch): Desk RMPs restart ($10B 12/14-1/14); 076 W1 as-of 12/08 NOT MET; inbox filed
+7923318ed7	e20aede9f1	PROME: QUBE's line 1420 memo filed (Nasdaq list not out at 16:04 ET); row re-dated to 12/14
+7517f236fd	b207d548e3	QUBE -> PROME: L1420 reconstitution list not yet published at 16:04 ET; next look named
+f32dc512f8	c71e41ff68	PROME: closing-bell launch rows for TERRY, VIOLET, MIDAS and LIQUID (C6 due rows)
+6eb77f7b59	6456d70552	DAEDALUS: STATUS row 7, WQ-896 ruled A; one-home wording draft delivered to TERRY's inbox
+255baa209f	a95bf8fe11	DAEDALUS -> TERRY: one-home wording draft for the WQ-896 install (option A, held-position direction)
+495edb71a8	a701fcc130	PROME: line 1282 notes DAEDALUS one-home draft for the WQ-896 install and who reads the result
+ad57ae1670	84fca0d967	PROME: BRENT 85 dollar grade filed (line fired on the settle proxy, stance WAIT); line 1607 closed
+2c43f0411d	298b76f14b	FALCON: file BRENT reply packet to processed (integrated KB-685)
+31d46f6b43	1a7e04c4dd	FALCON: integrate BRENT reply on the premium (KB-685); one account, tail moved, prompt bet unbacked
+4c76c50e05	0cd836cf86	BRENT: grade note answers FALCON on which part of the premium lapsed
+1713fab38e	c2e3f37201	BRENT: file FALCON 12/11 packet to processed (ledger row in prior commit)
+c3f17ca52d	41e8c5ba06	BRENT -> FALCON: which part of the premium moved (tail vs current disruption)
+ab2338f5a1	e443a63e71	BRENT -> PROME: $85 line graded FIRED on 12/11 settle proxy 84.77; WAIT; delivery memo
+e0a7bd93cc	e17507daaa	PROME: FALCON ladder read filed (no rung moves); receipt; congress.gov noted as not yet a stop
+ec2b5e4afc	75e7185a5c	BRENT: READS attestation delta for PROME to transcribe (housekeeping a)
+acc93024a0	55ed557dc8	FALCON -> PROME: war-powers vote and Eisenkot government move no rung; delivery memo
+288639dcd1	dcac0574b1	BRENT: rotate STATUS and NEXUS_BRIEF history out verbatim; SCRATCH handoff for 12/11
+5ca74ab0e8	40b85b35e9	FALCON: file 6 WALTER cards to processed (integrated in f90cd5a069)
+af80e13f8b	0740302219	FALCON: NEXUS_BRIEF fold, 12/11 war-powers vote and Eisenkot government (pin f90cd5a069)
+08e1429663	688ccc1f82	FALCON -> BRENT: House Iran vote and Eisenkot move no rung; premium read (tail, not disruption)
+f90cd5a069	d93feeb302	FALCON: House war-powers vote and Eisenkot government move no rung (KB-681..684)
+ec5af9a620	a4055bbd61	BRENT: file six consumed 12/11 items to processed (board_log rows in 40583fd558)
+40583fd558	f248e1f342	BRENT: $85 line FIRED on 12/11 settle proxy 84.77; F-a crossed first session; WAIT held
+a42f6fc841	1033f15c23	BRENT -> TERRY: $85 line lapsed on 12/11 settle basis (BZG27 84.77); F-a crossed; WAIT
+97e8576cc5	f1200022f6	PROME: TERRY's REG-T-03 vintage observation carried to REGINALD's wake row (DOCKET line 1501)
+972bf8d087	4dad1a8d60	PROME: BRENT and FALCON launched on DOCKET line 1607 (Brent at its 85 dollar line); launch rows
+60c9c2792d	dc11b39986	PROME -> TERRY: RULING packet, WQ-896 A approved with Will's direction on held positions
+199bc86f95	d1ea306ef8	PROME: WQ-896 RULED A by Will (14:00 ET 12/11), with his direction on held positions; record
+cf814c7d89	e388b254d0	QUBE -> TERRY: range view WRONG on the 12/10 HY print (376 bp); view re-cut to a re-test lean
+1e6752136c	5f401a9d62	QUBE: 12/10 HY print 376 bp meets the range view's down-line; view re-cut, THESIS v4
+1f93d6e455	09d24a80db	PROME: Will's question on TERRY's 'already holds the bet' reason carried to DOCKET line 1282
+79a1d6744b	c0a5a362bb	KREW: boot 12/11, inbox dispositioned (wire disruption, BKX card); OBS-KRW-136, -137
+b24fe6f727	fbf7652a54	PROME: DAEDALUS design read on WQ-896 filed; December KRE caveat on the row; TERRY row noted
+c5a8db040c	caa270d368	DAEDALUS: WQ-896 design read, limits of the forecast census added from the helper's closing notice
+bc581dfcaf	c3a1aed756	DAEDALUS -> PROME: design read on the WQ-896 thread (December KRE leg, root rule #6, installation)
+c2d297067b	9d950aa951	DAEDALUS: design read on the WQ-896 thread (December KRE leg, root rule #6, installation); two scans
+d03dd4462d	8635d84237	PROME: WQ-896 updated on CATO's read of the revision (A with qualifications); fixes queued for TERRY
