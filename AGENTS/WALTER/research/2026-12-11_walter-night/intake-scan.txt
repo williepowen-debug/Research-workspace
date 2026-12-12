@@ -1,0 +1,44 @@
+RESEARCH-INTAKE scan — 2026-12-12 00:34Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-11T21:01:34Z (0 missed weekday runs, 0 calendar days)
+  MED  feed newsweep status=degraded
+  OK   news search items saved: 64 (trailing median 76 over 10 batches)
+  OK   data/2026-12-11/news.json: 0 of 69 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  MED  data/2026-12-11/news.json was rewritten by the collector after --mark (fingerprint 7379f232eff5 -> 169849a9560b): re-scanning it whole; read its ordinary headlines too
+
+[news batches scanned — 1: 2026-12-11..2026-12-11]  (catch-up from last_marked_batch data/2026-12-11/news.json)
+
+[NEW breaches to ROUTE — 2]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  ROUTINE   INFO   -> (per-item agents field)  [1 NEW_WATCH]
+      1 NEW_WATCH item(s) — read data/2026-12-11/news.json
+  ROUTINE   INFO   -> HENRY,BRENT,SAM  [DEVELOPMENT [known entity Hormuz + escalation qualifier]]
+      Iran says it seized US underwater drone in Strait of Hormuz - Anadolu Ajansı
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 3 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:6aa70d2c92b0  1 row(s), 2026-12-11..2026-12-11
+      Neocloud funding crunch raises concerns over Nvidia's AI ecosystem - Chosunbiz
+      https://news.google.com/rss/articles/CBMigAFBVV95cUxOYnd1RzRDZ05fRUlFa2RkRk1ZNDlfSkRtQTVDaFBkUE91eER2T3BYMHBtY3VmeFhMRnB6Ymh0RlhQcUNUZGI0TDlYNUJWMXZSQThDUTE1bmIwOHJPSEU0Tm1Nc1NHOS1GRlA3OHBXRkJ3MzNFcDd4eV9CUG5VenllOdIBlAFBVV95cUxNWUFmb0R2RkZnSndHU19MUEgtSE16cVZmTUJ1WUZJeFh6enZLam1VeHZ4YVhWVEtoWENwVjduRUYxaHJWeHdPcFlRUlYtYWRPUERzZzVXc3lBMW1XYTFNQ0I4STF1QU5GUHZob0FDSDJnVC1KbTNmc3ZUUTZRcVl5WVNpN0FvUDJrZmZoNWptZlNpRkV3?oc=5
+  gpu:ef1d47ea9872  1 row(s), 2026-12-11..2026-12-11
+      Rate Relief | CoreWeave’s Meta-Backed Loan and the NAV Cushion - Enverus
+      https://news.google.com/rss/articles/CBMikwFBVV95cUxNSF95UFc3QTNINGxKb1BaRk5MOFJlMktTUl9DWnM0Q2JybjkyS2V4MGpOYzN4b21ZLWtMenAtRFJKRGt0S2ZmdW5oWTV3cFlBRVhFaGVnYzI2aVJacHprN1dVV3dKUlFzcGdXTVJWVWZSLUhHUXQtcllDb2Y3YlR5eFJ6S2UxVE55cWZlVkZScWJWUUk?oc=5
+  gpu:28aa851ef825  1 row(s), 2026-12-11..2026-12-11
+      Rocket Lab vs. CoreWeave: One Growth Stock Is Worth the Premium, the Other Can Wait, Says Investor - TipRanks
+      https://news.google.com/rss/articles/CBMizAFBVV95cUxONU1UaDVRVFVaMmxvc1VwN0taS0ZBbjRod1NoWXhUaTIzcDh2NWt0Unp2Y01vQW8wNFpBV01LRC1mdG12RXB3LUVESW80TzI1aTl1SWgwZmpjd1RzV2VDUGtncThETGJZZjRhcTBiTWVMMFFrYkRfTmpkRExlOGZZdkdRdnBfcmVfY05Bb2hkdm1GX3lmdGRkbXhWekJNZUgyZjVaVVFxMzBrUGU0eXB6RFItTlVnakNBUG50c2pJeWN0eEpfcDZkbWhHcmk?oc=5
+
+[suppressed — still-true, already seen — 5]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.23 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=376.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=376bps [red] >280 X1-trigger reading (strictly abo)
+  edgar:META_2026_12_08_5_02_  (META 2026-12-08 ['5.02'])
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-11/news.json  169849a9560b
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-11/news.json --receipt 3a4c021fa13c

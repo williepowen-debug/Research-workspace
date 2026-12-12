@@ -1174,3 +1174,6 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-11	OSPREY	SIG-W-20261211-010	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: OSPREY spawned by PROME today (in-process, not in my listing); whether still live unknown; PRIORITY; PROME told by message	NA	NA		
 2026-12-11	BRENT	SIG-W-20261211-010	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: PROME wakes BRENT after the settle (about 14:40 ET) with cards 005 and 010; PRIORITY	NA	NA		
 2026-12-11	BROCK	SIG-W-20261211-012	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: BROCK woken by PROME today (in-process); liveness unknown; ROUTINE calendar change, due 2/9/2027 date only	NA	NA		
+2026-12-11	CYPHER	SIG-W-20261211-014	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: CYPHER receipted its PROME wake today (ORCH_INFLIGHT 2-RECEIPT); no live CYPHER session in ListAgents about 00:38Z 12/12; PRIORITY; PROME told by message	NA	NA		
+2026-12-11	SHADE	SIG-W-20261211-014	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: SHADE receipted its PROME wake today (ORCH_INFLIGHT 2-RECEIPT); no live SHADE session in ListAgents about 00:38Z 12/12; PRIORITY; PROME told by message	NA	NA		
+2026-12-11	BROCK	SIG-W-20261211-015	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: BROCK receipted its PROME wake today (ORCH_INFLIGHT 2-RECEIPT); not in ListAgents about 00:38Z 12/12; ROUTINE; PROME told by message	NA	NA		

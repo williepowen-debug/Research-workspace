@@ -1,0 +1,145 @@
+<stdin>:4: DeprecationWarning: datetime.datetime.utcnow() is deprecated and scheduled for removal in a future version. Use timezone-aware objects to represent datetimes in UTC: datetime.datetime.now(datetime.UTC).
+read 2026-12-12T00:35:15Z EDGAR latest filings (getcurrent atom), 8-K
+entries 100
+2026-12-11T17:30:52 | 8-K - Brand Engagement Network Inc. (0001838163) (Filer) | 3.01,8.01
+2026-12-11T17:29:44 | 8-K/A - Brand Engagement Network Inc. (0001838163) (Filer) | 3.01
+2026-12-11T17:29:40 | 8-K - First Breach, Inc. (0001892704) (Filer) | 7.01,9.01
+2026-12-11T17:28:48 | 8-K - Everli Global Holdings Inc. (0002016221) (Filer) | 1.01,2.03,3.02,9.01
+2026-12-11T17:27:32 | 8-K - MAIA Biotechnology, Inc. (0001878313) (Filer) | 1.01,9.01
+2026-12-11T17:25:27 | 8-K - Celularity Inc (0001752828) (Filer) | 3.01
+2026-12-11T17:25:15 | 8-K - Apimeds Pharmaceuticals US, Inc. (0001894525) (Filer) | 1.01,3.02,9.01
+2026-12-11T17:24:54 | 8-K - AYTU BIOPHARMA, INC (0001385818) (Filer) | 5.02,5.07,9.01
+2026-12-11T17:24:50 | 8-K - Investar Holding Corp (0001602658) (Filer) | 5.02,5.04,9.01
+2026-12-11T17:23:13 | 8-K - WELLTOWER INC. (0000766704) (Filer) | 8.01,9.01
+2026-12-11T17:21:31 | 8-K - First Watch Restaurant Group, Inc. (0001789940) (Filer) | 5.02
+2026-12-11T17:21:02 | 8-K - PRINCIPAL FINANCIAL GROUP INC (0001126328) (Filer) | 8.01
+2026-12-11T17:20:25 | 8-K - Parabolic Technologies, Inc. (0001826011) (Filer) | 1.01,9.01
+2026-12-11T17:20:20 | 8-K - My Size, Inc. (0001211805) (Filer) | 3.01
+2026-12-11T17:18:54 | 8-K - Baldwin Insurance Group, Inc. (0001781755) (Filer) | 5.02,9.01
+2026-12-11T17:15:29 | 8-K - Actinium Pharmaceuticals, Inc. (0001388320) (Filer) | 5.02,9.01
+2026-12-11T17:15:23 | 8-K - GalaxyEdge Acquisition Corp (0002091484) (Filer) | 1.01,9.01
+2026-12-11T17:15:22 | 8-K - Kairos Pharma, LTD. (0001962011) (Filer) | 3.01,3.03,5.03,8.01,9.01
+2026-12-11T17:15:22 | 8-K - BLUEFLARE, INC. (0001602409) (Filer) | 5.03,9.01
+2026-12-11T17:15:14 | 8-K - Vivid Seats Inc. (0001856031) (Filer) | 3.01
+2026-12-11T17:13:57 | 8-K - Lument Finance Trust, Inc. (0001547546) (Filer) | 7.01,9.01
+2026-12-11T17:13:50 | 8-K - Dime Commercial Bancshares, Inc. /NY/ (0000846617) (Filer) | 7.01,9.01
+2026-12-11T17:13:49 | 8-K - WhiteHawk Minerals Corp. (0001921603) (Filer) | 1.01,9.01
+2026-12-11T17:12:55 | 8-K - UNITED FIRE GROUP INC (0000101199) (Filer) | 5.04
+2026-12-11T17:10:47 | 8-K - Fulcrum Therapeutics, Inc. (0001680581) (Filer) | 7.01,8.01,9.01
+2026-12-11T17:10:14 | 8-K - Nuburu, Inc. (0001814215) (Filer) | 3.01,4.01,9.01
+2026-12-11T17:09:38 | 8-K - Elauwit Connection, Inc. (0002063863) (Filer) | 3.01,5.02,9.01
+2026-12-11T17:06:06 | 8-K - Decoy Therapeutics Inc. (0001615219) (Filer) | 1.01,1.02,9.01
+2026-12-11T17:02:41 | 8-K - GridAI Power Corp. (0001604191) (Filer) | 4.01,9.01
+2026-12-11T17:02:22 | 8-K - Palladyne AI Corp. (0001826681) (Filer) | 5.02
+2026-12-11T17:02:03 | 8-K - NORTH EUROPEAN OIL ROYALTY TRUST (0000072633) (Filer) | 5.02
+2026-12-11T17:01:42 | 8-K - CIRCLE8 GROUP INC (0001605888) (Filer) | 5.02,5.07
+2026-12-11T17:00:58 | 8-K - RxSight, Inc. (0001111485) (Filer) | 5.02
+2026-12-11T17:00:22 | 8-K - NATIONAL BEVERAGE CORP (0000069891) (Filer) | 2.02,9.01
+2026-12-11T17:00:21 | 8-K - FuboTV Inc. (0001484769) (Filer) | 8.01
+2026-12-11T17:00:15 | 8-K - OLENOX INDUSTRIES INC. (0001023994) (Filer) | 3.01,9.01
+2026-12-11T16:58:53 | 8-K - ChronoScale Holdings Corp (0001549084) (Filer) | 1.01,3.03,5.03,9.01
+2026-12-11T16:57:00 | 8-K - ENTERPRISE PRODUCTS PARTNERS L.P. (0001061219) (Filer) | 8.01,9.01
+2026-12-11T16:56:38 | 8-K - PRINCIPAL FINANCIAL GROUP INC (0001126328) (Filer) | 8.01,9.01
+2026-12-11T16:53:37 | 8-K - Blink Energy Co. (0001429764) (Filer) | 3.03,5.03,9.01
+2026-12-11T16:53:27 | 8-K - PetVivo Holdings, Inc. (0001512922) (Filer) | 3.02,9.01
+2026-12-11T16:52:44 | 8-K - FTC Solar, Inc. (0001828161) (Filer) | 1.01,2.03,9.01
+2026-12-11T16:49:54 | 8-K - SmartRent, Inc. (0001837014) (Filer) | 1.01,2.03,9.01
+2026-12-11T16:47:46 | 8-K - TPG Twin Brook Capital Income Fund (0001913724) (Filer) | 7.01
+2026-12-11T16:47:04 | 8-K - A.K.A. BRANDS HOLDING CORP. (0001865107) (Filer) | 5.03,9.01
+2026-12-11T16:46:13 | 8-K - Solid Power, Inc. (0001844862) (Filer) | 5.02,8.01
+2026-12-11T16:46:08 | 8-K - Greenland Mines Ltd (0001907223) (Filer) | 1.01,9.01
+2026-12-11T16:45:31 | 8-K - CareCloud, Inc. (0001582982) (Filer) | 1.01,9.01
+2026-12-11T16:44:00 | 8-K - Jasper Therapeutics, Inc. (0001788028) (Filer) | 8.01
+2026-12-11T16:39:56 | 8-K - CareTrust REIT, Inc. (0001590717) (Filer) | 5.02
+2026-12-11T16:39:51 | 8-K - Johnson Controls International plc (0000833444) (Filer) | 5.02
+2026-12-11T16:37:52 | 8-K - KENNAMETAL INC (0000055242) (Filer) | 5.02,9.01
+2026-12-11T16:37:21 | 8-K - ALERUS FINANCIAL CORP (0000903419) (Filer) | 8.01,9.01
+2026-12-11T16:37:17 | 8-K - RMX INDUSTRIES, INC. (0001970743) (Filer) | 1.01,2.03,3.02,9.01
+2026-12-11T16:36:29 | 8-K - Everus Construction Group, Inc. (0002015845) (Filer) | 5.04,9.01
+2026-12-11T16:36:26 | 8-K - AMREP CORP. (0000006207) (Filer) | 2.02,9.01
+2026-12-11T16:36:23 | 8-K - RUSH ENTERPRISES INC \TX\ (0001012019) (Filer) | 7.01,9.01
+2026-12-11T16:36:17 | 8-K - CNA FINANCIAL CORP (0000021175) (Filer) | 5.02,9.01
+2026-12-11T16:35:58 | 8-K - INTERNATIONAL PAPER CO /NEW/ (0000051434) (Filer) | 1.01,2.03,9.01
+2026-12-11T16:35:17 | 8-K - INTEGRA LIFESCIENCES HOLDINGS CORP (0000917520) (Filer) | 5.02,9.01
+2026-12-11T16:33:27 | 8-K - PINNACLE WEST CAPITAL CORP (0000764622) (Filer) | 5.02,9.01
+2026-12-11T16:33:27 | 8-K - INTERNATIONAL PAPER CO /NEW/ (0000051434) (Filer) | 2.01,2.06,5.02,7.01,9.01
+2026-12-11T16:33:27 | 8-K - ARIZONA PUBLIC SERVICE CO (0000007286) (Filer) | 5.02,9.01
+2026-12-11T16:33:13 | 8-K/A - Superplanet, Inc. (0001621672) (Filer) | 3.02
+2026-12-11T16:32:58 | 8-K - Tenaya Therapeutics, Inc. (0001858848) (Filer) | 5.07,7.01
+2026-12-11T16:32:49 | 8-K - Teads Holding Co. (0001454938) (Filer) | 3.01
+2026-12-11T16:31:54 | 8-K - Ameris Bancorp (0000351569) (Filer) | 5.04,9.01
+2026-12-11T16:31:23 | 8-K - West Bay BDC LLC (0002020354) (Filer) | 3.02
+2026-12-11T16:30:48 | 8-K - Blueport Acquisition Ltd (0002064177) (Filer) | 7.01,9.01
+2026-12-11T16:30:43 | 8-K/A - Silo Pharma, Inc. (0001514183) (Filer) | 3.02
+2026-12-11T16:30:42 | 8-K - Hoyne Bancorp, Inc. (0002073153) (Filer) | 8.01,9.01
+2026-12-11T16:30:42 | 8-K - Archer Aviation Inc. (0001824502) (Filer) | 3.02,8.01,9.01
+2026-12-11T16:30:31 | 8-K - Sadot Group Inc. (0001701756) (Filer) | 5.02,9.01
+2026-12-11T16:30:18 | 8-K - Perimeter Acquisition Corp. I (0002061473) (Filer) | 1.01,2.03,3.02,9.01
+2026-12-11T16:30:18 | 8-K - Biofrontera Inc. (0001858685) (Filer) | 3.01
+2026-12-11T16:30:18 | 8-K - Calidi Biotherapeutics, Inc. (0001855485) (Filer) | 3.01,8.01,9.01
+2026-12-11T16:30:18 | 8-K - Sintx Technologies, Inc. (0001269026) (Filer) | 5.07
+2026-12-11T16:30:18 | 8-K - Clearfield, Inc. (0000796505) (Filer) | 1.01,2.03,9.01
+2026-12-11T16:30:18 | 8-K - Imunon, Inc. (0000749647) (Filer) | 3.01
+2026-12-11T16:30:16 | 8-K - Cantor Fitzgerald Income Trust, Inc. (0001666244) (Filer) | 5.07
+2026-12-11T16:29:02 | 8-K - Leidos Holdings, Inc. (0001336920) (Filer) | 8.01,9.01
+2026-12-11T16:28:53 | 8-K - PMV Pharmaceuticals, Inc. (0001699382) (Filer) | 8.01,9.01
+2026-12-11T16:26:23 | 8-K - PRECISION OPTICS CORPORATION, INC. (0000867840) (Filer) | 5.07
+2026-12-11T16:23:51 | 8-K - KKR Infrastructure Conglomerate LLC (0001948056) (Filer) | 5.02,5.07,8.01
+2026-12-11T16:22:26 | 8-K - enVVeno Medical Corp (0001661053) (Filer) | 5.07,9.01
+2026-12-11T16:21:55 | 8-K - QUICKLOGIC Corp (0000882508) (Filer) | 1.01,9.01
+2026-12-11T16:20:25 | 8-K - Joby Aviation, Inc. (0001819848) (Filer) | 5.03,9.01
+2026-12-11T16:20:22 | 8-K - Cable One, Inc. (0001632127) (Filer) | 8.01
+2026-12-11T16:20:06 | 8-K - Playboy, Inc. (0001803914) (Filer) | 1.01,3.02,7.01,9.01
+2026-12-11T16:19:12 | 8-K - McEwen Inc. (0000314203) (Filer) | 7.01,9.01
+2026-12-11T16:16:08 | 8-K - DTE ENERGY CO (0000936340) (Filer) | 5.02
+2026-12-11T16:16:00 | 8-K - Kodiak Sciences Inc. (0001468748) (Filer) | 5.02
+2026-12-11T16:15:56 | 8-K - ARROWHEAD PHARMACEUTICALS, INC. (0000879407) (Filer) | 5.08,8.01,9.01
+2026-12-11T16:15:54 | 8-K - Mitesco, Inc. (0000802257) (Filer) | 1.01,3.02,8.01,9.01
+2026-12-11T16:15:50 | 8-K - Liberty Energy Inc. (0001694028) (Filer) | 5.04,9.01
+2026-12-11T16:15:24 | 8-K - Dominari Holdings Inc. (0000012239) (Filer) | 5.07
+2026-12-11T16:15:23 | 8-K/A - NASDAQ, INC. (0001120193) (Filer) | 5.02
+2026-12-11T16:15:15 | 8-K - TScan Therapeutics, Inc. (0001783328) (Filer) | 5.02
+2026-12-11T16:15:15 | 8-K - Paramount Gold Nevada Corp. (0001629210) (Filer) | 5.07,9.01
+2026-12-11T16:15:15 | 8-K - RadNet, Inc. (0000790526) (Filer) | 8.01
+page2 read 00:36:00Z
+2026-12-11T16:14:22 | 8-K - Armour Residential REIT, Inc. (0001428205) (Filer) | 7.01,9.01
+2026-12-11T16:13:38 | 8-K - FNB CORP/PA/ (0000037808) (Filer) | 5.02,7.01,9.01
+2026-12-11T16:13:34 | 8-K - HERSHEY CO (0000047111) (Filer) | 5.02,9.01
+2026-12-11T16:13:24 | 8-K - URBAN ONE, INC. (0001041657) (Filer) | 8.01,9.01
+2026-12-11T16:11:11 | 8-K - Scilex Holding Co (0001820190) (Filer) | 1.01,9.01
+2026-12-11T16:11:09 | 8-K - Matternet, Inc. (0002075109) (Filer) | 5.07
+2026-12-11T16:10:50 | 8-K - SES AI Corp (0001819142) (Filer) | 5.07
+2026-12-11T16:10:37 | 8-K - PARKS AMERICA, INC (0001297937) (Filer) | 2.02,9.01
+2026-12-11T16:10:13 | 8-K - Commercial Vehicle Group, Inc. (0001290900) (Filer) | 5.02,9.01
+2026-12-11T16:08:52 | 8-K - Linkhome Holdings Inc. (0002017758) (Filer) | 5.02,9.01
+2026-12-11T16:08:15 | 8-K - MBX Biosciences, Inc. (0001776111) (Filer) | 1.01,8.01,9.01
+2026-12-11T16:07:26 | 8-K - Immunovant, Inc. (0001764013) (Filer) | 5.02
+2026-12-11T16:06:40 | 8-K - PERRIGO Co plc (0001585364) (Filer) | 5.02,7.01,9.01
+2026-12-11T16:06:24 | 8-K - FRANKLIN FINANCIAL SERVICES CORP /PA/ (0000723646) (Filer) | 8.01,9.01
+2026-12-11T16:06:17 | 8-K - NAPCO SECURITY TECHNOLOGIES, INC (0000069633) (Filer) | 5.07
+2026-12-11T16:06:13 | 8-K - SANMINA CORP (0000897723) (Filer) | 5.02
+2026-12-11T16:06:05 | 8-K - SILVER BOW MINING CORP. (0002067674) (Filer) | 1.01,9.01
+2026-12-11T16:05:54 | 8-K - KEWAUNEE SCIENTIFIC CORP /DE/ (0000055529) (Filer) | 5.02
+2026-12-11T16:05:40 | 8-K - CYABRA, INC. (0002032341) (Filer) | 3.01,8.01
+2026-12-11T16:05:38 | 8-K - Coronado Global Resources Inc. (0001770561) (Filer) | 5.02
+2026-12-11T16:05:35 | 8-K - OFA Group (0002036307) (Filer) | 5.02,9.01
+2026-12-11T16:05:35 | 8-K - QUANTUM X LABS INC. (0000797542) (Filer) | 1.01,7.01,9.01
+2026-12-11T16:05:29 | 8-K - BEST BUY CO INC (0000764478) (Filer) | 5.02,7.01,9.01
+2026-12-11T16:05:24 | 8-K - SILVER BOW MINING CORP. (0002067674) (Filer) | 1.01,5.02,9.01
+2026-12-11T16:05:23 | 8-K - Hall Chadwick Acquisition Corp (0002079013) (Filer) | 8.01,9.01
+2026-12-11T16:05:23 | 8-K - Greenland Technologies Holding Corp. (0001735041) (Filer) | 5.07,9.01
+2026-12-11T16:05:19 | 8-K - Kartoon Studios, Inc. (0001355848) (Filer) | 1.03,8.01
+2026-12-11T16:05:18 | 8-K - Sono Group N.V. (0001840416) (Filer) | 5.07,8.01
+2026-12-11T16:05:16 | 8-K - ZW Data Action Technologies Inc. (0001376321) (Filer) | 3.01
+2026-12-11T16:05:16 | 8-K - SKYWORKS SOLUTIONS, INC. (0000004127) (Filer) | 5.02
+2026-12-11T16:05:10 | 8-K - FEMASYS INC (0001339005) (Filer) | 5.02,7.01,9.01
+2026-12-11T16:04:59 | 8-K - Liberty Capital Corp/NV (0002057463) (Filer) | 5.02,9.01
+2026-12-11T16:04:49 | 8-K/A - FEDERAL NATIONAL MORTGAGE ASSOCIATION FANNIE MAE (0000310522) (Filer) | 5.02
+2026-12-11T16:03:07 | 8-K - Clipper Realty Inc. (0001649096) (Filer) | 1.01,2.03
+2026-12-11T16:03:05 | 8-K - PELOTON INTERACTIVE, INC. (0001639825) (Filer) | 5.07
+2026-12-11T16:01:54 | 8-K - NNN REIT, INC. (0000751364) (Filer) | 8.01,9.01
+2026-12-11T16:01:45 | 8-K/A - WASTE MANAGEMENT INC (0000823768) (Filer) | 5.02
+2026-12-11T16:01:37 | 8-K - Archrock, Inc. (0001389050) (Filer) | 5.02
+2026-12-11T16:00:59 | 8-K - Avalo Therapeutics, Inc. (0001534120) (Filer) | 5.02,9.01
+2026-12-11T16:00:54 | 8-K - Waterstone Financial, Inc. (0001569994) (Filer) | 5.02,9.01
+2026-12-11T16:00:26 | 8-K - RAVE RESTAURANT GROUP, INC. (0000718332) (Filer) | 5.07
