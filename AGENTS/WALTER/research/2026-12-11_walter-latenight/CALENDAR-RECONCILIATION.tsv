@@ -1,0 +1,4 @@
+release	period	scheduled	source_row	outcome	evidence
+Window	-	2026-12-12T00:43:15Z to 2026-12-12T02:27:29Z	LAST_COMPLETION calendar coverage cutoff to this late-night boot	-	step 7i at the 12/11 late-night boot (Will window)
+Federal funding deadline (Senate final passage of H.R. 1520)	FY2027 CR	2026-12-12 00:01 ET deadline	PROME DOCKET line 1507; HENRY ECON_CALENDAR line 24	CARDED (passage); signature OPEN	SIG-W-20261211-017 (Senate 82-14, NPR via KPBS and Fox pages read); no signing report found by 21:26 ET
+Scheduled data releases 19:43 to 21:3x ET Fri 12/11	-	none found	HENRY ECON_CALENDAR; DOCKET rows dated 2026-12-12	NONE SCHEDULED	grep of both sources; no BLS, BEA, Census, Fed or EIA release in the window

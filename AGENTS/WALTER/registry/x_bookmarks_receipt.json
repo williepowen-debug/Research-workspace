@@ -1,87 +1,13 @@
 {
-  "kind": "marked",
-  "checked_at": "2026-12-12T00:42:07Z",
-  "items": 16,
+  "kind": "fetched",
+  "checked_at": "2026-12-12T02:27:19Z",
+  "items": 0,
   "scan": {
-    "checked_at": "2026-12-12T00:36:43Z",
-    "head_checked_at": "2026-12-12T00:36:43Z",
+    "checked_at": "2026-12-12T02:27:19Z",
+    "head_checked_at": "2026-12-12T02:27:19Z",
     "head_checked_this_run": true,
     "incomplete": false,
-    "attempts": 3
+    "attempts": 1
   },
-  "review_recorded": true,
-  "read_counts": {
-    "fully_read": 14,
-    "partly_read": 2
-  },
-  "dispositions": {
-    "FOLD": 16
-  },
-  "follow_ups": [
-    {
-      "id": "2131470616444178681",
-      "ref": "BOARD/SIG-W-20261211-016-Small-items-Dec-11-evening-sweep-Deloitte-payroll-data-breach-Ryanair-FT-US-asks-shipowners-into-Hormuz-CRED-iQ-office-and-CLO-China-10Y-1.53-Waller-CTA-7400-Mountaineer-Inn.md"
-    },
-    {
-      "id": "2131501781138186558",
-      "ref": "BOARD/SIG-W-20261211-016-Small-items-Dec-11-evening-sweep-Deloitte-payroll-data-breach-Ryanair-FT-US-asks-shipowners-into-Hormuz-CRED-iQ-office-and-CLO-China-10Y-1.53-Waller-CTA-7400-Mountaineer-Inn.md"
-    },
-    {
-      "id": "2130608371107758140",
-      "ref": "BOARD/SIG-W-20261211-016-Small-items-Dec-11-evening-sweep-Deloitte-payroll-data-breach-Ryanair-FT-US-asks-shipowners-into-Hormuz-CRED-iQ-office-and-CLO-China-10Y-1.53-Waller-CTA-7400-Mountaineer-Inn.md"
-    },
-    {
-      "id": "2130996198513181124",
-      "ref": "BOARD/SIG-W-20261211-016-Small-items-Dec-11-evening-sweep-Deloitte-payroll-data-breach-Ryanair-FT-US-asks-shipowners-into-Hormuz-CRED-iQ-office-and-CLO-China-10Y-1.53-Waller-CTA-7400-Mountaineer-Inn.md"
-    },
-    {
-      "id": "2131336910719066455",
-      "ref": "BOARD/SIG-W-20261211-005-Brent-Feb-down-about-5-dollars-House-Iran-war-powers-vote-and-Eisenkot-government-Brent-at-BRENT-85-line.md"
-    },
-    {
-      "id": "2131496241351778538",
-      "ref": "BOARD/SIG-W-20261211-014-Principal-8-K-after-close-suspicious-activity-contained-not-material-certain-systems-restored-new-450M-CP-program-five-more-blackout-8-Ks-PFG-minus-8.6pct-life-insurers-down.md"
-    },
-    {
-      "id": "2130673733383917712",
-      "ref": "BOARD/SIG-W-20261211-016-Small-items-Dec-11-evening-sweep-Deloitte-payroll-data-breach-Ryanair-FT-US-asks-shipowners-into-Hormuz-CRED-iQ-office-and-CLO-China-10Y-1.53-Waller-CTA-7400-Mountaineer-Inn.md"
-    },
-    {
-      "id": "2131457002505379868",
-      "ref": "BOARD/SIG-W-20261211-016-Small-items-Dec-11-evening-sweep-Deloitte-payroll-data-breach-Ryanair-FT-US-asks-shipowners-into-Hormuz-CRED-iQ-office-and-CLO-China-10Y-1.53-Waller-CTA-7400-Mountaineer-Inn.md"
-    },
-    {
-      "id": "2131468209140162784",
-      "ref": "BOARD/SIG-W-20261211-016-Small-items-Dec-11-evening-sweep-Deloitte-payroll-data-breach-Ryanair-FT-US-asks-shipowners-into-Hormuz-CRED-iQ-office-and-CLO-China-10Y-1.53-Waller-CTA-7400-Mountaineer-Inn.md"
-    },
-    {
-      "id": "2131399686342782998",
-      "ref": "BOARD/SIG-W-20261211-016-Small-items-Dec-11-evening-sweep-Deloitte-payroll-data-breach-Ryanair-FT-US-asks-shipowners-into-Hormuz-CRED-iQ-office-and-CLO-China-10Y-1.53-Waller-CTA-7400-Mountaineer-Inn.md"
-    },
-    {
-      "id": "2131412459126943781",
-      "ref": "BOARD/SIG-W-20261211-016-Small-items-Dec-11-evening-sweep-Deloitte-payroll-data-breach-Ryanair-FT-US-asks-shipowners-into-Hormuz-CRED-iQ-office-and-CLO-China-10Y-1.53-Waller-CTA-7400-Mountaineer-Inn.md"
-    },
-    {
-      "id": "2131441388046966977",
-      "ref": "BOARD/SIG-W-20261211-016-Small-items-Dec-11-evening-sweep-Deloitte-payroll-data-breach-Ryanair-FT-US-asks-shipowners-into-Hormuz-CRED-iQ-office-and-CLO-China-10Y-1.53-Waller-CTA-7400-Mountaineer-Inn.md"
-    },
-    {
-      "id": "2131143669692653835",
-      "ref": "BOARD/SIG-W-20261211-016-Small-items-Dec-11-evening-sweep-Deloitte-payroll-data-breach-Ryanair-FT-US-asks-shipowners-into-Hormuz-CRED-iQ-office-and-CLO-China-10Y-1.53-Waller-CTA-7400-Mountaineer-Inn.md"
-    },
-    {
-      "id": "2131362110730899474",
-      "ref": "BOARD/SIG-W-20261211-016-Small-items-Dec-11-evening-sweep-Deloitte-payroll-data-breach-Ryanair-FT-US-asks-shipowners-into-Hormuz-CRED-iQ-office-and-CLO-China-10Y-1.53-Waller-CTA-7400-Mountaineer-Inn.md"
-    },
-    {
-      "id": "2131413835340714036",
-      "ref": "BOARD/SIG-W-20261211-011-Small-items-Dec-11-midday-collection-Gulf-of-Aden-tanker-Sidi-Kerir-EU-gas-Duckworth-Coinbase-wires-ERCOT-184-GW-Broadcom.md"
-    },
-    {
-      "id": "2131367634407145597",
-      "ref": "BOARD/SIG-W-20261211-016-Small-items-Dec-11-evening-sweep-Deloitte-payroll-data-breach-Ryanair-FT-US-asks-shipowners-into-Hormuz-CRED-iQ-office-and-CLO-China-10Y-1.53-Waller-CTA-7400-Mountaineer-Inn.md"
-    }
-  ],
-  "requests": []
+  "review_recorded": false
 }

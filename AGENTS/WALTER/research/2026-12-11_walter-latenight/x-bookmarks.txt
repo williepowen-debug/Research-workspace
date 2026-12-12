@@ -1,0 +1,10 @@
+X-BOOKMARK scan — Will's new bookmarks
+================================================================
+
+Fetched 0 new bookmark ID(s) in this scan segment; see the review/coverage receipt below.
+
+Bookmark receipt — 2026-12-12T02:27:19Z
+No new items returned in this traversal segment.
+Returned traversal complete through its recorded head check; this is not owner consumption or a remote snapshot guarantee.
+Latest head check: 2026-12-12T02:27:19Z
+[NEW bookmarks — 0]  (no new IDs in this segment; see coverage above)
