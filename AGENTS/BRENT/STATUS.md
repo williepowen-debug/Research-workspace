@@ -1,13 +1,13 @@
 # BRENT STATUS
 
-## ▶ NOW — read this first · updated 2026-12-11 14:4x EST (PROME wake prome-5b, desktop, D:L1607: $85 line graded FIRED on the 12/11 settle-window proxy, F-a crossed first session); the 12/10 rows rotated verbatim → [archive](archive/STATUS_dated_2026-12-11_rotation.md) (5 sets, 3648 B)
+## ▶ NOW — read this first · updated 2026-12-11 21:3x EST (PROME wake prome-85, desktop, D:L1446: Ghawar night 14 ELEVATED, clear sky; Live item replaced); prior 14:4x EST (prome-5b, D:L1607: $85 line FIRED, F-a crossed); the 12/10 rows rotated verbatim → [archive](archive/STATUS_dated_2026-12-11_rotation.md) (5 sets, 3648 B)
 
 | | |
 |---|---|
 | **Stance** | **WAIT** ([THESIS](thesis/THESIS.md) v5.13). Nothing armed. Nothing awaiting Will's approval. |
 | **What could change that** | All three together: BG-02 met, WQ-192 lifted in Will's own words, and Will's [Approve] at the fill ([TRADE](TRADE.md) § gates). |
 | **Reference Brent** | February **BZG27** (pin by `scripts/brent_pin.py`: last trade 12/30, then BZH27; [REGISTRY](workbook/REGISTRY.tsv) header ①②). **12/11 settle-window proxy 84.7712** (14:28–14:30 ET one-minute VWAP, 1,092 lots) [EST vendor, not a settle; no reported settle found] ⇒ **MKT-BZ-F-BELOW-85 FIRED: the $85×3 sustained-premium condition LAPSED, not a break.** Day: open 89.44, low 83.74 at 10:05 ET; 12/10 vendor close 90.18. Same window: **F-a (BZG27−BZJ27) +3.158, valid read, under +3.50: CROSSED, first session** (April leg 33 lots; the 9/2 registration's persistence reading not re-read; Mon 12/14 window is the confirming read); February−March +1.72; Brent−WTI February +8.21 (CLG27 76.56). Cause per Reuters, relayed, not proven: House H. Con. Res. 126 (213–208, 12/10) and the Eisenkot government; no barrel returned. → [grade note](research/2026-12-11_below-85-grade/NOTE.md). **COT #18 (as-of 12/08): JOINT NOT-SPENT, 12th** (owner grade 19:30 EST; shorts 146,308, +14,355; managed money net SHORT 5,920, first in the ledger) → [note](research/2026-12-11_cot18/NOTE.md). |
-| **Live item** | Ghawar-wide flaring in NASA FIRMS from 23:13Z 11/28: **night 13 (UTC 12/10) ELEVATED in both boxes, the thirteenth unbroken night** (whole field 873.7 MW under full high cloud: a floor). **Night 14 (UTC 12/11) countable from about 21:30 ET 12/11: OWED tonight (PROME second touch).** The episode cannot end before nights 14 and 15 are both non-elevated. Cause and crude effect UNKNOWN; no Aramco, ministry or SPA statement; BG-02 not met. EIA December STEO: Saudi November crude 8.50 mb/d estimate vs 10.10 October (cross-check OPEC MOMR Mon 12/14). No card open (WQ-848 B). SPR 267.072M (week 12/04). → [night-13 note](research/2026-12-10_ghawar-night13/NOTE.md); 12/10 row text in the [archive](archive/STATUS_dated_2026-12-11_rotation.md). |
+| **Live item** | Ghawar-wide flaring in NASA FIRMS from 23:13Z 11/28: **night 14 (UTC 12/11) ELEVATED in both boxes under a CLEAR modeled sky, the fourteenth unbroken night**: whole field 1,423.9 MW (24.0x, up 63% from night 13's cloud-floored 873.7), Uthmaniyah 1,058.7 MW (84.4x, the episode high); night 13's halving was the cloud deck, not repair. **The episode cannot end before nights 15 AND 16 (UTC 12/12, 12/13) are both non-elevated**: night 15 check-by Sun 12/13 07:00 ET, night 16 Mon 12/14 07:00 ET. Cause and crude effect UNKNOWN; no Aramco, ministry or SPA statement; BG-02 not met. EIA December STEO: Saudi November crude 8.50 mb/d estimate vs 10.10 October (cross-check OPEC MOMR Mon 12/14). No card open (WQ-848 B). SPR 267.072M (week 12/04). → [night-14 note](research/2026-12-11_ghawar-night14/NOTE.md); night-13 text: [night-13 note](research/2026-12-10_ghawar-night13/NOTE.md). |
 | **OPEC+** | No quota decision before 6 June 2027 (or an earlier call); deliverable spare capacity tiny (EIA 0.01 mb/d, IEA 0.45). |
 | **Next steps** | The one ordered list, with times: [SCRATCH](SCRATCH.md) § NEXT SESSION. |
 | **Positions** | [FORGE/STATUS](../../FORGE/STATUS.md) (PROME owns; Will's broker is truth). TRADE's POSITIONS table is FROZEN history. BRENT carries no legs. |
@@ -82,9 +82,10 @@
 | **Thu Dec 10** | ✅ GHAWAR NIGHT 12 (UTC 12/09) — GRADED 2026-12-10 09:04 EST: ELEVATED both boxes (GHW 1,824.7 MW 30.8x; UTH 878.2 MW 70.8x, NOAA-20 23:05Z) under modeled HIGH cloud only (21Z 10%, 22Z 86%… | 🟠 |
 | **Fri Dec 11** | COMBO WATCH yanbu-bypass — is the Red Sea bypass at risk of a real loading loss? | 🟡 |
 | **Fri Dec 11** | ✅ GHAWAR NIGHT 13 (UTC 12/10) — GRADED 2026-12-10 21:39 EST: ELEVATED both boxes (GHW 873.7 MW 14.7x, NOAA-20 22:48Z; UTH 522.8 MW 41.7x, NOAA-21 21:50Z) under 100% modeled high cloud wit… | 🔴 |
-| **Sat Dec 12** | GHAWAR NIGHT 14 (UTC 12/11) — countable from about 21:30 ET Fri 12/11, check-by Sat 12/12 07:00 ET; night 13 was ELEVATED, so night 14 cannot end the episode alone: nights 14 AND 15 must… | 🔴 |
-| **Sun Dec 13** | GHAWAR NIGHT 15 (UTC 12/12) — countable from about 21:30 ET Sat 12/12, check-by Sun 12/13 07:00 ET; the earliest night the episode can end (needs nights 14 AND 15 both non-elevated) | 🔴 |
+| **Sat Dec 12** | ✅ GHAWAR NIGHT 14 (UTC 12/11) — GRADED 2026-12-11 21:35 EST: ELEVATED both boxes (GHW 1,423.9 MW 24.0x, NOAA-21 23:11Z; UTH 1,058.7 MW 84.4x, NOAA-21 23:11Z, the episode high and the thir… | 🔴 |
+| **Sun Dec 13** | GHAWAR NIGHT 15 (UTC 12/12) — countable from about 21:35 ET Sat 12/12, check-by Sun 12/13 07:00 ET; night 14 was ELEVATED, so night 15 cannot end the episode alone: nights 15 AND 16 must… | 🔴 |
 | **Mon Dec 14** | OPEC MOMR DECEMBER — Tables 5-7 (secondary sources) and 5-8 (direct communication incl. Saudi production/supply footnote) for November | 🟠 |
+| **Mon Dec 14** | GHAWAR NIGHT 16 (UTC 12/13) — countable from about 21:35 ET Sun 12/13, check-by Mon 12/14 07:00 ET; the earliest night the episode can end (needs nights 15 AND 16 both non-elevated) | 🔴 |
 | **Mon Dec 14** | F-a CONFIRMING READ + MKT-BZ-F-BELOW-85 next settle — BZG27−BZJ27 and BZG27 on the 14:28–14:30 ET window | 🔴 |
 | **Wed Dec 16** | COMBO WATCH paper-physical-gap — is the paper curve pricing a surplus the physical market does not show? | 🟡 |
 | **Mon Dec 21** | BRT-35 — last GASREGW print in the window | 🟠 |
@@ -96,9 +97,9 @@
 | **Wed Apr 7 2027** | OFAC GENERAL LICENSE 135 EXPIRES — Russian-origin diesel (sale, delivery, offloading, importation incl. into the US) authorized through 12:01 a.m. EDT 4/7/2027 | 🟡 |
 | **Sun Jun 6 2027** | OPEC+ 43rd OPEC and non-OPEC Ministerial Meeting (ONOMM) — decision on required production levels using the MSC results | 🟠 |
 
-*`~` + ⌁*modeled* = `date_class=modeled` in the record: a PROJECTED date, not a published one — do not grade a row against a modeled date as though it were confirmed. 3 of 31 rows are modeled.*
+*`~` + ⌁*modeled* = `date_class=modeled` in the record: a PROJECTED date, not a published one — do not grade a row against a modeled date as though it were confirmed. 3 of 32 rows are modeled.*
 
-*31 event(s), generated from `docket/CATALYSTS.tsv` — the canonical forward-state record. Full graded text lives there and is deliberately not restated. Regenerate with `scripts/render_calendar.py --write`; verify with `--check` at closeout.*
+*32 event(s), generated from `docket/CATALYSTS.tsv` — the canonical forward-state record. Full graded text lives there and is deliberately not restated. Regenerate with `scripts/render_calendar.py --write`; verify with `--check` at closeout.*
 
 <!-- CALENDAR:END -->
 **✅ FIRED & GRADED history:** canonical text remains in `docket/CATALYSTS.tsv`; it is not duplicated here.
