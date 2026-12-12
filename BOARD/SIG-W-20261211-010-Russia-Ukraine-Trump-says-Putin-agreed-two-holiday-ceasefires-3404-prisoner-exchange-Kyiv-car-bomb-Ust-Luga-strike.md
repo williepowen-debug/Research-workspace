@@ -20,6 +20,8 @@ word_count: 370
 dispatch_note: "PRIORITY leg (3): a new event class (announced dated holiday ceasefires) that could change OSPREY's war-state and BRENT's Russia supply read; legs also include two owner watch terms (OSPREY 'Ust-Luga strike', BRENT 'Russia diesel export'). source: RESEARCH-INTAKE. Tradeable check: USO is held (FORGE); TERRY reads the BOARD."
 event_window: "open"
 ---
+
+> **Erratum 2026-12-12 (`SIG-W-20261211-016` row 26):** the '(12:45 ET)' stamp on row 1's confirmation search should read about 12:38 ET (a typed stamp). No fact, grade or recipient changes.
 # Russia and Ukraine 12/11: Trump says Putin agreed to holiday ceasefires Dec 31 to Jan 2 and Jan 6 to 8 plus a 3,404-person prisoner exchange (Trump only, no Russian or Ukrainian confirmation found); Kyiv car bomb kills three senior officers; Ust-Luga strike; Russian refining at post-Soviet lows
 
 # Russia and Ukraine, Dec 11 midday: Trump says Putin agreed to two holiday ceasefires and a 3,404-person prisoner exchange; same day a Kyiv car bomb killed three senior Ukrainian officers, a strike on Novatek's Ust-Luga plant, and Russian refining at post-Soviet lows

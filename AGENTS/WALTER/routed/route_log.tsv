@@ -2725,3 +2725,4 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-11T17:50:18Z	SIG-W-20261211-013	WALTER watch	Senate cloture 85-14 on House CR; final vote later today	ROUTINE		HAWK,OSPREY,HENRY,LABOR,BOND,FALCON,PROME	0.9
 2026-12-12T00:38:45Z	SIG-W-20261211-014	WALTER evening EDGAR sweep	Principal 8-K: contained, not material, new 450M CP; 5 more blackouts; PFG -8.6%	PRIORITY	CYPHER,SHADE	LIQUID,HENRY,REGINALD,PROME	0.9
 2026-12-12T00:39:16Z	SIG-W-20261211-015	WALTER evening EDGAR sweep	Cable One: CoBank TRO on MBI deal dissolved; closing tied to refinancing	ROUTINE	BROCK	LIQUID,PROME	0.9
+2026-12-12T00:41:34Z	SIG-W-20261211-016	WALTER evening sweep	Small items: Deloitte breach, Ryanair, FT Hormuz plea, CRED iQ, China 10Y, Waller, CTA	ROUTINE		CYPHER,BRENT,FALCON,CREED,HOMER,ZHAO,HENRY,VIOLET,VULCAN,SAM,HANS,MARCO,LABOR,CARL,BROCK,OSPREY	0.6
