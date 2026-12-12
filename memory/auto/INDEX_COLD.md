@@ -228,6 +228,7 @@
 - finding_ask_which_surface_the_reader_travels_not_where_the_fact_belongs — which surface does the reader consult? (n=6, 5 desks, 9/2)
 - finding_correction_to_the_sequence_survives_every_fact_check — facts re-verify clean while the ORDER inverts the call
 - user_no_prediction_market_account_monitor_only — Will trades no prediction venue now; Robinhood access unchecked
+- user_opens_krew_and_qube_each_market_day — Will opens KREW and QUBE each market day; route there, no duplicate
 
 ## Demoted 2026-10-15 — flow-rule pass (hot 19,339 B = 75% → under 70%; PROME prome-81 closeout; settled/predictable-trigger rows; hooks trimmed to ≤80 chars on the move; slug union proven in the commit body)
 - finding_rederived_signal_loses_the_senders_caveats — caveats don't survive a hop; carry the sender's wording
