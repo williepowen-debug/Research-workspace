@@ -1,0 +1,5 @@
+release	period	scheduled	source_row	outcome	evidence
+Window	-	2026-12-12T02:27:29Z to 2026-12-12T17:35:00Z	LAST_COMPLETION calendar coverage cutoff to this Saturday boot	-	step 7i at the 12/12 Saturday boot (Will window)
+Federal funding deadline, signature of H.R. 1520	FY2027 CR	2026-12-12 00:01 ET deadline	PROME DOCKET line 1507; HENRY ECON_CALENDAR line 24	CARDED (no signature on record at 12:30 ET)	SIG-W-20261212-001 (whitehouse.gov bill-signing list read 17:30:15Z, no H.R. 1520 entry)
+Scheduled data releases Sat 12/12	-	none found	HENRY ECON_CALENDAR; DOCKET rows dated 2026-12-12 (1507, 1595, 1611, 1616 are PROME work items, not releases)	NONE SCHEDULED	grep of both sources; weekend, no BLS, BEA, Census, Fed or EIA release
+Carried UNKNOWN from prior windows	-	12/11	LAST_COMPLETION item 2	UNKNOWN (carried)	Fed H.8, ICI money funds, Census BFS, NFIB November, BEA state PCE not checked this boot
