@@ -2732,3 +2732,4 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-12T17:34:03Z	SIG-W-20261212-002	RESEARCH-INTAKE	Velera (CU payments CUSO) website cyberattack per American Banker; no client data evidence; CYPHER action	PRIORITY	CYPHER	REGINALD,LIQUID,SHADE,VULCAN,RED	0.6
 2026-12-12T17:34:03Z	SIG-W-20261212-003	RESEARCH-INTAKE	Kremlin aide and Zelensky back holiday truces; scope and Christmas dates open; OSPREY, BRENT action	PRIORITY	OSPREY,BRENT	YURI,HAWK,HENRY,FALCON,PROME	0.75
 2026-12-12T17:34:03Z	SIG-W-20261212-004	RESEARCH-INTAKE	Small items Sat 12/12: Principal lockouts, IRGC mine claim, TWG, Lee County, NDAA, Astor flood outlook	ROUTINE		SHADE,CYPHER,FALCON,BRENT,CORAL,MARCO,VULCAN,ZHAO,OSPREY,CRUISE,AEOLUS,HOMER	0.5
+2026-12-12T19:26:06Z	SIG-W-20261212-005	WALTER watch	H.R. 1520 signed Sat 12/12 per White House; funding to March 19, 2027; weekend gap only	ROUTINE		HAWK,OSPREY,HENRY,LABOR,BOND,FALCON,PROME	0.95
