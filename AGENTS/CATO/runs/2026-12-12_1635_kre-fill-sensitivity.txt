@@ -1,0 +1,6 @@
+zero drift order 1 0.493
+owner-mask order 2 0.4645 either 0.76
+only-tighten-close-bound order 2 0.2155 either 0.6405
+KREW-consistent order 1 0.48725
+owner-mask order 2 0.45625 either 0.749
+only-tighten-close-bound order 2 0.215 either 0.63325
