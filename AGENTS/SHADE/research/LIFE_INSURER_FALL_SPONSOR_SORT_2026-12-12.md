@@ -209,3 +209,25 @@ Applied:
 - Offshore-reinsurance charge comments due, 12/15.
 - H.8, 12/18.
 - Resolution of the Delaware Life watches (within about 90 days).
+
+## 7. Follow-up (PROME 23:52 ET): the 12/14 NAIC vote, and whether the Rowan remark has a primary
+
+Three lookups: two web searches, plus one read of the Debevoise summary (HTTP 200, published 12/4/2026, a law firm's summary, **secondary**). The search turned up NAIC's own agenda attachment, `content.naic.org/.../att-7-crp-framework.pdf` ("Attachment Seven", EX/Plenary 12/14/26), **but it was not opened**.
+
+| Question | Answer | Source, grade |
+|---|---|---|
+| What is voted on 12/14, by whom | The **Credit Rating Provider (CRP) Due Diligence Framework**, at the NAIC **Executive (EX) Committee and Plenary** (all state commissioners). The CRP (E) Working Group, the Invested Assets (E) Task Force and the Financial Condition (E) Committee have already adopted it, the last at the Fall meeting 11/14–17. It is the only 12/14 item named | Debevoise 12/4 (secondary); NAIC agenda attachment seen in search results, not read |
+| What it does | An ongoing, risk-based oversight process for regulators' reliance on rating-agency ratings, "particularly for filing-exempt and private letter-rated securities". Four parts: scoping, risk assessment, detailed testing, governance. **Tier 1** (the working group alone): enhanced monitoring and extra testing. **Tier 2** (needs the Task Force, the E Committee and Plenary again): require multiple ratings, adjust the rating-to-designation translation matrix, remove filing-exempt status for an asset class, or withdraw a rating agency's accepted status. Insurers holding affected securities must get another rating or an NAIC designation within a 120-day notice period. Prospective only. Historically accepted rating agencies get 36 months' provisional acceptance | Debevoise (secondary) |
+| What changes for sponsor-owned or offshore-reinsuring insurers if it passes | **Nothing immediately: no capital charge, no asset adequacy test, no new disclosure.** It builds the *process* through which regulators could later stop relying on a private letter rating. That is how capital relief from rated feeders (Athene's AMAPS, the Egan-Jones history) could be taken away, at Tier 2, with Plenary approval again | Debevoise; SHADE's reading of the mechanism |
+| When it takes effect | "An implementation date has not yet been specified" | Debevoise |
+| Expected outcome (UNSCORED) | **Adopted 12/14: ~85%.** Three NAIC bodies have already adopted it, and Plenary rarely overturns its committees. Industry objections on legal authority and competition were reported at working-group stage (InsuranceNewsNet headline, not read). **A Tier 2 action against any rating agency by 12/31/2027: ~25%** | — |
+| Separate, not voted 12/14: **offshore reinsurance capital charge** | Life RBC (E) Working Group **exposure**: a **3.8% after-tax (~4.8% pre-tax) charge on reserves and modco balances ceded to reinsurers outside the reciprocal jurisdictions** (US, EU, UK, Switzerland, Bermuda, Japan, so Cayman is in scope). Reduced only by collateral payable to the cedant on recapture; letters of credit, contingent notes and affiliate guarantees excluded; **no grandfathering of in-force treaties**; replaces the 0.78% counterparty charge for reciprocal-jurisdiction reinsurers. **Comments due 12/15/2026; year-end 2027 RBC.** UNSCORED: some form adopted for YE2027 ~60%, more likely softened (phase-in or grandfathering) than as exposed | Debevoise (secondary) |
+| Separate: **affiliated-investment model law** | The Financial Condition (E) Committee approved, 11/17, a request to draft amendments to the Holding Company Act and regulation (Models #440/#450). It covers the presumption of control, and regulator approval of affiliated investments above a to-be-set share of admitted assets, including through securitization vehicles, LPs and LLCs an affiliate sponsors, manages or services. Early stage; no vote soon | Debevoise (secondary) |
+| **Rowan remark: primary?** | **NOT ESTABLISHED.** The FT piece and any Apollo or Goldman transcript of this remark were not reached. ⚠️ **The date is in doubt:** Insurance Business dates its story 12/10/2026, but the search summary says Insurance Journal covered the same Goldman-conference comments on **2025-12-12** (URL `/2025/12/12/`, not opened). A Goldman "Talks at GS" Rowan transcript PDF exists, undated and not opened | Search summaries only |
+
+**Correction to §0, §2 and §6 above (made at once, owner's own error class):**
+- I presented the Rowan remark as a 12/10/2026 development. It may be a year-old remark.
+- Until it is dated at a primary, treat it as NOT ESTABLISHED as a 12/10 event.
+- If it proves to date from December 2025, I move my unscored split from 40/35/25 to **45 (rates and macro) / 30 (sector worry about private assets and offshore capital) / 25 (other)**.
+- The other 12/10 sector-worry ingredients stand: Fitch's outlook, the Delaware Life cuts, Blue Owl and Moody's on Brighthouse.
+- Hidden loss as the main driver stays ~10%.
