@@ -1,0 +1,191 @@
+{
+  "retrieved_at": "2026-12-12T22:02:34-05:00",
+  "completed_at": "2026-12-12T22:02:36-05:00",
+  "source": "Yahoo Finance via yfinance; vendor vintage served at retrieval",
+  "source_urls": {
+    "ARCC": "https://finance.yahoo.com/quote/ARCC/history/",
+    "FSK": "https://finance.yahoo.com/quote/FSK/history/",
+    "OBDC": "https://finance.yahoo.com/quote/OBDC/history/",
+    "BIZD": "https://finance.yahoo.com/quote/BIZD/history/",
+    "APO": "https://finance.yahoo.com/quote/APO/history/",
+    "ARES": "https://finance.yahoo.com/quote/ARES/history/"
+  },
+  "owner_anchor_ref": "LIQUID STATUS line 8 at 97afffcce2: HY 376 [12/10], 365 [12/09] first-published; anchor 280 [2026-09-24] LIQUID packet c140f86c4",
+  "primary_window": [
+    "2026-09-24",
+    "2026-12-11"
+  ],
+  "since_last_read_window": [
+    "2026-12-07",
+    "2026-12-11"
+  ],
+  "basis": "RAW split-adjusted close; ADJ vendor dividend-adjusted close beside it",
+  "prices": {
+    "ARCC": {
+      "2026-09-24": {
+        "raw_close": 19.1299991607666,
+        "adjusted_close": 19.1299991607666,
+        "dividend": 0.0
+      },
+      "2026-12-07": {
+        "raw_close": 18.790000915527344,
+        "adjusted_close": 18.790000915527344,
+        "dividend": 0.0
+      },
+      "2026-12-11": {
+        "raw_close": 18.450000762939453,
+        "adjusted_close": 18.450000762939453,
+        "dividend": 0.0
+      }
+    },
+    "FSK": {
+      "2026-09-24": {
+        "raw_close": 11.170000076293945,
+        "adjusted_close": 10.976914405822754,
+        "dividend": 0.0
+      },
+      "2026-12-07": {
+        "raw_close": 11.109999656677246,
+        "adjusted_close": 11.109999656677246,
+        "dividend": 0.0
+      },
+      "2026-12-11": {
+        "raw_close": 10.819999694824219,
+        "adjusted_close": 10.819999694824219,
+        "dividend": 0.0
+      }
+    },
+    "OBDC": {
+      "2026-09-24": {
+        "raw_close": 10.800000190734863,
+        "adjusted_close": 10.480810165405273,
+        "dividend": 0.0
+      },
+      "2026-12-07": {
+        "raw_close": 10.630000114440918,
+        "adjusted_close": 10.630000114440918,
+        "dividend": 0.0
+      },
+      "2026-12-11": {
+        "raw_close": 10.199999809265137,
+        "adjusted_close": 10.199999809265137,
+        "dividend": 0.0
+      }
+    },
+    "BIZD": {
+      "2026-09-24": {
+        "raw_close": 12.899999618530273,
+        "adjusted_close": 12.462660789489746,
+        "dividend": 0.0
+      },
+      "2026-12-07": {
+        "raw_close": 12.039999961853027,
+        "adjusted_close": 12.039999961853027,
+        "dividend": 0.0
+      },
+      "2026-12-11": {
+        "raw_close": 11.8100004196167,
+        "adjusted_close": 11.8100004196167,
+        "dividend": 0.0
+      }
+    },
+    "APO": {
+      "2026-09-24": {
+        "raw_close": 120.69000244140625,
+        "adjusted_close": 120.11363220214844,
+        "dividend": 0.0
+      },
+      "2026-12-07": {
+        "raw_close": 117.94999694824219,
+        "adjusted_close": 117.94999694824219,
+        "dividend": 0.0
+      },
+      "2026-12-11": {
+        "raw_close": 110.8499984741211,
+        "adjusted_close": 110.8499984741211,
+        "dividend": 0.0
+      }
+    },
+    "ARES": {
+      "2026-09-24": {
+        "raw_close": 120.11000061035156,
+        "adjusted_close": 120.11000061035156,
+        "dividend": 0.0
+      },
+      "2026-12-07": {
+        "raw_close": 131.99000549316406,
+        "adjusted_close": 131.99000549316406,
+        "dividend": 0.0
+      },
+      "2026-12-11": {
+        "raw_close": 129.74000549316406,
+        "adjusted_close": 129.74000549316406,
+        "dividend": 0.0
+      }
+    }
+  },
+  "errors": {},
+  "scope": "Close arithmetic only. No HY series/count and no trigger-fire grade.",
+  "windows": {
+    "primary": {
+      "RAW": {
+        "per_name_pct": {
+          "ARCC": -3.554618022261835,
+          "FSK": -3.133396410735312,
+          "OBDC": -5.555558989567954,
+          "BIZD": -8.449606442994305,
+          "APO": -8.153122684757896,
+          "ARES": 8.017654511594884
+        },
+        "wrappers_pct": -5.173294966389852,
+        "managers_pct": -0.06773408658150615,
+        "wrapper_minus_manager_pp": -5.105560879808346,
+        "cohort_pattern": "both_down_wrappers_more"
+      },
+      "ADJ": {
+        "per_name_pct": {
+          "ARCC": -3.554618022261835,
+          "FSK": -1.429497445250183,
+          "OBDC": -2.679281006987677,
+          "BIZD": -5.236926374690876,
+          "APO": -7.712391639640758,
+          "ARES": 8.017654511594884
+        },
+        "wrappers_pct": -3.225080712297643,
+        "managers_pct": 0.15263143597706286,
+        "wrapper_minus_manager_pp": -3.3777121482747057,
+        "cohort_pattern": "wrappers_down_managers_nonnegative"
+      }
+    },
+    "since_last_read": {
+      "RAW": {
+        "per_name_pct": {
+          "ARCC": -1.8094738479066619,
+          "FSK": -2.6102607634081565,
+          "OBDC": -4.045158048414532,
+          "BIZD": -1.9102952073508983,
+          "APO": -6.0194986501243,
+          "ARES": -1.7046745256151463
+        },
+        "wrappers_pct": -2.593796966770062,
+        "managers_pct": -3.8620865878697233,
+        "wrapper_minus_manager_pp": 1.2682896210996613,
+        "cohort_pattern": "both_down_managers_at_least_as_much"
+      },
+      "ADJ": {
+        "per_name_pct": {
+          "ARCC": -1.8094738479066619,
+          "FSK": -2.6102607634081565,
+          "OBDC": -4.045158048414532,
+          "BIZD": -1.9102952073508983,
+          "APO": -6.0194986501243,
+          "ARES": -1.7046745256151463
+        },
+        "wrappers_pct": -2.593796966770062,
+        "managers_pct": -3.8620865878697233,
+        "wrapper_minus_manager_pp": 1.2682896210996613,
+        "cohort_pattern": "both_down_managers_at_least_as_much"
+      }
+    }
+  }
+}
