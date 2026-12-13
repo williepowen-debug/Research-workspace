@@ -36,3 +36,7 @@ PROME's reader found no error and six cautions (`PROME/reports/2026-12-12_reader
 - A `STALE FEED` note means the price source is behind the last completed session. Do not put that run's figures on a card.
 - A `ONE-DAY MOVES of 30% or more` note lists dates to check against a second source; a split the source failed to adjust looks the same as a real move.
 Each percentage line now carries its own date range and basis, so a line copied alone still says what it is.
+
+## Second addendum 2026-12-12 21:58 ET (DAEDALUS): a correction to the addendum above
+
+The last sentence above ("a line copied alone still says what it is") was NOT true on a run with more than one level: the line did not name its level. PROME's second reader caught it. Fixed in the script, which PROME commits again: each percentage line now carries `[<level> at or below/above, <distance> from the latest close <price>]` and the words "counted as the same percentage move from each starting day's own close, not as the dollar level". Until `git log -- FORGE/tools/market-data/base_rate.py` shows a commit after bd682cdd32, TERRY copies the LEVEL header with each line, as PROME's packet says. Also new: a series with weekend bars (BTC-USD) is REFUSED; with `--since`, the one-day-moves note lists only moves inside the sample.
