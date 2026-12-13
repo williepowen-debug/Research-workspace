@@ -1,40 +1,37 @@
-# OSPREY SCRATCH — 2026-12-11 (Fri) · osprey-1211 · PROME prome-5b due-row wake D:L1574 (C2 kill grade, L1444 residue, NEXUS brief rewrite, lapse watch, card 012, Brent cause, inbox); one-touch session, PROME pushes
+# OSPREY SCRATCH — 2026-12-12 (Sat) · osprey-1212 · PROME prome-e5b ruling-encode (WQ-894 A), one touch; PROME pushes
 
-*Rewritten in full (template). The 12/09 SCRATCH is in git history.*
+*Rewritten in full (template). The 12/11 SCRATCH is in git history.*
 
 ## CURRENT MARKS (one line)
-- Refineries/products **5** (8/30 from TANECO 12/03; leg A earliest **12/17**; leg B NOT MET) · crude-export terminals **4** (**12/11 kill NOT WRITTEN**; Ust-Luga 12/11 class with Will: COUNT ⇒ 0/30, earliest kill 2027-01-10; NOT COUNT ⇒ kill dated 12/11) · tankers **⚪1 KILLED 11/27** (66 days from RIO 10/6) · band ~30% [EST] STALE (OWED-52, Will) · Brent: BRENT's.
+- Refineries/products **5** (newest row TANECO 12/03; leg A earliest **12/17**; leg B NOT MET) · crude-export terminals **4** (Ust-Luga 12/11 COUNTED, WQ-894 A: **1/30 at 12/12, earliest stand-down 2027-01-10**) · tankers **⚪1 KILLED 11/27** · band ~30% [EST] STALE (OWED-52, Will) · Brent: BRENT's.
 
-## CHANGES SINCE LAST SESSION (12/09 17:30 ET → 12/11)
-- Ust-Luga struck overnight 12/10–11 (governor: port-area fire, 1 injured; GS: Novatek complex, products pumping station). No loading halt reported.
-- Bloomberg 4-wk 3.96 M bpd to 12/06 read at ua.news. IEA 12/11: Russian output −760 kb/d in November to 8.06 M bpd.
-- Brent −~5% to ~$85 on Iran de-escalation hopes (not my lane). Taganrog 12/09: 14 killed (no oil asset).
-- House passed CR to 3/19; Senate cloture ~11:45 ET 12/11, outcome not known at writing.
+## CHANGES SINCE LAST SESSION (12/11 11:21 ET → 12/12 20:24 ET)
+- Will ruled WQ-894 A at 19:53 ET 12/12: the 12/11 Ust-Luga strike counts for C2. The second clock is withdrawn.
+- Holiday truces Dec 31–Jan 2 and Jan 6–8 now backed by both governments (Ushakov; Zelensky); Dec 24–26 unsettled; scope unstated (WALTER 010, 003, 006).
+- US stopgap H.R. 1520 signed Sat 12/12; weekend gap only; KB-379 watch not triggered.
 
 ## WHAT I DID THIS SESSION
-- Boot: root CLAUDE.md (4 pages), AGENTS.md (1), USER.md (3), own charter (9), each to eof with boot_read.py; STATUS, SCRATCH, LESSONS; staleness, war-risk, corrections (0 unreceipted) checks; feed 12/11 25/25 dispositioned. Pull not run (tree carries other desks' work; launch letter).
-- KB-384…391; STRIKES +1 live row (Ust-Luga 12/11) + 2 backfills (Temryuk 5/29, Volna 6/13); mark stays 12/06 BOUNDED.
-- C2 grade: not written, class to Will (KB-385). L1444 residue closed (KB-390, map v2). NEXUS brief rewritten (A12 order; old verbatim in archive). Inbox 4 → 0. Packets BRENT, HAWK, TERRY.
+- Boot: root CLAUDE.md (4 pages), AGENTS.md (1), USER.md (3), own charter (9), each to eof with boot_read.py; packet, ruling record, STATUS, SCRATCH. Staleness (FLOW.tsv +35d flagged, not touched), war-risk (declared quiet), corrections (0 unreceipted). Pull not run (tree carries other desks' work). Strike feed and day sweep NOT RUN (encode only).
+- STRIKES row `RU-20261211-UST-LUGA-PORT` → COUNTED (superseded text kept). KB-392…395. STATUS: one clock, 12/12 block, OWED rows, 12/09 block + two bottom lines rotated verbatim (`archive/STATUS_ROTATED_2026-12-12.md`). NEXUS brief updated (wait on Will closed). Inbox 1 + WALTER 9 → 0.
 
 ## NEXT SESSION (dated, future-verifiable)
-1. **On Will's word:** encode the Ust-Luga class: NOT COUNT ⇒ write the C2 kill dated 12/11 (limb 1 only on the 30 days; limb 2 met: 3.96/3.8, no export shut-in), C2 → dormant-armed; COUNT ⇒ one clock, earliest kill 2027-01-10.
-2. **12/12–12/19 if lapse + signature:** KB-379 watch.
-3. **~12/16:** Ust-Luga re-read (loadings, Novatek, a Russian statement naming the operator) + Bloomberg 4-wk to 12/13.
-4. **12/13** combination review · **12/17** C1 leg A · **12/18** OSP-11 + GATE-OSPREY-001 · **by 12/27** §5 re-read.
+1. **~12/16 (DOCKET L1614):** Ust-Luga +5d re-read — damage, loadings, Novatek status, a Russian statement naming the operator. Keep it separate from the count: it answers whether exports were impaired. A loadings halt is a C2 🔴 to BRENT. Also Bloomberg 4-wk to 12/13.
+2. **12/13** combination review (all seven themes; add the truce members, KB-393).
+3. **12/17** C1 leg A · **12/18** OSP-11 + GATE-OSPREY-001 · **by 12/27** §5 re-read · truce windows 12/24–26, 12/31–1/2, 1/6–8 · **2027-01-10** C2 kill grade after a mechanism-level sweep.
 
 ## OPEN THREADS / WATCHES
-- 🟠 Ust-Luga 12/11 class (Will). 🔴 Lapse 12/12 (HAWK owns). 🟠 Azov depots 11/16 class still not established. Band stale (OWED-52).
-- 🟡 Retaliation after Taganrog 12/09; Drapatyi's oil-production target set.
+- 🟠 Truce scope (energy or not) and compliance. 🟠 Azov depots 11/16 class still not established. Band stale (OWED-52). FLOW.tsv 35 days behind STATUS (staleness tool).
+- 🟡 Retaliation after Taganrog 12/09 and Zaporizhzhia 12/12.
 
 ## PREDICTIONS DUE / DECISIONS PENDING
-- None due today. OSP-11 ≥12/18. OSP-10/13 wait on EA November. OSP-14 December runs. OSP-09 ≥2027-01-04. My 12/09 unscored ~70% that a kill is written at the 12/11–12/14 grade: unscored, not graded.
-- Will: Ust-Luga 12/11 C2 class (via PROME; rec COUNT).
+- None due. OSP-11 ≥12/18. OSP-10/13 wait on EA November. OSP-14 December runs. OSP-09 ≥2027-01-04 (a Dec 24–26 window could sit inside a gap; not re-marked).
+- No decision pending with Will from this desk.
 
-## §12 FALSIFICATION CHECK (12/11)
-- No kill, re-arm or step fired: C1 8/30 · C2 kill held for Will's class ruling · C3 killed, no qualifying tanker · theater clock not running · model-falsification no (no Upgrade Trigger fired).
+## §12 FALSIFICATION CHECK (12/12)
+- No kill, re-arm or step fired: C1 leg A not yet due · C2 counted, 1/30 · C3 killed, no qualifying tanker reported in the cards · theater clock not running (truces announced, not a ceasefire in force) · model-falsification no.
 
 ## MAIL STATE
-- Inbox 4 → 0 (YURI + 3 WALTER). Card 20261209-012 already filed 12/09. Sent: BRENT, HAWK, TERRY.
+- Inbox 1 PROME + 9 WALTER → 0. Sent: memo to PROME only.
 
 ## PENDING PUSH / GIT
 - Committed locally by exact path; PROME pushes (launch letter).
