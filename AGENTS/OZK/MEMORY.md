@@ -65,23 +65,24 @@
 
 ## Session Notes
 
-⚠️ **Open question:** does any RESG OREO asset sell before the Q4 print, and at what price against carrying? It is still the whole thesis (invalidation 7, OZK-11), and KBRA's 10/29 path to Stable names the same thing. Rising long rates (10Y 4.98 [11/10]) push bids the wrong way.
+⚠️ **Open question:** (12/13) unchanged — does any RESG OREO asset sell before the Q4 print, and at what price against carrying? It is still the whole thesis (invalidation 7, OZK-11), and KBRA's 10/29 path to Stable names the same thing. Rising long rates (10Y 4.98 [11/10]) push bids the wrong way.
 
 **CHANGES SINCE:**
 
-### LAST SESSION (2026-12-11 11:11 → 11:2x ET (closed after the memo) — OZK, Opus 5.5, PROME-spawned due-row session prome-5b, D:L1602; no pull (tree carries other desks' work), no push (PROME pushes))
-- Four boot files read in full with `PROME/tools/boot_read.py` (root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, OZK CLAUDE.md 4). Corrections check rc 0. INDEX re-synced to KB 286.
-- **<$45 band FIRED on the 12/10 close $44.31** (−2.10%); graded **sector beta**: KRE −2.15%, BKX −3.00%, SPY −2.93%, peer median −2.41%, volume 1.29× average, no news or filing [KB-284]. Paged REGINALD (packet + channel entry), PROME (memo), SIGNALS row; TERRY told no investment implication.
-- Sub-notes window swept 12/11, empty [KB-285]. FINRA SI 11/30 17.71M, −1.4% [KB-286]. EFR 473, newest 11/25.
-- Inbox 3 → 0: PROME WQ-873 (OZK-09 option B, no change), WALTER 001 (site re-check; OZK uses no Stooq route), WALTER 013 (the band cross; answered by this grade).
-- 12/11 intraday $44.45 at 11:12 ET (low $43.95); the 12/11 close was NOT graded.
+### LAST SESSION (2026-12-12 21:59 → 2026-12-13 00:0x ET — OZK, Opus 5.5, PROME-launched banking-signals read prome-e5b on Will's word 21:57 ET; full closeout on Will's word 00:01 ET via PROME; no pull (DAEDALUS's dirty base_rate.py), no push (PROME pushes all seven desks))
+- Root CLAUDE.md + OZK charter already in context (WQ-822 A); AGENTS.md, USER.md, COMPLETION_SPEC, STATUS, LESSONS, CALENDAR, MEMORY read explicitly. Corrections check rc 0. Inbox 0 (only .gitkeep).
+- **12/11 close $43.86 (−1.02%)**, second close under $45; KRE −1.90%, peer median −2.25%, volume 1.34×; own-credit tell not met → crossing continues on beta, no new page [KB-287]. REGINALD's 12/11 ACK agrees (December fall does not sort by credit score).
+- Sub-notes window swept 12/12, empty; ~94% no notice by 12/22, unscored; late-Nov sub-debt pricings 7.18–8.36% (headline only) → thread §6c, KB-288, new theme `combo:subnotes-call-economics`. RaDD leasing and Boston land: one search each, nothing public [KB-289]. Bluerock IQHQ NAV line UNSWEPT.
+- PROME context, REGINALD's figures (not mirrored): OZK uninsured deposits 32.31% [9/30], CRE / total capital 264%, residual to KRE beta 11/27→12/11 +0.75.
+- Delivered: `PROME/inbox/2026-12-12_from-OZK_banking-signals-read.md`; TERRY packet (no investment implication); REGINALD channel entry.
 
-### PRIOR SESSION (2026-12-09 19:47 → 2026-12-10 00:3x ET — boot only, Will-launched): price $45.26 [12/09], $0.26 above the band; inbox 1 left unprocessed; pdfplumber imports on this machine's venv; pdftoppm absent. Earlier sessions → git history of this file.
+### PRIOR SESSION (2026-12-11 11:11 → 11:2x ET — due-row session prome-5b): <$45 band FIRED on the 12/10 close $44.31, graded sector beta [KB-284]; sub-notes swept empty [KB-285]; SI 11/30 17.71M [KB-286]; inbox 3 → 0. Earlier sessions → git history of this file.
 
 ### NEXT SESSION — existing obligations
-0. **Read the 12/11 close** (vendor bar after 16:00 ET) and every later close against $45: under = the 12/10 crossing continues (no new page unless it turns own-credit); at or above = crossing ended. Cohort first (KB-215). Own-credit tell: OZK 2pp or more below KRE on 2× volume, or a disclosure.
-1. Sub-notes call-notice window to 12/22: `flng_watch.py` at every boot; press swept 12/05 and 12/11 (empty); last press check at or after 12/22 closes D:L588 (a holder notice need not be public). Before it, read OZK sub-notes TRACE prints and any December small-bank sub-debt deal (leg 5 tells; thread §Leg 5).
-2. <$40 band is $4.31 / 9.7% below the 12/10 close: if it fires, cohort first, then REGINALD + PROME (PROME owns the FORGE mirror).
+0. **Read the Mon 12/14 close** (vendor bar after 16:00 ET) and every later close against $45 (12/10 $44.31 and 12/11 $43.86 both under): under = the crossing continues (no new page unless it turns own-credit); at or above = crossing ended. Cohort first (KB-215). Own-credit tell: OZK 2pp or more below KRE on 2× volume, or a disclosure.
+1. Sub-notes call-notice window to 12/22: `flng_watch.py` at every boot; press swept 12/05, 12/11 and 12/12 (empty; thread §6c); last press check at or after 12/22 closes D:L588 (a holder notice need not be public). Before it, read OZK sub-notes TRACE prints and any December small-bank sub-debt deal (leg 5 tells; thread §Leg 5).
+2. <$40 band is $3.86 / 8.8% below the 12/11 close: if it fires, cohort first, then REGINALD + PROME (PROME owns the FORGE mirror).
+2b. Bluerock IQHQ NAV line (🟠 BROCK, REGINALD) was UNSWEPT 12/12: read BROCK's latest BPRE/IQHQ mark before citing it.
 3. **Boston land $105.9M matures Dec 2026:** payoff, extension or title. Watch the special-mention condo credit.
 4. **Q4 print ~1/19/27:** OZK-02/03/04/11/12, invalidation 7, OZK-09 (expect STUCK). Read Q4 RESG repayments as the hike test (KB-277). Refresh OZK-04 roster first (R6). Also check the affordable-housing line and LIHTC note for any impairment (KB-279).
 5. Short interest: mid-December settlement (12/15) publishes ~12/24 at FINRA's own API (KB-286 read 11/30 there).

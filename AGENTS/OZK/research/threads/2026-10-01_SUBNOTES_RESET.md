@@ -86,3 +86,14 @@ Source of the Term SOFR prints: global-rates.com "3-month CME Term SOFR" page, r
 | Market context (search summaries, MIRROR) | Western New England Bancorp notice 12/3 to redeem $20M sub notes on 2/1/27; 2026 regional deals near 6.25% fixed (Renasant May, Atlantic Union July, Beacon Sept); a late-2026 Butterfield deal carries +370bp floating | search result summaries, filings not opened |
 
 **Record: SWEPT AND EMPTY as of 2026-12-05.** Window closes Tue 12/22 (a notice for a 1/1/27 call needs at least 10 days). The notes already passed their first call date (10/1/26) without a call. At +209bp they are cheaper than the 2026 new-issue market, management said in Q2 it had "no plans to replace them", and a call without replacement would cut total capital by about 0.6pp (KB-234: $280M of Tier 2 on RWA ~$44.92B). **Desk odds, unscored: about 8% that a call notice for 1/1/27 appears by 12/22; about 92% none.** No notice by 12/22 means no call on 1/1/27: the notes stay outstanding, the Q1-27 coupon resets off 3M Term SOFR near year-end (each 25bp in SOFR adds about $0.9M a year), and the next opportunity is the 4/1/27 date (notice window about 1/31 to 3/22). Absence is the base case, not a stress signal; a notice would read as capital confidence plus FDIC approval, and a replacement priced wide of +300bp as a funding-cost tell. KB-OZK-283.
+
+### 6c. Window sweep 2026-12-12 (banking-signals read, PROME prome-e5b, Will 21:57 ET)
+
+| Check | Result | Basis |
+|---|---|---|
+| FDIC FLNG cert 110 | **rc 0 QUIET**, 185 returned, none after id 12040 | `boot.py` → `flng_watch.py`, 2026-12-12 21:59 ET |
+| FDIC EFR insider forms | 473 filings, newest 11/25 (Kenny), none new | `instdiscl/cert/110`, client `research-bot/1.0`, HTTP 200, 12/12 ~22:00 ET |
+| Press | **No OZK redemption notice, refinancing or new sub-debt issue found**; results were the 2021 pricing release, the 10/29 KBRA affirmation and Q3 earnings items | two web searches 12/12 (notes redemption 2027; OZK news December 2026) |
+| Market context (search summaries, HEADLINE ONLY, not opened) | First Citizens $500M sub tranche at 7.177% (reported 11/19/26); Butterfield $600M sub at 8.363% (closing ~11/25/26); Hyperion $11.75M private sub (closed 11/30/26); no regional-bank public sub pricing found dated December | one web search 12/12 |
+
+**Record: SWEPT AND EMPTY as of 2026-12-12.** Ten days remain (closes Tue 12/22). If the late-November levels hold, new sub debt prices above OZK's 6.14% floater, which argues against a call-and-replace; a call without replacement gives up ~$280M of Tier 2 to save ~$12.0M/yr. Desk outlook, unscored: **~94% no notice by 12/22** (was ~92% on 12/05). A holder notice need not be public. Last check at or after 12/22 closes D:L588. [KB-OZK-288; theme `combo:subnotes-call-economics`]
