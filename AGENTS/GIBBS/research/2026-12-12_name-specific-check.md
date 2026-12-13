@@ -35,3 +35,32 @@ NOT ESTABLISHED. EDGAR 11/27-12/12: USB and PNC filed only prospectus items; FIT
 ## Common dates
 
 12/01 opened the gap at MTB, RF, VLY and CUBI together (-1.02 to -1.64), with KRE only -0.76: a regional-name day, cause not found. 12/10 (capital rules day) was negative for every bank against KRE, large and small.
+
+## Forward: signs before a further drop (Will 23:17 ET via PROME: "identifying any potential signs of stress or strain that would indicate any further drops")
+
+States: QUIET = no sign; WARM = moving the wrong way, not a credit or funding event; FLASHING = a credit or funding sign has fired; BLIND = no free reading tonight. ⚠️ A new 1-year closing low is the drop itself, not a precursor, so I grade price legs WARM at most. Readings: vendor closes Fri 12/11 (read 12/12 23:2x ET); FRED ICE BofA OAS (fredgraph CSV, read 23:2x ET, last obs 12/10); EDGAR through 12/12. Preferred coupon structures (fixed, floating, reset) NOT checked, so a preferred move may be rates, not credit.
+
+| Bank | Sign 1: reading, date, state | Sign 2: reading, date, state |
+|---|---|---|
+| MTB | Common at a new 1-year closing low: $190.81 (12/11) vs prior low $195.01 (12/10), WARM | MTB-PJ preferred $24.64, -3.64% since 11/27 vs PFF -1.89% (MTB-PH -1.03%), WARM. A credit 8-K or a CRE charge-off disclosure: none through 12/12, QUIET |
+| RF | Common at a new 1-year closing low: $24.40 vs prior low $25.00 (3/13), WARM | Preferreds in line with PFF (RF-PC -1.14%, RF-PE -1.40%, RF-PF -0.69% since 11/27), QUIET. No EDGAR filing in the window, QUIET |
+| VLY | Largest residual of the five (-2.75), but $12.17 is still 4.4% above its 1-year low ($11.66, 1/13), WARM | Preferreds flat (VLYPN +0.93%, VLYPO -0.64%, VLYPP -0.08%), QUIET; a New York multifamily or CRE charge-off disclosure (the United Fidelity class): none found, QUIET |
+| CUBI | Bitcoin, its driver on 12/03-12/04: $46,930 (12/11 bar) vs the 12/05 low $43,018; a close below that low is the sign, WARM | An incident 8-K (Item 1.05) or a regulator statement on the wire outage: none through 12/12, QUIET. Preferreds: no vendor data, BLIND |
+| TFC | Common at a new 1-year closing low: $42.15 vs prior low $42.93 (12/10), WARM | Preferreds mixed (TFC-PO -4.12%, TFC-PR -1.71%, TFC-PI +1.52% since 11/27): not an issuer-credit signal, QUIET. The 12/08 conference remarks: unread, BLIND |
+
+### The 16 as a group, before the 1/14 prints
+
+| Sign | Reading (date) | State |
+|---|---|---|
+| Credit 8-K at any of the 16 (Item 2.06 impairment, or a 7.01/8.01 credit pre-announcement) | None 11/27-12/12 (EDGAR) | QUIET |
+| Charge-off or provision guide change at a December conference | FITB and MTB reaffirmed 12/08 (PROME, REGINALD); BAC called consumers 'very healthy' 12/09 (KB-GIB-105); no raise found; TFC, PNC, USB, RF remarks unread | QUIET where read; BLIND for the unread talks |
+| High-yield spread vs my 4.5% line | 3.76% (12/10), up from 3.60% (12/08) | QUIET (rising) |
+| Investment-grade and BBB corporate spreads | 0.97% and 1.21% (12/10), flat on the week | QUIET |
+| Bank preferreds vs PFF | PFF -1.89% since 11/27; most bank preferreds in line or better; MTB-PJ and TFC-PO weaker | QUIET, MTB WARM |
+| Bank CDS or senior bond spreads of the 16 | Not held | BLIND. Free un-blind: FINRA TRACE bond prices via finra.org, one bond per issuer by hand; no script exists |
+| KRE level | $62.54 (12/11), a new 1-year closing low (prior $62.62, 3/18); BAC, COF, PNC and TFC also at or below their prior 1-year low closes | WARM (price, not credit) |
+| Deposits (H.8) | All commercial banks $5,715.8B, w/e 12/02, flat (REGINALD) | QUIET; next H.8 Fri 12/18 |
+| Discount-window borrowing (H.4.1) | Not read tonight | BLIND. Free un-blind: Fed H.4.1 release Thursday 12/17 |
+| Custody deposits at BK, STT, NTRS, SCHW | Q3 10-Qs only | BLIND until Q4 releases (from 1/15) |
+
+**Most at risk of a further name-specific drop among the 16 (unscored lean):** PNC, about 25%, meaning it falls at least 3 points more than its KRE beta predicts between 12/11 and its Q4 print (MIRROR date about 1/15). Why: the one stress signal in the Q3 10-Qs is PNC office (office nonperforming 8.1% to 10.8%, 60-89 days past due $9M to $102M at 9/30, KB-GIB-049); its common is at a new 1-year closing low ($197.44 vs $200.75, 3/16); and its residual since 11/27 is -1.18. Alternative: Capital One, also at a new low ($169.67), on card credit, but that read is CARL's. What would change it: PNC preferred or senior bond prices widening against peers, or office charge-off commentary before the print.
