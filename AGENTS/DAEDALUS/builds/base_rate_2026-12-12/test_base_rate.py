@@ -118,6 +118,37 @@ class Stale(unittest.TestCase):
         self.assertTrue(any("STALE FEED" in n and "2026-12-08" in n and "2026-12-11" in n for n in notes))
 
 
+class SecondRead(unittest.TestCase):
+    """PROME's second reader, W2, W3, W5 and the two pre-existing crashes."""
+
+    def test_w2_outside_holiday_table_says_so(self):
+        d, c = series(10, start=date(2027, 12, 20))
+        _, _, notes = br.clean(d, c, datetime(2028, 1, 5, 20, 0, tzinfo=ET))
+        self.assertTrue(any("STALE-FEED CHECK NOT RUN" in n for n in notes))
+        _, _, notes = br.clean(*series(10, start=date(2026, 12, 1)), NOW)
+        self.assertFalse(any("NOT RUN" in n for n in notes))
+
+    def test_w3_moves_before_since_not_listed(self):
+        d, c = series(40, start=date(2026, 10, 1), f=lambda i: 100.0 if i < 5 else 50.0)
+        self.assertTrue(any("ONE-DAY MOVES" in n for n in br.clean(d, c, NOW)[2]))
+        self.assertFalse(any("ONE-DAY MOVES" in n for n in br.clean(d, c, NOW, since=d[10])[2]))
+
+    def test_w5_holiday_after_last_session_not_listed(self):
+        n, skipped, end = br.sessions_to(date(2026, 12, 23), date(2026, 12, 25))
+        self.assertEqual((n, skipped, end), (1, [], date(2026, 12, 24)))
+        self.assertEqual(br.sessions_to(date(2026, 12, 23), date(2026, 12, 28))[1], ["2026-12-25"])
+
+    def test_zero_close_and_weekend_series_refused(self):
+        d, c = series(30, start=date(2026, 10, 1)); c[7] = 0.0
+        with self.assertRaises(br.Refused):
+            br.clean(d, c, NOW)
+        d = [date(2026, 12, 4) + timedelta(days=i) for i in range(5)]   # includes Sat and Sun
+        with self.assertRaises(br.Refused) as cm:
+            br.clean(d, [1.0] * 5, NOW)
+        self.assertIn("weekend", str(cm.exception))
+        br.clean(*series(30, start=date(2026, 10, 1)), NOW)   # ordinary series: no raise
+
+
 class BigMove(unittest.TestCase):
     """Reader caution 6: an unadjusted 2:1 step is listed; an ordinary series is not."""
 
@@ -188,7 +219,7 @@ class Report(unittest.TestCase):
         text, _ = run_report(d, c, 5, [(last + 50, True)])
         self.assertIn("ALREADY BEYOND", text)
         self.assertIn("not 'does it get there'", text)
-        m = re.search(r"Reached \(ALREADY BEYOND[^)]*\) at some daily close inside the window: ([\d.]+)%", text)
+        m = re.search(r"Reached \(ALREADY BEYOND[^)]*\) at some daily close inside the window \[[^\]]*\]: ([\d.]+)%", text)
         self.assertIsNotNone(m)
 
     # Reader cautions 4 and 5: every percentage line stands alone
@@ -199,8 +230,15 @@ class Report(unittest.TestCase):
         self.assertGreaterEqual(len(lines), 6)
         self.assertTrue(any("Volatility-matched" in l for l in lines))
         for l in lines:
-            self.assertRegex(l, r"starting days \d{4}-\d\d-\d\d to \d{4}-\d\d-\d\d")
-            self.assertIn("percentage distance", l)
+            self.assertRegex(l, r"starting days (from|scattered between) \d{4}-\d\d-\d\d to \d{4}-\d\d-\d\d")
+            self.assertIn("not as the dollar level", l)
+            self.assertRegex(l, r"\[\$[\d,.]+ at or (below|above), [+-]\d+\.\d\d% from the latest close \$")
+        vm = [l for l in lines if "Volatility-matched" in l]
+        self.assertTrue(all("scattered between" in l for l in vm))
+        # W1: on a two-level run each line names its own level
+        l1, l2 = f"${c[-1] * 0.97:,.2f}", f"${c[-1] + 50:,.2f}"
+        self.assertTrue(any(l1 in l for l in lines) and any(l2 in l for l in lines))
+        self.assertFalse(any(l1 in l and l2 in l for l in lines))
         beyond = text.split("ALREADY BEYOND: the latest close")[1]
         for l in beyond.splitlines():
             if re.search(r"eached .*: \d+\.\d% \(", l):
@@ -311,7 +349,7 @@ class KrewReproduction(unittest.TestCase):
         dates = [x.date() for x in c.index]
         text, _ = run_report(dates, [float(x) for x in c], 13, [(60.0, True), (68.32, False)],
                              since=date(2012, 1, 1))
-        got = re.findall(r"(?i)reached at some daily close inside the window: ([\d.]+)%", text)
+        got = re.findall(r"(?i)reached at some daily close inside the window \[[^\]]*\]: ([\d.]+)%", text)
         # report prints levels in argument order: 60 below then 68.32 above; each level: unconditional, then vol-matched
         self.assertEqual(got, [want[0][0], want[0][1], want[1][0], want[1][1]])
 

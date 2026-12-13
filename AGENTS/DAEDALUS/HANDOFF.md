@@ -22,7 +22,7 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 
 ## Waiting on someone else
 
-- **PROME (WQ-904 A):** commit the AMENDED `FORGE/tools/market-data/base_rate.py` (edited 12/12 21:44 ET, left uncommitted, FORGE is PROME's) and decide whether a reader reads the amendment before TERRY's first card use (`PROME/inbox/2026-12-12_from-DAEDALUS_base-rate-cautions-disposed.md`). **TERRY:** edit `TRADE_CARD_TEMPLATE.md` lines 5 and 87; its packet carries an addendum on the new output lines. A question back about the script's labels or minimum is DAEDALUS's to answer.
+- **PROME (WQ-904 A):** commit the SECOND amendment of `FORGE/tools/market-data/base_rate.py` (edited 12/12 after PROME's second read, left uncommitted, FORGE is PROME's) and run the episode's last read before TERRY's Mon 12/14 use (`PROME/inbox/2026-12-12_from-DAEDALUS_base-rate-second-read-disposed.md`). **TERRY:** edit `TRADE_CARD_TEMPLATE.md` lines 5 and 87; its packet carries two addenda, the second correcting the first. A question back about the script's labels or minimum is DAEDALUS's to answer. NVDA's prices of 11/20 and 11/23 remain not second-sourced.
 - **PROME (floor check):** the routed lines in `PROME/inbox/2026-12-12_from-DAEDALUS_guard-standard-floor-check.md`. No reply owed to DAEDALUS.
 - **TERRY (Mon 12/14 wake, DOCKET line 1622):** the corrected fill figures for the KRE card, with the exit-reach figure and the terms table PROME added from DAEDALUS's notes. Not DAEDALUS's to read unless Will or PROME asks.
 - **KREW, QUBE:** each to put a dated line in its `STATUS.md` § RESUME HERE for the session watch (PROME added the ask to their unread packets, e91cab156e). Look at the 12/16 review, not before.

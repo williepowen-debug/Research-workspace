@@ -1,0 +1,47 @@
+$ python3 FORGE/tools/market-data/base_rate.py KRE --below 60 --above 68.32 --date 2026-12-31 --since 2012-01-01
+BASE RATE — KRE — historical frequency from daily closes; not a forecast; no desk lean
+Source: Yahoo daily bars via yfinance (MIRROR), pulled 2026-12-12 21:57 ET; closes split-adjusted, NOT dividend-adjusted (an ex-dividend drop counts as a fall, as it does for a price level).
+Latest close: $62.54 on 2026-12-11 (Yahoo regular-session close).
+Window: 13 NYSE sessions after the latest close, ending at the close of 2026-12-31 (--date 2026-12-31; holidays skipped: 2026-12-25).
+Sample: closes 2012-01-03 to 2026-12-11; 3,745 starting days (about 288 non-overlapping 13-session windows). Each starting day's next 13 closes are compared with its own close.
+Minimum for any figure: 500 starting days AND 30 non-overlapping windows. Reason: windows that overlap share most of their closes, so the non-overlapping count is the real sample; under 30 of them a frequency moves by tens of points on a few episodes, and under 500 starting days (about two trading years) the sample covers too few market conditions. Passing the minimum makes a figure printable, not accurate.
+
+LEVEL $68.32 AT OR ABOVE (+9.24% from $62.54; a level's percentage distance is applied to each historical starting close; ties count as reached)
+  Reached at some daily close inside the window [$68.32 at or above, +9.24% from the latest close $62.54]: 8.7% (325 of 3,745 starting days from 2012-01-03 to 2026-11-23, about 288 non-overlapping windows; counted as the same percentage move from each starting day's own close, not as the dollar level)
+  Finished at or above the level at the window's last close (session 13), a separate figure [$68.32 at or above, +9.24% from the latest close $62.54]: 6.2% (234 of 3,745 starting days from 2012-01-03 to 2026-11-23, about 288 non-overlapping windows; counted as the same percentage move from each starting day's own close, not as the dollar level)
+  Volatility-matched subset (starting days whose 21-session realized volatility was within ±25% of today's 16.3; scattered days, so its window count is a length ratio, not a count of independent episodes):
+    Volatility-matched: reached at some daily close inside the window [$68.32 at or above, +9.24% from the latest close $62.54]: 2.5% (35 of 1,421 starting days scattered between 2012-01-23 to 2026-11-20, about 109 window-lengths, not independent episodes; counted as the same percentage move from each starting day's own close, not as the dollar level)
+    Volatility-matched: finished at or above the level at session 13 [$68.32 at or above, +9.24% from the latest close $62.54]: 2.2% (31 of 1,421 starting days scattered between 2012-01-23 to 2026-11-20, about 109 window-lengths, not independent episodes; counted as the same percentage move from each starting day's own close, not as the dollar level)
+
+LEVEL $60.00 AT OR BELOW (-4.06% from $62.54; a level's percentage distance is applied to each historical starting close; ties count as reached)
+  Reached at some daily close inside the window [$60.00 at or below, -4.06% from the latest close $62.54]: 32.1% (1,204 of 3,745 starting days from 2012-01-03 to 2026-11-23, about 288 non-overlapping windows; counted as the same percentage move from each starting day's own close, not as the dollar level)
+  Finished at or below the level at the window's last close (session 13), a separate figure [$60.00 at or below, -4.06% from the latest close $62.54]: 18.7% (699 of 3,745 starting days from 2012-01-03 to 2026-11-23, about 288 non-overlapping windows; counted as the same percentage move from each starting day's own close, not as the dollar level)
+  Volatility-matched subset (starting days whose 21-session realized volatility was within ±25% of today's 16.3; scattered days, so its window count is a length ratio, not a count of independent episodes):
+    Volatility-matched: reached at some daily close inside the window [$60.00 at or below, -4.06% from the latest close $62.54]: 27.7% (393 of 1,421 starting days scattered between 2012-01-23 to 2026-11-20, about 109 window-lengths, not independent episodes; counted as the same percentage move from each starting day's own close, not as the dollar level)
+    Volatility-matched: finished at or below the level at session 13 [$60.00 at or below, -4.06% from the latest close $62.54]: 16.6% (236 of 1,421 starting days scattered between 2012-01-23 to 2026-11-20, about 109 window-lengths, not independent episodes; counted as the same percentage move from each starting day's own close, not as the dollar level)
+
+WHAT THESE FIGURES ARE: historical frequencies from this one price series, not a forecast and not a probability for any desk; they carry no desk lean.
+  'Reached' = some DAILY CLOSE inside the window was at or beyond the level's percentage distance. It is NOT finishing beyond the level on the named date (that is the separate 'Finished' line; the two are never combined), NOT an intraday touch (intraday highs and lows are not read; touches are at least as frequent), and NOT an option making money (premium, strike, cost and implied volatility are not in it).
+rc=0
+
+$ python3 FORGE/tools/market-data/base_rate.py WAL --below 70 --sessions 20 --since 2024-01-01
+BASE RATE — WAL — historical frequency from daily closes; not a forecast; no desk lean
+Source: Yahoo daily bars via yfinance (MIRROR), pulled 2026-12-12 21:57 ET; closes split-adjusted, NOT dividend-adjusted (an ex-dividend drop counts as a fall, as it does for a price level).
+Latest close: $61.65 on 2026-12-11 (Yahoo regular-session close).
+Window: 20 NYSE sessions after the latest close.
+Sample: closes 2024-01-02 to 2026-12-11; 720 starting days (about 36 non-overlapping 20-session windows). Each starting day's next 20 closes are compared with its own close.
+Minimum for any figure: 500 starting days AND 30 non-overlapping windows. Reason: windows that overlap share most of their closes, so the non-overlapping count is the real sample; under 30 of them a frequency moves by tens of points on a few episodes, and under 500 starting days (about two trading years) the sample covers too few market conditions. Passing the minimum makes a figure printable, not accurate.
+
+LEVEL $70.00 AT OR BELOW (+13.54% from $61.65; a level's percentage distance is applied to each historical starting close; ties count as reached)
+  ALREADY BEYOND: the latest close $61.65 is already at or below $70.00. The 'Reached' line below counts windows with at least one LATER close still at or below the level; it answers 'does it stay there at least once', not 'does it get there'. The 'Finished' line is usually the card's question.
+  Reached (ALREADY BEYOND at the latest close: this counts staying beyond at least once, not getting there) at some daily close inside the window [$70.00 at or below, +13.54% from the latest close $61.65]: 100.0% (720 of 720 starting days from 2024-01-02 to 2026-11-12, about 36 non-overlapping windows; counted as the same percentage move from each starting day's own close, not as the dollar level)
+  Finished at or below the level at the window's last close (session 20), a separate figure [$70.00 at or below, +13.54% from the latest close $61.65]: 91.1% (656 of 720 starting days from 2024-01-02 to 2026-11-12, about 36 non-overlapping windows; counted as the same percentage move from each starting day's own close, not as the dollar level)
+  Volatility-matched (21-session realized volatility 23.8, within ±25%): INSUFFICIENT HISTORY, 187 starting days, about 9 window-lengths; no rate printed.
+
+WHAT THESE FIGURES ARE: historical frequencies from this one price series, not a forecast and not a probability for any desk; they carry no desk lean.
+  'Reached' = some DAILY CLOSE inside the window was at or beyond the level's percentage distance. It is NOT finishing beyond the level on the named date (that is the separate 'Finished' line; the two are never combined), NOT an intraday touch (intraday highs and lows are not read; touches are at least as frequent), and NOT an option making money (premium, strike, cost and implied volatility are not in it).
+rc=0
+
+$ python3 FORGE/tools/market-data/base_rate.py BTC-USD --below 50000 --sessions 20
+REFUSED: the series has 1277 bar(s) dated on a weekend (first 2014-09-20); it trades outside NYSE sessions, so session counts and closes here would be wrong. Not supported.
+rc=2

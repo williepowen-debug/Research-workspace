@@ -62,3 +62,20 @@ Script sha256 after the edit: `bfc29d247197c4b1…`, UNCOMMITTED (FORGE is PROME
 Also fixed from the ledger's minor rows: `--date` capped at 504 sessions like `--sessions` (row 13); a `--since` past the data now says so (row 19); "SOURCE GAPS" relabelled, since the 9/11 closure is not a source gap (row 23). Not changed: row 14 (a run between 16:00 and 16:30 ET drops a real close; the printed latest-close date shows it).
 
 States: IMPLEMENTED yes · TESTED yes, by the author · INDEPENDENTLY VERIFIED no, for this amendment (the reader read the version before it) · STILL UNRESOLVED: caution 6's second-source check; the STALE FEED note can fire falsely for some minutes after 16:30 ET if Yahoo has not posted the bar.
+
+## Second amendment 2026-12-12 21:58 ET: PROME's second reader, W1 to W7 and two older crashes (packet of 12/12 21:51 ET)
+
+PROME committed the first amendment (bd682cdd32) and its reader found no error and seven cautions (`PROME/reports/2026-12-12_reader-ledger_base-rate-amendment.md`). Script sha256 after this edit: `135928a3a2574fbb…`, UNCOMMITTED. Runs: `RUN_AFTER_SECOND_READ.txt`. Tests: 34 offline, all pass (30 before); 6 mutation checks, each caught, file restored byte-identical. KRE at KREW's settings: the same eight figures.
+
+| # | Caution | Disposition |
+|---|---|---|
+| W1 | a figure line did not carry its level, side or distance; the basis phrase could be read as the dollar level | FIXED: each figure line carries `[<level> at or below/above, <distance> from the latest close <price>]` and says "counted as the same percentage move from each starting day's own close, not as the dollar level". Test: on a two-level run every line names its own level and never the other. The 21:44 ET statement to TERRY that a line copied alone says what it is was NOT true on a multi-level run; corrected in TERRY's packet |
+| W2 | from 2028 the stale-feed check said nothing | FIXED: prints STALE-FEED CHECK NOT RUN when the holiday table does not cover the year |
+| W3 | with `--since`, moves from before the sample were listed as in the counts | FIXED: only moves on or after `--since` are listed (live: WAL since 2024 prints no note) |
+| W4 | latest 5 only; 5-for-4 and 4-for-3 splits are under 30% | STATED, not fixed: the note now says how many are shown and that a smaller unadjusted split is not listed. A 20% threshold would list ordinary moves on a volatile stock |
+| W5 | a holiday after the window's last session listed as skipped | FIXED |
+| W6 | volatility-matched range read as continuous | FIXED: "scattered between <first> to <last>" |
+| W7 | STALE FEED may false-alarm on an unscheduled closure or a late-priced fund | STATED in the note; not run |
+| older | a zero close crashed; a 7-day series (BTC-USD) was accepted | FIXED: both refused, rc 2 (live: BTC-USD refused on 1,277 weekend bars) |
+
+States: IMPLEMENTED yes · TESTED yes, by the author · INDEPENDENTLY VERIFIED no, for this second amendment; PROME says one read is left in this episode for a change to a printed figure line, and this is such a change · STILL UNRESOLVED: the NVDA second-source check; W4's smaller splits.
