@@ -2,6 +2,11 @@
 
 Session notes moved verbatim from `SCRATCH.md`, newest first.
 
+**Last session, December 11, from 16:03 ET (`date`; end = the closeout commit time; Claude Code, Opus 5.5; session midas-5b, spawned by PROME prome-5b for DOCKET L1303, one-touch):**
+- Rail 11/20 → 12/11 MET (real +2 bp, GLD +5.55%); M1 held at 2 by WQ-854 B (GCG27 $3,754.20, real 2.79) (KB-323, `gold/research/2026-12-11_rail-1120-1211-grade.md`). Bands: no score moved; GSR 85.73 yellow on the March pair (KB-324).
+- COT 12/08 read (KB-325). Boot contacted www.cftc.gov at 16:03 ET while it was on the stop list; host-name guard, then (Will reopened the host 16:16 ET, WQ-897) a challenge guard with a Public Reporting fallback and a session-scoped stop log (KB-326). GC/SI map rolled to GCG27/SIH27.
+- Inbox 10 of 10 filed (KB-327 to KB-332). No TERRY packet (no score moved).
+
 **Session, December 5, from 23:39 ET (`date` 23:39:16; end = the closeout commit time; Claude Code, Opus 5.5; session midas-e705, spawned by PROME 6b63fab7 / e7058fbf, ruling-encode wave on Will's 23:37 ET word):**
 - Encoded WQ-854 B (the $4,050 rule governs while its condition holds; a rail pass below the line leaves M1 at 2; KB-320) at THESIS § Standing rules and STATUS rule 3. No grade made; 12/11 applies it.
 - Encoded WQ-839 A (ratio on March gold and silver, rolled with silver's busiest month, after-close only; KB-321) at THESIS, STATUS rule 7 and `metals_watch.py` GSR_PAIR (tests 56 passed). 12/04 March pair 82.35, benign.
