@@ -4,7 +4,11 @@
 Activity detail lives in commit messages, daytrading/JOURNAL.md, and `memory/auto/`.
 Keep this load-bearing: append a Durable Finding only when it survives the episode.
 
-## Current pickup — 2026-12-12 15:1x EST
+## Current pickup — 2026-12-12 20:2x EST
+
+Claude Code, Opus 5.5, PROME prome-e5b ruling-packet wake (one touch, no push). **Done:** 903/899/904 encoded (`PAPER_BOOK_DESIGN.md` § 1 OPEN; `RISK_SCORING.md` § 7; `TRADE_CARD_TEMPLATE.md`), unreviewed; 901 CRWV card reworked (do-not-trade test UNDETERMINED pending issue price; rec PASS; § R); KRE fill model rebuilt at one instant (`research/2026-12-12_kre-order-corrections/`): order 2 about 0.14, either about 0.60; card § 8f. Memo `PROME/inbox/2026-12-12_from-TERRY_rulings-encoded-crwv-verdict-kre-corrections.md`. **Next:** Mon 12/14 wake per STATUS Next; two KRE questions with Will. **Lesson (not yet durable):** a price cap that is only reachable after a rally buys at the implied price, not at the fair value computed from today's price; test a cap at the level where it can fill. Retirement assessment not done this session.
+
+## Prior pickup — 2026-12-12 15:1x EST
 
 Claude Code, Opus 5.5, PROME prome-ce6 second wake (one-touch, no push) on WILL_QUEUE 900 RULED F. **Done:** KRE follow-through card IDEA-KRE-FOLLOW-DEC11 APPROVED NOT-FIRED with two ×1 orders of the Jan-15-2027 62/58P (order 1 ≤ $1.05, green, KRE $61.00–$64.50, 12/14–12/31; order 2 ≤ $1.45, first green session after a close under $61.99, KRE $60.00–$61.99, to 12/31; card § 8e); ledgers, order steps and GATES text (packet `PROME/inbox/2026-12-12_from-TERRY_wq900-F-encoded.md`). **Next:** grade every KRE session on card § 9b from 12/14; order 2 cannot be eligible before 12/15; neither order rests at the broker (Day limit on an eligible up session only); paper row per order on first eligible day; first green 62/58 mark to `OPTION_MARKS.tsv`. Retirement assessment not done this session.
 

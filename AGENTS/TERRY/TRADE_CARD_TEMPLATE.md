@@ -2,6 +2,8 @@
 
 Copy this into `setups/YYYY-MM-DD_<ticker>_<structure>.md` for every actionable setup.
 
+**Base rate and the owning desk's line (WQ-904 A as amended, Will 2026-12-12 19:53 ET; record `PROME/proposals/2026-12-12_wq894-895-899-901-902-903-904-RULED.md`).** On each new card TERRY runs the shared base-rate script for the card's ticker and asks the desk that owns the instrument for one line: its evidence leans above those odds, below them, or not at all; why; and what would change that. "No lean" is a complete answer and never a veto. No desk is required to give a probability, and the card does not wait for the line: a desk that has not answered is named as silent (`RISK_SCORING.md` § 1b). The script's output is labelled as what it measures: a level reached at a DAILY CLOSE at some point inside a historical window. That is not finishing beyond the level on a named date, not an intraday touch and not the option making money; "insufficient history" is an allowed output; a test on one stock shows the script runs, not that its odds are accurate across stocks and funds. ⚠️ **The shared script does not exist yet** (DAEDALUS is asked to build it, PROME DOCKET line 1633, dated 2026-12-16). Until it is delivered, each card writes "base rate: shared script not yet built (DOCKET line 1633)" and still asks the owning desk for its line; no base-rate figure is invented in its place.
+
 ```markdown
 # TRADE CARD — [Ticker / Instrument] — [Direction / Structure]
 **Date:** YYYY-MM-DD
@@ -82,6 +84,7 @@ Copy this into `setups/YYYY-MM-DD_<ticker>_<structure>.md` for every actionable 
 
 - **Risk unit / max loss budget:** [$ / % / R]
 - **Edge estimate:** [qualitative or quantified; if probability-style, p_model vs p_market]
+- **Base rate + owning desk's line (WQ-904 A, note above):** [shared-script output, labelled as a daily-close-within-a-window rate, or "shared script not yet built (DOCKET line 1633)"; the desk's one line: above / below / no lean, why, what would change it; or "silent"]
 - **Kelly reference:** [if applicable; **0.25× cap or lower, never full Kelly** — and never the `f×(1−CV)` variant, which is looser (SC-05, REJECTED)]
 - **Sizing proposal:** [contracts/shares/notional; conditional if portfolio unknown] — **must be consistent with N_eff above**
 - **Invalidation:** [price / thesis / time]

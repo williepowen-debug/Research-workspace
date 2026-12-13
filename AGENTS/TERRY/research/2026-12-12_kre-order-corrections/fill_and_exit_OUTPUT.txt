@@ -1,0 +1,44 @@
+Harvest level (screen vols): KRE at or under which the model bid (mid - 0.10) is $2.50 or more
+  Wed 12/16 close (20 sessions to expiry): KRE about $56.66
+  Mon 12/28 close (14 sessions to expiry): KRE about $57.27
+  Mon 1/04 close (10 sessions to expiry): KRE about $57.73
+  Tue 1/13 close (3 sessions to expiry): KRE about $58.77
+Order 1 cap (screen vols): KRE at or above which the model debit (mid + 0.10) is $1.05 or less; order 2 cap: KRE at or above which it is $1.45 or less (order 2 range ends at $61.99)
+  Mon 12/14 (22 sessions to expiry): order 1 KRE >= $64.59; order 2 KRE >= $62.32
+  Thu 12/17 (19 sessions to expiry): order 1 KRE >= $64.34; order 2 KRE >= $62.22
+  Wed 12/23 (15 sessions to expiry): order 1 KRE >= $63.94; order 2 KRE >= $62.06
+  Thu 12/31 (10 sessions to expiry): order 1 KRE >= $63.34; order 2 KRE >= $61.79
+Harvest level (vols 4 points lower): KRE at or under which the model bid (mid - 0.10) is $2.50 or more
+  Wed 12/16 close (20 sessions to expiry): KRE about $56.94
+  Mon 12/28 close (14 sessions to expiry): KRE about $57.50
+  Mon 1/04 close (10 sessions to expiry): KRE about $57.92
+  Tue 1/13 close (3 sessions to expiry): KRE about $58.87
+Order 1 cap (vols 4 points lower): KRE at or above which the model debit (mid + 0.10) is $1.05 or less; order 2 cap: KRE at or above which it is $1.45 or less (order 2 range ends at $61.99)
+  Mon 12/14 (22 sessions to expiry): order 1 KRE >= $64.11; order 2 KRE >= $62.06
+  Thu 12/17 (19 sessions to expiry): order 1 KRE >= $63.89; order 2 KRE >= $61.98
+  Wed 12/23 (15 sessions to expiry): order 1 KRE >= $63.54; order 2 KRE >= $61.84
+  Thu 12/31 (10 sessions to expiry): order 1 KRE >= $63.01; order 2 KRE >= $61.61
+[zero drift 20%] order 1: P(fill by 12/31) 0.495 | filled n=9897 | avg fill $1.030 | P(reach $2.50 bid before time stop | filled) 0.061 | refuter 0.647 | time stop 0.291 | avg sale when no harvest $0.532 | avg P/L per filled order $-37 (before commissions)
+[zero drift 20%] order 2 any-session: P(fill by 12/31) 0.142 | filled n=2844 | avg fill $1.436 | P(reach $2.50 bid before time stop | filled) 0.195 | refuter 0.143 | time stop 0.662 | avg sale when no harvest $0.616 | avg P/L per filled order $-44 (before commissions)
+[zero drift 20%] order 2 one-chance: P(fill by 12/31) 0.014 | filled n=288 | avg fill $1.435 | P(reach $2.50 bid before time stop | filled) 0.215 | refuter 0.156 | time stop 0.628 | avg sale when no harvest $0.588 | avg P/L per filled order $-42 (before commissions)
+[zero drift 20%] either (order 1 or order 2 any-session) 0.598 | either (order 1 or order 2 one-chance) 0.500 | both (any-session) 0.039
+[KREW-consistent 20%] order 1: P(fill by 12/31) 0.488 | filled n=9767 | avg fill $1.030 | P(reach $2.50 bid before time stop | filled) 0.064 | refuter 0.644 | time stop 0.292 | avg sale when no harvest $0.533 | avg P/L per filled order $-37 (before commissions)
+[KREW-consistent 20%] order 2 any-session: P(fill by 12/31) 0.142 | filled n=2847 | avg fill $1.436 | P(reach $2.50 bid before time stop | filled) 0.197 | refuter 0.134 | time stop 0.669 | avg sale when no harvest $0.627 | avg P/L per filled order $-43 (before commissions)
+[KREW-consistent 20%] order 2 one-chance: P(fill by 12/31) 0.014 | filled n=280 | avg fill $1.436 | P(reach $2.50 bid before time stop | filled) 0.189 | refuter 0.136 | time stop 0.675 | avg sale when no harvest $0.597 | avg P/L per filled order $-47 (before commissions)
+[KREW-consistent 20%] either (order 1 or order 2 any-session) 0.592 | either (order 1 or order 2 one-chance) 0.493 | both (any-session) 0.039
+[zero drift 20%, option vols 4 points lower] order 1: P(fill by 12/31) 0.653 | filled n=13059 | avg fill $1.025 | P(reach $2.50 bid before time stop | filled) 0.089 | refuter 0.610 | time stop 0.302 | avg sale when no harvest $0.490 | avg P/L per filled order $-35 (before commissions)
+[zero drift 20%, option vols 4 points lower] order 2 any-session: P(fill by 12/31) 0.374 | filled n=7484 | avg fill $1.430 | P(reach $2.50 bid before time stop | filled) 0.251 | refuter 0.196 | time stop 0.553 | avg sale when no harvest $0.562 | avg P/L per filled order $-37 (before commissions)
+[zero drift 20%, option vols 4 points lower] order 2 one-chance: P(fill by 12/31) 0.084 | filled n=1682 | avg fill $1.429 | P(reach $2.50 bid before time stop | filled) 0.244 | refuter 0.209 | time stop 0.547 | avg sale when no harvest $0.551 | avg P/L per filled order $-39 (before commissions)
+[zero drift 20%, option vols 4 points lower] either (order 1 or order 2 any-session) 0.825 | either (order 1 or order 2 one-chance) 0.674 | both (any-session) 0.202
+[zero drift 20%, option vols up 0.8 point per 1% KRE fall] order 1: P(fill by 12/31) 0.597 | filled n=11930 | avg fill $1.024 | P(reach $2.50 bid before time stop | filled) 0.066 | refuter 0.645 | time stop 0.289 | avg sale when no harvest $0.511 | avg P/L per filled order $-38 (before commissions)
+[zero drift 20%, option vols up 0.8 point per 1% KRE fall] order 2 any-session: P(fill by 12/31) 0.106 | filled n=2119 | avg fill $1.437 | P(reach $2.50 bid before time stop | filled) 0.174 | refuter 0.142 | time stop 0.684 | avg sale when no harvest $0.639 | avg P/L per filled order $-47 (before commissions)
+[zero drift 20%, option vols up 0.8 point per 1% KRE fall] order 2 one-chance: P(fill by 12/31) 0.009 | filled n=187 | avg fill $1.437 | P(reach $2.50 bid before time stop | filled) 0.225 | refuter 0.144 | time stop 0.631 | avg sale when no harvest $0.587 | avg P/L per filled order $-41 (before commissions)
+[zero drift 20%, option vols up 0.8 point per 1% KRE fall] either (order 1 or order 2 any-session) 0.665 | either (order 1 or order 2 one-chance) 0.598 | both (any-session) 0.038
+[zero drift 37% (options' own pricing)] order 1: P(fill by 12/31) 0.401 | filled n=8014 | avg fill $1.023 | P(reach $2.50 bid before time stop | filled) 0.179 | refuter 0.755 | time stop 0.067 | avg sale when no harvest $0.488 | avg P/L per filled order $-16 (before commissions)
+[zero drift 37% (options' own pricing)] order 2 any-session: P(fill by 12/31) 0.079 | filled n=1580 | avg fill $1.435 | P(reach $2.50 bid before time stop | filled) 0.416 | refuter 0.359 | time stop 0.225 | avg sale when no harvest $0.386 | avg P/L per filled order $-13 (before commissions)
+[zero drift 37% (options' own pricing)] order 2 one-chance: P(fill by 12/31) 0.002 | filled n=32 | avg fill $1.435 | P(reach $2.50 bid before time stop | filled) 0.438 | refuter 0.344 | time stop 0.219 | avg sale when no harvest $0.414 | avg P/L per filled order $-7 (before commissions)
+[zero drift 37% (options' own pricing)] either (order 1 or order 2 any-session) 0.437 | either (order 1 or order 2 one-chance) 0.401 | both (any-session) 0.043
+[zero drift 20%, execution cost $0.05 each way (not $0.10)] order 1: P(fill by 12/31) 0.619 | filled n=12371 | avg fill $1.027 | P(reach $2.50 bid before time stop | filled) 0.079 | refuter 0.630 | time stop 0.291 | avg sale when no harvest $0.601 | avg P/L per filled order $-27 (before commissions)
+[zero drift 20%, execution cost $0.05 each way (not $0.10)] order 2 any-session: P(fill by 12/31) 0.374 | filled n=7483 | avg fill $1.432 | P(reach $2.50 bid before time stop | filled) 0.251 | refuter 0.196 | time stop 0.552 | avg sale when no harvest $0.651 | avg P/L per filled order $-30 (before commissions)
+[zero drift 20%, execution cost $0.05 each way (not $0.10)] order 2 one-chance: P(fill by 12/31) 0.084 | filled n=1680 | avg fill $1.431 | P(reach $2.50 bid before time stop | filled) 0.245 | refuter 0.210 | time stop 0.545 | avg sale when no harvest $0.639 | avg P/L per filled order $-32 (before commissions)
+[zero drift 20%, execution cost $0.05 each way (not $0.10)] either (order 1 or order 2 any-session) 0.814 | either (order 1 or order 2 one-chance) 0.645 | both (any-session) 0.179
