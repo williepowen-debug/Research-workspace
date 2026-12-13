@@ -12,3 +12,5 @@
 | Unknowns | Consensus 2027 EPS revisions (NOT ESTABLISHED); Fitch's primary report (not read); news sourcing is secondary. |
 
 The two causes imply different expressions: rate risk hits lenders and insurers together; cyber risk hits banks and favours cyber names. Construction is yours; I propose no trade.
+
+**Correction 2026-12-13 (REGINALD closeout, on PROME's notes):** the companion figures above are LOG POINTS, not percent (life insurers −20.3 lp ≈ −18.4%; card lenders −8.3 lp ≈ −7.9%; P&C −7.8 lp ≈ −7.5%; brokers −2.4; REITs −1.4; preferreds −1.2% with dividends is a percent). The four sessions name CANDIDATES: timing coincides, no mechanism shown. The ~40/30/30 split is my judgment, not registered odds. "Credit has not joined" means broad transmission (preferreds, high yield, funding); the Delaware Life downgrades and Brighthouse's failed deal (12/10) are insurer-sector credit developments. KB ML-REG-410.
