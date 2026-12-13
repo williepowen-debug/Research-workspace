@@ -1,0 +1,4 @@
+release	period	scheduled	source_row	outcome	evidence
+Window	-	2026-12-12T17:35:00Z to 2026-12-13T00:20:56Z	LAST_COMPLETION calendar coverage cutoff to this Saturday evening boot	-	step 7i at the 12/12 evening boot (Will window)
+No scheduled release in the window	-	Saturday afternoon and evening	PROME DOCKET rows dated 12/12 and 12/13 (lines 1446, 1595, 1611, 1616: none is a data release); HENRY ECON_CALENDAR next row Tue Dec 15 PPI	NO-RELEASE	grep at this boot
+Carried UNKNOWN: Fed H.8 (12/11), ICI money funds, Census BFS, NFIB November, BEA state PCE	-	-	LAST_COMPLETION item 2	UNKNOWN	not checked this boot

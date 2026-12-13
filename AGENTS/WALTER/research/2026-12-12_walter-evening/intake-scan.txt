@@ -1,0 +1,40 @@
+RESEARCH-INTAKE scan — 2026-12-13 00:19Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-12T19:47:38Z (0 missed weekday runs, 0 calendar days)
+  MED  feed newsweep status=degraded
+  OK   news search items saved: 72 (trailing median 76 over 10 batches)
+  OK   data/2026-12-12/news.json: 1 of 87 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  MED  data/2026-12-12/news.json was rewritten by the collector after --mark (fingerprint cb275669765c -> a06dbd1c092b): re-scanning it whole; read its ordinary headlines too
+
+[news batches scanned — 1: 2026-12-12..2026-12-12]  (catch-up from last_marked_batch data/2026-12-12/news.json)
+
+[NEW breaches to ROUTE — 4]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  ROUTINE   INFO   -> (per-item agents field)  [2 NEW_WATCH]
+      2 NEW_WATCH item(s) — read data/2026-12-12/news.json
+  ROUTINE   INFO   -> SAM  [DEVELOPMENT [known entity BOJ + escalation qualifier]]
+      BOJ Risks Fueling Yen Weakness as Intervention Worries Grow - Bloomberg.com
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO']]
+      How much did Nvidia's interim CEO Colette Kress earn in 11 days? Here’s the math... - Firstpost
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 24 days before collection]]
+      Nvidia slides as interim CEO Kress speaks to employees, says, 'Let's move forward' (NVDA:NASDAQ) - Seeking Alpha
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 0 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  (none open)
+
+[suppressed — still-true, already seen — 5]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.23 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=376.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=376bps [red] >280 X1-trigger reading (strictly abo)
+  edgar:META_2026_12_08_5_02_  (META 2026-12-08 ['5.02'])
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-12/news.json  a06dbd1c092b
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-12/news.json --receipt 8c4217b7ae5b
