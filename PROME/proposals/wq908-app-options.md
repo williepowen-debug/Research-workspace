@@ -6,7 +6,7 @@ Question, options, context and conditions are decision terms. Queue Notes are op
 {
   "schema_version": "decisions-options/3",
   "wq_id": "908",
-  "queue_terms_sha256": "fb4ffe558940730c4dfcece7cdbb147da459e641a500c881a85d7cd6dc9eb8c6",
+  "queue_terms_sha256": "1e2d53683ddd642b1dcc2cd941ba903df31ed9839bf334ada63d9f4899172d86",
   "choices": [
     {
       "id": "A",
@@ -18,20 +18,21 @@ Question, options, context and conditions are decision terms. Queue Notes are op
       "id": "B",
       "label": "Keep, any eligible up day",
       "meaning": "Order 2 stays approved and may be placed on any eligible up day through 12/31.",
-      "consequence": "About a 14% chance it fills in TERRY's model; planned gain $105 against $145 risked."
+      "consequence": "Fill odds unknown until a real quote is read; planned gain $105 against $145 risked."
     },
     {
       "id": "C",
       "label": "Keep, one chance only",
       "meaning": "Order 2 may be placed only on the first up day after the first close under $61.99.",
-      "consequence": "About a 1% chance it fills in TERRY's model."
+      "consequence": "Fill odds unknown; lower than the any-day reading."
     }
   ],
-  "recommended_choice_id": "A",
-  "context": "TERRY re-ran its model on the terms as you approved them. Order 2 fills about 14% of the time, not about 46%; a fill reaches the $2.50 exit about 20% of the time; the model's average per fill is about minus $44. No order exists.",
+  "recommended_choice_id": null,
+  "context": "An independent reader checked TERRY's model. The arithmetic is right, but the fill odds and the negative average rest on an assumed trading cost and an assumed gap between how fast KRE moves and how its options are priced. They are not safe to decide on. No order exists.",
   "conditions": [
-    "Model figures, not measurements: fixed option volatility, random-walk paths, assumed costs; no independent read of the model.",
-    "If put prices cheapen by 4 volatility points the fill odds rise to about 37%, still with a negative average.",
+    "TERRY can measure the real quote width in Monday's session; that replaces the assumed cost.",
+    "What holds either way: order 1 fills only after a rally to about $63.30 to $64.60; order 2 is hard to fill before about 12/28.",
+    "Planned gain at the $2.50 exit: $145 on $105 risked (order 1), $105 on $145 risked (order 2).",
     "X1 is closed; the approval was a per-card exception."
   ],
   "confirmation": {
