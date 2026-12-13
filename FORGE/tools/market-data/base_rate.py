@@ -1,0 +1,281 @@
+#!/usr/bin/env python3
+"""Shared base-rate script (WQ-904 A as amended, Will 2026-12-12 19:53 ET).
+
+Built by DAEDALUS 2026-12-12 from KREW's `AGENTS/KREW/collection/odds/base_odds.py` (same method,
+any ticker; it does not import KREW's file). Acceptance and tests:
+`AGENTS/DAEDALUS/builds/base_rate_2026-12-12/`. Record of the ruling:
+`PROME/proposals/2026-12-12_wq894-895-899-901-902-903-904-RULED.md` row 904.
+
+WHAT IT MEASURES: over every historical starting day, how often a later DAILY CLOSE inside the
+next H sessions was at or beyond the same percentage distance as the card's level is from the
+latest close. It is NOT finishing beyond the level on a named date (printed separately as the
+"finished" line), NOT an intraday touch, NOT an option making money, NOT a forecast, and it
+carries no desk lean. The owning desk's line is TERRY's ask of that desk, never this script's.
+
+Usage (any cwd; re-execs under the repository .venv through fetch.py):
+  python3 FORGE/tools/market-data/base_rate.py KRE --below 60 --above 68.32 --date 2026-12-31
+  python3 FORGE/tools/market-data/base_rate.py WAL --below 70 --sessions 20 --since 2012-01-01
+Exit codes: 0 computed (a figure may still print INSUFFICIENT HISTORY) · 1 every figure
+INSUFFICIENT HISTORY · 2 input refused or NO DATA · 3 SOURCE REFUSED (one request, no retry).
+"""
+import argparse, math, sys, pathlib
+from datetime import date, datetime, timedelta
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import fetch  # noqa: E402  (venv self-heal; US_MARKET_HOLIDAYS; FUTURES_ROOTS)
+
+MIN_STARTS = 500        # about two trading years of starting days
+MIN_INDEPENDENT = 30    # non-overlapping windows
+CLOSE_CUTOFF_ET = (16, 30)  # a bar dated today before 16:30 ET is not a close
+VM_UNIT = "window-lengths, not independent episodes"
+MINIMUM_REASON = (f"Minimum for any figure: {MIN_STARTS} starting days AND {MIN_INDEPENDENT} "
+                  f"non-overlapping windows. Reason: windows that overlap share most of their closes, "
+                  f"so the non-overlapping count is the real sample; under {MIN_INDEPENDENT} of them a "
+                  f"frequency moves by tens of points on a few episodes, and under {MIN_STARTS} starting "
+                  f"days (about two trading years) the sample covers too few market conditions. "
+                  f"Passing the minimum makes a figure printable, not accurate.")
+LABEL = ("WHAT THESE FIGURES ARE: historical frequencies from this one price series, not a forecast "
+         "and not a probability for any desk; they carry no desk lean.\n"
+         "  'Reached' = some DAILY CLOSE inside the window was at or beyond the level's percentage "
+         "distance. It is NOT finishing beyond the level on the named date (that is the separate "
+         "'Finished' line; the two are never combined), NOT an intraday touch (intraday highs and "
+         "lows are not read; touches are at least as frequent), and NOT an option making money "
+         "(premium, strike, cost and implied volatility are not in it).")
+
+
+class Refused(Exception):
+    """Input the script does not support; rc 2."""
+
+
+class SourceRefused(Exception):
+    """The price source raised; rc 3; never retried."""
+
+
+def check_symbol(t):
+    u = t.upper()
+    if u.startswith("^"):
+        raise Refused(f"REFUSED '{t}': an index is not a traded price series; pass the fund or stock.")
+    if "=" in u:
+        raise Refused(f"REFUSED '{t}': '=' marks a continuous futures or FX series; it splices contract "
+                      f"months or trades outside NYSE sessions, so a base rate on it measures roll jumps "
+                      f"or the wrong calendar. Not supported.")
+    if u in fetch.FUTURES_ROOTS:
+        raise Refused(f"REFUSED '{t}': a bare futures root resolves to an unrelated listed name "
+                      f"(fetch.py FUTURES_ROOTS). Not supported.")
+    if "." in u:
+        raise Refused(f"REFUSED '{t}': a '.' suffix marks a non-US listing; this script counts NYSE "
+                      f"sessions and the US close only. Not supported.")
+
+
+def sessions_to(last_close, target):
+    """NYSE sessions after last_close through target, inclusive; holidays from fetch.py."""
+    years = sorted({int(h[:4]) for h in fetch.US_MARKET_HOLIDAYS})
+    if target <= last_close:
+        raise Refused(f"REFUSED --date {target}: on or before the latest close {last_close}.")
+    if target.year > years[-1] or last_close.year < years[0]:
+        raise Refused(f"REFUSED --date {target}: fetch.py's holiday table covers {years[0]} to "
+                      f"{years[-1]} only; a session count outside it would be a guess.")
+    n, skipped, d = 0, [], last_close + timedelta(days=1)
+    while d <= target:
+        if d.weekday() < 5:
+            if d.isoformat() in fetch.US_MARKET_HOLIDAYS:
+                skipped.append(d.isoformat())
+            else:
+                n += 1
+        d += timedelta(days=1)
+    return n, skipped
+
+
+def pull(ticker):
+    """One request for the whole daily history: closes split-adjusted, NOT dividend-adjusted."""
+    import yfinance as yf
+    try:
+        h = yf.Ticker(ticker).history(period="max", auto_adjust=False, actions=False)
+    except Exception as e:  # noqa: BLE001 — any raise is a refusal for this run
+        raise SourceRefused(f"SOURCE REFUSED: Yahoo via yfinance raised {type(e).__name__} for '{ticker}' "
+                            f"({str(e)[:160]}). One request was made; no retry. Use another source.")
+    if h is None or h.empty or "Close" not in h:
+        return [], []
+    dates = [ix.date() for ix in h.index]
+    return dates, [float(x) for x in h["Close"].tolist()]
+
+
+def clean(dates, closes, now_et):
+    """Drop null closes and an unfinished bar dated today; return series plus notes."""
+    notes, d2, c2 = [], [], []
+    nulls = [d for d, c in zip(dates, closes) if c is None or math.isnan(c)]
+    for d, c in zip(dates, closes):
+        if not (c is None or math.isnan(c)):
+            d2.append(d); c2.append(c)
+    if nulls:
+        notes.append(f"{len(nulls)} null close(s) excluded (first {nulls[0]}).")
+    if d2 and d2[-1] == now_et.date() and (now_et.hour, now_et.minute) < CLOSE_CUTOFF_ET:
+        notes.append(f"Bar dated today {d2[-1]} dropped: before 16:30 ET it is not a close.")
+        d2, c2 = d2[:-1], c2[:-1]
+    gaps = [(a, b) for a, b in zip(d2, d2[1:]) if (b - a).days > 5]
+    if gaps:
+        shown = "; ".join(f"{a} to {b}" for a, b in gaps[:3])
+        notes.append(f"SOURCE GAPS over 5 calendar days: {len(gaps)} ({shown}); single missing "
+                     f"sessions before 2024 are not detectable here.")
+    yrs = {int(h[:4]) for h in fetch.US_MARKET_HOLIDAYS}
+    have = set(d2)
+    miss = []
+    if d2:
+        d = max(d2[0], date(min(yrs), 1, 1))
+        while d < d2[-1]:
+            if d.weekday() < 5 and d.isoformat() not in fetch.US_MARKET_HOLIDAYS and d not in have:
+                miss.append(d.isoformat())
+            d += timedelta(days=1)
+    if miss:
+        notes.append(f"MISSING SESSIONS since {min(yrs)} (weekday, not a holiday, no bar): "
+                     f"{', '.join(miss[:5])}{' ...' if len(miss) > 5 else ''}.")
+    return d2, c2, notes
+
+
+def realized_vol(closes, k=21):
+    """Annualized k-session realized volatility in percent at each index; None until defined."""
+    out = [None] * len(closes)
+    r = [None] + [closes[i] / closes[i - 1] - 1 for i in range(1, len(closes))]
+    for i in range(k, len(closes)):
+        w = r[i - k + 1:i + 1]
+        m = sum(w) / k
+        out[i] = math.sqrt(sum((x - m) ** 2 for x in w) / (k - 1)) * math.sqrt(252) * 100
+    return out
+
+
+def rates(v, H, d, below, idx):
+    """Counts over starting indices idx: (reached, finished, n). d = level/latest - 1."""
+    reached = finished = 0
+    for i in idx:
+        w = v[i + 1:i + H + 1]
+        if below:
+            reached += (min(w) / v[i] - 1) <= d
+            finished += (v[i + H] / v[i] - 1) <= d
+        else:
+            reached += (max(w) / v[i] - 1) >= d
+            finished += (v[i + H] / v[i] - 1) >= d
+    return reached, finished, len(idx)
+
+
+def enough(n, H):
+    return n >= MIN_STARTS and n // H >= MIN_INDEPENDENT
+
+
+def fig(name, k, n, H, unit="non-overlapping windows"):
+    return f"{name}: {k / n:.1%} ({k:,} of {n:,} starting days, about {n // H:,} {unit})"
+
+
+def report(ticker, dates, closes, H, levels, since, horizon_note, notes, now_et):
+    out = [f"BASE RATE — {ticker} — historical frequency from daily closes; not a forecast; no desk lean",
+           f"Source: Yahoo daily bars via yfinance (MIRROR), pulled {now_et:%Y-%m-%d %H:%M} ET; "
+           f"closes split-adjusted, NOT dividend-adjusted (an ex-dividend drop counts as a fall, as it "
+           f"does for a price level)."]
+    out += [f"  note: {n}" for n in notes]
+    last, ld = closes[-1], dates[-1]
+    out.append(f"Latest close: ${last:,.2f} on {ld} (Yahoo regular-session close).")
+    out.append(f"Window: {H} NYSE sessions after the latest close{horizon_note}.")
+    s0 = next((i for i, d in enumerate(dates) if d >= since), len(dates)) if since else 0
+    v = closes
+    idx = list(range(s0, len(v) - H))
+    if idx:
+        out.append(f"Sample: closes {dates[s0]} to {ld}; {len(idx):,} starting days (about {len(idx) // H:,} "
+                   f"non-overlapping {H}-session windows). Each starting day's next {H} closes are "
+                   f"compared with its own close.")
+    else:
+        out.append(f"Sample: 0 starting days (history {dates[0]} to {ld}, {len(v):,} closes, is not "
+                   f"longer than the {H}-session window).")
+    out.append(MINIMUM_REASON)
+    rv = realized_vol(v)
+    rv_now = rv[-1]
+    vm = [i for i in idx if rv_now and rv[i] is not None and abs(rv[i] - rv_now) <= 0.25 * rv_now]
+    any_figure = False
+    for L, below in levels:
+        d = L / last - 1
+        side = "AT OR BELOW" if below else "AT OR ABOVE"
+        out.append("")
+        out.append(f"LEVEL ${L:,.2f} {side} ({d:+.2%} from ${last:,.2f}; a level's percentage distance "
+                   f"is applied to each historical starting close; ties count as reached)")
+        beyond = (last <= L) if below else (last >= L)
+        if not enough(len(idx), H):
+            out.append(f"  INSUFFICIENT HISTORY: {len(idx):,} starting days, about {len(idx) // H:,} "
+                       f"non-overlapping windows; below the minimum. No rate printed.")
+            continue
+        r, f, n = rates(v, H, d, below, idx)
+        any_figure = True
+        if beyond:
+            out.append(f"  ALREADY BEYOND: the latest close ${last:,.2f} is already {side.lower()} ${L:,.2f}. "
+                       f"The 'Reached' line below counts windows with at least one LATER close still "
+                       f"{side.lower()} the level; it answers 'does it stay there at least once', not "
+                       f"'does it get there'. The 'Finished' line is usually the card's question.")
+        out.append("  " + fig("Reached at some daily close inside the window", r, n, H))
+        out.append("  " + fig(f"Finished {side.lower()} the level at the window's last close "
+                              f"(session {H}), a separate figure", f, n, H))
+        if rv_now is None:
+            out.append("  Volatility-matched: not computed (fewer than 22 closes for a 21-session volatility).")
+        elif not enough(len(vm), H):
+            out.append(f"  Volatility-matched (21-session realized volatility {rv_now:.1f}, within ±25%): "
+                       f"INSUFFICIENT HISTORY, {len(vm):,} starting days, about {len(vm) // H:,} "
+                       f"window-lengths; no rate printed.")
+        else:
+            r2, f2, n2 = rates(v, H, d, below, vm)
+            out.append(f"  Volatility-matched subset (starting days whose 21-session realized volatility "
+                       f"was within ±25% of today's {rv_now:.1f}; scattered days, so its window count is a "
+                       f"length ratio, not a count of independent episodes):")
+            out.append("    " + fig("Reached at some daily close inside the window", r2, n2, H, VM_UNIT))
+            out.append("    " + fig(f"Finished {side.lower()} the level at session {H}", f2, n2, H, VM_UNIT))
+    out.append("")
+    out.append(LABEL)
+    return "\n".join(out), any_figure
+
+
+def now_eastern():
+    from zoneinfo import ZoneInfo
+    return datetime.now(ZoneInfo("America/New_York"))
+
+
+def main(argv=None):
+    ap = argparse.ArgumentParser(description=__doc__.split("\n\n")[0])
+    ap.add_argument("ticker")
+    ap.add_argument("--above", type=float, action="append", default=[], help="level; question: a close at or above it")
+    ap.add_argument("--below", type=float, action="append", default=[], help="level; question: a close at or below it")
+    g = ap.add_mutually_exclusive_group(required=True)
+    g.add_argument("--sessions", type=int, help="window length in NYSE sessions")
+    g.add_argument("--date", help="window end YYYY-MM-DD (the card's date); sessions counted with holidays")
+    ap.add_argument("--since", help="first starting day YYYY-MM-DD (default: all history the source returns)")
+    a = ap.parse_args(argv)
+    try:
+        check_symbol(a.ticker)
+        levels = [(x, False) for x in a.above] + [(x, True) for x in a.below]
+        if not levels or any(x <= 0 for x, _ in levels):
+            raise Refused("REFUSED: give at least one positive level with --above or --below; the script "
+                          "never infers the direction of a question from where the level sits.")
+        if a.sessions is not None and not 1 <= a.sessions <= 504:
+            raise Refused(f"REFUSED --sessions {a.sessions}: allowed 1 to 504.")
+        since = date.fromisoformat(a.since) if a.since else None
+        now = now_eastern()
+        dates, closes = pull(a.ticker)
+        if not closes:
+            print(f"NO DATA: Yahoo via yfinance returned no daily history for '{a.ticker}' (one request, "
+                  f"period max). The null means an unknown symbol or an empty answer; it is not a zero rate. "
+                  f"No rate computed.")
+            return 2
+        dates, closes, notes = clean(dates, closes, now)
+        if not closes:
+            print(f"NO DATA: every bar for '{a.ticker}' was null or unfinished. No rate computed.")
+            return 2
+        if a.date:
+            H, skipped = sessions_to(dates[-1], date.fromisoformat(a.date))
+            note = f" (--date {a.date}; holidays skipped: {', '.join(skipped) if skipped else 'none'})"
+        else:
+            H, note = a.sessions, ""
+        text, any_fig = report(a.ticker.upper(), dates, closes, H, levels, since, note, notes, now)
+        print(text)
+        return 0 if any_fig else 1
+    except Refused as e:
+        print(str(e)); return 2
+    except SourceRefused as e:
+        print(str(e)); return 3
+
+
+if __name__ == "__main__":
+    sys.exit(main())
