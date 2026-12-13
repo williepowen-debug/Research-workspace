@@ -617,3 +617,9 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-11T11:15:44-05:00	SIG-W-20261210-017	acted	INBOX_WALTER	financing-period exit NOT REFUTED, right UNKNOWN -> KB-BRK-611; receipt COR-20261210-17 APPLIED
 2026-12-11T11:15:44-05:00	SIG-W-20261210-019	noted	INBOX_WALTER	row 1 Alceon (AU) redemption freeze claim -> KB-BRK-613 combo:wrapper-gates-outside-register; rest other desks'
 2026-12-11T11:20:05-05:00	SIG-W-20261211-006	acted	INBOX_WALTER	row 6 (MS private credit fund requests -20%, title only) read at primary: North Haven Q4 prelim ~55.0% -> KB-BRK-614, register row; R2 latched, no rescore; rest other desks'
+2026-12-12T22:04:33-05:00	2026-12-11_from-OTTO_james-trial-to-may-mchenry-27m-bid	noted	INBOX_DIRECT	First Brands: James trial 2/9->5/3/2027, McHenry $27.0M bid no sale order, admin hearing 1/22/2027 -> KB-BRK-619; no BROCK surface held 2/9; no mark or score change
+2026-12-12T22:04:33-05:00	SIG-W-20261211-011	noted	INBOX_WALTER	row 10 (CNBC $107B refi test, Ares, Goldman-Phoenix $4B; titles) -> KB-BRK-621 logged plain (refi-wall not a BROCK theme); rest other desks'
+2026-12-12T22:04:33-05:00	SIG-W-20261211-012	noted	INBOX_WALTER	ask (re-date 2/9->5/3) checked: no BROCK surface held 2/9/2027; facts -> KB-BRK-619 (same as OTTO packet)
+2026-12-12T22:04:33-05:00	SIG-W-20261211-015	acted	INBOX_WALTER	Cable One TRO dissolved 12/11, read at primary (0000950157-26-001341, accepted 16:20:22 ET) -> KB-BRK-616/617; unscored odds deal 35 / talks 55 / default 10; STATUS row; TERRY packet
+2026-12-12T22:04:33-05:00	SIG-W-20261211-016	noted	INBOX_WALTER	row 24 (Crow 'new reckoning'; 33 groups to Warren/Waters on PE ties; titles) -> KB-BRK-621; BRK-26 unaffected; rest other desks'
+2026-12-12T22:04:33-05:00	SIG-W-20261212-006	noted	INBOX_WALTER	row 7 (bridge loan + 590 MW to CoreWeave, title) -> KB-BRK-620 combo:ai-financing-repricing, Core Scientific INFERRED from secondary; rest other desks'
