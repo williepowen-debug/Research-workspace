@@ -1,0 +1,747 @@
+{
+ "MET": {
+  "cik": 1099219,
+  "investments": {
+   "val_musd": 471825.0,
+   "end": "2026-09-30",
+   "tag": "Investments",
+   "filed": "2026-11-06",
+   "accn": "0001099219-26-000062"
+  },
+  "mortgage_loans": {
+   "val_musd": 83839.0,
+   "end": "2026-09-30",
+   "tag": "MortgageLoansOnRealEstateCommercialAndConsumerNet",
+   "filed": "2026-11-06",
+   "accn": "0001099219-26-000062"
+  },
+  "other_invested": {
+   "val_musd": 16725.0,
+   "end": "2026-09-30",
+   "tag": "OtherInvestments",
+   "filed": "2026-11-06",
+   "accn": "0001099219-26-000062"
+  },
+  "equity_method": {
+   "val_musd": 24700.0,
+   "end": "2025-12-31",
+   "tag": "EquityMethodInvestments",
+   "filed": "2026-02-19",
+   "accn": "0001099219-26-000013"
+  },
+  "afs_debt": {
+   "val_musd": 310441.0,
+   "end": "2026-09-30",
+   "tag": "AvailableForSaleSecuritiesDebtSecurities",
+   "filed": "2026-11-06",
+   "accn": "0001099219-26-000062"
+  },
+  "equity": {
+   "val_musd": 22226.0,
+   "end": "2026-09-30",
+   "tag": "StockholdersEquity",
+   "filed": "2026-11-06",
+   "accn": "0001099219-26-000062"
+  },
+  "policyholder_deposits": {
+   "val_musd": 250333.0,
+   "end": "2026-09-30",
+   "tag": "PolicyholderContractDeposits",
+   "filed": "2026-11-06",
+   "accn": "0001099219-26-000062"
+  },
+  "fhlb_advances": {
+   "val_musd": 0.0,
+   "end": "2014-12-31",
+   "tag": "FederalHomeLoanBankAdvances",
+   "filed": "2015-02-27",
+   "accn": "0000937834-15-000009"
+  }
+ },
+ "PRU": {
+  "cik": 1137774,
+  "investments": {
+   "val_musd": 470760.0,
+   "end": "2026-09-30",
+   "tag": "Investments",
+   "filed": "2026-11-04",
+   "accn": "0001137774-26-000221"
+  },
+  "mortgage_loans": {
+   "val_musd": 32960.0,
+   "end": "2011-03-31",
+   "tag": "MortgageLoansOnRealEstateCommercialAndConsumerNet",
+   "filed": "2011-05-06",
+   "accn": "0001193125-11-130767"
+  },
+  "other_invested": {
+   "val_musd": 28575.0,
+   "end": "2026-09-30",
+   "tag": "OtherInvestments",
+   "filed": "2026-11-04",
+   "accn": "0001137774-26-000221"
+  },
+  "equity_method": {
+   "val_musd": 8252.0,
+   "end": "2019-12-31",
+   "tag": "EquityMethodInvestments",
+   "filed": "2020-02-14",
+   "accn": "0001137774-20-000065"
+  },
+  "afs_debt": {
+   "val_musd": 322460.0,
+   "end": "2026-09-30",
+   "tag": "AvailableForSaleSecuritiesDebtSecurities",
+   "filed": "2026-11-04",
+   "accn": "0001137774-26-000221"
+  },
+  "equity": {
+   "val_musd": 29512.0,
+   "end": "2026-09-30",
+   "tag": "StockholdersEquity",
+   "filed": "2026-11-04",
+   "accn": "0001137774-26-000221"
+  },
+  "policyholder_deposits": {
+   "val_musd": 207019.0,
+   "end": "2026-09-30",
+   "tag": "PolicyholderContractDeposits",
+   "filed": "2026-11-04",
+   "accn": "0001137774-26-000221"
+  }
+ },
+ "LNC": {
+  "cik": 59558,
+  "investments": {
+   "val_musd": 139291.0,
+   "end": "2026-09-30",
+   "tag": "Investments",
+   "filed": "2026-11-05",
+   "accn": "0000059558-26-000072"
+  },
+  "mortgage_loans": {
+   "val_musd": 16339.0,
+   "end": "2019-12-31",
+   "tag": "MortgageLoansOnRealEstateCommercialAndConsumerNet",
+   "filed": "2020-02-20",
+   "accn": "0000059558-20-000012"
+  },
+  "other_invested": {
+   "val_musd": 9401.0,
+   "end": "2026-09-30",
+   "tag": "OtherInvestments",
+   "filed": "2026-11-05",
+   "accn": "0000059558-26-000072"
+  },
+  "afs_debt": {
+   "val_musd": 97804.0,
+   "end": "2023-09-30",
+   "tag": "AvailableForSaleSecuritiesDebtSecurities",
+   "filed": "2023-11-02",
+   "accn": "0000059558-23-000058"
+  },
+  "equity": {
+   "val_musd": 9424.0,
+   "end": "2026-09-30",
+   "tag": "StockholdersEquity",
+   "filed": "2026-11-05",
+   "accn": "0000059558-26-000072"
+  },
+  "policyholder_deposits": {
+   "val_musd": 140342.0,
+   "end": "2026-09-30",
+   "tag": "PolicyholderFunds",
+   "filed": "2026-11-05",
+   "accn": "0000059558-26-000072"
+  },
+  "funds_withheld_liab": {
+   "val_musd": 15469.0,
+   "end": "2026-09-30",
+   "tag": "FundsHeldUnderReinsuranceAgreementsLiability",
+   "filed": "2026-11-05",
+   "accn": "0000059558-26-000072"
+  }
+ },
+ "CRBG": {
+  "cik": 1889539,
+  "investments": {
+   "val_musd": 258525.0,
+   "end": "2026-09-30",
+   "tag": "Investments",
+   "filed": "2026-11-03",
+   "accn": "0001889539-26-000159"
+  },
+  "other_invested": {
+   "val_musd": 11655.0,
+   "end": "2026-09-30",
+   "tag": "OtherInvestments",
+   "filed": "2026-11-03",
+   "accn": "0001889539-26-000159"
+  },
+  "equity_method": {
+   "val_musd": 3200.0,
+   "end": "2026-09-30",
+   "tag": "EquityMethodInvestments",
+   "filed": "2026-11-03",
+   "accn": "0001889539-26-000159"
+  },
+  "equity": {
+   "val_musd": 6729.0,
+   "end": "2026-09-30",
+   "tag": "StockholdersEquity",
+   "filed": "2026-11-03",
+   "accn": "0001889539-26-000159"
+  },
+  "policyholder_deposits": {
+   "val_musd": 194343.0,
+   "end": "2026-09-30",
+   "tag": "PolicyholderContractDeposits",
+   "filed": "2026-11-03",
+   "accn": "0001889539-26-000159"
+  },
+  "fhlb_advances": {
+   "val_musd": 5857.0,
+   "end": "2025-12-31",
+   "tag": "AdvancesFromFederalHomeLoanBanks",
+   "filed": "2026-02-11",
+   "accn": "0001889539-26-000022"
+  }
+ },
+ "EQH": {
+  "cik": 1333986,
+  "investments": {
+   "val_musd": 127653.0,
+   "end": "2026-09-30",
+   "tag": "Investments",
+   "filed": "2026-11-05",
+   "accn": "0001333986-26-000060"
+  },
+  "mortgage_loans": {
+   "val_musd": 13280.0,
+   "end": "2021-03-31",
+   "tag": "MortgageLoansOnRealEstate",
+   "filed": "2021-05-06",
+   "accn": "0001333986-21-000018"
+  },
+  "other_invested": {
+   "val_musd": 10934.0,
+   "end": "2026-09-30",
+   "tag": "OtherInvestments",
+   "filed": "2026-11-05",
+   "accn": "0001333986-26-000060"
+  },
+  "afs_debt": {
+   "val_musd": 77161.0,
+   "end": "2021-03-31",
+   "tag": "AvailableForSaleSecuritiesDebtSecurities",
+   "filed": "2021-05-06",
+   "accn": "0001333986-21-000018"
+  },
+  "equity": {
+   "val_musd": -1803.0,
+   "end": "2026-09-30",
+   "tag": "StockholdersEquity",
+   "filed": "2026-11-05",
+   "accn": "0001333986-26-000060"
+  },
+  "policyholder_deposits": {
+   "val_musd": 150483.0,
+   "end": "2026-09-30",
+   "tag": "PolicyholderContractDeposits",
+   "filed": "2026-11-05",
+   "accn": "0001333986-26-000060"
+  },
+  "fhlb_advances": {
+   "val_musd": 6692.0,
+   "end": "2020-06-30",
+   "tag": "AdvancesFromFederalHomeLoanBanks",
+   "filed": "2020-08-05",
+   "accn": "0001333986-20-000044"
+  }
+ },
+ "BHF": {
+  "cik": 1685040,
+  "investments": {
+   "val_musd": 119032.0,
+   "end": "2026-09-30",
+   "tag": "Investments",
+   "filed": "2026-11-05",
+   "accn": "0001685040-26-000037"
+  },
+  "mortgage_loans": {
+   "val_musd": 22361.0,
+   "end": "2026-09-30",
+   "tag": "MortgageLoansOnRealEstateCommercialAndConsumerNet",
+   "filed": "2026-11-05",
+   "accn": "0001685040-26-000037"
+  },
+  "other_invested": {
+   "val_musd": 12004.0,
+   "end": "2026-09-30",
+   "tag": "OtherInvestments",
+   "filed": "2026-11-05",
+   "accn": "0001685040-26-000037"
+  },
+  "equity_method": {
+   "val_musd": 4700.0,
+   "end": "2025-12-31",
+   "tag": "EquityMethodInvestments",
+   "filed": "2026-02-24",
+   "accn": "0001685040-26-000011"
+  },
+  "afs_debt": {
+   "val_musd": 77333.0,
+   "end": "2026-09-30",
+   "tag": "AvailableForSaleSecuritiesDebtSecurities",
+   "filed": "2026-11-05",
+   "accn": "0001685040-26-000037"
+  },
+  "equity": {
+   "val_musd": 5011.0,
+   "end": "2026-09-30",
+   "tag": "StockholdersEquity",
+   "filed": "2026-11-05",
+   "accn": "0001685040-26-000037"
+  },
+  "policyholder_deposits": {
+   "val_musd": 88803.0,
+   "end": "2026-09-30",
+   "tag": "PolicyholderContractDeposits",
+   "filed": "2026-11-05",
+   "accn": "0001685040-26-000037"
+  }
+ },
+ "PFG": {
+  "cik": 1126328,
+  "investments": {
+   "val_musd": 107714.9,
+   "end": "2026-09-30",
+   "tag": "Investments",
+   "filed": "2026-10-29",
+   "accn": "0001104659-26-120103"
+  },
+  "mortgage_loans": {
+   "val_musd": 20425.1,
+   "end": "2026-09-30",
+   "tag": "MortgageLoansOnRealEstateCommercialAndConsumerNet",
+   "filed": "2026-10-29",
+   "accn": "0001104659-26-120103"
+  },
+  "other_invested": {
+   "val_musd": 9815.3,
+   "end": "2026-09-30",
+   "tag": "OtherInvestments",
+   "filed": "2026-10-29",
+   "accn": "0001104659-26-120103"
+  },
+  "equity_method": {
+   "val_musd": 840.6,
+   "end": "2021-03-31",
+   "tag": "EquityMethodInvestments",
+   "filed": "2021-04-29",
+   "accn": "0001104659-21-057312"
+  },
+  "afs_debt": {
+   "val_musd": 76450.4,
+   "end": "2021-06-30",
+   "tag": "AvailableForSaleSecuritiesDebtSecurities",
+   "filed": "2021-07-29",
+   "accn": "0001104659-21-097627"
+  },
+  "equity": {
+   "val_musd": 11816.3,
+   "end": "2026-09-30",
+   "tag": "StockholdersEquity",
+   "filed": "2026-10-29",
+   "accn": "0001104659-26-120103"
+  },
+  "policyholder_deposits": {
+   "val_musd": 32959.0,
+   "end": "2026-09-30",
+   "tag": "PolicyholderFunds",
+   "filed": "2026-10-29",
+   "accn": "0001104659-26-120103"
+  },
+  "funds_withheld_liab": {
+   "val_musd": 16386.2,
+   "end": "2026-09-30",
+   "tag": "FundsHeldUnderReinsuranceAgreementsLiability",
+   "filed": "2026-10-29",
+   "accn": "0001104659-26-120103"
+  }
+ },
+ "JXN": {
+  "cik": 1822993,
+  "investments": {
+   "val_musd": 77270.0,
+   "end": "2026-09-30",
+   "tag": "Investments",
+   "filed": "2026-11-03",
+   "accn": "0001822993-26-000171"
+  },
+  "mortgage_loans": {
+   "val_musd": 11649.1,
+   "end": "2021-06-30",
+   "tag": "MortgageLoansOnRealEstateCommercialAndConsumerNet",
+   "filed": "2021-09-20",
+   "accn": "0001193125-21-277272"
+  },
+  "other_invested": {
+   "val_musd": 3508.0,
+   "end": "2026-09-30",
+   "tag": "OtherInvestments",
+   "filed": "2026-11-03",
+   "accn": "0001822993-26-000171"
+  },
+  "afs_debt": {
+   "val_musd": 52472.6,
+   "end": "2021-06-30",
+   "tag": "AvailableForSaleSecuritiesDebtSecurities",
+   "filed": "2021-09-20",
+   "accn": "0001193125-21-277272"
+  },
+  "equity": {
+   "val_musd": 8481.0,
+   "end": "2026-09-30",
+   "tag": "StockholdersEquity",
+   "filed": "2026-11-03",
+   "accn": "0001822993-26-000171"
+  },
+  "funds_withheld_liab": {
+   "val_musd": 13066.0,
+   "end": "2026-09-30",
+   "tag": "FundsHeldUnderReinsuranceAgreementsLiability",
+   "filed": "2026-11-03",
+   "accn": "0001822993-26-000171"
+  }
+ },
+ "FG": {
+  "cik": 1934850,
+  "investments": {
+   "val_musd": 69859.0,
+   "end": "2026-09-30",
+   "tag": "Investments",
+   "filed": "2026-11-06",
+   "accn": "0001934850-26-000110"
+  },
+  "other_invested": {
+   "val_musd": 1366.0,
+   "end": "2026-09-30",
+   "tag": "OtherLongTermInvestments",
+   "filed": "2026-11-06",
+   "accn": "0001934850-26-000110"
+  },
+  "equity_method": {
+   "val_musd": 5150.0,
+   "end": "2026-09-30",
+   "tag": "EquityMethodInvestments",
+   "filed": "2026-11-06",
+   "accn": "0001934850-26-000110"
+  },
+  "equity": {
+   "val_musd": 4374.0,
+   "end": "2026-09-30",
+   "tag": "StockholdersEquity",
+   "filed": "2026-11-06",
+   "accn": "0001934850-26-000110"
+  },
+  "policyholder_deposits": {
+   "val_musd": 65069.0,
+   "end": "2026-09-30",
+   "tag": "PolicyholderFunds",
+   "filed": "2026-11-06",
+   "accn": "0001934850-26-000110"
+  },
+  "funds_withheld_liab": {
+   "val_musd": 17837.0,
+   "end": "2026-09-30",
+   "tag": "FundsHeldUnderReinsuranceAgreementsLiability",
+   "filed": "2026-11-06",
+   "accn": "0001934850-26-000110"
+  }
+ },
+ "VOYA": {
+  "cik": 1535929,
+  "investments": {
+   "val_musd": 42950.0,
+   "end": "2022-03-31",
+   "tag": "Investments",
+   "filed": "2022-05-05",
+   "accn": "0001535929-22-000037"
+  },
+  "mortgage_loans": {
+   "val_musd": 6830.0,
+   "end": "2020-12-31",
+   "tag": "MortgageLoansOnRealEstateCommercialAndConsumerNet",
+   "filed": "2021-03-01",
+   "accn": "0001535929-21-000025"
+  },
+  "other_invested": {
+   "val_musd": 79.0,
+   "end": "2022-03-31",
+   "tag": "OtherInvestments",
+   "filed": "2022-05-05",
+   "accn": "0001535929-22-000037"
+  },
+  "afs_debt": {
+   "val_musd": 31127.0,
+   "end": "2022-03-31",
+   "tag": "AvailableForSaleSecuritiesDebtSecurities",
+   "filed": "2022-05-05",
+   "accn": "0001535929-22-000037"
+  },
+  "equity": {
+   "val_musd": 3810.0,
+   "end": "2026-09-30",
+   "tag": "StockholdersEquity",
+   "filed": "2026-11-04",
+   "accn": "0001535929-26-000188"
+  },
+  "policyholder_deposits": {
+   "val_musd": 39826.0,
+   "end": "2026-09-30",
+   "tag": "PolicyholderContractDeposits",
+   "filed": "2026-11-04",
+   "accn": "0001535929-26-000188"
+  },
+  "funds_withheld_liab": {
+   "val_musd": 103.0,
+   "end": "2024-12-31",
+   "tag": "FundsHeldUnderReinsuranceAgreementsLiability",
+   "filed": "2025-02-21",
+   "accn": "0001535929-25-000017"
+  }
+ },
+ "CNO": {
+  "cik": 1224608,
+  "investments": {
+   "val_musd": 30042.1,
+   "end": "2026-09-30",
+   "tag": "Investments",
+   "filed": "2026-11-05",
+   "accn": "0001224608-26-000074"
+  },
+  "mortgage_loans": {
+   "val_musd": 1358.7,
+   "end": "2020-12-31",
+   "tag": "MortgageLoansOnRealEstate",
+   "filed": "2021-02-24",
+   "accn": "0001224608-21-000008"
+  },
+  "other_invested": {
+   "val_musd": 1912.0,
+   "end": "2026-09-30",
+   "tag": "OtherInvestments",
+   "filed": "2026-11-05",
+   "accn": "0001224608-26-000074"
+  },
+  "afs_debt": {
+   "val_musd": 24805.4,
+   "end": "2021-12-31",
+   "tag": "AvailableForSaleSecuritiesDebtSecurities",
+   "filed": "2022-02-24",
+   "accn": "0001224608-22-000012"
+  },
+  "equity": {
+   "val_musd": 2323.7,
+   "end": "2026-09-30",
+   "tag": "StockholdersEquity",
+   "filed": "2026-11-05",
+   "accn": "0001224608-26-000074"
+  },
+  "policyholder_deposits": {
+   "val_musd": 19819.3,
+   "end": "2026-09-30",
+   "tag": "PolicyholderFunds",
+   "filed": "2026-11-05",
+   "accn": "0001224608-26-000074"
+  }
+ },
+ "GL": {
+  "cik": 320335,
+  "investments": {
+   "val_musd": 19633.4,
+   "end": "2026-09-30",
+   "tag": "Investments",
+   "filed": "2026-11-04",
+   "accn": "0000320335-26-000231"
+  },
+  "mortgage_loans": {
+   "val_musd": 459.3,
+   "end": "2026-09-30",
+   "tag": "MortgageLoansOnRealEstateCommercialAndConsumerNet",
+   "filed": "2026-11-04",
+   "accn": "0000320335-26-000231"
+  },
+  "other_invested": {
+   "val_musd": 1433.3,
+   "end": "2026-09-30",
+   "tag": "OtherLongTermInvestments",
+   "filed": "2026-11-04",
+   "accn": "0000320335-26-000231"
+  },
+  "afs_debt": {
+   "val_musd": 16873.9,
+   "end": "2026-09-30",
+   "tag": "AvailableForSaleSecuritiesDebtSecurities",
+   "filed": "2026-11-04",
+   "accn": "0000320335-26-000231"
+  },
+  "equity": {
+   "val_musd": 6618.5,
+   "end": "2026-09-30",
+   "tag": "StockholdersEquity",
+   "filed": "2026-11-04",
+   "accn": "0000320335-26-000231"
+  }
+ },
+ "AFL": {
+  "cik": 4977,
+  "mortgage_loans": {
+   "val_musd": 13346.0,
+   "end": "2023-06-30",
+   "tag": "LoansAndLeasesReceivableNetReportedAmount",
+   "filed": "2023-08-02",
+   "accn": "0000004977-23-000149"
+  },
+  "other_invested": {
+   "val_musd": 8053.0,
+   "end": "2026-09-30",
+   "tag": "OtherInvestments",
+   "filed": "2026-11-05",
+   "accn": "0001628280-26-070776"
+  },
+  "afs_debt": {
+   "val_musd": 60915.0,
+   "end": "2026-09-30",
+   "tag": "AvailableForSaleSecuritiesDebtSecurities",
+   "filed": "2026-11-05",
+   "accn": "0001628280-26-070776"
+  },
+  "equity": {
+   "val_musd": 29283.0,
+   "end": "2026-09-30",
+   "tag": "StockholdersEquity",
+   "filed": "2026-11-05",
+   "accn": "0001628280-26-070776"
+  },
+  "policyholder_deposits": {
+   "val_musd": 375.0,
+   "end": "2026-09-30",
+   "tag": "PolicyholderContractDeposits",
+   "filed": "2026-11-05",
+   "accn": "0001628280-26-070776"
+  }
+ },
+ "UNM": {
+  "cik": 5513,
+  "investments": {
+   "val_musd": 41964.8,
+   "end": "2026-09-30",
+   "tag": "Investments",
+   "filed": "2026-11-04",
+   "accn": "0000005513-26-000086"
+  },
+  "mortgage_loans": {
+   "val_musd": 2053.2,
+   "end": "2026-09-30",
+   "tag": "MortgageLoansOnRealEstateCommercialAndConsumerNet",
+   "filed": "2026-11-04",
+   "accn": "0000005513-26-000086"
+  },
+  "other_invested": {
+   "val_musd": 1664.1,
+   "end": "2026-09-30",
+   "tag": "OtherLongTermInvestments",
+   "filed": "2026-11-04",
+   "accn": "0000005513-26-000086"
+  },
+  "afs_debt": {
+   "val_musd": 32994.5,
+   "end": "2026-09-30",
+   "tag": "AvailableForSaleSecuritiesDebtSecurities",
+   "filed": "2026-11-04",
+   "accn": "0000005513-26-000086"
+  },
+  "equity": {
+   "val_musd": 10761.6,
+   "end": "2026-09-30",
+   "tag": "StockholdersEquity",
+   "filed": "2026-11-04",
+   "accn": "0000005513-26-000086"
+  },
+  "policyholder_deposits": {
+   "val_musd": 6494.8,
+   "end": "2026-09-30",
+   "tag": "PolicyholderFunds",
+   "filed": "2026-11-04",
+   "accn": "0000005513-26-000086"
+  },
+  "fhlb_advances": {
+   "val_musd": 104.0,
+   "end": "2018-12-31",
+   "tag": "FederalHomeLoanBankAdvances",
+   "filed": "2019-05-01",
+   "accn": "0000005513-19-000074"
+  }
+ },
+ "ATHENE": {
+  "cik": 1527469,
+  "investments": {
+   "val_musd": 144933.0,
+   "end": "2020-09-30",
+   "tag": "Investments",
+   "filed": "2020-11-03",
+   "accn": "0001527469-20-000049"
+  },
+  "mortgage_loans": {
+   "val_musd": 24148.0,
+   "end": "2021-12-31",
+   "tag": "MortgageLoansOnRealEstateCommercialAndConsumerNet",
+   "filed": "2023-03-01",
+   "accn": "0001527469-23-000014"
+  },
+  "other_invested": {
+   "val_musd": 949.0,
+   "end": "2020-09-30",
+   "tag": "OtherInvestments",
+   "filed": "2020-11-03",
+   "accn": "0001527469-20-000049"
+  },
+  "afs_debt": {
+   "val_musd": 239912.0,
+   "end": "2026-09-30",
+   "tag": "AvailableForSaleSecuritiesDebtSecurities",
+   "filed": "2026-11-05",
+   "accn": "0001527469-26-000085"
+  },
+  "equity": {
+   "val_musd": 13413.0,
+   "end": "2026-09-30",
+   "tag": "StockholdersEquity",
+   "filed": "2026-11-05",
+   "accn": "0001527469-26-000085"
+  },
+  "policyholder_deposits": {
+   "val_musd": 354099.0,
+   "end": "2026-09-30",
+   "tag": "PolicyholderContractDeposits",
+   "filed": "2026-11-05",
+   "accn": "0001527469-26-000085"
+  },
+  "fhlb_advances": {
+   "val_musd": 29900.0,
+   "end": "2026-09-30",
+   "tag": "AdvancesFromFederalHomeLoanBanks",
+   "filed": "2026-11-05",
+   "accn": "0001527469-26-000085"
+  },
+  "funds_withheld_liab": {
+   "val_musd": 439.0,
+   "end": "2021-12-31",
+   "tag": "FundsHeldUnderReinsuranceAgreementsLiability",
+   "filed": "2022-02-25",
+   "accn": "0001527469-22-000018"
+  }
+ }
+}
