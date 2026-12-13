@@ -85,7 +85,7 @@
 
 ## Next Review — existing obligations only
 
-- Thu 12/10 1:00 PM ET: grade 30Y-R `912810UY2` ($22B) with `--frozen-bars AGENTS/BOND/registry/auction_bars/2026-12-10_912810UY2.json` (Git-root-relative) and the repo `.venv` python (system python lacks numpy).
-- 12/17: freeze the 20Y-R 12/22 and 5Y TIPS-R 12/23 bars after Treasury's announcement (CONDITIONAL on a funding lapse from 12/12, KB-BND-659); BND-36 resolves on FR2004 as-of 12/9.
+- ✅ 12/10: 30Y-R `912810UY2` graded REGISTERED CLEAN on its frozen bars (KB-BND-670).
+- 12/17: freeze the 20Y-R 12/22 and 5Y TIPS-R 12/23 bars after Treasury's announcement (the funding-lapse condition cleared 12/12: H.R. 1520 signed, KB-BND-684); BND-36 resolves on FR2004 as-of 12/9.
 - 12/31: BND-35 and BND-37 resolve. 2/3/2027: February QRA (F1/F3).
 - Live holdings/approvals remain FORGE/TERRY/PROME records. No expiry-reminder duty under USER October20.
