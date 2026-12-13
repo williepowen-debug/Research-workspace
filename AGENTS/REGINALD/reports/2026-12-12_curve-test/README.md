@@ -26,3 +26,20 @@
 | Positioning | KRE and bank-ETF share counts (KREW owns: KRE shares −7.5% over 21 sessions to 12/10); mid-month short interest (FINRA, published about 12/23); a sharp reversal on no news | 12/23; each close | outflows and shorting with no fundamental news, and no sort by any bank characteristic |
 
 Separating test still to run: asset-sensitive against liability-sensitive names (a squeeze predicts the liability-sensitive ones lag); needs a sensitivity list from the Q3 10-Q rate-shock tables, NOT BUILT.
+
+## Addendum, 22:11 ET 12/12: guidance slides in the FITB and MTB 12/08 decks (PROME's second follow-up)
+
+Read as images from EDGAR (FITB 8-K 7.01 acc 0000035527-26-000245, slide 17; MTB 8-K 7.01 acc 0000036270-26-000062, slides 4 and 11). October guides from the Q3 earnings decks' text layer at EDGAR: FITB acc 0000035527-26-000229 (10/19, 'Current expectations 4Q26'), MTB acc 0000036270-26-000057 (10/16, slide 22 '4Q26 Outlook').
+
+| Bank | Item | 12/08 guide (4Q26) | October guide | Changed? |
+|---|---|---|---|---|
+| FITB | Net interest income | up 2.5 to 3.5% on 3Q26 $2.28B; assumes 12/31/26 Fed funds 4.25% | same, same assumption (10/19 deck) | No (slide title: "Current expectations unchanged from October 19, 2026 earnings call", as of 12/9) |
+| FITB | Deposit cost or beta | not on the slide or elsewhere in the 20 slides | — | NOT STATED |
+| FITB | Net charge-offs | 30 to 35 bp | unchanged per the slide's own title (the 10/19 NCO cell itself not printed in my read) | No |
+| FITB | Reserve | not stated | — | NOT STATED |
+| MTB | Net interest income | $1.83 to $1.85B (FTE); 4Q NIM mid-3.60s; "reflects one additional rate increase in 4Q" | identical text (10/16 slide 22) | No |
+| MTB | Deposit cost or beta | slide 4: "52% cumulative IB deposit beta since start of cutting cycle" (3Q26, backward-looking); deposits $169 to $170B average, "at a reasonable cost" | deposit line identical | No |
+| MTB | Net charge-offs | 35 to 40 bp | identical | No |
+| MTB | Reserve | not stated (slide 10: nonaccrual $1,298M 3Q26, criticized commercial $6,097M, −16% since YE25) | — | NOT STATED |
+
+**Lean:** against a margin squeeze and against credit, at these two banks as of 12/08 to 12/09: both kept NII, NIM and charge-off guides word-for-word, and both October guides already assumed the December hike. Two banks; neither deck dates after 12/09 (the 12/10 and 12/11 falls are later).
