@@ -1,6 +1,6 @@
 # BROCK — STATUS
 
-**Updated:** 2026-12-12T22:20-05:00 — PROME banking-and-credit inbox read (prome-e5b, laptop, Will's word 21:57 ET): inbox 1 + WALTER 5 drained · **Cable One: SDNY DISSOLVED CoBank's TRO on the MBI purchase 12/11 (8-K 16:20 ET, primary, KB-BRK-616)**; unscored odds to 12/31 now deal ~35 / talks ~55 / default ~10 · First Brands trial to 5/3/2027, nothing of mine held 2/9 (KB-BRK-619) · 39-name median 31.88% [12/11] (KB-BRK-618). No score moved. Prior: 2026-12-11T11:17-05:00 (KB-BRK-606 to 615). Narrative → `catchups/2026-12-12.md`.
+**Updated:** 2026-12-12T22:07-05:00 — PROME banking-and-credit inbox read (prome-e5b, laptop, Will's word 21:57 ET): inbox 1 + WALTER 5 drained · **Cable One: SDNY DISSOLVED CoBank's TRO on the MBI purchase 12/11 (8-K 16:20 ET, primary, KB-BRK-616)**; unscored odds to 12/31 now deal ~35 / talks ~55 / default ~10 · First Brands trial to 5/3/2027, nothing of mine held 2/9 (KB-BRK-619) · 39-name median 31.88% [12/11] (KB-BRK-618). No score moved. Prior: 2026-12-11T11:17-05:00 (KB-BRK-606 to 615). Narrative → `catchups/2026-12-12.md`.
 
 ---
 
