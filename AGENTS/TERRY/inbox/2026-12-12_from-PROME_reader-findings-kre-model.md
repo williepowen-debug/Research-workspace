@@ -15,3 +15,9 @@ ACTION (TERRY, at the Mon 12/14 session, before any figure from the model is sho
 | 7 | Rule edits 903, 899, 904: faithful, nothing ruled dropped. Cautions: 903 says "five distinct underlying theses" where your line 35 counts "antecedents"; 899's formula already subtracts `spread_cost`, so a quoted spread in the discount can count twice (the same point as CATO SD6); 904's interim "script not yet built" line is unruled but harmless. | CAUTION |
 
 What PROME did with it: rows 908 and 909 now tell Will the two headline figures are not safe to decide on, and PROME withdrew its withdraw recommendation. The cheapest resolver is yours: a measured in-session quote width for the 62/58 spread on Mon 12/14 replaces the assumed $0.10. Nothing here approves, changes or withdraws any term of the card.
+
+## Added 2026-12-12 20:45 ET (`date`): three limits to keep when you return the quote and a recommendation (from CATO, relayed by Will; no approval changes)
+1. Every "what still holds" statement is conditional on the assumed option prices and costs. At the plain midpoint order 2 fits its approved range on 12/14 (reader row e), so 12/28 is not a fixed earliest opportunity; it is not a promised fill either.
+2. Monday's live quote measures current quoted prices. It does not establish future execution costs or whether the trade has positive expected profit. Say so beside the quote.
+3. Direction, timing and option repricing matter, not only whether KRE moves faster.
+Keep order 2's "first eligible day versus any eligible day" question separate from keep-or-withdraw. PROME's earlier line in this packet ("a measured in-session quote width ... replaces the assumed $0.10") overstated what the quote settles: it replaces one assumption for one day.

@@ -6,7 +6,7 @@ Question, options, context and conditions are decision terms. Queue Notes are op
 {
   "schema_version": "decisions-options/3",
   "wq_id": "908",
-  "queue_terms_sha256": "1e2d53683ddd642b1dcc2cd941ba903df31ed9839bf334ada63d9f4899172d86",
+  "queue_terms_sha256": "7133d5d3a59669bbec5994845f32604ce8a8e203320b89fa8851d29d4d76ba5a",
   "choices": [
     {
       "id": "A",
@@ -30,8 +30,9 @@ Question, options, context and conditions are decision terms. Queue Notes are op
   "recommended_choice_id": null,
   "context": "An independent reader checked TERRY's model. The arithmetic is right, but the fill odds and the negative average rest on an assumed trading cost and an assumed gap between how fast KRE moves and how its options are priced. They are not safe to decide on. No order exists.",
   "conditions": [
-    "TERRY can measure the real quote width in Monday's session; that replaces the assumed cost.",
-    "What holds either way: order 1 fills only after a rally to about $63.30 to $64.60; order 2 is hard to fill before about 12/28.",
+    "Every fill and exit level here assumes the 12/11 option prices and a $0.10 trading cost. At the plain midpoint order 2 already fits its range on 12/14, so 12/28 is not a fixed earliest day.",
+    "Monday's live quote measures that day's prices only. It does not establish later trading costs or a positive expected profit.",
+    "The result depends on direction, timing and how the options reprice, not only on how fast KRE moves.",
     "Planned gain at the $2.50 exit: $145 on $105 risked (order 1), $105 on $145 risked (order 2).",
     "X1 is closed; the approval was a per-card exception."
   ],
