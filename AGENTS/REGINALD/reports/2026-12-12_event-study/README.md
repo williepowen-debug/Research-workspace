@@ -17,15 +17,17 @@ Will: "there has to be some reason why these prices are falling." Tonight's earl
 | Thu 12/10 | −2.17 | −0.58 | 6% | 1.7× | CPI (core still high) plus AI-financing fears: SPY −2.9%, 95% of stocks down. Capital rules final, Fed 4-3. **KRE fell LESS than its market beta implies: the capital rule left no visible mark** |
 | **Fri 12/11** | −1.92 | **−1.71** | **18%** | 2.5× | **Huntington breach claim**; regional banks and insurers fell while SPY rose; long yields eased |
 
-**12/03, 12/11, 12/09 and 11/30 carry 66% of the residual.** The two largest days, 39% together, are cyber news days. The third is the hawkish Fed day.
+**12/03, 12/11, 12/09 and 11/30 carry 66% of the residual.** The two largest days, 39% together, are cyber news days. The third is the hawkish Fed day. **Correction 2026-12-13 (PROME closeout):** the 'What arrived' column names CANDIDATES. Timing coincides; no mechanism is shown, and no odds move because a cause was named. KRE, residual and companion figures in this report are log points, not percent.
 
-## (3) What fell with the banks (window totals, log points)
+## (3) What fell with the banks (window totals in LOG POINTS, sums of daily log returns × 100; group figures are equal-weight means of names' log returns; percent equivalents below)
 
 | Fell as much as banks | Fell less | Did not fall |
 |---|---|---|
 | Regional banks KRE −11.8, KBE −11.1; life insurers (MET, PRU, LNC, CRBG, EQH, BHF) **−20.3**, of which −8.9 on 12/10 and −5.7 on 12/11; card lenders −8.3 (SYF −11.1, COF −8.6); P&C insurers −7.8; BAC −7.9, JPM −6.4 | alternative managers −6.8 (−5.1 on 12/10); BDCs ARCC −3.5; small caps −3.9; homebuilders −3.8; SPY −3.2; brokers IAI −2.4, GS −2.5 | REITs −1.4; high-yield bonds −0.6; preferreds −1.9 price (−1.2 with dividends); long Treasuries +0.6; mortgage bonds 0.0 |
 
-The companions are **balance-sheet lenders and insurers**, not capital-markets firms and not rate-sensitive real estate. Credit markets did not join. Life insurers' fall was reported as rate-hike fears plus private-asset worries (Apollo and Blackstone fell; Blue Owl shelved a data-centre sale; Brighthouse's failed deal; Delaware Life downgrades). Bitcoin −24 over the window.
+Percent equivalents: KRE −11.77 lp = −11.1%; life insurers −20.3 lp ≈ −18.4%; KBE −11.1 lp ≈ −10.5%; card lenders −8.3 lp ≈ −7.9%; P&C −7.8 lp ≈ −7.5%; BAC −7.6%; JPM −6.2%; alternative managers −6.6%; small caps −3.9%; brokers −2.4%; REITs −1.4%.
+
+The companions are **balance-sheet lenders and insurers**, not capital-markets firms and not rate-sensitive real estate. Broad credit transmission did not join (high-yield spreads, bank preferreds, funding prints). **Scope correction 2026-12-13:** 'credit quiet' means BROAD transmission only. The Delaware Life downgrades and Brighthouse's failed deal (12/10 coverage; CATO's review, pasted by Will) are credit developments in the insurer sector, not quiet. Life insurers' fall was reported as rate-hike fears plus private-asset worries (Apollo and Blackstone fell; Blue Owl shelved a data-centre sale; Brighthouse's failed deal; Delaware Life downgrades). Bitcoin −24 over the window.
 
 ## (2) Sector-level context
 
@@ -36,7 +38,7 @@ The companions are **balance-sheet lenders and insurers**, not capital-markets f
 
 NOT ESTABLISHED. No free revisions count read. Bank guides heard at the December conferences were unchanged (FITB, MTB: ML-REG-402).
 
-## Judgment (unscored, recorded 12/12)
+## Judgment (unscored, recorded 12/12; the three shares are a judgment split among candidates, not registered odds, and moved no score)
 
 1. **Most likely, about 40%: a higher-for-longer repricing of lenders' 2027 earnings.** The Fed is hiking into a weakening labour market (−6,000 jobs on 12/04; 2027 dots up 50bp on 12/09), and equity investors are cutting balance-sheet lenders and insurers ahead of the sell-side, on Fitch's script. It shows in the companions (lenders and insurers, not brokers or REITs) and in 12/09 (banks down, small caps up). Against it: my 10-year term misses it and the curve test was null (ML-REG-401); managements' guides are unchanged.
 2. **Runner-up, about 30%: a cyber or encryption scare repricing banks as holders of tech risk.** The two heaviest days, 12/03 (NSA) and 12/11 (Huntington), carry 39% of the residual on the highest volume. Velera and Principal claims sit in the same fortnight.

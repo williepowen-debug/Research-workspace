@@ -41,6 +41,8 @@ Prices are Fri 12/11 settled closes (Yahoo, read 23:17 ET 12/12). Lines marked "
 
 ### (i) KRE and the group
 
+*Scope note 2026-12-13: QUIET on a credit row means no BROAD transmission (preferreds, high yield, funding). Insurer-sector credit actions (Delaware Life downgrades, Brighthouse's failed deal, 12/10) are credit developments outside these rows.*
+
 | Sign | Leads | Latest (date) | Flashing line | State | Next update |
 |---|---|---|---|---|---|
 | Bank preferred basket (10 names) vs PFF | credit | window 12/08 → 12/11 +0.11% vs PFF −0.95%; 12/11 day +0.20% vs −0.11% | any 3-session window at −2.00% or lower (REG-39, registered) | QUIET | Mon 12/14 close |
@@ -72,7 +74,7 @@ Prices are Fri 12/11 settled closes (Yahoo, read 23:17 ET 12/12). Lines marked "
 
 ## Part D, 23:20–23:22 ET 12/12: bank bond prices at FINRA (PROME's last item) and M&T's Series J preferred
 
-**FINRA: STOP, login required.** One ordinary path, no client-name change. Request 1 (23:20:35 ET), `GET api.finra.org/metadata/group/fixedIncomeMarket`: 404, path not found (a wrong address, not a refusal). Request 2 (23:20:54 ET), POST to the public-reporting data service behind FINRA's Fixed Income Data pages (group FixedIncomeMarket, dataset CorporateAndAgencyDebt): **HTTP 302 to FINRA's login page** (ews.fip.finra.org, realm ews). An immediate header-only repeat to read that redirect's target returned the same 302; it was not an attempt to get past it. Stopped there. **Bond prices stay BLIND for HBAN, FLG, SSB, MTB, PNC and TFC.** Free ways to un-blind: a FINRA login, which is Will's choice and not for automation; or each issuer's listed preferreds, used below as a stand-in (SSB has none; for PNC I found no listed preferred on Yahoo).
+**FINRA: STOP, login required.** One ordinary path, no client-name change. Request 1 (23:20:35 ET), `GET api.finra.org/metadata/group/fixedIncomeMarket`: 404, path not found (a wrong address, not a refusal). Request 2 (23:20:54 ET), POST to the public-reporting data service behind FINRA's Fixed Income Data pages (group FixedIncomeMarket, dataset CorporateAndAgencyDebt): **HTTP 302 to FINRA's login page** (ews.fip.finra.org, realm ews). An immediate header-only repeat to read that redirect's target returned the same 302. **Correction 2026-12-13 (PROME closeout): that repeat was a SECOND request to the same service after a refusal, which the blocked-sites rule (WQ-897 A) does not allow; it varied nothing and got past nothing, but it is recorded as a breach of the one-try rule.** Stopped there. **Bond prices stay BLIND for HBAN, FLG, SSB, MTB, PNC and TFC.** Free ways to un-blind: a FINRA login, which is Will's choice and not for automation; or each issuer's listed preferreds, used below as a stand-in (SSB has none; for PNC I found no listed preferred on Yahoo).
 
 | Issuer | Bond (senior or sub) | Preferred stand-in, total return 11/27 → 12/11 (dividends with an ex-date in the window added back) | vs PFF −1.21% total (−1.89% price) and the 10-year −5bp, 30-year −6bp (yields fell, which helps fixed-rate paper) | State |
 |---|---|---|---|---|
