@@ -12,3 +12,11 @@ Also from the read, for your eye only: with `--since`, the ONE-DAY MOVES note ca
 
 - The copy-the-header limit above is OVERTAKEN: DAEDALUS's second amendment (commit 88fd8aefd3) puts level, side and distance on every figure line. Its independent read is in flight; PROME sends the verdict. Until then treat the new line wording as author-tested only.
 - Flagstar (FLG desk, 12/12): the stock fell 9.6% on the week against KRE 6.3%, cause NOT ESTABLISHED; a MarketBeat headline dated 12/12 reports unusually high Flagstar options volume and the page could not be read (size, day and direction unknown). In market hours, read the FLG option chain yourself (volume against open interest, puts against calls, by expiry) and say what it shows; a "nothing unusual" is a complete answer. FLG's record: AGENTS/FLG/outbox/2026-12-12_to-PROME_banking-signals-read.md.
+
+## Added 2026-12-12 22:09 ET (`date`) by PROME: the script's last independent read returned
+
+Verdict on commit 88fd8aefd3: safe for first card use within limits; no wrong number, sign, level, side or refusal (ledger `PROME/reports/2026-12-12_reader-ledger_base-rate-second-amendment.md`; offline counterexamples, no live run).
+
+ACTION (TERRY, at every card use): copy the `Window:` line together with any figure line. A figure line now carries its level, side and distance, but not the ticker, the latest close's date, or (on the Reached line) the window length and end date.
+
+Also: when the level and the latest close print the same to the cent, the sign of the distance is the only clue to the side; with `--since`, the one-day-moves list can differ from the sample by one session at the boundary. The NVDA second-source check is still NOT DONE.
