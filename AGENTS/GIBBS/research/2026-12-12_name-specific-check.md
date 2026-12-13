@@ -1,6 +1,6 @@
 # Name-specific check: why M&T, Regions, Valley, Customers and Truist lagged, 11/27-12/11 (Will's 23:14 ET instruction via PROME)
 
-**Written:** 2026-12-12 23:16 EST (`date`), GIBBS, PROME prome-e5b cross-session ask. Huntington's breach claim set aside per Will. Budget about 30 minutes; existing tools only. **No site challenged or refused** (EDGAR via `scripts/sec_contact.py`, yfinance daily bars, WebSearch summaries).
+**Written:** 2026-12-12 23:16 EST (`date`), GIBBS, PROME prome-e5b cross-session ask. Huntington's breach claim set aside per Will. Budget about 30 minutes; existing tools only. **No site challenged or refused** (EDGAR via `scripts/sec_contact.py`, yfinance daily bars, WebSearch summaries). **Script:** `research/2026-12-12_name_check_readings.py` reproduces every price, residual, 1-year-low and preferred figure below (re-run 2026-12-13 00:03 EST, same output); EDGAR and search items were read inline and are cited per row.
 
 ## Daily residuals to KRE beta (beta from daily returns 6/02-11/26; vendor closes read 2026-12-12 about 23:20 ET)
 
@@ -38,6 +38,8 @@ NOT ESTABLISHED. EDGAR 11/27-12/12: USB and PNC filed only prospectus items; FIT
 
 ## Forward: signs before a further drop (Will 23:17 ET via PROME: "identifying any potential signs of stress or strain that would indicate any further drops")
 
+⚠️ **Scope of 'quiet' (closeout 2026-12-13 00:03 EST):** QUIET on the credit legs means no sign of BROAD credit transmission (no credit 8-K at the 16, spreads under my lines, preferreds not diverging). It does not clear name-level credit: office and CRE losses at PNC and the regionals are not measured between quarterly filings, so they stay unread until the Q4 prints. Every preferred figure here is TOTAL return (ex-dates inside 11/27-12/11 added back) unless labelled price-only.
+
 States: QUIET = no sign; WARM = moving the wrong way, not a credit or funding event; FLASHING = a credit or funding sign has fired; BLIND = no free reading tonight. ⚠️ A new 1-year closing low is the drop itself, not a precursor, so I grade price legs WARM at most. Readings: vendor closes Fri 12/11 (read 12/12 23:2x ET); FRED ICE BofA OAS (fredgraph CSV, read 23:2x ET, last obs 12/10); EDGAR through 12/12. Preferred coupon structures (fixed, floating, reset) NOT checked, so a preferred move may be rates, not credit.
 
 | Bank | Sign 1: reading, date, state | Sign 2: reading, date, state |
@@ -64,3 +66,10 @@ States: QUIET = no sign; WARM = moving the wrong way, not a credit or funding ev
 | Custody deposits at BK, STT, NTRS, SCHW | Q3 10-Qs only | BLIND until Q4 releases (from 1/15) |
 
 **Most at risk of a further name-specific drop among the 16 (unscored lean):** PNC, about 25%, meaning it falls at least 3 points more than its KRE beta predicts between 12/11 and its Q4 print (MIRROR date about 1/15). Why: the one stress signal in the Q3 10-Qs is PNC office (office nonperforming 8.1% to 10.8%, 60-89 days past due $9M to $102M at 9/30, KB-GIB-049); its common is at a new 1-year closing low ($197.44 vs $200.75, 3/16); and its residual since 11/27 is -1.18. Alternative: Capital One, also at a new low ($169.67), on card credit, but that read is CARL's. What would change it: PNC preferred or senior bond prices widening against peers, or office charge-off commentary before the print.
+
+## Closeout notes (2026-12-13 00:03 EST)
+
+- **Causes are CANDIDATES.** Crypto days for CUBI, the 12/08 talk for Truist and the 12/01 common day are dated co-movements, not established causes; no odds moved because a cause was named.
+- **Correction carried:** the first forward-watch version used price-only preferred changes; MTB-PJ was -3.64% price-only, -1.80% total (12/01 ex-dividend $0.46875; REGINALD ML-REG-408), so M&T's preferred leg moved WARM to QUIET. TFC-PO has no ex-date in the window (ex-dates mid-quarter, last 11/13): -4.12% is total return and stays unconfirmed by its siblings.
+- **Gaps:** BNY (BK) has no vendor data, so it is absent from every price figure; CUBI preferreds no vendor data; bank CDS and senior bond spreads not held; Truist, PNC, USB and Regions December remarks unread.
+- **NOT ESTABLISHED:** name-specific causes at MTB, RF, VLY and TFC; anything splitting USB, PNC, TFC and FITB from JPM, BAC, C and WFC other than size; the 12/01 common-day cause.
