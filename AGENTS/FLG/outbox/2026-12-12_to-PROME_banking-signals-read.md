@@ -83,3 +83,18 @@ Sender's record copy. The delivered packet in `PROME/inbox/` is unchanged; this 
 | (3) A Flagstar-specific item dated 12/07–12/11 | **NOT ESTABLISHED.** The search found no analyst action in the window: the latest are Morgan Stanley's downgrade to Underweight, target $12 (dated 11/04 by Investing.com and TradingView, 10/27 by GuruFocus), Barclays target $14 → $13 (11/03), and Cantor reiterating Overweight with a $16 target (12/04). One lead was not run down: a MarketBeat headline dated 12/12 says Flagstar "sees unusually high options volume". The page refused the read (HTTP 403), so which day, how big, and whether calls or puts are unknown. Under the blocked-sites rule (WQ-847 B) MarketBeat is now a stop for this session; Will is told through PROME. Index changes and block trades were not searched (over budget) | Search 12/12 ~22:08 ET (extended); page read 12/12 ~22:10 ET |
 
 **Net:** the 3.4 points of Flagstar-only drop still have no established cause. The buyback pause is two months old. The one live lead is unusual options activity reported 12/12, size and direction unknown.
+
+---
+
+## ADDENDUM 2 2026-12-12 ~23:10 ET — PROME's ACRIS check of card row 3 (Battery Park City towers)
+
+One request path: ACRIS through the city's open-data feed (datasets 8h5j-fqxa legals, bnx9-e6tj master, 636b-3b5g parties), published through 2026-11-30; every request answered normally, no challenge. One web search for rent status.
+
+| Question | Answer |
+|---|---|
+| (1) Did the deeds transfer, when, to whom | **NOT ESTABLISHED for a UBS transfer.** No deed to a UBS entity recorded through 11/30. The only 2025–26 deeds: 9/10/2026 (recorded 9/25), MP Liberty LLC (200) and MP Freedom LLC (300) to themselves plus new Newco LLCs, $10, all c/o Milstein Properties: internal restructuring |
+| (2) Lender of record; Flagstar / NYCB / Signature in the chain? | **200/300 North End Avenue Capital LLC, c/o UBS Realty Investors LLC (Hartford)**: assigned the mortgages by Wells Fargo (successor to Wachovia) 2011-07-13, $357,000,000 consolidation agreement the same day; lender agreements again 7/10/2026 ($357.0M, $32.8M, $26.1M) and 9/10/2026. No satisfaction. **Flagstar, New York Community and Signature are in none of the 122 party rows across 36 documents** |
+| (3) Lender take-back or partner buyout? | Nothing recorded reads as either through 11/30. Because UBS's vehicle is the lender, the reported deed to a UBS affiliate would be a **lender take-back (deed in lieu)**, not a partner buyout; not yet in the record |
+| Rent-regulated? | **NOT ESTABLISHED from a source**; listings show market asking rents (about $5,000–$8,350 a month) |
+
+⚠️ **Correction to KB-FLG-143 and the packet's row 3:** my unverified reading that the deed "may have gone to an equity partner, not a lender" was wrong: UBS's vehicle is the lender. KB-143 marked SUPERSEDED by KB-FLG-145. Packets sent to HOMER and CREED (card owners), since Flagstar is not in the chain.
