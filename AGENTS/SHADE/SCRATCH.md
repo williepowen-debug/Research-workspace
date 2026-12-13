@@ -1,5 +1,41 @@
 # SHADE SCRATCH — restart handoff
 
+## Wake — 2026-12-12 21:57 ET to 2026-12-13 00:05 ET (PROME prome-e5b launch on Will's word: banking and credit desk sweep; then Will's life-insurer question 23:42/23:45 via PROME; full closeout on Will's word 00:01 ET 12/13; Claude Code, Opus 5.5; SEC calls through `scripts/sec_contact.py`; no pull; NO PUSH — PROME runs one safe-push for all seven desks)
+
+**WHAT I DID:**
+- **Sweep** (record `research/BANKING_SIGNALS_READ_AND_TSHADE01_2026-12-12.md`; STATUS §0am):
+  - Inbox 0+4 → 0+0.
+  - **Delaware Life:** 35% affiliated at 11/16 against a 20–25% year-end target; approved plus filed swaps reach about 31%; the APA is unapproved; TWG is reported short of cash (Bloomberg, secondary).
+  - **`T-SHADE-01`:** MET at the 12/11 close (wrappers −5.17% vs managers −0.07%); no new dig.
+  - Ceres Life negative outlook, logged.
+- **Life-insurer fall** (record `research/LIFE_INSURER_FALL_SPONSOR_SORT_2026-12-12.md` + `life_fall_2026-12-12/` scripts and JSON; STATUS §0am last rows, §6):
+  - 14 writers −16.8 log 11/27→12/11. REGINALD's −20.3 is his six-name basket, with BHF alone −4.6 of it.
+  - 12/10 carries about half the fall, protection writers included.
+  - The sponsor sort leans yes over the window but fails on 12/10–12/11 and is confounded 4/4 with annuity weight; (b)(c)(e) NOT TESTABLE as asked. My classification is not re-verified at filings.
+  - Exposures table: Athene, Delaware Life, AEL, Global Atlantic, plus a 9/30 XBRL proxy for 14 writers. Documented arrangements; **no evidence of losses found; no new public valuation found.**
+  - NAIC: CRP framework to Plenary 12/14 (~85% adopted, UNSCORED); offshore charge comments due 12/15 (procedural; new information NOT ASSESSED).
+  - **Rowan remark: date NOT ESTABLISHED (possibly 2025); no weight.** Odds now 45/30/25, with hidden loss as main driver ~10%.
+  - CATO corrections applied (record §4b, §5, §7).
+- **SHD-05 registered 12/13 at 20%:** Delaware Life ≤25.0% affiliated at 12/31/2026; resolves by 2027-03-31 (`thesis/PREDICTIONS.tsv`).
+- **Housekeeping:** BROCK packet consumed. board_log: 7 rows (12/12) plus COMBO-offshore-capital. STATUS rotated to `archive/STATUS_ROTATED_SECTIONS_2026-12-13.md` (crc32 `1b4e51bf`).
+
+**NEXT SESSION, in order:**
+1. **Mon 12/14 close:** grade PFG vs the life basket (60% UNSCORED) on FORGE closes. Same day: the NAIC Plenary outcome on the CRP framework.
+2. **First up day:** do sponsor-tied names (CRBG FG JXN LNC) rebound with EQH and AFL? A rebound points to the macro reading. Are Athene preferreds and FGN repricing? Repricing points to the mechanism reading (record §6).
+3. **Date the Rowan remark at a primary.** Re-verify the sponsor classification at filings. Read NAIC Attachment Seven (`content.naic.org/.../att-7-crp-framework.pdf`).
+4. **Brighthouse:** Moody's release at a reachable primary; S&P, Fitch and AM Best (SHD-04).
+5. **Delaware Life:** APA approval, a TWG financing, the $1.2B approval, watch resolutions (35% UNSCORED for a further S&P or Fitch cut by 3/31).
+6. **`T-SHADE-01`:** read on the next completed close with LIQUID's newest HY cell.
+7. **DAEDALUS:** re-date the `TRADE.md` DECLARED FLAT line before 2027-02-27; then the 12/9 list (FY2026 annuals 2027-03-01, Nvidia 10-K, AANY/ALRe/USL/VALIC).
+
+**MEMORY candidate (not added; MEMORY.md is at 74% of its read budget, so an addition trips the 75% rotate tier; deferred to a quiet session):** among listed US life writers, sponsor tie and annuity weight overlap 4 of 4, so a sponsor sort cannot separate them; the discriminating test is the creditors (preferreds, listed notes, funding-agreement deals).
+
+**Mail state:**
+- PROME: `PROME/inbox/2026-12-12_from-SHADE_banking-signals-read.md`; the life-insurer answer and NAIC/Rowan follow-up went by message (content in the record).
+- TERRY: `2026-12-12_from-SHADE_delaware-life-yearend-gap-tshade01-met.md` and `2026-12-12_from-SHADE_life-insurer-fall-sponsor-read.md`.
+- SHD-05 resolution date to PROME for a DOCKET row (WQ-596), carried in the receipt.
+- Sites that refused, one try each: chicagobusiness.com (403); via the helper, benzinga.com, spglobal.com, fitchratings.com.
+
 ## Wake — 2026-12-11 19:41 ET to about 19:55 ET (PROME prome-5ea in-session spawn on WALTER SIG-W-20261211-014, PRIORITY; Claude Code, Opus 5.5; the launch message is the closeout ask; SEC calls through `scripts/sec_contact.py`; no pull, no push)
 
 **WHAT I DID** (record `research/PRINCIPAL_8K_CP_AND_INSURER_DAY_2026-12-11.md`; STATUS §0al):
@@ -17,43 +53,7 @@
 
 **Mail state:** memo `PROME/inbox/2026-12-11_from-SHADE_principal-8k-and-insurer-day.md`; packet `AGENTS/TERRY/inbox/2026-12-11_from-SHADE_principal-8k-cp-insurer-day.md`. No new site stops (WebSearch only for news; no new site contacted).
 
-## Wake — 2026-12-11 11:24 ET to 11:30 ET (PROME prome-5b one-touch session on WALTER SIG-W-20261211-007, PRIORITY; Claude Code, Opus 5.5; the launch message is the closeout ask; SEC calls through `scripts/sec_contact.py`; no pull, no push)
-
-**WHAT I DID** (record `research/PRINCIPAL_DAY9_DISCOUNT_AND_INBOX_2026-12-11.md`; STATUS §0ak):
-- Answered WALTER: PFG -5.32% ($92.89) vs life basket -1.58% from the 12/10 close to 11:25 ET 12/11 (intraday) = -3.74 pts, the first outage-specific discount; -2.06 since 12/02. About $0.5B to $0.8B relative (INFERRED). Equity read changes; insurer read (capital, liquidity, ratings) does not; not a wrapper event.
-- EDGAR 16:25Z: no Principal 8-K (two routine director phantom-stock Form 4s); five 5.04 blackout 8-Ks, no sixth. Amex's Feb 2, 2027 is its regular trading window, not an outage estimate (8-K text): corrects the "weeks, not days" inference.
-- Forward UNSCORED: restore by 12/31 60% (was 70%); 8-K by 12/31 45% (was 40%); data by 1/31 35%; outlook by 3/31 7%. No investment implication within SHADE's thesis; facts to TERRY.
-- WALTER 008: Dubitsky's $15B AMAPS at AAIA is under my consolidated floor ($17,013M six named, 9/30). **Own correction:** STATUS §3 and REFERENCE §2 had carried the 6/30 $13.515B as live; fixed.
-- Inbox 1+3 → 0+0. STATUS §0aj rotated (crc32 `37539da6`). MEMORY lesson not added (MEMORY 74% of budget, 192 B to trigger); candidate: *a date in a filing is bounded by its clause: Amex's Feb 2 bounded the officers' window, not the outage.*
-
-**NEXT SESSION, in order:**
-1. Confirm the PFG discount on the 12/11 close (my 12/10 marker: more than about 3 points behind the basket over a window with a disclosure); then only on movement: Principal 8-K, data notice, restore date, rating outlook.
-2. `T-SHADE-01` read on the latest completed close with LIQUID's newest HY cell (still not run, 12/10 and 12/11).
-3. AAIA Q3 2026 Schedule D: AMAPS lines by name, to test Dubitsky's $15B-at-AAIA claim.
-4. DAEDALUS: re-date the `TRADE.md` DECLARED FLAT line at a session before 2027-02-27 if still flat.
-5. The 12/9 list below (FY2026 annuals 2027-03-01, Nvidia 10-K, AANY/ALRe/USL/VALIC, SHD-04, Delaware Life AM Best and DOI), unchanged.
-
-**Mail state:** memo `PROME/inbox/2026-12-11_from-SHADE_principal-day9-discount.md`; packet `AGENTS/TERRY/inbox/2026-12-11_from-SHADE_principal-day9-discount.md` (bc08f0953d). No new site stops.
-
-## Wake — 2026-12-10 22:51 ET to 23:03 ET (PROME prome-59 one-touch session on WALTER SIG-W-20261211-002, PRIORITY, Will's request; Claude Code, Opus 5.5; the launch message is the closeout ask; no pull, no push)
-
-**WHAT I DID** (record `research/PRINCIPAL_DAY8_AND_INBOX_2026-12-10.md`; STATUS §0aj):
-- Principal Financial day 8, answered for Will: RIS fees ($472.0M Q3 2026) accrue on invested assets, so the cost is make-whole, the Culp ERISA suit (S.D. Iowa 4:26-cv-00537), data if confirmed and 2027 attrition; absorbable vs Principal Life C&S $4,802.3M and PFG equity $11,850.3M. No 8-K (03:52Z 12/11); no peer 8-K since 12/1. PFG -10.02% vs life basket -11.34% 12/2→12/10: no outage discount. No card.
-- Year-end RMDs (built on WALTER card 003): 12/31 deadline real for 73+ retirees, cannot be met from another account; exposed count cannot be established; sponsor-level VCP waiver exists (Rev. Proc. 2021-30 §6.09(2)); no outage-relief precedent found; payroll remittance status NOT established.
-- Forward view UNSCORED: 70% transactions back by 12/31; 40% an 8-K by 12/31; 35% personal data confirmed by 1/31; 7% rating outlook change by 3/31.
-- Fitch cut Delaware Life to BBB+ Negative Watch 12/9, verified at the issuer page; ladder rung (2); my unscored ~60% Fitch-cut view resolved yes early. SHD-03 already HIT.
-- NEXUS owner note: $2,074.5M (AAIA VCI, INFERRED roll-forward) and $2,075.0M (AGL DC lines, PRIMARY) are two holdings; INFERRED label added to the rotated bottom-line pointer.
-- Inbox 2+9 → 0+0 (WALTER 003 and DEWEY arrived mid-session); corrections COR-20261210-05 and -17 receipted NO-OP. CYPHER packet (peer 8-K sweep, Principal Bank, continuity goal). STATUS §0ai rotated (crc32 `664cc3b7`).
-
-**NEXT SESSION, in order:**
-1. `T-SHADE-01` read on the latest completed close with LIQUID's newest HY cell (not run tonight; 12/10 was a sector-wide down day, APO -5.77%, ARES -4.63%, KIE -3.12%).
-2. Principal: 8-K, data-loss notice, restore date, Q4 results (~early Feb 2027), FY2026 10-K Item 1C (~2027-02-18); only if CYPHER or WALTER reports movement.
-3. DAEDALUS packet: re-date the `TRADE.md` DECLARED FLAT line at a session before 2027-02-27 if still flat.
-4. The 12/9 list below (FY2026 annuals 2027-03-01, Nvidia 10-K, AANY/ALRe/USL/VALIC statements, SHD-04, Delaware Life AM Best and DOI), unchanged.
-
-**Mail state:** memo `PROME/inbox/2026-12-10_from-SHADE_principal-day8-and-inbox.md`; packet `AGENTS/CYPHER/inbox/2026-12-10_from-SHADE_principal-day8-peer-8k-sweep.md`. New stops 12/10: napa-net.org (403), psca.org (403), ecfr.gov (unblock page; use Cornell LII).
-
-**Prior handoffs** (12/9 17:17 AI-campus debt session; 12/9 19:47 boot-only window) → `git show 57c153a7ff:AGENTS/SHADE/SCRATCH.md`.
+**Prior handoffs** (12/11 11:24 Principal day 9; 12/10 22:51 Principal day 8; 12/9 sessions) → `git show a8a08e7aae:AGENTS/SHADE/SCRATCH.md` and `git show 57c153a7ff:AGENTS/SHADE/SCRATCH.md`.
 
 ## Saved research and accepted qualifications
 
@@ -67,6 +67,7 @@ The bounded consequential-gap research pass is **COMPLETE; underlying evidence P
 | ✅ `T-SHADE-01` dig (D:L1523) | Executed 12/8; leg (d) closed 12/9; Will's F&G/Brighthouse fetch still open |
 | ✅ D:L1570 (WQ-875 B) | Delivered 12/9; follow-ups are the 2027-02-26 and 2027-03-01 rows in STATUS §6 |
 | 2027-03-31 / SHD-04 | AM Best on Brighthouse Life (cut below A at 20%); DOCKET line 1515 |
+| 2027-03-31 / SHD-05 | Delaware Life affiliated share ≤25.0% at 12/31/2026 (20%, registered 12/13); DOCKET row to be added by PROME |
 | ~2027-03-01 / FY2026 annuals | DLIC post-pause year; AAIA Sch D Pt 1: Saturn notes, VCI balances, SVF II designations, 3.B migration; AGL AI and data-center lines; ER scan; Schedule B by county |
 
 All eight foundational March notes remain stale-marked. Do not change governing definitions, thresholds, grades, prediction confidences or trade permissions without their required authority.

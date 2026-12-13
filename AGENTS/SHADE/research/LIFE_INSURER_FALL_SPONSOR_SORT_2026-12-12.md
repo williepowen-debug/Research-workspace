@@ -20,17 +20,17 @@
   - Delaware Life holds 35% of its investments in assets tied to its owner ($17.4B of $49.1B, issuer page, 11/16 pro forma).
   - Athene holds $12.9B of digital-infrastructure exposure, $17.0B of named single-issuer positions in its rated feeders (AMAPS) and $158.5B of Level 3 assets, and borrows $29.9B from FHLBs (9/30 and 3/31 filings).
   - American Equity lent to Brookfield-related entities (state exam, verified 10/29).
-- **Evidence of losses in the window: none.** No new mark, default, regulator finding of loss, or swap shown to be at other than fair value. The nearest items:
+- **Evidence of losses in the window: none found.** No new public valuation found, and no default, regulator finding of loss, or swap shown to be at other than fair value. (No new public valuation is a disclosure gap, not a fact about any insurer's internal valuation work.) The nearest items:
   - Delaware's regulator reportedly said it was "intentionally misled" about about $21B (secondary, 11/19). That is a disclosure and classification finding, not a loss finding.
   - Brighthouse's statutory capital fell from $5.3B to $4.8B in 2026. That is a capital decline at a company with no sponsor owner.
-- **On 12/10**, Apollo's own CEO was reported (FT via Insurance Business, remark date unknown) warning of "this whole wave of initial insurance companies collapse" in 2027 among insurers doing "capital arb and taking capital offshore". It landed the same day as hot CPI, a market sell-off, Blue Owl shelving a data-centre sale, and Moody's cutting Brighthouse to junk. Every life insurer fell, protection writers included.
+- **On 12/10** came hot CPI, a market sell-off, Blue Owl shelving a data-centre sale and Moody's cutting Brighthouse to junk; every life insurer fell, protection writers included. Insurance Business also published that day a report of Apollo's CEO warning of "this whole wave of initial insurance companies collapse" in 2027. ⚠️ **The remark's date is NOT ESTABLISHED** (it may be from December 2025, §7), and **it carries no weight in this read until a primary dates it** (corrected 2026-12-13).
 - **Sponsor-tied names fell more over the window.** But every one of them is also an annuity writer, the sort fails on the two days that carry the fall, and creditors of the largest sponsor-owned insurer did not move: Athene preferreds were flat.
 - **"Buying insurers to hide debt" is too strong for the industry.** The documented practice is owners funding their lending with policyholder money. Ratings and offshore reinsurance hold the capital charge down, and the concentration is hard to see.
 
 ## 1. WHO (Q1): 11/27 close → 12/11 close
 
 REGINALD's −20.3 is **his own six-name basket, MET PRU LNC CRBG EQH BHF**: an equal-weighted sum of daily log returns, reproduced exactly at −20.32.
-- **Brighthouse alone adds −4.6 points.** Without it, the five average −15.7, the same as BROCK's figure.
+- **Brighthouse alone adds −4.6 log points.** Without it, the five average −15.7 log points (−14.5% in percent), the same as BROCK's figure. BROCK's 12/13 correction (consumed) relabels its 12/12 window table as log points, carries the "no new public valuation found" wording, and notes that its 12/10 cause rests on one blog (TIKR). The same applies here: the Blue Owl item is TIKR-only (SECONDARY), and every cause in §6 is a CANDIDATE.
 - **None of the six is sponsor-owned.** CRBG and LNC carry sponsor *stakes* (my classification, §4).
 
 | Name | Sponsor tie (my class, §4) | 11/27 | 12/11 | % raw | % div-adj | log | beta to SPY (8/04–11/26) | residual vs SPY |
@@ -92,7 +92,7 @@ The **Type** column marks each development: **ARR** = documented arrangement · 
 | 12/09 | **Fitch cuts Delaware Life's financial strength to BBB+**, Rating Watch Negative; Bloomberg says the issuer rating went to BBB on doubt about how fast the Walter-linked loans can be unwound | Delaware Life | **PRIMARY** (issuer page) for the cut; Bloomberg snippet for the BBB | CAP |
 | 12/09 | Fed +25 bp to 4.00–4.25%, 2027 median 4.6% | All | Secondary (REGINALD) | MACRO |
 | 12/09–12/10 | **Moody's cuts Brighthouse's senior debt to Ba1 (junk) from Baa3**; insurer rating to Baa1 from A3; still on review. Cites ownership uncertainty, statutory capital of $4.8B at 9/30 vs $5.3B at year-end 2025, $757M due June 2027, revolver expiring April 2027 | BHF | Secondary (GuruFocus read; cbonds, Seeking Alpha); Moody's release not found | CAP. Capital erosion, stated causes not credit losses |
-| 12/10 (published) | **Apollo CEO Marc Rowan (Goldman conference, via FT):** "this whole wave of initial insurance companies collapse", "happening in '27", insurers doing "capital arb and taking capital offshore"; singles out the Cayman Islands and criticizes Delaware regulators | Industry, sponsor-tied insurers | Secondary (Insurance Business, read; FT not read; remark date unknown) | A warning, not a finding. The most direct mechanism headline in the window |
+| 12/10 (published) | **Apollo CEO Marc Rowan (Goldman conference, via FT):** "this whole wave of initial insurance companies collapse", "happening in '27", insurers doing "capital arb and taking capital offshore"; singles out the Cayman Islands and criticizes Delaware regulators | Industry, sponsor-tied insurers | Secondary (Insurance Business, read; FT not read; remark date unknown) | A warning, not a finding. ⚠️ **Date NOT ESTABLISHED (possibly December 2025, §7); carries NO WEIGHT until a primary dates it** (corrected 2026-12-13) |
 | 12/10 | Blue Owl shelves a $20–25B Asia-Pacific data-centre sale after price talks failed; APO and BX −5% | Private-asset values | Secondary (TIKR) | Price discovery on private assets. Not an insurer mark |
 | 12/10 | November CPI hot; S&P 500 −2.9%, more than 94% of stocks down; life insurers the bottom four in the index | All | Secondary | MACRO |
 | 12/09–12/11 | Class action against Principal over the lockout; 8-K (Item 8.01) after the 12/11 close: contained, restoring, not material | PFG | **PRIMARY** (8-K) + secondary | OPS |
@@ -116,8 +116,8 @@ The **Type** column marks each development: **ARR** = documented arrangement · 
 
 | Insurer (owner) | Exposure, amount, date | Source | Arrangement or loss? |
 |---|---|---|---|
-| **Delaware Life** (TWG, Mark Walter) | Affiliated investments $17,405M of $49,133M = **35%** (11/16 pro forma). Swap with TWG: $3.8B approved, $2.7B settled, $1.2B filed; purchase agreement unapproved; target 20–25% by year-end 2026. FHLB Indianapolis advances (BROCK KB-BRK-193/216) | Issuer page (**PRIMARY**); BROCK | **ARR, documented.** Federal grand jury and SEC probe (reported February 2026); regulator "misled" claim (secondary). **No loss evidence:** no mark-down, default or regulator loss finding. What TWG is handing over, and at what value, is undisclosed |
-| **Athene** (Apollo) | Level 3 **$158.5B**, about 35% of GAAP assets (3/31/26). Named single-issuer positions in rated feeders (AMAPS) **$17,013M**, six positions (9/30/26). Digital infrastructure **$12.9B** (9/30), incl. SoftBank SVF II $3,097M, Valor Compute $2,779M, xAI chips $2.72B, Oracle $2.4B, Anthropic chips $0.94B, Big Sky $691M. **FHLB advances $29.9B** (9/30/26, up from $28.2B at 3/31). Policyholder deposits $354.1B; equity $13.4B (9/30/26). FABN $34.5B (3/31). Apollo's self-reported defense: 95% fixed income, 90% investment grade, levered lending 0.4% | Athene 10-Q Q3 (XBRL) and Q1; Apollo 10-Q; BROCK KB-BRK-462 | **ARR, documented.** Related-party exposure stays labelled self-reported. **No loss evidence:** no mark falls in the window; the next marks are the Q4 filings, Feb–Mar 2027 |
+| **Delaware Life** (TWG, Mark Walter) | Affiliated investments $17,405M of $49,133M = **35%** (11/16 pro forma). Swap with TWG: $3.8B approved, $2.7B settled, $1.2B filed; purchase agreement unapproved; target 20–25% by year-end 2026. FHLB Indianapolis advances (BROCK KB-BRK-193/216) | Issuer page (**PRIMARY**); BROCK | **ARR, documented.** Federal grand jury and SEC probe (reported February 2026); regulator "misled" claim (secondary). **No loss evidence found:** no new public valuation found, no default or regulator loss finding. What TWG is handing over, and at what value, is undisclosed |
+| **Athene** (Apollo) | Level 3 **$158.5B**, about 35% of GAAP assets (3/31/26). Named single-issuer positions in rated feeders (AMAPS) **$17,013M**, six positions (9/30/26). Digital infrastructure **$12.9B** (9/30), incl. SoftBank SVF II $3,097M, Valor Compute $2,779M, xAI chips $2.72B, Oracle $2.4B, Anthropic chips $0.94B, Big Sky $691M. **FHLB advances $29.9B** (9/30/26, up from $28.2B at 3/31). Policyholder deposits $354.1B; equity $13.4B (9/30/26). FABN $34.5B (3/31). Apollo's self-reported defense: 95% fixed income, 90% investment grade, levered lending 0.4% | Athene 10-Q Q3 (XBRL) and Q1; Apollo 10-Q; BROCK KB-BRK-462 | **ARR, documented.** Related-party exposure stays labelled self-reported. **No loss evidence found:** no new public valuation found in the window (a disclosure gap, not a fact about internal valuation); the next public valuations are the Q4 filings, Feb–Mar 2027 |
 | **American Equity** (Brookfield) | Loans to Brookfield-related entities in the Iowa exam (as of 12/31/2023). A $5.28B excess-of-loss reinsurance deal against a counterparty said to hold ~$0 reserves is **allegation-grade** (Gober), unverified | Iowa exam (**PRIMARY**, verified 10/29) | **ARR, documented** (loans). The reinsurance hollowness claim is an **allegation**, not a loss finding |
 | **Global Atlantic** (KKR) | KKR insurance AUM $220B incl. $62B Ivy and sidecars (Q2, 7/30). Moody's (6/8/26): Athene and Global Atlantic each hold >15% of the insurer illiquid private-credit pool ($807B industry, 20% of $4T fixed income) | KKR Q2; Moody's (carried) | ARR (scale only). Nothing name-level held. **No loss evidence** |
 | Aspida (Ares) | Statutory body not obtained; a March "negative surplus" claim is allegation-grade and stale | — | Not held |
@@ -176,14 +176,38 @@ Applied:
 - **Beta:** pre-window betas of 0.3–1.1 against an S&P −3.2 explain only 1–3.5 points per name.
 - **As Will notes,** similar falls would not rule out a shared private-credit concern, and worse falls would not show causation.
 
+## 4b. THE MECHANISM (Q4), plain words, as POSSIBLE CHANNELS (reworded 2026-12-13 on CATO's review)
+
+1. **What a sponsor gets from owning or reinsuring a life insurer.**
+   - Long-dated policyholder money that it is paid to manage.
+   - A steady buyer for the private loans and structured credit its own lending arms make.
+2. **What goes on the insurer's books.**
+   - Privately placed and privately rated loans, plus asset-backed and structured credit, some of it from the owner's affiliates.
+   - In the statutory accounts most of it is carried at cost. Where it is fair-valued, much is "Level 3", priced by a model rather than a market quote.
+3. **Offshore and affiliated reinsurance** under different reserve and capital rules frees capital in the US company.
+4. **Possible places stress could show.** These are channels, not an established order. Nothing here supports any particular one moving first or last, including equity prices:
+   - rating actions;
+   - distributors pausing sales;
+   - funding-agreement spreads and syndication gaps;
+   - FHLB collateral;
+   - surrenders and RBC;
+   - swaps of owner-linked assets.
+   Seeing a rating cut or a parent-linked swap (both seen at Delaware Life) does not show that the steps between them happened, or that they must.
+5. **"Hiding or offloading debt"** is too strong for the industry.
+   - **Documented:** the arrangements in §3a.
+   - **Alleged, not proved:** industry-wide "phantom" reinsurance capital; sponsors dumping stressed loans into insurers.
+   - The fair wording: owners fund their lending with policyholder money, and the concentration is hard to see. Delaware Life is the one documented case close to the stronger description.
+
 ## 5. TRANSMISSION (Will's refinement c): the paths, and what is on the record now
+
+**These are POSSIBLE CHANNELS, not an established sequence** (wording corrected 2026-12-13 on CATO's review). Observing one rung, such as a rating cut or a parent-linked swap, does not show that the others happened or must happen.
 
 | Path | How loss or liquidity pressure would travel | State at 12/11 | Evidence of losses? |
 |---|---|---|---|
 | **Surrenders under a hiking Fed** | New annuities pay more, so holders surrender old ones; the insurer pays cash, selling assets if liquid holdings run short. Surrender charges and market-value adjustments damp it | Fed 4.00–4.25%, 2027 median 4.6%. Delaware Life *sales* down ~33%. **No surrender spike reported** | None |
 | **Rating triggers** | A downgrade cuts sales through banks and brokers. It raises collateral under reinsurance and derivatives, can bar a funding-agreement issuer from some buyers, and raises FHLB haircuts | Live at Delaware Life (S&P BBB+ watch 12/2; Fitch BBB+ 12/9) and Brighthouse (Moody's senior Ba1; $757M due June 2027; revolver April 2027) | Capital pressure, no loss finding |
 | **Funding agreements and FHLB lines** | Institutional funding (Athene FABN $34.5B at 3/31; FHLB $29.9B at 9/30) must be rolled; a failed syndication or a collateral call drains liquidity | Athene 5-year at Treasuries +117 bp, +25 bp to peers (November deck). **No syndication pulled; no FHLB item found** | None |
-| **Collateral calls on reinsurance** | When an offshore reinsurer is downgraded, or a rule changes, the cedant needs more collateral or loses reserve credit | NAIC proposed charge on non-reciprocal jurisdictions (comments 12/15, effective year-end 2027). Rowan pointed at Cayman | A proposal only |
+| **Collateral calls on reinsurance** | When an offshore reinsurer is downgraded, or a rule changes, the cedant needs more collateral or loses reserve credit | NAIC proposed charge on non-reciprocal jurisdictions (comments 12/15, effective year-end 2027). A distant effective date does not make it irrelevant to near-term prices, and a comment deadline is not itself an economic event. **Whether the proposal carries new information for exposed firms is NOT ASSESSED** | A proposal only |
 | **Affiliated-asset swaps** | An insurer cutting owner-linked assets takes the owner's other assets instead of cash; risk moves, it does not leave | Delaware Life: $2.7B settled, $1.2B filed; TWG reported short of cash (Bloomberg 12/11, secondary) | **Arrangement documented; fair value of the swaps unknown**, not shown to be off-market |
 | **Forced sales of shared holdings** | Insurers selling private credit, CLO or data-centre loans to raise cash would mark down the same assets at BDCs and banks | Blue Owl shelving a $20–25B data-centre sale (12/10) is price discovery, not a forced sale. BDC discounts *narrowed* 12/11 (BROCK) | None |
 | **Insurers → banks** | Bank lines to sponsors and funds; banks as annuity distributors (Truist and Fifth Third paused Delaware Life 8/28); shared private-credit holdings; FHLBs, which are cooperatives, not banks; the same equity holders selling both | **Only the last shows:** banks and insurers fell together 12/11 with high yield flat. H.8 (12/18) is the next read on bank lending to non-banks (REGINALD) | None |
@@ -192,12 +216,12 @@ Applied:
 
 | Driver of the life fall, excluding Brighthouse's own event | Odds | Why |
 |---|---:|---|
-| Higher-for-longer and macro repricing of spread and annuity businesses (12/9 hike and dots, 12/10 CPI and sell-off) | **40%** | 12/10 carries about half the fall and hit protection writers; the sort fails on 12/10; the annuity proxy sorts as well as the sponsor variable |
-| **Sector-wide worry about private assets and offshore capital inside life insurers** (Rowan's warning, Fitch's outlook, Delaware Life's cuts, Blue Owl's shelved sale) | **35%** | The mechanism headline arrived on the heaviest day; the window sort leans this way. Against: confounded; Athene preferreds and high yield flat; managers fell much less than insurers |
+| Higher-for-longer and macro repricing of spread and annuity businesses (12/9 hike and dots, 12/10 CPI and sell-off) | **45%** (was 40% at 23:50 12/12) | 12/10 carries about half the fall and hit protection writers; the sort fails on 12/10; the annuity proxy sorts as well as the sponsor variable |
+| **Sector-wide worry about private assets and offshore capital inside life insurers** (Fitch's outlook, Delaware Life's cuts, Blue Owl's shelved sale; the Rowan remark carries no weight until dated) | **30%** (was 35%) | Delaware Life's cut and Moody's on Brighthouse sit beside the heaviest day; the window sort leans this way. Against: confounded; Athene preferreds and high yield flat; managers fell much less than insurers |
 | Other: positioning, cyber premium after Principal, plain beta | 25% | Principal's −9.0 on 12/11 is its own; beta explains 1–3.5 points |
 
 **Is hidden debt, or a hidden loss, surfacing at a sponsor-owned insurer what drove this fall? About 10%.**
-- No mark, default, regulator loss finding or off-market swap is on the record in the window.
+- No new public valuation, default, regulator loss finding or off-market swap is on the record in the window.
 - What moved was *worry about* the arrangement, plus rates.
 
 **The next observation that would change my mind:**
@@ -206,7 +230,7 @@ Applied:
 
 **Dated near-term:**
 - NAIC Plenary on the rating-provider framework, 12/14.
-- Offshore-reinsurance charge comments due, 12/15.
+- Offshore-reinsurance charge comments due, 12/15. This is a procedural date, not an economic event; whether these proposals carry new information for exposed firms is NOT ASSESSED.
 - H.8, 12/18.
 - Resolution of the Delaware Life watches (within about 90 days).
 
@@ -228,6 +252,6 @@ Three lookups: two web searches, plus one read of the Debevoise summary (HTTP 20
 **Correction to §0, §2 and §6 above (made at once, owner's own error class):**
 - I presented the Rowan remark as a 12/10/2026 development. It may be a year-old remark.
 - Until it is dated at a primary, treat it as NOT ESTABLISHED as a 12/10 event.
-- If it proves to date from December 2025, I move my unscored split from 40/35/25 to **45 (rates and macro) / 30 (sector worry about private assets and offshore capital) / 25 (other)**.
+- **Applied 2026-12-13 (CATO review, via PROME):** the remark carries no weight until a primary dates it, so the split is now **45 (rates and macro) / 30 (sector worry about private assets and offshore capital) / 25 (other)**, from 40/35/25.
 - The other 12/10 sector-worry ingredients stand: Fitch's outlook, the Delaware Life cuts, Blue Owl and Moody's on Brighthouse.
 - Hidden loss as the main driver stays ~10%.

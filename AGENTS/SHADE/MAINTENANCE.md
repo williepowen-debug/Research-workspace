@@ -338,3 +338,37 @@ Structural-change log for SHADE architecture: docs/scripts/protocol/schema chang
 
 - Rotated STATUS §0ak (12/11 11:28 Principal day 9), the four newest pointer bullets and two prior-bottom-line pointers → `archive/STATUS_ROTATED_SECTIONS_2026-12-11b.md` (crc32 `2887be52`, `tail -n +5`, recomputed from the archived copy); STATUS 22,751 B after, under the 22,785 B stop (`scripts/read_cap_check.py --agent SHADE`, rc 0). New §0al.
 - New research record `research/PRINCIPAL_8K_CP_AND_INSURER_DAY_2026-12-11.md`. Retirement scan (10a) not run (one-touch session); the 12/9 candidate stands.
+
+## 2026-12-12/13 — banking sweep + life-insurer fall (PROME prome-e5b launch; full closeout on Will's word 00:01 ET 12/13)
+
+- **12/12 22:06:** rotated STATUS §0al and the 12/11 bottom lines → `archive/STATUS_ROTATED_SECTIONS_2026-12-12.md` (crc32 `c5c464a2`, `tail -n +5`). New records: `research/BANKING_SIGNALS_READ_AND_TSHADE01_2026-12-12.md` and `research/L673_CLOSES_END_2026-12-11_read2026-12-12.json`.
+- **12/13 closeout rotation:** rotated, verbatim, to `archive/STATUS_ROTATED_SECTIONS_2026-12-13.md` (crc32 `1b4e51bf`, `tail -n +5`, recomputed from the archived copy):
+  - the research-list tail (11/29 night back to 8/28);
+  - the prior pointer bullets;
+  - the §1 and #7–9 rows (the latter carried the stale HY 348 [12/02]);
+  - §10 items 3f and 8;
+  - the 12/12 22:06 bottom line and its pointer lines.
+  STATUS 26,837 B → 23,582 B; read-cap rc 0.
+- **New record and scripts:** `research/LIFE_INSURER_FALL_SPONSOR_SORT_2026-12-12.md`, with `research/life_fall_2026-12-12/`:
+  - `life_fall_closes.py`: Yahoo closes and pre-window SPY beta;
+  - `sort_test.py`: Spearman and Mann-Whitney;
+  - `xbrl_exposures.py`: SEC companyfacts proxies via `scripts/sec_contact.py`; the contact is never written.
+- **Thesis and references:**
+  - `thesis/PREDICTIONS.tsv`: SHD-05 registered (Delaware Life ≤25.0% affiliated at 12/31/2026, 20%).
+  - REFERENCE §2: Athene FHLB at 9/30 ($29.9B) added beside the 3/31 row.
+  - board_log: COMBO-offshore-capital theme row.
+- **Retirement scan (10a), run:** three files moved to `archive/` (>60 days; referenced only by processed packets, PROME reports or nothing):
+  - `L673_CLOSES_2026-10-12.json`
+  - `TARGETED_FRESHNESS_2026-10-12.md`
+  - `REMAINING_PRIMARY_GAPS_2026-10-12.md`
+- **Kept, because a live analytical, protocol or DOCKET reference travels them:**
+  - `COVERAGE_GAPS`, `gap_reconciliation`: via `GAP_INVESTIGATION`.
+  - `DLIC_FY2025_ANNUAL_CHARTER_RATIOS`, `tshade01_signleg`: in DOCKET.
+  - `AGF_NPORT_*`: via the FABN ladder.
+  - `L673_CLOSES_NETWORK`: via the L673 registration.
+  - `DELAWARE_LIFE_DISTRIBUTION_PAUSE`: ladder marker (0).
+  - `tshade01_close_snapshot.py`: live instrument, used 12/12.
+  - `FABN_PEER_*`: via the canary rerun.
+  - `W1_OPACITY_LEGS`: its STATUS index pointer was rotated tonight; not retired in the same pass.
+  - `domain/sources/` 01–08: charter reference; the KB WARNING stands.
+- **MEMORY.md not changed:** it is at 74% of budget and an addition trips the rotate tier; the candidate is carried in SCRATCH.
