@@ -34,3 +34,38 @@ Negative rho = more of the measure, worse fall. Outliers against variable (2): h
 **Read:** only CRE concentration sorts, and mostly on raw changes: after each bank's KRE beta it weakens to −0.31 (p 0.12; −0.36, p 0.08 without HBAN), consistent with my 12/01 finding that CRE-heavy banks carry more rate beta. No tax-loss signature (year-to-date losers did not fall more), no deposit-mix, Southeast or securities effect after beta.
 
 **Patterns noticed, UNTESTED (not an eighth variable):** several of the hardest-hit had been year-to-date winners (CFR +15.5%, SSB +9.0%, VLY +22.2%, CUBI +12.6%), a possible profit-taking pattern that variable (5) does not pick up across all 26; CFR's two worst days (12/03, 12/09) may be days the 10-year fell, which would hurt an asset-sensitive bank with 37% of assets in securities.
+
+## Part C: leading stress signs, forward (Will 23:17 ET: "identifying any potential signs of stress or strain that would indicate any further drops")
+
+Prices are Fri 12/11 settled closes (Yahoo, read 23:17 ET 12/12). Lines marked "watch" are descriptive, not registered thresholds; registered ones are named.
+
+### (i) KRE and the group
+
+| Sign | Leads | Latest (date) | Flashing line | State | Next update |
+|---|---|---|---|---|---|
+| Bank preferred basket (10 names) vs PFF | credit | window 12/08 → 12/11 +0.11% vs PFF −0.95%; 12/11 day +0.20% vs −0.11% | any 3-session window at −2.00% or lower (REG-39, registered) | QUIET | Mon 12/14 close |
+| Fed discount window, primary credit (H.4.1) | funding | $8.859B (Wed 12/09) | well above $9.1B (my change-of-mind watch) | QUIET | Thu 12/17 about 16:30 ET |
+| H.8 small banks: borrowings, deposits | funding | $299.3B (+$5.3B), deposits $5,715.8B (−$2.3B), week to 12/02 (before the selloff) | borrowings up more than about $7B in a week with deposits down (watch) | QUIET, but has not yet seen the selloff | Fri 12/18 about 16:15 ET (week to 12/09) |
+| SOFR − IORB | funding plumbing | 0bp (12/10) | more than +15bp on 3 days (REG-T-08) | QUIET | FRED, next business day (12/11 cell Monday) |
+| FHLB advances | funding | $798.4B (9/30, official); nothing newer held | — | **BLIND** | Q4 Combined Financial Report about mid-February 2027 (ESTIMATE); the free weekly proxy is the H.8 borrowings line above |
+| High-yield spread | broad credit | 376bp (12/10) | above 350 (REG-T-04, FIRED 11/23); bank transmission needs the preferreds too | WARM (wide, banks absent) | FRED daily; CSC grace periods about 12/16 and 12/31 can move it mechanically |
+| KRE vs $60 | everything | $62.54 (12/11), a new one-year low close; −4.06% to $60 | a close under $60 (REG-T-01) | WARM | each close |
+| KRE share count (fund flows) | flow | 56.10M shares (12/10), −7.5% over 21 sessions (KREW) | continued outflows with no fundamental news (watch) | WARM | daily (KREW's record) |
+| 8-K items: 2.02 pre-announcement, 2.06 impairment, 7.01 guide change, 8.01 deposit or funding statement, 1.05 cyber | earnings, credit | none at my 9 monitored names since 12/05; FITB, MTB, KEY decks 12/07 to 12/08 kept guides unchanged | any one at a cohort bank | QUIET | each boot (my monitor covers 9 of the 14; others by hand) |
+| Sub-debt and senior bank bond prices | credit | not held | — | **BLIND** | FINRA TRACE bond data is free to view (not tried tonight); bank preferreds stand in |
+| Insider selling (Form 4) | sentiment | 14 days to 12/12 at my 9 names: no open-market sales; one CUBI buy (12/07) | open-market sales by several insiders at one bank (watch) | QUIET | each boot |
+| Short interest | flow | OZK 17.4% (11/30); others not held | — | **BLIND** for all but OZK | FINRA's free short-interest API (OZK's route); the 12/15 settlement publishes about 12/24 |
+
+### (ii) Names
+
+| Name | Latest (12/11) | Nearest level | Flashing line | State | Next update |
+|---|---|---|---|---|---|
+| SouthState (SSB) | $87.99, new one-year low close (prior low $88.58, 3/18) on 2.3× volume; residual −4.64 | the 3/18 low, now broken; no lower close in a year | another heavy-volume day lagging KRE, or any 8-K | WARM | each close; Q4 release about late January (ESTIMATE) |
+| Cullen/Frost (CFR) | $127.42 | 0.6% above its 12-month low close $126.63 (12/31/2025) | a close under $126.63, or any index provider dropping it over the Texas Stock Exchange listing at the December rebalance | WARM | index announcements before the rebalance effective after the 12/18 close |
+| Huntington (HBAN) | $12.64, new low; HBANL $24.25, HBANM $18.07 | — | 8-K Item 1.05 or 8.01 confirming access, an outage, or its preferreds down 3% or more | WARM | any day; CYPHER looks again Mon 12/14 |
+| Flagstar (FLG) | $9.13, new one-year low (prior $9.34, 12/10); price ladder RED since 10/7 | ladder exhausted | an 8-K 2.02 or 7.01, or credit at the Q4 release | WARM | Q4 release about late January (ESTIMATE) |
+| Western Alliance (WAL) | $61.65, new low | REG-T-02 FIRED since 9/1; exit needs ≥ $81.90 ×3 | an 8-K, or deposit cost at Q4 | WARM | each close |
+
+**What I would have to see to EXPECT KRE under $60 (rather than about 25% by 12/31, my 12/11 figure):** credit joining (a preferred window at −2.00% or lower), or the 12/18 H.8 showing small-bank deposits down with borrowings up more than about $7B, or primary credit well above $9.1B, or a cohort bank pre-announcing provisions or naming deposit outflows. Without any of these the fall can still continue on price alone: the base rate for a −4% move in 13 sessions after a fall like this is about 16%, 31% unconditional (KB ML-REG-397).
+
+**Single name most at risk of a further name-specific drop: Huntington (HBAN)**, about 25% that it falls 5 points or more further than KRE between the 12/11 and 12/31 closes (unscored, judgment, no base rate computed). It is the only name with a live, named catalyst: a confirmation (8-K or regulator) would add client-attrition and legal cost to a stock already down about 6 points relative. Runner-up: Flagstar (about 15%, credit-specific, but its catalyst is the late-January print).
