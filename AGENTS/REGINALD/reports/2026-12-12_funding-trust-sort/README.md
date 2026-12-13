@@ -28,3 +28,19 @@ Tests registered before the first session: T1 KRE more than 3 points below SPY o
 | Brokered-deposit pricing | not held | NOT TESTABLE |
 
 **Read:** no support for a funding-trust reading on held data. The uninsured sort cannot be run at n=6; size does not sort once beta is controlled; and inside my 14 the lean runs the other way. The United Fidelity read-across tests found no transmission; every funding instrument I hold since 11/27 is quiet. Not ruled out: the H.8 of 12/18 and a 9/30 uninsured pull are the two things that could still support it.
+
+## Addendum, 23:00 ET 12/12: the 9/30/2026 uninsured pull (PROME's fourth ask)
+
+One pass of FFIEC CDR RetrieveFacsimile requests on the existing token, 22:58:50 to 22:59:42 ET, 26 of 26 returned (`uninsured_pull.py`, `uninsured_2026Q3.tsv`, `uninsured_out.txt`). Uninsured share = RC-O Memo 2 RCON5597 / RCON2200 (domestic offices), bank level, 9/30/2026. Range 26.6% (EGBN) to 81.8% (Citibank N.A.); CFG 47.84% at 9/30 against 47.48% at 6/30 in the frozen ledger (consistent).
+
+| Sort (11/27 → 12/11) | n | Raw rho (p) | KRE-beta residual rho (p) |
+|---|---|---|---|
+| All 26 | 26 | +0.61 (0.00) | +0.43 (0.03) |
+| Without HBAN | 25 | +0.58 (0.00) | +0.39 (0.06) |
+| Without the four money-centre banks (JPM, BAC, C, WFC) | 22 | +0.48 (0.02) | +0.21 (0.34) |
+| My 14 | 14 | +0.51 (0.06) | +0.20 (0.49) |
+| All 26, partial rank correlation holding log loans fixed | 26 | +0.51 | +0.37 |
+
+Uninsured share vs log loans: rho +0.51 (bigger banks hold more uninsured deposits). Outliers: low share and hit hard, HBAN 33.1% (−5.07, breach claim), FLG 29.1% (−4.51), SSB 37.9% (−4.64); high share and spared, C 81.8% (+3.22), JPM 62.9% (+2.62), BKU 53.9% (+3.04), WFC 51.9% (+2.21); against the grain, CFR 52.7% (−4.08), EGBN 26.6% (+2.01).
+
+**Read:** the sort runs the WRONG way for a deposit-flight reading. Banks with MORE uninsured deposits fell LESS: strongly on raw changes, more weakly after KRE beta (significant only across all 26, p 0.03, and not without the money-centre banks or inside my 14). Partly a size effect, though it survives holding size fixed (+0.37). On the 9/30 balance sheets this is evidence against investors pricing deposit-flight risk; it does not test a flight that started after 9/30 (the 12/18 H.8 does). Cause line unchanged: equity-only, cause UNKNOWN, across deposit lenders of every size.
