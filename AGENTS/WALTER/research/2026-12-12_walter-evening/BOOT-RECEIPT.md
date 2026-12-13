@@ -27,3 +27,5 @@ Runtime: Claude Code, Fable 5.2 (claude-fable-5-2; Will's own launch), Linux (WS
 | 9b readiness | ListAgents: PROME only; ORCH_INFLIGHT read whole (recent open: SHADE 12/10, BRENT 12/11, WALTER 12/11). ACTION handoffs still top-level: CYPHER 002, OSPREY 003 and 010, BRENT 003, BROCK 012 and 015. No doorbell |
 
 Dispatch: 20261212-006 (ROUTINE small items, 15 rows; Rule 9 helper P/S marked, stop list in the brief). Helper-refused sites, not retried: www.reviewjournal.com (403), english.alarabiya.net (403).
+
+**Addendum, 2026-12-13T01:40Z:** step 7h completed after Will re-authorized in his browser (01:35Z): 11 bookmarks, BM-20261213-02 closed 11/11, card 20261212-007 (ROUTINE small items, case field for 200 and 300 North End Ave, CREED on info), marked. Nothing is waiting on Will for the boot.

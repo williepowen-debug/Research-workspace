@@ -1,0 +1,63 @@
+X-BOOKMARK scan — Will's new bookmarks
+================================================================
+
+Fetched 11 new bookmark ID(s) in this scan segment; see the review/coverage receipt below.
+
+[media] 14 image(s) saved under /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache (gitignored; open them to read charts)
+
+[NEW bookmarks to ROUTE — 11]  source: x-bookmark  (Will-originated — do not kill on Novelty without reading the body)
+
+  1. 2131915261376967132  @FirstSquawk  2026-12-13T00:53:02.000Z
+     │ Multiple explosions reported in three areas of Hodeidah province, coinciding with drone flights, according to local sources - Al Arabiya
+
+  2. 2131848715430445311  @TylerHardt  2026-12-12T20:28:36.000Z  [DIG: media]
+     │ Owners are turning over the keys when it comes time to refinance in-demand luxury apartment buildings in NYC that aren’t subject to rent controls.   But don’t worry guys the $8 billion in multi-family loans that $FLG has on their books that are up for refinancing are crappier rent-controlled buildings. I’m sure they will be fine. 😳
+     🖼  photo: https://pbs.twimg.com/media/HZXZG-ZXMAA1aaj.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-13/2131848715430445311_1.jpg
+
+  3. 2131904235730264541  @rdd147  2026-12-13T00:09:13.000Z  [DIG: media]
+     │ “Who doesn’t pay their mortgage?”  People banking at $FLG apparently.  Flagstar (FLG) extended residential mortgages by an average of 12.5 additional years during Q3 2026 for borrowers experiencing financial difficulties.   Despite these substantial concessions, nearly three-quarters of recently modified residential mortgage balances are seriously delinquent.  Total outstanding recently modified residential mortgages increased from $23 million in September 2025 to $66 million in September 20.
+     🖼  photo: https://pbs.twimg.com/media/HZYLmbEbYAA_Kul.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-13/2131904235730264541_1.jpg
+     🖼  photo: https://pbs.twimg.com/media/HZYLmbqbgAAVk9U.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-13/2131904235730264541_2.jpg
+     🖼  photo: https://pbs.twimg.com/media/HZYLmbZbcAAzSFc.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-13/2131904235730264541_3.jpg
+
+  4. 2131527288340512930  @NewsLambert  2026-12-11T23:11:22.000Z  [DIG: media]
+     │ The CEO of RH—formerly known as Restoration Hardware—says the U.S. housing market downturn has intensified in the past couple months   RH's stock fell 22.6% today alone   RH's stock was $723 in August 2021 during the Pandemic Housing Boom  RH's stock closed Friday at $64  "we believe our product elevation and brand expansion strategies will mitigate the impact of this sharp and sudden downturn, we also believe it is prudent to lower our expectations and adjust our priorities to reflect the realities of the current market" - RH CEO Gary Friedman  "the only reason we're not in a full-blown recession is because it's being offset by AI and the technology sector that is driving the markets up and driving spending across many sectors with the investments that's happening over there. So this is the first time that the housing market has been in a recession and has not pulled the whole economy into a recession because we've got this bifurcated market right now. So you've got a highly inflated high stock market that likely is going to start to get corrected because at some point, I think people are just going to go, another shoe might drop here."  - RH CEO Gary Friedman
+     🖼  photo: https://pbs.twimg.com/media/HZSzLT-WcAAiZsS.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-13/2131527288340512930_1.jpg
+
+  5. 2131552947448274952  @KobeissiLetter  2026-12-12T00:53:19.000Z  [DIG: media]
+     │ BREAKING: Restoration Hardware stock, $RH, closed the day down -23% after its CEO warned that the US housing market downturn has “intensified” in recent months.  The stock is now down -91% from its record high.  CEO Gary Friedman says the “only reason” the US economy is not in a full-blown recession is because of AI and the technology sector.
+     🖼  photo: https://pbs.twimg.com/media/HZTMG9EXUAAu-2P.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-13/2131552947448274952_1.jpg
+
+  6. 2131831693057355887  @rdd147  2026-12-12T19:20:57.000Z  [DIG: media]
+     │ $WAL Western Alliance has $3.3 billion in maturing CRE loans in 2027.  “Our LTV values may rely on early appraisals”  Prices have collapsed 60-80% on hotels and CRE  They have $49.6 million in loan loss reserves.   $3.3 billion in properties dumped on you is not what you want when they’re worth 20-30% value.  People aren’t acknowledging major issues coming in 2027.
+     🖼  photo: https://pbs.twimg.com/media/HZXJoBqbAAAyaDa.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-13/2131831693057355887_1.jpg
+     🖼  photo: https://pbs.twimg.com/media/HZXJoBxa0AA90tz.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-13/2131831693057355887_2.jpg
+     🖼  photo: https://pbs.twimg.com/media/HZXJoBta0AAfB9n.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-13/2131831693057355887_3.jpg
+     🖼  photo: https://pbs.twimg.com/media/HZXJoB2agAALPDP.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-13/2131831693057355887_4.jpg
+
+  7. 2131851692882710581  @MenchOsint  2026-12-12T20:40:26.000Z  [DIG: media]
+     │ ⭕️ Yemen's Ansarallah Armed Forces announces to have carried out operations against Saudi targets:  - Pumping Station No. 9 on the East-West pipeline. - Jeddah port - Gasco gas plant, Riyadh - King Abdullah Financial District, Riyadh - HQs and Residences of the border guards on Ramin Island, Farasan, killing and injuring several Saudi soldiers and officers.
+     🖼  photo: https://pbs.twimg.com/media/HZXbz6oXoAACYG8.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-13/2131851692882710581_1.jpg
+
+  8. 2131797536746672238  @MattDevittWX  2026-12-12T17:05:14.000Z  [DIG: media]
+     │ FLORIDA SEVERE WEATHER UPDATE ⚠️ New data coming in continues to show the potential for *multiple* rounds of severe weather, including tornadoes, starting Sunday afternoon & evening and going into Monday...even Tuesday for Southern Florida. Here's the latest and everything that you need to know:   1) Most of the Florida Peninsula is at a Level 2/5 (yellow on the graphic) on the Storm Prediction Center's severe weather threat scale. It's not impossible for us to get upgraded to a Level 3/5 "Enhanced" Risk. If that occurs, it would be the first time for the Florida Peninsula since Hurricane Milton in October of 2024.   2) Multiple rounds of strong to severe storms will occur across Florida starting Sunday afternoon / evening and going through Monday & Tuesday.  3) Round #1 (labeled on the graphic) will come in the form of potential rotating supercells as they head north across the Florida Peninsula ahead of the primary line. These storms will have a tornado threat and even some could be strong tornadoes (EF2+). Considering the timing of these storms on Sunday, many after sunset and a few overnight, it's very important you have a way of getting weather alerts while you're sleeping.   4) Round #2 is the primary line from the Gulf, bringing rain and storms late Sunday and overnight into Monday morning for Tampa Bay, the Big Bend and Northern Florida. These storms could also spin-up tornadoes and produce localized flooding.   5) Round #3 takes us into Monday as it starts in Norther…
+     🖼  photo: https://pbs.twimg.com/media/HZWqgCoXcAAud-M.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-13/2131797536746672238_1.jpg
+
+  9. 2131615296456950053  @HormuzLetter  2026-12-12T05:01:04.000Z  [DIG: media]
+     │ BREAKING: Footage captures the moment a state-owned plant explodes in Belgrade, Serbia. The explosion was so massive that it registered as earthquakes. Multiple casualties, structures damaged and burning. https://t.co/PFFkvmexTy
+     🖼  video: https://pbs.twimg.com/amplify_video_thumb/2131615217633181696/img/Erc_IXoWbp8v4237.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-13/2131615296456950053_1.jpg
+
+  10. 2131816528471294119  @GeoffreyLean  2026-12-12T18:20:42.000Z  [DIG: link]
+     │ This is scary. Microsoft’s President predicts that humanity will lose control of AI as early as next year which, of course, starts in less than three weeks. A mustread from a non-alarmist Wall St Journal columnist.   https://t.co/vVuYMSB5jW
+     🔗 https://robertreich.substack.com/p/ais-threat-to-the-human-species-is
+
+  11. 2131448271377731845  @MattDevittWX  2026-12-11T17:57:22.000Z  [DIG: media]
+     │ *IF* the SPC upgrades the Florida Peninsula to a Level 3, Enhanced Risk for severe weather, I believe it would be the first time since Hurricane Milton in October of 2024. Been getting questions about that. Right now we are at a Level 2/5 Risk. Regardless of the level, stay weather aware Sunday into Monday. I'll keep you posted as new info comes in.
+     🖼  photo: https://pbs.twimg.com/media/HZRrniKWoAEBmG-.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-13/2131448271377731845_1.jpg
+
+
+Bookmark receipt — 2026-12-13T01:35:30Z
+Fetched 11 item(s); review is not yet recorded.
+Returned traversal complete through its recorded head check; this is not owner consumption or a remote snapshot guarantee.
+Latest head check: 2026-12-13T01:35:27Z
+After routing: create --review-template <new-file.json>, fill read states/dispositions, then --mark --review <file.json>.
