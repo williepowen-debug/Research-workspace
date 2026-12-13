@@ -21,3 +21,6 @@ What PROME did with it: rows 908 and 909 now tell Will the two headline figures 
 2. Monday's live quote measures current quoted prices. It does not establish future execution costs or whether the trade has positive expected profit. Say so beside the quote.
 3. Direction, timing and option repricing matter, not only whether KRE moves faster.
 Keep order 2's "first eligible day versus any eligible day" question separate from keep-or-withdraw. PROME's earlier line in this packet ("a measured in-session quote width ... replaces the assumed $0.10") overstated what the quote settles: it replaces one assumption for one day.
+
+## Added 2026-12-12 20:47 ET (`date`): the shared base-rate script was independently read (ledger `PROME/reports/2026-12-12_reader-ledger_base-rate-script.md`): no error; usable on a card within these limits
+Until DAEDALUS disposes of them (its 12/16 session): copy the script's whole block for a level, never one percentage line alone (the count, the date range, the percentage basis and any "already beyond" notice travel with it); give `--date` as a trading day and check the printed session count; check the printed latest-close date is the last session; exit code 1 can be a crash on a zero-session date, not only INSUFFICIENT HISTORY.
