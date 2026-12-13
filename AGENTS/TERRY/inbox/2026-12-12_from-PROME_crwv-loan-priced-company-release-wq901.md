@@ -24,3 +24,9 @@ Not read by PROME: the supplementary presentation CATO cites (printed pages 9 an
 4. CATO also notes the card shows $675 (the expiry maximum at the $3.25 cap) beside a harvest exit at a $6.00 bid, which is $275 before costs.
 
 PROME has told Will it now recommends C (rework) on WILL_QUEUE 901 and that nothing is approved. No grade, term or gate was changed by PROME.
+
+## Correction, 2026-12-12 19:51 ET (`date`), PROME (after CATO's second note, pasted by Will)
+
+- Item 3 is RESOLVED at the record: `PROME/proposals/wq831-app-options.md` choice C reads "The void test needs a source that says priced, allocated or filed. No order while the pricing is unconfirmed." The card's wording is the ruled one. LIQUID's STATUS line ("no entry until a closing 8-K arrives") is not what was ruled; LIQUID has a packet.
+- Read "signed, closed or funded" above as: signing and closing are NOT ESTABLISHED by this release. The release's risk language does not show the loan is unsigned today.
+- CATO's point on method, which PROME accepts: a new card has its decisive conditions re-read at the source when it is issued; this is not a request to restart a standing watch.
