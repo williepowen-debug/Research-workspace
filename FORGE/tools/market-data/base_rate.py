@@ -23,7 +23,10 @@ Amended 2026-12-12 on the independent reader's six cautions
 (`PROME/reports/2026-12-12_reader-ledger_base-rate-script.md`): zero-session and over-long --date
 refused; a --date that is not a session is named with the session the window really ends on; a
 feed behind the last completed session is flagged; every figure line carries its own date range
-and basis; one-day moves of 30% or more are listed for a second-source check.
+and basis; one-day moves of 30% or more are listed for a second-source check. Second read, same
+night (`PROME/reports/2026-12-12_reader-ledger_base-rate-amendment.md`, W1 to W7): every figure
+line also carries its level, side and distance; weekend-dated series and non-positive closes are
+refused (rc 2).
 """
 import argparse, math, sys, pathlib
 from datetime import date, datetime, timedelta
@@ -100,7 +103,7 @@ def sessions_to(last_close, target):
     if n > MAX_SESSIONS:
         raise Refused(f"REFUSED --date {target}: {n} sessions after the latest close {last_close}; "
                       f"allowed 1 to {MAX_SESSIONS}.")
-    return n, skipped, end
+    return n, [h for h in skipped if h < end.isoformat()], end
 
 
 def is_session(d):
@@ -136,8 +139,16 @@ def pull(ticker):
     return dates, [float(x) for x in h["Close"].tolist()]
 
 
-def clean(dates, closes, now_et):
+def clean(dates, closes, now_et, since=None):
     """Drop null closes and an unfinished bar dated today; return series plus notes."""
+    wk = [d for d in dates if d.weekday() >= 5]
+    if wk:
+        raise Refused(f"REFUSED: the series has {len(wk)} bar(s) dated on a weekend (first {wk[0]}); it trades "
+                      f"outside NYSE sessions, so session counts and closes here would be wrong. Not supported.")
+    bad = [d for d, c in zip(dates, closes) if c is not None and not math.isnan(c) and c <= 0]
+    if bad:
+        raise Refused(f"REFUSED: {len(bad)} close(s) at or below zero (first {bad[0]}); a percentage move from "
+                      f"such a close is undefined. No rate computed; use another source.")
     notes, d2, c2 = [], [], []
     nulls = [d for d, c in zip(dates, closes) if c is None or math.isnan(c)]
     for d, c in zip(dates, closes):
@@ -167,17 +178,23 @@ def clean(dates, closes, now_et):
         notes.append(f"MISSING SESSIONS since {min(yrs)} (weekday, not a holiday, no bar): "
                      f"{', '.join(miss[:5])}{' ...' if len(miss) > 5 else ''}.")
     big = [(d2[i], c2[i] / c2[i - 1] - 1) for i in range(1, len(c2))
-           if c2[i - 1] > 0 and abs(c2[i] / c2[i - 1] - 1) >= BIG_MOVE]
+           if abs(c2[i] / c2[i - 1] - 1) >= BIG_MOVE and (since is None or d2[i] >= since)]
     if big:
         shown = "; ".join(f"{d} {m:+.1%}" for d, m in big[-5:])
-        notes.append(f"ONE-DAY MOVES of {BIG_MOVE:.0%} or more: {len(big)} (latest: {shown}). Each is in "
-                     f"the counts as a real move. A split the source failed to adjust looks the same: "
-                     f"check these dates against a second source before a figure goes on a card.")
+        where = f"since {since}" if since else "in the whole history"
+        notes.append(f"ONE-DAY MOVES of {BIG_MOVE:.0%} or more {where}: {len(big)} (latest {min(len(big), 5)} "
+                     f"shown: {shown}). Each is in the counts as a real move. A split the source failed to "
+                     f"adjust looks the same: check these dates against a second source before a figure "
+                     f"goes on a card. Not listed: a smaller unadjusted split (5-for-4 is -20%, 4-for-3 is -25%).")
     exp = expected_latest_session(now_et)
+    if d2 and exp is None:
+        notes.append(f"STALE-FEED CHECK NOT RUN: fetch.py's holiday table does not cover {now_et.year}; "
+                     f"compare the latest close date below with the last trading session by hand.")
     if d2 and exp and d2[-1] < exp:
         notes.append(f"STALE FEED: the latest close is {d2[-1]} but the last completed NYSE session "
                      f"was {exp}. Every distance and window below is measured from the stale close. "
-                     f"Do not put these figures on a card; re-run later or use another source.")
+                     f"Do not put these figures on a card; re-run later or use another source. (An unscheduled "
+                     f"market closure or a fund priced late would also print this.)")
     return d2, c2, notes
 
 
@@ -210,10 +227,12 @@ def enough(n, H):
     return n >= MIN_STARTS and n // H >= MIN_INDEPENDENT
 
 
-def fig(name, k, n, H, span, unit="non-overlapping windows"):
-    """One figure line that can be copied alone: count, starting-day range, basis."""
-    return (f"{name}: {k / n:.1%} ({k:,} of {n:,} starting days {span[0]} to {span[1]}, about "
-            f"{n // H:,} {unit}; level taken as a percentage distance from each starting close)")
+def fig(name, k, n, H, span, what, unit="non-overlapping windows", between="from"):
+    """One figure line that can be copied alone: level, side, distance, count, range, basis.
+    what = e.g. "$60.00 at or below, -4.06% from the latest close $62.54"."""
+    return (f"{name} [{what}]: {k / n:.1%} ({k:,} of {n:,} starting days {between} {span[0]} to {span[1]}, "
+            f"about {n // H:,} {unit}; counted as the same percentage move from each starting day's own "
+            f"close, not as the dollar level)")
 
 
 def report(ticker, dates, closes, H, levels, since, horizon_note, notes, now_et):
@@ -257,6 +276,7 @@ def report(ticker, dates, closes, H, levels, since, horizon_note, notes, now_et)
         r, f, n = rates(v, H, d, below, idx)
         any_figure = True
         span = (dates[idx[0]], dates[idx[-1]])
+        what = f"${L:,.2f} {side.lower()}, {d:+.2%} from the latest close ${last:,.2f}"
         reached = "Reached at some daily close inside the window"
         if beyond:
             reached = ("Reached (ALREADY BEYOND at the latest close: this counts staying beyond at "
@@ -266,9 +286,9 @@ def report(ticker, dates, closes, H, levels, since, horizon_note, notes, now_et)
                        f"The 'Reached' line below counts windows with at least one LATER close still "
                        f"{side.lower()} the level; it answers 'does it stay there at least once', not "
                        f"'does it get there'. The 'Finished' line is usually the card's question.")
-        out.append("  " + fig(reached, r, n, H, span))
+        out.append("  " + fig(reached, r, n, H, span, what))
         out.append("  " + fig(f"Finished {side.lower()} the level at the window's last close "
-                              f"(session {H}), a separate figure", f, n, H, span))
+                              f"(session {H}), a separate figure", f, n, H, span, what))
         if rv_now is None:
             out.append("  Volatility-matched: not computed (fewer than 22 closes for a 21-session volatility).")
         elif not enough(len(vm), H):
@@ -281,9 +301,9 @@ def report(ticker, dates, closes, H, levels, since, horizon_note, notes, now_et)
                        f"was within ±25% of today's {rv_now:.1f}; scattered days, so its window count is a "
                        f"length ratio, not a count of independent episodes):")
             vspan = (dates[vm[0]], dates[vm[-1]])
-            out.append("    " + fig("Volatility-matched: " + reached[0].lower() + reached[1:], r2, n2, H, vspan, VM_UNIT))
+            out.append("    " + fig("Volatility-matched: " + reached[0].lower() + reached[1:], r2, n2, H, vspan, what, VM_UNIT, "scattered between"))
             out.append("    " + fig(f"Volatility-matched: finished {side.lower()} the level at session {H}",
-                                    f2, n2, H, vspan, VM_UNIT))
+                                    f2, n2, H, vspan, what, VM_UNIT, "scattered between"))
     out.append("")
     out.append(LABEL)
     return "\n".join(out), any_figure
@@ -320,7 +340,7 @@ def main(argv=None):
                   f"period max). The null means an unknown symbol or an empty answer; it is not a zero rate. "
                   f"No rate computed.")
             return 2
-        dates, closes, notes = clean(dates, closes, now)
+        dates, closes, notes = clean(dates, closes, now, since)
         if not closes:
             print(f"NO DATA: every bar for '{a.ticker}' was null or unfinished. No rate computed.")
             return 2
