@@ -1,0 +1,25 @@
+$ python3 FORGE/tools/market-data/base_rate.py WAL --below 55 --above 68 --sessions 20
+BASE RATE — WAL — historical frequency from daily closes; not a forecast; no desk lean
+Source: Yahoo daily bars via yfinance (MIRROR), pulled 2026-12-12 20:39 ET; closes split-adjusted, NOT dividend-adjusted (an ex-dividend drop counts as a fall, as it does for a price level).
+Latest close: $61.65 on 2026-12-11 (Yahoo regular-session close).
+Window: 20 NYSE sessions after the latest close.
+Sample: closes 2005-07-01 to 2026-12-11; 5,376 starting days (about 268 non-overlapping 20-session windows). Each starting day's next 20 closes are compared with its own close.
+Minimum for any figure: 500 starting days AND 30 non-overlapping windows. Reason: windows that overlap share most of their closes, so the non-overlapping count is the real sample; under 30 of them a frequency moves by tens of points on a few episodes, and under 500 starting days (about two trading years) the sample covers too few market conditions. Passing the minimum makes a figure printable, not accurate.
+
+LEVEL $68.00 AT OR ABOVE (+10.30% from $61.65; a level's percentage distance is applied to each historical starting close; ties count as reached)
+  Reached at some daily close inside the window: 28.0% (1,503 of 5,376 starting days, about 268 non-overlapping windows)
+  Finished at or above the level at the window's last close (session 20), a separate figure: 17.4% (935 of 5,376 starting days, about 268 non-overlapping windows)
+  Volatility-matched subset (starting days whose 21-session realized volatility was within ±25% of today's 23.8; scattered days, so its window count is a length ratio, not a count of independent episodes):
+    Reached at some daily close inside the window: 15.9% (290 of 1,823 starting days, about 91 window-lengths, not independent episodes)
+    Finished at or above the level at session 20: 11.3% (206 of 1,823 starting days, about 91 window-lengths, not independent episodes)
+
+LEVEL $55.00 AT OR BELOW (-10.79% from $61.65; a level's percentage distance is applied to each historical starting close; ties count as reached)
+  Reached at some daily close inside the window: 22.5% (1,210 of 5,376 starting days, about 268 non-overlapping windows)
+  Finished at or below the level at the window's last close (session 20), a separate figure: 12.6% (676 of 5,376 starting days, about 268 non-overlapping windows)
+  Volatility-matched subset (starting days whose 21-session realized volatility was within ±25% of today's 23.8; scattered days, so its window count is a length ratio, not a count of independent episodes):
+    Reached at some daily close inside the window: 14.3% (261 of 1,823 starting days, about 91 window-lengths, not independent episodes)
+    Finished at or below the level at session 20: 8.4% (154 of 1,823 starting days, about 91 window-lengths, not independent episodes)
+
+WHAT THESE FIGURES ARE: historical frequencies from this one price series, not a forecast and not a probability for any desk; they carry no desk lean.
+  'Reached' = some DAILY CLOSE inside the window was at or beyond the level's percentage distance. It is NOT finishing beyond the level on the named date (that is the separate 'Finished' line; the two are never combined), NOT an intraday touch (intraday highs and lows are not read; touches are at least as frequent), and NOT an option making money (premium, strike, cost and implied volatility are not in it).
+rc=0

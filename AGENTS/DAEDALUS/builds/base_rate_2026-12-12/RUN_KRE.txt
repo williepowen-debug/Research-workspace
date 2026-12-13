@@ -1,0 +1,25 @@
+$ python3 FORGE/tools/market-data/base_rate.py KRE --below 60 --above 68.32 --date 2026-12-31 --since 2012-01-01
+BASE RATE — KRE — historical frequency from daily closes; not a forecast; no desk lean
+Source: Yahoo daily bars via yfinance (MIRROR), pulled 2026-12-12 20:39 ET; closes split-adjusted, NOT dividend-adjusted (an ex-dividend drop counts as a fall, as it does for a price level).
+Latest close: $62.54 on 2026-12-11 (Yahoo regular-session close).
+Window: 13 NYSE sessions after the latest close (--date 2026-12-31; holidays skipped: 2026-12-25).
+Sample: closes 2012-01-03 to 2026-12-11; 3,745 starting days (about 288 non-overlapping 13-session windows). Each starting day's next 13 closes are compared with its own close.
+Minimum for any figure: 500 starting days AND 30 non-overlapping windows. Reason: windows that overlap share most of their closes, so the non-overlapping count is the real sample; under 30 of them a frequency moves by tens of points on a few episodes, and under 500 starting days (about two trading years) the sample covers too few market conditions. Passing the minimum makes a figure printable, not accurate.
+
+LEVEL $68.32 AT OR ABOVE (+9.24% from $62.54; a level's percentage distance is applied to each historical starting close; ties count as reached)
+  Reached at some daily close inside the window: 8.7% (325 of 3,745 starting days, about 288 non-overlapping windows)
+  Finished at or above the level at the window's last close (session 13), a separate figure: 6.2% (234 of 3,745 starting days, about 288 non-overlapping windows)
+  Volatility-matched subset (starting days whose 21-session realized volatility was within ±25% of today's 16.3; scattered days, so its window count is a length ratio, not a count of independent episodes):
+    Reached at some daily close inside the window: 2.5% (35 of 1,421 starting days, about 109 window-lengths, not independent episodes)
+    Finished at or above the level at session 13: 2.2% (31 of 1,421 starting days, about 109 window-lengths, not independent episodes)
+
+LEVEL $60.00 AT OR BELOW (-4.06% from $62.54; a level's percentage distance is applied to each historical starting close; ties count as reached)
+  Reached at some daily close inside the window: 32.1% (1,204 of 3,745 starting days, about 288 non-overlapping windows)
+  Finished at or below the level at the window's last close (session 13), a separate figure: 18.7% (699 of 3,745 starting days, about 288 non-overlapping windows)
+  Volatility-matched subset (starting days whose 21-session realized volatility was within ±25% of today's 16.3; scattered days, so its window count is a length ratio, not a count of independent episodes):
+    Reached at some daily close inside the window: 27.7% (393 of 1,421 starting days, about 109 window-lengths, not independent episodes)
+    Finished at or below the level at session 13: 16.6% (236 of 1,421 starting days, about 109 window-lengths, not independent episodes)
+
+WHAT THESE FIGURES ARE: historical frequencies from this one price series, not a forecast and not a probability for any desk; they carry no desk lean.
+  'Reached' = some DAILY CLOSE inside the window was at or beyond the level's percentage distance. It is NOT finishing beyond the level on the named date (that is the separate 'Finished' line; the two are never combined), NOT an intraday touch (intraday highs and lows are not read; touches are at least as frequent), and NOT an option making money (premium, strike, cost and implied volatility are not in it).
+rc=0

@@ -1,4 +1,4 @@
-# DAEDALUS handoff — one current block (rewritten 2026-12-12 18:25 ET, `date`, at the 12/12 closeout; Will's window, desktop `DESKTOP-BC6EF81`; session of 12/12 CLOSED)
+# DAEDALUS handoff — one current block (rewritten 2026-12-12 20:41 ET, `date`, at the closeout of a PROME spawn for WQ-904 A, laptop `WilliePOwen`; the 18:25 ET block is archived verbatim in `archive/HANDOFF_ARCHIVE_2026-12-12.md`)
 
 This page holds ONE block. At each closeout it is rewritten whole and the prior text goes verbatim to `archive/HANDOFF_ARCHIVE_<date>.md`. Dated work and its state live in `STATUS.md`; this page carries what STATUS does not: the order to start in, and standing cautions. Prior block: `archive/HANDOFF_ARCHIVE_2026-12-12.md` (written 12/10; the 12/11 session ended without a closeout and never rewrote it).
 
@@ -18,10 +18,11 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 
 **Closeout habit under test (R1, PROME's free test): 3 of 3 at this closeout.** The STATUS BOTTOM LINE was written fresh inside the closeout, the battery run once after the writing, every line traceable to the day's `git log`. The 12/11 session is the counter-case: it ended with no closeout at all. PROME reads the result from the closeout packet.
 
-**Done 12/12:** scorecard for 12/05 to 12/11 (0cd74212d5; PROME filed it); design notes on the KRE order thread (a5129e1f4b; PROME did all four ACTION lines, e91cab156e).
+**Done 12/12:** scorecard for 12/05 to 12/11 (0cd74212d5; PROME filed it); design notes on the KRE order thread (a5129e1f4b; PROME did all four ACTION lines, e91cab156e); evening, PROME spawn: the shared base-rate script for WQ-904 A, built and author-tested, not independently read (STATUS board row 9; `builds/base_rate_2026-12-12/RESULT.md`).
 
 ## Waiting on someone else
 
+- **PROME (WQ-904 A, D:L1633):** commit `FORGE/tools/market-data/base_rate.py` (left uncommitted, FORGE is PROME's) and decide whether an independent reader with its own counterexamples reads it before TERRY's first card use. **TERRY:** edit `TRADE_CARD_TEMPLATE.md` lines 5 and 87 after that commit (packet `AGENTS/TERRY/inbox/2026-12-12_from-DAEDALUS_wq904-base-rate-script.md`). A question back about the script's labels or minimum is DAEDALUS's to answer.
 - **TERRY (Mon 12/14 wake, DOCKET line 1622):** the corrected fill figures for the KRE card, with the exit-reach figure and the terms table PROME added from DAEDALUS's notes. Not DAEDALUS's to read unless Will or PROME asks.
 - **KREW, QUBE:** each to put a dated line in its `STATUS.md` § RESUME HERE for the session watch (PROME added the ask to their unread packets, e91cab156e). Look at the 12/16 review, not before.
 - **Will, not ruled:** the traced-finding form for the 12/16 wiring read; a one-off test of KREW against a generalist reader on the same saved evidence (the same question as WILL_QUEUE 904 option D). Neither is on his queue; raise through PROME only if he returns to it.
