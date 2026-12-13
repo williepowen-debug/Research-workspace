@@ -69,14 +69,64 @@ class Clean(unittest.TestCase):
 
 class Sessions(unittest.TestCase):
     def test_holiday_shortened_year_end(self):
-        n, skipped = br.sessions_to(date(2026, 12, 11), date(2026, 12, 31))
-        self.assertEqual((n, skipped), (13, ["2026-12-25"]))
+        n, skipped, end = br.sessions_to(date(2026, 12, 11), date(2026, 12, 31))
+        self.assertEqual((n, skipped, end), (13, ["2026-12-25"], date(2026, 12, 31)))
 
     def test_thanksgiving_week(self):
         self.assertEqual(br.sessions_to(date(2026, 11, 20), date(2026, 11, 27))[0], 4)
 
     def test_ordinary_week(self):
-        self.assertEqual(br.sessions_to(date(2026, 12, 11), date(2026, 12, 18)), (5, []))
+        self.assertEqual(br.sessions_to(date(2026, 12, 11), date(2026, 12, 18)), (5, [], date(2026, 12, 18)))
+
+    # Reader cautions 1 and 2 (2026-12-12 ledger rows 10, 11, 13)
+    def test_zero_session_date_refused_not_crash(self):
+        for last, target in ((date(2026, 12, 11), date(2026, 12, 12)),      # Saturday
+                             (date(2026, 12, 11), date(2026, 12, 13)),      # Sunday
+                             (date(2026, 12, 24), date(2026, 12, 25))):     # holiday
+            with self.assertRaises(br.Refused) as cm:
+                br.sessions_to(last, target)
+            self.assertIn("no NYSE session", str(cm.exception))
+
+    def test_weekend_date_reports_real_last_session(self):
+        n, _, end = br.sessions_to(date(2026, 12, 11), date(2026, 12, 20))  # a Sunday
+        self.assertEqual((n, end), (5, date(2026, 12, 18)))
+
+    def test_date_capped_like_sessions(self):
+        with self.assertRaises(br.Refused) as cm:
+            br.sessions_to(date(2025, 1, 2), date(2027, 12, 31))
+        self.assertIn("allowed 1 to 504", str(cm.exception))
+
+
+class Stale(unittest.TestCase):
+    """Reader caution 3: a feed behind the last completed session is flagged; a current one is not."""
+
+    def test_expected_latest_session(self):
+        f = br.expected_latest_session
+        self.assertEqual(f(datetime(2026, 12, 12, 20, 0, tzinfo=ET)), date(2026, 12, 11))   # Saturday
+        self.assertEqual(f(datetime(2026, 12, 14, 9, 0, tzinfo=ET)), date(2026, 12, 11))    # Monday morning
+        self.assertEqual(f(datetime(2026, 12, 14, 16, 30, tzinfo=ET)), date(2026, 12, 14))  # Monday after close
+        self.assertEqual(f(datetime(2026, 12, 25, 20, 0, tzinfo=ET)), date(2026, 12, 24))   # holiday
+
+    def test_stale_flagged_and_current_clean(self):
+        d, c = series(30, start=date(2026, 11, 2))
+        d = [x for x in d if br.is_session(x)]
+        c = c[:len(d)]
+        self.assertEqual(d[-1], date(2026, 12, 11))
+        _, _, notes = br.clean(d, c, NOW)
+        self.assertFalse(any("STALE" in n for n in notes))
+        _, _, notes = br.clean(d[:-3], c[:-3], NOW)
+        self.assertTrue(any("STALE FEED" in n and "2026-12-08" in n and "2026-12-11" in n for n in notes))
+
+
+class BigMove(unittest.TestCase):
+    """Reader caution 6: an unadjusted 2:1 step is listed; an ordinary series is not."""
+
+    def test_step_listed_and_flat_clean(self):
+        d, c = series(40, start=date(2026, 10, 1), f=lambda i: 100.0 if i < 20 else 50.0)
+        _, _, notes = br.clean(d, c, NOW)
+        self.assertTrue(any("ONE-DAY MOVES" in n and "-50.0%" in n and "second source" in n for n in notes))
+        d, c = series(40, start=date(2026, 10, 1))
+        self.assertFalse(any("ONE-DAY MOVES" in n for n in br.clean(d, c, NOW)[2]))
 
     def test_past_table_refused(self):
         with self.assertRaises(br.Refused):
@@ -138,8 +188,28 @@ class Report(unittest.TestCase):
         text, _ = run_report(d, c, 5, [(last + 50, True)])
         self.assertIn("ALREADY BEYOND", text)
         self.assertIn("not 'does it get there'", text)
-        m = re.search(r"Reached at some daily close inside the window: ([\d.]+)%", text)
+        m = re.search(r"Reached \(ALREADY BEYOND[^)]*\) at some daily close inside the window: ([\d.]+)%", text)
         self.assertIsNotNone(m)
+
+    # Reader cautions 4 and 5: every percentage line stands alone
+    def test_every_figure_line_carries_range_and_basis(self):
+        d, c = series(1500, f=lambda i: 100 * (1.0005 ** i) + 5 * ((i % 11) - 5))
+        text, _ = run_report(d, c, 13, [(c[-1] * 0.97, True), (c[-1] + 50, True)])
+        lines = [l for l in text.splitlines() if re.search(r": \d+\.\d% \(", l)]
+        self.assertGreaterEqual(len(lines), 6)
+        self.assertTrue(any("Volatility-matched" in l for l in lines))
+        for l in lines:
+            self.assertRegex(l, r"starting days \d{4}-\d\d-\d\d to \d{4}-\d\d-\d\d")
+            self.assertIn("percentage distance", l)
+        beyond = text.split("ALREADY BEYOND: the latest close")[1]
+        for l in beyond.splitlines():
+            if re.search(r"eached .*: \d+\.\d% \(", l):
+                self.assertIn("ALREADY BEYOND", l)
+
+    def test_since_after_data_named(self):
+        d, c = series(900)
+        text, _ = run_report(d, c, 13, [(90.0, True)], since=date(2030, 1, 1))
+        self.assertIn("--since 2030-01-01 leaves no starting day", text)
 
 
 class FakeYF:
@@ -161,6 +231,12 @@ class FakeYF:
                 if outer.mode == "raise":
                     raise RuntimeError("Too Many Requests. Rate limited.")
                 import pandas as pd
+                if outer.mode == "data":
+                    d, c = series(1300, start=date(2021, 12, 20))
+                    d = [x for x in d if br.is_session(x) or x.year < 2024]
+                    while d[-1] > date(2026, 12, 11):
+                        d.pop()
+                    return pd.DataFrame({"Close": c[:len(d)]}, index=pd.to_datetime(d))
                 return pd.DataFrame()
         m.Ticker = T
         return m
@@ -195,6 +271,26 @@ class Main(unittest.TestCase):
         self.assertIn("NO DATA", out)
         self.assertIn("not a zero rate", out)
 
+    def test_zero_session_date_is_rc2_with_message(self):
+        saved = br.now_eastern
+        br.now_eastern = lambda: NOW
+        try:
+            rc, out = self._run("data", ["KRE", "--below", "60", "--date", "2026-12-12"])
+            self.assertEqual(rc, 2)
+            self.assertIn("no NYSE session", out)
+            self.assertNotIn("Traceback", out)
+            rc, out = self._run("data", ["KRE", "--below", "60", "--date", "2026-12-20"])
+            self.assertEqual(rc, 0)
+            self.assertIn("ending at the close of 2026-12-18", out)
+            self.assertIn("--date 2026-12-20 is not an NYSE session", out)
+            rc, out = self._run("data", ["KRE", "--below", "60", "--date", "2026-12-18"])
+            self.assertEqual(rc, 0)
+            self.assertIn("ending at the close of 2026-12-18", out)
+            self.assertNotIn("is not an NYSE session", out)
+            self.assertNotIn("STALE", out)
+        finally:
+            br.now_eastern = saved
+
     def test_no_level_refused(self):
         rc, out = self._run("empty", ["KRE", "--sessions", "10"])
         self.assertEqual((rc, FakeYF.calls), (2, 0))
@@ -215,7 +311,7 @@ class KrewReproduction(unittest.TestCase):
         dates = [x.date() for x in c.index]
         text, _ = run_report(dates, [float(x) for x in c], 13, [(60.0, True), (68.32, False)],
                              since=date(2012, 1, 1))
-        got = re.findall(r"Reached at some daily close inside the window: ([\d.]+)%", text)
+        got = re.findall(r"(?i)reached at some daily close inside the window: ([\d.]+)%", text)
         # report prints levels in argument order: 60 below then 68.32 above; each level: unconditional, then vol-matched
         self.assertEqual(got, [want[0][0], want[0][1], want[1][0], want[1][1]])
 

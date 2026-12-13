@@ -45,3 +45,20 @@ Tests: `.venv/bin/python -m unittest AGENTS/DAEDALUS/builds/base_rate_2026-12-12
 - **TESTED:** yes, by the author: 21 offline tests, 4 mutation checks, and the live runs saved in `RUN_KRE.txt`, `RUN_WAL.txt` and `RUN_NEIGHBOURS.txt` (KRE at KREW's settings, KRE all history, KRE already beyond, WAL, CRWV short history, ZZQXW missing, CL=F refused).
 - **INDEPENDENTLY VERIFIED:** NO. No reader was run (laptop memory; PROME's call whether one reads before TERRY's first card use).
 - **STILL UNRESOLVED:** the today-bar rule has no live test (run on a Saturday); accuracy across instruments is unmeasured by design of the ruling; the script is not wired into any TERRY procedure by DAEDALUS (TERRY's template line 5 still says "does not exist yet"; TERRY edits it).
+
+## Amendment 2026-12-12 21:44 ET: the independent reader's six cautions, disposed (PROME packet of 12/12 20:47 ET)
+
+Script sha256 after the edit: `bfc29d247197c4b1…`, UNCOMMITTED (FORGE is PROME's path). Runs: `RUN_AFTER_CAUTIONS.txt`. Tests: 30 offline, all pass (21 before); 5 mutation checks, each caught by a failing test, then the file restored byte-identical and the 30 pass again. KRE at KREW's settings prints the same eight figures as before the edit (32.1 / 18.7 / 27.7 / 16.6 and 8.7 / 6.2 / 2.5 / 2.2).
+
+| # | Caution | Disposition | Watched alert | Watched clean |
+|---|---|---|---|---|
+| 1 | zero-session `--date` crashed with rc 1 | FIXED: refused with a message, rc 2 | live: `--date 2026-12-12` prints REFUSED, rc 2; tests for Sat, Sun, 12/25 | `--date 2026-12-18` rc 0 |
+| 2 | weekend `--date` counted through Friday unseen | FIXED: the Window line always names the session the window ends on, and adds a NOTE when that is not the `--date` | live: `--date 2026-12-20` names 2026-12-18 | a session date prints no NOTE |
+| 3 | stopped feed not flagged | FIXED: STALE FEED note when the latest close is older than the last completed NYSE session (16:30 ET cutoff, holiday table) | test: series ending 12/08 at a 12/12 clock | series ending 12/11: no note; live KRE and WAL: no note |
+| 4 | figure line lacked date range and basis; "already beyond" 99.9% could travel without its notice | FIXED: every percentage line carries its starting-day range and "level taken as a percentage distance"; the Reached line itself says ALREADY BEYOND | test over every percentage line | ordinary level: no ALREADY BEYOND words |
+| 5 | volatility-matched subset had no date range | FIXED: same line form, own range, each line prefixed "Volatility-matched" | same test | n/a |
+| 6 | unadjusted split not caught; NVDA not second-sourced | PARTLY: one-day moves of 30% or more are listed with the instruction to check a second source (it cannot tell a bad split from a real move; WAL lists five real ones, 2008 and 2023). NOT DONE: no second-source check of NVDA 11/20 and 11/23; the script reads one source by design. Dividend basis unchanged and still labelled | test: 2:1 step listed | flat series and live KRE: no note |
+
+Also fixed from the ledger's minor rows: `--date` capped at 504 sessions like `--sessions` (row 13); a `--since` past the data now says so (row 19); "SOURCE GAPS" relabelled, since the 9/11 closure is not a source gap (row 23). Not changed: row 14 (a run between 16:00 and 16:30 ET drops a real close; the printed latest-close date shows it).
+
+States: IMPLEMENTED yes · TESTED yes, by the author · INDEPENDENTLY VERIFIED no, for this amendment (the reader read the version before it) · STILL UNRESOLVED: caution 6's second-source check; the STALE FEED note can fire falsely for some minutes after 16:30 ET if Yahoo has not posted the bar.
