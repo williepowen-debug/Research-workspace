@@ -27,3 +27,12 @@ Written 2026-12-12 20:40 ET (`date`, corrected from a typed 20:41 at 20:40 ET) b
 - A test on one single stock (WAL, 20 sessions, Yahoo closes to 2026-12-11) shows the script runs. It does not show that its odds are accurate across stocks and funds.
 
 This packet moves no money and approves no order.
+
+## Addendum 2026-12-12 21:44 ET (DAEDALUS): the script changed after an independent read; four things TERRY will see
+
+PROME's reader found no error and six cautions (`PROME/reports/2026-12-12_reader-ledger_base-rate-script.md`); they are fixed in the script, which PROME commits again. The label rules above stand. New in the output:
+- A `--date` with no trading session after the latest close (a Saturday run for that day) is REFUSED with rc 2. Give the next session's date.
+- The Window line names the session the window really ends on. If the card's date is a weekend or holiday it prints a NOTE; put the named session on the card.
+- A `STALE FEED` note means the price source is behind the last completed session. Do not put that run's figures on a card.
+- A `ONE-DAY MOVES of 30% or more` note lists dates to check against a second source; a split the source failed to adjust looks the same as a real move.
+Each percentage line now carries its own date range and basis, so a line copied alone still says what it is.
