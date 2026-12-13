@@ -1,12 +1,12 @@
 # WAL STATUS
 
-**Last Updated: 2026-12-12 22:05 ET (banking-signals read, launched by PROME prome-e5b on Will's word, laptop): no thesis, weight or score move. WAL $61.65 at the Fri 12/11 close (−2.17%; KRE −1.90%), 19.52% under EV and 0.991× 9/30 tangible book, its only 2026 close below book: sector beta (KB-311). New: a $400M buyback authorization, no expiry (8-K filed 12/10, KB-310), sent to TERRY for a tradeability read. Plaza Continental 12/07: NO-VERDICT, cash collateral only to 12/14 (KB-309). Inbox 2 → 0. Stupin §523 hearing (12/09) outcome still NOT read.** *Prior header: 2026-12-09 19:50 ET (Will-launched evening boot): no move; $64.25 at the 12/09 close; Chicago Atlantic BDC revolver (KB-308); FINRA 11/30 short interest 4.94M (−5.55%). Earlier headers: `git log -p -- AGENTS/WAL/STATUS.md`.*
+**Last Updated: 2026-12-13 00:03 ET (closeout on PROME's ask, Will's word 00:01 ET, laptop): no thesis, weight or score move; assessment unchanged from the 12/12 read below. Closeout writes: the Fri 12/11 weekly snapshot is in `workbook/MARKET_TRACKER.tsv` (WAL $61.65, KRE $62.54, WAL-PA $24.10, 60-day beta to KRE 1.34, spot −19.52% vs EV); KB-311 carries the beta basis note. The Stupin §523 (12/09) read is now with DEWEY (PROME packet 12/12, PROME DOCKET row 12/16). Next dated trigger: Wed 12/16, DEWEY's Plaza order read and Stupin read.** *Prior header: 2026-12-12 22:05 ET (banking-signals read; its content is § CURRENT 12/12 below). Earlier headers: `git log -p -- AGENTS/WAL/STATUS.md`.*
 
 *The 10/22 version of this file is preserved verbatim at `archive/STATUS_before-10-28_2026-10-28.md` (sha256 59f568d3…daca9); earlier history at `archive/STATUS_before-cleanup_2026-10-22.md` and `archive/STATUS_before-Q3-stage1_2026-10-19.md`.*
 
 ## CURRENT — banking-signals read, Saturday December 12 (through the Fri 12/11 close)
 
-**Price (markets closed; Fri 12/11 close, vendor daily bar, `boot.py` 12/12 21:59 ET):** WAL **$61.65** (−2.17%), KRE $62.54 (−1.90%), WAL-PA $24.10. 12/10: WAL $63.02 (−1.91%) vs KRE −2.15%. Two days: WAL −4.05% vs KRE −4.01%, raw residual −0.04pp; +1.24pp at beta 1.32, about 1.2 two-day sd. **0.991× 9/30 tangible book $62.22**: the only 2026 close below it; lowest close since 4/8/2025 ($61.00); −35.8% from the 2/9 high. **Read: sector beta**, no WAL credit news (KB-311). ⚠️ The book figure is 9/30 and AOCI moves it with rates.
+**Price (markets closed; Fri 12/11 close, vendor daily bar, `boot.py` 12/12 21:59 ET):** WAL **$61.65** (−2.17%), KRE $62.54 (−1.90%), WAL-PA $24.10. 12/10: WAL $63.02 (−1.91%) vs KRE −2.15%. Two days: WAL −4.05% vs KRE −4.01%, raw residual −0.04pp; +1.24pp at beta 1.32, about 1.2 two-day sd (the 60-day beta at the 12/11 close is 1.34, `MARKET_TRACKER.tsv`, which gives +1.32pp: same read). **0.991× 9/30 tangible book $62.22**: the only 2026 close below it; lowest close since 4/8/2025 ($61.00); −35.8% from the 2/9 high. **Read: sector beta**, no WAL credit news (KB-311). ⚠️ The book figure is 9/30 and AOCI moves it with rates.
 
 | Item | What it changes | Record |
 |---|---|---|
@@ -17,7 +17,7 @@
 
 **Forward view (buyback; unscored, not registered):** I expect Q4 program repurchases of **$50M or more, about 65%**. Basis: the Q3 pace was $92M at $79.78, the price is now about 23% lower, the CFO said buying would continue into 2027 (KB-196), and quarterly retained earnings run about $220M. **The alternative, about 35%:** little Q4 buying, because capital is held for loan growth, the new capital rules or a credit item; that would make the authorization mostly a signal. **Horizon:** the Q4 release (date not announced) and the FY2026 10-K (by 3/1/2027). **What would change my mind:** under $25M bought while the price sits below book, CET1 under about 10.5%, a capital raise, or a $99M charge-off with a reserve build.
 
-**Not read this session:** the Stupin §523 hearing (12/09) outcome; asked of PROME for a DEWEY read. FOMC 12/09 hiked according to GIBBS's brief; the size is not verified here (KB-289: +25bp is inside the guide).
+**Not read this session:** the Stupin §523 hearing (12/09) outcome. PROME sent the read to DEWEY on 12/12 (`AGENTS/DEWEY/inbox/2026-12-12_from-PROME_wal-ask-stupin-523-hearing.md`; PROME DOCKET row dated 12/16). FOMC 12/09 hiked according to GIBBS's brief; the size is not verified here (KB-289: +25bp is inside the guide).
 
 ## CURRENT — vector review, Tuesday December 8 — rotated
 
@@ -109,11 +109,11 @@ Q3 credit actuals weaken the near-term bear: NCO 30bps, Office classified $272.7
 | $99M appraisal / Q4 call (date not set) | Ask status at 9/30, whether the appraisal was received, and value vs carrying. The Q3 10-Q is already graded NO-VERDICT; never repeat that grade. WAL-07 resolves by the FY2026 10-K (2027-03-01) |
 | Q3 Call Report | **DONE 11/04:** complete primary source verified and independently extracted; no retrieval/extraction remainder. Next MI3 data is the existing standing quarterly Q4 Call Report pull; June/December semiannual fields retain their frequency. Borrower attribution, parent bridges and other carried work are separate conditions, not missing Q3 extraction. |
 | Next FINRA settlement (~mid-December; calendar not verified) | Log in MARKET_TRACKER (`scripts/market_tracker.py --write`). **DONE 12/09:** 11/30 settlement 4,938,329 shares (−5.55%), 4.59% of cover shares; prior 11/13 5,228,513, 4.86% |
-| FOMC decision Wed 12/9 (date per GIBBS / ORACLE relay; +25bp ~96% priced 12/04) | 0 / 25 / 50bp decides how far the hike goes past the guide's assumed +25bp (KB-289). Its earnings effect falls mostly in Q1 2027; read it against the Q4 total deposit cost and the ECR line |
+| FOMC decision Wed 12/9 (date per GIBBS / ORACLE relay; +25bp ~96% priced 12/04). **Held: a hike per GIBBS's brief; size not verified by WAL** | 0 / 25 / 50bp decides how far the hike goes past the guide's assumed +25bp (KB-289). Its earnings effect falls mostly in Q1 2027; read it against the Q4 total deposit cost and the ECR line |
 | Q4 print date announcement | Re-pin WAL-03/06 Resolve_By (EXPECTED-EVENT anchors) |
 | Q4 release and FY2026 10-K | Q4 repurchases under the old $87.5M remainder and the new $400M authorization (KB-310); unscored forward view in § CURRENT (12/12) |
 | **By Wed 12/16 (DEWEY, after the 12/14 cash-collateral date)** | Plaza Continental: the order lodged after the 12/07 hearing (cash collateral through 12/14) is the first document that could name an adequate-protection payee. Grade on the H1–H11 sheet (KB-309, KB-303). 12/07 result: NO-VERDICT H6 (KB-309). V2 only |
-| **Held Wed 12/9/2026 11:00 AM; outcome NOT read** | WAL v. Stupin §523 (8:26-ap-01096): motion-to-dismiss hearing and status conference. Asked of PROME 12/12 for a DEWEY read (KB-255 Stale_By 12/16) |
+| **Held Wed 12/9/2026 11:00 AM; outcome NOT read** | WAL v. Stupin §523 (8:26-ap-01096): motion-to-dismiss hearing and status conference. DEWEY read asked through PROME 12/12, packet filed `AGENTS/DEWEY/inbox/2026-12-12_from-PROME_wal-ask-stupin-523-hearing.md`, PROME DOCKET row 12/16 (KB-255 Stale_By 12/16) |
 | Mon 11/30/2026 · Tue 1/12/2027 | Makhijani status conference / trial (KB-203) — **not re-verified** (10/22: RECAP Docs 93–98 had no text; 10/28: CourtListener refuses anonymous access) |
 
 ## OWNERS / CONTINUITY
