@@ -1,0 +1,71 @@
+# Bank and life-insurer selloff, 11/27 to 12/11: the corrected assessment
+
+**Written 2026-12-13 00:00 ET (`date`) by PROME (prome-e5b, laptop).** One preserved assessment of the night's work, after Will's corrections (23:39 and 23:45 ET) and CATO's review (pasted by Will 23:59 ET). It replaces every interim statement PROME made in chat. Prices are Fri 12/11 vendor closes unless dated. **No trade is proposed. No desk gate, score or threshold moved.**
+
+## 1. Provisional conclusion
+
+There are specific institutions under pressure and credible structural vulnerabilities. The research has NOT established a common cause for the bank selloff, and has NOT established a private-credit loss event behind the bank or the insurer selloff. Cause: UNKNOWN, with candidates. The investigation stops here without forcing one explanation.
+
+## 2. Established
+
+| # | Fact | Source |
+|---|---|---|
+| 1 | KRE 70.35 [11/27] to 62.54 [12/11], −11.1%; ten straight down closes; a new 2026 low close; below its 20-, 50- and 200-day averages | KREW `INSTRUMENT_VIEW.md` 12/11 |
+| 2 | The fall runs through deposit lenders of every size: TFC, USB, PNC, FITB −11.74% against KRE −11.10%; GS −2.50%, MS −5.10% | GIBBS packet 12/12 |
+| 3 | Four sessions carry 66% of KRE's residual to SPY, IWM minus SPY and the 10-year (residual −9.34 of −11.77 log points): 12/03 21%, 12/11 18%, 12/09 14%, 11/30 12% | REGINALD `reports/2026-12-12_event-study/` |
+| 4 | News dated on those sessions: an NSA warning on encryption (12/03); the Huntington breach claim (12/11); the Fed's hike to 4.00 to 4.25% with a 2027 median of 4.6% against 4.1% (12/09); the first session after United Fidelity failed (11/30). Also jobs −6,000 (12/04) | same |
+| 5 | Companions over the window, LOG POINTS (not percent): life insurers −20.3, KBE −11.1, card lenders −8.3, P&C −7.8, alternative managers −6.8, small caps −3.9, homebuilders −3.8, brokers −2.4, REITs −1.4, high yield −0.6 | same |
+| 6 | Cross-section, 26 banks: no sort by REGINALD's credit scores, lending to non-bank financials, noninterest-bearing deposits, year-to-date performance, Southeast footprint, or size after beta; uninsured-deposit share sorts the WRONG way for deposit flight (rho +0.61 raw, +0.43 after beta); CRE against capital sorts weakly (−0.48 raw, −0.31 after beta, p 0.12) | REGINALD ML-REG-401 to 406; GIBBS KB-GIB-123 |
+| 7 | Short-rate terms take at most about 0.15 of about 8 residual points | REGINALD ML-REG-401 |
+| 8 | FITB and MTB repeated October fourth-quarter guides on 12/08; KEY raised a return target 12/07; WAL authorized a 400M buyback (8-K 12/10); CUBI a 50M buyback and a CEO purchase | filings, per desks |
+| 9 | KRE shares outstanding −7.5% over 21 sessions (56.10M at the 12/10 count); KREW's line for an exit is −10% | KREW |
+| 10 | Rating actions in the window: S&P (12/02) and Fitch (12/09) cut Delaware Life to BBB+ (read at the issuer's page); Moody's reported to have cut Brighthouse senior debt to Ba1 (SECONDARY). Brighthouse's sale to Aquarian ended 12/07 for want of funding commitments | SHADE, BROCK |
+| 11 | Fourteen US life writers, percent change 11/27 to 12/11: BHF −35.3, PFG −19.2, LNC −17.7, JXN −16.2, FG −16.1, CRBG −14.9, EQH −14.5, VOYA −14.4, UNM −13.4, PRU −13.2, MET −12.2, CNO −10.8, AFL −8.2, GL −6.3. REGINALD's six-name basket (MET PRU LNC CRBG EQH BHF): mean −18.0%; the five without BHF: mean −14.5% (PROME's arithmetic on SHADE's percentages; the earlier "−20.3%" and "about −16%" were log points mislabeled as percent) | SHADE record 12/12 |
+
+## 3. Scope of "credit is quiet" (CATO, qualification 1)
+
+Narrow it. Bank preferred shares, Fed primary credit, SOFR against IORB and investment-grade spreads did not move in the window; the H.8 funding data ends 12/02, before the selloff. That is a statement about BROAD TRANSMISSION, not about credit everywhere: the Delaware Life and Brighthouse rating actions ARE credit developments. The working distinction is localized concern (present, named) against evidence of broader transmission (not found). Quiet funding indicators do not settle the price question.
+
+## 4. Candidates (timing coincides; mechanism not shown; none justifies moving odds by being named)
+
+| Candidate | For | Against or limit |
+|---|---|---|
+| Repricing of lenders and insurers under a Fed hiking into job losses | 12/09 banks fell while small caps rose; the companions are balance-sheet institutions; Fitch's 11/23 outlook (Reuters brief, primary not read) | rate terms take none of the residual; managements reaffirmed (fourth quarter only); 2027 consensus revisions NOT ESTABLISHED |
+| A cyber and encryption scare | 12/03 and 12/11 carry 39% of the residual on the heaviest volume; Principal, Velera, the wire outages in the same fortnight | no deposit or funding effect observed; CUBI's gap tracked bitcoin, not its outage |
+| Group-level selling and redemptions | nothing sorts beyond beta; share count falling | an unexplained common decline does NOT establish temporary positioning; short interest BLIND to about 12/24 |
+| A shared private-credit and insurer-structure concern | localized credit events at Delaware Life and Brighthouse; regulators moving on private ratings, offshore reinsurance and affiliated assets; Blue Owl's shelved sale 12/10 | no loss evidence found; managers rose and the BDC discount narrowed 12/11 while insurers fell; the Rowan "collapses" remark is WITHDRAWN as a 12/10 event (may date from 12/2025) |
+
+The sponsor-ownership comparison is one piece of evidence, not a test: sponsor-tied and annuity-writing cannot be separated in fourteen names, and similar performance would not rule the concern out.
+
+## 5. Insurers: documented arrangement against evidence of hidden losses
+
+| Item | Category |
+|---|---|
+| Delaware Life: 17.4B of 49.1B affiliated (35%, 11/16) against its own 20 to 25% year-end target; 2.7B swapped back, 1.2B filed | DOCUMENTED ARRANGEMENT (issuer page). Fair value of the swaps: UNDISCLOSED |
+| Delaware Life: regulator reportedly misled about roughly 21B | ALLEGATION (secondary, 11/19) |
+| Athene: Level 3 158.5B (3/31); digital infrastructure 12.9B, FHLB 29.9B (9/30) | DOCUMENTED ARRANGEMENT. **No new public valuation found** in the window; that is a disclosure gap, and says nothing about internal valuation work (CATO, qualification 4) |
+| American Equity: loans to Brookfield-related entities (Iowa exam) | DOCUMENTED ARRANGEMENT; the "phantom capital" claim is an ALLEGATION |
+| Hidden losses at any insurer | NO EVIDENCE FOUND |
+
+**Channels by which losses or liquidity pressure could travel (a list, NOT an established order; CATO, qualification 2):** rating cuts · distributors pausing sales · funding-agreement spreads · FHLB collateral · surrenders under rising rates · swaps of parent-linked assets · forced sales of shared holdings · bank lines to sponsors and funds · equity prices. Observed in the window: rating cuts (Delaware Life, Brighthouse), parent-linked swaps (Delaware Life), equity prices. Observing some does not show the others happened or must happen, and nothing supports equity moving last.
+
+**Regulation (all from a law firm's 12/04 summary, SECONDARY; NAIC documents not opened):** the CRP due-diligence framework goes to NAIC Plenary 12/14 (process only, no implementation date); a draft offshore-reinsurance capital charge (about 4.8% pre-tax on reserves ceded outside listed jurisdictions; Cayman caught; comments due 12/15; year-end 2027 ratios); an affiliated-investment model law at drafting stage. A distant start date does not make these irrelevant to near-term prices: prices can move when the probability or expected cost of a rule changes. A comment deadline is not itself an economic event (CATO, qualification 3). The open question is whether the proposals contain consequential new information for exposed firms; NOT ASSESSED.
+
+## 6. What could drive further downside (drivers, not odds)
+
+| Horizon | Driver | State |
+|---|---|---|
+| Days | a cyber headline (Huntington confirmation; CYPHER looks 12/14); KRE near $60 (4.06% away; HENRY's band, `REG-T-01`); the rebalance after 12/18 (Cullen/Frost's Texas listing, UNTESTED lead) | open |
+| To 12/31 | continued redemptions; KREW's one tested tilt (November month-end under the 10-month average; weaker evidence than its count suggests, KREW's own limit) | open |
+| To late January | fourth-quarter prints from 1/14 and what managements say about 2027; names: PNC (office nonperformers 8.1% to 10.8% at 9/30), Flagstar (excess weekly drop, cause NOT ESTABLISHED; option chain unread), Huntington, SouthState (steady heavy selling, no filing, no market credit witness), Customers (bitcoin under 43,018), Truist (12/08 remarks unread; TFC-PO −4.12%) | open |
+| Any | broader transmission: bank preferreds −2% over three sessions (REG-39), H.4.1 12/17, H.8 12/18 | not observed |
+
+**Reference odds, unchanged, the desks' own:** KRE close under $60 by 12/31: KREW 30% (base rate at the 12/11 close, judgment-based), REGINALD about 25% (unscored). PROME's 35% and 45% of 23:39 ET are WITHDRAWN: they were raised because candidates had been named, which is not evidence. KREW states its odds do not cover a named bank, credit or funding event; none is named.
+
+## 7. Evidence gaps (the next work follows one of these, or a consequential new development; not another round of hypothesis percentages)
+
+1. Fitch's 11/23 bank outlook and Moody's Brighthouse action at primary. 2. NAIC documents at primary, and which listed firms the offshore charge would touch. 3. Consensus 2027 bank estimates. 4. KRE options and dealer positioning (VIOLET, HENRY, KREW); short interest about 12/24. 5. Truist's 12/08 conference remarks. 6. Whether index providers count Texas Stock Exchange listings. 7. Insurer statutory schedules (D, BA, S) for actual private, affiliated and offshore shares. 8. The date and text of the Rowan remark. 9. Bank bond prices (FINRA requires a login; Will's choice).
+
+## 8. Process notes
+
+Sites that refused one ordinary request and are stops for the session named: FINRA (REGINALD; one header-only repeat after the redirect, flagged), MarketBeat (FLG), S&P, Fitch, Crain's, Benzinga (SHADE). PROME's errors tonight, told to Will: three hypotheses put forward as leading and failed (curve, non-bank lending, deposit flight); a funding reading raised before its test; an M&T preferred "warning" that was a dividend; log points reported as percent; odds raised on named candidates; an undated quote treated as a 12/10 event. Desk records: REGINALD ML-REG-399 to 409; GIBBS KB-GIB-118 to 126; SHADE `research/LIFE_INSURER_FALL_SPONSOR_SORT_2026-12-12.md`; BROCK KB-BRK-616 to 622; FLG KB-FLG-142 to 145; WAL KB-WAL-309 to 311; OZK KB 287 to 289. All desk commits local, unpushed, at this writing.
