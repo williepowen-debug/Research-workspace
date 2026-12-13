@@ -97,3 +97,7 @@ RESULT: Priced the card's order beside 6 alternatives on Friday's after-close sc
 GAPS: All option figures are screening marks (Fri after-close, no quote timestamp). Fill odds come from a crude model. Will's account permissions for credit spreads are UNKNOWN. Fidelity lines are as of 12/02. Construction rules 14, 19, 20, 21 and 22 were read from the index only, not in full.
 WILL_NEEDS: Row 900 choice: card as is · card + breakdown order · 5a · 5b · reject.
 FOLLOW-UP: Whatever he approves is re-priced on the broker chain in the session (DOCKET line 1622, Mon 12/14). Record the first green session's spread mark in OPTION_MARKS.tsv so the root-rule-#6 break test can exist.
+
+
+---
+**Pointer added by PROME 2026-12-12 20:27 ET (`date`), at TERRY's request:** the fill odds in this memo (about 0.46 for order 2, about 0.75 for either order) are WITHDRAWN by TERRY. Corrected figures (about 0.14 and about 0.60): `PROME/inbox/processed/2026-12-12_from-TERRY_rulings-encoded-crwv-verdict-kre-corrections.md` § 3. Nothing above this line was changed.
