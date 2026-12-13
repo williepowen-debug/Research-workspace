@@ -42,11 +42,11 @@ States: QUIET = no sign; WARM = moving the wrong way, not a credit or funding ev
 
 | Bank | Sign 1: reading, date, state | Sign 2: reading, date, state |
 |---|---|---|
-| MTB | Common at a new 1-year closing low: $190.81 (12/11) vs prior low $195.01 (12/10), WARM | MTB-PJ preferred $24.64, -3.64% since 11/27 vs PFF -1.89% (MTB-PH -1.03%), WARM. A credit 8-K or a CRE charge-off disclosure: none through 12/12, QUIET |
-| RF | Common at a new 1-year closing low: $24.40 vs prior low $25.00 (3/13), WARM | Preferreds in line with PFF (RF-PC -1.14%, RF-PE -1.40%, RF-PF -0.69% since 11/27), QUIET. No EDGAR filing in the window, QUIET |
+| MTB | Common at a new 1-year closing low: $190.81 (12/11) vs prior low $195.01 (12/10), WARM MTB preferreds on TOTAL return (corrected 2026-12-12 23:23 EST after REGINALD ML-REG-408: my -3.64% was price-only across the 12/01 ex-dividend $0.46875): MTB-PJ -1.80%, MTB-PH +0.36%, PFF -1.21%; J's 0.6-point lag fits its structure (7.5% fixed, callable 6/15/2029), QUIET. A credit 8-K or a CRE charge-off disclosure: none through 12/12, QUIET |
+| RF | Common at a new 1-year closing low: $24.40 vs prior low $25.00 (3/13), WARM | Preferreds in line with or better than PFF on total return (RF-PC -1.14%, RF-PE +0.45%, RF-PF +1.07% since 11/27, PFF -1.21%), QUIET. No EDGAR filing in the window, QUIET |
 | VLY | Largest residual of the five (-2.75), but $12.17 is still 4.4% above its 1-year low ($11.66, 1/13), WARM | Preferreds flat (VLYPN +0.93%, VLYPO -0.64%, VLYPP -0.08%), QUIET; a New York multifamily or CRE charge-off disclosure (the United Fidelity class): none found, QUIET |
 | CUBI | Bitcoin, its driver on 12/03-12/04: $46,930 (12/11 bar) vs the 12/05 low $43,018; a close below that low is the sign, WARM | An incident 8-K (Item 1.05) or a regulator statement on the wire outage: none through 12/12, QUIET. Preferreds: no vendor data, BLIND |
-| TFC | Common at a new 1-year closing low: $42.15 vs prior low $42.93 (12/10), WARM | Preferreds mixed (TFC-PO -4.12%, TFC-PR -1.71%, TFC-PI +1.52% since 11/27): not an issuer-credit signal, QUIET. The 12/08 conference remarks: unread, BLIND |
+| TFC | Common at a new 1-year closing low: $42.15 vs prior low $42.93 (12/10), WARM | Preferreds mixed (TFC-PO -4.12%, TFC-PR -1.71%, TFC-PI +1.52% since 11/27; no ex-date in the window: their ex-dates fall mid-quarter, last 11/13, so these are total returns): TFC-PO lags PFF (-1.21% total) by 2.9 points while long yields fell, but its fixed-rate sibling R and the floating I do not confirm it, so not an issuer-credit signal, QUIET; re-look if R follows O. The 12/08 conference remarks: unread, BLIND |
 
 ### The 16 as a group, before the 1/14 prints
 
@@ -56,7 +56,7 @@ States: QUIET = no sign; WARM = moving the wrong way, not a credit or funding ev
 | Charge-off or provision guide change at a December conference | FITB and MTB reaffirmed 12/08 (PROME, REGINALD); BAC called consumers 'very healthy' 12/09 (KB-GIB-105); no raise found; TFC, PNC, USB, RF remarks unread | QUIET where read; BLIND for the unread talks |
 | High-yield spread vs my 4.5% line | 3.76% (12/10), up from 3.60% (12/08) | QUIET (rising) |
 | Investment-grade and BBB corporate spreads | 0.97% and 1.21% (12/10), flat on the week | QUIET |
-| Bank preferreds vs PFF | PFF -1.89% since 11/27; most bank preferreds in line or better; MTB-PJ and TFC-PO weaker | QUIET, MTB WARM |
+| Bank preferreds vs PFF (total return) | PFF -1.21% since 11/27; most bank preferreds in line or better; TFC-PO -4.12% the one laggard, unconfirmed by its siblings | QUIET |
 | Bank CDS or senior bond spreads of the 16 | Not held | BLIND. Free un-blind: FINRA TRACE bond prices via finra.org, one bond per issuer by hand; no script exists |
 | KRE level | $62.54 (12/11), a new 1-year closing low (prior $62.62, 3/18); BAC, COF, PNC and TFC also at or below their prior 1-year low closes | WARM (price, not credit) |
 | Deposits (H.8) | All commercial banks $5,715.8B, w/e 12/02, flat (REGINALD) | QUIET; next H.8 Fri 12/18 |
