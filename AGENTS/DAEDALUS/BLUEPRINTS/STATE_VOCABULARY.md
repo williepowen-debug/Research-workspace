@@ -158,9 +158,9 @@ For a live workbook ledger whose header comment block declares its publication c
 
 *Exemption-law cross-ref (ruled 2026-08-22): the declared-exemption law is HOMED at Class 11 — `SCHEDULED`/`EXEMPT-BY-CHARTER` (MINTED 2026-08-28, wiring-sweep ②; enforcement LIVE in `ledger_staleness.py --nudge`, all paths fixture-watched at ship) point there, never restate it.*
 
-### Class 8 extension — DESK cadence class (ROSTER column; same token family, designed in one breath so the two cannot fork — Will-approved 2026-08-21 "ok approve 1 and 2", instrument = `fleet_triage.py`, PROME applies the column)
+### Class 8 extension — DESK cadence class (ROSTER column; same token family, designed in one breath so the two cannot fork — Will-approved 2026-08-21 "ok approve 1 and 2", reader = `PROME/tools/spawn_list.py` (`CADENCE_TOKENS`; DOCKET L292, 2026-09-19: no separate `fleet_triage.py` was built), PROME applies the column)
 
-One token per desk, declaring the cadence a triage instrument measures overdue-ness AGAINST, so designed quiet ≠ rot: `DAILY` · `WEEKLY` · `MONTHLY` *(print-keyed desks, PROME's addition)* · `EVENT-DRIVEN` *(spawned by a theater/print/filing event)* · `ON-DEMAND` *(Tier-2 / special; never overdue by clock)*. ⚠️ **The ledger declaration (`Cadence: EVENT-DRIVEN` on a FILE) and the desk class (`EVENT-DRIVEN` on a ROSTER row) are the SAME word with the SAME meaning at two granularities** — a desk-level class never overrides a file-level declaration and vice versa; triage reads the desk class, the nudge reads the file declaration.
+One token per desk, declaring the cadence a triage instrument measures overdue-ness AGAINST, so designed quiet ≠ rot: `DAILY` · `WEEKLY` · `MONTHLY` *(print-keyed desks, PROME's addition)* · `EVENT-DRIVEN` *(spawned by a theater/print/filing event)* · `ON-DEMAND` *(Tier-2 / special; never overdue by clock)* · `UNDECLARED` *(a desk's starting state until its owner declares; reads as cannot-evaluate, never as a lapse: `PROME/ROSTER.md` cadence section, `spawn_list.py` `NO_CLOCK`; registered here 2026-12-12, in use since the ROSTER column landed)*. ⚠️ **The ledger declaration (`Cadence: EVENT-DRIVEN` on a FILE) and the desk class (`EVENT-DRIVEN` on a ROSTER row) are the SAME word with the SAME meaning at two granularities** — a desk-level class never overrides a file-level declaration and vice versa; triage reads the desk class, the nudge reads the file declaration.
 
 ### Class 8 extension — catalyst `date_class` (ZHAO census 2026-08-21: 8 values + 19 blanks + one desk-private token fleet-wide; ZHAO's docket = reference implementation, VULCAN conforming second; one-field-one-token)
 
@@ -188,11 +188,12 @@ Emoji beside a priority token is DECORATION ONLY — permitted, but never the ma
 | **ATTENTION** + circle | load-bearing fact, no ruling needed | not used |
 | 🟢 🟡 🟠 🔴 | severity only (root Status key); never priority or decoration | severity only |
 | ⛔ | prohibition / kill-on-sight | a blocking rule in a header |
+| `⛔ waits: <who>` | not in USER.md | `PROME/WILL_QUEUE.md` Notes lead: the row is blocked on a named owner and excluded from Will's cap; parsed by PROME's queue tools (WILL_QUEUE header, "Blocked rows"). A third meaning of ⛔, keyed by position; registered here 2026-12-12, in use before |
 | ⚠️ | a caveat that must travel with a claim or number | state-dependent degradation on this run; a STANDING caveat prints `NOTE:` (§8 rule 5) |
 | 🧊 | frozen surface | frozen surface |
 | ★ | notable result | notable result |
 | ✅ / ❌ | resolved true / false | verdict line CLEAN / BLOCKING (daedalus_gate, prome_gate) — a DIFFERENT meaning; readers key by context |
-| ⏰ · ❓ · ℹ️ · ✍️ | not in USER.md | daedalus_gate / sweeps_due: DUE · UNKNOWN · informational · declared-by-writer (legacy; retire on next write or register here) |
+| ⏰ · ❓ · ℹ️ · ✍️ | not in USER.md | daedalus_gate / sweeps_due: DUE · UNKNOWN · informational · declared-by-writer (registered here; in use in `daedalus_gate.py` since 2026-09-17; not declared in USER.md, which is Will's file) |
 
 A new glyph is declared in `USER.md` and added to this table before first use; the two columns may differ by surface and a reader keys by which surface it is on.
 
@@ -266,46 +267,59 @@ Report-side twin of CHECK_STANDARD §14; forward-only on NEW surfaces.
 
 **Upgrade rule (the point of the class):** an ABSENCE claim moves `SEARCH-NOT-FOUND → VERIFIED` **only after** (a) the owner-declared path/identifier for the thing was checked AND (b) any documented fallback location was checked. **A broader grep is NOT an upgrade.** **Neighbour (Class 12):** Class 12 = the KIND of checking; Class 13 = how far THIS session's check went. A Class-13 `VERIFIED` on a repo artifact is Class-12 `ARTIFACT-VERIFIED`, never `PRIMARY-VERIFIED`.
 
+## Class 14 — Threshold revision policy (pointer class, registered 2026-12-12; definitions live in `STRICT_TEXT.md` rule 7 — this class mints no meaning)
+
+Ruling: `PROME/proposals/2026-08-12_rule-batch-RULED.md` row 36b; post-fire default Will-ratified 2026-08-14. Registered because STRICT_TEXT rule 5 says state tokens come from this file, and until this date these four did not (guard floor checks 2026-10-28 F6 and 2026-12-12).
+
+| Canonical token | Meaning (rule 7 governs) |
+|---|---|
+| `GRADE-AT-PUBLICATION` | grades once at the first print; never re-opens; the default when no policy is stated |
+| `GRADE-ON-REVISION` | a revision that newly crosses the line counts as a fire |
+| `REGRADE-ON-REVISION` | an already-graded row re-grades from scratch on revision; may un-fire |
+| `STAND-WITH-ANNOTATION` | post-fire default: the fire stands as record, the revision is annotated beside it |
+
 ## Class 15 — DAEDALUS register enums (pointer class, added 2026-10-28; local canon lives at each register header, PAT-015 — this class mints no meaning)
 
 | Register / surface | Enum | Canon location |
 |---|---|---|
 | `FLEET_MAP.tsv` Level · Conf | `L0`–`L5`, `RETIRED` · `H / M / L` | `FLEET_MAP.tsv` header comments |
 | `PATTERNS.tsv` Type · Conf | `PATTERN / ANTI` · Admiralty `A1 … C3` | `PATTERNS.tsv` line 2 |
-| `SURFACES.tsv` State | `ENFORCED · ENFORCED-advisory · PARTIAL · OWNED · SCHEDULED · UNMECHANIZED · FROZEN-DECLARED · DEAD-UNBANNERED · UNASSIGNED` | `SURFACES.tsv` line 4 |
+| `SURFACES.tsv` State | `ENFORCED · ENFORCED-advisory · PARTIAL · OWNED · SCHEDULED · UNMECHANIZED · FROZEN-DECLARED · DEAD-UNBANNERED · UNASSIGNED` | `SURFACES.tsv` `State:` header comment; the register is FROZEN 2026-12-10 (its line 1), rows are history only |
 | `CHECKS.tsv` State | invocation-state enum | `CHECKS.tsv` line 3 |
-| `sweeps/REGISTRY.tsv` status | `active / paused` | `REGISTRY.tsv` column comment |
+| `sweeps/REGISTRY.tsv` status | `active / paused / retired` (`retired` in use since 2026-12-10; `sweeps_due.py` skips every row that is not `active`) | `REGISTRY.tsv` column comment |
 | gate verdicts (`daedalus_gate.py`) | `CLEAN · DUE · ADVISORY · BLOCKING · UNKNOWN · NOT-APPLICABLE · ENUMERATED · DECLARED` (+ `WITH-DEBT` roll-up) | `design/2026-09-17_DAEDALUS_GATE_SPEC.md` |
 
 **Instrument-desk ledgers (pointer rows, added 2026-12-02; same rule, local canon at each header, this class mints no meaning; desks KREW and QUBE):**
 
 | Register / surface | Enum | Canon location |
 |---|---|---|
-| `AGENTS/<DESK>/workbook/CHART_MARKS.tsv` Status | `OPEN` (with its hindsight note) · `TESTED-HELD` · `TESTED-BROKE` · `RETIRED` | that file's header, with the desk's dated marking test |
+| `AGENTS/<DESK>/workbook/CHART_MARKS.tsv` Status | `OPEN` (with its hindsight note) · `MET <date> close <x>` · `FILLED <date>` (both added 2026-12-03, WILL_QUEUE 828 A; read by `PROME/tools/levels_page.py`) · `TESTED-HELD` · `TESTED-BROKE` · `RETIRED` | that file's header, with the desk's dated marking test |
 | `AGENTS/<DESK>/STATUS.md` § Patterns forming, label | `SEEN` · `TESTED, NO EDGE` · `TESTED, INFORMATIVE` · `TOO FEW TO SAY` | the desk charter § THE PROGRAM |
 
-Why a pointer class: the charter (`CLAUDE.md` § OUTPUT RULES) requires canonical tokens in these cells, and until 2026-10-28 no class covered them, so the rule could not be followed as written (guard floor check, leg 3). The `CHECKS.tsv` header has owed this registration since 2026-08-03.
+Why a pointer class: the charter (`CLAUDE.md` § OUTPUT RULES) requires canonical tokens in these cells, and until 2026-10-28 no class covered them, so the rule could not be followed as written (guard floor check, leg 3). This class discharged the registration the `CHECKS.tsv` header had owed since 2026-08-03.
 
 ## Enforcement map (who reads these tokens)
 
 | Class | Machine reader today | Registry obligation |
 |---|---|---|
 | 1 (banners) | `ledger_staleness.py` recognizer | Recognize canonical + legacy set; SUPERSEDED added 2026-07-31 (Class 1 note — the "owed" wording here was stale until 2026-10-14) |
+| 1-ext (surface-role enum) | No machine reader today — `render_directory.py` is the worked DERIVED-map example; role labels reader-side at surfaces | New non-agent/shared surfaces declare a role label in their header; authority maps are GENERATED joins, never hand-maintained |
 | 2 (gates) | greps in sweeps/audits/screens (no single enforcer) | Any NEW check greps the canonical spellings + documents which legacy spellings it covers |
+| 2 (CANNOT-FIRE / UNOBSERVABLE / CONTESTED) | `falsification_scan.py` — ⛔ **per-leg CANNOT-FIRE render NOT BUILT** (planned for sweep #3 ~9/14; checked 2026-10-08 and 2026-12-12: 0 occurrences in the script. The earlier "gains" wording was a plan stated as fact for 24 days; owed with the scanner fixes from Falsification #4); `registry_chain_check` leg (a) when built | A conjunctive gate's cell renders the WEAKEST leg's token; `CONTESTED` rows carry adjudicator + review date; `UNOBSERVABLE` rows carry the emitter that may never emit |
 | 3 (predictions) | boot due-scans, scoreboard tooling (per-agent) | New ledgers ship with the token enum in their header comment |
 | 4 (queue/disposition) | queue re-scan tooling, board_log audits (per-agent today; no single enforcer) | New queue surfaces ship the enum + TERMINAL marking in their header comment; any re-queue tooling keys on the TERMINAL flag, never on token spelling |
 | 5 (zero/UNKNOWN/NA) | ⛔ UNBUILT — `basis_check` never shipped as code (corrected 2026-08-17; story → PROVENANCE); class-5 tokens live as INCIDENTS.tsv column enum + prose | Candidate home rides the forum-4 #11 registration-checklist build |
-| 7 (gate-envelope scannability) | ⛔ UNBUILT — `registry_chain_check` is the ruled enforcement arm (Will 2026-08-20), queued after docket_view; until it ships, PROME's gates-hygiene sweep reads `review_by` and WALTER's boot scans `INSTRUMENT` rows only | `PROME/GATES.tsv` ships the enum in its header comment at the column-add; the 3 desk registries (RED/REGINALD/CREED) are exempt-by-form (their rows are all INSTRUMENT-class by construction; CREED's `band_status` legacy spellings grandfathered) |
-| 8 (ledger cadence) | `ledger_staleness.py --nudge` (LIVE 2026-08-20 — all paths capable-case watched at ship, incl. the rc-2 no-re-pull-clock path) | Declaring ledgers carry BOTH the token line and the re-pull clock; owners adopt per surface (opt-in), never batch-applied — a wrong declaration silently exempts a rotting ledger from the nudge |
-| 8-ext (SCHEDULED / EXEMPT-BY-CHARTER / PINNED) | `ledger_staleness.py --nudge` (LIVE 2026-08-28 — fixture battery: future/past/unparseable `next_due`, clause/no-clause exemption, bare-prose trap, pinned row, all-quiet, real CREED pins) | Owners declare per surface; PINNED is never declared (read from `AGENTS/*/outbox/kernel/submissions/` + `KERNEL/shadow/events/`); desk cadence class applied by PROME on ROSTER, read by `fleet_triage.py` (post-sweep build) |
-| 2 (CANNOT-FIRE / UNOBSERVABLE / CONTESTED) | `falsification_scan.py` — ⛔ **per-leg CANNOT-FIRE render NOT BUILT** (planned for sweep #3 ~9/14; checked 2026-10-08: 0 occurrences in the script. The earlier "gains" wording was a plan stated as fact for 24 days; owed with the scanner fixes from Falsification #4); `registry_chain_check` leg (a) when built | A conjunctive gate's cell renders the WEAKEST leg's token; `CONTESTED` rows carry adjudicator + review date; `UNOBSERVABLE` rows carry the emitter that may never emit |
-| 9 (marker-role: severity vs priority) | No dedicated enforcer today — reader-side convention + REGISTRATION_CHECKLIST row 15 at build time; CHECK_STANDARD §8 rule 6 (GLYPH-VS-COUNT, RULED 2026-08-21, `0416eaa40`) is the mechanism-side twin | New priority cells/columns carry `P1`/`P2`/`P3` text tokens; colored circles stay severity-only on new writes; legacy grandfathered, healed at natural rewrites — never batch-swept |
-| 10 (assertion-row contract) | ⛔ UNBUILT as script — Staleness Sweep gains a grading leg at run #4 ~9/1 (registered in `sweeps/STALENESS_SWEEP.md` same commit as the class); PROME-lane surfaces enforced by prome_gate extension (PROME's build) | New standing-state rows carry both fields at registration; reconciliations read the completion artifact, never the asserting row; existing rows conform-on-touch (Class 9 template-surface rider applies — TSV rows teach their neighbours) |
 | 6 (source authority) | No dedicated enforcer — reader-side convention; fleet grep for the three tokens on threshold rows is a candidate follow-on | New citations on load-bearing figures carry one of the three tokens; HOMER `workbook/RATES.tsv` is the worked example |
-| 11 (consumption ladder) | No dedicated enforcer today — reader-side convention; `fleet_triage` (post-8/28 build) reads DELIVERED-age as its `delivered_unread` metric; packet audits/write-back watches grep the canonical spellings | New cross-desk packets and watch rows use ladder tokens; "resolved" below `ENCODE-CONFIRMED` is a defect; `CLOSED-VERIFIED` requires the artifact check — both rules travel with the class text |
+| 7 (gate-envelope scannability) | ⛔ UNBUILT — `registry_chain_check` is the ruled enforcement arm (Will 2026-08-20), not built (`docket_view` has shipped; no build date is set, state 2026-12-12); until it ships, PROME's gates-hygiene sweep reads `review_by` and WALTER's boot scans `INSTRUMENT` rows only | `PROME/GATES.tsv` ships the enum in its header comment at the column-add; the 3 desk registries (RED/REGINALD/CREED) are exempt-by-form (their rows are all INSTRUMENT-class by construction; CREED's `band_status` legacy spellings grandfathered) |
+| 8 (ledger cadence) | `ledger_staleness.py --nudge` (LIVE 2026-08-20 — all paths capable-case watched at ship, incl. the rc-2 no-re-pull-clock path); `--all`/`--days` since 2026-09-01 (WQ-147, `b5494ecac`) | Declaring ledgers carry BOTH the token line and the re-pull clock; owners adopt per surface (opt-in), never batch-applied — a wrong declaration silently exempts a rotting ledger from the nudge |
+| 8-ext (SCHEDULED / EXEMPT-BY-CHARTER / PINNED) | `ledger_staleness.py --nudge` (LIVE 2026-08-28 — fixture battery: future/past/unparseable `next_due`, clause/no-clause exemption, bare-prose trap, pinned row, all-quiet, real CREED pins) | Owners declare per surface; PINNED is never declared (read from `AGENTS/*/outbox/kernel/submissions/` + `KERNEL/shadow/events/`); desk cadence class applied by PROME on ROSTER, read by `PROME/tools/spawn_list.py` (`fleet_triage.py` was never built, DOCKET L292) |
+| 8 (`Last attention check:`) | `ledger_staleness.py` (LIVE 2026-09-01, WQ-148; legacy spellings honoured) | Owners rename their own headers on next boot; never batch-renamed by DAEDALUS |
+| 9 (marker-role: severity vs priority) | No dedicated enforcer today — reader-side convention + REGISTRATION_CHECKLIST row 15 at build time; CHECK_STANDARD §8 rule 6 (GLYPH-VS-COUNT, RULED 2026-08-21, `0416eaa40`) is the mechanism-side twin | New priority cells/columns carry `P1`/`P2`/`P3` text tokens; colored circles stay severity-only on new writes; legacy grandfathered, healed at natural rewrites — never batch-swept |
+| 10 (assertion-row contract) | ⛔ UNBUILT as script — the Staleness Sweep carries the grading leg by hand (`sweeps/STALENESS_SWEEP.md` § 3c, run since #4); PROME-lane surfaces enforced by prome_gate extension (PROME's build) | New standing-state rows carry both fields at registration; reconciliations read the completion artifact, never the asserting row; existing rows conform-on-touch (Class 9 template-surface rider applies — TSV rows teach their neighbours) |
+| 11 (consumption ladder) | No dedicated enforcer today — reader-side convention; no script reads DELIVERED-age (`fleet_triage` was never built, DOCKET L292; no code reader of `delivered_unread` found 2026-12-12, SEARCH-NOT-FOUND); packet audits/write-back watches grep the canonical spellings | New cross-desk packets and watch rows use ladder tokens; "resolved" below `ENCODE-CONFIRMED` is a defect; `CLOSED-VERIFIED` requires the artifact check — both rules travel with the class text |
 | 12 (verification-basis) | No dedicated enforcer today — reader-side convention; candidate rider on `registry_chain_check` / the forum-4 #11 registration-checklist build | Load-bearing claims on NEW surfaces carry one basis token; scope guard applies (no ceremony labeling); legacy prose grandfathered per standing scope rule |
 | 13 (claim-confidence) | No machine reader — packet/report convention (PROME Session Process Controls since 8/30) | New audit/verification reports and cross-desk packets tag load-bearing claims; an absence claim below `VERIFIED` names what was searched |
-| 8 (`Last attention check:`) | `ledger_staleness.py` (LIVE 2026-09-01, WQ-148; legacy spellings honoured) | Owners rename their own headers on next boot; never batch-renamed by DAEDALUS |
-| 1-ext (surface-role enum) | No machine reader today — `render_directory.py` is the worked DERIVED-map example; role labels reader-side at surfaces | New non-agent/shared surfaces declare a role label in their header; authority maps are GENERATED joins, never hand-maintained |
+| 14 (threshold revision policy) | No machine reader — reader-side convention on threshold rows (STRICT_TEXT rule 7) | A new threshold row names one policy token; a row with none reads as `GRADE-AT-PUBLICATION` |
+| 15 (DAEDALUS and instrument-desk register enums) | Each register's own reader where one exists (`sweeps_due.py`, `render_directory.py`, `regen_patterns_hot.py`, `daedalus_gate.py`, `PROME/tools/levels_page.py`) | The enum lives at the register's header; this file points to it and is re-pointed when the header's enum changes |
 
 **Build-time check (REGISTRATION_CHECKLIST row 15):** new agents' state-bearing surfaces use canonical tokens; DAEDALUS verifies at registration. Blueprint variants cite this file — they do not restate the tables.
