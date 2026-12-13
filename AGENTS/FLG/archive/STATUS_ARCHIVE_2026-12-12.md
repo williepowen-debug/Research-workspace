@@ -29,3 +29,11 @@ Rotated verbatim from `STATUS.md` at the 2026-12-12 banking-desk signals session
 | **Due 12/05 to 12/14** | **Nothing of FLG's.** T-12 appeal watch is 12/31 | — |
 
 **Price:** $10.11 at Friday 12/04's close, +1.10% on the day; −6.0% from $10.75 on 11/27 against KRE −5.1% ($70.35 → $66.77) (`fetch.py` vendor daily bars, read 12/05 22:05 ET; not exchange settles). −29.0% vs REGINALD's frozen $14.24 baseline; the ladder is REGINALD's.
+
+---
+
+## Second rotation, 2026-12-13 00:0x ET (closeout): superseded STATUS row, verbatim (crc32-no-final-nl `e82bbb46`)
+
+Superseded by the ACRIS check (KB-FLG-145; `reports/2026-12-12_SIGNALS_READ_FOLLOWUPS.md` § E).
+
+| **Same card row 3** Battery Park City towers to a UBS affiliate | Unverified (search found nothing); no Flagstar tie; likely not rent-stabilized collateral | 143 |
