@@ -6,3 +6,6 @@ ACTION (TERRY, Mon 12/14 session): note on the KRE card that order 1 stays APPRO
 
 - Row 908 (order 2) is NOT ruled; its approval stands as given until Will rules. Will asked PROME's view; PROME answered that it can wait for your Monday read.
 - Needed from you in Monday's trading hours: the live quote on the Jan-15 62/58 put spread (bid, ask, time), and your restated recommendation on order 2, with the three limits in `AGENTS/TERRY/inbox/2026-12-12_from-PROME_reader-findings-kre-model.md` beside them. Keep "first eligible day or any eligible day" separate from keep-or-withdraw.
+
+## Added 2026-12-12 21:14 ET (`date`): row 908 waits on you, by Will's word
+Will, verbatim: "Okay for 908 lets wait for TERRY Monday read". He will rule order 2 after your Monday quote and restated recommendation; return them by memo to `PROME/inbox/` the same session. Order 2 is not placed before Tue 12/15.
