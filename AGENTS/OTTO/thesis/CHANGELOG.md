@@ -13,6 +13,17 @@ changes (those live in `MAINTENANCE.md`).
 
 **Format:** reverse-chronological. Each entry: `### YYYY-MM-DD — headline`, then **Was → Is**, **Trigger**, **Touches**, and any calibration note. *(Un-fused from the first entry heading 2026-08-14 — the sentence had been concatenated onto an entry title since the v1.2 pass, so the newest entry always inherited the words "Format: reverse-chronological. Each entry:" as part of its heading.)*
 
+### 2026-12-13 — s061 OTTO-10 cannot land under 13%: 20% → 1% (current estimate); grade waits for the December edition
+
+**Was → Is:**
+- **OTTO-10 current estimate:** 20% (8/14) → **1%**. The as-made 65% stays the scored probability; status stays NEEDS_VERIFY.
+- **Coverage:** Equifax through May → **through August** (October and November editions, 3-letter URLs). YTD subprime account share 18.1% through August; a YTD-through-September reading under 13% would need a September total above 6.85M accounts (August 2.28M). The 1% is revision risk, not a view.
+- **No score, colour, threshold or thesis line moved.** The row grades FALSIFIED by its own rule at the December edition (covers September), not tonight.
+
+**Trigger:** `research/2026-12-13_monday-readiness/READOUT.md` §1 (PDF sha256 there); ML-OTTO-442.
+
+**Touches:** `thesis/PREDICTIONS.tsv` OTTO-10 (Confidence, Notes); STATUS § PREDICTIONS and the 12/15 timeline row; `docket/CATALYSTS.tsv` 12/15 OTTO-10 row.
+
 ### 2026-12-11 — s060 OTTO-33 has no live candidate left: 70% → 15% (current estimate)
 
 **Was → Is:**

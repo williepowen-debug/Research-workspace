@@ -1,0 +1,508 @@
+<SEC-DOCUMENT>0000929638-26-004583.txt : 20261209
+<SEC-HEADER>0000929638-26-004583.hdr.sgml : 20261209
+<ACCEPTANCE-DATETIME>20261208181411
+ACCESSION NUMBER:		0000929638-26-004583
+CONFORMED SUBMISSION TYPE:	FWP
+PUBLIC DOCUMENT COUNT:		1
+FILED AS OF DATE:		20261209
+DATE AS OF CHANGE:		20261208
+
+SUBJECT COMPANY:	
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			Exeter Automobile Receivables Trust 2026-5
+		CENTRAL INDEX KEY:			0002162931
+		STANDARD INDUSTRIAL CLASSIFICATION:	ASSET-BACKED SECURITIES [6189]
+		ORGANIZATION NAME:           	Office of Structured Finance
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		FWP
+		SEC ACT:		1934 Act
+		SEC FILE NUMBER:	333-292293-04
+		FILM NUMBER:		261634460
+
+	BUSINESS ADDRESS:	
+		STREET 1:		2101 W. JOHN CARPENTER FREEWAY
+		CITY:			IRVING
+		STATE:			TX
+		ZIP:			75063
+		BUSINESS PHONE:		(214) 572-8276
+
+	MAIL ADDRESS:	
+		STREET 1:		2101 W. JOHN CARPENTER FREEWAY
+		CITY:			IRVING
+		STATE:			TX
+		ZIP:			75063
+
+FILED BY:		
+
+	COMPANY DATA:	
+		COMPANY CONFORMED NAME:			EFCAR, LLC
+		CENTRAL INDEX KEY:			0001654238
+		STANDARD INDUSTRIAL CLASSIFICATION:	ASSET-BACKED SECURITIES [6189]
+		ORGANIZATION NAME:           	Office of Structured Finance
+		EIN:				453969432
+		STATE OF INCORPORATION:			DE
+		FISCAL YEAR END:			1231
+
+	FILING VALUES:
+		FORM TYPE:		FWP
+
+	BUSINESS ADDRESS:	
+		STREET 1:		2101 W. JOHN CARPENTER FREEWAY
+		CITY:			IRVING
+		STATE:			TX
+		ZIP:			75063
+		BUSINESS PHONE:		(214) 572-8276
+
+	MAIL ADDRESS:	
+		STREET 1:		2101 W. JOHN CARPENTER FREEWAY
+		CITY:			IRVING
+		STATE:			TX
+		ZIP:			75063
+</SEC-HEADER>
+<DOCUMENT>
+<TYPE>FWP
+<SEQUENCE>1
+<FILENAME>eart2026-5_fwp.htm
+<DESCRIPTION>FREE WRITING PROSPECTUS
+<TEXT>
+<html>
+  <head>
+    <title></title>
+    <!-- Licensed to: Morgan Lewis
+         Document created using Broadridge PROfile 26.3.2.5342
+         Copyright 1995 - 2026 Broadridge -->
+  </head>
+<body style="font-family: 'Times New Roman', Times, serif; font-size: 10pt; text-align: left; color: #000000;" bgcolor="#ffffff">
+  <div style="text-align: right; font-family: 'Times New Roman', serif;">Free Writing Prospectus</div>
+  <div style="text-align: right; font-family: 'Times New Roman', serif;">Filed Pursuant to Rule 433</div>
+  <div style="text-align: right; font-family: 'Times New Roman', serif;">Dated December 8, 2026</div>
+  <div style="text-align: right; font-family: 'Times New Roman', serif;">Registration Statement Nos. 333-292293 and 333-292293-04</div>
+  <div><br>
+  </div>
+  <div><br>
+  </div>
+  <div style="color: #000000; font-family: 'Times New Roman', serif;">**Full Pricing Details** $992.080mm ($942.473mm Offered) Exeter (EART 2026-5)</div>
+  <div><br>
+  </div>
+  <div style="color: #000000; font-family: 'Times New Roman', serif;">Joint Bookrunners: Citi (str.), Barclays, BMO, and Deutsche Bank</div>
+  <div style="color: #000000; font-family: 'Times New Roman', serif;">Co-managers: Citizens, JPM, Mizuho, SMBC</div>
+  <div><br>
+  </div>
+  <div style="color: #000000; font-family: 'Times New Roman', serif;">-- Anticipated Capital Structure --</div>
+  <div><br>
+  </div>
+  <table style="font-family: 'Times New Roman',Times,serif; font-size: 10pt; width: 100%; border-collapse: collapse; text-align: left; color: rgb(0, 0, 0);" id="z8494ac1b3ec84885babf0a77378a9da8" border="0" cellpadding="0" cellspacing="0">
+
+      <tr>
+        <td style="width: 6.31%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">CL</div>
+        </td>
+        <td style="width: 9.7%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">SIZE($MM)</div>
+        </td>
+        <td style="width: 11.32%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">OFFRD($MM)</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">WAL*</div>
+        </td>
+        <td style="width: 8.64%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">S/M**</div>
+        </td>
+        <td style="width: 7.14%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">P.WIN*</div>
+        </td>
+        <td style="width: 6.65%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">E MTY.*</div>
+        </td>
+        <td style="width: 7.51%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">L MTY.</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">BNCH</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">Spread</div>
+        </td>
+        <td style="width: 7.75%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">Yield(%)</div>
+        </td>
+        <td style="width: 7.34%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">CPN(%)</div>
+        </td>
+        <td style="width: 8.51%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">Price(%)</div>
+        </td>
+      </tr>
+      <tr>
+        <td style="width: 6.31%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">A1</div>
+        </td>
+        <td style="width: 9.7%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">99.400</div>
+        </td>
+        <td style="width: 11.32%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">94.430</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">0.13</div>
+        </td>
+        <td style="width: 8.64%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">A-1+/P-1</div>
+        </td>
+        <td style="width: 7.14%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">1-3</div>
+        </td>
+        <td style="width: 6.65%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">03/27</div>
+        </td>
+        <td style="width: 7.51%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">12/15/27</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">I-CRV</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">+40</div>
+        </td>
+        <td style="width: 7.75%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">4.615</div>
+        </td>
+        <td style="width: 7.34%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">4.615</div>
+        </td>
+        <td style="width: 8.51%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">100.00000</div>
+        </td>
+      </tr>
+      <tr>
+        <td style="width: 6.31%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">A2</div>
+        </td>
+        <td style="width: 9.7%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">203.485</div>
+        </td>
+        <td style="width: 11.32%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">193.310</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">0.59</div>
+        </td>
+        <td style="width: 8.64%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">AAA/Aaa</div>
+        </td>
+        <td style="width: 7.14%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">3-12</div>
+        </td>
+        <td style="width: 6.65%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">12/27</div>
+        </td>
+        <td style="width: 7.51%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">09/17/29</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">I-CRV</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">+64</div>
+        </td>
+        <td style="width: 7.75%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">5.206</div>
+        </td>
+        <td style="width: 7.34%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">5.15</div>
+        </td>
+        <td style="width: 8.51%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">99.99979</div>
+        </td>
+      </tr>
+      <tr>
+        <td style="width: 6.31%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">A3</div>
+        </td>
+        <td style="width: 9.7%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">203.485</div>
+        </td>
+        <td style="width: 11.32%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">193.310</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">1.49</div>
+        </td>
+        <td style="width: 8.64%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">AAA/Aaa</div>
+        </td>
+        <td style="width: 7.14%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">12-24</div>
+        </td>
+        <td style="width: 6.65%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">12/28</div>
+        </td>
+        <td style="width: 7.51%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">02/18/31</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">I-CRV</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">+61</div>
+        </td>
+        <td style="width: 7.75%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">5.374</div>
+        </td>
+        <td style="width: 7.34%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">5.31</div>
+        </td>
+        <td style="width: 8.51%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">99.99317</div>
+        </td>
+      </tr>
+      <tr>
+        <td style="width: 6.31%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">B</div>
+        </td>
+        <td style="width: 9.7%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">109.140</div>
+        </td>
+        <td style="width: 11.32%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">103.683</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">2.26</div>
+        </td>
+        <td style="width: 8.64%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">AA/Aaa</div>
+        </td>
+        <td style="width: 7.14%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">24-31</div>
+        </td>
+        <td style="width: 6.65%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">07/29</div>
+        </td>
+        <td style="width: 7.51%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">10/15/31</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">I-CRV</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">+75</div>
+        </td>
+        <td style="width: 7.75%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">5.585</div>
+        </td>
+        <td style="width: 7.34%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">5.52</div>
+        </td>
+        <td style="width: 8.51%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">99.99770</div>
+        </td>
+      </tr>
+      <tr>
+        <td style="width: 6.31%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">C</div>
+        </td>
+        <td style="width: 9.7%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">109.670</div>
+        </td>
+        <td style="width: 11.32%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">104.186</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">2.85</div>
+        </td>
+        <td style="width: 8.64%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">A/Aa3</div>
+        </td>
+        <td style="width: 7.14%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">31-38</div>
+        </td>
+        <td style="width: 6.65%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">02/30</div>
+        </td>
+        <td style="width: 7.51%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">05/16/33</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">I-CRV</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">+105</div>
+        </td>
+        <td style="width: 7.75%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">5.897</div>
+        </td>
+        <td style="width: 7.34%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">5.82</div>
+        </td>
+        <td style="width: 8.51%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">99.98475</div>
+        </td>
+      </tr>
+      <tr>
+        <td style="width: 6.31%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">D</div>
+        </td>
+        <td style="width: 9.7%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">160.570</div>
+        </td>
+        <td style="width: 11.32%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">152.541</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">3.72</div>
+        </td>
+        <td style="width: 8.64%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">BBB/Baa3</div>
+        </td>
+        <td style="width: 7.14%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">38-52</div>
+        </td>
+        <td style="width: 6.65%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">04/31</div>
+        </td>
+        <td style="width: 7.51%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">05/16/33</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">I-CRV</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">+145</div>
+        </td>
+        <td style="width: 7.75%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">6.306</div>
+        </td>
+        <td style="width: 7.34%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">6.22</div>
+        </td>
+        <td style="width: 8.51%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">99.98444</div>
+        </td>
+      </tr>
+      <tr>
+        <td style="width: 6.31%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">E</div>
+        </td>
+        <td style="width: 9.7%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">81.330</div>
+        </td>
+        <td style="width: 11.32%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">77.263</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">4.62</div>
+        </td>
+        <td style="width: 8.64%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">BB/NR</div>
+        </td>
+        <td style="width: 7.14%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">52-57</div>
+        </td>
+        <td style="width: 6.65%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">09/31</div>
+        </td>
+        <td style="width: 7.51%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">12/15/34</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">I-CRV</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">+385</div>
+        </td>
+        <td style="width: 7.75%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">8.712</div>
+        </td>
+        <td style="width: 7.34%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">8.55</div>
+        </td>
+        <td style="width: 8.51%; vertical-align: top;">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">99.96981</div>
+        </td>
+      </tr>
+      <tr>
+        <td rowspan="1" style="width: 3.16%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">N^ <br>
+          </div>
+        </td>
+        <td rowspan="1" style="width: 3.16%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">25.000</td>
+        <td style="width: 11.32%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">23.750</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">0.74</div>
+        </td>
+        <td style="width: 8.64%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">NR/NR</div>
+        </td>
+        <td style="width: 7.14%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">6-11</div>
+        </td>
+        <td style="width: 6.65%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">11/27</div>
+        </td>
+        <td style="width: 7.51%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">12/15/34</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">I-CRV</div>
+        </td>
+        <td style="width: 6.37%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">+370</div>
+        </td>
+        <td style="width: 7.75%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">8.317</div>
+        </td>
+        <td style="width: 7.34%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">8.17</div>
+        </td>
+        <td style="width: 8.51%; vertical-align: top; border-bottom: 4px double rgb(0, 0, 0);">
+          <div style="color: #000000; font-family: 'Times New Roman', serif;">99.99547</div>
+        </td>
+      </tr>
+
+  </table>
+  <div><br>
+  </div>
+  <div style="color: #000000; font-family: 'Times New Roman', serif;">*WAL Pricing Speed: 1.50% ABS to 5% call</div>
+  <div style="color: #000000; font-family: 'Times New Roman', serif;">**Expected Ratings</div>
+  <div style="color: #000000; font-family: 'Times New Roman', serif;">***Orders received prior to Announcement will receive Preferential Allocations</div>
+  <div><br>
+  </div>
+  <div><br>
+  </div>
+  <div style="color: #000000; font-family: 'Times New Roman', serif;">- TRANSACTION SUMMARY -</div>
+  <div><br>
+  </div>
+  <div style="color: #000000; font-family: 'Times New Roman', serif;">Size : $992.080mm ($942.473mm Offered)</div>
+  <div style="color: #000000; font-family: 'Times New Roman', serif;">Exp Ratings : S&amp;P / Moody's</div>
+  <div style="color: #000000; font-family: 'Times New Roman', serif;">Exp Settle : December 16th, 2026</div>
+  <div style="color: #000000; font-family: 'Times New Roman', serif;">First Pay : January 15th, 2027</div>
+  <div style="color: #000000; font-family: 'Times New Roman', serif;">ERISA : A-D = YES; E, N = NO</div>
+  <div style="color: #000000; font-family: 'Times New Roman', serif;">Registration : A-D = Public; E, N = 144A/Reg S</div>
+  <div style="color: #000000; font-family: 'Times New Roman', serif;">Min Denoms : A-D = $1k x $1k; E = $1.334mm x $1k; N = $1.191mm x $1k</div>
+  <div style="color: #000000; font-family: 'Times New Roman', serif;">BBG Ticker : EART 2026-5</div>
+  <div style="color: #000000; font-family: 'Times New Roman', serif;">B&amp;D : Citi</div>
+  <div><br>
+  </div>
+  <div style="color: #000000; font-family: 'Times New Roman', serif;">-Available Information-</div>
+  <div><br>
+  </div>
+  <div style="color: #000000; font-family: 'Times New Roman', serif;">Preliminary Prospectus, Ratings FWP, Offering Memorandum Class E &amp; N, and CDI File (attached)</div>
+  <div style="color: #000000; font-family: 'Times New Roman', serif;">Intex Deal Name: xexar2605 | Password: B97X</div>
+  <div style="color: #000000; font-family: 'Times New Roman', serif;">Deal Roadshow Link: https://dealroadshow.finsight.com | Passcode: EART265</div>
+  <div><br>
+  </div>
+  <div style="color: #000000; font-family: 'Times New Roman', serif;">The issuer has filed a registration statement (including a prospectus) with the SEC for the offering to which this communication relates. Before you
+    invest, you should read the prospectus in that registration statement and other documents the issuer has filed with the SEC for more complete information about the issuer and this offering. You may get these documents for free by visiting EDGAR on the
+    SEC Website at www.sec.gov. Alternatively, the issuer, any underwriter or any dealer participating in the offering will arrange to send you the prospectus if you request it by calling toll-free 1-800-831-9146.</div>
+</body>
+</html>
+</TEXT>
+</DOCUMENT>
+</SEC-DOCUMENT>

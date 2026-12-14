@@ -1132,3 +1132,7 @@ CRITICAL TIMELINE rows rotated at s057 (verbatim):
 ## 37. December 11 s060 rotation (verbatim; hot STATUS wins)
 
 > **s059 (12/09, PROME due-row wake D:L76):** the **Chu final pretrial conference (Castel, 2:00 PM ET today) has NO public outcome yet**: the three CourtListener feeds, fetched 15:55 ET, end at ECF 214 (12/01), nothing dated 12/02–12/09, no minute entry; no press report at 15:56 ET (ML-436). Trial 1/25/27 stands only as last set; the row stays PENDING, next feed checks 12/10 and 12/11. Inbox 8 drained (LG Energy and MeridianLink logged as new theme combo:auto-vendor-outages, ML-437; NEXUS brief repaired). No score moved; composite 32. s058 pointer cold §36.
+
+## 38. December 13 s061 rotation (verbatim; hot STATUS wins)
+
+> **s060 (12/11, PROME due-row wake D:L76):** the **Chu final pretrial conference was HELD**: a minute entry dated 12/10 is labelled 'Pretrial Conference, Set/Reset Hearings, Terminate Motions', but its text is not public, so **trial 1/25/27 stands only as last set** (ML-438). Unscored view 55% trial that week / 30% adjourned / 15% plea. **US v. James trial ADJOURNED 2/9 → 5/3/2027** (ECF 187, 12/08; ML-439). McHenry: JessCo Brakes $27.0M bid, sale order not yet entered (Dkt 4217/4222; ML-440). **OTTO-33: Frost and St. Bernard were plaintiffs from 4/16/2026** (ECF 86, before the window), so neither counts; 70% → 15% (ML-441). WINTERKORN.md rotated 98% → 65%. Inbox 1 drained. No score moved; composite 32. s059 pointer cold §37.
