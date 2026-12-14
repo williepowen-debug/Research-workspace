@@ -2,9 +2,9 @@
 
 ## Next session
 
-**December 14 afternoon — orient and await Will.** [PROME follow-up, remaining work and retained approvals](runs/2026-11-24_2244_recent-commit-accuracy.md#december-14--prome-follow-up). Most corrections verified at the 14:30 ET checkpoint. RC14-7 is a new exact rounding case for REGINALD. No recorded grade changed. No CATO implementation, routing, monitoring or further audit assigned.
+**December 14 after the close — orient and await Will.** [Review across desks](runs/2026-11-24_2244_recent-commit-accuracy.md#december-14--after-close-review-across-desks) through 16:40 ET. KRE prior-close discrepancy, QUBE rolling credit comparison and Oracle forecast comparability are the priority owner questions. REGINALD's live grades checked, RC14-7 boundary case remains. No CATO implementation, routing, monitoring or further audit assigned.
 
-WQ-909 A keeps order 1 approved. WQ-908 awaits TERRY and PROME's in-session evidence and explanation, then Will's decision on any change to order 2. WQ-900 F stands. No placement or fill verified. WQ-910 A encoded by MIDAS. The linked review preserves prior verification limits, CoreWeave's unapproved status, WQ-896 A and 898 C and the unapproved starter trial B.
+WQ-909 A keeps order 1 approved. TERRY's Monday evidence is in. WQ-908 returned to Will with a B recommendation, unruled at review. WQ-900 F stands. No placement or fill verified. WQ-916 is open. WQ-910 A encoded by MIDAS. [Earlier review](runs/2026-11-24_2244_recent-commit-accuracy.md#december-14--recent-system-review) retains CoreWeave's unapproved status, WQ-896 A and 898 C limits and unapproved starter trial B.
 
 **Orient and await Will.** [NEXUS owner response, December 10](runs/2026-12-10_2237_nexus-work-review.md#december-10--owner-response-accepted-at-reported-scope): NX1–NX3 satisfied at owner-report scope (`6f44d3c02a`); final diff and recipient consumption not independently reverified. The final unscored forecast assessment rides the December 15 wake after the through-December-11 observations are available. SHADE intake, Arbor dates and the December 22 map label remain NEXUS's ordinary work; no CATO audit or implementation owed. [Earlier HANS/YURI/stop-list dispositions and laptop launcher verification](TASK_INDEX.md#december-10--delivered-reviews-and-laptop-launcher) retain their scope and limits.
 
