@@ -1,0 +1,88 @@
+[
+ {
+  "id": "SIG-W-20261214-001",
+  "slug": "Florida-Dec-14-morning-flash-flood-warnings-Suwannee-valley-and-Big-Bend-coastal-flood-warning-Levy-Citrus-flood-watches-to-Tuesday-St-Johns-no-new-record-Astor-forecast-4-3-vs-4-5",
+  "title": "Florida Mon 12/14 morning: new flash flood warnings in the Suwannee valley (2 to 3.5 inches fallen, to 9:00 AM) and the Big Bend (to 8:30 AM); coastal flood warning for Levy and Citrus to 8 PM ('significant'); flood watches across central and south Florida to Tuesday evening; St. Johns no new record, no registered line reached (Astor forecast 4.3 ft vs the 4.5 homes line)",
+  "body": "# Florida, Mon 12/14 morning: new flash flood warnings in the Suwannee valley and Big Bend, a coastal flood warning for Levy and Citrus, flood watches to Tuesday evening (NWS products read 12:59Z)\n\n**Source:** NWS product text read once each at forecast.weather.gov, 12:59:15Z to 12:59:32Z (Jacksonville FFW 658 AM EST, Tallahassee FFW 425 AM EST, Tampa Bay Ruskin coastal hazard message 618 AM EST, Melbourne flood statement 1030 PM EST Sun 12/13); alert list and river gauges from WALTER's flood tool 12:58:31Z (api.weather.gov alerts, NWPS gauges). \u26a0\ufe0f api.weather.gov was then refused to WALTER for this session (own error: a follow-up request sent without a client name drew a block page), so this session cannot re-run the alert list; product pages and gauges remain readable.\n\n| # | Item | Status | Owner note |\n|---|---|---|---|\n| 1 | **Flash Flood Warning, southwestern Columbia, northern Gilchrist, southeastern Suwannee counties, 6:58 to 9:00 AM EST.** Radar: 2 to 3.5 inches have fallen, up to 1 more possible; flash flooding ongoing or expected (Fort White, Branford, Ichetucknee Spring, Bell, O'Brien, Hildreth) | NWS Jacksonville, issued 11:58Z [P] | CORAL action; same basin as the Santa Fe at Worthington Springs warning on card 20261213-002 (crest 62.0 ft Wednesday vs flood 59); a forecast revision is the follow-up |\n| 2 | **Flash Flood Warning, northern Dixie, Lafayette, southeastern Taylor counties, 4:25 to 8:30 AM EST** (Mayo, Steinhatchee, Keaton Beach) | NWS Tallahassee, issued 09:25Z [P] | radar-indicated, no rainfall total given |\n| 3 | **Coastal Flood Warning (upgraded from an advisory), Coastal Levy and Coastal Citrus, to 8 PM EST tonight:** 'significant coastal flooding'; numerous roads may close; low-lying homes, businesses and some critical infrastructure inundated | NWS Tampa Bay, issued 11:18Z [P] | no water-level figure in the message; high rip-current risk Pinellas to Lee through Wednesday |\n| 4 | **Flood watches across central and south Florida to Tue 12/15 19:00 EST** (Orange, Seminole, Volusia, Lake, Osceola, Polk, Okeechobee, Indian River to Martin, Manatee to Lee, Hardee, Highlands, DeSoto) | alert list 12:58Z (headlines) | watch, not a warning |\n| 5 | **St. Johns River, no new record and no registered line reached:** DeLand 6.0 ft at 9:30 PM Sun (major; its record crest 6.51 ft on 12/2, carded then), forecast slow decline then minor rises; Sanford 8.39 ft (11:30Z) vs the 9.5 line, forecast max 8.5 Tue; Astor 3.84 vs 4.5, forecast max 4.3 Tue 18:00Z; Cocoa 16.9 vs 17.2, forecast max 17.0 | Melbourne FLS [P]; NWPS gauges via flood tool | The 'record' word matches on the St. Johns warnings restate the early-December crests (rule (a) not met). Astor's forecast rose from 4.2 to 4.3: 0.2 ft under the homes line |\n\nStep 7j: rule (c), a new Florida warning, ROUTINE; not (a) (no record observed or forecast now), not (b) (no flash flood emergency), not (d) (no FLOOD_LINES line reached). Forward view: the watches run to Tuesday evening, so the St. Johns forecasts (Astor 4.3 vs 4.5, Cocoa 17.0 vs 17.2) are the lines most likely to move; a forecast at either line is a (d) card and a wake to CORAL and AEOLUS.\n",
+  "source": "NWS product text at forecast.weather.gov read 2026-12-14T12:59:15Z to 12:59:32Z (JAX FFW, TAE FFW, TBW CFW, MLB FLS); flood_alerts.py 12:58:31Z (alert list and NWPS gauges); registry/FLOOD_LINES.tsv",
+  "origin": [
+   "WALTER flood step 7j"
+  ],
+  "action": [
+   "CORAL"
+  ],
+  "info": [
+   "AEOLUS"
+  ],
+  "precedence": "ROUTINE",
+  "signal_type": "context",
+  "confidence": 0.9,
+  "confidence_language": "confirmed: official NWS warnings read directly; forecasts",
+  "cluster": "CLIMATE_MACRO",
+  "domain": "CLIMATE_MACRO",
+  "entities": [
+   "National Weather Service",
+   "Columbia County",
+   "Gilchrist County",
+   "Suwannee County",
+   "Dixie County",
+   "Lafayette County",
+   "Taylor County",
+   "Levy County",
+   "Citrus County",
+   "St. Johns River",
+   "DeLand",
+   "Sanford",
+   "Astor",
+   "Cocoa",
+   "Florida"
+  ],
+  "dispatch_note": "Step 7j rule (c), new Florida warnings: ROUTINE, CORAL action, AEOLUS info. Not (a): record words restate past crests. Not (b): no flash flood emergency. Not (d): no FLOOD_LINES line reached. No PRIORITY leg claimed. source: NWS primary.",
+  "route_origin": "WALTER flood step 7j",
+  "route_summary": "Florida 12/14: flash flood warnings Suwannee valley and Big Bend; coastal flood warning Levy-Citrus; watches to Tue; St. Johns no new record, Astor fcst 4.3 vs 4.5"
+ },
+ {
+  "id": "SIG-W-20261214-002",
+  "slug": "IRGC-claims-drone-strike-on-Ali-Al-Salem-air-base-Kuwait-Dec-14-Kuwait-army-engaged-hostile-drones-Foreign-Ministry-condemns-claimed-US-strike-on-Hengam-tanker-hit-11nm-NE-of-Limah-fire",
+  "title": "Gulf Mon 12/14 early: IRGC claims a drone strike on Ali Al Salem air base in Kuwait (a US drone-guidance center), retaliation it says for a US strike on Hengam Island late 12/13 (Iranian-sourced); Kuwait's army says air defences engaged 'hostile' drones, Foreign Ministry condemns a 'dangerous escalation', no hit confirmed; tanker struck by an unknown projectile 11 nm NE of Limah, Oman, 00:05Z, fire, no casualties reported (UKMTO via relays)",
+  "body": "# Gulf, Mon 12/14 early: IRGC claims a drone strike on Ali Al Salem air base in Kuwait; Kuwait's army says its air defences engaged 'hostile' drones and its Foreign Ministry condemns a 'dangerous escalation'; a tanker outbound from Hormuz hit by an unknown projectile 11 nm NE of Limah, Oman, fire (UKMTO via relays)\n\n**Sources:** Rule 9 helper page reads, about 13:02Z to 13:05Z 12/14 (record research/2026-12-14_walter-morning/verify-kuwait-limah.md): JPost (Reuters byline) 12/14 05:52 [P]; Al Jazeera 12/14 [P]; ABC/AP 12/14 [P]; Anadolu 12/14 [P]; investinglive 12/14 [P]; Mehr 12/14 [P]; Reuters via Yahoo 12/14 7:40 AM EST [P]. UKMTO's own notice not read (ukmto.org is a fleet stop). The lane titles (Research-Intake collection 05:42Z) first surfaced both items. \u26a0\ufe0f anchor_unverified_as_of: 2026-12-07 (the weekly Iran full sweep is running this morning; its card follows).\n\n| # | Item | State | Event date | Source [P/S] |\n|---|---|---|---|---|\n| 1 | **IRGC, via IRNA, claims a drone attack on Ali Al Salem air base, Kuwait**, on 'a communications center used to guide US drones' (AP wording: 'radio command-and-control center for American drones supporting oil smuggling') | CLAIM | Mon 12/14, early; no time given | JPost, Al Jazeera, ABC/AP [P] |\n| 2 | **Kuwaiti army: air defences responding to 'hostile' drone threats**; Al Jazeera: explosions heard were interceptions. **Kuwait Foreign Ministry condemns a 'dangerous escalation'**, a violation of sovereignty, reserves the right to 'all necessary measures' | REPORTED (Kuwait side; interception language only) | 12/14 | same [P] |\n| 3 | No Kuwaiti or US confirmation of a hit, no damage or casualty figure, no US statement, no Kuwaiti oil facility named, on the pages read (not proof of absence) | NOT FOUND | 12/14 | same [P] |\n| 4 | **IRGC frames it as retaliation for a US strike late Sun 12/13 on a telecom tower on Hengam Island** (which it calls 'unsuccessful') | CLAIM, Iranian-sourced only | 12/13 late | same [P]. CTP-ISW's 12/13 Iran Update (2 PM ET cutoff) has nothing on US operations [P, helper A] |\n| 5 | **Tanker struck by an unknown projectile on the starboard side, fire, 11 nm NE of Limah, Oman, 00:05 GMT Mon 12/14, outbound from Hormuz; 'no casualties reported'**; vessel name, flag, warning number and any claim not found | REPORTED (UKMTO relayed) | 12/14 00:05Z | Anadolu, investinglive [P]; Mehr [P] |\n| 6 | A Newsquawk headline reports a separate 'UKMTO tanker incident within the Strait of Hormuz on December 13th' (no time, position or vessel); same event with a clock offset or a second one is UNRESOLVED | open | 12/13 | Newsquawk 12/14 10:57Z [P] |\n| 7 | Reuters: Brent $85.60 (+1%), WTI $77.91 (+0.9%) at 12:33 GMT, off Friday's lows since August, on the Houthis' Saturday claim (Sat 12/12, as card 20261212-007 dates it; the helper wrote 12/13) of five operations on Saudi targets (Jeddah port, an East-West pipeline pumping station; no Saudi comment) | REPORTED (Houthi part a CLAIM, already on 20261212-007) | 12/14 | Reuters via Yahoo [P] |\n\n**Guards applied (IRAN_WAR_GUARDS):** 'intercepted' is not 'struck' (Kuwait has said only that it engaged drones); ADD#26 five discriminators (this Limah event is 00:05Z 12/14, outbound, starboard, fire; the 'Limah, 11 nm NE' wording also fits 7/7 and 8/1 events, so the date was checked at three 12/14 pages); ADD#7 July-7 Limah trap checked (not that vessel); a claim of a US strike is not a US acknowledgement.\n\n**Why IMMEDIATE (the PRIORITY ceiling does not apply):** a kinetic event on Gulf-state soil, the first since the late-November Kuwait attack (Al Jazeera), with the target state's army confirming engagement, plus a claimed new US strike on Iranian territory; fast decay into the 09:30 ET open; held oil exposure (USO, VLO per the FORGE mirror) moves with it. **Forward view (WALTER's, not FALCON's grade):** the likely next 24 hours are a US statement on Hengam and Ali Al Salem and more Iranian claims; the meaningful alternative is a confirmed hit with US casualties, which would be a step change. What would change this: a CENTCOM or Kuwaiti statement of damage. FALCON owns the ladder; an Iranian facility hit moves no FALCON rung (11/11 letter); FAL-07 is already RESOLVED CONFIRMED.\n",
+  "source": "Rule 9 helper page reads about 13:02Z to 13:05Z 2026-12-14 (JPost/Reuters, Al Jazeera, ABC/AP, Anadolu, investinglive, Mehr, Newsquawk, Reuters via Yahoo, all [P]); Research-Intake lane collection 05:42Z; record research/2026-12-14_walter-morning/verify-kuwait-limah.md",
+  "origin": [
+   "RESEARCH-INTAKE"
+  ],
+  "action": [
+   "FALCON"
+  ],
+  "info": [
+   "HAWK",
+   "BRENT",
+   "SAM",
+   "RED",
+   "PROME"
+  ],
+  "precedence": "IMMEDIATE",
+  "signal_type": "catalyst",
+  "confidence": 0.75,
+  "confidence_language": "likely: Kuwaiti engagement of drones confirmed by Kuwait; strike on target and US strike on Hengam are claims",
+  "cluster": "IRAN_HORMUZ",
+  "domain": "GEOPOL_ENERGY",
+  "entities": [
+   "IRGC",
+   "IRNA",
+   "Kuwait",
+   "Ali Al Salem air base",
+   "Kuwait Foreign Ministry",
+   "Hengam Island",
+   "United States",
+   "Limah",
+   "Oman",
+   "UKMTO",
+   "Strait of Hormuz",
+   "Brent",
+   "Houthis"
+  ],
+  "dispatch_note": "IMMEDIATE: kinetic event on Gulf-state soil confirmed engaged by Kuwait's army, plus a claimed US strike on Iranian territory; decaying before the 09:30 ET open. FALCON action (theater owner); HAWK, BRENT, SAM info per GEOPOL_ENERGY; RED info; PROME info. Iran pre-dispatch guard: anchor_unverified_as_of 2026-12-07, full sweep running today. source: RESEARCH-INTAKE.",
+  "route_origin": "RESEARCH-INTAKE",
+  "route_summary": "IRGC claims drone strike on Ali Al Salem (Kuwait); Kuwait engaged hostile drones, condemns; claimed US strike on Hengam 12/13; tanker hit 11nm NE Limah 00:05Z, fire"
+ }
+]

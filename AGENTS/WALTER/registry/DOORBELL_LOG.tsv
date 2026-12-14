@@ -1183,3 +1183,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-12	BRENT	SIG-W-20261212-003	NONE	IN-FLIGHT	NO	NOT DOORBELLED: ORCH_INFLIGHT 1-SPAWN 12/11 open (IN-FLIGHT never doorbells); not in ListAgents; PRIORITY; PROME told by message	NA	NA		
 2026-12-13	SAM	SIG-W-20261213-001	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: not in ListAgents at 01:15Z 12/14 (only PROME live); ORCH_INFLIGHT newest open SAM touch 11/29, last drained 12/09; PRIORITY not IMMEDIATE; SAM-43 resolves 12/18; PROME told by message	NA	NA		
 2026-12-13	CORAL	SIG-W-20261213-002	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: not in ListAgents at 01:15Z 12/14; ORCH_INFLIGHT newest open CORAL touch 11/27, last drained 12/10; ROUTINE; PROME told by message	NA	NA		
+2026-12-14	CORAL	SIG-W-20261214-001	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE flood card; CORAL not live per ListAgents 13:02Z (PROME only); STATUS 12/13 20:53 ET, not dark
+2026-12-14	FALCON	SIG-W-20261214-002	NONE	L1-UNKNOWN	NO	NA	NA	NA		IMMEDIATE Kuwait/Limah card; FALCON not live per ListAgents 13:02Z; STATUS 12/13 20:56 ET, not dark; wake recommendation sent to live PROME by SendMessage

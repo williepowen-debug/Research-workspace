@@ -1,0 +1,25 @@
+19 watched alert(s) live, 18 new or updated since the last mark
+FL | NEW | Flash Flood Warning | Columbia, FL; Gilchrist, FL; Suwannee, FL | 2026-12-14T06:58 | Alert | 2026-12-14T09:00:00-05:00 | 
+FL | NEW | Coastal Flood Warning | Coastal Levy; Coastal Citrus | 2026-12-14T06:18 | Alert | 2026-12-14T20:00:00-05:00 | 
+FL | NEW | Flash Flood Warning | Dixie, FL; Lafayette, FL; Taylor, FL | 2026-12-14T06:16 | Update | 2026-12-14T08:30:00-05:00 | 
+FL | UPDATE | Flood Warning | Baker, FL; Nassau, FL; Charlton, GA | 2026-12-14T02:20 | Update | None | 
+FL | UPDATE | Flood Warning | Alachua, FL; Union, FL | 2026-12-14T02:20 | Update | None | 
+FL | UPDATE | Flood Warning | Clay, FL | 2026-12-14T02:10 | Update | 2026-12-16T19:45:00-05:00 | 
+FL | NEW | Flood Watch | Okeechobee; Coastal Indian River; Coastal St. Lucie; Coastal Martin; Inland Indian River;  | 2026-12-14T01:46 | Alert | 2026-12-15T19:00:00-05:00 | 
+FL | NEW | Flood Watch | Osceola | 2026-12-14T01:46 | Alert | 2026-12-15T19:00:00-05:00 | 
+FL | UPDATE | Flood Watch | Inland Volusia; Northern Lake County; Orange; Seminole; Coastal Volusia; Southern Lake Cou | 2026-12-14T01:46 | Update | 2026-12-15T19:00:00-05:00 | 
+FL | UPDATE | Flood Watch | Sumter; Pinellas; Coastal Levy; Coastal Citrus; Coastal Hernando; Coastal Pasco; Coastal H | 2026-12-14T01:32 | Update | 2026-12-15T19:00:00-05:00 | 
+FL | NEW | Flood Watch | Hardee; Highlands; DeSoto; Coastal Sarasota; Coastal Charlotte; Coastal Lee; Inland Saraso | 2026-12-14T01:32 | Alert | 2026-12-15T19:00:00-05:00 | 
+FL | NEW | Flood Watch | Polk; Coastal Manatee; Inland Manatee | 2026-12-14T01:32 | Alert | 2026-12-15T19:00:00-05:00 | 
+FL | UPDATE | Flood Watch | Suwannee; Baker; Inland Nassau; Union; Bradford; Gilchrist; Inland Flagler; Eastern Hamilt | 2026-12-13T23:50 | Update | 2026-12-15T06:00:00-05:00 | 
+FL | UPDATE | Flood Warning | Lake, FL; Volusia, FL | 2026-12-13T22:30 | Update | None | RECORD
+FL | UPDATE | Flood Warning | Seminole, FL | 2026-12-13T22:28 | Update | None | RECORD
+FL | UPDATE | Flood Warning | Seminole, FL | 2026-12-13T22:25 | Update | None | RECORD
+FL | UPDATE | Flood Warning | Brevard, FL | 2026-12-13T22:22 | Update | None | RECORD
+FL | UPDATE | Flood Warning | Lake, FL; Volusia, FL | 2026-12-13T22:18 | Update | None | 
+5 registered line(s) live
+LINE |  | SNFF1 St. Johns River near Sanford | AEOLUS wake line: NWS impact table as read 2026-11-27 (water encroaches on Sanford Landing Apartments) | line 9.5 ft | obs 8.39 2026-12-14T11:30 | forecast max 8.5 2026-12-15T12:00 | not reached
+LINE |  | ASTF1 St. Johns River at Astor | AEOLUS homes flood: NWS impact table (water surrounds and enters homes on Riverview Drive and Claire Street) | line 4.5 ft | obs 3.84 2026-12-14T11:30 | forecast max 4.3 2026-12-15T18:00 | not reached
+LINE |  | COCF1 St. Johns River near Cocoa | AEOLUS homes flood: NWS impact table (water enters homes, Lake Poinsett, Silver Pines, Shakespeare Park) | line 17.2 ft | obs 16.9 2026-12-14T12:15 | forecast max 17 2026-12-15T06:00 | not reached
+LINE |  | SNFF1 St. Johns River near Sanford | CORAL wake line: Sanford Landing Apartments (water encroaches 9.5, enters 10.0; NWS impact table as read 2026-11-25 to 11-27; rows above 9.0 no longer published 2026-12-02 16:55 ET) | line 9.5 ft | obs 8.39 2026-12-14T11:30 | forecast max 8.5 2026-12-15T12:00 | not reached
+LINE |  | ASTF1 St. Johns River at Astor | CORAL wake line: homes flood (most low-lying homes uninhabitable; water enters homes on Riverview Drive and Claire Street; NWS impact table live 2026-12-02 16:55 ET) | line 4.5 ft | obs 3.84 2026-12-14T11:30 | forecast max 4.3 2026-12-15T18:00 | not reached

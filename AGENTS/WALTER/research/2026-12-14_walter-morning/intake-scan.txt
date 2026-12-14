@@ -1,0 +1,37 @@
+RESEARCH-INTAKE scan — 2026-12-14 13:01Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-14T05:42:32Z (0 missed weekday runs, 0 calendar days)
+  MED  feed newsweep status=degraded
+  OK   news search items saved: 81 (trailing median 76 over 10 batches)
+  OK   data/2026-12-14/news.json: 1 of 100 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+
+[news batches scanned — 1: 2026-12-14..2026-12-14]  (catch-up from last_marked_batch data/2026-12-13/news.json)
+
+[NEW breaches to ROUTE — 2]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  PRIORITY  ACTION -> (per-item agents field)  [1 NEW_ALERT]
+      1 NEW_ALERT item(s) — read data/2026-12-14/news.json
+  ROUTINE   INFO   -> (per-item agents field)  [2 NEW_WATCH]
+      2 NEW_WATCH item(s) — read data/2026-12-14/news.json
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 1 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:4d330e3d5f8a  1 row(s), 2026-12-14..2026-12-14
+      Broadcom Earnings Call Signals AI Growth Surge - TipRanks
+      https://news.google.com/rss/articles/CBMi3AFBVV95cUxQa0REazRGbnRqa1dXeXFqWDBTVWhJZXN6SGQyRFgwTF81ODltODVDYS13bElIX2N5NlhOYzBhb1RLTUVTa3pZUmdfT2tCS0VGZGRWS3ZVUXNYRUZ4X2VTaDBLWGtJZnlnN3VsZ3R6dEp6bVBENW5yNWlmTVZ5bnNGWWUtN21ONmdWeGIySFp6WktKSkh5MVYwU3VlZGYyQWNoeVhmT0xETkVNQTdTQ0ozVlF3TzhibF9BajlVaDlRX2R5VFVoNV9DeE1HZU5GM0oyYUR0a3IwcE5mUGJm?oc=5
+
+[suppressed — still-true, already seen — 5]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.23 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=376.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=376bps [red] >280 X1-trigger reading (strictly abo)
+  edgar:META_2026_12_08_5_02_  (META 2026-12-08 ['5.02'])
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-14/news.json  47eeb806c62c
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-14/news.json --receipt 4a42511b4fba
