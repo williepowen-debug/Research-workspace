@@ -505,3 +505,6 @@ date,call_vol,put_vol,total,put_call_vol_ratio,source
 2026-12-04,25527,103581,129108,4.058,"OCC volume query (primary), symbol KRE, cleared quantity summed over exchanges and account types / 2 (both sides counted)"
 2026-12-07,27119,118442,145561,4.367,"OCC volume query (primary), symbol KRE, cleared quantity summed over exchanges and account types / 2 (both sides counted)"
 2026-12-08,45247,198319,243566,4.383,"OCC volume query (primary), symbol KRE, cleared quantity summed over exchanges and account types / 2 (both sides counted)"
+2026-12-09,65844,178851,244695,2.716,"OCC volume query (primary), symbol KRE, cleared quantity summed over exchanges and account types / 2 (both sides counted)"
+2026-12-10,45088,313536,358624,6.954,"OCC volume query (primary), symbol KRE, cleared quantity summed over exchanges and account types / 2 (both sides counted)"
+2026-12-11,58114,319542,377656,5.499,"OCC volume query (primary), symbol KRE, cleared quantity summed over exchanges and account types / 2 (both sides counted)"
