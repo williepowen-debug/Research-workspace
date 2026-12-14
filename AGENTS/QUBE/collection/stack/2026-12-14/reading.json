@@ -1,0 +1,58 @@
+{
+ "asof": "2026-12-14",
+ "qqq_close": 631.8,
+ "depth_vs_252_high": -0.1683,
+ "price": {
+  "family": "DOWN",
+  "trend": "DOWN",
+  "close": 631.8,
+  "sma200": 686.23,
+  "sma50": 686.34,
+  "sma50_10ago": 704.47,
+  "leadership": "DOWN",
+  "smh_qqq_vs_50d": -0.0988,
+  "smh_qqq_20d": -0.0828,
+  "flows": "DOWN",
+  "vol_down_over_up_20d": 1.266
+ },
+ "positioning_vol": {
+  "family": "NEUTRAL",
+  "gamma": "NEGATIVE",
+  "gamma_src": "QUBE positioning 12/14 close run 16:15 ET (collection/positioning/2026-12-14_close/), free-chain proxy, sign only: NEGATIVE both horizons, flip ~655 14d / ~657 35d",
+  "vix_asof": "2026-12-14",
+  "vix": 24.61,
+  "vix3m": 25.06,
+  "vix3m_over_vix": 1.018
+ },
+ "credit": {
+  "family": "NEUTRAL",
+  "hy_oas_bp": 380.0,
+  "hy_asof": "2026-12-11",
+  "hy_10obs_change_bp": 12.0,
+  "hy_10obs_ago": "2026-11-27",
+  "ten_year": 4.88,
+  "ten_asof": "2026-12-11"
+ },
+ "events": {
+  "family": "DOWN",
+  "src": "VULCAN STATUS 2026-12-09 17:13 ET (dd90d4d019, KB-561..564): Nvidia 10-Q graded adverse, inside the past 5 sessions (window to 12/16); Oracle (12/14 after the close) not yet graded by VULCAN at 16:3x ET"
+ },
+ "votes": {
+  "PRICE": "DOWN",
+  "POSITIONING_VOL": "NEUTRAL",
+  "CREDIT": "NEUTRAL",
+  "EVENTS": "DOWN"
+ },
+ "stack": "2 of 4 DOWN, 0 of 4 UP",
+ "state": "NONE",
+ "prev_state_used": "NONE",
+ "prev_state_source": "2026-12-11",
+ "fire": false,
+ "baseline": {
+  "bucket": "15-20",
+  "n_days": 413,
+  "share_down": 0.337,
+  "share_up": 0.663,
+  "median_21d": 0.0277
+ }
+}
