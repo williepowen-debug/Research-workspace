@@ -2,7 +2,7 @@
 
 ## Next session
 
-**December 14 — orient and await Will.** [Recent system review and retained approvals](runs/2026-11-24_2244_recent-commit-accuracy.md#december-14--recent-system-review). PROME's bank synthesis is in hand. Advice delivered on KRE pricing, REGINALD's grading and TERRY's practice exits. No CATO implementation, routing, monitoring or further audit assigned.
+**December 14 afternoon — orient and await Will.** [PROME follow-up, remaining work and retained approvals](runs/2026-11-24_2244_recent-commit-accuracy.md#december-14--prome-follow-up). Most corrections verified at the 14:30 ET checkpoint. RC14-7 is a new exact rounding case for REGINALD. No recorded grade changed. No CATO implementation, routing, monitoring or further audit assigned.
 
 WQ-909 A keeps order 1 approved. WQ-908 awaits TERRY and PROME's in-session evidence and explanation, then Will's decision on any change to order 2. WQ-900 F stands. No placement or fill verified. WQ-910 A encoded by MIDAS. The linked review preserves prior verification limits, CoreWeave's unapproved status, WQ-896 A and 898 C and the unapproved starter trial B.
 
