@@ -67,3 +67,27 @@ opec.org is a fleet stop and was NOT contacted. Coverage read 08:20–08:21 EST 
 - F-a at today's window: a valid read under +3.50 about 65%; NOT MEASURABLE (April prints no bar in the window) about 25%; a valid read at or above +3.50 about 10% (every pre-open same-minute pair +3.08 to +3.43; the April leg is thin).
 - Meaningful alternative: a confirmed hit on a Gulf oil asset (FALCON's D rung) puts M1−M3 back over +4.61 within a session.
 - What changes my mind: an Aramco or ministry statement with a volume; a second hull sunk laden; December tanker data showing Saudi exports down.
+
+## 7. Window read, 14:28–14:30 ET 12/14 (pulled 14:40:46 EST by `window_vwap.py`; yfinance one-minute bars [EST vendor], NOT settles; CME never contacted)
+
+| Contract | Window bars (close, lots) | One-minute VWAP | Basis |
+|---|---|---|---|
+| BZG27 Brent February | 14:28 84.78 (159) · 14:29 84.74 (90) | **84.7801** (249 lots) | vendor window proxy |
+| BZJ27 Brent April | **no bar** in [14:28, 14:30) ET; last bar 14:24 ET 82.25 (0 lots) | none | — |
+| BZH27 Brent March | 14:28 83.30 (134) · 14:29 83.25 (31) | 83.2985 | vendor window proxy |
+| CLG27 WTI February | 14:28 76.86 (2,178) · 14:29 76.84 (1,967) | 76.8726 | vendor window proxy |
+| DXH27 dollar index March | no bar in window; last 14:20 ET 105.58 | none | vendor last |
+
+- **F-a (BZG27 − BZJ27): NOT MEASURABLE today** (April printed no bar in the window; measurability rule, THESIS F-a paragraph). Nothing is claimed either way. Context only, same-minute bars 14:19–14:24 ET: +2.74 to +2.81 (April 0 to 50 lots a bar). F-a stands MET on its letter from 12/11 (no persistence count, § 2); today adds no confirming read.
+- **MKT-BZ-F-BELOW-85: stays FIRED.** Window proxy 84.7801, 0.22 under 85; second session under the line on the window proxy (12/11 84.7712). Day range 84.71 to 86.17 (vendor).
+- February − March +1.48 (window VWAPs); Brent − WTI February +7.91 (window VWAPs).
+- **DXY Monday read:** DXZ26 stopped trading (last bar 09:37 ET 105.80; last trade 10:16 ET per the pin). The column reads **DXH27 105.58** (14:20 ET vendor last); cash DX-Y.NYB 105.90 (14:15 ET vendor). The cloud routine's 105.43 (09:3x ET) is the first matched pair after the switch.
+
+## 8. Friday 12/11's fall: the routine's two attributions
+
+| Attribution (both secondary, via Wisevoter) | Primary check | Verdict |
+|---|---|---|
+| (a) hawkish central-bank signals + an IEA cut to supply estimates | **IEA December OMR read at primary 14:2x EST 12/14** (iea.org, one ordinary request, HTTP 200, no challenge; published 11 December 2026): "World oil supply fell by 2.3 mb/d m-o-m in November to 103.1 mb/d"; "we have revised down our global oil supply forecast for 2027 by 1.3 mb/d to 106.9 mb/d". Central-bank leg not checked at a primary. | The IEA half is REAL but points the WRONG WAY: a lower supply forecast tightens the market and supports price; it cannot explain a fall. Central-bank half UNKNOWN. |
+| (b) Iranian tanker attacks and Yemeni strikes on Saudi Arabia | WALTER cards, FALCON census (relayed) | Events real as claims, but they also point UP for price; they cannot explain a fall. |
+
+**Neither attribution is supported at a primary as the cause of the fall.** The only cause on record that points the right way is Reuters' (relayed, WALTER card 005): the House Iran war-powers vote (213–208, 12/10) and the Eisenkot government; still relayed, not proven, partial timing fit. Cause: UNKNOWN; two candidates contradicted in direction, one relayed candidate standing.
