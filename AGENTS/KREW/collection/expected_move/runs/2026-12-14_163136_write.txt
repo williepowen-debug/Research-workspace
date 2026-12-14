@@ -1,0 +1,17 @@
+KREW expected moves, run 2026-12-14T16:31:36-05:00; KRE.csv last bar 2026-12-14 close 61.55; ledger 23 rows
+  nothing to grade
+
+Record (reading rule v2: exact binomial vs 68.3%; DAY floor 20 grades, WEEK 12; continuous grades beside):
+  DAY  RV20     1/4 inside (25%), exact p 0.10, 95% CI 1-81%, detect 55%: 4%, 80%: 0% | mean |sd| 1.59 (0.80), median 1.68 (0.67), beyond 2 sd 25% (4.6%), interval score 6.09 pts | TOO FEW TO SAY (4 of 20)
+  DAY  RV252    1/4 inside (25%), exact p 0.10, 95% CI 1-81%, detect 55%: 4%, 80%: 0% | mean |sd| 1.25 (0.80), median 1.36 (0.67), beyond 2 sd 0% (4.6%), interval score 5.39 pts | TOO FEW TO SAY (4 of 20)
+
+Head to head (README v2: interval-score gap A minus B on common dates; floor DAY 40, WEEK 20; paired t with Holm + Wilcoxon):
+  DAY  RV20 vs RV252: 4 common dates, mean gap +0.70 pts | TOO FEW TO SAY (4 of 40); gap NOT READ
+
+Bands from base 2026-12-14 close 61.55; targets: DAY 2026-12-15; listed expiries 2026-12-18, 2026-12-24, 2026-12-31, 2027-01-08, 2027-01-15 ...
+  DAY  STRADDLE -> 2026-12-15 (N=1): ±1.77%  60.46 .. 62.64  [LAST]  | straddle $1.74 (raw ±2.83% over 4 sessions) strike 62 exp 2026-12-18; call last 0.68 at 16:00, put last 1.06 at 15:59 (bid/ask call 0.51/0.74 put 0.91/1.26)
+  DAY  RV20     -> 2026-12-15 (N=1): ±1.04%  60.91 .. 62.19  [REALIZED]  | daily sd 1.042% over 20 log returns to 2026-12-14 x sqrt(1)
+  DAY  RV252    -> 2026-12-15 (N=1): ±1.27%  60.77 .. 62.33  [REALIZED]  | daily sd 1.274% over 252 log returns to 2026-12-14 x sqrt(1)
+
+appended 3 BAND rows (0 already present)
+  scorecard rebuilt: collection/expected_move/SCORECARD.md

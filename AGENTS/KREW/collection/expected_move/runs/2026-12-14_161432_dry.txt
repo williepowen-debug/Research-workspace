@@ -1,0 +1,18 @@
+KREW expected moves, run 2026-12-14T16:14:32-05:00; KRE.csv last bar 2026-12-11 close 62.54; ledger 21 rows
+  nothing to grade
+
+Record (reading rule v2: exact binomial vs 68.3%; DAY floor 20 grades, WEEK 12; continuous grades beside):
+  DAY  RV20     1/3 inside (33%), exact p 0.24, 95% CI 1-91%, detect 55%: 9%, 80%: 1% | mean |sd| 1.62 (0.80), median 1.86 (0.67), beyond 2 sd 33% (4.6%), interval score 6.31 pts | TOO FEW TO SAY (3 of 20)
+  DAY  RV252    1/3 inside (33%), exact p 0.24, 95% CI 1-91%, detect 55%: 9%, 80%: 1% | mean |sd| 1.25 (0.80), median 1.48 (0.67), beyond 2 sd 0% (4.6%), interval score 5.69 pts | TOO FEW TO SAY (3 of 20)
+
+Head to head (README v2: interval-score gap A minus B on common dates; floor DAY 40, WEEK 20; paired t with Holm + Wilcoxon):
+  DAY  RV20 vs RV252: 3 common dates, mean gap +0.62 pts | TOO FEW TO SAY (3 of 40); gap NOT READ
+
+Bands from base 2026-12-11 close 62.54; targets: DAY 2026-12-14, WEEK 2026-12-18; listed expiries 2026-12-18, 2026-12-24, 2026-12-31, 2027-01-08, 2027-01-15 ...
+  ⚠️ PRINT-ONLY CHECK: option quotes are not those of the base close, so STRADDLE rows below are not a band for this base
+  DAY  STRADDLE -> 2026-12-14 (N=1): ±1.80%  61.42 .. 63.66  [MID]  | straddle $2.00 (raw ±3.21% over 5 sessions) strike 63 exp 2026-12-18; call 0.26/0.3 put 1.65/1.8
+  DAY  RV20     -> 2026-12-14 (N=1): ±1.06%  61.88 .. 63.20  [REALIZED]  | daily sd 1.056% over 20 log returns to 2026-12-11 x sqrt(1)
+  DAY  RV252    -> 2026-12-14 (N=1): ±1.27%  61.75 .. 63.33  [REALIZED]  | daily sd 1.270% over 252 log returns to 2026-12-11 x sqrt(1)
+  WEEK STRADDLE -> 2026-12-18 (N=5): ±4.02%  60.03 .. 65.05  [MID]  | straddle $2.00 (raw ±3.21% over 5 sessions) strike 63 exp 2026-12-18; call 0.26/0.3 put 1.65/1.8
+  WEEK RV20     -> 2026-12-18 (N=5): ±2.36%  61.06 .. 64.02  [REALIZED]  | daily sd 1.056% over 20 log returns to 2026-12-11 x sqrt(5)
+  WEEK RV252    -> 2026-12-18 (N=5): ±2.84%  60.76 .. 64.32  [REALIZED]  | daily sd 1.270% over 252 log returns to 2026-12-11 x sqrt(5)

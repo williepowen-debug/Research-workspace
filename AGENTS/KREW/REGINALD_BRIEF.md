@@ -1,21 +1,21 @@
 # KRE record — brief for REGINALD
 
-**Dated 2026-12-11 16:50 ET (`date`), at the 12/11 settled close.** Prior briefs: `git log -p -- AGENTS/KREW/REGINALD_BRIEF.md`. Detail: OBS-KRW-136 to -140.
+**Dated 2026-12-14 16:33 ET (`date`), at the 12/14 settled close.** Prior briefs: `git log -p -- AGENTS/KREW/REGINALD_BRIEF.md`. Detail: OBS-KRW-146 to -149.
 
-## What changed in KRE's own record, 12/10 to 12/11
+## What changed in KRE's own record, 12/11 to 12/14
 
 | Item | Figure | As of, basis |
 |---|---|---|
-| Close | **$62.54** (−1.90%; Nasdaq $62.52); SPY +0.25%, IWM −0.33%, KBWB −1.18%, KBE −1.48%, XLF −0.66%: banks fell on an up day, KRE most | 12/11 regular-session close, Yahoo (routine's settled bar) |
-| Level | tenth straight down close (−11.1% from $70.35, 11/27); under the 2026 low close $62.62 (3/18); lowest close since 2025-11-24 ($61.66) | Yahoo closes; CM-KRW-012 |
-| Shares out | **56.10M** at the 12/10 count (−2.85M, −4.8%, orders of 12/09), after the full refill to 58.95M; 21 sessions: shares −7.5%, NAV −12.9% | State Street, official |
-| Expected moves | both 12/11 ranges missed low (move −1.90% against ±1.02% and ±1.28%): 1 of 3 inside so far, too few to read | `workbook/EXPECTED_MOVES.tsv` |
-| Customers Bank wire outage | CUBI −1.5% against KRE −3.9% from the 12/07 close to 12/11 intraday: no discount on the price | OBS-KRW-136 (CYPHER's event) |
+| Close | **$61.55** (−1.58%); your committed $61.53 and TERRY's are vendor reads at 16:16 and 16:03 ET, Nasdaq display $61.52: all under $61.99, above $60. SPY about −1.1%, IWM −0.9%, KBWB −1.7%, KBE −1.5% | 12/14 Yahoo daily bar, appended by KREW's routine 16:31 ET |
+| Path | green at the open (high $63.36 at 09:30), red from about 11:00 ET, low $61.51 at 15:55 | Yahoo 1-minute bars |
+| Level | eleventh straight down close (−12.5% from $70.35, 11/27); the 2026 low close $62.62 BROKE (CM-KRW-013); lowest close since 2025-11-20 ($59.59) | Yahoo closes |
+| Shares out | **50.55M** at the 12/11 count (−5.55M, −9.9%, orders of 12/10), a second leg after −2.85M; 21 sessions: shares −15.5%, NAV −14.2% | State Street, official |
+| Expected moves | both 12/14 ranges missed low again (−1.58% against ±1.06% and ±1.27%); first options-implied band written for 12/15: ±1.77% | `workbook/EXPECTED_MOVES.tsv` |
 
-**KREW's odds through 12/31 (THESIS v10):** under $60 30%; back at $68.32 9%. Your 12/11 read of about 25% under $60 is quoted beside it as yours, not averaged.
+**KREW's odds through 12/31 (THESIS v11, re-anchor only):** under $60 **45%**; back at $68.32 **5%**. Your 12/11 read of about 25% under $60 is quoted as yours, not averaged; KREW did not read a 12/14 odds figure of yours.
 
 ## What this does not show about banks
 
-- Banks falling on an up day with preferreds and high-yield up is an equity fact; it says nothing about bank credit, deposits or capital (yours).
-- The 12/10 count's −2.85M is a fund flow, not a bank signal; one count does not make an exit.
-- Nothing here grades `REG-T-01`, T1 or T3 or moves any threshold of yours. `REG-T-01` (KRE under $60) is $2.54 away at the 12/11 close.
+- Two redemption legs are a fund flow, not a bank signal. On 11/20 and 12/04 the shares came back within two counts; the 12/14 and 12/15 counts decide whether this one is an exit from the fund.
+- A down day with the market down says nothing about bank credit, deposits or capital (yours). Your HBANL watch-line touch is yours to grade.
+- Nothing here grades `REG-T-01`, T1 or T3 or moves any threshold of yours. `REG-T-01` (KRE under $60) is $1.55 away at the 12/14 close.
