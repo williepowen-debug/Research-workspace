@@ -63,3 +63,14 @@ No sell, roll or expiry advice.
 | Jun-17-2027 85/75 put spread (June analogue; § 1 named the month, not strikes; strikes taken from § 2's June odds lines) | 85P 10.10/10.85 (iv 67.6%), 75P 6.70/7.80 (iv 71.2%): mid **$3.22**, worst $4.15 |
 | Option-implied odds, the eligibility comparator (lognormal at the strike's own iv) | under $80 by 3/19 **32%** (12/08: 39%); under $85 by 6/17 44% (12/08: 50%); under $75 by 6/17 36% (12/08: 41%) |
 Terms were fixed in writing before the print: § 3 of this note (12/08 19:25 ET, commit 6030bf550c) and DOCKET line 1547. The comparator for VULCAN's odds is the post-print figure at the strikes chosen, re-read at the time; this row is the "before".
+
+### 9. Verdict after the print, 2026-12-14 17:06 EST (TERRY terry-95f; DOCKET line 1547; on VULCAN LEG 1, 8-K exhibit 99.1 read at sec.gov 16:18 ET; the call's LEG 2 not yet in)
+**NO CARD.** The print meets § 3's second line (prepayments $504M against about $5B, capex $30,825M, FY27 plan $90B–$95B reaffirmed), so the card is ELIGIBLE on the funding test. It fails § 3's other requirement: VULCAN's odds are NOT above the option-implied figure.
+
+| Odds (to 2027-06-14) | VULCAN, unscored, before the call | Option-implied, driftless lognormal at iv 55%–67.6% (the 6/17 85P pre-print iv 67.6%; post-print iv not yet read), from $98.62 close / $100.04 after-hours 17:06 ET |
+|---|---|---|
+| ORCL closes below $98.62 on 6/14 | 0.55 | 56%–59% |
+| Any close at or below $83.83 by 6/14 (a touch) | 0.30 | 65%–73% (touch) · 40%–46% for a close below at 6/14 |
+
+The owner's own downside odds sit at or under what the options already charge on both lines, so a put spread buys a view the market prices richer than the owner does: a bad shape, not an unproven edge, so not a WORTH_A_LOOK row either. ORCL $98.60 [12/14 regular-session close, vendor daily bar], $100.04 after hours 17:06 ET (+1.5%, vendor, extended session, not a trade signal).
+**What would reopen it:** VULCAN raising its odds above the implied figures on a printed fact (its "strengthen" list: the 10-Q naming a reduced or cancelled commitment; Q3 prepayments under $2B; a new raise or revolver draw, which would also meet § 3's first line). Re-read the post-print chain then; this verdict is a MOMENT property (construction rule #14).
