@@ -2,7 +2,7 @@
 
 **Status:** 🟠 12/13: two unconfirmed leads at US financial names, neither fires a row. Huntington (127): an unnamed group's email claims more than a terabyte of commercial-loan and customer data; the bank is investigating and knows of no impact; no 8-K through 20:52 ET 12/13; HBAN -6.65% vs KRE -1.90% on 12/11 (vendor). Velera (128): attacker pages on the credit-union payments company's website, aimed at its Juniper Payments portals for banks and credit unions, with a script built to capture logins and one-time passcodes (American Banker 12/11); Velera says attempted, no evidence of compromise. Wire disruption (119): Mercury says wires resumed 12/11 after 'an issue with one of Choice's payment vendors' (unnamed), drawdowns still down. Principal (107) still not restored at day 9. WAVE-2026-10 stays MECHANICAL: 1 FIRED (KEV 10/26), 8 NOT-FIRED; composite 25/40 raw, 16/40 adjusted.
 **Domain:** Cyber event evidence, classification and escalation; consequence owners retain all money judgments.
-**As of:** 2026-12-13 20:57 EST, written at closeout (PROME prome-d2f Monday-readiness sweep; record `research/2026-12-13_monday-readiness/RECORD.md`) | STATUS commit: `7008f44862c3e73a249d29f93c1e932b537fc1c9`
+**As of:** 2026-12-13 20:57 EST, written at closeout (PROME prome-d2f Monday-readiness sweep; record `research/2026-12-13_monday-readiness/RECORD.md`) | STATUS commit: `d075efe722353bc1dbbf73af799248861cebbf87`
 **POSITION:** N/A — declared no-book surface; no trade execution or new capital approval.
 
 ## CROSS-DOMAIN
