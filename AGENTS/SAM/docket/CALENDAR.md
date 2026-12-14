@@ -32,7 +32,7 @@
 
 | Date | Event | What to Check | Threshold / Signal | Who Cares |
 |---|---|---|---|---|
-| 🟠 Sat Dec 12 2026 | Diet session end: food consumption-tax cut bill in the Upper House | Upper House vote, a Lower House two-thirds override, or carry-over | Unfunded ~¥10T over two years; passed the Lower House 11/6 *(session end and enact-by target: Jiji via nippon.com; seat arithmetic SECONDARY)*. **Outcome SEARCH-NOT-FOUND 12/13 evening (one search); confirm Mon 12/14 at Jiji / Kyodo / NHK** | SAM,BOND |
+| 🟠 Mon Dec 14 2026 | Confirm the food consumption-tax cut bill outcome at the 12/12 Diet session end | Enacted, Lower House two-thirds override, or carried over (Jiji / Kyodo / NHK) | Unfunded ~¥10T over two years; passed the Lower House 11/6; outcome SEARCH-NOT-FOUND 12/13 evening (one search) *(session end: Jiji via nippon.com; seat arithmetic SECONDARY)* | SAM,BOND |
 | ✅ Mon Dec 14 2026 | BOJ Tankan (Dec.), 08:50 JST | Large-manufacturer DI, price and wage expectations | **RESOLVED 12/13 evening ET (SAM): large mfg +27 (+3), non-mfg +36 (+1), firms' price outlook 2.5/2.5/2.5; NOT a signal against December; SAM-43 stays 85%** → `../research/outputs/2026-12-13_monday-readiness/READ.md` §2 *(BOJ tka2612.pdf, PRIMARY)* | SAM |
 | 🟠 Wed Dec 16 2026 | Japan trade balance, November, 08:50 JST | Balance, crude volume, ME crude share; crude landed unit cost, then `trade_balance_japan.py --oil-in-yen --write`; **then report to PROME (`PROME/inbox/`) the gap between VECTOR-5 leg (b)'s proxy and the landed cost, and the further prints wanted before any re-base (WQ-863 A, Will 12/9: one print is not conclusive; DOCKET line 1562)** | Volume not value; ME share 79.6% in October *(OBSERVED, Customs)*. Landed cost vs SAM's UNSCORED $120–128/bbl (futures basis, central $124; physical basis ~$134): ≥~$130 favours the physical reference, ≤~$126 the futures one (`research/outputs/2026-12-08_oil-in-yen/PROXY.md`) | SAM,BRENT |
 | 🟡 Wed Dec 16 2026 | BOJ 25Y+ outright JGB purchase (SAM-33 audit date) | Offer amount vs the purchase plan; any cut, skip or unscheduled add | SAM-33 falsifier check (terms in thesis/PREDICTIONS.tsv); audit only, no grade *(Date per SAM's own mpr261130a.pdf read; KOYOMI Run 26 supplemental, SAM accepted 12/10)* | SAM |
@@ -64,6 +64,8 @@
 ---
 
 ## ✅ RESOLVED — pruned (outcomes in STATUS_ARCHIVE, TIMELINE and Git history)
+
+*Moved 12/13 evening ET (SAM): the Sat Dec 12 Diet session-end row (food-tax bill in the Upper House); its outcome was not found, so the check is re-filed forward as a Mon Dec 14 row.*
 
 *Pruned December 10 (KOYOMI Run 26, >7d): the RESOLVED December 1 block (12/1 session CLOSE above 160, ≈160.715, H 160.896) and the RESOLVED November 30 block (12/1 press-conference transcript read, H2 ~75% stands; 11/30 2Y BTC 3.478x; Ueda Nagoya speech and press conference; 12/1-12/2 closes above 160). Records: `../research/outputs/2026-12-01_usdjpy160/GRADE_160_20261201.md`, `GRADE_160_20261202.md`, `../research/outputs/2026-11-29_evening/UEDA_SPEECH_GRADE.md`, STATUS, TIMELINE.*
 
