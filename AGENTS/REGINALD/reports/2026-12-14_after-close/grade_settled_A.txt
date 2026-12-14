@@ -1,0 +1,147 @@
+pulled 2026-12-14 16:16:05 ET; bars to 2026-12-15
+
+=== dividends in the pulled range, per name (ex-date: amount)
+ZIONP   {'2026-12-01': 0.295507}
+WAL-PA  none
+OZKAP   none
+VLYPO   none
+VLYPP   none
+CFG-PE  none
+HBANL   none
+HBANM   none
+KEY-PI  {'2026-11-30': 0.382813}
+TFC-PR  none
+
+=== REG-38 window 2026-12-01 -> 2026-12-04
+ZIONP   16.425 -> 16.217 div 0.0000 -1.268%
+WAL-PA  24.380 -> 24.470 div 0.0000 +0.369%
+OZKAP   14.390 -> 14.560 div 0.0000 +1.181%
+VLYPO   23.450 -> 23.300 div 0.0000 -0.640%
+VLYPP   24.400 -> 24.120 div 0.0000 -1.148%
+CFG-PE  17.340 -> 16.650 div 0.0000 -3.979%
+HBANL   24.860 -> 24.690 div 0.0000 -0.684%
+HBANM   18.690 -> 18.410 div 0.0000 -1.498%
+KEY-PI  24.970 -> 24.965 div 0.0000 -0.020%
+TFC-PR  16.520 -> 16.260 div 0.0000 -1.574%
+REG-38: n=10 mean -0.9259% rounded -0.93% FALSE
+PFF  27.87 -> 27.53 -1.22%
+HYG  76.24 -> 76.35 +0.14%
+KRE  68.89 -> 66.77 -3.08%
+SPY  739.05 -> 728.08 -1.48%
+
+=== REG-38 window 2026-12-02 -> 2026-12-07
+ZIONP   16.460 -> 16.030 div 0.0000 -2.612%
+WAL-PA  24.430 -> 24.480 div 0.0000 +0.205%
+OZKAP   14.560 -> 14.530 div 0.0000 -0.206%
+VLYPO   23.350 -> 23.110 div 0.0000 -1.028%
+VLYPP   24.370 -> 24.120 div 0.0000 -1.026%
+CFG-PE  17.490 -> 16.650 div 0.0000 -4.803%
+HBANL   24.900 -> 24.900 div 0.0000 +0.000%
+HBANM   18.910 -> 18.200 div 0.0000 -3.755%
+KEY-PI  24.970 -> 24.970 div 0.0000 +0.000%
+TFC-PR  16.650 -> 16.020 div 0.0000 -3.784%
+REG-38: n=10 mean -1.7009% rounded -1.70% FALSE
+PFF  27.93 -> 27.39 -1.93%
+HYG  76.33 -> 76.16 -0.22%
+KRE  68.45 -> 65.72 -3.99%
+SPY  738.86 -> 721.14 -2.40%
+
+=== REG-38 window 2026-12-03 -> 2026-12-08
+ZIONP   16.310 -> 16.029 div 0.0000 -1.722%
+WAL-PA  24.510 -> 24.400 div 0.0000 -0.449%
+OZKAP   14.400 -> 14.250 div 0.0000 -1.042%
+VLYPO   23.310 -> 23.150 div 0.0000 -0.686%
+VLYPP   24.210 -> 24.080 div 0.0000 -0.537%
+CFG-PE  17.070 -> 16.530 div 0.0000 -3.163%
+HBANL   24.750 -> 24.650 div 0.0000 -0.404%
+HBANM   18.450 -> 18.070 div 0.0000 -2.060%
+KEY-PI  24.960 -> 24.970 div 0.0000 +0.040%
+TFC-PR  16.360 -> 15.720 div 0.0000 -3.912%
+REG-38: n=10 mean -1.3934% rounded -1.39% FALSE
+PFF  27.73 -> 27.26 -1.69%
+HYG  76.33 -> 76.21 -0.16%
+KRE  67.02 -> 65.63 -2.07%
+SPY  739.18 -> 724.36 -2.00%
+
+=== REG-38 window 2026-12-04 -> 2026-12-09
+ZIONP   16.217 -> 15.990 div 0.0000 -1.399%
+WAL-PA  24.470 -> 24.290 div 0.0000 -0.736%
+OZKAP   14.560 -> 14.500 div 0.0000 -0.412%
+VLYPO   23.300 -> 23.150 div 0.0000 -0.644%
+VLYPP   24.120 -> 24.090 div 0.0000 -0.124%
+CFG-PE  16.650 -> 16.850 div 0.0000 +1.201%
+HBANL   24.690 -> 24.740 div 0.0000 +0.203%
+HBANM   18.410 -> 18.205 div 0.0000 -1.114%
+KEY-PI  24.965 -> 24.980 div 0.0000 +0.060%
+TFC-PR  16.260 -> 15.850 div 0.0000 -2.522%
+REG-38: n=10 mean -0.5486% rounded -0.55% FALSE
+PFF  27.53 -> 27.41 -0.44%
+HYG  76.35 -> 76.34 -0.01%
+KRE  66.77 -> 65.15 -2.43%
+SPY  728.08 -> 724.75 -0.46%
+
+=== REG-38 window 2026-12-07 -> 2026-12-10
+ZIONP   16.030 -> 15.780 div 0.0000 -1.560%
+WAL-PA  24.480 -> 24.000 div 0.0000 -1.961%
+OZKAP   14.530 -> 14.460 div 0.0000 -0.482%
+VLYPO   23.110 -> 23.150 div 0.0000 +0.173%
+VLYPP   24.120 -> 24.190 div 0.0000 +0.290%
+CFG-PE  16.650 -> 16.730 div 0.0000 +0.480%
+HBANL   24.900 -> 24.630 div 0.0000 -1.084%
+HBANM   18.200 -> 17.970 div 0.0000 -1.264%
+KEY-PI  24.970 -> 24.970 div 0.0000 +0.000%
+TFC-PR  16.020 -> 15.680 div 0.0000 -2.122%
+REG-38: n=10 mean -0.7529% rounded -0.75% FALSE
+PFF  27.39 -> 27.03 -1.31%
+HYG  76.16 -> 75.95 -0.28%
+KRE  65.72 -> 63.75 -3.00%
+SPY  721.14 -> 703.50 -2.45%
+
+=== REG-38 window 2026-12-08 -> 2026-12-11
+ZIONP   16.029 -> 15.990 div 0.0000 -0.245%
+WAL-PA  24.400 -> 24.100 div 0.0000 -1.230%
+OZKAP   14.250 -> 14.470 div 0.0000 +1.544%
+VLYPO   23.150 -> 23.350 div 0.0000 +0.864%
+VLYPP   24.080 -> 24.380 div 0.0000 +1.246%
+CFG-PE  16.530 -> 16.800 div 0.0000 +1.633%
+HBANL   24.650 -> 24.250 div 0.0000 -1.623%
+HBANM   18.070 -> 18.070 div 0.0000 +0.000%
+KEY-PI  24.970 -> 24.980 div 0.0000 +0.040%
+TFC-PR  15.720 -> 15.540 div 0.0000 -1.145%
+REG-38: n=10 mean +0.1085% rounded +0.11% FALSE
+PFF  27.26 -> 27.00 -0.95%
+HYG  76.21 -> 76.12 -0.12%
+KRE  65.63 -> 62.54 -4.71%
+SPY  724.36 -> 705.29 -2.63%
+
+=== REG-39 window 2026-12-09 -> 2026-12-14
+ZIONP   15.990 -> 15.800 div 0.0000 -1.188%
+WAL-PA  24.290 -> 23.990 div 0.0000 -1.235%
+OZKAP   14.500 -> 14.330 div 0.0000 -1.172%
+VLYPO   23.150 -> 23.370 div 0.0000 +0.950%
+VLYPP   24.090 -> 24.440 div 0.0000 +1.453%
+CFG-PE  16.850 -> 16.800 div 0.0000 -0.297%
+HBANL   24.740 -> 23.990 div 0.0000 -3.032%
+HBANM   18.205 -> 17.970 div 0.0000 -1.291%
+KEY-PI  24.980 -> 25.000 div 0.0000 +0.080%
+TFC-PR  15.850 -> 15.510 div 0.0000 -2.145%
+REG-39: n=10 mean -0.7877% rounded -0.79% FALSE
+  ex-HBAN basket (context beside the letter, not a grade; 8 names, so one missing bar makes it UNCOUNTABLE): n=8 FALSE mean -0.4443% rounded -0.44%
+PFF  27.41 -> 26.90 -1.86%
+HYG  76.34 -> 76.10 -0.31%
+KRE  65.15 -> 61.53 -5.56%
+SPY  724.75 -> 697.43 -3.77%
+
+KRE   last 2026-12-14 close 61.530 prev 62.540 day -1.61% vol 21266388
+WAL   last 2026-12-14 close 61.190 prev 61.650 day -0.75% vol 1481906
+SPY   last 2026-12-14 close 697.430 prev 705.290 day -1.11% vol 49513840
+IWM   last 2026-12-14 close 260.860 prev 263.250 day -0.91% vol 29783093
+KBWB  last 2026-12-14 close 76.610 prev 77.900 day -1.66% vol 5241466
+KBE   last 2026-12-14 close 56.910 prev 57.790 day -1.52% vol 3130999
+XLF   last 2026-12-14 close 53.660 prev 54.310 day -1.20% vol 46188645
+PFF   last 2026-12-14 close 26.900 prev 27.000 day -0.37% vol 7487230
+HYG   last 2026-12-14 close 76.100 prev 76.120 day -0.03% vol 28492230
+
+=== Nasdaq witness (secondaryData = 4:00 PM close)
+KRE {"primary": {"lastSalePrice": "$61.55", "netChange": "+0.03", "percentageChange": "+0.05%", "deltaIndicator": "up", "lastTradeTimestamp": "Dec 14, 2026 4:16 PM ET", "isRealTime": true, "bidPrice": "$61.44", "askPrice": "$61.75", "bidSize": "1", "askSize": "1000", "volume": "21,266,392.301446", "currency": null}, "secondary": {"lastSalePrice": "$61.52", "netChange": "-1.02", "percentageChange": "-1.63%", "deltaIndicator": "down", "lastTradeTimestamp": "Closed at Dec 14, 2026 4:00 PM ET", "isRealTime": true, "bidPrice": "", "askPrice": "", "bidSize": "", "askSize": "", "volume": "", "currency": null}, "status": "Global Trading Session"}
+WAL {"primary": {"lastSalePrice": "$61.19", "netChange": "+0.01", "percentageChange": "+0.02%", "deltaIndicator": "up", "lastTradeTimestamp": "Dec 14, 2026 4:16 PM ET", "isRealTime": true, "bidPrice": "$59.61", "askPrice": "$67.18", "bidSize": "18", "askSize": "100", "volume": "1,507,665.012093", "currency": null}, "secondary": {"lastSalePrice": "$61.18", "netChange": "-0.47", "percentageChange": "-0.76%", "deltaIndicator": "down", "lastTradeTimestamp": "Closed at Dec 14, 2026 4:00 PM ET", "isRealTime": true, "bidPrice": "", "askPrice": "", "bidSize": "", "askSize": "", "volume": "", "currency": null}, "status": "Global Trading Session"}
