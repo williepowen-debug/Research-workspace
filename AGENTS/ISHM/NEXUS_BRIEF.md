@@ -3,8 +3,9 @@
 **Status:** 🟡 — Factory upturn real but narrow, cooling at the margin and looking supply-constrained: ISM November 55.4 with orders up (56.9) and output down (54.8); October full factory report confirms core capital-goods orders +1.2% with no stock overhang; ISM Services orders 61.9 (demand broad); equipment spending real, much of it imported; durability unproved.
 **Domain:** US manufacturing cycle, domestic/imported equipment and freight; downstream owners retain thesis judgments.
 **Recent thesis pivot:** December 5: Will ruled WQ-825 A (23:29 ET). R1's successor letter is encoded verbatim: it is graded on ISM's December composition, first-published January 5, 2027 10:00 ET. It replaces the S&P November letter (final CANNOT-FIRE on source; S&P's site refuses this box). The S&P grades are not re-scored and the new record is not compared with them. Nothing graded yet; no flip; no score or band changed.
-**As of:** 2026-12-08 11:19 ET | STATUS commit: `81b81ed983`
-**December 8 (PROME prome-92, due row `ISHM CATALYSTS.tsv line 3`):** FT-900 October (BEA 26-53 / CB 26-196, PRIMARY-VERIFIED at the workbook, read 11:13 ET): imports of computers plus accessories $80.720B, +11.08% m/m (accessories +22.0%, computers +3.0%); September revised $72.668B; 25.2% above the Q3 monthly average; +141% y/y; real capital-goods imports +6.75% m/m; Vietnam and Taiwan led goods imports. J1 contraction warning NOT-MET, unchanged; Q4 imports exceed Q3 unless November-December average below $56.35B. Census and BEA rows after December 11 are CONDITIONAL on federal funding. No score, band, rail or prediction changed.
+**As of:** 2026-12-13 21:08 ET | STATUS commit: `5f8ec58c46`
+**December 13 (PROME prome-d2f, Monday-readiness sweep):** no new print. Federal funding signed December 12 (H.R. 1520, to March 19, 2027; WALTER card SIG-W-20261212-005, PROME DOCKET line 1507), so the Census and BEA rows of December 23 and January 7 are no longer conditional. J2's August forward window matured: ICE BofA US HY OAS (FRED, latest-revised) November mean 3.481% minus August 2.701% = +78.0 bp while Cass shipments were rising y/y; August enters no freight-down denominator, counts unchanged (forward 28/33 at ≤25 bp). The widening is not freight-led; credit reads stay LIQUID's and RED's. No score, band, rail or prediction changed.
+**December 8 (PROME prome-92, due row `ISHM CATALYSTS.tsv line 3`):** FT-900 October (BEA 26-53 / CB 26-196, PRIMARY-VERIFIED at the workbook, read 11:13 ET): imports of computers plus accessories $80.720B, +11.08% m/m (accessories +22.0%, computers +3.0%); September revised $72.668B; 25.2% above the Q3 monthly average; +141% y/y; real capital-goods imports +6.75% m/m; Vietnam and Taiwan led goods imports. J1 contraction warning NOT-MET, unchanged; Q4 imports exceed Q3 unless November-December average below $56.35B. Census and BEA rows after December 11 were then CONDITIONAL on federal funding (cleared December 13). No score, band, rail or prediction changed.
 **December 5 (PROME 6b63fab7, D:L1492, WQ-825 A):** R1 letter at ISM December, all legs per branch, strict at published precision, any value missing = CANNOT-FIRE: toward real = New Orders >50 and >56.9, Production >50 and >54.8, Customers' Inventories <50 and not >42.6; toward borrowed = New Orders <50, Inventories >50 and >51.0, production-materials lead time >91 days. Same release as the ISM <47 trigger, so not independent of it. `workbook/EXIT_PROTOCOL.md` § R1.
 **December 4 (PROME 579be1f8, due row CLASS8-ORDERS):** Class 8 November preliminaries, both dated December 3: ACT 57,100, an all-time monthly record, +192% y/y (PRIMARY, issuer blog); FTR 50,100, +147% y/y, +240% m/m (SECONDARY, TheTrucker relay). Both say deferred replacement orders were released; FTR ties the timing to expected (not delivered) EPA 2027 NOx clarity and warns of near-term moderation; ACT's two-month average about 35,400. J2 stays NOT-MET (Class 8 is not a test leg). BLS November manufacturing payrolls +13K to 12,697K (LABOR's figure, theme evidence only). No score, band, gate, letter or threshold changed.
 **December 3 (PROME prome-58, D:L1080):** Census full M3 October (PRIMARY, CB 26-186, read 10:32 ET): total orders +1.0%, shipments +1.2%, inventories +0.4%, inventories-to-shipments 1.45 (1.46); core orders 89,477 (+1.2%) and shipments 86,727 (+0.6%) confirm the advance; electrical equipment orders −4.7%, computers 0.0%. AAR four November weeks (PRIMARY): carloads +0.5% to +3.3% y/y, intermodal +8.3% to +11.0%; J2 rail NOT-MET. ISM Services November (PRIMARY, outside the perimeter): 55.8, new orders 61.9, employment 48.9, prices 68.5. R1 successor proposal: `research/2026-12-03_r1-successor/PROPOSAL.md`.
@@ -37,7 +38,7 @@ Packets dated December 4 at LIQUID, RED, TERRY (commit 0959c7fc46); December 1 a
 
 | From | Input | Expected by | Why it matters | How it changes my view |
 |---|---|---|---|---|
-| Census | FT-900 November computer imports | January 7, 2027 (CONDITIONAL on federal funding) | Whether the October surge holds above the Q3 monthly average ($64.5B) | J1 Q4 import leg; a fall below the Q3 average with falling real capital-goods imports would read as timing, not trend |
+| Census | FT-900 November computer imports | January 7, 2027 | Whether the October surge holds above the Q3 monthly average ($64.5B) | J1 Q4 import leg; a fall below the Q3 average with falling real capital-goods imports would read as timing, not trend |
 | Honeywell, Union Pacific IR | Next earnings dates | December 31 recheck | Pages returned 403: UNKNOWN, not unannounced | Schedules only |
 | IATA | November air cargo release | December 29 to 31 (availability check December 30) | Air-freighted share of the capital-goods import surge | Context only; carriers by region of registration |
 
@@ -75,12 +76,14 @@ Packets dated December 4 at LIQUID, RED, TERRY (commit 0959c7fc46); December 1 a
 
 | Date | Event | Threshold / signal |
 |---|---|---|
-| December 14 | Cass November; J2 base-rate sample | J2 leg |
-| December 16 | G.17 November, on the 2022 base | VX-ISH-02 direction count |
+| December 14 | Cass November (J2 sample: November month) | J2 leg |
+| December 15, 08:30 ET | Empire December | Regional composite sign; November new orders 3.0 |
+| December 16, 09:15 ET | G.17 November, on the 2022 base | VX-ISH-02 direction count |
+| December 17, 08:30 ET | Philadelphia December; Kansas City December | Regional composite sign; November 2 of 5 districts with falling orders |
 | December 17 (modelled) | ACT and FTR FINAL Class 8 orders, November | J2 input, EPA 2027 timing; does the release of deferred orders hold |
-| December 23 | November durables advance; BEA Q3 third estimate | J1 legs 1 and 3 (both CONDITIONAL on federal funding) |
+| December 23 | November durables advance; BEA Q3 third estimate | J1 legs 1 and 3 |
 | January 5, 2027 | ISM December | ISM strict <47; R1 grade (WQ-825 A) |
-| January 7, 2027 | FT-900 November; full M3 November (both CONDITIONAL on federal funding) | J1 import leg; inventories-to-shipments |
+| January 7, 2027 | FT-900 November; full M3 November | J1 import leg; inventories-to-shipments |
 | February 18, 2027 | Deere fiscal Q1 | Guide held, raised or cut |
 
 Evidence: December 4 record `PROME/inbox/2026-12-04_from-ISHM_class8-november-record.md`; December 1 record `PROME/inbox/2026-12-01_from-ISHM_pmi-ism-november.md` with report and sources in `research/2026-12-01_pmi-ism/`; November 30 record `PROME/inbox/2026-11-30_from-ISHM_dallas-november-iata.md`; `workbook/PRINTS.tsv`; frame `RELEASE_PREP_2026-12-01.md` (graded December 1). Prior work at `research/2026-11-06_due-items/REPORT.md` and `research/2026-11-02_L899/REPORT.md`.
