@@ -29,7 +29,7 @@
 | **EU storage gap to 5-yr norm** | **−19.97pp** (mean norm 77.66) | 🟠 **`HANS-F-004` OPEN**; exit >−12 ×5, clock **0/5**; red −25 is 5.0pp away | **AGSI+ single-source** ✓ gas day 12/12 |
 | EU storage fill | **57.69%** — gas day 2026-12-12 (trend −0.35pp/d; −0.66 on 12/08) | `HNS-12` needs ≤0.247pp/d to 12/31; at −0.35 → ~51.0 | **AGSI+ primary** ✓ |
 | Germany fill | **45.17%** — gas day 2026-12-12 (−0.13pp/d; −0.65 on 12/08) | `HNS-15` needs ≤0.277pp/d to 3/31; no German norm computed | AGSI+ primary ✓ 12/13 |
-| Henry Hub · TTF/HH | **3.88** [boot 12/13, Friday bar] · ratio not recomputed (last 6.27× [12/10]) | `VX-8.04` | Yahoo ✓ |
+| Henry Hub · TTF/HH | **3.88** [Yahoo bar read at boot 12/13; session date not printed] · ratio not recomputed (last 6.27× [12/10]) | `VX-8.04` | Yahoo ✓ |
 
 📄 **Winter read 10/29 → `research/2026-10-29_TTF_100_WINTER_READ.md`** (EU end-winter 12.6–37.7% on past drawdowns; crude templates). Weather: the December C3S issue is NOT read (`KB-158` retired 12/10).
 **Structural:** Hormuz disrupted since March · **LNG cannot be STS-transferred through Hormuz the way crude can.** ⚠️ **EU gas and US crude share Hormuz — ONE WITNESS, TWO READOUTS** (`FLOW-HANS-8`). Ras Laffan's two damaged trains (~17% of export capacity) back by mid-2029 at the earliest. QatarEnergy force majeure to Edison runs to end-December; no 2027 extension found. **EU Russian-LNG long-term ban bites 2027-01-01.**
