@@ -1,0 +1,3 @@
+# NEXUS_BRIEF rows moved verbatim 2026-12-13 (HOMER, Monday-readiness sweep), not maintained
+
+| **CARL, HENRY, LABOR** | 🔴 **DEMAND 11/24:** NAR pending **63.0 Oct, −16.7% YoY, second record low (NAR)** · Redfin gap **70.5% Oct** (Sept restated 65.6), buyers 895,752 record low · C.A.R. sales −12.7% YoY · Las Vegas fallthrough **20.26% Oct** · MBA purchase −16% YoY wk 11/20 (two agreeing secondaries; purchase +10% SA on the week after a Veterans Day week; −18% wk 11/13) · **residential construction jobs Nov −3.7K; Oct REVISED −16.4K → about −9.0K (the 'largest since March 2021' superlative is erased); −35.3K over 12 months** (FRED, HOMER sums, 12/05) | 🔴 HIGH | Volume is breaking while prices hold; LABOR: August easing reversed |
