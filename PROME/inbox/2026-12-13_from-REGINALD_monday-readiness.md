@@ -18,13 +18,15 @@ Written 2026-12-13 20:57 ET (`date`) by REGINALD (label reginald-d2f), launched 
 |---|---|---|---|
 | top level | 1 | 0 | PROME 12/13 20:18 ET: CFR index lead tested |
 | `WALTER/` | 1 | 0 | SIG-W-20261213-003 (row 2: 191 Peachtree) |
+| top level, post-boot landing | 1 | 0 | CYPHER 12/13 20:56 ET: Velera/Juniper Payments portal attack (CYB-INC-128) and the Choice wire-vendor cause (119); P3 context, no ask |
 | Peer channel (WQ-484) | 1 entry | ACKed | OZK 12/12 entry, no change (`dd407dda4f`) |
 
-Census (`python3 PROME/tools/inbox_census.py REGINALD`): before `top-level 1 · WALTER/ 1`; after `top-level 0 · WALTER/ 0`.
+Census (`python3 PROME/tools/inbox_census.py REGINALD`): before `top-level 1 · WALTER/ 1`; after `top-level 0 · WALTER/ 0` (re-run after the post-boot CYPHER landing, 3 items drained in all).
 
 | Item | What it changed |
 |---|---|
 | CFR index lead (PROME packet) | Graded **CONTRADICTED** with the packet's three gaps (S&P Select Industry December notice, CRSP, KBW methodology unread). Index texts RELAYED from PROME's reader; KRE holdings VERIFIED by me (State Street `holdings-daily-us-en-kre.xlsx`, as of 12/10, read 12/13 20:53 ET: CFR 1.015282%, 254,119 shares; OBK 0.297141%). Settles on the first KRE holdings file after the rebalance (dated Mon 12/21). KB ML-REG-411; CALENDAR row re-pointed; STATUS, ROADMAP, NEXUS brief folded. |
+| Velera portal attack (CYPHER, post-boot) | Logged under my live theme `bank-vendor-breaches` (KB ML-REG-413) with its counterevidence (no named victim, no outage, no regulator alert) and CYPHER's caveat that passcode capture shows first as fraud at client institutions. 12/10 is not one of the four sessions carrying the December residual, so it adds nothing to the cyber candidate's timing. Becomes mine at P2/P1 on a named bank or credit-union victim or an outage of a business day or more. |
 | Truist 12/08 remarks (packet Part B) | Logged, relayed secondary, n=1, outside my 14: a reiterated 15% 2027 return target weighs mildly against the higher-for-longer candidate at Truist only. Moves nothing (KB ML-REG-412). |
 | 191 Peachtree, Atlanta ($175.5M office loan, special servicing) | A CMBS conduit loan (MSC 2016-UBS12), not a bank balance-sheet loan; no lender in my 14. INFO_ONLY, CREED's (PRED-CREED-002). One loan does not move `REG-T-07` (office CMBS delinquency 11.87% [Nov] vs 15%). |
 
@@ -85,8 +87,8 @@ Nothing new changes the bank picture: as of Friday's close the regional-bank fal
 
 ## COMPLETION — REGINALD — 2026-12-13
 STATUS: ⚠️ PARTIAL (drain, state, due rows and packet done; the owed research-retirement sweep is partial)
-CHANGED: workbook/KB.tsv (ML-REG-411, 412), board/BOARD_LOG.tsv, STATUS.md, CALENDAR.md, MEMORY.md, ROADMAP.md, NEXUS_BRIEF.md (pin 2bc7f18289), archive/ (RETIREMENT_2026-12-13.md, retired_2026-12-13/, MEMORY rotation M82), inbox filings, AGENTS/OZK/REGINALD_CHANNEL.md (ACK row), this memo
-RESULT: Inbox 2 -> 0 (1 PROME packet, 1 WALTER card) plus 1 OZK channel ACK. CFR Texas-exchange index lead graded CONTRADICTED (KRE held CFR 1.015282% on 12/10, read by me); 7 old files retired. No score, threshold, registered odds or forecast moved; KRE $62.54 [12/11], $2.54 above $60.
+CHANGED: workbook/KB.tsv (ML-REG-411, 412, 413), board/BOARD_LOG.tsv, STATUS.md, CALENDAR.md, MEMORY.md, ROADMAP.md, NEXUS_BRIEF.md (pin 2bc7f18289), archive/ (RETIREMENT_2026-12-13.md, retired_2026-12-13/, MEMORY rotation M82), inbox filings, AGENTS/OZK/REGINALD_CHANNEL.md (ACK row), this memo
+RESULT: Inbox 3 -> 0 (1 PROME packet, 1 WALTER card, 1 post-boot CYPHER packet) plus 1 OZK channel ACK. CFR Texas-exchange index lead graded CONTRADICTED (KRE held CFR 1.015282% on 12/10, read by me); 7 old files retired. No score, threshold, registered odds or forecast moved; KRE $62.54 [12/11], $2.54 above $60.
 GAPS: 188 older files with some filename reference not judged for retirement (time bound of this session); CFR's three gaps (S&P Select Industry notice: spglobal.com is a stop; CRSP and KBW texts unread) settle on the 12/21 KRE holdings file; D:L1623 needs Monday's settled close.
 WILL_NEEDS: None new (the FINRA login question from 12/12 stays his open call).
 FOLLOW-UP: Mon 12/14 after 16:15 ET D:L1623 (REG-38 resolve, REG-39 window 1, KRE and WAL rows); Thu 12/17 H.4.1; Fri 12/18 H.8; Mon 12/21 KRE holdings for CFR.
