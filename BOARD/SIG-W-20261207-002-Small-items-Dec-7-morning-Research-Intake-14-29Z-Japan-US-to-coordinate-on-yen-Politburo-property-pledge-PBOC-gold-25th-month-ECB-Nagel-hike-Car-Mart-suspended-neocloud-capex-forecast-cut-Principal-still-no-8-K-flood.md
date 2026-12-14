@@ -19,7 +19,10 @@ entities: ["Sanae Takaichi", "USDJPY", "Politburo", "PBOC", "Joachim Nagel", "Fr
 word_count: 778
 dispatch_note: "ROUTINE small-items card (WQ-622: logging is not scoring). No action line (as on 20261205-007 and 20261206-003); the owner named on each row reads its row; nothing here crosses a registered line. Repeats checked against the BOARD by subject: CoreWeave loan titles (20261202-042, 20261204-003), Houston refinery (20261205-003), United Fidelity and Warren (20261204-006), NYC rent freeze (20261201-008/-037), Nvidia (20261207-001), Moulin (20261206-003). Gulf titles go on a separate card after a Rule 9 read. The rest of the 187 titles: NO-ACTION."
 event_window: "open"
+erratum: "2026-12-13 — row 6 and the headline's 'Nasdaq suspends Car-Mart' repeat SIG-W-20261202-014 row 7 (Car-Mart 8-K/A of 11/25: Nasdaq suspension effective at the open Wed 12/02); the 12/7 title is a later relay, not a new suspension, and should have been listed as a repeat with that card's id (PROME workflow review 12/13). Nothing else in this signal changes."
 ---
+
+> 📌 **ADDITIVE ERRATUM 2026-12-13:** row 6 and the headline's 'Nasdaq suspends Car-Mart' repeat SIG-W-20261202-014 row 7 (Car-Mart 8-K/A of 11/25: Nasdaq suspension effective at the open Wed 12/02); the 12/7 title is a later relay, not a new suspension, and should have been listed as a repeat with that card's id (PROME workflow review 12/13). Nothing else in this signal changes.
 # Small items, Mon 12/7 morning (Research-Intake 14:29Z, 187 titles; flood re-read): PM Takaichi says Japan and the US will coordinate closely on recent yen falls; China's Politburo pledges support for housing and capital markets, property stocks jump; PBOC adds gold a 25th month; ECB's Nagel says a hike next week 'shouldn't come as a surprise'; Nasdaq suspends Car-Mart; Bloomberg Intelligence cuts its neocloud capex forecast about 40%; Principal Financial still offline, still no 8-K; Cocoa still above its homes line
 
 # Small items, Mon 12/7 morning: Research-Intake titles and flood re-read
