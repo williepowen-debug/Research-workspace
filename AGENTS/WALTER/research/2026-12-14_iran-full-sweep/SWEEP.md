@@ -1,0 +1,7 @@
+# Iran/Gulf full sweep, 2026-12-14 (anchor re-stamped 2026-12-14T13:05:09Z by `date -u`)
+
+Window 2026-12-07T18:30Z to about 13:05Z 12/14. Charter step 1 seven-day duty (last full sweep 12/07). Helpers (Sonnet, Rule 9, P/S marked, fleet stop list pasted in every brief): HELPER-A-kinetic.md (CTP-ISW 12/9 to 12/13 read; 12/14 page not yet published), HELPER-B-shipping.md (8 page reads; imo.org HTTP 500, seatrade 403, not retried), HELPER-C-diplomacy.md (CTP 12/10 page 404; Samaa 403 not retried), plus ../2026-12-14_walter-morning/verify-kuwait-limah.md. The anchor header (anchors/IRAN_WAR.md line 3) carries the full result; card SIG-W-20261214-003. The prior header and its addenda are in IRAN_WAR_HISTORY.md § 'Rotated 2026-12-14T13:05:09Z'.
+
+Anchor triggers checked: Aramco/SPA/CENTCOM statement on Petroline: none found. Force majeure: none. Restart notice: none (Jazan). Attribution: unchanged. Fourth confirmed sinking or mine detonation: none confirmed (Iranian mine CLAIMS 12/12 and 12/13). Strike on Iranian territory: CLAIMED by Iran (Hengam, late 12/13), no US acknowledgement. Kuwait/Bahrain in-port hit: no; Kuwait air base drone attack CLAIMED, Kuwait engaged drones (card 002). Oman framework or US accept/reject: none. Transit print: hormuz.now 14.0/day 7-day (floor). Iran-cluster dispatch: card 002.
+
+Gaps: no UKMTO or CENTCOM primary (stops); IMO list itself not read (500); PortWatch returned no data; Lloyd's List, Kpler, Vortexa, Windward not read; on-record State, Pentagon, Supreme Leader's office, SNSC pages not read; no war-risk quote.

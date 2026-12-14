@@ -1,0 +1,7 @@
+release	period	scheduled	source_row	outcome	evidence
+Window	-	2026-12-14T01:10:07Z to 2026-12-14T13:06:36Z	cutoff from LAST_COMPLETION (12/13 evening closeout) to this Monday morning boot	-	step 7i at the 12/14 morning boot (Will window)
+OPEC Monthly Oil Market Report, December	November data	2026-12-14 (time not stated)	BRENT docket/CATALYSTS.tsv row 2026-12-14; HAWK wake Tue 12/15 (DOCKET 1642)	UNKNOWN: not found published by 13:01Z (search only); opec.org is a fleet stop	verify-momr-cass.md (Rule 9 helper, S only)
+Cass Freight Index, November	November 2026	2026-12-14 (13th fell on a Sunday)	ISHM docket/CATALYSTS.tsv row 2026-12-14	UNKNOWN: not found published by 13:01Z (cassinfo page 404 on the path tried)	verify-momr-cass.md
+BOJ Tankan, December	Q4 2026 survey	2026-12-13T23:50:00Z	SAM docket row 2026-12-14	OWNER-COMPLETED routing: carded 20261213-001 before this window	prior session
+US releases 08:30 ET Mon 12/14	-	none scheduled in HENRY ECON_CALENDAR, DOCKET or owner catalyst rows	-	no release found to card	grep of the calendars, this boot
+Carried UNKNOWN	-	-	Fed H.8, ICI money funds, Census BFS, NFIB November, BEA state PCE	UNKNOWN (carried from 12/13)	-
