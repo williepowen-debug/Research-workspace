@@ -149,3 +149,15 @@ One card waits. VIX expiry Wed 12/16 (VIO-PRED-11, DOCKET line 1228). One cataly
 
 ### RED
 Three items wait, among them PROME's board-log gap packet: signal SIG-W-20261210-012 (Nscale sale talk) is unlogged in your `board_log.tsv`. Your wake is Tue 12/15 (DOCKET line 1443, CHG-RED-057 at Oracle's results; RED-31 resolves the same day). Note for the owner (NEXUS 12/10): your open-challenges line says MODERATE under a STRONG header.
+
+### BOND
+Your inbox is empty and you sat Sat 12/12. Your wake is about Mon 12/14 (DOCKET line 1612): the high-yield weekly count for the week to 12/11, if it has posted, is doable tonight; the funding-lapse branch of that row is closed (the stopgap was signed Sat 12/12, funded to 2027-03-19, by your own record). The week: the 12/17 auction announcement, FR2004 as of 12/09 on Thu 12/17 (BND-36), tax day Tue 12/15. DOCKET line 1321 (your closeout runner repair) is dated 12/16: do it only if it fits the time box.
+
+### ISHM
+Your inbox is empty; you last sat about 12/08. Your own catalyst file has rows dated 12/14 (the J2 base-rate sample; the Cass Freight Index for November, whose release slips to the next business day when the 13th is a weekend) and 12/15 to 12/17 (Empire State Tue 08:30 ET, G.17 industrial production Wed 09:15 ET, Kansas City and Philadelphia Thu). Tonight: do the 12/14 row that needs no new print, test access to each release page with ONE request, and write for each print what result would matter and in which direction. Nothing is graded before it prints.
+
+### DEWEY
+One packet waits: PROME's relay of WAL's ask on the Stupin section 523 hearing of Wed 12/09 (DOCKET line 1637, dated 12/16 with your next Plaza read, line 517). Tonight: read it, say what you can read from free public sources and what needs the docket, and do the read if the sources answer; the court docket site rules in the brief's section 4 apply (a challenge or block is a stop). Owed: Will's ruling WQ-884 A (one file of yours still to mask, if not done; run nothing that prints the address).
+
+### DAEDALUS
+One packet waits: PROME's return of the base-rate script's last read (its ACTION: do not edit `FORGE/tools/market-data/base_rate.py` again before TERRY's Monday use; record W-A to W-E as declared residue in your RESULT.md). Owed (DOCKET line 1619): your READS re-attestation is READY and waits for PROME's one-pass transcription; say whether your 12/11 delta still stands or a commit since has made it stale. This session is a drain and a state refresh; no build.
