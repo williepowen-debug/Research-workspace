@@ -47,6 +47,29 @@ Read with care: the long "further fall before regaining the pre-run level" figur
 - **Breadth** leans toward the reading "sector-wide selling (flows, macro, de-risking of bank stocks as a group)" and away from "a specific problem in a few names or one kind of lender", as far as the record can see. Horizon: days to a few weeks. **What would invalidate it:** dispersion opening (a tail of names down 25% or more while the rest steady), a credit or funding leg joining (bank preferreds, high-yield, LIQUID's alarm), or REGINALD naming a bank. **What breadth cannot tell:** a bank-wide funding or credit scare also looks broad at first; region, size and loan-book cuts are NOT AVAILABLE here. A named cause stays a candidate.
 - **History:** a record streak has no close precedent. The one thing all 6 cases share is a next-session rise (6 of 6 against drift 50.6%), which is an anecdote at n = 6, not a tested pattern. Whether the fall continues after that bounce split 4 to 2 by source. This does not move the 45% line and is not a reason to expect either outcome.
 
+## Addendum (2026-12-14 17:14 EST, PROME's 17:14 ET ask; Will's question 3): is the redemption real money leaving? NOT answered tonight
+The 12/14 count is not posted; this is what the record holds, so tomorrow's count can be read against it. Source for every count: State Street navhist workbook downloaded by routine.py 16:31 ET 12/14 (`AGENTS/KREW/collection/routine/2026-12-14/source/kre_navhist.xlsx`); the count dated D carries the orders of the session before (the desk's convention since OBS-KRW-130). Premium = Yahoo settled close over State Street NAV, same date.
+
+**(a) The two earlier refills, count by count**
+
+| Episode | Counts (shares outstanding, change) | Refill |
+|---|---|---|
+| November | 11/13 64.40M; 11/16 -1.80M; 11/17 -3.55M; 11/18 -5.60M; 11/19 -2.25M; **11/20 43.80M (-7.40M)**: -20.60M over five counts | 11/23 +5.20M (49.00M); **11/24 +10.00M (59.00M)**: 15.20M back within two counts (74%) |
+| December | 12/03 58.50M; **12/04 45.50M (-13.00M)** in one count | 12/07 +0.15M; **12/08 +7.90M (53.55M)**, 61% back at the second count; 12/09 +5.40M (58.95M), all of it back at the third (OBS-KRW-119, -130) |
+| Now | 12/09 58.95M; 12/10 -2.85M; **12/11 50.55M (-5.55M)**: -8.40M over two counts | 12/14 count not posted |
+
+**(b) Frame for the 12/14 and 12/15 counts, written before either exists:** `AGENTS/KREW/collection/flows/2026-12-15_count-frame.md` (committed with this addendum). 12/14 count 54.75M or higher = REFILL, leg FAILS (the November and December form again); 52.07M (+3% noise) to 54.75M = PARTIAL, read 12/15; 52.07M or lower = NO REFILL YET. After the 12/15 count: neither count reaching 52.07M with NAV below 62.58 = exit leg MET (the view's invalidator; INSTRUMENT_VIEW to TERRY that day); anything else UNDECIDED.
+
+**(c) Anything that discriminates tonight**
+
+| Item | Value (date, basis) | Does it discriminate? |
+|---|---|---|
+| Premium to NAV 12/11 | -0.07% (close 62.54 vs NAV 62.5808) | No: same as at the earlier lows (11/20 -0.00%, 12/04 -0.07%); the desk's 99% range is within 0.75% (A1, 2026-12-02). No forced-selling discount |
+| Premium to NAV 12/14 | **NOT AVAILABLE** (12/14 NAV not posted at the 16:31 ET download; no new pull tonight) | |
+| FINRA short interest | 89,801,762 shares short at the 11/30 settlement (published by 12/09), 155.4% of 11/30 shares outstanding, a record (OBS-KRW-129); next settlement 12/15, published about 12/23-24 | Not yet: it is the test that separates holders leaving from lending inventory unwound (the 12/08 addendum), and it is before both legs |
+
+Nothing in the record separates "real money leaving" from "short-covering and dealer redemption" tonight: the count will say refill or not, and only the late-December short count can say which kind of low count it is.
+
 ## Due-row items
 | Item | State |
 |---|---|
@@ -64,8 +87,8 @@ Every one of the 167 banks in KRE has fallen since the 11/27 close, by roughly t
 
 ## COMPLETION — KREW — 2026-12-14
 STATUS: ✅ DONE
-CHANGED: AGENTS/KREW/workbook/OBSERVATIONS.tsv (OBS-KRW-150..153), AGENTS/KREW/STATUS.md, AGENTS/KREW/collection/studies/2026-12-14_breadth-streak/ (new), AGENTS/TERRY/inbox/2026-12-14_from-KREW_breadth-and-streak-history.md, this memo
+CHANGED: AGENTS/KREW/workbook/OBSERVATIONS.tsv (OBS-KRW-150..153), AGENTS/KREW/STATUS.md, AGENTS/KREW/collection/studies/2026-12-14_breadth-streak/ (new), AGENTS/TERRY/inbox/2026-12-14_from-KREW_breadth-and-streak-history.md, AGENTS/KREW/collection/flows/2026-12-15_count-frame.md, this memo
 RESULT: Breadth BROAD by the pre-committed frame: 167 of 167 members down 11/27-12/14, median -11.93%, top-10 contributors 13.8% of the fall; KBWB -10.39%, SPY -4.24%. Longest-since-launch TRUE on Yahoo (11 vs 8) and NAV (10 vs 8); prior 8-runs n=4 (Yahoo) / 6 (NAV), next session up in all, later outcomes split by source: TOO FEW TO SAY. UNSCORED, nothing moved.
-GAPS: Region, market-cap and loan-book cuts NOT AVAILABLE (no field in the holdings record); 12/14 NAV not yet held (NAV run counted to 12/11); one vendor for member closes.
+GAPS: Will's question 3 (real money leaving?) not answerable tonight: 12/14 count and NAV not posted; frame written. Region, market-cap and loan-book cuts NOT AVAILABLE (no field in the holdings record); 12/14 NAV not yet held (NAV run counted to 12/11); one vendor for member closes.
 WILL_NEEDS: None (row 908 already registered and his).
 FOLLOW-UP: None new; the day session's Tue 12/15 items stand (STATUS RESUME HERE).
