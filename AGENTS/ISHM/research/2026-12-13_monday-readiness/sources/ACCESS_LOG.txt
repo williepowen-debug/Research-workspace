@@ -1,0 +1,12 @@
+02:02:43Z BAMLH0A0HYM2.csv curl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)
+000 0 https://fred.stlouisfed.org/graph/fredgraph.csv?id=BAMLH0A0HYM2
+02:02:44Z cass_november-2026.html 404 100720 https://www.cassinfo.com/freight-audit-payment/cass-transportation-indexes/november-2026
+02:02:44Z g17_calendar.json 200 553018 https://www.federalreserve.gov/json/calendar.json
+02:02:45Z empire_page.html 200 135506 https://www.newyorkfed.org/survey/empire/empiresurvey_overview
+02:02:45Z philly_mbos.html 200 279619 https://www.philadelphiafed.org/surveys-and-data/regional-economic-analysis/manufacturing-business-outlook-survey
+02:03:25Z kcfed_mfg.html curl: (28) Operation timed out after 40011 milliseconds with 0 bytes received
+000 0 https://www.kansascityfed.org/surveys/manufacturing-survey/
+02:03:25Z act_class8_blog.html 200 79011 https://www.actresearch.net/resources/blog/north-america-class-8-blog
+02:04:31Z BAMLH0A0HYM2.csv (http1.1 transport retry after HTTP/2 stream error) curl: (28) Operation timed out after 60016 milliseconds with 0 bytes received
+000 0
+02:04:42Z BAMLH0A0HYM2 via FORGE fetch.py FRED API (keyed) limit=200

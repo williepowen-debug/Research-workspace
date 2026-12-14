@@ -1,0 +1,110 @@
+{
+  "filled_forward_windows": [
+    "2026-08-01"
+  ],
+  "aug_2026_forward_3m_bp": 78.00000004285712,
+  "aug_freight_down": false,
+  "nov_2026_hy_mean_pct": 3.4814285714285713,
+  "nov_obs": 21,
+  "dec_2026_to_date_mean_pct": 3.5825,
+  "dec_obs": 8,
+  "last_obs": [
+    "2026-12-10",
+    3.76
+  ],
+  "reconcile_api_vs_sample_bp_absdiff_apr_oct": {
+    "2026-04-01": 0.0,
+    "2026-05-01": 0.0,
+    "2026-06-01": 0.0,
+    "2026-07-01": 0.0,
+    "2026-08-01": 0.0,
+    "2026-09-01": 0.0,
+    "2026-10-01": 0.0
+  },
+  "results": [
+    {
+      "window": "hy_change_3m_bp",
+      "freight": "freight_down",
+      "cut_bp": 0,
+      "count": 18,
+      "den": 30
+    },
+    {
+      "window": "hy_change_3m_bp",
+      "freight": "freight_down",
+      "cut_bp": 25,
+      "count": 26,
+      "den": 30
+    },
+    {
+      "window": "hy_change_3m_bp",
+      "freight": "freight_down",
+      "cut_bp": 50,
+      "count": 28,
+      "den": 30
+    },
+    {
+      "window": "hy_change_3m_bp",
+      "freight": "three_down",
+      "cut_bp": 0,
+      "count": 18,
+      "den": 30
+    },
+    {
+      "window": "hy_change_3m_bp",
+      "freight": "three_down",
+      "cut_bp": 25,
+      "count": 26,
+      "den": 30
+    },
+    {
+      "window": "hy_change_3m_bp",
+      "freight": "three_down",
+      "cut_bp": 50,
+      "count": 28,
+      "den": 30
+    },
+    {
+      "window": "hy_forward_3m_bp",
+      "freight": "freight_down",
+      "cut_bp": 0,
+      "count": 19,
+      "den": 33
+    },
+    {
+      "window": "hy_forward_3m_bp",
+      "freight": "freight_down",
+      "cut_bp": 25,
+      "count": 28,
+      "den": 33
+    },
+    {
+      "window": "hy_forward_3m_bp",
+      "freight": "freight_down",
+      "cut_bp": 50,
+      "count": 31,
+      "den": 33
+    },
+    {
+      "window": "hy_forward_3m_bp",
+      "freight": "three_down",
+      "cut_bp": 0,
+      "count": 19,
+      "den": 33
+    },
+    {
+      "window": "hy_forward_3m_bp",
+      "freight": "three_down",
+      "cut_bp": 25,
+      "count": 28,
+      "den": 33
+    },
+    {
+      "window": "hy_forward_3m_bp",
+      "freight": "three_down",
+      "cut_bp": 50,
+      "count": 31,
+      "den": 33
+    }
+  ]
+}
