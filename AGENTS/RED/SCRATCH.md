@@ -1,39 +1,30 @@
 # RED SCRATCH — canonical session handoff
 
-**S80 HANDOFF — written 2026-12-10 09:12 ET (from `date`). Desktop, Claude Code, Opus 5.5 (`claude-opus-5-5`); in-session spawn by PROME prome-82 from `PROME/` (session id UNKNOWN), brief `PROME/reports/2026-12-10_thursday-due-rows/BRIEF.md`. Rows D:L1455, L949, L1561. First ending of 12/10: full W1–W10, NO PUSH (PROME pushes). The S79 handoff and its addenda are in git history (`git log -p -- AGENTS/RED/SCRATCH.md`).**
+**S81 HANDOFF — written 2026-12-13 21:06 ET (from `date`). Desktop, Claude Code, Opus 5.5 (`claude-opus-5-5`); in-session spawn by PROME prome-d2f from `PROME/` (label red-d2f; session id UNKNOWN), brief `PROME/plans/2026-12-13_monday-readiness-sweep-BRIEF.md` § 5 RED. First ending of 12/13: full W1–W10 except pull and push (brief). The S80 handoff and its S80-b addendum are in git history (`git log -p -- AGENTS/RED/SCRATCH.md`).**
 
-## CHANGES SINCE (S79-f 19:2x ET 12/08 → S80 09:1x ET 12/10)
-- FOMC 12/09: +25 to 4.00–4.25, 12–0, 2027 median dot 4.625, core PCE 2027 2.7 (HENRY at federalreserve.gov).
-- Nvidia 10-Q filed 16:41:29 ET 12/09 (acc 0001045810-26-000101): numbers as furnished, no restatement, entity-level weaknesses, investigations named, Taiwan fines possible and unsized, new guarantee-accounting policy (KB-RED-122).
-- Nscale paused the Monarch campus (WV, Anthropic) on project financing; Nvidia backstop talks reported stalled (Bloomberg headlines, CLAIM; card 20261209-016).
-- November CPI 08:30 ET 12/10: core +0.2, headline −0.1. HY 360, CCC 1,359 [12/08]; 5y5y 2.08 [12/09]; VIX 21.94 [12/10 pre-open vendor]; KRE 65.15, WAL 64.25 (WL-08, WL-09 firing).
+## CHANGES SINCE (S80-b 11:1x ET 12/10 → S81 21:0x ET 12/13)
+- 12/10 risk-off day: S&P −2.9% vendor, chips-led, no new event (WALTER 009); VIXCLS 26.23 [12/10]; HY 376, CCC 1,381 [12/10]; BKX −21.1% from 8/14 (REGINALD: broad beta). 12/11 vendor closes: VIX 23.25, SPY 705.29, KRE 62.54, WAL 61.65, OZK 43.86. 5y5y 2.09 [12/11]; claims 193K [w/e 12/05]; SKEW 140.92 [Cboe 12/11].
+- Brent February about $85 on 12/11 (House Iran war-powers vote 213-208; Eisenkot replaces Netanyahu; Reuters relayed, card 20261211-005). Stopgap signed 12/12 (relayed by the brief).
+- VULCAN withdrew its CoreWeave CONDITIONAL YES on its own F1 (40bd9af6bb): DDTL 4.5 $4.3B Meta-backed loan at S+300 per CoreWeave's 12/07 web release, RELAYED (PROME helper 12/12; VULCAN's own request was challenged, a site stop).
 
-## WHAT I DID (S80)
-- Boot: four instruction files via the bounded reader (root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, RED CLAUDE.md 5; COMPLETION_SPEC 4), MEMORY, STATUS, SCRATCH, CALENDAR, CHANGELOG top; boot.py; 9e corrections (2 NO-OP receipts). No pull (brief).
-- RED-28 RESOLVED EVENT FALSE, CORRECT (modal 82pct); FT-08 HOLDS (3.25 Table A, 3.56 index) — verified at api.bls.gov.
-- FOMC tree graded branch A, none. Post-CPI discretionary re-derivation RAN and HELD every weight (report § 5).
-- 10-Q read at EDGAR on O1–O7: CHG-057 MODERATE unchanged; O3 SPLIT (policy change, no related counterparty); RED-32 not met.
-- WQ-871 A encoded as CHG-057 Revision 1 (Will's words verified at WILL_QUEUE row 871). Nscale logged under it: CLAIM, borrower failing to obtain funding, not a stall (S-1/A: no binding commitments).
-- Packets: TERRY (three findings, four-part line), VULCAN (policy change missing from KB-562). Inbox 2 → 0. board_log +23 rows, rotated to 60.0%. STATUS headers S78–S79-f folded verbatim. NEXUS brief vS80 (vS79-e rotated).
+## WHAT I DID (S81)
+- Boot: four instruction files via the bounded reader (root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, RED CLAUDE.md 5), the brief whole, MEMORY, STATUS, SCRATCH, CALENDAR; boot.py; 9e (2 receipts: COR-20261210-05 NO-OP, -17 APPLIED); 9f basis (CLAUDE.md changed, read whole tonight, rehashed). Skipped: pull (brief); CHANGELOG top read (no weight moved, nothing to compare); target desks' STATUS headers (no challenge run); base_rate_review (no registry row re-reviewed tonight).
+- Inbox 3 → 0 (PROME gap packet, VULCAN 12/10 packet, WALTER 20261210-012); 22 board_log rows incl. 18 info-cc cards since S80-b; board_log rotated to 59.9%.
+- EDGAR (RED read, 21:01 ET): CoreWeave 8-K 12/09 = the $3.0B equity pricing only; prelim 424B2 12/07 08:08 ET: DDTL 4.5 "in the process of entering", "subject to definitive documentation", no rate. KB-RED-124 (combo:ai-financing-reach); KB-RED-123 termination wording narrowed (COR-17). CHG-057 Resolution cell: S81 no-grade note.
+- STATUS: S81 header; levels refreshed from boot.py; input ledger +3; rotated 6,429 B verbatim (fold report 2026-12-13_S81). CALENDAR: Oracle row re-worded to the STRONG state; 26 resolved rows rotated verbatim (archive/CALENDAR_resolved_rotation_2026-12-13.md). NEXUS brief vS81 (fixes the MODERATE-under-STRONG line and the stale "no one named funding" line; vS80-b rotated).
 
 ## NEXT SESSION (dated, ordered)
-1. 🟠 **Tue 12/15 (D:L1443):** Oracle Q2 (results Mon 12/14 after the close) on `research/2026-12-08_ORACLE_Q2_CHG057_TREE.md`. O7 is NO LONGER HELD: Revision 1 applies (label the event kind; keep reporting limits). Before grading: re-read Oracle's 9/10 8-K ex. 99.1 (O3 baseline per VULCAN, unread by RED); add VULCAN's O4 pledge point and the guarantee line. RED-31 resolves 12/15. CHG-055 re-review 12/15 (carry FT-11's 2.6x base-rate drift; never auto-re-cut).
-2. 🟠 **Await PROME's answer on the Nscale ambiguity** (does a borrower's failure to obtain uncommitted project financing, construction paused, count as a stall under Revision 1?). Until answered, apply the letter (no).
-3. 🟡 12/16 CHG-059 (OTTO 10-Ds 12/15) · 12/17 Class 8 finals (KB-RED-121) · 12/21 CHG-054 · 12/31 RED-25/26/27/30/32 and CHG-057 O7 (8-K 4.02/4.01) · January CPI: FT-08 exits only on Dec core ≤0.1 (BLS date unverified; www.bls.gov stopped; register the catalyst row with a verified date).
-4. 🟡 Owed, undated (carried from S79-b, unchanged): DAEDALUS asks 1 (OUTCOME_SPEC re-stamp) and 3 (WATCHLINES header, needs a reader change) by 12/15 · CARL's 11/06 three questions · display staleness (STATUS falsification table [11/29], watch lines, Top Priorities [11/26], CALENDAR daily row) · FT-06 re-spec · decoupling-test defect · CRL-29 to CARL by 1/20/2027 · optional OTTO items (Will's call) · old `deferred` board_log rows.
+1. 🟠 **Tue 12/15 (D:L1443):** CHG-057 re-review on Oracle FQ2 (results Mon 12/14 about 16:05 ET, call 17:00 ET) with `research/2026-12-08_ORACLE_Q2_CHG057_TREE.md` and VULCAN's checklist `AGENTS/VULCAN/reports/2026-12-13_oracle-monday-checklist.md`. Enter at STRONG. Weigh FIRST the counter in KB-RED-124 (Meta-backed CoreWeave loan cleared inside talk while Nscale's Anthropic-backed campus did not = "pickier"). Before grading, re-read Oracle's 9/10 8-K ex. 99.1 (O3 baseline). CHG-055 re-review 12/15 (FT-11's 2.6x base-rate drift; never auto-re-cut; BOND's F2 read).
+2. 🟠 **RED-31 resolves 12/15 (D:L1065):** window 11/06–12/15, a named company other than Oracle reported by a named outlet. Leads from one search tonight (snippets only, pages NOT read, dates NOT checked): Microsoft reportedly did not exercise an option to more than double its Nscale capacity (Texas, West Virginia; w.media, Stocktwits, TechTarget); Bloomberg on Microsoft reviewing Nscale, Nebius and IREN deals. Test each: date after 11/06? an option not exercised is not "cancelled, declined to renew or reduced contracted capacity" on the letter unless the report says renewal; IREN's re-timed campus is a date change, excluded by the letter.
+3. 🟡 12/16 CHG-059 (OTTO 10-Ds 12/15) · 12/17 Class 8 finals (KB-RED-121) · 12/21 CHG-054 · 12/31 RED-25/26/27/30/32 and CHG-057 O7 · January CPI: FT-08 exits only on Dec core ≤0.1 (BLS date unverified; register the catalyst with a verified date).
+4. 🟡 Owed, undated (carried): DAEDALUS asks 1 and 3 by 12/15 (OUTCOME_SPEC re-stamp; WATCHLINES header) · CARL's 11/06 three questions · display staleness (watch-line table refreshed S81; daily CALENDAR row stale since 11/06) · FT-06 re-spec · decoupling-test defect · CRL-29 to CARL by 1/20/2027 · old `deferred` board_log rows · MEMORY.md at 72% (headroom 1,132 B).
 
 ## OPEN THREADS
-- Nscale Monarch: a read named-outlet page or an Nscale primary would let it grade; FT's 12/10 piece is a title only (card 20261210-004).
-- Nvidia guarantee policy: which commercial agreements carry the initial value, and any revenue effect: the FY27 10-K (about 2027-02-26, VULCAN's estimate).
+- CoreWeave DDTL 4.5: signing and issue price on no primary; an 8-K Item 1.01 or the 10-K would settle it.
+- Next re-derivation (January CPI or a registered fire): input ledger S81 (i)–(iii) plus the S70–S78 items, each root once.
 
 ## PENDING WILL-DECISIONS
-- None of RED's. The Nscale ambiguity goes to PROME first; Will only if PROME finds it live.
+- None of RED's.
 
 ## GIT STATE
-S80 commits path-scoped under `AGENTS/RED/` plus carve-out ① packets to TERRY, VULCAN and the PROME memo. Not pushed (brief). Other desks' dirty paths present (PROME, WALTER), not RED's.
-
-## S80-b ADDENDUM — 2026-12-10 11:18 EST (`date`). PROME prome-82 drain-only wake on Will's WQ-883 RULING packet; second ending of 12/10, Addendum Closeout, no push (brief).
-- **Did:** WQ-883 B encoded as CHG-057 **Revision 2** (Will's words verified at WILL_QUEUE row 883; pre-revision reading (c) kept beside it). **CHG-057 MODERATE → STRONG** on Nscale Monarch: label (ii); S-1/A re-read at EDGAR and the issuer statement at Lootpress's page (both 11:13 ET); Bloomberg legs unweighted. No weight, tripwire or trade moved. KB-RED-123, ML-RED-358 (own S80 error corrected), KB-RED-109 note. TERRY packet (four-part line). Inbox 3 → 0; board_log rotated to 59.9%. NEXUS brief vS80-b (vS80 rotated).
-- **NEXT SESSION item 2 above is DONE** (Will answered: count it). Item 1 (Oracle 12/15) now reads with CHG-057 at STRONG: a closed Monarch financing or signed Nvidia backstop argues back toward MODERATE; a second builder pausing for financing, an Nscale RW or an Anthropic tranche notice argues toward COMPELLING.
-- **Owed:** PROME verifies RED's Revision 2 wording against row 883 (no independent read yet). Lambda (Anthropic 424B4) is VULCAN's read, not re-read by RED.
-- **Git:** S80-b commit path-scoped under AGENTS/RED/ plus the TERRY packet and the PROME memo (carve-out ①). Not pushed.
+S81 commits path-scoped under `AGENTS/RED/` plus the PROME memo (carve-out ①). Not pushed (brief). Other desks' dirty paths present, not RED's.

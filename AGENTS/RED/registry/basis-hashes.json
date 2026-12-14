@@ -1,6 +1,6 @@
 {
   "boot_step_range": "RED:0-9e",
-  "declared_on": "2026-12-10",
+  "declared_on": "2026-12-13",
   "desk": "RED",
   "hashes": {
     "AGENTS/RED/CLAUDE.md": "4a6ed58ed56de8c688c55ecad45fca26315e9199a4d0006089589c77e9853bb3",
@@ -13,7 +13,7 @@
     "AGENTS/RED/scripts/schema_check.py": "a3dabbba359ba2a2e30079010f1688ac50f9bd0e4498b52cf7c2207b45631538",
     "AGENTS/RED/scripts/status_mirrors.py": "cb58ccc4f4d87a6aa5159fda2f376e76e1a685d078ef5235e91cfbd82c2f79e8",
     "AGENTS/WALTER/design/BOARD_CONSUMPTION_SPEC.md": "fd5cbb1de244f82d287bb4fc5ddde789c18858e7835bf97ff3d7296c819a03a4",
-    "CLAUDE.md": "d41452ef25bf181365b6d1085a3709990e63613b585f98547d8d22a273824700",
+    "CLAUDE.md": "205b16669a9c87aaaffa66ac75a8a234959af8b0a254ac2fbd001b7a82ab24f1",
     "FORGE/tools/market-data/fetch.py": "fce4cd1215edfcd5cc5d035b61e20ff1d6bdf34365d066f5f6699e27e3baed4a",
     "scripts/corrections_boot_check.py": "a749691422abaa51afdf4c57f3f715910211e81e6312aa824c633e8782cf6d04",
     "scripts/ledger_staleness.py": "73e4280343e209e9bb08f8c5fda94cac75b8fcca8668358fe57d15254dd633f6"
@@ -219,6 +219,13 @@
       "moved": [
         "AGENTS/WALTER/design/BOARD_CONSUMPTION_SPEC.md",
         "scripts/ledger_staleness.py"
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "note": "S81 12/13: root CLAUDE.md changed since 12/10 (WQ-897 A amendment); RED read it whole tonight via the bounded reader, 4 pages to eof",
+      "moved": [
+        "CLAUDE.md"
       ]
     }
   ],

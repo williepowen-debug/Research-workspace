@@ -5,3 +5,32 @@ timestamp_read	signal_id	disposition	source	notes
 2026-11-30T17:53:26-05:00	2026-11-30_from-PROME_settle-two-wordings-in-flood-counter-case	acted	INBOX_GENERAL	S74: item 1 conjunction governs (either alone ~20%), item 2 moderate at best governs; report line 96 settled; memo 2026-11-30 four-conclusions s7
 2026-11-30T17:53:26-05:00	2026-11-30_from-PROME_softbank-sp-read-at-source	acted	INBOX_GENERAL	S74: KB-RED-109 reworded to S&P threshold for considering a downgrade on S&P measure; NEXUS brief vS74
 2026-12-01T21:44:50-05:00	SIG-W-20261130-005	info-only	BOARD	S75: info-cc title triage (office auction), REGINALD owns
+2026-12-01T21:44:50-05:00	SIG-W-20261130-014	info-only	BOARD	S75: info-cc title triage (third tanker mine claim), FALCON/BRENT own
+2026-12-01T21:44:50-05:00	SIG-W-20261130-015	noted	BOARD	S75: Ghawar flaring; FALCON packet 12/01 answers RED class question (FAL-08 only)
+2026-12-01T21:44:50-05:00	SIG-W-20261130-017	info-only	BOARD	S75: info-cc title triage (small items), LIQUID owns
+2026-12-01T21:44:50-05:00	SIG-W-20261130-018	info-only	BOARD	S75: MOF intervention 0 for Oct29-Nov26, SAM owns
+2026-12-01T21:44:50-05:00	SIG-W-20261130-019	info-only	BOARD	S75: SAM BOJ band supersession, SAM owns; correction receipted NO-OP
+2026-12-01T21:44:50-05:00	SIG-W-20261130-020	info-only	BOARD	S75: St Johns record levels, AEOLUS/HOMER own; flood test row 1/29/2027 unchanged
+2026-12-01T21:44:50-05:00	SIG-W-20261130-021	noted	BOARD	S75: CRWV 4.3B loan launch SOFR+325 OID 98.50-99; CHG-RED-058 input
+2026-12-01T21:44:50-05:00	SIG-W-20261130-022	info-only	BOARD	S75: Ghana cyber, LIQUID owns
+2026-12-01T21:44:50-05:00	SIG-W-20261130-023	info-only	BOARD	S75: info-cc title triage (small items), HAWK/AEOLUS own
+2026-12-01T21:44:50-05:00	SIG-W-20261130-024	info-only	BOARD	S75: China export announcements, VULCAN owns
+2026-12-01T21:44:50-05:00	SIG-W-20261130-025	info-only	BOARD	S75: Dallas Fed mfg, CARL/LABOR own
+2026-12-01T21:44:50-05:00	SIG-W-20261130-026	noted	BOARD	S75: FRED 11/27 HY 368 BB 219 CCC 1409; FT-02 exit not met; decoupling test input
+2026-12-01T21:44:50-05:00	SIG-W-20261130-027	noted	BOARD	S75: correction to 026, LIQ-069 direction; receipted NO-OP
+2026-12-01T21:44:50-05:00	SIG-W-20261130-028	info-only	BOARD	S75: info-cc title triage (small items), VULCAN/LIQUID own
+2026-12-01T21:44:50-05:00	SIG-W-20261130-029	info-only	BOARD	S75: California storm, SHADE owns
+2026-12-01T21:44:50-05:00	SIG-W-20261130-030	noted	BOARD	S75: 11/30 close CRWV 47.96 under TERRY 48 leg; KRE -1.32 vs SPY +0.63
+2026-12-01T21:44:50-05:00	SIG-W-20261130-031	info-only	BOARD	S75: Iran check 11/30, ORACLE/HAWK own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-001	noted	BOARD	S75: Blackwell multiyear rents -30-40 one unnamed source vs index +10.9; CHG-RED-057 input 12/04
+2026-12-01T21:44:50-05:00	SIG-W-20261201-002	info-only	BOARD	S75: Asia releases, HENRY/ISHM own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-003	info-only	BOARD	S75: Florida river levels, HOMER/AEOLUS own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-004	info-only	BOARD	S75: PJM auction, VULCAN owns
+2026-12-01T21:44:50-05:00	SIG-W-20261201-005	info-only	BOARD	S75: US govt advisory, VULCAN/HENRY own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-006	info-only	BOARD	S75: NAND/memory prices, HENRY owns
+2026-12-01T21:44:50-05:00	SIG-W-20261201-007	info-only	BOARD	S75: cyber small items, VULCAN/GIBBS own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-008	info-only	BOARD	S75: small items copper etc, ZHAO/ISHM own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-009	info-only	BOARD	S75: Mark to Swap correction; receipted NO-OP
+2026-12-01T21:44:50-05:00	SIG-W-20261201-010	noted	BOARD	S75: SRF 11/30 41.67B, 80pct MBS; RED memo item 1 plumbing test input
+2026-12-01T21:44:50-05:00	SIG-W-20261201-011	info-only	BOARD	S75: Iran theater sweep, HAWK/BRENT own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-012	info-only	BOARD	S75: cyber payments sweep, SHADE/LIQUID own
