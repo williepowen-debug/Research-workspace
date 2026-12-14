@@ -1,8 +1,8 @@
 # CYPHER — NEXUS Brief
 
-**Status:** 🟠 12/11: the US wire disruption (119) is in day 4 at Choice Financial Group (Mercury: partners' systems "are down", drawdowns rejected 12/11) while Customers Bank's clients (Kraken, Bullish) report restoration 12/11 morning; Coinbase opened a new wire-delay incident 12/11 10:53 ET, bank unnamed. No bank, Fed or regulator statement, no Customers Bancorp incident 8-K, Fedwire normal: VX-CYP-02 held at 3 (operator confirmation absent). FSOC's 12/10 readout fired nothing (row 5 NOT-FIRED). Four state UI portals (MD, KS, NJ, WI) still down (120). Principal Financial (107) day 9: five employers' Item 5.04 blackout 8-Ks and PFG's first own discount vs life peers. WAVE-2026-10 stays MECHANICAL; 1 FIRED (row 2) · 8 NOT-FIRED. ⚠️ The quiet is about names: vendor-confirmed unnamed compromises stand (047, 070).
+**Status:** 🟠 12/13: two unconfirmed leads at US financial names, neither fires a row. Huntington (127): an unnamed group's email claims more than a terabyte of commercial-loan and customer data; the bank is investigating and knows of no impact; no 8-K through 20:52 ET 12/13; HBAN -6.65% vs KRE -1.90% on 12/11 (vendor). Velera (128): attacker pages on the credit-union payments company's website, aimed at its Juniper Payments portals for banks and credit unions, with a script built to capture logins and one-time passcodes (American Banker 12/11); Velera says attempted, no evidence of compromise. Wire disruption (119): Mercury says wires resumed 12/11 after 'an issue with one of Choice's payment vendors' (unnamed), drawdowns still down. Principal (107) still not restored at day 9. WAVE-2026-10 stays MECHANICAL: 1 FIRED (KEV 10/26), 8 NOT-FIRED; composite 25/40 raw, 16/40 adjusted.
 **Domain:** Cyber event evidence, classification and escalation; consequence owners retain all money judgments.
-**As of:** 2026-12-11 11:27 EST, written at closeout (PROME prome-5b one-touch wake, DOCKET L1360; record `research/2026-12-11_wire-fsoc-states-followup/RECORD.md`) | STATUS commit: `86527d1e5c976abd610ce085cef8de1a184ac8be`
+**As of:** 2026-12-13 20:57 EST, written at closeout (PROME prome-d2f Monday-readiness sweep; record `research/2026-12-13_monday-readiness/RECORD.md`) | STATUS commit: `7008f44862c3e73a249d29f93c1e932b537fc1c9`
 **POSITION:** N/A — declared no-book surface; no trade execution or new capital approval.
 
 ## CROSS-DOMAIN
@@ -11,6 +11,7 @@
 
 | To | Signal | Priority | Mechanism it triggers in recipient's domain |
 |---|---|---|---|
+| REGINALD / GIBBS / KREW / TERRY / PROME / NEXUS | 12/13: Velera (128, REPORTED): website attack aimed at Juniper Payments portals for banks and credit unions; script built to capture logins and one-time passcodes; vendor: attempted brute-force, no evidence of compromise. Huntington (127, REPORTED, claim only): no 8-K through 12/13; a headline adds a claimed 927,000 files. Mercury: wires resumed 12/11, cause 'an issue with one of Choice's payment vendors'. Rows 3, 4, 8 NOT-FIRED | P3 (Velera, REGINALD); P2 (Huntington 12/11) | Bank and CU payment-portal fraud if Velera's attempt succeeded; commercial-borrower confidentiality and legal cost at Huntington if the claim is confirmed. Consequence is REGINALD's (GIBBS only if a large bank is named) |
 | REGINALD / LIQUID / GIBBS / TERRY / KREW / LABOR / SHADE / HENRY / PROME / NEXUS | 12/11: wire disruption (119) day 4: Customers side restored at Kraken and Bullish, Choice still down, new Coinbase wire incident (bank unnamed); no operator, Fed or regulator statement; a search-summary "Customers Bank statement" absent from its cited pages (do not relay); VX-02 held 3. Unscored outlook: ~70% Choice restored by 12/18 with no loss stated, ~20% longer or a cause stated, ~10% 8-K-sized loss or regulator action. State UI portals MD, KS, NJ, WI still down (LABOR P1). Principal day 9: five Item 5.04 blackout 8-Ks; PFG -5.74% vs peers -0.6% to -2.4% at 11:18 ET (vendor intraday). FSOC readout: row 5 NOT-FIRED. TERRY and KREW: no implication on the wire event | P1 (REGINALD, LIQUID, GIBBS, LABOR) · P2 (TERRY, SHADE, HENRY) · P3 (KREW) | Bank and plumbing reads (REGINALD, LIQUID, GIBBS); claims caveat (LABOR); insurer and equity consequence of Principal (SHADE, HENRY); tradeability (TERRY) |
 | REGINALD / LIQUID / GIBBS / LABOR / TERRY / PROME / NEXUS | 12/10: wire processing disrupted at two US banks from 12/08 (Choice Financial Group via Mercury; Customers Bank via Kraken, Coinbase Exchange, Bullish), confirmed at the clients' status pages, Fedwire normal, cause unknown (Finzly relayed): cluster-watch outage limb MET. State UI systems: cyber incidents confirmed at Maryland and Kansas pages; AP: 17 states. IBOC 8-K 1.05 and LCNB 8.01 (bank social engineering, not PHP). TERRY: no implication | P1 | First multi-bank processing stop with a shared vendor named (relayed); claims-data caveat |
 | VULCAN / HANS / OTTO / SHADE / HENRY / REGINALD / PROME / NEXUS | 12/08 afternoon: NHN Cloud (118) breached through an NVIDIA GPU driver flaw into hypervisors at its Gwangju AI data center (provider notice 12/06, CVE unnamed) -> VULCAN P2. Avaloq (116) repository access detected 11/26 and Maerki Baumann (117) archived-data theft via an unnamed IT provider -> HANS P2, REGINALD P3 context. LG Energy Solution's 7 US plants restarted 12/07 (US halt about a day) -> OTTO P3. Principal (107): no 8-K, no claim -> SHADE, HENRY P3. No TERRY packet: nothing changes the morning's four-part line | P2 | VULCAN: GPU-cloud isolation consequence. HANS: whether a Swiss bank-IT supplier route reaches other banks. No escalation row fired |
@@ -71,7 +72,7 @@
 
 ## NEXT DECISION POINT
 
-- **What:** wire disruption cause and Choice restoration (119); state UI portals for LABOR (120); Principal restoration or data statement (107); then the 12/17 escalation pass and R0 premise review.
+- **What:** Huntington (127) and Velera (128) statements, filings or client notices; Mercury's 12/14 update naming Choice's vendor (119); state UI portals for LABOR (120); Principal restoration or data statement (107); then the 12/17 escalation pass and R0 premise review.
 - **When:** 2026-12-14 (P2); 2026-12-17 (P1, R0).
 - **What would falsify the MECHANICAL stance:** one organisation confirmed compromised through CVE-2026-109618/-109619 (flips R1 back toward MOVEit the same session). **What would change the post-quantum read:** a named practical break of the cryptography banks run today.
 
@@ -79,7 +80,7 @@
 
 | Date | Event | Threshold / Signal |
 |---|---|---|
-| 2026-12-14 | Wire (119), state UI (120), Principal (107) and Allstate (099) follow-up | A bank, Fed or regulator statement or an 8-K (VX-02 re-score test); a state restores; a Principal restore date or data statement |
+| 2026-12-14 | Huntington (127), Velera (128), wire (119), state UI (120), Principal (107) and Allstate (099) follow-up | An 8-K, a company or regulator statement, a client notice of portal credential misuse, an outage of 1 business day or more (Velera IMMEDIATE); Mercury names Choice's vendor; a Principal restore date or data statement |
 | 2026-12-15 | Ghana (100) limits and cause; Radware (101) statement | Vendor or foreign link; key misuse |
 | 2026-12-17 | R0 premise review (DEWEY's WALTER-watch alternative) | Does any desk change a judgment because of CYPHER |
 
