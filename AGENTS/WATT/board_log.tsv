@@ -195,3 +195,11 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-09T22:21:30Z	SIG-W-20261208-004	noted	INBOX_WALTER	Small items Dec 8: row 2 JPM downgrades GE Vernova on AI-capex peak (sell-side view, no backlog print); row 9 ERCOT audit and Batch Zero energization (titles). KB-245.
 2026-12-09T22:21:30Z	SIG-W-20261208-022	noted	INBOX_WALTER	Small items Dec 8 evening: row 7 ERCOT winter-storm warning, nine Texas data centers about 5 GW to energize (titles), WATT-17 not re-marked. KB-245.
 2026-12-09T22:21:30Z	SIG-W-20261209-003	noted	INBOX_WALTER	Small items Dec 9 morning: row 20 PJM 2029/30 auction opens, READ at Inside Lines 12/09 (window 12/9-12/15, results 12/22). KB-245.
+2026-12-14T01:55:43Z	SIG-W-20261209-012	noted	INBOX_WALTER	Small items Dec 9 evening: row 21 PJM 29/30 auction opened 12/9, results 12/22; ERCOT winter update (titles; auction opening already read 12/09 KB-245). Rest other owners. KB-247.
+2026-12-14T01:55:43Z	SIG-W-20261209-016	noted	INBOX_WALTER	Nscale pauses Monarch WV campus on financing (Bloomberg headline). Behind-the-meter, financing not grid cause; VULCAN packet integrated. combo:WATT/data-center-load. KB-247.
+2026-12-14T01:55:43Z	SIG-W-20261210-005	noted	INBOX_WALTER	CORRECTION of 016 (termination tied to delivery or breach). WATT holds no figure on it; COR-20261210-05 receipted NO-OP. KB-247.
+2026-12-14T01:55:43Z	SIG-W-20261210-012	noted	INBOX_WALTER	Nscale follow-up: FT relays board weighs sale of Monarch; IPO slips to 2027. No WATT figure; owners VULCAN, RED, BROCK. KB-247.
+2026-12-14T01:55:43Z	SIG-W-20261210-017	noted	INBOX_WALTER	CORRECTION of 005 (financing-period exit NOT REFUTED, exact right UNKNOWN). COR-20261210-17 receipted NO-OP. KB-247.
+2026-12-14T01:55:43Z	SIG-W-20261211-006	noted	INBOX_WALTER	Row 13 ERCOT audit disqualifies 18 projects about 11 GW: checked via secondaries 12/13 (11,237 MW, 344 qualified about 180 GW, ERCOT filing not read). combo:WATT/ercot-large-load. KB-248.
+2026-12-14T01:55:43Z	SIG-W-20261211-011	noted	INBOX_WALTER	Row 7 ERCOT 184.3 GW by 2032, 286 of 429 projects without customers per secondaries; logged combo:WATT/ercot-large-load. KB-248.
+2026-12-14T01:55:43Z	SIG-W-20261213-003	noted	INBOX_WALTER	Row 7 PJM auction open, 'market monitor puts cost at $29.4 billion' (title): auction year unstated, not found by one search, not carried as a figure. KB-247.
