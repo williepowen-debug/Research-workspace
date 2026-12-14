@@ -64,7 +64,7 @@ The sponsor-ownership comparison is one piece of evidence, not a test: sponsor-t
 
 ## 7. Evidence gaps (the next work follows one of these, or a consequential new development; not another round of hypothesis percentages)
 
-1. Fitch's 11/23 bank outlook and Moody's Brighthouse action at primary. 2. NAIC documents at primary (READ 12/13, § 9), and which listed firms the offshore charge would touch (still NOT ESTABLISHED, § 9). 3. Consensus 2027 bank estimates. 4. KRE options and dealer positioning (VIOLET, HENRY, KREW); short interest about 12/24. 5. Truist's 12/08 conference remarks (READ 12/13 at a secondary write-up, § 10). 6. Whether index providers count Texas Stock Exchange listings (READ 12/13, § 10: they do; the forced-deletion lead is contradicted). 7. Insurer statutory schedules (D, BA, S) for actual private, affiliated and offshore shares. 8. The date and text of the Rowan remark. 9. Bank bond prices (FINRA requires a login; Will's choice).
+1. Fitch's 11/23 bank outlook and Moody's Brighthouse action at primary. 2. NAIC documents at primary (READ 12/13, § 9), and which listed firms the offshore charge would touch (still NOT ESTABLISHED, § 9). 3. Consensus 2027 bank estimates (READ 12/14 at one free vendor, § 11: no group-wide cut over 30 days). 4. KRE options and dealer positioning (VIOLET, HENRY, KREW); short interest about 12/24. 5. Truist's 12/08 conference remarks (READ 12/13 at a secondary write-up, § 10). 6. Whether index providers count Texas Stock Exchange listings (READ 12/13, § 10: they do; the forced-deletion lead is contradicted). 7. Insurer statutory schedules (D, BA, S) for actual private, affiliated and offshore shares. 8. The date and text of the Rowan remark. 9. Bank bond prices (FINRA requires a login; Will's choice).
 
 ## 8. Process notes
 
@@ -105,3 +105,23 @@ Source: an independent read-only reader on Opus; ledger `PROME/reports/2026-12-1
 
 **Gap 5, Truist on 12/08 (Goldman Sachs US Financial Services Conference, 10:40 ET; the event VERIFIED at Truist's investor page; content SECONDARY, one news write-up whose transcript was cut off before the financial questions):** the chief executive reiterated a 15% return on tangible common equity for 2027 (16 to 18% medium term), 2026 buybacks on track at $4.5B including $1B in the fourth quarter, no major rise in expenses (detail at the January call), credit "performing well" with no figures. No fourth-quarter or 2027 net interest income guidance was found in what was read; no slides, 8-K or release are listed for the day; nothing read speaks to the preferred TFC-PO (−4.12% in the window). Effect on the assessment: consistent with § 2 row 8 (managements reaffirming), with the same limit: it is a secondary account of part of the session, and it says nothing on 2027 consensus revisions (gap 3 stands).
 
+## 11. Addendum, gap 3: consensus 2027 bank estimates (written 2026-12-14 13:51 ET, `date`, by PROME, prome-95f, desktop)
+
+Source: REGINALD's memo `PROME/inbox/processed/2026-12-14_from-REGINALD_bank-2027-estimates.md` (commit 5dd0ec9213; read whole by PROME). PROME reproduced two rows itself from the same vendor table at 13:5x ET (Flagstar and CVB Financial: identical). No odds, gate or score moved; no trade proposed.
+
+**Gap 3: over the 30 days that hold the whole December fall, analysts' 2027 earnings estimates for banks were NOT cut as a group. ESTABLISHED on ONE free vendor (Yahoo's EPS-trend table, pulled 13:48 ET 12/14; its consensus provider is not stated; no second source).**
+
+| Group | Names | 30 days: down / flat / up | Median | 90 days: down / flat / up | Median |
+|---|---|---|---|---|---|
+| KRE top 30 holdings (State Street file of 12/11) | 30 | 1 / 21 / 8 | +0.06% | 6 / 5 / 19 | +1.19% |
+| § 6's eight names | 8 | 0 / 7 / 1 | −0.09% | 6 / 0 / 2 | −1.76% |
+| Eight large banks | 8 | 0 / 7 / 1 | −0.00% | 1 / 2 / 5 | +1.14% |
+| Fifteen non-financial large companies (control) | 15 | 5 / 5 / 5 | +0.01% | 4 / 2 / 9 | +0.56% |
+
+Flat is within ±0.5% (REGINALD's band, stated before counting). The 90-day cuts sit at Flagstar (−46.9%), Huntington (−6.9%), Western Alliance (−5.5%) and Truist (−2.6%), made between mid-September and mid-November, before the fall; § 6's names were chosen because they fell, so that concentration is partly by construction.
+
+⚠️ Limits: a flat estimate can mean analysts have not yet revised, not that they looked and held; they usually reset at the fourth-quarter releases (about 1/13 to 1/23/2027). Axos is on a June fiscal year. One vendor.
+
+**Preferred shares and funding (REGINALD's dated reads):** no bank-specific weakness observed: the preferred basket's six windows to 12/11 between −1.70% and +0.11% against a −2.00% line; SOFR 2 bp under the Fed's reserve rate [12/11]; discount-window credit $8.859B [12/09]; small-bank borrowings $299.3B [week to 12/02, before the fall; the first post-fall H.8 is 12/18]. High-yield spreads 380 bp [12/11] are a 2026 high, not bank-specific.
+
+Effect on the assessment: the fall has no analyst-estimate leg and no observed preferred or funding leg as of these dates. That fits two readings this check cannot separate (CANDIDATE, a comparison and not a test): the market is ahead of analysts on 2027 earnings, or the fall is about something other than earnings. § 1's conclusion (cause not established) stands. Next test: the fourth-quarter releases; REGINALD re-pulls then (DOCKET row dated 2027-01-26).
