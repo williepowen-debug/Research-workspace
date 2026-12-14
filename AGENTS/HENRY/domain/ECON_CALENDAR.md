@@ -6,7 +6,7 @@
 
 **Window verified:** 2026-12-09 → 2027-01-29, rebuilt 2026-12-09 12:4x–12:5x ET (HENRY, desk-launched, Will's "housekeeping" ask). **Read today at the source:** BEA machine-readable release dates (apps.bea.gov `release_dates.json`) and news schedule page; Census economic-indicator list view and the retail-trade release schedule; Federal Reserve FOMC calendar (last update 11/18/26); **OMB *Schedule of Release Dates for Principal Federal Economic Indicators for 2027*** (whitehouse.gov PDF, Oct 2026), which carries the BLS and Fed (G.17, G.19) dates. **Not readable:** ⛔ **www.bls.gov refused the browser-style client name at 12:45 ET 12/09 with its 'Access Denied … bot activity … prohibited' page: a STOP under root Data Hygiene (WQ-847 B), not retried, reported to PROME.** BLS December dates below are WALTER's read of the BLS December list (page modified 12/7, SIG-W-20261208-029); BLS January dates are OMB's PFEI table. Census list view still shows January 2027 onward only. ISM, ADP and the FOMC minutes are pattern dates, labelled. **Rebuild before 2027-01-22**, or it is stale again. Prior window (2026-11-19 → 12-23): `git log -p -- AGENTS/HENRY/domain/ECON_CALENDAR.md`.
 
-**Funding lapse exposure (added 2026-12-08, KB ML-HEN-302):** federal funding runs through Fri Dec 11, 2026 (P.L. 119-103 Div. A Sec. 106(3), read at GovInfo). Without a new law, every BLS, BEA and Census row below dated Sat Dec 12 or later (marked **L**) does not publish while the lapse lasts and is re-dated by the agency afterwards. The Fed, UMich and Treasury auctions are unaffected (Fiscal Service lapse plan, 31 U.S.C. 3129). Record `research/2026-12-08_funding-lapse/READ.md`.
+**Funding: SIGNED Sat 2026-12-12 (updated 2026-12-13).** H.R. 1520 continues appropriations to **2027-03-19** (White House notice read by WALTER 14:25 ET 12/12, SIG-W-20261212-005). No workday lapse: every row below runs on its agency date. The **L** marks below record the 12/08 exposure only and no longer apply. Next funding date 2027-03-19. History: KB ML-HEN-302, `research/2026-12-08_funding-lapse/READ.md`.
 
 **Standing context lives in `STATUS.md`, not here.** This file is the schedule only, so it cannot carry a stale regime read.
 
@@ -21,7 +21,7 @@
 | **Thu Dec 10** | 8:30 | **CPI; Real Earnings** | Nov | BLS via WALTER 12/08 (page modified 12/7) | Headline vs core; Kalshi settles on the NSA one-decimal y/y (ORACLE 12/08) |
 | Thu Dec 10 | 8:30 | BEA: real PCE and real personal income by state, 2025 | 2025 | BEA JSON (read 12/09) | — |
 | Thu Dec 10 | 8:30 | Initial claims | week to Dec 5 | DOL pattern | LABOR grades |
-| **Fri Dec 11** | midnight | **Federal funding expires** (P.L. 119-103 Sec. 106(3)) | — | GovInfo (read 12/08) | Lapse from Sat 12/12 stops every **L** row |
+| Fri Dec 11 | midnight | Federal funding expired (P.L. 119-103 Sec. 106(3)) | — | GovInfo (read 12/08) | **Resolved: H.R. 1520 signed Sat 12/12, funding to 2027-03-19; no release lost** |
 | **Tue Dec 15** | 8:30 | **PPI** **L** | Nov | BLS via WALTER 12/08 | FD m/m >0.4/>0.5/>0.6 |
 | Wed Dec 16 | 8:30 | Retail sales (advance) **L** | Nov | Census retail schedule (read 12/09) | Consumer demand; CARL owns |
 | Wed Dec 16 | 8:30 | Employment Cost Index (as listed; content not checked) **L** | — | BLS via WALTER 12/08 | LABOR owns |
