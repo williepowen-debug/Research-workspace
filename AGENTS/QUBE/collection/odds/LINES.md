@@ -22,3 +22,9 @@ Anchor (rung 0) = QQQ's own rate since 2004-01-01 (the charter's default exclude
 | Line | Level | Why this level |
 |---|---|---|
 | D | close at or under **$608.45** from 2026-12-09 through the 63rd session after 2026-11-23 | P12 (Q14): today's HIGH-VOL rebound episode began 11/23 with its low at QQQ 608.45; P12's outcome is a close under that low within 63 sessions. Same level as line B over P12's longer window. Definition: `collection/studies/2026-12-09_R1_positioning-census/README.md` § Q-B |
+
+## Line E (added 2026-12-13 20:45 EST, before its anchor is computed; TERRY's ask of 2026-12-11)
+
+| Line | Level | Why this level |
+|---|---|---|
+| E | the Fri **2027-02-19** regular-session close at or under **$620.00** (a point-in-time close, not a touch; 46 NYSE sessions after the 12/11 base) | TERRY asked 2026-12-11 (`AGENTS/TERRY/research/2026-12-11_close/NOTE.md` s2c, packet `inbox/processed/2026-12-11_from-TERRY_qqq-history-row-89-and-recut-read.md`): a February put spread pays on the 2/19 close, not on a touch of 608.45 by 2/25 (line D), so D prices the wrong event. 620.00 is TERRY's "about 620". Computed as 1 minus the script's `--at 46 620.005` (close at or above 620.005), exact for two-decimal closes. Not registered by this entry; a THESIS line or a PREDICTIONS row is a separate act |
