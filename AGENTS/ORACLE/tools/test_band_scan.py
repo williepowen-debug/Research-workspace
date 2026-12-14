@@ -74,6 +74,13 @@ check("blank volume outside the pair: untagged", len(pair) == 1 and "volume blan
 # Neighbour: event pin with blank volume keeps one tag, not two
 out = run([("2026-12-01T15:15Z","ev",0.55,"2026-12-31",""),("2026-12-02T15:15Z","ev",0.30,"2026-12-31",60000)], dt.date(2026,12,1))
 check("event pin + blank volume: one tag", any(l.startswith("VX-ORC-07") and l.count("confirm same leg") == 1 for l in out))
+# Residue 1 of PROME's 12/11 independent read: a 'nan' / 'inf' volume cell is blank, not a number
+check("_f: nan, NaN, inf are None; 0 and 5.5 are numbers", rc._f("nan") is None and rc._f("NaN") is None and rc._f("inf") is None and rc._f("0") == 0.0 and rc._f("5.5") == 5.5)
+out = run([("2026-12-01T15:15Z","x",0.55,"2027-01-01",50000),("2026-12-01T20:00Z","x",0.50,"2027-01-01","nan"),("2026-12-02T15:15Z","x",0.30,"2027-01-01",8000)], dt.date(2026,12,1))
+check("nan volume inside a market pair: tagged volume blank", any(l.startswith("VX-ORC-07") and "-25.0pp" in l and "volume blank" in l for l in out))
+# Neighbour (missing information): a 'nan' yes_prob row is skipped, not differenced
+out = run([("2026-12-01T15:15Z","x",0.55),("2026-12-01T20:00Z","x","nan"),("2026-12-02T15:15Z","x",0.30)], dt.date(2026,12,1))
+check("nan yes_prob row skipped; real pair still prints", any(l.startswith("VX-ORC-07") and "-25.0pp" in l for l in out) and not any("nan" in l.lower() for l in out))
 # Residue (DAEDALUS): CANNOT-EVALUATE is not counted as a touch in the summary
 run([("2027-01-04T15:15Z", s6, 0.10)], dt.date(2026,12,1))
 buf = io.StringIO()

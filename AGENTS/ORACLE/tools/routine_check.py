@@ -10,6 +10,7 @@ rc 0 = every weekday read · rc 1 = at least one weekday NOT READ · rc 2 = cann
 Market holidays are listed like any weekday; O3 treats a holiday pull as context, not a read.
 """
 import csv, datetime as dt, os, socket, sys
+import math
 from zoneinfo import ZoneInfo
 
 ET = ZoneInfo("America/New_York")
@@ -105,10 +106,13 @@ GRADED_ROWS = ("VX-ORC-04", "VX-ORC-06", "VX-ORC-07", "VX-ORC-12")
 
 
 def _f(x):
+    """A cell as a finite float, else None. 'nan'/'inf' are None (PROME read 12/11 residue 1: a 'nan' volume
+    parsed as a number would let a leg change print untagged)."""
     try:
-        return float(x)
+        v = float(x)
     except (TypeError, ValueError):
         return None
+    return v if math.isfinite(v) else None
 
 
 def updated_et_date(cell):

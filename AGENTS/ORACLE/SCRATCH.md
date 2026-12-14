@@ -1,36 +1,33 @@
 # ORACLE — SCRATCH (canonical session handoff)
 
-**Last updated:** 2026-12-11 (Fri) 11:2x ET (`date` 11:21 ET at writing) · **Box:** desktop `DESKTOP-BC6EF81`, Kalshi SIGNED · PROME-spawned session (prome-5b; Claude Code, Opus 5.5; launched from PROME's cwd, four instruction files read through the bounded reader to eof). One-touch due-row session, D:L1591. Prior: 12/10 10:2x ET.
+**Last updated:** 2026-12-13 (Sun) 20:53 ET (`date` at writing) · **Box:** desktop `DESKTOP-BC6EF81`, Kalshi SIGNED · PROME-spawned Monday-readiness session (prome-d2f; Claude Code, Opus 5.5; launched from PROME's cwd, four instruction files read through the bounded reader to eof). One touch, no pull, no push. Prior: 12/11 11:2x ET.
 
-## CHANGES SINCE 12/10
+## CHANGES SINCE 12/11
 
-- **EFFR 12/10 = 4.14** (IORB 4.15): no drift; futures January +19.0bp = 76% (ZQG27 95.67) (KB-ORC-227).
-- **January after Thursday's selloff:** Kalshi 66 / PM 67.5 at the dated read (72 / 72.5 on 12/10); both traded 63 to 64 between reads. Above TERRY's 65 line by 1 and 2.5. Futures unchanged, gap 8.5 to 10.
-- **Shutdown:** Kalshi 8 / PM 6.1 at 11:14 ET; HAWK about 20 (10:25 ET 12/10). Funding ends midnight 12/11 (KB-ORC-228).
-- **AI downturn:** SOXX closed 128.74 on 12/10, under its line on all four peak readings; market 63.4 at the graded read = VX-ORC-06 ALERT, first time (KB-ORC-229). Book $4.7K at 11:15 ET.
-- **Selloff day:** SPY -2.93%, HY OAS 3.76% (+11bp). Movers 5+: AI +24.6, BTC $40K +14.7, no-strike 12/15 +14 and 12/31 +12, January -5/-6; credit and recession flat (KB-ORC-230).
-- **Overall colour set to 🟠** in STATUS (WALTER's registry had ORACLE GREEN while alert 0 was red).
-- **Polymarket CLOB prices-history retired (HTTP 410)**; data-api v2 replacement works; `polymarket.py history` owed a repair (MAINTENANCE.md).
+- **Shutdown markets GRADED NO** on both venues (Kalshi settled 15:32Z 12/12; PM UMA resolved). Stopgap signed Sat 12/12, funded to 2027-03-19 (HAWK, relayed). Venues 8 / 6.1 beat HAWK's 20 (KB-ORC-231). Rules exclude a lapse with no agency suspending work. Next cliff: PM by 3/20/27 31.5 (thin flow, $8.5K traded).
+- **January hike, Sunday CONTEXT:** Kalshi 74 / PM 77.5 (12/11 dated read 66 / 67.5); futures 12/11 bar +20.1bp = 80% (bar may be stale). Rise came Friday 2 to 4 PM ET; cause not established (KB-ORC-232).
+- **AI downturn, Sunday CONTEXT:** 47.85 (liq $65.0K) vs 63.4 graded 12/11; NVDA closed 127.53 Fri (7.91 above 119.62), SOXX 133.75 (above its line).
+- **Band-scan 12/05 repair INDEPENDENTLY VERIFIED** (PROME reader 12/11); residue 1 ('nan' cells) fixed tonight, 21/21 pass.
+- **History API limit measured:** data-api v2 prices-history refuses spans over 15 days; the `clob_history()` repair needs chunking (MAINTENANCE.md 2026-12-13 design).
 
-## WHAT I DID (12/11)
+## WHAT I DID (12/13)
 
-- Boot: inbox 0 + 0 (census); routine_check READ 12/11 (a753cd34cd, routine pushed itself); corrections check PASS rc 0; Kalshi status SIGNED. No pull repeated (routine read of record).
-- Reads 11:13 to 11:17 ET: NY Fed EFFR, Yahoo fed funds futures, Kalshi market/orderbook/candles, Polymarket Gamma + data-api v2 history, Yahoo closes, FRED HY OAS. Raw `domain/sources/2026-12-11_effr-jan-shutdown-selloff-read.txt`.
-- KB-ORC-227 to 230 (225, 222 SUPERSEDED); VX-ORC-06/07; STATUS (alert 0, colour, alerts 1 to 3); packets TERRY, HAWK, BROCK; NEXUS_BRIEF fixed (HAWK 35 -> about 20, NEXUS's 12/10 owner note). Commits: see memo `PROME/inbox/2026-12-11_from-ORACLE_effr-jan-shutdown-12-11.md`.
+- Boot: inbox 1 + 0 (census) -> 0 + 0; routine_check READ through 12/11 (MISSED only 11/24, old); corrections PASS rc 0; Kalshi SIGNED. Skipped: `git pull` (brief: shared tree), `pull --log` (weekend = context; Monday's routine is the read of record), spread tool (SERIES ENDED, no new pull).
+- Reads 01:49 to 01:50Z 12/14: Kalshi settlement fields, Gamma (closed) markets, data-api v2 prices-history, kalshi search 'shutdown', yfinance ZQG27/ZQF27, FORGE fetch NVDA/SOXX/SPY.
+- KB-ORC-231, 232 (228 SUPERSEDED); STATUS (alert 0, tension 5 closed, catalysts); MAINTENANCE (read recorded; nan fix; history design); Kalshi pins retired (KXFED-26DEC x2, KXU3-26NOV x2); packets HAWK, TERRY; NEXUS_BRIEF folded; memo `PROME/inbox/2026-12-13_from-ORACLE_monday-readiness.md`.
 
 ## NEXT SESSION (dated, priority-flagged)
 
-- **🔴 Sat 12/12 – Mon 12/14:** shutdown markets resolve (Kalshi 10:00 AM ET Sat; PM 11:59 PM ET Sat). Grade against HAWK's about 20 (unscored, context). Check how each venue treats a few-hours technical lapse (rules not re-read 12/11).
-- **🟠 Mon 12/14 graded read:** AI-downturn (thin at $4.7K on 12/11: re-check before any mark); NVDA vs 119.62; any UMA clarification on SMCI. January vs TERRY's 65 line. HY OAS on FRED (above 4.00% = my forward view's alternative).
-- **🟡 Owed repair:** `polymarket.py clob_history()` to data-api v2 (MAINTENANCE.md 2026-12-11).
-- **🟡 Roll-watch:** retire finalized `KXFED-26DEC-T4.25`/`T4.00` and `KXU3-26NOV-T4.1`/`T4.2` with resolution records (still pulling as dead weight).
-- **🟠 Laptop session (whenever next):** move the laptop crontab to minute 45 (WQ-859 A change 2; `SCHEDULED_RUNS.md`).
-- **🟡 12/15:** coverage sweep (last 12/08); strike-vs-oil, diplomacy-drift, ai-unwind-read, venue-legal-risk reviews; Kalshi gap-fill re-check (WQ-305). **About 12/25:** January WTI ladder. **Before 2027-01-01:** 2027 NYSE holidays into `NYSE_CLOSED`.
-- **🟡 Open with others:** January Fed gate: none encoded (PROME's/Will's ask); WQ-599 daily-grading owner; band-scan repair 327035ec7f independent read (PROME DOCKET L1332); stablecoin legs (WQ-864 watch).
+- **🟠 Mon 12/14 10:15 ET graded read (routine; D:L1613 remainder):** January vs TERRY's 65 line (context 74 / 77.5); VX-ORC-06 AI downturn (context 47.85: under 40 de-alerts to Watch, above 40 stays Alert); NVDA vs 119.62; HY OAS on FRED (12/11 cell posts about Monday). Confirm routine_check shows 12/14 READ.
+- **🟡 Mon 12/14:** weekly coverage sweep (last 12/08). Re-check PM shutdown-by-3/20/27 (31.5, thin) over 3+ days before citing.
+- **🟡 Owed build:** chunked `clob_history()` (MAINTENANCE.md 2026-12-13 design). December U3 Kalshi roll (prints 2027-01-08; strikes around the 4.0 print).
+- **🟠 Laptop session (whenever next; D:L1508, the two items left):** (b) move the laptop crontab to minute 45 (WQ-859 A change 2); (c) the laptop pulls the updated script and .gitattributes (`SCHEDULED_RUNS.md`). Not doable on the desktop.
+- **🟡 12/15:** strike-vs-oil, diplomacy-drift, ai-unwind-read, venue-legal-risk reviews; Kalshi gap-fill re-check (WQ-305); no-strike through-12/15 leg date. **12/17-18:** BOJ (PM 98.5 12/07) -> SAM. **About 12/25:** January WTI ladder. **Before 2027-01-01:** 2027 NYSE holidays into `NYSE_CLOSED`.
+- **🟡 Open with others:** January Fed gate: none encoded (PROME's/Will's ask); WQ-599 daily-grading owner; stablecoin legs (WQ-864 watch).
 
 ## CARRY-FORWARD
 
-- **Push state:** 12/11 session commits are LOCAL; PROME pushes for everyone (brief: do not push). The routine's a753cd34cd pushed itself at the 10:15 ET slot. The 12/10 set reached origin before this session (PROME).
+- **Push state:** 12/13 session commits are LOCAL; PROME pushes for everyone tonight (brief: do not push). 12/11 commits: pushed by PROME (verify `git branch -r --contains` if it matters).
 - **AI-downturn rules (KB-ORC-214, 215):** 3 of 8 events "within 90 days of this market's specified timeframe"; stock legs = a closing price down X% from an "all-time high" (peak type unstated). SOXX highs 6/22: closing as traded 218.34 (line 131.00), dividend-adjusted 218.19 (130.92), intraday 218.65 (131.19) / adjusted 218.51 (131.10). NVDA line 119.62. Polymarket data-api trades returned HTTP 410 on 12/08.
 - **Touch model for by-date dip markets:** P ≈ 2·N(ln(L/S)/(σ√T)), zero drift; an upper bound when realized volatility is high.
 - **Fees:** Polymarket fee = C × feeRate × p × (1−p), economics rate 0.01, taker only (docs). Kalshi base taker fee 0.07 × P × (1−P) per contract, confirmed in Kalshi's own CFTC filing of 2026-10-14 (excerpt `domain/sources/2026-12-09_kalshi-cftc-filing-2026-10-14-taker-fee-excerpt.txt`); rounding and maker terms unverified. ⛔ **kalshi.com (web) is a STOP** (Vercel Security Checkpoint, 12/09 19:08:51Z, WQ-847 B): never contact it again; the signed API host api.elections.kalshi.com is separate and works. ⚠️ www.cftc.gov: treat as stopped (fleet list names its flat file); PROME rules the scope.
