@@ -274,3 +274,8 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-10T16:43Z	SIG-W-20261208-024	noted	INBOX_WALTER	Mine (info): Kingdom Tower 12/9, Khamis Mushait gas station -> KB-HANS-259; no production asset named. Rest not mine
 2026-12-10T16:43Z	SIG-W-20261209-003	noted	INBOX_WALTER	Mine: row 4 Sidi Kerir restart -> KB-HANS-259; row 15 Reuters poll unanimous, Nagel -> KB-HANS-255. Rest not mine
 2026-12-10T16:43Z	SIG-W-20261209-012	noted	INBOX_WALTER	Mine: row 24 ECB poll and AfD -> KB-HANS-255, KB-HANS-257; row 13 Hargreaves Lansdown (title) -> KB-HANS-258. Rest not mine
+2026-12-14T01:58Z	SIG-W-20261211-006	noted	INBOX_WALTER	Mine: row 20 UK October GDP flat (title) -> KB-HANS-267, read at secondaries (ONS 0.0 m/m, 3m +0.6); combo:uk-growth. Rest not mine
+2026-12-14T01:58Z	SIG-W-20261211-011	noted	INBOX_WALTER	Mine: row 3 Montel 'record early-December withdrawals' (title) -> KB-HANS-264; AGSI primary shows the record phase was 12/03-12/08 and draws halved 12/09-12/12. Rest not mine
+2026-12-14T01:58Z	SIG-W-20261211-016	noted	INBOX_WALTER	Mine: row 20 Polish banks SKD provisions x5 (title) -> KB-HANS-268, combo:european-credit-funding; no euro-area bank named, T-14 NOT-MET. Rest not mine
+2026-12-14T01:58Z	SIG-W-20261212-006	noted	INBOX_WALTER	Mine: row 4 Belgium government resigned 12/12, caretaker -> KB-HANS-266 (combo:europe-politics-defence, fiscal strand; no Belgian threshold); row 13 Meloni blocks ETS extension (title) -> KB-HANS-269. Rest not mine
+2026-12-14T01:58Z	SIG-W-20261213-003	noted	INBOX_WALTER	Mine: row 5 ECB hike 12/17 'locked in', BoE hold by narrow majority (titles) -> KB-HANS-263; HNS-13 stays 88%, T-04 grades at the 12/17 release. Rest not mine

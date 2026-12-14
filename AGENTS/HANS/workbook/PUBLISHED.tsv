@@ -1,4 +1,4 @@
-# Status: LIVE. Last real data refresh: 2026-12-10 (content-derived — newest asof cell in this file). Two-clock header per PAT-044; scripts/ledger_staleness.py reads THIS line first, never mtime.
+# Status: LIVE. Last real data refresh: 2026-12-12 (content-derived — newest asof cell in this file). Two-clock header per PAT-044; scripts/ledger_staleness.py reads THIS line first, never mtime.
 # HANS PUBLISHED.tsv — the numbers THIS desk publishes that other desks consume. Read by scripts/consumer_check.py --agent HANS --from-ledger.
 # CREATED 2026-09-05. Until today this desk had NO published-figure ledger, so every consumer_check run needed the superseded value passed by hand — which means a figure I retired and forgot was structurally un-checkable. Append-only; NEVER edit or delete a prior row (the superseded values ARE the instrument).
 # `vectors` (added 2026-09-05) declares which VX row is the METRIC SURFACE for each metric. It exists because doc_audit.py C2 matched on the BARE VALUE and flagged VX-HANS-4.08 (UK CPI 2.9%) against EA_FLASH_HICP_YOY_PCT 2.9% — two different series, same digits. An unqualified identifier is a defect waiting for a reader [[finding_unqualified_identifier_is_a_defect_waiting_for_a_reader]]. An EMPTY vectors cell means 'no VX surface declared' and C2 skips the row rather than guessing.
@@ -265,3 +265,14 @@ EURUSD	1.08	2026-12-10	CURRENT - Yahoo EURUSD=X bar 12/10, fetch.py rounds to 2d
 FED_ECB_DEPOSIT_DIFFERENTIAL_BP	162.5	2026-12-10	CURRENT - Fed 4.00-4.25 announced 12/09, EFFECTIVE 12/10 (Fed implementation note) midpoint 4.125 minus ECB deposit 2.50; FRED DFEDTARL/U still 3.75/4.00 at the 12/09 observation (own pull 12/10). Supersedes 137.5 [11/27]. Back to 137.5 if the ECB hikes 25bp on 12/17.	HANS-T-04
 EURO_HY_OAS_BP	359	2026-12-08	CURRENT - ICE BofA via FRED BAMLHE00EHYIOAS 12/08 (US HY 360 same day). Supersedes 351 [12/03].	HANS-T-14
 EURO_STOXX_BANKS_SX7E	280.67	2026-12-10	CURRENT - own pull SX7E.Z bar 12/10. Supersedes 313.44 [09/18] in this ledger (STATUS carried 280.09 [12/04]).	VX-HANS-5.01
+GERMAN_10Y_BUND_PCT	3.12	2026-12-11	CURRENT - TE last quote 12/11 ('eased to 3.12% on December 11, 2026'), read 12/13. Supersedes 3.1486 [12/10 intraday].	VX-HANS-3.05
+UK_10Y_GILT_PCT	5.03	2026-12-11	CURRENT - TE last quote 12/11, read 12/13. Supersedes 5.1130 [12/10 intraday].	VX-HANS-3.06
+UK_30Y_GILT_PCT	5.50	2026-12-11	CURRENT - TE last quote 12/11, read 12/13. Supersedes 5.5580 [12/10 intraday].	VX-HANS-3.08
+TTF_FRONT_MONTH_EUR_MWH	74.67	2026-12-11	CURRENT - TTFF27.NYM vendor last trade 15:29 ET 12/11, not a settle (chart prev close 78.14). Supersedes 77.99 [12/10 bar].	VX-HANS-8.01
+EU_STORAGE_FILL_PCT	57.69	2026-12-12	CURRENT - GIE AGSI+ gas day 12/12, trend -0.35pp/d. Supersedes 59.39 [12/08].	VX-HANS-8.02
+EU_STORAGE_GAP_TO_5YR_NORM_PP	-19.97	2026-12-12	CURRENT - AGSI+ single-source, mean norm 77.66, gas day 12/12. Supersedes -20.14 [12/08].	VX-HANS-8.07
+GERMANY_STORAGE_FILL_PCT	45.17	2026-12-12	CURRENT - GIE AGSI+ country=DE gas day 12/12, trend -0.13pp/d. Supersedes 45.98 [12/08].	
+FRANCE_10Y_OAT_PCT	4.46	2026-12-11	CURRENT - ideal-investisseur daily row 12/11. Supersedes 4.47 [12/09].	VX-HANS-3.07
+FRANCE_GERMANY_10Y_SPREAD_BP	132.5	2026-12-11	CURRENT - ideal-investisseur daily row 12/11 (131.3 [12/10]). Supersedes 129.5 [12/09].	VX-HANS-3.02
+ITALY_10Y_BTP_PCT	4.15	2026-12-11	CURRENT - TE last quote 12/11. Supersedes 4.18 [12/10 intraday].	VX-HANS-3.09
+ITALY_GERMANY_10Y_SPREAD_BP	103.0	2026-12-11	CURRENT - TE-derived 4.15 - 3.12 [12/11]. Supersedes 103.1 [12/10].	VX-HANS-3.01
