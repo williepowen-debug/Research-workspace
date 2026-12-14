@@ -1,13 +1,11 @@
-# BOND receipt — 2026-12-13 Sunday evening, Monday-readiness sweep by PROME (prome-d2f)
+# BOND receipt — 2026-12-14 Monday, C9 commission by PROME (prome-95f): what moved the January hike odds
 
-Claude Code, model `claude-opus-5-5`, Linux/WSL, spawned by PROME (desktop) from PROME/ as an in-session agent (label bond-d2f). Task: PROME/plans/2026-12-13_monday-readiness-sweep-BRIEF.md § BOND. Not pulled (brief: shared tree) and not pushed (PROME pushes).
+Claude Code, model `claude-opus-5-5`, Linux/WSL, spawned by PROME (desktop) from PROME/ as an in-session agent (label bond-95f). Task: PROME/plans/2026-12-14_due-row-wakes-BRIEF.md § BOND. Not pulled (brief: shared tree) and not pushed (PROME pushes). Written 2026-12-14 10:31 ET (date).
 
 | Item | Action | Why | Workbook rows | STATUS change | Outbox |
 |---|---|---|---|---|---|
-| Inbox (top-level 0, WALTER 0) | none to drain | census 0 before and after | — | — | — |
-| DOCKET line 1612: HY weekly count, week to 12/11 | READ at CAM | nearly $8B, five deals; VX-BND-02 stays 4 | KB-BND-685 | judgment, dashboard, matrix row 4 | readiness memo to PROME |
-| Treasury 12/11 curve | READ at Treasury | 10Y 4.88, 30Y 5.26, real 10Y 2.79 | KB-BND-686 | judgment, dashboard, gates, bottom line | — |
-| boot_recompute rc 1 | FIXED | T5YIFR distance 38 → 41bp in two places | — | dashboard, gates | — |
-| KB rows past Stale_By | flipped | closeout C2 | 616, 659, 680, 646, 645, 649 | — | — |
-
-Left: FRED ICE 12/11 cells (about Mon 12/14); Thursday 12/17 reads (BND-36, BND-37, custody, freezes).
+| Inbox (top-level 0, WALTER 0) | none to drain | listed at boot; no RULING packet | — | — | — |
+| January hike odds cause (ORACLE KB-ORC-233) | TIMED on vendor 5-minute bars | three steps beside stock rallies; cause CANDIDATE, nothing ESTABLISHED | KB-BND-687 | header, judgment, Fed path row, forward view, bottom line | memo PROME/inbox; packet TERRY (NO CARD) |
+| FRED ICE 12/11 cells | READ | HY 380, new 2026 high; VX-BND-02 stays 4 | KB-BND-688 | dashboard HY rows, calendar | — |
+| PPI 12/15 | DOCKETED | non-auction catalyst for the strip | — | calendar twin | — |
+| STATUS read cap | ROTATED | 75% line crossed | — | header, 12/11 paragraph, curve-links note, two fired rows → archive/2026-12-14_STATUS_rotation.md | — |
