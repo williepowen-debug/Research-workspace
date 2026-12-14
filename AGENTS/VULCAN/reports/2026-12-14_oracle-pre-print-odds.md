@@ -103,3 +103,15 @@ news.alphastreet.com HTTP 403; www.benzinga.com HTTP 403; www.zacks.com redirect
 **Landings (§ E):** landing 2, build continues while the cash gap widens (0.35), is the closest on its own terms: plan held, prepayments far under $5B, free cash flow worse, no new raise, more vendor financing and customer hardware. Landing 1 (0.40) FALSE on prepayments and RPO; landing 3 (0.25) FALSE (no cut, no deferral, no named delay). Not foreseen in any landing: the RPO decline.
 
 **Score of the locked rows the release settles (each outcome the release settles; row 8 and the call rows excluded):** my probability on the realised side, per outcome: 0.50, 0.55, 0.30, 0.35, 0.50 (FALSE side of ≥$5B), 0.15, 0.55, 0.55, 0.30 (FALSE side of RPO ≥$664B), 0.90 (OpenAI not in release), 0.95 (no prepayer named), 0.95 (no Jupiter), 0.30, 0.80. Plain words: I under-weighted the stressed cash outcomes (capex above Q1 at 0.30, prepayments under $2B at 0.15) and over-weighted RPO holding (0.70). No PREDICTIONS row: these stay unscored.
+
+**LEG 2, after the 17:00 ET call (graded 2026-12-14 17:45:21 EST, `date`):** the call transcript was NOT reached by about 17:45 ET; only relayed coverage was read (CNBC 12/14, TheStreet Pro 16:58 ET, a LavX rewrite, MarketIntelLabs).
+
+| # | Line | What coverage shows | Verdict | Locked odds → outcome |
+|---|---|---|---|---|
+| 9 (cause) | Why RPO fell | CFO Maxson, media briefing via CNBC: 'the Q2 reflects the removal of some certain contracts tied with regulatory changes', citing 'an interim U.S. government rule restricting access to AI computing power'; my match to BIS FR Doc 2026-23529 is INFERRED; amount not stated | CANDIDATE, a regulatory customer reduction; my customer-hardware alternative NOT ADDRESSED | the cancellation odds (0.05) keyed on a NAMED cancellation; none is named, so still FALSE |
+| 10 (call) | OpenAI named by management on the call | not in any coverage reached | UNGRADEABLE (no transcript) | 0.35 → UNGRADEABLE |
+| 11 (call) | Jupiter or force majeure on the call | not in any coverage reached | UNGRADEABLE (no transcript) | 0.20 → UNGRADEABLE |
+| 5 (who) | Prepayers named; Q3 guided | no prepayer named; no Q3 prepayment figure in coverage reached | NOT ADDRESSED in reachable coverage | — |
+| 8 (call) | New raise | Maxson (relayed): no additional capital through FY2030 apart from refinancing | NOT MET; window to 12/31 open | 0.15 OPEN |
+
+After-hours (context only, relays): $101.66 +3.1% at 16:23 ET (TheStreet citing MarketWatch); about +6% early (CNBC); regular-session close $98.60 (FORGE vendor, 17:43 ET read). If a transcript is read later, rows 10 and 11 are graded then, with its source.
