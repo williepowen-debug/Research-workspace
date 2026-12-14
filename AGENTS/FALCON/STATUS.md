@@ -20,7 +20,7 @@
 
 ## December 13: Monday-readiness drain (PROME prome-d2f brief)
 
-Reads 01:53-02:05Z 12/14. Memo `PROME/inbox/2026-12-13_from-FALCON_monday-readiness.md`.
+Reads 01:50-01:58Z 12/14 (`date` 20:58 EST at the last write). Memo `PROME/inbox/2026-12-13_from-FALCON_monday-readiness.md`.
 
 | Object | Reading |
 |---|---|
