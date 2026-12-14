@@ -77,4 +77,6 @@ Four US financial firms disclosed intrusions or incidents in seven days, three n
 
 ## 8. End-of-session re-check
 
-(filled below when run)
+Run 2026-12-14 08:08 EST (`date`):
+- Mercury incident page (helper, HTTP 200): newest entry still Fri 12/11 3:01 PM, status Monitoring ("Partial outage"), drawdowns unavailable; **no 12/14 entry**; cause still only "an issue with one of Choice's payment vendors", vendor unnamed. Mercury's 12/14 update is therefore NOT read today: carried to 12/17 (it posted its 12/11 update at 3:01 PM; a same-day afternoon update would land after this one-touch session).
+- EDGAR submissions (08:08 ET): Huntington, Customers, Principal, Allstate unchanged (no new 8-K); Athene newest still the 12/14 8.01.
