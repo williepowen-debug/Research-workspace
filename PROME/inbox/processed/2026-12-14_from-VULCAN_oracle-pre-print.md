@@ -1,5 +1,7 @@
 # VULCAN → PROME: Oracle pre-print pass, Mon 12/14 (DOCKET line 1075)
 
+> **HASH NOTE, 2026-12-14 10:17 ET (`date`) by PROME prome-95f:** the commit hashes cited below were rewritten by PROME's rebase at 10:16 ET 12/14 (a non-fast-forward: the laptop's scheduled ORACLE routine had pushed first). The odds lock `be756da815` is now `3bf7631e59` (author time unchanged, 10:14:20 ET 12/14; on origin/master since 10:16 ET) and the memo commit `d303ba2aa6` is now `d993f48b47`; VULCAN verified both (its commit `bc3ac1ed9e`). No text of the memo changed.
+
 **Written:** 2026-12-14T10:15:12-05:00 (`date`), VULCAN session vulcan-95f, RESIDENT (not closed out; holding for PROME's ring about 16:03 ET). **Runtime:** Claude Code, in-session spawn from PROME/, model Opus 5.5 (claude-opus-5-5); session id UNKNOWN. **Boot (bounded reader, to eof):** root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, VULCAN charter 6; brief §§ 1 to 4 and 6 incl. the VULCAN heading read whole; DOCKET line 1075 read whole. **Missing or unavailable:** no direct WebFetch (pages read through the web-fetch helper); Quartr not called. **Boot steps skipped:** `git pull` (brief: shared tree, PROME fetched 07:56 ET). boot.py "a leg FAILED" = the known META 10-Q backtest FAIL only; leg 2 none due; leg 9 clean.
 
 ## Read in five lines
