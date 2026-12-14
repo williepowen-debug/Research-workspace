@@ -1,0 +1,66 @@
+2026-12-14T01:08:00Z
+
+ HY OAS                            3.76 (2026-12-10)
+                                   3.65 (2026-12-09)
+                                    3.6 (2026-12-08)
+                                   3.63 (2026-12-07)
+
+ BAMLH0A3HYC                      13.81 (2026-12-10)
+                                  13.69 (2026-12-09)
+                                  13.59 (2026-12-08)
+                                  13.64 (2026-12-07)
+
+ VIXCLS                           26.23 (2026-12-10)
+                                  20.73 (2026-12-09)
+                                  21.83 (2026-12-08)
+                                  23.26 (2026-12-07)
+
+ SOFR                              4.15 (2026-12-10)
+                                   3.91 (2026-12-09)
+                                   3.91 (2026-12-08)
+                                   3.91 (2026-12-07)
+
+ IORB                              4.15 (2026-12-14)
+                                   4.15 (2026-12-13)
+                                   4.15 (2026-12-12)
+                                   4.15 (2026-12-11)
+
+ T5YIFR                            2.09 (2026-12-11)
+                                   2.12 (2026-12-10)
+                                   2.08 (2026-12-09)
+                                   2.13 (2026-12-08)
+
+ Initial Claims                 193,000 (2026-12-05)
+                                181,000 (2026-11-28)
+                                191,000 (2026-11-21)
+                                202,000 (2026-11-14)
+
+ Ticker     Name                        Price     Change              As-of        Volume
+ ---------------------------------------------------------------------------------------
+ ^VIX       VIX                        $23.25    -11.36%  2026-12-11 ⚠stale             0
+ ^GSPC      ^GSPC                    7,066.17     +0.28%  2026-12-11 ⚠stale 6,409,710,000
+ KRE        Regional Banks ETF         $62.54     -1.90%  2026-12-11 ⚠stale    35,965,800
+ WAL        Western Alliance           $61.65     -2.17%  2026-12-11 ⚠stale     2,351,300
+ ZION       ZION                       $55.67     -2.21%  2026-12-11 ⚠stale     3,334,300
+ OZK        Bank OZK                   $43.86     -1.02%  2026-12-11 ⚠stale     1,701,900
+ ^SKEW      ^SKEW                     $140.92     +0.58%  2026-12-11 ⚠stale             0
+ EURUSD=X   EURUSD=X                    $1.08     -0.04%  2026-12-14 ⚠stale             0
+ JPY=X      USD/JPY                   $161.45     +0.05%  2026-12-14 ⚠stale             0
+ ^TNX       10Y Treasury Yield          $4.88     -0.93%  2026-12-11 ⚠stale             0
+ BZG27.NYM  BZG27.NYM                  $85.55        N/A  12-13⚠non-session           397
+            └─ ⚠ non-session-date: withheld: bar is dated a non-session day · bar dated a non-session day; last trade 2026-12-13 19:58:03 [America/New_York; source America/New_York] vs bar 2026-12-13; quote/chart price joined at 85.55000305175781; day-session close 17:00 ET assumed (CME Globex energy/metals)
+            └─ contract: UNKNOWN (name-cut-inferred-from-width-at-31:'Brent Crude Oil Last Day Financ')
+ CLF27.NYM  CLF27.NYM                  $77.85        N/A  12-13⚠non-session         4,480
+            └─ ⚠ non-session-date: withheld: bar is dated a non-session day · bar dated a non-session day; last trade 2026-12-13 19:58:05 [America/New_York; source America/New_York] vs bar 2026-12-13; quote/chart price joined at 77.8499984741211; day-session close 17:00 ET assumed (CME Globex energy/metals)
+            └─ contract: Jan 2027 (CLF27)
+ GC=F       GC=F                     3,759.80        N/A  12-13⚠non-session         6,177
+            └─ ⚠ non-session-date: withheld: bar is dated a non-session day · bar dated a non-session day; last trade 2026-12-13 19:58:03 [America/New_York; source America/New_York] vs bar 2026-12-13; quote/chart price joined at 3759.800048828125; day-session close 17:00 ET assumed (CME Globex energy/metals)
+            └─ contract: Feb 2027 (GCG27)
+ HYG        HY Bond ETF                $76.12     +0.22%  2026-12-11 ⚠stale    38,255,300
+ ^BKX       ^BKX                      $150.98     -1.26%  2026-12-11 ⚠stale             0
+ HBAN       HBAN                       $12.64     -6.65%  2026-12-11 ⚠stale   117,440,400
+ PFG        PFG                        $89.64     -8.63%  2026-12-11 ⚠stale     5,497,800
+ ⚠ vendor futures quotes run about 10 minutes behind (median, measured 2026-11-05, L925)
+2026-12-14T01:08:24Z
+  │ Cushing          │ 24.49 (-0.53)      │ [12/4]                 │ 🟡 yellow   │ BRENT    │
+  └──────────────────┴────────────────────┴────────────────────────┴────────────┴──────────┘

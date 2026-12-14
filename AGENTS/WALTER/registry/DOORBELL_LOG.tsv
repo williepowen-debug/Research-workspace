@@ -1181,3 +1181,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-12	CYPHER	SIG-W-20261212-002	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: not in ListAgents about 17:3xZ 12/12 (only PROME live); ORCH_INFLIGHT no open CYPHER touch after 12/03; PRIORITY not IMMEDIATE; PROME told by message	NA	NA		
 2026-12-12	OSPREY	SIG-W-20261212-003	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: not in ListAgents about 17:3xZ 12/12; ORCH_INFLIGHT newest open OSPREY touch 12/01; PRIORITY; PROME told by message	NA	NA		
 2026-12-12	BRENT	SIG-W-20261212-003	NONE	IN-FLIGHT	NO	NOT DOORBELLED: ORCH_INFLIGHT 1-SPAWN 12/11 open (IN-FLIGHT never doorbells); not in ListAgents; PRIORITY; PROME told by message	NA	NA		
+2026-12-13	SAM	SIG-W-20261213-001	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: not in ListAgents at 01:15Z 12/14 (only PROME live); ORCH_INFLIGHT newest open SAM touch 11/29, last drained 12/09; PRIORITY not IMMEDIATE; SAM-43 resolves 12/18; PROME told by message	NA	NA		
+2026-12-13	CORAL	SIG-W-20261213-002	NONE	L1-UNKNOWN	NO	NOT DOORBELLED: not in ListAgents at 01:15Z 12/14; ORCH_INFLIGHT newest open CORAL touch 11/27, last drained 12/10; ROUTINE; PROME told by message	NA	NA		

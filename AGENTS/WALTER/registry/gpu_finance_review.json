@@ -2382,6 +2382,33 @@
         "2026-12-12"
       ],
       "closed": "2026-12-12T17:34:17Z"
+    },
+    "gpu:29628ab7aa7a": {
+      "title": "CoreWeave Slides Toward Record Low as Nasdaq 100 Exit Looms Despite Jane Street Lifeline - BigGo Finance",
+      "disposition": "FOLD",
+      "ref": "SIG-W-20261213-003 row 1 (Nasdaq-100 removal; Trend and Ticker page read; BigGo source not reviewed)",
+      "days": [
+        "2026-12-13"
+      ],
+      "closed": "2026-12-14T01:16:04Z"
+    },
+    "gpu:82097000b5a6": {
+      "title": "CoreWeave’s Bankers Reportedly Ready $4.5B GPU-Backed Loan Tied To Meta Deal - Stocktwits",
+      "disposition": "DUP",
+      "ref": "SIG-W-20261125-031 (Bloomberg report dated 11/25, Yahoo relay read 12/14)",
+      "days": [
+        "2026-12-13"
+      ],
+      "closed": "2026-12-14T01:16:05Z"
+    },
+    "gpu:ed92a82f1c49": {
+      "title": "DAY 86: Applied Materials' later purchase commitments are now 2x its later backlog - Howl.Link",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed (Howl.Link, Applied Materials purchase commitments)",
+      "days": [
+        "2026-12-13"
+      ],
+      "closed": "2026-12-14T01:16:05Z"
     }
   }
 }

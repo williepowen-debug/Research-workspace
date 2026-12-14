@@ -1,0 +1,63 @@
+RESEARCH-INTAKE scan — 2026-12-14 01:10Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-13T19:13:48Z (1 missed weekday runs, 0 calendar days)
+  OK   news search items saved: 79 (trailing median 72 over 10 batches)
+  OK   data/2026-12-13/news.json@0160d33f02f0: 3 of 66 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  OK   data/2026-12-13/news.json: 2 of 97 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  MED  1 version(s) replaced by a later same-day run, read from lane history: data/2026-12-13/news.json@0160d33f02f0; read their ordinary headlines too
+
+[news batches scanned — 2: 2026-12-13..2026-12-13]  (catch-up from last_marked_batch data/2026-12-12/news.json)
+
+[NEW breaches to ROUTE — 10]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  PRIORITY  ACTION -> OSPREY  [WATCH_HIT [OSPREY:'Ust-Luga strike']]
+      Ukraine strikes Ust-Luga oil refinery, General Staff confirms, fires reported at Russian Baltic Sea port - The Kyiv Independent
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia CEO resigns'; HENRY:'Nvidia interim CEO'; HENRY:'Nvidia CFO resigns'] [STALE: pubDate 29 days before collection]]
+      Nvidia CEO resigns amid scandal; CFO named interim - Manufacturing Dive
+  PRIORITY  ACTION -> HOMER  [WATCH_HIT [HOMER:'Toll Brothers Reports']]
+      Toll Brothers (TOL) Reports Q4 Earnings: What Key Metrics Have to Say - Nasdaq
+  PRIORITY  ACTION -> HOMER  [WATCH_HIT [HOMER:'Toll Brothers Reports']]
+      Toll Brothers Reports FY 2026 Fourth Quarter Results - Yahoo Finance
+  ROUTINE   INFO   -> (per-item agents field)  [3 NEW_WATCH]
+      3 NEW_WATCH item(s) — read data/2026-12-13/news.json
+  PRIORITY  ACTION -> LIQUID  [WATCH_HIT [LIQUID:'junk bond spreads widen']]
+      Sell on rallies? Oracle bond spreads widened by 30 basis points in a single day, with the 10-year spread now resembling that of junk bonds. - 富途牛牛
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO']]
+      Nvidia awards CFO $20 million for 11 days as interim CEO - Chosunbiz
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO']]
+      Colette Kress received over $20 million after just 11 days as Nvidia's interim CEO. - Vietnam.vn
+  PRIORITY  ACTION -> MIDAS  [WATCH_HIT [MIDAS:'PBOC gold reserves']]
+      PBOC Buys Gold for 25th Straight Month as China's Reserves Overtake France and Italy to Rank Third Globally - BigGo Finance
+  PRIORITY  ACTION -> HANS  [WATCH_HIT [HANS:'Dutch gas price']]
+      Dutch TTF Gas - Seasonals Nov '26 Futures Price History - Barchart.com
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 3 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:29628ab7aa7a  1 row(s), 2026-12-13..2026-12-13
+      CoreWeave Slides Toward Record Low as Nasdaq 100 Exit Looms Despite Jane Street Lifeline - BigGo Finance
+      https://news.google.com/rss/articles/CBMidkFVX3lxTE9idWg1WnJNNmZ1Y1NjcXBfbEVheGRfX2l4UGxKMUJBR2dRdVY4bW5SVzJ6cTBaZk9yNVJMTW10YThWVmxGeFZMbXJDVTJucmdJRXBFWkdIVl93MlltU3dXaVRELWpES3hGSjhENWdVMlVrVDdfenc?oc=5
+  gpu:82097000b5a6  1 row(s), 2026-12-13..2026-12-13
+      CoreWeave’s Bankers Reportedly Ready $4.5B GPU-Backed Loan Tied To Meta Deal - Stocktwits
+      https://news.google.com/rss/articles/CBMi2AFBVV95cUxNZ2FUWmNtQ1lrOGFkRFk1Wnc4a0lRLWVGbXhCbjJGa012UGRJckdrTVJmdDRFYjN1QmhDTUgyVE1STVFDSU1mc0N2Zk5pZzNOVzFLQ1hzdFFyMUdrclNMN2RtcWxjOTdnc3ZlbXNKRDFodVUxNDFvMHpmR3NGbTZIaThLeGNuMzd0ZmVtdVJGdElaTFBOem5yUWROY29WM09aWDMzNWgyWm5XVm02UWs4b3o2VUZMaXVnZ09yQWFUN0xkMGhTR3dzeFI4WFdaRmtybE5NVm03ZHY?oc=5
+  gpu:ed92a82f1c49  1 row(s), 2026-12-13..2026-12-13
+      DAY 86: Applied Materials' later purchase commitments are now 2x its later backlog - Howl.Link
+      https://news.google.com/rss/articles/CBMiO0FVX3lxTE9OVWN5emNYaFBKR09xYjRzZHVHTEsxTURaa2RIcGVaOTlSWHNWUXoyVGkwVHJEZzFMX3Mw?oc=5
+
+[suppressed — still-true, already seen — 5]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.23 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=376.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=376bps [red] >280 X1-trigger reading (strictly abo)
+  edgar:META_2026_12_08_5_02_  (META 2026-12-08 ['5.02'])
+
+[batch fingerprints — 2]  (bound into the receipt below)
+  data/2026-12-13/news.json@0160d33f02f0  0160d33f02f0
+  data/2026-12-13/news.json  033d2affa773
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-13/news.json --receipt 65d8daf8965d
+reconciled intake_seen.json -> 14 currently-true gated key(s) (+10 new, -4 cleared)
+last_marked_batch -> data/2026-12-13/news.json

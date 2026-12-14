@@ -1,0 +1,140 @@
+[
+ {
+  "id": "SIG-W-20261213-001",
+  "slug": "BOJ-December-Tankan-large-manufacturers-27-from-24-non-manufacturers-36-from-35-both-forecast-lower-output-prices-flat-exporters-assume-155-75-yen-Katayama-12-11-US-shares-view-weak-yen-undesirable",
+  "title": "BOJ December Tankan (released Mon 12/14 08:50 JST, read at the BOJ): large manufacturers' conditions index +27 (September +24), large non-manufacturers +36 (+35), both forecast lower three months out (+23, +31); large manufacturers' output-price index flat at 40; large exporters assume 155.75 yen per dollar for the fiscal year against about 161.5 in the market. Not a signal against a December hike on what was read. Also: Katayama, Fri 12/11, the US shares the view that an undervalued currency is undesirable",
+  "body": "# BOJ December Tankan and the 12/11 finance-minister remark (SAM; SAM-43 BOJ December hike at 85%)\n\n**Source:** Bank of Japan, 'Tankan Summary (December 2026)', 211th survey, embargoed to 08:50 JST Mon 12/14 (= 18:50 ET Sun 12/13); PDF tka2612.pdf read by WALTER at 2026-12-14T01:09:19Z (sha256 a9a40d44). Responses Nov 10 to Dec 11; 9,067 firms; response rate 99.4%. Figures below are from the summary tables; the text extraction scrambled the column order, so each headline was checked against the table's own 'Changes' column (27 minus 24 = +3, 36 minus 35 = +1, all industries 32 minus 30 = +2; all match).\n\n| Large enterprises | Sept survey, actual | Dec survey, actual | Change | Dec survey, forecast (3 months ahead) |\n|---|---|---|---|---|\n| Manufacturing, business conditions | +24 | **+27** | +3 | +23 (-4) |\n| Non-manufacturing, business conditions | +35 | **+36** | +1 | +31 (-5) |\n| All industries | +30 | +32 | +2 | +26 |\n| Manufacturing, output prices (rise minus fall) | 40 | 40 | 0 | 39 |\n| Non-manufacturing, output prices | 38 | 42 | +4 | 37 |\n| Manufacturing, input prices | 59 | 58 | -1 | 56 |\n| Non-manufacturing, input prices | 54 | 57 | +3 | 53 |\n\n**Exchange-rate assumption (large manufacturing exporters, fiscal 2026):** 155.75 yen per dollar (September survey 153.79); first half 156.76, second half 154.74. All firms, all industries: 155.36. Market: USD/JPY 161.45 on the vendor's Sunday-evening bar (FORGE pull 01:08Z 12/14, not a close; Friday 12/11 last 161.56).\n\n**Second item, not new to the market but not on the BOARD:** Finance Minister Katayama, press conference Fri 12/11: Japan 'will take decisive action without hesitation whenever necessary' (Jiji 12/11 [P]); a Reuters-sourced relay adds that 'the US shares the view that an undervalued currency is undesirable' (investingLive 12/11 01:20 GMT [P]). A lane title of Sun 12/13 16:18 GMT ('undervalued yen is unwelcome and action stands ready', Tokyo Brief) found no separate Sunday statement: probably a recap of Friday, not verified. Not the second-rung wording SAM watches ('approaching', 'last warning'); no operation or rate check reported.\n\n**What it means, for SAM to grade:** on what was read, the survey is not a signal against December: conditions improved for both large-firm groups, price indexes held or rose for non-manufacturers, and exporters' yen assumption is about 6 yen stronger than the market, so a weak yen is still a windfall to them. The forecast fall (-4, -5) is the usual pattern of firms forecasting lower, not established as a turn. Wages, employment and the firms' own inflation outlook (a separate BOJ release at the same hour) were NOT read. SAM owns the grade and SAM-43.",
+  "source": "Bank of Japan Tankan Summary (December 2026), tka2612.pdf read at the BOJ 2026-12-14T01:09:19Z; Jiji 12/11 and investingLive 12/11 pages read by a Rule 9 helper about 01:15Z 12/14; FORGE USD/JPY pull 01:08Z",
+  "origin": [
+   "WALTER calendar step 7i",
+   "RESEARCH-INTAKE"
+  ],
+  "action": [
+   "SAM"
+  ],
+  "info": [
+   "HENRY",
+   "LIQUID",
+   "RED"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "catalyst",
+  "confidence": 0.8,
+  "confidence_language": "confirmed: Tankan figures read at the BOJ PDF; the 12/11 remark read on two news pages, not the ministry transcript",
+  "cluster": "ASIA_CHINA",
+  "domain": "JAPAN_BOJ",
+  "entities": [
+   "Bank of Japan",
+   "Tankan",
+   "Satsuki Katayama",
+   "Ministry of Finance",
+   "USD/JPY"
+  ],
+  "dispatch_note": "PRIORITY leg (2): bears on SAM-43 (BOJ hikes in December, registered 12/2 at 85%) and SAM's named view-changer 'a Tankan signal against December' (SAM STATUS). Not IMMEDIATE: a survey, not a policy act, and no line crossed. Release found by step 7i (SAM docket row 2026-12-14); no earlier BOARD card for the Tankan or for the 12/11 'undervalued' remark (grep). source: BOJ primary.",
+  "route_origin": "WALTER calendar step 7i",
+  "route_summary": "BOJ December Tankan: large manufacturers +27 (+24), non-manufacturers +36 (+35); output prices flat; exporters assume 155.75 yen; Katayama 12/11 remark"
+ },
+ {
+  "id": "SIG-W-20261213-002",
+  "slug": "Florida-rain-event-two-new-north-Florida-river-flood-warnings-Santa-Fe-at-Worthington-Springs-and-St-Marys-at-Macclenny-flood-watches-to-Tuesday-St-Johns-Astor-forecast-to-rise-again",
+  "title": "Florida rain event Sun 12/13 to Tue 12/15: two new north-Florida river flood warnings (Santa Fe River at Worthington Springs, crest 62.0 ft Wednesday evening against flood stage 59; St. Marys River at Macclenny, 14.5 ft early Wednesday afternoon against 12, more rises possible); flood watches across north and central Florida to Tuesday morning; St. Johns at Astor forecast back into major flood, 4.2 ft by Tue 06:00 against the 4.5 ft homes line",
+  "body": "# Florida rain event: new north-Florida river warnings and the St. Johns lines (National Weather Service alerts read 2026-12-14T01:12Z)\n\n**Source:** api.weather.gov active alerts for Florida, read by WALTER's flood tool at 01:12Z 12/14 and the alert texts read whole; no tornado watch or warning in force for Florida at that read (latest alerts sent 18:16 ET).\n\n| # | Alert | Issued (ET) | What it says |\n|---|---|---|---|\n| 1 | **Flood Warning, Santa Fe River near Worthington Springs (Alachua and Union counties)** | 12/13 14:50 | Minor flooding forecast. Stage 54.2 ft at 14:15 Sun; to rise above flood stage (59.0) early Tuesday and crest **62.0 ft Wednesday evening**. At 60 ft a driveway near SW 102nd Court in Union County floods (impact table). Not found on the BOARD before (grep) |\n| 2 | **Flood Warning, St. Marys River at Macclenny (Baker and Nassau, FL; Charlton, GA)** | 12/13 14:48 | Minor flooding forecast. Stage 8.2 ft at 13:45 Sun; above flood stage (12.0) Monday evening, **14.5 ft early Wednesday afternoon, additional rises possible**. At 14 ft the lower half of St. Mary's River Bluff Road floods, cutting off 15 to 20 homes on the Georgia side. Not found on the BOARD before |\n| 3 | Flood Watches: Big Bend and Panhandle (Leon, Gadsden, Bay and others); north-east Florida (Suwannee, Baker, Nassau, Union, Bradford, Gilchrist, Flagler and others); Tampa Bay coast (Pinellas, Hillsborough, Citrus, Hernando, Pasco, Levy, Sumter); Volusia, Orange, Seminole and Lake | 12/12 23:46 to 12/13 14:39 | Through Tue 12/15 06:00 to 07:00 ET. Watches, not warnings |\n| 4 | St. Johns River warnings (Sanford, above Lake Harney, DeLand, Astor, Cocoa) | 12/13 11:43 to 11:58 | Updates. The word 'record' in them refers to crests already past (Lake Harney 13.23 ft 11/25, Sanford 9.24 ft 12/1, DeLand 6.51 ft 12/2), carded at the time; **no new record is observed or forecast**. Astor: 3.9 ft at 11:30, fell briefly into moderate, **forecast to rise back into major flood stage early this week** on rain and north winds |\n\n**Registered lines (FLOOD_LINES.tsv), at 01:12Z:** Sanford 8.41 ft (00:30Z) against 9.5 (Sanford Landing Apartments), forecast max 8.5; **Astor 3.88 ft against 4.5 (homes), forecast max 4.2 at Tue 06:00**; Cocoa 16.94 ft (00:15Z) against 17.2 (homes), forecast max 17.0. None reached. AEOLUS's 12/11 memo (DOCKET 12/14 row): 2 to 4 inches of rain, locally 6, over the upper basin Sunday night to Tuesday.\n\n**Not covered:** the Storm Prediction Center outlook was not opened (the tornado risk on 20261212-007 row 7 is a broadcaster's post); WALTER's flood read covers only Florida and California and nothing between sessions. CORAL owns the Florida read; AEOLUS the basin and rain.",
+  "source": "api.weather.gov active alerts, area FL, read 2026-12-14T01:12:10Z (flood_alerts.py) and alert descriptions read whole; registry/FLOOD_LINES.tsv",
+  "origin": [
+   "WALTER flood step 7j"
+  ],
+  "action": [
+   "CORAL"
+  ],
+  "info": [
+   "AEOLUS"
+  ],
+  "precedence": "ROUTINE",
+  "signal_type": "context",
+  "confidence": 0.9,
+  "confidence_language": "confirmed: official NWS warnings read directly; forecasts",
+  "cluster": "CLIMATE_MACRO",
+  "domain": "CLIMATE_MACRO",
+  "entities": [
+   "National Weather Service",
+   "Santa Fe River",
+   "Worthington Springs",
+   "St. Marys River",
+   "Macclenny",
+   "St. Johns River",
+   "Astor",
+   "Sanford",
+   "Cocoa",
+   "Florida"
+  ],
+  "dispatch_note": "Step 7j rule (c), a new Florida warning: ROUTINE, CORAL action, AEOLUS info. Not (a): the 'record' word matches name past crests, no record observed or forecast now. Not (d): no FLOOD_LINES line reached. No PRIORITY leg claimed. source: NWS primary.",
+  "route_origin": "WALTER flood step 7j",
+  "route_summary": "Florida rain: new river flood warnings Santa Fe (Worthington Springs) and St. Marys (Macclenny); watches to Tue; Astor forecast 4.2 vs 4.5 line"
+ },
+ {
+  "id": "SIG-W-20261213-003",
+  "slug": "Small-items-Dec-13-lane-Nasdaq-100-drops-CoreWeave-adds-Anthropic-GM-Hilton-191-Peachtree-loan-in-special-servicing-IRGC-claims-MQ-9-shootdown-Citizens-2027-reinsurance-placeholder-110M-ECB-hike-12-17",
+  "title": "Small items, Sun 12/13 lane (two collections, 163 titles): Nasdaq-100 reconstitution, CoreWeave out and Anthropic, GM, Hilton, Kimberly-Clark, Medline in, effective Mon 12/21; 191 Peachtree (Atlanta) $175.5M loan missed its November maturity, in special servicing; IRGC claims it shot down a US MQ-9 over Bushehr (claim only); Citizens' 2027 reinsurance placeholder $110M, down 58%; ECB hike on 12/17 widely expected",
+  "body": "# Small items, Sun 12/13 (Research-Intake collections 05:59Z and 19:13Z, 163 titles read; Rule 9 helper page reads about 01:15Z 12/14)\n\nLogged for combination (WQ-622 A); logging is not scoring. [P] = page read by the helper; [S] = search summary only; 'title only' = the lane title, page not read.\n\n**Repeats, not new:** Ust-Luga refinery strike (20261211-010); Nvidia CEO resignation and Kress as interim (20261210-019; the '$20 million for 11 days' titles are pay detail, page not read); Toll Brothers Q4 (20261208-003); Oracle bond spreads (20261209-012); PBOC gold 25th month (20261207-002); Sidi Kerir loadings resumed (20261211-011); Iran's underwater-drone seizure (20261211-011, -016); the CoreWeave $4.5B GPU-backed loan for the Meta contract (Bloomberg via Yahoo, dated 11/25 [P]; carded 11/25 to 11/27); Saada prison strike and Serbia blast (20261212-006); Morgan Stanley's $1.6 trillion capex and the Anthropic investor's 'pause' (20261212-006); existing home sales and Carnival $10M (20261212-004); claims 181K (w/e 11/28); Indiana bank failure (20261209-012); Principal lockout (20261211); 'oil plummets 6%' (20261211-005).\n\n| # | Item | Source (date) | Owner | Note |\n|---|---|---|---|---|\n| 1 | **Nasdaq-100 annual reconstitution, announced Fri 12/11 after the close, effective before the open Mon 12/21 (last session on the old list Fri 12/18):** added Anthropic (fast entry announced 12/3), General Motors, Hilton, Kimberly-Clark, Medline; removed CoreWeave (a member since 6/22, 182 days), Alnylam, DexCom, Microchip, Old Dominion | Trend and Ticker 12/12 [P]; other outlets [S], reported, page not read; nasdaq.com and globenewswire are stopped, not opened | QUBE, VULCAN | combo:QUBE/ndx-reconstitution; instrument-desk INFO (QUBE grades its frozen list on Mon 12/14, DOCKET); index-fund selling of CRWV into 12/18 is the mechanical consequence, size not measured |\n| 2 | **191 Peachtree Tower, Atlanta (office): $175.5M loan (Morgan Stanley-originated; CMBS deal MSC 2016-UBS12 per a Morningstar link on the page) missed its November 2026 maturity payment, moved to special servicing (Rialto)**; owner Banyan Street Capital (bought for $268M in 2016); occupancy under 60% from 90% at purchase; cash flow about 40% below underwriting | AJC 12/08 [P]; Bisnow 11/19 [P] ($175.5M and special servicing; no servicer named) | CREED, REGINALD | case entry (step 10.8); an $80M watchlist tranche in a snippet is unreconciled [S], reported, page not read |\n| 3 | IRGC says its air defence shot down a US MQ-9 over southern Bushehr province, 'the 59th' (statement Sat night 12/12); also claims a 12th MQM-170 target drone seized near Qeshm [S], reported, page not read. No US statement found on the pages read | Tasnim 12/13 [P]; Middle East Monitor 12/12 [P] | FALCON | combo:FALCON/us-iran-air; CLAIM only, IRGC's own count; IRAN_WAR_GUARDS IRGC re-claim pattern applies; no ladder item fires |\n| 4 | **Citizens Property Insurance (Florida) budgets a $110M placeholder for 2027 private reinsurance and risk transfer, down more than 58% from just over $263.58M projected for 2026**; policies in force 195,594 at 12/4 (peak about 1.4M in 2023) | Artemis 12/08 [P]; Reinsurance News 12/10 [P] | CORAL | combo:CORAL/citizens-depopulation; a placeholder, not a placed program; Citizens' board next meets about 1/7 [S], reported, page not read |\n| 5 | ECB expected to raise rates a third time on Thu 12/17 ('now locked in', Irish Times; AFP 'set to close tumultuous year with third rate hike'); Reuters poll: BoE to hold at 4.00% on 12/17 by a narrow majority | AFP, Irish Times 12/13 titles; Reuters poll 12/10 title | HANS | combo:HANS/ecb-dec-17; titles only; HANS-T-04 (>=2.75) is met by a 25bp hike from 2.50 |\n| 6 | Samsung's HBM share 35%, gap to SK Hynix narrowed to 9 points in Q3 (Counterpoint); Huawei to detail a 4,096-bit custom HBM; HBM lead times 'lengthening' (TIKR) | Korea Times, JoongAng, TradingView, Tom's Hardware 12/13 titles | VULCAN | combo:VULCAN/memory-cycle; titles only |\n| 7 | PJM capacity auction open; its market monitor puts the cost at $29.4 billion | Energy News Beat 12/13 title | WATT | combo:WATT/pjm-capacity; title only; which auction year not in the title |\n| 8 | Two vessels serving Russian trade hit in the Black Sea; one named in a UN arms investigation | UNN 12/13 title | OSPREY | combo:OSPREY/black-sea-shipping; title only; date of strike not stated |\n| 9 | India's Russian crude imports down 41% in value; Jamnagar fuel exports to Europe at a post-ban high | The Hindu 12/13 title | BRENT, OSPREY | combo:BRENT/russian-crude-india; title only; period not in the title |\n| 10 | Kremlin-backed fintech laundered $10bn using Tether | FT 12/13 title | CYPHER, PROME | combo:none; title only; firm not named in the title; no-owner class (stablecoin) |\n| 11 | Kataib Hezbollah 'hands Baghdad a fresh problem with Saudi Arabia' | The Arab Weekly 12/13 title | FALCON | combo:FALCON/iraq-corridor; title only |\n| 12 | TWG Global's top dealmaker Rob Camacho leaves (Mark Walter's holding company) | Wisevoter, Billionaires.Africa 12/13 titles | SHADE | combo:SHADE/twg; title only |\n| 13 | Future Standard to merge two private credit funds into a $4 billion portfolio; Octus: cross-BDC 136bp of additional nonaccrual exposure at cost in Q3 | Pulse 2.0 12/13; Octus 12/09 titles | BROCK | combo:BROCK/bdc-credit; titles only |\n| 14 | St. Petersburg mayor-elect Crist plans a city hiring freeze | Tampa Bay Beacon 12/13 title | CARL, CORAL | combo:CARL/fl-muni; title only (Crist on 20261205-007 for the election) |\n| 15 | Canada and India agree to cut or eliminate most bilateral tariffs (95%); US-China AI dialogue stalled before the Xi-Trump meeting in Miami | FT, BBC 12/12 to 12/13 titles | CARL, ZHAO | combo:none; titles only |\n| 16 | Republicans win the last two House seats of the midterms in Louisiana runoffs | BBC 12/13 title | PROME | combo:none (House majority has no owner theme); title only |\n| 17 | 'Is the HotSchedules outage part of the Microsoft flaw fallout?'; 'third-party provider outages: 178 organizations hit' | Nacionale 12/13; shattered.io 12/13 titles | CYPHER | combo:CYPHER/ms-iis-cve; titles only; link to the IIS flaw (CISA KEV due 12/13) is the outlet's question |\n| 18 | Sports betting linked to rising US bankruptcies and suicides (report) | TradingView, MENAFN 12/13 titles | CARL | combo:CARL/household-stress; titles only |",
+  "source": "Research-Intake data/2026-12-13/news.json, collections 05:59Z (0c0a5fc) and 19:13Z (853e20b); Trend and Ticker, AJC, Bisnow, Tasnim, Middle East Monitor, Artemis, Reinsurance News and Yahoo Finance pages read via Rule 9 helper about 01:15Z 12/14",
+  "origin": [
+   "RESEARCH-INTAKE"
+  ],
+  "action": [],
+  "info": [
+   "QUBE",
+   "VULCAN",
+   "CREED",
+   "REGINALD",
+   "FALCON",
+   "CORAL",
+   "HANS",
+   "WATT",
+   "OSPREY",
+   "BRENT",
+   "CYPHER",
+   "SHADE",
+   "BROCK",
+   "CARL",
+   "ZHAO",
+   "PROME"
+  ],
+  "precedence": "ROUTINE",
+  "signal_type": "context",
+  "confidence": 0.5,
+  "confidence_language": "reports: rows 1 to 4 from pages read by a helper; rows 5 to 18 titles only",
+  "cluster": "MISC",
+  "domain": "MULTI",
+  "entities": [
+   "Nasdaq-100",
+   "CoreWeave",
+   "Anthropic",
+   "General Motors",
+   "Hilton",
+   "Kimberly-Clark",
+   "Medline",
+   "191 Peachtree",
+   "Banyan Street Capital",
+   "Rialto",
+   "IRGC",
+   "MQ-9",
+   "Citizens Property Insurance",
+   "ECB",
+   "Samsung",
+   "SK Hynix",
+   "PJM",
+   "TWG Global",
+   "Future Standard",
+   "Charlie Crist",
+   "Tether"
+  ],
+  "dispatch_note": "Small-items (WQ-622 A); ROUTINE, no PRIORITY leg claimed: row 1 is instrument-desk INFO under the KREW/QUBE carve-out and QUBE grades it itself; row 2 is a named-case entry with CREED on info (step 10.8); row 3 is a claim. Iran pre-dispatch guard: anchor verified 12/07, next full sweep about 12/14; IRAN_WAR_GUARDS read at the intercepted-to-struck and IRGC re-claim blocks. GPU_FINANCE_REVIEW: CoreWeave $4.5B loan is a repeat. combo:none subjects: Tether laundering, Canada-India tariffs, House seats. source: RESEARCH-INTAKE.",
+  "route_origin": "RESEARCH-INTAKE",
+  "route_summary": "Sunday small items: Nasdaq-100 drops CoreWeave; 191 Peachtree loan in special servicing; IRGC MQ-9 claim; Citizens reinsurance $110M; 18 rows",
+  "extra_fm": {
+   "case": [
+    "191 Peachtree St NE, Atlanta GA"
+   ]
+  }
+ }
+]

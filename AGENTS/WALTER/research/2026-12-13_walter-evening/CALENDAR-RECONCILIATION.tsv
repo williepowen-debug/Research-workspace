@@ -1,0 +1,8 @@
+release	period	scheduled	source_row	outcome	evidence
+Window	-	2026-12-13T00:20:56Z to 2026-12-14T01:10:07Z	cutoff from research/2026-12-12_walter-evening/BOOT-RECEIPT.md (that session ended without a closeout, so LAST_COMPLETION still shows 17:35Z) to this Sunday evening boot	-	step 7i at the 12/13 evening boot (Will window)
+BOJ Tankan, December survey (Summary and Outline)	Q4 2026 survey (responses Nov 10 to Dec 11)	2026-12-14 08:50 JST = 2026-12-13T23:50:00Z	SAM docket/CATALYSTS.tsv row 2026-12-14	PUBLISHED-AND-UNREVIEWED -> CHECKLIST triage, carded this session	boj.or.jp tka2612.pdf read 2026-12-14T01:09:19Z, sha256 a9a40d44; no BOARD card and no SAM commit after 00:26 ET 12/13
+Cass Freight Index, November	Nov 2026	issuer rule: the 13th, next business day when a weekend = Mon 12/14	ISHM docket/CATALYSTS.tsv row 2026-12-14	NOT-YET-DUE	issuer rule as quoted in the ISHM row
+OPEC MOMR December	Nov 2026	2026-12-14 (Monday)	BRENT docket/CATALYSTS.tsv row 2026-12-14	NOT-YET-DUE	-
+Ghawar flaring night 16 (UTC 12/13)	-	countable from about 21:35 ET Sun 12/13	BRENT docket/CATALYSTS.tsv	NOT-YET-DUE at this read (owner measurement, not a release)	-
+HENRY ECON_CALENDAR, DOCKET rows dated 12/13	-	-	no data release dated 12/13 (DOCKET 12/13 row is the WQ-849 process item)	NO-RELEASE	grep at this boot
+Carried UNKNOWN: Fed H.8 (12/11), ICI money funds, Census BFS, NFIB November, BEA state PCE	-	-	LAST_COMPLETION item 2; PROME commit abf56abc61 subject says an H.8 carry was closed on REGINALD word (subject only, row text not matched)	UNKNOWN	not checked this boot
