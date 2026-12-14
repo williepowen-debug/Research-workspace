@@ -1,10 +1,11 @@
 # BROCK catch-ups — INDEX
 
-**CURRENT:** `catchups/2026-12-12.md` (PROME prome-e5b banking-and-credit inbox read: Cable One TRO dissolved 12/11, odds 35/55/10 · First Brands trial to 5/3/2027 · median 31.88% [12/11] · inbox 1+5 drained · KB-BRK-616 to 621; no score change)
+**CURRENT:** `catchups/2026-12-13.md` (PROME prome-d2f Monday-readiness sweep: inbox 1/1 · Octus Q3 non-accruals 2.01% at cost, adjusted 3.36% (KB-BRK-623) · FSSL into FSCO (KB-BRK-624) · Car-Mart NT 10-Q found (KB-BRK-625); no score change)
 
 **Rule (since the 2026-10-02 split):** ONE FILE PER DAY — a later session the same day appends its own `## <time> session` section to that day's file. Each session's narrative — stamps, superseded BOTTOM LINEs, closed calendar rows, pre-grade records — goes to `catchups/YYYY-MM-DD.md`, never into STATUS. Mark the new file CURRENT here and move the previous line to *Superseded*. STATUS keeps only current state.
 
 ## Superseded catch-ups
+- `catchups/2026-12-12.md` (PROME prome-e5b banking-and-credit inbox read: Cable One TRO dissolved 12/11, odds 35/55/10 · First Brands trial to 5/3/2027 · median 31.88% [12/11] · inbox 1+5 drained · KB-BRK-616 to 621; no score change)
 - `catchups/2026-12-11.md` (PROME prome-5b due-row wake D:L1585: BRK-32 RESOLVED TRUE on WQ-880 A · Cable One funded its special payment 12/11, odds 30/55/15 · Car-Mart no 10-Q/NT at 11:13 ET · 12/10 selloff, median 32.53% · inbox 5+6 drained · KB-BRK-606 to 613; no score change)
 - `catchups/2026-12-10.md` (PROME prome-82 due-row wake D:L1498: Cable One NOTHING PUBLIC after the 12/9 deadline, odds 30/45/25 · Car-Mart hearing not public, 10-Q not filed 09:04 ET · BRK-32 grade as written PERSISTS, to Will under L716 · KB-BRK-603 to 605; no score change)
 - `catchups/2026-12-09.md` (PROME prome-e4 after-close session, D:L1498 pulled forward: Nvidia 10-Q neocloud capital-raising language and $118.0B guarantees · Cable One 12/9 deadline, no outcome public · BDC median discount 31.93% · inbox 17/17 · FLOW cadence declared · KB-BRK-594 to 600; no score change)
