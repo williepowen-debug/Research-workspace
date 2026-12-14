@@ -4,7 +4,7 @@
 
 | Point | Fact |
 |---|---|
-| Reply | 2026-10-02, in Will's inbox (his screenshot to PROME 22:09 ET): an auto-generated GovQA email from DBPR Public Records Center / Office of Open Government; login williepowen@gmail.com |
+| Reply | 2026-10-02, in Will's inbox (his screenshot to PROME 22:09 ET): an auto-generated GovQA email from DBPR Public Records Center / Office of Open Government; login [address removed, WQ-884] |
 | What it says | "your account has been created by a staff person at the Department"; an activation link (24 hours from send) to set a password; a "Request a Password" fallback; after activation the portal shows the request, the account, and responsive records |
 | Class | ACKNOWLEDGMENT. Your Step-1 request (A record layout · B nine named MAs · C coverage statement; sent 2026-10-01 22:51 ET, Gmail id 1a0fa855a3b35f30) is logged with a human at DBPR. No records, no cost estimate, no request number yet. |
 | Will's hands | WQ-376: activate (needed-by 10/03), read the request number and status, tell PROME |

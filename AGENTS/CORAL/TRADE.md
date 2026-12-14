@@ -1,6 +1,6 @@
 # CORAL — TRADE surface
 
-> **⬜ DECLARED FLAT — 2026-09-28. No position, by design. Not stale: this is the maintained state.**
+> **⬜ DECLARED FLAT — 2026-12-13. No position, by design. Not stale: this is the maintained state.**
 > Position truth is off-repo (Will / broker); trade construction is TERRY's (root rule #5: proposals → Will approves). CORAL states the **domain condition** that would make a FL expression worth constructing — nothing here is a trade.
 
 ## Why flat

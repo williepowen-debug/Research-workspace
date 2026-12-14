@@ -307,3 +307,16 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-10T09:18:37-05:00	SIG-W-20261210-002	noted	INBOX_WALTER	Cocoa 17.24 ft 04:15Z; superseded by 13:15Z 17.21 read (STATUS_DETAIL AX3)
 2026-12-10T09:18:37-05:00	SIG-W-20261210-004	noted	INBOX_WALTER	row 5 super El Nino title (AEOLUS's); row 7 Cocoa 17.21 matches CORAL's read -> KB ML-CORAL-240
 2026-12-10T09:18:37-05:00	2026-12-10_from-AEOLUS_cpc-enso-12-10-strength-unchanged	noted	INBOX_LEGACY	AEOLUS: CPC strong El Nino likely through JFM; wet-winter lean stands -> KB ML-CORAL-240; no reply owed (re-size figure sent by packet)
+2026-12-13T20:53:21-05:00	SIG-W-20261210-010	noted	INBOX_WALTER	row 5 flood re-read Cocoa 17.12 under 17.2; unchanged -> KB ML-CORAL-241
+2026-12-13T20:53:21-05:00	SIG-W-20261210-016	noted	INBOX_WALTER	row 13 flood re-read unchanged -> KB ML-CORAL-241
+2026-12-13T20:53:21-05:00	SIG-W-20261210-019	noted	INBOX_WALTER	row 6 flood re-read unchanged
+2026-12-13T20:53:21-05:00	SIG-W-20261210-021	noted	INBOX_WALTER	row 3 flood re-read unchanged
+2026-12-13T20:53:21-05:00	SIG-W-20261211-004	noted	INBOX_WALTER	rows 1-2 warnings reissued, no new record, no line reached -> KB ML-CORAL-241
+2026-12-13T20:53:21-05:00	SIG-W-20261211-006	noted	INBOX_WALTER	row 2 flood re-read; row 15 177,000 policyholders rate decreases (title only) -> KB ML-CORAL-242
+2026-12-13T20:53:21-05:00	SIG-W-20261212-004	noted	INBOX_WALTER	row 7 Lee County $130M Amendment 3 cuts -> KB ML-CORAL-242; row 14 Astor may return to major -> KB ML-CORAL-241
+2026-12-13T20:53:21-05:00	SIG-W-20261212-007	noted	INBOX_WALTER	row 7 FL severe weather Sun-Mon (post only) -> KB ML-CORAL-241
+2026-12-13T20:53:21-05:00	SIG-W-20261213-002	acted	INBOX_WALTER	ACTION: FL rain event; flood rule checked: not a new event (minor forecasts; Astor re-entry = open FL-FLOOD-2026-11); NWPS re-read 01:52Z 12/14 none of 3 lines forecast reached -> KB ML-CORAL-241, STATUS flooding row, Monday watch in PROME memo
+2026-12-13T20:53:21-05:00	SIG-W-20261213-003	noted	INBOX_WALTER	row 4 Citizens 2027 reinsurance placeholder $110M -58%; board ~1/7 [S] vs primary 3/31 UNKNOWN; row 14 St Pete hiring freeze -> KB ML-CORAL-242
+2026-12-13T20:53:21-05:00	2026-12-10_from-DAEDALUS_declared-flat-mark-now-read-and-lapses	acted	INBOX_LEGACY	TRADE.md DECLARED FLAT mark re-dated 2026-12-13 (next lapse 90d); no position
+2026-12-13T20:53:21-05:00	2026-12-10_from-PROME_RULING-wq884-A	acted	INBOX_LEGACY	WQ-884 A encoded: mask tool replaced 1+1 occurrences, --count 0 and 0; matches table; no hash/manifest covers the files
+2026-12-13T20:53:21-05:00	2026-12-11_from-AEOLUS_st-johns-rain-sun-tue	acted	INBOX_LEGACY	forward view logged KB ML-CORAL-241; no line reached on CORAL's 12/14 01:52Z read; no reply owed

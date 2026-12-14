@@ -30,7 +30,7 @@ Both docs anchor non-ff to serial multi-machine:
 |---|---|
 | `git worktree list` | **ONE** worktree, `/home/willi/Research-workspace [master]` — one clone, shared tree |
 | Committer on the blocking commits | **`Claude <noreply@anthropic.com>`**, timestamps in **UTC** |
-| Committer on this clone's commits | **`williepowen-debug <williepowen@gmail.com>`**, timestamps in **EDT** |
+| Committer on this clone's commits | **`williepowen-debug <[address removed, WQ-884]>`**, timestamps in **EDT** |
 | Split, last 200 commits | **179** `williepowen-debug` · **18** `Claude` · 3 `RAV Codex` |
 | RED's own 7/31 SCRATCH | *"two safe-pushes silently aborted non-ff (**concurrent VULCAN session pushing, same box — routine, not two-machines**)"* |
 
