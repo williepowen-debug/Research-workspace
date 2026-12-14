@@ -59,6 +59,7 @@ Follow through on our earlier bearish regional-bank views now that the price has
 ## 4. Entry
 - **Trigger:** a green KRE session, 12/14 to 12/31, KRE $61.00 to $64.50.
 - **Preferred entry zone:** the spread at or under $1.05. By Black-Scholes at the screen's volatilities that is about KRE $62.80 to $63.30 or higher on Monday (mid $1.02 at $63.00).
+  - ⚠️ **Corrected 2026-12-14 09:41 EST (TERRY terry-95f; PROME query): the KRE level in the line above is WITHDRAWN and does not reproduce.** Black-Scholes at the 12/11 screen vols (62P 39.6%, 58P 43.5%, r 4%, 32 days to 1/15) gives a mid of $1.18 at KRE $63.01. The $1.05 cap needs KRE about $63.75 at the plain mid, about $64.40 to $64.59 at mid + $0.10 (§ 8f, which governs), and about $66.50 at the natural ask with Friday's widths (spread ask about mid + $0.40), past the $65.00 void. Model figures, not quotes; a fill below the natural ask needs price improvement or lower put vols.
 - **Do not chase:** above $1.05 there is no order, whatever KRE does. Under $60.00, no order.
 - **If missed:** if KRE falls to $60 without a green day at the cap, the follow-through is missed: that is the cost of waiting (§ 8).
 
