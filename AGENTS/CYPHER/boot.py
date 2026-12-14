@@ -116,7 +116,8 @@ SEC_ARCHIVE = "https://www.sec.gov/Archives/edgar/data"
 NEWS_URL = "https://news.google.com/rss/search"
 BANK_VENDORS = ['"Jack Henry"', 'Fiserv', '"FIS Global"', '"Computer Services Inc"', 'Corelation', '"Q2 Holdings"',
                 'Alkami', 'Candescent', 'Finastra', 'TruStage', '"Marquis Software"', 'Sharetec', 'Finzly',
-                '"N-central"', '"N-able"', 'ConnectWise', 'Kaseya', 'Sefas', 'SitusAMC', 'Abrigo', 'Sageworks', '"core processor"']
+                '"N-central"', '"N-able"', 'ConnectWise', 'Kaseya', 'Sefas', 'SitusAMC', 'Abrigo', 'Sageworks', '"core processor"',
+                'Velera', '"Juniper Payments"']  # 2026-12-14: CHK-43 (Velera / Juniper Payments, CYB-INC-128) added
 # 2026-11-12 (N-able Able2Shell miss, WALTER card SIG-W-20261111-022): the one 21-name OR query saturated at ~28 items
 # per 30 days while "N-central" alone had 46 in 7 days, and the terms lacked the words the headlines used. Fix: query
 # the names in chunks of NEWS_CHUNK and merge; add "zero-day" / exploited / offline to the query and the title test.
