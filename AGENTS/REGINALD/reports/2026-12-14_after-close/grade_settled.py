@@ -1,0 +1,110 @@
+# REG-38 re-pull and REG-39 settled grade (copied from ../2026-12-11_after-close/grade_settled.py, 2026-12-14,
+# repaired per CATO 12/14 review: RC08-5, RC14-2). Measure on the PREDICTIONS.tsv letter (REG-38, REG-39):
+# equal-weight mean of the names' 3-session returns, Yahoo daily bars (yfinance, auto_adjust off), cash
+# dividends with an ex-date inside (base, end] added back; a window COUNTS only if >= 8 of 10 names have both
+# bars; two decimals, rounded half away from zero; TRUE if a counted window is -2.00% or lower.
+# RC08-5: a window with fewer than 8 names (including 0) prints UNCOUNTABLE and no TRUE/FALSE, never divides by zero.
+# RC14-2: a missed positive dividend can CREATE a breach; every TRUE prints DISTRIBUTIONS-TO-CONFIRM per name.
+# Usage: grade_settled.py            (live pull; refuses before 16:15 ET on a weekday grade day)
+#        grade_settled.py --selftest (synthetic frames, no network, no clock)
+# Add each new REG-39 window to W39 as base -> end (base = the close 3 sessions before end).
+import sys, json, urllib.request, datetime as dt
+from decimal import Decimal, ROUND_HALF_UP
+B=["ZIONP","WAL-PA","OZKAP","VLYPO","VLYPP","CFG-PE","HBANL","HBANM","KEY-PI","TFC-PR"]
+HB={"HBANL","HBANM"}
+W38={"2026-12-04":"2026-12-01","2026-12-07":"2026-12-02","2026-12-08":"2026-12-03","2026-12-09":"2026-12-04","2026-12-10":"2026-12-07","2026-12-11":"2026-12-08"}
+W39={"2026-12-14":"2026-12-09"}
+MIN_N=8
+
+def rnd(m): return Decimal(repr(m)).quantize(Decimal("0.01"),rounding=ROUND_HALF_UP)
+
+def window(H, names, base, end):
+    """Returns dict: n, state (UNCOUNTABLE / TRUE / FALSE), mean, rounded, rows, divs."""
+    rs=[]; rows=[]; divs={}
+    for t in names:
+        h=H.get(t)
+        if h is None or base not in h.index or end not in h.index:
+            rows.append(f"{t:7s} MISSING bar"); continue
+        c0=float(h.loc[base,"Close"]); c1=float(h.loc[end,"Close"])
+        div=sum(float(v) for k,v in h["Dividends"].items() if base<k<=end and v)
+        if div: divs[t]=div
+        r=((c1+div)/c0-1)*100; rs.append(r)
+        rows.append(f"{t:7s} {c0:.3f} -> {c1:.3f} div {div:.4f} {r:+.3f}%")
+    n=len(rs)
+    if n<MIN_N:
+        return {"n":n,"state":"UNCOUNTABLE","mean":None,"rounded":None,"rows":rows,"divs":divs}
+    m=sum(rs)/n; q=rnd(m)
+    return {"n":n,"state":"TRUE" if q<=Decimal("-2.00") else "FALSE","mean":m,"rounded":q,"rows":rows,"divs":divs}
+
+def show(label,res):
+    for r in res["rows"]: print(r)
+    if res["state"]=="UNCOUNTABLE":
+        print(f"{label}: n={res['n']} UNCOUNTABLE (fewer than {MIN_N} names): no TRUE or FALSE; apply the forecast's NO-VERDICT rule")
+    else:
+        print(f"{label}: n={res['n']} mean {res['mean']:+.4f}% rounded {res['rounded']:+}% {res['state']}")
+        if res["state"]=="TRUE":
+            print("  DISTRIBUTIONS-TO-CONFIRM before reporting: every name's ex-dates inside the window at the issuer; dividends found:", res["divs"] or "none")
+
+def selftest():
+    import pandas as pd
+    def fr(c0,c1,div=0.0):
+        return pd.DataFrame({"Close":[c0,c1],"Dividends":[0.0,div]},index=["2026-01-02","2026-01-05"])
+    ok=True
+    names=[f"N{i}" for i in range(10)]
+    # 1) seven names present, all down 3%: UNCOUNTABLE, not TRUE
+    H={t:fr(100,97) for t in names[:7]}
+    r=window(H,names,"2026-01-02","2026-01-05"); ok&= r["state"]=="UNCOUNTABLE"; print("case 7 names:",r["state"],r["n"])
+    # 2) eight names present, all down 3%: TRUE
+    H={t:fr(100,97) for t in names[:8]}
+    r=window(H,names,"2026-01-02","2026-01-05"); ok&= r["state"]=="TRUE"; print("case 8 names:",r["state"],r["n"],r["rounded"])
+    # 3) zero names: UNCOUNTABLE, no ZeroDivisionError
+    r=window({},names,"2026-01-02","2026-01-05"); ok&= r["state"]=="UNCOUNTABLE"; print("case 0 names:",r["state"],r["n"])
+    # 4) CATO RC14-2 counterexample: ten at 100 -> 97.95, one $1 distribution
+    H={t:fr(100,97.95,1.0 if t=="N0" else 0.0) for t in names}
+    r=window(H,names,"2026-01-02","2026-01-05"); ok&= r["state"]=="FALSE" and r["rounded"]==Decimal("-1.95"); print("case div add-back:",r["state"],r["rounded"])
+    H={t:fr(100,97.95) for t in names}
+    r=window(H,names,"2026-01-02","2026-01-05"); ok&= r["state"]=="TRUE" and r["rounded"]==Decimal("-2.05"); print("case div omitted:",r["state"],r["rounded"])
+    # 5) rounding edge: mean -1.995 rounds half away to -2.00 -> TRUE; -1.994 -> -1.99 FALSE
+    ok&= rnd(-1.995)==Decimal("-2.00") and rnd(-1.994)==Decimal("-1.99"); print("rounding edge:",rnd(-1.995),rnd(-1.994))
+    print("SELFTEST", "PASS" if ok else "FAIL"); sys.exit(0 if ok else 1)
+
+if "--selftest" in sys.argv: selftest()
+
+from zoneinfo import ZoneInfo
+now=dt.datetime.now(ZoneInfo("America/New_York"))
+if now < now.replace(hour=16, minute=15, second=0, microsecond=0):
+    print("REFUSED: before 16:15 ET", now.strftime("%H:%M:%S")); sys.exit(2)
+import yfinance as yf
+END=(now.date()+dt.timedelta(days=1)).isoformat()
+print("pulled", now.strftime("%Y-%m-%d %H:%M:%S"), "ET; bars to", END)
+def bars(t):
+    h=yf.Ticker(t).history(start="2026-11-25",end=END,auto_adjust=False)
+    if h.index.tz is not None: h.index=h.index.tz_localize(None)
+    h.index=[x.strftime("%Y-%m-%d") for x in h.index]; return h
+H={t:bars(t) for t in B+["PFF","KRE","WAL","SPY","HYG","IWM","KBWB","KBE","XLF"]}
+print("\n=== dividends in the pulled range, per name (ex-date: amount)")
+for t in B:
+    d=H[t]["Dividends"]; print(f"{t:7s}", {k:float(v) for k,v in d.items() if v} or "none")
+for tag,W in (("REG-38",W38),("REG-39",W39)):
+    for end,base in W.items():
+        print(f"\n=== {tag} window {base} -> {end}")
+        show(tag, window(H,B,base,end))
+        if tag=="REG-39":
+            x=window(H,[t for t in B if t not in HB],base,end)
+            mean_txt = "" if x["mean"] is None else f"mean {x['mean']:+.4f}% rounded {x['rounded']:+}%"
+            print(f"  ex-HBAN basket (context beside the letter, not a grade; 8 names, so one missing bar makes it UNCOUNTABLE): n={x['n']} {x['state']} {mean_txt}")
+        for e in ["PFF","HYG","KRE","SPY"]:
+            h=H[e]
+            if base in h.index and end in h.index:
+                print(f"{e:4s} {h.loc[base,'Close']:.2f} -> {h.loc[end,'Close']:.2f} {(h.loc[end,'Close']/h.loc[base,'Close']-1)*100:+.2f}%")
+print()
+for t in ["KRE","WAL","SPY","IWM","KBWB","KBE","XLF","PFF","HYG"]:
+    h=H[t]; print(f"{t:5s} last {h.index[-1]} close {h['Close'].iloc[-1]:.3f} prev {h['Close'].iloc[-2]:.3f} day {(h['Close'].iloc[-1]/h['Close'].iloc[-2]-1)*100:+.2f}% vol {int(h['Volume'].iloc[-1])}")
+print("\n=== Nasdaq witness (secondaryData = 4:00 PM close)")
+for t in ["KRE","WAL"]:
+    for cls in ("etf","stocks"):
+        try:
+            req=urllib.request.Request(f"https://api.nasdaq.com/api/quote/{t}/info?assetclass={cls}",headers={"User-Agent":"Mozilla/5.0","Accept":"application/json"})
+            d=json.load(urllib.request.urlopen(req,timeout=25)).get("data")
+            if d: print(t, json.dumps({"primary":d.get("primaryData"),"secondary":d.get("secondaryData"),"status":d.get("marketStatus")})); break
+        except Exception as e: print(t, cls, "ERR", e)
