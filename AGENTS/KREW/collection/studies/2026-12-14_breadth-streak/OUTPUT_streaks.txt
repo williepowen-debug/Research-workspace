@@ -1,0 +1,33 @@
+KRE 2006-06-22 .. 2026-12-14, 5152 sessions; runs of 8+ down closes
+basis start_close_date first_down  last_down  length  depth next_up   r1    r5   r10   r20  further_fall  sessions_to_recover      recovered_by exdates_in_or_edge
+   TR       2007-10-09 2007-10-10 2007-10-19       8 -11.95    True 1.46  4.63 -4.85 -3.94        -61.42               1536.0        2013-11-25                   
+   TR       2015-12-29 2015-12-30 2016-01-11       8 -10.82    True 0.50 -5.07 -8.21 -9.88        -14.01                161.0        2016-08-30                   
+   TR       2018-09-20 2018-09-21 2018-10-02       8  -6.38    True 2.42  2.12 -3.89 -8.67        -49.93                573.0        2021-01-12         2018-09-21
+   TR       2022-03-29 2022-03-30 2022-04-08       8 -10.26    True 0.35 -0.12 -0.05 -4.95        -42.95                660.0        2024-11-22                   
+   TR       2026-11-27 2026-11-30 2026-12-14      11 -12.51    None  NaN   NaN   NaN   NaN          0.00                  NaN not by 2026-12-14                   
+  RAW       2007-10-09 2007-10-10 2007-10-19       8 -11.95    True 1.46  4.63 -4.85 -3.94        -61.42               1536.0        2013-11-25                   
+  RAW       2015-12-29 2015-12-30 2016-01-11       8 -10.82    True 0.50 -5.07 -8.21 -9.88        -14.01                161.0        2016-08-30                   
+  RAW       2018-09-20 2018-09-21 2018-10-02       8  -6.38    True 2.42  2.12 -3.89 -8.67        -49.93                573.0        2021-01-12         2018-09-21
+  RAW       2022-03-29 2022-03-30 2022-04-08       8 -10.26    True 0.35 -0.12 -0.05 -4.95        -42.95                660.0        2024-11-22                   
+  RAW       2026-11-27 2026-11-30 2026-12-14      11 -12.51    None  NaN   NaN   NaN   NaN          0.00                  NaN not by 2026-12-14                   
+TR longest runs: [(11, '2026-11-30', '2026-12-14'), (8, '2022-03-30', '2022-04-08'), (8, '2018-09-21', '2018-10-02'), (8, '2015-12-30', '2016-01-11'), (8, '2007-10-10', '2007-10-19'), (7, '2026-03-05', '2026-03-13')]
+TR run-length counts >=7: {7: 5, 8: 4, 11: 1}
+RAW longest runs: [(11, '2026-11-30', '2026-12-14'), (8, '2022-03-30', '2022-04-08'), (8, '2018-09-21', '2018-10-02'), (8, '2015-12-30', '2016-01-11'), (8, '2007-10-10', '2007-10-19'), (7, '2026-03-05', '2026-03-13')]
+RAW run-length counts >=7: {7: 5, 8: 4, 11: 1}
+drift h=1: mean +0.04%  median +0.04%  share up 50.6%  (n=5150)
+drift h=5: mean +0.17%  median +0.17%  share up 52.3%  (n=5146)
+drift h=10: mean +0.33%  median +0.40%  share up 53.6%  (n=5141)
+drift h=20: mean +0.67%  median +0.79%  share up 54.8%  (n=5131)
+TR 8+ runs r1: n 4  mean +1.18%  median +0.98%  up 4 of 4
+TR 8+ runs r5: n 4  mean +0.39%  median +1.00%  up 2 of 4
+TR 8+ runs r10: n 4  mean -4.25%  median -4.37%  up 0 of 4
+TR 8+ runs r20: n 4  mean -6.86%  median -6.81%  up 0 of 4
+on reaching 6 down closes (n 29 episodes): h=1 n 29 mean +0.91% median +0.88% up 19
+on reaching 6 down closes (n 29 episodes): h=5 n 29 mean +2.51% median +1.48% up 20
+on reaching 6 down closes (n 29 episodes): h=20 n 28 mean +2.45% median +2.31% up 17
+on reaching 7 down closes (n 10 episodes): h=1 n 10 mean +1.46% median +0.20% up 5
+on reaching 7 down closes (n 10 episodes): h=5 n 9 mean +2.98% median +1.26% up 5
+on reaching 7 down closes (n 10 episodes): h=20 n 9 mean +2.70% median -3.78% up 4
+on reaching 8 down closes (n 5 episodes): h=1 n 5 mean +0.52% median +0.50% up 4
+on reaching 8 down closes (n 5 episodes): h=5 n 4 mean +0.39% median +1.00% up 2
+on reaching 8 down closes (n 5 episodes): h=20 n 4 mean -6.86% median -6.81% up 0

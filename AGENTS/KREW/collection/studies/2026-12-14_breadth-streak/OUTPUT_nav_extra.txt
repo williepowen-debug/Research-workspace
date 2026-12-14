@@ -1,0 +1,2 @@
+NAV-only run 2018-12-13..2018-12-24: Yahoo TR down 7 of 8 sessions; depth -12.37%; next up True; r1 +5.00 r5 +7.58 r10 +13.07 r20 +19.49; further fall before recovery +0.00% ; sessions to recover 14 (2019-01-15); lowest within 20 +4.32%
+NAV-only run 2025-07-23..2025-08-01: Yahoo TR down 7 of 8 sessions; depth -7.17%; next up True; r1 +1.41 r5 +1.26 r10 +4.71 r20 +11.37; further fall before recovery +0.00% ; sessions to recover 15 (2025-08-22); lowest within 20 +0.05%

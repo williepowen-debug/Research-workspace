@@ -1,0 +1,51 @@
+window 2026-11-27 -> 2026-12-14 | members with both closes: 167 | not usable: []
+dividends paid inside window by members: 38 names: ['EBC', 'GBCI', 'UBSI', 'NIC', 'TXCP', 'ASB', 'FNB', 'ONB', 'WSBC', 'RF', 'UMBF', 'CBSH', 'FHN', 'FFBC', 'MTB', 'CFR', 'HWC', 'BOH', 'FLG', 'NBTB', 'CASH', 'TRMK', 'FRME', 'TFSL', 'RBCAA', 'RRBI', 'LOB', 'TRST', 'MBWM', 'MCHB', 'FMNB', 'CPF', 'CCNE', 'SHBI', 'CCBG', 'ACNB', 'PFIS', 'UNTY']
+down: 167 of 167 = 100.0% | down more than 5%: 166 | more than 10%: 141 | more than 15%: 17 | up: 0
+member returns: Q1 -13.74%  median -11.93%  Q3 -10.81%  mean -12.08%  min -19.46%  max -3.08%
+weight-sum of usable members 99.80% ; weighted return (12/01 weights, renormalised) -12.61%
+summed weighted fall (negative contributions) -12.5830%; 10 largest negative contributors explain 13.8%; their weight 11.36%
+by count: 10 largest = 6.0% of names; weight share of top-10 contributors 11.4% of usable weight
+20 largest negative contributors explain 26.4%
+40 largest negative contributors explain 49.0%
+TEN WORST:
+  NBHC   -19.46% w 0.533  NATIONAL BANK HOLD CL A
+  SFNC   -17.25% w 0.990  SIMMONS FIRST NATL CORP CL A
+  DCOM   -16.78% w 0.434  DIME COMMERCIAL BANCSHARES I
+  CUBI   -16.68% w 0.860  CUSTOMERS BANCORP INC
+  FBK    -16.07% w 0.666  FB FINANCIAL CORP
+  VLY    -16.05% w 1.182  VALLEY NATIONAL BANCORP
+  RNST   -15.74% w 1.008  RENASANT CORP
+  PNFP   -15.61% w 1.138  PINNACLE FINANCIAL PARTNERS
+  MCB    -15.42% w 0.437  METROPOLITAN BANK HOLDING CO
+  EGBN   -15.38% w 0.331  EAGLE BANCORP INC
+TEN BEST:
+  BHRB   -3.08% w 0.367  BURKE + HERBERT FINANCIAL SE
+  TBBK   -5.07% w 0.806  BANCORP INC/THE
+  BCAL   -5.51% w 0.138  CALIFORNIA BANCORP
+  IBOC   -7.65% w 0.838  INTERNATIONAL BANCSHARES CRP
+  OBK    -7.72% w 0.288  ORIGIN BANCORP INC
+  IBCP   -8.10% w 0.242  INDEPENDENT BANK CORP   MICH
+  WABC   -8.19% w 0.330  WESTAMERICA BANCORPORATION
+  AROW   -8.24% w 0.118  ARROW FINANCIAL CORP
+  TFSL   -8.28% w 0.469  TFS FINANCIAL CORP
+  CHCO   -8.30% w 0.564  CITY HOLDING CO
+TEN LARGEST NEGATIVE CONTRIBUTORS:
+  VLY    -0.190 pts  ret -16.05% w 1.182
+  UCB    -0.183 pts  ret -15.35% w 1.192
+  PNFP   -0.178 pts  ret -15.61% w 1.138
+  TXCP   -0.173 pts  ret -15.17% w 1.141
+  SSB    -0.172 pts  ret -15.29% w 1.123
+  SFNC   -0.171 pts  ret -17.25% w 0.990
+  EBC    -0.170 pts  ret -14.43% w 1.175
+  FIBK   -0.169 pts  ret -14.68% w 1.149
+  TFC    -0.168 pts  ret -15.13% w 1.113
+  NIC    -0.167 pts  ret -14.52% w 1.153
+BY FUND-WEIGHT TIER (State Street 12/01 weights; NOT market cap):
+  low weight third     n  56  median -11.36%  share down 100%  weight 11.6%
+  middle weight third  n  55  median -11.84%  share down 100%  weight 28.2%
+  high weight third    n  56  median -13.61%  share down 100%  weight 60.1%
+KRE: -12.51% (close+div, 2026-11-27 -> 2026-12-14; divs 0.0)
+KBWB: -10.39% (close+div, 2026-11-27 -> 2026-12-14; divs 0.0)
+SPY: -4.24% (close+div, 2026-11-27 -> 2026-12-14; divs 0.0)
+FRAME TEST: BROAD legs a True b True c True; CONCENTRATED legs a' False b' False c' False -> BROAD
+one-kind test (weight tiers only; any bucket median at least 2x worse than every other): False
