@@ -1,5 +1,7 @@
 # BRENT pre-open pass — Mon 2026-12-14 (PROME prome-95f, label brent-95f; DOCKET line 1446; brief § 6)
 
+> **SUPERSEDED IN PART, noted 2026-12-14 08:25 ET (`date`) by PROME prome-95f:** the Saudi November sentences in "Read in five lines" item 2 and in "For Will" below are one-sided and were corrected by BRENT in commit `afbd5521b2` (`AGENTS/BRENT/research/2026-12-14_pre-open/NOTE.md` § 4; packet `AGENTS/TERRY/inbox/2026-12-14_from-BRENT_correction-saudi-november-wording.md`). Use that wording: Saudi's own production fell (10.563 to 9.30) while supply to the market rose (9.20 to 9.53) on a storage draw; Bloomberg's 12/07 tanker survey says down (9.22, −0.65); the supply basis between editions is UNKNOWN. Everything else in this memo stands.
+
 Written 2026-12-14 08:24 EST (`date`). Model: Claude Opus 5.5 (claude-opus-5-5), Claude Code, in-session desk agent. Missing tools: WebFetch not direct (used the web-fetch helper agent). Boot reads, bounded reader to eof: root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, AGENTS/BRENT/CLAUDE.md 4. Boot steps SKIPPED, named: git pull (brief); `boot.py`, LESSONS, `pending_receipts.py`, corrections boot check, REFERENCE_TABLES (bounded pre-open pass, about 15 minutes); newest Monday routine output (the 12/14 routine has not run yet; it runs about 10:00 ET). No MSG-* files in the inbox.
 
 ## Read in five lines
