@@ -1,6 +1,6 @@
 # MARCO — TRADE surface
 
-> **DECLARED FLAT — 2026-10-10. No position, by design. Not stale: this is the maintained state.**
+> **DECLARED FLAT — 2026-12-13. No position, by design. Not stale: this is the maintained state.**
 > MARCO carries no positions. Position truth is off-repo (Will / broker); trade construction is TERRY's (root rule #5: proposals → Will approves). This file states the **domain condition** that would make an expression worth sending to TERRY — nothing here is a trade.
 
 ## Why flat
