@@ -1,0 +1,126 @@
+[boot_recompute] cache entries busted: 127
+[boot_recompute] run 2026-12-13 21:01 local
+
+== LEVELS (latest published) ==
+   ℹ️ T10YIE: 1 cell(s) dated after the H.15 set (2026-12-10) -- Treasury-curve schedule, a REAL value, not provisional; compare to DGS/DFII on shared dates only
+   ℹ️ T5YIFR: 1 cell(s) dated after the H.15 set (2026-12-10) -- Treasury-curve schedule, a REAL value, not provisional; compare to DGS/DFII on shared dates only
+   DGS2               4.78   [2026-12-10]   n=12,628  span 1976-06-01→2026-12-10
+   DGS5               4.78   [2026-12-10]   n=16,220  span 1962-01-02→2026-12-10
+   DGS10              4.93   [2026-12-10]   n=16,220  span 1962-01-02→2026-12-10
+   DGS30              5.30   [2026-12-10]   n=12,450  span 1977-02-15→2026-12-10
+   DFII5              2.64   [2026-12-10]   n=5,989  span 2003-01-02→2026-12-10
+   DFII10             2.80   [2026-12-10]   n=5,989  span 2003-01-02→2026-12-10
+   T10YIE             2.09   [2026-12-11]   n=5,990  span 2003-01-02→2026-12-11
+   T5YIFR             2.09   [2026-12-11]   n=5,990  span 2003-01-02→2026-12-11
+   BAMLH0A0HYM2       3.76   [2026-12-10]   n=786  span 2023-12-12→2026-12-10
+   BAMLH0A3HYC       13.81   [2026-12-10]   n=786  span 2023-12-12→2026-12-10
+   BAMLC0A0CM         0.97   [2026-12-10]   n=785  span 2023-12-12→2026-12-10
+
+== GATE DISTANCES (the numbers that drive decisions) ==
+   DFII10     2.80 vs  2.50  TLT add-gate             🔴 BREACHED   [2026-12-10]
+   T5YIFR     2.09 vs  2.50  inflation-unanchor red      41bp away   [2026-12-11]
+   DGS30      5.30 vs  5.00  long-end level           🔴 BREACHED   [2026-12-10]
+   DGS10      4.93 vs  4.50  arm-#2 line              🔴 BREACHED   [2026-12-10]
+
+== DERIVED: 30Y regime statistics ==
+   method: DGS30 · session closes · threshold ≥5.00 · MAXIMAL run · WHOLE-SERIES scan
+   2026 days ≥5.00      : 125   (of 236 sessions)
+   current run         : 109 consecutive
+   longest run, series : 5398
+   2026 max             : ('2026-10-07', 5.67)
+   series max          : ('1981-10-26', 15.21)
+
+== DERIVED: percentiles (method: full-series rank of the latest close) ==
+   DGS30      5.30  full  48.4th (n=12,450, from 1977-02-15)   post-2010  98.7th
+   DGS10      4.93  full  45.4th (n=16,220, from 1962-01-02)   post-2010  98.7th
+   DFII10     2.80  full  99.1th (n=5,989, from 2003-01-02)   post-2010  99.3th
+
+== GATE TABLE  (TRADE.md — printed here because boot never reads that file) ==
+   | **(a) DFII10 >2.5 sustained** | 🔴 **LEVEL LEG THROUGH EVERY PUBLISHED SESSION SINCE 9/10 — live distance → `STATUS.md` gate table (posture file, no …
+   | **(b) 30Y >5.0 / 10Y >4.6 held 5 sessions + a weak auction** | 🔴 **MET 2026-09-23 — and SPENT.** The level leg has been met since July; the auction …
+   | **(c) Composition failure at the 7/28 7Y · (d) hawkish FOMC repricing 7/29** | ❌ RESOLVED, DID NOT FIRE (7/28 · 7/29). Record → archive. |
+
+   ✅ no unguarded drift on TRADE.md / monitors / NEXUS_BRIEF
+
+   ✅ FR2004 vintage consistent across live surfaces (latest as-of 2026-12-02)
+
+== MISSING-WATCHER CHECKS (date-gates - retirements - derived distances) ==
+
+   -- A · DATE-GATES (calendar vs a declared checkpoint) --
+      ok  (nothing DECLARED fired — not a certificate; see module docstring)
+
+   -- B · RETIRED TOKENS (a retirement has no publisher) --
+      ok  (nothing DECLARED fired — not a certificate; see module docstring)
+
+   -- C · DERIVED DISTANCES (a distance never inherits a level fix) --
+      DERIVED-DISTANCE-STALE   STATUS.md:33
+         says "38bp below" for T5YIFR; recomputed = 41bp
+      DERIVED-DISTANCE-STALE   STATUS.md:81
+         says "38bp below" for T5YIFR; recomputed = 41bp
+
+== BUYBACK F2 PER-OP CARRIER (DOCKET L401 · ledger registry/f2_reads.tsv) ==
+   window 2026-09-10 -> 2027-02-09 · scope = LS + nominal + {10Y-20Y, 20Y-30Y} · ledger registry/f2_reads.tsv
+   ✅ 2026-09-10  10Y to 20Y  PUBLISHED, read ROUTED -> RED (AGENTS/RED/inbox/processed/2026-09-10_from-BOND_F2-READ-first-long-end-buyback-op-5-187B-of-6B-cap-75pct-into-low-coupon-deep-discount-OFF-THE-RUN.md) verdict OFF-THE-RUN; recent 1.79%
+   ℹ️  2026-09-15  TIPS / 10Y to 30Y / Liquidity Support -> OUT OF SCOPE, no F2 read owed (security_type 'TIPS' (F2 reads NOMINAL long-end ops; FT-11 reads nominal benchmarks))
+   ℹ️  2026-09-17  Nominal Coupons / 7Y to 10Y / Liquidity Support -> OUT OF SCOPE, no F2 read owed (bucket '7Y to 10Y' is not a stepped-up sector (sb0607 = 10Y-20Y and 20Y-30Y only))
+   ✅ 2026-09-24  20Y to 30Y  PUBLISHED, read ROUTED -> RED (AGENTS/RED/inbox/processed/2026-09-24_from-BOND_F2-READ-20-30Y-buyback-op-4-078B-of-6B-cap-recent-share-0-02pct-OFF-THE-RUN.md) verdict OFF-THE-RUN; recent 0.02%
+   ℹ️  2026-09-29  TIPS / 1Y to 10Y / Liquidity Support -> OUT OF SCOPE, no F2 read owed (security_type 'TIPS' (F2 reads NOMINAL long-end ops; FT-11 reads nominal benchmarks))
+   ✅ 2026-10-01  10Y to 20Y  PUBLISHED, read ROUTED -> RED (AGENTS/RED/inbox/processed/2026-10-05_from-BOND_F2-2026-10-01-off-the-run-read.md) verdict OFF-THE-RUN; recent 0.00%
+   ℹ️  2026-10-06  Nominal Coupons / 2Y to 3Y / Liquidity Support -> OUT OF SCOPE, no F2 read owed (bucket '2Y to 3Y' is not a stepped-up sector (sb0607 = 10Y-20Y and 20Y-30Y only))
+   ✅ 2026-10-08  20Y to 30Y  PUBLISHED, read ROUTED -> RED (AGENTS/RED/inbox/processed/2026-10-08_from-BOND_F2-2026-10-08-20-30Y-off-the-run-read.md) verdict OFF-THE-RUN; recent 0.00%
+   ✅ 2026-10-15  10Y to 20Y  PUBLISHED, read ROUTED -> RED (AGENTS/RED/inbox/processed/2026-10-15_from-BOND_F2-2026-10-15-10-20Y-off-the-run-read.md) verdict OFF-THE-RUN; recent 0.33%
+   ℹ️  2026-10-21  TIPS / 1Y to 10Y / Liquidity Support -> OUT OF SCOPE, no F2 read owed (security_type 'TIPS' (F2 reads NOMINAL long-end ops; FT-11 reads nominal benchmarks))
+   ✅ 2026-10-27  20Y to 30Y  PUBLISHED, read ROUTED -> RED (AGENTS/RED/inbox/processed/2026-10-29_from-BOND_F2-2026-10-27-20-30Y-off-the-run-read.md) verdict OFF-THE-RUN; recent 0.00%
+   ✅ 2026-11-04  10Y to 20Y  PUBLISHED, read ROUTED -> RED (AGENTS/RED/inbox/processed/2026-11-05_from-BOND_F2-2026-11-04-10-20Y-off-the-run-read.md) verdict OFF-THE-RUN; recent 0.22%
+   ℹ️  2026-11-05  Nominal Coupons / 1Mo to 2Y / Liquidity Support -> OUT OF SCOPE, no F2 read owed (bucket '1Mo to 2Y' is not a stepped-up sector (sb0607 = 10Y-20Y and 20Y-30Y only))
+   ℹ️  2026-11-12  TIPS / 1Y to 10Y / Liquidity Support -> OUT OF SCOPE, no F2 read owed (security_type 'TIPS' (F2 reads NOMINAL long-end ops; FT-11 reads nominal benchmarks))
+   ✅ 2026-11-17  20Y to 30Y  PUBLISHED, read ROUTED -> RED (AGENTS/RED/inbox/processed/2026-11-18_from-BOND_F2-2026-11-17-20-30Y-off-the-run-read.md) verdict OFF-THE-RUN; recent 2.11%
+   ℹ️  2026-11-19  Nominal Coupons / 7Y to 10Y / Liquidity Support -> OUT OF SCOPE, no F2 read owed (bucket '7Y to 10Y' is not a stepped-up sector (sb0607 = 10Y-20Y and 20Y-30Y only))
+   ✅ 2026-12-02  10Y to 20Y  PUBLISHED, read ROUTED -> RED (AGENTS/RED/inbox/processed/2026-12-02_from-BOND_F2-2026-12-02-10-20Y-off-the-run-read.md) verdict OFF-THE-RUN; recent 0.00%
+   ℹ️  2026-12-03  Nominal Coupons / 1Mo to 2Y / Cash Management -> OUT OF SCOPE, no F2 read owed (operation_type 'Cash Management' (F2 reads liquidity-support ops only))
+   ✅ 2026-12-08  20Y to 30Y  PUBLISHED, read ROUTED -> RED (AGENTS/RED/inbox/processed/2026-12-08_from-BOND_F2-2026-12-08-20-30Y-off-the-run-read.md) verdict OFF-THE-RUN; recent 0.00%
+   📅 2026-12-22  10Y to 20Y  $6 billion  SCHEDULED (issuer schedule); preliminary CUSIP list D-1 11:00 ET, op 1:40-2:00 PM ET
+   📅 2027-01-06  20Y to 30Y  $6 billion  SCHEDULED (issuer schedule); preliminary CUSIP list D-1 11:00 ET, op 1:40-2:00 PM ET
+   📅 2027-01-12  10Y to 20Y  $6 billion  SCHEDULED (issuer schedule); preliminary CUSIP list D-1 11:00 ET, op 1:40-2:00 PM ET
+   📅 2027-01-26  20Y to 30Y  $6 billion  SCHEDULED (issuer schedule); preliminary CUSIP list D-1 11:00 ET, op 1:40-2:00 PM ET
+   📅 2027-02-09  10Y to 20Y  $6 billion  SCHEDULED (issuer schedule); preliminary CUSIP list D-1 11:00 ET, op 1:40-2:00 PM ET
+   [buyback_f2] clean -- nothing OWED and no data gap right now (NOT 'all reads done': the next in-scope op re-arms this).
+
+== FED PATH (CBOT fed funds futures · vendor bars, NOT settlement · HENRY owns the series, BOND consumes) ==
+   bar 2026-12-13 vs captured 2026-12-13 21:01 ET: session status UNKNOWN; vendor bar, NOT settlement
+   anchor EFFR 4.14 [2026-12-10] · newest bar 2026-12-13 · 14 live contracts · STALE (excluded): 2028-02
+   month     implied   Δ1obs   Δ5obs   vs EFFR
+   2026-12     4.062    -0.5    -1.1     -7.8bp
+   2027-01     4.165    +0.0    -0.5     +2.5bp
+   2027-02     4.350    +1.0    +3.5    +21.0bp
+   2027-03     4.430    +1.5    +3.5    +29.0bp
+   2027-04     4.520    +1.5    +2.5    +38.0bp
+   2027-05     4.600    +1.5    +3.0    +46.0bp
+   2027-06     4.655    +1.0    +2.0    +51.5bp
+   2027-07     4.685    +1.5    +2.0    +54.5bp
+   2027-08     4.700    +1.5    +2.0    +56.0bp
+   2027-09     4.695    +1.5    +1.0    +55.5bp
+   2027-10     4.690    +1.5    +0.0    +55.0bp
+   2027-11     4.655    +1.0    -1.5    +51.5bp
+   2027-12     4.615    +1.5    -2.5    +47.5bp
+   2028-01     4.595    +1.0    -3.5    +45.5bp
+   PEAK OF AVAILABLE STRIP (2026-12→2028-01, max over live contracts): 4.700 in 2027-08 = +56.0bp vs EFFR ≈ 2.2 × 25bp; 2028-01 is -10.5bp from the peak
+   next FOMC 2027-01-27 (docket checked against the RECORDED issuer calendar): +21.0bp priced ≈ 84% of a 25bp HIKE (hold-or-+25 reading) · method next-month (2027-02 avg; no 2027-02 meeting); assumes EFFR holds at 4.14 until then
+
+== TERM PREMIUM (two MODELS — name the model in every TP claim) ==
+   ACM 10Y TP (NY Fed ACM Daily, ACMTP10) 0.5962 [2026-12-10]  Δ1obs +0.1bp  Δ5obs -5.4bp  age 3d
+   KW 10Y TP (FRED THREEFYTP10)            0.9048 [2026-12-04]  Δ1obs -2.8bp  Δ5obs +3.2bp  age 9d
+   ℹ️ ACM, KW and the FF strip cover DIFFERENT windows and horizons: co-movement is consistent with both channels, NOT a causal decomposition (CATO 9/28).
+
+== VX-BND-17 RE-ARM WATCHER (MBS relay DORMANT since 8/18; spread leg only; weekly survey − LAST Treasury close BEFORE the survey date: matched basis, WQ-699 A) ==
+   2026-11-25  PMMS 30Y 7.21 − DGS10 4.91 [2026-11-24] = 230bp  → INSIDE 180–230bp
+   2026-12-03  PMMS 30Y 7.21 − DGS10 5.07 [2026-12-02] = 214bp  → INSIDE 180–230bp
+   2026-12-10  PMMS 30Y 7.23 − DGS10 4.92 [2026-12-09] = 231bp  → ABOVE 180–230bp
+   🔴 RE-ARM TRIGGER (spread leg) FIRED: 231bp is ABOVE the band — VX-BND-17 re-arm REVIEW owed (not a reactivation, not a trade); coordinate HOMER/REGINALD (per the VX row).
+   ⚠️ NOT watched by this tool: the GSE-release-execution and active-Fed-MBS-sales legs of the re-arm trigger.
+
+⚠️  Paste-check these against STATUS. Any figure on a BOND surface that is NOT
+    in this block, or disagrees with it, is a CARRIED figure — recompute or drop it.
+
+[boot_recompute] rc=1 — 3 unguarded drift finding(s) on boot-unread surfaces. NOT a pass: fix by PATTERN across the tree, never by the line list above.
+recompute rc=1
