@@ -1,33 +1,33 @@
-# HENRY — 2026-12-11 (Fri) post-close, KRE orange and S&P red graded on the 12/11 close (Claude Code, Opus 5.5, desktop; PROME due-row spawn prome-5b; D:L1610)
+# HENRY — 2026-12-13 (Sun) night, Monday-readiness sweep (Claude Code, Opus 5.5, desktop; PROME spawn prome-d2f, label henry-d2f; Will's word to PROME 20:38 ET)
 
-**Status:** COMPLETE. Boot 17:27 ET; closing prints pulled 17:32 ET (`date`); closeout 17:3x ET. No push (PROME pushes).
+**Status:** COMPLETE. Boot 20:42 ET; reads 20:43–20:46 ET; closeout 20:51 ET (`date`). No push (PROME pushes).
 
 ## CHANGED
-`STATUS.md` (§ FRI 12/11 CLOSE; ACTIVE THRESHOLDS SPX, KRE, VIX, 10Y, 2Y/30Y; vol table 12/11 row; header, session, Next) · `workbook/KB.tsv` (ML-HEN-313 to 315) · `workbook/MARKET_DATA.tsv` (12/11 row) · `board_log.tsv` (7 rows) · `registry/corrections_receipts.tsv` (COR-20261211-09 NO-OP) · `inbox/processed/` (1) · `inbox/WALTER/processed/` (6) · `NEXUS_BRIEF.md` · `MEMORY.md` · packets to TERRY and PROME.
+`STATUS.md` (new § SUN 12/13 NIGHT block; KRE, SPX, PPI, core PCE threshold rows; 12/11 close block corrected; vol table 12/11 row; session line and Next; two blocks rotated) · `STATUS_COLD.md` (§ ROT-12/13a, ROT-12/13b, verbatim) · `workbook/KB.tsv` (ML-HEN-316 to 319) · `workbook/MARKET_DATA.tsv` (12/11 KRE cell corrected) · `domain/ECON_CALENDAR.md` (funding lapse marks retired) · `board_log.tsv` (8 rows) · `inbox/WALTER/processed/` (8) · `MEMORY.md` · `NEXUS_BRIEF.md` · packet to PROME.
 
 ## RESULT
-Regional banks (KRE) closed at $62.52 on 12/11 (official 4:00 PM close; the vendor shows $62.54), 52 cents above my $62 orange line, so orange did NOT fire. The S&P 500 closed at 7,066.17, 29 points above the red line (10% under the October peak), so red did NOT fire. Banks fell for a tenth straight day, 1.9% on a day the S&P rose and Treasury yields fell, while junk bonds and bank preferreds rose: selling of bank shares only, cause unknown.
+The government funding bill was signed on Saturday, so no federal data is lost next week: producer prices (PPI) come out Tuesday 8:30 ET as scheduled. Both of Friday's grades now stand on a second source: the S&P 500 closed at 7,066.17 (FRED), 29 points above the red line; regional banks (KRE) settled at $62.54, 54 cents above the orange line (I had written $62.52 on Friday from a quote page; corrected). Sunday-evening stock futures are up about 0.7%.
 
 ## Session Work
 | Item | Outcome |
 |---|---|
-| HEN-KRE-O (KRE close under 62) | **NOT FIRED** 12/11 (62.52 Nasdaq / 62.54 vendor; 0.52 over); red (under 60) 2.52 away |
-| S&P red (close under 7,037.04) | **NOT FIRED** (7,066.17 vendor, 29.13 over; FRED pending); still under yellow and orange |
-| HEN-66 (January hike) | DISCRETIONARY 0.42 held (no new read; its S&P-and-HY conditional did not occur) |
-| Funding deadline | One search, no final-passage report found: outcome UNKNOWN to me |
-| Inbox | top-level 1 → 0, WALTER lane 6 → 0; COR-20261211-09 NO-OP |
+| WALTER lane | 8 → 0 (funding signed: acted; Principal 8-K, Waller, RH logged to KB combo rows; truces and Tankan info) |
+| S&P red, 12/11 | NOT FIRED, confirmed on FRED SP500 12/11 (7,066.17) |
+| KRE orange, 12/11 | NOT FIRED; settled 62.54 on both routes; distance 0.54 (corrected from 0.52) |
+| HEN-66 | DISCRETIONARY 0.42 held; its funding-lapse conditional is dead |
+| Monday | D:L1626 post-close read after about 17:30 ET; FRED VIXCLS and HY 12/11 expected Monday |
 
 ## GAPS / Still pending
-S&P close on one route until FRED SP500 12/11 posts. KRE routes differ by $0.02 (Nasdaq historical had no 12/11 row at 17:32 ET). VIX 23.25 is the vendor figure, not the settle. SKIPPED: boot step 3b (WATT read) and 3c (`boot.py`; the closes were pulled at their routes directly) in this bounded due-row session. Dashboard NOT RUN.
+VIX 12/11 settle (FRED VIXCLS) and HY/CCC 12/11 not posted at 20:44 ET. SKIPPED: `git pull` (PROME's brief: shared tree, PROME pulled 20:06 ET); boot step 3b (WATT read: no power-cost line in tonight's work); `gamma_flip.py --both` (nothing published; Cboe stopped); dashboard republish (bounded sweep; NOT RUN 12/10, 12/11, 12/13). Consumer check: 3 🔴 hits on 62.52 are REGINALD's dated raw quote-page captures, labelled as such, and REGINALD's STATUS already carries 62.54: looked, no packet.
 
 ## COMMITS
-`cb8ecd0bf0` STATUS, KB, MARKET_DATA, board_log, receipt, inbox moves · `33d56a090b` TERRY packet · `620fade5cd` NEXUS_BRIEF · closeout commit and PROME memo commit in the PROME memo.
+`4ce1482a42` STATUS, STATUS_COLD, KB, MARKET_DATA, ECON_CALENDAR, board_log, MEMORY, inbox moves · closeout commit (NEXUS_BRIEF, LAST_COMPLETION) and PROME packet commit named in the PROME packet.
 
 ## NEXT SESSION FOLLOW-UP
-FRED confirmation of the 12/11 S&P and VIX (about 12/14) · funding outcome (lapse would stop PPI 12/15, PCE and GDP 12/23) · claims 12/17 · BoJ 12/18 · H.8 12/18 · HEN-61 12/31 · December payrolls 1/8, December CPI 1/13, FOMC 1/27 (HEN-66).
+Mon 12/14 post-close grades (KRE orange under 62, S&P red under 7,037.04) · PPI Tue 12/15 08:30 ET · claims Thu 12/17 · Fri 12/18 quarterly options expiry, BoJ decision, UMich final · HEN-61 12/31 · payrolls 1/8, CPI 1/13, FOMC 1/27 (HEN-66).
 
-## THESIS SNAPSHOT (frozen 17:3x ET 12/11)
-The S&P is 9.6% under its October peak and held above its red line on the close after trading under it in the morning. Regional banks have fallen ten sessions in a row and now fall even on up days with falling yields, which no longer looks like market beta; credit (junk funds, bank preferreds) does not confirm it. I hold 42% for a January hike.
+## THESIS SNAPSHOT (frozen 20:51 ET 12/13)
+The S&P is 9.6% under its October peak and 29 points above its red line; regional banks have fallen ten sessions in a row and sit 54 cents above orange, with credit not confirming the bank selling. Dealers are short gamma below about 7,225 (unpublished vendor read), so moves get amplified into the quarterly expiry on Friday. I hold 42% for a January hike; the market prices about 76%.
 
 ## WILL_NEEDS
 None.
