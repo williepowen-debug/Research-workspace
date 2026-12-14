@@ -493,3 +493,12 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-11T14:47:56-05:00	SIG-W-20261211-010	info-only	WALTER	Russia-Ukraine holiday ceasefires (Trump only): OSPREY's and BRENT's; no Iran, Gulf or Hormuz element; does not touch my theater. KB-684 item 5.
 2026-12-11T14:47:56-05:00	SIG-W-20261211-011	noted	WALTER	Row 1: Gulf of Aden tanker fired on by a small boat (UKMTO via SANA relay), unattributed; GATE-FALCON-001 override NOT TRIGGERED. Row 4 Duckworth UC blocked: logged with KB-681. KB-684 item 3.
 2026-12-11T14:47:56-05:00	SIG-W-20261211-013	info-only	WALTER	Senate cloture 85-14 on stopgap to 3/19/2027: lapse less likely, KB-649 CONDITIONAL flag on US statements dated 12/12+ unlikely to bind. KB-684 item 4.
+2026-12-13T20:55:32-05:00	SIG-W-20261211-016	noted	WALTER	Row 18 OilPrice title: fresh US sanctions on Iran's oil trade, action and date not read. KB-689 item 3.
+2026-12-13T20:55:32-05:00	SIG-W-20261211-017	info-only	WALTER	Senate passed stopgap 82-14; superseded by -005 (signed). KB-689 item 1.
+2026-12-13T20:55:32-05:00	SIG-W-20261212-001	info-only	WALTER	No signature at 12:30 ET 12/12; superseded by -005. KB-689 item 1.
+2026-12-13T20:55:32-05:00	SIG-W-20261212-003	info-only	WALTER	Russia-Ukraine holiday truces: OSPREY's and BRENT's lane; no Iran, Gulf or Hormuz element.
+2026-12-13T20:55:32-05:00	SIG-W-20261212-004	noted	WALTER	Row 2 IRGC supertanker mine claim, possibly the October claim recycled: CLAIM ONLY, FAL-12 NOT ENGAGED (KB-687). Rows 3-4 titles (KB-689 item 3). Row 5 Luberef Yanbu feedstock: BRENT's lane.
+2026-12-13T20:55:32-05:00	SIG-W-20261212-005	acted	WALTER	H.R. 1520 signed 12/12: KB-649 CONDITIONAL flag CLOSED (KB-689 item 1).
+2026-12-13T20:55:32-05:00	SIG-W-20261212-006	acted	WALTER	Row 1 tanker hit 12/11 15:35Z about 15 NM NE Khasab: VI-2026-0135 added, probable CAPTAIN LEON (KB-686). Row 2 Saada prison strike, attribution not verified (KB-688). Row 11 IRGC statement (KB-689).
+2026-12-13T20:55:32-05:00	SIG-W-20261212-007	noted	WALTER	Row 1 Saree claims on Station 9, Jeddah port, Riyadh gas station, KAFD, Ramin Island: CLAIM ONLY, no Saudi statement, D 85->92 not engaged (OUT by letter even if confirmed). Row 2 Hodeidah explosions, post only. KB-688.
+2026-12-13T20:55:32-05:00	SIG-W-20261213-003	noted	WALTER	Row 3 IRGC MQ-9 shoot-down claim over Bushehr, CLAIM ONLY (KB-687). Row 11 Kataib Hezbollah-Saudi title for the Iraq-PMF read (KB-689).
