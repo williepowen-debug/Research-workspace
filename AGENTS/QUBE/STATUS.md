@@ -8,6 +8,8 @@
 
 ## Current judgment
 
+**Mon 12/14 pre-open (resident spawn qube-95f, written 08:2x EST from `date`; packet `PROME/inbox/2026-12-14_from-QUBE_pre-open.md`):** QQQ pre-market 640.01 at 08:20 ET (−0.09% vs 640.57 [12/11 settled]), chips soft (OBS-QUB-126); card levels from 640.57: trigger 652.00 +1.78% to 664.00 +3.66%, voids 672.16 +4.93% / 608.45 −5.01%, card's up-invalidator (200-day 686.11 [12/11]) +7.11%, not met (OBS-QUB-127). FRED HY still ends 376 [12/10] at 08:20 ET. View, odds and levels unchanged. Next: the 09:40 ET opening read; the close routine (DOCKET line 1639).
+
 **Sunday 12/13 (no session since 12/11):** the view, odds and levels below stand as written at the 12/11 close; nothing moved them. New since: the Nasdaq-100 list is out and graded (SET 4A below; firm calls 6 of 7, three unpredicted removals); the funding lapse did not happen (stopgap signed 12/12, relayed by PROME's brief, not checked here); FRED's HY spread still ends at 376 bp [12/10] (read 20:45 ET 12/13; 12/11 posts Mon 12/14). TERRY's 2/19 question answered: the 2/19 close at or under 620 has a rule-v1 anchor of 28.1% (line E, not registered; OBS-QUB-125). 🟠 status unchanged.
 
 **12/11 close: QQQ 640.57 (+1.26%) [Yahoo daily bar, settled], back over 640 but under the flip (~656-659); inside every 12/11 band. The 640-700 range view is WRONG by its own line (graded 14:0x ET on the 12/10 HY print, 376 bp, +11, level with 2026's highs; OBS-QUB-117) and retired (THESIS RC-1).**
