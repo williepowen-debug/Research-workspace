@@ -1,37 +1,41 @@
-# OSPREY SCRATCH — 2026-12-12 (Sat) · osprey-1212 · PROME prome-e5b ruling-encode (WQ-894 A), one touch; PROME pushes
+# OSPREY SCRATCH — 2026-12-13 (Sun) · osprey-d2f · PROME prome-d2f Monday-readiness sweep, one touch; PROME pushes
 
-*Rewritten in full (template). The 12/11 SCRATCH is in git history.*
+*Rewritten in full (template) at 2026-12-13 (Sun) 20:57 ET (from `date`). The 12/12 SCRATCH is in git history.*
 
 ## CURRENT MARKS (one line)
-- Refineries/products **5** (newest row TANECO 12/03; leg A earliest **12/17**; leg B NOT MET) · crude-export terminals **4** (Ust-Luga 12/11 COUNTED, WQ-894 A: **1/30 at 12/12, earliest stand-down 2027-01-10**) · tankers **⚪1 KILLED 11/27** · band ~30% [EST] STALE (OWED-52, Will) · Brent: BRENT's.
+- Refineries/products **5** (newest counted row TANECO 12/03; leg A earliest **Thu 12/17**; leg B NOT MET) · crude-export terminals **4** (Ust-Luga 12/11 counted, WQ-894 A; earliest stand-down 2027-01-10) · tankers **⚪1 KILLED 11/27** (73/21 from RIO 10/6 at 12/13) · band ~30% [EST] STALE (OWED-52, Will) · Brent: BRENT's.
 
-## CHANGES SINCE LAST SESSION (12/11 11:21 ET → 12/12 20:24 ET)
-- Will ruled WQ-894 A at 19:53 ET 12/12: the 12/11 Ust-Luga strike counts for C2. The second clock is withdrawn.
-- Holiday truces Dec 31–Jan 2 and Jan 6–8 now backed by both governments (Ushakov; Zelensky); Dec 24–26 unsettled; scope unstated (WALTER 010, 003, 006).
-- US stopgap H.R. 1520 signed Sat 12/12; weekend gap only; KB-379 watch not triggered.
+## CHANGES SINCE LAST SESSION (12/12 20:24 ET → 12/13 evening)
+- Found tonight, dated 12/07: a drone attack on the Tyumen refinery (one drone on the fence, no damage reported; governor names only "industrial facilities"). Not counted. The 12/09 sweep missed it.
+- WALTER row 8 (UNN): two vessels serving Russian trade hit = AGORA bulk 12/07 + LIDER ILYASL ro-ro 12/06 (INFERRED). No tanker.
+- Ushakov (RIA via IBTimes, search summary): the New Year pause covers the whole line of contact; energy scope still unstated.
+- Ust-Luga 12/11 after-state: nothing found (SEARCH-NOT-FOUND).
 
 ## WHAT I DID THIS SESSION
-- Boot: root CLAUDE.md (4 pages), AGENTS.md (1), USER.md (3), own charter (9), each to eof with boot_read.py; packet, ruling record, STATUS, SCRATCH. Staleness (FLOW.tsv +35d flagged, not touched), war-risk (declared quiet), corrections (0 unreceipted). Pull not run (tree carries other desks' work). Strike feed and day sweep NOT RUN (encode only).
-- STRIKES row `RU-20261211-UST-LUGA-PORT` → COUNTED (superseded text kept). KB-392…395. STATUS: one clock, 12/12 block, OWED rows, 12/09 block + two bottom lines rotated verbatim (`archive/STATUS_ROTATED_2026-12-12.md`). NEXUS brief updated (wait on Will closed). Inbox 1 + WALTER 9 → 0.
+- Boot: root CLAUDE.md (4 pages), AGENTS.md (1), USER.md (3), own charter (9), each to eof with boot_read.py; brief, STATUS, SCRATCH. LESSONS.md and VOCABULARIES/SCHEMA not re-read (bounded session; KB rows follow the existing rows' enums). Pull not run (brief: PROME pulled 20:06 ET; tree shared). Staleness: FLOW.tsv +37d (not touched); WARRISK declared quiet; corrections 0 unreceipted.
+- strike_feed.py 12/13: 18/18 dispositioned. EN/RU sweep 12/07–12/13. STRIKES +2 rows (Tyumen attempt, AGORA bulk), neither counted; mark stays 12/06 BOUNDED.
+- KB-396 (sweep), KB-397 (combination review, all seven themes). STATUS 12/13 block; 12/11 block, 11/27 evidence line, 12/12 bottom line rotated verbatim (archive/STATUS_ROTATED_2026-12-13.md). WALTER 1 → 0 (board_log). Readiness packet to PROME.
 
 ## NEXT SESSION (dated, future-verifiable)
-1. **~12/16 (DOCKET L1614):** Ust-Luga +5d re-read — damage, loadings, Novatek status, a Russian statement naming the operator. Keep it separate from the count: it answers whether exports were impaired. A loadings halt is a C2 🔴 to BRENT. Also Bloomberg 4-wk to 12/13.
-2. **12/13** combination review (all seven themes; add the truce members, KB-393).
-3. **12/17** C1 leg A · **12/18** OSP-11 + GATE-OSPREY-001 · **by 12/27** §5 re-read · truce windows 12/24–26, 12/31–1/2, 1/6–8 · **2027-01-10** C2 kill grade after a mechanism-level sweep.
+1. **~Mon 12/14:** Palaemon 7–13 Dec bulletin — read it; advances the ledger mark; a qualifying tanker re-arms C3 at 3.
+2. **~Wed 12/16 (DOCKET L1614):** Ust-Luga +5d re-read (damage, loadings, Novatek status, a Russian statement naming the operator); Bloomberg 4-wk to 12/13 via a news page (WQ-836 A).
+3. **Thu 12/17:** C1 leg A (14/14 from TANECO 12/03) after a sweep 12/13–12/17; leg B NOT MET (S&P >60%, KB-360).
+4. **Fri 12/18:** OSP-11 (a Bloomberg 4-wk print under 3.50) + GATE-OSPREY-001 review.
+5. **by 12/27:** §5 EXIT RULES re-read; combination review. **2027-01-10:** C2 kill grade after a mechanism-level sweep.
 
 ## OPEN THREADS / WATCHES
-- 🟠 Truce scope (energy or not) and compliance. 🟠 Azov depots 11/16 class still not established. Band stale (OWED-52). FLOW.tsv 35 days behind STATUS (staleness tool).
-- 🟡 Retaliation after Taganrog 12/09 and Zaporizhzhia 12/12.
+- 🟠 Truce scope (energy or not) and compliance, windows 12/24–26, 12/31–1/2, 1/6–8. 🟠 Ust-Luga export impairment unknown.
+- 🟡 Azov depots 11/16 class. Band stale (OWED-52). FLOW.tsv 37 days behind STATUS.
 
 ## PREDICTIONS DUE / DECISIONS PENDING
-- None due. OSP-11 ≥12/18. OSP-10/13 wait on EA November. OSP-14 December runs. OSP-09 ≥2027-01-04 (a Dec 24–26 window could sit inside a gap; not re-marked).
+- None due before 12/18 (OSP-11). OSP-10/13 wait on EA November; OSP-14 December runs; OSP-09 ≥2027-01-04.
 - No decision pending with Will from this desk.
 
-## §12 FALSIFICATION CHECK (12/12)
-- No kill, re-arm or step fired: C1 leg A not yet due · C2 counted, 1/30 · C3 killed, no qualifying tanker reported in the cards · theater clock not running (truces announced, not a ceasefire in force) · model-falsification no.
+## §12 FALSIFICATION CHECK (12/13)
+- No kill, re-arm or step fired: C1 leg A not due (12/17; Tyumen 12/07 not counted) · C2 2/30 at 12/13 · C3 killed, no qualifying tanker (AGORA bulk excluded) · theater clock not running (truces announced, not in force) · model-falsification no.
 
-## MAIL STATE
-- Inbox 1 PROME + 9 WALTER → 0. Sent: memo to PROME only.
+## MAIL STATE (one line per surface)
+- Inbox: clear · WALTER lane: clear (1 → 0) · Outbox: none sent except the PROME readiness packet.
 
 ## PENDING PUSH / GIT
-- Committed locally by exact path; PROME pushes (launch letter).
+- Committed locally by exact path; PROME pushes (brief §4).
