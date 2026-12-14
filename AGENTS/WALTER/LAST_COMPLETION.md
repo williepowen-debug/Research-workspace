@@ -62,7 +62,7 @@ WQ-849 G decided (approved as amended 12/05), DOCKET 1467 re-date proposed to 12
 
 ## CLOSEOUT RECEIPT
 
-Tier 2 FULL closeout, desktop, 2026-12-14T02:59:14Z. Publication: c4ad187fe7 (boot, cards 001 to 003), f1c314983e (erratum on 20261207-002), 59bed87ec7 (card 004) are on origin (git branch -r --contains, fresh fetch after 02:59:14Z; pushed by PROME's sweep push). 54f7e0eb15 (card 005, inbox consumes) and this closeout commit go up by scripts/safe-push.sh at this closeout. delivery_log reconciled before card 005: 25 of 25 rows for 12/13 001 to 004 delivered, plus the 12/12 006 and 007 rows (46 written); card 005's 7 rows are reconciled after this push. Delivered is not consumed.
+Tier 2 FULL closeout, desktop, 2026-12-14T02:59:14Z. Publication: c4ad187fe7 (boot, cards 001 to 003), f1c314983e (erratum on 20261207-002), 59bed87ec7 (card 004) are on origin (git branch -r --contains, fresh fetch after 02:59:14Z; pushed by PROME's sweep push). 54f7e0eb15 (card 005, inbox consumes) and the closeout commit went up by scripts/safe-push.sh at this closeout (receipt: 'Pushed. CONFIRMED: HEAD 47b3ed28ef is on origin/master (fresh fetch).'). delivery_log reconciled before card 005: 25 of 25 rows for 12/13 001 to 004 delivered, plus the 12/12 006 and 007 rows (46 written); card 005's 7 rows reconciled after that push: 32 of 32 rows for 12/13 delivered. Delivered is not consumed.
 
 **WQ-849 trial, day 4 (12/13):**
 | Number | Value | Basis |
@@ -102,14 +102,14 @@ Tier 2 FULL closeout, desktop, 2026-12-14T02:59:14Z. Publication: c4ad187fe7 (bo
   },
   {
    "commit": "54f7e0eb15",
-   "state": "pending",
-   "note": "card 005; YURI and DEWEY packets consumed; pushed at this closeout"
+   "state": "published",
+   "note": "card 005; YURI and DEWEY packets consumed; pushed at this closeout, HEAD 47b3ed28ef confirmed on origin"
   }
  ],
  "delivery": {
   "signal_date": "20261213",
   "total": 32,
-  "delivered": 25
+  "delivered": 32
  },
  "owner_review": {
   "scope": "manual evidence review; no automatic completion",
