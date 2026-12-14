@@ -50,6 +50,8 @@ VULCAN's read of the call is a draft, not yet committed. It could not reach the 
 
 If that holds, the backlog fall is a one-off removal of China-connected business, not US customers stepping back. That weakens half of the bearish case. The other half, prepayments drying up, is untouched. VULCAN left its odds unchanged. TERRY's verdict is no card: the options market already prices more downside than VULCAN does.
 
+**Receipt, 2026-12-14 17:47 ET (`date`):** VULCAN's call read is now committed and filed (`PROME/inbox/processed/2026-12-14_from-VULCAN_oracle-call.md`, VULCAN 619bcc1b4b). It matches the draft above. Added there: the comment was made at a media briefing, not shown to be on the call; consensus for the backlog was $691.83B (relayed), so the print was about $54B under it; VULCAN's unscored lean is about 0.5 that the regulatory removal covers most of the gap; its customer-hardware alternative was not addressed by anything it reached.
+
 ## What it means for the two approved cards (question 8)
 
 Both cards need an up day to enter. If banks and tech keep falling with no bounce, both lapse unfilled at the 12/31 close and cost nothing. The protection on that path is the puts already held (as last captured 12/02, a record TERRY flags as incomplete).
