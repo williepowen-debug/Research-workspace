@@ -6,7 +6,7 @@
 
 **Implies.** A lean down to a re-test, not a crash call. Credit joined on 12/10: 376 bp is level with 2026's highs (377 on 11/25-11/26). Odds (THESIS v5 on the 12/11 close 640.57 at ^VXN 31.02): <=608.45 by 12/31 30% (QUB-03), by 2/25 55% (QUB-05); >=672.16 by 12/31 30% (QUB-04); 1/15 >=650 50% (QUB-01); 1/12 under 632.60 45% (QUB-06, anchor 36%, history 33.7%). 12/11: +1.26% to 640.57, inside its band; the VIX curve un-inverted (VIX3M/VIX 1.04); the stack fell back to 2 of 4. Alternative: VIOLET's record reads the inverted VIX curve as a peak marker; a snap-back to the flip (~657) with credit easing is the meaningful other path.
 
-**Horizon.** To 2027-02-25. Box: Nasdaq-100 reconstitution announced after the 12/11 close (effective 12/21); federal funding lapse 00:00 12/12; Micron 12/17; December expiry 12/18; the 50-day crosses under the 200-day about 12/14-12/15 by arithmetic (OBS-QUB-119, lagging).
+**Horizon.** To 2027-02-25. Box: Nasdaq-100 reconstitution announced 12/11 (CoreWeave, Alnylam, DexCom, Microchip, Old Dominion out; Anthropic, GM, Hilton, Kimberly-Clark, Medline in; index funds trade at the 12/18 close, effective 12/21; graded 12/13, reprint); the funding lapse did not happen (stopgap signed 12/12, relayed by PROME's brief, not checked by QUBE); Micron 12/17; December expiry 12/18; the 50-day crosses under the 200-day about 12/14-12/15 by arithmetic (OBS-QUB-119, lagging).
 
 **Levels** (descriptive; none is a gate or trigger):
 
@@ -22,7 +22,7 @@
 
 **Would change it.** Toward repair (the re-test lean wrong): two closes over ~657 with VIX3M/VIX back over 1.00 (MET 12/11, 1.04) and the HY spread back under 365 bp (376 [12/10]). Lower than the view: a close under 600.41, the support zone failing; the view is then re-cut again. A close under 608.45 is the re-test happening, not the view failing.
 
-**Unknown.** The cause of the 12/10 fall (none found by WALTER); whether credit keeps widening; the reconstitution and the funding lapse; whether options are cheap (VIOLET's). One vendor.
+**Unknown.** The cause of the 12/10 fall (none found by WALTER); whether credit keeps widening (the 12/11 HY spread posts Mon 12/14); whether options are cheap (VIOLET's). One vendor. (Unknowns line updated 2026-12-13; the call, horizon, levels and change-lines are unchanged.)
 
 **Evidence, QUBE's own:** positioning 12/11 close: NEGATIVE both horizons, flip ~656-659, put wall 640, call wall withheld (650 vs 680); ⚠️ proxy, flip and sign only. Stack: FIRE DOWN 12/10, 2 of 4 on 12/11 (REL-QUB-108); credit NEUTRAL by its 10-observation rule (-1 bp from a 377 base).
 

@@ -1,8 +1,14 @@
 # QUBE STATUS
 
-**Last Updated: 2026-12-11 16:5x EST (Will's window: the 12/11 close routine, PROME doorbell L1601).** Prior: 2026-12-11 14:0x EST (boot and the credit print, range view WRONG). Settled close 640.57 (+1.26%). Prior headers: `archive/STATUS_history.md` and `git log -p -- AGENTS/QUBE/STATUS.md`.
+**Last Updated: 2026-12-13 20:48 EST (PROME's Monday-readiness sweep, spawn qube-d2f; no market session since 12/11).** Prior: 2026-12-11 16:5x EST (Will's window, the 12/11 close routine). Settled close 640.57 [12/11, Yahoo, re-read 20:45 ET 12/13]. Prior headers: `archive/STATUS_history.md` and `git log -p -- AGENTS/QUBE/STATUS.md`.
+
+## RESUME HERE (dated lines; each ends on its own date)
+
+- **Approved QQQ card watch, through Thu 2026-12-31** (PROME packet 2026-12-12, `inbox/processed/2026-12-12_from-PROME_approved-qqq-card-session-watch.md`; card canonical at `AGENTS/TERRY/setups/QQQ_jan15-650-635P_bounce-put_2026-12-08.md`, WILL_QUEUE 865): at every session Will opens here, say from a LIVE pull (time stated) whether QQQ is in the trigger state (a regular-session close 652.00 to 664.00 inclusive AND above the prior close), in the entry state (the next session, while green; Will checks the debit, at most $4.85) or past a void line (a close at or above 672.16 or under 608.45), and say again if it changes while the window is open. Tell Will plainly: QUBE states this only when he messages; nothing alerts him between messages. TERRY keeps the trigger log; QUBE grades nothing here. If Will says he entered or filled, packet PROME the same session. QUBE's read of the trigger against the view: `outbox/2026-12-13_from-QUBE_line-e-and-recon-grade.md`.
 
 ## Current judgment
+
+**Sunday 12/13 (no session since 12/11):** the view, odds and levels below stand as written at the 12/11 close; nothing moved them. New since: the Nasdaq-100 list is out and graded (SET 4A below; firm calls 6 of 7, three unpredicted removals); the funding lapse did not happen (stopgap signed 12/12, relayed by PROME's brief, not checked here); FRED's HY spread still ends at 376 bp [12/10] (read 20:45 ET 12/13; 12/11 posts Mon 12/14). TERRY's 2/19 question answered: the 2/19 close at or under 620 has a rule-v1 anchor of 28.1% (line E, not registered; OBS-QUB-125). 🟠 status unchanged.
 
 **12/11 close: QQQ 640.57 (+1.26%) [Yahoo daily bar, settled], back over 640 but under the flip (~656-659); inside every 12/11 band. The 640-700 range view is WRONG by its own line (graded 14:0x ET on the 12/10 HY print, 376 bp, +11, level with 2026's highs; OBS-QUB-117) and retired (THESIS RC-1).**
 
@@ -10,7 +16,7 @@
 - **Why:** credit joined the 12/10 fall; QQQ trades as a chip fund (P4, SEEN; SMH/QQQ 63s 2nd pctile 12/11); dealers short gamma (proxy); the history from 15-20% under the high leans up over 21 sessions (^NDX lower 33.7%, n 413), so a re-test is about even, not a crash call.
 - **The meaningful alternative:** VIOLET's peak-marker reading of the 12/10 VIX curve inversion; the curve un-inverted on 12/11 (VIX3M/VIX 1.042), one of the three repair conditions.
 - **What would change QUBE's mind:** toward repair, two closes over ~657 with VIX3M/VIX over 1.00 (met 12/11) and the HY spread back under 365 bp; lower than the view, a close under 600.41 (bottom of CM-QUB-006).
-- **Not known:** the cause of the 12/10 fall; whether credit keeps widening (12/11 HY posts Mon 12/14); the reconstitution list (not out at 16:04 ET); the federal funding lapse at 00:00 12/12; whether options are cheap (VIOLET's). One vendor.
+- **Not known:** the cause of the 12/10 fall; whether credit keeps widening (12/11 HY posts Mon 12/14); whether options are cheap (VIOLET's). One vendor.
 
 **Base case and odds (`THESIS.md` v5, re-anchored 2026-12-11 16:5x ET by rule v1 on the settled 12/11 close 640.57 at ^VXN 31.02):** by 12/31 at or under 608.45 **30%** (QUB-03, was 40), at or above 672.16 **30%** (QUB-04, was 25); QUB-01 (1/15 at or above 650) **50%** (was 45); QUB-05 (at or under 608.45 by 2/25) **55%** (was 60); QUB-06 (the 1/12 close below 632.60, Q19's call, not a THESIS line) held at **45%**, its anchor 36.2% beside, history 33.7%. QUB-02 HIT 12/10. Per-view figures `collection/odds/RESULT_2026-12-11.txt`. ⚠️ A judgment rule, not a calibrated forecast.
 
@@ -50,7 +56,7 @@ Labels: SEEN (on the chart, untested) · TESTED, NO EDGE · TESTED, INFORMATIVE 
 
 ## SET 4 (PROME packet 2026-12-03 09:15 ET, Will's order 09:13 ET; rules committed before every table)
 
-- **4A reconstitution** (`collection/reconstitution/2026-12/`, 🧊 FROZEN): predicted ADD Anthropic (IPO rule; about 1.5%, ⚠️ a one-day count difference delays it and lets Medline in), Hilton, GM, Kimberly-Clark (transfer date not found); REMOVE Alnylam, CoreWeave, Nebius, Copart (ON THE LINE vs Axon, 0.8%). Cap rule binds. Grades 12/11 and 12/22 (PROME DOCKET). Additions' pre-effective drift: old, fails correction.
+- **4A reconstitution** (`collection/reconstitution/2026-12/`, 🧊 FROZEN): predicted ADD Anthropic (IPO rule; about 1.5%, ⚠️ a one-day count difference delays it and lets Medline in), Hilton, GM, Kimberly-Clark (transfer date not found); REMOVE Alnylam, CoreWeave, Nebius, Copart (ON THE LINE vs Axon, 0.8%). Cap rule binds. Grades 12/11 and 12/22 (PROME DOCKET). Additions' pre-effective drift: old, fails correction. **GRADE 1 done 2026-12-13 (reprint of Nasdaq's 12/11 release; `README.md` § GRADE 1, OBS-QUB-123):** additions 4 of 4 (Anthropic by Fast Entry, ⚠️ timing vs the freeze not established); removals Alnylam, CoreWeave right, Nebius wrong (stays); DexCom, Microchip, Old Dominion removed, not predicted (the unchecked 101-125 retention leg, INFERRED); Medline in; Copart and Axon both stay. Index funds trade at the 12/18 close (flows OBS-QUB-124). Grade 2 Tue 12/22.
 - **4B–4H and the 12/03 pre-open line** moved verbatim to `archive/STATUS_history.md` 2026-12-04 22:08 EST (read-cap rotation). 4A above stays: its grades are pending.
 
 ## SET 2 and SET 3 (2026-12-02)
@@ -83,34 +89,27 @@ Fires at 3 of 4 voting families the same way; a fire registers a 21-session call
 
 | To | Ask | Sent | State |
 |---|---|---|---|
-| Will | where he saves images and studies for this desk | 2026-12-02, this window | ANSWERED 2026-12-02 21:26 ET via PROME (f4e65f1018): this window or `collection/from-will/`; charter line replaced |
-| TERRY | first view delivered: card or reasoned NO CARD naming it | 2026-12-02 (`AGENTS/TERRY/inbox/2026-12-02_from-QUBE_first-instrument-view.md`) | ANSWERED 2026-12-02 (TERRY d1f699fabd, `AGENTS/TERRY/STATUS.md` and SETUPS row TRY-NOTRADE-DRAIN-DEC02): NO CARD naming QUB-01; a Jan-15 650/630 put spread was priced (outer $5.18, about $518, over the $500 default) and left uncarded, card only on Will's ask. Proof of consumption met |
-| HENRY | fresh QQQ positioning map before the 12/18 expiry and 12/21 reconstitution (one question) | 2026-12-02 (`AGENTS/HENRY/inbox/2026-12-02_from-QUBE_ASK-fresh-qqq-map-before-12-18.md`), PROME's go-ahead | WITHDRAWN 2026-12-02 22:4x ET: QUBE now builds its own read (Will, 22:38 ET, charter § Options positioning), and HENRY cannot publish a Cboe map while Cboe blocks this machine (since 11/20); HENRY told by packet |
-| TERRY | tradeability read on SET 2 findings (chip correction, positioning, put/call volume) | 2026-12-02 (`AGENTS/TERRY/inbox/2026-12-02_from-QUBE_set2-findings-for-tradeability.md`) | ANSWERED 2026-12-03 10:32 ET (TERRY 0fb9e27923, `AGENTS/TERRY/research/2026-12-03_session/NOTE.md` § 3): NO CARD on SET 2 naming QUB-01; NO CARD on SET 4 (implied under realized is VIOLET's; the Jan-15 650/630 put sketch stays a sketch, on Will's ask only); NO CARD on the reconstitution preview. ⚠️ TERRY's line reads "P4 leg withdrawn": only the inside-Nasdaq breadth leg is flagged (OBS-QUB-037); the chip and outside-tech legs stand |
-| Will (via PROME) | OCC: curl after a refused Python client; QUBE's reading that it is not evasion | WILL_QUEUE row 820 | ANSWERED 2026-12-03 09:32 ET: RULED A (curl under its own name on open public files after a script refusal; any challenge or curl refusal a full stop); verified at PROME/WILL_QUEUE.md row 820, commit 7584ddd0f3 |
-| PROME | SET 4 deliveries; DOCKET rows for the 4A grades | 2026-12-03 (two packets) | 4A grade rows REGISTERED by PROME; all of SET 4 delivered 09:57 ET |
-| PROME | DOCKET row for QUB-01 (resolves 2027-01-15); READS.tsv rows for QUBE's boot reads | 2026-12-02 delivery packet | BOTH ANSWERED: DOCKET line 1411 (verified 2026-12-03); READS: QUBE's declaration `registry/READS_DECLARATION.tsv` (fde3d07115, BASIS rows 1ce10bf90b) transcribed by PROME 12/04, verified identical (35 rows), read_cap_check rc 0 on the attested manifest |
+| TERRY | line E (the 2/19 close at or under 620), QUBE's read of the bounce-put trigger against the re-cut view, CoreWeave's index exit | 2026-12-13 (`AGENTS/TERRY/inbox/2026-12-13_from-QUBE_line-e-and-recon-grade.md`) | SENT; INFO, a card or NO CARD is TERRY's |
 
-Build-time asks (TERRY and HENRY seam answers, Will's precedence ruling WILL_QUEUE 816 A) are closed and encoded in the charter.
+Closed asks through 12/11 moved verbatim to `archive/STATUS_history.md` (2026-12-13).
 
 ## Next trigger
 
-**Written 2026-12-11 16:5x EST:**
-- **Tonight, once, about 18:30 ET (if this window is open):** Nasdaq's annual Nasdaq-100 list; grade 1 of the frozen 4A table (DOCKET L1420; not out at 16:04 ET, memo 7517f236fd). Under WQ-897 A ir.nasdaq.com may get ONE ordinary logged try this session. Else at the Mon 12/14 boot, before anything else.
-- **Mon 12/14 morning:** FRED HY OAS for 12/11 (376 [12/10]); with two closes over ~657 and VIX3M/VIX over 1.00 it decides the repair line.
-- **Mon 12/14 after the close:** grade the 12/14 DAY bands; routine, positioning, options snapshot, stack, odds (THESIS re-anchor); CM-QUB-005 session 2 of 5; the 50/200-day cross (OBS-QUB-119).
-- **Fri 12/18 after the close:** grade the first WEEK bands (EM-QUB-0035..0038) and write the next.
-- **Tue 12/22:** 4A grade 2 (post-effective holdings). **After 12/21, before the next `--refresh-members` run:** re-pull the member list (DAEDALUS item 3).
-- QUB-03, -04 2026-12-31; QUB-06 2027-01-12; QUB-01 2027-01-15; QUB-05 2027-02-25. Proof test: `PROME/DOCKET.tsv` line 1389, dated 2027-01-04.
+**Written 2026-12-13 20:48 EST:**
+- **Mon 12/14 at Will's window (if opened):** the card watch above, from a live pull. Before the open: FRED HY OAS for 12/11 (376 [12/10]); repair needs two closes over ~657, VIX3M/VIX over 1.00 and HY under 365.
+- **Mon 12/14 after the close:** grade the 12/14 DAY bands (straddle 627.63-653.51); routine, positioning, options snapshot, stack, THESIS re-anchor; CM-QUB-005 session 2 of 5 (HELD needs no close under 621.33 through 12/17); the 50/200-day cross (OBS-QUB-119). DOCKET line 1624 (levels page) reads QUBE's close files.
+- **Fri 12/18 after the close:** grade the first WEEK bands (EM-QUB-0035..0038), write the next; December expiry and the last session before the reconstitution (index trades at the close). Micron results after the 12/17 close (3.86% of QQQ).
+- **Tue 12/22:** 4A grade 2 (DOCKET line 1421). **After 12/21, before the next `--refresh-members` run:** re-pull the member list (DAEDALUS item 3). Mon 12/21: QQQ ex-dividend ESTIMATED.
+- QUB-03, -04 2026-12-31; QUB-06 2027-01-12; QUB-01 2027-01-15; QUB-05 2027-02-25. Proof test: DOCKET line 1389, 2027-01-04.
 - Carried: Q2 blocked; Direxion stopped (12/08); offers to Will unanswered (plain-English base-case page, research report page, the Zarattini VWAP test, his bounce view as a scored call); whiteboard https://claude.ai/artifact/XJbBfxUmFe6UA46T9vET9n not moved past 12/07.
 
 ## Data held
 
 Tranche A built 2026-12-02 (prices, holdings, index rules, flows, short data, open interest, event box) plus the fleet index: `collection/DATA_MAP.md`. Next index event: Nasdaq-100 annual reconstitution announcement after the close Fri 12/11, effective Mon 12/21 (derived from Nasdaq's rules). Next top-10 results: Micron 12/17 (vendor date; VULCAN agrees).
 
-## BOTTOM LINE — 2026-12-11 16:5x EST (Will's window; PROME doorbells L1420, L1601)
+## BOTTOM LINE — 2026-12-13 20:48 EST (PROME Monday-readiness sweep, qube-d2f)
 
-- **WORK:** boot; 12/10 HY print 376 bp graded the range view WRONG, view re-cut, THESIS v4 (RC-1 retired); close routine as-of 12/11 (REL-QUB-096..103), routine.py marking-parse fix; 12/11 bands graded (all INSIDE), 12/14 DAY and first WEEK bands, term split; positioning close run; options snapshot; stack 2 of 4 (REL-QUB-104..108); THESIS v5 (B 30, C 30, QUB-01 50, D 55); OBS-QUB-117..120; WALTER cards 20261210-016, 20261211-008 filed.
-- **CHECKS:** QQQ 640.57 [12/11 settled, Yahoo, read 16:49 ET]; corrections rc 0, ledger staleness rc 0, read cap rc 0; routine selftest 12/12. ⚠️ SKIPPED: Q-advance (no open question runnable); whiteboard.
-- **DELIVERY:** TERRY packet (cf814c7d89); PROME L1420 memo (7517f236fd) and doorbell; routine commit id to PROME by doorbell.
-- **OPEN:** 4A grade 1 (tonight once or 12/14); 12/11 HY (12/14); QUB-03/04 12/31, QUB-06 1/12, QUB-01 1/15, QUB-05 2/25. Not pushed: closeout on Will's word.
+- **WORK:** inbox drained (2 packets, 1 WALTER card filed; PROTOCOL.md is standing); DOCKET line 1420 graded at a reprint (6 of 7 firm calls; 3 removals unpredicted); line E chosen (8683336b47) then computed, 28.1%; card watch encoded under RESUME HERE; view's box and unknowns updated (call unchanged); OBS-QUB-123..125.
+- **CHECKS:** QQQ 640.57 [12/11 settled, fetch.py 20:45 ET 12/13, tool works]; FRED HY reachable, ends 12/10; corrections rc 0, ledger staleness rc 0, read cap rc 0; no PREDICTIONS row due. SKIPPED: the close routine, positioning, options snapshot, stack and bands (no session since 12/11); git pull (brief).
+- **DELIVERY:** TERRY packet (line E, trigger read, CoreWeave exit); PROME packet `PROME/inbox/2026-12-13_from-QUBE_monday-readiness.md`. Not pushed (PROME pushes).
+- **OPEN:** Monday close routine; 12/11 HY (12/14); 4A grade 2 12/22; QUB-03/04 12/31, QUB-06 1/12, QUB-01 1/15, QUB-05 2/25.

@@ -101,3 +101,33 @@ Weight per $1B of value: 0.0047 percentage points (median of 88 uncapped full-fl
 ### Grading (registered in the delivery to PROME)
 - **Grade 1, Fri 2026-12-11 after the close:** the frozen table against Nasdaq's announcement (4 ADD, 4 REMOVE graded; ON THE LINE rows reported, not counted; Axon/Copart graded as a pair).
 - **Grade 2, Tue 2026-12-22:** against Nasdaq's constituent list and Invesco's QQQ holdings after the 12/21 open.
+
+---
+
+## GRADE 1 (written 2026-12-13 20:46 EST; DOCKET line 1420): the frozen table against Nasdaq's announcement
+
+**Source:** Nasdaq's release of Fri 2026-12-11 (GlobeNewswire, after the close), read at a faithful reprint, not at primary: `sources/2026-12-13_announcement_reprint_stocktitan.md` (verbatim lines, URL, read time, why primary was not contacted). The frozen table above is not edited.
+
+**Announced:** ADD Anthropic (ANT), General Motors (GM), Hilton (HLT), Kimberly-Clark (KMB), Medline (MDLN); REMOVE Alnylam (ALNY), CoreWeave (CRWV), DexCom (DXCM), Microchip (MCHP), Old Dominion (ODFL). Effective before the open Mon 2026-12-21.
+
+| Frozen prediction | Company | Announced | Grade |
+|---|---|---|---|
+| ADD | Anthropic | added | **HIT** ⚠️ by Fast Entry, "as announced on December 3"; the frozen row named the IPO rule; whether Nasdaq's 12/3 release came before the 09:25 ET 12/03 freeze commit (57624ee999) is NOT ESTABLISHED, so this hit may not have been a forecast |
+| ADD | Hilton | added | **HIT** |
+| ADD | General Motors | added | **HIT** |
+| ADD ⚠️ | Kimberly-Clark | added | **HIT** (the transfer-date doubt resolved eligible) |
+| REMOVE | Alnylam | removed | **HIT** |
+| REMOVE | CoreWeave | removed | **HIT** |
+| REMOVE | Nebius | stays | **MISS** |
+| REMOVE, ON THE LINE / STAY, ON THE LINE | Copart / Axon (graded as a pair) | both stay | **HALF**: Axon right, Copart wrong; not counted |
+| ON THE LINE (not graded) | Medline | added | reported: in |
+| ON THE LINE (not graded) | argenx | not added | reported: out |
+| (not predicted) | DexCom, Microchip, Old Dominion | removed | **announced, not predicted** (3) |
+
+**Counts, by the frozen grading rule:** additions 4 predicted and announced, 0 predicted and not announced, 1 announced and not predicted (Medline, an ON THE LINE name); removals 2 predicted and announced (Alnylam, CoreWeave), 1 predicted and not announced (Nebius), 3 announced and not predicted (DexCom, Microchip, Old Dominion). Firm calls: 6 of 7 right; but 3 of the 5 announced removals were not predicted.
+
+**Why the removal side missed (INFERRED, after the result):** DexCom, Microchip and Old Dominion are three of the eight members ranked 101-125 that the frozen file kept without checking the "top 100 at the previous reconstitution, or added since" leg, the leg it said it could not check (above, "What would move the list" item 3: if any of them fail it, "CPRT, then NBIS, keep their seats first"). Three failing frees three seats: Copart and Nebius keep theirs and the third goes to Medline (rank 76). The announced list is consistent with that conditional, but it was written as a risk, not as the prediction. Nasdaq's release gives no reason for any removal; that the three failed that leg is not verified. Lesson for December 2027: settle leg 3 from Nasdaq's December 2026 list (now in hand) before freezing.
+
+**Index-fund flow, the names the frozen table did not size** (⚠️ the frozen proxy: full value at 11/30 x 0.0047 points per $1B, against $569.9B in QQQ plus QQQM at 12/03; a floor, other trackers exist): Medline about +0.25%, about +$1.4B of buying; Old Dominion about -0.17%, -$1.0B; Microchip about -0.16%, -$0.9B; DexCom about -0.14%, -$0.8B. The frozen table's CoreWeave figure stands: about -0.11%, -$0.62B, 0.17 days of its 20-session dollar volume. Index funds trade these at or near the Fri 12/18 close (also the December expiry). QQQ's own past record over announcement-to-effective windows is TOO FEW TO SAY (8 years, above).
+
+**Grade 2:** Tue 2026-12-22 (DOCKET line 1421), against Nasdaq's constituent list and Invesco's QQQ holdings after the 12/21 open: names, entry weights (Anthropic about 1.46% on the proxy) and whether the 38.5% cap on the five largest was applied as predicted.

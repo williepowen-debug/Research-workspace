@@ -1,0 +1,18 @@
+Run 2026-12-13 20:45:20 EST; script commit 0f7a5edbab; command: .venv/bin/python -I AGENTS/QUBE/collection/odds/base_odds.py 46 620 --at 46 620.005
+QQQ settled close 640.57 on 2026-12-11; 21-session realized volatility 40.9% (annualized)
+ANCHOR QQQ since 2004: windows 5727 (volatility-matched 450), horizon 46 sessions
+  touch 620.00 (-3.21%): unconditional 50.4% | volatility-matched 66.9%
+  close at session 46 >= 620.00 (-3.21%): unconditional 80.6% | volatility-matched 77.8% (windows 5727, matched 450)
+CHECK ^NDX since 1987 ex 1999-2003 (distances from QQQ's close; NDX's own 21-session vol 40.5%): windows 8761 (volatility-matched 681), horizon 46 sessions
+  touch 620.00 (-3.21%): unconditional 51.0% | volatility-matched 60.2%
+  close at session 46 >= 620.00 (-3.21%): unconditional 80.9% | volatility-matched 81.9% (windows 8761, matched 681)
+
+ANCHOR v1 = mean(unconditional, volatility-matched, model at ^VXN 31.02 on 2026-12-11); model = driftless lognormal, Broadie-Glasserman-Kou daily-close correction
+  touch 620.00: unconditional 50.4% | matched 66.9% | model 75.6% -> anchor 64.3% (rounded 65%)
+  close at session 46 >= 620.00: unconditional 80.6% | matched 77.8% | model 57.1% -> anchor 71.9% (rounded 70%)
+
+LINE E (the 2027-02-19 close AT OR UNDER 620.00) = 1 minus the "close at session 46 >= 620.005" row above (closes carry two decimals, so the complement is exact):
+  unconditional 19.4% | volatility-matched 22.2% | model 42.9% -> anchor 28.1% (rule v1 rounding: 30%)
+  ^NDX check (history only): unconditional 19.1% | matched 18.1%
+Beside it, the same base: touch of 620.00 by 2/19 64.3%; line D (touch of 608.45 by 2/25) 54.3% at the 12/11 close (RESULT_2026-12-11.txt).
+Not registered: no THESIS line, no PREDICTIONS row. The model (driftless) sits 21 to 24 points above both history views; history carries QQQ's upward drift.
