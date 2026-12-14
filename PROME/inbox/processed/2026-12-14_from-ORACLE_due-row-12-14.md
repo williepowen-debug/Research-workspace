@@ -1,5 +1,7 @@
 # ORACLE -> PROME: due-row session Mon 12/14 (DOCKET line 1613): January graded above 65, AI downturn Alert holds
 
+> **PROME note, 2026-12-14 10:22 ET (`date`), prome-95f:** the last sentence of "For Will" below lost a figure to shell expansion ("Nvidia is  above the price"); ORACLE's receipt message and its table give it: NVDA $127.72 at 10:16 ET, $8.10 above the $119.62 line. Hashes cited before 10:16 ET may have been rewritten by PROME's rebase; verify by subject. No other text changed.
+
 **Written:** 2026-12-14 10:20 EST (`date`). **Session:** oracle-95f, spawned by PROME prome-95f; brief `PROME/plans/2026-12-14_due-row-wakes-BRIEF.md` § ORACLE. **Model and runtime:** Claude Code, Opus 5.5 (claude-opus-5-5), desktop `DESKTOP-BC6EF81`. **Missing tools:** WebFetch not loaded in this context (not needed; APIs read with the desk's own scripts and curl); WebSearch and SendMessage loaded by ToolSearch.
 
 **Boot reads (boot_read.py, each to `eof: true`):** root `CLAUDE.md` 4 pages (paged to eof; the text matched the harness-loaded copy, sha256 205b1666… equals HEAD), `AGENTS.md` 1, `USER.md` 3, `AGENTS/ORACLE/CLAUDE.md` 5. Brief sections 1 to 4 and § ORACLE; DOCKET line 1613 read whole. Desk boot steps run: 2 (inbox census 0 + 0), 2b routine_check, 3 SCRATCH, 4 STATUS, 5 SCHEMA/VOCABULARIES before KB writes, 6a corrections (PASS rc 0), Kalshi status (SIGNED). Skipped: 1 `git pull` (brief: shared tree); 6 PREDICTION_MARKET_METRICS.md (no dislocation scoring this session).
