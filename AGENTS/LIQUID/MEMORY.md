@@ -2,7 +2,12 @@
 
 ## Session Notes
 
-### CURRENT SESSION — 2026-12-13 20:48 ET, start 20:42 ET, liquid-d2f, PROME prome-d2f Monday-readiness sweep (Will 20:38 ET 12/13; brief `PROME/plans/2026-12-13_monday-readiness-sweep-BRIEF.md`), desktop, Claude Code / Opus 5.5
+### CURRENT SESSION — 2026-12-14 17:22 ET, start 17:13 ET (boot.py stamp), liquid-95f, PROME prome-95f on Will's word 17:11 ET 12/14 (brief `PROME/plans/2026-12-14_due-row-wakes-BRIEF.md` § LIQUID), desktop, Claude Code / Opus 5.5
+- **Context:** one-touch, two questions (A: which part of junk is widening since 11/27; B: what prints first in a funding problem). Frame committed first (025c569049).
+- **Delivered:** HY 368 → 380 [11/27 → 12/11], BB +11, B +17, CCC −29: QUALITY-LED, SPREAD-LED, frame name MIXED; funding tells quiet (repo tail +7, facility ~$0 [12/14]). 076 window 12/01→12/14 CLOSED NOT MET; 069 12/11 cell NOT FIRED. Inbox 1 + 3 drained. Packets: PROME (c71bbe967e), TERRY NO CARD (1d8bcffa79). → `research/2026-12-14_hy-sectors-funding-tells/NOTE.md`.
+- **Open follow-ups:** the 12/16 wake (LIQ-12, 079 on the 12/15 and 12/16 SOFR, 069 12/14 and 12/15 cells) per STATUS §3; proposal line only: a financial CP minus IORB tell.
+
+### EARLIER SESSION — 2026-12-13 20:48 ET, start 20:42 ET, liquid-d2f, PROME prome-d2f Monday-readiness sweep (Will 20:38 ET 12/13; brief `PROME/plans/2026-12-13_monday-readiness-sweep-BRIEF.md`), desktop, Claude Code / Opus 5.5
 
 - **Context:** spawned from `PROME/`, one touch; four boot files read with the bounded reader to eof (root 4 pages, AGENTS 1, USER 3, charter 4). No pull, no push (brief). Inbox 1 + 4 → 0 + 0. Corrections check rc 0. WQ-884 A re-checked: count 0 and 0 (done 12/11; PROME's brief still listed it).
 - **Delivered:** WQ-831 C ruled words encoded in §3 (my paraphrase was wrong); CoreWeave's 12/07 release confirms SOFR+300 spread only (PROME's read). Funding law signed 12/12 (BOND's record): conditional marks lifted on TIC 12/15, buyback schedule, CFTC. Monday feeds answered (NY Fed API SOFR, repo, bill-purchase results; CFTC Socrata; FRED via boot.py). 12/11 facility $0 / $0.001B; VIX 12/11 close 23.25 (076 W3 not met). KB-LIQ-178 update (Principal 8-K and CP program, Velera). STATUS rotated to 70%.
