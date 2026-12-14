@@ -1,0 +1,27 @@
+# Rule 9 verification: Dec 2026 OPEC MOMR, Saudi November output
+Clock: 2026-12-14T19:51Z. Helper for WALTER. Evidence only. P = page read, S = search summary only.
+
+| # | Fact | Period and basis | State | Source, pub date, P/S + URL |
+|---|---|---|---|---|
+| 1 | MOMR December 2026 published Mon 12/14; headline posted 13:00 UTC (due 13:00 GMT / 08:00 ET); report dated 14 Dec 2026; next edition 18 Jan 2027 | publication | CONFIRMED | Newsquawk 12/14 13:20 UTC, P https://www.newsquawk.com/headlines/opec-momr-dec-2026-demand-growth-forecast-trimmed-to-slightly-more-than-01mln-bpd-prev-02mln-bpd-2027-demand-growth-unchanged-at-26mln-bpd-non-doc-supply-growth-forecasts-unchanged ; Edge Consultancy 12/14 14:43 GMT, P https://edgeconsultancykw.com/opec-momr-december-2026/ ; CP24 (Reuters) 12/14 8:26 EST, P https://www.cp24.com/news/world/2026/12/14/saudi-arabia-cuts-oil-production-sharply-in-november/ |
+| 2a | Saudi crude production Nov 9.30 mb/d (9,300 tb/d) vs Oct 10.56 mb/d (10,563 tb/d); change -1,263 tb/d | Nov 2026 vs Oct 2026, DIRECT COMMUNICATION, crude, mb/d | CONFIRMED (3 pages) | Edge Consultancy P (tb/d figures); Newsquawk P; CP24/Reuters P (9.30 vs 10.56) |
+| 2b | Percent change about -12% (computed 11.96% from 10,563 to 9,300). Reuters text on the page says "more than 10 per cent"; the "12%" is from other outlets (MLQ: "about 12%") and matches the arithmetic. Month-on-month, direct communication, confirmed | Nov vs Oct, direct communication | CONFIRMED as arithmetic; no page read states "12%" in Reuters wording | MLQ 12/14 15:55, P https://mlq.ai/news/saudi-arabia-tells-opec-its-oil-output-fell-12-in-november-to-93m-bd/ ; CP24 P |
+| 2c | October 10.56 mb/d was the kingdom's highest since February (MLQ wording) | Oct 2026 direct comm | single-source P | MLQ P |
+| 3a | Saudi Nov crude, SECONDARY SOURCES 9,502 tb/d (9.50 mb/d), UP 308 tb/d from Oct 9,194 tb/d (matches Nov MOMR Oct figure 9.194) | Nov vs Oct, secondary sources, crude | CONFIRMED (2 pages) | Edge Consultancy P; Newsquawk P ("9.50mln BPD, up 308k") |
+| 3b | Saudi "supply to market" 9,534 tb/d Nov vs 9,203 tb/d Oct (up). Different measure from production (includes storage draws per MLQ/Edge summary) | Nov vs Oct, direct comm, supply not production | CONFIRMED | Edge P; Newsquawk P; CP24 does not state it; storage-draw wording from MLQ P |
+| 3c | Direct comm production about 200 tb/d below secondary sources in Nov (9.30 vs 9.50); in Oct direct comm 10.56 was ABOVE secondary 9.19 by about 1.37 mb/d (computed) | Nov and Oct | arithmetic from P figures | Newsquawk P (200k note); Oct computed here |
+| 4a | OPEC+ (DoC) crude production Nov 41.45 mb/d, up 115 tb/d (41,335 tb/d Oct) | Nov vs Oct, secondary sources, crude | CONFIRMED (Newsquawk "up 0.11 mb/d"; MLQ "about 110,000") | Edge P; Newsquawk P; MLQ P |
+| 4b | Total OPEC members 27,663 tb/d, up 447 tb/d (Edge label "Total OPEC", not "OPEC-12"; Iraq +90 to 4.64, Kuwait +62 to 2.06 per MLQ). Non-OPEC DoC 13,787, down 332; Russia -218 to 8.49; Kazakhstan -121 to 1.77 | Nov vs Oct, secondary sources | CONFIRMED for OPEC total (Edge, MLQ agree 447/27.66); OPEC-12 label not confirmed | Edge P; MLQ P; Newsquawk P (Russia, Kaz) |
+| 5a | World oil demand growth 2026: about 0.12 mb/d (table 0.12; Reuters "120,000 b/d"), cut from about 0.2 mb/d in Nov MOMR (Newsquawk "prev 0.2mln"; Edge: "0.1 mb/d" cut). Exact Nov MOMR value (0.18 per invezz search summary) NOT confirmed by a page | Y/Y 2026, OPEC demand | Dec figure CONFIRMED; prior exact value S only | Edge P; Newsquawk P; CP24 P (120k); invezz fetch got HTTP 403, 0.18 is S https://invezz.com/news/2026/12/14/oil-price-today-opec-cuts-2026-demand-growth-saudi-output-falls/ |
+| 5b | 2027 growth 2.55 mb/d (about 2.6), UNCHANGED vs Nov; world demand 2027 average 108.2 mb/d; 2026 world demand 105.64 mb/d (Edge) | Y/Y 2027 | CONFIRMED unchanged | CP24 P; Newsquawk P; Edge P. Edge says 2027 LEVEL cut 0.1 mb/d (Edge own arithmetic) |
+| 5c | Non-DoC supply growth 2026 about 0.6 and 2027 about 0.6 mb/d unchanged; DoC crude call 42.1 mb/d 2026, 43.9 mb/d 2027 | forecast | CONFIRMED | Newsquawk P; MLQ P |
+| 6 | Stated reason for Saudi decline: NONE in the report. Reuters: report "did not give a reason for the output decline" (CP24 P). Edge: no explanation either. Other outlets (qz, cryptobriefing, unbiasedheadlines headlines, S only) tie it to Iranian tanker attacks as timing, not OPEC-stated. MLQ P notes Hormuz shipping attacks near October record rate and Houthis claiming attacks on Saudi sites incl. Aramco Jazan refinery, but does NOT link them to the drop. No mention of East-West pipeline or Yanbu in pages read | Nov 2026 | No stated cause (P); attribution to attacks is outlet inference (S) | CP24 P; Edge P; MLQ P; search headlines S (qz.com, cryptobriefing.com, unbiasedheadlines.com) |
+| 7 | Bloomberg survey (published 12/7, relayed): Saudi output fell 650 tb/d to 9.22 mb/d in Nov (a different, non-OPEC measure) | Nov survey | relayed via MLQ P; energyconnects relay seen in search S only | MLQ P |
+
+Notes: headline "12%" = Saudi's own direct-communication production, while secondary sources show Saudi UP 308 tb/d; supply to market also up. Do not read as an independent measure of lower output.
+
+## Sites refused
+- thecompanychronicle.com: HTTP 429 (not retried)
+- invezz.com: HTTP 403 (not retried)
+- qz.com: HTTP 403 (not retried)
+Stopped hosts in the brief were not contacted (search blocked_domains applied). Page reads: 6 successful of 8 attempted.

@@ -1,3 +1,187 @@
 X-BOOKMARK scan — Will's new bookmarks
 ================================================================
-Token refresh failed; re-authorize. No IDs marked.
+
+Fetched 41 new bookmark ID(s) in this scan segment; see the review/coverage receipt below.
+
+[media] 33 image(s) saved under /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache (gitignored; open them to read charts)
+
+[NEW bookmarks to ROUTE — 41]  source: x-bookmark  (Will-originated — do not kill on Novelty without reading the body)
+
+  1. 2132539420888740000  @Investor_NICK_  2026-12-14T18:13:13.000Z  [DIG: media]
+     │ $KRE down 10 days straight coming into today. Longest consecutive streak of red days since the ETF was launched in 2006. Didn’t even happen during the GFC. Unsure what to make of this tbh. Fear of bank runs from cybersec risk?? https://t.co/D9JxyfgJ86
+     🖼  photo: https://pbs.twimg.com/media/HZhNTTFWUAAY8Vf.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2132539420888740000_1.jpg
+
+  2. 2132545977928343557  @JTheretohelp1  2026-12-14T18:39:16.000Z  [DIG: link]
+     │ Regional Banks - Monthly   - 5-Waves into resistance rail - MACD Bear Cross - Loss of Monthly 20MA  - Regardless of short term rallies, KBE is going lower  NOTE: All prior Monthly MACD Bear crosses netted 40%-50% drawdowns. This time shall be no different.   Check out my #KBE analysis on @TradingView: https://t.co/lit6B0cd1L
+     🔗 https://www.tradingview.com/x/8EBHJZxq/
+
+  3. 2132513174096408889  @MauiBoyMacro  2026-12-14T16:28:55.000Z  [DIG: media, link]
+     │ “Some 6.6% of lower middle-market firms were in default or close to it in November — a sharp jump up from 5.8% a month earlier and 4.8% in the second quarter, according to a new report by credit ratings firm KBRA.”  👇🏼  https://t.co/VhASTSd01d https://t.co/RPJwwOB61R
+     🖼  photo: https://pbs.twimg.com/media/HZg1biJbYAY61Rx.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2132513174096408889_1.jpg
+     🔗 https://www.bloomberg.com/news/articles/2026-12-14/default-rate-for-private-credit-s-small-borrowers-is-spiking-up  ⛔ STOP-LISTED (SITE_STOPS: Bloomberg): headline only, do not fetch
+
+  4. 2132286449492033861  @PolymarketMoney  2026-12-14T01:28:00.000Z
+     │ BREAKING: World's 4 biggest central banks set to all hike rates in the same month for the first time ever.
+
+  5. 2132495316272251222  @CNBC  2026-12-14T15:17:57.000Z  [DIG: link, pointer]
+     │ Stellantis plans to idle nine North American plants to cut inventories, costs https://t.co/AyykzM9Tan
+     🔗 https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html?taid=6b2008a502dc910001d45f59&utm_campaign=trueanthem&utm_content=main&utm_medium=social&utm_source=twitter
+
+  6. 2132396271449383148  @macropaperr  2026-12-14T08:44:23.000Z  [DIG: media]
+     │ BREAKING:  USD/JPY just hit a 20-week high.  Even with BOJ tightening, the yen keeps depreciating. https://t.co/KiqU8l1r1u
+     🖼  photo: https://pbs.twimg.com/media/HZfKkT1bQAAnLh3.png  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2132396271449383148_1.png
+
+  7. 2131956214150168872  @rdd147  2026-12-13T03:35:45.000Z  [DIG: media]
+     │ Even Prime Loans for Autos are now blowing right through expected loss thresholds 3+ years ahead of maturity. https://t.co/vDojTyPV54
+     🖼  photo: https://pbs.twimg.com/media/HZY64Dea4AAUgNL.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2131956214150168872_1.jpg
+
+  8. 2132489547728506931  @business  2026-12-14T14:55:02.000Z  [DIG: link, pointer]
+     │ Private credit’s smallest borrowers are defaulting faster than their larger peers https://t.co/1omC7LnRfU
+     🔗 https://www.bloomberg.com/news/articles/2026-12-14/default-rate-for-private-credit-s-small-borrowers-is-spiking-up?taid=6b20034698e58d000106353a&utm_campaign=trueanthem&utm_content=business&utm_medium=social&utm_source=twitter  ⛔ STOP-LISTED (SITE_STOPS: Bloomberg): headline only, do not fetch
+
+  9. 2132179243211649153  @Kalshi_Finance  2026-12-13T18:22:00.000Z
+     │ JUST IN: Evercore says CoreWeave $CRWV, Nebius $NBIS, Firmus, Crusoe and Nscale alone make up 18% of Nvidia’s $NVDA expected 2027 sales
+
+  10. 2132456988747395177  @dgsommersmkts  2026-12-14T12:45:39.000Z  [DIG: media]
+     │ US commercial banks have double the exposure to commercial real estate that they had 20 years ago, before:  * the global financial crisis *Covid and the advent of remote work *AI and increasing job cuts across many office based businesses  That exposure to commercial real estate is at all-time highs as of November of 2026.  How will these banks handle potentially increasing losses on these loans?
+     🖼  photo: https://pbs.twimg.com/media/HZgCImQWkAAJxdT.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2132456988747395177_1.jpg
+
+  11. 2132461042559029565  @zerohedge  2026-12-14T13:01:46.000Z
+     │ *SAUDI ARABIA TELLS OPEC THAT CRUDE OUTPUT FELL 12% LAST MONTH
+
+  12. 2132461842706399518  @KobeissiLetter  2026-12-14T13:04:57.000Z
+     │ BREAKING: Principal Financial Group's, $PFG, outage has entered its 12th day, with millions of Americans reportedly still unable to access their retirement accounts.  As a result, multiple major US companies, including American Express, McCormick, and Stanley Black & Decker, have disclosed blackout periods restricting access to employee retirement plans.  The outage began after the company reported  "suspicious activity" in its systems on December 2nd.  Principal oversees ~$625 billion in retirement assets across 42,000 employer-sponsored plans covering 11.3 million participants.  There is still no confirmed date for full restoration of services.
+
+  13. 2132299022991765539  @visegrad24  2026-12-14T02:17:57.000Z
+     │ BREAKING:  Iran launches airstrikes against Kuwait
+
+  14. 2132289342500639192  @FirstSquawk  2026-12-14T01:39:29.000Z
+     │ 40-YEAR JGB YIELD RISES 3.5 BASIS POINTS TO 4.050%.
+
+  15. 2132289395181105320  @FirstSquawk  2026-12-14T01:39:42.000Z
+     │ 5-YEAR JGB YIELD RISES 4.5 BASIS POINTS TO 2.050%.
+
+  16. 1694512053204173189  @iTurquoiseZebra  2023-08-24T00:48:50.000Z  [DIG: media]
+     ⚠️  REPLIED-TO POST NOT RETURNED by X (id=1694452456107684168; deleted, protected or withheld): open the bookmark itself or ask Will
+     │ @swingtrader CoreWeave took a $2.3Bn loan collateralized by $2.3Bn of NVDA H100 chips; Blackstone, BlackRock &amp; Magnetard bought $2.3Bn NVDA chips (exact +$2.3Bn in data center beat contributed by US “growth”)  Fun Fact: CoreWeave is located in Las Vegas, the “US growth” NVDA mentioned is BS🤡 https://t.co/ryFLcCQoe7
+     🖼  photo: https://pbs.twimg.com/media/F4Qduu4aQAAl8R8.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/1694512053204173189_1.jpg
+     🖼  photo: https://pbs.twimg.com/media/F4Qduu1bUAAFY-f.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/1694512053204173189_2.jpg
+
+  17. 2132168746789953926  @CapitalMktGuy  2026-12-13T17:40:17.000Z  [DIG: media]
+     │ FHA delinquency is hiding stress in housing.  Serious delinquency has risen 43% YoY to 6.51%.  Total delinquency reported is now 14.04% across 1.185mm borrowers. https://t.co/WdzvARef7y
+     🖼  photo: https://pbs.twimg.com/media/HZb8GtpWYAAt8uF.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2132168746789953926_1.jpg
+
+  18. 2132207177377210395  @KobeissiLetter  2026-12-13T20:13:00.000Z  [DIG: media]
+     │ US bank stocks are under severe pressure:  The US bank ETF, $KBE, has dropped for 10 consecutive daily trading sessions, its longest losing streak since its inception in 2005.  Over this period, $KBE has declined -10.5%, to its lowest since March 2026.  By comparison, the fund previously recorded several 8-session losing streaks, in 2006, 2010, 2015, and 2018.  $KBE is now down -19% from its August peak, its biggest drawdown since April 2025.  Meanwhile, the KBW Bank Index is down -22% from its August peak, to its lowest since March 2026.  The US banking sector is experiencing a historic selloff.
+     🖼  photo: https://pbs.twimg.com/media/HZbu83yWUAANGyn.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2132207177377210395_1.jpg
+
+  19. 2131830808537358694  @BullTheoryio  2026-12-12T19:17:26.000Z  [DIG: media]
+     │ SOFTBANK IS GETTING DANGEROUSLY CLOSE TO LEHMAN BROTHERS LEVELS.  The cost of insuring SoftBank's debt against default just hit 585 bps, the highest since August 2009.  • Stock down 61.6% from its June peak • Total debt up 68% in one year • $64.6 billion invested in OpenAI • A $10 billion loan backed by OpenAI shares was cut to $6 billion • $40 billion loan reportedly due in March 2027  And OpenAI is now missing its own revenue targets by about 20%.  Lehman made one huge bet on housing with borrowed money. When housing fell, lenders pulled back and Lehman collapsed.  SoftBank made one huge bet on AI with borrowed money. Now OpenAI is slowing down and lenders are already pulling back.
+     🖼  photo: https://pbs.twimg.com/media/HZXIziubkAAyK0g.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2131830808537358694_1.jpg
+     🖼  photo: https://pbs.twimg.com/media/HZXIzitbQAALNNW.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2131830808537358694_2.jpg
+
+  20. 2132204363347353972  @AllVentured  2026-12-13T20:01:49.000Z  [DIG: media, quote]
+     │ Private credit is full of this CCC toxic waste trading at ~14% over IG.  LPs are crazy not to pull their money out at the fake marks because the losses aggregate with the remaining holders.  We will continue to see capped withdrawals until private credit is marked to reality. https://t.co/PvNyjU22YK https://t.co/O7Jw5C0LTc
+     🖼  photo: https://pbs.twimg.com/media/HZcbhHmaEAATLRe.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2132204363347353972_1.jpg
+     ↳ QUOTING @JeffSnider_EDU  2026-12-13T14:00:03.000Z  (2132113322837524901)
+       │ Blackstone's flagship private credit fund capped withdrawals again this month.  That's the third quarter in a row.  Private credit was sold as steady income without the swings of the public markets.  The loans don't trade on an exchange. So when too many investors want out at the same time, the fund limits how much can leave.  Why should you care if you've never owned a private credit fund?  Because lenders pull back before shareholders do, and the weakest borrowers feel it first.  Credit is one of the three signals I'm watching into 2027. I'll walk through all three live on Sunday, December 20 at 6:30 PM ET. It's free.  Link to register is down below.
+
+  21. 2132174348815388677  @GlobalMktObserv  2026-12-13T18:02:33.000Z  [DIG: media]
+     │ Declining US banking stocks is a dangerous sign for the economy and the equity market:  The KBW Bank Index and KBW Regional Bank Index have both entered bear markets, falling more than -20% from their summer peaks.  The Invesco KBW Bank ETF, $KBWB, is down 7.6% in 2026, heading for its worst annual performance since 2022.  The sell-off has also hit major investment banks, with Goldman Sachs, $GS, down -31% from its July peak and Morgan Stanley, $MS, losing -29%.  This comes as weaker mortgage originations, concerns over AI-related credit exposure, rising cybersecurity risks and a hawkish Fed outlook weigh on the banking sector.  Meanwhile, tighter financial conditions could further constrain loan growth and weaken credit quality, raising concerns about the broader economy given banks' central role in financing businesses and households.  Weakness in US banks could signal deeper economic trouble.
+     🖼  photo: https://pbs.twimg.com/media/HZcBRPGWUAAoNa2.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2132174348815388677_1.jpg
+
+  22. 2131770296780644791  @chigrl  2026-12-12T15:16:59.000Z  [DIG: media]
+     │ Iran widens its attacks on ships Ships hit per month by area (FT) https://t.co/NP4XM0D6wV
+     🖼  photo: https://pbs.twimg.com/media/HZWRyZAW8AABMpE.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2131770296780644791_1.jpg
+
+  23. 2131971164423815514  @rdd147  2026-12-13T04:35:10.000Z  [DIG: media]
+     │ US Auto Loan Modifications Now Up to 9.51% to Hide Defaults.  Approximately double 2021.  Subprime is at 24.8% up from 14.9%.  We’re hiding massive default risks in housing, cars, credit cards, and loans.  Total consumer Bank loan modifications in 2026 YTD hit $25.6 Billion across 8 large banks. Up 40.1% from 2023.
+     🖼  photo: https://pbs.twimg.com/media/HZZIeUma4AAc844.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2131971164423815514_1.jpg
+
+  24. 2131739393438236707  @dgsommersmkts  2026-12-12T13:14:11.000Z  [DIG: media]
+     │ The Fed is *still* heavily intervening into the housing market.  The Fed still holds over $1.86 trillion (!) of mortgage-backed securities on its balance sheet.  There has been a (very slow) roll-off of those securities over the last four years, but the Fed *still* owns as many mortgage-backed securities as it did in the 2020 Covid panic.  Perhaps the roll-off will continue at this pace, and the balance sheet, at this pace, might be back to pre-2009 levels of zero sometime in 2034, at the pace we are going...  But the Fed continues to impose itself on the housing market.  It is certainly not a free market.
+     🖼  photo: https://pbs.twimg.com/media/HZV1k8EWQAAEXIX.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2131739393438236707_1.jpg
+
+  25. 2132131836943810632  @Bogachan_1971  2026-12-13T15:13:37.000Z  [DIG: quote]
+     │ AAA CMBS lost 100%…. 🤡🤡🤡  Have we been here before? Of course… Entire GFC was built over fake ratings.   Did rating agencies pay for that? No  Did we learn anything? Nope, nothing.   When a civilization enters Chapter 7 of Quigley’s framework, it loses its ability to learn.   Good luck choosing that crook vs this crook before everything collapses.
+     ↳ QUOTING @cred_iq  2026-12-12T14:48:26.000Z  (2131763109039665649)
+       │ An AAA-rated CMBS bond just lost 100% of its principal. Not a haircut. Zero.  Ratings remorse.    As far as anyone in this market can tell, that has never happened before. Here's the whole timeline of how a $430M deal on the biggest mall in New York State got there, and where the rating agencies were standing while it happened. Data: CRED iQ.  1990: Carousel Center opens in Syracuse. 2012: an 874K SF expansion turns it into Destiny USA. 2.4M SF. Largest mall in New York, sixth largest in the country.  May 2014: appraisers value the two phases at $710M combined. July 2014: two interest-only loans, $300M and $130M, 3.814% fixed, five-year term. 61% LTV. The $430M gets carved into five bond classes.  Two rating agencies (S&P and Kroll) both stamp the top $215M class AAA. That class had 50% of the deal underneath it and sat at 30% of the appraised value. On paper, bulletproof.  June 2019: first maturity. The loans don't pay off. They'd already been sent to the special servicer in March. The fix is a three-year extension with debt yield tests, and the borrower puts in some equity.  December 2019: both agencies still have the senior bonds at AAA. Six months after the loans failed to pay off.  March 2020: one of the two agencies moves. AAA to BBB-. Nine notches in one shot. The other is still at AAA. April 2020: COVID closes the mall. Back to the special servicer. Eight monthly payments skipped. June 2020: the other agency comes off AAA. A full year after the maturity default.  Dece…
+
+  26. 2131917024817516941  @jonbrooks  2026-12-13T01:00:02.000Z  [DIG: media]
+     │ Once condo financials go public, the market is going to break.  A new law now forces HOAs with 25+ units to post their: • bank balances • reserve funds • financial statements Here's what buyers are about to discover: Most condo buildings are quietly broke. Years of deferred maintenance. Massively underfunded reserves.  People are about to realize their "affordable" condo is actually one roof failure away from a $10,000 special assessment.  Transparency changes everything.
+     🖼  photo: https://pbs.twimg.com/media/HZT-ldlW4AAzFRa.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2131917024817516941_1.jpg
+
+  27. 2131972515295830442  @rdd147  2026-12-13T04:40:32.000Z  [DIG: quote, media]
+     │ Stellantis ready to collapse. Begging dealers in North America to take on more inventory as factory lots become stuffed.   The dealers say no.   People have stopped buying SUVs and Trucks. https://t.co/EUDk9wUUN4
+     ↳ QUOTING @Automotive_News  2026-12-12T01:20:37.000Z  (2131559818527682978)
+       │ Stellantis is pressing dealerships to take more inventory in an aggressive year-end effort to boost the automaker’s shaky bottom line and cratering stock price.  Some retailers view the strategy as an omen of production cuts in the new year and warn that it will saddle the company’s already overstocked stores with more vehicles they can’t easily sell.  The gambit follows a choppy third quarter for Stellantis that saw North American revenue decline and U.S. sales slip. One dealer said it’s the biggest inventory push he’s seen from the company. The automaker’s shares closed at €2.92 ($3.15) in Milan on Dec. 10, a record low.  The “retail confidence program,” as Stellantis calls it, began in October to jump-start dealer stock orders. The program offers floorplan payment assistance on vehicles that sit unsold for three months, a move meant to ease dealers’ minds as they take on more shipments. The assistance is available for the majority of the company’s product portfolio.  #Stellantis #automotive #autoindustry #autoretail
+       🖼  photo: https://pbs.twimg.com/media/HZTSWXVWUAAfRpD.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2131972515295830442_quoted_1.jpg
+
+  28. 2131785563971936258  @Mr_Derivatives  2026-12-12T16:17:39.000Z
+     │ Top 5 largest banks in the US:  $JPM Almost in a bear market  $BAC In a deep bear market  $C In a deep bear market  $WFC In a bear market  $GS In a deep bear market  Financials typically seen as leading indicators right?!
+
+  29. 2131947836388626884  @rdd147  2026-12-13T03:02:28.000Z  [DIG: media, quote]
+     │ Not a Flagstar thing. Freddie Mac discloses they’re working with home owners Nationwide to extend mortgages 12.5 years to keep people from defaulting. Most people are anyway. Even giving 0.9% rate cut. https://t.co/VJ2si2YYge https://t.co/9J5SEIW2L9
+     🖼  photo: https://pbs.twimg.com/media/HZYy9hIakAAos7x.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2131947836388626884_1.jpg
+     ↳ QUOTING @rdd147  2026-12-13T00:09:13.000Z  (2131904235730264541)
+       │ “Who doesn’t pay their mortgage?”  People banking at $FLG apparently.  Flagstar (FLG) extended residential mortgages by an average of 12.5 additional years during Q3 2026 for borrowers experiencing financial difficulties.   Despite these substantial concessions, nearly three-quarters of recently modified residential mortgage balances are seriously delinquent.  Total outstanding recently modified residential mortgages increased from $23 million in September 2025 to $66 million in September 20.
+       🖼  photo: https://pbs.twimg.com/media/HZYLmbEbYAA_Kul.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2131947836388626884_quoted_1.jpg
+       🖼  photo: https://pbs.twimg.com/media/HZYLmbqbgAAVk9U.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2131947836388626884_quoted_2.jpg
+       🖼  photo: https://pbs.twimg.com/media/HZYLmbZbcAAzSFc.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2131947836388626884_quoted_3.jpg
+
+  30. 2128114711384482069  @DarioCpx  2026-12-02T13:11:00.000Z  [DIG: media, link, pointer]
+     │ The Next Banking Crisis Is Approaching - Plan Accordingly  8-min read → https://t.co/6gEH8Z2a7E https://t.co/WSKr057gMm
+     🖼  photo: https://pbs.twimg.com/media/HYgU65obwAA8tgu.png  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2128114711384482069_1.png
+     🔗 https://bit.ly/JustDario
+
+  31. 2131756306721587332  @Mr_Derivatives  2026-12-12T14:21:24.000Z
+     │ $VIX is up 4 months in a row so far.  Let’s look at some historical data.  The last time it went up 4 months in a row was during Covid 2020. The $VIX crashed hard in the 5th month.  The last last time it went up 4 months in a row was 2015-2016. The $VIX crashed hard in the 5th month.  And the rare time it went up 5 months in a row was in 2011. The $VIX crashed hard in the 6th month.  Just sayin’.
+
+  32. 2131887160651375048  @AndreasSteno  2026-12-12T23:01:22.000Z  [DIG: media]
+     │ In 2018 it took a 20% drawdown to turn the Fed. We are at 10.. https://t.co/vS66YNVltL
+     🖼  photo: https://pbs.twimg.com/media/HZX8EzpWoAAfz8s.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2131887160651375048_1.jpg
+
+  33. 2131726928910454910  @rickjeff78  2026-12-12T12:24:40.000Z
+     │ They take the hottest asset and lever it up.  Tulips, 1636-37 South Sea shares, 1720 Railroads, 1870s Roaring 20s stocks, 1929 Japanese housing, 1980s Fiber optics, 1999 Mortgages, 2006 Crypto/NFTs, 2021 GPUs, 2024-26  Nvidia and other buyers of this AI bubble?  You're wrecked and don't know it yet.
+
+  34. 2131759400704684404  @junkbondinvest  2026-12-12T14:33:41.000Z  [DIG: media]
+     │ This is single-asset CMBS, but still, you don't see AAA tranches take a 100% loss. Seriously.  The mortgage on this $430mm CMBS sold for less than $50mm...which didn't even cover the about $60mm of back interest.  The mall is still open btw. It has go-karts. https://t.co/CYw5mFDVkg
+     🖼  photo: https://pbs.twimg.com/media/HZWHHDeXMAAtwfl.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2131759400704684404_1.jpg
+
+  35. 2131921098745041343  @rdd147  2026-12-13T01:16:13.000Z  [DIG: media]
+     │ 1.186 million FHA mortgages are currently past due (14.1%), up 12.6% in a year. Serious delinquencies (6.5%) are up 43.7% since September 2025.  VA mortgages past due are at 6.1% and Serious delinquencies are at 3.1%.  USDA mortgages are 9.2% past due and 4.7% serious delinquent.  Together these classes represent 25% of all outstanding mortgages with 15% being FHA.
+     🖼  photo: https://pbs.twimg.com/media/HZYa8ANb0AAkBDr.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2131921098745041343_1.jpg
+     🖼  photo: https://pbs.twimg.com/media/HZYa8AQaUAAtGSe.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2131921098745041343_2.jpg
+     🖼  photo: https://pbs.twimg.com/media/HZYa8ASbAAEvZXW.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2131921098745041343_3.jpg
+
+  36. 2131697733060993231  @great_martis  2026-12-12T10:28:39.000Z  [DIG: media]
+     │ Back in 2007, I warned of a financial crisis.   In early 2007, I started to decipher the patterns across major banking stocks...broadening patterns, ascending channels, and broadening wedges, much like today.   Today's charts mirror that exact lead-up to the GFC.  Scary?   You decide.
+     🖼  photo: https://pbs.twimg.com/media/HZVO26UagAAdM23.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2131697733060993231_1.jpg
+
+  37. 2131894639019925828  @KobeissiLetter  2026-12-12T23:31:05.000Z  [DIG: media]
+     │ BREAKING: The gap between the average US credit card interest rate and the effective Fed Funds Rate is up to 18.5 percentage points, its widest on record.  In other words, the difference between what consumers pay to borrow on credit cards and the rate at which financial institutions lend to one another overnight is the widest on record.  This gap has more than doubled since 2007.  Over this period, the US average credit card interest rate has surged +8.0 percentage points, to 22.4%, near its highest on record.  At the same time, the Fed Funds Rate has declined -1.4 percentage points, to 3.9%.  To put this into perspective, the gap between the average credit card interest rate in the US and the effective Fed Funds Rate remained below 12.0 percentage points for most of 2000-2007.  US credit card borrowing has never been this expensive.
+     🖼  photo: https://pbs.twimg.com/media/HZRKecgW8AAB87q.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2131894639019925828_1.jpg
+
+  38. 2131763109039665649  @cred_iq  2026-12-12T14:48:26.000Z
+     │ An AAA-rated CMBS bond just lost 100% of its principal. Not a haircut. Zero.  Ratings remorse.    As far as anyone in this market can tell, that has never happened before. Here's the whole timeline of how a $430M deal on the biggest mall in New York State got there, and where the rating agencies were standing while it happened. Data: CRED iQ.  1990: Carousel Center opens in Syracuse. 2012: an 874K SF expansion turns it into Destiny USA. 2.4M SF. Largest mall in New York, sixth largest in the country.  May 2014: appraisers value the two phases at $710M combined. July 2014: two interest-only loans, $300M and $130M, 3.814% fixed, five-year term. 61% LTV. The $430M gets carved into five bond classes.  Two rating agencies (S&P and Kroll) both stamp the top $215M class AAA. That class had 50% of the deal underneath it and sat at 30% of the appraised value. On paper, bulletproof.  June 2019: first maturity. The loans don't pay off. They'd already been sent to the special servicer in March. The fix is a three-year extension with debt yield tests, and the borrower puts in some equity.  December 2019: both agencies still have the senior bonds at AAA. Six months after the loans failed to pay off.  March 2020: one of the two agencies moves. AAA to BBB-. Nine notches in one shot. The other is still at AAA. April 2020: COVID closes the mall. Back to the special servicer. Eight monthly payments skipped. June 2020: the other agency comes off AAA. A full year after the maturity default.  Dece…
+
+  39. 2131595526101680168  @NickNemo17  2026-12-12T03:42:31.000Z  [DIG: quote, media]
+     │ The vertical CLO. Seen by Mispriced Assets Subs in Delaware Life &amp; $FG https://t.co/thad2BngPZ
+     ↳ QUOTING @wazumi_cap  2026-12-11T23:12:55.000Z  (2131527681254785348)
+       │ amazing what insurers will do to lever up (this is finally fixed now) https://t.co/2eQYgonbxw
+       🖼  photo: https://pbs.twimg.com/media/HZSz4qvaEAE2zPf.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2131595526101680168_quoted_1.jpg
+
+  40. 2131786821776654582  @rdd147  2026-12-12T16:22:39.000Z  [DIG: media]
+     │ Used Auto market is about to fail. I’m seeing some of the worst performance I have ever seen on dog sht. 90%+ of the loans in the ABS originated in 2026.  Cars are being sold by $CVNA that buyers aren’t even making the first payment on. https://t.co/4DSO6EwHQS
+     🖼  photo: https://pbs.twimg.com/media/HZWg0L-bAAEq6Ez.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2131786821776654582_1.jpg
+
+  41. 2131743945335935132  @TheBigCycleGame  2026-12-12T13:32:17.000Z  [DIG: media]
+     │ LONG BOND TURN TRACKER | December 12, 2026 ─────────────────  Starting today, I'm tracking the turn in long Treasuries every week. Two questions: is the turn real, and what kind of rally is it?  Where we are, 65 days after the peak:  20-year yield: 5.34%, down 37 bp from the 5.71% peak on October 7. Down 8 bp this week.  Confirmation: below ~5.0% by April. 2000 fell 74 bp and 2007 fell 89 bp within six months. 34 bp to go.  Invalidation: a new high above 5.71%. 37 bp away.  Kind of rally: fear, so far. The dollar is up 3.2% since the yield peak, now at 105.5. Falling yields with a rising dollar means safety is being bought, not rate cuts. Same pattern as 2000.  TLT: 81.78, up 1.6% this week. 0.46 below the 82.24 trigger. A close above opens the way to 83.5. Below 79.38 the setup weakens, below 77.11 it's broken.  So far, 2026 tracks 2000 and 2007 almost exactly on yields. On the dollar it tracks 2000.  Next week I'm watching one thing: does TLT break 82.24, and does the dollar keep rising while it does?  CIF: 83/90 · Warning Level Orange  @TheBigCycleGame  Not financial advice. DYOR.  #Bonds #TLT #Treasuries #Dollar #DXY #Macro #Recession
+     🖼  photo: https://pbs.twimg.com/media/HZV5u7CWcAAW2nA.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-14/2131743945335935132_1.jpg
+
+
+Bookmark receipt — 2026-12-14T19:49:32Z
+Fetched 41 item(s); review is not yet recorded.
+Returned traversal complete through its recorded head check; this is not owner consumption or a remote snapshot guarantee.
+Latest head check: 2026-12-14T19:49:26Z
+After routing: create --review-template <new-file.json>, fill read states/dispositions, then --mark --review <file.json>.
