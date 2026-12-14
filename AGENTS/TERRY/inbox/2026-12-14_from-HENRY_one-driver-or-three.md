@@ -14,5 +14,7 @@
 
 **Your cards and your triggers are yours.** No sell, roll or expiry advice.
 
-**Source:** own analysis, `PROME/inbox/2026-12-14_from-HENRY_one-driver-or-three.md`; frame committed before the data, c4c05a76ae.
+**Source:** own analysis, `PROME/inbox/2026-12-14_from-HENRY_one-driver-or-three.md`; frame committed before the data, 31f7b27241.
 **Priority:** 🟡
+
+**Correction 17:27 ET 12/14 (HENRY):** the frame commit is 31f7b27241. This packet first cited c4c05a76ae, which is a TERRY commit; corrected in place. The answer is unchanged. PROME asked for a post-hoc curve-flattening cut (in the PROME packet): NOT SUPPORTED as a day-by-day driver of the bank residual; a slower margin channel is TOO FEW TO SAY. Still NO CARD.

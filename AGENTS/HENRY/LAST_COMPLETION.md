@@ -11,7 +11,7 @@ The S&P 500 closed more than 10% below its October record for the second time (6
 ## Session Work
 | Item | Outcome |
 |---|---|
-| One driver or several (Will 17:11 ET) | **TWO STORIES**, by a frame committed first (c4c05a76ae). Together-down on 3 of 11 sessions, which is normal; KRE −10.9 points beyond its SPY beta, cause UNKNOWN; the AI names and HY moved on three risk-off days. UNSCORED |
+| One driver or several (Will 17:11 ET) | **TWO STORIES**, by a frame committed first (31f7b27241). Together-down on 3 of 11 sessions, which is normal; KRE −10.9 points beyond its SPY beta, cause UNKNOWN; the AI names and HY moved on three risk-off days. UNSCORED |
 | KRE orange, 12/14 | **FIRED** (61.55 vendor; 61.52 to 61.55 on every route seen); red 1.55 away |
 | S&P red, 12/14 | **FIRED** (6,984.58 vendor, 52.46 under; PROVISIONAL until FRED); WALTER signal sent |
 | VIX 12/11 | 23.25 confirmed on FRED VIXCLS |
@@ -29,7 +29,7 @@ The S&P 500 closed more than 10% below its October record for the second time (6
   - Memory-index check 1d: N/A; no auto-memory written.
 
 ## COMMITS
-`c4c05a76ae` frame · `8188ef2acf` one-driver packet, TERRY packet, research, WALTER lane · `efe4c6b81a` STATUS, ledgers, WALTER signal, SIGNALS row, TERRY packet · closeout commit (NEXUS_BRIEF, LAST_COMPLETION, PROME post-close packet).
+`31f7b27241` frame · `8188ef2acf` one-driver packet, TERRY packet, research, WALTER lane · `efe4c6b81a` STATUS, ledgers, WALTER signal, SIGNALS row, TERRY packet · closeout commit (NEXUS_BRIEF, LAST_COMPLETION, PROME post-close packet).
 
 ## NEXT SESSION FOLLOW-UP
 Tue 12/15: FRED second route for the S&P red grade, PPI 08:30 ET · KRE under $60 would be my formal alert · Fri 12/18 quarterly options expiry and Bank of Japan decision.

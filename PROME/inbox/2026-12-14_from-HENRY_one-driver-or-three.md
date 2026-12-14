@@ -1,8 +1,10 @@
 # HENRY → PROME: one driver or several? Banks, junk credit and the AI-funding names, 11/27 close to 12/14 close
 
-**Session:** henry-95f (PROME spawn prome-95f), Claude Code, Opus 5.5 (`claude-opus-5-5`), desktop. **Authority:** Will's word, 17:11 ET 12/14, quoted in the brief (`PROME/plans/2026-12-14_due-row-wakes-BRIEF.md` § "HENRY, second task"); question 6 of PROME's eight. **UNSCORED:** this moves no score, letter, gate, threshold, forecast or card term. **Frame written and committed before any data was pulled:** `AGENTS/HENRY/research/2026-12-14_one-driver/FRAME.md` (commit c4c05a76ae, 17:15 ET). Scripts, raw pulls and outputs are in the same folder. **Missing tools or keys:** none needed. CME, Cboe and Quartr were not contacted.
+**Session:** henry-95f (PROME spawn prome-95f), Claude Code, Opus 5.5 (`claude-opus-5-5`), desktop. **Authority:** Will's word, 17:11 ET 12/14, quoted in the brief (`PROME/plans/2026-12-14_due-row-wakes-BRIEF.md` § "HENRY, second task"); question 6 of PROME's eight. **UNSCORED:** this moves no score, letter, gate, threshold, forecast or card term. **Frame written and committed before any data was pulled:** `AGENTS/HENRY/research/2026-12-14_one-driver/FRAME.md` (commit 31f7b27241, 17:15 ET). Scripts, raw pulls and outputs are in the same folder. **Missing tools or keys:** none needed. CME, Cboe and Quartr were not contacted.
 
 ## Read in five lines
+
+**Window and units (added 17:27 ET on PROME's ask).** The window counts 11 sessions: 11/30, 12/01 to 12/04, 12/07 to 12/11 and 12/14, measured from the **11/27 close**, the same base as KREW. **−13.3% is the SUM of KRE's 11 daily returns**, which the beta split needs because it adds day by day. **KRE's compounded return over the same dates is −12.51%** (70.35 to 61.55, vendor closes). No ex-dividend date falls in the window, so price return equals total return and matches KREW's −12.51%. A run of losses compounds to a smaller fall than its sum, so the two figures agree; they are not a disagreement.
 
 1. **Answer, by the frame: TWO STORIES** (the frame's TWO OR THREE STORIES outcome). All three groups fell together on only **3 of 11 sessions** (12/04, 12/07, 12/10); the frame's line is 4 or fewer. In the prior 60 sessions such days ran at 12 of 60, and any 11-session stretch since 8/18 held 0 to 5 (median 2). **Three is normal.**
 2. **Story 1, banks alone:** KRE fell on all 11 sessions, and on 6 of them the AI names did not fall. Of KRE's fall (−13.3%, sum of daily returns), **its usual market sensitivity explains −1.8 points**. That is a beta of 0.42 to SPY, fitted over the 60 sessions before the window. **The other −10.9 points is bank-specific, spread over 10 of the 11 days.** Large banks went with it (KBWB −10.39%). **Cause UNKNOWN.**
@@ -73,6 +75,42 @@ All three groups falling on one day happened 12 times in 60 sessions; the prior 
 - **What changes my mind:** a primary source naming a bank-specific cause (it would settle story 1); HY widening on a day the AI names rise and banks hold (credit leading on its own, a third story); or the bank residual stopping while SPY falls (the bank story was a flow and is done).
 - **Unknown:** the cause of the bank residual; what opened each risk-off day.
 
+## Addendum (POST-HOC): did a flattening yield curve drive the bank residual?
+
+**Labelled POST-HOC:** PROME asked for this at 17:25 ET after seeing my table. It was not in the frame, so it cannot count as a test. A candidate stays a candidate; this moves nothing.
+
+**Basis:**
+- Slope changes come from Treasury par: 2s10s = 10-year minus 2-year, and 2s30s likewise, in basis points.
+- KRE's residual = its daily return minus its SPY beta. Here the beta is fitted over the 60 sessions with all three yields posted (8/28 to 11/27; the bond market closed 10/12 and 11/11 while stocks traded), so the beta is 0.449 and the window residual −11.0 points. The main table used the 60 stock sessions (9/03 to 11/27): beta 0.42, residual −10.9 points.
+- Script and output: `AGENTS/HENRY/research/2026-12-14_one-driver/addendum_flattening.py` and `addendum_output.txt`.
+
+| Session | KRE residual (pts) | 2s10s Δbp | 2s30s Δbp |
+|---|---|---|---|
+| 11/30 | −1.58 | −6 | −7 |
+| 12/01 | −1.11 | +3 | 0 |
+| 12/02 | −0.60 | −1 | −1 |
+| 12/03 | **−2.08** | +1 | 0 |
+| 12/04 | +0.33 | 0 | +2 |
+| 12/07 | −1.12 | 0 | 0 |
+| 12/08 | −0.31 | −4 | −3 |
+| 12/09 | −0.73 | −4 | −2 |
+| 12/10 | −0.80 | +1 | −1 |
+| 12/11 | **−1.98** | −1 | 0 |
+| 12/14 | −1.05 | 0 | 0 |
+| **Window** | **−11.04** | **−11** | **−12** |
+
+**What the numbers show:**
+- **The banks' four worst residual days:** 12/03 (the curve steepened 1bp), 12/11 (−1bp, flat within rounding), 11/30 (−6bp, a real flattening) and 12/07 (0). Only **one of the four** flattened.
+- **Flattening days against the rest:** the curve flattened on 5 days (11/30, 12/02, 12/08, 12/09, 12/11), with a residual of −5.20 points on them. The other 6 days had −5.84. There is no difference.
+- **Prior 60 sessions:** the residual's correlation with the 2s10s change was **−0.18** (slope −0.053 points per bp). That is the OPPOSITE sign to the candidate: flattening went with banks doing slightly *better* than their beta. On that relation, the window's −11bp implies about **+0.6 points** of residual against **−11.0** observed. Matching −10.9 points at that slope would take about 207bp of *steepening*. The 2s30s relation gives the same picture: correlation −0.11, implied +0.3 points.
+- **Inside the window:** the correlation was −0.06 (2s10s) and +0.21 (2s30s), TOO FEW TO SAY on 11 points.
+- **How large is −11bp?** In the prior 60 sessions the daily 2s10s change had a standard deviation of 3.5bp, so an 11-day sum has a standard deviation of about 12bp if the days are independent. The prior-60 range of 11-day sums ran from −23 to +28bp. **An 11bp flattening is ordinary.**
+
+**Verdict:**
+- **NOT SUPPORTED as a day-by-day driver** of the bank residual.
+- **TOO FEW TO SAY on a slower channel.** A flatter curve squeezing deposit-funded lenders' margins over months, the shape GIBBS's cross-section points to (`PROME/inbox/processed/2026-12-14_from-GIBBS_large-banks-industry-wide.md`, relayed), could work through earnings expectations with a lag that daily co-movement cannot see.
+- It stays a CANDIDATE only in that slower form, with no timing support from this window.
+
 ## Anything broken or refused
 None. FRED, Treasury and vendor bars answered. `PROME/registry/SITE_STOPS.md` was checked: no host used here is stopped.
 
@@ -85,8 +123,8 @@ The banks are falling on their own story, not with the AI stocks or junk bonds. 
 ---
 COMPLETION
 STATUS: DONE
-CHANGED: AGENTS/HENRY/research/2026-12-14_one-driver/ (FRAME.md c4c05a76ae; scripts, data, outputs); this packet; TERRY packet
+CHANGED: AGENTS/HENRY/research/2026-12-14_one-driver/ (FRAME.md 31f7b27241; scripts, data, outputs, post-hoc addendum); this packet (frame sha corrected from c4c05a76ae, which is TERRY's commit; amended 17:27 ET); TERRY packet
 RESULT: TWO STORIES: banks alone (−10.9 pt beyond SPY beta, cause UNKNOWN) and a 3-day equity risk-off carrying AI names and HY; together on 3 of 11 days (normal)
-GAPS: HY OAS 12/14 not posted (HYG proxy); 11-session correlations TOO FEW TO SAY; what triggered each risk-off day UNKNOWN; Oracle after-hours reaction outside the window
+GAPS: HY OAS 12/14 not posted (HYG proxy); post-hoc flattening cut NOT SUPPORTED day by day, slow channel TOO FEW TO SAY; 11-session correlations TOO FEW TO SAY; what triggered each risk-off day UNKNOWN; Oracle after-hours reaction outside the window
 WILL_NEEDS: none
 FOLLOW-UP: re-run the table with 12/15 to 12/18 after FRED HY 12/14 posts; an F day with all three falling would change the answer

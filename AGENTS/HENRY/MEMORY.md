@@ -80,7 +80,8 @@
 ### CHANGES SINCE — 2026-12-14 Monday post-close plus Will's one-driver question (PROME spawn prome-95f, henry-95f; desktop, Claude Code, Opus 5.5)
 
 - **HEN-KRE-O FIRED on the 12/14 close** (61.55 vendor; peers 61.53, Nasdaq display 61.52: every route under 62). Red (under 60) 1.55 away. **S&P red FIRED** (6,984.58 vendor, 52.46 under 7,037.04, second close under red; FRED Tue); WALTER signal plus SIGNALS.md row. FRED VIXCLS 12/11 = 23.25 confirmed; HY 380 (FRED 12/11), a 2026 high.
-- **One driver or several (Will's word 17:11 ET):** TWO STORIES by a frame committed before the data (c4c05a76ae). Together-down on 3 of 11 sessions (normal); KRE −10.9 points beyond its SPY beta, cause UNKNOWN; the AI names and HY moved on three risk-off days. Method and scripts in `research/2026-12-14_one-driver/` (re-runnable). UNSCORED.
+- **One driver or several (Will's word 17:11 ET):** TWO STORIES by a frame committed before the data (31f7b27241). Together-down on 3 of 11 sessions (normal); KRE −10.9 points beyond its SPY beta, cause UNKNOWN; the AI names and HY moved on three risk-off days. Method and scripts in `research/2026-12-14_one-driver/` (re-runnable). UNSCORED.
+- **Miss (PROME caught it 17:20 ET):** I cited my frame commit as c4c05a76ae, which was TERRY's commit landing just after mine; `git log -1` read HEAD, not my commit. Take a sha from `git log --oneline -- <the file>` or the commit's own output line, never from HEAD after the fact. Fixed in every file.
 - Feedback: write the frame, commit it, then pull. The frame's day rules made the answer mechanical, and the 60-session base rate (median 2 of 11) stopped "3 together days" being read as a dramatic finding.
 
 ### NEXT SESSION

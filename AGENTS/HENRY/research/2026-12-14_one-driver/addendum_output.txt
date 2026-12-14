@@ -1,0 +1,27 @@
+SPY beta fit (prior 60 sessions 2026-08-28 to 2026-11-27 ): [ 0.449 -0.028]
+             KRE   SPY   res   d2Y  d10Y  d30Y  d2s10s  d2s30s
+Date                                                          
+2026-11-30 -1.32  0.63 -1.58   5.0  -1.0  -2.0    -6.0    -7.0
+2026-12-01 -0.76  0.84 -1.11  10.0  13.0  10.0     3.0     0.0
+2026-12-02 -0.64 -0.03 -0.60   2.0   1.0   1.0    -1.0    -1.0
+2026-12-03 -2.09  0.04 -2.08   0.0   1.0   0.0     1.0     0.0
+2026-12-04 -0.37 -1.50  0.33  -7.0  -7.0  -5.0     0.0     2.0
+2026-12-07 -1.57 -0.95 -1.12   0.0   0.0   0.0     0.0     0.0
+2026-12-08 -0.14  0.45 -0.31   4.0   0.0   1.0    -4.0    -3.0
+2026-12-09 -0.73  0.05 -0.73  -5.0  -9.0  -7.0    -4.0    -2.0
+2026-12-10 -2.15 -2.93 -0.80   0.0   1.0  -1.0     1.0    -1.0
+2026-12-11 -1.90  0.25 -1.98  -4.0  -5.0  -4.0    -1.0     0.0
+2026-12-14 -1.58 -1.11 -1.05  -2.0  -2.0  -2.0     0.0     0.0
+window sums: res -11.04, d2s10s -11, d2s30s -12
+4 worst residual days: [('12-03', -2.08, np.float64(0.9999999999999787), np.float64(0.0)), ('12-11', -1.98, np.float64(-0.9999999999999787), np.float64(0.0)), ('11-30', -1.58, np.float64(-6.00000000000005), np.float64(-7.000000000000028)), ('12-07', -1.12, np.float64(0.0), np.float64(0.0))]
+prior60 corr(res,d2s10s)=-0.18  slope=-0.053 %/bp
+window11 corr(res,d2s10s)=-0.06  slope=-0.015 %/bp
+  prior-60 slope implies for the window's -11bp: +0.58 pts of residual (observed -11.04)
+  bp of d2s10s change needed for -10.9 pts at that slope: +207
+  prior-60 sd of daily d2s10s: 3.5bp; 11-day sum sd if iid ~ 11.8bp; prior-60 range of rolling 11-day sums: -23 to 28
+prior60 corr(res,d2s30s)=-0.11  slope=-0.025 %/bp
+window11 corr(res,d2s30s)=+0.21  slope=+0.063 %/bp
+  prior-60 slope implies for the window's -12bp: +0.30 pts of residual (observed -11.04)
+  bp of d2s30s change needed for -10.9 pts at that slope: +443
+  prior-60 sd of daily d2s30s: 4.8bp; 11-day sum sd if iid ~ 15.8bp; prior-60 range of rolling 11-day sums: -38 to 32
+flattening days (2s10s): ['11-30', '12-02', '12-08', '12-09', '12-11'] res on them -5.20 vs other days -5.84
