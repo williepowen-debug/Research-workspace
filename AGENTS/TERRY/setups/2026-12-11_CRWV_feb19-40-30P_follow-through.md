@@ -48,6 +48,12 @@
 
 **Practice record (WQ-903 A):** the card reached Will 12/11 recommending WAIT, so it gets one WAIT control row under `PAPER_BOOK_DESIGN.md` § 1 OPEN at TERRY's first observed regular-session quote (flagged late), closed on the exits above; never an after-close screen. If the void is later confirmed, the control row still runs to its own exits: it records what buying at once on 12/11's recommendation would have done.
 
+## R2. New fact 2026-12-13 20:45 EST (TERRY terry-d2f; no term changes, recommendation stays PASS)
+- **CoreWeave leaves the Nasdaq-100**, effective before the open Mon 12/21 (last session on the old list Fri 12/18). Announced Fri 12/11 after the close, so Mon 12/14 is the first session that prices it. Source: WALTER card `BOARD/SIG-W-20261213-003` row 1, read at a secondary page (Trend and Ticker 12/12); Nasdaq's own release not read (nasdaq.com and globenewswire are stopped). QUBE grades the list against its frozen file (DOCKET line 1420).
+- **What it means for this card:** index-fund selling is a dated, known flow inside the entry window, ending at the 12/18 close. It is not evidence for the AI-financing thesis this card follows (a removal is a size and liquidity rule, not a credit event), so it cannot pass the WQ-898 C test on its own. A fall on 12/14 to 12/18 that the removal explains is a named mechanism the card did not underwrite (construction rule #23). Do-not-trade test unchanged: UNDETERMINED pending the issue price. Recommendation unchanged: PASS.
+- **VULCAN's final-terms record (packet 2026-12-13 20:46 EST, KB-VULCAN-586), applied at 20:48 EST:** spread SOFR + 300 at the company (relayed; VULCAN's own request met a challenge); issue price **98.75 REPORTED, NOT PRIMARY** (one paywalled Bloomberg story of 12/03, via relays); signed, closed, funded NOT ESTABLISHED. Under the card's grading rule (a source that says priced, allocated or filed, WQ-831 C), a relay of that story does not grade the price leg, so the **do-not-trade verdict stays UNDETERMINED**. If the 98.75 is confirmed at a primary, the line is MET on both legs and the card is CANCELLED by its own line; the PASS recommendation already stands either way. VULCAN's bound on its own method: NOT FIRED for any issue price at or above 95.975.
+- **903 practice entry:** this card was WAIT when it reached Will on 12/11, so its control row is bought at the first observed regular-session ask on Mon 12/14 (paper only; card § 8g of the KRE card lists the read).
+
 ## Decision
 - [ ] APPROVE NOT-FIRED ×1, limit ≤ $3.25, on the terms above
 - [ ] REJECT
