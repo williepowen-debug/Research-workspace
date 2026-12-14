@@ -48,8 +48,7 @@
 | 1/20–1/22 | Heaviest KRE holding days (ESTIMATED from last year's pattern; 29 of the top 30 dates not yet announced): Wed 1/20, 8 names, 8.97% of the fund; Fri 1/22, 6 names, 6.88%; Thu 1/21, 5 names, 5.70%. `collection/earnings/` |
 
 ## Current view and what would change it
-- **The range:** KRE closed $68.45 on 12/02 (settled, Yahoo), just above the $68.32–68.54 support it held on 10/14 and 11/20. Through 12/31 KREW expects roughly $65–72, rates first.
-- **The odds:** about 30% of a close under $65, about 5% under $60. These are unscored and based on base rates, not an edge.
+- **Current view and odds: not kept here.** They live in `INSTRUMENT_VIEW.md` and `THESIS.md` (v11, 2026-12-14 close $61.55: a close under $60 by 12/31 45%, back at $68.32 5%). The 12/02 range and odds that stood here: `git log -p -- AGENTS/KREW/FACT_SHEET.md`.
 - **12/03, intraday, not settled:** $66.50 at 09:38 ET (−2.85%), under that support, on a day the 10-year yield fell. SPY was −0.54% and KBWB −1.82%. That is the opposite of the rates-first pattern, and its cause is UNKNOWN. The view is graded again at the close.
 - **What would change it:** KRE rising on yield-up days more than once; the share count falling again together with price and KBWB; the KRE–KBWB correlation back under 0.75.
 - **The other desks:** REGINALD reads banks as contained, with its KRE-under-$60 trigger un-fired (12/02). HENRY's $65 / $62 / $60 bands are not fired (12/02).
