@@ -1711,3 +1711,12 @@ date	instrument	value	unit	source	pulled_at	notes
 2026-12-11	deland_stage	6.20	ft	NWPS-DLAF1	2026-12-11 11:13 ET	15:30Z provisional; fc 6.0 from 12/14; major 5.3
 2026-12-11	astor_stage	4.08	ft	NWPS-ASTF1	2026-12-11 11:13 ET	15:30Z provisional; fc 4.0 from 12/12; major 4.0; homes line 4.5
 2026-12-11	memphis_stage	12.92	ft	NWPS-MEMT1	2026-12-11 11:14 ET	15:00Z provisional; fc crest 15.4 on 12/14 (fc 15:41Z 12/10)
+2026-12-13	sanford_stage	8.41	ft	NWPS-SNFF1	2026-12-13 20:54 ET	00:30Z 12/14 provisional; fc (16:33Z 12/13) max 8.5 on 12/19; major 8.0
+2026-12-13	deland_stage	6.03	ft	NWPS-DLAF1	2026-12-13 20:54 ET	00:30Z 12/14 provisional; fc max 6.2 on 12/20; major 5.3
+2026-12-13	astor_stage	3.88	ft	NWPS-ASTF1	2026-12-13 20:54 ET	00:30Z 12/14 provisional; fc max 4.2 on 12/16 12Z; major 4.0; homes line 4.5
+2026-12-13	memphis_stage	15.53	ft	NWPS-MEMT1	2026-12-13 20:54 ET	01:00Z 12/14 provisional; fc (15:46Z 12/13) crest 15.8 12/15, 1.8 by 12/28
+2026-12-11	kaub_daily_mean	98.02	cm	PEGELONLINE-KAUB	2026-12-13 20:54 ET	n=96, unrounded, Europe/Berlin day; Duisburg-Ruhrort 254.83 (n=96); 40/180 NOT FIRED
+2026-12-12	kaub_daily_mean	131.22	cm	PEGELONLINE-KAUB	2026-12-13 20:54 ET	n=96, unrounded, Europe/Berlin day; Duisburg-Ruhrort 283.19 (n=96); 40/180 NOT FIRED
+2026-12-13	kaub_daily_mean	207.09	cm	PEGELONLINE-KAUB	2026-12-13 20:54 ET	n=96, unrounded, Europe/Berlin day; Duisburg-Ruhrort 313.14 (n=96); 40/180 NOT FIRED
+2026-12-12	mead_elevation	1041.77	ft	USBR-921-49	2026-12-13 20:54 ET	csv tail; 12/10 1041.58, 12/11 1041.69
+2026-12-10	powell_elevation	3541.82	ft	USBR-919-49	2026-12-13 20:54 ET	csv tail; latest row
