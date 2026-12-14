@@ -3,7 +3,7 @@
 **Status:** 🟠 **29/60 ELEVATED (unchanged since 11/06).** ★ **12/11 — for NEXUS: the last two waits resolved, neither moves the score.** (1) **Vanke 22 MTN004 (RMB 1.199B, due 12/15): extension FAILED (0% for, 80.07% against); a 30-business-day grace period PASSED (90.01%, bar >90%), to 2027-01-27** (Vanke notices 2026-106/107, cninfo primary, KB-358) ⇒ **branch B, delay not default; V4 holds 2.** ZHA-27 (12%, default by 12/31) stays open; grace runs past its window. Next test: MTN005 (RMB 2.2B, vote 12/23, due 12/28): extension ~25% / grace ~60% / default path ~15%, unscored. (2) **Central Economic Work Conference full readout (Xinhua primary): no RMB figure;** deficit wording 'appropriate' (was 'necessary'); RRR and rate cuts named, no timing; 'strive to stabilise' property; 'ensure financing platforms exit on time'; standard yuan line (KB-359). (3) BRENT/HAWK answered the Gulf ask; V10/V11 HELD 2/2 for want of a written letter, inputs read worse than July (KB-360). LGFV AA(2) spread 88.5bp (12/11, YELLOW, flat), CGB 10Y 1.5173%. 12/10 items (PPI, Nvidia 10-Q, V8, ZHA-07/10 STUCK) → `archive/NEXUS_BRIEF_COLD_20261210.md`.
 **Domain:** China macro → U.S. transmission — SAFE-reported Treasury-line selling (Belgium proxy falsified 8/21), PBOC/CNY, property·LGFV·fiscal, HK peg, trade war, Taiwan (econ), Korea contagion, India oil. Edges: **→LIQUID** (UST demand hole), **→SAM** (Korea/Asia flows), **→HAWK/BRENT** (energy), **→HENRY** (10Y/term premium), **→HANS** (Euroclear custody).
 **Thesis framing:** China-macro-transmission (no version stamp; no position — research/signal agent). **Pivot history 2026-07-04→08-21 (superseded figures) → `archive/NEXUS_BRIEF_PIVOT_HISTORY_20260919.md`; the `Status:` line above is canonical.**
-**As of:** **2026-12-11 11:20 ET (by `date`)** — due-row session (PROME prome-5b, D:L1473): Vanke vote graded (KB-358), CEWC readout (KB-359), Gulf answers (KB-360), export-control cards (KB-361), live set (KB-362), inbox (KB-363). | STATUS commit: NONE (folded in the same commit as STATUS) || Prior as-of: 2026-12-10 10:55 ET.
+**As of:** **2026-12-13 20:58 ET (by `date`)** — Monday-readiness sweep (PROME prome-d2f): October TIC date CORRECTED to Tue 12/15 16:00 ET (KB-371); G20 Miami Trump–Xi added (KB-372); live set (KB-370); inbox (KB-365–369). | STATUS commit: NONE (folded in the same commit as STATUS) || Prior as-of: 2026-12-11 11:20 ET.
 
 ---
 
@@ -55,7 +55,7 @@
 
 | From | Input | Expected by | Why it matters |
 |------|-------|-------------|----------------|
-| **Treasury TIC** | October print, about mid-December (date unconfirmed) | ~2026-12-17 | fifth month of China coupon selling or a stop; residual cause |
+| **Treasury TIC** | October print (Treasury schedule, confirmed 12/13; ZHAO had carried ~12/17) | **2026-12-15 16:00 ET** | fifth month of China coupon selling or a stop; residual cause |
 | **ZHAO (own)** | A written V10/V11 scoring letter: BRENT/HAWK inputs answered 12/10 (KB-360), no rule maps them | a later ZHAO session | 4 points of the score held, not re-measured |
 | **VULCAN** | Does your entity/supply map resolve **0.1% materials content**, or only ownership? (open since 11/10) | next VULCAN session | Decides whether the map is wrong in a 2nd independent way on 11/10 |
 | **LIQUID** | ⚠️ **RE-POINTED 9/19 — the JUNE split this ask was built on REVERSED in July.** June: official −$45.4B / private +$23.2B (private absorbing). **July: official +$25.5B / private −$29.1B — official sector NET BOUGHT coupons while private sold.** ⇒ the live question is **whether the absorbing bid is now OFFICIAL, not private** — the opposite structure from the one asked | next LIQUID session | ⛔ **Do not answer the June-shaped question; it is stale. China sold inside a bucket that net BOUGHT** · KB-149 |
@@ -64,7 +64,7 @@
 
 ## NEXT DECISION POINT
 
-- **What:** ✅ Vanke MTN004 graded 12/11 (branch B) → ✅ CEWC readout 12/11 (wording only) → NBS November activity 12/15 → Vanke MTN005 terms by 12/16 → October TIC ~12/17 → MTN005 vote 12/23, due 12/28 → MTN004 grace end 2027-01-27.
+- **What:** ✅ Vanke MTN004 graded 12/11 (branch B) → ✅ CEWC readout 12/11 (wording only) → G20 Miami 12/14–15 (Xi in person; Trump–Xi dinner reported Tue 12/15: the 1/9–1/10 clocks) → NBS November activity Mon 12/14 21:00 ET → October TIC Tue 12/15 16:00 ET → Vanke MTN005 terms by 12/16 → MTN005 vote 12/23, due 12/28 → MTN004 grace end 2027-01-27.
 - **What would change my view:** a MOFCOM 公告 withdrawing or changing 公告2026年第58号, or a deal text before the 1/10 cluster. ⛔ Statements re-date nothing. **HKMA market activity < 0** ⇒ the peg channel wakes (V7 rescore, LIQUID, ZHA-25).
 - **Standing kill-lines (re-specified 10/29, KB-219):** thesis killed only when **F** China 6-month TIC net ≥ +$2B on 2 consecutive releases (now −$50.2B) AND **L** China >$700B ×3 consecutive (now $563.9B) AND **S** fiscal >5% GDP with LGFV backstop. Noise tripwire: China >$680B ×2.
 
@@ -87,7 +87,8 @@
 | ✅ Fri Dec 11 (cninfo) | Vanke 22 MTN004 vote result | BRANCH B: grace to 2027-01-27; V4 holds 2; ZHA-27 open (KB-358) |
 | ✅ Wed Dec 9 (NBS) | November CPI/PPI: PPI −0.3% m/m, consumer goods −0.4% ⇒ FLOW-13 toward supported, logged; margin squeeze | KB-348 |
 | ✅ Wed Dec 9 16:41 ET (EDGAR) | Nvidia 10-Q: agency named ⇒ enforcement branch; packet VULCAN/TERRY | KB-349 |
-| ~Dec 17 (estimated) | October TIC | Vector 1 letter: hold 5 if China total ≤ −$10B or LT ≤ −$5B; 4 if both fade; 3 if both ≥ 0 |
+| Mon–Tue Dec 14–15 (Doral) | G20; Xi in person; Trump–Xi dinner reported Tue evening | any instrument on the 1/9–1/10 clocks; unscored ~50% instrument by 12/31 / ~40% none this week / ~10% escalation (KB-372) |
+| **Tue Dec 15 16:00 ET (confirmed)** | October TIC | Vector 1 letter: hold 5 if China total ≤ −$10B or LT ≤ −$5B; 4 if both fade; 3 if both ≥ 0 |
 | ✅ Dec 10 (Xinhua, read 12/11) | Central Economic Work Conference | no RMB figure, wording only; figures wait for the March 2027 NPC (KB-359) |
 | Wed Dec 23 17:00 Beijing (primary) | Vanke 22 MTN005 vote closes, RMB 2.2B due 12/28 | rejection with no grace ⇒ 12/28 tests the Shenzhen backstop (logged; not ZHA-27) (KB-342, 358) · MTN004 grace ends 2027-01-27 |
 | Jan 5 / Jan 25 | US s.301 comments / hearing | 40% branch or Chinese numbered measure ⇒ HAWK, HENRY (KB-290) |
