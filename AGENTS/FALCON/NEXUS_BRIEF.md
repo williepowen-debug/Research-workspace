@@ -1,9 +1,9 @@
 # FALCON — NEXUS Brief
 
-**Status:** 🔴 B 1 / C 14 / D 85 HELD at the 12/11 one-touch session (DOCKET 1607; KB-681..684); convergence 43/50; FAL-08..12 unchanged; thesis-kill 0/7, and since 12/10 it CANNOT COMPLETE: the war-risk legs are CANNOT-FIRE under WQ-298 item 3 (KB-680). **12/11: the House Iran war-powers resolution (213-208, 12/10) and the Eisenkot government (58-50, 12/10) move no rung**; the House measure is a concurrent resolution that needs the Senate and is not presented to the President (KB-681). Iran widened its strait ban to Israeli-port callers from 1/1/2027 (KB-683). 12/10: the 12/09 Jask five-missile claim stays UNCONFIRMED as stated (KB-668).
+**Status:** 🔴 B 1 / C 14 / D 85 HELD at the 12/13 Monday-readiness session (KB-686..690); convergence 43/50; census 7. **12/13: one more hull on the record, a tanker struck by a projectile 15:35Z 12/11 about 15 NM NE Khasab, crew safe, probably CAPTAIN LEON (VI-2026-0135); Houthi claims on Station 9, Jeddah port and Riyadh unconfirmed by Saudi Arabia; stopgap signed 12/12, conditional flag closed.** Prior: 🔴 B 1 / C 14 / D 85 HELD at the 12/11 one-touch session (DOCKET 1607; KB-681..684); convergence 43/50; FAL-08..12 unchanged; thesis-kill 0/7, and since 12/10 it CANNOT COMPLETE: the war-risk legs are CANNOT-FIRE under WQ-298 item 3 (KB-680). **12/11: the House Iran war-powers resolution (213-208, 12/10) and the Eisenkot government (58-50, 12/10) move no rung**; the House measure is a concurrent resolution that needs the Senate and is not presented to the President (KB-681). Iran widened its strait ban to Israeli-port callers from 1/1/2027 (KB-683). 12/10: the 12/09 Jask five-missile claim stays UNCONFIRMED as stated (KB-668).
 **Domain:** Iran/Gulf, Hormuz, Houthi/Red Sea and Iraq/PMF theater inputs.
 **Recent thesis pivot:** Crude-premium letter failed via route loss → composition still lacks demonstrated net barrel loss (September 28 / v3.0 October 1); v3.1 November 6 moves the live test to FAL-08, a STATED loss; no new pivot.
-**As of:** 2026-12-11 14:49 EST (`date`; FALCON one-touch session prome-5b: House war-powers vote and Eisenkot government fold) | STATUS commit: `f90cd5a069` | Evidence cutoff about 19:47Z 12/11: House Clerk roll 354, Cornell LII 50 USC 1544/1546/1546a and 462 US 919, Times of Israel 12/10 22:17, Al Jazeera 12/10-12/11, Fox News and Washington Examiner 12/10 (helper reads 12/11); search summaries for the PGSA ban. Prior As-of 12/10 15:15 EST in git.
+**As of:** 2026-12-13 20:57 EST (`date`; FALCON Monday-readiness session, PROME prome-d2f brief: 12/12 wait closed, Khasab hull 12/11, gate pre-read) | STATUS commit: `5462f9f098` | Evidence cutoff about 02:00Z 12/14: WALTER cards to SIG-W-20261213-003, own TankerMap pull 01:53Z 12/14, IMO table as at 11 Dec, own searches. Prior As of 2026-12-11 14:49 EST (STATUS f90cd5a069).
 
 ## CROSS-DOMAIN
 
@@ -59,8 +59,8 @@ FAL-07 CONFIRMED at 65%, on a limited strike, not the campaign my posture eviden
 
 | Date | Event | Evidence needed |
 |---|---|---|
-|2026-12-12| Last day the 11/29 FAL-09 span can reach 5; US funding ends 12/11 | Three US strike days 12/09-12/12; statements dated 12/12+ conditional |
-|2026-12-15| Weekly scenario + GATE-FALCON-001 review | TankerMap completed UTC days; enforcement event |
+|2026-12-12 PASSED| The 11/29 FAL-09 span ended at 2 of 5 (no US strike on Iranian land on record 12/09-12/13, coverage); stopgap H.R. 1520 signed 12/12, so the 12/12+ conditional flag is CLOSED (KB-689) | FAL-09 now needs 5 on-record strike days in one 14-day window ending by 12/31 |
+|2026-12-15| Weekly scenario + GATE-FALCON-001 review | TankerMap completed UTC days through 12/14; pre-read 12/13 = 77.4% vs the <=65% bar, NOT MET, falling from 116% on 12/08 (KB-690); enforcement event |
 |about 12/26-12/29| Senate deadlines on H. Con. Res. 126 under 50 USC 1546(c), if honoured (dies 1/3/2027) | A Senate vote or a yeas-and-nays vote to set the deadline aside |
 |2026-12-16| Grade the 12/09 Riyadh views; combination review | Saudi statements on Riyadh or Aramco sites |
 |late Dec| QatarEnergy's next force majeure notice | Whether it runs into 2027 |
