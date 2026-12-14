@@ -1,5 +1,15 @@
 # SAM TIMELINE
 
+## 2026-12-10 to 12-13 (ET; block written 12/13 20:49 EST, Monday-readiness session) — ✅ RESOLVED: the Tankan does not stand in December's way; nine closes above 160 and the speculators' yen long thins out
+
+The 12/10 session closed at 161.614 (high 161.743, the highest since 7/30) and 12/11 at 161.370: nine completed closes above 160 in a row on SAM's own hourly bars, with no 2-yen session. Katayama on 12/11 repeated 'decisive action without hesitation whenever necessary' and added that the US shares the view that an undervalued currency is undesirable (RELAYED via WALTER): still the first rung. Speculators cut their net yen long to +40,557 (CFTC, as of 12/8) from +139,718 two weeks earlier. The JGB long end eased (MOF 12/11 30Y 3.895, 40Y 3.969). The BOJ December Tankan (18:50 ET 12/13) showed large manufacturers +27 (from +24), large non-manufacturers +36 (from +35), labour tight and firms' price outlook 2.5% at one, three and five years; Totan priced December at 96% (12/11).
+
+**Why it matters:** the last scheduled data point before the meeting removed one branch (a Tankan signal against December) without moving any path. The new thing is positioning: the speculative long that made a Japan-led unwind unlikely is close to gone, so an operation, if it comes, would meet a market nearer the 2026 pattern than at any point since August.
+
+**Forward (unscored, unchanged):** hike with no operation first ~70%, operation before 12/18 ~15%, hold ~15%; a close under 160 before 12/18 ~30%. Branch points: food-tax bill outcome (unconfirmed), customs 12/16 (VECTOR-5 gap read, WQ-863 A), 20Y 12/17, BOJ 12/18, CFTC as of 12/15 (12/18). → `../../research/outputs/2026-12-13_monday-readiness/READ.md`.
+
+---
+
 ## 2026-12-10 (ET; block written 09:2x EST, boot) — ✅ RESOLVED: US CPI lands in line; a seventh close above 160 and December at 97%
 
 The 12/9 session closed at 161.083, the seventh completed close above 160 in a row on SAM's own hourly bars (high 161.682 on the Fed statement). US November CPI came in line: core +0.25% m/m, 2.9% y/y; headline −0.08% m/m, 3.7% y/y (BLS API via WALTER's pull), against a core consensus split between 0.2% and 0.3%. USD/JPY traded 161.2–161.4 after the print. The first Totan chart after the Fed prices December at 97% and a cumulative 2.07 hikes by June 2027. Non-residents bought ¥1.94T of Japanese long-term bonds in the week to 12/5, a top-2.5% week; residents' foreign-bond selling (−¥0.79T) stayed inside the stress bar. No new Tokyo wording found.

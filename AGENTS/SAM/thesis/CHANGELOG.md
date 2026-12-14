@@ -8,6 +8,10 @@ Tracks all changes to THESIS.md and TIMELINE.md. Reverse chronological. Each ent
 
 ---
 
+## 2026-12-13 (20:49 EST) — TIMELINE: Tankan 12/14 resolved, not against December (v1.7 unchanged)
+
+- TIMELINE: BOJ December Tankan graded at the BOJ PDF (large mfg +27, non-mfg +36, firms' price outlook 2.5/2.5/2.5%); nine completed closes above 160 (12/10 161.614, 12/11 161.370); CFTC 12/8 net +40,557 long; Totan December 96%. Old view → new view: none; SAM-43 stays 85% as registered. Record `../research/outputs/2026-12-13_monday-readiness/READ.md`.
+
 ## 2026-12-10 (09:2x EST) — TIMELINE: US CPI 12/10 resolved in line (v1.7 unchanged)
 
 - TIMELINE: US November CPI in line (core +0.25% m/m vs 0.2/0.3 split); seventh completed close above 160 (12/9 161.083); Totan December 97%. Old view → new view: none; the pre-stated in-line branch is no change. Record `../research/outputs/2026-12-10_boot/READ.md`.
