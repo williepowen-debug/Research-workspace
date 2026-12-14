@@ -6,35 +6,36 @@ Question, options, context and conditions are decision terms. Queue Notes are op
 {
   "schema_version": "decisions-options/3",
   "wq_id": "908",
-  "queue_terms_sha256": "7133d5d3a59669bbec5994845f32604ce8a8e203320b89fa8851d29d4d76ba5a",
+  "queue_terms_sha256": "bd67f42e6531eb6e4e2e856d474946a80bae01bdb45c0f9c9bb896226467a7e3",
   "choices": [
     {
       "id": "A",
       "label": "Withdraw order 2",
       "meaning": "The breakdown order is no longer approved. Order 1 is untouched.",
-      "consequence": "TERRY marks order 2 withdrawn on the card. The practice record still enters it on paper on its first eligible day."
+      "consequence": "TERRY marks order 2 withdrawn on the card. Nothing can be placed on it Tuesday. The practice record still enters it on paper on its first eligible day."
     },
     {
       "id": "B",
       "label": "Keep, any eligible up day",
-      "meaning": "Order 2 stays approved and may be placed on any eligible up day through 12/31.",
-      "consequence": "Fill odds unknown until a real quote is read; planned gain $105 against $145 risked."
+      "meaning": "Order 2 stays approved as you gave it and may be placed on any eligible up day through 12/31.",
+      "consequence": "If KRE closed under $61.99 on 12/14 and trades up on Tue 12/15 between $60.00 and $61.99, with your broker showing the spread at $1.45 or less, you may place it that day. Risk $145; planned gain $105 at the $2.50 exit."
     },
     {
       "id": "C",
       "label": "Keep, one chance only",
       "meaning": "Order 2 may be placed only on the first up day after the first close under $61.99.",
-      "consequence": "Fill odds unknown; lower than the any-day reading."
+      "consequence": "Same risk and price cap as B, on one day only."
     }
   ],
-  "recommended_choice_id": null,
-  "context": "An independent reader checked TERRY's model. The arithmetic is right, but the fill odds and the negative average rest on an assumed trading cost and an assumed gap between how fast KRE moves and how its options are priced. They are not safe to decide on. No order exists.",
+  "recommended_choice_id": "B",
+  "context": "TERRY read the real quote at 15:42 ET on Mon 12/14 (a vendor screen, not your broker). With KRE at $61.83 the spread was offered at $1.40, under order 2's $1.45 cap and inside its $60.00 to $61.99 range, with no better fill assumed. TERRY changed its recommendation from withdraw to B. No order exists.",
   "conditions": [
-    "Every fill and exit level here assumes the 12/11 option prices and a $0.10 trading cost. At the plain midpoint order 2 already fits its range on 12/14, so 12/28 is not a fixed earliest day.",
-    "Monday's live quote measures that day's prices only. It does not establish later trading costs or a positive expected profit.",
-    "The result depends on direction, timing and how the options reprice, not only on how fast KRE moves.",
-    "Planned gain at the $2.50 exit: $145 on $105 risked (order 1), $105 on $145 risked (order 2).",
-    "X1 is closed; the approval was a per-card exception."
+    "One afternoon's quote measures that afternoon's prices only. It does not establish later trading costs or a positive expected profit.",
+    "The screen showed implied volatility about 10 points lower than Friday on a down day for banks. That is unusual and not confirmed on your broker. If the real price is above $1.45 the order does not fill.",
+    "The options are still priced for more movement than KRE has shown (about 30 to 33% against about 20%). On TERRY's model a filled order still loses on average. This is a bet on a further fall, not a proven edge.",
+    "Order 2 needs a KRE close under $61.99 first. The 12/14 close looked under it on a vendor read at 16:03 ET; TERRY grades the official close.",
+    "The order is yours to place, as a day order during an eligible moment, never left resting. Void before a fill if REGINALD or LIQUID names a bank, credit or funding event.",
+    "X1 is closed; the approval was a per-card exception. Both orders filled: maximum loss $250."
   ],
   "confirmation": {
     "mode": "chat",
