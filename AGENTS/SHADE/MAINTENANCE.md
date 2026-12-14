@@ -372,3 +372,11 @@ Structural-change log for SHADE architecture: docs/scripts/protocol/schema chang
   - `W1_OPACITY_LEGS`: its STATUS index pointer was rotated tonight; not retired in the same pass.
   - `domain/sources/` 01–08: charter reference; the KB WARNING stands.
 - **MEMORY.md not changed:** it is at 74% of budget and an addition trips the rotate tier; the candidate is carried in SCRATCH.
+
+## 2026-12-13 evening — Monday-readiness sweep (PROME prome-d2f, label shade-d2f)
+
+- **STATUS rotation:** §0am, the 12/13 00:05 bottom line and the header "Prior sessions" line → `archive/STATUS_ROTATED_SECTIONS_2026-12-13b.md` (crc32 `b09635e3`, `tail -n +5`, recomputed from the archived copy). The four CATO corrections stay live as one pointer bullet. STATUS 26,866 B → 22,699 B (under the 70% stop); read-cap rc 0.
+- **NEXUS brief rotation (with the fold):** five dated blocks (L673 10/15, `T-SHADE-01` 11/6, Evidence/delivery, 10/21 and 10/29 catch-ups) → `archive/NEXUS_BRIEF_ROTATED_2026-12-13.md` (crc32 `44db6c12`, `tail -n +5`, recomputed). Brief 25,611 B → 22,708 B; rotation_due 0.
+- **New record:** `research/NAIC_PRIMARY_AND_OFFSHORE_CESSIONS_2026-12-13.md`. The 12/12 life-fall record's regulation rows re-graded to primary in place.
+- **Retirement scan:** not run beyond the two rotations (bounded one-touch session); no `tmp_*` directory was created this session (`archive/tmp_aaia_extract` is an older archived item).
+- **MEMORY.md not changed:** 74% of budget, 192 B under the rotate trigger; the candidate is carried in SCRATCH.
