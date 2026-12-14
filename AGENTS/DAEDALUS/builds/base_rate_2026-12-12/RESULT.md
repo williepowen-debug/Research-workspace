@@ -79,3 +79,21 @@ PROME committed the first amendment (bd682cdd32) and its reader found no error a
 | older | a zero close crashed; a 7-day series (BTC-USD) was accepted | FIXED: both refused, rc 2 (live: BTC-USD refused on 1,277 weekend bars) |
 
 States: IMPLEMENTED yes · TESTED yes, by the author · INDEPENDENTLY VERIFIED no, for this second amendment; PROME says one read is left in this episode for a change to a printed figure line, and this is such a change · STILL UNRESOLVED: the NVDA second-source check; W4's smaller splits.
+
+## Third read and declared residue, recorded 2026-12-13 21:02 ET (`date`)
+
+PROME committed the second amendment (88fd8aefd3; sha256 prefix 135928a3a2574fbb matched by PROME) and ran the episode's third and last read (`PROME/reports/2026-12-12_reader-ledger_base-rate-second-amendment.md`): no error, five cautions, verdict safe for first card use within limits. The read ceiling for this episode is reached. Packet: `inbox/processed/2026-12-12_from-PROME_base-rate-last-read-returned.md`. File on disk at this writing: sha256 prefix 135928a3a2574fbb, unchanged since 88fd8aefd3. DAEDALUS makes no further edit to `FORGE/tools/market-data/base_rate.py` before TERRY's Monday 12/14 use; a later change is a new episode on Will's or PROME's ask, and a fourth read in this episode needs Will's named word.
+
+**Declared residue (not fixed, by instruction):**
+
+| # | Caution (reader's third read) | State |
+|---|---|---|
+| W-A | no figure line names the ticker or the latest close's date; the Reached line lacks window length and end date; Finished gives session H, no end date | RESIDUE; mitigated outside the script: TERRY copies the `Window:` line with every figure line (PROME's packet to TERRY) |
+| W-B | with `--since`, the one-day-moves list is off by one session at the boundary both ways; moves in the 21 sessions before `--since` still change the volatility-matched figures (reader's test: 390 of 2,651 against 396 of 2,657) | RESIDUE, VERIFIED by the reader |
+| W-C | one bad row anywhere (a 0.0 close, one Saturday row, a 0.0 bar today before 16:30) refuses the whole run, even outside `--since`; the weekend message overstates a single stray row; a close of 1e-9 is not refused | RESIDUE; fails safe (refusal, no figure) |
+| W-D | level and latest close can print equal to the cent with -0.00%; the sign is the only clue | RESIDUE; sign correct in every case the reader tried |
+| W-E | "scattered between X to Y" | RESIDUE, wording |
+
+Not established by any read: real vendor output for weekend rows, zero closes and bar timing (no live run of those cases); W4 and W7 were read, not run. Also still unresolved from earlier: NVDA's prices of 11/20 and 11/23 not second-sourced; W4's smaller splits.
+
+States: IMPLEMENTED yes · TESTED by the author (34 offline tests) and re-run by PROME · INDEPENDENTLY VERIFIED yes, third read, no error, within the limits above · STILL UNRESOLVED: W-A to W-E, the NVDA second source, W4.
