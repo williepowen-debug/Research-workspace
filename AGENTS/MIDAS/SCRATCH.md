@@ -1,11 +1,11 @@
 # MIDAS — SCRATCH
 
-**Pick up here:** the action list is `OPEN_ITEMS.md` § Open now (the only list since 2026-11-30). Next session: Fri 12/18 after the close: the rail 11/27 → 12/18 graded under WQ-902 A (state the hold's state at the 12/18 close), COT as-of 12/15, MIDAS-22, the weekly map review (watch PL) and the copper stock-location theme review (item 1); the federal-data legs are CONDITIONAL on the funding outcome (KB-327). Asked of PROME and not mine: the endpoint-Friday release edge case (item 3). Current scores and gold rules: `STATUS.md` § Current state.
+**Pick up here:** the action list is `OPEN_ITEMS.md` § Open now (the only list since 2026-11-30). Next session: Fri 12/18 after the close: the rail 11/27 → 12/18 graded under WQ-902 A and WQ-910 A (state the hold's state at the 12/18 close; if the hold is off at that close, that window itself counts), COT as-of 12/15, MIDAS-22, the weekly map review (watch PL) and the copper stock-location theme review (item 1); the federal-data legs are expected on schedule now the stopgap is signed (relayed, KB-335). Not mine: copper's score design (item 9). Current scores and gold rules: `STATUS.md` § Current state.
 
-**Last session, December 12, from 20:28 ET (`date`; end = the closeout commit time; Claude Code, Opus 5.5; session midas-e5b, spawned by PROME prome-e5b, one-touch ruling encode, no prices pulled):**
-- WQ-902 A (Will 19:53 ET) encoded at `STATUS.md` rule 3 and rule 6, `THESIS.md` § Standing rules and header, OPEN_ITEMS item 3, NEXUS_BRIEF (KB-333). No score, threshold or level moved; total 11/20.
-- Inbox 1 of 1 filed (the ruling packet); WALTER lane empty. Boot.py not run (it pulls prices; Saturday); corrections check rc 0.
+**Last session, December 13, from 20:52 ET (`date`; end = the closeout commit time; Claude Code, Opus 5.5; session midas-d2f, spawned by PROME prome-d2f, Monday-readiness sweep, one-touch):**
+- WQ-910 A (Will 12/12 21:12 ET) encoded at `STATUS.md` rule 6 and rule 3, `THESIS.md` § Standing rules and header, OPEN_ITEMS item 3, NEXUS_BRIEF waits (KB-334). No score, threshold or level moved; total 11/20.
+- Funding condition (KB-327) lifted: stopgap signed 12/12, relayed from HAWK (KB-335). Boot.py run 20:53 ET as the Monday access test: every leg answered; vendor 12/11 bars re-read 0.3–0.5% lower than the Friday read, no grade moved; LME 332,850 t on 12/11 (KB-336). Inbox 1 of 1 filed; WALTER lane empty. 12/11 and 12/12 STATUS narrative paragraphs moved verbatim to `analysis/STATUS_ARCHIVE_2026-12.md` (archive, off the boot path; nothing obligating moved: the 12/11 metal lines stay in STATUS).
 
-**Previous session, December 11 (midas-5b):** rail 11/20 → 12/11 MET, M1 held at 2 by WQ-854 B (KB-323); bands, no score moved (KB-324); COT 12/08 (KB-325); GC/SI map roll and COT challenge guard (KB-326); inbox 10 of 10 (KB-327 to KB-332).
+**Previous sessions (12/12 midas-e5b, 12/11 midas-5b):** moved verbatim 2026-12-13 to `analysis/SCRATCH_ARCHIVE_2026-12.md`.
 
-**Older session notes:** `analysis/SCRATCH_ARCHIVE_2026-12.md` (12/05 21:54 and 12/04), `analysis/SCRATCH_ARCHIVE_2026-11.md` (11/30 and earlier) and `_2026-10.md`, `_2026-08.md`.
+**Older session notes:** `analysis/SCRATCH_ARCHIVE_2026-12.md` (12/12, 12/11, 12/05 21:54 and 12/04), `analysis/SCRATCH_ARCHIVE_2026-11.md` (11/30 and earlier) and `_2026-10.md`, `_2026-08.md`.

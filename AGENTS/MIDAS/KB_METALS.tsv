@@ -331,3 +331,6 @@ KB-MIDAS-332	gold	DAEDALUS L5 confirm-read, step 4b action.
 KB-MIDAS-323	gold	Weekly rail 11/20 -> 12/11 met; M1 stays 2 under WQ-854 B.
 KB-MIDAS-324	shared	Bands re-graded on the 12/11 closes, all metals.
 KB-MIDAS-333	gold	WQ-902 A encode: a pass under the $4,050 hold does not carry.
+KB-MIDAS-334	gold	WQ-910 A encode: the endpoint-Friday window counts when the hold is off at that close.
+KB-MIDAS-335	gold,silver,platinum,palladium	Funding lapse condition lifted (relayed): Treasury and CFTC legs.
+KB-MIDAS-336	shared	Sunday access test: vendor revision of the 12/11 bars; LME 12/11.
