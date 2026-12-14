@@ -41,6 +41,10 @@ At 16:33 ET Oracle was +3.6% after hours (102.17) and QQQ +0.49% after hours (63
 
 ACTED ON: the `workbook/EXPECTED_MOVES.tsv` header said 2026-12-08 and now gives its real last refresh (2849ef5db7, 13:4x ET; now 12/14 after tonight's rows). No row was changed. Missing observations stay recorded as missing, and the 40-pair head-to-head floor stays (today 3 to 5 common dates, TOO FEW TO SAY).
 
+## Consumer check (closeout step 1c)
+
+`consumer_check.py --agent QUBE --old 656-659 --new 655-657`: one 🔴 on a live surface, PROME's `PROME/state/levels_page/summary.csv` line 2 (the QQQ row, dated 2026-12-11, flip 656-659). That is the 12/11 vintage awaiting the DOCKET line 1624 rebuild. The current QUBE read is the flip ~655 to 657, put wall 635 (band 635 to 640), call wall 650 (12/14 close run). This section is the packet to its owner; QUBE edits nothing there. Ledger nudge: CHART_MARKS (no outcome row due) and CALENDAR (no new data) had nothing substantive to refresh. Orphan check: only other desks' paths ([not yours]: KREW RELATIONSHIPS, PROME state files), not touched.
+
 ## Broken or refused
 
 None. Yahoo and FRED answered every request; Cboe was not contacted (stopped since 11/20). One reading correction: my 16:15 ET read of ^VXN (32.41) was not final; the settled 31.72 is the one used.
