@@ -55,9 +55,9 @@ The sponsor-ownership comparison is one piece of evidence, not a test: sponsor-t
 
 | Horizon | Driver | State |
 |---|---|---|
-| Days | a cyber headline (Huntington confirmation; CYPHER looks 12/14); KRE near $60 (4.06% away; HENRY's band, `REG-T-01`); the rebalance after 12/18 (Cullen/Frost's Texas listing, UNTESTED lead) | open |
+| Days | a cyber headline (Huntington confirmation; CYPHER looks 12/14); KRE near $60 (4.06% away; HENRY's band, `REG-T-01`); the Cullen/Frost Texas-listing rebalance lead is REMOVED as a driver (contradicted 12/13, § 10: three index providers count the exchange and the 12/04 release names no bank; the KRE index's own December notice was not read) | open, less the removed lead (cell brought in line with § 10 on 2026-12-14 13:46 ET, CATO RC14-4) |
 | To 12/31 | continued redemptions; KREW's one tested tilt (November month-end under the 10-month average; weaker evidence than its count suggests, KREW's own limit) | open |
-| To late January | fourth-quarter prints from 1/14 and what managements say about 2027; names: PNC (office nonperformers 8.1% to 10.8% at 9/30), Flagstar (excess weekly drop, cause NOT ESTABLISHED; option chain unread), Huntington, SouthState (steady heavy selling, no filing, no market credit witness), Customers (bitcoin under 43,018), Truist (12/08 remarks unread; TFC-PO −4.12%) | open |
+| To late January | fourth-quarter prints from 1/14 and what managements say about 2027; names: PNC (office nonperformers 8.1% to 10.8% at 9/30), Flagstar (excess weekly drop, cause NOT ESTABLISHED; option chain unread), Huntington, SouthState (steady heavy selling, no filing, no market credit witness), Customers (bitcoin under 43,018), Truist (12/08 remarks READ 12/13 at one secondary write-up, § 10: return and buyback targets reaffirmed, nothing on 2027 estimates or on the preferred; TFC-PO −4.12%) | open |
 | Any | broader transmission: bank preferreds −2% over three sessions (REG-39), H.4.1 12/17, H.8 12/18 | not observed |
 
 **Reference odds, unchanged, the desks' own:** KRE close under $60 by 12/31: KREW 30% (base rate at the 12/11 close, judgment-based), REGINALD about 25% (unscored). PROME's 35% and 45% of 23:39 ET are WITHDRAWN: they were raised because candidates had been named, which is not evidence. KREW states its odds do not cover a named bank, credit or funding event; none is named.
