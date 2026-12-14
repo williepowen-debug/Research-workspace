@@ -64,7 +64,7 @@ The sponsor-ownership comparison is one piece of evidence, not a test: sponsor-t
 
 ## 7. Evidence gaps (the next work follows one of these, or a consequential new development; not another round of hypothesis percentages)
 
-1. Fitch's 11/23 bank outlook and Moody's Brighthouse action at primary. 2. NAIC documents at primary (READ 12/13, § 9), and which listed firms the offshore charge would touch (still NOT ESTABLISHED, § 9). 3. Consensus 2027 bank estimates. 4. KRE options and dealer positioning (VIOLET, HENRY, KREW); short interest about 12/24. 5. Truist's 12/08 conference remarks. 6. Whether index providers count Texas Stock Exchange listings. 7. Insurer statutory schedules (D, BA, S) for actual private, affiliated and offshore shares. 8. The date and text of the Rowan remark. 9. Bank bond prices (FINRA requires a login; Will's choice).
+1. Fitch's 11/23 bank outlook and Moody's Brighthouse action at primary. 2. NAIC documents at primary (READ 12/13, § 9), and which listed firms the offshore charge would touch (still NOT ESTABLISHED, § 9). 3. Consensus 2027 bank estimates. 4. KRE options and dealer positioning (VIOLET, HENRY, KREW); short interest about 12/24. 5. Truist's 12/08 conference remarks (READ 12/13 at a secondary write-up, § 10). 6. Whether index providers count Texas Stock Exchange listings (READ 12/13, § 10: they do; the forced-deletion lead is contradicted). 7. Insurer statutory schedules (D, BA, S) for actual private, affiliated and offshore shares. 8. The date and text of the Rowan remark. 9. Bank bond prices (FINRA requires a login; Will's choice).
 
 ## 8. Process notes
 
@@ -84,3 +84,24 @@ Source: an independent read-only reader on Opus, seven NAIC PDFs at content.naic
 | Which listed firms are touched | NOT ESTABLISHED for each of Brighthouse, Principal, Lincoln, Jackson, F&G, Corebridge and Equitable: the figures sit in statutory Schedule S, not opened (gap 7 stands) | NOT ESTABLISHED |
 
 **What this changes in the assessment.** (1) § 5's open question, whether the proposals carried consequential NEW information in the window, has a first answer: no new NAIC text was found in the window. That is evidence against "a new regulatory document set off the fall"; it does not rule out investors repricing older information late (the two law-firm notes are dated inside or just before the window), and the candidate in § 4 stays a candidate. (2) The offshore charge is larger and more concrete than "a draft charge with a distant date": it is directed, sized by the regulator's own consultant, and has no grandfathering in the text. (3) On the text, the first charge falls on Cayman and Barbados cessions and not on Bermuda; the unexposed second directive is the piece that could reach Bermuda. (4) Monday's Plenary vote on the rating-provider framework adopts a process and sets no date; its outcome alone is not new economic information unless the text changes.
+
+## 10. Addendum, gaps 6 and 5: the Texas Stock Exchange listing and Truist's 12/08 remarks (written 2026-12-13 20:18 ET, `date`, by PROME, prome-d2f, desktop)
+
+Source: an independent read-only reader on Opus; ledger `PROME/reports/2026-12-13_reader-ledger_txse-index-eligibility-and-truist.md` (read whole by PROME; the reader's documents were not re-opened by PROME). No odds, gate or score moved; no trade proposed.
+
+**Gap 6, the Cullen/Frost (CFR) index lead in § 6's "Days" row: CONTRADICTED on the evidence.** The lead was that an index provider might treat CFR's move of its primary listing from the NYSE to the Texas Stock Exchange (effective 11/12, the company's 10/29 release, read in a reprint) as ineligible and delete it at the rebalance after Fri 12/18.
+
+| Provider | Finding | Label |
+|---|---|---|
+| FTSE Russell | Texas Stock Exchange named as an eligible US exchange, primary listings expressly included (Russell US Equity Indexes v7.4, November 2026, § 5.4.1) | VERIFIED |
+| MSCI | named as eligible (US Equity Indexes Methodology, November 2026, § 1.2.1 and § 2.1) | VERIFIED |
+| Nasdaq (owner of the KBW regional bank index) | named on Nasdaq's firm-wide eligible-exchange list since 07/06/2026; the KBW index's own methodology was refused (HTTP 403) | VERIFIED at policy level; the KBW index itself NOT ESTABLISHED |
+| S&P Dow Jones Indices (the index KRE tracks draws from its Total Market index) | release of 05/27/2026 makes the exchange eligible for the S&P 500, 400, 600, 1500, Total Market and Completion indices once continuous trading began; read in a reprint because spglobal.com refused | SECONDARY |
+| CRSP (Vanguard's index provider) | search summaries and the exchange's own release say eligible from about 09/30/2026 | NOT ESTABLISHED at primary |
+| S&P's quarterly rebalance release of 12/04/2026 (effective before the open Mon 12/21) | no bank is added or deleted; CFR is not named (read in a reprint) | SECONDARY |
+| Fund holdings on 12/10/2026, four weeks after the move | KRE held CFR at 1.015% (254,119 shares); the S&P MidCap 400 fund MDY held it at 0.244% (State Street's holdings files) | VERIFIED |
+
+⚠️ Not covered: the separate December rebalance notice for the S&P Regional Banks Select Industry index that KRE tracks was not read (spglobal.com refused), so a deletion of CFR from that index for some OTHER reason is not excluded; CRSP and the KBW index were not read at primary. Effect on the assessment: the lead gave a possible name-specific cause for CFR's −4.08 residual and a possible forced seller into 12/18; with exchange eligibility established at three providers and the 12/04 release silent on CFR, that reason falls away. CFR's residual is again unexplained. This removes a lead; it explains nothing about the group's fall.
+
+**Gap 5, Truist on 12/08 (Goldman Sachs US Financial Services Conference, 10:40 ET; the event VERIFIED at Truist's investor page; content SECONDARY, one news write-up whose transcript was cut off before the financial questions):** the chief executive reiterated a 15% return on tangible common equity for 2027 (16 to 18% medium term), 2026 buybacks on track at $4.5B including $1B in the fourth quarter, no major rise in expenses (detail at the January call), credit "performing well" with no figures. No fourth-quarter or 2027 net interest income guidance was found in what was read; no slides, 8-K or release are listed for the day; nothing read speaks to the preferred TFC-PO (−4.12% in the window). Effect on the assessment: consistent with § 2 row 8 (managements reaffirming), with the same limit: it is a secondary account of part of the session, and it says nothing on 2027 consensus revisions (gap 3 stands).
+
