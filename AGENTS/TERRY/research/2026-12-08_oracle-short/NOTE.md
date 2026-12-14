@@ -53,3 +53,13 @@ So what: the market already prices close to even odds of another 12% fall by Mar
 - **So what:** the debt market is separating AI-builder credit by seniority. The Red Oak loan floats, so its fall from 100 (7/31) to 94–95 is not a rate move: it is a modest credit markdown on one Oracle campus. By DEWEY's rough estimate, the fall in the fixed-rate Saline 2045 bonds to 91.99 is almost all rates. These are funds' own valuations, not trades. They add no direction for the stock before Monday.
 
 No sell, roll or expiry advice.
+
+### 8. Pre-print reference read, 2026-12-14 10:09 EST (TERRY terry-95f; PROME ask, DOCKET line 1547). No card before the print, by § 3. Screening marks (finding 5b), Yahoo via `yfinance`, read 10:09 ET.
+| Read | Figure |
+|---|---|
+| ORCL | $102.31 (+5.28% vs $97.18 [12/11 close]), 10:09 ET, regular-session vendor last |
+| Implied move for the print | Dec-18-2026 $102 straddle: call 7.35/7.55, put 6.45/6.55, mid $13.95 = **13.6%** (trades 09:53 ET) |
+| Mar-19-2027 90/80 put spread (§ 1 form) | 90P 8.20/8.70 (iv 70.4%), 80P 5.00/5.55 (iv 73.9%): mid **$3.17**, worst $3.70 (12/08: $4.05 / $4.45) |
+| Jun-17-2027 85/75 put spread (June analogue; § 1 named the month, not strikes; strikes taken from § 2's June odds lines) | 85P 10.10/10.85 (iv 67.6%), 75P 6.70/7.80 (iv 71.2%): mid **$3.22**, worst $4.15 |
+| Option-implied odds, the eligibility comparator (lognormal at the strike's own iv) | under $80 by 3/19 **32%** (12/08: 39%); under $85 by 6/17 44% (12/08: 50%); under $75 by 6/17 36% (12/08: 41%) |
+Terms were fixed in writing before the print: § 3 of this note (12/08 19:25 ET, commit 6030bf550c) and DOCKET line 1547. The comparator for VULCAN's odds is the post-print figure at the strikes chosen, re-read at the time; this row is the "before".
