@@ -1,5 +1,26 @@
 # SHADE SCRATCH — restart handoff
 
+## Wake — 2026-12-13 20:42 ET to about 20:48 ET (PROME prome-d2f Monday-readiness sweep on Will's word 20:38 ET 12/13; label shade-d2f; Claude Code, Opus 5.5; SEC calls through `scripts/sec_contact.py`; no pull; NO PUSH, PROME pushes)
+
+**WHAT I DID** (record `research/NAIC_PRIMARY_AND_OFFSHORE_CESSIONS_2026-12-13.md`; STATUS §0an):
+- Inbox 1+1 → 0+0: PROME's NAIC packet (acted); WALTER 20261213-003 row 12, TWG dealmaker exit (repeat of 12/11, counted once).
+- **NAIC 2026-17-L read at primary myself** (content.naic.org 200): factor bracketed [4.81%]; collateral shortfall ADDS, excess above 104.81% not recognized; ~$135B, 13 cedents near trigger, ≤~$23B. Regulation rows of the 12/12 life-fall record re-graded to primary (CRP and model-law rows RELAYED from the reader ledger). No new NAIC text in 11/27–12/11. Odds unchanged.
+- **Seven-name Cayman/Barbados pass (SEC filings only):** PFG Talcott Cayman, FW payable $17,783.4M (12/31/2025); LNC own Barbados LNBAR (VA riders, modco; amount NOT ESTABLISHED; LNC guarantee in its surplus); FG Aspida (with Cayman arm) $8,249M, Fort Greene SPC $1,861M, own F&G Cayman Re on admitted LOCs; BHF CRBG JXN EQH none found. Schedule S not opened.
+- NEXUS owner note (2,074.5M vs 2,075.0M): already answered 12/10 (`research/PRINCIPAL_DAY8_AND_INBOX_2026-12-10.md` §7), two holdings at two insurers.
+- STATUS rotated: §0am + 12/13 00:05 bottom line → `archive/STATUS_ROTATED_SECTIONS_2026-12-13b.md` (crc32 in its header). NEXUS brief folded and rotated.
+
+**NEXT SESSION, in order:**
+1. **Mon 12/14 1:00 p.m. ET:** NAIC Plenary outcome on the CRP framework (85% adopt, UNSCORED). **Mon 12/14 close:** grade PFG vs the life basket (60% UNSCORED) on FORGE closes.
+2. **`T-SHADE-01`:** re-read on the 12/14 close once LIQUID posts the 12/11 and later HY cells (FRED posts about Monday).
+3. **First up day:** sponsor-tied CRBG FG JXN LNC vs EQH and AFL; Athene preferreds and FGN (record 12/12 §6).
+4. **Tue 12/15:** offshore-charge comments close; letters post later (CIRCA, RAA, Academy). Schedule S Part 3/4 for PFG, LNC, FG only if Will opens it.
+5. Date the Rowan remark at a primary; re-verify sponsor classification at filings; Brighthouse (SHD-04); Delaware Life (APA, $1.2B, watches; SHD-05).
+6. DAEDALUS: re-date the `TRADE.md` DECLARED FLAT line before 2027-02-27; READS declaration still owed (DOCKET line 1196 item 8).
+
+**MEMORY candidate (not added; MEMORY.md at 74% of budget, 192 B under the rotate trigger):** a named offshore counterparty is not a capital hit under a collateral-offset rule; the exposed structures are the ones resting on forms the rule does not recognize (parental guarantees, letters of credit), and those are the amounts filings do not show.
+
+**Mail state:** packet `PROME/inbox/2026-12-13_from-SHADE_monday-readiness.md`. No TERRY packet (no investment implication; reason in the packet §G and record §2). Sites: content.naic.org, efts.sec.gov, sec.gov all 200; none refused.
+
 ## Wake — 2026-12-12 21:57 ET to 2026-12-13 00:05 ET (PROME prome-e5b launch on Will's word: banking and credit desk sweep; then Will's life-insurer question 23:42/23:45 via PROME; full closeout on Will's word 00:01 ET 12/13; Claude Code, Opus 5.5; SEC calls through `scripts/sec_contact.py`; no pull; NO PUSH — PROME runs one safe-push for all seven desks)
 
 **WHAT I DID:**
@@ -36,24 +57,7 @@
 - SHD-05 resolution date to PROME for a DOCKET row (WQ-596), carried in the receipt.
 - Sites that refused, one try each: chicagobusiness.com (403); via the helper, benzinga.com, spglobal.com, fitchratings.com.
 
-## Wake — 2026-12-11 19:41 ET to about 19:55 ET (PROME prome-5ea in-session spawn on WALTER SIG-W-20261211-014, PRIORITY; Claude Code, Opus 5.5; the launch message is the closeout ask; SEC calls through `scripts/sec_contact.py`; no pull, no push)
-
-**WHAT I DID** (record `research/PRINCIPAL_8K_CP_AND_INSURER_DAY_2026-12-11.md`; STATUS §0al):
-- Read both Principal 8-Ks at sec.gov: incident 8-K (8.01, accepted 16:56 ET): contained (belief), certain systems restoring, not material in its view, data open, no date. Facility 8-K (17:21 ET): $900M revolver split 12/9, Tranche B backs a NEW $450M PFSI CP program, none issued. History from the 10-K, Q3 10-Q, 9/10 and 6/1 8-Ks: Principal Life's own CP already existed ($149.6M out at 9/30). Insurer read unchanged; CP = holding-company optionality, planning date NOT established.
-- Closes (FORGE): PFG -8.63% vs basket -3.32% = -5.31 pts (12/10 marker confirmed on a close). Sector -14.5% since 12/1 vs SPY -4.6%: mostly not Principal. BHF -15.9% (-40% since 12/1), Moody's holdco Ba1 (12/9, SECONDARY). Voya activist DFAN14A (governance). F&G: listed note FGN fell 12/10 with the stock, flat 12/11: divergence mostly timing.
-- Forward UNSCORED: PFG beats basket to 12/14 60%; restore by 12/31 65% (was 60%); 8-K by 12/31 resolved YES; outlook change by 3/31 5% (was 7%). SHD-04 registered 20% unchanged, unscored view ~30%.
-- Inbox 0+2 → 0+0; COR-20261211-09 NO-OP. TERRY packet (no card). STATUS §0ak rotated (crc32 `2887be52`).
-
-**NEXT SESSION, in order:**
-1. Monday 12/14 close: PFG vs basket after the 8-K (60% call); only on movement after that: restore date, data notice, Item 1.05, rating outlook, PFSI CP rating.
-2. Brighthouse: read Moody's 12/9 release at a reachable primary; watch S&P, Fitch and AM Best (SHD-04, D:L1515).
-3. `T-SHADE-01` read on the latest completed close with LIQUID's newest HY cell (not run 12/10, 12/11 or tonight).
-4. AAIA Q3 2026 Schedule D: AMAPS lines by name (Dubitsky's $15B-at-AAIA claim).
-5. DAEDALUS: re-date the `TRADE.md` DECLARED FLAT line before 2027-02-27 if still flat; then the 12/9 list (FY2026 annuals 2027-03-01, Nvidia 10-K, AANY/ALRe/USL/VALIC), unchanged.
-
-**Mail state:** memo `PROME/inbox/2026-12-11_from-SHADE_principal-8k-and-insurer-day.md`; packet `AGENTS/TERRY/inbox/2026-12-11_from-SHADE_principal-8k-cp-insurer-day.md`. No new site stops (WebSearch only for news; no new site contacted).
-
-**Prior handoffs** (12/11 11:24 Principal day 9; 12/10 22:51 Principal day 8; 12/9 sessions) → `git show a8a08e7aae:AGENTS/SHADE/SCRATCH.md` and `git show 57c153a7ff:AGENTS/SHADE/SCRATCH.md`.
+**Prior handoffs** (12/11 19:41 Principal 8-K; 12/11 11:24 Principal day 9; 12/10 22:51; 12/9) → `git show b6a4d4ff08:AGENTS/SHADE/SCRATCH.md`, `git show a8a08e7aae:AGENTS/SHADE/SCRATCH.md` and `git show 57c153a7ff:AGENTS/SHADE/SCRATCH.md`.
 
 ## Saved research and accepted qualifications
 
