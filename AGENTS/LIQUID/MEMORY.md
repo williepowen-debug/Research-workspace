@@ -2,7 +2,13 @@
 
 ## Session Notes
 
-### CURRENT SESSION — 2026-12-11 16:08 ET, start 16:03 ET, liquid-5b-2, PROME prome-5b wake on D:L1617 after the close (Tier 1, C6), desktop, Claude Code / Opus 5.5
+### CURRENT SESSION — 2026-12-13 20:48 ET, start 20:42 ET, liquid-d2f, PROME prome-d2f Monday-readiness sweep (Will 20:38 ET 12/13; brief `PROME/plans/2026-12-13_monday-readiness-sweep-BRIEF.md`), desktop, Claude Code / Opus 5.5
+
+- **Context:** spawned from `PROME/`, one touch; four boot files read with the bounded reader to eof (root 4 pages, AGENTS 1, USER 3, charter 4). No pull, no push (brief). Inbox 1 + 4 → 0 + 0. Corrections check rc 0. WQ-884 A re-checked: count 0 and 0 (done 12/11; PROME's brief still listed it).
+- **Delivered:** WQ-831 C ruled words encoded in §3 (my paraphrase was wrong); CoreWeave's 12/07 release confirms SOFR+300 spread only (PROME's read). Funding law signed 12/12 (BOND's record): conditional marks lifted on TIC 12/15, buyback schedule, CFTC. Monday feeds answered (NY Fed API SOFR, repo, bill-purchase results; CFTC Socrata; FRED via boot.py). 12/11 facility $0 / $0.001B; VIX 12/11 close 23.25 (076 W3 not met). KB-LIQ-178 update (Principal 8-K and CP program, Velera). STATUS rotated to 70%.
+- **Lesson:** a rotation archive must hold the COMMITTED text; my first pass archived a line I had already edited in the same session (caught by comparing every block to `git show HEAD:`). Rotate first, edit after, or verify against HEAD.
+
+### EARLIER SESSION — 2026-12-11 16:08 ET, start 16:03 ET, liquid-5b-2, PROME prome-5b wake on D:L1617 after the close (Tier 1, C6), desktop, Claude Code / Opus 5.5
 
 - **Context:** spawned from `PROME/`, one-touch; four boot files read with the bounded reader to eof (root 4 pages, AGENTS 1, USER 3, charter 4). No pull (other desks' work in the tree), no push (PROME pushes). Inbox 0 + 2 → 0 + 0. COR-20261211-09 receipted NO-OP.
 - **Delivered:** NY Fed Desk schedule POSTED (one look 16:04 ET): reserve-management purchases RESTART, about $10B for 12/14/2026 to 1/14/2027 plus $12.4B reinvestment; my morning no-restart view (about 85%, unscored) was wrong; funding read now "calendar squeeze, with the Desk treating reserves as near the floor of ample" (unscored); 12/31 ≥ $25B about 45%. 076 W1 as-of 12/08 NOT MET (net −2,360,060, w/w +92,670) read from CFTC Socrata because www.cftc.gov is a site stop; W3 12/11 NOT MET. KB-LIQ-179, -180. Catalyst row resolved in both twins. No TERRY packet (neither read touches the CoreWeave packet of the morning). → `research/2026-12-11_due-row-2/NOTE.md`.
@@ -29,7 +35,7 @@
 
 ### NEXT SESSION
 
-**STATUS §3 is the list.** The Desk schedule is read (RMPs restart, 16:04 ET 12/11). Wed 12/16 wake recommended for 069, 076 (window closed 12/14: only the W3 close of 12/14 left) and 079 together, with LIQ-12 resolving on the 12/16 13:30 ET operation; the 12/11 to 12/15 FRED cells (the 12/11 cell is a checkpoint) and DTCC 12/11 to 12/15 files. Funding lapse from Sat 12/12 (Senate cloture about 11:45 ET 12/11, outcome not read) keeps TIC 12/15 and CFTC after 12/11 CONDITIONAL. Repoint `cftc_tff_rates.py` to publicreporting.cftc.gov before the next 076 window (new episode, own read); until then read W1 by hand there. WQ-864 watch: two lines only. PREDICTIONS.tsv rotation likely at LIQ-12's grade (LIQ-04 Kernel-pinned). Prior block: git history of this file.
+**STATUS §3 is the list.** Wed 12/16 wake recommended for 069, 076 (window closed 12/14: only the W3 close of 12/14 left) and 079 together, with LIQ-12 resolving on the 12/16 13:30 ET operation; the 12/11 to 12/15 FRED cells (the 12/11 cell posts about late morning 12/14) and DTCC 12/11 to 12/15 files. TIC Tue 12/15 16:00 ET runs (funding law signed 12/12). Oracle results Mon 12/14 after the close (D:L1075, VULCAN first): my legs are Oracle 5Y CDS on the DTCC 12/14 to 12/15 files and the HY/IG cells. Repoint `cftc_tff_rates.py` to publicreporting.cftc.gov before the next 076 window (new episode, own read); until then read W1 by hand there. WQ-864 watch: two lines only. PREDICTIONS.tsv rotation likely at LIQ-12's grade (LIQ-04 Kernel-pinned). Prior block: git history of this file.
 
 ### EARLIER SESSION — 2026-12-09 11:19 ET (start 11:13 ET), PROME prome-e4 wake on D:L1527 (Tier 1, C6), desktop, Claude Code / Opus 5.5
 
