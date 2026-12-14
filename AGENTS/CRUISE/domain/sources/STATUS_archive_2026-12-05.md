@@ -22,3 +22,13 @@ Rotated from `AGENTS/CRUISE/STATUS.md` at the 2026-12-05 Saturday catch-up. Hist
 | **PortMiami FY2026 final** (CADENCE row 9) | **10,533,854 vs 8,564,225 (+23.00%)**. October 2026 832,142 on 106 calls (+19.04%, calls +13.98%) | Trade press 11/18 citing the port (B2). County release not read; counting basis not stated. Volume context only: new terminals and capacity, no fare or demand-strength read. KB-CRU-272 |
 | **Filings / dates** | EDGAR 11/20–11/29: CCL the 8-K only; RCL, NCLH, Carnival UK none. Carnival Q4 date **not announced**; last year 12/19, call notice 12/10. FY ends **11/30** = CRU-14 measurement date | Press-page absence CONDITIONAL (search only). KB-CRU-273 |
 | **Inbox and records** | WALTER 2 → 0; COR-20261127-01 receipted NO-OP (SoftBank, never logged here); no ACTIVE KB row past Stale_By (24 CONFIRMED or CORRECTED rows carry lapsed Stale_By dates: dated historical facts, filtered by the currency pass on date, not live claims); no prediction due | KB-CRU-274, `inbox/RECEIPT.md`. No TERRY packet: nothing here changes the Norwegian WATCH 2 read or opens a trade path |
+
+
+## November 29 (night) — Sunday-night drain (no score moved)
+
+| Item | Result | Consequence / limit |
+|---|---|---|
+| **Inbox** | WALTER 1 → 0 (SIG-W-20261129-017, CRUISE line only); top level 2 → 2 (scaffold files) | `board_log.tsv`, `inbox/RECEIPT.md` |
+| **Viking 2027 bookings** (`combo:cruise-demand`) | 6-K Ex-99.1 11/17, as of 11/8: **68%** of 2027 Core Products capacity sold; 2027 Advance Bookings **$5,829M, +17%** on capacity **+15%**, per PCD **$929, +8%**. Q3 Net Yield −0.8%, EBITDA −4.3% (low water, ~$100M) | Upper arm of the K only; not Big 3, no vector, no score. Says nothing about the mass tier. KB-CRU-278 (A1) |
+| **Carnival Q4 date** (DOCKET L1315) | Re-checked ~22:58 ET: investors page "There are no upcoming events"; news releases page 1 latest 11/24; EDGAR latest 8-K 11/27 | **NOT ANNOUNCED, VERIFIED as of 11/29 night.** L1315 stays armed for 12/10. KB-CRU-279 |
+| **Due Mon 11/30 / Tue 12/01** | Nothing graded or printed. 11/30 is Carnival's fiscal year-end = CRU-14 measuring date; it grades at the Q4 print, not Monday | No Monday session owed |
