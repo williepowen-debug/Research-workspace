@@ -1720,3 +1720,6 @@ date	instrument	value	unit	source	pulled_at	notes
 2026-12-13	kaub_daily_mean	207.09	cm	PEGELONLINE-KAUB	2026-12-13 20:54 ET	n=96, unrounded, Europe/Berlin day; Duisburg-Ruhrort 313.14 (n=96); 40/180 NOT FIRED
 2026-12-12	mead_elevation	1041.77	ft	USBR-921-49	2026-12-13 20:54 ET	csv tail; 12/10 1041.58, 12/11 1041.69
 2026-12-10	powell_elevation	3541.82	ft	USBR-919-49	2026-12-13 20:54 ET	csv tail; latest row
+2026-12-14	kaub_daily_mean	228.89	cm	PEGELONLINE-KAUB	2026-12-15 11:47 ET	n=96, unrounded, Europe/Berlin day; Duisburg-Ruhrort 373.28 (n=96); 40/180 NOT FIRED
+2026-12-13	mead_elevation	1041.82	ft	USBR-921-49	2026-12-15 11:47 ET	csv tail
+2026-12-14	powell_elevation	3541.89	ft	USBR-919-49	2026-12-15 11:47 ET	csv tail

@@ -152,3 +152,4 @@ date	instrument	value	unit	source	pulled_at	notes
 2026-12-10	oni_minus_roni	0.58	degC	derived-CPC	2026-12-10 16:52 ET	SON 2026: ONI +2.73 - RONI +2.15, both 03 Dec 2026 vintage. Recomputed, NOT carried forward. ASO same vintage +2.51 - +2.01 = +0.50. Not a conversion factor
 2026-11-30	nino34_monthly	3.20	degC	CPC-sstoi.indices	2026-12-10 16:52 ET	NEW MONTH Nov 2026 (SST 30.02). OISST 1991-2020 fixed, TRADITIONAL (absolute). col 4 (sstoi order 1+2/3/4/3.4). From Oct +3.25 = -0.05 MoM (first monthly dip of the event). File Last-Modified 02 Dec 2026. Nino-3 +4.41 / Nino-4 +1.36 also printed (LOG only)
 2026-11-30	nino12_monthly	5.68	degC	CPC-sstoi.indices	2026-12-10 16:52 ET	Nov 2026 Nino-1+2 (SST 27.30), from Oct +5.25. THE FIGURE MISQUOTED AS 3.4 - check region
+2026-12-09	nino34_weekly	3.6	degC	CPC-wksst9120	2026-12-15 11:47 ET	week centred 09DEC; Nino-3 4.8, Nino-1+2 6.4, Nino-4 1.4. KB-AEO-408

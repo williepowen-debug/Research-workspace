@@ -9,3 +9,4 @@ receipt_date	correction_id	action	note
 2026-11-29T18:36Z	COR-20261127-01	NO-OP	scope=AEOLUS never carried the SoftBank junk-bond item, grep of AEOLUS md and tsv outside inbox finds no SoftBank reference; 
 2026-11-29T18:36Z	COR-20261127-03	NO-OP	scope=AEOLUS never carried the Russia jet fuel export ban or the Estonia quote, grep of AEOLUS md and tsv outside inbox finds none; 
 2026-12-10T14:06Z	COR-20261205-08	NO-OP	scope=AEOLUS used only rows 15 and 18 of card 20261205-007 (board_log 12/05), and the Citizens board date in row 3 is in no AEOLUS file (grep 12/10); Citizens is CORAL and SHADE's grade
+2026-12-15T16:48Z	COR-20261215-10	NO-OP	scope=AEOLUS never used the 33 ft High Springs flood stage from card 20261215-006, grep of AEOLUS md and tsv outside inbox finds it only in the board_log rows recording this correction; 

@@ -8,7 +8,17 @@
 **Maintain first-class tracking on MAJOR RIVER water shortages — especially where they affect SHIPPING / TRADE.** Will confirmed C6 water stays inside AEOLUS (no standalone agent for now) AND named the river→navigation→freight nexus as a priority. Coverage split: **C5 = river NAVIGATION→freight** (Rhine, Mississippi/Ohio; the "affects shipping/trade" leg; current score in STATUS); **C6 = water ALLOCATION** (Colorado reservoirs/shortage-tiers/hydropower). Keep a standing scan on the major navigable trade rivers: **Rhine, Mississippi/Ohio, Yangtze, Danube, Paraná** + Panama chokepoint. An empty river read is a gap to close (the #1 guard applies to this watch).
 *(August trade lines resolved 8/12 → `archive/SCRATCH_ARCHIVE_2026-11-23_august-trade-lines.md`. No live trade instruction stands here; TRADE.md row 1 = not armed.)*
 
-## 🔴 NEXT SESSION — START HERE (2026-12-13 20:56 ET close, PROME Monday-readiness sweep, session prome-d2f, label aeolus-d2f, Claude Code Opus 5.5)
+## 🔴 NEXT SESSION — START HERE (2026-12-15 11:48 ET, boot and recover, Will's launch, Claude Code Opus 5.5)
+
+1. **December 24-Month Study:** not posted 11:50 ET 12/15 (KB-407). Read the title page: lc 24mo.pdf is dated 12/15 but is the July study. Then re-grade C6 leg 2 and AEO-10. CPC JFM outlook Thu 12/17 (D:L1647 wakes AEOLUS that day).
+2. **St. Johns:** Sanford 8.74 / DeLand 6.37 / Astor 4.29 [15:30Z 12/15], fc max 9.0 / 6.5 / 4.4, Cocoa 17.1; no line forecast (KB-405). PROME re-reads Wed 12/16 (D:L1651). Wake lines unchanged: Sanford 9.5 forecast or observed, a warning naming an apartment or condo. Unscored view Sanford 9.5 by 12/28 ~15%; raise it on a forecast above 9.0 or new weekend rain.
+3. **Colorado agreement:** unsigned; band RED at 1/1/27. Watch for an execution announcement, Arizona Legislature (~1/11), *Nevada v. Burgum*.
+4. West Coast residual by 12/22 (king tides 12/23–25). C3 winter window opens 12/30. AEO-02 and AEO-10 grade 12/31. Swiss Re preliminary ~mid-Dec (not checked 12/15).
+5. **"DAEDALUS exit-leg re-key" is CLOSED, stop carrying it:** pass-through retired (WQ-891), the other two kept as written (WQ-892 A).
+6. Still carried: hurricane #13; water #19; CDD re-spec (before 5/1/27).
+Domains spawned this session: none (reads done directly; logs in water/, regime/, seismic/). Kilauea back to YELLOW 12/14: S-5 exited.
+
+## (prior) NEXT SESSION — START HERE (2026-12-13 20:56 ET close, PROME Monday-readiness sweep, session prome-d2f, label aeolus-d2f, Claude Code Opus 5.5)
 
 1. **AEO-18 RESOLVED HIT** (MWD Board Summary Report 12/08, posted 12/11, item 8-7: conditional authority to execute the Lower Basin Agreement 2027-2028; KB-401). Agreement still unexecuted: C6 agreement band ORANGE, RED at 1/1/27 if unexecuted. Watch for an execution announcement, Arizona Legislature (~1/11), *Nevada v. Burgum*.
 2. **St. Johns (#24):** Sanford 8.41 / DeLand 6.03 / Astor 3.88 [00:30Z 12/14]; SERFC (16:33Z 12/13) max 8.5 / 6.2 / 4.2; rain Sun–Tue under way; new N FL warnings Santa Fe, St. Marys (KB-402). PROME reads Monday's runs (DOCKET L1609). Wake lines unchanged: Sanford 9.5 forecast or observed, a warning naming an apartment or condo; change-my-mind: basin rain >~5 in, a Monday Sanford forecast >9.0.
@@ -43,25 +53,8 @@ Domains spawned this session (second round): hurricane, wildfire, seismic, water
 5. Done today: SCRATCH and water/SOURCES.md rotated (22,727 B); workers' proposals adjudicated (Danube LKV reset noted; Contargo zero = no row). Not done: hurricane #13, water #19, CDD re-spec.
 Domains spawned this session: water (stale reads), regime (stale reads), plus one read-only research worker (CAP, cat losses) — all on Will's 'do all of this'.
 
-## (prior) NEXT SESSION — START HERE (2026-12-10 12:5x ET close, boot-and-recover launch 12:39 ET, Claude Code Opus 5.5)
-
-1. **AEO-18: WQ-882 RULED C by Will 15:13 ET 12/10 (KB-383).** Grade on MWD's own **Board Summary Report** for the 12/08 meeting (mwdh2o.com/board/board-of-directors/, 'board-summary-report' PDF), item 8-7 sentence, per the amended row. Not posted at 15:14 ET 12/10 (only November's). Check the board page first thing; NO-VERDICT if none by 12/18. Legistar blocked 4 times today, also under a browser name on Will's permission (KB-380/381): never again. PROME packet sent.
-2. **Done 12/10 noon:** WASDE NOT FIRED (KB-377); **C5 3→2** (Memphis +11.08 rising, fc 15.4 on 12/14 then +0.9 by 12/24; barge 506.6% easing; KB-378), TERRY packet sent; Mead 1,041.55 / Powell 3,541.77 [12/09]; *Nevada v. Burgum* answer: no report found by search (KB-379). Composite 13/30.
-3. **Next dates:** ~12/15 December 24-Month Study (24Month_12.pdf at usbr.gov/uc was still the 2025 edition 12/10); 12/17 CPC JFM outlook; by 12/22 West Coast residual re-read (owed #18); 12/30 C3 winter window opens.
-4. Still carried: DAEDALUS L5 ACTION (re-key/retire three exit legs) needs a brief that allows rule changes; CAP 12/03 outcome; Contargo; Panama; Danube/Paraná/Yangtze; regime/DOSSIER.md at 72% of read budget (no rotation owed unless it breached 75%).
-5. domain_log_check still flags wildfire/ (KB C4 rows today are floods, logged in water/): checked, nothing recorded centrally only.
-Domains spawned this session: none (reads done directly; logs in water/ and crops/).
-
-## (prior) NEXT SESSION — START HERE (2026-12-10 09:09 ET close, session aeolus-2026-12-10-dueRow, PROME due-row wake D:L1013, Claude Code Opus 5.5)
-
-1. **AEO-18 grades 12/11 (NV 12/18), and its registered instrument is GONE:** webapi.legistar.com returned an Akamai "Access Denied" block page 12/10 (stop, KB-374). MWD's own release (dated 12/09) says the board voted 12/08 a conditional 818,000 AF contribution (KB-371). Whether the release can stand in for the action record is PROME's/Will's call (memo 12/10); do not swap the instrument yourself.
-2. **12/10 not done:** WASDE 12:00 ET (C2 SA corn / Aus wheat bands); *Nevada v. Burgum* federal answer. Read both next session.
-3. **AEO-14 MISS (KB-370);** AEO-08 carries the vortex note. **CPC 12/10:** historic RONI odds 1 in 4 (KB-372), AEO-17 frozen at 40%.
-4. **Re-judge C5 3 or 2** (Memphis rose; owed #1) and read the GTR barge print. **DAEDALUS L5 ACTION** (re-key or retire the three exit legs) waits for a session whose brief allows rule changes; returned to PROME.
-5. **artemis.bm is stopped for good** (recipes marked). Carried from 12/05 item 5, unchanged.
-Domains spawned this session: none (no sub-agents; reads done directly; logs in regime/, water/, hurricane/).
-
 ### ⬇️ ROTATED — history lives in `archive/`
+- `archive/SCRATCH_ARCHIVE_2026-12-15_12-10-noon-and-morning-blocks.md` — the 12/10 12:5x and 09:09 pickup blocks, verbatim (rotated 12/15).
 - `archive/SCRATCH_ARCHIVE_2026-12-13_12-02-and-12-05-blocks.md` — the 12/05 and 12/02 pickup blocks, verbatim (rotated 12/13).
 - `archive/SCRATCH_ARCHIVE_2026-12-10_11-23-to-11-29-blocks.md` — the 11/23, 11/24, 11/25, 11/27, 11/29 (×2) pickup blocks, verbatim (rotated 12/10; the 11/23 block's RULES TO REMEMBER on client names is superseded by WQ-847 B / WQ-860 B in root CLAUDE.md).
 - `archive/SCRATCH_ARCHIVE_2026-11-23_11-22-block.md` — the 11/22 pickup block, verbatim.
