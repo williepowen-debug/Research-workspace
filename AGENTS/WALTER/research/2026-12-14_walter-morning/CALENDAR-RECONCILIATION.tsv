@@ -6,3 +6,9 @@ BOJ Tankan, December	Q4 2026 survey	2026-12-13T23:50:00Z	SAM docket row 2026-12-
 US releases 08:30 ET Mon 12/14	-	none scheduled in HENRY ECON_CALENDAR, DOCKET or owner catalyst rows	-	no release found to card	grep of the calendars, this boot
 Carried UNKNOWN	-	-	Fed H.8, ICI money funds, Census BFS, NFIB November, BEA state PCE	UNKNOWN (carried from 12/13)	-
 OPEC Monthly Oil Market Report, December (update)	November data	2026-12-14T13:00:00Z (published)	same as row above	PUBLISHED-UNREVIEWED then carded SIG-W-20261214-005 at 2026-12-14T19:52:46Z; the 13:01Z search was one minute after release	verify-momr-saudi.md
+CLOSEOUT window	-	2026-12-14T13:06:36Z to 2026-12-15T05:23:49Z	step 7i rerun at the Tier 2 closeout	-	-
+China NBS November activity	November 2026	2026-12-15T02:00:00Z	LAST_COMPLETION RESUME; no ZHAO docket row for this print	PUBLISHED-UNREVIEWED then carded SIG-W-20261215-002 (ZHAO action)	verify-nbs-iran-evening.md
+Oracle FQ2 FY27	quarter to Nov 2026	2026-12-14 after close	VULCAN, RED, VIOLET catalyst rows	OWNER-COMPLETED: VULCAN KB-593, KB-594 and packets to PROME, TERRY, RED, LIQUID, ZHAO; no routing duty left	AGENTS/VULCAN/reports/2026-12-14_oracle-pre-print-odds.md
+Canada CPI November	November 2026	2026-12-14	none	NOTE: lane title only, SIG-W-20261215-003 row 12	-
+Cass Freight Index November	November 2026	2026-12-14	ISHM row	UNKNOWN: not re-checked after 13:01Z	-
+KRE, S&P, HY closes	12/14	2026-12-14T21:00Z	HENRY D:L1626	OWNER-COMPLETED; S&P red line carded SIG-W-20261215-001	prices-close.txt

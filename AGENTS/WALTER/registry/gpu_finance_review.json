@@ -2418,6 +2418,78 @@
         "2026-12-14"
       ],
       "closed": "2026-12-14T13:06:25Z"
+    },
+    "gpu:22e1150903c3": {
+      "title": "Nvidia Eyes Rent-Only GPU Model, Poised to Ease Neoclouds Financing Woes - TradingKey",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; SIG-W-20261215-003 row 17",
+      "days": [
+        "2026-12-14"
+      ],
+      "closed": "2026-12-15T05:23:29Z"
+    },
+    "gpu:1278d538877a": {
+      "title": "NVIDIA nearly halved in value, but Morgan Stanley's \"AI faith\" remains undiminished: As Jensen Huang's congressional controversy continues to brew, Rubin's computing power dominance supports a $260 price target. - 富途牛牛",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; opinion",
+      "days": [
+        "2026-12-14"
+      ],
+      "closed": "2026-12-15T05:23:30Z"
+    },
+    "gpu:184be59d449c": {
+      "title": "lenders risk falling GPU collateral values - Startup Fortune",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; SIG-W-20261214-004 row 5 theme",
+      "days": [
+        "2026-12-14"
+      ],
+      "closed": "2026-12-15T05:23:30Z"
+    },
+    "gpu:1f61e9ffab2f": {
+      "title": "Chip-backed AI debt passes $200bn as lenders bet GPUs hold their value - Startup Fortune",
+      "disposition": "DUP",
+      "ref": "TITLE ONLY; source not reviewed; SIG-W-20261214-004 row 5",
+      "days": [
+        "2026-12-14"
+      ],
+      "closed": "2026-12-15T05:23:30Z"
+    },
+    "gpu:04ed4cd39197": {
+      "title": "AI Financing House: Morgan Stanley - International Financing Review",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; awards piece",
+      "days": [
+        "2026-12-14"
+      ],
+      "closed": "2026-12-15T05:23:31Z"
+    },
+    "gpu:5c314416f6c0": {
+      "title": "Nscale Seeks Nvidia Guarantee to Rescue $45B Anthropic Site - AI Weekly",
+      "disposition": "DUP",
+      "ref": "first report 10/29 read at TechCrunch; SIG-W-20261210-017",
+      "days": [
+        "2026-12-14"
+      ],
+      "closed": "2026-12-15T05:23:31Z"
+    },
+    "gpu:c2e6ee1b8a58": {
+      "title": "Nscale reportedly seeks Nvidia loan guarantee for its Anthropic data center - MLQ.ai",
+      "disposition": "DUP",
+      "ref": "first report 10/29 read at TechCrunch; SIG-W-20261210-017",
+      "days": [
+        "2026-12-14"
+      ],
+      "closed": "2026-12-15T05:23:31Z"
+    },
+    "gpu:3d00f7443e48": {
+      "title": "VinFast puts a 10-year warranty on the VF 8 battery - The Manila Times",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; EV battery warranty, not GPU",
+      "days": [
+        "2026-12-14"
+      ],
+      "closed": "2026-12-15T05:23:32Z"
     }
   }
 }

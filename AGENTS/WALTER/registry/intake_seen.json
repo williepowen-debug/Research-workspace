@@ -5,10 +5,13 @@
     "fred:BAMLH0A0HYM2:red": "2026-10-22T19:20:42Z",
     "edgar:META_2026_12_08_5_02_": "2026-12-09T01:44:11Z",
     "news:NEW_ALERT:data/2026-12-14/news.json": "2026-12-14T13:06:26Z",
-    "news:NEW_WATCH:data/2026-12-14/news.json": "2026-12-14T13:06:26Z"
+    "news:NEW_WATCH:data/2026-12-14/news.json": "2026-12-14T13:06:26Z",
+    "news:DEVELOPMENT:6e475728030b": "2026-12-15T05:23:32Z",
+    "news:WATCH_HIT:567417228887": "2026-12-15T05:23:32Z",
+    "news:WATCH_HIT:ad18a5ad2b20": "2026-12-15T05:23:32Z"
   },
-  "updated": "2026-12-14T13:06:26Z",
+  "updated": "2026-12-15T05:23:32Z",
   "last_marked_batch": "data/2026-12-14/news.json",
-  "last_marked_sha": "47eeb806c62c",
-  "last_marked_commit": "e80275bc860052e61e244be8a5c7cc2e6fb68373"
+  "last_marked_sha": "3c2efb729acb",
+  "last_marked_commit": "96201080f62dcc6e83384dd40d9d10c567e2e1dc"
 }
