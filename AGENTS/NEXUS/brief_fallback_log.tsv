@@ -40,3 +40,7 @@ date	agent	cause	note
 2026-12-10T18:58-05:00	BROCK	stale	trigger (a): brief 12/09 17:31 lacks the Nscale lender-map grade (KB-BRK-602, 12/09 20:31) and the 12/10 Cable One line; STATUS line 25 read.
 2026-12-10T18:58-05:00	CYPHER	stale	trigger (a): brief 12/08 lacks the 12/10 wire disruptions and state UI systems (STATUS 12/10 17:13); read at the owner memo in the 18:14 pass.
 2026-12-10T18:58-05:00	HAWK	stale	trigger (a): brief 10:25 ET lacks the FALCON war-risk FROZEN-CANNOT-FIRE reconciliation (STATUS 18:16 ET); STATUS diff read.
+2026-12-15T09:02-05:00	FLEET	digest	L554 12/15: all 31 briefs whole via 3 Opus read-only readers (10/12/9), baseline d17deb4050; pin rc 0 (STALE-PIN GIBBS HENRY OSPREY WATT; UNPINNED BROCK CORAL); over 75% of budget VULCAN BROCK YURI; record research/2026-12-15_L554/RECORD.md
+2026-12-15T09:02-05:00	BROCK	stale	trigger (a): brief 12/13 disagrees with STATUS 12/14 on the 10Y path (under 5.00 since 11/20), Fitch default rate, BRK-32 state; reader B compared the two files, BROCK's 12/14 memo read by NEXUS.
+2026-12-15T09:02-05:00	GIBBS	stale	trigger (a): brief 12/13 says the fall hits every size and non-bank sort rho +0.19; STATUS and memo 12/14 say REGIONAL-LED and +0.50; memo read by NEXUS.
+2026-12-15T09:02-05:00	OTTO	brief-gap	brief fresh (pin = STATUS head) but lacks the same-age caveat and figures its STATUS line 68 carries; NEXUS note of 12/10 not folded.
