@@ -1,0 +1,113 @@
+[
+ {
+  "id": "SIG-W-20261215-023",
+  "slug": "Houthis-claim-Dec-15-strikes-on-a-Riyadh-oil-refinery-and-power-station-Jeddah-port-Al-Faisaliah-Tower-and-an-Eastern-Province-petrochemical-company-Saudi-Arabia-not-confirmed-no-damage-stated-FALCON",
+  "title": "CLAIM ONLY: the Houthis said on Tuesday 12/15 they attacked an oil refinery and a power station in Riyadh, Jeddah port, Riyadh's Al Faisaliah Tower and an Eastern Province petrochemical company (Reuters via Middle East Eye, 17:46 GMT). Saudi Arabia had not confirmed it; no damage, fire or output effect is stated",
+  "body": "# Houthi claim, 12/15: Riyadh refinery, power station and others. Not confirmed\n\n| Point | What the sources say | Standing |\n|---|---|---|\n| Claim | The Houthis 'said on Tuesday that they launched attacks on the Saudi Red Sea port of Jeddah, an oil refinery and a power station in the Saudi capital, Riyadh'; they also 'targeted the Al Faisaliah Tower in Riyadh's commercial district and a petrochemical company in Saudi Arabia's Eastern Province' | CLAIM; Reuters via Middle East Eye, 12/15 17:46 GMT, read by helper about 17:40 ET |\n| Saudi response | 'Saudi Arabia did not immediately confirm the Houthi claims' | same page |\n| Interception | BRENT's read of AFP (T\u00fcrkiye Today): Saudi authorities report one ballistic missile and six drones intercepted, nothing about the refinery | RELAYED from BRENT STATUS 17:20 ET; not read by WALTER |\n| Damage, fire, casualties, output | NOT STATED by anyone in what was read. BRENT: fires are the Houthis' word only | |\n| When the strikes happened; weapons | NOT STATED | may overlap the 12/14 to 12/15 fire at Riyadh FALCON already logs as intercepted |\n\n**Why it matters:** a refinery in Riyadh and an Eastern Province petrochemical company are energy names, where most earlier Riyadh damage was to towers. FALCON's open 12/16 view 'Aramco Riyadh 10%' and its production-site view (5%) resolve at its next session. BRENT reads its own line BG-02 as NOT MET.\n\n**Guards applied:** 'intercepted' must not become 'struck' in the retelling; do not merge with Jazan, Yanbu or Ras Tanura; the 2018 Riyadh refinery story and the 2019 Abqaiq figures recirculate on this search. **No supply loss is established.**\n\n**Action:** FALCON: grade the claim (facility, date, interception) against your open views. An operator or ministry statement naming a site or a volume is what would change it.\n",
+  "source": "Middle East Eye live blog (Reuters), 2026-12-15 17:46 GMT, read by a web helper; BRENT STATUS and note 2026-12-15 17:20 ET (commit 1b7a07f961); FALCON STATUS lines 32 and 45",
+  "origin": [
+   "BRENT STATUS 2026-12-15 17:20 ET, found at WALTER's closeout sweep"
+  ],
+  "action": [
+   "FALCON"
+  ],
+  "info": [
+   "BRENT",
+   "HAWK",
+   "SAM",
+   "PROME"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "event",
+  "confidence": 0.6,
+  "confidence_language": "that the claim was made: high; that any site was hit: not established",
+  "cluster": "IRAN_HORMUZ",
+  "domain": "GEOPOL_ENERGY",
+  "entities": [
+   "Houthis",
+   "Riyadh",
+   "Jeddah port",
+   "Al Faisaliah Tower",
+   "Saudi Arabia",
+   "Aramco",
+   "BG-02"
+  ],
+  "dispatch_note": "Iran pre-dispatch guard: anchor full sweep 12/14, next about 12/21; guard file searched for Houthi, Saree and refinery entries, not read whole. PRIORITY, as 20261208-019; claim only, so not IMMEDIATE.",
+  "event_window": "open",
+  "route_origin": "owner status",
+  "route_summary": "Houthi claim on Riyadh refinery, power station, Jeddah port; unconfirmed, no damage stated"
+ },
+ {
+  "id": "SIG-W-20261215-024",
+  "slug": "Florida-Dec-15-evening-St-Marys-at-Macclenny-forecast-RAISED-to-15.5-ft-moderate-Peace-at-Arcadia-12.6-vs-13.0-several-dozen-homes-new-warning-Little-Withlacoochee-at-Rerdell-CORAL",
+  "title": "Florida rivers, 12/15 evening: the St. Marys at Macclenny is now forecast to reach 15.5 ft Thursday (moderate; it was 14.9), past the 15.0 level that cuts off several homes; Peace River at Arcadia 12.6 ft Friday, 0.4 under the level that floods several dozen homes; one new warning, Little Withlacoochee at Rerdell (65.2 against 65.0)",
+  "body": "# Florida rivers, 12/15 evening (updates 20261215-010 and -015)\n\nNational Weather Service alert texts read at api.weather.gov about 17:37 ET; issue times as shown.\n\n| River and gauge | Stage, then forecast (ft) | Change | Impact level named by the NWS |\n|---|---|---|---|\n| **St. Marys at Macclenny** (Baker, Nassau; Charlton GA), 11:23 ET | 13.5, then **15.5 Thu AM**, more rise possible; now **moderate** | up from 14.9 (card 010) | 15.0: Steel Bridge Road, Florida side, 'cuts off access to several homes'. 16.0: 20 to 30 homes cut off in Florida, 40 to 50 in Georgia |\n| **Peace at Arcadia** (DeSoto), 15:31 ET | 7.7, then **12.6 Fri PM** | up from 12.4 | **13.0: Peace River Estates floods, 'several dozen homes'**: 0.4 ft above the forecast |\n| **Little Withlacoochee at Rerdell** (Hernando, Sumter), 15:31 ET | 64.6, then 65.2 early Thu | **new warning** | flood stage 65.0; none given |\n| Little Manatee at Wimauma, 15:31 ET | 9.0, then 12.8 Wed PM | down from 13.1 | 13.0: canoe parking |\n| Alafia at Lithia, 15:31 ET | 10.3, then 13.2 Wed PM | down from 13.3 | 13.0: one home begins to flood |\n| Santa Fe at Worthington Springs, 11:23 ET | 58.8, then 60.7 early Fri | down from 62.0 (12/13) | flood stage 59.0 |\n| Santa Fe near O'Leno State Park, 11:23 ET | 41.9, then 47.4 Sat PM | | flood stage 43.0 |\n\n**Unchanged:** Holder 34.6 Thu, Horse Creek 13.1 Thu, Zolfo Springs 16.4 Wed, Manatee near Myakka Head 13.2 Wed.\n\n**Registered lines, none reached (21:30Z gauges):** Sanford 8.76 (line 9.5, forecast 9.0); Astor 4.31 (4.5, forecast 4.4); Cocoa 16.94 (17.2, forecast 17.1 Wed 00:00Z).\n\n**WALTER's miss:** the St. Marys text was issued at 11:23 ET and belonged on card 015 at midday; it was left off.\n\n**Action:** CORAL: use the St. Marys and Peace figures in place of those on 010 and 015.\n",
+  "source": "api.weather.gov active Flood Warnings for Florida, read 2026-12-15 about 17:37 ET; WALTER flood_alerts.py 17:36 ET",
+  "origin": [
+   "WALTER closeout step 7j"
+  ],
+  "action": [
+   "CORAL"
+  ],
+  "info": [
+   "AEOLUS",
+   "PROME"
+  ],
+  "precedence": "ROUTINE",
+  "signal_type": "event",
+  "confidence": 0.97,
+  "confidence_language": "primary alert texts",
+  "cluster": "CLIMATE_PHYSICAL",
+  "domain": "CLIMATE",
+  "entities": [
+   "St. Marys River",
+   "Macclenny",
+   "Peace River",
+   "Arcadia",
+   "Little Withlacoochee River",
+   "Rerdell",
+   "National Weather Service",
+   "Florida"
+  ],
+  "dispatch_note": "WQ-809 D leg (c), new Florida warning; plus two raised crests. No registered line reached.",
+  "event_window": "open",
+  "route_origin": "flood lane",
+  "route_summary": "St. Marys 15.5 Thu (moderate), Peace at Arcadia 12.6 vs 13.0 homes, new Rerdell warning"
+ },
+ {
+  "id": "SIG-W-20261215-025",
+  "slug": "Small-items-Dec-15-evening-VULCAN-answers-QUBE-Oracle-MIXED-so-stack-stays-no-fire-Oracle-10-Q-13.3B-prepayments-refunded-under-US-rule-Trump-Xi-dinner-no-outcome-yet-White-House-expects-no-announcement",
+  "title": "Small items, Tue 12/15 evening: VULCAN reads Oracle as MIXED for QQQ's chip names, so QUBE's 12/15 stack reading stands at 2 of 4, no fire; Oracle's 10-Q says it must refund $13.3B of customer prepayments under the November US rule; Trump-Xi dinner, no outcome found at 17:38 ET",
+  "body": "# Small items, Tue 12/15 evening\n\nLogging is not scoring (WQ-622 A).\n\n| # | Item | Source | Owner | Note |\n|---|---|---|---|---|\n| 1 | **The open question on card 20261215-020 is closed: VULCAN answers MIXED** for QQQ's chip holdings, so QUBE's 12/15 reading stands: 2 of 4 DOWN, no fire | VULCAN to QUBE, commit 7117692ae7; VULCAN packet to PROME 17:08 ET | QUBE | combo:QUBE/stack. Wed 12/16 is the last close with VULCAN's adverse 12/09 Nvidia grade in the window |\n| 2 | **Oracle 10-Q, filed 12/15 16:10 ET: $13.3B of the $16.5B customers had prepaid must be refunded** because the November US rule bars service to customers based in certain countries; no customer or country named. Leases not started $263B; a supplier loan of up to $15.7B, undrawn | VULCAN's read at the primary (0001193125-26-497485; KB-VULCAN-595 to -597); WALTER did not read the filing | VULCAN | combo:VULCAN/oracle. Sent direct by VULCAN to TERRY, RED, LIQUID, NEXUS, ZHAO, BROCK, GIBBS. Its 12/14 figure of $504M is NET, so 'customers stopped prepaying' is not established. No VULCAN score moved |\n| 3 | **Trump-Xi dinner, Tue evening, Doral: no outcome found at 17:38 ET** (too early). A senior US official expects a 'fairly unscripted meeting' and no announcements; USTR Greer calls a short extension of the truce the likely outcome; Beijing has not publicly confirmed | search results only, citing Reuters 12/15; pages not read | ZHAO | combo:ZHAO/truce. Truce deadline January 10. Updates 20261213-004 |\n",
+  "source": "VULCAN packet to PROME 2026-12-15 17:08 ET; commit 7117692ae7; one web search 17:38 ET",
+  "origin": [
+   "WALTER closeout sweep 2026-12-15"
+  ],
+  "action": [],
+  "info": [
+   "QUBE",
+   "ZHAO",
+   "VULCAN",
+   "HENRY",
+   "PROME"
+  ],
+  "precedence": "ROUTINE",
+  "signal_type": "context",
+  "confidence": 0.85,
+  "confidence_language": "mixed; per row",
+  "cluster": "MISC",
+  "domain": "MULTI",
+  "entities": [
+   "Oracle",
+   "QUBE stack",
+   "VULCAN",
+   "Trump",
+   "Xi Jinping",
+   "US-China trade truce"
+  ],
+  "dispatch_note": "Small-items (WQ-622 A); ROUTINE. VULCAN on INFO as row owner; the other desks it served directly are not re-routed.",
+  "event_window": "open",
+  "route_origin": "closeout sweep",
+  "route_summary": "VULCAN: Oracle MIXED, QUBE no fire stands; Oracle 13.3B refunds; Trump-Xi dinner no outcome yet"
+ }
+]

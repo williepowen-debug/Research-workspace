@@ -2768,3 +2768,6 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-15T21:46:15Z	SIG-W-20261215-020	owner packet	069 L1 FIRED by owner, 4 of 5, no new consequence, no event named; QUBE credit DOWN, stack 2 of 4 no fire	PRIORITY	NEXUS,VULCAN,VIOLET	HENRY,REGINALD,BROCK,PROME	0.95
 2026-12-15T22:01:35Z	SIG-W-20261215-021	scheduled release	Oct TIC: total +84.8B on price, net -13.3B, LT -22.8B; China -12.3B/LT -10.9B; official LT -2.5B; ZHAO V1 hold-5 reads met	PRIORITY	ZHAO,MIDAS	LIQUID,HANS,SAM,BOND,HENRY,PROME	0.97
 2026-12-15T22:01:35Z	SIG-W-20261215-022	owner packet	PJM 11/17 shortage found 12/15: max 2,121.83, ramp limited, no emergency; none over 1,000 since	ROUTINE		WATT,NEXUS,PROME	0.95
+2026-12-15T22:40:36Z	SIG-W-20261215-023	owner status	Houthi claim on Riyadh refinery, power station, Jeddah port; unconfirmed, no damage stated	PRIORITY	FALCON	BRENT,HAWK,SAM,PROME	0.6
+2026-12-15T22:40:36Z	SIG-W-20261215-024	flood lane	St. Marys 15.5 Thu (moderate), Peace at Arcadia 12.6 vs 13.0 homes, new Rerdell warning	ROUTINE	CORAL	AEOLUS,PROME	0.97
+2026-12-15T22:40:36Z	SIG-W-20261215-025	closeout sweep	VULCAN: Oracle MIXED, QUBE no fire stands; Oracle 13.3B refunds; Trump-Xi dinner no outcome yet	ROUTINE		QUBE,ZHAO,VULCAN,HENRY,PROME	0.85

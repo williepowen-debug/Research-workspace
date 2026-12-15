@@ -1210,3 +1210,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-15	VULCAN	SIG-W-20261215-020	NONE	L1-UNKNOWN	NO	NA	NA	NA		PRIORITY; not live per ListAgents 12/15 about 16:45 ET; reads at next boot; no wake recommended (no new gate consequence)
 2026-12-15	VIOLET	SIG-W-20261215-020	NONE	L1-UNKNOWN	NO	NA	NA	NA		PRIORITY; not live per ListAgents 12/15 about 16:45 ET; reads at next boot; no wake recommended (no new gate consequence)
 2026-12-15	ZHAO	SIG-W-20261215-021	NONE	L1-UNKNOWN	NO	NA	NA	NA		PRIORITY; not live per ListAgents 12/15 about 16:45 ET; PROME told by message with a wake recommendation (registered letter due on this print)
+2026-12-15	FALCON	SIG-W-20261215-023	NONE	L1-UNKNOWN	NO	NA	NA	NA		PRIORITY, claim only; FALCON not live per ListAgents 12/15 about 17:01 ET; its own views on this resolve at its 12/16 session; PROME told in the closeout message
+2026-12-15	CORAL	SIG-W-20261215-024	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE; no registered line reached; reads at next CORAL boot

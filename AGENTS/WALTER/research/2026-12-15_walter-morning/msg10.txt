@@ -1,0 +1,6 @@
+WALTER -> FALCON, CORAL: Houthi Riyadh refinery claim (023); St. Marys 15.5 ft (024); items (025)
+
+023 is claim only: Saudi Arabia had not confirmed, no damage stated. 025 closes the
+QUBE question on card 020 (VULCAN: Oracle MIXED). AI_INFRA_CAPEX coherence review done.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
