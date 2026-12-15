@@ -4,7 +4,11 @@
 Activity detail lives in commit messages, daytrading/JOURNAL.md, and `memory/auto/`.
 Keep this load-bearing: append a Durable Finding only when it survives the episode.
 
-## Current pickup — 2026-12-14 17:46 EST
+## Current pickup — 2026-12-15 09:29 EST
+
+Claude Code, Opus 5.5, terry-436 (PROME prome-436), pre-open only; closed early because Will opens TERRY himself; no push. **Done:** row 908 B encoded; pre-open memo; CoreWeave loan read at the 8-K (card stays PASS); 4 packets drained. **Not done:** the 09:40 ET KRE read and every after-close row. **Next:** STATUS CURRENT STATE, top line (D:L1655).
+
+## Prior pickup — 2026-12-14 17:46 EST
 
 Claude Code, Opus 5.5, resident day session terry-95f (PROME prome-95f; pre-open, 09:40, 15:42, after-close, Oracle and evening legs; no push). **Done:** 18 packets drained; KRE order 2 ARMED for 12/15 (close $61.55 < $61.99), row 908 rec flipped to B on the 15:42 quote; Oracle NO CARD (owner odds ≤ implied); no-bounce NO CARD; CATO MF8, RC14-3, RC14-4 fixed. **Next:** STATUS CURRENT STATE (D:L1655). **Lesson (not yet durable):** quote a fill level from the CORRECTED model section, never an older one in the same card; my pre-open memo repeated a withdrawn level (§ 4) and so did KREW's. Compare owner odds with the option-implied figure on the SAME event type (touch vs close).
 
