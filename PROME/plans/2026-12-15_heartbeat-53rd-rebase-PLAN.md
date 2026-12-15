@@ -135,8 +135,34 @@ MIDAS's 17:01 ET packet (filed by PROME; WILL_QUEUE 918's caveat corrected 17:02
 
 ## Plan read
 
-(PROME's)
+**Read 1 of this base's episode, recorded 2026-12-15 17:15 ET (`date`) by PROME prome-436.** Blind reader: `coldreader` on Sonnet (hb53-plan-reader), given the candidate, the DEMOTED file, this plan and the owner sources. Ledger: the session scratchpad `hb53/PLAN_READ_LEDGER.md` (not kept in the repository). **Result: 60 claims sampled, 44 ✅, 16 ⚠️, 0 ❌.** Its own conservation script placed all 23 entries of the fifty-second list (3 kept, 6 demoted verbatim, 4 retired by event, 10 reworded); headings equal; Kernel and Cadence byte-identical; Pointers differ only by the §KOS number; the Book line equals the generator's output; Open decisions agree with `WILL_QUEUE.md` § OPEN in both directions. PROME checked correction 1 itself at `AGENTS/BRENT/TRADE.md` lines 7 and 45 before the read.
+
+**Fixed (one word, the one permitted class):** W1, kill entry on KRE under $60: "HENRY's red line NOT FIRED" now reads "HENRY's KRE red line NOT FIRED" (HENRY's STATUS names a KRE red under 60; its S&P red FIRED). No other change to the candidate.
+
+**Declared residue from the plan read (⚠️, not fixed):**
+- W2: the stand-down correction names BG-02 as "a separate gate" and does not name BRENT's third gate, Will's [Approve] at the fill (`TRADE.md` line 45 lists three). Root rule #5 still governs any fill.
+- W3: "rated A- / Baa1 / A (low)" does not say that the LOAN carries those ratings, not CoreWeave; kill entry [3] no longer bans "rated investment grade".
+- W4: kill entry [13] now bans only a "bank-wide" credit or funding event; a credit event at a few banks is no longer banned by that line. The one rewording that narrows a ban.
+- W5: row 916's ORANGE rests on secondary sources not read at Fitch (the row says so); the page does not.
+- W6, W7: the snapshot did not exist at the read (created at the install below); the Book line's day count is right only on 12/15 (installed 12/15).
+- W8: "HENRY reads two stories" is HENRY's 12/14 memo, undated on the page.
+- W9: "REGINALD (16:21 ET)" is the memo's write time; the event was named at 16:15 ET.
+- W10: the page does not list what a reinstated order 2 would also need (an up day, KRE $60.00 to $61.99, $1.45 or less, 12/16 to 12/31); TERRY's card and row 921 carry it.
+- W11: "foreign-headquartered customers" is looser than the filing's "designated locations" (headquarters or ultimate parent).
+- W12: the Cadence section, carried byte for byte, says "Plan/read record above"; the page has none above. Kernel pointer "DOCKET L247" stale (already declared).
+- W13: PJM "07:00 to 07:30" matches the price prints; the shortage ran to 07:35.
+- W14: kill entry [19] retired on QUBE's check against a reprint of Nasdaq's list.
+- W15, W16: D:L1446's title; channel paragraphs over the ≤600 B target (both already declared).
+
+**Installed 2026-12-15 17:15 ET (`date`):** live page copied byte for byte to `PROME/archive/HEARTBEAT_PREREBASE_SNAPSHOT_2026-12-15.md` (`cmp` identical); one blank line and the DEMOTED file appended to the end of `PROME/HEARTBEAT_COLD.md` (prefix and suffix asserted); `HEARTBEAT.md` replaced by the candidate (`cmp` identical). Installed page: `HEARTBEAT.md  22677 B (wc -c)  80 lines (wc -l)  crc32 835085214  crc32-no-final-nl 2810642818`; `scripts/read_cap_check.py` reads it under the rotation line.
 
 ## Result read
 
-(PROME's)
+**Read 2 of this base's episode, recorded 2026-12-15 17:18 ET (`date`) by PROME prome-436.** A second blind reader (`coldreader` on Sonnet, hb53-result-reader), bounded to the installation and kept blind to the first ledger. Ledger: the session scratchpad `hb53/RESULT_READ_LEDGER.md`. **Result: 14 ✅, 3 ⚠️, 0 ❌.** Installation integrity confirmed by its own `cmp` and prefix tests (page = candidate; snapshot = the prior committed page; cold file = prior + one newline + the DEMOTED file; one §KOS.19 and one §KOS.19-H heading). The one-word change is true at `AGENTS/HENRY/STATUS.md` (KRE red is a close under 60; 60.24 on 12/15). Every file path, cold section, GATE id, DOCKET line and WILL_QUEUE row on the page resolves. Nothing written in the hour before the install overtakes the page. Its three own counterexamples (the −22.0% share loss over three counts; "none is on record" for a fill before 16:15 ET; QQQ $25.47 under 652.00) all held. No edit was made to the page after this read.
+
+**Declared residue from the result read (⚠️, not fixed on the page):**
+- DOCKET line 1446 (Ghawar) led with "NIGHT 15 COUNTED" while the page, from BRENT's STATUS, says night 17 and nights 18 and 19. The row, not the page, was behind; PROME added a dated note to the row at this time.
+- Kernel pointer "DOCKET L247": the row is RESOLVED and parked (12/04) and is about a different subject. Carried byte for byte by rule; declared in the fifty-second plan and above.
+- Kill line "the 8-K implies 7.4%" does not say the price behind it is unprinted (channel 6 says "issue price not stated").
+
+**Episode count: two reads, the ceiling is three; no further read is owed.** States: IMPLEMENTED (installed) · TESTED (the writer's script audit, PROME's `cmp` checks) · INDEPENDENTLY VERIFIED (two blind reads, 0 ❌) · STILL UNRESOLVED: the declared residue above and in § Plan read and § Declared residue.
