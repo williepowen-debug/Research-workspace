@@ -1,0 +1,25 @@
+vols 62/60/58/56: [28.4, 30.0, 32.5, 34.2]
+62/58 12/16 mid-session: mid $1.45 at KRE 61.21, $1.35 at 61.57, $1.05 at 62.73; mid $2.60 (bid 2.50) at 57.38
+62/58 12/31 close: mid $1.45 at KRE 61.04, $1.35 at 61.30, $1.05 at 62.13; mid $2.60 (bid 2.50) at 58.26
+60/56 12/16 mid-session: mid $1.45 at KRE 59.26, $1.35 at 59.63, $1.05 at 60.82; mid $2.60 (bid 2.50) at nan
+60/56 12/31 close: mid $1.45 at KRE 59.07, $1.35 at 59.33, $1.05 at 60.18; mid $2.60 (bid 2.50) at nan
+[KRE moves 20%] order 1 (<=1.05, 61-64.50): fill 0.31, day-one 0.00 | avg fill $1.02 at KRE $62.90 | harvest 0.16 | lose>half 0.65 | avg P/L $-31
+[KRE moves 20%] order 2 (<=1.45, 60-61.99): fill 0.58, day-one 0.06 | avg fill $1.41 at KRE $61.62 | harvest 0.33 | lose>half 0.51 | avg P/L $-26
+[KRE moves 20%] order 2 wide (<=1.45, 60-64.50): fill 0.58, day-one 0.06 | avg fill $1.41 at KRE $61.62 | harvest 0.33 | lose>half 0.51 | avg P/L $-26
+[KRE moves 20%] 60/56 alt (<=1.00, 60-64.50): fill 0.67, day-one 0.08 | avg fill $0.97 at KRE $61.37 | harvest 0.21 | lose>half 0.67 | avg P/L $-39
+[22% (last 20 sessions)] order 1 (<=1.05, 61-64.50): fill 0.35, day-one 0.00 | avg fill $1.01 at KRE $62.95 | harvest 0.19 | lose>half 0.65 | avg P/L $-24
+[22% (last 20 sessions)] order 2 (<=1.45, 60-61.99): fill 0.61, day-one 0.09 | avg fill $1.41 at KRE $61.63 | harvest 0.37 | lose>half 0.50 | avg P/L $-21
+[22% (last 20 sessions)] order 2 wide (<=1.45, 60-64.50): fill 0.61, day-one 0.09 | avg fill $1.41 at KRE $61.64 | harvest 0.37 | lose>half 0.50 | avg P/L $-21
+[22% (last 20 sessions)] 60/56 alt (<=1.00, 60-64.50): fill 0.69, day-one 0.11 | avg fill $0.97 at KRE $61.41 | harvest 0.25 | lose>half 0.65 | avg P/L $-31
+[22%, cost .05] order 1 (<=1.05, 61-64.50): fill 0.38, day-one 0.00 | avg fill $1.01 at KRE $62.78 | harvest 0.22 | lose>half 0.62 | avg P/L $-15
+[22%, cost .05] order 2 (<=1.45, 60-61.99): fill 0.65, day-one 0.13 | avg fill $1.41 at KRE $61.48 | harvest 0.41 | lose>half 0.47 | avg P/L $-11
+[22%, cost .05] order 2 wide (<=1.45, 60-64.50): fill 0.65, day-one 0.13 | avg fill $1.41 at KRE $61.48 | harvest 0.41 | lose>half 0.47 | avg P/L $-11
+[22%, cost .05] 60/56 alt (<=1.00, 60-64.50): fill 0.73, day-one 0.18 | avg fill $0.97 at KRE $61.23 | harvest 0.29 | lose>half 0.61 | avg P/L $-22
+[30% (options' own)] order 1 (<=1.05, 61-64.50): fill 0.46, day-one 0.01 | avg fill $1.00 at KRE $63.07 | harvest 0.29 | lose>half 0.65 | avg P/L $-7
+[30% (options' own)] order 2 (<=1.45, 60-61.99): fill 0.68, day-one 0.18 | avg fill $1.40 at KRE $61.68 | harvest 0.47 | lose>half 0.48 | avg P/L $-5
+[30% (options' own)] order 2 wide (<=1.45, 60-64.50): fill 0.69, day-one 0.19 | avg fill $1.40 at KRE $61.70 | harvest 0.47 | lose>half 0.49 | avg P/L $-5
+[30% (options' own)] 60/56 alt (<=1.00, 60-64.50): fill 0.74, day-one 0.22 | avg fill $0.96 at KRE $61.51 | harvest 0.38 | lose>half 0.57 | avg P/L $-9
+[30%, cost .05] order 1 (<=1.05, 61-64.50): fill 0.49, day-one 0.01 | avg fill $1.00 at KRE $62.89 | harvest 0.32 | lose>half 0.61 | avg P/L $2
+[30%, cost .05] order 2 (<=1.45, 60-61.99): fill 0.72, day-one 0.24 | avg fill $1.40 at KRE $61.53 | harvest 0.50 | lose>half 0.46 | avg P/L $4
+[30%, cost .05] order 2 wide (<=1.45, 60-64.50): fill 0.72, day-one 0.25 | avg fill $1.40 at KRE $61.54 | harvest 0.50 | lose>half 0.46 | avg P/L $4
+[30%, cost .05] 60/56 alt (<=1.00, 60-64.50): fill 0.78, day-one 0.30 | avg fill $0.96 at KRE $61.31 | harvest 0.42 | lose>half 0.54 | avg P/L $-1
