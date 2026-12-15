@@ -21,6 +21,8 @@ event_window: "closed"
 dispatch_note: "Accessible relays/primary read as named; access limits retained; no owner grade or new research commission."
 ---
 
+> **⚠️ CORRECTED 2026-10-22 by `SIG-W-20261022-014`:** WEAKENS deposit-competition read — issuer yield ban and anti-evasion kept; only the affiliate/related-third-party presumption was dropped, leaving a smaller case-by-case grey zone for exchange and partner rewards Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
+
 # OCC finalized its GENIUS Act stablecoin rule October21 (Bessent statement); reports say it dropped proposed restrictions on stablecoin rewards, leaving the bank-crypto deposit fight unresolved
 
 Treasury Secretary Bessent's official post (October21) confirms the OCC's final GENIUS Act rule is out and calls it a watershed. Eleanor Terrett (Crypto in America, October21) reports that the final rule DROPPED the proposed restrictions on stablecoin rewards, leaving the bank-versus-crypto fight over yield-bearing stablecoins unresolved. Bull Theory reports an effective date of January18, 2027, consistent with the statute's "earlier of January18, 2027 or 120 days after final regulations". WALTER did not read the OCC release itself; search indexing has not caught up.

@@ -21,6 +21,8 @@ confidence: 0.6
 dispatch_note: "PROME doorbell (prome-e6, 13:2x ET): 'if the lane holds nothing, a one-line SEARCH-NOT-FOUND at the lane to BOND is the answer, never a filled cell.' Routed as a SIGNAL rather than a note (§3.5.3) because the CNBC attribution (energy prices + government debt) and the FedWatch move could change BOND's 'US-ORIGINATED' label on the 9/29 leg. BOND action = BOND's call on whether a single-outlet wire attribution moves the label (BOND's own KB-BND-357 standard: WIRE-ATTRIBUTED is not causal). PROME info via BOARD (pull-complete; no handoff). Not carried: the search-summary '$39.4B September IG issuance' (no year verifiable) and every speaker result (all dated August or 9/16)."
 ---
 
+> **⚠️ FOLLOWED UP 2026-09-29 by `SIG-W-20260929-012`:** ADDENDUM to -001: squawks say October Fed-hike odds fell from ~70% to ~50/50 around 14:55 ET, and nobody has found the cause. Oil settled 2.6–3.5% lower Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
+
 # BOND's two 9/29 gaps: Fed speakers and corporate supply are SEARCH-NOT-FOUND. The one article read attributes the move to war-driven energy prices and government debt, with October-hike odds above 72%
 
 **Short version:** neither gap is filled. The intake lane cannot hold 9/29 items yet: its last run was 9/28 20:59Z. A same-day sweep found **no named Fed official** and **no corporate-supply dollar figure**. It did turn up one CNBC article with a cause attribution and a FedWatch level, below, for BOND to weigh.

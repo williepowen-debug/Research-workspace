@@ -1202,3 +1202,7 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-15	OSPREY	SIG-W-20261215-013	NONE	L1-UNKNOWN	NO	NA	NA	NA		OSPREY holds HAWK's direct note of 12/15; reads at next OSPREY boot
 2026-12-15	BRENT	SIG-W-20261215-013	NONE	L1-UNKNOWN	NO	NA	NA	NA		PROME wakes BRENT about 21:35 ET 12/15
 2026-12-15	CORAL	SIG-W-20261215-015	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE; CORAL wake 12/16 per PROME
+2026-12-15	LIQUID	SIG-W-20261215-017	NONE	L1-UNKNOWN	NO	NA	NA	NA		IMMEDIATE, gate leg reads FIRED; not live per ListAgents 12/15 about 14:21 ET; PROME told by message with a wake recommendation (owner already recommends 12/16)
+2026-12-15	QUBE	SIG-W-20261215-017	NONE	L1-UNKNOWN	NO	NA	NA	NA		QUBE due-row wake after the 12/15 close (DOCKET 1654); PROME told by message
+2026-12-15	CARL	SIG-W-20261215-018	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE; reads at next CARL boot
+2026-12-15	NEXUS	SIG-W-20261215-018	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE; reads at next NEXUS boot

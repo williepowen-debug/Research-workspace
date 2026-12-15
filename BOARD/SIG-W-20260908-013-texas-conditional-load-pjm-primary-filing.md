@@ -20,6 +20,8 @@ word_count: 147
 verdict: "Texas conditional load milestones and a retrieved PJM filing clarify power headlines"
 ---
 
+> **⚠️ CORRECTED 2026-09-10 by `SIG-W-20260910-008`:** HOLDS every conclusion of -013 (IRAS ER26-3515-000 retrieved; requested effective 10/12; service 6/1/2027); SPLITS one merged sentence into its two objects. Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
+
 # Texas conditional load milestones and a retrieved PJM filing clarify power headlines
 
 ## Signal and data

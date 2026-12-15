@@ -20,6 +20,8 @@ word_count: 855
 dispatch_note: "Small-items fold (WQ-622 A), combo:none. Each subject searched on the BOARD first; repeats listed with IDs."
 event_window: "open"
 ---
+
+> **⚠️ CORRECTED 2026-12-02 by `SIG-W-20261202-033`:** 031 item 13 FLIP of WALTER framing (US half of the SPR claim consistent with BRENT; BRENT reading unchanged); 028 WEAKEN (NGF27 +3.4% on closes, not +3.8%) Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
 # Small items, Dec 2 afternoon (Will's bookmarks, third scan): Reuters poll, all 93 economists see a Fed hike to 4.00-4.25% on Dec 9; OMFIF central-bank payments survey; BPI stablecoin capital letter; housing (Reventure demand index 0.7, MBA applications -3.6%, two unverified sales claims); CRE refinancing claims; Russia 2027 military budget; China crude buying; repeats (SPR 44-year low is 017; Treasury buyback; SOFR and repo; Huang)
 
 **combo:none.** Logged by theme for owners; logging is not scoring. P = page read, S = snippet, X = X post only (claim).

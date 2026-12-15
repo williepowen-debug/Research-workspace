@@ -17,6 +17,8 @@ consumer_lens: HOMER owns housing asset-market → consumer/collateral transmiss
 cluster_secondary: CONSUMER_STAGFLATION
 ---
 
+> **⚠️ CORRECTED 2026-08-22 by `SIG-W-20260822-004`:** 🟠 **"Mortgage demand is now WORSE than the Great Financial Crisis" — FALSE as stated. And it is the THIRD housing superlative in 24 hours built the same way: a genuinely weak LEVEL welded to a FALSE REFERENT.** Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
+
 # 🟠 **Pending home sales appear to be sitting AT the April-2020 lockdown trough — and separately, two different "30-year mortgage rates" are in circulation 10bp apart. The second one I can prove; the first one I cannot, and it is the one people will repeat.**
 
 ## 1. 🔴 THE HALF I CAN PROVE — two 30-year mortgage rates, both correct, 10bp apart

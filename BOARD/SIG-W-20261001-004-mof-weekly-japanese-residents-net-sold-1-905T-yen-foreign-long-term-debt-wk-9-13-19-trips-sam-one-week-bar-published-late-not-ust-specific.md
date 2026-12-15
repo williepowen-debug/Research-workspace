@@ -21,6 +21,8 @@ info: ["HENRY", "BOND", "RED", "PROME"]
 dispatch_note: "Domain JAPAN_BOJ: SAM is the default action desk but is the ORIGINATOR; SAM's registered cross-agent row ('MOF weekly net selling -> LIQUID orange') names LIQUID, so LIQUID = action (UST-demand read). HENRY info per SAM. BOND info: BOND owns the ratified 4-week WATCH line on this same series (not tripped). RED info per domain default. PROME info (pull-complete, no handoff). ZHAO not added: UST_FOREIGN is ZHAO's row, but this print is not UST-specific and SAM says never infer UST sales from it. Precedence PRIORITY not IMMEDIATE: SAM rates it orange; the week ended 9/19; one print is not a regime. LIQUID is IN-FLIGHT as a PROME subagent at dispatch, so no doorbell (P0)."
 ---
 
+> **⚠️ CORRECTED 2026-10-01 by `SIG-W-20261001-006`:** NEUTRAL — the headline and the bar trip are unchanged. What changes is WALTER's framing that SAM's 4-week and 12-week figures 'did not reproduce': both sets are correct on different data vintages. SAM's rank-count error is confirmed and its 'on-cycle' framing is withdrawn. Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
+
 # Japanese residents net-sold ¥1.905T of foreign bonds in the week of 9/13–19, past SAM's one-week bar. The week was published late. All residents, not UST-specific.
 
 **SAM's alert, verified at its ledger row:** MOF weekly data, Japanese residents' net transactions in **foreign long-term debt**, week **9/13–9/19 = −¥1,904.9B** (net selling). SAM's registered one-week bar is **>¥1.5T selling**, so it trips.

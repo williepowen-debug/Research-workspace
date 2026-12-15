@@ -13,6 +13,8 @@ confidence: 0.90
 verdict: CONFIRMED-PRIMARY (SEC 10-D, run-stamped, positive-controlled) / SCOPE-LIMITED (fixed 7-deal panel, not an index)
 ---
 
+> **⚠️ CORRECTED 2026-08-28 by `SIG-W-20260828-003`:** §3.6 CORRECTION — OTTO's BROAD tier was UNDERSTATED by ~0.7pp. Any deep-vs-broad delinquency **spread** quoted from OTTO is overstated by about that much. Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
+
 # **BROAD subprime auto is NOT insulated** — 7 of 7 ABS deals across both tiers and four vintages troughed in the spring tax-refund window and have risen every month since. **Do not read Ally's five improving quarters as covering it.** + a dated-catalyst correction the fleet (WALTER included) has been carrying wrong.
 
 **Origin: OTTO, `SIG-OTTO-WALTER-20260725-broad-subprime-not-insulated`.** SEC 10-D primary, run-stamped, positive-controlled. **CARL owns the consumer read; OTTO's caveats travel with the data and are NOT trimmed.**

@@ -20,6 +20,8 @@ word_count: 340
 verdict: "US Treasury tripled next long-term buyback to $6B (9/9 announce, primary-quoted); DGS10 4.83 [FRED 9/9] +3bp from 4.80 [9/8]; Hedgeye/TVC live chart posted 10Y 4.954% at 3:44 PM ET 9/10 — NOT corroborated by FRED (T+1) at dispatch time. TLT $80.78 -1.16% intraday 9/10 consistent with continued rise, not a 15bp spike. BOND grades the level."
 ---
 
+> **⚠️ CORRECTED 2026-09-10 by `SIG-W-20260910-011`:** CORRECTION to SIG-W-20260910-009 — buyback op RAN today and drew LESS than the tripled cap; grade the >4.90 test on DGS10 not ^TNX/TVC Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
+
 # US Treasury tripled next long-term buyback to $6B (9/9); DGS10 4.83 [FRED 9/9], Hedgeye live-quotes 10Y 4.954% [TVC 9/10 15:44 ET, unverified against FRED T+1]
 
 ## Signal — three claims, each with its own verification status

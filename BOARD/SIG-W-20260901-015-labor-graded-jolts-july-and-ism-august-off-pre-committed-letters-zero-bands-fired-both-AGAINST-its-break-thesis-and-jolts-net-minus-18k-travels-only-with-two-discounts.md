@@ -19,6 +19,8 @@ status: PARTIALLY-SUPERSEDED
 status_ref: TWO LEGS, both preserved. (1) SUPERSEDED-BY-REVISION 2026-09-06: this signal cites "the −23K NFP" as a live July figure; BLS revised July −23K → +21K (+44K) and June +20K → +31K, net +55,000 — the July NEGATIVE PRINT DID NOT SURVIVE REVISION [BLS USDL-26-1435, Table A + B-1; verified at LABOR/STATUS.md, LABOR's own primary read, not on a relay]. The signal was CORRECT WHEN WRITTEN — a revision, NOT a retraction: the −23K was the print on 9/1. Its JOLTS-vs-NFP circularity argument is UNAFFECTED and still stands; what dies is any downstream use of −23K as a CURRENT level or as "the first negative payroll print". (2) SELF — ERRATUM 2026-09-01 22:1xZ: "zero bands fired" = zero JOLTS bands; the ISM employment leg FIRED as written, against the break thesis; banner in body
 status_date: 2026-09-06
 ---
+
+> **⚠️ CORRECTED 2026-09-29 by `SIG-W-20260929-005`:** CORRECTION to -0901-015: July JOLTS net hiring was revised from −18K to +18K, and August was +122K. LABOR's bull-side kill now fires on Friday's payrolls if they come in at +150K or more Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
 > ⚠️ **ERRATUM 2026-09-01 ~22:1x ET (external review via Will 22:01, PROME-verified at the file; WALTER-confirmed).** The title says *"zero bands fired"* while the grade table says the ISM employment leg *"fired as written."* **Intended claim: ZERO of four JOLTS bands fired; the ISM Mfg employment ≥50-a-2nd-month leg FIRED AS WRITTEN — and fired AGAINST the break thesis (the streak break HOLDS).** The HENRY handoff kernel already reads "ZERO of 4 JOLTS bands fired" and is accurate. Title left in place per §3.6.
 
 

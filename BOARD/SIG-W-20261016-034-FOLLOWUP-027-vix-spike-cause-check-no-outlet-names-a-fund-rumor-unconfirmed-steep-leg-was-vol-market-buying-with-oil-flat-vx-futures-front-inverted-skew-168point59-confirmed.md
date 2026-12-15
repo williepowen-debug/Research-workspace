@@ -16,6 +16,8 @@ entities: [CBOE:VIX, CBOE:VVIX, CBOE:VX, CBOE:SKEW, CRWV]
 source: WALTER Rule-9 verify helper (read-only, Opus), report AGENTS/WALTER/research/2026-10-16_evening/verify-vol-rumor.md (written 21:40:55Z); Cboe delayed quotes and Cboe VX settlement CSV 10/16; CNBC, Reuters (syndicated), CBS/AP, Seeking Alpha, CoinDesk
 ---
 
+> **⚠️ CORRECTED 2026-10-16 by `SIG-W-20261016-037`:** SIG-W-20261016-037 — CORRECTION to 034: the earliest dated report of the VIX "blowout" rumor is Oliver Renick's own X post at 13:36 ET (17:36:33Z), not Seeking Alpha at 14:47 ET. It still comes AFTER the 13:20 ET VIX peak, so 034's reading stands. What changes is how close the two are: 16 minutes, not 87. Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
+
 # SIG-W-20261016-034 — Follow-up to the 027 FLASH. No credible outlet names a fund behind Friday's "hedge fund blowout" rumor, and the rumor is unconfirmed. The steep VIX leg (12:47–13:20 ET, +25%) came with oil flat and the S&P down only 0.45%, so it looks like buying inside the volatility market. Oil was the backdrop, not the trigger of that leg. The numbers in 027 hold, and two are now upgraded to publisher basis.
 
 ## The numbers, upgraded

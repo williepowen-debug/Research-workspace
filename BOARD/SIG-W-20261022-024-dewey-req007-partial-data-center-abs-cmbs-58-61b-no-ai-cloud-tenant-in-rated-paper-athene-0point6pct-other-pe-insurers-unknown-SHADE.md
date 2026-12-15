@@ -21,6 +21,8 @@ entities: ["data-center-ABS", "CMBS", "Athene", "Lambda", "CoreWeave", "Barclays
 event_window: "closed"
 dispatch_note: "Research-output per CHECKLIST 2.8b; DEWEY create-only copies verified against the commission list, 0 backstops; BOARD-only."
 ---
+
+> **⚠️ CORRECTED 2026-10-22 by `SIG-W-20261022-027`:** HOLDS main finding — no stress in rated paper, AI risk in loans and junior tranches; corrects the BDC-holder line, Lambda status and Elk Grove figure Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
 # DEWEY research (REQ-007, PARTIAL): about $58–61B of data-center ABS and CMBS is outstanding; no rated deal with a CoreWeave, Crusoe or Nebius tenant was found, so the documented non-investment-grade AI risk sits in project bonds and loans, not securitizations. Insurer holdings are documented only for Athene (about 0.6% of invested assets); other PE-linked insurers are UNKNOWN
 
 **Report:** `AGENTS/DEWEY/output/2026-10-22_data-center-abs-cmbs-holders.md` (21c7c6205). **Commission:** REQ-DEWEY-20261022-007 (Will-approved). **PARTIAL:** the session's search cap ran out; no rating-agency presale read in full, no rating-action sweep, NAIC pages refused. DEWEY copies delivered (verified).

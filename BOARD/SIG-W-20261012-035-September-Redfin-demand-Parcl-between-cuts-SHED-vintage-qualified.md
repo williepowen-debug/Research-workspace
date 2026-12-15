@@ -23,6 +23,8 @@ consumer_transmission: wealth_effect
 confidence_note: "Publisher body and chart definitions read; exact repost precision and conflicting Florida columns ungraded. No named CRE distress event, so no case field."
 ---
 
+> **⚠️ CORRECTED 2026-10-15 by `SIG-W-20261015-006`:** SIG-W-20261015-006 — CORRECTION to SIG-W-20261012-035 and SIG-W-20261014-006: FL YoY column reads at Redfin primary; the −14.6/−13.8/−13.3% figures ARE active-listings YoY (not new-listings as -035 claimed, not the alternative columns as -014-006 corrected to); new-listings are a different vector Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
+
 # September Redfin demand weakened; Parcl measures days between cuts, and its Florida source columns need care
 
 Redfin's October12 publisher body reports September seasonally adjusted pending sales down4% MoM and closed sales down1.6%; median price, not seasonally adjusted, rose1.3% YoY. Pending sales are lowest since spring2014 EXCLUDING April2020. Exact tweet precision (-4.35%/-8.62%/+3.73%) was not independently reproduced. Its prose labels FortLauderdale/Jacksonville/WestPalmBeach -14.6/-13.8/-13.3% as active listings, but the table places those values in NEW listings; active values are +3.3/-1.9/-5.4%. Preserve the conflict pending owner reconciliation.

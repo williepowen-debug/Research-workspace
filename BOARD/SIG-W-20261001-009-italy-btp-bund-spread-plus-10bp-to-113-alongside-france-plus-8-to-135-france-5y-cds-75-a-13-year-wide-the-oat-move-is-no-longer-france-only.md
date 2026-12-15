@@ -20,6 +20,8 @@ info: ["BOND", "LIQUID", "REGINALD", "CARL", "RED"]
 dispatch_note: "Source: Will-Telegram 7-image batch 2026-10-01 ~16:28Z (msgs 4796-4802), batch manifest BM-20261001-01, item 2 of 7 (image 2). 'Already ours?' HANS's 10/01 STATUS has France at 130.3 i-i and its Italy row is 9/18-stale, so the Italy leg and the CDS print are new to the owner. Domain EUROPE_MACRO -> HANS action (re-test the 'idiosyncratic' read), BOND backup for time-critical per the row's Limit 1. Info BOND, LIQUID, REGINALD, CARL per row; RED info (signal_type divergence vs the owner's read). HANS liveness: its session messaged WALTER at ~16:2xZ (socket), so it is doorbelled directly."
 ---
 
+> **⚠️ CORRECTED 2026-10-01 by `SIG-W-20261001-011`:** STRENGTHENS — -009's claim (not France-only) is confirmed by the owner and the mechanism is named: a Bund flight-to-quality rally with broad periphery widening. -009's Italy level (~113, ZeroHedge) is superseded by HANS's TE-derived ~120. Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
+
 # Italy's bond spread jumped ~10bp alongside France's today. France's 5-year credit default swaps (CDS) are at a 13-year wide. The French sell-off no longer looks France-only.
 
 | Line, 10/01 | Level | Change | Basis |

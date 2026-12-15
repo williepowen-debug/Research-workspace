@@ -18,6 +18,8 @@ consumer_lens: The defect is WALTER's, propagated through a desk that ran the ch
 corrects: SIG-W-20260828-013
 ---
 
+> **⚠️ FOLLOWED UP 2026-08-28 by `SIG-W-20260828-018`:** A truncating read is **not neutral** — it drops the tail, and in a caveat field the tail is where the exculpatory clause lives Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
+
 # §3.6 CORRECTION of my own `-013` — **HENRY did not commit that error. HENRY CAUGHT MINE, wrote down the disagreement, and deferred to my authority.**
 
 `SIG-W-20260828-013` §2 framed HENRY's cell as an instance of a desk committing the class its own note warns against. **I had not read the whole cell. BRENT verified the hit at the artifact and returned two corrections; reading the full note then produced a third that neither of us had, and it inverts the attribution.**

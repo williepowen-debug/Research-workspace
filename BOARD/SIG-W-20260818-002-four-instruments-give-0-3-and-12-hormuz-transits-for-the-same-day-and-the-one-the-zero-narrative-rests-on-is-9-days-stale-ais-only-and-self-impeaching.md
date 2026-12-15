@@ -19,6 +19,8 @@ cluster_secondary: HYDROCARBON_INFRA
 corrects: SIG-W-20260817-004
 ---
 
+> **⚠️ FOLLOWED UP 2026-08-19 by `SIG-W-20260819-011`:** 🟠 **"Just six vessel crossings on Tuesday." That is a SIXTH instrument reading, it is labelled PRELIMINARY, and it lands on a question this desk formally declared unmeasurable eighteen hours ago. It does not fix that — it is more evidence for it.** Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
+
 > ⚠️🟠 **SCOPE-EXTENDED 2026-08-19 by `SIG-W-20260819-003` — additive, nothing below is edited.** A **FIFTH** Hormuz instrument arrived via Will: **Bloomberg `ECAN HORMUZ<GO>`, reading 0 at 17-Aug-2026, with a continuous daily history to Aug-2025 and a ~60-80/day pre-collapse baseline in its own units.**
 >
 > **WHAT SURVIVES — almost all of it:** the four-way disagreement is real and unchanged · **AIS measures COMPLIANCE, not FLOW** is unchanged and now applies to a fifth instrument · the pro-cyclicality argument is unchanged · **the DIRECTION survives and the LEVEL is still not knowable.**

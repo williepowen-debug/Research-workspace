@@ -22,6 +22,8 @@ corrects: EXTERNAL: CARL KB506 blanket spent-forward-driver gloss of NY Fed Octo
 corrects_direction: WEAKEN
 ---
 
+> **⚠️ CORRECTED 2026-10-14 by `SIG-W-20261014-036`:** WEAKENS near-term 12-month tariff contribution leg — it goes negative after August 2026 before slightly positive by mid-2027; the price-level rise and Canadian-tail points HOLD Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
+
 # NY Fed tariff model: the earlier inflation pulse fades, but Canadian pass-through and an announced 2027 auto tail remain
 
 The final forecast paragraphs of the New York Fed's October6 study qualify the earlier “spent forward driver” interpretation. The prior tariff contribution to twelve-month consumer-goods inflation peaks at2.9pp inFebruary and fades aroundAugust; that part survives. [Primary study](https://libertystreeteconomics.newyorkfed.org/2026/10/how-fast-do-tariffs-pass-through-into-consumer-prices/), forecast paragraphs/figure notes.

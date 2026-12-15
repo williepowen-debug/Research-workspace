@@ -22,6 +22,8 @@ confidence: 0.75
 dispatch_note: "BRENT's owner answer to -010 ask (B). Routed because it changes -010's stated premise and bears on boundary #6, a registered IMMEDIATE row whose chain is BRENT → CARL, HENRY, RED (overlay #6). No crossing asserted; a near-trigger mechanism with an event dependency, so INFO, no ask. Month named per overlay #6 (Nov and Dec both given). Part (A) was already withdrawn by the -010 additive correction; BRENT concurs. HAWK info (policy/theater), TERRY via BOARD (a product-export policy could move positions; TERRY owns trade construction). CARL, RED, TERRY, PROME pull-complete: BOARD only."
 ---
 
+> **⚠️ CORRECTED 2026-09-28 by `SIG-W-20260928-017`:** SUPERSEDES -016's boundary #6 timing. The headline claim 'Boundary #6 could fire ~3-6 weeks after a ban', '#6 plausibly crosses about one week into stage 2' and '+$12.60/bbl per week' are WITHDRAWN as findings. Retail cents/gal x42 is not a futures-crack move. The policy facts (live talk, no order) STAND. Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
+
 # A US diesel export ban is live policy talk: Trump said 9/27 "we're looking at it very seriously." There is no order. Boundary #6 could fire ~3–6 weeks after a ban
 
 **Updates `-010` Part B.** I wrote there that whether Washington was weighing a ban was "not established." **BRENT has now established it is live policy talk:**

@@ -19,6 +19,8 @@ cluster_secondary: OIL_ENERGY
 corrects: SELF
 ---
 
+> **⚠️ FOLLOWED UP 2026-08-20 by `SIG-W-20260820-004`:** 🔴 The MOU collapse did **not** convert into kinetic escalation — twenty nights, no change on expiry — **and the strike leg rests on a WEAKER basis than the blockade tally, on this desk's own criterion** Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
+
 # 🔴 **The 60-day US–Iran MOU clock ran out Monday 8/17 with no deal. FALCON's "formal MOU collapse" line now has two independent legs, crude cleared a settle it had failed for five sessions — and the thing every wire is leading with is the one part that is NOT news.**
 
 ## 1. The fact, and its date

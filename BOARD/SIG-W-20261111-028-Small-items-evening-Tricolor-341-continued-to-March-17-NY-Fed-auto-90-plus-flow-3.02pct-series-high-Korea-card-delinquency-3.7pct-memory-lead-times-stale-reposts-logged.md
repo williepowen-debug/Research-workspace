@@ -20,6 +20,8 @@ word_count: 314
 dispatch_note: "Folded small items, logged per WQ-622 (small news recorded for combination; logging is not scoring). OTTO's two lines are OTTO's reads. Lane lines are headline-level unless marked. Two GPU_FINANCE_REVIEW items dated at source and found to be old reposts. No directed ask. CARL is pull-complete: INFO by BOARD diff."
 event_window: "closed"
 ---
+
+> **⚠️ CORRECTED 2026-12-02 by `SIG-W-20261202-002`:** WEAKEN: the level 3.0232% stands; 'a series high by 2 bp' is wrong; it is the highest since 2010 Q1, seven quarters higher 2008 Q3 to 2010 Q1, peak 3.4769% in 2009 Q2 Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
 # Small items, November 11 evening: Tricolor creditors' meeting continued to March 17; NY Fed auto 90+ flow 3.02%, a series high; Korea bank card delinquency 3.7%; memory and chip lines; two GPU-finance headlines are old reposts
 
 | Item | What it says | For | WALTER check |

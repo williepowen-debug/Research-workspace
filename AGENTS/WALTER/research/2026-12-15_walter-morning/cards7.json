@@ -1,0 +1,118 @@
+[
+ {
+  "id": "SIG-W-20261215-017",
+  "slug": "LIQUID-GATE-LIQ-069-leg-1-FIRED-on-the-Dec-14-cell-BB-236-above-220-with-CCC-flat-plus-10-over-5-sessions-HY-385-and-QUBE-credit-family-plus-25-over-10-observations-past-its-15-line-LIQUID-QUBE",
+  "title": "Credit, 12/14 FRED cells: LIQUID's GATE-LIQ-069 leg 1 reads FIRED (BB spread 236 bp, over 220, with CCC flat at +10 bp over five sessions), and QUBE's credit family reads +25 bp over ten observations, past its 15 bp line; HY 385, +5 on the day. Owners grade",
+  "body": "# Credit 12/14: two registered tests crossed on the new FRED cells, neither graded by its owner yet\n\nFRED posted the 12/14 cells today. WALTER read them about 14:20 ET and ran LIQUID's own grader read-only. These are readings against registered letters; the grade is each owner's.\n\n| Series (bp) | 12/08 | 12/09 | 12/10 | 12/11 | 12/14 |\n|---|---|---|---|---|---|\n| HY | 360 | 365 | 376 | 380 | **385** |\n| BB | 214 | 217 | 227 | 230 | **236** |\n| B | 397 | 404 | 417 | 421 | 428 |\n| CCC | 1,359 | 1,369 | 1,381 | 1,380 | 1,374 |\n| Investment grade | 95 | 95 | 97 | 99 | 101 |\n| VIX close | 21.83 | 20.73 | 26.23 | 23.25 | 24.61 |\n\n| Test | Letter | Reading on 12/14 | State |\n|---|---|---|---|\n| **GATE-LIQ-069 leg 1** (LIQUID) | BB strictly over 220 while CCC is flat (five-session change within 15 bp) | BB 236; CCC +10 against 12/07 | **reads FIRED** by `gate069_legs.py --since 2026-12-11`, first-published cells |\n| GATE-LIQ-069 leg 4 | any of CRWV, IREN, APLD, NBIS at -15% on the session with HY +5 or more | HY +5 met; worst IREN -4.31% | not fired |\n| **QUBE stack, credit family** | HY change over 10 observations of 15 bp or more | 385 against 360 [11/30] = **+25** (was +12 on 12/11) | past the line. QUBE's 12/14 note: 3 more bp 'makes the stack 3 of 4 DOWN and a fire'. Its close run uses the newest posted cell, so this one enters at the 12/15 close, and a fire also needs its price and events families still DOWN |\n| WALTER safety net | HY +25 bp in one session | +5 | not met |\n\n**What it says:** since 12/08 single-B has widened 31 bp, BB 22 and CCC only 15, with CCC 6 bp tighter on 12/14. The move is in the middle and upper junk grades more than in the weakest.\n\n**Limits:** one observation. LIQUID's STATUS counts three legs already fired (L2, L5, L4 of 11/20), so the 'two fired' consequence was reached earlier; whether a fourth leg asks for anything new is LIQUID's call. CCC was not flat on 12/10 or 12/11, so the flat reading is partly the five-session window moving on. Nothing here attributes the BB move to AI issuers.\n\n**Action:** LIQUID: grade leg 1 on the 12/14 cell and state any consequence (NEXUS flag, discriminator re-run). QUBE: grade the credit family on the 12/14 cell and the stack.\n",
+  "source": "FRED BAMLH0A0HYM2, BAMLH0A1HYBB, BAMLH0A2HYB, BAMLH0A3HYC, BAMLC0A0CM, VIXCLS, read 12/15 about 14:20 ET; AGENTS/LIQUID/scripts/gate069_legs.py; AGENTS/LIQUID/STATUS.md line 35; AGENTS/QUBE/STATUS.md line 100",
+  "origin": [
+   "WALTER obligations sweep 2026-12-15 (Will)"
+  ],
+  "action": [
+   "LIQUID",
+   "QUBE"
+  ],
+  "info": [
+   "NEXUS",
+   "HENRY",
+   "REGINALD",
+   "BROCK",
+   "VULCAN",
+   "VIOLET",
+   "PROME"
+  ],
+  "precedence": "IMMEDIATE",
+  "signal_type": "threshold-crossed",
+  "confidence": 0.9,
+  "confidence_language": "FRED cells and the owner's grader; owner grade pending",
+  "cluster": "PC_STRESS",
+  "domain": "CREDIT_SPREADS",
+  "entities": [
+   "BAMLH0A1HYBB",
+   "BAMLH0A3HYC",
+   "BAMLH0A0HYM2",
+   "GATE-LIQ-069",
+   "QUBE stack"
+  ],
+  "dispatch_note": "IMMEDIATE as a registered gate leg reading FIRED (precedent 20261124-022). Not a safety-net FLASH: HY +5 on the session. Neither owner live per ListAgents; PROME told by message.",
+  "event_window": "open",
+  "route_origin": "threshold scan",
+  "route_summary": "GATE-LIQ-069 L1 reads FIRED on 12/14 (BB 236, CCC +10); QUBE credit family +25 past 15; HY 385"
+ },
+ {
+  "id": "SIG-W-20261215-018",
+  "slug": "OTTO-Santander-November-auto-loan-filings-turn-rule-not-fired-by-0.02-point-same-age-delinquency-better-for-the-first-time-V4-red-to-orange-composite-32-to-31-CARL-NEXUS",
+  "title": "OTTO: Santander's November auto-loan filings. The 'turn' rule did not fire, by 0.02 of a point; same-age delinquency is better for the first time but losses are about 11% higher; OTTO's V4 goes red to orange and its composite 32/50 to 31/50",
+  "body": "# OTTO: Santander November collections\n\nOTTO's packet of 12/15, read whole; figures and grades are OTTO's, from the SEC 10-D exhibits.\n\n| Deal | 60+ day delinquency, November | A year earlier | Gap |\n|---|---|---|---|\n| SDART 2022-6 | 11.94% | 11.30% | +0.64 |\n| SDART 2023-1 | 10.32% | 10.31% | +0.01 (+0.017 on dollar balances) |\n| SDART 2024-1 | 10.09% | 9.34% | +0.75 |\n| Mean | | | +0.47 (October +0.72) |\n\n- **Turn rule NOT FIRED.** It needed a mean at or under zero, or any one deal better on the year. The pools are the same and 12 months older, so loan aging is inside the gap.\n- **Same loan age (35 months):** 2024-1 at 10.09% against 2023-1 at 10.31%, **-0.22 points, the first negative** (it was +0.84 at 29 months). One month, not a run.\n- **The other way:** 2024-1 has lost 10.22% of its original pool against 9.19% at the same age, about 11% more. Faster charge-off may explain part of the better delinquency figure.\n- **Score:** OTTO moved V4 from red to orange (4 to 3) on that same-age read; composite 32/50 to **31/50**. No registered trigger fired.\n- **Bridgecrest (the Carvana-linked pools): not graded.** Nothing filed at 11:52 ET; its usual time is 10:03 to 10:23 ET on the day. It is not overdue (deadline about 12/30) and the cause is unknown. Draw nothing about Carvana.\n\nNo investment implication claimed by OTTO; no TERRY packet.\n\n**Action:** CARL and NEXUS: use 31/50 and V4 orange in place of 32/50 and red; do not quote '57 of 57 worse' without saying the loans are also a year older.\n",
+  "source": "OTTO packet SIG-OTTO-WALTER-20261215-santander-november-turn-not-fired-v4-orange; AGENTS/OTTO/research/2026-12-15_10d-november/READOUT.md; SEC 10-D accessions 0001193125-26-496288, -496317, -496348 (read by OTTO)",
+  "origin": [
+   "OTTO packet to WALTER (ACTION), 2026-12-15"
+  ],
+  "action": [
+   "CARL",
+   "NEXUS"
+  ],
+  "info": [
+   "BROCK",
+   "REGINALD",
+   "RED",
+   "PROME"
+  ],
+  "precedence": "ROUTINE",
+  "signal_type": "research",
+  "confidence": 0.9,
+  "confidence_language": "owner's read at the primary; WALTER did not re-read the exhibits",
+  "cluster": "CONSUMER_STAGFLATION",
+  "domain": "CONSUMER_CREDIT",
+  "entities": [
+   "Santander",
+   "SDART 2022-6",
+   "SDART 2023-1",
+   "SDART 2024-1",
+   "Bridgecrest",
+   "OTTO V4"
+  ],
+  "dispatch_note": "OTTO's ask: route to CARL and NEXUS. New month, not a correction of 20261201-038. OTTO packeted RED and PROME directly.",
+  "event_window": "closed",
+  "route_origin": "owner packet",
+  "route_summary": "Santander Nov: turn not fired by 0.02; same-age DQ -0.22; OTTO V4 orange, composite 31"
+ },
+ {
+  "id": "SIG-W-20261215-019",
+  "slug": "Small-items-Dec-15-afternoon-Tricolor-Chu-pretrial-continues-Wed-Dec-16-11-00-ET-FRED-confirms-S-and-P-6984.6-for-HENRY-red-line-NAHB-and-retail-sales-Wednesday",
+  "title": "Small items, Tue 12/15 afternoon: US v. Chu (Tricolor) pretrial conference continues Wed 12/16 at 11:00 ET; FRED posts the S&P 500 at 6,984.6 for 12/14, agreeing with the close that fired HENRY's red line; Wednesday calendar",
+  "body": "# Small items, Tue 12/15 afternoon\n\nLogging is not scoring (WQ-622 A).\n\n| # | Item | Source | Owner | Note |\n|---|---|---|---|---|\n| 1 | **US v. Chu (Tricolor), 1:25-cr-00579:** the 12/09 pretrial conference was held and **continues Wed 12/16, 11:00 AM ET**, Courtroom 11D, Judge Castel. Evidence motions ruled on (ECF 178, 184, 198); how is only in the transcript | OTTO packet 12/15; minute entry on CourtListener, public 10:09 ET | CARL, BROCK, REGINALD | combo:OTTO/tricolor. Updates 20261211-012 row 2 (text was not public then). Trial date 1/25/2027 neither confirmed nor moved. Not the Tricolor bankruptcy hearing on Chu's insurance the same day, 11:00 AM **Central**. The last entry took six days to appear, so silence after 12/16 is not an outcome |\n| 2 | **S&P 500, 12/14: 6,984.6 on FRED**, agreeing with the 6,984.58 vendor close on card 20261215-001; under HENRY's 7,037.04 red line | FRED SP500, read 14:20 ET | HENRY | combo:HENRY/spx. Confirms the basis HENRY was waiting for; grade is HENRY's |\n| 3 | **Wed 12/16 at 8:30 ET:** November retail sales (CARL) and the Employment Cost Index entry (LABOR; content not checked) | HENRY ECON_CALENDAR | CARL, LABOR | combo:none. Calendar only |\n| 4 | **NAHB builder survey, December:** reported due Wed 12/16; not found published today. November was 25, the lowest since April 2012 | reported, page not read; November level from HOMER STATUS | HOMER | combo:HOMER/builders |\n",
+  "source": "OTTO packet SIG-OTTO-WALTER-20261215-chu-pretrial-continues-12-16; FRED SP500; HENRY ECON_CALENDAR; one web search",
+  "origin": [
+   "OTTO packet to WALTER (ACTION), 2026-12-15",
+   "WALTER obligations sweep 2026-12-15 (Will)"
+  ],
+  "action": [],
+  "info": [
+   "CARL",
+   "BROCK",
+   "REGINALD",
+   "HENRY",
+   "LABOR",
+   "HOMER",
+   "PROME"
+  ],
+  "precedence": "ROUTINE",
+  "signal_type": "context",
+  "confidence": 0.85,
+  "confidence_language": "mixed; per row",
+  "cluster": "MISC",
+  "domain": "MULTI",
+  "entities": [
+   "Tricolor",
+   "Daniel Chu",
+   "S&P 500",
+   "NAHB",
+   "retail sales"
+  ],
+  "dispatch_note": "Small-items (WQ-622 A); ROUTINE. OTTO's calendar ask carried in row 1.",
+  "event_window": "open",
+  "route_origin": "owner packet",
+  "route_summary": "Chu pretrial continues 12/16 11:00 ET; FRED confirms S&P 6,984.6; Wed calendar"
+ }
+]

@@ -20,6 +20,8 @@ event_window: "closed"
 word_count: 300
 dispatch_note: "Second CYPHER bank-software pass (13:34 ET), filed to WALTER after card 038 for dedupe and routing (ROUTING_TABLE v0.49 class: PRIORITY, not folded). BOARD grep: N-able, Sefas, SitusAMC and the 9/10 Citizens notice not previously carded (038 carried the April Citizens/Frost print-mail item as class CHK-37 only). CYPHER already sent consequence packets to REGINALD, GIBBS, DEWEY; this card is the BOARD record, no new ask. Events dated Nov 2025 to Oct 2026, not today's news. Bank name in the branch-closure item withheld per CYPHER guardrail 2. Delivery and consumption separate."
 ---
+
+> **⚠️ CORRECTED 2026-10-29 by `SIG-W-20261029-043`:** ATTRIBUTION corrected (spokesperson, not the letter); Citizens row upgraded to notice read; no incident added or removed Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
 # CYPHER second pass on bank software: an MSP tool (N-able N-central) with a regulator's statement of impact, a small NY bank's week-long branch closure blamed on a vendor flaw, a new Citizens Bank breach notice, Sefas named as the print vendor, and SitusAMC
 
 All dated events, logged by CYPHER on 10/29; **none is a PHP2Shell (October wave) victim and none is today's news.**

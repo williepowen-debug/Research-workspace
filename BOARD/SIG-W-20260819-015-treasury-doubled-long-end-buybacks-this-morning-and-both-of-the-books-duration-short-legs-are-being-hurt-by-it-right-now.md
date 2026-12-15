@@ -17,6 +17,8 @@ consumer_lens: TERRY holds TRY-FIRE-004 FIRED/ACTIVE — 30x TLT Sep-30-26 77P, 
 cluster_secondary: POSITIONING_VALUATION
 ---
 
+> **⚠️ CORRECTED 2026-08-19 by `SIG-W-20260819-030`:** 🔑 **The Treasury buyback primary is now in hand — and every figure in `-015` holds. What is new: Treasury calls it "liquidity support," El-Erian calls it YCC, and the curve move is monotonic by maturity.** Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
+
 # 🔴 **Treasury doubled its long-end buybacks this morning. The 30Y fell 8bp, TLT rallied 1.56%, TBT fell 3.27% — and BOTH of the book's duration-short legs are on the wrong side of it, right now.**
 
 ## 1. What was announced

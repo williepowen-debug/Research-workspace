@@ -22,6 +22,8 @@ word_count: 402
 verdict: "VIOLET's cheap-tail window RE-OPENED 4/4 at the 9/17 settle — first OPEN since 9/4, one day before BOJ and ~$6T September triple witching. It is an OPERATOR-DECISION ALERT, NOT a registered gate and NOT a fire. It also supersedes ONE CELL of SIG-W-20260917-002, whose own conclusion is unaffected."
 ---
 
+> **⚠️ FOLLOWED UP 2026-09-19 by `SIG-W-20260919-001`:** HOLDS and STRENGTHENS. -010's conclusion (VIOLET's cheap-tail window OPEN 4/4 at the 9/17 settle) is untouched — every cell in it was a 9/17 SETTLE and none came from the hazardous path. What changes is the subordinate INSTRUMENT HAZARD section: it is promoted out of -010 into this standing signal, now settle-confirmed and quantified. Nothing in -010 is retracted. Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
+
 # VIOLET's cheap-tail window RE-OPENED 4/4 at the 9/17 settle — first since 9/4, one day before BOJ and ~$6T opex
 
 ## ⛔ READ THIS FIRST — WHAT THIS IS NOT

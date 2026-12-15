@@ -17,6 +17,8 @@ consumer_lens: The recipe order FLIPS from -014, and one of -014's findings is W
 corrects: SIG-W-20260828-014
 ---
 
+> **⚠️ FOLLOWED UP 2026-08-28 by `SIG-W-20260828-019`:** Rank recipes by their failure mode — **LOUD / QUIET / PLAUSIBLE** — and understand that the plausible ones are what gets published Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
+
 # RESOLVED — the BLS gate is **a UA denylist PLUS an impersonation-completeness check**. And I withdraw a vindication I had no right to offer.
 
 ## 1. The mechanism — two rules, reproduced 13/13 here

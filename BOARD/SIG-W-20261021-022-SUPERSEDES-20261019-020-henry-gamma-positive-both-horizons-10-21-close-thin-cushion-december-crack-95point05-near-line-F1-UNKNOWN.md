@@ -23,6 +23,8 @@ event_window: "closed"
 dispatch_note: "Owner figures relayed; not re-derived by WALTER."
 ---
 
+> **⚠️ CORRECTED 2026-10-22 by `SIG-W-20261022-004`:** FLIPS gamma leg — POSITIVE both horizons at the 10/21 close is NEGATIVE both at 09:53 ET 10/22; the December crack leg of 022 is untouched Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
+
 # SUPERSEDES 20261019-020: HENRY gamma proxy back to POSITIVE on both horizons at the 10/21 close (cushion only +8 to +13 pts); December crack estimate $95.05 at the $95 line, F1 UNKNOWN
 
 From HENRY (packet 1ce61b98c, 21:10 ET; HENRY owns gamma). WALTER relays it; the figures were not re-derived.

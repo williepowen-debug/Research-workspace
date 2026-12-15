@@ -2762,3 +2762,6 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-15T14:07:30Z	SIG-W-20261215-014	FALCON packet	Corrects 005: Iraq deadline maybe moved to Dec 20; LNG hit probably one ship; Limah tanker ACERS; Dec 15-16 swap is Russia-Ukraine; IMO 163/27	ROUTINE		FALCON,HANS,BRENT,HAWK,SAM,NEXUS,RED,PROME	0.85
 2026-12-15T16:45:59Z	SIG-W-20261215-015	flood lane	Seven new FL flood warnings; Santa Fe and Holder crests lowered; one home at Alafia	ROUTINE	CORAL	AEOLUS	0.95
 2026-12-15T16:45:59Z	SIG-W-20261215-016	x-bookmark	TSA count claim -1.5%; Stellantis detail; KRE 12th fall watch; India deal; Nvidia 2026 low	ROUTINE		HENRY,CRUISE,OTTO,LABOR,REGINALD,KREW,BRENT,VULCAN,NEXUS,HANS,ZHAO,PROME	0.8
+2026-12-15T19:22:46Z	SIG-W-20261215-017	threshold scan	GATE-LIQ-069 L1 reads FIRED on 12/14 (BB 236, CCC +10); QUBE credit family +25 past 15; HY 385	IMMEDIATE	LIQUID,QUBE	NEXUS,HENRY,REGINALD,BROCK,VULCAN,VIOLET,PROME	0.9
+2026-12-15T19:22:46Z	SIG-W-20261215-018	owner packet	Santander Nov: turn not fired by 0.02; same-age DQ -0.22; OTTO V4 orange, composite 31	ROUTINE	CARL,NEXUS	BROCK,REGINALD,RED,PROME	0.9
+2026-12-15T19:22:46Z	SIG-W-20261215-019	owner packet	Chu pretrial continues 12/16 11:00 ET; FRED confirms S&P 6,984.6; Wed calendar	ROUTINE		CARL,BROCK,REGINALD,HENRY,LABOR,HOMER,PROME	0.85

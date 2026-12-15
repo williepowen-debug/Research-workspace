@@ -17,6 +17,8 @@ consumer_lens: Two-thirds of WHAT. The anchor adjudicated this on 2026-07-19 and
 entities: [see body]
 ---
 
+> **⚠️ CORRECTED 2026-08-28 by `SIG-W-20260828-038`:** BRENT has retired THROUGHPUT IMPAIRMENT as a claim its desk may carry — and the sweep for desks carrying it came back **clean** Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
+
 **Bloomberg, carrying Goldman Sachs: oil flows through the Strait of Hormuz have recovered to around TWO-THIRDS of pre-war levels**, limiting the Iran war's impact on global crude.
 
 ## 🔴 THE DENOMINATOR — settled 2026-07-19, not an open question

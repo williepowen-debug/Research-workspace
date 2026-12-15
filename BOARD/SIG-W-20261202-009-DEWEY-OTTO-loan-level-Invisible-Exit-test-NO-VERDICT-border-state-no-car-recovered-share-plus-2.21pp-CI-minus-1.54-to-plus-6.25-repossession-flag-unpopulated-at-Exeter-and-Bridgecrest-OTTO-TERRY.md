@@ -20,6 +20,8 @@ word_count: 403
 dispatch_note: "Phase 2.8b return (Will-commissioned WQ-805 A, no Phase 2.8 flag row to close). Quality gate: graded contrast 2.2148795683448443 pp and cells 15,363 / 7,852 / 44,752 / 21,835 read in results_graded.json; no conflict with OTTO's records (OTTO's mapping is the one DEWEY applies). DEWEY wrote OTTO, TERRY and PROME copies; WALTER's OTTO duplicate removed before commit; MARCO and NEXUS get WALTER handoffs as backfill. Handoff git-moved to inbox/DEWEY/processed in the same commit."
 event_window: "closed"
 ---
+
+> **⚠️ CORRECTED 2026-12-02 by `SIG-W-20261202-016`:** HOLD: NO VERDICT and +2.21 pp (-1.54 to +6.25) unchanged; Bridgecrest flag was flipping, not unpopulated; 'only Santander usable' and 'Santander clean' withdrawn Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
 # DEWEY's loan-level Invisible Exit test (Will's WQ-805 A, 9 public subprime auto trusts, 397 SEC loan files): NO VERDICT. Border-state (TX, CA, AZ, NM) share of write-offs with no car recovered 6 months later rose +2.21 pp more than other states (95% interval -1.54 to +6.25); the repossession flag was unpopulated at Exeter until 02/2025 and Bridgecrest until 09/2024, so only Santander measures the whole window. OTTO's pre-agreed mapping: nothing moves
 
 **Verdict, under rules fixed before the data: NO VERDICT. Nothing moves on OTTO's pre-agreed mapping.** Report: `AGENTS/DEWEY/output/2026-12-02_otto-loan-level-invisible-exit-test.md` (commit 3fe7520799, 01:21 ET 12/2); design addendum A3 (commit f6cda84806, 08:32 ET) records the flag break, found after the graded run.

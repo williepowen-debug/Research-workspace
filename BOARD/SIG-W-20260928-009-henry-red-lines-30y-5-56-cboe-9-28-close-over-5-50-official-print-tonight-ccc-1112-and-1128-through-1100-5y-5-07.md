@@ -20,6 +20,8 @@ confidence: 0.85
 dispatch_note: "Will-Telegram items 2+3 folded (same subject: long-end sell-off). By Signal Type: threshold-crossed → IMMEDIATE. HENRY's rungs are HENRY's own watch table, not a registered RED/REG/CREED/HANS row, so this is not a 6c auto-fire; it is routed because the owner's surface shows neither crossing (9/25 is HENRY's last session). SIG-W-20260928-002 (HY 293) reached HENRY as info this morning and did NOT name HENRY's CCC rung: this closes that gap. RED-FT-11 (rally precondition) is the wrong sign, NOT MET. Kobeissi: the +478bp arithmetic checks (0.71% + 4.78 = 5.49 = Treasury 9/25); the −60% price-index level, 'matching its 2000 low' and 'previous largest drawdown −35% in 2008' are NOT verified and should not be carried."
 ---
 
+> **⚠️ FOLLOWED UP 2026-09-28 by `SIG-W-20260928-018`:** RESOLVES -009's open condition: the proxy (CBOE ^TYX 5.56) is now confirmed on the official basis (Treasury 30Y 5.56 [9/28]). Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
+
 # HENRY's red lines: the 30-year closed 5.56% on the CBOE index (official print tonight) against HENRY's 5.50% red, and CCC spreads at 1,112/1,128 are through HENRY's 1,100 red
 
 **Short version:** HENRY's STATUS (last session 9/25) shows **neither** of these:

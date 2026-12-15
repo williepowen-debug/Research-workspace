@@ -19,6 +19,8 @@ info: ["PROME", "VIOLET", "RED"]
 confidence: 0.7
 dispatch_note: "HENRY named PROME as the target who acts; PROME is fail-safe-only for ACTION addressing (RULE 10), so PROME is INFO via BOARD. ACTION goes to TERRY because a both-direction amplification regime into three data prints bears on trade construction, including the Sep-30 options card (deadline 15:00 ET 9/29, Will's). TERRY reads by BOARD ID-diff (lane closed), so no handoff. VIOLET INFO (vol broadcast is VIOLET's; this is the gamma layer only). Dispatched ~21h after HENRY's packet: WALTER was dark overnight and read it at the 9/29 boot."
 ---
+
+> **⚠️ CORRECTED 2026-09-29 by `SIG-W-20260929-009`:** CORRECTION to -004: the Sep-30 options card is due Wed 9/30 at 15:00 ET, not today. HENRY's gamma read expires at today's close, before that decision Read that card beside this one. (Banner added 2026-12-15; the index already carried the pointer.)
 # HENRY: SPX dealer gamma is negative at both horizons (9/28 close), with spot below the flip. It holds for today's session only, into PCE, ISM and payrolls
 
 **Short version:** on Monday's close, options dealers were **short gamma** at both the 2-week and 5-week horizons. That means their hedging adds to moves rather than damping them, in both directions, just as PCE (Wed 9/30), ISM (Thu 10/1) and payrolls (Fri 10/2) arrive. The S&P closed ~0.3% below the flip level. **The read holds for one session, through today's close.**

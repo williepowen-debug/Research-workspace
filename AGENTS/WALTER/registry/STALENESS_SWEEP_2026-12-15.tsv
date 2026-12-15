@@ -1,0 +1,20 @@
+# BOARD staleness sweep + adjudication record — 2026-12-15 (CADENCE run, 2d past the 14d cadence; FORMAT_SPEC Signal Lifecycle)
+# Trigger: walter_doctor staleness_sweep_overdue (16d since 2026-11-29), during Will's obligations sweep (14:17 ET). Record written 2026-12-15T19:23:45Z.
+# Sweep: AGENTS/WALTER/tools/staleness_sweep.py -> 532 candidates of 2752 signals (unscoped). New since the 11/29 sweep (dated >= 20261130): 79 (P1 50 · P3 22 · P2 3 · P1+P3 3 · P2+P3 1).
+#
+# ADJUDICATION BASIS + DISCIPLINE (same as prior sweeps): only actively-misleading signals get tagged; dated snapshots are covered by the INDEX preamble rule. Judged on titles and known outcome cards; the 79 bodies were NOT re-read.
+#   (1) Government funding cards (1207-015, 1208-025, 1210-019, 1211-017, 1212-001): outcome is 20261212-005, signed 12/12. Each title carries its own date and state. NO TAG.
+#   (2) Nvidia 10-Q 'not filed' cards (1204-002, 1204-011, 1207-011, 1207-014, 1208-012): outcome is 20261209-008, filed 12/09 16:41 ET. Dated. NO TAG.
+#   (3) CoreWeave loan launch (1130-021, 1202-042): closed at 4.3B, 20261215-003. Dated. NO TAG.
+#   (4) Iraq militia deadline (1215-005): bannered and corrected by 20261215-014. NO further tag.
+#   (5) P2 'blockade is lift' / 'reopening' (1202-013, 1205-006, 1208-006, 1211-005): dated claim reports, no live reopening framing in the titles. NO TAG.
+#   (6) Flood cards (1201-017, -031, -034; 1202-034; 1203-019, -033; 1204-013): expired warnings, dated; current state is 20261215-015. NO TAG.
+#   (7) Chu pretrial text 'not public' (1211-012): now public; updated by 20261215-019 row 1. Dated. NO TAG.
+#
+# LEG 1 -- LIFECYCLE TAGS APPLIED (0).
+signal_id	status	status_ref	basis_verified_at	what_survives
+#
+# LEG 2 -- CORRECTION BACKFILL (BOARD_CONSUMPTION_SPEC 3.6 and 3.6.1): tested all 294 corrects: links. 41 links, on 40 cards, lacked the FILE banner (surface 3); every one already had the INDEX pointer (surface 2). 4 of the 41 date from 12/02, after the last sweep. 41 banners added today, additive, text taken from the correcting card's own corrects_direction or title. The 10/29 and earlier records treated the INDEX pointer as enough; the spec asks for both.
+# LEG 3 -- P3 (22 new plus mixed) NOT INDIVIDUALLY ADJUDICATED: same finding as prior sweeps.
+# CARRIED: row-by-row pre-9/03 P1 pass; unverified outcomes -0908-007 (PJM), -0921-001 (Japan window), -0929-014 (trucker strike), Micron Taoyuan (1105-045), Russia diesel direction (OSPREY/BRENT).
+# NEXT SWEEP DUE ~2026-12-29.
