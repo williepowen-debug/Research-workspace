@@ -15,7 +15,11 @@
 | 🟢 **GREEN** | 30 days with zero confirmed killed in scope | same |
 **Revision policy:** bands change only through PROME to Will with the ledger evidence; the ledger itself is append-only (corrections as new rows with pointers). **Scope exclusions (registered):** Iranian military/IRGC combatants; Israel-front casualties (HAWK's); claim-only counts from Iranian or Houthi media without a second route.
 
-## 3. Current computed grade — 2026-11-04
+## 3. Current computed grade — 2026-12-15
+
+**ORANGE** on limb (i). 30 days 11/16-12/15: 4 killed, 59 injured; prior 30 days 10/17-11/15: 6 killed, 13 injured. Rate-step NOT MET, class-step NOT MET. Unknown cells and the sensitivity are in KB-FALCON-704.
+
+**Prior grade 2026-11-04:**
 
 From CASUALTIES.tsv, recomputed 2026-11-06: recorded confirmed killed October 8–November 6 = 23 versus 5 September 8–October 7, RED rate-step stays lit. CAS-2026-026 (10/10) is 12 of the 23, so the multiple is not a stable figure. Unknown casualty cells are excluded. CAS-2026-038 (VELOS SAPPHIRE) now counts 1 killed, IMO as at 11/6.
 

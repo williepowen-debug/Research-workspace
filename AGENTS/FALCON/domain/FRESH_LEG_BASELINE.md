@@ -142,3 +142,5 @@ The override names *"any Bab-theater **ENFORCEMENT** event."* **Mokha 9/10 · Pe
 - **Event override — NOT TRIGGERED (10/22 → 10/29).** No Houthi attack, boarding, seizure, toll or executed restriction on a hull found; Houthi fire went at Saudi land targets (10/27 Ras Tanura claim; Najran/Khamis Mushait claims).
 - **GATE STATE: LIVE.** PROME owns the registry cell (`G:GATE-FALCON-001`).
 - 🗓️ **NEXT `review_by`: 2026-11-04 — OWNER-SET 2026-10-29.** Event override: review IMMEDIATELY on any Bab-theater enforcement event. Report `reports/2026-10-29_weekly-review-gate001.md`.
+
+**Leg state as of 2026-12-15 09:03 EST (owner grade, weekly review, DOCKET line 1557):** leg 1 FIRED 7/23, stands. **Leg 2 NOT MET:** completed UTC print-day 12/14, 7-day total 65 against 80 = 81.2% vs <=65%; 12/13 read back at 78.6% (the 77.4% pre-read is superseded). Override NOT TRIGGERED. Leg 3 FIRED 8/15, stands. Gate LIVE. Next owner grade 2026-12-22. `KB-FALCON-698`; bars `domain/tankermap/2026-12-15_bab_daily_bars.csv`.
