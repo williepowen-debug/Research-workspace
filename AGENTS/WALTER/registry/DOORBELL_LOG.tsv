@@ -1188,3 +1188,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-14	FALCON	SIG-W-20261214-003	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE Iran sweep card; FALCON not live per ListAgents 13:02Z; PROME told about card 002
 2026-12-14	BRENT	SIG-W-20261214-005	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE MOMR card; BRENT wake ~21:35 ET per PROME
 2026-12-14	HAWK	SIG-W-20261214-005	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE MOMR card; HAWK OPEC wake Tue 12/15 (WQ 912)
+2026-12-15	CARL	SIG-W-20261215-001	NONE	L1-UNKNOWN	NO	NA	NA	NA		IMMEDIATE S&P red line; only PROME live per ListAgents 05:17Z 12/15; no capital consequence, reads at next CARL boot
