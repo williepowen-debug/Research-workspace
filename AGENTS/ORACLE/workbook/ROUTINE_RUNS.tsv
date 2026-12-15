@@ -33,3 +33,4 @@ run_ts_utc	et_date	host	status	pm_rc	pm_rows	kalshi_rc	kalshi_rows	spread_rc	not
 2026-12-11T15:15Z	2026-12-11	DESKTOP-BC6EF81	OK	0	51	0	12	0	spread none
 2026-12-14T15:15Z	2026-12-14	WilliePOwen	OK	0	50	0	8	0	spread none
 2026-12-14T15:15Z	2026-12-14	DESKTOP-BC6EF81	FAIL	0	0	0	8	0	NO READ: polymarket logged 0 rows (rc=0); spread none
+2026-12-15T15:15Z	2026-12-15	DESKTOP-BC6EF81	OK	0	50	0	8	0	spread none
