@@ -11,4 +11,13 @@
 
 Hashes: `SHA256SUMS`. Saved image minus its trailing newline = live prompt.
 
-**State:** BUILT, NOT INSTALLED. Waiting for PROME's byte-check.
+**State: INSTALLED and read back equal.** PROME's byte-check passed 17:26 ET 12/15 (own construction, both images).
+
+| Routine | Live `updated_at` (Z, 12/15) | Live prompt = image minus trailing newline | Live sha256 (first 16) | Bytes |
+|---|---|---|---|---|
+| Wednesday `trig_014CDR4kjWtc29mYxXspGAHF` | 22:26:31 | EQUAL | a642772a40c1a780 | 8,235 |
+| Thursday `trig_01ALYRXtjDGbfHeubqdvyJdf` | 22:26:56 | EQUAL | 5322f66f0df6e604 | 8,251 |
+
+Read-back: a separate `list` after both updates had finished. Cron, enabled state, model, tools, connectors (Thursday still six) and every other field unchanged; Monday and Friday still equal their WQ-914 images.
+
+**Not established:** no run has used this text. First: Wednesday 12/16 16:08Z (11:08 ET). WGFUPUS2w.xls is untested from the cloud; summary.txt may not survive 2027-01-13; the text has had no blind read.
