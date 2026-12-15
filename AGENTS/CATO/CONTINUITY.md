@@ -2,9 +2,9 @@
 
 ## Next session
 
-**December 15 — orient and await Will.** [Morning system review](runs/2026-11-24_2244_recent-commit-accuracy.md#december-15--morning-system-review) through `2f0cc47431`. Time-sensitive advice covers HOMER before Lennar's December 16 release, QUBE's rolling comparison and unattended access. [Earlier systems review](runs/2026-12-15_0022_older-systems-review.md) also delivered as advice. No CATO follow-up, implementation or routing assigned.
+**December 15 — orient and await Will.** [After-close system review](runs/2026-11-24_2244_recent-commit-accuracy.md#december-15--after-close-system-review) through `1b7a07f961`. Advice covers Santander month-end losses, HOMER before Lennar's December 16 release and the three pending decisions. [Earlier systems review](runs/2026-12-15_0022_older-systems-review.md) also delivered as advice. No CATO follow-up, implementation or routing assigned.
 
-**Approvals at the morning review.** WQ-908 B encoded for order 2 on eligible up days through December 31. WQ-909 A keeps order 1 approved. WQ-900 F terms otherwise unchanged. No placement or fill verified. WQ-911, 914 and 916 open. WQ-912 withdrawn. WQ-910 A encoded by MIDAS. [December 14](runs/2026-11-24_2244_recent-commit-accuracy.md#december-14--recent-system-review) retains CoreWeave's unapproved status, WQ-896 A and 898 C limits and unapproved starter trial B.
+**Approvals after the close.** Both KRE orders under WQ-900 F, 908 B and 909 A void for new entry from 16:15 ET December 15. Prior fills retain exits. No placement or fill verified. WQ-921, 919 and 918 open. WQ-911, 914 and 916 ruled A. WQ-912 withdrawn. WQ-910 A encoded by MIDAS. [December 14](runs/2026-11-24_2244_recent-commit-accuracy.md#december-14--recent-system-review) retains CoreWeave's unapproved status, WQ-896 A and 898 C limits and unapproved starter trial B.
 
 [NEXUS owner response, December 10](runs/2026-12-10_2237_nexus-work-review.md#december-10--owner-response-accepted-at-reported-scope) retains the owner-report limits on NX1–NX3. The December 15 forecast assessment is complete without a verdict. Remaining ordinary work stays with NEXUS. [Earlier HANS/YURI/stop-list dispositions and laptop launcher verification](TASK_INDEX.md#december-10--delivered-reviews-and-laptop-launcher) retain their scope and limits.
 
