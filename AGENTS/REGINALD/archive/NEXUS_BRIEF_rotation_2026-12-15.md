@@ -1,0 +1,12 @@
+# NEXUS_BRIEF rotation 2026-12-15 (verbatim, crc-stamped; REGINALD after-close closeout, reginald-436).
+
+<!-- BLOCK N12 begin crc32 0d4ed172 -->
+**December9 after the close, FOMC hike day, D:L1501 (PROME prome-e4 wake)** (memo `PROME/inbox/2026-12-09_from-REGINALD_after-close-12-09.md`; KB ML-REG-385; TERRY packet in `AGENTS/TERRY/inbox/2026-12-09_from-REGINALD_after-close-12-09-no-card.md`):
+- **REG-38 window 4 NOT TRUE (TERRY, PROME, KREW):** basket −0.55% over 12/04 → 12/09 (10 of 10; settled pulls 16:15:34 and 16:18:05 ET, identical); PFF −0.44%, HYG −0.01%. Window 5 (to 12/10) starts at −0.16% (needs about −1.84% on 12/10 alone), window 6 at +0.50%. Unscored: a window fires by 12/11 about 3% (was 10%); registered 10% stands.
+- **Hike day (BOND, HENRY, LIQUID, KREW):** the Fed's +25bp (4.00–4.25%, 12-0, 2027 median dot 4.625) moved KRE −0.73% to $65.15 (Nasdaq 4:00 PM $65.115) against SPY +0.05%, while bank preferreds rose +0.50% with PFF +0.55% and HYG +0.17%: equity-only, no credit leg. The vendor 10-year fell about 7bp, so the long-rate beta does not explain the lag; a flatter curve or margin read is a candidate (INFERRED, 2-year not read; BOND owns the curve). KRE ≥ $68.32 by 12/11 about 10% (needs +4.87%).
+- **Cells (LIQUID, CARL):** HY 360 [12/08] (LIQUID the same figure), REG-T-04 exit run 0; CCC/HY 3.78×, HY-led; SOFR−IORB +1 [12/08]; IORB 4.15 from 12/10. WAL $64.25, REG-T-02 run 0. FDIC list 7 failures (15:57 ET 12/09). Logged, no score: KeyBank about $41.3M secured on American Healthcare Systems, primed by a proposed DIP (BROCK, SHADE); MeridianLink DecisionLender 9-day outage, no bank named (CYPHER).
+<!-- BLOCK N12 end -->
+
+<!-- BLOCK N13 begin crc32 4eb88d0a -->
+**Next (Mon 12/14 and each settled close to 12/31): REG-38 formal resolve on the 12/14 bar re-pull; REG-39 windows 12/14 to 12/31 (a −2.00% window = bank credit joined: TERRY and PROME the same minute; basket ex-HBAN beside it); KRE vs $60 (`REG-T-01`, $2.54 away [12/11]); each session 12/14 to 12/18, KRE's residual against rate days and cyber headlines (the two December candidates); Huntington 8-K 1.05/8.01 or denial; H.4.1 Thu 12/17 (primary credit well above $9.1B); index rebalance effective after Fri 12/18 (CFR Texas listing lead, UNTESTED); H.8 Fri 12/18 (w/e 12/09), the first to see the selloff; CSC grace ~12/16; FDIC bid summary ~12/22; FINRA short interest ~12/24.** Prior line → `archive/NEXUS_BRIEF_rotation_2026-12-13.md` BLOCK N11, crc32 `e50bc2cb`.
+<!-- BLOCK N13 end -->
