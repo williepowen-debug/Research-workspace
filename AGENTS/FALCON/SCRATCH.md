@@ -10,7 +10,7 @@ B 1 / C 14 / D 85 HELD; convergence 43/50; census 7. FAL-08..12 OPEN to 12/31 (7
 
 ## WHAT I DID THIS SESSION
 - KB-698..708; VESSELS VI-0137 named, VI-0138..0141; CAS-047, CAS-048 (backfill); nine VX rows stamped; STRIKES mark to 12/14; PIF date conflict closed; baseline, ratchet and EXIT #5 receipts. STATUS rotated to domain/sources/STATUS_archive_2026-12-15_rotation.md.
-- Inbox: ORACLE 1, WALTER 5 read and logged, 4 filed. Packets BRENT, TERRY, WALTER; PROME memo. Not pushed (PROME pushes).
+- Inbox: ORACLE 1, WALTER 5 read, logged and filed. Packets BRENT, TERRY, WALTER; PROME memo. Not pushed (PROME pushes).
 - Skipped: 0 pull (brief); 5a-2, 5a-3 (FROZEN); 5b (withdrawn); 5b-4 kharg (optional); VOCABULARIES and SCHEMA not re-read; ISRAEL vector not re-checked.
 
 ## NEXT SESSION (dated, future-verifiable)
@@ -28,7 +28,7 @@ B 1 / C 14 / D 85 HELD; convergence 43/50; census 7. FAL-08..12 OPEN to 12/31 (7
 None due before 12/31. No Will decision pending from this desk.
 
 ## MAIL STATE (one line per surface)
-Inbox top-level 0, WALTER 1: SIG-W-20261215-012 logged and integrated (KB-708) but not filed, WALTER had not committed it; next session files it. Packets out: BRENT, TERRY, WALTER, PROME memo.
+Inbox top-level 0, WALTER 0. Packets out: BRENT, TERRY, WALTER, PROME memo.
 
 ## PENDING PUSH / GIT (if any)
 Commits by exact path; NOT pushed (PROME pushes, brief section 4).
