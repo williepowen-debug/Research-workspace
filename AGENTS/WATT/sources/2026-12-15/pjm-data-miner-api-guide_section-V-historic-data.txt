@@ -1,0 +1,83 @@
+Extract (pdfminer text) of section V, PJM Data Miner API Guide, copyright 2026, 65 pages.
+URL https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.ashx ; HTTP 200 at 14:50 ET 2026-12-15 ; pdf sha256 eac805187af1bb83d3780f989e4b45077179ece2c0ea2c4da243f42c6972fa98
+Feed-name index in the same guide lists 'Real-Time Five Minute LMPs' beside rt_fivemin_hrl_lmps.
+
+V.  Historic Data 
+To enhance the performance of current data queries and to better handle the increasing volume of Five-Minute 
+Real-Time LMP data, PJM has implemented an archiving solution for Data Miner. The archiving solution will move 
+PJM © 2026 
+www.pjm.com| For Public Use 
+50 | P a g e  
+Data Miner API Guide 
+older data for specific feeds to a different area in order to preserve the speed and availability of more recent data. 
+The archived data will still be available, but will have slightly less flexibility on querying parameters than the more 
+recent data does. The details of the restrictions and expected results for several filter combinations are detailed in 
+the following sections. 
+For example: The archive date for Real-Time Energy Market Hourly LMP data is 731 days. Users querying more 
+recent data (data within the last two years) will be able to query that data as they do today. Users interested in 
+querying older data will have slightly less flexibility in the data sets that can be retrieved. For example, this data 
+could be queried by pnode type (i.e. requesting all aggregates), but not queried for a specific pnode. 
+A.  Historic Data vs Standard Data 
+Historic Data is defined as data that is dated prior to the archived date. Standard data is defined as data that is 
+more recent than the archived date. Archived date is specific to feed and is a rolling date. These dates are 
+determined based on the UTC date fields. 
+B.  Feeds that have archived solution implemented 
+Real-Time Hourly LMPs: This feed contains hourly Real-Time Energy Market locational marginal pricing (LMP) 
+data for all bus locations, including aggregates. The archived date for this feed is current date is 731 days 
+(approximately two years). 
+Day-Ahead Hourly LMPs: This feed contains hourly Day-Ahead Energy Market LMP data for all bus locations, 
+including aggregates. The archived date for this feed is current date is 731 days (approximately two years). 
+Real-Time Five Minute LMPs: This feed contains five minute Real-Time Energy Market locational marginal 
+pricing (LMP) data for all bus locations, including aggregates. The archived date for this feed is current date – 186 
+days (approximately six months). 
+C.  API and User Interface Impacts 
+i. 
+Dates 
+i)  Both Standard data and Historic data API queries will now require a date parameter. If API 
+request is sent without either datetime_beginning_UTC or datetime_beginning_EPT, users 
+will see the following error message as response:  
+{ "errors": [{ "field": "Filters", "message": "A datetime is missing. 
+Please input values for datetime_beginning_ept or datetime_beginning_utc", 
+"detail": ["datetime_filter"] }], 
+If the date range in the request is spanning between archived date and standard date, users 
+ii) 
+will see the following error message as response: 
+{ "errors": [{ "field": "Filters", "message": "Date range in the API 
+request spans over archived and standard data. Please update the request. 
+Refer to API Guide for more information." }], 
+iii)  Current restriction on date range of 365 continuous days of data for standard data remains 
+unchanged. 
+PJM © 2026 
+www.pjm.com| For Public Use 
+51 | P a g e  
+ii. 
+Filters, Order, Sort 
+iv)  Current filtering, ordering and sorting capabilities for standard data remains unchanged. 
+v)  Historic data API requests will require to have the start and end dates within the same 
+Data Miner API Guide 
+calendar year following the UTC timezone. If these API requests have date range outside 
+same calendar year, uses will see the following error message as response: 
+{ "errors": [{ "field": "Filters", "message": "Archived data date range 
+must be within same calendar year. Please enter valid dates" }], 
+vi)  Historic data API requests will have no sorting and order capabilities. Data returned will be 
+sorted by datetime_beginning_utc in ascending order. If these API requests have sort and/or 
+order, users will see the following error message as response: 
+{ "errors": [{ "field": "Order", "message": "Custom Order is not an 
+available option on archived data. Please remove order from the request" 
+}], 
+{ "errors": [{ "field": "Sort", "message": "Custom Sort is not an available 
+option on archived data. Please remove sort from the request", "detail": 
+["datetime_beginning_utc"] }, 
+vii)  Historic data API requests will have limited filtering capabilities. Filters can be applied only 
+on following attributes – dates, type, row_is_current, version_nbr.  If these API requests 
+have filters other than the ones specified below, users will see the following error message 
+as response: 
+{ "errors": [{ "field": "Filters", "message": "The API request contains 
+invalid attribute(s) for archived data - Pnode_Id. Please update the 
+request and retry.", "detail": ["pnode_id"] }], 
+Please note that type is not an allowed filter for both standard and archived data for Real-
+Time Five-Minute LMPs. 
+iii.  Metadata API 
+Metadata API response for these three feeds will include these new fields – EnableArchiving, 
+ArchiveCutoffDays, EnableArchiveFiltering 
+Response will look like: 
