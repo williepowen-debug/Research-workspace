@@ -4843,6 +4843,7 @@ ts	slug	label	tier	yes_prob	volume	liquidity	d1	d7	end	thin
 2026-12-15T15:15Z	bitcoin-vs-gold-vs-sp-500-in-2026	Best asset 2026 (SP/Gold/BTC)	T3	0.9765	256383.091213	28752.49301	-0.0045	0.009	2027-01-01	False
 2026-12-15T15:15Z	will-bitcoin-dip-to-40000-by-december-31-2026-593-522-842-874-931-776-991-167-531-959	BTC dip to $40K by 12/31	T2	0.4445	7303190.317376	107162.02429	0.168	0.0345	2027-01-01	False
 2026-12-15T15:15Z	will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237	BTC dip to $30K by 12/31	T3	0.045	2714938.97928	197379.739292064	-0.0095	-0.0555	2027-01-01	False
+2026-12-15T15:15Z	will-bitcoin-dip-to-30000-by-december-31-2026-971-191-116-343-999-758-299-813-237	BTC dip to $30K by 12/31	T3	0.0455	2714938.97928	199513.997362064	-0.009	-0.055	2027-01-01	False
 2026-12-15T15:15Z	clarity-act-signed-into-law-in-2026	Clarity Act signed into law 2026	T2	0.0065	26835324.830559	250815.550258366	0.001	-0.004	2027-01-01	False
 2026-12-15T15:15Z	will-any-category-4-hurricane-make-landfall-in-the-us-in-before-2027	FL: Cat-4 hurricane by 2027	T3	0.0155	354816.30137299997	1887.15353	None	-0.002	2027-01-01	True
 2026-12-15T15:15Z	will-any-category-5-hurricane-make-landfall-in-the-us-in-before-2027	FL: Cat-5 hurricane by 2027	T3	0.0045	145393.969486	2836.50608	None	-0.002	2027-01-01	True
