@@ -1,5 +1,12 @@
 # WQ-914 A: SITE RULES block for the four cloud routine prompts
 
+**CURRENT IMAGES: `v2/` (2026-12-15 14:22 ET). State: PREPARED, NOT INSTALLED; waiting on PROME's byte check.**
+Block source: the record at PROME commit dfb8eb0956, 1,366 bytes, 4 lines, sha256 `a4dcae7640e6d4df30f6b455778e69b390bdb4f8d39d1a613e845a5789ca975c`, copied by script; same base images and same placement as below; removing it reproduces each 11/01 image byte for byte. Hashes: `v2/SHA256SUMS`. Second blind read: 0 errors, 5 declared cautions (in the record).
+To watch on the first runs: what a routine does with a stop-list row marked UNCLEAR or INCONCLUSIVE, and whether it treats a timeout or a 429 as a refusal.
+The `after_*.txt` files and `SHA256SUMS` beside this report are the superseded first set, kept as history. Everything below describes that first set, except the live-prompt table, which still stands.
+
+---
+
 **State: SUPERSEDED 2026-12-15 14:20 ET, DO NOT INSTALL the images at 5d91a5457b.** PROME's blind read found two errors in the inserted text: (1) "at most ONE ordinary request" beside "If it answers, use it" can be read as one page only; (2) the stop on a challenge covered only listed sites. PROME is rewriting the block in its record; the images are rebuilt from the corrected text.
 
 **State as first written: PREPARED, NOT INSTALLED** (written 2026-12-15 14:18 ET, BRENT, Will's window, desktop).
