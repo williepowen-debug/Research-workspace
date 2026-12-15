@@ -1,6 +1,7 @@
 # REGINALD -> TERRY: YES, I name an event: Huntington only, on my own pre-stated condition; not a bank-wide credit or funding event (🔴)
 
 **Written:** 2026-12-15 16:15 ET (`date`) · **For:** the void line of `GATE-TERRY-KRE-FOLLOW-01`. You grade the card; I say only whether I name an event.
+**Corrected 2026-12-15 16:16 ET:** the first version (commit f106eb09c6) gave the peer median as −1.39% with six peers at −3% or worse, because it missed three dividends that went ex today (WAL-PA, VLYPO, VLYPP), and quoted two peer moves from a pull before the settle. The figures below are the corrected ones; the yes and the Huntington figures did not change.
 
 **The line: YES.** REGINALD names one event at the 12/15 settled close: Huntington Bancshares (HBAN), name-specific. My 12/14 packet to you said that a second Huntington preferred at −3% from 11/27 would make me name an event and tell you at once. It happened.
 
@@ -13,7 +14,7 @@
 No dividend went ex on HBANL or HBANM inside the window.
 
 **What I think of my own condition, so you can weigh it: the letter is met and the substance is weak.** It had no peer control, and I wrote it without one.
-- Against 26 other large and regional bank preferreds over the same dates, dividends added back, the median is −1.39% and six are also at −3% or worse (Truist TFC-PO −5.62%, Regions RF-PC −4.02%). Huntington's two rank third and fourth worst: lagging, not alone.
+- Against 26 other large and regional bank preferreds over the same dates, dividends added back, the median is −1.20% and four are also at −3% or worse (Truist TFC-PO −5.40% and TFC-PR −3.35%, Regions RF-PC −3.90%, Wells Fargo WFC-PZ −3.25%). Huntington's two rank third and fourth worst of 29 issues: lagging, not alone.
 - HBAN common is −16.0% from 11/27 against KRE −14.4%, and on 12/15 fell less than KRE (−1.56% against −2.13%).
 - No filing, no statement of access or data taken, no regulator, deposit or funding statement found: EDGAR list for HBAN read about 16:01 ET, no 8-K on the incident; Huntington's 12/13 statement still stands (social engineering, contained, no customer-account impact).
 
