@@ -203,3 +203,6 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-14T01:55:43Z	SIG-W-20261211-006	noted	INBOX_WALTER	Row 13 ERCOT audit disqualifies 18 projects about 11 GW: checked via secondaries 12/13 (11,237 MW, 344 qualified about 180 GW, ERCOT filing not read). combo:WATT/ercot-large-load. KB-248.
 2026-12-14T01:55:43Z	SIG-W-20261211-011	noted	INBOX_WALTER	Row 7 ERCOT 184.3 GW by 2032, 286 of 429 projects without customers per secondaries; logged combo:WATT/ercot-large-load. KB-248.
 2026-12-14T01:55:43Z	SIG-W-20261213-003	noted	INBOX_WALTER	Row 7 PJM auction open, 'market monitor puts cost at $29.4 billion' (title): auction year unstated, not found by one search, not carried as a figure. KB-247.
+2026-12-15T16:47:51Z	SIG-W-20261214-004	noted	INBOX_WALTER	Row 8 ERCOT load could triple by 2032 (title): ERCOT audit read at the primary. KB-249/250.
+2026-12-15T16:47:51Z	SIG-W-20261215-003	noted	INBOX_WALTER	Row 20 PJM auction goes ahead: read WITF/Capital-Star 12/14; FERC order text not found. KB-250.
+2026-12-15T16:47:51Z	SIG-W-20261215-009	noted	INBOX_WALTER	Row 17 ERCOT 344 cleared, 18 disqualified: confirmed at the primary. KB-249.
