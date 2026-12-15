@@ -61,3 +61,7 @@ receipt_date	correction_id	action	note
 2026-12-02T20:24Z	COR-20261202-04	APPLIED	artifact=AGENTS/BRENT/research/2026-12-02_spr-lng-pm/NOTE.md#2-middle-east-alert; validation_ref=AGENTS/BRENT/board_log.tsv#SIG-W-20261202-028; 
 2026-12-08T01:55Z	COR-20261207-10	APPLIED	artifact=AGENTS/BRENT/docket/CATALYSTS.tsv#combo:gulf-access-cost; validation_ref=AGENTS/BRENT/docket/CATALYSTS.tsv#combo:gulf-flow-basis; 
 2026-12-08T01:55Z	COR-20261205-06	NO-OP	scope=card 001 facts corrected by 006 (Mehr F-16 claim withdrawn, Encelia dated July) were never carried in BRENT surfaces. BRENT used 006 only for the IRGC ship-to-ship line on combo gulf-access-cost; 
+2026-12-15T02:36Z	COR-20261208-13	APPLIED	artifact=AGENTS/BRENT/docket/CATALYSTS.tsv#combo yanbu-bypass row 12/8 adds (UMM SLAL NE of Khasab); validation_ref=AGENTS/BRENT/board_log.tsv#SIG-W-20261208-013; 
+2026-12-15T02:36Z	COR-20261208-20	APPLIED	artifact=AGENTS/BRENT/docket/CATALYSTS.tsv#combo yanbu-bypass row 12/7 adds (Faisaliah Tower hit, coalition confirmed); validation_ref=AGENTS/BRENT/board_log.tsv#SIG-W-20261208-020; 
+2026-12-15T02:36Z	COR-20261208-24	APPLIED	artifact=AGENTS/BRENT/SCRATCH.md#CHANGES SINCE LAST SESSION Riyadh Kingdom Tower 13 wounded; validation_ref=AGENTS/BRENT/board_log.tsv#SIG-W-20261208-024; 
+2026-12-15T02:36Z	COR-20261209-11	NO-OP	scope=BRENT never contacts centcom.mil and no BRENT file cites it as a fetched source; 
