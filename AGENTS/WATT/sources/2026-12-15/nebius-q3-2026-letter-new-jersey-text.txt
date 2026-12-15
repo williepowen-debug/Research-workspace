@@ -1,0 +1,66 @@
+    Bringing new capacity online to generate revenue
+
+
+    Capacity ramping                       • In Q3, we delivered our biggest quarter-over-quarter increase in
+                                             active capacity to date.
+                                           • Four new sites began generating revenue across the US and
+                                             Europe, and we delivered additional tranches of capacity in New
+                                             Jersey in Q3 and through November.
+                                           • We continue to deliver additional capacity in Q4, with further
+                                             colocation phases scheduled to be deployed across the US,
+                                             Europe and Israel.
+
+    Next-gen chips                         • NVIDIA Vera Rubin is already shaping our business ahead of
+                                             deliveries at scale. The first Vera Rubin systems are live and being
+                                             integrated into Nebius AI Cloud ahead of customer deployments.
+                                           • We will also be an early deployer of NVIDIA Vera CPUs,
+                                             complementing our GPU fleet with CPU compute for agentic
+                                             workloads and data processing. We are seeing high demand for
+                                             high-performing CPUs, and are well positioned to meet the
+                                             increasing demand.
+                                           • Nebius is also the first AI cloud to adopt NVIDIA Groq 3 LPX,
+                                             boosting inference token generation for NVIDIA Vera Rubin NVL72
+                                             in Nebius Token Factory.
+                                           • We achieved the leading per-GPU MLPerf Inference result on
+                                             DeepSeek R1 with our Vera Rubin configuration, underpinning
+                                             customers’ confidence in choosing Nebius.
+
+    F uture growth                         • We continue to expect to bring online more than 1 GW of new
+                                             capacity each year. Our outlook takes a prudent approach to the
+                                             timing of when additional capacity comes online.
+                                           • Our asset light model is expected to start contributing to our
+                                             available capacity at a small scale in 2027, after an initial phase
+                                             closed in Q3.
+
+
+
+Shifts in colocation timelines do          • Delivery dates at a number of colocation sites shifted into the first half
+not reflect structural change                of 2027, including the remaining New Jersey tranches.
+                                           • We are confident in being able to bring this capacity online in the near
+                                             term and are working with our partners to do so.
+                                           • All affected customers have been kept informed throughout, and their
+                                             plans are being accommodated.
+ CO’s letter   Customers   Capacity   Cloud   inancial update   Other businesses                            Q3 2026
+
+
+
+
+Capacity: Ramp progressing as we
+shift to owned sites
+Shifts in colocation timelines do      • In New Jersey, we now expect to have delivered more than half of the
+not reflect structural change            capacity contracted with Microsoft by the end of the year, with the
+                                         remaining tranches now scheduled for 2Q27.
+
+                                          In late Q3, DataOne started to retire some of the site’s temporary
+                                          generation ahead of the move to permanent power. That decision
+                                          reset the schedule for the remaining tranches. Microsoft has been part
+                                          of the planning process.
+
+                                          We are progressing well with our deployment of Bloom fuel cells as the
+                                          main power source. Bloom generation is already online and we are now
+                                          scaling this capacity, expecting to deliver additional capacity over the
+                                          next few weeks.
+
+
+Owned AI factories give us             • We have secured all the power and components we plan to bring
+greater control over delivery...         online in 2027, and are aligning construction with each site’s scheduled

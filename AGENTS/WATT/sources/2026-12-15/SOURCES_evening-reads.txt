@@ -1,0 +1,7 @@
+Source files read 2026-12-15; text extracts only are kept here.
+PJM ER27-531-000 filing (1,067 pages): https://www.pjm.com/pjmfiles/directory/etariff/FercDockets/9997/20261116-er27-531-000.pdf sha256 4cb4a22cb514b072b5a8058a31c949e257f7fff7571ed3a8f6a32bc2b855007a
+ERCOT impact report (PUCT 59142 item 101): https://interchange.puc.texas.gov/Documents/59142_101_1708811.ZIP sha256 5353d2b4f068966978679f936c37966652d220cf4884dba09fecf707bff6c956
+ERCOT presentation (item 105): https://interchange.puc.texas.gov/Documents/59142_105_1710124.PDF
+ERCOT letter (item 78, November 4): https://interchange.puc.texas.gov/Documents/59142_78_1699635.PDF
+Nebius Q3 2026 letter: https://assets.nebius.com/assets/65994da2-e220-40cd-bb5d-72e9654a237d/SHL.pdf sha256 af27fdee7bcc060f8654b09a6f2074f76d7c3d135c046a271896f232dfd86908
+Eaton 10-Q, September 30, 2026: SEC accession 0001551182-26-000040
