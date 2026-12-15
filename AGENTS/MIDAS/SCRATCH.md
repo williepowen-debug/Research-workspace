@@ -2,7 +2,11 @@
 
 **Pick up here:** the action list is `OPEN_ITEMS.md` § Open now (the only list since 2026-11-30). Next session: Fri 12/18 after the close: the rail 11/27 → 12/18 graded under WQ-902 A and WQ-910 A (state the hold's state at the 12/18 close; if the hold is off at that close, that window itself counts), COT as-of 12/15, MIDAS-22, the weekly map review (watch PL) and the copper stock-location theme review (item 1); the federal-data legs are expected on schedule now the stopgap is signed (relayed, KB-335). Not mine: copper's score design (item 9). Current scores and gold rules: `STATUS.md` § Current state.
 
-**Last session, December 13, from 20:52 ET (`date`; end = the closeout commit time; Claude Code, Opus 5.5; session midas-d2f, spawned by PROME prome-d2f, Monday-readiness sweep, one-touch):**
+**Last session, December 15, 11:44 ET to 11:47 ET (`date`; Claude Code, Opus 5.5; Will's own window, boot pass):**
+- 12/14 closes re-read, no score moved (KB-337). WQ-451 L2 graded and closed (KB-338). WALTER cards 20261215-002 and -003 filed (KB-339, KB-340). Bundle `shared/sources/2026-12-15_sweep_1214/`.
+- `git pull --rebase` refused on two WALTER-owned dirty files; not touched; origin/master held nothing new at the fetch.
+
+**Session before that, December 13, from 20:52 ET (`date`; end = the closeout commit time; Claude Code, Opus 5.5; session midas-d2f, spawned by PROME prome-d2f, Monday-readiness sweep, one-touch):**
 - WQ-910 A (Will 12/12 21:12 ET) encoded at `STATUS.md` rule 6 and rule 3, `THESIS.md` § Standing rules and header, OPEN_ITEMS item 3, NEXUS_BRIEF waits (KB-334). No score, threshold or level moved; total 11/20.
 - Funding condition (KB-327) lifted: stopgap signed 12/12, relayed from HAWK (KB-335). Boot.py run 20:53 ET as the Monday access test: every leg answered; vendor 12/11 bars re-read 0.3–0.5% lower than the Friday read, no grade moved; LME 332,850 t on 12/11 (KB-336). Inbox 1 of 1 filed; WALTER lane empty. 12/11 and 12/12 STATUS narrative paragraphs moved verbatim to `analysis/STATUS_ARCHIVE_2026-12.md` (archive, off the boot path; nothing obligating moved: the 12/11 metal lines stay in STATUS).
 

@@ -154,3 +154,4 @@ palladium	palladium,silver,platinum,gold	sources	palladium/sources/2026-12-04_MI
 gold	gold	sources	gold/sources/2026-12-04_WGC_October_CB	WGC October central-bank purchases	WGC Gold Focus page HTML, 40 t net; WQ-451 L3-WGC NEITHER (KB-309).
 gold	gold	sources	gold/sources/2026-12-04_treasury_real	Treasury par real curve, new link form	current-month and 2026 archive CSVs, retrieved 12/04 15:35 ET (KB-313).
 shared	gold,silver,copper,platinum,palladium	sources	shared/sources/2026-12-04_map_review	12/04 contract-map review and GSR pair comparison	fetch.py 6- and 25-session histories, gsr_pairs.tsv (KB-310, KB-311).
+shared	gold,silver,copper,platinum,palladium	sources	shared/sources/2026-12-15_sweep_1214	12/14 close re-grade and WQ-451 L2 stress-day grade	grade_output.txt, l2_output.txt (KB-337, KB-338).
