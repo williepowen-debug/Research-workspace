@@ -1,6 +1,8 @@
 # WQ-914 A: SITE RULES block for the four cloud routine prompts
 
-**State: PREPARED, NOT INSTALLED** (written 2026-12-15 14:18 ET, BRENT, Will's window, desktop).
+**State: SUPERSEDED 2026-12-15 14:20 ET, DO NOT INSTALL the images at 5d91a5457b.** PROME's blind read found two errors in the inserted text: (1) "at most ONE ordinary request" beside "If it answers, use it" can be read as one page only; (2) the stop on a challenge covered only listed sites. PROME is rewriting the block in its record; the images are rebuilt from the corrected text.
+
+**State as first written: PREPARED, NOT INSTALLED** (written 2026-12-15 14:18 ET, BRENT, Will's window, desktop).
 **Ruling:** `PROME/proposals/2026-12-15_wq914-RULED.md` (PROME commit 5bf67c6aa8). **Install row:** `PROME/DOCKET.tsv` line 1663.
 
 ## What changed
