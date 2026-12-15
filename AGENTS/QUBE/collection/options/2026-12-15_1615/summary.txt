@@ -1,0 +1,73 @@
+QUBE options snapshot, run 2026-12-15T16:15:31 local (ET box); 29 expiries 2026-12-15 .. 2029-01-19
+Latest trade in chain: 2026-12-15 21:00:33+00:00 -> VOLUME session 2026-12-15; OPEN INTEREST = OCC end-of-day of the session before the vendor's last OCC post (most likely the prior session)
+
+VOLUME   [2026-12-15 session]: calls 3,729,505  puts 4,442,535  total 8,172,040  put/call 1.19
+OPEN INT [prior-session OCC]: calls 7,055,237  puts 7,727,409  total 14,782,646  put/call 1.10
+Volume / open interest (turnover), total: 0.553
+
+By expiry, largest 10 by volume:
+            openInterest_call  openInterest_put  volume_call  volume_put  volume_total
+expiry                                                                                
+2026-12-15             126905            174181      2784098     3237161       6021259
+2026-12-16              53285             79773       303963      384636        688599
+2026-12-18            2064385           1792568       175663      290640        466303
+2027-01-15            1077386           1170343        95522      111750        207272
+2026-12-17              45292             45154        45404       62569        107973
+2026-12-24             105993            146126        57147       30164         87311
+2026-12-31             525875            483464        42068       44870         86938
+2027-03-19             683604           1072628        18361       49341         67702
+2026-12-21              16705             43026        24210       36344         60554
+2027-06-17             709167            656214        12934       36768         49702
+
+Top put strikes, first 21 expiries (to 2027-06-30):
+  by VOLUME:   630 645,143, 632 430,159, 631 383,760, 633 363,040, 634 244,715, 635 215,992, 629 211,110, 628 183,093
+  by OPEN INT: 550 287,951, 600 273,332, 650 262,058, 670 249,795, 630 219,077, 620 216,336, 640 187,156, 610 181,780
+
+Top call strikes, first 21 expiries (to 2027-06-30):
+  by VOLUME:   635 412,162, 634 303,366, 633 302,048, 640 281,318, 632 244,003, 636 238,246, 637 217,069, 638 191,144
+  by OPEN INT: 700 266,911, 680 236,645, 800 185,903, 715 170,432, 720 169,704, 670 143,017, 750 142,913, 710 137,983
+
+OI change against prior snapshot: AGENTS/QUBE/collection/options/2026-12-14_1615/sources/qqq_chain_vendor.csv
+  contracts matched 9,071; lines with any OI change: 3,644; net change +83,337
+  Ten that GREW most:
+    contractSymbol  oi_prior  openInterest  d_oi
+QQQ261218P00550000     70806         96032 25226
+QQQ261231P00630000     21665         37674 16009
+QQQ270917C00915000       468         10704 10236
+QQQ261221P00535000        25          8146  8121
+QQQ261215P00635000       487          7607  7120
+QQQ270115C00670000     27179         33752  6573
+QQQ261215P00638000       662          6786  6124
+QQQ261231P00620000     15210         21231  6021
+QQQ261215C00645000       907          6739  5832
+QQQ261221P00530000        27          5602  5575
+  Ten that SHRANK most:
+    contractSymbol  oi_prior  openInterest   d_oi
+QQQ261218P00680000     58882         14549 -44333
+QQQ261218P00635000     76396         41003 -35393
+QQQ261218P00580000     84783         54180 -30603
+QQQ270115P00625000     32320         20967 -11353
+QQQ270115P00600000     69147         57979 -11168
+QQQ261214C00650000      9698             0  -9698
+QQQ261214C00660000      8661             0  -8661
+QQQ261218P00690000     11361          3292  -8069
+QQQ261214P00500000      7814             0  -7814
+QQQ261214P00600000      7567             0  -7567
+
+Chart markings with a LARGE open-interest line (top-10 strike by side, first 21 expiries) within 1.0% (descriptive only):
+  CM-QUB-001 high 759.66-759.66: none
+  CM-QUB-002 low 608.45-608.45: put 610
+  CM-QUB-003 zone 704.54-706.52: call 700, call 710
+  CM-QUB-004 zone 661.73-670.01: put 670, call 670
+  CM-QUB-005 zone 627.61-635.77: put 630, put 640
+  CM-QUB-006 zone 600.41-608.45: put 600, put 610
+  CM-QUB-007 gap 698.63-711.62: call 700, call 710, call 715
+  CM-QUB-008 gap 718.07-720.3: call 715, call 720
+  CM-QUB-009 gap 634.89-636.72: put 630, put 640
+  CM-QUB-010 gap 651.34-653.39: put 650
+  CM-QUB-011 average 660.39-660.39: none
+  CM-QUB-012 average 701.41-701.41: call 700
+  CM-QUB-013 average 684.64-684.64: call 680, call 690
+  CM-QUB-017 gap 648.66-652.06: put 650
+
+⛔ Volume and open interest only. Not flow: no initiator, no opening/closing, no sweeps or blocks; no buyer or seller inferred.

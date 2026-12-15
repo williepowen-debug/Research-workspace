@@ -1,0 +1,29 @@
+routine run 2026-12-15T16:30:09 ET box; as-of 2026-12-15
+
+marking-test numbers match the header (met 0.5%, break 1.0%, hold 5 sessions)
+
+MARKINGS (10 OPEN in workbook/CHART_MARKS.tsv; test = header line 3; tested against closes after each Date_Drawn, to 2026-12-15):
+  CM-QUB-001 high    NOT MET: 9 sessions tested; last close 626.53, 17.5% from 759.66, approached from below
+  CM-QUB-002 low     NOT MET: 9 sessions tested; last close 626.53, 3.0% from 608.45, approached from above
+  CM-QUB-003 zone    NOT MET: 9 sessions tested; last close 626.53, 11.3% from 706.52, approached from below
+  CM-QUB-004 zone    NOT MET: 9 sessions tested; last close 626.53, 6.5% from 670.01, approached from below
+  CM-QUB-005 zone    MET: first MET 2026-12-10 (close 632.60); 3 of 5 sessions elapsed
+  CM-QUB-006 zone    NOT MET: 9 sessions tested; last close 626.53, 4.4% from 600.41, approached from above
+  CM-QUB-007 gap     NOT FILLED: 9 sessions tested; highest high 675.47, lowest low 626.34 vs gap 698.63-711.62
+  CM-QUB-008 gap     NOT FILLED: 9 sessions tested; highest high 675.47, lowest low 626.34 vs gap 718.07-720.3
+  CM-QUB-012 average NOT MET: 9 sessions tested; last close 626.53, 8.4% from 683.75, approached from below
+  CM-QUB-013 average NOT MET: 9 sessions tested; last close 626.53, 8.7% from 686.33, approached from below
+  => 1 of 10 OPEN markings MET, HELD, BROKE or FILLED: 10 markings tested against 9 close(s) after 2026-12-02. Outcome rows (HELD, BROKE, FILLED) are written by hand in workbook/CHART_MARKS.tsv as NEW rows citing the ID.
+
+RELATIONSHIPS:
+  QQQ/SPY 20-session +1.74% (74th pctile) as of 2026-12-15
+  QQQ/SPY 63-session -2.64% (17th pctile) as of 2026-12-15
+  NDXE/NDX 20-session +1.16% (83rd pctile) as of 2026-12-15
+  NDXE/NDX 63-session +4.75% (95th pctile) as of 2026-12-15
+  SMH/QQQ 20-session -6.34% (4th pctile) as of 2026-12-15
+  SMH/QQQ 63-session -15.56% (1st pctile) as of 2026-12-15
+  rate beta +0.111%/bp (corr +0.32) as of 2026-12-14; 10Y 4.86 on 2026-12-14
+  participation rows SKIPPED: --refresh-members not given; the newest saved member closes are a dated snapshot (last row 2026-12-02) that does not reach 2026-12-15. Pass --refresh-members to pull 101 members sequentially.
+  VXN 32.04 (2026-12-15); FRED VXNCLS 31.72 (2026-12-14)
+
+CHARTS: qqq_daily_1y.png, qqq_weekly_5y.png in AGENTS/QUBE/collection/routine/2026-12-15

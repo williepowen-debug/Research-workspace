@@ -1,0 +1,25 @@
+QUBE expected moves, run 2026-12-15T16:30:20-05:00; QQQ.csv last bar 2026-12-15 close 626.53; ledger 50 rows
+  nothing to grade
+
+Head to head (Score reading rule v1: interval-score gap A minus B on common dates; floor DAY 40, WEEK 20; paired t with Holm + Wilcoxon):
+  DAY  STRADDLE vs VXN: 4 common dates, mean gap -0.31 pts | TOO FEW TO SAY (4 of 40); gap NOT READ
+  DAY  STRADDLE vs RV20: 6 common dates, mean gap -0.77 pts | TOO FEW TO SAY (6 of 40); gap NOT READ
+  DAY  STRADDLE vs RV252: 6 common dates, mean gap +0.33 pts | TOO FEW TO SAY (6 of 40); gap NOT READ
+  DAY  VXN vs RV20: 4 common dates, mean gap -0.06 pts | TOO FEW TO SAY (4 of 40); gap NOT READ
+  DAY  VXN vs RV252: 4 common dates, mean gap +0.44 pts | TOO FEW TO SAY (4 of 40); gap NOT READ
+  DAY  RV20 vs RV252: 6 common dates, mean gap +1.09 pts | TOO FEW TO SAY (6 of 40); gap NOT READ
+
+Record (reading rule v2: exact binomial vs 68.3%; DAY floor 20 grades, WEEK 12; continuous grades beside):
+  DAY  STRADDLE 5/6 inside (83%), exact p 0.67, 95% CI 36-100%, detect 55%: 7%, 80%: 0% | mean |sd| 0.65 (0.80), median 0.52 (0.67), beyond 2 sd 0% (4.6%), interval score 5.16 pts | TOO FEW TO SAY (6 of 20)
+  DAY  VXN      3/4 inside (75%), exact p 1.00, 95% CI 19-99%, detect 55%: 4%, 80%: 0% | mean |sd| 0.87 (0.80), median 0.65 (0.67), beyond 2 sd 0% (4.6%), interval score 6.19 pts | TOO FEW TO SAY (4 of 20)
+  DAY  RV20     5/6 inside (83%), exact p 0.67, 95% CI 36-100%, detect 55%: 7%, 80%: 0% | mean |sd| 0.52 (0.80), median 0.40 (0.67), beyond 2 sd 0% (4.6%), interval score 5.93 pts | TOO FEW TO SAY (6 of 20)
+  DAY  RV252    5/6 inside (83%), exact p 0.67, 95% CI 36-100%, detect 55%: 7%, 80%: 0% | mean |sd| 0.91 (0.80), median 0.70 (0.67), beyond 2 sd 17% (4.6%), interval score 4.83 pts | TOO FEW TO SAY (6 of 20)
+
+Bands from base 2026-12-15 close 626.53; targets: DAY 2026-12-16
+  DAY  STRADDLE -> 2026-12-16 (N=1): ±1.87%  614.83 .. 638.23  [MID]  | straddle $9.33 (raw ±1.49%) strike 627 exp 2026-12-16; call 4.82/4.86 put 4.47/4.52
+  DAY  VXN      -> 2026-12-16 (N=1): ±2.02%  613.88 .. 639.18  [INDEX]  | ^VXN 32.04 on 2026-12-15 x sqrt(1/252)
+  DAY  RV20     -> 2026-12-16 (N=1): ±2.58%  610.35 .. 642.71  [REALIZED]  | daily sd 2.582% over 20 log returns to 2026-12-15 x sqrt(1)
+  DAY  RV252    -> 2026-12-16 (N=1): ±1.51%  617.06 .. 636.00  [REALIZED]  | daily sd 1.511% over 252 log returns to 2026-12-15 x sqrt(1)
+
+appended 4 BAND rows (0 already present)
+  scorecard rebuilt: collection/expected_move/SCORECARD.md
