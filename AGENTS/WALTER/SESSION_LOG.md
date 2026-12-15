@@ -1,3 +1,21 @@
+## 2026-12-15T05:25:50Z TIER 2 FULL CLOSEOUT — WALTER desktop, Opus 5.5, Will's own window [67e35d], Will's word ('Can you close out walter?', 00:17 ET Tue 12/15)
+
+Boot Mon 12/14 about 12:55Z, PARTIAL (research/2026-12-14_walter-morning/BOOT-RECEIPT.md). No full-deferred breadcrumbs outstanding.
+- **Cards 20261214-001 to -006:** Florida flood (CORAL); IMMEDIATE Kuwait/Limah (FALCON); Iran full sweep (FALCON); small items (Livingston Mall case); OPEC December report (BRENT, HAWK); Will's 41 bookmarks (Destiny USA case).
+- **Cards 20261215-001 to -003:** IMMEDIATE S&P red line (CARL; HENRY's packet); China November activity (ZHAO); evening small items, 24 rows (Sangertown Square case).
+- **Intake:** data/2026-12-14/news.json read twice (100 titles, then 239 after the 21:04Z rewrite); BM-20261214-02 and BM-20261215-01 closed; marked, receipts 4a42511b4fba and f604cdf49a98; 9 GPU reviews closed. Dropzone 0. Gmail label 0.
+- **Checked, no correction due:** 20261213-003's 'CoreWeave $4.5B' cites the 11/25 pre-launch size; the loan closed 12/14 at $4.3B ('DDTL 4.5' is the facility name).
+- **Delivery log:** 79 rows delivered; three KREW rows (20261209-004, -010, -012) closed after the files were found in KREW's processed folder on origin.
+- **Own errors:** listed in LAST_COMPLETION § GAPS.
+
+## Rotated from STATUS 2026-12-15T05:25:50Z, BOTTOM LINE paragraph VERBATIM
+
+**December 12 Saturday, Tier 2 full closeout (desktop, Will's own window, Opus 5.5; 2026-12-12T23:24:35Z):** boot COMPLETE (research/2026-12-12_walter-day/BOOT-RECEIPT.md). Cards 20261212-001 to -005 (PRIORITY 2, ROUTINE 3; 0 IMMEDIATE; 0 cluster_mediating). **Funding closed: 005 ROUTINE, H.R. 1520 SIGNED Saturday 12/12** (White House notice read 19:25:47Z [P]: continuing appropriations to March 19, 2027; full-year MilCon-VA and Legislative Branch); signing time not stated (the notice was posted between 12:30 and 14:25 ET), so the lapse after 12:01 a.m. was a weekend gap of hours at most; 001 (not on the list at 12:30 ET) was true when written. **002 PRIORITY: Velera (credit-union processor) website cyberattack** per American Banker 12/11 (headline and snippet; article body not read); CYPHER ACTION under CYBER row v0.49. **003 PRIORITY: holiday truces** (Kremlin aide Ushakov: Putin proposed; Zelensky 'Ukraine supports it'; Dec 31 to Jan 2 and Jan 6 to 8; scope not stated); OSPREY and BRENT ACTION (USO held). 004 small items (16 rows). **Gmail trial started (WQ-905 B, Will 13:18 ET): charter step 7k added with Will's own confirmation in this window (13:21 ET); label WALTER read at 13:19 to 13:21 ET and at closeout, 0 messages both times; Will has not yet subscribed or set the filters (the connector cannot create filters; a how-to was given).** Own errors: typed '13:2x ET' in the charter (replaced with the clock's 13:21 before commit); the PROME packet's first-read stamp was corrected before send; a STATUS reorder at this closeout dropped a paragraph, restored from git and redone.
+
+## Rotated from STATUS 2026-12-15T05:25:50Z, DATED MARKET OBSERVATIONS row VERBATIM
+
+| December 11 Friday close (vendor yfinance read 00:33:03Z 12/12, insurers pulled minutes later; FRED same pull; research/2026-12-11_walter-night/prices-boot.txt) | Vendor, not official: ^VIX 23.25 (-11.36%), S&P 7,066.17 (+0.28%), KRE 62.54 (-1.90%; REG-T-01 <60 about 4.2% away, near-trigger watch, not a fire), BKX 150.98, WAL 61.65 (inside REG-T-02 fired state), ZION 55.67, OZK 43.86, PFG 89.64 (-8.63%), LNC 34.22, MET 88.72, PRU 105.94, CRBG 30.16, FG 19.51 (+5.69%), SKEW 140.92 (RED-FT-10 exit needs <140), EURUSD 1.08 (HANS-T-11 1.05 about 2.8% away), USDJPY 161.56, 10-year 4.88, Brent BZG27 84.49, WTI CLF27 76.95, gold 3,753.40, HYG 76.12. FRED: HY OAS 3.76 [12/10] (REG-T-04 and RED-FT-02 fired states), CCC 13.81 [12/10], VIXCLS 26.23 [12/10], SOFR 4.15 [12/10] vs IORB 4.15, 5y5y 2.09 [12/11], claims 193K [w/e 12/05]. Cushing 24.491M [w/e 12/04]. No new crossing at the close. |
+
 ## 2026-12-14T02:59:14Z TIER 2 FULL CLOSEOUT — WALTER desktop, Opus 5.5, Will's own window [b70286], Will's word ('okay lets clouse here here', 21:58 ET)
 
 Boot COMPLETE (research/2026-12-13_walter-evening/BOOT-RECEIPT.md; step 7h X bookmarks WAITING ON WILL). No full-deferred breadcrumbs outstanding.
