@@ -1,0 +1,56 @@
+{
+ "schema": 2,
+ "staged_at": 1797342771.0196316,
+ "items": [
+  {
+   "id": "2132624429423395118",
+   "disposition": "DISPATCH",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261215-008-AI-finance-Dec-15-Nvidia-gives-Amazon-364-days-to-pay-Meta-90-days-TeraWulf-5.25bn-junk-bond-for-Anthropic-campus-launched-not-priced-Bloomberg-claim-Anthropic-covers-interest-above-8.6-unconfirmed-VULCAN-BROCK.md",
+   "ask_user": null
+  },
+  {
+   "id": "2132635407590281219",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261215-009-Small-items-Dec-15-morning-Russia-LPG-export-ban-China-November-loans-220bn-UK-real-pay-flat-car-finance-redress-dropped-Redfin-72.6pct-Fed-data-on-nonbank-loans-and-time-deposits-QQQ-2000-claim-corrected.md",
+   "ask_user": null
+  },
+  {
+   "id": "2132589662833459342",
+   "disposition": "DISPATCH",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261215-007-Microsoft-confirms-AI-attack-framework-in-IIS-intrusions-NASA-DOE-Oak-Ridge-Nevada-nuclear-site-courts-about-80-public-bodies-second-IIS-flaw-exploited-Principal-online-but-data-theft-undetermined-CYPHER.md",
+   "ask_user": null
+  },
+  {
+   "id": "2132603408431661167",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261215-009-Small-items-Dec-15-morning-Russia-LPG-export-ban-China-November-loans-220bn-UK-real-pay-flat-car-finance-redress-dropped-Redfin-72.6pct-Fed-data-on-nonbank-loans-and-time-deposits-QQQ-2000-claim-corrected.md",
+   "ask_user": null
+  },
+  {
+   "id": "2132545405879546143",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261215-009-Small-items-Dec-15-morning-Russia-LPG-export-ban-China-November-loans-220bn-UK-real-pay-flat-car-finance-redress-dropped-Redfin-72.6pct-Fed-data-on-nonbank-loans-and-time-deposits-QQQ-2000-claim-corrected.md",
+   "ask_user": null
+  },
+  {
+   "id": "2132569001645543721",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261215-009-Small-items-Dec-15-morning-Russia-LPG-export-ban-China-November-loans-220bn-UK-real-pay-flat-car-finance-redress-dropped-Redfin-72.6pct-Fed-data-on-nonbank-loans-and-time-deposits-QQQ-2000-claim-corrected.md",
+   "ask_user": null
+  },
+  {
+   "id": "2132497905630249026",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261215-009-Small-items-Dec-15-morning-Russia-LPG-export-ban-China-November-loans-220bn-UK-real-pay-flat-car-finance-redress-dropped-Redfin-72.6pct-Fed-data-on-nonbank-loans-and-time-deposits-QQQ-2000-claim-corrected.md",
+   "ask_user": null
+  }
+ ],
+ "stage_id": "d6425312c2b34a1f9c0ef35547918fcc"
+}

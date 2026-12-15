@@ -20,6 +20,8 @@ word_count: 327
 dispatch_note: "ROUTINE under step 7j (c), new Florida warnings. Two alerts carried the word RECORD; both texts read: approaching, not setting. FLOOD_LINES: 0 reached, Astor and Cocoa forecast within 0.1 ft."
 event_window: "open"
 ---
+> **⚠️ CORRECTED 2026-12-15 by `SIG-W-20261215-010`:** Santa Fe at High Springs: flood stage is 35.0 ft, not 33, and the forecast is 37.9 ft Saturday, over the level where water nears two homes. Every other row HOLDS.
+
 # Florida rivers 12/15: St. Johns at Sanford now forecast back to 9.0 ft (was 8.5), under this month's 9.24 record; Withlacoochee at Holder forecast to put water in Citrus County homes by Thursday; Santa Fe at Fort White heading over a home-damage level by Saturday
 
 # Florida river flooding, Tue 12/15 morning

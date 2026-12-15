@@ -4,6 +4,8 @@
 
 ## RESUME (do these first)
 
+**Update, Tue 12/15 morning boot (light closeout; the rest of this record is the 12/14 closeout):** cards 20261215-004 to -012 out, **next number 20261215-013**. Flood, intake, X and Gmail lanes read and marked; api.weather.gov open again. Cass and Trepp November closed. Still due today: VIX and S&P refresh after 9:30 ET, FRED 12/14 cells, October TIC 16:00 ET, Japan customs 18:50 ET, Tier 2 closeout. Receipt: research/2026-12-15_walter-morning/BOOT-RECEIPT.md.
+
 **Sweep state at closeout:** last card **20261215-003**; next number 20261215-004. Research-Intake marked through data/2026-12-14/news.json (collection 21:04Z; receipt f604cdf49a98; BM-20261215-01 closed 239/239). X bookmarks read to 12/14 (Will renewed the login 14:49 ET). Inbox 0, DEWEY 0, dropzone 0. Gmail label WALTER: 0 messages. Flood alerts: last scan at the morning boot, 18 new or updated, NOT marked; gauges at 05:23:49Z all under their lines.
 
 **Time-bound:**
@@ -22,8 +24,8 @@
 6. **Closed since the last record:** DOCKET 1628 (reads re-attestation, RESOLVED by PROME; reads_check rc 0); the X login (WILL_QUEUE 913); the three KREW 'orphan' rows (delivered and consumed, found in KREW's processed folder); Google News feed health reads OK again; Iran full sweep done 12/14.
 7. **Combo:none subjects for PROME:** Uzbekistan gasoline ban, Arkansas hiring freeze (20261214-004); Kenya's ABC Bank receivership, India coal mine collapse (20261215-003). Retirement review next due after about 1/8.
 
-Calendar coverage cutoff: 2026-12-15T05:23:49Z (step 7i rerun at this closeout; UNKNOWN rows in item 2 remain).
-Gmail coverage cutoff: 2026-12-15T05:17:58Z (0 messages; message IDs: none).
+Calendar coverage cutoff: 2026-12-15T14:04:48Z (step 7i at the 12/15 morning boot; Cass and Trepp November closed, other UNKNOWN rows in item 2 remain).
+Gmail coverage cutoff: 2026-12-15T13:53:00Z (0 messages; message IDs: none).
 
 ## STATUS
 

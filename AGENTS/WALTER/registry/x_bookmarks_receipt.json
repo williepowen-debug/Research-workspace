@@ -1,152 +1,50 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-14T19:54:36Z",
-  "items": 41,
+  "checked_at": "2026-12-15T14:01:56Z",
+  "items": 7,
   "scan": {
-    "checked_at": "2026-12-14T19:49:26Z",
-    "head_checked_at": "2026-12-14T19:49:26Z",
+    "checked_at": "2026-12-15T13:52:51Z",
+    "head_checked_at": "2026-12-15T13:52:51Z",
     "head_checked_this_run": true,
     "incomplete": false,
-    "attempts": 2
+    "attempts": 3
   },
   "review_recorded": true,
   "read_counts": {
-    "partly_read": 41
+    "partly_read": 7
   },
   "dispositions": {
-    "FOLD": 28,
-    "NO-ACTION": 9,
-    "DUP": 3,
-    "DISPATCH": 1
+    "DISPATCH": 2,
+    "FOLD": 5
   },
   "follow_ups": [
     {
-      "id": "2132539420888740000",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
+      "id": "2132624429423395118",
+      "ref": "BOARD/SIG-W-20261215-008-AI-finance-Dec-15-Nvidia-gives-Amazon-364-days-to-pay-Meta-90-days-TeraWulf-5.25bn-junk-bond-for-Anthropic-campus-launched-not-priced-Bloomberg-claim-Anthropic-covers-interest-above-8.6-unconfirmed-VULCAN-BROCK.md"
     },
     {
-      "id": "2132513174096408889",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
+      "id": "2132635407590281219",
+      "ref": "BOARD/SIG-W-20261215-009-Small-items-Dec-15-morning-Russia-LPG-export-ban-China-November-loans-220bn-UK-real-pay-flat-car-finance-redress-dropped-Redfin-72.6pct-Fed-data-on-nonbank-loans-and-time-deposits-QQQ-2000-claim-corrected.md"
     },
     {
-      "id": "2132286449492033861",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
+      "id": "2132589662833459342",
+      "ref": "BOARD/SIG-W-20261215-007-Microsoft-confirms-AI-attack-framework-in-IIS-intrusions-NASA-DOE-Oak-Ridge-Nevada-nuclear-site-courts-about-80-public-bodies-second-IIS-flaw-exploited-Principal-online-but-data-theft-undetermined-CYPHER.md"
     },
     {
-      "id": "2132495316272251222",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
+      "id": "2132603408431661167",
+      "ref": "BOARD/SIG-W-20261215-009-Small-items-Dec-15-morning-Russia-LPG-export-ban-China-November-loans-220bn-UK-real-pay-flat-car-finance-redress-dropped-Redfin-72.6pct-Fed-data-on-nonbank-loans-and-time-deposits-QQQ-2000-claim-corrected.md"
     },
     {
-      "id": "2132396271449383148",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
+      "id": "2132545405879546143",
+      "ref": "BOARD/SIG-W-20261215-009-Small-items-Dec-15-morning-Russia-LPG-export-ban-China-November-loans-220bn-UK-real-pay-flat-car-finance-redress-dropped-Redfin-72.6pct-Fed-data-on-nonbank-loans-and-time-deposits-QQQ-2000-claim-corrected.md"
     },
     {
-      "id": "2131956214150168872",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
+      "id": "2132569001645543721",
+      "ref": "BOARD/SIG-W-20261215-009-Small-items-Dec-15-morning-Russia-LPG-export-ban-China-November-loans-220bn-UK-real-pay-flat-car-finance-redress-dropped-Redfin-72.6pct-Fed-data-on-nonbank-loans-and-time-deposits-QQQ-2000-claim-corrected.md"
     },
     {
-      "id": "2132489547728506931",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
-    },
-    {
-      "id": "2132179243211649153",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
-    },
-    {
-      "id": "2132461042559029565",
-      "ref": "BOARD/SIG-W-20261214-005-OPEC-December-MOMR-Saudi-direct-communication-crude-9-30-mbd-from-10-56-minus-12pct-but-secondary-sources-up-308k-to-9-50-no-reason-given-2026-demand-growth-cut-to-0-12.md"
-    },
-    {
-      "id": "2132461842706399518",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
-    },
-    {
-      "id": "2132299022991765539",
-      "ref": "BOARD/SIG-W-20261214-002-IRGC-claims-drone-strike-on-Ali-Al-Salem-air-base-Kuwait-Dec-14-Kuwait-army-engaged-hostile-drones-Foreign-Ministry-condemns-claimed-US-strike-on-Hengam-tanker-hit-11nm-NE-of-Limah-fire.md"
-    },
-    {
-      "id": "2132289342500639192",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
-    },
-    {
-      "id": "2132289395181105320",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
-    },
-    {
-      "id": "2132168746789953926",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
-    },
-    {
-      "id": "2132207177377210395",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
-    },
-    {
-      "id": "2131830808537358694",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
-    },
-    {
-      "id": "2132204363347353972",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
-    },
-    {
-      "id": "2132174348815388677",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
-    },
-    {
-      "id": "2131770296780644791",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
-    },
-    {
-      "id": "2131971164423815514",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
-    },
-    {
-      "id": "2131739393438236707",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
-    },
-    {
-      "id": "2132131836943810632",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
-    },
-    {
-      "id": "2131917024817516941",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
-    },
-    {
-      "id": "2131972515295830442",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
-    },
-    {
-      "id": "2131785563971936258",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
-    },
-    {
-      "id": "2131947836388626884",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
-    },
-    {
-      "id": "2131759400704684404",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
-    },
-    {
-      "id": "2131921098745041343",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
-    },
-    {
-      "id": "2131894639019925828",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
-    },
-    {
-      "id": "2131763109039665649",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
-    },
-    {
-      "id": "2131595526101680168",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
-    },
-    {
-      "id": "2131786821776654582",
-      "ref": "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md"
+      "id": "2132497905630249026",
+      "ref": "BOARD/SIG-W-20261215-009-Small-items-Dec-15-morning-Russia-LPG-export-ban-China-November-loans-220bn-UK-real-pay-flat-car-finance-redress-dropped-Redfin-72.6pct-Fed-data-on-nonbank-loans-and-time-deposits-QQQ-2000-claim-corrected.md"
     }
   ],
   "requests": []

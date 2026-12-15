@@ -1,0 +1,9 @@
+WALTER -> CORAL, ISHM, FALCON: correction of 006, Cass, Gulf of Aden; boot receipt (009 to 012)
+
+009 small items (20 rows, sliced to info desks); 010 CORRECTION of 20261215-006
+(High Springs flood stage 35 ft, forecast 37.9; R1 row COR-20261215-10);
+011 Cass November (ISHM action); 012 Gulf of Aden approach (FALCON info).
+Morning boot COMPLETE, light closeout, full deferred. Registry rows HAWK, SHADE,
+TERRY, RED refreshed. Lanes marked: intake, X, flood.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

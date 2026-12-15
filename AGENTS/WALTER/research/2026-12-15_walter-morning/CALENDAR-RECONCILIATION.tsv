@@ -1,0 +1,12 @@
+release	period	scheduled	source_row	outcome	evidence
+Window	-	2026-12-15T05:23:49Z to 2026-12-15T14:04:48Z	cutoff from LAST_COMPLETION	-	step 7i at the 12/15 morning boot
+UK labour market (ONS)	three months to October	2026-12-15T07:00Z	no HANS docket row checked; lane title	PUBLISHED-UNREVIEWED then folded SIG-W-20261215-009 row 6 (secondary page; ONS not read)	helper read
+US PPI	November 2026	2026-12-15T13:30Z	HENRY ECON_CALENDAR; DOCKET	PUBLISHED-UNREVIEWED then carded SIG-W-20261215-004 IMMEDIATE	bls-ppi.json (api.bls.gov)
+Empire State Manufacturing	December 2026	2026-12-15T13:30Z	ISHM docket row 2026-12-15	PUBLISHED-UNREVIEWED then carded SIG-W-20261215-004	New York Fed overview page read
+Cass Freight Index	November 2026	2026-12-14	ISHM docket rows 2026-12-14	carried UNKNOWN, now found PUBLISHED 12/14; carded SIG-W-20261215-011	FreightWaves 12/14 read
+Trepp CMBS special servicing	November 2026	DOCKET row 2026-12-15 (CREED, PRED-CREED-002)	DOCKET	OWNER-COMPLETED: CREED STATUS 12/08, primary read, office 16.47%, T-01b not fired; no routing duty left	CREED STATUS line 4
+Redfin buyers and sellers	November 2026	2026-12-09	none	folded SIG-W-20261215-009 row 8	helper read
+FRED S&P 500 and HY OAS, 12/14 cells	2026-12-14	2026-12-15	HENRY STATUS; PROME watch item	UNKNOWN: not posted at 13:58Z (newest 12/11)	fetch.py fred
+TIC, October	October 2026	2026-12-15T21:00Z	ZHAO wake; LAST_COMPLETION	NOT YET DUE	-
+Japan customs trade, November	November 2026	2026-12-15T23:50Z	SAM	NOT YET DUE	-
+Carried UNKNOWN	-	-	Fed H.8 release check, ICI money funds, Census BFS, NFIB November, BEA state PCE	UNKNOWN (carried from 12/13). H.8 cells to 12/02 were read for card 009	-
