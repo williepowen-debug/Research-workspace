@@ -13,3 +13,16 @@
 
 **Dates:** PJM auction results Tuesday December 22 after 16:00 ET (WATT-14 at the cap 88%, WATT-15 shortfall above 6,831 MW 45%). PJM load review Friday December 18.
 **Not measured:** whether any of this is already priced. No trade proposed.
+
+## WATT read (added 2026-12-15 16:18 ET)
+
+**By itself the November 17 event supports no investment implication.** It lasted 35 minutes, it is a month old, and the gas margin has since moved the other way.
+
+| Question | WATT's answer |
+|---|---|
+| What the evidence implies | PJM still runs short on some ordinary cold mornings, without an emergency being declared. That modestly favors generators with unsold output, and it agrees with the capacity-shortfall case |
+| Horizon | Capacity: the December 22 auction result. Scarcity prices: the January to February 2027 winter peaks |
+| What would invalidate it | The auction clears below its cap; or the January and February peaks pass with no repeat; or December to February forced outages come in at or below last winter's |
+| What is unknown | Why reserves ran short; how much output each generator has already sold; Appalachian gas cost; whether the share prices already carry it |
+
+**If you look at one thing,** it is the auction on December 22, not this event.
