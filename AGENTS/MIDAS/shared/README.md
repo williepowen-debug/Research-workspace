@@ -69,3 +69,6 @@ Operations, implementation and preserved historical archives are classified sepa
 - [Valterra mine/refinery comparison](research/2026-10-26_SA-refinery-pipeline.md) — mine output, refinery timing, inventory draw and Q4 requirements versus Nornickel.
 
 - [October 28 catch-up](research/2026-10-28_catch-up.md) — two-session data refresh, Fed hold, news sweep, ICSG check and owed-work dispositions; raw bundle `sources/2026-10-28_close/`.
+
+- Close re-grades since 11/30: [12/04](sources/2026-12-05_sweep_1204_bands/) (KB-314, KB-315), [12/11 with the weekly gold rail](sources/2026-12-11_rail_1211/) (KB-323, KB-324), [12/14](sources/2026-12-15_sweep_1214/) (KB-337, KB-338), [12/15](sources/2026-12-15_close_1215/) (KB-341).
+- Source bundles not linked above: [`2026-10-25_boot`](sources/2026-10-25_boot/), [`2026-10-25_gold-cross-assets`](sources/2026-10-25_gold-cross-assets/), [`2026-10-26_coverage-gaps`](sources/2026-10-26_coverage-gaps/), [`2026-10-26_recycling-refining`](sources/2026-10-26_recycling-refining/), [`2026-11-02_MIDAS-09-10_grade`](sources/2026-11-02_MIDAS-09-10_grade/), [`2026-11-06_L819_grade`](sources/2026-11-06_L819_grade/), [`2026-11-06_contract_map`](sources/2026-11-06_contract_map/), [`2026-11-06_predictions`](sources/2026-11-06_predictions/), [`2026-12-04_map_review`](sources/2026-12-04_map_review/).

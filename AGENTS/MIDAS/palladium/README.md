@@ -62,3 +62,5 @@ Put inseparable multi-metal work in [shared](../shared/README.md), once, and lin
 - [Valterra mine/refinery comparison](../shared/research/2026-10-26_SA-refinery-pipeline.md) — mine output, refinery timing, inventory draw and Q4 requirements versus Nornickel.
 
 - [October 28 catch-up](../shared/research/2026-10-28_catch-up.md) — October 27–28 prices, bands, Fed hold and news; no score change.
+
+- [December 4: MIDAS-21 MISS, palladium positioning](sources/2026-12-04_MIDAS-21_COT/) (KB-308).

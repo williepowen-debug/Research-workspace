@@ -18,6 +18,8 @@ Metals carry two macro tells: monetary demand/rates through gold and silver, ind
 
 ## M1 — gold, real rates and structural buying
 
+**Update, December 15 (12/15 closes, KB-341, KB-342, KB-343):** M1 stays **2** (latched). GCG27 $3,727.40 with the PRIMARY real 10Y at 2.77%; kill line 12.37% away. The 11/20 → 12/11 rail passed on a +2 bp yield leg and does not carry (WQ-854 B, WQ-902 A); 11/27 → 12/18 is not passing. The frozen classifier run over 11/27 → 12/14 gives 7 RATE, 3 UNEXPLAINED-UP, 1 UNEXPLAINED-DOWN (12/10) and 1 LIQUIDATION (12/14, trust −5.12 t). Trust 1,028.74 t (12/14), never back above the 1,035.70 t line since 11/20. WQ-451 L2 closed: GLD up on 2 of 10 stress days. PBoC added 19.91 t in November (PRIMARY), a sixth month above +10 t. Read: the official buyer is still there; the fund holder is not rebuilding; the price follows rates and risk.
+
 **Update, December 5 (12/04 closes, KB-314):** M1 stays **2** (latched). February gold (GCG27, the rule-4 month from 12/04) closed $3,783.30 [12/04, MIRROR] with the PRIMARY real 10Y at 2.90%: still the fired side, 14.1% above the $3,317 kill line. The weekly rail 11/13 → 12/04 is not met (real −1 bp, GLD −2.40%), but the last two weeks were each gold up with real yields up (11/27 → 12/04: +11 bp, GLD +3.74%), and the next window (11/20 → 12/11) starts at the late-November low (real 2.77, GLD 322.87). Read: two weeks of the decoupling shape (the first only +2 bp on yields, inside noise); the rule asks for three weeks endpoint to endpoint, and one week of it is not evidence that the premium is back. WGC October central banks +40 t (KB-309); gold COT 43.24% as of 12/01.
 
 **Current state, November 30 (11/27 closes):** M1 is **2** since the 11/29 grade (WQ-763 B) and latched (WQ-768 B). December gold (GCZ26) closed $3,639.60 [11/27 half-day, MIRROR], below $4,050 on every session since 11/10. The PRIMARY Treasury real 10Y was 2.79% (11/27). GLD closed $334.40 [11/27, MIRROR], 17.06% under its 200-day average and 32.57% under its 1/29 closing high. The trust held 1,027.88 t (11/25, issuer), under the 1,035.70 t line since 11/20, so the three-month lean is NEUTRAL; 11/19–11/20 were classed LIQUIDATION (KB-293). Gold COT net/OI was 40.74% (as-of 11/17, KB-287). PRIMARY WGC Q3 central banks took 321.2 t, above the 100 t floor. The weekly rail 11/06 → 11/27 shows False/False/True, no fire. Read: the structural buyer (central banks) is still there on Q3 data, but the price is trading with real yields and risk assets, not as a debasement hedge. The thermometer does not confirm the mechanism.
@@ -44,6 +46,8 @@ Metals carry two macro tells: monetary demand/rates through gold and silver, ind
 
 ## M2 — silver in its own right
 
+**Update, December 15 (12/15 closes, KB-341):** M2 stays **4**. SLV d200 −33.73% (red line −20%); GSR 86.97 on the March pair (WQ-839 A), yellow since 12/11. Silver COT 11.02% (as-of 12/08).
+
 **Current state, November 30 (11/27 closes):** M2 is **4**, scored from the 11/2 close after the unscored floor ended 11/1 21:40 ET; the SLV trend leg has been red since 10/14. SLV closed $39.40 [11/27, MIRROR]: d200 −34.72%, dd252 −62.69%. The GSR on the December pair was 84.31 (11/27), back under 85 after being yellow 11/20–11/25. Silver COT net/OI was 14.88% (as-of 11/17). The shared-root flag is set with palladium (10/14 and 10/22), so silver's 4 is not an independent escalation. MIDAS-19 (SLV d200 above −20% at 12/31) needs d200 to rise about 15 points in five weeks.
 
 **MIDAS-09 resolved (c), November 2:** silver lagged gold by +17.35% on the GLD/SLV ratio, 9/24 → 10/30, against a 0.25 prior. The if-(c) action weights silver-down-with-GSR-up as the industrial tell under tightening. Caveat: the window holds the 10/22 and 10/30 liquidation days, where silver's higher beta alone produces (c), so the result does not isolate the industrial mechanism. Any band-design change from it needs Will's word; the adopted bands are unchanged.
@@ -59,6 +63,8 @@ Silver's adopted trend/crash/spike bands are scored since the floor ended Novemb
 
 ## I1 — copper, China and venue stocks
 
+**Update, December 15 (12/15 closes, KB-341, KB-339):** I1 stays **1**. HGH27 $5.31: −19.67% over three months, −17.10% vs the 200-day average, ORANGE. The three-month base is rising, so the −20% price line moves from $5.288 (12/15) to $5.408 (12/16) and $5.496 (12/18): a flat price turns red. LME 334,325 t (12/14), +43.5%, yellow. China's November output, retail sales and investment all came in under forecast. Whether a price band alone should move I1 is with Will (WQ-918).
+
 **Current state, November 30 (11/27 closes):** I1 is **1**. The only written upgrade step is the red conjunction (copper −20% AND LME inventory +100%), and it is not met. March copper (HGH27, the mapped contract since the 11/27 roll) closed $5.60 [11/27, MIRROR]: −17.16% over three months and −13.08% vs its 200-day average, so the price band is ORANGE (it was RED on the three-month measure on 11/25 at −20.18%). LME stocks were 338,325 t (11/27), +44.9% vs the 233,500 t median, yellow since 11/02. China: the NBS November manufacturing PMI was 49.4, with input prices 49.5 (the first reading under 50 in NBS's 13-month table) and output prices 46.3. NBS cites falling crude and nonferrous metal prices (ZHAO read it at NBS 11/29, KB-ZHAO-310; KB-304). PRIMARY ICSG forecasts a 2026 surplus of about 104 kt (10/14). Read: a growth-worry tell that is softening on price while stocks build; not a collapse signal.
 
 | Stage | Latest evidence held, with actual date | Limit |
@@ -72,6 +78,8 @@ Silver's adopted trend/crash/spike bands are scored since the floor ended Novemb
 The collapse rule remains copper−20% AND LME inventory+100% versus its defined baseline. The daily watch reports the inventory leg and marks the price comparison UNMEASURED, requiring review if the RED inventory leg reaches its boundary. It does not manufacture a price direction. The legacy−41.3% China import claim is expressly unverified and excluded from attribution; ZHAO must supply the month, commodity scope, unit and comparator. September's rebound weakens extrapolating August's collapse, without settling weather causally or establishing a construction-to-refined-copper lag.
 
 ## I2 — platinum and palladium
+
+**Update, December 15 (12/15 closes, KB-341):** I2 stays **4**: PPLT d200 −25.34%, PALL −30.44%, both red. No confirmed SA or Russia outage. COT (as-of 12/08): Pt 3.10%, Pd −44.75%.
 
 **Update, December 5 (12/04 closes, KB-315):** I2 stays **4**: PALL d200 −26.45%, PPLT −22.86%, both still red. Corrected 12/05: I2 drops to 3 only when PPLT is above −20% AND PALL above −25%; the sentence below that names PALL alone was wrong while PPLT is red. MIDAS-21 graded MISS on 12/04 (Pd net/OI −45.8630% as of 12/01, KB-308).
 

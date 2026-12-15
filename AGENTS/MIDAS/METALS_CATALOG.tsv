@@ -155,3 +155,9 @@ gold	gold	sources	gold/sources/2026-12-04_WGC_October_CB	WGC October central-ban
 gold	gold	sources	gold/sources/2026-12-04_treasury_real	Treasury par real curve, new link form	current-month and 2026 archive CSVs, retrieved 12/04 15:35 ET (KB-313).
 shared	gold,silver,copper,platinum,palladium	sources	shared/sources/2026-12-04_map_review	12/04 contract-map review and GSR pair comparison	fetch.py 6- and 25-session histories, gsr_pairs.tsv (KB-310, KB-311).
 shared	gold,silver,copper,platinum,palladium	sources	shared/sources/2026-12-15_sweep_1214	12/14 close re-grade and WQ-451 L2 stress-day grade	grade_output.txt, l2_output.txt (KB-337, KB-338).
+gold	gold	sources	gold/sources/2026-11-29_settlement-source-probe	Gold settlement source probe, 11/29	One plain request per candidate source; README.md. Background to WQ-763 B.
+gold	gold	research	gold/research/2026-12-11_rail-1120-1211-grade.md	Weekly gold rail 11/20 -> 12/11: MET, M1 held at 2	WQ-854 B applied (KB-323); bundle shared/sources/2026-12-11_rail_1211.
+shared	gold,silver,platinum,palladium	sources	shared/sources/2026-11-02_MIDAS-09-10_grade	MIDAS-09 and MIDAS-10 grades	10/30 closes, both resolved (c) (KB-245).
+shared	gold,silver,platinum,palladium,copper	sources	shared/sources/2026-12-05_sweep_1204_bands	12/04 close re-grade	Bands, GSR, copper and rail 11/13 -> 12/04 (KB-314, KB-315).
+shared	gold,silver,platinum,palladium,copper	sources	shared/sources/2026-12-11_rail_1211	12/11 close re-grade and weekly gold rail	Rail 11/20 -> 12/11 MET; bands (KB-323, KB-324).
+shared	gold,silver,platinum,palladium,copper	sources	shared/sources/2026-12-15_close_1215	12/15 close re-grade, WQ-451 classes 11/27 -> 12/14, trust tonnes, PBoC November	grade_output.txt, classes_output.txt, access.json (KB-341 to KB-343).

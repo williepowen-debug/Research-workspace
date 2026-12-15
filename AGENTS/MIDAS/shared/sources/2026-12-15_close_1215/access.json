@@ -1,0 +1,32 @@
+[
+  {
+    "file": "GLD_issuer_archive.xlsx",
+    "url": "https://api.spdrgoldshares.com/api/v1/historical-archive?exchange=NYSE&lang=en&product=gld",
+    "client": "research-bot/1.0",
+    "requested_utc": "2026-12-15T21:53:00.098597+00:00",
+    "status": 200,
+    "type": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
+    "bytes": 546083,
+    "sha256": "5d465c2c13ca78a6e90651e5a8d4e5dd55ab34079616ac72b6d0fab359e566a1"
+  },
+  {
+    "file": "safe_reserves_2026.html",
+    "url": "https://www.safe.gov.cn/safe/2026/0206/27116.html",
+    "client": "research-bot/1.0",
+    "requested_utc": "2026-12-15T21:53:00.446725+00:00",
+    "status": 200,
+    "type": "text/html",
+    "bytes": 51729,
+    "sha256": "b50eb5bbd608e34cc5309990bdcac94fb5f66916e74f4d2f919034b37d380532"
+  },
+  {
+    "file": "par_real_current_month.csv",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-real-yield-curve/csv/current-month.csv",
+    "client": "research-bot/1.0",
+    "requested_utc": "2026-12-15T21:53:02.977191+00:00",
+    "status": 200,
+    "type": "text/csv",
+    "bytes": 438,
+    "sha256": "aac359c4e81bb3573c160da6a07e012356009bdb745b5b7f6da40d9b60482916"
+  }
+]
