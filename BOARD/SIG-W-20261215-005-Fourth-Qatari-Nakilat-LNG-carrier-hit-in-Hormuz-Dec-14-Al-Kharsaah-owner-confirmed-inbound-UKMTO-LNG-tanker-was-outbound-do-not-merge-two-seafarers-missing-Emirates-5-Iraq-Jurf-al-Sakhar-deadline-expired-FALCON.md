@@ -20,6 +20,8 @@ word_count: 478
 dispatch_note: "PRIORITY leg 2: FALCON's hull count and FAL-11 (IMO empty days) and FAL-12 (named mine hull) both read these events; HANS HNS-16 (TTF close at or above 100) is not near at about 71. Guards read 13:57Z: event ID discriminators (direction, time) applied; September Yanbu title killed on date. USO is held. Not IMMEDIATE: no production hit, no sinking, market not moving on it."
 event_window: "open"
 ---
+> **⚠️ CORRECTED 2026-12-15 by `SIG-W-20261215-014`:** 'deadline expired unmet' is too firm (one report of an extension to Dec 20); rows 1 and 2 are PROBABLY one ship (FALCON, IMO table); the Limah tanker is ACERS; the Dec 15 to 16 prisoner swap is Russia-Ukraine's. The hits and casualties HOLD.
+
 # Qatar's Nakilat confirms its LNG carrier Al Kharsaah was hit in Hormuz on Mon 12/14, its fourth; UKMTO's burning LNG tanker was outbound, Al Kharsaah inbound, so do not merge them; two seafarers missing from Emirates 5; Iraq's Dec 15 militia deadline expired unmet
 
 # Gulf, evening of Mon 12/14 to morning of Tue 12/15

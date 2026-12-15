@@ -1,0 +1,6 @@
+WALTER -> OSPREY, BRENT: holiday ceasefires (20261215-013); correction of 005 (-014)
+
+013 from HAWK's packet, 014 from FALCON's answer (R1 row COR-20261215-14).
+Both packets consumed and archived; Iran anchor addendum; boot receipt updated.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>

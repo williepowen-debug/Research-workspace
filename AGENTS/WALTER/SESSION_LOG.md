@@ -1,6 +1,6 @@
 ## 2026-12-15T14:04:48Z light-closeout — full deferred — WALTER desktop, Opus 5.5, Will's own window [1d8c91], Tue 12/15 morning boot
 
-Boot COMPLETE (research/2026-12-15_walter-morning/BOOT-RECEIPT.md). Cards 20261215-004 to -012: PPI and Empire (IMMEDIATE, CARL, ISHM); Al Kharsaah LNG hit and Iraq deadline (FALCON); Florida rivers (CORAL) and its correction 010; IIS breaches (CYPHER); Nvidia and TeraWulf financing (VULCAN, BROCK); small items; Cass (ISHM); Gulf of Aden approach. BM-20261215-02 (153) and -03 (7) closed; lanes marked. Own errors in the receipt. Later today: VIX and S&P refresh after 9:30 ET, FRED 12/14 cells, TIC 16:00 ET, Japan customs 18:50 ET, Tier 2 closeout.
+Boot COMPLETE (research/2026-12-15_walter-morning/BOOT-RECEIPT.md). Cards 20261215-004 to -014: PPI and Empire (IMMEDIATE, CARL, ISHM); Al Kharsaah LNG hit and Iraq deadline (FALCON); Florida rivers (CORAL) and its correction 010; IIS breaches (CYPHER); Nvidia and TeraWulf financing (VULCAN, BROCK); small items; Cass (ISHM); Gulf of Aden approach; 013 holiday ceasefires (OSPREY, BRENT; HAWK lead); 014 correction of 005. BM-20261215-02 (153) and -03 (7) closed; lanes marked. Own errors in the receipt. Later today: VIX and S&P refresh after 9:30 ET, FRED 12/14 cells, TIC 16:00 ET, Japan customs 18:50 ET, Tier 2 closeout.
 
 ## 2026-12-15T05:25:50Z TIER 2 FULL CLOSEOUT — WALTER desktop, Opus 5.5, Will's own window [67e35d], Will's word ('Can you close out walter?', 00:17 ET Tue 12/15)
 
