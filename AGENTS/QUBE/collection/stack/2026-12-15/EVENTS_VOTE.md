@@ -1,6 +1,6 @@
 # Stack (Q19), 12/15: the EVENTS vote, fixed before the close is read
 
-**Written 2026-12-15 15:59:22 EST (`date`), before 16:15 ET and before any 12/15 QQQ or VIX figure was read by QUBE.** The commit is the receipt. Reason for writing it first: the credit family is already past its line on the 12/14 cell, so this judgment vote may decide whether the stack fires.
+**Written 2026-12-15 15:59:22 EST (`date`), before 16:15 ET and before QUBE read any 12/15 QQQ figure.** (Corrected the same minute: PROME's brief, read earlier, carried one 12/15 pre-open VIX tick, 23.66 at 08:52 ET; no 12/15 close was seen.) The commit is the receipt. Reason for writing it first: the credit family is already past its line on the 12/14 cell, so this judgment vote may decide whether the stack fires.
 
 **Vote: NEUTRAL.**
 
