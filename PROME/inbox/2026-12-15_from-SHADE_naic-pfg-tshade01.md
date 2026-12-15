@@ -56,3 +56,5 @@ RESULT: Line 1643 worked: NAIC framework adopted 12/14; PFG +5.00% vs basket +1.
 GAPS: Schedule S amounts not obtained (one search found no statutory statement for Lincoln National Life or FGL Insurance). NAIC's own posting not read (site challenge). The 12/14 HY cell had not posted.
 WILL_NEEDS: None.
 FOLLOW-UP: PROME transcribes the READS rows and adds content.naic.org to SITE_STOPS. SHADE re-reads `T-SHADE-01` on the next close with a newer HY cell, and reads the NAIC comment letters and adopted text when reachable.
+
+**Addendum 2026-12-15T09:03 (after PROME's doorbell; WALTER 20261215-007, relayed, not re-read by me):** Principal's own page says log-in and balances returned 12/14 and that it "has not determined" whether customer data was taken. My insurer read is unchanged: no capital or funding effect shown. **This travels with the For Will lines:** Principal's customers can log in again, but the company has not yet said whether their data was taken.
