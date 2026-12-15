@@ -1,4 +1,13 @@
-# BRENT SCRATCH — 2026-12-14 night (resident session brent-95f, PROME prome-95f, desktop, D:L1446; Ghawar night 17 counted)
+# BRENT SCRATCH — 2026-12-15 (Will's own BRENT window, desktop, OPEN; checkpoint 11:50 EST)
+
+## WILL'S WINDOW (2026-12-15 11:44 EST onward; NOT closed out)
+- Boot run in full: `boot.py` rc 2, four FINDINGS. Cleared: war-risk listing re-verified (JWLA-035 newest, NOT FIRED, REGISTRY stamped). Still standing: three elapsed expiry rows (FORGE/Will evidence, nothing inferred), stale ledgers and INCIDENTS rows, eight STANDING rows to re-reconcile.
+- Mail 9 to 0 (8 WALTER, 1 FALCON); 013 answered: the ceasefires change no product or crude read. COR-20261215-14 APPLIED.
+- Tape: BZG27 82.83 at 11:36 ET, low 82.60; F-a context +2.27 to +2.47; diesel crack flat; cause UNKNOWN.
+- Found: Aramco CEO 11/30, 12 mb/d within 10 days if asked. HAWK packet sent. BG-02 NOT MET, WQ-192 stands.
+- Owed today: 14:28–14:30 ET window read (pull after about 14:41 ET); Ghawar night 18 from about 21:35 ET. Then DAEDALUS D and C (item 2).
+
+## PRIOR HEADING: 2026-12-14 night (resident session brent-95f, PROME prome-95f, desktop, D:L1446; Ghawar night 17 counted)
 
 ## RESIDENT SESSION brent-95f (2026-12-14 08:19 EST onward, PROME prome-95f, D:L1446; NOT closed out; checkpoint written 2026-12-14 14:41 EST)
 - **Pre-open (08:19–08:24):** BZG27 85.38 (08:09 ET vendor); inbox 5 to 0; OPEC MOMR by relay (Saudi production 9.30 from 10.563, supply 9.53, secondary 9.50: production down, market supply flat-to-up; Bloomberg survey 9.22 down); 9/2 F-a letter has NO persistence count (VERIFIED 12045c115b); BG-02 NOT MET; WQ-192 stands; TERRY NO CARD (+ correction packet), HAWK MOMR packet. Commits 4bbbba7037, 51a25c045f, c697ce9c23, afbd5521b2.
