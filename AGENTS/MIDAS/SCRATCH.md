@@ -4,6 +4,7 @@
 
 **Last session, December 15, 11:44 ET to 11:47 ET (`date`; Claude Code, Opus 5.5; Will's own window, boot pass):**
 - 12/14 closes re-read, no score moved (KB-337). WQ-451 L2 graded and closed (KB-338). WALTER cards 20261215-002 and -003 filed (KB-339, KB-340). Bundle `shared/sources/2026-12-15_sweep_1214/`.
+- 14:50 ET: PROME's four items answered (copper score design sent for Will, MIDAS-23 classification recorded, audit #7 closed, SOURCES.md re-spaced). Fri 12/18 belongs to this window if it is open; tell PROME at closeout which it is.
 - `git pull --rebase` refused on two WALTER-owned dirty files; not touched; origin/master held nothing new at the fetch.
 
 **Session before that, December 13, from 20:52 ET (`date`; end = the closeout commit time; Claude Code, Opus 5.5; session midas-d2f, spawned by PROME prome-d2f, Monday-readiness sweep, one-touch):**
