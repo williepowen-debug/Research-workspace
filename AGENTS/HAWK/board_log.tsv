@@ -746,3 +746,12 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-14T01:46:22+00:00	SIG-W-20261212-003	acted	INBOX_WALTER	Truces backed by both sides, scope unstated: HAWK Western-reaction search 12/13, no dated EU or NATO statement found (SEARCH-NOT-FOUND); KB-HAWK-627, combo:hawk/holiday-truce.
 2026-12-14T01:46:22+00:00	SIG-W-20261212-005	acted	INBOX_WALTER	H.R. 1520 signed 12/12 at the White House notice (WALTER read): D:L1507 closed; Hegseth conditional premise failed; KB-HAWK-624.
 2026-12-14T01:46:22+00:00	SIG-W-20261212-006	noted	INBOX_WALTER	Row 5 Serbia Prva Iskra explosives-plant blast 12/12, cause not established: KB-HAWK-629, combo:hawk/european-munitions-supply. Repeats noted; other rows other owners'.
+2026-12-15T13:59:58+00:00	SIG-W-20261213-004	noted	INBOX_WALTER	G20 and US-China truce clocks: no instrument, TRADE01 ORANGE held; dinner Tue 12/15 evening; KB-HAWK-634.
+2026-12-15T13:59:58+00:00	SIG-W-20261213-005	acted	INBOX_WALTER	Row 1 truce scope (line of contact) taken with YURI packet, KB-HAWK-632; overtaken by the 12/14 ceasefire announcement HAWK found 12/15, KB-HAWK-631, lead sent to WALTER. Row 2 not HAWK.
+2026-12-15T13:59:58+00:00	SIG-W-20261214-002	noted	INBOX_WALTER	Kuwait, Hengam, Limah: read through FALCON packet, ladder held; KB-HAWK-633.
+2026-12-15T13:59:58+00:00	SIG-W-20261214-003	noted	INBOX_WALTER	Iran weekly sweep: no oil-asset hit confirmed, no war-risk quote in window; KB-HAWK-633, war-risk aggregate stamped.
+2026-12-15T13:59:58+00:00	SIG-W-20261214-005	acted	INBOX_WALTER	ACTION: decoupling falsifier (5) graded NOT MET; KB-HAWK-630; WILL_QUEUE 912 not needed by HAWK.
+2026-12-15T13:59:58+00:00	SIG-W-20261215-003	noted	INBOX_WALTER	Rows 2 and 3 (IMO 160 / 27; no US word on Hengam or Ali Al Salem): KB-HAWK-633; Khasab 12/14 strike stays an unverified claim.
+2026-12-15T14:02:58+00:00	SIG-W-20261215-005	noted	INBOX_WALTER	Al Kharsaah, Limah update, Jurf al-Sakhar deadline: KB-HAWK-637; hulls FALCON, gas SAM and BRENT; no HAWK mark.
+2026-12-15T14:02:58+00:00	SIG-W-20261215-007	info-only	INBOX_WALTER	IIS intrusions and Principal: CYPHER; names no bank victim; FININFRA-01 definition (physical attack) not engaged.
+2026-12-15T14:02:58+00:00	SIG-W-20261215-009	noted	INBOX_WALTER	Row 5 Trump-Xi meet this evening, truce to 2027-01-10: KB-HAWK-634; no instrument.
