@@ -13,6 +13,17 @@ changes (those live in `MAINTENANCE.md`).
 
 **Format:** reverse-chronological. Each entry: `### YYYY-MM-DD — headline`, then **Was → Is**, **Trigger**, **Touches**, and any calibration note. *(Un-fused from the first entry heading 2026-08-14 — the sentence had been concatenated onto an entry title since the v1.2 pass, so the newest entry always inherited the words "Format: reverse-chronological. Each entry:" as part of its heading.)*
 
+### 2026-12-15 — s062 V4 subprime collateral 🔴 → 🟠 (4 → 3), composite 32 → 31: not worse at the same age
+
+**Was → Is:**
+- **V4 colour:** 🔴, on the same pool compared with itself a year earlier (57 of 57 worse) → **🟠**, on the same-age read: Santander's newer deal at 35 months is 0.22pp better on 60+ DQ than its older one was, after six worse readings that shrank from +0.84; Exeter's pairs were already flat to better.
+- **Registered turn rule:** unchanged and **not fired** on Santander (BROAD mean +0.47; SDART 2023-1 +0.017pp on dollar balances). The CARVANA tier is ungraded: Bridgecrest's November 10-Ds were not on file at the checks.
+- **Kept beside it:** the newer Santander deal has lost 11% more at the same age, so its delinquency may be flattered by faster charge-off; levels stay above the 8% red line on all nine deals; one negative month is not a run.
+
+**Trigger:** the decision OTTO committed to on 12/01 in answer to RED's CHG-RED-059, read on the 12/15 Santander 10-Ds (ML-OTTO-446, 447).
+
+**Touches:** STATUS dashboard row, V4 and composite; NEXUS_BRIEF. No prediction, threshold or THESIS conviction line moved.
+
 ### 2026-12-13 — s061 OTTO-10 cannot land under 13%: 20% → 1% (current estimate); grade waits for the December edition
 
 **Was → Is:**
