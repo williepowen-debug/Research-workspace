@@ -102,7 +102,7 @@ Monthly + seasonal (temp / precip) probabilistic outlooks, issued **~the third T
 
 | Index | Issuer | State |
 |---|---|---|
-| **IOD** (Indian Ocean Dipole) | **Australian BoM** | 🔴 **NO COMMAND REGISTERED — and this is the material one.** C2 was re-based 8/27 onto Australian wheat (corr(ONI ASO, detrended yield) = −0.421, n=63) and SE-Asian palm; **the IOD modulates both transmissions, so C2's new driver leg has a named modulator with no instrument behind it.** BoM is ADMISSIBLE as the issuing authority under the generalised rule above. **Registering the command is owed.** |
+| **IOD** (Indian Ocean Dipole) | **NOAA PSL** (DMI, HadISST1.1) | 🟡 **REGISTERED 2026-12-15, lags months:** `curl -s https://psl.noaa.gov/data/timeseries/month/data/dmi.had.long.data` (year + 12 monthly values, deg C, -9999 = missing). Context for C2's Australian wheat and palm legs, never graded. ⛔ **BoM's website is CLOSED to automation:** its 403 page (12/15) tells automated users to stop. Never retry it. BoM names an anonymous FTP channel as its own alternative; not tested. |
 | **MJO** | CPC | no command registered; the deck discusses it qualitatively and publishes no index value |
 | **PDO** | NOAA/NCEI | no command registered; no CPC product |
 | **SOI** | CPC / BoM | 🟡 **qualitative only** at a registered primary — 9/10 verbatim: *"The traditional and equatorial Southern Oscillation indices remained negative."* No numeric value in any registered primary. |

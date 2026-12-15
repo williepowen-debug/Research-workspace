@@ -8,7 +8,16 @@
 **Maintain first-class tracking on MAJOR RIVER water shortages — especially where they affect SHIPPING / TRADE.** Will confirmed C6 water stays inside AEOLUS (no standalone agent for now) AND named the river→navigation→freight nexus as a priority. Coverage split: **C5 = river NAVIGATION→freight** (Rhine, Mississippi/Ohio; the "affects shipping/trade" leg; current score in STATUS); **C6 = water ALLOCATION** (Colorado reservoirs/shortage-tiers/hydropower). Keep a standing scan on the major navigable trade rivers: **Rhine, Mississippi/Ohio, Yangtze, Danube, Paraná** + Panama chokepoint. An empty river read is a gap to close (the #1 guard applies to this watch).
 *(August trade lines resolved 8/12 → `archive/SCRATCH_ARCHIVE_2026-11-23_august-trade-lines.md`. No live trade instruction stands here; TRADE.md row 1 = not armed.)*
 
-## 🔴 NEXT SESSION — START HERE (2026-12-15 11:48 ET, boot and recover, Will's launch, Claude Code Opus 5.5)
+## 🔴 NEXT SESSION — START HERE (2026-12-15 17:27 ET, owed register worked on Will's word, Claude Code Opus 5.5)
+
+1. **Thu 12/17:** December 24-Month Study (re-grade C6 leg 2 and AEO-10) and the CPC outlook. Not posted 17:17 ET 12/15.
+2. **~12/21:** last West Coast tide read before 12/23–25, with the NWS forecast: `sources/2026-12-15_owed-items/westcoast_residual_dec24.py` (change its two week windows). Today's view in KB-410.
+3. **Waiting on Will:** the summer cooling band (KB-415, design/ file); PROME registers it. On his word, add the charter THRESHOLDS row. The charter is at 48,622 of 50,000 B: move history out first and tell PROME what moved.
+4. St. Johns: PROME reads Wed 12/16. Swiss Re ~12/20. 12/30 C3 window. 12/31 AEO-02 and AEO-10. 1/1 Colorado, Gatún, reinsurance renewal.
+5. Closed today: #10, #13, #18b, #19, IOD of #12. Still blocked: Florida Current (AOML), PJM alert read for AEO-08 (asked WATT).
+Domains spawned: none (reads done directly; logs in water/, regime/, hurricane/, wildfire/).
+
+## (prior) NEXT SESSION — START HERE (2026-12-15 11:48 ET, boot and recover, Will's launch, Claude Code Opus 5.5)
 
 1. **December 24-Month Study:** not posted 11:50 ET 12/15 (KB-407). Read the title page: lc 24mo.pdf is dated 12/15 but is the July study. Then re-grade C6 leg 2 and AEO-10. CPC JFM outlook Thu 12/17 (D:L1647 wakes AEOLUS that day).
 2. **St. Johns:** Sanford 8.74 / DeLand 6.37 / Astor 4.29 [15:30Z 12/15], fc max 9.0 / 6.5 / 4.4, Cocoa 17.1; no line forecast (KB-405). PROME re-reads Wed 12/16 (D:L1651). Wake lines unchanged: Sanford 9.5 forecast or observed, a warning naming an apartment or condo. Unscored view Sanford 9.5 by 12/28 ~15%; raise it on a forecast above 9.0 or new weekend rain.
@@ -36,24 +45,8 @@ Domains spawned this session: none (reads done directly; logs in water/).
 5. domain_log_check flags wildfire/ for KB-400 (C4 tag = flood leg, logged in water/): checked, same as 12/10. SCRATCH 12/02 block can rotate next pass.
 Domains spawned this session: none (reads done directly; logs in water/).
 
-## (prior) NEXT SESSION — START HERE (2026-12-10 17:0x ET close, five domain workers on Will's word 16:50 ET, Claude Code Opus 5.5)
-
-1. All five dossiers refreshed 12/10 (Sonnet workers; adjudicated KB-391…395). **Kilauea S-5 met (WATCH/ORANGE since 12/08 23:43Z): log + watch; check whether it exits** (same test failing). AEO-17 unscored ~15% (RONI SON +2.15). CSU first 2027 forecast 4/8/27; Isaias TCR not yet posted.
-2. Worker archives landed in water/archive/ and regime/archive/ (inside their folders): accepted there.
-2b. Closed 18:2x ET on Will's word. Three evening WALTER cards (010/016/019) drained: St. Johns re-reads only; Cocoa under 17.2 on 12/10 (KB-396).
-3. Then the 16:0x block below (AEO-18 on MWD summary first).
-Domains spawned this session (second round): hurricane, wildfire, seismic, water, regime — reason: every dossier last refreshed 11/05 (seismic 10/29), past instrument cadence.
-
-## (prior) NEXT SESSION — START HERE (2026-12-10 16:0x ET close, catch-up pass on Will's word 15:46 ET, Claude Code Opus 5.5)
-
-1. **AEO-18:** grade on MWD's Board Summary Report for 12/08 (WQ-882 C) — check the board page first thing (block 12:5x item 1 below).
-2. **Will owes an answer on two exit tests (KB-384):** C4 kill without the non-renewal leg would FIRE at write time (cat-loss 71.9% < 110%); C5 Rhine kill re-keyed to "low water ended" is already met (11/27). AEOLUS RECOMMENDS A (leave both as they are, labeled not gradeable), told to Will in chat ~16:1x ET 12/10: no new rule, no score change, and a river-only Rhine kill would duplicate the WQ-741 rule. **WQ-892 RULED A by Will 16:46 ET ('go with your rec'), KB-390: both kept as written; packet to PROME.** Pass-through kill RETIRED (Will 15:46 ET; WQ-891 receipt). If Will answers here: one packet to PROME.
-3. **Panama:** A-44 draft 49.0 ft from 12/27 (KB-387); AEO-12 registered 55%, unscored ~65%. Watch Gatún and any further advisory; November Monthly Ops Summary not found (search, don't scrape the index).
-4. **Swiss Re 2026 preliminary cat estimate ~mid-Dec** (owed #9); December 24MS ~12/15; CPC 12/17; West Coast residual before 12/22.
-5. Done today: SCRATCH and water/SOURCES.md rotated (22,727 B); workers' proposals adjudicated (Danube LKV reset noted; Contargo zero = no row). Not done: hurricane #13, water #19, CDD re-spec.
-Domains spawned this session: water (stale reads), regime (stale reads), plus one read-only research worker (CAP, cat losses) — all on Will's 'do all of this'.
-
 ### ⬇️ ROTATED — history lives in `archive/`
+- `archive/SCRATCH_ARCHIVE_2026-12-15b_12-10-evening-blocks.md` — the 12/10 17:0x and 16:0x pickup blocks, verbatim (rotated 12/15 evening).
 - `archive/SCRATCH_ARCHIVE_2026-12-15_12-10-noon-and-morning-blocks.md` — the 12/10 12:5x and 09:09 pickup blocks, verbatim (rotated 12/15).
 - `archive/SCRATCH_ARCHIVE_2026-12-13_12-02-and-12-05-blocks.md` — the 12/05 and 12/02 pickup blocks, verbatim (rotated 12/13).
 - `archive/SCRATCH_ARCHIVE_2026-12-10_11-23-to-11-29-blocks.md` — the 11/23, 11/24, 11/25, 11/27, 11/29 (×2) pickup blocks, verbatim (rotated 12/10; the 11/23 block's RULES TO REMEMBER on client names is superseded by WQ-847 B / WQ-860 B in root CLAUDE.md).

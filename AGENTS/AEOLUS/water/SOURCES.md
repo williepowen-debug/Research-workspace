@@ -69,6 +69,7 @@ for v in t['values'][0]['value'][-5:]: print(' ', v['dateTime'][:10], v['value']
 ```bash
 curl -s "https://www.usbr.gov/uc/water/hydrodata/reservoir_data/919/csv/49.csv" | tail -5   # Powell
 curl -s "https://www.usbr.gov/uc/water/hydrodata/reservoir_data/921/csv/49.csv" | tail -5   # Mead
+curl -s "https://www.usbr.gov/uc/water/hydrodata/reservoir_data/921/csv/42.csv" | tail -5   # Hoover total release, cfs; the last (same-day) row is partial
 ```
 **Verified:** Powell `2026-08-12,3520.37` · Mead `2026-08-12,1039.82`. Datatype `49` = elevation (ft), `17` = storage (af).
 ⚠️ **You MUST `tail`** — a page-summarizing fetch returns **1976 data with HTTP 200**.
@@ -146,6 +147,7 @@ curl -s "https://www.pegelonline.wsv.de/webservices/rest-api/v2/stations/KAUB/W.
 ✅ `GlW` verified 9/18 (Kaub 77.0 · Duisburg 227.0, `validFrom` 2023-01-01) = stage undercut ~20 ice-free days/yr; re-check `validFrom`. GlW as the →5 key was REJECTED 10/31 (met in 11 of 26 years, and met at write time); the 40/180 re-key was RULED and encoded 10/31 (WQ-562, KB-236).
 ✅ **LONG SERIES FROM 2000: route RESOLVED 2026-10-31 (KB-230).** Run `bash "$(git rev-parse --show-toplevel)/AGENTS/AEOLUS/sources/2026-10-31_rhine-long-series/pull_wsv_long_series.sh" <outdir> [start] [end]`. It POSTs `/gast/download/prepare` (uuid × 2, `parameter=W`, `format=csv`), gets JSON `downloadUrl`, then GETs the zip: 15-min W in local time (MEZ/MESZ), `quality=unchecked`, licence DL-DE->Zero-2.0. The full 2000→ pull took seconds, 7.2 MB. It reproduces the REST daily means to ≤0.020 cm. **This is the base-rate source. REST (~31 d) remains the live-grading source.**
 🔴 **`TuGLW` is a DEPTH below GlW, not a stage** — never difference it against a gauge reading.
+✅ **DISCHARGE too (12/15):** same route with `parameter=Q`, script `sources/2026-12-15_owed-items/pull_wsv_discharge.sh` (m3/s, unchecked, derived from stage). ELWIS `Fahrrinnentiefen-Rhein` page carries no values: not an instrument.
 🔴 REST caps at ~31 days: live grading only; base rates come from the long-series script above. (Superseded 'unresolved' line → `SOURCES_ARCHIVE.md` § 2026-11-29.)
 
 ### 🔴 WSV FORECAST endpoint — registered 2026-08-13
@@ -230,7 +232,11 @@ curl -s "https://terkeptar.vizugy.hu/server/rest/services/Vizugy_hu/LKV_folyok/M
 `LKV` lowest-ever cm · **`LKV_viszony` −1/+1 below/above.** ⚠️ **Exclude LKV dates 1799/1884/1894-12-31** (null sentinels).
 
 ### ✅ PARANÁ — gap closed 2026-08-13
-⛔ **2026-11-23: `fich.unl.edu.ar` served a bot-detection page: STOP, do not retry by automation. No working replacement yet** (prefecturanaval.gob.ar did not answer).
+✅ **REPLACED 2026-12-15 by Argentina's water institute (INA), Rosario = series 34:**
+```bash
+curl -s "https://alerta.ina.gob.ar/pub/datos/datos&timeStart=2026-12-01&timeEnd=2026-12-16&seriesId=34&siteCode=34&varId=2&format=json"   # data[].timestart, .valor (m)
+```
+INA's own lines for Rosario: low water 1.64 · alert 5.00 · evacuation 5.25 m. ⛔ `fich.unl.edu.ar` served a bot page again on its one try 12/15: stop.
 (Dead commands, site stopped 11/23 → `SOURCES_ARCHIVE.md` § 2026-12-10.)
 Trailing year to 13/08/2026: min 1.08 · **P10 1.40** · median 2.14 · max 3.03. **Use P10 ≈ 1.40 m as the low-water reference.** ⚠️ One year is a SHORT base.
 

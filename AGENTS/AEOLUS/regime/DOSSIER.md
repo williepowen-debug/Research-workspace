@@ -95,7 +95,7 @@ Fetched as GIS polygons (`seastemp_<YYYYMM>.zip` / `seasprcp_<YYYYMM>.zip`, `ftp
 1. **Should channel signs be re-derived against RONI rather than ONI?** (§2). Real work, still not done.
 2. **Track the ONI−RONI offset** — now **+0.58** (SON), widening three reads running. Recompute each pass; not a conversion factor.
 3. **Is the analogue set shrinking?** CPC historic-event odds fell to 1 in 4 (NDJ) on 10 Dec; observed RONI SON +2.15 is 0.35 below the bar and the historic-event record RONI is +2.40. Report only.
-4. **IOD: NO COMMAND REGISTERED.** BoM is admissible as issuer (SOURCES.md § UNREGISTERED), but no command exists, so no IOD value was pulled 12/10. It modulates C2's Australian-wheat and SE-Asian-palm legs. **Registering the command is owed (AEOLUS's call).** MJO / PDO / SOI: same, no numeric source.
+4. **IOD: REGISTERED 2026-12-15 on NOAA PSL (KB-AEO-416, SOURCES.md); July 2026 +0.539.** Earlier note: no command registered. BoM is admissible as issuer (SOURCES.md § UNREGISTERED), but no command exists, so no IOD value was pulled 12/10. It modulates C2's Australian-wheat and SE-Asian-palm legs. **Registering the command is owed (AEOLUS's call).** MJO / PDO / SOI: same, no numeric source.
 5. **`verystrong_prob_ond` closed since 11/05** (KB-229); the Strength Outlook is an image. `p_roni_ge20_ond` carries OND P(RONI ≥ 2.0): Sep 98, Oct 100 — **no Nov/Dec issue rows**. Gap, not zero.
 6. **AEO-02** resolves on ONI in NDJ: ONI SON +2.73 already exceeds the +1.5 line; NDJ not yet printed. AEOLUS resolves.
 7. **AEO-09** (`../wildfire/`) remains the cheapest live test of composite reliability: does the wet-south signal verify where it is strongest? If not, L-14 governs and the C1 suppression leg downgrades with it.

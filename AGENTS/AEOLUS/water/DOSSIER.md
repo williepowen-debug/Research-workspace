@@ -99,7 +99,7 @@ CONUS rows, % of area (not `Total`). Released Thursday 12/10. Week-on-week, D1�
 
 ## OPEN QUESTIONS / GAPS (re-cut 2026-12-10; the 8/21 and 8/27 lists are in the archive)
 
-1. **Yangtze** — still no read since 9/29; the site timed out on every try since 11/05. Needs a different registered route from AEOLUS or stays a gap.
+1. **Yangtze and Paraná — RESTORED 2026-12-15 (KB-AEO-413, SOURCES.md).** Earlier note: still no read since 9/29; the site timed out on every try since 11/05. Needs a different registered route from AEOLUS or stays a gap.
 2. **Paraná** — stopped for good 11/23 (bot-detection page); no replacement source exists. AEOLUS decides whether a second primary is worth finding.
 3. **Snowpack** — `SOURCES.md` §2 has no pull command; AEOLUS may want one registered before the winter allocation read matters (Apr-1 is the instrument).
 4. **Vicksburg and Cairo `lowThreshold`** — NWPS publishes 0.8 and 10.3 ft. Cairo's observed 9.66 ft [11/25 11Z] was below its 10.3 for 28 hourly reads on 11/24–25. Standing rule 9/18 keeps this a level, not a grade; AEOLUS owns whether these two references change the standing rule.

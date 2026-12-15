@@ -27,6 +27,8 @@ for s in d.get('activeStorms',[]):
 ⚠️ **Read the DISCUSSION TEXT, not just the percentages.** On 8/13 the number said 80% while the prose said *weakening* — **the prose carried the El Niño shear mechanism and the number didn't.**
 Text version: `https://www.nhc.noaa.gov/text/MIATWOAT.shtml` *(fetched 24.6 KB; percentages are in prose, so grep the body rather than a tag).*
 
+**Archive for dark-window scans (adopted 2026-12-15, P6):** index `https://www.nhc.noaa.gov/archive/text/TWOAT/<YYYY>/`, files `TWOAT.<YYYYMMDDHHMM>.txt` (UTC). Re-verified 12/15, HTTP 200. Fallback: `https://mesonet.agron.iastate.edu/api/1/nws/afos/list.json?pil=TWOAT&date=YYYY-MM-DD`, then `/api/1/nwstext/<product_id>`.
+
 **Trigger reminder: the C1 escalation line needs a GULF/FL system.** Deep-Atlantic Cabo Verde waves and subtropical fish storms do **not** fire it however high the percentage.
 
 ---

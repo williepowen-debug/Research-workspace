@@ -24,6 +24,7 @@
 | `nifc_fires_ytd` | count | `NIFC-NFN` | |
 | `nifc_acres_pct_10yr_avg` | pct | `NIFC-NFN` | ⚠️ **ACREAGE — not the cat-loss band** |
 | `nifc_large_fires_uncontained` | count | `NIFC-NFN` | |
+| `ytd_global_insured_natcat_pct_10yr` | pct | `GallagherRe` | global insured cat loss, year to date, % of the 10-yr average (accepted 2026-12-15, P21); the C4 cat-tally band's metric |
 | `h1_us_insured_natcat` | USD_bn | `Aon/GallagherRe` | the **loss** leg; publishes ~Jul-Aug and ~Jan |
 
 ⚠️ **Drought is NOT yours** — it is owned by `../water/` and consumed by four channels. **Cite `water/workbook/SERIES.tsv`; never copy the values here.**

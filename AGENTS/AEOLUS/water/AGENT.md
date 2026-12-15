@@ -21,6 +21,7 @@
 |---|---|---|---|
 | `powell_elev` | ft | `USBR-919-49` | daily |
 | `mead_elev` | ft | `USBR-921-49` | daily |
+| `hoover_total_release` | cfs | `USBR-921-42` | daily mean; same-day row is partial (accepted 2026-12-15) |
 | `powell_storage` | af | `USBR-919-17` | daily (optional) |
 | `lees_ferry_q` | cfs | `USGS-09380000-00060` | daily |
 | `usdm_conus_none` / `_d0d4` / `_d1d4` / `_d2d4` / `_d3d4` / `_d4` | pct | `USDM-API-CONUS` | weekly (valid Tue, released Thu) |

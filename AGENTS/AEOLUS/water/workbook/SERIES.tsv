@@ -1718,8 +1718,17 @@ date	instrument	value	unit	source	pulled_at	notes
 2026-12-11	kaub_daily_mean	98.02	cm	PEGELONLINE-KAUB	2026-12-13 20:54 ET	n=96, unrounded, Europe/Berlin day; Duisburg-Ruhrort 254.83 (n=96); 40/180 NOT FIRED
 2026-12-12	kaub_daily_mean	131.22	cm	PEGELONLINE-KAUB	2026-12-13 20:54 ET	n=96, unrounded, Europe/Berlin day; Duisburg-Ruhrort 283.19 (n=96); 40/180 NOT FIRED
 2026-12-13	kaub_daily_mean	207.09	cm	PEGELONLINE-KAUB	2026-12-13 20:54 ET	n=96, unrounded, Europe/Berlin day; Duisburg-Ruhrort 313.14 (n=96); 40/180 NOT FIRED
-2026-12-12	mead_elevation	1041.77	ft	USBR-921-49	2026-12-13 20:54 ET	csv tail; 12/10 1041.58, 12/11 1041.69
-2026-12-10	powell_elevation	3541.82	ft	USBR-919-49	2026-12-13 20:54 ET	csv tail; latest row
+2026-12-12	mead_elev	1041.77	ft	USBR-921-49	2026-12-13 20:54 ET	csv tail; 12/10 1041.58, 12/11 1041.69
+2026-12-10	powell_elev	3541.82	ft	USBR-919-49	2026-12-13 20:54 ET	csv tail; latest row
 2026-12-14	kaub_daily_mean	228.89	cm	PEGELONLINE-KAUB	2026-12-15 11:47 ET	n=96, unrounded, Europe/Berlin day; Duisburg-Ruhrort 373.28 (n=96); 40/180 NOT FIRED
-2026-12-13	mead_elevation	1041.82	ft	USBR-921-49	2026-12-15 11:47 ET	csv tail
-2026-12-14	powell_elevation	3541.89	ft	USBR-919-49	2026-12-15 11:47 ET	csv tail
+2026-12-13	mead_elev	1041.82	ft	USBR-921-49	2026-12-15 11:47 ET	csv tail
+2026-12-14	powell_elev	3541.89	ft	USBR-919-49	2026-12-15 11:47 ET	csv tail
+2026-12-15	rosario_stage	4.85	m	INA-34	2026-12-15 17:26 ET	INA low water 1.64, alert 5.00, evacuation 5.25; replaces UNL-FICH (stopped). KB-AEO-413
+2026-12-16	yichang_stage	41.080	m	CJH-YICHANG	2026-12-15 17:26 ET	06:00 CST 12/16; no reference plane registered
+2026-12-16	yichang_q	9740	m3_s	CJH-YICHANG-Q	2026-12-15 17:26 ET	06:00 CST 12/16
+2026-12-16	hankou_stage	16.740	m	CJH-HANKOU	2026-12-15 17:26 ET	06:00 CST 12/16; no reference plane registered
+2026-12-16	hankou_q	17200	m3_s	CJH-HANKOU-Q	2026-12-15 17:26 ET	06:00 CST 12/16
+2026-12-16	datong_stage	6.900	m	CJH-DATONG	2026-12-15 17:26 ET	06:00 CST 12/16; no reference plane registered
+2026-12-16	datong_q	20200	m3_s	CJH-DATONG-Q	2026-12-15 17:26 ET	06:00 CST 12/16
+2026-12-14	mead_elev	1041.86	ft	USBR-921-49	2026-12-15 17:26 ET	csv tail
+2026-12-14	hoover_total_release	7639.21	cfs	USBR-921-42	2026-12-15 17:26 ET	daily mean; instrument adopted 12/15 (owed #19)
