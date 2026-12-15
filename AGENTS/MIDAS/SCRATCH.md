@@ -1,11 +1,12 @@
 # MIDAS — SCRATCH
 
-**Pick up here:** the action list is `OPEN_ITEMS.md` § Open now (the only list since 2026-11-30). Next: Wed 12/16 after the close (dollar-index line, copper's red price line; item 1a); then Fri 12/18 after the close: the rail 11/27 → 12/18 graded under WQ-902 A and WQ-910 A (state the hold's state at the 12/18 close; if the hold is off at that close, that window itself counts), COT as-of 12/15, MIDAS-22, the weekly map review (watch PL) and the copper stock-location theme review (item 1); the federal-data legs are expected on schedule now the stopgap is signed (relayed, KB-335). Not mine: copper's score design (item 9). Current scores and gold rules: `STATUS.md` § Current state.
+**Pick up here:** the action list is `OPEN_ITEMS.md` § Open now (the only list since 2026-11-30). Next: Wed 12/16 after the close (dollar-index line, copper's red price line; item 1a); then Fri 12/18 after the close: the rail 11/27 → 12/18 graded under WQ-902 A and WQ-910 A (state the hold's state at the 12/18 close; if the hold is off at that close, that window itself counts), COT as-of 12/15, MIDAS-22, the weekly map review (watch PL) and the copper stock-location theme review (item 1); the federal-data legs are expected on schedule now the stopgap is signed (relayed, KB-335). With Will: copper's score design (WQ-918, item 9); encode it if ruled. Current scores and gold rules: `STATUS.md` § Current state.
 
-**Last session, December 15, 11:44 ET to 11:47 ET (`date`; Claude Code, Opus 5.5; Will's own window, boot pass):**
+**Last session, December 15, 11:44 ET to 17:11 ET (`date`; closed on Will's word; Claude Code, Opus 5.5; Will's own window, boot pass):**
 - 12/14 closes re-read, no score moved (KB-337). WQ-451 L2 graded and closed (KB-338). WALTER cards 20261215-002 and -003 filed (KB-339, KB-340). Bundle `shared/sources/2026-12-15_sweep_1214/`.
-- 14:50 ET: PROME's four items answered (copper score design sent for Will, MIDAS-23 classification recorded, audit #7 closed, SOURCES.md re-spaced). Fri 12/18 belongs to this window if it is open; tell PROME at closeout which it is.
+- 14:50 ET: PROME's four items answered (copper score design sent for Will, MIDAS-23 classification recorded, audit #7 closed, SOURCES.md re-spaced). **This window is CLOSED: PROME wakes the desk for Wed 12/16 (DOCKET L1671) and Fri 12/18 (L1625).**
 - 17:01 ET: file sweep on Will's word: 12/15 closes re-graded, the WQ-451 classes caught up (12/14 LIQUIDATION), dollar line at 4 of 5, copper's moving red line corrected with PROME, THESIS/TRADE/FLOW/VX/SOURCES/indexes refreshed (KB-341 to KB-344).
+- WALTER card 20261215-021 (October TIC) filed as context (KB-345). PROME corrected WQ-918 to the daily copper lines. Lesson L-60 added.
 - `git pull --rebase` refused on two WALTER-owned dirty files; not touched; origin/master held nothing new at the fetch.
 
 **Session before that, December 13, from 20:52 ET (`date`; end = the closeout commit time; Claude Code, Opus 5.5; session midas-d2f, spawned by PROME prome-d2f, Monday-readiness sweep, one-touch):**

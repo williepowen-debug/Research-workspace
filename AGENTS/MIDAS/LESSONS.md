@@ -72,3 +72,4 @@
 | **L-56** | 2026-10-29 | Resolve a relayed relative period ("same quarter") in the author's source before comparing it with a newer release; store the absolute period. |
 | **L-58** | 2026-11-23 | Read the client line of a copied capture script: an impersonating client turns a site's refusal into a 200, so the desk breaches a block it never sees. *Superseded in part 2026-12-05 by WQ-847 B: a browser-style name is now allowed; a refusal of it is the stop.* |
 | **L-59** | 2026-12-04 | A rising price is not evidence that shorts are covering: palladium rallied while specs added shorts (MIDAS-21 MISS); price a covering call at its base rate, not doubled for the move. |
+| **L-60** | 2026-12-15 | A "−X% over N sessions" line has a new price every day: quote it per date with its base, for each day a decision could fall on. |
