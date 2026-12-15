@@ -78,3 +78,25 @@ Bloomberg News via Transport Topics, 12/15 08:03 ET (page read by the fetch help
 **Not established:** no Dubai price, spread or ADNOC premium figure was on the page; one wire report. The share of today's fall owed to any one reason is unknown.
 
 **Effect:** stance WAIT unchanged; BG-02 NOT MET; nothing armed. Logged to combo:paper-physical-gap on the surplus side, review due Wed 12/16. What would turn it: a firmer Dubai spread, or Gulf sellers raising February prices (early January).
+
+## 8. After the close (2026-12-15 17:20 EST; prices pulled 17:18 EST)
+
+| Read | 12/15 | Before | Source |
+|---|---|---|---|
+| Brent February settlement | **83.17, −1.61 (−1.9%)** | 84.78 (12/14) | Newsquawk headline via StockNow; Global Eye 24 [two relays, exchange page not read]. Our proxy 83.1566: within 1.4 cents |
+| WTI January settlement | **76.08, −1.44** | 77.52 | same. FinScans' 76.24 disagrees; not used |
+| Last trades 16:59 ET | BZG27 83.28, CLF27 76.12 | | yfinance [EST] |
+| Feb−April, same minute 16:59 | +2.62 | +2.74 to +2.81 (12/14, 14:19–14:24) | context only; F-a grade stays NOT MEASURABLE |
+| Diesel margin, HOG27×42 − BZG27, window proxies | 48.24 | 47.46 (12/14), 49.98 (12/11) | yfinance [EST] |
+| Gasoline margin, RBG27×42 − CLG27 | 21.36 | 21.36, 22.46 | same |
+| Shares | XLE −2.26%, XOM −3.04%, CVX −2.77%; SPY −1.27%; OVX 40.45 | | yfinance daily |
+
+**API, week ending 12/11** [industry estimate, two rewrites of one OilPrice article; EIA prints Wed 12/16 10:30 ET]: crude −1.432M against +0.5M expected; Cushing −0.695M; gasoline +0.495M; distillate +0.255M. Same article, no source named: SPR −4.0M to **263.1M**. If EIA confirms it, the SPR goes under the June 1982 month-end (264.141M), and the draw sits between the 12/02 note's marks (3.5M slip, 4.5M acceleration), against 3.386M the week before.
+
+**Houthi claim 12/15** (Saree; Reuters in Middle East Eye 17:46 GMT, AFP in Türkiye Today): Riyadh oil refinery and power station, Jeddah port, a Jubail petrochemical company. Fires are the Houthis' word only. Saudi authorities: one ballistic missile and six drones intercepted; nothing on the refinery; no damage or output loss found; no date given for the strikes. **Not confirmed: BG-02 NOT MET; no INCIDENTS row (primary verification required).** FALCON owns the facility grade.
+
+**Other:** IRGC claims a third US unmanned vessel seized in Hormuz (TASS, Mehr; no US word found). Newsquawk: Trump will decide on Iran after meeting Israel's Eisenkot (one relay, no date). Newsquawk relays Qatar restarting almost all undamaged LNG trains: one search did not corroborate.
+
+**Read:** prices fell in spite of the attack claims, alongside weak shares. A 1.4M commercial draw is small beside a 4M release from the reserve: commercial plus SPR crude fell about 5.4M if both hold. Stance WAIT unchanged; nothing armed.
+
+**Forward view, unscored:** EIA shows the SPR under 264.141M on 12/16 about 90%; a Saudi or Aramco statement of lost Riyadh refinery output by 12/18 about 5%. Mind-changer: a named operator statement with a volume.
