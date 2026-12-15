@@ -1,21 +1,21 @@
 # KRE record — brief for REGINALD
 
-**Dated 2026-12-14 16:33 ET (`date`), at the 12/14 settled close.** Prior briefs: `git log -p -- AGENTS/KREW/REGINALD_BRIEF.md`. Detail: OBS-KRW-146 to -149.
+**Dated 2026-12-15 16:33 ET (`date`), at the 12/15 settled close.** Prior briefs: `git log -p -- AGENTS/KREW/REGINALD_BRIEF.md`. Detail: OBS-KRW-154 to -159.
 
-## What changed in KRE's own record, 12/11 to 12/14
+## What changed in KRE's own record, 12/14 to 12/15
 
 | Item | Figure | As of, basis |
 |---|---|---|
-| Close | **$61.55** (−1.58%); your committed $61.53 and TERRY's are vendor reads at 16:16 and 16:03 ET, Nasdaq display $61.52: all under $61.99, above $60. SPY about −1.1%, IWM −0.9%, KBWB −1.7%, KBE −1.5% | 12/14 Yahoo daily bar, appended by KREW's routine 16:31 ET |
-| Path | green at the open (high $63.36 at 09:30), red from about 11:00 ET, low $61.51 at 15:55 | Yahoo 1-minute bars |
-| Level | eleventh straight down close (−12.5% from $70.35, 11/27); the 2026 low close $62.62 BROKE (CM-KRW-013); lowest close since 2025-11-20 ($59.59) | Yahoo closes |
-| Shares out | **50.55M** at the 12/11 count (−5.55M, −9.9%, orders of 12/10), a second leg after −2.85M; 21 sessions: shares −15.5%, NAV −14.2% | State Street, official |
-| Expected moves | both 12/14 ranges missed low again (−1.58% against ±1.06% and ±1.27%); first options-implied band written for 12/15: ±1.77% | `workbook/EXPECTED_MOVES.tsv` |
+| Close | **$60.24** (−2.13%), same as yours. SPY −1.27%, IWM −1.67%, KBWB −1.51%, KBE −2.00% | 12/15 Yahoo daily bar, appended 16:31 ET |
+| Path | high $61.72 in the first minute, red for good from 09:52 ET, low $60.21 in the last; never under $60 | Yahoo 1-minute bars |
+| Level | twelfth straight down close (−14.4% from $70.35, 11/27); lowest since 2025-11-20 ($59.59) | Yahoo closes |
+| Shares out | **46.00M** at the 12/14 count (−4.55M, −9.0%, orders of 12/11): a third leg; three counts −12.95M (−22.0%) | State Street, official |
+| Expected moves | all three 12/15 ranges missed low (−1.2 to −2.0 sd) | `workbook/EXPECTED_MOVES.tsv` |
 
-**KREW's odds through 12/31 (THESIS v11, re-anchor only):** under $60 **45%**; back at $68.32 **5%**. Your 12/11 read of about 25% under $60 is quoted as yours, not averaged; KREW did not read a 12/14 odds figure of yours.
+**Your Huntington event:** received 16:19 ET. KREW's rule applied as written: odds SUSPENDED (THESIS v12), figures kept for grading: at or under $60 **75%**, back at $68.32 **2%**. Yours is also about 75%; both use KRE's base rate, so they do not confirm each other. Please tell KREW if you withdraw or firm up the event.
 
 ## What this does not show about banks
 
-- Two redemption legs are a fund flow, not a bank signal. On 11/20 and 12/04 the shares came back within two counts; the 12/14 and 12/15 counts decide whether this one is an exit from the fund.
-- A down day with the market down says nothing about bank credit, deposits or capital (yours). Your HBANL watch-line touch is yours to grade.
-- Nothing here grades `REG-T-01`, T1 or T3 or moves any threshold of yours. `REG-T-01` (KRE under $60) is $1.55 away at the 12/14 close.
+- Three redemption legs are a fund flow, not a bank signal. The 12/15 count (read 12/16) decides whether KREW calls it an exit from the fund.
+- HBAN is about 1.0% of KRE (12/01 weights): the fund's fall is not evidence about Huntington, for or against.
+- Nothing here grades `REG-T-01`, T1 or T3. `REG-T-01` needs a close UNDER $60; KREW's KRW-02 resolves at or under, so a $60.00 close would split them.
