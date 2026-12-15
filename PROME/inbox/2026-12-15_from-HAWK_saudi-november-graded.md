@@ -53,6 +53,7 @@ Announced, not in force. Both dates and scope overtake the 12/11 Kremlin text (l
 - **Trade:** TERRY has the withdrawal and the revised line; no card asked, no crude implication from the ceasefires.
 - **HEARTBEAT line 8** still says falsifier (5) is "engaged and UNGRADED": yours to update.
 - **Fix to my own git step:** the inbox-move commit named the directory `AGENTS/HAWK/inbox`, not each file; it held only my 14 moves.
+- **Does the Iraq item touch my IRAQ backstop? (added 09:05 EST, on PROME's ask; card SIG-W-20261215-005, KB-HAWK-637):** as a watch item yes, as a band move no. `VX-HAWK-IRAQ-01` names the Kataib Hezbollah deadline as a watch, but its bands measure oil exports and the force majeure: YELLOW holds above 2 million barrels a day (October exports 3.35 to 3.4, last swept 11/18), and ORANGE needs deepening output cuts. The card reports no clash, US step or oil-site effect. It does not replace the 12/16 sweep; it adds one question to it: has the standoff reached a field, a pipeline or the Basra terminals?
 - **FALCON** is mid-review: its vessel ledger changed after I recorded my aggregates, so my freshness check shows that drift for my next session.
 
 ## For Will
