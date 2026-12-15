@@ -1150,3 +1150,28 @@ READ	BRENT	AGENTS/BRENT/board_log.tsv	grep	BRENT:BOOT-6	BRENT	2026-12-10	Signal 
 READ	BRENT	AGENTS/BRENT/TRADE.md	summary	BRENT:BOOT-6c	BRENT	2026-12-10	scripts/pending_receipts.py prints pending rows only. [REGISTRAR, 2026-12-11 11:35 ET: path cell normalized so the checker can resolve it; BRENT declared the path as: AGENTS/BRENT/TRADE.md (PENDING rows). For BRENT to correct.]
 READ	BRENT	AGENTS/WALTER/registry/CORRECTIONS.tsv	summary	BRENT:BOOT-6d	BRENT	2026-12-10	scripts/corrections_boot_check.py BRENT prints only unreceipted named corrections.
 # DECLARED RESIDUE of the 2026-12-11 transcription pass (DAEDALUS attestation, BRENT's first rows, ZHAO's corrections, WALTER's re-attestation), written 2026-12-11 11:40 ET (`date`) by PROME session prome-5b after its ONE independent read (ledger PROME/reports/2026-12-11_registry-and-oracle-reads/READS_READER_LEDGER.md: 0 blocking, 4 minor; every added or changed row matches its source in columns 1 to 7). Not fixed, by the review budget (minor flags are declared, not corrected after the last read): (F1) the BRENT comment line above says 'transcribed VERBATIM ... 18 READ rows'; BRENT declared 18 rows, the registry holds 20, because four path cells were normalized by the registrar and one of them split into three, each disclosed in its own note. (F2) the WALTER attestation note omits WALTER's own words that it read the 12/10 diffs 'as their author': ten of the thirteen commits are WALTER's own. (F3) the note on ZHAO's two charter rows reads as a standing rule; ZHAO's words were 'today's own-directory launch took both as read under WQ-822 A', one launch on 2026-12-10. (F4) ZHAO's attestation row stays dated 2026-12-08 beside two BASIS rows dated 2026-12-10, and the checker does not flag that; BRENT's 'newest one only' condition lives in its notes and is not enforced by the checker; the four ledgers BRENT named inside its boot.py path cell are in the note, not rows. Owed by the desks at their next sessions, not by this registry: BRENT's ATTESTATION and BASIS rows and its word on the four normalized paths; DAEDALUS's re-attestation (its charter moved 2026-12-10, after its attestation dated 2026-12-09); ZHAO's re-dated attestation.
+# SHADE — appended 2026-12-15 09:10 ET by PROME (prome-436): a byte-for-byte copy of the 24 data rows of AGENTS/SHADE/registry/READS_DECLARATION.tsv at SHADE 7356ed1e7b (SHADE's own first filing and attestation, 21 READ, 2 BASIS, 1 ATTESTATION; DOCKET line 1196 item 8). PROME changed no cell; SHADE corrects its own rows by a new declaration.
+READ	SHADE	CLAUDE.md	whole	SHADE:spawn-boot	SHADE	2026-12-15	Root rules; read explicitly at spawn, or WQ-822 A when launched from AGENTS/SHADE/.
+READ	SHADE	AGENTS.md	whole	SHADE:spawn-boot	SHADE	2026-12-15	Read explicitly every session (COMPLETION_SPEC).
+READ	SHADE	USER.md	whole	SHADE:spawn-boot	SHADE	2026-12-15	Read explicitly every session.
+READ	SHADE	AGENTS/SHADE/CLAUDE.md	whole	SHADE:spawn-boot	SHADE	2026-12-15	My charter; 50,000 B desk-charter ceiling.
+READ	SHADE	AGENTS/SHADE/STATUS.md	whole	SHADE:boot-1	SHADE	2026-12-15	Live dashboard.
+READ	SHADE	AGENTS/SHADE/SCRATCH.md	whole	SHADE:boot-2	SHADE	2026-12-15	Session handoff.
+READ	SHADE	AGENTS/SHADE/MEMORY.md	whole	SHADE:boot-3	SHADE	2026-12-15	Durable lessons.
+READ	SHADE	AGENTS/SHADE/REFERENCE.md	scoped	SHADE:boot-3a	SHADE	2026-12-15	On demand, by section; never whole (charter).
+READ	SHADE	AGENTS/LIQUID/STATUS.md	scoped	SHADE:boot-4	SHADE	2026-12-15	Credit line only (HY OAS cells) for T-SHADE-01.
+READ	SHADE	AGENTS/BROCK/STATUS.md	scoped	SHADE:boot-4	SHADE	2026-12-15	Only when a fund, BDC or gate fact is needed.
+READ	SHADE	AGENTS/REGINALD/STATUS.md	scoped	SHADE:boot-4	SHADE	2026-12-15	Only when a bank, NDFI or FHLB fact is needed.
+READ	SHADE	AGENTS/HENRY/STATUS.md	scoped	SHADE:boot-4	SHADE	2026-12-15	Only when market-structure context is needed.
+READ	SHADE	AGENTS/VIOLET/STATUS.md	scoped	SHADE:boot-4	SHADE	2026-12-15	Only when volatility context is needed.
+READ	SHADE	AGENTS/SHADE/inbox/WALTER/*.md	whole	SHADE:boot-4a	SHADE	2026-12-15	CLASS row: each unprocessed card read whole; processed/ excluded.
+READ	SHADE	AGENTS/SHADE/inbox/*.md	whole	SHADE:whole-inbox drain	SHADE	2026-12-15	CLASS row: top-level packets from any sender, read whole, then moved to processed/.
+READ	SHADE	AGENTS/SHADE/board_log.tsv	grep	SHADE:boot-4a	SHADE	2026-12-15	Lookup per signal id; never read whole (charter).
+READ	SHADE	AGENTS/WALTER/registry/CORRECTIONS.tsv	summary	SHADE:boot-4b	SHADE	2026-12-15	Read by scripts/corrections_boot_check.py; result lines only.
+READ	SHADE	AGENTS/SHADE/registry/corrections_receipts.tsv	summary	SHADE:boot-4b	SHADE	2026-12-15	Read by scripts/corrections_boot_check.py.
+READ	SHADE	PROME/COMPLETION_SPEC.md	whole	SHADE:spawn-boot	SHADE	2026-12-15	Read at spawned sessions.
+READ	SHADE	docs/GIT_WORKTREE_PROCEDURES.md	scoped	SHADE:closeout-12	SHADE	2026-12-15	Before committing and At session end.
+READ	SHADE	AGENTS/SHADE/NEXUS_BRIEF.md	whole	SHADE:closeout-11a	SHADE	2026-12-15	Closeout only, when a fold is due.
+BASIS	SHADE	CLAUDE.md	boot-defining	SHADE:spawn-boot	SHADE	2026-12-15	Root canon.
+BASIS	SHADE	AGENTS/SHADE/CLAUDE.md	boot-defining	SHADE:boot-1 to closeout-12	SHADE	2026-12-15	Defines the boot and closeout steps.
+ATTESTATION	SHADE	AGENTS/SHADE/CLAUDE.md	manifest-complete	SHADE:boot-1 to closeout-12	SHADE	2026-12-15	First filing. METHOD: walked charter Boot steps 1, 2, 3, 3a, 4, 4a, 4b and closeout steps 11a and 12 against what the 12/15 spawned session read. PROME launch briefs (PROME/plans/, scoped) and DOCKET rows (grep) are task reads, not declared. Not independently read.
