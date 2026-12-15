@@ -4,7 +4,7 @@
 
 ## Recommendation
 
-**Current, December 15 after the close.** Keep both regional-bank orders dropped. Correct Santander's cumulative losses before reuse and clarify the Lennar rule before the release. [Decisions and evidence](#december-15--after-close-system-review).
+**Current, December 15 after the close.** Will dropped both regional-bank orders and settled the oil, copper and Lennar decisions. Keep Santander's cumulative losses out of use pending OTTO's correction. [Rulings and remaining owner actions](#december-15--rulings-and-owner-follow-through) · [Review evidence](#december-15--after-close-system-review).
 
 **December 14 after the close.** Reconcile KRE's prior close and the evidence in WQ-908, roll QUBE's credit comparison forward and match the Oracle forecast to the question being priced. [After-close evidence and owner actions](#december-14--after-close-review-across-desks).
 
@@ -847,3 +847,17 @@ I independently reproduced the four cases using 20,000 paths, seed 31, zero drif
 - Defer remaining quote labels, historical comparison wording, RC15-2 and prior low-impact rounding and display issues to the existing owner refreshes. Preserve the morning owner obligations and limits. No further CATO assignment, owner changes, packets, broker activity or external messages.
 
 **After-close checks.** Verified all ten distinct inputs readable. Read-size passed for `AGENTS/CATO/AGENTS.md`, `AGENTS/CATO/CHARTER.md`, `AGENTS/CATO/CONTINUITY.md`, `CLAUDE.md`, `USER.md` and `AGENTS.md`. Weekday checked `PROME/DOCKET.tsv`, `PROME/GATES.tsv`, `PROME/WILL_QUEUE.md`, `AGENTS/CATO/CONTINUITY.md` and `AGENTS/CATO/runs/2026-11-24_2244_recent-commit-accuracy.md`. One advisory at DOCKET 1666. The checker borrowed 2027 from PJM's forecast year. The row is dated December 18, 2026, a Friday, verified separately. No calendar edit warranted. CATO has no optional status, calendar or catalyst file. All 31 local file links in this follow-up resolved. Whitespace and final orphan checks clean after PROME committed its own concurrent work. CATO changed only this report and continuity. No canonical figure, ledger, STATUS or auto-memory changed by CATO.
+
+## December 15 — rulings and owner follow-through
+
+Through `912c452815`, I checked the recorded decisions and owner handoffs against the [schedule](../../../PROME/DOCKET.tsv). The [17:22 ET ruling](../../../PROME/proposals/2026-12-15_wq921-919-918-RULED.md) settles all three choices in the after-close review.
+
+- **RC15-5 decision closed.** WQ-921 B drops both KRE orders. No new entry or Huntington exception. Earlier fills remain unverified and retain their exits. TERRY and PROME own the closing records on line 1670.
+- **RC15-8 and RC15-4.** Under 919 A, [BRENT reports both routine changes installed and read back](../../BRENT/audits/2026-12-15_WQ919-eia-sources/REPORT.md). PROME added the distinct comparison dates, coverage and refusal checks to line 1663 for the December 16 run. Execution remains unverified. Replacing the prior-week instruction itself would require a further ruling.
+- **Copper decision closed.** Under 918 B, MIDAS applies the price-only cap of 3 from the December 16 close. PROME checks implementation under line 1671.
+- **RC08-4 decision closed.** Under [WQ-923 A at 18:16 ET](../../../PROME/proposals/2026-12-15_wq923-RULED.md), first-released comparable orders below 20,018 homes grade yes. At or above 20,018 grades no. Show any prior-year restatement separately. No verdict only if no comparable figure by December 31. [PROME's packet to HOMER](../../HOMER/inbox/2026-12-15_from-PROME_wq923-RULED-A.md) calls for recording the clarification before release and raising any disagreement first (lines 1676 and 1516).
+- **RC15-6 routed, repair open.** [PROME sent the finding to OTTO](../../OTTO/inbox/2026-12-15_from-PROME_cato-rc15-6-santander-loss-reader.md) for the repair, history rebuild and consumer corrections (line 1675). [HEARTBEAT](../../../HEARTBEAT.md) now warns against reusing the ratios. It also corrects the monitored Huntington issues and the date and limits of short interest (RC15-1). The separate KREW count test remains with KREW.
+
+**Closeout checks.** Rechecked the same ten readable inputs listed under After-close checks above. All six startup files passed the size check. The weekday check on the same five paths flagged DOCKET 1666 and its quotation on 1558. Both refer to December 18, 2026, a Friday. The nearby 2027 is the forecast year. Seven follow-up links and the continuity pointer resolved. Whitespace clean. The orphan check identified concurrent OTTO work only, left untouched. No CATO ledger, canonical figure, STATUS or auto-memory change.
+
+No new CATO assignment. Orient and await Will.
