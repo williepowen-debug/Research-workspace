@@ -147,19 +147,33 @@ def run_seasoning_control():
     return ok
 
 
+# Santander had NO control on cnl_pct until 2026-12-15, so the opening-balance fault ran
+# through every "control PASS". One frozen exhibit per line-number layout, values read off
+# the document by a separate raw-text grep.
+CNL_CONTROLS = [
+    CONTROL,
+    {"deal": "SDART 2024-1", "issuer": "santander", "field": "cnl_pct", "value": 10.42,
+     "url": "https://www.sec.gov/Archives/edgar/data/1383094/000119312526496348/d191215dex991.htm"},
+    {"deal": "SDART 2023-1", "issuer": "santander", "field": "cnl_pct", "value": 9.05,
+     "url": "https://www.sec.gov/Archives/edgar/data/1383094/000119312525239286/d71245dex991.htm"},
+]
+
+
 def run_control():
-    """Re-parse the frozen control exhibit. Returns True/False, or None if unreachable."""
-    try:
-        txt = flatten(fetch(CONTROL["url"]))
-    except Exception as e:
-        print(f"  (control exhibit unreachable: {type(e).__name__})")
-        return None
-    v, _ = parse(txt, CONTROL["issuer"])
-    d = derive(v, CONTROL["issuer"])
-    got = d.get(CONTROL["field"])
-    if got is None:
-        return False
-    return abs(got - CONTROL["value"]) < 0.01
+    """Re-parse each frozen control exhibit. True only if every one reproduces, or None if
+    any is unreachable."""
+    ok = True
+    for c in CNL_CONTROLS:
+        try:
+            txt = flatten(fetch(c["url"]))
+        except Exception as e:
+            print(f"  (control exhibit unreachable: {c['deal']} {type(e).__name__})")
+            return None
+        got = derive(parse(txt, c["issuer"])[0], c["issuer"]).get(c["field"])
+        if got is None or abs(got - c["value"]) >= 0.005:
+            print(f"\n    ✗ {c['deal']} {c['field']}: got {got}, want {c['value']}", end="")
+            ok = False
+    return ok
 
 # ── Pattern primitives ───────────────────────────────────────────────────────
 # TWO traps live in these documents, both found by getting them wrong first:
@@ -204,7 +218,13 @@ SPECS = {
         # Issuer-stated 60+ aggregate {79}, tested against this deal's own {80}
         # Delinquency Trigger (24.00%). Canonical since 2026-08-27 — see derive().
         "dq_60plus_direct": r"Delinquency Percentage as of the End of the Collection Period\s*\{?\d*\}?\s*(?P<v>[\d.]+)\s*%",
-        "cum_loss_dollars": r"Cumulative Net losses since Cut-off Date" + SKIP + NUMV,
+        # ⚠ 2026-12-15 (CATO RC15-6): the exhibit prints this label TWICE, "(beginning of
+        # period)" and then "(end of period)". Until this date the pattern stopped before
+        # the parenthesis, so re.search took the OPENING dollars and every Santander CNL
+        # on the ledger was one month stale. The qualifier is now part of the label.
+        # derive() also needs the issuer's printed ratio below to agree.
+        "cum_loss_dollars": r"Cumulative\s+Net\s+losses\s+since\s+Cut-off\s+Date\s*\(\s*end\s+of\s+period\s*\)" + SKIP + NUMV,
+        "cnl_stated":       r"Cumulative\s+Net\s+Loss\s+Ratio\s*\(\s*Net\s+losses\s+since\s+the\s+Cut-off\s+Date[^)]*\)\s*(?:\{\d+\})?\s*(?P<v>\d+\.\d{2})\s*%",
         "net_loss_period":  r"Net losses during period" + SKIP + NUMV,
         # Initial Purchase row: units, cut-off date, closing date, THEN the balance.
         "initial_pool":     r"Initial Purchase\s+[\d,]+\s+[\d/]+\s+[\d/]+\s+" + NUMV,
@@ -455,17 +475,41 @@ def exhibit_text(cik, accession):
     return flatten(fetch(url)), url
 
 
+# Fields whose label must resolve to ONE value. If the document carries the label with two
+# different values the read is ambiguous, and the field is rejected as a named miss.
+UNIQUE = {"santander": ("cum_loss_dollars", "cnl_stated", "initial_pool")}
+CNL_TOL = 0.0051      # the issuer prints two decimals, so a true match is within half of 0.01
+
+
 def parse(txt, issuer):
     spec = SPECS[issuer]
     vals, misses = {}, []
     for field, pat in spec.items():
+        if field in UNIQUE.get(issuer, ()):
+            found = {_num(m.group("v")) for m in re.finditer(pat, txt, re.I)}
+            if len(found) > 1:
+                misses.append(f"{field}-conflicting-values")
+                vals[field] = None
+                continue
         m = re.search(pat, txt, re.I)
         if not m:
             misses.append(field)
             vals[field] = None
             continue
         vals[field] = _num(m.group("v"))
+    if issuer == "santander" and santander_cnl(vals) is None \
+            and all(vals[k] is not None for k in ("cum_loss_dollars", "cnl_stated", "initial_pool")):
+        misses.append("cnl-computed-disagrees-with-issuer-ratio")
     return vals, misses
+
+
+def santander_cnl(v):
+    """The issuer's printed month-end ratio, returned ONLY if closing dollars / original pool
+    reproduces it. Any input missing, or a disagreement -> None, never the other figure."""
+    cl, ip, st = v.get("cum_loss_dollars"), v.get("initial_pool"), v.get("cnl_stated")
+    if cl is None or not ip or st is None or abs(cl / ip * 100 - st) > CNL_TOL:
+        return None
+    return st
 
 
 def derive(v, issuer):
@@ -512,9 +556,9 @@ def derive(v, issuer):
         out["recovery_pct"] = None      # gross liquidation balance not separably stated
         eb = v.get("ext_balance")
         out["ext_rate_pct"] = round(eb / pb * 100, 2) if (eb and pb) else None
-    else:  # santander: cumulative losses are dollars -> derive ratio off initial pool
-        cl, ip = v.get("cum_loss_dollars"), v.get("initial_pool")
-        out["cnl_pct"] = round(cl / ip * 100, 2) if cl and ip else None
+    else:  # santander: issuer's printed ratio, cross-checked on closing dollars / original pool
+        ip = v.get("initial_pool")
+        out["cnl_pct"] = santander_cnl(v)
         # ANL must be measured against the CURRENT balance, as Exeter's is. Santander
         # states only the initial balance + a pool factor, so reconstruct:
         #   current balance = initial pool x pool factor
@@ -690,9 +734,59 @@ def selftest():
     skip = [gap[0], row("SDART 2024-1", "2026-01-15", "2025-12-01/2025-12-31", 25, 1)]
     t("a seasoning skip across one month FAILS", len(check_seasoning(merge([], {}, skip)[1])) == 1)
     t("an OK row with empty months_seasoned FAILS", len(check_seasoning(merge([], {}, [row("X", "2026-01-15", "2025-12-01/2025-12-31", "", 1)])[1])) == 1)
+    selftest_santander_cnl(t)
     n_fail = results.count(False)
     print(f"\n  selftest: {len(results) - n_fail}/{len(results)} PASS")
     return 0 if n_fail == 0 else 1
+
+
+# Issuer-printed ratios, typed from a raw-text read of each saved exhibit (2026-12-15,
+# research/2026-12-15_santander-loss-reader/own_check.py, which does not import this file).
+SDART_SAVED = {
+    "research/2026-10-19_quickwins/sources/SDART_{}.txt": {
+        "2022-6-2025-09": 11.06, "2022-6-2026-08": 12.31, "2022-6-2026-09": 12.39,
+        "2023-1-2025-09": 9.05, "2023-1-2026-08": 10.40, "2023-1-2026-09": 10.54,
+        "2024-1-2025-09": 7.16, "2024-1-2026-08": 9.81, "2024-1-2026-09": 10.00},
+    "research/2026-12-15_10d-november/raw/SDART_{}.txt": {
+        "2022-6_2025-11": 11.42, "2022-6_2026-11": 12.56, "2023-1_2025-11": 9.37,
+        "2023-1_2026-11": 10.73, "2024-1_2025-11": 7.83, "2024-1_2026-11": 10.42},
+}
+
+
+def selftest_santander_cnl(t):
+    """CATO RC15-6. A saved exhibit that is absent FAILS: it is never skipped."""
+    import gzip
+    def cnl(txt):
+        v, miss = parse(txt, "santander")
+        return derive(v, "santander")["cnl_pct"], miss
+    base = None
+    for pat, want in SDART_SAVED.items():
+        for k, w in want.items():
+            p = OTTO_DIR / pat.format(k)
+            got = cnl(flatten(p.read_text())) if p.is_file() else ("file absent", [])
+            t(f"saved exhibit {k} reads the issuer's {w:.2f}", got == (w, []))
+            gz = p.with_suffix(".html.gz")
+            if "quickwins" in pat:
+                got = cnl(flatten(gzip.open(gz, "rt", encoding="utf-8", errors="ignore").read())) if gz.is_file() else ("file absent", [])
+                t(f"  same exhibit from its saved .html.gz", got == (w, []))
+            if k == "2024-1_2026-11" and p.is_file():
+                base = flatten(p.read_text())
+    if base is None:
+        t("counterexample base exhibit present", False)
+        return
+    end, stated = "(end of period) {100} 167,720,297.14", "{101} 10.42 %"
+    t("counterexample anchors exist in the exhibit", base.count(end) == 1 and base.count(stated) == 1)
+    def rejects(name, txt, why):
+        got, miss = cnl(txt)
+        t(f"{name}: cell EMPTY, miss named", got is None and any(why in m for m in miss))
+    rejects("closing line missing (opening still there)", base.replace(end, ""), "cum_loss_dollars")
+    rejects("closing cell is a dash", base.replace(end, "(end of period) {100} —"), "cnl-computed-disagrees")
+    rejects("printed ratio missing", base.replace(stated, "{101} —"), "cnl_stated")
+    rejects("printed ratio disagrees with the dollars", base.replace(stated, "{101} 10.22 %"), "cnl-computed-disagrees")
+    rejects("two different closing values", base + " Cumulative Net losses since Cut-off Date " + end.replace("167,", "164,"), "cum_loss_dollars-conflicting")
+    rejects("labels swapped (end label on opening dollars)",
+            base.replace("(end of period) {100}", "(X) {100}").replace("(beginning of period) {97}", "(end of period) {97}"),
+            "cnl-computed-disagrees")
 
 
 USAGE = """usage: panel_10d.py [--dry-run] [--only <deal substring>] [--history <N>] [--backfill] | --selftest | --help
@@ -858,8 +952,8 @@ def main():
                 r["status"] = "INVALID"
                 r["parse_misses"] = (r.get("parse_misses", "") + ";duplicate-metrics-across-deals").strip(";")
 
-    print(f"\n  POSITIVE CONTROL — re-parse frozen exhibit: {CONTROL['deal']} "
-          f"{CONTROL['field']} must equal {CONTROL['value']} ({CONTROL['label']}): ", end="")
+    print(f"\n  POSITIVE CONTROL — re-parse {len(CNL_CONTROLS)} frozen exhibits, cnl_pct must equal "
+          + ", ".join(f"{c['deal']} {c['value']}" for c in CNL_CONTROLS) + ": ", end="")
     control_ok = run_control()
     if control_ok is None:
         print("NOT EVALUATED (control exhibit unreachable) → run marked INVALID")

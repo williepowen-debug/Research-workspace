@@ -1,0 +1,11 @@
+cells changed by shelf and column: {('SDART', 'run_ts'): 57, ('SDART', 'cnl_pct'): 57}
+SDART rows 57 changed 57 all up True min (0.06, ('SDART 2022-6', '2026-03-01/2026-03-31')) max (0.39, ('SDART 2024-1', '2025-09-01/2025-09-30')) mean 0.172 median 0.16
+A7: old opening(t+1) equals new closing(t) in 54 of 54 ; exceptions []
+same age, SDART 2024-1 minus 2023-1
+  age 29 old (9.09, 8.19, 0.9, 1.11) new (9.27, 8.3, 0.97, 1.117)
+  age 30 old (9.27, 8.3, 0.97, 1.117) new (9.46, 8.49, 0.97, 1.114)
+  age 31 old (9.46, 8.49, 0.97, 1.114) new (9.6, 8.67, 0.93, 1.107)
+  age 32 old (9.6, 8.67, 0.93, 1.107) new (9.81, 8.82, 0.99, 1.112)
+  age 33 old (9.81, 8.82, 0.99, 1.112) new (10.0, 9.05, 0.95, 1.105)
+  age 34 old (10.0, 9.05, 0.95, 1.105) new (10.22, 9.19, 1.03, 1.112)
+  age 35 old (10.22, 9.19, 1.03, 1.112) new (10.42, 9.37, 1.05, 1.112)

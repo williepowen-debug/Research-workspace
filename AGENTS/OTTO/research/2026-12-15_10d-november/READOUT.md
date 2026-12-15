@@ -2,6 +2,8 @@
 
 **Written:** 2026-12-15 11:53 EST (from `date`) · OTTO s062, Claude Code, Opus 5.5, spawned by PROME (prome-436). Source: SEC 10-D Ex-99.1 through `scripts/panel_10d.py`, run 11:51 ET; positive and seasoning controls PASS. Flattened exhibit text in `raw/`. Tables: `age_match_cnl.py` (read-only on the panel).
 
+> **CORRECTED 2026-12-15 18:20 EST (s063, CATO RC15-6):** the cumulative-loss (CNL) figures below first read 10.22% against 9.19% (+1.03pp), from OPENING balances. They now carry the issuer's month-end ratios. Delinquency, the turn rule and the colour are unchanged. `research/2026-12-15_santander-loss-reader/READOUT.md`, ML-OTTO-454.
+
 ## 1. Santander (BROAD tier, 3 of 3 deals filed): the pre-committed turn did NOT fire
 
 | Deal | 60+ DQ Nov-2026 | Nov-2025 | Gap | Gap from dollar balances | Oct gap | 10-D accession |
@@ -22,9 +24,9 @@ Month on month all three rose (+0.88, +0.74, +0.52), each less than in the same 
 | Age (months) | 29 | 30 | 31 | 32 | 33 | 34 | 35 |
 |---|---|---|---|---|---|---|---|
 | SDART 2024-1 minus 2023-1, 60+ DQ | +0.84 | +0.51 | +0.21 | +0.53 | +0.23 | +0.03 | **−0.22** |
-| SDART 2024-1 minus 2023-1, CNL | +0.90 | +0.97 | +0.97 | +0.93 | +0.99 | +0.95 | **+1.03** |
+| SDART 2024-1 minus 2023-1, CNL (corrected) | +0.97 | +0.97 | +0.93 | +0.99 | +0.95 | +1.03 | **+1.05** |
 
-Same calendar month in every pair. At age 35: DQ 10.09% against 10.31%; CNL 10.22% against 9.19%.
+Same calendar month in every pair. At age 35: DQ 10.09% against 10.31%; CNL 10.42% against 9.37% (corrected from 10.22% against 9.19%).
 Exeter (October is its latest): EART 2024-1 vs 2023-1 mean −0.19pp (latest −0.95); EART 2023-1 vs 2022-2 mean −1.25pp (latest −3.58). Bridgecrest: no same-age pair exists.
 
 **What cuts the other way (travels with the read):** the newer Santander deal has lost about 11% more of its original pool at the same age, in all seven months. Loans already charged off are no longer counted as delinquent, so part of the better delinquency number may be faster charge-off. Delinquency alone flatters 2024-1. On Exeter the newer deals' losses are lower or about equal. One Santander month is negative, not a run. Santander discloses no extension rate.

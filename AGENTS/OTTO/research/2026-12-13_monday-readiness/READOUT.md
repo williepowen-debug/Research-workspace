@@ -32,7 +32,7 @@ The two PDFs were read in place and not committed (public, about 3 MB each; URL 
 
 ## 3. Monday access test
 
-`scripts/panel_10d.py --dry-run --only "SDART 2024-1"` at 21:01 ET: rc 0. SEC reachable with the configured contact. Latest SDART 2024-1 10-D is still the October collection period (filed 11/16; 60+ DQ 9.57%, CNL 10.00%). The positive and seasoning controls PASS. The November-collection 10-Ds are due about Tue 12/15.
+`scripts/panel_10d.py --dry-run --only "SDART 2024-1"` at 21:01 ET: rc 0. SEC reachable with the configured contact. Latest SDART 2024-1 10-D is still the October collection period (filed 11/16; 60+ DQ 9.57%, CNL 10.22%, corrected 12/15 from 10.00%, ML-OTTO-454). The positive and seasoning controls PASS. The November-collection 10-Ds are due about Tue 12/15.
 
 ## 4. Past-due rows swept tonight
 
