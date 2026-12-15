@@ -24,7 +24,7 @@ Recurring watches WINTERKORN should re-verify every run regardless of pre-fire w
 - **Tricolor SDNY criminal (US v. Chu, 1:25-cr-00579, Judge Castel).** Full DISCOVERY scope (spec universe row "Criminal-track milestone"). Current dates: CATALYSTS.tsv and the 11/27 "read this first" block above. Sources: CourtListener per-docket RSS feeds (ids 72046760 / 72046761 / 72046805) and storage.courtlistener.com RECAP PDFs only; no CourtListener HTML page, HTML search or SEARCH API. *(The 10/14 line, whose SEARCH API recipe is stale, moved verbatim to the archive § Moved 2026-12-07, OTTO s058.)*
 - **Tricolor Ch.7 (N.D. Tex., Judge Michelle V. Larson; Ch.7 trustee Anne Elizabeth Burns).** ⛔ No request of any kind to veritaglobal.net (header of this file). Docket entries come only from Will's hand exports in `AGENTS/OTTO/research/2026-12-01_sweep/manual/` (WQ-801 A); a document a run needs that is not there goes back to OTTO by docket number, and OTTO asks Will. *(The 12/01 line, which carried the old Verita recipe as history, moved verbatim to the archive § Moved 2026-12-07, OTTO s058.)*
 - **First Brands (S.D. Tex., Judge Christopher M. Lopez) — Ch.7 since 2026-09-01 (Dkt 3748); trustee Eva S. Engelhart.** Sources: CourtListener per-docket RSS feed 71483359 and RECAP storage PDFs only (the feed's 30 entries cover only a few days, so back-fill by storage entry with a positive control). *(The 10/14 line, whose SEARCH API recipe is stale, moved verbatim to the archive § Moved 2026-12-07, OTTO s058.)*
-- **First Brands criminal: US v. Patrick James & Edward James, 1:26-cr-00029 (SDNY, Judge Valerie E. Caproni since the 11/03 reassignment; was Judge Analisa Torres; corrected 12/07)**, CourtListener dockets 72203330 / 72203217 / 72203326 (storage path nysd.656996). Trial **2027-02-09 9:00 AM** (ECF 59) · pretrial conference **2027-02-01 12:00 PM** (ECF 104) · **status conference Tue 2026-12-08 10:30 AM, Courtroom 20C (ECF 180, moved from 12/11)** · Daubert motions 12/22/2026, oppositions 1/15/2027, replies 1/26/2027 (ECF 139; the parties propose later dates in ECF 177, not ordered) · 14 motions pending per the joint letter ECF 177 (12/01), incl. adjournment (ECF 160), severance (hearing requested, ECF 154), Rule 15 depositions, motion to compel FBG. **Cooperators' case: US v. Brumbergs, 1:26-cr-00025 (Torres)**, dockets 72208928 / 72353885, covering Peter Andrew Brumbergs and Stephen Graham. Graham's sentencing is adjourned sine die, with a status update due **2027-04-16** (ECF 32). Same DISCOVERY scope as Tricolor.
+- **First Brands criminal: US v. Patrick James & Edward James, 1:26-cr-00029 (SDNY, Judge Valerie E. Caproni)**, CourtListener dockets 72203330 / 72203217 / 72203326 (storage paths nysd.656996 and nysd.656995). *(Dates updated 2026-12-15.)* Trial **2027-05-03 9:30 AM**, final pretrial conference **2027-04-29 2:30 PM** (ECF 187, 12/08). Whether the 2/1/2027 conference (ECF 104) survives is UNKNOWN. Motion to quash the FBG subpoena (ECF 184): opposition 12/23, reply 12/30 (ECF 191, 12/11). Pending-motions table: ECF 185. **Cooperators' case: US v. Brumbergs, 1:26-cr-00025 (Torres)**, dockets 72208928 / 72353885, covering Peter Andrew Brumbergs and Stephen Graham. Graham's sentencing is adjourned sine die, with a status update due **2027-04-16** (ECF 32). Same DISCOVERY scope as Tricolor.
 - **Carvana derivative / discovery (DE Chancery)**: verify production milestone dates from StockTitan / PRNewswire / direct Chancery filings. 10/14: one web search found no dated 2026 milestone (SEARCH-NOT-FOUND; OTTO holds the direct Chancery access).
 
 ### Recurring releases (verify forward two)
@@ -48,6 +48,8 @@ Recurring watches WINTERKORN should re-verify every run regardless of pre-fire w
 ---
 
 ## CALIBRATION
+
+**2026-12-15 run graded by OTTO (s062):** best catch yet: the Chu 12/09 minute entry, public only on docket 72046761 since 12/15, with the conference continued to 12/16 11:00 ET; OTTO re-read it at the API and it is exact. All seven adds, eight archives and eleven annotations ACCEPTED, the 11/12 CRMT archive included. 12/07 proposals: 1, 3, 4 ACCEPTED (added); 2, 6, 7 DECLINED; 5 waits for an announced date. 12/15 proposals: the 12/18 LBA rent hearing and the 1/22 Rio Bravo hearing DECLINED as rows (the inventory dispute is logged at ML-OTTO-453). 11/30 vehicle-sales row: OTTO rules PASSED counts as an outcome word for that row.
 
 **2026-12-07 run graded by OTTO (s058):** the James re-date 12/11 → Tue 12/08 10:30 AM is ACCEPTED: OTTO read ECF 180 at the cached RECAP PDF (page 2, Caproni's endorsement, so-ordered 12/01). Good catch, and an OTTO miss: s057's 12/05 feed read (ML-434) did not see it. The eight archived rows and five added rows are ACCEPTED; the 12/11 First Brands admin-claim row's 🟡 default stands (routine, ML-422). The run kept every term of its brief (run log `research/2026-12-07_winterkorn/RUN_LOG.md`: CourtListener RSS and storage, one Cox PDF, one search; no Verita, no EDGAR). Baseline proposals 1 to 7 stay in PENDING for OTTO's next session; proposal 6 (transcript-release dates) DECLINED as noise. Escalation 2 (the 11/30 row's PASSED) is OTTO's at the next sweep. OTTO archived the 11/27 blocks after the run (file was 1 byte under the cap).
 
@@ -89,17 +91,15 @@ Notes from the most recent run for the next-WINTERKORN to read first. Captures o
 
 *(The 2026-07-25 hints → `WINTERKORN_MEMORY_ARCHIVE.md`, superseded 2026-10-14.)*
 
-### Hints for the next run (written by WINTERKORN 2026-12-07, end of run; supersedes the 11/27 block below where they differ)
+### Hints for the next run (written by WINTERKORN 2026-12-15; supersedes the 12/07 block below)
 
-1. **Cadence:** first OTTO session on or after **12/14**, or T-3 before 12/15–12/16. The 12/07 terms (no Verita, no EDGAR, CourtListener feeds and storage only) bind unless OTTO lifts them.
-2. **Sweep targets:** 12/07 ×2 · 12/08 James (minutes; adjournment, severance, ECF 177 proposals) and EART 2026-5 · 12/09 FB slot and Chu FPTC · 12/10 ×2 · 12/11 FB admin claims (order on Dkt 4162?).
-3. **Pre-fire next (~12/14–12/22):** 12/15 ×4 · 12/16 Tricolor (hand export only) · 12/21 FB MOR · BROCK's CRMT 12/17 bids, 12/21 DIP (consume only).
-4. **Rolling rows:** SDART/BLAST ~2/16/2027 · Manheim ~2/5/2027 (re-pin 1/08 from Cox's November page) · MTB/ALLY Q4 when announced · NY Fed Q4 mid-January · SDT ~2/15/2027 and OTTO-35 (6/30/2027) at the 150-day horizon.
-5. **Archive next:** 11/09 ×2 (from 12/10), 11/10 ×2, 11/11, 11/12 ×2, 11/13, 11/15. Match words.
-6. **Storage paths** include the case directory: `gov.uscourts.txsb.487046/gov.uscourts.txsb.487046.<n>.0.pdf` (FB; recap_pull says UNVERIFIED on bankruptcy headers, read page 1 text); Chu `nysd.654892`, James `nysd.656996`.
-7. **Do NOT re-run:** Chu ECF 199/200, 205–207, 209–214 until a feed shows a storage link · ECF 208/182 for the NPA witness · FB Dkt 4163–4165, 4192.
-
-*(The 11/27 hints block moved verbatim to `WINTERKORN_MEMORY_ARCHIVE.md` § Moved 2026-12-07 after the run.)*
+1. **Cadence:** first OTTO session on or after **12/22**. Monthly baseline audit: first run of January 2027.
+2. **CourtListener entries arrive LATE, on one docket id only.** The 12/09 Chu minute entry reached docket 72046761 on 12/15; 72046760 shows labels only. Read all three ids and re-read the last week's dates, not only newer entries.
+3. **Sweep targets:** 12/15 FB D&O (Dkt 3669) and CRMT order · 12/16 Chu FPTC continuation · 12/16 Tricolor D&O and 12/10 mediation (Will's export from Dkt 1516) · 12/10 CRMT 10-Q (BROCK reads 12/16) · 12/21 FB MOR.
+4. **Pre-fire next (~12/22 to 1/05):** 12/28 FB · 12/29 CRMT (BROCK) · 12/30 Ares (export) · EART and grade rows are OTTO's.
+5. **Rolling:** MTB / ALLY Q4 when announced (ALLY's notice came 12/17 last year) · re-pin Manheim 2/05 from the 1/08 page · EART January collections ~2/26/2027 after the 12/30 cycle · NY Fed Q4 proposal mid-January · OTTO-35 row from ~1/31/2027 (150 days).
+6. **Archive next (dated 30+ days back):** 11/15, 11/16 x3, 11/17, 11/18 x2, 11/20 x2, 11/21, 11/22. 11/30 vehicle sales from 12/31 only if OTTO adds an outcome word.
+7. **Do NOT re-run:** FB Dkt 4214, 4221, 4228, 4229, 4231, 4236, 4237, 4241 · James ECF 185, 186, 191 · SPV docket 71450164 (stale since 11/02).
 
 ### Standing context (durable)
 
@@ -117,13 +117,11 @@ Future format for new PENDING items:
 
 ## CHANGES SINCE LAST RUN
 
-*(2026-12-07 09:34 ET, WINTERKORN run start (OTTO s058 spawn, T-3 run): what moved between the 11/27 run and today, 10 days)*
+*(2026-12-15, WINTERKORN run, OTTO spawn, T-1 before 12/16: what moved since 12/07)*
 
-- **OTTO s051–s057 (12/01–12/05):** CHANGELOG 12/01 (recovery 🟠 → 🔴, OTTO-36 FALSIFIED); swept 11/21–12/04 rows; added 12/07 FB and 12/08 EART rows; OTTO-34 reading RULED (WQ-804 A); no resolve date moved.
-- **Verita BLOCKED 12/01** (ML-OTTO-408); Tricolor Ch.7 only via Will's hand export (through Dkt 1515, 12/01). **EDGAR held this run** (contact string open with PROME). OTTO rotated this file 12/07 before the run.
-- **Diff I ran against:** 59 hot + 51 archive = 110 at start (CATALYSTS read to line 60).
-
-*(The 11/27 CHANGES block moved verbatim to `WINTERKORN_MEMORY_ARCHIVE.md` § Moved 2026-12-07 after the run.)*
+- **OTTO s059 to s061:** James trial 2/9 → 5/3/2027 (ECF 187) · McHenry bidder JessCo, $27.0M (Dkt 4217, 4222) · OTTO-33 to 15%, OTTO-10 to 1% · EART 2026-5 priced · Manheim November read · THESIS v1.7.
+- **Spec change:** baseline universe split into `WINTERKORN_BASELINE_AUDIT.md` (12/11).
+- **Start count:** 58 hot + 59 archive = 117.
 
 *(The 11/19, 11/12, 11/05, 10/28 and both 10/14 blocks → `WINTERKORN_MEMORY_ARCHIVE.md` § Moved 2026-12-01 (PENDING disposition pass), verbatim.)*
 
@@ -133,46 +131,20 @@ Future format for new PENDING items:
 
 ## LAST RUN
 
-### 2026-12-07 (09:34–09:4x ET, stamps from `date`): trigger = OTTO s058 T-3 spawn (PROME DOCKET line 1365 item 2). No Verita, no EDGAR. Run log `AGENTS/OTTO/research/2026-12-07_winterkorn/RUN_LOG.md`
-- **Archive: 8 moved** (10/28 ×2, 10/29, 10/30, 11/01, 11/02, 11/05, 11/06; each SWEPT, GRADED or FIRED with outcome, word-matched). Cutoff: dated 2026-11-06 or earlier. **Count conserved:** 59 hot + 51 archive = 110 → 56 hot (51 kept + 5 added) + 59 archive = 115 = 110 + 5 added. Archived rows verified byte-identical to the originals.
-- **Pre-fire revision (1): James status conference 12/11 → Tue 12/08 10:30 AM, Courtroom 20C** (ECF 180, Caproni, so-ordered 12/01; page 2 rendered). Row re-dated, event and check refreshed.
-- **Added (5):** 12/11 FB Ch.11 admin-claim objection deadline (Dkt 4009; extension to 3/11/2027 sought, Dkt 4162, no order through Dkt 4201) · 12/29 CRMT sale-order milestone and combined hearing (BROCK-owned; CALIBRATION-accepted) · ~1/08/2027 Manheim December release (`modeled`) · ~1/29/2027 EART December collections (`modeled`) · 1/31/2027 Tricolor Proceeds Bar Date (Dkt 1408 per Dkt 1510 para 9; CALIBRATION-accepted).
-- **Refreshed:** what_to_check on the 12/10, 12/16 and 12/30 Tricolor rows (the withheld Verita POST instruction replaced by "Will's hand export").
-- **Modeled-date revisions: none.**
-- **Pre-fire (12/07–12/17): 14 rows.** Holds: 12/07 ×2, 12/09 ×2 (FB slot at risk), 12/15 FB D&O. Revised: James. Not checkable: 12/10, 12/16 Tricolor. Not checked: 12/08 EART, 12/10 CRMT, 12/15 SDART/BLAST (EDGAR held); 12/15 CRMT (BROCK); 12/15 OTTO-10 (OTTO's).
-- **Discovery:** PENDING 2026-12-07.
-- **Sources:** full list in the run log. No host refused; two storage 404s were my mistyped path. Not contacted: Verita, EDGAR, PACER, Kroll, Omni.
-- **Baseline audit: FIRED (monthly, first December run), window December 2026–January 2027:** proposals in PENDING 2026-12-07.
-
-*(The 2026-11-27 entry moved verbatim to `WINTERKORN_MEMORY_ARCHIVE.md` § Moved 2026-12-07 after the run.)*
+### 2026-12-15 (11:51 to 11:55 ET, stamps from `date`): trigger = 7-day cadence and T-1 before 12/16. No Verita, no EDGAR
+- **OTTO's dispositions APPLIED:** 12/07 proposals 1 (365(d)(1), 1/29), 3 (Vervent, 5/20) and 4 (Bridgecrest, ~1/15) added; 2 (Holman) and 7 (James in limine) DECLINED, no rows; 5 (MTB / ALLY Q4) not added: one search each found no announced date.
+- **Archive: 8 moved** (11/09 x2, 11/10 x2, 11/11, 11/12 x2, 11/13), verbatim, word-matched. **Conserved:** 58 + 59 = 117 → 57 hot + 67 archive = 124 = 117 + 7 added.
+- **Added (7):** **12/16 Chu final pretrial conference, continued** (found in pre-fire) · 1/15 Bridgecrest · 1/29 FB 365(d)(1) · 2/05 Manheim · 2/15 SDT · 2/16 SDART/BLAST · 5/20 Vervent.
+- **Annotated (11):** 12/09 x2, 12/10 x2, 12/11, 12/15 FB, 12/15 CRMT, 12/16 Tricolor, 12/21, 12/28, 1/25. Existing dates changed: none. OTTO's four working rows untouched.
+- **Pre-fire (12/15 to 12/24):** FB 12/15 HOLDS and MOR 12/21 unchanged (through Dkt 4241). Not re-verifiable: Tricolor 12/16. BROCK's: CRMT 12/15. OTTO's: 10-D, OTTO-10.
+- **Sources:** CourtListener feeds x8 (FB, SPV 71450164, Chu x3, James x3), REST API, RECAP PDFs; 4 web searches. No refusal.
+- **Baseline audit:** no trigger (monthly ran 12/07).
 
 ## PENDING
 
 OTTO-side decisions / actions queued from prior runs. WINTERKORN adds new items; OTTO clears resolved-by-OTTO ones. WINTERKORN never removes its own entries — that's OTTO's job.
 
-### 2026-12-07 — SCOPE (baseline audit, monthly, window Dec 2026–Jan 2027; propose-only)
-Declined classes excluded. Applied, not proposed: 12/29 CRMT and 1/31 Proceeds Bar Date (CALIBRATION-accepted); 1/08 Manheim, 1/29 EART (rolling).
-1. **2027-01-29 FB 365(d)(1) deadline**, `confirmed`, 🟡, OTTO,BROCK: now ORDERED (Dkt 4165, 11/30). Upgrades the carried item.
-2. **~2026-12-10 Tricolor Holman November application**, `modeled`, 🟠: Dkt 1494 practice, not ordered; hand export only.
-3. **2027-05-20 1:30 PM Tricolor Vervent hearing** (Dkt 1503/1506), `confirmed`, 🟡: outside window; per-case expansion.
-4. **~2027-01-15 Bridgecrest pricing**, `modeled`, carried; not re-checked (EDGAR held).
-5. **MTB / ALLY Q4 earnings**: in window, not yet announced; propose when announced.
-6. **Transcript releases** (carried): Tricolor 1/31/2027 (Dkt 1489), 3/1/2027 (Dkt 1515); FB 2/2/2027 (Dkt 4039). Suggest DECLINE.
-7. **~2027-01-15 James motions in limine** (ECF 104/139), 🟡: optional discovery read.
-Clean in TSV: Manheim, FB, Tricolor, Chu, James, 10-D and year-end rows in window. NY Fed Q4 is February.
-
-### 2026-12-07 — DATE-ESCALATION / STATUS-SYNC
-- **James status conference moved 12/11 → 12/08 10:30 AM** (ECF 180). STATUS CRITICAL TIMELINE row "2026-12-11 (Fri) James status conference" and the s057 "Next" line still say 12/11: OTTO to re-date. No PREDICTIONS effect.
-- **STATUS optional:** the 12/11 FB admin-claim deadline and the 12/29 CRMT milestone are tracked-case dates (OTTO's curation call).
-
-### 2026-12-07 — CALENDAR-AMBIGUITY (Tricolor Ch.7 not checkable)
-- 12/10 mediation hearing (Dkt 1510/1514) and 12/16 Chu D&O hearing (Dkt 1500/1501): the hand export covers through **Dkt 1515 (12/01)** only. A fresh export from Will must cover **Dkt 1516 onward, filed 12/02 onward** (mediation objections or order; Chu D&O objections due 12/04; Holman's twelfth application).
-
-### 2026-12-07 — SCOPE (passed-but-unswept)
-- **11/30 Tricolor vehicle-sales row** carries "PASSED WITH NO EXTENSION SOUGHT" but none of SWEPT / RESOLVED / RETIRED / GRADED / DONE / FIRED, so it can never meet the archive rule (eligible by date from 12/31). OTTO to add an outcome word or rule PASSED one.
-
-### 2026-12-07 — DISCOVERY (report only; analysis is OTTO's)
-- Quotes and hashes are in the CATALYSTS notes (12/08 James, 12/09 Chu, 12/15 FB rows). **James ECF 177:** ~4.7M documents produced; FBG withholding "more than 1.2 million documents" with no privilege log; August seizure from a claimed defense-team member (disputed). **Chu:** NPA witness not named (ECF 208, 182); ECF 199/200 not in storage. **FB:** Dkt 4201 Excess ABC insurers join Dkt 4152; no successful bidder through Dkt 4201.
+**2026-12-15 disposition pass (OTTO s062): PENDING is empty.** The 12/07 and 12/15 blocks moved verbatim to `WINTERKORN_MEMORY_ARCHIVE.md` § Moved 2026-12-15, with their dispositions in CALIBRATION.
 
 **2026-12-01 disposition pass (OTTO s052): PENDING is empty.** All 29 blocks dated 2026-08-14 to 2026-11-27 were consumed by OTTO sessions s029 to s049 and moved verbatim to `WINTERKORN_MEMORY_ARCHIVE.md` § Moved 2026-12-01 (PENDING disposition pass), each with its disposition. Nothing in them is open for WINTERKORN. Forward items are in NEXT RUN HINTS (11/27); the 8/14 observability rule is under Standing context.
 

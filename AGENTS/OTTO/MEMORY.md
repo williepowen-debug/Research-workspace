@@ -1,6 +1,6 @@
 # OTTO MEMORY
 
-**Updated:** 2026-12-11, s060. Boot navigation and continuity; live metrics belong to STATUS/workbooks. Mistake patterns live in boot-read `LESSONS.md`. Prior memory preserved byte-for-byte in `archive/MEMORY_2026-10-19_pre-s031.md`; old entries are history, not pending work.
+**Updated:** 2026-12-15, s062. Boot navigation and continuity; live metrics belong to STATUS/workbooks. Mistake patterns live in boot-read `LESSONS.md`. Prior memory preserved byte-for-byte in `archive/MEMORY_2026-10-19_pre-s031.md`; old entries are history, not pending work.
 
 ## Desk boundaries
 - OTTO owns auto-fraud mechanisms, collateral evidence and identification of exposed counterparties. REGINALD owns bank sizing; BROCK owns CRMT financing grades and BDC marks; TERRY constructs trades and Will decides.
@@ -19,6 +19,8 @@
 - Kroll docket pages were blocked in the 9/30 session. Tricolor trial is a future docket event in the calendar, not the old October 2026 date.
 - Equifax edition URLs switch naming: full month names for July and August 2026, 3-letter for October and November (`originations-credit-trends-oct-2026.pdf`); always try both forms. A guessed URL 404 does not establish a missing edition. Edition month = data month + 3, so the December edition covers September; OTTO-10 grades there (arithmetically FALSIFIED already, ML-442).
 - **CourtListener REST API with the token works on the desktop (s060, 12/11):** export `COURTLISTENER_TOKEN` from `~/.config/courtlistener/token` (never print it) and call through `recap_pull.py`'s own `_http` so the shared budget applies. `docket-entries/?docket=<id>&date_filed__gte=...` gives full docket text where PACER supplied it (minute entries fed by RSS carry labels only, no text), and `parties/?docket=<id>` gives each party's role. This is how the 1:26-cv-01622 plaintiff list was read without PACER. A docket's full entry list as JSON can run to 5 MB: keep it in the cache, never commit it.
+- **A CourtListener entry can post days late and on one docket id only** (Chu's 12/09 minute entry appeared on 72046761 on 12/15 with full text; 72046760 had a label). Read all three Chu ids and re-read the past week, never only 'since my last read'.
+- **Bridgecrest (BLAST) files 10:03 to 10:23 ET on distribution day** (29 months to 11/2026); Santander's can land the evening before with the next day's filing date. A 10-D is due within 15 days of the distribution date, so a same-day absence is not a miss. `research/2026-12-15_10d-november/age_match_cnl.py` prints the turn-rule table and the same-age DQ and CNL pairs from the panel.
 - CourtListener: SEARCH API 401s anonymously since 10/28, so DEWEY's read-only `recap_pull.py search` needs a token (restored 11/11 with PROME's desktop token; DEWEY packet; no token in repo). Use the case number and verify document identity. Working route: per-docket RSS `https://www.courtlistener.com/docket/<id>/feed/` (newest 30 entries only, so older filings can be missed) + public RECAP storage PDFs. Details: WINTERKORN_MEMORY 10/28, ML-OTTO-344.
 - `panel_10d.py` and `shelf_halt_monitor.py` refuse unknown or bad flags before any fetch (12/01, s052; `--help` prints usage). The shelf script dry-runs by default and writes only with `--write <research/…/x.tsv>`; the 12/31 OTTO-07 grade goes to a dated research file. A run where every probe failed prints NO VERDICT, rc 1.
 - M&T official IR direct requests returned 403 on 10/19, while the web tool read its official deck/quarterly index and SEC supplied the filed release. Official webcast 403; third-party transcript is labelled secondary. Do not claim a primary audio read.
@@ -38,17 +40,17 @@
 
 - **SEC contact (WQ-600 A, moved 12/07 s058):** `scripts/panel_10d.py` and `scripts/shelf_halt_monitor.py` read the contact from the shared helper `scripts/sec_contact.py` (repo root; value in the gitignored `FORGE/tools/market-data/.env`); never print it. One test request 12/07 returned HTTP 200. The four 10/19 research scripts (`research/2026-10-19_quickwins/fetch_mtb.py`, `research/2026-10-19_L708/primary_evidence.py`, `.../collect_sources.py`, `research/2026-10-19_readiness/collect.py`) still hard-code the old address: dated records, left as they are, never run as they stand. EDGAR is no longer held.
 
-## LAST SESSION — s061, Sun 2026-12-13 20:58–21:05 ET (Claude Code, Opus 5.5; spawned by PROME prome-d2f, label otto-d2f, Monday-readiness sweep; four boot files read with the bounded reader to the end: root 4 pages, AGENTS 1, USER 3, charter 8)
-- **OTTO-10 settled by arithmetic, not graded:** Equifax Nov edition (through Aug) YTD subprime account share 18.1%; under 13% through Sep needs a Sep total above 6.85M (Aug 2.28M). Grade FALSIFIED at the December edition (404 tonight). Estimate 20% → 1% (ML-442).
-- **Manheim Nov 207.0, +0.8% YoY, +0.1% MoM**, hinge not fired (ML-444). **EART 2026-5 priced 12/08**: $992.1M, D +145 vs carried +140 (ML-445, combo funding-cost).
-- Chu: nothing after the 12/10 minute entry. FB: no McHenry sale order through Dkt 4237 (ML-443). SEC access OK (panel_10d dry run). Inbox 1 drained (WALTER relay of s060). No score moved; composite 32. No TERRY packet (routine catch-up, no investment implication).
+## LAST SESSION — s062, Tue 2026-12-15 11:49–11:57 ET (Claude Code, Opus 5.5; spawned by PROME prome-436, due row DOCKET line 560)
+- **Santander November 10-Ds, 3 of 3: turn rule NOT fired** (BROAD mean +0.47; SDART 2023-1 +0.017pp on dollar balances). **V4 🔴 → 🟠, 4 → 3, composite 31**, on the same-age read promised to RED on 12/01: −0.22pp, first negative; the newer deal's CNL runs +1.03pp, the other way (ML-446, 447).
+- **Bridgecrest not on file** at 11:56 ET: CARVANA tier ungraded (ML-448). **OTTO-10** December edition still 404, not graded (ML-451).
+- **Chu:** the 12/09 entry became public 12/15: motions in limine ruled, conference continued to 12/16 11:00 ET, trial date not mentioned (ML-452). WINTERKORN ran; its memory file rotated. Inbox 2 drained. Packets: RED, WALTER ×2, PROME.
 
-## SESSION BEFORE — s060, 2026-12-11: Chu FPTC held (content not public); James trial to 5/3/27; OTTO-33 70% → 15%.
+## SESSION BEFORE — s061, 2026-12-13: OTTO-10 settled by arithmetic (20% → 1%); Manheim November 207.0; EART 2026-5 priced, D +145.
 
 ## NEXT SESSION — keep last
-0. **Inbox:** census first; 0 and 0 at s061. **Will owes a Tricolor hand export from Dkt 1516 (filed 12/02) on, plus the Dkt 1408 PDF, WILL_QUEUE 858**: the mediation order (12/10 hearing), Chu D&O objections (12/16 hearing), Holman's November application. Without it OTTO cannot grade the mediation outcome, the 12/16 D&O hearing, or whether every Tricolor car sold (V2's ledger stays at 10/31).
-1. **Tue 12/15:** `panel_10d.py` full refresh for the SDART + BLAST November 10-Ds: BROAD turn-rule test (smallest gap +0.04 in Oct) and the age-matched companion read; V4 colour decided by 12/16. Re-probe Equifax `-dec-2026` / `-december-2026` (OTTO-10). FB Dkt 3669 hearing 15:00 CT (feed 71483359).
-2. **Chu:** feeds and API (docket-entries since 12/10) for a written trial-date entry. Grade V3 only from the record. Open: NPA witness (ECF 208), ECF 199/200 movant, rulings on the motions in limine.
-3. **WINTERKORN:** run due 12/14 (7 days), or T-3 before 12/16. PENDING baseline proposals 1–5 and 7 to accept or decline (6 declined); escalation 2. Brief it on the WINTERKORN_BASELINE_AUDIT.md split. WINTERKORN_MEMORY is at 76%: rotate it at that run.
-4. **Dated:** THESIS C2/C3/C8 owed 12/11, not done (add residue R2) · 12/16 Chu D&O · 12/21 FB MOR · 12/28 FB admin-claim extension hearing · ~12/30 OTTO-34 · 12/31 grades (OTTO-33 now 15%, no live candidate: if FALSIFIED, V3's downgrade trigger fires).
-5. **Owed:** D2 THESIS restructure 2027-01-08; B1 2027-01-31; CATALYSTS under 32,550 B by 12/31 (method (ii) not started); charter residue at the next ordinary charter touch (Law360/Kroll pointers). NEXUS rechecks the brief 12/15.
+0. **Inbox:** census first; 0 and 0 at s062. Will owes the Tricolor export from Dkt 1516 on, plus the Dkt 1408 PDF (WILL_QUEUE 858): without it the 12/10 mediation, the 12/16 D&O hearing and Holman's November application stay ungraded.
+1. **Thu 12/17 (or first wake after Bridgecrest files):** `panel_10d.py --only BLAST`, grade the turn rule's CARVANA leg. Deadline about 12/30.
+2. **Chu:** all three docket ids for the 12/16 conference (the last entry took six days). Open: rulings' content (transcript), NPA witness (ECF 208), written trial date.
+3. **Tue 12/22:** Equifax `-dec-2026` / `-december-2026` (OTTO-10); WINTERKORN run due; FB MOR 12/21; FB Dkt 3669 outcome.
+4. **Dated:** 12/28 FB admin-claim hearing · ~12/30 EART November (OTTO-34; Exeter same-age pairs) · 12/31 grades (OTTO-33 at 15%: if FALSIFIED, V3's downgrade trigger fires).
+5. **Owed:** THESIS C2/C3/C8 since 12/11 (V1's override reason included; add residue R2) · CATALYSTS under 32,550 B by 12/31 · D2 THESIS restructure 2027-01-08 · B1 2027-01-31 · charter residue (Law360/Kroll pointers).

@@ -1152,3 +1152,9 @@ CRITICAL TIMELINE rows rotated at s057 (verbatim):
 | 2026-12-07 (Mon) | Manheim November full-month release · FB: United States' McHenry objection deadline 12:00 CT (Dkt 4160) and trustee personnel-services motion 14:00 CT (Dkt 4176) | 🟠 **Manheim SWEPT 12/13: 207.0, +0.8% YoY, hinge not fired (ML-444)**; the US objection deadline is likely to move with the amended deadline Dkt 4200 promises (ML-433) |
 
 | 2026-12-01 → 12-04 | FB McHenry auctions and the 12/04 slot | 🟠 SWEPT 12/05: no winner, no sale order through Dkt 4200 (ML-427, 432, 433). Cold §34 |
+
+| 2026-12-08 (Tue) | James status conference (Caproni) · ~EART 2026-5 pricing (modeled) | 🟠 **SWEPT 12/11: James trial ADJOURNED 2/9 → 5/3/2027** (ECF 187, Government opposed; final pretrial conference 4/29/27; ML-439). **EART 2026-5 PRICED 12/08 (SWEPT 12/13, ML-445)** |
+
+| 2026-12-09 (Wed) | FB McHenry sale hearing, 13:00 CT · Chu Final Pretrial Conference 14:00 ET | 🟠 **SWEPT 12/11.** Chu: HELD (minute entry dated 12/10, 'Set/Reset Hearings, Terminate Motions', text not public; ECF 215 protective order for Chu's Rule 17 subpoenas; ML-438). Still open at the FPTC record: trial date in writing, NPA witness (ECF 208), ECF 199/200 movant, rulings on the motions in limine. McHenry: JessCo Brakes $27.0M Tariff Assumption Bid (Dkt 4217, 4222); no sale order through Dkt 4231 (ML-440) |
+
+| 2026-12-16 (Wed) | Tricolor Ch.7: Chu's motion to use the Old Republic excess D&O policy (Dkt 1500/1501) | 🟠 confirmed; 11:00 CT, objections due 12/04 |
