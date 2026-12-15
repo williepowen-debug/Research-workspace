@@ -13,6 +13,7 @@
 | Site | Why |
 |---|---|
 | CME (cmegroup.com and every host under it) | It asked in writing; Will promised it no automated access. Never contacted, under any client name. |
+| bom.gov.au web pages (Australia's Bureau of Meteorology) | Its pages ask automated users in writing to stop (AEOLUS's read, 12/15; `PROME/inbox/processed/2026-12-15_from-AEOLUS_owed-items-worked-and-one-ruling.md`). A site that has asked in writing stays closed and is never tried. Logged 2026-12-15 18:26 ET (`date`) by PROME session prome-436 (context 43003029, desktop) from AEOLUS's memo; PROME did not open the site. |
 
 ## RE-CHECKED 2026-12-10 (Will's one-time exception; rows written 2026-12-10 00:13 ET, `date`)
 
@@ -85,6 +86,7 @@ Will, in WALTER's window, 00:09 ET 12/10, verbatim "yes go ahead, check the addr
 | ir.nasdaq.com (Nasdaq investor-relations releases) | an Akamai "Access Denied" page to the browser-style name on the first request, 19:34:38 ET; not retried. Nasdaq press releases are also mirrored at www.nasdaq.com/press-release (not tested) | 12/11 | VULCAN | PROME/inbox/processed/2026-12-11_from-VULCAN_friday-slots-12-11.md (item 4) |
 | globenewswire.com | an Akamai "Access Denied" page to the browser-style name on the first request, 19:34:55 ET; not retried | 12/11 | VULCAN | PROME/inbox/processed/2026-12-11_from-VULCAN_friday-slots-12-11.md (item 4) |
 | content.naic.org | HTTP 403 with a Cloudflare challenge page to one request, 08:56 ET 12/15 (it answered 200 on 12/13); not retried. Logged 2026-12-15 09:03 ET (`date`) by PROME session prome-436 (context 436f553b, desktop) | 12/15 | SHADE | PROME/inbox/processed/2026-12-15_from-SHADE_naic-pfg-tshade01.md |
+| www.aoml.noaa.gov, the Florida Current page (block page) · fich.unl.edu.ar (bot page again on its one try) | **Logged 2026-12-15 18:26 ET (`date`) by PROME session prome-436 (context 43003029, desktop), from AEOLUS's 12/15 memo (`PROME/inbox/processed/2026-12-15_from-AEOLUS_owed-items-worked-and-one-ruling.md`, ACTION 2).** Both are stops for AEOLUS's session of 12/15; each may get one ordinary logged request in a later session under the rule above. AEOLUS also reports cjh.com.cn (Yangtze) answering again; it had no row here. | 12/15 | AEOLUS | the memo |
 
 ## ONE LOGGED TRY STILL OPEN (the owning desk's, once)
 
