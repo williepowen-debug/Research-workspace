@@ -1192,3 +1192,8 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-15	ZHAO	SIG-W-20261215-002	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE NBS card; only PROME live per ListAgents 05:17Z 12/15; reads at next ZHAO boot (TIC due 12/15 16:00 ET)
 2026-12-15	CARL	SIG-W-20261215-004	NONE	L1-UNKNOWN	NO	NA	NA	NA		IMMEDIATE PPI and Empire; ListAgents 13:52Z shows only PROME live; reads at next CARL boot
 2026-12-15	ISHM	SIG-W-20261215-004	NONE	L1-UNKNOWN	NO	NA	NA	NA		Empire December grade is an ISHM P2 docket row for 12/15; only PROME live per ListAgents 13:52Z; PROME told by message
+2026-12-15	FALCON	SIG-W-20261215-005	NONE	L1-UNKNOWN	NO	NA	NA	NA		Gulf hulls and Iraq deadline; PROME waking FALCON this morning (message 13:54Z), desk not yet shown live
+2026-12-15	CORAL	SIG-W-20261215-006	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE flood card; reads at next CORAL boot
+2026-12-15	CYPHER	SIG-W-20261215-007	NONE	L1-UNKNOWN	NO	NA	NA	NA		PRIORITY IIS wave; not on PROME wake list today; named to PROME by message
+2026-12-15	VULCAN	SIG-W-20261215-008	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE; PROME wakes VULCAN when the Oracle 10-Q files
+2026-12-15	BROCK	SIG-W-20261215-008	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE; reads at next BROCK boot

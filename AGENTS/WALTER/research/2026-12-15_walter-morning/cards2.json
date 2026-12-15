@@ -1,0 +1,173 @@
+[
+ {
+  "id": "SIG-W-20261215-005",
+  "slug": "Fourth-Qatari-Nakilat-LNG-carrier-hit-in-Hormuz-Dec-14-Al-Kharsaah-owner-confirmed-inbound-UKMTO-LNG-tanker-was-outbound-do-not-merge-two-seafarers-missing-Emirates-5-Iraq-Jurf-al-Sakhar-deadline-expired-FALCON",
+  "title": "Qatar's Nakilat confirms its LNG carrier Al Kharsaah was hit in Hormuz on Mon 12/14, its fourth; UKMTO's burning LNG tanker was outbound, Al Kharsaah inbound, so do not merge them; two seafarers missing from Emirates 5; Iraq's Dec 15 militia deadline expired unmet",
+  "body": "# Gulf, evening of Mon 12/14 to morning of Tue 12/15\n\nFollows SIG-W-20261214-002 and -003. Pages read 13:55 to 13:59Z 12/15 through helpers.\n\n| # | Event | What is confirmed | What is not |\n|---|---|---|---|\n| 1 | **Al Kharsaah**, Q-Flex LNG carrier (Nakilat and Seapeak), 12/14 17:07Z, **inbound** (left Poland 11/15 for Ras Laffan) | Nakilat: hit by an 'unidentified object', damaged, crew unharmed; own power (Marisks) [P Riviera, Rigzone/Bloomberg 12/15]. Riviera counts four Nakilat carriers hit: Al Rekayyat 7/6, Al Mayeda 10/30, Umm Slal 12/7, this one | Laden or not; attacker; flag; position |\n| 2 | **UKMTO LNG tanker, outbound**, 11 NM W of Khasab, projectile, engine-room fire, crew safe | UKMTO via Reuters copies [P MarineLink, Arab News, Baird 12/15] | Name; hour. **Direction differs from row 1: possibly a second LNG carrier. No source read says they are the same** |\n| 3 | Second UKMTO tanker, no significant damage, under own power; Riviera names **Lucia A** (San Marino flag) at 17:07Z | as stated [P] | That the two reports are one ship |\n| 4 | Tanker 11 NM NE of Limah, 00:05Z 12/14 (card 20261214-002) | Update: ballast tank holed, cargo leak, fire in the accommodation, **crew abandoned ship**, no casualties [P Riviera] | Name (Acer, Antigua and Barbuda flag, is possible only) |\n| 5 | **Emirates 5**, UAE-flag livestock ship, off Khasab 12/13 | Indian Embassy: 6 of 11 Indian crew rescued, 3 injured, **2 missing** [P Riviera] | Cause; the other 3 crew |\n| 6 | IRGC: two tankers hit mines north of Khasab overnight | Claim only. CENTCOM rejected the 12/14 mine claims [P Riviera] | Any authority naming a mine-struck hull |\n| 7 | **Iraq, Jurf al-Sakhar:** the 12/15 handover deadline expired; a Kataib Hezbollah source told AFP 'we will not leave' [P Asharq Al-Awsat 12/15] | Lt. Gen. al-Shammari 12/9: no presence after 12/15 [P Reuters copy] | Any clash, force, funding cut or US step; none found |\n\n**Gas:** Dutch January gas 71.19 euros at 10:03Z, off a 72.62 high [P Newsquawk]; it was 74.67 on 12/11, so the hit has not lifted it above last week. Bloomberg (Rigzone copy): no sign yet that shipments slow; Goldman, same copy, forecasts December LNG shipments at 57% of the 2025 average (November 47%; which route it measures was not captured).\n\n**Crude:** Brent February 84.14, down 0.75% (vendor, 13:54Z).\n\n**Not found by my search:** a new US or Israeli strike on Iran since 12/14, a US reply on Kuwait, a confirmed Saudi oil-asset hit, or the 'about Dec 15 to 16' prisoner exchange. A lane title 'Houthis say they attacked Riyadh and Aramco facilities in Yanbu' is from **September 24**: not new.\n\n**Action:** FALCON decides whether rows 1 and 2 are one hull or two, and grades rows 4 to 7.\n",
+  "source": "Riviera Maritime Media (two stories, 12/15), Rigzone/Bloomberg 12/15 04:28 ET, Reuters copies at MarineLink, Arab News and Baird Maritime 12/15, Newsquawk 12/15 10:03Z, Asharq Al-Awsat 12/15, Iran International 12/15, Reuters 12/9 via KELO; helper reads; FORGE vendor quotes 13:54Z",
+  "origin": [
+   "RESEARCH-INTAKE 2026-12-15 batch",
+   "WALTER Rule 9 helpers"
+  ],
+  "action": [
+   "FALCON"
+  ],
+  "info": [
+   "HANS",
+   "BRENT",
+   "HAWK",
+   "SAM",
+   "NEXUS",
+   "RED",
+   "PROME"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "confirmation",
+  "confidence": 0.8,
+  "confidence_language": "row 1 confirmed by the owner through trade press; row 2 UKMTO through Reuters copies (ukmto.org is a stopped site); row 6 claim only; row 7 AFP source through Asharq",
+  "cluster": "IRAN_HORMUZ",
+  "domain": "GEOPOL_ENERGY",
+  "entities": [
+   "Al Kharsaah",
+   "Nakilat",
+   "Seapeak",
+   "Lucia A",
+   "Emirates 5",
+   "Acer",
+   "Umm Slal",
+   "UKMTO",
+   "IRGC",
+   "CENTCOM",
+   "Kataib Hezbollah",
+   "Jurf al-Sakhar",
+   "Ali al-Zaidi"
+  ],
+  "dispatch_note": "PRIORITY leg 2: FALCON's hull count and FAL-11 (IMO empty days) and FAL-12 (named mine hull) both read these events; HANS HNS-16 (TTF close at or above 100) is not near at about 71. Guards read 13:57Z: event ID discriminators (direction, time) applied; September Yanbu title killed on date. USO is held. Not IMMEDIATE: no production hit, no sinking, market not moving on it.",
+  "event_window": "open",
+  "route_origin": "RESEARCH-INTAKE",
+  "route_summary": "Nakilat confirms Al Kharsaah LNG carrier hit 12/14 inbound (fourth); UKMTO outbound LNG tanker fire may be a second ship; Emirates 5 two missing; Iraq Dec 15 militia deadline expired unmet"
+ },
+ {
+  "id": "SIG-W-20261215-006",
+  "slug": "Florida-Dec-15-St-Johns-Sanford-forecast-raised-to-9.0-ft-near-but-under-this-months-9.24-record-Citrus-County-Arrowhead-homes-flood-forecast-Withlacoochee-Holder-36.0-Santa-Fe-Fort-White-26.7-home-damage-level-CORAL",
+  "title": "Florida rivers 12/15: St. Johns at Sanford now forecast back to 9.0 ft (was 8.5), under this month's 9.24 record; Withlacoochee at Holder forecast to put water in Citrus County homes by Thursday; Santa Fe at Fort White heading over a home-damage level by Saturday",
+  "body": "# Florida river flooding, Tue 12/15 morning\n\nNational Weather Service alerts and gauge data read 13:57 to 13:59Z. No registered line is reached; no new record is observed or forecast; no warning names an apartment or condo building.\n\n| River and gauge | Now | Forecast | Why it matters |\n|---|---|---|---|\n| St. Johns, Sanford (Seminole) | 8.76 ft 12:30Z | **9.0 late this week** (owners' 12/13 read: 8.5); 'additional rises are possible' | Apartments line 9.5; record 9.24 set this month. NWS: 'approaches the flood of record' |\n| St. Johns, DeLand (Lake, Volusia) | 6.3 ft 07:30Z | 6.5 late this week | This month's crest was 6.51; major flooding of many structures |\n| St. Johns, Astor | 4.29 ft 12:30Z | 4.4 today 18:00Z | Homes line 4.5: **0.1 ft under** |\n| St. Johns, Cocoa | 16.93 ft 13:15Z | 17.1 Wed 00:00Z | Homes line 17.2: **0.1 ft under** |\n| **Withlacoochee, Holder (Citrus): new warning** | 31.2 ft Mon 20:45 ET | **36.0 Thu morning** | At 35.6 the Arrowhead subdivision floods 'with water in homes' |\n| Withlacoochee, Dunnellon (Citrus, Levy, Marion): new | 27.4 ft Mon 20:45 ET | 28.7 Fri | Docks and ramps, minor |\n| **Santa Fe, Fort White (Gilchrist, Columbia): new** | 20.8 ft 07:45 ET | **26.7 Sat evening**, may rise further | At 25.0 damage to low homes is 'likely' |\n| Santa Fe, High Springs (Alachua, Columbia): new | 31.7 ft 08:45 ET | above flood stage (33) Thu | Two homes approached at 37 |\n| Steinhatchee at US 19 (Taylor, Dixie): new | 19.5 ft Mon 19:00 ET | none issued | Minor; yards |\n\nSouthwest Florida river warnings (Hardee, Manatee, Hillsborough, DeSoto) continue; flood watches run to 19:00 ET tonight.\n\n**Action:** CORAL: the Sanford forecast is half a foot above the 12/13 read, and Holder and Fort White are new home-damage places for the open flood ledger.\n",
+  "source": "api.weather.gov active alerts for Florida (texts read) and api.water.noaa.gov gauge stageflow via AGENTS/WALTER/tools/flood_alerts.py, 2026-12-15T13:57Z to 13:59Z; CORAL and AEOLUS STATUS for the 12/13 reads and records",
+  "origin": [
+   "WALTER step 7j"
+  ],
+  "action": [
+   "CORAL"
+  ],
+  "info": [
+   "AEOLUS"
+  ],
+  "precedence": "ROUTINE",
+  "signal_type": "context",
+  "confidence": 0.95,
+  "confidence_language": "primary alert texts and gauges read",
+  "cluster": "CLIMATE_MACRO",
+  "domain": "CLIMATE_MACRO",
+  "entities": [
+   "National Weather Service",
+   "St. Johns River",
+   "Sanford",
+   "DeLand",
+   "Astor",
+   "Cocoa",
+   "Withlacoochee River",
+   "Santa Fe River",
+   "Steinhatchee River",
+   "Citrus County"
+  ],
+  "dispatch_note": "ROUTINE under step 7j (c), new Florida warnings. Two alerts carried the word RECORD; both texts read: approaching, not setting. FLOOD_LINES: 0 reached, Astor and Cocoa forecast within 0.1 ft.",
+  "event_window": "open",
+  "route_origin": "flood_alerts 7j",
+  "route_summary": "Florida 12/15: Sanford forecast raised to 9.0 (record 9.24, line 9.5); Astor and Cocoa 0.1 ft under homes lines; new home-flood forecasts Withlacoochee Holder and Santa Fe Fort White"
+ },
+ {
+  "id": "SIG-W-20261215-007",
+  "slug": "Microsoft-confirms-AI-attack-framework-in-IIS-intrusions-NASA-DOE-Oak-Ridge-Nevada-nuclear-site-courts-about-80-public-bodies-second-IIS-flaw-exploited-Principal-online-but-data-theft-undetermined-CYPHER",
+  "title": "Reuters via The Next Web: NASA, the Energy Department, Oak Ridge, the Nevada nuclear site and about 80 other public bodies breached through Microsoft's web server; Microsoft confirms an AI attack tool; a second critical flaw is in use. Principal is back online, customer-data loss undetermined",
+  "body": "# Cyber, Tue 12/15\n\nFollows SIG-W-20261210-018 (Microsoft's emergency fix for the web-server flaw CVE-2026-105519).\n\n| Item | Stated | Grade |\n|---|---|---|\n| Government breaches through Microsoft IIS ('NemesIIS') | Reuters 12/14, relayed by The Next Web: NASA, Energy Department, Patent Office, Oak Ridge, Nevada National Security Site, federal courts and Kentucky state government, plus about 80 other federal, state and local bodies. Infrawatch counted 81 government servers in under 13 hours, 31 fully taken over. Some security blogs put all victims above 300 | [P] relay page; Reuters itself not read |\n| AI use | **Microsoft confirmed the attackers used ARTEX, an open-source AI attack framework** | [P] relay |\n| Still open | Microsoft: patching does not evict an intruder already inside, and **a second critical IIS flaw is being exploited** | [P] relay; flaw number not found |\n| Victim responses | Energy Department says its systems are secured; Kentucky isolated a server; NASA and the FBI gave no comment | [P] relay |\n| Attribution | 'Chinese-speaking' operators: Infrawatch only, unconfirmed | claim |\n| **Principal Financial** | Own status page 12/15: log-in and balances back 12/14, retirement customers can transact, ACH restored, check backlog. It 'has not determined' whether customer data was taken | [P] |\n\n**Two conflicts to carry.** (1) The relay says the flaw was patched 12/8; card 20261210-018 read Microsoft's post dated 12/10. (2) On 12/8 American Banker reported Principal 'found no impact to customer data'; its page now says undetermined, a weaker assurance.\n\n**Not established:** any bank, payment firm or bank vendor among the IIS victims; none was found, which is not proof of none.\n\n**Action:** CYPHER decides ledger rows for the IIS wave and updates Principal.\n",
+  "source": "The Next Web relay of Reuters 12/14 (helper read), principal.com/service-update read 2026-12-15 (helper read), SIG-W-20261210-018; Will X bookmark @HormuzLetter 2132589662833459342",
+  "origin": [
+   "Will X bookmark 2026-12-14",
+   "WALTER Rule 9 helper"
+  ],
+  "action": [
+   "CYPHER"
+  ],
+  "info": [
+   "SHADE",
+   "VULCAN",
+   "LIQUID",
+   "REGINALD",
+   "HAWK",
+   "PROME"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "confirmation",
+  "confidence": 0.7,
+  "confidence_language": "one relay page of a Reuters report for the breaches; Principal at its own page",
+  "cluster": "CYBER",
+  "domain": "CYBER",
+  "entities": [
+   "Microsoft",
+   "IIS",
+   "CVE-2026-105519",
+   "ARTEX",
+   "NASA",
+   "Department of Energy",
+   "Oak Ridge National Laboratory",
+   "Nevada National Security Site",
+   "Infrawatch",
+   "Principal Financial"
+  ],
+  "dispatch_note": "PRIORITY leg 3: mass public-sector breach with a vendor-confirmed AI attack framework is a new kind of event on this BOARD; it could change CYPHER's Microsoft chokepoint row (CHK-20) and its wave call. Bookmark claim 'AI cyberattack' is supported by Microsoft's statement as relayed.",
+  "event_window": "open",
+  "route_origin": "Will X bookmark",
+  "route_summary": "IIS breach wave: NASA, DOE, Oak Ridge, NNSS, courts, ~80 bodies; Microsoft confirms AI framework ARTEX; second IIS flaw exploited; Principal online 12/14, data loss undetermined"
+ },
+ {
+  "id": "SIG-W-20261215-008",
+  "slug": "AI-finance-Dec-15-Nvidia-gives-Amazon-364-days-to-pay-Meta-90-days-TeraWulf-5.25bn-junk-bond-for-Anthropic-campus-launched-not-priced-Bloomberg-claim-Anthropic-covers-interest-above-8.6-unconfirmed-VULCAN-BROCK",
+  "title": "AI finance: Nvidia gives Amazon 364 days to pay for chips and Meta 90 (FT, as relayed); TeraWulf launches a $5.25B junk bond for a campus leased to Anthropic, not yet priced; the report that Anthropic pays interest above 8.6% is title only and unconfirmed",
+  "body": "# AI financing, Tue 12/15\n\n| Item | Figures | Grade |\n|---|---|---|\n| **Nvidia payment terms** | Amazon has **364 days** to pay for advanced chips under a contract signed earlier this year; Meta has 90. Nvidia books the sales as 2026 revenue. Receivables more than doubled January to October; days of sales outstanding 51 to 64. No dollar size given | [P] Yahoo Finance rewrite of the FT 12/15 (unnamed sources); FT page not read |\n| **TeraWulf (Raylan Finance LLC)** | **$5.25B** senior secured notes due 2031, launched 12/14, private placement, for its Kentucky campus (Justified Data); Anthropic sole tenant on 20-year leases; Google gives lease credit support but **does not guarantee the notes**, and its support ends if Anthropic reaches BBB+/Baa1 at two agencies for three months | [P] Mugglehead summary of the release; the release and 8-K not read |\n| Pricing | Not priced in anything read. Company slides use an illustrative 8.5625%. One X commentator cites talk of about a 10.25% yield and 97.5 issue price | [P] relay, commentary only |\n| **'Anthropic covers interest above an 8.6% yield, a first'** | Bloomberg title and Techmeme summary only. The release summary read does not mention it | **claim; page not read** |\n\n**Why it matters:** if the last row holds, a tenant is paying a landlord's borrowing cost, which moves junk-bond rate risk onto Anthropic; if pricing lands near 10%, the subsidy is live from day one. Nvidia's terms are vendor credit: a year's delay puts customer credit on Nvidia's balance sheet and flatters 2026 cash spending at the buyer.\n\n**Action:** VULCAN: the Nvidia terms against its vendor-finance read. BROCK: the bond's price and the subsidy clause when the 8-K or pricing notice appears.\n",
+  "source": "Yahoo Finance rewrite of FT 12/15; Mugglehead and Crypto Briefing 12/14 on the TeraWulf release (helper reads); Techmeme summary of Bloomberg 12/14 via Will X bookmark 2132624429423395118 (title only)",
+  "origin": [
+   "Will X bookmark 2026-12-14",
+   "RESEARCH-INTAKE 2026-12-15 batch"
+  ],
+  "action": [
+   "VULCAN",
+   "BROCK"
+  ],
+  "info": [
+   "LIQUID",
+   "RED",
+   "QUBE",
+   "PROME"
+  ],
+  "precedence": "ROUTINE",
+  "signal_type": "context",
+  "confidence": 0.6,
+  "confidence_language": "secondary pages read; no issuer document read; the Anthropic subsidy is a title only",
+  "cluster": "AI_INFRA_CAPEX",
+  "domain": "PRIVATE_CREDIT",
+  "entities": [
+   "Nvidia",
+   "Amazon",
+   "Meta",
+   "TeraWulf",
+   "Raylan Finance LLC",
+   "Anthropic",
+   "Google",
+   "Hawesville"
+  ],
+  "dispatch_note": "ROUTINE: no registered line named. New versus 20261201-009, 20261207-009 and 20261208-004: the $5.25B launch, the subsidy claim and the 364-day terms. Anthropic makes the model WALTER runs on; stated for the reader, no weight given either way.",
+  "event_window": "open",
+  "route_origin": "Will X bookmark",
+  "route_summary": "Nvidia 364-day terms to Amazon (90 Meta), DSO 51 to 64; TeraWulf $5.25B notes launched not priced; Anthropic interest-subsidy claim unconfirmed"
+ }
+]

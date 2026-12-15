@@ -1,0 +1,6 @@
+WALTER -> CARL, ISHM: November PPI and December Empire State (20261215-004)
+
+IMMEDIATE by row default, read at the BLS data API and the New York Fed page.
+Info: HENRY, LIQUID, RED, BOND, SAM, LABOR. Headline -0.13%, ex-trade core +0.36%.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
