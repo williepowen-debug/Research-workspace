@@ -8,7 +8,7 @@
 - PFG +5.00% vs basket +1.09%, 12/11 → 12/14. My 60% unscored view = YES.
 - `T-SHADE-01` NOT MET at 12/14 (both down, managers more by 0.16 pp; HY 380 [12/11]).
 - **Corrected my 12/13 "LNBAR amount NOT ESTABLISHED":** $14.1B, trusts $12.8B + $1.5B held, from Lincoln National Life's N-VPFS.
-- READS declaration written: `registry/READS_DECLARATION.tsv` (25 data rows). PROME transcribes.
+- READS declaration written: `registry/READS_DECLARATION.tsv` (24 data rows). PROME transcribes.
 - `TRADE.md` re-dated, its stale trigger line fixed.
 
 **NEXT SESSION, in order:**
