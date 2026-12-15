@@ -5,6 +5,8 @@
 - Mail 9 to 0 (8 WALTER, 1 FALCON); 013 answered: the ceasefires change no product or crude read. COR-20261215-14 APPLIED.
 - Tape: BZG27 82.83 at 11:36 ET, low 82.60; F-a context +2.27 to +2.47; diesel crack flat; cause UNKNOWN.
 - Found: Aramco CEO 11/30, 12 mb/d within 10 days if asked. HAWK packet sent. BG-02 NOT MET, WQ-192 stands.
+- PortWatch strait layer (PROME 11:51 ET, D:L1446/L1660): a stop, send it nothing. BRENT's own probe: the only `arcgis:` row (KILL-LEG2-TRANSIT) is retired and filtered before any request, so boot sent none; if ever run it makes ONE request and reports the error, no loop. Carry this line into the night-18 note. The Baker Hughes probe (row also retired) retried a 403 under a second name: fixed 12/15, one request then stop.
+- For PROME's refusal log: invezz.com, morningstar.com, maaal.com each gave one 403 to the fetch helper 12/15, body not seen, not retried.
 - Owed today: 14:28–14:30 ET window read (pull after about 14:41 ET); Ghawar night 18 from about 21:35 ET. Then DAEDALUS D and C (item 2).
 
 ## PRIOR HEADING: 2026-12-14 night (resident session brent-95f, PROME prome-95f, desktop, D:L1446; Ghawar night 17 counted)

@@ -697,6 +697,8 @@ def probe_bhrigs(spec):
                 h.update(extra or {})
             try:
                 return urllib.request.urlopen(urllib.request.Request(url, headers=h), timeout=min(timeout, 20))
+            except urllib.error.HTTPError:
+                raise  # the site answered: a refusal is one request, then stop (root CLAUDE.md, Blocked sites)
             except (OSError, urllib.error.URLError) as exc:
                 errors.append(f"{type(exc).__name__}: {exc}")
         raise OSError("both request shapes failed: " + "; ".join(errors))
