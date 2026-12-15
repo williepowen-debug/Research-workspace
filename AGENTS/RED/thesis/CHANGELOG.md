@@ -4,6 +4,14 @@
 
 ---
 
+## S82 — 2026-12-15 09:01 ET (from `date`; desktop, PROME prome-436 due-row wake, D:L1443 / L1065) — **NO HYPOTHESIS WEIGHT MOVED. HOLD 72 · net-bear 68. One registered-object state changed: FT-11.**
+
+- **FT-11:** Old view (S76): "no precondition window through 11/24→12/02." New view: "precondition met on three windows: 12/02→12/09 (30Y −11, 2Y −8, breakeven −5) and 12/03→12/10 (−12, 2Y −8) FUNDAMENTAL, clean; 12/04→12/11 (−11, 2Y −5) NO-VERDICT. Banks nothing (Guard 6)." The first two were readable from 12/10 and were not read at S81.
+- **CHG-RED-057:** Old view (S81): "STRONG; strongest counter is a relayed CoreWeave pricing." New view: "STRONG unchanged on Oracle Q2: no route met, two bear data; the counter is now a filing (loan signed 12/11, SOFR+3.00pct, investment-grade customer). Rationing by tenant and sponsor, not failing. Re-review 12/31."
+- **CHG-RED-055:** MODERATE-STRONG unchanged; FLOW half untested again; the base-rate flag explained (ML-RED-359). Re-review 1/29/2027.
+- **VX-RED-002, vector only:** Old view: "20/80 by labelled discretion until the 12/10 grade." New view: "graded NOT MET on the pre-written clause (two negative months, October bridged); still held 20/80 by labelled discretion because the CPI tree wrote no branch; the January CPI tree owes one before the print."
+- **No re-derivation today:** the written trigger is a registered fire or the January CPI. Inputs (iv) to (vi) added to the STATUS ledger.
+
 ## S80-b — 2026-12-10 11:1x ET (from `date`; desktop, PROME prome-82 drain-only wake on a Will RULING packet, WQ-206 / C6) — **NO HYPOTHESIS WEIGHT MOVED. HOLD 72 · net-bear 68. One challenge grade changed; one test letter revised by Will's ruling.**
 
 - **CHG-RED-057:** Old view (S80 09:1x ET): "MODERATE; Nscale Monarch pause logged as CLAIM, a borrower failing to obtain funding, not a stall on the letter (no launch); ambiguity to PROME." New view: "**STRONG.** WQ-883 B encoded as Revision 2 (a builder's failure to obtain financing for a tenant-backed AI campus, construction paused for it, counts as a stall whether or not launched; label (ii); reporting limits kept; pre-revision reading (c) kept beside it). Nscale meets every leg on the S-1/A (filing, read by RED at EDGAR 11:13 ET) and the issuer statement read at Lootpress's page (11:13 ET); Bloomberg legs unread and unweighted. No weight, tripwire or trade moves; input to the 12/15 re-derivation. Mechanism: rationing reaching contracted tenants through weak sponsors, not failure."

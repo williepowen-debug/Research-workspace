@@ -187,7 +187,7 @@ def cboe_run_length(op, thr):
 
 def tsv(path):
     with open(path, newline="") as f:
-        rows = list(csv.reader(f, delimiter="\t"))
+        rows = [r for r in csv.reader(f, delimiter="\t") if r and not r[0].startswith("#")]  # S82: skip banner lines
     head = rows[0]
     return [dict(zip(head, r)) for r in rows[1:] if r and len(r) >= len(head) - 2]
 

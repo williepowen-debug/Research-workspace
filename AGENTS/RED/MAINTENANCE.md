@@ -5,6 +5,13 @@ Reverse-chronological log of **structural** changes to RED's docs, folders, sche
 ---
 
 
+## S82 — 2026-12-15 09:01 ET (from `date`; desktop, PROME prome-436 due-row wake)
+
+- **Trigger:** DAEDALUS staleness sweep 8 (12/02), asks 1 and 3.
+- **What changed:** (1) `docket/WATCHLINES.tsv` gains a two-clock banner as line 1; WL-08's dated position list removed; no line's metric, operator, threshold or sustain changed. (2) `scripts/boot.py` `tsv()` skips lines starting `#`; `scripts/schema_check.py` skips the WATCHLINES banner. (3) `registry/OUTCOME_SPEC.tsv` re-stamped after a full re-read, no spec changed. (4) `registry/FALSIFICATION_TRIGGERS.tsv` FT-11 `rolling_base_rate` refreshed to 13.3pct @120obs; threshold unchanged; SCAN regenerated.
+- **Files:** as named, plus the day's workbook rows.
+- **Boot-impact:** none to the step set or order; boot still prints all 12 watch lines.
+
 ## S75 — 2026-12-02 00:5x ET (from `date`; WSL, Claude Code Opus 5.5; Will's "work on what is still owed")
 
 - **Trigger:** MEMORY.md at 75.2% of the 32,550 B read cap (rotation owed since S73); board_log append refused at boot (would reach 82.1%); basis_check drift on `scripts/corrections_boot_check.py`.

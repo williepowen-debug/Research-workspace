@@ -34,3 +34,19 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-01T21:44:50-05:00	SIG-W-20261201-010	noted	BOARD	S75: SRF 11/30 41.67B, 80pct MBS; RED memo item 1 plumbing test input
 2026-12-01T21:44:50-05:00	SIG-W-20261201-011	info-only	BOARD	S75: Iran theater sweep, HAWK/BRENT own
 2026-12-01T21:44:50-05:00	SIG-W-20261201-012	info-only	BOARD	S75: cyber payments sweep, SHADE/LIQUID own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-013	info-only	BOARD	S75: small items, CREED/OTTO own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-014	info-only	BOARD	S75: third vessel addendum, OSPREY/BRENT own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-015	info-only	BOARD	S75: House Intel item, HENRY owns
+2026-12-01T21:44:50-05:00	SIG-W-20261201-016	noted	BOARD	S75: SOFR 11/30 4.03 (+13 IORB), 99th 4.10; SRF 12/01 AM 34.0B; memo item 1 input
+2026-12-01T21:44:50-05:00	SIG-W-20261201-017	info-only	BOARD	S75: California flash flood, SHADE owns
+2026-12-01T21:44:50-05:00	SIG-W-20261201-018	info-only	BOARD	S75: small items titles only, OTTO/ZHAO own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-019	info-only	BOARD	S75: S&P mfg PMI final secondary, CARL/HENRY own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-020	noted	BOARD	S75: IRGC three-tanker mine claim, CLAIM ONLY; War hypothesis watch, no weight
+2026-12-01T21:44:50-05:00	SIG-W-20261201-021	noted	BOARD	S75: JOLTS Oct openings 7.739M quits 3.300M; payrolls 12/04 re-derivation context
+2026-12-01T21:44:50-05:00	SIG-W-20261201-022	noted	BOARD	S75: ISM Nov 55.4, prices 70.2 from 75.2; Stag input-cost context, not weighed
+2026-12-01T21:44:50-05:00	SIG-W-20261201-023	noted	BOARD	S75: oil +4.5 on mine claims; FT-03/04 far; WL-11 price leg still under 95
+2026-12-01T21:44:50-05:00	SIG-W-20261201-024	noted	BOARD	S75: correction to 020 (FALCON rung); receipted NO-OP
+2026-12-01T21:44:50-05:00	SIG-W-20261201-025	noted	BOARD	S75: FRED 11/30 HY 360 BB 213 CCC 1371; all tighter; month-end rebalance caveat; FT-02 exit 60bp away
+2026-12-01T21:44:50-05:00	SIG-W-20261201-026	noted	BOARD	S75: CRWV +8.65 intraday 12/01; corrected by 030
+2026-12-01T21:44:50-05:00	SIG-W-20261201-027	noted	BOARD	S75: CRWV sweep, loan oversubscribed, 2031 notes 16.57; receipted NO-OP
+2026-12-01T21:44:50-05:00	SIG-W-20261201-028	noted	BOARD	S75: SRF 12/01 PM 1M, day 34.01B; LIQUID table reads held; memo item 1 input

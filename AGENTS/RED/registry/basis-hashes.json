@@ -1,16 +1,16 @@
 {
   "boot_step_range": "RED:0-9e",
-  "declared_on": "2026-12-13",
+  "declared_on": "2026-12-15",
   "desk": "RED",
   "hashes": {
     "AGENTS/RED/CLAUDE.md": "4a6ed58ed56de8c688c55ecad45fca26315e9199a4d0006089589c77e9853bb3",
     "AGENTS/RED/scripts/base_rate_review.py": "17c67da97f29d272696b1660806a734b07f22eaad280e5d7bbfa1ef144089faf",
     "AGENTS/RED/scripts/basis_check.py": "c22af3735180995842d0a4d11f79c7b2bbd345ebe8be0cf4105bb0d6a66ce7ad",
-    "AGENTS/RED/scripts/boot.py": "a39385d65d2b697468e936e8210dc297444a8ffd618a6ea662c3c24ec74e2ba5",
+    "AGENTS/RED/scripts/boot.py": "b975ac861c1e5606029b952b5d4f6d6d050ec81074245870224cceb5179552d1",
     "AGENTS/RED/scripts/closeout_check.py": "e52eedf28e57c497ae7aa2dc0eceb2d90796ccb0b219a6e1e2e63f3ce63ab47a",
     "AGENTS/RED/scripts/gen_trigger_scan.py": "e9d1fa7655e849d92890e6c109fd5c914944924c6f665ee92c5eb7e40ca29467",
     "AGENTS/RED/scripts/review_debt.py": "577b84a9c9f3a1e775a9ddf1129b4ad02414a08c173d94968497744271c8b72f",
-    "AGENTS/RED/scripts/schema_check.py": "a3dabbba359ba2a2e30079010f1688ac50f9bd0e4498b52cf7c2207b45631538",
+    "AGENTS/RED/scripts/schema_check.py": "06caad6fc5fbec5d6a920470a90c30c881d14e3dac975948cc385ec06b1b095f",
     "AGENTS/RED/scripts/status_mirrors.py": "cb58ccc4f4d87a6aa5159fda2f376e76e1a685d078ef5235e91cfbd82c2f79e8",
     "AGENTS/WALTER/design/BOARD_CONSUMPTION_SPEC.md": "fd5cbb1de244f82d287bb4fc5ddde789c18858e7835bf97ff3d7296c819a03a4",
     "CLAUDE.md": "205b16669a9c87aaaffa66ac75a8a234959af8b0a254ac2fbd001b7a82ab24f1",
@@ -226,6 +226,14 @@
       "note": "S81 12/13: root CLAUDE.md changed since 12/10 (WQ-897 A amendment); RED read it whole tonight via the bounded reader, 4 pages to eof",
       "moved": [
         "CLAUDE.md"
+      ]
+    },
+    {
+      "date": "2026-12-15",
+      "note": "S82: boot.py tsv() and schema_check.py skip the new WATCHLINES banner line; diffs read",
+      "moved": [
+        "AGENTS/RED/scripts/boot.py",
+        "AGENTS/RED/scripts/schema_check.py"
       ]
     }
   ],

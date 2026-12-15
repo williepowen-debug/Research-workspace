@@ -57,7 +57,7 @@ FILES = {
     "OUTCOME_SPEC.tsv": (ROOT / "registry" / "OUTCOME_SPEC.tsv", 1),  # S53: line 0 = two-clock banner (PAT-044)
     "TRIGGER_OUTCOMES.tsv": (ROOT / "registry" / "TRIGGER_OUTCOMES.tsv", 0),
     "../docket/CATALYSTS.tsv": (ROOT / "docket" / "CATALYSTS.tsv", 0),
-    "../docket/WATCHLINES.tsv": (ROOT / "docket" / "WATCHLINES.tsv", 0),
+    "../docket/WATCHLINES.tsv": (ROOT / "docket" / "WATCHLINES.tsv", 1),  # S82: line 0 = two-clock banner
     # S53 2026-10-15 (cold audit 3.18): the disposition ledger (line 0 = rotation banner) and the
     # R1 receipts file were undescribed by SCHEMA and unchecked here.
     "board_log.tsv": (ROOT / "board_log.tsv", 1),
