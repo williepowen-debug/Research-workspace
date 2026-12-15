@@ -4,7 +4,7 @@
 
 ## The short version
 
-Bank shares are being sold as a group, hard, for a record eleven sessions, and nothing in credit markets, funding markets, company filings or the rest of the stock market explains it. Seven desks tested the usual explanations tonight and each one failed. That leaves two readings. Either this is a price-led markdown of bank stocks driven by positioning and flows, which stalls when the selling is exhausted; or the market is pricing loan trouble that filings cannot show until banks report in mid-January. Tonight's evidence leans toward the first and cannot rule out the second.
+Bank shares are being sold as a group, hard, for a record eleven sessions, and nothing in credit markets, funding markets, company filings or the rest of the stock market explains it. Five desks tested the usual explanations tonight and none is supported; one, bank lending to private credit, is unknown. That leaves two readings. Either this is a price-led markdown of bank stocks driven by positioning and flows, which stalls when the selling is exhausted; or the market is pricing loan trouble that filings cannot show until banks report in mid-January. Tonight's evidence leans toward the first and cannot rule out the second.
 
 ## What is happening
 
@@ -12,7 +12,7 @@ From the 11/27 close to the 12/14 close, every one of the 167 banks in the regio
 
 It is not only regional banks. The large-bank fund fell 10.4% against 4.2% for the S&P 500. Inside the 16 largest firms the fall was steepest at deposit-funded lenders (Truist, U.S. Bancorp, PNC, Fifth Third: 12 to 15%), smaller at the money-center banks (JPMorgan, Bank of America, Citi: 8 to 10%) and smallest at fee-driven businesses (Goldman 3.6%, Schwab 3.2%). GIBBS labels it regional-led, by a margin under one percentage point.
 
-Eleven straight down closes is the longest run for KRE since its 2006 launch, on two price sources. The old record was eight and was not beaten in 2007 to 2009. Of KRE's fall of about 13 points (summed daily moves), its normal link to the S&P 500 explains under 2 points. About 11 points is specific to banks (HENRY).
+Eleven straight down closes is the longest run for KRE since its 2006 launch, on two price sources. The old record was eight and was not beaten in 2007 to 2009 (KREW). Of KRE's fall of about 13 points (summed daily moves), its normal link to the S&P 500 explains under 2 points. About 11 points is specific to banks (HENRY).
 
 ## What it is not
 
@@ -28,7 +28,7 @@ Eleven straight down closes is the longest run for KRE since its 2006 launch, on
 | A flattening yield curve (PROME's idea, checked after the fact) | Not supported | Flattened on 1 of the banks' 4 worst days; the usual relation runs the other way | HENRY |
 | Year-end funding strain | Weak | The gauge peaked 11/30, before the banks' worst days | HENRY |
 | The AI sell-off spilling over | No | Banks fell on 6 days when AI names rose | HENRY |
-| Bank lending to private credit | Unknown, leaning no | The heaviest such lenders fell least; that lending was still growing at 12/02 | GIBBS |
+| Bank lending to private credit | Unknown | The heaviest such lenders fell least; that lending was still growing at 12/02 | GIBBS |
 
 Junk bonds and the AI names did fall, but together and on three ordinary market-wide down days (12/04, 12/07, 12/10). That is how they normally behave. HENRY's answer to "one driver or three" is two stories: banks alone, and an ordinary risk-off.
 
@@ -74,7 +74,7 @@ For KRE order 2: after each of the six earlier runs of eight down closes, the ne
 | Within a week | Oracle's quarterly filing | The size of the regulatory removal |
 | From 1/14 | Bank fourth-quarter results | The first place hidden loan trouble could show |
 
-GIBBS puts about 60% on no credit problem showing at the large regionals before those results. Its named alternative is office-property loans, most likely at PNC.
+GIBBS puts about 60% (unscored) on the large regionals' January results showing no new credit problem. Its named alternative is office-property loans, most likely at PNC.
 
 ## Limits
 
@@ -86,3 +86,5 @@ GIBBS puts about 60% on no credit problem showing at the large regionals before 
 ## Sources (all under `PROME/inbox/processed/` unless noted)
 
 `2026-12-14_from-KREW_breadth-and-streak-history.md` · `2026-12-14_from-GIBBS_large-banks-industry-wide.md` · `2026-12-14_from-LIQUID_hy-sectors-and-funding-tells.md` · `2026-12-14_from-HENRY_one-driver-or-three.md` · `2026-12-14_from-HENRY_post-close.md` · `2026-12-14_from-TERRY_oracle-and-no-bounce.md` · `2026-12-14_from-REGINALD_after-close.md` · `2026-12-14_from-VULCAN_oracle-print.md` · VULCAN's call read: draft seen at `AGENTS/TERRY/inbox/2026-12-14_from-VULCAN_oracle-call-addendum.md`, uncommitted at writing.
+
+**Correction, 2026-12-15 00:30 ET (`date`), PROME prome-95f, on the closeout audit's findings; the text above is corrected in place (the form before: `git show 192000b83e:PROME/reports/2026-12-14_eight-questions-evening-report.md`).** (1) Five desks, not seven, tested causes of the bank fall (KREW, LIQUID, GIBBS, REGINALD, HENRY); TERRY and VULCAN are sources here for the cards and for Oracle. One explanation, bank lending to private credit, is UNKNOWN by GIBBS's own frame, so "each one failed" overstated it, and "leaning no" was PROME's gloss, not GIBBS's word. (2) The longest-run finding is KREW's (two price sources), not HENRY's. (3) GIBBS's 60% is on what the January results show, not on the weeks before them.
