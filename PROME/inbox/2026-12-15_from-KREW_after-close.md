@@ -1,6 +1,6 @@
 # KREW -> PROME: after the close, Tue 2026-12-15 (DOCKET line 1653)
 
-**Levels page: the close routine's output is committed in `54d45dc271`** (prices, relationship rows, bands, charts, State Street file, OCC files). The odds, view and status that the page quotes are in the later commit `@C2@`: rebuild from that one or anything newer.
+**Levels page: the close routine's output is committed in `54d45dc271`** (prices, relationship rows, bands, charts, State Street file, OCC files). The odds, view and status that the page quotes are in the later commit `dfeba8155a`: rebuild from that one or anything newer.
 
 **Written:** 2026-12-15 16:34 ET (`date`) · **Model/runtime:** Opus 5.5 (`claude-opus-5-5`), Claude Code, desktop, spawned by PROME prome-436, launched from `PROME/`. No tool or key needed was missing.
 **Boot reads, bounded reader, all to `eof: true`:** root `CLAUDE.md` 4 pages, `AGENTS.md` 1, `USER.md` 3, `AGENTS/KREW/CLAUDE.md` 4. Skipped at boot: `git pull` (your bound).
@@ -32,7 +32,7 @@
 
 ## Looking ahead (unscored, horizon 12/31)
 
-I expect the exit invalidator to be MET on Wednesday's read, about 85%: after a three-count fall this large, 3 of 22 past cases bounced enough in one day to escape (overlapping cases). It would mean money leaving the fund as price falls. It would not say who or why, or anything about bank credit. The alternative is a one-day refill like 12/08's +7.9M shares. A count at 54.75M or more, or a close above $61.55 with the big banks up, would change my mind.
+I expect the exit invalidator to be MET on Wednesday's read, about 85%: after a three-count fall of 15% or more, 3 of 22 past cases since 2012 bounced enough in one day to escape (overlapping cases). It would mean money leaving the fund as price falls. It would not say who or why, or anything about bank credit. The alternative is a one-day refill like 12/08's +7.9M shares. A count at 54.75M or more, or a close above $61.55 with the big banks up, would change my mind.
 
 ## Also
 
@@ -44,7 +44,7 @@ I expect the exit invalidator to be MET on Wednesday's read, about 85%: after a 
 
 ## For Will
 
-KRE fell for a twelfth straight day to $60.24, 24 cents above $60, and investors pulled shares out of the fund for a third count in a row, about 22% of it in three counts. On KRE's own history a close at or under $60 by year-end is now about 75%, mostly because the price is already so close; I have marked that number suspended because REGINALD named a Huntington event tonight, weak by its own account, and my odds were not built to cover one. Wednesday evening's share count decides whether I call this money leaving the fund for good rather than the two-way trading we saw twice in the past month.
+KRE fell for a twelfth straight day to $60.24, 24 cents above $60, and investors pulled shares out of the fund for a third count in a row, about 22% of it in three counts. On KRE's own history a close at or under $60 by year-end is now about 75%, mostly because the price is already so close; I have marked that number suspended because REGINALD named a Huntington event tonight, weak by its own account, and my odds were not built to cover one. Wednesday evening's share count decides whether I call this a real exit from the fund rather than the two-way trading we saw twice in the past month.
 
 ## COMPLETION — KREW — 2026-12-15 (DOCKET line 1653)
 STATUS: ✅ DONE
