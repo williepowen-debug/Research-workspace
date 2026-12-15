@@ -1,0 +1,21 @@
+KREW expected moves, run 2026-12-15T16:31:21-05:00; KRE.csv last bar 2026-12-15 close 60.24; ledger 29 rows
+  nothing to grade
+
+Record (reading rule v2: exact binomial vs 68.3%; DAY floor 20 grades, WEEK 12; continuous grades beside):
+  DAY  STRADDLE 0/1 inside (0%), exact p 0.32, 95% CI 0-98%, detect 55%: 0%, 80%: 0% | mean |sd| 1.20 (0.80), median 1.20 (0.67), beyond 2 sd 0% (4.6%), interval score 5.80 pts | TOO FEW TO SAY (1 of 20)
+  DAY  RV20     1/5 inside (20%), exact p 0.04, 95% CI 1-72%, detect 55%: 13%, 80%: 1% | mean |sd| 1.68 (0.80), median 1.86 (0.67), beyond 2 sd 40% (4.6%), interval score 6.66 pts | TOO FEW TO SAY (5 of 20)
+  DAY  RV252    1/5 inside (20%), exact p 0.04, 95% CI 1-72%, detect 55%: 13%, 80%: 1% | mean |sd| 1.33 (0.80), median 1.48 (0.67), beyond 2 sd 0% (4.6%), interval score 5.90 pts | TOO FEW TO SAY (5 of 20)
+
+Head to head (README v2: interval-score gap A minus B on common dates; floor DAY 40, WEEK 20; paired t with Holm + Wilcoxon):
+  DAY  STRADDLE vs RV20: 1 common dates, mean gap -3.15 pts | TOO FEW TO SAY (1 of 40); gap NOT READ
+  DAY  STRADDLE vs RV252: 1 common dates, mean gap -2.15 pts | TOO FEW TO SAY (1 of 40); gap NOT READ
+  DAY  RV20 vs RV252: 5 common dates, mean gap +0.76 pts | TOO FEW TO SAY (5 of 40); gap NOT READ
+  DAY straddle minus RV252 on common dates: 1 scaled (mean gap -2.15), 0 unscaled (mean gap None) | TOO FEW TO SAY (20 each)
+
+Bands from base 2026-12-15 close 60.24; targets: DAY 2026-12-16; listed expiries 2026-12-18, 2026-12-24, 2026-12-31, 2027-01-08, 2027-01-15 ...
+  DAY  STRADDLE -> 2026-12-16 (N=1): UNAVAILABLE  | strike 60 exp 2026-12-18: call 0.93/1.35 last 12-15 15:33; put 0.53/0.82 last 12-15 16:01
+  DAY  RV20     -> 2026-12-16 (N=1): ±1.08%  59.59 .. 60.89  [REALIZED]  | daily sd 1.083% over 20 log returns to 2026-12-15 x sqrt(1)
+  DAY  RV252    -> 2026-12-16 (N=1): ±1.28%  59.47 .. 61.01  [REALIZED]  | daily sd 1.280% over 252 log returns to 2026-12-15 x sqrt(1)
+
+appended 3 BAND rows (0 already present)
+  scorecard rebuilt: collection/expected_move/SCORECARD.md
