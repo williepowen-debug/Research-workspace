@@ -26,3 +26,11 @@
 | What is unknown | Why reserves ran short; how much output each generator has already sold; Appalachian gas cost; whether the share prices already carry it |
 
 **If you look at one thing,** it is the auction on December 22, not this event.
+
+## Correction, 2026-12-15 16:52 ET
+
+**My line that this "agrees with the capacity-shortfall case" is withdrawn.** PJM says the November 17 shortage, and the November 1 one, came from ramp limits: plants could not change output fast enough. That is a shortage of fast response, not of installed capacity, and it is not evidence for a high auction price on December 22.
+
+It favors fast, flexible plants and batteries if anything, not baseload or capacity revenue. "Why reserves ran short" leaves the unknowns list. The conclusion is unchanged: no investment implication from this event alone.
+
+Source: PJM System Operations Report, Operating Committee, December 3, page 7 (`AGENTS/WATT/sources/2026-12-15/pjm-oc-20261203-system-operations-report.pdf`) [KB-WATT-261].
