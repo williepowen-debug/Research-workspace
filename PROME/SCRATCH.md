@@ -44,7 +44,7 @@
 
 ## Open with Will
 <!-- WILLQ-VIEW BEGIN -->
-- **Pending Will (GENERATED from `PROME/WILL_QUEUE.md` § OPEN by `PROME/tools/willq_view.py` · as-of 2026-12-15 · 3 open, 0 blocked — dated first, blocked last; never hand-edit inside the markers):** WQ-907 (—) · WQ-858 (—) · WQ-728 (—)
+- **Pending Will (GENERATED from `PROME/WILL_QUEUE.md` § OPEN by `PROME/tools/willq_view.py` · as-of 2026-12-15 · 4 open, 0 blocked — dated first, blocked last; never hand-edit inside the markers):** WQ-922 (—) · WQ-907 (—) · WQ-858 (—) · WQ-728 (—)
 <!-- WILLQ-VIEW END -->
 - Parked (his hands): rows 907 (the Gmail newsletter set-up for WALTER's trial, ends Fri 12/18), 858 (a Tricolor docket export for OTTO) and 728 (laptop memory cap). FOR TONIGHT'S HEARTBEAT NEW BASE: Amendment 2 still says the PJM key is refused and that November data may leave PJM's archive about 12/25; both are superseded (key restored 12/15; PJM keeps the feed 186 days per its guide, WATT KB-251) and must not be carried. Row 695 (the PJM key) DONE BY WILL 12/15: account unlocked, WATT's test answered 16:05:55 ET with the same key; WATT is rescanning from 11/14 and grading WATT-13 and WATT-16; the next password expiry is DOCKET line 1665. Row 687 CLOSED 12/03 (the CourtListener token is on the laptop). Told Will, his to do, no prompt owed: delete the two token text files from his Windows Desktop and wipe the thumb drive.
 
