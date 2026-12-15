@@ -4,7 +4,7 @@
 
 ## RESUME (do these first)
 
-**Update, Tue 12/15 morning boot (light closeout; the rest of this record is the 12/14 closeout):** cards 20261215-004 to -014 out, **next number 20261215-015**. Flood, intake, X and Gmail lanes read and marked; api.weather.gov open again. Cass and Trepp November closed. Still due today: VIX and S&P refresh after 9:30 ET, FRED 12/14 cells, October TIC 16:00 ET, Japan customs 18:50 ET, Tier 2 closeout. Receipt: research/2026-12-15_walter-morning/BOOT-RECEIPT.md.
+**Update, Tue 12/15 morning boot (light closeout; the rest of this record is the 12/14 closeout):** cards 20261215-004 to -016 out, **next number 20261215-017**. Flood, intake, X and Gmail lanes read and marked; api.weather.gov open again. Cass and Trepp November closed. Still due today: VIX and S&P refresh after 9:30 ET, FRED 12/14 cells, October TIC 16:00 ET, Japan customs 18:50 ET, Tier 2 closeout. Receipt: research/2026-12-15_walter-morning/BOOT-RECEIPT.md.
 
 **Sweep state at closeout:** last card **20261215-003**; next number 20261215-004. Research-Intake marked through data/2026-12-14/news.json (collection 21:04Z; receipt f604cdf49a98; BM-20261215-01 closed 239/239). X bookmarks read to 12/14 (Will renewed the login 14:49 ET). Inbox 0, DEWEY 0, dropzone 0. Gmail label WALTER: 0 messages. Flood alerts: last scan at the morning boot, 18 new or updated, NOT marked; gauges at 05:23:49Z all under their lines.
 

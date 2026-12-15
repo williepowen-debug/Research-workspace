@@ -1,0 +1,6 @@
+WALTER -> CORAL: Florida midday, crests lowered (20261215-015); small items (-016)
+
+015 updates the Santa Fe and Holder forecasts in 006 and 010 and adds seven new
+flood warnings. 016 folds Will's two bookmarks and the midday market read.
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
