@@ -2,7 +2,7 @@
 
 **Updated:** December 15, 2026 (Tue; written 09:01 EST from `date`; session start 08:55 EST). HAWK due-row wake on PROME prome-436's launch (D:L1642). Claude Code, Opus 5.5 (`claude-opus-5-5`); session id UNKNOWN. **Falsifier (5) of my decoupling read graded NOT MET. No mark, band, score, gate or letter moved.** Prior: December 13.
 
-## December 15 (Tue morning, due-row wake) — OPEC does not confirm a Saudi supply fall; both governments agree three holiday ceasefires (KB-630..637)
+## December 15 (Tue morning, due-row wake) — OPEC does not confirm a Saudi supply fall; both governments agree three holiday ceasefires (KB-630..638)
 
 | Item | Read 12/15 | Letter touched |
 |---|---|---|
@@ -16,7 +16,7 @@
 | **EU sanctions regime** | 22nd package politically agreed 12/14: renewal every three years, not six months; formal adoption expected Thu 12/17, NOT ESTABLISHED (one outlet) | None (KB-635) |
 | **Housekeeping** | Inbox 6 + WALTER 9 → 0 (census; 3 cards arrived in session); board_log 9 rows; both aggregates passed, recorded, PASS; corrections rc 0; ledger staleness rc 0; FALSIFICATION 13b re-read DONE (deferred twice) | — |
 
-**FORWARD VIEW (material, unscored):** (1) Oil, to about 14 January: no stated Saudi crude loss and no agreed agency fall, about 85%; the alternative is a December fall with a stated cause, about 10%, which would be the first measured net crude loss of the war. Mind-changer: an Aramco or ministry statement with a volume, or heat at Abqaiq or Khurais. (2) Truce, to 26 December: neither side calls off the first window beforehand, about 70%; a dated strike on a Russian refinery or port inside it, about 25%. Mind-changer: no agreed military parameters by 12/23. Scoring my 12/13 view: **MISSED**. I put 60% on a smaller fall, 25% on an EIA-sized fall with a cause and 15% on flat, and did not list a rise; I leaned on one noisy EIA estimate.
+**FORWARD VIEW (material, unscored):** (1) Oil, to about 14 January: no stated Saudi crude loss and no agreed agency fall, about 85%; the alternative is a December fall with a stated cause, about 10%, which would be the first measured net crude loss of the war. Mind-changer: an Aramco or ministry statement with a volume, or heat at Abqaiq or Khurais. (2) Truce, to 26 December: neither side calls off the first window beforehand, about 70%; a dated strike on a Russian refinery or port inside it, about 25%. Mind-changer: no agreed military parameters by 12/23. Scoring my 12/13 view: **MISSED**. I put 60% on a smaller fall, 25% on an EIA-sized fall with a cause and 15% on flat, and did not list a rise; I leaned on one noisy EIA estimate. **My Ghawar persistence calls also MISSED** (12/05: decay by about 12/14 at 65%; 12/01: adopted 15% on still elevated past 12/8); the decoupling view to 12/10 (70 to 80%) held. I under-priced persistence and left 'nothing changes' off the list (KB-638).
 
 **December 13 block and header** (funded to March 19; STEO Saudi November down; Ghawar 15 nights; KB-624..629) rotated verbatim to `archive/STATUS_ROTATED_2026-12-15.md` § Blocks 1 and 2 (4208 B, crc32 1161494645).
 
@@ -54,7 +54,7 @@
 | YUR-004 / WQ-622 | YUR-004 consumer read null (KB-487). WQ-622 combo logging live; logging is not scoring. |
 
 
-## Reconciliation, December 15 — current read (KB-630..637)
+## Reconciliation, December 15 — current read (KB-630..638)
 
 Owner-dated pointers; the November 29 and December 1 table rotated verbatim to `archive/STATUS_ROTATED_2026-12-15.md` § Block 3 (3528 B, crc32 2685645944).
 
