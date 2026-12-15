@@ -10,3 +10,7 @@ FRED S&P 500 and HY OAS, 12/14 cells	2026-12-14	2026-12-15	HENRY STATUS; PROME w
 TIC, October	October 2026	2026-12-15T21:00Z	ZHAO wake; LAST_COMPLETION	NOT YET DUE	-
 Japan customs trade, November	November 2026	2026-12-15T23:50Z	SAM	NOT YET DUE	-
 Carried UNKNOWN	-	-	Fed H.8 release check, ICI money funds, Census BFS, NFIB November, BEA state PCE	UNKNOWN (carried from 12/13). H.8 cells to 12/02 were read for card 009	-
+FRED S&P 500 and HY OAS, 12/14 cells	2026-12-14	2026-12-15	closeout addendum	PUBLISHED; carded SIG-W-20261215-017 and -019; owner grades LIQUID 14:29 ET, QUBE 16:32 ET (card -020)	FRED
+TIC, October	October 2026	2026-12-15T21:00Z	closeout addendum	PUBLISHED-UNREVIEWED then carded SIG-W-20261215-021 (ZHAO wakes 12/16)	tic-table3-sep-oct-2026.txt
+Business inventories	October 2026	2026-12-15	closeout addendum	UNKNOWN: no release found in one search at 14:2x ET	web search
+Japan customs trade, November	November 2026	2026-12-15T23:50Z	closeout addendum	NOT YET DUE at closeout; carried to the next boot (SAM)	-

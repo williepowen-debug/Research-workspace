@@ -1,0 +1,4 @@
+Vendor closes 12/15 (yfinance pull 17:37:38 ET; FORGE fetch.py 17:37:10 ET). Close, change, session low vs prior close.
+VIX 25.40 +3.21% (high 25.57) | S&P 6,893.46 -1.30% | Nasdaq-100 25,728.48 -0.86% | KRE 60.24 -2.13% (low 60.21) | KBE 55.77 | BKX 146.16 | WAL 59.53 -2.71% (low -2.80%) | ZION 53.42 -2.04% | OZK 42.50 | FLG 9.16 | HBAN 12.63 | VLY 11.73 | HYG 76.07 | TLT 82.33 | SKEW 135.63 | MOVE 92.60 | 10-year 4.84 | ORCL 108.32 +9.86% | NVDA 119.22 -3.56% | CRWV 41.24 +4.27%
+Evening marks, not settles: Brent BZG27 83.28, WTI CLF27 76.12, gold 3,724.90, EURUSD 1.08, USDJPY 161.74
+FRED, same pull: HY OAS 3.85 [12/14], CCC 13.74 [12/14], VIXCLS 24.61 [12/14], SOFR 4.14 [12/14], 5y5y 2.11 [12/15], claims 193,000 [w/e 12/05]
