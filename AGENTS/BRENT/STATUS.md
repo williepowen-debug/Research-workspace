@@ -91,7 +91,6 @@
 | **Wed Dec 16** | COMBO WATCH paper-physical-gap — is the paper curve pricing a surplus the physical market does not show? | 🟡 |
 | **Wed Dec 16** | GHAWAR NIGHT 18 (UTC 12/15) — countable from about 21:35 ET Tue 12/15, check-by Wed 12/16 07:00 ET; night 17 was ELEVATED, so night 18 cannot end the episode alone (needs nights 18 AND 19… | 🔴 |
 | **Thu Dec 17** | GHAWAR NIGHT 19 (UTC 12/16) — countable from about 21:35 ET Wed 12/16, check-by Thu 12/17 07:00 ET; the earliest night the episode can end (needs nights 18 AND 19 both non-elevated) | 🔴 |
-| **Mon Dec 21** | BRT-35 — last GASREGW print in the window | 🟠 |
 | **Wed Dec 23** | BRT-34 — WPSR for data week 12/18, last window print | 🟠 |
 | **Thu Dec 31** | BRT-32 — Yanbu loading-halt window ends | 🟠 |
 | **~Thu Jan 14 2027** ⌁*modeled* | OPEC MOMR JANUARY 2027 — first full read of December and OPEC's 2027 balance | 🟡 |
@@ -100,9 +99,9 @@
 | **Wed Apr 7 2027** | OFAC GENERAL LICENSE 135 EXPIRES — Russian-origin diesel (sale, delivery, offloading, importation incl. into the US) authorized through 12:01 a.m. EDT 4/7/2027 | 🟡 |
 | **Sun Jun 6 2027** | OPEC+ 43rd OPEC and non-OPEC Ministerial Meeting (ONOMM) — decision on required production levels using the MSC results | 🟠 |
 
-*`~` + ⌁*modeled* = `date_class=modeled` in the record: a PROJECTED date, not a published one — do not grade a row against a modeled date as though it were confirmed. 3 of 35 rows are modeled.*
+*`~` + ⌁*modeled* = `date_class=modeled` in the record: a PROJECTED date, not a published one — do not grade a row against a modeled date as though it were confirmed. 3 of 34 rows are modeled.*
 
-*35 event(s), generated from `docket/CATALYSTS.tsv` — the canonical forward-state record. Full graded text lives there and is deliberately not restated. Regenerate with `scripts/render_calendar.py --write`; verify with `--check` at closeout.*
+*34 event(s), generated from `docket/CATALYSTS.tsv` — the canonical forward-state record. Full graded text lives there and is deliberately not restated. Regenerate with `scripts/render_calendar.py --write`; verify with `--check` at closeout.*
 
 <!-- CALENDAR:END -->
 **✅ FIRED & GRADED history:** canonical text remains in `docket/CATALYSTS.tsv`; it is not duplicated here.
