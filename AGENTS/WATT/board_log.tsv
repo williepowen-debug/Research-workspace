@@ -206,3 +206,4 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-15T16:47:51Z	SIG-W-20261214-004	noted	INBOX_WALTER	Row 8 ERCOT load could triple by 2032 (title): ERCOT audit read at the primary. KB-249/250.
 2026-12-15T16:47:51Z	SIG-W-20261215-003	noted	INBOX_WALTER	Row 20 PJM auction goes ahead: read WITF/Capital-Star 12/14; FERC order text not found. KB-250.
 2026-12-15T16:47:51Z	SIG-W-20261215-009	noted	INBOX_WALTER	Row 17 ERCOT 344 cleared, 18 disqualified: confirmed at the primary. KB-249.
+2026-12-15T22:20:14Z	SIG-W-20261215-022	noted	INBOX_WALTER	WATT's own November 17 finding, info only; missed headline on card 20261117-006 recorded. KB-262, L-63.

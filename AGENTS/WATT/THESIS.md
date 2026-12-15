@@ -105,4 +105,4 @@ The **structural capacity shortfall** (auctions at cap ×3, two RTO-wide shortfa
 - **HENRY** owns the AI-capex FCF thesis (HEN-36); **WATT** supplies the power-cost line item.
 - **CARL** owns consumer retail pass-through to CPI; **WATT** owns wholesale/industrial.
 - **VULCAN** owns capex→MW conversion and AI-capex ROI; **WATT** prices the MW and owns the PJM docket.
-- **MIDAS** owns uranium market structure; **WATT** owns the power-demand side of that seam (reactor restarts, data-center nuclear PPAs, load forecasts) — **reconcile to one figure before either publishes a uranium-demand number.**
+- **Uranium market structure has no owner** (MIDAS's charter does not cover it, MIDAS packet December 15; ownership is with PROME, D:L1672); **WATT** owns the power-demand side of that seam (reactor restarts, data-center nuclear PPAs, load forecasts) — **WATT publishes no uranium-demand number until an owner is named, then reconciles to one figure.**
