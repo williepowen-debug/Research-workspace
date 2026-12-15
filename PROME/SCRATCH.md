@@ -42,7 +42,7 @@
 
 ## Open with Will
 <!-- WILLQ-VIEW BEGIN -->
-- **Pending Will (GENERATED from `PROME/WILL_QUEUE.md` § OPEN by `PROME/tools/willq_view.py` · as-of 2026-12-15 · 7 open, 0 blocked — dated first, blocked last; never hand-edit inside the markers):** WQ-919 (12/16) · WQ-920 (12/18) · WQ-695 (12/18) · WQ-918 (No hard date; …) · WQ-907 (—) · WQ-858 (—) · WQ-728 (—)
+- **Pending Will (GENERATED from `PROME/WILL_QUEUE.md` § OPEN by `PROME/tools/willq_view.py` · as-of 2026-12-15 · 6 open, 0 blocked — dated first, blocked last; never hand-edit inside the markers):** WQ-919 (12/16) · WQ-920 (12/18) · WQ-918 (No hard date; …) · WQ-907 (—) · WQ-858 (—) · WQ-728 (—)
 <!-- WILLQ-VIEW END -->
 - Parked (his hands): rows 858 (a Tricolor docket export for OTTO), 728 (laptop memory cap) and 695 (the PJM key). Row 687 CLOSED 12/03 (the CourtListener token is on the laptop). Told Will, his to do, no prompt owed: delete the two token text files from his Windows Desktop and wipe the thumb drive.
 
