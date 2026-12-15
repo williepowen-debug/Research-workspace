@@ -1,0 +1,22 @@
+# WQ-914 A: SITE RULES block for the four cloud routine prompts
+
+**State: PREPARED, NOT INSTALLED** (written 2026-12-15 14:18 ET, BRENT, Will's window, desktop).
+**Ruling:** `PROME/proposals/2026-12-15_wq914-RULED.md` (PROME commit 5bf67c6aa8). **Install row:** `PROME/DOCKET.tsv` line 1663.
+
+## What changed
+Each `after_<day>.txt` = `../2026-11-01_WQ543-preamble-install/after_<day>.txt` plus the record's inserted text (916 bytes, 3 lines, sha256 `ca5528cf21f1f852a4ccbabbd7334f3d80603f680e16c292881fc50ed1277beb`), copied by script from the record. It starts on the line directly after "Use .venv/bin/python3 for every repo script after this preamble."; the blank line and the bracketed provenance line follow it unchanged. Removing the block reproduces each old image byte for byte (asserted in the build). Hashes: `SHA256SUMS`.
+
+## Live prompts read before any install (RemoteTrigger list, HTTP 200, 2026-12-15 14:18 ET, read only)
+| Routine | Live prompt = saved 11/01 image minus its trailing newline | Bytes live | Cron (UTC) | Next run |
+|---|---|---|---|---|
+| Monday | yes | 5,125 | `45 14 * * 1` | 2026-12-21 14:45Z |
+| Wednesday | yes | 5,946 | `0 16 * * 3` | 2026-12-16 16:08Z |
+| Thursday | yes | 6,288 | `15 19 * * 4` | 2026-12-17 19:15Z |
+| Friday | yes | 5,970 | `15 21 * * 5` | 2026-12-18 21:15Z |
+
+All four enabled, `updated_at` unchanged since the 2026-11-02 install. The live text is therefore the text BRENT checked on 12/14.
+
+## Still to do
+1. PROME: byte check, and one blind read of the inserted text.
+2. BRENT (this session has RemoteTrigger): full job object per routine, new prompt only; live form = image minus trailing newline. Then read back and compare prompt, cron, model, tools and connectors.
+3. Mirror `SCHEDULED_RUNS.md`.
