@@ -1,0 +1,26 @@
+# SHADE READS declaration for PROME/registry/READS.tsv (DOCKET line 1196 item 8). PROME transcribes; SHADE owns the claims.
+row_kind	reader	path	mode	source_boot_step	declared_by	declared_on	notes
+READ	SHADE	CLAUDE.md	whole	SHADE:spawn-boot	SHADE	2026-12-15	Root rules; read explicitly at spawn, or WQ-822 A when launched from AGENTS/SHADE/.
+READ	SHADE	AGENTS.md	whole	SHADE:spawn-boot	SHADE	2026-12-15	Read explicitly every session (COMPLETION_SPEC).
+READ	SHADE	USER.md	whole	SHADE:spawn-boot	SHADE	2026-12-15	Read explicitly every session.
+READ	SHADE	AGENTS/SHADE/CLAUDE.md	whole	SHADE:spawn-boot	SHADE	2026-12-15	My charter; 50,000 B desk-charter ceiling.
+READ	SHADE	AGENTS/SHADE/STATUS.md	whole	SHADE:boot-1	SHADE	2026-12-15	Live dashboard.
+READ	SHADE	AGENTS/SHADE/SCRATCH.md	whole	SHADE:boot-2	SHADE	2026-12-15	Session handoff.
+READ	SHADE	AGENTS/SHADE/MEMORY.md	whole	SHADE:boot-3	SHADE	2026-12-15	Durable lessons.
+READ	SHADE	AGENTS/SHADE/REFERENCE.md	scoped	SHADE:boot-3a	SHADE	2026-12-15	On demand, by section; never whole (charter).
+READ	SHADE	AGENTS/LIQUID/STATUS.md	scoped	SHADE:boot-4	SHADE	2026-12-15	Credit line only (HY OAS cells) for T-SHADE-01.
+READ	SHADE	AGENTS/BROCK/STATUS.md	scoped	SHADE:boot-4	SHADE	2026-12-15	Only when a fund, BDC or gate fact is needed.
+READ	SHADE	AGENTS/REGINALD/STATUS.md	scoped	SHADE:boot-4	SHADE	2026-12-15	Only when a bank, NDFI or FHLB fact is needed.
+READ	SHADE	AGENTS/HENRY/STATUS.md	scoped	SHADE:boot-4	SHADE	2026-12-15	Only when market-structure context is needed.
+READ	SHADE	AGENTS/VIOLET/STATUS.md	scoped	SHADE:boot-4	SHADE	2026-12-15	Only when volatility context is needed.
+READ	SHADE	AGENTS/SHADE/inbox/WALTER/*.md	whole	SHADE:boot-4a	SHADE	2026-12-15	CLASS row: each unprocessed card read whole; processed/ excluded.
+READ	SHADE	AGENTS/SHADE/inbox/*.md	whole	SHADE:whole-inbox drain	SHADE	2026-12-15	CLASS row: top-level packets from any sender, read whole, then moved to processed/.
+READ	SHADE	AGENTS/SHADE/board_log.tsv	grep	SHADE:boot-4a	SHADE	2026-12-15	Lookup per signal id; never read whole (charter).
+READ	SHADE	AGENTS/WALTER/registry/CORRECTIONS.tsv	summary	SHADE:boot-4b	SHADE	2026-12-15	Read by scripts/corrections_boot_check.py; result lines only.
+READ	SHADE	AGENTS/SHADE/registry/corrections_receipts.tsv	summary	SHADE:boot-4b	SHADE	2026-12-15	Read by scripts/corrections_boot_check.py.
+READ	SHADE	PROME/COMPLETION_SPEC.md	whole	SHADE:spawn-boot	SHADE	2026-12-15	Read at spawned sessions.
+READ	SHADE	docs/GIT_WORKTREE_PROCEDURES.md	scoped	SHADE:closeout-12	SHADE	2026-12-15	Before committing and At session end.
+READ	SHADE	AGENTS/SHADE/NEXUS_BRIEF.md	whole	SHADE:closeout-11a	SHADE	2026-12-15	Closeout only, when a fold is due.
+BASIS	SHADE	CLAUDE.md	boot-defining	SHADE:spawn-boot	SHADE	2026-12-15	Root canon.
+BASIS	SHADE	AGENTS/SHADE/CLAUDE.md	boot-defining	SHADE:boot-1 to closeout-12	SHADE	2026-12-15	Defines the boot and closeout steps.
+ATTESTATION	SHADE	AGENTS/SHADE/CLAUDE.md	manifest-complete	SHADE:boot-1 to closeout-12	SHADE	2026-12-15	First filing. METHOD: walked charter Boot steps 1, 2, 3, 3a, 4, 4a, 4b and closeout steps 11a and 12 against what the 12/15 spawned session read. PROME launch briefs (PROME/plans/, scoped) and DOCKET rows (grep) are task reads, not declared. Not independently read.

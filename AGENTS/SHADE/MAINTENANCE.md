@@ -380,3 +380,11 @@ Structural-change log for SHADE architecture: docs/scripts/protocol/schema chang
 - **New record:** `research/NAIC_PRIMARY_AND_OFFSHORE_CESSIONS_2026-12-13.md`. The 12/12 life-fall record's regulation rows re-graded to primary in place.
 - **Retirement scan:** not run beyond the two rotations (bounded one-touch session); no `tmp_*` directory was created this session (`archive/tmp_aaia_extract` is an older archived item).
 - **MEMORY.md not changed:** 74% of budget, 192 B under the rotate trigger; the candidate is carried in SCRATCH.
+
+## 2026-12-15 — due-row wake (PROME prome-436, DOCKET line 1643)
+
+- **New file:** `registry/READS_DECLARATION.tsv` (first filing, DOCKET line 1196 item 8; PROME transcribes into `PROME/registry/READS.tsv`).
+- **STATUS rotation:** §0an, four closed §6 rows, the prior header and the 12/13 20:47 bottom line → `archive/STATUS_ROTATED_SECTIONS_2026-12-15.md` (crc32 `b07501d3`, `tail -n +5`, recomputed from the archived copy).
+- **`TRADE.md`:** re-dated 2026-12-15; its `T-SHADE-01` line was stale (said NOT MET at every assessment).
+- **New records:** `research/NAIC_PLENARY_PFG_GRADE_TSHADE01_2026-12-15.md`, `research/L673_CLOSES_END_2026-12-14_read2026-12-15.json`. The 12/13 cession record's Lincoln row corrected in place.
+- **Retirement scan:** not run (bounded one-touch session); no `tmp_*` directory created.
