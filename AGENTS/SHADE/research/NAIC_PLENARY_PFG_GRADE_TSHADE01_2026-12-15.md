@@ -41,7 +41,7 @@ FORGE `fetch.py` closes and changes, read 08:57 ET 12/15; the same closes via yf
 | BHF | 26.83 → 29.49, +9.89% | 8-K accepted 06:25 ET 12/14 (PRIMARY): it has "reinitiated a formal process", "encouraged by the interest we have received from multiple parties"; Wells Fargo and Goldman advise. CFO Spehar leaves about 2027-03-05, "not related to any ... disagreements" |
 | LNC | +7.36% | 8-K accepted 07:04 ET (PRIMARY): Aflac's CFO Max Brodén becomes Lincoln's CFO 2027-03-01 |
 | AFL | 117.03 → 112.19, −4.14% | The same man leaving (AFL 8-K, Item 5.02, accepted 06:02 ET) |
-| PFG | +5.00% | Customers can log in and transact again (press and its service page, search extracts, SECONDARY); no full-restoration date |
+| PFG | +5.00% | Customers can log in and transact again (press and its service page, search extracts, SECONDARY); no full-restoration date. **Added 12/15 from WALTER 20261215-007 (its helper read Principal's page 12/15, RELAYED):** log-in and balances back 12/14, retirement customers can transact, ACH restored, a check backlog, and it "has not determined" whether customer data was taken |
 | FG, JXN | −2.61%, −2.42% | Nothing found or looked for |
 
 **The "first up day" test is NOT graded:** SPY fell 1.11%, so 12/14 is not the up day. The four sponsor-tied names split (LNC +7.36, CRBG −0.03, JXN −2.42, FG −2.61). Athene preferreds −0.43% to +0.95%, FGN +3.30%: creditors still not repricing down. The life basket held against a falling market; that is one day with three company stories in it.
@@ -77,6 +77,8 @@ Snapshot `research/L673_CLOSES_END_2026-12-14_read2026-12-15.json`. **The margin
 |---|---|
 | CYPHER: Athene 8-K, cyber incident | Acted. Read at primary (acc 0001527469-26-000095). **Insurer-wrapper consequence: none shown.** Payments, applications and commissions run "substantially all in the ordinary course"; no evidence of lost funds; personal data of "a substantial number of individuals" expected; not material so far; full scope "not yet known". No funding channel touched on the record. Third member of combo:cyber-life-insurer with Principal and Allstate. Would matter: interrupted annuity payments, a surrender rise at Athene Annuity, a pulled funding-agreement note, or a rating comment |
 | WALTER 20261215-003 row 6: Altana (Lee Robinson) holds default swaps on unnamed US life insurers | Noted. Same voice as vector #8, no size and no names; vector unchanged |
+
+| WALTER 20261215-007 (ACTION CYPHER), Principal row | Noted 12/15. Operations improving; the data question is OPEN, a weaker assurance than American Banker's 12/8 "no impact to customer data". **Insurer read unchanged:** an operating and legal-cost event, no capital or funding effect shown. My unscored view (restored by 12/31, 65%) is not resolved: partial service, no full-restoration statement. Would matter: confirmed loss of customer data at scale, plan sponsors leaving, a rating outlook change |
 
 ## 6. Forward view (UNSCORED)
 

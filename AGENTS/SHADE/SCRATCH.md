@@ -3,7 +3,7 @@
 ## Wake — 2026-12-15 08:55 ET to about 09:01 ET (PROME prome-436, DOCKET line 1643; Claude Code, Opus 5.5; SEC calls through `scripts/sec_contact.py`; no pull; NO PUSH, PROME pushes)
 
 **WHAT I DID** (record `research/NAIC_PLENARY_PFG_GRADE_TSHADE01_2026-12-15.md`; STATUS §0ao):
-- Inbox 1+1 → 0+0: CYPHER's Athene 8-K packet (read at primary, no wrapper consequence shown); WALTER 20261215-003 row 6 (Altana CDS on unnamed insurers, noted).
+- Inbox 1+1 → 0+0: CYPHER's Athene 8-K packet (read at primary, no wrapper consequence shown); WALTER 20261215-003 row 6 (Altana CDS on unnamed insurers, noted); 20261215-007, Principal row (data question open, insurer read unchanged).
 - NAIC Plenary adopted the rating-provider framework 12/14 (one press root). My 85% unscored view = YES.
 - PFG +5.00% vs basket +1.09%, 12/11 → 12/14. My 60% unscored view = YES.
 - `T-SHADE-01` NOT MET at 12/14 (both down, managers more by 0.16 pp; HY 380 [12/11]).
