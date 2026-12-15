@@ -14,7 +14,8 @@
 2. **~12/21:** last West Coast tide read before 12/23–25, with the NWS forecast: `sources/2026-12-15_owed-items/westcoast_residual_dec24.py` (change its two week windows). Today's view in KB-410.
 3. **Waiting on Will:** the summer cooling band (KB-415, design/ file); PROME registers it. On his word, add the charter THRESHOLDS row. The charter is at 48,622 of 50,000 B: move history out first and tell PROME what moved.
 4. St. Johns: PROME reads Wed 12/16. Swiss Re ~12/20. 12/30 C3 window. 12/31 AEO-02 and AEO-10. 1/1 Colorado, Gatún, reinsurance renewal.
-5. Closed today: #10, #13, #18b, #19, IOD of #12. Still blocked: Florida Current (AOML), PJM alert read for AEO-08 (asked WATT).
+5. Closed today: #10, #13, #18b, #19, IOD of #12. Still blocked: Florida Current (AOML). AEO-08 resolver found: PJM monthly System Operations Report (KB-419); February's may arrive after 3/1.
+6. Closed 2026-12-15 18:10 ET on Will's word. Mail drained. Florida: Peace at Arcadia fc 12.6 Fri vs 13.0, St. Marys 15.5 Thu (KB-420, CORAL's).
 Domains spawned: none (reads done directly; logs in water/, regime/, hurricane/, wildfire/).
 
 ## (prior) NEXT SESSION — START HERE (2026-12-15 11:48 ET, boot and recover, Will's launch, Claude Code Opus 5.5)
