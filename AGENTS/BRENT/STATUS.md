@@ -1,6 +1,6 @@
 # BRENT STATUS
 
-## ▶ NOW — read this first · updated 2026-12-15 17:20 EST (Will's window, after the close; Ghawar as of night 17, 12/14 21:35 EST). Prior headings → [archive](archive/STATUS_dated_2026-12-15_rotation.md)
+## ▶ NOW — read this first · updated 2026-12-15 17:29 EST (Will's window, CLOSED OUT; after-close read; Ghawar as of night 17, 12/14 21:35 EST, night 18 NOT yet counted). Prior headings → [archive](archive/STATUS_dated_2026-12-15_rotation.md)
 
 | | |
 |---|---|
