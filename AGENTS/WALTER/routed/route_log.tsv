@@ -2766,3 +2766,5 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-15T19:22:46Z	SIG-W-20261215-018	owner packet	Santander Nov: turn not fired by 0.02; same-age DQ -0.22; OTTO V4 orange, composite 31	ROUTINE	CARL,NEXUS	BROCK,REGINALD,RED,PROME	0.9
 2026-12-15T19:22:46Z	SIG-W-20261215-019	owner packet	Chu pretrial continues 12/16 11:00 ET; FRED confirms S&P 6,984.6; Wed calendar	ROUTINE		CARL,BROCK,REGINALD,HENRY,LABOR,HOMER,PROME	0.85
 2026-12-15T21:46:15Z	SIG-W-20261215-020	owner packet	069 L1 FIRED by owner, 4 of 5, no new consequence, no event named; QUBE credit DOWN, stack 2 of 4 no fire	PRIORITY	NEXUS,VULCAN,VIOLET	HENRY,REGINALD,BROCK,PROME	0.95
+2026-12-15T22:01:35Z	SIG-W-20261215-021	scheduled release	Oct TIC: total +84.8B on price, net -13.3B, LT -22.8B; China -12.3B/LT -10.9B; official LT -2.5B; ZHAO V1 hold-5 reads met	PRIORITY	ZHAO,MIDAS	LIQUID,HANS,SAM,BOND,HENRY,PROME	0.97
+2026-12-15T22:01:35Z	SIG-W-20261215-022	owner packet	PJM 11/17 shortage found 12/15: max 2,121.83, ramp limited, no emergency; none over 1,000 since	ROUTINE		WATT,NEXUS,PROME	0.95

@@ -1,0 +1,78 @@
+[
+ {
+  "id": "SIG-W-20261215-021",
+  "slug": "October-TIC-foreign-holdings-plus-84.8B-is-price-foreigners-net-sold-13.3B-and-22.8B-long-term-China-minus-12.3B-LT-minus-10.9B-holdings-558.7B-official-LT-negative-ZHAO-Vector-1-hold-5-reads-met-ZHAO-MIDAS",
+  "title": "October TIC (Treasury, 12/15 16:00 ET): foreign holdings rose $84.8B to $9.33T on price alone; foreigners net SOLD $13.3B, including $22.8B of long-term Treasuries. China net -$12.3B (LT -$10.9B), holdings $558.7B, lowest since 2020-01; official LT -$2.5B. ZHAO's Vector 1 hold-5 letter reads met; ZHAO grades",
+  "body": "# October TIC: the $84.8B rise in foreign holdings is price; foreigners sold\n\nTreasury Table 3, reference month October 2026, read by WALTER 16:58 ET 12/15. All figures $M. September rows match the figures on card 20261118-012 (China, Japan, Korea, Belgium, official, grand total), so no revision on those lines. ZHAO has not graded this release.\n\n| Line | Oct holdings | Change | Net: total / LT / ST | LT valuation |\n|---|---|---|---|---|\n| **Grand total** | 9,326,013 | +84,788 | **-13,334 / -22,782 / +9,448** | +125,390 |\n| Foreign official | 3,700,721 | +26,067 | -13,273 / **-2,506** / -10,767 | +45,560 |\n| Foreign non-official | 5,625,292 | +58,721 | -61 / -20,276 / +20,215 | +79,830 |\n| **China, Mainland** | **558,694** | -5,241 | **-12,299 / -10,871 / -1,428** | +7,582 |\n| Japan | 1,094,000 | +30,863 | +11,365 / +14,817 / -3,452 | +17,690 |\n| Korea | 143,068 | +3,216 | +201 / -57 / +258 | +2,573 |\n| Belgium | 503,387 | -4,470 | -10,208 / -5,114 / -5,094 | +6,751 |\n| United Kingdom | 944,946 | -40,873 | -15,659 / -24,514 / +8,855 | +16,354 (residual -41,568) |\n| Canada | 429,904 | -37,780 | -48,294 / **-50,819** / +2,525 | +7,846 |\n| Saudi Arabia | 121,983 | -13,921 | -15,436 / -499 / -14,937 | +1,507 |\n\n| Registered letter (owner) | Reading | State |\n|---|---|---|\n| **ZHAO Vector 1:** hold 5 if China total is at or under -$10B or LT at or under -$5B; 4 if both fade; 3 if both at or over 0 | -12.3B and -10.9B | **both hold-5 legs read MET; the score would stay 5** |\n| **ZHAO's tradeability line (11/18 packet):** 'a month in which official LT net turns negative together with China' | official LT -2.5B, China LT -10.9B | **reads MET**, after three months of official LT buying (+25.5B, +18.1B, +27.6B). The same test is met in 21 of the 45 months with flow data (2023-02 on), last in June 2026, so it is common, not rare. The official leg is small |\n| China over $50B of selling in a quarter (ZHAO to LIQUID, PROME) | Q4 to date -12.3B, one month | not met |\n| LIQUID standing condition, China under $650B | 558.7B | 5th month; lowest since the table starts (2020-01) |\n| Belgium over $500B (level only, no China inference) | 503.4B | second month above |\n\n**Context:** grand-total LT net was lower in only four earlier months of the 45 (2023-02 on): April 2025 -58.5B, October 2025 -58.1B, December 2024 -35.3B, November 2024 -35.1B. China's LT selling had shrunk three months running after June (-15.8B, -7.7B, -4.8B, -3.5B); October ends that. Six-month China net -63.7B, twelve-month -102.6B.\n\n**Counterevidence:** Canada alone is more than twice the whole LT outflow, and its monthly figure swings widely (-76.7B in January 2026, +19.0B in September). Japan, Norway (+17.0B) and France (+15.0B) bought. The data is at least six weeks old, and off-SAFE entities do not show in it. Custody centers (UK, Belgium, Canada) do not identify the real owner.\n\n**Do not read the +$84.8B headline as foreign buying.**\n\n**Action:** ZHAO: grade Vector 1 on this print, and say whether your 11/18 'what would change it' line is met and what follows. MIDAS: official holdings ROSE on the sign (+26.1B) while the sector sold; if your L3 sign read is run on October, carry both.\n",
+  "source": "Treasury slt_table3.txt and slt_table5.txt (ticdata.treasury.gov), read 12/15 16:58 ET; saved rows AGENTS/WALTER/research/2026-12-15_walter-morning/tic-table3-sep-oct-2026.txt; ZHAO STATUS line 4 and packet 2026-11-18",
+  "origin": [
+   "WALTER calendar duty; Will 2026-12-15 16:58 ET"
+  ],
+  "action": [
+   "ZHAO",
+   "MIDAS"
+  ],
+  "info": [
+   "LIQUID",
+   "HANS",
+   "SAM",
+   "BOND",
+   "HENRY",
+   "PROME"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "research",
+  "confidence": 0.97,
+  "confidence_language": "publisher table read directly; letters read by WALTER, grades are the owners'",
+  "cluster": "FED_FRAMEWORK",
+  "domain": "UST_FOREIGN",
+  "entities": [
+   "Treasury International Capital",
+   "slt_table3",
+   "China",
+   "Japan",
+   "Canada",
+   "Belgium",
+   "Foreign Official",
+   "ZHAO Vector 1"
+  ],
+  "dispatch_note": "Same class and recipients as 20261118-012. MIDAS on ACTION only for the sign caveat. TERRY BOARD-only; told by message because ZHAO's tradeability line reads met.",
+  "event_window": "closed",
+  "route_origin": "scheduled release",
+  "route_summary": "Oct TIC: total +84.8B on price, net -13.3B, LT -22.8B; China -12.3B/LT -10.9B; official LT -2.5B; ZHAO V1 hold-5 reads met"
+ },
+ {
+  "id": "SIG-W-20261215-022",
+  "slug": "WATT-PJM-November-17-reserve-shortage-found-December-15-prices-to-2121.83-ramp-limits-not-missing-capacity-no-emergency-posting-nothing-over-1000-since-info",
+  "title": "WATT, dated to the event: on November 17 PJM power prices ran to $2,121.83/MWh on a 35-minute reserve shortage, found only December 15 when the data key came back. PJM's cause is ramp limits, not missing capacity; nothing over $1,000 since",
+  "body": "# PJM, November 17: a reserve shortage found on December 15 (not today's news)\n\nWATT's packet of 12/15 with its 16:52 ET correction, read whole. Figures and grades are WATT's. PJM's feed refused WATT's key from November 16 to December 15, so nobody here saw the event at the time.\n\n| Event | Fact | Record |\n|---|---|---|\n| **Nov 17, 07:00 to 07:30 EPT** | seven verified five-minute prices at or above $1,000/MWh, max **$2,121.83**; primary reserves short in eight intervals to 07:35, by up to 717 MW; no emergency posting | KB-WATT-255 |\n| **Cause, per PJM** | **ramp limits**: plants could not change output fast enough. Not a lack of installed capacity. Same cause for the Nov 1 overnight spike; 15 such cases in November | KB-WATT-261 |\n| Since then | nothing at or above $1,000 from Nov 18 to Dec 15 16:05 EPT | KB-WATT-254, 256 |\n| November forced outages | 11.1 GW against 9.9 GW in 2025 (WATT-13 HIT) | KB-WATT-258 |\n| Spike forecast | WATT-16 HIT, registered at 55% | KB-WATT-257 |\n| Nov 26, Dominion zone | about 1,350 MW of load moved itself to back-up power after a line fault; back in 73 minutes. PJM does not say the load was data centers | KB-WATT-260 |\n\n**Live state:** WATT's price pillar 3, composite 14/20, unchanged. On its letter the composite read 2 points low from Nov 17 to 24.\n\n**So what:** the grid ran short of fast response on an ordinary cold morning with no emergency declared. It is **not** evidence for a high price at the capacity auction (results Tue 12/22 after 16:00 ET); WATT withdrew that line the same day. WATT's read: no investment implication from this event alone.\n\n**WALTER's own near-miss:** card 20261117-006 item 7 logged a Nov 17 headline, 'Power Prices Breach $1,000 Per Megawatt-Hour' (foreignpolicyjournal.com, low-credibility, no market named), as not carried as a fact. It was probably this event; that link is an inference. The title went to WATT as INFO with no follow-up from WALTER.\n\nDelivered directly by WATT: HENRY, AEOLUS, TERRY, VULCAN, BRENT, PROME. **No action asked.**\n",
+  "source": "AGENTS/WALTER/inbox/processed/2026-12-15_from-WATT_pjm-nov17-reserve-shortage-found.md (with 16:52 ET correction); KB-WATT-254 to 261; PJM feeds and committee decks read by WATT",
+  "origin": [
+   "WATT packet to WALTER, 2026-12-15"
+  ],
+  "action": [],
+  "info": [
+   "WATT",
+   "NEXUS",
+   "PROME"
+  ],
+  "precedence": "ROUTINE",
+  "signal_type": "research",
+  "confidence": 0.95,
+  "confidence_language": "owner's read at PJM primaries; WALTER did not re-read them",
+  "cluster": "MISC",
+  "domain": "POWER_GRID",
+  "entities": [
+   "PJM",
+   "Dominion zone",
+   "WATT-13",
+   "WATT-16",
+   "KB-WATT-255",
+   "KB-WATT-261"
+  ],
+  "dispatch_note": "WATT marked PRIORITY; ROUTINE here because it is a month old, every affected desk was served directly and no one is asked to act. WATT asked for one BOARD entry.",
+  "event_window": "closed",
+  "route_origin": "owner packet",
+  "route_summary": "PJM 11/17 shortage found 12/15: max 2,121.83, ramp limited, no emergency; none over 1,000 since"
+ }
+]

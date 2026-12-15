@@ -1209,3 +1209,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-15	NEXUS	SIG-W-20261215-020	NONE	L1-UNKNOWN	NO	NA	NA	NA		PRIORITY; not live per ListAgents 12/15 about 16:45 ET; reads at next boot; no wake recommended (no new gate consequence)
 2026-12-15	VULCAN	SIG-W-20261215-020	NONE	L1-UNKNOWN	NO	NA	NA	NA		PRIORITY; not live per ListAgents 12/15 about 16:45 ET; reads at next boot; no wake recommended (no new gate consequence)
 2026-12-15	VIOLET	SIG-W-20261215-020	NONE	L1-UNKNOWN	NO	NA	NA	NA		PRIORITY; not live per ListAgents 12/15 about 16:45 ET; reads at next boot; no wake recommended (no new gate consequence)
+2026-12-15	ZHAO	SIG-W-20261215-021	NONE	L1-UNKNOWN	NO	NA	NA	NA		PRIORITY; not live per ListAgents 12/15 about 16:45 ET; PROME told by message with a wake recommendation (registered letter due on this print)
