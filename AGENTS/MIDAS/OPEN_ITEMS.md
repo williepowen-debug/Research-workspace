@@ -6,7 +6,7 @@
 
 ## Open now
 
-1a. **Wed 12/16, after the close, two lines that can fire:**
+1a. **Wed 12/16, after the close, two lines that can fire (DOCKET L1671; cite it in the packet):**
    - **Dollar index:** the 10/23 gold letter's three-month line is DXY ≥ 105.0 on 5 consecutive closes. Run so far 4: 105.67, 105.51, 105.92, 105.81 (12/10, 12/11, 12/14, 12/15; MIRROR; 12/15 read at 17:01 ET, re-read it first). A fifth fires it. Action if it fires: report to PROME and TERRY. The lean is already NEUTRAL (11/27), so no score or lean moves (KB-342).
    - **Copper red price line:** −20% is measured from the close 63 sessions earlier and that base is rising. Red at or below $5.408 (12/16), $5.432 (12/17), $5.496 (12/18), $5.552 (12/21); HGH27 was $5.31 on 12/15 (−19.67%). Action if red: packet to ZHAO and HENRY. I1 stays 1 until WQ-918 is ruled (the LME leg is +43.5%, not +100%).
 1. **Fri 12/18 (after the close):**
@@ -26,7 +26,7 @@
     - **Position:** GLD 18 shares, basis $6,730.67 (`FORGE/STATUS.md` line 25, Will's 11/10 captures, same on 11/18). TERRY constructs any card; Will approves.
     - **Audit remainder** (`analysis/2026-10-23_desk-audit.md`): #7 closed (PROME answered 10/29, charter wording adopted); #21 is an owner design choice.
 
-11. **Waiting on other desks:** ZHAO owes the US-to-China split of copper imports (asked 11/27; ZHAO's STATUS lists it as owed by 12/07, KB-ZHAO-305 says not found). WATT's `THESIS.md` § Boundaries names MIDAS as owner of uranium market structure (line from 8/17); MIDAS's charter does not cover uranium and no desk charter names it; told WATT and PROME 12/15.
+11. **Waiting on other desks:** ZHAO owes the US-to-China split of copper imports (asked 11/27; ZHAO's STATUS lists it as owed by 12/07, KB-ZHAO-305 says not found). WATT's `THESIS.md` § Boundaries names MIDAS as owner of uranium market structure (line from 8/17); MIDAS's charter does not cover uranium and no desk charter names it; told WATT and PROME 12/15; PROME owns the question (DOCKET L1672).
 
 9b. **SOURCES.md:** re-spaced 12/15 (19 lines, spacing only); the GLD archive row, the contract map and the stop rule corrected 12/15.
 
