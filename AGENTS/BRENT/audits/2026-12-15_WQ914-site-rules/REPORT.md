@@ -1,8 +1,18 @@
 # WQ-914 A: SITE RULES block for the four cloud routine prompts
 
-**CURRENT IMAGES: `v2/` (2026-12-15 14:22 ET). State: PREPARED, NOT INSTALLED; waiting on PROME's byte check.**
+**CURRENT IMAGES: `v2/` (2026-12-15 14:22 ET). State: INSTALLED LIVE 2026-12-15 14:23 to 14:24 ET; not yet used by a run.** PROME's byte check passed at 14:22 ET.
 Block source: the record at PROME commit dfb8eb0956, 1,366 bytes, 4 lines, sha256 `a4dcae7640e6d4df30f6b455778e69b390bdb4f8d39d1a613e845a5789ca975c`, copied by script; same base images and same placement as below; removing it reproduces each 11/01 image byte for byte. Hashes: `v2/SHA256SUMS`. Second blind read: 0 errors, 5 declared cautions (in the record).
 To watch on the first runs: what a routine does with a stop-list row marked UNCLEAR or INCONCLUSIVE, and whether it treats a timeout or a 429 as a refusal.
+
+| Routine | Live `updated_at` | Live prompt = v2 image minus trailing newline | Everything else unchanged | Next run |
+|---|---|---|---|---|
+| Wednesday | 2026-12-15T19:23:05Z | yes (7,312 B) | yes | 2026-12-16 16:08Z |
+| Monday | 2026-12-15T19:23:38Z | yes (6,491 B) | yes | 2026-12-21 14:45Z |
+| Thursday | 2026-12-15T19:24:06Z | yes (7,654 B) | yes (six account connectors still attached) | 2026-12-17 19:15Z |
+| Friday | 2026-12-15T19:24:32Z | yes (7,336 B) | yes | 2026-12-18 21:15Z |
+
+Compared by script on a fresh RemoteTrigger `list` after each update: the prompt in all three places the object stores it, and every other field against the 14:18 ET listing, leaving out `updated_at`, `last_run` and `last_fired_at`.
+
 The `after_*.txt` files and `SHA256SUMS` beside this report are the superseded first set, kept as history. Everything below describes that first set, except the live-prompt table, which still stands.
 
 ---
