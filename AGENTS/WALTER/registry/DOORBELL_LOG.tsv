@@ -1241,3 +1241,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-16	OTTO	SIG-W-20261216-017	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not in ListAgents 15:52 ET; OTTO committed 15:33 to 15:34 ET, so it may still be running under PROME
 2026-12-16	ISHM	SIG-W-20261216-018	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not in ListAgents 15:52 ET; ISHM is due 12/17 on DOCKET 1646
 2026-12-16	FALCON	SIG-W-20261216-020	GATES GATE-FALCON-001 event override (review immediately)	L1-UNKNOWN	NO	NA	NA	NA		Not in ListAgents 16:53 ET (only PROME listed); PROME runs desk agents in its own session, so liveness is not visible. Pointer sent to PROME after push
+2026-12-16	CORAL	SIG-W-20261216-022	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not in ListAgents 16:53 ET; PROME runs desk agents in its own session, so liveness is not visible
