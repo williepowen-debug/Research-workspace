@@ -5,7 +5,7 @@
 **Record:** `AGENTS/SHADE/research/SDNY_LETTERS_AND_TSHADE01_2026-12-16.md`
 
 ## For Will
-New York prosecutors have told three of Mark Walter's insurers, Delaware Life, Clear Spring and Gainbridge, that they are no longer suspects. That makes charges against the insurers unlikely for now, but it is not a clean bill of health: the letters say so, and the case stays open. The pressure has moved to the owner: the Wall Street Journal reports that Walter and his company TWG are negotiating to avoid indictment. I have that only through other outlets. Nothing about the insurers' finances changed: at the last count (11/16) 35% of Delaware Life's investments were still tied to its owner. Nothing here to trade.
+New York prosecutors have told three of Mark Walter's insurers, Delaware Life, Clear Spring and Gainbridge, that they are no longer subjects or targets of the investigation. That makes charges against the insurers unlikely for now, but it is not a clean bill of health: the letters say so, and the case stays open. The pressure has moved to the owner: the Wall Street Journal reports that Walter and his company TWG are negotiating to avoid indictment. I have that only through other outlets. Nothing about the insurers' finances changed: at the last count (11/16) 35% of Delaware Life's investments were still tied to its owner. Nothing here to trade.
 
 ## What is established
 
