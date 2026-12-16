@@ -1,18 +1,18 @@
 # VULCAN — TRADE
 
-**Mechanism review as of 2026-12-13T20:48:40-05:00 (F1 graded MET; card citation corrected). Last real data refresh: 2026-12-13. Position truth is Will/broker; VULCAN does not execute.** This file carries no position table. Any position needs a TERRY card and Will's [Approve] (root rule #5). Prices here are a dated record; re-pull before quoting (root rule #4).
+**Channel table re-cut 2026-12-16T14:00:30-05:00 (DAEDALUS review 12). CoreWeave mechanism review as of 2026-12-13T20:48:40-05:00 (F1 graded MET). Last real data refresh: 2026-12-16. Position truth is Will/broker; VULCAN does not execute.** This file carries no position table. Any position needs a TERRY card and Will's [Approve] (root rule #5). Prices here are a dated record; re-pull before quoting (root rule #4).
 
 > Refreshed 2026-11-29 (fix-now session, PROME reader sweep rows V1 and V2). Until today the channel states read as of 10/15 and the five CoreWeave falsifiers had not been graded after the Q3 print, although boot leg 1 had flagged this file stale every boot [L-128]. The 10/15 version and the 10/20 follow-through notes are in git history (`git log -p -- AGENTS/VULCAN/TRADE.md`; last prior commit 8bead407ad).
 
-## Where each channel stands (canonical scores: `STATUS.md`)
+## Where each channel stands (canonical scores: `STATUS.md`; S1, S2 and S5 rows re-cut 2026-12-16, S3 and S4 rows dated 11/27)
 
 | Ch | Score | Standing rule | State (dated) | Expression |
 |---|:---:|---|---|---|
-| S1 | 3 | capex CUT YoY, or Mag-7 ≥40% AND breadth ≤ −7.5pp | Q3 cluster raised or held, no YoY cut (§4b RESOLVED NO-VERDICT 10/30) [KB-335]; slot 12: Mag-7 32.4779%, breadth +4.95pp [SPY fund weight, holdings 11/25], below-yellow [KB-485] — **NOT FIRED** | Concentration/vol hedges are **VIOLET's** (Path-B). Nothing from here |
-| S2 | 2 | DRAM/NAND contract −25% QoQ | No contract decline [11/27]: TrendForce 2027 forecasts DRAM $1.15T (+69%), NAND $419.3B (+29%), contract rises narrowing; memory-core equity −34.2% 1mo is MU only (semi_watch dropped SNDK, L-126) [KB-486] — **NOT FIRED** | None. The equity leg is a thermometer, not the rule (VULCAN-11) |
+| S1 | 3 | capex CUT YoY, or Mag-7 ≥40% AND breadth ≤ −7.5pp | No YoY cut in the Q3 cluster [KB-335]; slot 14: Mag-7 31.2563%, breadth +7.45pp [SPY fund weight, holdings 12/10], below-yellow [KB-578] — **NOT FIRED** | Concentration/vol hedges are **VIOLET's** (Path-B). Nothing from here |
+| S2 | 3 | DRAM/NAND contract −25% QoQ | Score 3 since 12/04 on TrendForce's 11/19 NAND forecast cut (4Q26 +8–13%, 1Q27 0 to −5%) [KB-536]; DRAM 4Q26 still +10–15% [TrendForce 12/01, KB-602]; no contract fall of 25% — **NOT FIRED**. Micron prints 12/17 | None. The equity leg is a thermometer, not the rule (VULCAN-11) |
 | S3 | 3 | grid refusal/curtailment of FIRM contracted DC capacity | No firm capacity removed [to 11/18]: Nebius sites slipped to 1H27, contracts kept [KB-424]; PJM's 11/16 large-load filings are connection and service rules, not curtailment [KB-492] — **NOT FIRED** | **WATT's** surface by design |
 | S4 | 3 | equipment ban / fab cutoff / Taiwan kinetic | Entity List addition, seven Megaspeed entities, effective 11/23 (yellow label, score stays 3) [KB-476]; TSMC cumulative Jan–Oct +43.3% YoY [6-K 11/10, KB-416]; BIS stay and MOFCOM package both run to 2027-01-10 [KB-381/413] — **NOT FIRED** | Taiwan tail hedge only on a HAWK/ZHAO trigger |
-| **S5** | **4** | new issue +150bp or PULLED (equity IPO withdrawal counts, Will 10/09) · 2nd-jurisdiction IG tariff threshold · developer fails to post | **🔴 FIRED 10/09 (n=2: Firmus withdrawal; Volta under WQ-441 B, 10/20).** Since then no pulled or flexed AI-infra deal found [11/27]; CoreWeave's $4.5B Meta-backed loan unlaunched, talk 7% to 7.5% [KB-488]; CoreWeave 5Y CDS 1,314bp clean [11/24, LIQUID]; its unsecured notes YTW about 17% [11/25, vendor marks] [KB-489/491] | **The only channel with a live candidate — CRWV, below** |
+| **S5** | **4** | new issue +150bp or PULLED (equity IPO withdrawal counts, Will 10/09) · 2nd-jurisdiction IG tariff threshold · developer fails to post | **🔴 FIRED 10/09 (n=2: Firmus withdrawal; Volta under WQ-441 B, 10/20).** No third event [12/15]; CoreWeave's $4.3B Meta-backed loan closed at SOFR + 300, graded NOT FIRED [KB-598]; CoreWeave 5Y CDS 1,242bp [12/14, LIQUID via WALTER, PROVISIONAL, KB-599] | **No live candidate.** The CoreWeave mechanism was WITHDRAWN 12/13 (F1 met), below |
 
 ## CoreWeave (CRWV)
 
