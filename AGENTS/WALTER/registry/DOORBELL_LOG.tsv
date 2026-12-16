@@ -1237,3 +1237,6 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-16	REGINALD	SIG-W-20261216-012	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not in ListAgents 13:55 ET; nothing due before 12/31
 2026-12-16	SHADE	SIG-W-20261216-015	NONE	L1-UNKNOWN	NO	NA	NA	NA		PROME runs desk agents in its own session; liveness not visible to WALTER, 14:34 ET
 2026-12-16	TERRY	SIG-W-20261216-015	NONE	L1-UNKNOWN	NO	NA	NA	NA		PROME runs desk agents in its own session; liveness not visible to WALTER, 14:34 ET
+2026-12-16	CYPHER	SIG-W-20261216-016	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not in ListAgents 15:52 ET; PROME runs desk agents in its own session, so liveness is not visible
+2026-12-16	OTTO	SIG-W-20261216-017	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not in ListAgents 15:52 ET; OTTO committed 15:33 to 15:34 ET, so it may still be running under PROME
+2026-12-16	ISHM	SIG-W-20261216-018	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not in ListAgents 15:52 ET; ISHM is due 12/17 on DOCKET 1646

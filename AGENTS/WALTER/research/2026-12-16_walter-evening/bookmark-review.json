@@ -1,0 +1,175 @@
+{
+ "schema": 2,
+ "staged_at": 1797454034.4223769,
+ "items": [
+  {
+   "id": "2133194804582605000",
+   "disposition": "DUP",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2133258765566660972",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2133244373634875463",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2132952359244365974",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261216-019-Small-items-Dec-16-late-Will-bookmarks-bank-share-falls-checked-12-day-streak-ending-JPMorgan-BofA-21B-chip-plants-Japan-guaranteed-apartment-floaters-MSTR-yen-FHA-SPR-Invitation-Homes-is-November.md",
+   "ask_user": null
+  },
+  {
+   "id": "2133193706400538750",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2133290719154508113",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2133261374096552263",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2133238350693761473",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2103387024753664353",
+   "disposition": "NOTE",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2133284551300686016",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2133286306939654562",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2133291611622932485",
+   "disposition": "DISPATCH",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261216-016-Cyber-Dec-16-self-spreading-worm-exploits-NemesIIS-Microsoft-confirms-Forbes-Justice-Department-alert-system-breached-Schwab-thinkorswim-desktop-down-since-0429-ET-no-cause-stated-cyberattack-claim-unsupported-CYPHER.md",
+   "ask_user": null
+  },
+  {
+   "id": "2133265123506823300",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2132957772316836322",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2132971850200396167",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2133183066332082213",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261216-019-Small-items-Dec-16-late-Will-bookmarks-bank-share-falls-checked-12-day-streak-ending-JPMorgan-BofA-21B-chip-plants-Japan-guaranteed-apartment-floaters-MSTR-yen-FHA-SPR-Invitation-Homes-is-November.md",
+   "ask_user": null
+  },
+  {
+   "id": "2133245643439394940",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2133275466538848360",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2133285469521887545",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2133120584179736724",
+   "disposition": "NOTE",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2133283959769628937",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2133217591518736623",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2133210504428745178",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2133204499506323941",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  }
+ ],
+ "stage_id": "ff746aad67ac4f26bbc677b1084a1cb6"
+}

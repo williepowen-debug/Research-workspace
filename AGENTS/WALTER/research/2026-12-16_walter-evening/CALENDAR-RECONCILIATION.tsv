@@ -1,0 +1,11 @@
+release	period	scheduled	source_row	outcome	evidence
+Window	-	2026-12-16T16:42Z to 2026-12-16T20:53Z	cutoff from LAST_COMPLETION	-	step 7i at the 12/16 late-afternoon boot
+Industrial production, Fed G.17	November 2026	2026-12-16T14:15Z	ISHM STATUS; DOCKET 1646 (wake 12/17)	MISSED by the midday pass; PUBLISHED, read at the Fed; carded SIG-W-20261216-018	federalreserve.gov/releases/g17/current
+Business inventories	October 2026	2026-12-16T15:00Z	no owner calendar row	PUBLISHED; dispositioned in the midday pass, no line touched	FRED BUSINV, midday file
+LIQ-12 and the standing repo read	2026-12-16	2026-12-16T18:30Z	LIQUID; DOCKET 1534	OWNER-COMPLETED: resolved NO 13:46 ET	LIQUID commit; DOCKET 1534
+20-year Treasury sale	-	not today	BOND STATUS	NOT DUE: 12/22	BOND STATUS line 11
+Florida Realtors	November 2026	2026-12-16, no hour given	CORAL; MARCO; DOCKET 1177	HELD by CORAL (12/17 row); not re-checked after 11:41 ET	-
+US cash close: KRE, S&P 500, VIX	2026-12-16	2026-12-16T21:00Z	REGINALD (DOCKET 1623); HENRY (DOCKET 1709)	NOT YET DUE at the cutoff; see BOOT-RECEIPT for WALTER's vendor read	-
+Lennar fiscal Q4	quarter ending 2026-11	2026-12-16 after the close	HOMER, HOM-12	NOT YET DUE	-
+Employment Cost Index (as listed)	-	2026-12-16T13:30Z	HENRY calendar line 27	UNKNOWN, carried: probably another BLS release; bls.gov is a stopped site	midday file
+Carried UNKNOWN	-	-	LAST_COMPLETION	Fed H.8 release check, ICI money funds, Census BFS, NFIB November, BEA state PCE, Reclamation 24-Month Study: not re-checked	-

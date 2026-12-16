@@ -1,31 +1,37 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-16T18:57:42Z",
-  "items": 6,
+  "checked_at": "2026-12-16T20:52:33Z",
+  "items": 24,
   "scan": {
-    "checked_at": "2026-12-16T18:54:31Z",
-    "head_checked_at": "2026-12-16T18:54:31Z",
+    "checked_at": "2026-12-16T20:47:11Z",
+    "head_checked_at": "2026-12-16T20:47:11Z",
     "head_checked_this_run": true,
     "incomplete": false,
     "attempts": 2
   },
   "review_recorded": true,
   "read_counts": {
-    "fully_read": 4,
-    "partly_read": 2
+    "fully_read": 21,
+    "partly_read": 3
   },
   "dispositions": {
     "DUP": 1,
-    "FOLD": 5
+    "FOLD": 17,
+    "NOTE": 2,
+    "DISPATCH": 4
   },
   "follow_ups": [
     {
-      "id": "2133002627919102423",
-      "ref": "BOARD/SIG-W-20261216-013-Small-items-Dec-16-afternoon-Will-bookmarks-BofA-survey-hedge-fund-exposure-lowest-since-2009-others-all-in-cash-3.5pct-56pct-expect-AI-capex-cut-bank-buybacks-claim-one-case-IMO-167-truce-order-at-source.md"
+      "id": "2132952359244365974",
+      "ref": "BOARD/SIG-W-20261216-019-Small-items-Dec-16-late-Will-bookmarks-bank-share-falls-checked-12-day-streak-ending-JPMorgan-BofA-21B-chip-plants-Japan-guaranteed-apartment-floaters-MSTR-yen-FHA-SPR-Invitation-Homes-is-November.md"
     },
     {
-      "id": "2133002949898993703",
-      "ref": "BOARD/SIG-W-20261216-013-Small-items-Dec-16-afternoon-Will-bookmarks-BofA-survey-hedge-fund-exposure-lowest-since-2009-others-all-in-cash-3.5pct-56pct-expect-AI-capex-cut-bank-buybacks-claim-one-case-IMO-167-truce-order-at-source.md"
+      "id": "2133291611622932485",
+      "ref": "BOARD/SIG-W-20261216-016-Cyber-Dec-16-self-spreading-worm-exploits-NemesIIS-Microsoft-confirms-Forbes-Justice-Department-alert-system-breached-Schwab-thinkorswim-desktop-down-since-0429-ET-no-cause-stated-cyberattack-claim-unsupported-CYPHER.md"
+    },
+    {
+      "id": "2133183066332082213",
+      "ref": "BOARD/SIG-W-20261216-019-Small-items-Dec-16-late-Will-bookmarks-bank-share-falls-checked-12-day-streak-ending-JPMorgan-BofA-21B-chip-plants-Japan-guaranteed-apartment-floaters-MSTR-yen-FHA-SPR-Invitation-Homes-is-November.md"
     }
   ],
   "requests": []
