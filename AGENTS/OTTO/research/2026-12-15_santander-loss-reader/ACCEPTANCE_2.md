@@ -18,6 +18,8 @@ Concurrent activity: one OTTO session live (process list, 20:20 ET); the ledger 
 
 ## Result, 20:25 ET (output: `part2_out.txt`)
 
-B1 to B9 all met. `--selftest` 63 of 63 (was 43). All 168 ledger exhibits were fetched again at their SEC addresses and returned all 840 metric cells unchanged, before and after the edit; the ledger file is byte-identical. Breaking each of the six guard lines in turn makes `--selftest` fail.
+> **CORRECTED 2026-12-16 15:31 EST (s065): B2 was NOT met on 12/15, and its test did not test it.** An independent reader (`PROME/reports/2026-12-16_reader-ledger_otto-panel-reader-second-repair.md`, findings 1 to 3) showed that a negative in parentheses was passed over and the next number in the exhibit returned, status OK, code 0. B2 is replaced by `ACCEPTANCE_3.md`. The same read confirmed B1, and B4 and B5 with limits that `ACCEPTANCE_3.md` also takes up. The exit code for a listed item is now 3, not 1.
 
-**Not covered.** A minus sign printed after the number; a same-day amendment filed by a different filing agent (accession numbers do not order across agents). Neither occurs in the 168 exhibits on file (signs) or on the ledger (same-day pairs). Part 2 is tested by OTTO only; CATO's independent read covers part 1.
+B1 and B3 to B9 met as written; B2 not met (was: "B1 to B9 all met"). `--selftest` 63 of 63 (was 43). All 168 ledger exhibits were fetched again at their SEC addresses and returned all 840 metric cells unchanged, before and after the edit; the ledger file is byte-identical. Breaking each of the six guard lines in turn makes `--selftest` fail.
+
+**Not covered (as written 12/15; both are covered by `ACCEPTANCE_3.md`).** A minus sign printed after the number; a same-day amendment filed by a different filing agent (accession numbers do not order across agents). Neither occurs in the 168 exhibits on file (signs) or on the ledger (same-day pairs). Part 2 is tested by OTTO only; CATO's independent read covers part 1.

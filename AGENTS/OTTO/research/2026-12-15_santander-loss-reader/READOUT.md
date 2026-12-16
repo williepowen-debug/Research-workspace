@@ -48,7 +48,7 @@ The only cumulative-loss control was an Exeter exhibit, reported as "control PAS
 
 **(b) CATO's two limits are repaired** in `scripts/panel_10d.py`; conditions and result in `ACCEPTANCE_2.md`, output in `part2_out.txt`.
 - **Rounding:** the 0.0051 tolerance is gone. Cent amounts are rounded to two decimals and must equal the printed ratio.
-- **Signs:** a value printed as a negative is refused with a named miss, on every field of all three issuers, not only Santander's loss. Real exhibits do print negatives ("-$3,192,712.05", "(5,377.63 )"), so far never on a line the panel reads.
-- **History:** the same filing re-read with a blank keeps the earlier row, prints what was lost, and ends with code 1. An amendment's blank stands and is listed; it is never filled from the older report. `--accept-blanks` is the one route for a deliberate tightening.
+- **Signs: THIS CLAIM WAS WRONG, corrected 2026-12-16 15:31 EST (s065, independent read).** A negative in parentheses was skipped and the next number read instead. Repaired in part 3 (`ACCEPTANCE_3.md`). Was: a value printed as a negative is refused with a named miss, on every field of all three issuers, not only Santander's loss. Real exhibits do print negatives ("-$3,192,712.05", "(5,377.63 )"), so far never on a line the panel reads.
+- **History:** the same filing re-read with a blank keeps the earlier row, prints what was lost, and ends with code 1 (code 3 since 12/16). An amendment's blank stands and is listed; it is never filled from the older report. `--accept-blanks` is the one route for a deliberate tightening.
 
-No figure, score or conclusion changed. Part 2 is tested by its author only.
+No figure, score or conclusion changed. Part 2 was tested by its author only when this was written; the independent read of 12/16 confirmed the rounding and refuted the signs.

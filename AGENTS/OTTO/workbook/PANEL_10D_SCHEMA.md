@@ -19,4 +19,9 @@ CARL independently checked 16 EART value/label cells and the SDART age-32 pair; 
 Until 2026-12-15 18:17 ET every SDART `cnl_pct` was the OPENING balance ratio, 0.06 to 0.39pp low. Any copy of this ledger from before that time is wrong in that column: the 57 old values are in `research/2026-12-15_santander-loss-reader/panel_before.tsv`, for the record only.
 
 ## A blank never silently replaces a figure (2026-12-15, s064, CATO RC15-6 residue)
-A re-read of the SAME filing that loses a figure keeps the earlier row, lists the loss and ends with code 1; `--accept-blanks` is the one override. A later filing's blank stands and is listed, never filled from the report it amends. A value printed as a negative is refused on every field (named miss), and Santander's `cnl_pct` must equal closing dollars / original pool rounded to two decimals, with no tolerance.
+A re-read of the SAME filing that loses a figure keeps the earlier row, lists the loss and ends with code 3 (code 1 until 12/16); `--accept-blanks` is the one override. A later filing's blank stands and is listed, never filled from the report it amends. Santander's `cnl_pct` must equal closing dollars / original pool rounded to two decimals, with no tolerance.
+
+## A figure is read only from its own cell (2026-12-16, s065; replaces the 12/15 sign rule, which did not hold)
+Each field is its whole printed label plus one line reference; the figure must stand directly after it, plain and positive. Anything else there (a negative in any print form, an empty cell, text) leaves the cell EMPTY with the miss `<field>-cell-refused[what was printed]`. A genuinely negative month of net loss therefore shows as a blank loss rate with the printed figure in `parse_misses`. A figure above its ceiling (60+ DQ 35, CNL 60, ANL 55, recovery 80, extensions 30) is refused as `-implausible`. The 60+ rate is the issuer's own or blank: the bucket-sum fallback is gone. Exit codes: 0 clean, 2 not written, 3 something is listed.
+
+Known: Santander `anl_pct` uses the pool factor cut to four decimals; 10 of 57 cells are 0.01pp high for it.

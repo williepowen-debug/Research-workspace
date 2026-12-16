@@ -31,6 +31,7 @@ WHAT IT IS NOT
 
 FAIL-LOUD (same contract as scripts/shelf_halt_monitor.py)
   - Every row is RUN-STAMPED. A number without a run stamp is not data.
+  - A figure is read only from its own cell, plain and positive, and within CEILING.
   - A field that does not parse is written EMPTY with the miss named in `parse_misses`
     — never 0, never carried forward. A missing extension rate means "this issuer does
     not disclose it," not "extensions were zero."
@@ -170,83 +171,95 @@ def run_control():
         except Exception as e:
             print(f"  (control exhibit unreachable: {c['deal']} {type(e).__name__})")
             return None
-        got = derive(parse(txt, c["issuer"])[0], c["issuer"]).get(c["field"])
+        got = read_exhibit(txt, c["issuer"])[0].get(c["field"])
         if got is None or abs(got - c["value"]) >= 0.005:
             print(f"\n    ✗ {c['deal']} {c['field']}: got {got}, want {c['value']}", end="")
             ok = False
     return ok
 
-# ── Pattern primitives ───────────────────────────────────────────────────────
-# TWO traps live in these documents, both found by getting them wrong first:
-#  1. Footnote markers like `{95}` sit between a label and its value — and they
-#     CONTAIN DIGITS, so a naive "skip to the first number" grabs 95. SKIP therefore
-#     consumes brace-tokens explicitly.
-#  2. A gap written `[^\d]{0,30}` stops dead at that same `{93}` and silently matches
-#     the wrong field — which is how the first run reported an ANL of 111,600%.
-# Empty cells are EM-DASHES (—), not zeros, so numeric cells cannot be assumed present.
-SKIP = r"(?:\{\d+\}|[^\d{])*"                    # footnotes + non-numeric filler
-NUMV = r"(?P<v>[\d,]+\.\d{1,4}|[\d,]+)"          # the value we want
-PCT  = r"[\s\S]{0,140}?(?P<v>[\d,]+\.\d{1,2})\s*%"   # first N.NN% after a label
+# ── Cells ────────────────────────────────────────────────────────────────────
+# REBUILT 2026-12-16 (independent read, PROME DOCKET line 1677). Until then each pattern
+# searched FORWARD from a label for the first thing that looked like a figure, so a cell it
+# could not read (a negative, an empty cell) was passed over and the NEXT row's number came
+# back as this field's, status OK. Now nothing is searched for:
+#   ROW  = the whole label and the line reference printed after it: "Net losses during period
+#          {95}", "Net Charged-Off ... {formula} (49 )". Any number is accepted as the
+#          reference (tag numbers move between shelves and months), but only ONE reference.
+#   CELL = the figure standing directly after the row, plain and positive, followed by the
+#          start of another item. Anything else there is REFUSED, whatever it is: the rule
+#          lists what a good cell looks like, not the ways a negative can be printed.
+# Labels ignore case; what follows a figure does not. Measured on all 168 ledger exhibits.
+def _row(label):
+    return r"(?i:" + label + r")\s*\{\d+\}"
 
-# Bridgecrest (Carvana/DriveTime shelf) uses a THIRD schema:
-#   - line references are PARENTHESISED `(51 )`, not braced `{51}` — so the brace-aware
-#     SKIP does not apply and would capture the reference number as the value;
-#   - some labels carry a brace FORMULA containing digits, e.g. `{(42)-(sum of (45)...)}`;
-#   - delinquency buckets are dollars only, with NO percentage column — but the filing
-#     states a ready-made 60+ figure at line (55), which is what OTTO wants anyway;
-#   - CNL must be derived against the Original Pool Balance at line (14).
-BSKIP = r"(?:\([^)]*\)|\{[^}]*\}|[^\d({])*"   # paren refs AND letter tags like "(B)"
 
+def _brow(label, between=r""):          # Bridgecrest prints "(49 )" and, on some rows, a formula or "(B)"
+    return r"(?i:" + label + r")\s*" + between + r"\(\s*\d+\s*\)"
+
+
+_NEXT = r"(?=\s*$|\s+(?:\{\d|\((?:\d{1,3}|[a-z])\s*\)|(?!(?:CR|DR|Cr|Dr|Credit|Debit)\b)[A-Z]))"
+USD  = re.compile(r"\s*(?:\$\s*)?(?P<v>(?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2})" + _NEXT)
+PCT  = re.compile(r"\s*(?P<v>\d{1,3}\.\d{2})\s*%" + _NEXT)
+# Pool factor, printed to 6 decimals; the figure kept is cut to 4, as it has been since 2026-07.
+# KNOWN, NOT REPAIRED HERE (2026-12-16): the cut lifts 10 of 57 Santander ANL cells by 0.01pp.
+RATE = re.compile(r"\s*(?P<v>[01]\.\d{4})\d{0,4}" + _NEXT)
+
+# The 61-90 / 91-120 / 120+ day buckets were read until 2026-12-16 as a fallback for the 60+
+# rate. The fallback is gone: it filled a lost issuer figure with a differently defined one
+# (Santander's bucket sum runs 0.62 to 0.73pp lower), so the buckets are no longer read.
 SPECS = {
     "exeter": {
-        "dq_61_90":   r"61-90 days" + PCT,
-        "dq_91_120":  r"91-120 days" + PCT,
-        "dq_120plus": r"over 120 days" + PCT,
-        # Issuer-stated 60+ aggregate {102}, tested against {103} Delinquency Trigger
-        # (40.00%). Canonical since 2026-08-27 — see derive().
-        "dq_60plus_direct": r"\{\d+\}\s*(?P<v>[\d.]+)\s*%\s*\{\d+\}\s*Delinquency Trigger",
-        "cnl_pct":    r"Cumulative\s+net\s+loss\s+ratio" + PCT,
-        "ext_rate":   r"Extension Rate" + PCT,
-        "net_loss_period": r"Net losses during period" + SKIP + NUMV,
-        "beg_balance":     r"Beginning of Period Aggregate Principal Balance" + SKIP + NUMV,
-        "liquidated":      r"becoming Liquidated Receivables during period" + SKIP + NUMV,
-        "liq_proceeds":    r"Net Liquidation Proceeds collected during period" + SKIP + NUMV,
+        # Issuer-stated 60+ aggregate, tested against the deal's own Delinquency Trigger.
+        "dq_60plus_direct": (_row(r"Delinquency Rate as of the end of the Collection Period"), PCT),
+        "cnl_pct":    (_row(r"Cumulative\s+net\s+loss\s+ratio"), PCT),
+        "ext_rate":   (_row(r"Extension Rate"), PCT),
+        "net_loss_period": (_row(r"Net losses during period"), USD),
+        "beg_balance":     (_row(r"Beginning of Period Aggregate Principal Balance"), USD),
+        "liquidated":      (_row(r"Receivables becoming Liquidated Receivables during period\s*\(including Cram Down Losses\)"), USD),
+        "liq_proceeds":    (_row(r"Net Liquidation Proceeds collected during period"), USD),
     },
     "santander": {
-        "dq_61_90":   r"61-90 days" + PCT,
-        "dq_91_120":  r"91-120 days" + PCT,
-        "dq_120plus": r"121 \+ days delinquent" + PCT,
-        # Issuer-stated 60+ aggregate {79}, tested against this deal's own {80}
-        # Delinquency Trigger (24.00%). Canonical since 2026-08-27 — see derive().
-        "dq_60plus_direct": r"Delinquency Percentage as of the End of the Collection Period\s*\{?\d*\}?\s*(?P<v>[\d.]+)\s*%",
+        "dq_60plus_direct": (_row(r"Delinquency Percentage as of the End of the Collection Period"), PCT),
         # ⚠ 2026-12-15 (CATO RC15-6): the exhibit prints this label TWICE, "(beginning of
-        # period)" and then "(end of period)". Until this date the pattern stopped before
-        # the parenthesis, so re.search took the OPENING dollars and every Santander CNL
-        # on the ledger was one month stale. The qualifier is now part of the label.
-        # derive() also needs the issuer's printed ratio below to agree.
-        "cum_loss_dollars": r"Cumulative\s+Net\s+losses\s+since\s+Cut-off\s+Date\s*\(\s*end\s+of\s+period\s*\)" + SKIP + NUMV,
-        "cnl_stated":       r"Cumulative\s+Net\s+Loss\s+Ratio\s*\(\s*Net\s+losses\s+since\s+the\s+Cut-off\s+Date[^)]*\)\s*(?:\{\d+\})?\s*(?P<v>\d+\.\d{2})\s*%",
-        "net_loss_period":  r"Net losses during period" + SKIP + NUMV,
+        # period)" and then "(end of period)". Until that date the OPENING dollars were read
+        # and every Santander CNL on the ledger was one month stale. derive() also needs the
+        # issuer's printed ratio below to agree.
+        "cum_loss_dollars": (_row(r"Cumulative\s+Net\s+losses\s+since\s+Cut-off\s+Date\s*\(\s*end\s+of\s+period\s*\)"), USD),
+        "cnl_stated":       (_row(r"Cumulative\s+Net\s+Loss\s+Ratio\s*\(\s*Net\s+losses\s+since\s+the\s+Cut-off\s+Date[^){]*\)"), PCT),
+        "net_loss_period":  (_row(r"Net losses during period"), USD),
         # Initial Purchase row: units, cut-off date, closing date, THEN the balance.
-        "initial_pool":     r"Initial Purchase\s+[\d,]+\s+[\d/]+\s+[\d/]+\s+" + NUMV,
-        # Pool FACTOR (current balance / original). Needed because Santander does not
-        # state a beginning-of-period balance; without it, ANL computed off the INITIAL
-        # pool understates a seasoned deal by the amortisation factor — ~6x here.
-        "pool_factor":      r"Pool Balance\)" + SKIP + NUMV,
+        "initial_pool":     (r"Initial Purchase\s+[\d,]+\s+\d\d/\d\d/\d{4}\s+\d\d/\d\d/\d{4}", USD),
+        # Pool FACTOR (current balance / original). Needed because ANL computed off the
+        # INITIAL pool understates a seasoned deal by the amortisation factor, ~6x here.
+        "pool_factor":      (_row(r"Pool Factor\s*\(\{\d+\}\s*/\s*Original Pool Balance\)"), RATE),
         # ext_rate deliberately ABSENT — Santander does not disclose it. Absence is
         # recorded as not-disclosed, never as zero.
     },
     "bridgecrest": {
-        "dq_60plus_direct": r"Receivables greater than 60 days delinquent at end of Collection Period" + PCT,
-        "cum_loss_dollars": r"aggregate amount of Net Charged-Off Receivables losses as of the last day of the current Collection Period" + BSKIP + NUMV,
-        "original_pool":    r"Original Pool Balance as of Cutoff Date" + BSKIP + NUMV,
-        "net_loss_period":  r"Net Charged-Off Receivables losses occurring in current Collection Period" + BSKIP + NUMV,
-        # "Pool Balance of the Collection Period (1 ) 14,479 $ 271,583,183.15"
-        # -> skip the receivable COUNT, take the dollar balance.
-        "pool_balance":     r"Pool Balance of the Collection Period" + BSKIP + r"[\d,]+" + BSKIP + NUMV,
-        "ext_balance":      r"Principal Balance of receivables extended in Collection Period" + BSKIP + NUMV,
+        "dq_60plus_direct": (_brow(r"Receivables greater than 60 days delinquent at end of Collection Period"), PCT),
+        "cum_loss_dollars": (_brow(r"The aggregate amount of Net Charged-Off Receivables losses as of the last day of the current Collection Period"), USD),
+        "original_pool":    (_brow(r"Original Pool Balance as of Cutoff Date"), USD),
+        "net_loss_period":  (_brow(r"Net Charged-Off Receivables losses occurring in current Collection Period", r"(?:\{[^{}]*\}\s*)?"), USD),
+        # "(1) Beginning Pool Balance of the Collection Period (1 ) 14,479 $ 271,583,183.15":
+        # the receivable COUNT is part of the row; the cell is the dollar balance.
+        "pool_balance":     (_brow(r"Beginning Pool Balance of the Collection Period") + r"\s*[\d,]+(?![\d,.])", USD),
+        "ext_balance":      (_brow(r"Principal Balance of receivables extended in Collection Period", r"\(B\)\s*"), USD),
     },
 }
+
+# BACKSTOP, independent of the patterns above (2026-12-16). A figure outside 0 to the ceiling
+# is not written: the cell stays EMPTY, the miss shows the number and the run ends with code 3.
+# Each ceiling is about twice the highest figure in the 168 ledger rows of 2026-12-16 (in
+# brackets), except extensions, left wide because a disaster month can multiply them. A real
+# figure above a ceiling would be news: read the exhibit, then raise the ceiling here. NOT
+# caught: a wrong figure that looks ordinary.
+CEILING = {"dq_60plus_pct": 35,    # 16.67
+           "cnl_pct": 60,          # 28.91
+           "anl_pct": 55,          # 26.93
+           "recovery_pct": 80,     # 38.18
+           "ext_rate_pct": 30}     # 7.85
+DISCLOSED = {"exeter": tuple(CEILING), "santander": ("dq_60plus_pct", "cnl_pct", "anl_pct"),
+             "bridgecrest": ("dq_60plus_pct", "cnl_pct", "anl_pct", "ext_rate_pct")}
 
 COLUMNS = ["run_ts", "deal", "tier", "issuer", "filing_date", "collection_period",
            "months_seasoned",
@@ -400,7 +413,7 @@ def resolve_trust_cik(hits, phrase):
 
 
 def deal_filings(phrase, want, since=None):
-    """Return [(filing_date, cik, accession)] newest-first for this deal's 10-Ds AND
+    """Return [(filing_date, cik, accession, form)] newest-first for this deal's 10-Ds AND
     10-D/As (an amendment restates a servicer report; the (deal, collection_period)
     upsert key lets it supersede the original — see merge()). `since` (YYYY-MM-DD)
     keeps every filing on/after that date instead of the newest `want`."""
@@ -413,7 +426,7 @@ def deal_filings(phrase, want, since=None):
         raise RuntimeError(f"could not resolve a trust CIK whose display_name matches {phrase!r}")
     sub = json.loads(fetch(f"https://data.sec.gov/submissions/CIK{int(cik):010d}.json", 30))
     rec = sub["filings"]["recent"]
-    out = [(rec["filingDate"][i], cik, rec["accessionNumber"][i])
+    out = [(rec["filingDate"][i], cik, rec["accessionNumber"][i], rec["form"][i])
            for i in range(len(rec["form"])) if rec["form"][i] in ("10-D", "10-D/A")]
     out.sort(reverse=True)
     if since:
@@ -476,42 +489,43 @@ def exhibit_text(cik, accession):
     return flatten(fetch(url)), url
 
 
-# Fields whose label must resolve to ONE value. If the document carries the label with two
-# different values the read is ambiguous, and the field is rejected as a named miss.
-UNIQUE = {"santander": ("cum_loss_dollars", "cnl_stated", "initial_pool")}
-
-# A negative is printed "(5,377.63 )", "$ (144,092.71 )" or "-$3,192,712.05" in these exhibits.
-# The value patterns skip the sign, so a negative would be read as a positive: refuse it on
-# every field (CATO RC15-6 residue, 2026-12-15). The em dash is an empty cell, not a sign, and
-# a line reference "(46 )" closes before the value, so neither matches.
-SIGNED = re.compile(r"[(\-\u2212\u2013]\s*\$?\s*$")
-
-
-def signed(txt, m):
-    i = m.start("v")
-    return bool(SIGNED.search(txt[max(0, i - 40):i]))
-
-
 def parse(txt, issuer):
-    spec = SPECS[issuer]
+    """({field: figure or None}, [named misses]). Every print of a field's row must carry a
+    readable cell, and all prints must agree; otherwise the field is None. A refused cell's
+    miss shows what was printed there, so a genuine negative (recoveries above losses) can be
+    read off the run's output."""
     vals, misses = {}, []
-    for field, pat in spec.items():
-        hits = list(re.finditer(pat, txt, re.I))
-        if field not in UNIQUE.get(issuer, ()):
-            hits = hits[:1]
+    for field, (row, cell) in SPECS[issuer].items():
+        ends = [m.end() for m in re.finditer(row, txt)]
+        cells = [cell.match(txt, e) for e in ends]
         vals[field] = None
-        if not hits:
+        if not ends:
             misses.append(field)
-        elif any(signed(txt, m) for m in hits):
-            misses.append(f"{field}-signed-value-unsupported")
-        elif len({_num(m.group("v")) for m in hits}) > 1:
+        elif not all(cells):
+            e = ends[cells.index(None)]
+            shown = " ".join(txt[e:e + 28].replace(";", ",").split())      # no tab or break may reach the TSV
+            misses.append(f"{field}-cell-refused[{shown}]")
+        elif len({_num(m.group("v")) for m in cells}) > 1:
             misses.append(f"{field}-conflicting-values")
         else:
-            vals[field] = _num(hits[0].group("v"))
+            vals[field] = _num(cells[0].group("v"))
     if issuer == "santander" and santander_cnl(vals) is None \
             and all(vals[k] is not None for k in ("cum_loss_dollars", "cnl_stated", "initial_pool")):
         misses.append("cnl-computed-disagrees-with-issuer-ratio")
     return vals, misses
+
+
+def read_exhibit(txt, issuer):
+    """parse() + derive() + the CEILING backstop: (the five metrics, named misses)."""
+    v, misses = parse(txt, issuer)
+    out = derive(v, issuer)
+    for k, top in CEILING.items():
+        if out[k] is not None and not 0 <= out[k] <= top:
+            misses.append(f"{k}-implausible[{out[k]}, bound 0 to {top}]")
+            out[k] = None
+    if not misses:                      # e.g. a denominator printed 0.00: never blank without a name
+        misses += [f"{k}-not-computable" for k in DISCLOSED[issuer] if out[k] is None]
+    return out, misses
 
 
 def santander_cnl(v):
@@ -536,7 +550,7 @@ def derive(v, issuer):
     # issuer-stated 60+ aggregate, each tested against that deal's OWN Delinquency
     # Trigger: SDART {79} (vs {80} 24.00%), EART {102} (vs {103} 40.00%), BLAST (55)
     # (vs (56) 50.00%). That is the contractually operative number and it is now
-    # canonical on every shelf; the bucket sum is retained only as a fallback.
+    # canonical on every shelf (the bucket-sum fallback was removed 2026-12-16).
     # MEASURED GAP (issuer aggregate MINUS bucket sum): Santander +0.62 to +0.73pp
     # across three deals and three months — the BROAD tier was UNDERSTATED by ~0.7pp,
     # so published deep-vs-broad level bifurcation was overstated by about that much.
@@ -545,30 +559,23 @@ def derive(v, issuer):
     # SDART 2022-6 Jun->Jul reads -0.34pp on buckets and -0.39pp on {79}; 2024-1 reads
     # -0.11pp and -0.13pp. Found by CARL 2026-08-27; adopted here because it also
     # removes a defect internal to this panel.
-    if issuer != "bridgecrest":
-        direct = v.get("dq_60plus_direct")
-        if direct is not None:
-            out["dq_60plus_pct"] = direct
-        else:
-            dq = [v.get("dq_61_90"), v.get("dq_91_120"), v.get("dq_120plus")]
-            out["dq_60plus_pct"] = round(sum(dq), 2) if all(x is not None for x in dq) else None
+    out["dq_60plus_pct"] = v.get("dq_60plus_direct")
 
     if issuer == "exeter":
         out["cnl_pct"] = v.get("cnl_pct")
         nl, bb = v.get("net_loss_period"), v.get("beg_balance")
-        out["anl_pct"] = round(nl / bb * 12 * 100, 2) if nl and bb else None
+        out["anl_pct"] = round(nl / bb * 12 * 100, 2) if nl is not None and bb else None
         liq, pr = v.get("liquidated"), v.get("liq_proceeds")
-        out["recovery_pct"] = round(pr / liq * 100, 2) if liq and pr else None
+        out["recovery_pct"] = round(pr / liq * 100, 2) if liq and pr is not None else None
         out["ext_rate_pct"] = v.get("ext_rate")
     elif issuer == "bridgecrest":
-        out["dq_60plus_pct"] = v.get("dq_60plus_direct")   # stated at line (55)
         cl, op = v.get("cum_loss_dollars"), v.get("original_pool")
-        out["cnl_pct"] = round(cl / op * 100, 2) if (cl and op) else None
+        out["cnl_pct"] = round(cl / op * 100, 2) if (cl is not None and op) else None
         nl, pb = v.get("net_loss_period"), v.get("pool_balance")
-        out["anl_pct"] = round(nl / pb * 12 * 100, 2) if (nl and pb) else None
+        out["anl_pct"] = round(nl / pb * 12 * 100, 2) if (nl is not None and pb) else None
         out["recovery_pct"] = None      # gross liquidation balance not separably stated
         eb = v.get("ext_balance")
-        out["ext_rate_pct"] = round(eb / pb * 100, 2) if (eb and pb) else None
+        out["ext_rate_pct"] = round(eb / pb * 100, 2) if (eb is not None and pb) else None
     else:  # santander: issuer's printed ratio, cross-checked on closing dollars / original pool
         ip = v.get("initial_pool")
         out["cnl_pct"] = santander_cnl(v)
@@ -580,7 +587,7 @@ def derive(v, issuer):
         # figure is a close approximation, not the issuer's own published ratio.
         nl, pf = v.get("net_loss_period"), v.get("pool_factor")
         cur = ip * pf if (ip and pf) else None
-        out["anl_pct"] = round(nl / cur * 12 * 100, 2) if (nl and cur) else None
+        out["anl_pct"] = round(nl / cur * 12 * 100, 2) if (nl is not None and cur) else None
         out["recovery_pct"] = None      # gross liquidation balance not disclosed in this format
         out["ext_rate_pct"] = None      # NOT DISCLOSED by this issuer — not zero
     return out
@@ -648,38 +655,52 @@ def merge(order, existing, rows, accept_blanks=False):
     order the run fetched them in (runs fetch newest-first, so without this the ORIGINAL
     10-D would be written last and win).
 
-    A WORSE RE-READ (CATO RC15-6 residue, 2026-12-15): if the SAME filing comes back with a
-    blank where a good row holds a figure, the whole earlier row stays and the failed re-read
-    is listed in stats["worse"]; main() prints it and exits non-zero. accept_blanks=True is
-    the one route for a deliberate tightening that should blank an old figure. A LATER filing
-    that has a blank replaces the row and its blank STANDS, listed in stats["blanked"]: an
-    amendment is never filled from the report it amends."""
+    WHAT IS LISTED (main() prints every list and ends with code 3):
+      worse    NOT written, the earlier good row stays whole: the SAME filing came back with a
+               blank where the row holds a figure (accept_blanks=True is the one route for a
+               deliberate tightening), an INVALID read, or another filing of the same date from
+               a different filing agent (accession numbers do not order across agents).
+      changed  written: the same filing re-read to a different figure, or any later filing for
+               a period already on file. The note gives old -> new and the later filing's form,
+               because a later ordinary 10-D is not an amendment.
+      blanked  written: a figure became blank. A later filing's blank STANDS; an amendment is
+               never filled from the report it amends.
+      partial  written: a row with a named miss, or an INVALID one."""
     order, existing = list(order), dict(existing)
-    stats = {"added": 0, "replaced": 0, "kept": 0, "worse": [], "blanked": []}
+    stats = {"added": 0, "replaced": 0, "kept": 0, "worse": [], "changed": [], "blanked": [], "partial": []}
     for r in rows:
         new = {c: str(r.get(c, "")) for c in COLUMNS}
         k = ledger_key(new)
         old = existing.get(k)
+        head = f"{new['deal']} {new['collection_period'] or 'no period'} filed {new['filing_date']}: "
+        read = f" [{new['status']}: {new['parse_misses'] or 'no miss named'}]"
         if old is None:
             order.append(k); existing[k] = new; stats["added"] += 1
+            if new["status"] != "OK":
+                stats["partial"].append(head + "new row" + read)
             continue
         na, oa = accession(new), accession(old)
-        older = new["filing_date"] < old.get("filing_date", "") or \
-            (new["filing_date"] == old.get("filing_date", "") and na and oa and na < oa)
-        if older:
+        sameday = new["filing_date"] == old.get("filing_date", "")
+        rival = sameday and na and oa and na[:10] != oa[:10]
+        if new["filing_date"] < old.get("filing_date", "") or (sameday and na and oa and not rival and na < oa):
             stats["kept"] += 1
             continue
         good = old.get("status", "").startswith("OK")
-        same = na == oa if na and oa else new["filing_date"] == old.get("filing_date", "")
+        same = na == oa if na and oa else sameday
         lost = [c for c in KEEP_FIELDS if old.get(c, "") != "" and new[c] == ""] if good else []
-        note = (f"{new['deal']} {new['collection_period'] or 'no period'} filed {new['filing_date']}: "
-                + (", ".join(f"{c} was {old[c]}, now blank" for c in lost) or "no figure lost")
-                + f" [{new['status']}: {new['parse_misses'] or 'no miss named'}]")
-        if good and new["status"] == "INVALID" or lost and same and not accept_blanks:
+        moved = [c for c in KEEP_FIELDS if old.get(c, "") != new[c] and c not in lost] if good else []
+        note = (head + (", ".join([f"{c} was {old[c]}, now blank" for c in lost]
+                                  + [f"{c} {old[c] or 'blank'} -> {new[c]}" for c in moved]) or "no figure changed")
+                + ("" if same else f"; a different filing ({r.get('form') or 'form not stated'}, {na or 'no address'})") + read)
+        if good and (new["status"] == "INVALID" or rival or lost and same and not accept_blanks):
             stats["kept"] += 1; stats["worse"].append(note)
             continue
         if lost:
             stats["blanked"].append(note)
+        elif good and (moved or not same):
+            stats["changed"].append(note)
+        elif new["status"] != "OK":
+            stats["partial"].append(note)
         existing[k] = new; stats["replaced"] += 1
     return order, existing, stats
 
@@ -807,22 +828,100 @@ def selftest():
     _, e12, s12 = merge(og, eg, [later | {"status": "INVALID"}])
     t("an INVALID amendment keeps the good row and is listed", e12[ks]["cnl_pct"] == "10.42" and len(s12["worse"]) == 1)
 
-    # Signs, in the printed forms found across the 168 ledger exhibits.
-    ex = "Net losses during period     {95} "
-    for form, want in (("$1,234.56", 1234.56), ("-$1,234.56", None), ("(1,234.56 )", None), ("$ (1,234.56 )", None), ("\u2212 1,234.56", None)):
-        v, miss = parse(ex + form, "exeter")
-        t(f"net loss printed {form!r} reads {want}", v["net_loss_period"] == want
-          and ("net_loss_period-signed-value-unsupported" in miss) == (want is None))
-    bl = "Net Charged-Off Receivables losses occurring in current Collection Period     (46 )     "
-    v, _ = parse(bl + "$ 144,092.71", "bridgecrest")
-    t("a line reference (46 ) is not read as a sign", v["net_loss_period"] == 144092.71)
-    v, _ = parse(bl + "$ (144,092.71 )", "bridgecrest")
-    t("  the same line printed negative is refused", v["net_loss_period"] is None)
+    # Same date, another filing agent: accession numbers do not order across agents.
+    rival = good | {"cnl_pct": "10.50", "source_url": U.format("000092963826000001")}
+    _, e13, s13 = merge(og, eg, [rival])
+    t("same-day filing from ANOTHER agent: earlier row kept and listed, not guessed", e13[ks]["cnl_pct"] == "10.42" and len(s13["worse"]) == 1)
+    t("same filing, changed figure: listed old -> new", "cnl_pct 10.42 -> 10.43" in (s8["changed"] + [""])[0])
+    _, _, s14 = merge(og, eg, [good | {"filing_date": "2026-12-28", "source_url": U.format("000119312526499999"), "form": "10-D"}])
+    t("a later ordinary 10-D for the same period is listed with its form", "(10-D, 000119312526499999)" in (s14["changed"] + [""])[0])
+    _, _, s15 = merge(og, eg, [blank | {"anl_pct": "9.9"}])
+    t("a kept row's note also names a figure that changed", all(x in (s15["worse"] + [""])[0] for x in ("cnl_pct was 10.42", "anl_pct blank -> 9.9")))
+    _, _, s16 = merge([], {}, [blank])
+    t("a NEW row with a named miss is listed", len(s16["partial"]) == 1)
+    _, _, s17 = merge(og, eg, [good])
+    t("a clean identical re-read lists nothing", not any(s17[x] for x in ("worse", "changed", "blanked", "partial")))
 
+    selftest_cells(t)
     selftest_santander_cnl(t)
     n_fail = results.count(False)
     print(f"\n  selftest: {len(results) - n_fail}/{len(results)} PASS")
     return 0 if n_fail == 0 else 1
+
+
+# One real exhibit per issuer, whole, from the saved archive of all 168 ledger exhibits. Each
+# field: the words before its cell and the figure there, typed from a reading of the exhibit.
+EXHIBITS = "research/2026-12-16_sign-repair/exhibits_168.tar.xz"
+CELL_TESTS = {
+    "exeter": ("ex/000092963826003722__eart2024-1_exhibit991.htm", {
+        "dq_60plus_direct": ("Delinquency Rate as of the end", "10.89%"), "cnl_pct": ("Cumulative net loss ratio", "18.36%"),
+        "ext_rate": ("Extension Rate", "5.44%"), "net_loss_period": ("Net losses during period", "$3,960,186.74"),
+        "beg_balance": ("Beginning of Period Aggregate", "$271,249,252.19"), "liquidated": ("becoming Liquidated Receivables", "$5,639,852.98"),
+        "liq_proceeds": ("Net Liquidation Proceeds collected", "$1,679,666.24")}),
+    "santander": ("ex/000119312526496348__d191215dex991.htm", {
+        "dq_60plus_direct": ("Delinquency Percentage as of", "10.09 %"), "cum_loss_dollars": ("Cut-off Date (end of period)", "167,720,297.14"),
+        "cnl_stated": ("Cumulative Net Loss Ratio (Net", "10.42 %"), "net_loss_period": ("Net losses during period", "3,143,885.16"),
+        "initial_pool": ("Initial Purchase", "1,609,643,527.83"), "pool_factor": ("Pool Factor", "0.250289")}),
+    "bridgecrest": ("ex/000110465926116044__tm2627320d2_ex99-1.htm", {
+        "dq_60plus_direct": ("Receivables greater than 60 days", "16.67 %"), "cum_loss_dollars": ("Net Charged-Off Receivables losses as of the last day of the current", "$ 187,127,770.95"),
+        "original_pool": ("Original Pool Balance as of", "$ 700,000,143.00"), "net_loss_period": ("Net Charged-Off Receivables losses occurring", "$ 4,962,038.63"),
+        "pool_balance": ("Beginning Pool Balance", "$ 239,829,137.48"), "ext_balance": ("Principal Balance of receivables extended", "$ 11,307,966.73")}),
+}
+BEFORE = ("({})", "( {} )", "$({})", "$ ({} )", "({} )", "[{}]", "(US${})", "-{}", "-${}", "$-{}", "- {}", "\u2212{}", "\u2013 {}", "\u2010{}", "\u2011{}", "\u2014 {}")
+AFTER = ("{}-", "{} -", "{} \u2212", "{} CR", "{} (CR)", "{} Cr")
+NOFIGURE = ("", "\u2014", "$ \u2014", "N/A", "(50 )", "$ (50 )", "(50)%", "50")
+
+
+def selftest_cells(t):
+    """Acceptance C1, C2, C5, C9: every field, every print form, in a whole real exhibit. A
+    planted cell must blank its own field with a miss that names it, and may not change any
+    other field or turn any metric into a different number."""
+    import io, tarfile
+    tar = tarfile.open(fileobj=io.BytesIO((OTTO_DIR / EXHIBITS).read_bytes()))
+    for issuer, (name, fields) in CELL_TESTS.items():
+        txt = " ".join(flatten(tar.extractfile(name).read().decode("utf-8")).split())
+        base, miss0 = parse(txt, issuer)
+        met0, _ = read_exhibit(txt, issuer)
+        t(f"{issuer}: the saved exhibit reads clean, every field as typed", not miss0 and set(fields) == set(SPECS[issuer])
+          and all(base[k] == _num(v.strip("$% ")[:6] if k == "pool_factor" else v.strip("$% ")) for k, (_, v) in fields.items()))
+        for field, (words, cell) in fields.items():
+            i = txt.index(cell, txt.index(words)); num = cell.strip("$% "); pc = "%" if "%" in cell else ""
+            forms = [x.format(num + pc) for x in BEFORE + AFTER] + list(NOFIGURE)
+            if pc:
+                forms += [f"({num}){pc}", f"({num} ) {pc}", f"( {num} ){pc}", f"-{num} {pc}"]
+            bad = []
+            for form in forms:
+                u = txt[:i] + form + txt[i + len(cell):]
+                v, miss = parse(u, issuer); met, _ = read_exhibit(u, issuer)
+                if v[field] is not None or not any(m.startswith(field) for m in miss) \
+                        or any(v[k] != base[k] for k in base if k != field) \
+                        or any(met[k] not in (None, met0[k]) for k in met0):
+                    bad.append(form)
+            t(f"{issuer}.{field}: {len(forms)} unreadable cells refused by name" + (f"; NOT refused: {len(bad)}, first {bad[:3]} reads {parse(txt[:i] + bad[0] + txt[i + len(cell):], issuer)[0][field]}" if bad else ""), not bad)
+    v, miss = parse(txt[:i] + cell + txt[i + len(cell):], "bridgecrest")
+    t("a line reference, a count, (B) and a {formula} before a real cell do not stop it", not miss and v["ext_balance"] == 11307966.73)
+    j = txt.index("$ 4,962,038.63"); neg = txt[:j] + "$ (4,962,038.63 )" + txt[j + 14:]
+    d, miss = read_exhibit(neg, "bridgecrest")
+    t("a negative monthly net loss blanks the loss rate and its miss shows the print", d["anl_pct"] is None and any("(4,962,038.63 )" in m for m in miss))
+    t("  a zero net loss is a figure, not a blank", read_exhibit(txt[:j] + "$ 0.00" + txt[j + 14:], "bridgecrest")[0]["anl_pct"] == 0)
+    d, miss = read_exhibit(txt.replace("$ 239,829,137.48", "$ 0.00"), "bridgecrest")
+    t("  a zero denominator blanks by name", d["anl_pct"] is None and "anl_pct-not-computable" in miss)
+    miss = parse(txt[:j] + "$ (4,962;\t038.63 )" + txt[j + 14:], "bridgecrest")[1]
+    t("  no tab or semicolon from the exhibit reaches the miss", len(miss) == 1 and not set(miss[0]) & set(";\t\n"))
+    d, miss = read_exhibit(txt[:j] + "$ 187,127,770.95" + txt[j + 14:], "bridgecrest")
+    t("backstop: the reader's 936.31 loss rate, fed as a clean positive cell, is refused", d["anl_pct"] is None and any("936.31" in m for m in miss))
+    for k, top in CEILING.items():
+        real = globals()["derive"]
+        try:
+            for x, ok in ((top, True), (top + 0.01, False), (-0.01, False)):
+                globals()["derive"] = lambda v, i, k=k, x=x: {m: None for m in CEILING} | {k: x}
+                got, miss = read_exhibit(txt, "bridgecrest")
+                if (got[k] == x) != ok or any("implausible" in m for m in miss) == ok:
+                    t(f"ceiling {k} at {x}", False); break
+            else:
+                t(f"ceiling {k}: {top} kept, {top + 0.01:.2f} and -0.01 refused", True)
+        finally:
+            globals()["derive"] = real
 
 
 # Issuer-printed ratios, typed from a raw-text read of each saved exhibit (2026-12-15,
@@ -865,16 +964,16 @@ def selftest_santander_cnl(t):
         got, miss = cnl(txt)
         t(f"{name}: cell EMPTY, miss named", got is None and any(why in m for m in miss))
     rejects("closing line missing (opening still there)", base.replace(end, ""), "cum_loss_dollars")
-    rejects("closing cell is a dash", base.replace(end, "(end of period) {100} —"), "cnl-computed-disagrees")
+    rejects("closing cell is a dash", base.replace(end, "(end of period) {100} —"), "cum_loss_dollars-cell-refused")
     rejects("printed ratio missing", base.replace(stated, "{101} —"), "cnl_stated")
     rejects("printed ratio disagrees with the dollars", base.replace(stated, "{101} 10.22 %"), "cnl-computed-disagrees")
     rejects("two different closing values", base + " Cumulative Net losses since Cut-off Date " + end.replace("167,", "164,"), "cum_loss_dollars-conflicting")
     rejects("closing dollars at 10.425041% beside a printed 10.42", base.replace(end, "(end of period) {100} 167,806,000.00"), "cnl-computed-disagrees")
     got = cnl(base.replace(end, "(end of period) {100} 167,805,337.00"))     # 10.424999%
     t("  just under the rounding boundary is still read", got == (10.42, []))
-    rejects("closing value printed negative", base.replace(end, "(end of period) {100} (167,720,297.14 )"), "cum_loss_dollars-signed")
+    rejects("closing value printed negative", base.replace(end, "(end of period) {100} (167,720,297.14 )"), "cum_loss_dollars-cell-refused")
     rejects("two closing values, equal but one negative",
-            base + " Cumulative Net losses since Cut-off Date (end of period) {100} (167,720,297.14 )", "cum_loss_dollars-signed")
+            base + " Cumulative Net losses since Cut-off Date (end of period) {100} (167,720,297.14 )", "cum_loss_dollars-cell-refused")
     rejects("labels swapped (end label on opening dollars)",
             base.replace("(end of period) {100}", "(X) {100}").replace("(beginning of period) {97}", "(end of period) {97}"),
             "cnl-computed-disagrees")
@@ -888,7 +987,8 @@ USAGE = """usage: panel_10d.py [--dry-run] [--only <deal substring>] [--history 
   --backfill  re-parse every filing already on the ledger, plus anything newer
   --accept-blanks  let a re-read of the SAME filing blank a figure on file (a deliberate tightening)
   --selftest  run the offline tests, no network
-Exit code: 0 clean; 1 written, but a read failed, came back worse or blanked a figure (listed); 2 refused or not written.
+Exit code: 0 every row read clean and no figure on file changed; 2 refused or not written; 3 something is listed (a read failed,
+was refused or INVALID, came back worse, changed or blanked a figure; with --dry-run, a row not read clean). 1 is a Python crash.
 Any other argument is refused before any fetch (rc 2)."""
 
 
@@ -990,14 +1090,13 @@ def main():
                              anl_pct="", recovery_pct="", ext_rate_pct="", source_url=""))
             print(f"  {deal:14s} INVALID — phrase matched no 10-D (name stem wrong?)"); continue
 
-        for fdate, cik, acc in filings:
+        for fdate, cik, acc, form in filings:
             try:
                 txt, url = exhibit_text(cik, acc)
             except Exception as e:
                 unread.append(f"{deal} filed {fdate}: exhibit not fetched ({type(e).__name__})")
                 print(f"  {deal:14s} {fdate}  ERROR fetching exhibit: {type(e).__name__}"); continue
-            v, misses = parse(txt, issuer)
-            d = derive(v, issuer)
+            d, misses = read_exhibit(txt, issuer)
             cper, cmiss = collection_period(txt)
             if cmiss:
                 misses.append(cmiss)
@@ -1020,7 +1119,7 @@ def main():
             rows.append(dict(run_ts=run_ts, deal=deal, tier=tier, issuer=issuer, filing_date=fdate,
                              collection_period=cper or "",
                              months_seasoned="" if mseas is None else mseas,
-                             status=status, parse_misses=";".join(misses), source_url=url,
+                             status=status, parse_misses=";".join(misses), source_url=url, form=form,
                              **{k: ("" if d[k] is None else d[k]) for k in
                                 ("dq_60plus_pct","cnl_pct","anl_pct","recovery_pct","ext_rate_pct")}))
             f = lambda k: f"{d[k]:6.2f}" if d[k] is not None else "   n/d"
@@ -1073,7 +1172,9 @@ def main():
         for r in rows: r["status"] = "INVALID"
 
     if dry:
-        print("\n  [--dry-run] nothing written\n"); return 0
+        flawed = [r for r in rows if r["status"] != "OK"]
+        print(f"\n  [--dry-run] nothing written; {len(flawed)} row(s) not read clean, {len(unread)} not read at all\n")
+        return 3 if flawed or unread else 0
 
     # ── UPSERT on (deal, collection_period), atomic write ────────────────────
     # History: a blind append until 2026-08-14 (duplicates inflated n), then an upsert on
@@ -1085,13 +1186,13 @@ def main():
     # the stable identity of a servicer report. See merge() for the supersede rule.
     order, existing = read_ledger()
     order, existing, stats = merge(order, existing, rows, "--accept-blanks" in sys.argv)
-    for title, notes in (("RE-READ CAME BACK WORSE: earlier row KEPT, new read NOT written", stats["worse"]),
-                         ("BLANK WRITTEN over a figure (a later filing, or --accept-blanks)", stats["blanked"]),
-                         ("NOT READ this run: any earlier row stands", unread)):
+    def listed(title, notes):
         if notes:
             print(f"\n  ⚠ {title}:")
             for n in notes:
                 print(f"       {n}")
+    listed("EARLIER ROW KEPT, new read NOT written (a worse re-read, or two same-day filings whose order is unknown)", stats["worse"])
+    listed("NOT READ this run: any earlier row stands", unread)
     bad = check_seasoning(existing)
     if bad:
         print("\n  ⛔ SEASONING CHECK FAILED — ledger NOT written (fails closed):")
@@ -1099,10 +1200,13 @@ def main():
             print(f"       {b}")
         return 2
     write_ledger(order, existing)
+    listed("FIGURE CHANGED or a later filing replaced the row: check it against the exhibit", stats["changed"])
+    listed("BLANK WRITTEN over a figure (a later filing, or --accept-blanks)", stats["blanked"])
+    listed("WRITTEN WITH A NAMED MISS OR INVALID", stats["partial"])
     print(f"\n  {LEDGER.name}: {stats['added']} new row(s), {stats['replaced']} replaced, "
           f"{stats['kept']} kept (an older, INVALID or worse read never overwrites a good row), "
           f"{len(order)} total (upsert on deal+collection_period); seasoning check PASS\n")
-    return 1 if stats["worse"] or stats["blanked"] or unread else 0
+    return 3 if unread or any(stats[k] for k in ("worse", "changed", "blanked", "partial")) else 0
 
 
 if __name__ == "__main__":
