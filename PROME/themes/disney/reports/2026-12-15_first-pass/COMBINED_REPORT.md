@@ -2,6 +2,8 @@
 
 **Written:** 2026-12-15 21:29 ET (`date`) by PROME session prome-737 (laptop). **For:** Will. **Status:** research only. No trade is proposed here; construction belongs to TERRY and nothing is done without Will's approval (root rule #5).
 
+> ⚠️ **Corrections after this snapshot (2026-12-15 21:48 ET, PROME; the text below is left as written).** CATO's independent review (`AGENTS/CATO/runs/2026-12-15_2140_disney-parks-review.md` (CATO 9f1cb04789)) changes three things. (1) **Section 9 does not forecast.** The 23-of-25 figure is accurate, but measured from the point a travel decline could be seen, Disney fell in only 8 of 25 cases over the next 20 sessions (median +2.48%); "a further 15% fall in travel has meant roughly 8% to 12% off Disney" is withdrawn. (2) **Cost growth of 5.5% to 7% is not fixed** (sections 2, 6): part of it follows volume and new ships. (3) **"Flat volume" overstates it** (section 2): last quarter attendance and spending both rose, about +7.1% combined. The current view is `PROME/themes/disney/theses/2026-12-15_price-outruns-the-consumer.md`.
+
 **What this is.** One evening's work on Will's idea, from four sources: MARCO (Florida tourism desk), CRUISE (cruise desk), a reader on Opus who read Disney's own filings and the market's pricing, and PROME's own price comparisons. Each number below names whose it is. PROME recomputed only the price comparisons. Prices are vendor closes, not live quotes; re-check before any fill.
 
 ---

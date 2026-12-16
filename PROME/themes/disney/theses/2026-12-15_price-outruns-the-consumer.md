@@ -1,6 +1,6 @@
 # Disney thesis: price outruns the consumer
 
-**Opened:** 2026-12-15 by Will's idea. **Last updated:** 2026-12-15 21:42 ET (`date`), PROME session prome-737. **This file is updated in place.** The change log at the foot says what moved and why. Detail and sources: `../reports/2026-12-15_first-pass/COMBINED_REPORT.md`.
+**Opened:** 2026-12-15 by Will's idea. **Last updated:** 2026-12-15 21:48 ET · prior 2026-12-15 21:42 ET (`date`), PROME session prome-737. **This file is updated in place.** The change log at the foot says what moved and why. Detail and sources: `../reports/2026-12-15_first-pass/COMBINED_REPORT.md`.
 
 **Status: OPEN, EARLY. No position, no card, no approval.** Research only; TERRY constructs, Will approves (root rule #5).
 
@@ -8,7 +8,7 @@
 
 ## 1. The thesis in one paragraph
 
-Disney is growing revenue at its US parks through price on roughly flat volume, while those parks' costs rise 5.5% to 7% a year whatever demand does. The consumer who pays those prices is weakening, and the weaker travel and leisure operators have already shown it. When Disney's price growth stops covering its cost growth, US park profit falls faster than revenue, and a share price that has risen about 27% on a higher valuation, not higher forecasts, has to come back. The aim is to be positioned before that is visible in Disney's own numbers.
+Investors have rewarded Disney for consumer resilience just as that resilience is becoming more expensive to maintain (CATO's wording, 12/15). Disney's US parks have leaned on price in their soft quarters, and their costs have grown 5.5% to 7% a year. Part of that cost growth follows volume, new ships and inflation and is not fixed (corrected 12/15 after CATO's review). The consumer who pays those prices may be weakening, and the weaker travel and leisure operators have already shown strain. If Disney has to give up price or attendance while costs keep growing, US park profit falls faster than revenue, and a share price that has risen about 27% on a higher valuation, not higher forecasts, has to come back. The aim is to be positioned before that is visible in Disney's own numbers.
 
 ## 2. What it is NOT
 
@@ -25,10 +25,10 @@ Recorded so the thesis does not drift back to versions the evidence already answ
 
 | Link in the chain | State | Latest evidence | Owner |
 |---|---|---|---|
-| Revenue growth is price, not people | **Supported** | spending per visitor +4% on attendance about +1% to +3%; Thanksgiving week room rate +7.2% on rooms sold +0.4% | filings reader; MARCO |
-| Costs rise regardless | **Supported** | US park costs +5.5% to +7% a year; revenue must grow 4% to 5% to hold profit | filings reader |
-| A slowdown hits profit hard | **Supported, on two cases** | revenue +2% to +3% went with profit −5% to −6% (Apr to Jun 2024; Oct to Dec 2024, a hurricane quarter) | filings reader |
-| Price power is cracking | **Early signs only** | per-visitor growth slowed from +5% to +4%; more targeted discounts; Disneyland froze entry and top tiers; park tickets bundled into 85 cruise sailings. Fan-site and press sourced | filings reader; CRUISE |
+| Revenue growth is price, not people | **Mixed** (was Supported; CATO 12/15) | True in the soft quarters: fiscal 2025 attendance −1%, spending +5%; Jan to Mar 2026 −1% and +5%, about +4.0% combined. NOT true last quarter: attendance +3% excluding the extra week and spending +4%, about +7.1% combined. Orlando market: Thanksgiving week rate +7.2% on rooms sold +0.4%; week ending 12/05 rooms sold −3.9% on flat rates, with the following week's bookings ahead (Visit Orlando, via CATO) | filings reader; MARCO; CATO |
+| Costs keep growing | **Partly** (was Supported; CATO 12/15) | US unit costs grew 5.5% and about 6.7%; but the annual report ties expenses to volume, launches, inflation and savings, so the rate is not fixed. Revenue growth needed to hold profit flat: 2.2% if costs grow 3%, 3.7% at 5%, 5.1% at 7% (CATO's sensitivity) | filings reader; CATO |
+| A slowdown hits profit hard | **Supported, on two cases plus Universal** | revenue +2% to +3% went with profit −5% to −6% (Apr to Jun 2024; Oct to Dec 2024, a hurricane quarter). Comcast's parks, Jul to Sep 2026: revenue −$120M including promotions, expenses +$40M, profit −$160M (−17.1%), worldwide. At +3% revenue, Disney's US profit changes by +$218M, −$186M or −$590M as costs grow 3%, 5% or 7%. About $185M of pre-tax shortfall anywhere in Disney would erase the gap between the $7.62 forecast and the $7.535 guidance floor (CATO) | filings reader; CATO |
+| Price power is cracking | **Early signs only; headline offers NOT deepening** (CATO 12/15: Walt Disney World's public package offers for 2027 match 2026's almost line for line, $40 / $75 / $150 a night, room-only maximum 25%, and the lowest tier's later-window saving is smaller, $60 against up to $75) | per-visitor growth slowed from +5% to +4%; more targeted discounts; Disneyland froze entry and top tiers; park tickets bundled into 85 cruise sailings. Fan-site and press sourced | filings reader; CRUISE |
 | The consumer who takes these trips is weakening | **Not yet measured** | asked of CARL for its Wed 12/16 wake | CARL |
 | Weaker operators have broken first | **Supported** | Six Flags −62% from its high; Universal park profit −17.1%; Carnival North America ticket revenue −$40M | prices; MARCO; CRUISE |
 | Disney's own numbers show it | **No** | attendance, spending, occupancy and bookings all positive to 2026-10-03; bookings "pacing up" on 2026-11-17 | Disney |
@@ -38,21 +38,36 @@ Recorded so the thesis does not drift back to versions the evidence already answ
 
 - **About 60% of profit is elsewhere.** Streaming profit nearly doubled in fiscal 2026; ESPN grew 7%.
 - **Cash returns.** $9B of buybacks a year (about 4% of the company) and a dividend raised 33%.
-- **Valuation is not stretched.** 17.0 times fiscal 2027 earnings against a five-year average of about 20 (secondary source).
+- **Valuation is not stretched.** 17.0 times fiscal 2027 earnings against a five-year average of about 20 (secondary source). ⚠️ The reader's "cheaper than any point in five years" at 13.9 times used earnings realised later, which cannot establish a low on the forecasts of the time; and the $7.49 starting forecast dates from about ten days after 10/06 (CATO). One point of valuation at unchanged earnings is $7.62 a share, about 5.9%.
 - **Disney's own leading indicators are positive,** and the next report (about 2027-02-01, estimated) covers the quarter where bookings were pacing up.
 - **It may have decoupled.** In the latest travel decline (08/05 to 09/23/2026) the travel basket fell 18.9% and Disney rose 1.7%.
 - **Being right about the consumer may not be enough.** The reader puts about 20% (unscored) on a parks guidance cut before September 2027.
 
-## 5. The question the evidence cannot yet answer
+## 5. Does a travel selloff predict a Disney fall? Mostly no (corrected 2026-12-15 after CATO's review)
 
-In 23 of 25 travel-stock declines since 2014, Disney fell too, by about half as much (median −11.9% against about −20%). The exception is the most recent. **Is Disney late, or different?** PROME's computation, unreviewed, hindsight-dated; table in the combined report's appendix.
+PROME's first finding stands as arithmetic and failed as a forecast. In 23 of 25 travel-stock declines since 2014 Disney fell too (median −11.9%). CATO reproduced all 25, then asked the question that matters for a position: what happened AFTER the decline could be seen?
+
+| Starting point that could be observed at the time | Cases | Disney down over the next 20 sessions | Median Disney return | Disney trailed the S&P 500 |
+|---|---|---|---|---|
+| First close with travel down 15% | 25 | 8 | +2.48% | 17 |
+| First close with travel down 10% | 38 | 17 | +0.98% | 24 |
+| Travel down 5% or more in two sessions | 40 | 19 | +0.51% | 27 |
+
+- **Why the two differ:** by the first close with travel down 15%, Disney had already fallen in 23 cases, by a median 9.04%. The fall happened alongside travel's, not after it.
+- **PROME's sentence to Will that a further 15% fall in travel "has typically meant roughly 8% to 12% off Disney" is WITHDRAWN.** It read a hindsight measurement as a forecast.
+- **If travel keeps falling** (known only afterwards): after a sharp two-day drop, travel was lower 20 sessions later in 20 of 40 cases; Disney fell in 15 of those 20, median −4.83%, but beat travel in 14. Where travel did not keep falling, Disney fell 4 times in 20, median +4.33%.
+- **For a pair** (short Disney against long travel): in the six cases where travel kept falling 20 sessions past a 15% decline, Disney beat travel in all six. The pair can lose on the travel side even when Disney falls. TERRY's question.
+- **What survives:** Disney has more often lagged the market than led it after travel weakness (17 of 25, median gap −2.55 points). That is relative weakness, a weaker claim than a fall.
+- **Is Disney late, or different?** Still open. Only two of 25 cases had Disney still up from the basket's peak at the first 15% crossing: too little history to say today's gap must close.
+
+Source: `AGENTS/CATO/runs/2026-12-15_2140_disney-parks-review.md` (CATO 9f1cb04789), with 103 completed windows in `AGENTS/CATO/runs/2026-12-15_2140_disney-travel-windows.csv`. CATO's own limits: the 5% cutoff and 20-day horizon were chosen after seeing the current move; today's constituents; one price vendor; clustered crises; no trading costs. No statistical edge established.
 
 ## 6. What would move the thesis
 
 **Strengthens it:**
-- Spending per visitor growing under about 2%, or US attendance negative, in the February or May 2027 report.
+- Attendance growth and spending-per-visitor growth read TOGETHER (multiply them), alongside the US unit's margin. Weakening combined spending with margin pressure is the strongest signal (CATO). Negative attendance alone is not a warning: Jan to Mar 2026 already had it, with profit +4.7%.
 - "Bookings pacing up" dropped, or parks guidance trimmed.
-- General-public discounts reaching spring and summer 2027; a further Disneyland price freeze or cut.
+- Comparable offers getting RICHER: same dates, hotel tier and ticket terms, effective family price. Broader availability, refundable deals, bigger savings on matching rooms, or offers reaching previously excluded holiday dates. An offer merely appearing on the calendar says little (CATO). A further Disneyland price freeze or cut.
 - Orlando room rates rising while rooms sold fall across consecutive peak weeks.
 - Orange County hotel tax falling two months running.
 - Disney falling more than the market on bad travel days, repeatedly.
@@ -64,15 +79,15 @@ In 23 of 25 travel-stock declines since 2014, Disney fell too, by about half as 
 - Hotel tax and rooms sold rising together through the winter peak.
 - Per-visitor spending re-accelerating with attendance positive.
 
-**Would close it:** not yet defined. To be set with Will and TERRY before any card.
+**Would close it:** not yet set; Will's to set. CATO's proposal (12/15): shelve this winter's consumer thesis if, through the May 2027 report, Disney still shows rising combined guest spending, stable comparable margins and intact guidance. Escalate if comparable discounts deepen into peak weeks alongside repeated room-night weakness, or Disney weakens its booking or profit outlook. Silence on bookings alone is ambiguous.
 
 ## 7. Timing
 
 | When | What | Why it matters |
 |---|---|---|
 | About 2027-02-01 (estimated) | results for Oct to Dec 2026 | least likely to show damage; watch per-visitor spending and the bookings language |
-| About May 2027 | results for Jan to Mar 2027 | **the first report likely to show it** |
-| About August 2027 | results for Apr to Jun 2027 | second test |
+| About May 2027 | results for Jan to Mar 2027 | **the first report likely to show it.** ⚠️ Calendar: this quarter gains Easter (2027-03-28) and loses New Year's, which moved into the quarter before; read it with care (CATO) |
+| About August 2027 | results for Apr to Jun 2027 | second test. ⚠️ Gives up Easter and laps the tariff refund of about $100M. If holidays prevent a fair comparison, read the first three quarters together (CATO) |
 | Jul to Sep 2027 quarter | laps the extra week | reported declines there are not a demand signal |
 
 ## 8. Watch list (signals that move before Disney reports)
@@ -117,3 +132,4 @@ From the brainstorm of 2026-12-15, unverified leads: Florida residents and annua
 
 - **2026-12-15 · prome-737** · Opened. First pass by MARCO, CRUISE and a filings reader on Will's idea. The tourist-volume versions were answered no; the price-against-cost mechanism (Will's point of 20:45 ET) became the thesis. PROME's first statement that the market was pricing no tourism weakness was corrected by Will at 21:14 ET (cruise and travel stocks were selling off). Will's framing at 21:19 ET set the test: anticipate, not confirm.
 - **2026-12-15 · prome-737** · 2026-12-15 21:42 ET: Will ruled row 925 A (register MARCO's hotel-tax prediction at 65%) and ordered the standing weekly watch, verbatim "register the hotel tax prediction and set up the weekly watch". §8 and §11 updated. No link in §3 changed state.
+- **2026-12-15 · prome-737** · 2026-12-15 21:48 ET: CATO's independent review folded in (`AGENTS/CATO/runs/2026-12-15_2140_disney-parks-review.md` (CATO 9f1cb04789); Will pasted its summary at 21:47 ET). §5 REWRITTEN: the 23-of-25 finding is accurate but does not forecast; measured from the point a travel decline could be seen, Disney fell in 8 of 25 over the next 20 sessions, median +2.48%. PROME's "8% to 12% off Disney" sentence withdrawn. §1 and §3: cost growth is not fixed; "price, not people" moved from Supported to Mixed (last quarter's combined growth about +7.1%); headline offers are not deepening. §6: watch signals sharpened to like-for-like offers and combined spending with margin; CATO's shelve and escalate tests recorded as a proposal for Will. §7: Easter and New Year's shifts. New evidence: Orlando rooms sold −3.9% in the week ending 12/05 on flat rates.
