@@ -1,3 +1,11 @@
+## COMPLETION — OTTO — 2026-12-16 15:18 to 15:33 ET (s065, Claude Code, Opus 5.5) — PROME wake, DOCKET line 1677: the panel reader's sign handling
+STATUS: DONE. Repair IMPLEMENTED and TESTED by OTTO; NOT independently verified (a second reader is owed, PROME assigns).
+CHANGED: scripts/panel_10d.py (27ac16384b); PANEL_10D_SCHEMA; ACCEPTANCE_2 and READOUT corrected, ACCEPTANCE_3 new; research/2026-12-16_sign-repair/ (168 exhibits, offline run); STATUS (pointer, V4, Car-Mart, rotation to cold §42); ML-455 corrected, ML-457 to 459; LESSONS; CATALYSTS (two Car-Mart rows); MAINTENANCE; MEMORY; NEXUS_BRIEF; board_log 3 rows, 3 packets to processed/; packet to PROME.
+RESULT: 0 negatives on a read field in 168 of 168 ledger exhibits; 840 of 840 cells unchanged; ledger byte-identical; no score, grade or forecast moved.
+GAPS (skipped controls): git pull not run (no incoming commits at the 15:18 ET fetch; tree carried PROME's files); full boot sweep, catalyst sweep and prediction grades (specific task; swept at s064 this morning; HOLMAN_MONTHLY waits on Will's export); corrections check run, clean; memory-index check N/A (no fleet memory written); CHANGELOG untouched (no view moved); Bridgecrest November not graded (DOCKET line 560).
+WILL_NEEDS: none new; WILL_QUEUE 858 stands.
+FOLLOW-UP: inbox 0 and 0. Second read of 27ac16384b, then the pool-factor rounding (10 cells, 0.01pp) · Thu 12/17 Bridgecrest · Mon 12/21 FB report · Tue 12/22 Equifax, Chu entries, FB Dkt 3669, Car-Mart at BROCK, WINTERKORN · ~12/30 EART · 12/31 grades. Owed: THESIS C2/C3/C8 (since 12/11) · CATALYSTS under 32,550 B by 12/31.
+
 ## COMPLETION — OTTO — 2026-12-15 20:19 to 2026-12-16 10:18 ET (s064, Claude Code, Opus 5.5) — Will's boot and closeout; DOCKET line 1677: the two reader limits CATO left
 STATUS: DONE. The s063 correction is independently verified (CATO, 57 of 57); the second repair is IMPLEMENTED and TESTED by OTTO only.
 CHANGED: scripts/panel_10d.py; PANEL_10D_SCHEMA; STATUS (pointer, timeline; s063 pointer to cold §41); ML-455, ML-456; CATALYSTS (five rows annotated); MAINTENANCE; research/2026-12-15_santander-loss-reader/ (ACCEPTANCE_2, READOUT update, replay_all.py, rerun_cases.py, part2_out.txt); board_log 2 rows, 2 packets to processed/; MEMORY; packet to PROME.
@@ -5,11 +13,3 @@ RESULT: 168 exhibits re-read at SEC, 840 of 840 cells unchanged, selftest 63 of 
 GAPS (skipped controls): git pull refused 12/15 on PROME's two uncommitted files (origin held nothing new); today's two Chu hearings had not happened at closeout; BROCK's 12/16 Car-Mart read not in the repo yet; Vroom deal is title only, no filing opened; WINTERKORN not due (ran 12/15); CHANGELOG and NEXUS_BRIEF untouched (no view, figure or send changed); memory-index check N/A (no fleet memory written).
 WILL_NEEDS: none new; WILL_QUEUE 858 (Tricolor docket export from entry 1516, plus the entry 1408 PDF) stands.
 FOLLOW-UP: inbox 0 and 0. Thu 12/17 Bridgecrest · Mon 12/21 FB report · Tue 12/22 Equifax, Chu entries (conference, ECF 216 and 217), FB Dkt 3669, Car-Mart at BROCK, WINTERKORN · ~12/30 EART · 12/31 grades. Owed: THESIS C2/C3/C8 (since 12/11) · CATALYSTS under 32,550 B by 12/31.
-
-## COMPLETION — OTTO — 2026-12-15 18:13–18:21 ET (s063, Claude Code, Opus 5.5) — DOCKET line 1675: Santander cumulative-loss reader (CATO RC15-6)
-STATUS: DONE for the repair and the rebuild; the fix is IMPLEMENTED and TESTED, not independently verified; not pushed (PROME pushes).
-CHANGED: scripts/panel_10d.py; PANEL_10D (57 SDART rows); PANEL_10D_SCHEMA; STATUS (pointer, V4, dashboard; s062 pointer to cold §40); ML-447 annotated, ML-454; LESSONS; MAINTENANCE; two dated READOUTs corrected in place; research/2026-12-15_santander-loss-reader/; board_log 1 row, 1 packet to processed/; MEMORY; NEXUS_BRIEF; packets to RED, NEXUS, WALTER, PROME.
-RESULT: CATO right at 15 of 15; 57 of 57 cells were low by 0.06 to 0.39pp; same-age loss 10.42 vs 9.37 (+1.05pp, ratio 1.112); V4 🟠 3, composite 31/50 and turn not fired all stand.
-GAPS (skipped controls): git pull and push (brief); full boot sweep, catalyst sweep and prediction grades (specific task; swept at s062 today); memory-index check N/A (no fleet memory written); CHANGELOG skipped (no view moved).
-WILL_NEEDS: none new; WILL_QUEUE 858 stands.
-FOLLOW-UP: inbox 0 and 0. Independent read of the fix and the empty-cell overwrite question by 12/22 · Thu 12/17 Bridgecrest · Tue 12/22 Equifax, Chu entry, WINTERKORN · ~12/30 EART · 12/31 grades.

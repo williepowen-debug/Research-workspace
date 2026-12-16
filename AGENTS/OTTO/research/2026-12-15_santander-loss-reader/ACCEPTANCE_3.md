@@ -21,7 +21,7 @@
 
 ## Result, 2026-12-16 15:31 EST (output: `../2026-12-16_sign-repair/acceptance_out.txt`)
 
-**C1 to C10 met, TESTED BY THE AUTHOR ONLY.** One offline command from the repository root, about 30 seconds, exit 0 only if every check passes:
+**C1 to C10 met, TESTED BY THE AUTHOR ONLY.** One offline command from the repository root, under a minute, exit 0 only if every check passes:
 
 `python3 AGENTS/OTTO/research/2026-12-16_sign-repair/run_acceptance.py`
 

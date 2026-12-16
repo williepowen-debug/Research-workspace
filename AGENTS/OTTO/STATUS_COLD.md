@@ -1166,3 +1166,23 @@ CRITICAL TIMELINE rows rotated at s057 (verbatim):
 ## 41. December 15 s064 rotation (verbatim; hot STATUS wins)
 
 > **s063 (Tue 12/15 evening, PROME wake D:L1675): CORRECTION, OTTO's own reader.** CATO (RC15-6) is right: `panel_10d.py` read Santander's OPENING cumulative loss, so all **57 of 57** Santander CNL cells were low by 0.06 to 0.39pp. Reader repaired, history rebuilt, 15 of 15 saved exhibits now match the issuer's printed ratio (ML-454; `research/2026-12-15_santander-loss-reader/READOUT.md`). **No conclusion changed:** V4 🟠 3, composite 31/50, turn rule not fired on Santander (+0.017pp; delinquency was never affected), newer deal still about 11% more lost at the same age (**+1.05pp: 10.42 vs 9.37**, was +1.03). Fix IMPLEMENTED and TESTED, **not independently verified**. Bridgecrest November still not on file at 18:19 ET, CARVANA tier NOT GRADED. Chu's pretrial conference continues Wed 12/16 11:00 ET (ML-452). s062 pointer cold §40.
+
+## 42. December 16 s065 rotation (verbatim; hot STATUS wins)
+
+> **s064 (Tue 12/15 night, Will's boot):** **the Santander loss correction is now independently verified:** CATO checked all 57 cells against the SEC exhibits (35 months: **10.42 vs 9.37, +1.05pp**). CATO's two remaining reader limits (rounding tolerance and signs; a worse re-read overwriting a good row) are repaired and tested by OTTO; all 168 exhibits re-read, 840 of 840 cells unchanged (ML-455; `research/2026-12-15_santander-loss-reader/ACCEPTANCE_2.md`). **No score moved:** V4 🟠 3, composite 31/50. **Bridgecrest November still not on file at 10:16 ET Wed 12/16**, CARVANA tier NOT GRADED. **12/16 closeout:** no outcome posted for the First Brands 12/15 hearing (feed through Dkt 4247); two letters filed in US v. Chu 12/15 (ECF 216, 217), text not public. Vroom securitization logged, title only (ML-456). Inbox 2 of 2 drained. s063 pointer cold §41.
+
+CRITICAL TIMELINE rows, both swept (outcomes also in `docket/CATALYSTS.tsv`):
+
+| 2026-12-03 (Thu) | CRMT rollover-debt documents, or APA termination | 🔴 BROCK-owned: no APA termination on the record (ML-431); BROCK NOT GRADED; V9 held at 4 until BROCK grades. Row cold §34 |
+| 2026-12-09 (Wed) | FB McHenry sale hearing, 13:00 CT · Chu Final Pretrial Conference 14:00 ET | 🟠 **SWEPT; text now public (12/15).** Chu: held 12/09; the court ruled on the motions in limine (ECF 178, 184, 198 terminated; content only in the transcript) and continued the conference to 12/16. No word on the trial date (ML-452). McHenry: JessCo Brakes $27.0M bid (Dkt 4217, 4222); no sale order found through Dkt 4241 (ML-453) |
+
+Cell text moved out of live rows (OTTO-33; auto transition-to-90+; Exeter recovery; OTTO-12; shelf activity; Manheim):
+
+- **The last two candidates are OUT (s060, ML-441):** St. Bernard Opportunity Fund I and both Frost funds were plaintiffs in the federal noteholder suit's First Amended Complaint, 1:26-cv-01622-JSR ECF 86, filed **4/16/2026**, before the 7/25 window. No live candidate; what remains is a new naming by 12/31, most plausibly in the Tricolor Ch.7 docket OTTO cannot see past Dkt 1515
+- (+2.0bp QoQ, +3.4bp YoY; highest since 2010 Q1, **not** a series high: 2008 Q3 to 2010 Q1 ran higher, peak 3.48% 2009 Q2; corrected 12/01, ML-415). Consistent with the 10-D panel. Balances $1.734T (row cold §29)
+- Second weak month (Sep mean 20.60); October-2025 mean 24.89, so −3.89 YoY. **OTTO-36 FALSIFIED** (ML-403). 🔴 on the < 25% band (reason cold §29). ⚠️ Autumn and winter months ran low last year too (Oct 24.89, Dec 24.20, Jan 19.20); small dollars ($2.5–5.3M liquidated)
+- 12/01 sweep: no exit found; Vroom's $200M Facility Two lapsed 9/30 (company's stated choice, lender unnamed); CACC/CPS term deals closed. Private lenders unseen (ML-406)
+- **EART 2026-5 PRICED** 12/08 (FWP; 424B5 12/10): $992.1M, class D +145, E +385, settles 12/16 (ML-445)
+- Oct was 206.8, +2% YoY on a low base.
+- the alert proxy covers 2025, not H2-2026 or proven prevalence; Point Predictive's Q3 edition (checked 12/01) has no H2 application rate.
+- 8 of 8 shelves issued in 2026 (12/01 run, ML-414), not proof of current access; EART 2026-5 on file 11/25, candidate retired (ML-405)
