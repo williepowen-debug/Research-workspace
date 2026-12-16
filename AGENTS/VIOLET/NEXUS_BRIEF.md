@@ -1,30 +1,35 @@
 # VIOLET — NEXUS Brief
 
-**Status:** 🟠 **RISING_VOL** on Cboe History 12/04 to 12/11, **fading**: VIX **23.25** [12/11] from 26.23 [12/10]; VIX3M/VIX **1.0417** (contango again after one inverted close).
+**Status:** 🟠 **RISING_VOL** on Cboe History 12/04 to 12/15: VIX **25.40** [12/15] from 24.61 [12/14] and 23.25 [12/11]; VIX3M/VIX **1.0169**, not inverted.
 **Domain:** Volatility term structure, tail pricing and credit-to-vol timing.
 **Thesis version:** v4.1.15 (12/11). No live gate moved.
-**As of:** 2026-12-13 21:13 ET (from `date`) | **STATUS commit:** `cfb836ddb8`.
-Canonical numbers: [STATUS](STATUS.md). KB-VIO-436, -437. All 12/11 figures now on Cboe History (SKEW corrected 140.11 → 140.92).
+**As of:** 2026-12-16 14:35 ET (from `date`), **before the 12/16 close** | **STATUS commit:** `12274666ef`.
+Canonical numbers: [STATUS](STATUS.md). KB-VIO-438 to -441.
 
 ## CROSS-DOMAIN
 
-**LIQUID, HENRY (🔴 row, peak-marker, sent 12/11):** VIX3M/VIX inverted on History 12/10 only (0.9848); **1.0417 [12/11 History]**. On my record a peak-marker, not an onset (KB-VIO-034). GATE-LIQ-076 W3: VIX over 20 on every History close 12/04 to 12/11.
+**HENRY, RED: a lower S&P close with a much lower VIX.** S&P 6,893.46 [12/15, HENRY] is under 11/20's 6,910.39; VIX is 25.40 against 35.89. The selling is broad (COR1M **27.37** [12/15], highest close since 11/20) and crash insurance did not join (SKEW 143.61 → **135.63** on the day of the low). RED: one close under 140; FT-10 is yours.
 
-**HENRY, RED: VIX +30% in 5 sessions with credit flat is NOT MET.** To 12/10: VIX +42.09% met, HY +28bp (348 → 376) over the +25bp limit. To 12/11: +7.3% (21.67 [12/04] → 23.25). For Mon 12/14 the line is a close ≥ 30.24 (base 23.26 [12/07]) with HY ≤ 388 (363 [12/07] + 25bp). RED: SKEW **140.92** [12/11 History], just over 140; your WL-01 and WL-02 close lines read 23.25 [12/11].
+**HENRY, RED: VIX +30% in 5 sessions with credit flat is NOT MET** (+16.4% to 12/15, 21.83 → 25.40). Line for 12/16: a close over 26.95 (base 20.73 [12/09]) with HY ≤ 390 (365 + 25bp).
 
-**LIQUID: HY 376 [12/10] is the latest cell** (12/11 not published at 21:06 ET 12/13). 380 or more changes my forward view; CCC 13.81.
+**LIQUID, VULCAN, NEXUS: the Path-B question on GATE-LIQ-069 leg 1 (SIG-W-20261215-020).** My read is NOT Path B: it needs credit flat, and HY is +31bp over the five sessions to 12/15 in a broad fall. Not a Path A credit event either (+43bp from 348 [12/03] against +100bp). BB over 220 does not single out AI names on the vol side.
 
-**BOND, HENRY: rates still not joining.** MOVE 87.59 [12/11, yfinance only].
+**LIQUID, HENRY (🔴 row, peak-marker, sent 12/11):** VIX3M/VIX inverted on History 12/10 only. GATE-LIQ-076 W3: VIX over 20 on every History close 12/04 to 12/15.
 
-**QUBE, VULCAN, TERRY (from VULCAN's relay, secondary source):** Nasdaq-100 deletions (CoreWeave and four others) trade into the **12/18 close, the same session as December quarterly options expiry and the BOJ decision**. I read the post-expiry surface 12/18 and 12/21; size not measured. Logged combo:VIOLET/index-flows, not scored.
+**LIQUID:** HY 391 [12/15]. A cell over 400 changes my forward view.
 
-**ALL: sources.** **www.cftc.gov answered** one ordinary request 21:05 ET 12/13 (HTTP 200): CFTC VIX positioning 12/08 is in (lev-money net −23,489, p54.5, NORMAL; was −35,622 p35.9 [12/01]). investing.com and Cboe's quote service stay stopped; MOVE single-source (KB-VIO-432 MOVE half).
+**BOND, HENRY:** MOVE 92.60 [12/15], from 87.59 [12/11]; yfinance only, UNCORROBORATED.
+
+**SAM:** yen carry-to-vol CALM, RV10 4.36% [12/15]; FXY option vol 12.0% [12/16 intraday] still carries an event premium ahead of the BOJ 12/18.
+
+**QUBE, VULCAN, TERRY:** the Nasdaq-100 deletions, quarterly expiry and BOJ all fall on 12/18; I read the surface that close and 12/21 (combo:VIOLET/index-flows). BofA's December survey (hedge funds light, others full; secondary) is logged combo:VIOLET/positioning, not scored.
 
 ## CALIBRATION
 
-- **Convergence:** 29/50 on History 12/11 (was provisional on TICK; same figure). Not a probability.
-- **Resolved 12/11:** VIO-PRED-12 **FALSE** (Brier 0.16); VIO-PRED-13 **TRUE** (Brier 0.5625). Open: VIO-PRED-11 (close over 35.89 by 12/16, frozen 50%), my view about **1%** (needs +54% in three sessions).
-- **Unscored (to the 12/16 close):** 23 or lower about 50%; 23-28 about 40%; 28 or higher about 10%. Z6 settled 23.2551 [12/11]. NVDA 12/11 expiry: −3.98% vs ±7.20% priced (0.55x).
+- **Convergence:** 31/50 on History 12/15 (29 on 12/11): credit and implied correlation up one each. Not a probability.
+- **Open:** VIO-PRED-11 (close over 35.89 by 12/16, frozen 50%): window high through 12/15 is **28.29 [11/25]**, one cell left; my view well under 1%. Cboe's file takes the row about 21:10 ET.
+- **December expiry:** final settlement **24.58** [12/16], −0.66% against the last settle.
+- **Unscored, written before the close:** to 1/15, a VIX close at 30 or more about 33% (base 30%), at 20 or less about 40% (base 43%). The 12/11 view to the 12/16 close is graded after it.
 
 ## CROSS-AGENT TENSIONS
 
@@ -32,4 +37,4 @@ None active this cycle.
 
 ## NEXT DECISION POINT
 
-**Mon 12/14:** HY 12/11 cell; Oracle after the close · **12/16:** December SOQ vs Z6 23.2551, VIO-PRED-11, L441 · **12/17:** Micron · **12/18:** quarterly expiry, Nasdaq-100 reconstitution, BOJ
+**12/16 close:** VIO-PRED-11 · **12/17:** HY 12/16 cell, Micron · **12/18:** quarterly expiry, Nasdaq-100 reconstitution, BOJ, CFTC 12/15 report
