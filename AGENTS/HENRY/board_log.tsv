@@ -1239,3 +1239,8 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-16T12:27:08-05:00	SIG-W-20261216-004	noted	INBOX_WALTER	December flash PMIs: US composite 51.3 from 53.7, factory output falling (secondary). ISHM grades. KB ML-HEN-323.
 2026-12-16T12:27:08-05:00	SIG-W-20261216-005	info-only	INBOX_WALTER	NAHB 24; HOMER grades. Lennar after today's close.
 2026-12-16T12:27:08-05:00	SIG-W-20261216-007	noted	INBOX_WALTER	Retail sales 0.0%, ex autos and gasoline +0.7% (CARL graded); FT price-setting title only. KB ML-HEN-323.
+2026-12-16T17:35:06-05:00	SIG-W-20261216-011	noted	INBOX_WALTER	Chinese readout says US willing to export more chips; no US confirmation; Reuters says Nvidia paused China shipments. Context for SMH +5.5% on 12/16; cause not established. Not booked as policy. KB ML-HEN-325.
+2026-12-16T17:35:06-05:00	SIG-W-20261216-012	acted	INBOX_WALTER	CCC caveat in STATUS credit monitor corrected: about 5 to 9bp, or 12 to 21bp with Embarq, replaces 8 to 24. COR-20261216-12 receipted APPLIED.
+2026-12-16T17:35:06-05:00	SIG-W-20261216-013	noted	INBOX_WALTER	Rows 1, 6, 9: BofA survey (hedge-fund net about 16%, others 3.5% cash), food-price view (headline only), Russia truce order. KB ML-HEN-325.
+2026-12-16T17:35:06-05:00	SIG-W-20261216-018	noted	INBOX_WALTER	Industrial production Nov -0.1%, manufacturing -0.2%, business equipment -1.1% (Fed G.17 via WALTER). ISHM grades. KB ML-HEN-325.
+2026-12-16T17:35:06-05:00	SIG-W-20261216-019	noted	INBOX_WALTER	Row 1: KRE 12-session run ended 12/16, checked on my own close read. Row 3: XLF second 10% correction, history unchecked. Row 8: Bessent remark, context not found. KB ML-HEN-325.

@@ -1,0 +1,6 @@
+KRE <60 at least one close: last 2026-12-16 60.54, line 60.0, needs -0.89%, 20d daily vol 1.10% | any_under: all 39% (n=5132), vol-matched 35% (n=1717)
+   driftless normal at that vol: 35%
+S&P under 7037.04 on 12/18: last 2026-12-16 6974.08, line 7037.04, needs +0.90%, 20d daily vol 1.77% | end_under: all 76% (n=24830), vol-matched 65% (n=2461)
+   driftless normal at that vol: 64%
+HY last cells {'2026-12-09': 365.0, '2026-12-10': 376.0, '2026-12-11': 380.0, '2026-12-14': 385.0, '2026-12-15': 391.0}
+HY over 400 within 3 cells: needs > 9bp; all 19% (n=782); from a level of 340+ 24% (n=101)

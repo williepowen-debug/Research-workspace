@@ -1,0 +1,26 @@
+===== SPX GAMMA FLIP  (asof 2026-12-16, <= 14d, 1,687 contracts, src=yfinance) =====
+  ⛔ NOT THE CANONICAL CHAIN (cboe not selected): sign, flip and walls here are unreliable, publish nothing.
+  SPX spot        6,974.08
+  Net GEX @ spot  -0.0 $B/1%   -> NEGATIVE (dealers AMPLIFY)
+  Zero-gamma FLIP ~6,999
+                  spot is -25 pts BELOW (neg-gamma) the flip
+  Call wall       5,750  (clean #1, +27% over #2)
+  Put wall       7,845  (clean #1, +98% over #2)  <- SPX BELOW put wall (intensified downside feedback)
+  (FREE-TIER proxy: absolute $B assumes long-call/short-put dealer gamma; the FLIP + sign are the robust reads)
+
+===== SPX GAMMA FLIP  (asof 2026-12-16, <= 35d, 3,200 contracts, src=yfinance) =====
+  ⛔ NOT THE CANONICAL CHAIN (cboe not selected): sign, flip and walls here are unreliable, publish nothing.
+  SPX spot        6,974.08
+  Net GEX @ spot  -0.0 $B/1%   -> NEGATIVE (dealers AMPLIFY)
+  Zero-gamma FLIP ~6,996
+                  spot is -22 pts BELOW (neg-gamma) the flip
+  Call wall       5,750  (clean #1, +27% over #2)
+  Put wall       7,845  (clean #1, +98% over #2)  <- SPX BELOW put wall (intensified downside feedback)
+  (FREE-TIER proxy: absolute $B assumes long-call/short-put dealer gamma; the FLIP + sign are the robust reads)
+
+===== CROSS-HORIZON CHECK (audit E2) =====
+  Flip band       6,996-6,999  (14d ~6,999 · 35d ~6,996)
+  Regime          14d NEGATIVE · 35d NEGATIVE
+  Call  wall      ✓ PUBLISH: 5,750 at both horizons (clean at both)
+  Put   wall      ✓ PUBLISH: 7,845 at both horizons (clean at both)
+  PUBLISHED.tsv NOT written (pass --publish to record this read)
