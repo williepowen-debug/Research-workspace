@@ -1,0 +1,74 @@
+<section id="dis-payoff-2027" aria-labelledby="dis-heading" class="tabular-nums">
+  <style>
+    #dis-payoff-2027 .dis-head {padding-inline-end:92px;margin-bottom:14px}
+    #dis-payoff-2027 .dis-line {display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 14px}
+    #dis-payoff-2027 .dis-rail {position:relative;display:flex;height:24px;margin:32px 0 6px;background:color-mix(in srgb,var(--foreground) 9%,transparent)}
+    #dis-payoff-2027 .dis-cost {position:absolute;inset:-4px auto -4px 39%;border-left:1.5px dashed var(--foreground)}
+    #dis-payoff-2027 .dis-cost span {position:absolute;bottom:100%;left:0;transform:translateX(-50%);white-space:nowrap}
+    #dis-payoff-2027 .dis-returned {background:var(--viz-series-1);width:20%}
+    #dis-payoff-2027 .dis-extra {background:var(--green);width:0}
+    #dis-payoff-2027 .dis-total {font-weight:500;font-size:1.25em}
+    #dis-payoff-2027 .dis-result {margin-top:16px}
+  </style>
+  <div class="dis-head">
+    <h3 id="dis-heading">One Disney put spread at expiration</h3>
+    <div class="text-muted text-small">September 17, 2027 · $120 and $110 strikes · Before fees</div>
+  </div>
+  <label class="form-label" for="dis-close">
+    <span class="dis-line">
+      <span>Disney closing price</span>
+      <strong id="dis-priced">$118.00</strong>
+    </span>
+    <input type="range" class="form-range" id="dis-close" min="100" max="135" step="0.10" value="118">
+  </label>
+  <div class="dis-line text-small text-muted"><span>$100</span><span id="dis-change">−5.8% from $125.20</span><span>$135</span></div>
+  <hr>
+  <div aria-live="polite" aria-atomic="true">
+    <div class="dis-line"><span>Value of the two options together</span><strong id="dis-gross">$200</strong></div>
+    <div class="dis-rail" aria-hidden="true">
+      <div class="dis-returned" id="dis-back"></div>
+      <div class="dis-extra" id="dis-profit"></div>
+      <div class="dis-cost"><span class="text-small">$390 paid</span></div>
+    </div>
+    <div class="dis-line text-muted text-small"><span>$0</span><span>$1,000 maximum</span></div>
+    <div class="dis-line dis-result"><span>Net result after the $390 cost</span><strong class="dis-total" id="dis-net">−$190</strong></div>
+  </div>
+  <div class="text-small text-muted">Break-even share price of $116.10</div>
+</section>
+<script>
+(() => {
+  const root = document.getElementById('dis-payoff-2027')
+  const part = name => root.querySelector('#dis-' + name)
+  const input = part('close')
+  function update() {
+    const price = input.valueAsNumber
+    const payout = Math.min(1000, Math.max(0, 12000 - Math.round(price * 100)))
+    const net = payout - 390
+    const move = (price / 125.20 - 1) * 100
+    const label = '$' + price.toFixed(2)
+    input.setAttribute('aria-valuetext', label)
+    part('priced').textContent = label
+    part('change').textContent = (move < 0 ? '−' : move > 0 ? '+' : '') + Math.abs(move).toFixed(1) + '% from $125.20'
+    part('gross').textContent = '$' + payout.toLocaleString('en-US')
+    part('back').style.width = Math.min(payout, 390) / 10 + '%'
+    part('profit').style.width = Math.max(0, net) / 10 + '%'
+    part('net').textContent = net === 0 ? '$0 · Break even' : (net < 0 ? '−$' : '+$') + Math.abs(net)
+    part('net').style.color = net === 0 ? 'var(--foreground)' : net < 0 ? 'var(--red)' : 'var(--green)'
+  }
+  function restore(state) {
+    const price = state?.modelContent?.disClose
+    input.value = Number.isFinite(price) && price >= 100 && price <= 135 ? Math.round(price * 10) / 10 : 118
+    update()
+  }
+  restore(window.openai?.widgetState)
+  input.addEventListener('input', update)
+  input.addEventListener('change', () => {
+    update()
+    window.openai?.setWidgetState?.({modelContent:{disClose:input.valueAsNumber},privateContent:null}).catch(() => {})
+  })
+  window.addEventListener('openai:set_globals', event => {
+    const globals = event.detail?.globals
+    if (globals && 'widgetState' in globals) restore(globals.widgetState)
+  })
+})()
+</script>
