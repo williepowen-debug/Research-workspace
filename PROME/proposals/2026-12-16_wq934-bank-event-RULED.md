@@ -63,3 +63,73 @@ Recorded 2026-12-16 15:51 ET (`date`) by PROME session prome-20e (context 20e5f7
 **Not decided by this ruling, and not assumed:** the Huntington event's status tonight. REGINALD's present condition, KREW's present suspension and TERRY's present void line stay in force until the reconciled wording is encoded in each desk's own file. The KRE card stays DEAD (WILL_QUEUE 921 B).
 
 **Procedure PROME follows:** REGINALD, KREW and TERRY each draft their own part at their after-close sessions on 12/16, with this record open. PROME lays the three side by side, checks them against the four refinements and for any new number, and returns differences to the owners. LIQUID confirms its part Fri 12/18. PROME shows Will the one reconciled wording in chat before any desk encodes it; a point the owners cannot settle, or a number one of them wants, goes to him as a question. Tracked on the DOCKET row registered with this ruling.
+
+## The three drafts side by side (assembled 2026-12-16 16:39 ET, `date`, by PROME session prome-20e; DRAFT, nothing encoded, LIQUID not yet asked)
+
+Each block is the owner's own wording, copied from its memo: REGINALD `PROME/inbox/processed/2026-12-16_from-REGINALD_after-close.md` (with its 16:23 ET additions, commit 0751f0812d); TERRY `PROME/inbox/processed/2026-12-16_from-TERRY_934-draft-revised.md` (replaces its 16:20 text); KREW `PROME/inbox/processed/2026-12-16_from-KREW_after-close.md`. Each desk wrote after reading the earlier drafts. The memos govern if a copy here differs.
+
+### 1. REGINALD: what is named, what is emerging, when an event ends
+
+> REGINALD names an event only on a document or a statement by the bank, its regulator, a court or the other party to the deal. It is one of two classes.
+>
+> **Serious:** (1) a failure or seizure; (2) a run by depositors or lenders; (3) a capital shortfall or a missed payment; (4) emergency financing: money raised to meet withdrawals, a payment or a capital need that the bank's ordinary funding could not meet; (5) a rescue: a sale, merger or investment made because the bank could not carry on alone, or with government support; (6) a material interruption to deposit access: customers generally cannot withdraw or move their money.
+>
+> **Other:** any other trouble at one bank that is on the record, such as a statement that data were taken or accounts were reached.
+>
+> Each event is labelled serious or other, and one-bank or bank-wide. A price fall alone never names an event.
+
+Not serious by itself: ordinary Federal Home Loan Bank or discount-window borrowing, a planned share or bond sale, one app or website down while customers can still reach their money another way, a holder buying shares in the market. The stated purpose of the document decides emergency against ordinary and rescue against ordinary deal; if it leaves the question open, it is at most emerging trouble. "Material" interruption: customers generally, cannot withdraw or move money, and no other ordinary way works; no number of hours. **Bank-wide:** the same trouble, serious or other, on the record at two or more banks, or an official statement or report showing it across banks.
+
+> **Credible emerging trouble:** a report that a serious kind of trouble is happening or about to happen at a named bank, from a source that can be identified and could know, but not yet on a document or statement. REGINALD calls it the same minute, with the source and what would settle it. It puts an unfilled order under review. It does not switch off KREW's odds.
+
+It ends when the fact goes on the record (it is then named), when the bank or its regulator answers the specific report on the record and REGINALD finds nothing that contradicts the answer ("contained"), or when REGINALD withdraws it and says what it checked. A price fall alone never starts it.
+
+> **End of an isolated event:** REGINALD declares the end in one dated line, when both are true. First, the trouble itself is settled on the record: for a failure, depositors can use their money at the new bank or have been paid; otherwise access is restored, the emergency money is repaid or replaced by ordinary funding, the rescue has closed, the capital is restored or the payment is made. Second, it stayed at one bank: the Fed's two weekly reports (H.4.1 and H.8) covering the days after the event are out, REGINALD has read them and sees no spread, and neither REGINALD nor LIQUID has named the same trouble elsewhere or called it bank-wide.
+>
+> If the fact proves wrong, the event is withdrawn and nothing waits. If a second bank has the same trouble, or either desk calls it bank-wide, this end rule does not apply.
+
+### 2. TERRY: unfilled orders on future cards
+
+> **Void.** Before a fill, this order is void when, after the card is approved, REGINALD names a serious event at any bank of any size, or calls trouble bank-wide. A void order does not come back by itself. A new one needs a fresh price and Will's approval, even after KREW's ordinary odds resume. A card written while an event is open names that event and says why it is still offered.
+>
+> **Caution.** Any other event REGINALD names at one bank goes to Will beside the card the same session and voids nothing.
+>
+> **Temporary review.** When REGINALD calls credible emerging trouble, the order is on hold: no new order is placed. TERRY reviews it the same session with REGINALD's facts. Will is told that session, at once if an order could be working at his broker, because only he can cancel it: what is known, what is not, and TERRY's recommendation. The order **stands** when REGINALD withdraws the call, says the trouble is contained, or names it as a lesser event at one bank, and TERRY has re-checked the card's price terms. The order is **void** when the void line above is met or the card's entry window ends. If neither has happened by the next session, TERRY says so to Will and he decides. Silence never puts an order back.
+>
+> **LIQUID's indicators.** Trouble LIQUID names from its own funding and credit indicators counts as LIQUID words it; TERRY does not ask it for a filing or a statement. LIQUID says whether what it names voids the order or puts it under review. **[FOR LIQUID TO CONFIRM, Fri 12/18. Not agreed.]**
+>
+> **Cards on one bank's own stock.** Any event REGINALD names at that bank voids the order.
+
+### 3. KREW: the KRE odds
+
+> **Off.** KREW's ordinary odds go off when REGINALD names a serious event at any bank of any size, or REGINALD or LIQUID calls trouble bank-wide, or LIQUID names trouble from its own funding and credit indicators that LIQUID says should switch them off. The serious kinds are REGINALD's six. KREW points to that list and keeps no copy. KREW does not judge severity. While off, the view shows OFF, the event, the date, and which condition for coming back is still missing. KREW keeps computing the figures for grading only.
+>
+> **Credible emerging trouble.** The odds stay on and unchanged. Directly beside them, the reader sees a caution: the bank, what is reported, who reported it, when REGINALD called it, and the words "these odds come from KRE's ordinary history and do not include this". KREW does not shade the number. The caution comes off when REGINALD withdraws the call or says the trouble is contained. If REGINALD names a serious event, the odds go off. An "other" event at one bank gets the same caution until REGINALD ends it.
+>
+> **Coming back.** The odds come back at the first KRE close after REGINALD's dated line saying the event has ended, if on that day no other serious event is open and neither REGINALD nor LIQUID has trouble standing as bank-wide. KREW computes them fresh from that close and never carries the old figure over. Until the current horizon ends, a note beside them says the event happened inside it. If REGINALD withdraws an event because the fact was wrong, the same step applies to the withdrawal line. No line from REGINALD means the odds stay off, however long it has been. If REGINALD is not running, PROME asks; KREW does not decide it alone. After bank-wide trouble this rule does not apply: KREW proposes and Will rules.
+
+### PROME's check against Will's four refinements
+
+| His point | Where it is met | State |
+|---|---|---|
+| 1. Emergency financing, rescue transactions, material interruptions to deposit access | REGINALD's serious kinds 4, 5 and 6, each on a document or statement; TERRY and KREW point to that one list and keep no copy | Agreed by all three |
+| 2. Credible emerging trouble: a temporary review of an unfilled trade, KREW's odds not automatically invalidated | REGINALD defines it; TERRY's Temporary review; KREW's odds stay on with a caution beside them | Agreed by all three |
+| 3. Confirmed failures conservative at any size; how and when ordinary odds resume after an isolated event | A failure is serious at any bank of any size (void, odds off). REGINALD's end line, then KREW's "first KRE close after it", computed fresh | Agreed by all three |
+| 4. LIQUID keeps authority over its own indicators | REGINALD's fact test binds REGINALD only; TERRY's and KREW's LIQUID sentences are left for LIQUID to word | OPEN until Fri 12/18 |
+| Simple; no additional numerical thresholds without evidence | Numbers in the text: "two or more banks" (from option A as ruled) and the Fed's "two weekly reports" (a count of named reports). No level, percentage, size or hours figure was added; REGINALD declined to write its two watch levels into the rule because they are untested | PROME found no new threshold |
+
+**No difference is left among the three drafts on the wording itself.** Open points:
+
+1. **Huntington under the new wording (REGINALD's word, asked 12/16):** candidate or "other"? Its draft says candidate; KREW notes the 12/13 statement confirms an incident. Either way KREW's odds would be on; only the caution differs.
+2. **Transition sentence (KREW asks for it):** on the day the wording is adopted, REGINALD states under the new rule what each open event is; if none is serious, KREW's odds come back at the first KRE close after that line.
+3. **LIQUID's part**, Fri 12/18.
+
+**Consequences the owners want Will to see in plain words (all three raised or accepted them):**
+
+- **Two banks, one lesser trouble.** The same trouble on the record at two or more banks is bank-wide, even if it is not a serious kind. One data theft at two banks through a shared supplier would void unfilled orders and switch KREW's odds off. It follows from option A as ruled; the cost is a missed entry.
+- **What "any size" costs (KREW).** Seven US banks failed in 2026. With the odds off for about two weeks after each, as REGINALD's end rule would have worked for United Fidelity (failed 11/27, earliest end 12/11), they would have been off on 65 of 241 sessions (27%), mostly over small banks. KREW follows the ruling and does not ask to change it. Its count, not a test.
+- **The end rule is slow on purpose** (REGINALD): it waits for the trouble to be settled on the record and for two weekly Fed reports. A bank that never says its emergency money is repaid keeps the event open until a filing does.
+- **After bank-wide trouble no resume rule is written:** KREW proposes and Will rules at that time.
+- **It can still be late** (TERRY): prices often move before facts; a hold can miss a good entry; a label here does not cancel an order at the broker, only Will can.
+- **"Credible" is a judgment** (REGINALD): a press report with unnamed sources counts only if the outlet is identified and could know.
+
