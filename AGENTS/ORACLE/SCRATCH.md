@@ -1,33 +1,33 @@
 # ORACLE — SCRATCH (canonical session handoff)
 
-**Last updated:** 2026-12-14 10:19 ET (`date` at writing) · **Box:** desktop `DESKTOP-BC6EF81`, Kalshi SIGNED · PROME-spawned due-row session (prome-95f; Claude Code, Opus 5.5; launched from PROME's cwd, four instruction files read through the bounded reader to eof). One touch, no pull, no push. Prior: 12/13 20:53 ET.
+**Last updated:** 2026-12-16 11:57 ET (`date` at writing) · **Box:** desktop · PROME-spawned due-row session (prome-20e; Claude Code, Opus 5.5; launched from PROME's cwd, instruction files read through the bounded reader to eof). Prior: 12/14 10:19 ET.
 
-## CHANGES SINCE 12/13
+## CHANGES SINCE 12/14
 
-- **January hike GRADED 12/14 (KB-ORC-233):** Kalshi 80 / PM 80.5 / futures +21.8bp = 87% at 15:14-15:15Z; above TERRY's 65 line by 15 / 15.5 (packet 9bc475ed1a). +13 to 14 since 12/11's graded 66 / 67.5; PM Δ7d +27 -> LIQUID packet 9256886297. Cause not established.
-- **AI downturn GRADED 12/14 (KB-ORC-234):** 47.75 (liq $24.9K), VX-ORC-06 Alert holds (7.75 above 40). NVDA 127.72, SOXX 135.91 at 10:16 ET.
-- **Iran no-strike legs (KB-ORC-234):** through 12/15 75.5 (82.0 on 12/11), 12/31 36.5, 1/31/27 22.0: thin books; after the claimed Hengam strike. PM 'Iran targets Kuwait by 12/31' RESOLVED YES 12:17Z 12/14 (intercepts count). FALCON packet 19d326781f.
-- **Coverage sweep run 12/14 (KB-ORC-235):** nominations only (crude ATH by 3/31/27 -> BRENT; megacap default quotes -> BROCK context). Next sweep due 12/21.
-- **Routine collision (MAINTENANCE 2026-12-14):** laptop routine, live session and desktop routine all pulled in the 10:15 minute; identical values; desktop receipt FAIL is false. The laptop is awake on a desktop day (second case).
+- **AI-downturn contract RESOLVED YES 00:33 ET 12/16 (KB-ORC-236).** Met at the 12/15 close: NVDA 119.22, SOXX 128.40, SMCI 21.09. VX-ORC-06 RETIRED with its instrument.
+- **ORACLE's rule reading corrected on four points (KB-ORC-237);** CATO RC15-10 holds. New habit: read the clarification feed (MAINTENANCE 2026-12-16).
+- **Graded reads 12/15 and 12/16 (KB-ORC-238):** BTC under $40K 60.0 (Critical, +31.2 in 48h); January hike 77.5 / 79; both Iran pause legs RESOLVED YES.
 
-## WHAT I DID (12/14)
+## WHAT I DID (12/16)
 
-- Boot: four instruction files to eof (root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, ORACLE CLAUDE.md 5); inbox 0 + 0 (census); routine_check run; corrections PASS rc 0; Kalshi SIGNED. Skipped: `git pull` (brief), read of PREDICTION_MARKET_METRICS.md (no dislocation work), `history --write` (history command still broken, owed build).
-- Reads 15:08-15:16Z 12/14: pull --log both venues, CLOB and Kalshi books, Gamma rules (no-strike 12/15, Iran targets Kuwait), yfinance ZQF27/ZQG27, NY Fed EFFR, FORGE fetch NVDA/SOXX, searches (Kuwait, Hengam, Iran), coverage sweep, one WebSearch on the January move.
-- KB-ORC-233, 234, 235; VX-ORC-06 updated; STATUS alerts; MAINTENANCE entry; NEXUS_BRIEF folded; packets TERRY, LIQUID, FALCON; memo `PROME/inbox/2026-12-14_from-ORACLE_due-row-12-14.md`.
+- Boot reads to eof; inbox 1 + 1 drained; routine_check; corrections PASS. Skipped: `git pull` (shared tree dirty with other desks' work), PREDICTION_MARKET_METRICS.md (no dislocation scoring), a new `pull --log` (the 10:15 routine read is the day's read), `history --write` (broken, owed build).
+- KB-ORC-236 to 238; VX-ORC-06, 07; STATUS; watchlist (three pins retired); MAINTENANCE; NEXUS_BRIEF; packets BROCK, VULCAN, TERRY, NEXUS, RED; evidence `domain/sources/2026-12-16_ai-downturn-rule-and-settlement.md`; memo `PROME/inbox/2026-12-16_from-ORACLE_ai-downturn-contract-settled-rule-corrected.md`.
 
 ## NEXT SESSION (dated, priority-flagged)
 
-- **🟠 Tue 12/15 10:15 ET routine read:** no-strike through-12/15 leg date (75.5 thin; resolves by consensus with a 3-day buffer, closes 12/16 04:59Z market end, buffer to 12/18); strike-vs-oil, diplomacy-drift, ai-unwind-read, venue-legal-risk reviews; Kalshi gap-fill re-check (WQ-305). A live session taking a read starts it before 10:13 or after 10:17 ET (MAINTENANCE 2026-12-14).
-- **🟡 Not done 12/14 (bounded session):** chunked `clob_history()` build (MAINTENANCE.md 2026-12-13 design); December U3 Kalshi roll (prints 2027-01-08); PM shutdown-by-3/20/27 3-day re-check (31.5 on 12/13, thin); HY OAS FRED cell (LIQUID's series; context only).
-- **🟠 Laptop session (whenever next; D:L1508, the two items left):** (b) move the laptop crontab to minute 45 (WQ-859 A change 2); (c) the laptop pulls the updated script and .gitattributes (`SCHEDULED_RUNS.md`). The laptop ran the 12/14 routine while the desktop was active.
-- **🟡 12/17-18:** BOJ (PM 98.5 12/07) -> SAM. **12/21:** next coverage sweep. **About 12/25:** January WTI ladder. **Before 2027-01-01:** 2027 NYSE holidays into `NYSE_CLOSED`.
+- **🟠 Mon 12/21 (D:L1650):** coverage sweep; the reporting fix for both machines' receipts (CATO RC14-5); laptop offset (WQ-859 A).
+- **🟠 OWED since 12/15, not done 12/16 (session bounded to D:L1680):** Kalshi gap-fill re-check (WQ-305); combination-theme reviews strike-vs-oil, diplomacy-drift, venue-legal-risk (ai-unwind-read was reviewed 12/16, KB-ORC-236 to 238).
+- **🟡 BTC $40K leg at 60 (deep):** re-read at the next session; no owner desk named for it.
+- **🟡 Builds owed:** chunked `clob_history()` (MAINTENANCE 2026-12-13); December U3 Kalshi roll (prints 2027-01-08); PM shutdown-by-3/20/27 3-day re-check (31.5 on 12/13, thin).
+- **🟠 Laptop session (D:L1508, two items):** (b) move the laptop crontab to minute 45 (WQ-859 A change 2); (c) the laptop pulls the updated script and .gitattributes (`SCHEDULED_RUNS.md`).
+- **🟡 12/17-18:** ECB and Bank of England 12/17, BOJ 12/18 -> SAM; no-strike through-12/15 leg resolves about 12/18. **About 12/25:** January WTI ladder. **Before 2027-01-01:** 2027 NYSE holidays into `NYSE_CLOSED`.
 - **🟡 Open with others:** January Fed gate: none encoded (PROME's/Will's ask); WQ-599 daily-grading owner; stablecoin legs (WQ-864 watch).
 
 ## CARRY-FORWARD
 
-- **Push state:** 12/14 session commits are LOCAL; PROME pushes (brief: do not push). 12/13 and the 12/14 routine commits (54b6e8488a laptop, 08157b86ff desktop) are on origin/master (seen 10:18 ET 12/14).
-- **AI-downturn rules (KB-ORC-214, 215):** 3 of 8 events "within 90 days of this market's specified timeframe"; stock legs = a closing price down X% from an "all-time high" (peak type unstated). SOXX highs 6/22: closing as traded 218.34 (line 131.00), dividend-adjusted 218.19 (130.92), intraday 218.65 (131.19) / adjusted 218.51 (131.10). NVDA line 119.62. Polymarket data-api trades returned HTTP 410 on 12/08.
+- **Push state:** see the 12/16 memo's receipt; 12/14 commits are on origin.
+- **AI-downturn contract: SETTLED, nothing to carry.** Rule and lines: KB-ORC-236.
+- **Any Polymarket rule:** read `gamma-api.polymarket.com/market-clarifications?market_id=<id>` as well as the description (MAINTENANCE 2026-12-16).
 - **Touch model for by-date dip markets:** P ≈ 2·N(ln(L/S)/(σ√T)), zero drift; an upper bound when realized volatility is high.
 - **Fees:** Polymarket fee = C × feeRate × p × (1−p), economics rate 0.01, taker only (docs). Kalshi base taker fee 0.07 × P × (1−P) per contract, confirmed in Kalshi's own CFTC filing of 2026-10-14 (excerpt `domain/sources/2026-12-09_kalshi-cftc-filing-2026-10-14-taker-fee-excerpt.txt`); rounding and maker terms unverified. ⛔ **kalshi.com (web) is a STOP** (Vercel Security Checkpoint, 12/09 19:08:51Z, WQ-847 B): never contact it again; the signed API host api.elections.kalshi.com is separate and works. ⚠️ www.cftc.gov: treat as stopped (fleet list names its flat file); PROME rules the scope.
 - **Kalshi `orderbook_fp`:** yes_dollars = YES bids, no_dollars = NO bids, best price last; YES ask = 1 − best NO bid.
@@ -64,7 +64,7 @@
 - **Fleet registered forecasts go stale against deep markets (n=2):** HEN-63 is still 70 against 98 on the same letter (12/04). Tested by 12/9 and 12/17.
 - **The market reads labor prints as information about SIZE and January, not about whether the Fed hikes in December (n=1, 12/04):** total December hike odds held at about 98 through a -6K print; only the +50 tail and January moved (KB-ORC-189). Test: the 12/9 statement and projections vs January's reaction. **12/09 point:** the statement and dots moved January +8 to +11 within two minutes (PM 56.5 -> 64.5, Kalshi 0.60 -> 0.69) while December was already settled: consistent (n=2). **12/10 point:** a soft CPI print moved January UP 5 to 6 (KB-ORC-221): the January price is not tracking the inflation print's direction; claims printed the same minute.
 - **The crowd separates Gulf violence from US strikes on Iran and from supply loss (strengthening, 11/26):** pause 72 and oil tail 0.7 while Iranian and Houthi strikes widen. HAWK and BRENT own the reality.
-- **The AI-downturn market trades Nvidia news and a rules reading, not a downturn forecast (n=5; 12/09 counterexample: a one-wallet overnight spike with no news found, KB-ORC-217):** distances measured 12/08 (SOXX on its line, NVDA 10.24 above). Test: 12/09 to 12/31 moves vs Nvidia news and any UMA clarification. 12/10: +8.5 on about $1K as NVDA fell 3.1% after the 10-Q (n=6, KB-ORC-224). 12/11: +24.6 as SOXX closed under its rule line (KB-ORC-229): the first move driven by a measured rule crossing, consistent with 'trades the rules reading' (n=7).
+- **CLOSED 12/16: "the AI-downturn market trades a rules reading, not a downturn forecast".** It settled on NVDA's close. True that it was a rules contract; overstated after the venue's 12/11 clarification removed the SMCI doubt (KB-ORC-237).
 - **A crash is priced in AI and crypto; no credit accident and no Fed rescue are priced (n=2: 12/08, and 12/11 after a 3% equity day with HY +11bp, KB-ORC-230):** December hike 98, January hike about 54, bank failure and MSTR legs flat. Test: does a credit leg move if BTC breaks $40K?
 - **Bank-failure crowd = the 2024–25 prior, not 2026 data:** F-1 supports it (n=5). The book is still under $5K.
 - **Crowd misses on prints lean the same way (WEAKENED, n=4):** Sep CPI above the mode, Oct U3 below it, Nov payrolls leaned HOT and printed COLD (KB-ORC-190), Nov CPI ON the mode with a balanced book (KB-ORC-223). No consistent direction. Next point: December jobs.

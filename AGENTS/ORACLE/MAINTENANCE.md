@@ -437,3 +437,8 @@ Polymarket slugs **rot**: markets resolve at their end-date and drop off. Every 
 - **Consequence:** none on a grade: values are identical across the PM sets in all 50 markets and across the Kalshi sets in all 8 tickers (checked 2026-12-14 10:18 EST). The desktop FAIL receipt is FALSE as a "no read" claim: a read existed (two). Under O3 the read of record is the first pull of the ET date; both candidates carry the same figures.
 - **Lessons, no new control (Will: fewer checkers):** (a) a live session that means to take the read should start it at least 2 minutes before the slot, or after the slot has finished (10:17 ET), never inside the slot minute; (b) the laptop is awake and running the routine on a desktop day (second case after 12/07; limit (a) in `SCHEDULED_RUNS.md`); the laptop items on D:L1508 stay owed. Rows are not deleted (ledgers are append-only).
 - **Files:** this entry only. **State:** RECORDED.
+
+### 2026-12-16 — contract rules: read the venue's clarification feed, not only the market description
+- **Trigger:** CATO RC15-10 (D:L1680). ORACLE carried a wrong rule for the AI-downturn contract 12/08 to 12/14 because the plain Gamma `markets` call omits clarifications (KB-ORC-237).
+- **What:** before stating or relying on any Polymarket rule, also read `GET https://gamma-api.polymarket.com/market-clarifications?market_id=<numeric market id>` (public, HTTP 200 on 12/16; returns every clarification with created and on-chain times). The numeric id is the `id` field of the `markets` call. No script changed.
+- **Watchlist:** three resolved pins retired with records (AI downturn; US-Iran pause by 11/30 and by 12/31). **Files:** `watchlist.tsv`, this entry. **Boot-impact:** none.

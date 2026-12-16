@@ -4,6 +4,8 @@
 **Evidence:** `domain/sources/2026-12-08_movement-report-evidence.txt` (every tracked market's 4-hour, 3-day, 7-day and 30-day move) · `domain/sources/2026-12-08_sweep-movers-coverage-btc-ladder.txt` (the untracked-market sweep).
 **Status of these figures:** under letter O3 the 10:15 ET pull is today's read. Everything later is context, and tomorrow's 10:15 ET read is the next graded one.
 
+> ⚠️ **CORRECTED 2026-12-16 (KB-ORC-236, KB-ORC-237): do not use section 1's rule reading.** The contract lists SIX conditions, not eight (the five suppliers are one); the peak is Nasdaq's daily HIGH, so the lines are NVDA 121.685 and SOXX 131.19; SMCI counts (venue clarification, 12/11). SOXX had already closed under its line on 11/20. The contract RESOLVED YES on 12/16. The text below is kept as written on 12/08.
+
 ## The story in five lines
 
 1. **Markets are pricing a crash in AI stocks and in crypto, but no credit accident.** The AI-downturn market is 35.9, up 24.7 points in a week. Bitcoin below $40,000 is 36.0. Strategy (MicroStrategy) bankruptcy is 2.1, a stablecoin break 1.1 to 3.5, a bank bailout 3.0, and a 2026 recession 1.9.
