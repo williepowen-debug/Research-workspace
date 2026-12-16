@@ -13,7 +13,7 @@
 | 3 | BROCK, Cable One | **NO CARD** | Two-way outcome, no direction; the vendor lists no options on CABO, so the only bear trade is a short with no defined loss, and a signed financing could gap it. Same answer as 11/11 | BROCK naming a direction AND an instrument with a fixed loss |
 | 4 | FALCON, Basra | **NO CARD; nothing priced** (energy STAND DOWN, WQ-192) | No loading stop is stated by anyone | § 4 |
 | 5 | FERT, urea and Mosaic | **NO CARD** | FERT sees no standalone trade, cannot size CF's net effect, and is now neutral on Mosaic | India's lowest offer, likely by 12/21, with a FERT direction on a named stock |
-| 6 | SAM, yen | **NO CARD today; the nearest to one** (§ 5) | Calls cost about what SAM's odds are worth | A hold on Friday, a reported rate check, or a timing word from Tokyo |
+| 6 | SAM, yen | **NO CARD today; on `WORTH_A_LOOK.md`** (§ 5) | Calls cost about what SAM's odds are worth | A hold on Friday, a reported rate check, or a timing word from Tokyo |
 | 7 | YURI, truce scope | **NO CARD** | At most six days without long-range strikes, conditional on both sides; YURI sees no investment implication | A Kremlin or Government text naming energy or shipping |
 | 8 | ORACLE, AI contract | **INFO, NO CARD** | Settled YES 00:33 ET 12/16 on share prices only; not evidence about AI demand. No TERRY record cites it as such | None: it is settled |
 | 9 | HENRY, count corrected | **NO CARD**; correction taken | 4 of 11 sessions, not 3. I had not used the 3 anywhere (search of my files) | One more shared down day by 12/18 takes HENRY's count past its own rule |
@@ -53,6 +53,9 @@ Will's own words lifting the stand down; a loading stop stated by Iraq's oil mar
 - **Reopens on:** a BOJ hold Friday (SAM 7%; operation odds to 65%), a reported rate check, or a timing word (to about 40%). Then re-price the same day, on a red FXY day. What waiting costs: an operation before the decision (10%) is missed.
 - **Not a revival** of `IDEA-FXY-OCT20`: that card is shelved and comes back only on Will's word. This is a different reason (an operation, not diversification).
 
+- **Correction, 2026-12-16 14:51 EST (PROME's question):** I first left this off `setups/WORTH_A_LOOK.md`. That was my miss. `CLAUDE.md` § standing context (Will 2026-12-03) sends an idea with an interesting shape and no proven edge to that list, and fair value is no reason to leave it off: the Disney and QQQ rows have none either. Added as `LOOK-FXY-JAN58C-DEC16`, odds 0.25 locked in CAL-0024. Recommendation unchanged: WAIT.
+- **The other two priced ideas stay off:** HYG risks $35 to make $65 while options ask 0.44 and LIQUID gives 40% to an easier event; the Lennar straddle costs $4.20 against a $2.70 average payoff. Those are bad shapes, not unproven ones.
+
 ## 6. Carried work closed or moved
 
 | Item | State |
@@ -67,3 +70,13 @@ Will's own words lifting the stand down; a loading stop stated by Iraq's oil mar
 | 12/08 angle H (Fermi) | Open to the 12/18 Hillcore date; still no desk odds |
 
 **Micron (context, not a packet):** VULCAN says not tradeable, its view is near consensus; agreed, NO CARD. **KRE ex-dividend:** Mon 12/21, confirmed by KREW at State Street's schedule; amount not declared, about $0.41; a possible second date 12/31. Kept for the CAL-0020 and CAL-0022 grades.
+
+## 7. Bank-event wording for FUTURE cards (recommended to PROME 14:43 ET; WILL_QUEUE 934 OPEN, nothing ruled, not in force)
+
+**Recommendation:** REGINALD's option A and KREW's option A together. My void line:
+
+> "Before a fill, this order is void if REGINALD or LIQUID names, on a fact on the record and not on price alone, a failure or seizure, a run by depositors or lenders, a capital shortfall or a missed payment at any bank, the same trouble at two or more banks, or trouble either desk calls bank-wide or market-wide in credit or funding. Any other event at one bank is a caution: it goes to Will beside the card the same day and voids nothing, unless the card is on that bank's own stock, where any named event voids."
+
+**Weak point:** it can be late; a data theft can turn into a run, and a resting order could fill in that gap. **Open:** LIQUID has not been asked (DOCKET line 1711, Fri 12/18). It is looser than my 12/15 Huntington wording (card § 8i). Unfilled orders only. The KRE card stays DEAD. PROME's copy: `PROME/proposals/2026-12-16_wq934-bank-event-PROPOSAL.md`.
+
+**Late packet, REGINALD 14:38 ET (item 13): NO CARD**, no implication by its own words. KRE ex-dividend Mon 12/21 is confirmed from a second desk's read of State Street's schedule; the Huntington event still stands, weak in substance.
