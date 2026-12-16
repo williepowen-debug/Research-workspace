@@ -110,7 +110,7 @@ States: QUEUED · RUNNING · REPORTED (PROME has read it) · CHECKED (a second r
 - **Not established:** loan delinquencies on club mortgages (the $0.7B loan balance for 2023 to 2024 rests on search summaries, not the filings); resale sales counts.
 - **Proposal, Will's to decide:** a monthly Vacation Club line in MARCO's watch, three public pages, about 15 minutes a month.
 
-### Thread 1: the 30-day payment deadline. REPORTED 2026-12-15 22:53 ET; check running
+### Thread 1: the 30-day payment deadline. REPORTED 2026-12-15 22:53 ET; CHECKED 2026-12-15 23:03 ET
 
 **Verdict: DROP as a watch signal. The mechanism is real; it cannot be read.**
 
@@ -119,7 +119,7 @@ States: QUEUED · RUNNING · REPORTED (PROME has read it) · CHECKED (a second r
 - **A second leak:** room-only guests can cancel free until 8 days out (travel-agency and Disney question-and-answer sources, not Disney's official terms), so rooms come back on several dates, not one.
 - **The one lawful route:** Will running the searches by hand in his own browser, 24 searches between 2026-12-26 and 2027-04-17. It would describe this spring; it would not test anything. Dates: `reports/2026-12-15_household-cutback-signals/raw_observation_calendar_2027_peaks.tsv`. Easter week (arrival 2027-03-27): 2027-02-20 and 2027-03-02.
 
-### Thread 2: keeps the ticket, loses the Disney hotel. REPORTED 2026-12-15 22:53 ET; check running
+### Thread 2: keeps the ticket, loses the Disney hotel. REPORTED 2026-12-15 22:53 ET; CHECKED 2026-12-15 23:03 ET
 
 **Verdict: Disney's own figures show the opposite so far. Corroboration only.**
 
@@ -145,7 +145,7 @@ Both household reports hold with corrections; every annual-report figure and eve
 - **Thread 3:** the 2026 party sell-out dates are the dates a fan site updated its page.
 - **Thread 1:** DROP stands. All 36 observation dates check out.
 
-### Thread 6: streaming renewals. REPORTED 2026-12-15 22:58 ET; check running
+### Thread 6: streaming renewals. REPORTED 2026-12-15 22:58 ET; CHECKED 2026-12-15 23:09 ET
 
 **Verdict: the renewal cliff is small; the bigger finding is that streaming is a weaker counterweight than the thesis said.**
 
@@ -161,7 +161,7 @@ Both household reports hold with corrections; every annual-report figure and eve
 - **Shows first:** streaming revenue in the report of about May 2027; the February report is muddied by the repeated 2026 offer.
 - **Not established:** Disney's own count of Black Friday 2025 sign-ups or their retention.
 
-### Thread 7: ESPN's contracts. REPORTED 2026-12-15 22:58 ET; check running
+### Thread 7: ESPN's contracts. REPORTED 2026-12-15 22:58 ET; CHECKED 2026-12-15 23:09 ET
 
 **Verdict: CATO's mechanism is not supported; a related one is.**
 
