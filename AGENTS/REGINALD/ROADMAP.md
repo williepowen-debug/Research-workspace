@@ -1,5 +1,5 @@
 # REGINALD ROADMAP — "Where are we"
-**Updated:** 2026-12-13 20:56 ET: PROME's Monday-readiness sweep (prome-d2f, desktop): CFR index lead closed CONTRADICTED; 12/13 evening resolved entry added. Prior stamp: 2026-12-13 00:05 ET (`git log -p -- AGENTS/REGINALD/ROADMAP.md`). Each row keeps its own observation dates; dated items live in `CALENDAR.md` only.
+**Updated:** 2026-12-16 14:37 ET: pre-close catch-up (PROME prome-20e, desktop): `REG-T-01` grading route closed (DAEDALUS wiring 17, open since 10/30); D:L798 interim read done, full read from 12/21. Prior line → `archive/ROADMAP_rotation_2026-12-16.md` BLOCK R39, crc32 `4da078b0`. Each row keeps its own observation dates; dated items live in `CALENDAR.md` only.
 
 October20 key-file audit: `reports/2026-10-20_key-file-sweep/REPORT.md` inventories owed work and stale reminders; rows below retain their dates. Persistent state-of-REGINALD tracker across sessions. **SCRATCH** = loose notes, intra-day workspace. **MEMORY.md Session Notes** = session-bridge handoff (what just happened, what's next). **STATUS** = live dashboard. **ROADMAP** = what threads are open, what data we're waiting on, what questions are unresolved, what we want to investigate next, what just got done.
 
