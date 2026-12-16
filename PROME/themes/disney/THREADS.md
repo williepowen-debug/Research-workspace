@@ -21,8 +21,8 @@ States: QUEUED · RUNNING · REPORTED (PROME has read it) · CHECKED (a second r
 |---|---|---|---|---|---|
 | 1 | The 30-day payment deadline | Do rooms reappear or get cheaper once the balance comes due? | Household A | `reports/2026-12-15_household-cutback-signals/` | RUNNING |
 | 2 | Keeps the ticket, loses the Disney hotel | Is the family staying off site; are conventions masking it? | Household A | same | RUNNING |
-| 3 | Optional purchases go first | Are paid extras selling out later or being cut in price? | Household B | `reports/2026-12-15_optional-spend-and-vacation-club/` | RUNNING |
-| 4 | Vacation Club strain | Are Disney's most committed customers buying less or selling? | Household B | same | RUNNING |
+| 3 | Optional purchases go first | Are paid extras selling out later or being cut in price? | Household B | `reports/2026-12-15_optional-spend-and-vacation-club/` | REPORTED; check waits for the other household report |
+| 4 | Vacation Club strain | Are Disney's most committed customers buying less or selling? | Household B | same | REPORTED; check waits for the other household report |
 | 5 | Can Disney keep up its cash returns? | How binding is the gap between free cash flow and buybacks plus dividends? | Stock story A | `reports/2026-12-15_stock-story-threads/` | REPORTED; check running |
 | 6 | Streaming renewals at full price | Do promotional subscribers stay at the higher price? | Stock story B | `reports/2026-12-15_streaming-and-espn-contracts/` | RUNNING |
 | 7 | ESPN's contract protection | Do guaranteed fees hide subscriber losses until renewal? | Stock story B | same | RUNNING |
@@ -78,4 +78,33 @@ States: QUEUED · RUNNING · REPORTED (PROME has read it) · CHECKED (a second r
 - **Limits:** few and clustered cases; nearly every 60-session window contains a Disney report; the second definition was declared after the first one's results had been seen.
 - **Shows first:** market data, daily. Open windows complete about 2026-12-30, 2027-02-09 and 2027-03-01.
 - **Closes it:** a lasting technology recovery with Disney holding its lead (closes it); Disney giving back about the implied amount on steady operating news (confirms a rotation effect, not the thesis).
+
+### Thread 3: optional purchases. REPORTED 2026-12-15 22:49 ET; not yet checked
+
+**Verdict: no pullback seen; corroboration only, not a watch item.** Sources are fan sites (secondary) unless marked.
+
+| What | Reading |
+|---|---|
+| Christmas-party nights, Magic Kingdom, 2026 | all 25 sold out by 2026-11-15, at least as fast as 2025, at prices about 5.5% higher |
+| Halloween-party nights, 2026 | 37 of 38 sold out; August 30 did not |
+| Paid line-skipping | the all-park pass flat at its record price; the top tier +$50 at Christmas. No readable daily price log, so off-peak cuts cannot be measured |
+| Annual passes (the reader's extra signal) | prices +4.4% on 2026-10-06; the $99 down-payment offer unchanged from 2025; no sales pause found |
+| Character dining | DROPPED: prices only, no availability record |
+
+- **Why it is weak evidence either way:** Disney sets ticket caps nobody outside can see, can add nights, and a party night can replace a park day. A sell-out says little.
+
+### Thread 4: Vacation Club. REPORTED 2026-12-15 22:49 ET; not yet checked
+
+**Verdict: steady, with one soft reading. The reader's one WATCH proposal, monthly.** Sources: DVCNews from county deed records, and a resale broker with an interest (both secondary).
+
+| What | Reading |
+|---|---|
+| Points sold directly, January to October 2026 | 1,595,201, +0.7% on a year earlier |
+| Average resale price, November 2026 | $128 a point, +5.8% |
+| Annual dues, 2027 against 2026 | median +4.5% (preliminary) |
+| Contracts listed for resale at one broker | 406 against 226 a year earlier, +80%. Listings are not sales, and the broker benefits from listings |
+
+- **Main confounder:** how much inventory Disney has to sell, and new resort launches.
+- **Not established:** loan delinquencies on club mortgages (the $0.7B loan balance for 2023 to 2024 rests on search summaries, not the filings); resale sales counts.
+- **Proposal, Will's to decide:** a monthly Vacation Club line in MARCO's watch, three public pages, about 15 minutes a month.
 
