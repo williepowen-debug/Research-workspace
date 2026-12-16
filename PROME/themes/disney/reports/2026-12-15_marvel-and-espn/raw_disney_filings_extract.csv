@@ -1,0 +1,30 @@
+item,fy2026,fy2025,fy2024,unit,source
+Sports revenue - subscription and affiliate fees,12798,11944,,USD m,FY26 10-K p.37 (raw_fy26_10k.txt)
+Sports revenue - advertising,4768,4444,,USD m,FY26 10-K p.37
+Sports revenue - other,1066,1284,,USD m,FY26 10-K p.37-38 (UFC pay-per-view rights expired Dec 2025)
+Sports total revenue,18632,17672,17619,USD m,FY26 10-K; FY24 from recast supplemental 8-K 2026-11-17
+Sports programming and production costs,13091,12492,,USD m,FY26 10-K p.38
+Sports other operating expenses,1035,986,,USD m,FY26 10-K p.38
+Sports SG&A and other,1375,1331,,USD m,FY26 10-K p.38
+Sports operating income,3094,2882,2406,USD m,FY26 10-K; FY24 recast 8-K
+Sports operating income from the extra (53rd) week,80,,,USD m,recast supplemental 8-K 2026-11-17 (estimate by Disney; 3 points of growth)
+Sports operating income by quarter FY26 (Q1 Q2 Q3 Q4),191 | 652 | 858 | 1393,,,USD m,recast supplemental 8-K 2026-11-17
+Sports Q1 operating income,191,247,,USD m,Q1 FY26 release 8-K Ex.99.1 2026-02-02 (YouTube TV suspension about -110)
+Sports affiliate fee growth drivers FY26,"rates +6%, NFL deal +3%, extra week +2%, fewer subscribers -2%",,,pct,FY26 10-K p.37
+Sports advertising growth drivers FY26,"rates +7%, NFL deal +1%, extra week +1%, fewer impressions -3%",,,pct,FY26 10-K p.37
+ESPN and ESPN2 linear subscribers (Nielsen Sept),54,,,million each,FY26 10-K Item 1
+Sports programming commitments by fiscal year,"FY27 11173; FY28 10772; FY29 9819; FY30 9789; FY31 9575; later 28541; total 79669",,,USD m,FY26 10-K commitments note (excludes revenue-linked variable payments)
+NFL Transaction fair value,3000,,,USD m,FY26 10-K note; closed 2026-01-31; NFL got 10% of ESPN; Disney now 72%
+Entertainment revenue - content sales,6735,6099,,USD m,FY26 10-K p.36 (old basis)
+Entertainment content sales (recast basis),6715,6050,5274,USD m,recast supplemental 8-K 2026-11-17
+Entertainment content sales by quarter FY26 (Q1 Q2 Q3 Q4),1931 | 1721 | 1589 | 1474,,,USD m,recast supplemental 8-K
+Consumer products revenue (recast into Entertainment),4385,4195,4147,USD m,recast supplemental 8-K
+Entertainment advertising,6761,6679,,USD m,FY26 10-K p.36 (rates -5%, impressions +4%, extra week +2%)
+Entertainment operating income (old basis),5443,4674,,USD m,FY26 10-K
+Entertainment operating income (recast basis),7367,6402,5536,USD m,recast supplemental 8-K
+Entertainment recast operating income by quarter FY26 (Q1 Q2 Q3 Q4),1667 | 1704 | 2122 | 1874,,,USD m,recast supplemental 8-K
+Entertainment SVOD operating income (disclosure ends FY27),2568,1302,,USD m,Q4 FY26 tables tab 14
+Amortization of produced content monetized individually (mostly films),4322,3338,3311,USD m,FY26 10-K film and TV cost note
+Individually monetized produced content on balance sheet: released / completed not released / in process / in development,4865 | 174 | 2397 | 282,4624 | 313 | 4082 | 386,,USD m,FY26 10-K note (as of 2026-10-03 and 2025-09-27)
+Amortization of licensed programming rights and advances (mostly sports),13643,12876,14027,USD m,FY26 10-K note
+Total segment operating income (old basis),19728,17551,,USD m,FY26 10-K

@@ -104,6 +104,26 @@ Source: `AGENTS/CATO/runs/2026-12-15_2140_disney-parks-review.md` (CATO 9f1cb047
 
 Will ordered a standing weekly read of the three "unassigned" rows on 2026-12-15 21:41 ET, owned by MARCO. Spec: `AGENTS/MARCO/domain/sources/TOURISM/DISNEY_WEEKLY_WATCH_SPEC.md`. First weekly read Mon 2026-12-21. The watch reports readings and sets no trigger.
 
+## 8a. Two further threats Will named (2026-12-15 21:56 ET): Marvel and ESPN
+
+His words: "I do see some other threats to disney.  If the Marvel universe continues to flounder - the new Doomsday movie performs poorly.  Along with ESPN continuing to bleed." Full read: `../reports/2026-12-15_marvel-and-espn/REPORT.md` (a reader on Opus; box-office and rights figures are trade-press, labelled secondary there).
+
+| | Marvel / Avengers: Doomsday | ESPN |
+|---|---|---|
+| **Verdict** | Flop version weakened; disappointment open | "Losing homes" supported; "bleeding profit" not |
+| **For the threat** | Of six Disney Marvel films since 2023: two clear profits, one clear loss (The Marvels, about $237M), three lost or disputed. Reviews 50% on Rotten Tomatoes from 105 reviews (21:58 ET 12/15), the first Avengers film rated Rotten. Reported cost about $400M to make plus about $300M to market (hearsay), so about $1B worldwide to break even | Homes 83M (2019) to 54M (Sept 2026); −7M (−11.5%) in the last year, the fastest yet. Sports rights commitments $79.7B; $11.2B falls in fiscal 2027. Distributors are cutting what they pay programmers 8% to 10% |
+| **Against it** | Record North American advance sales, $240M (Endgame $150M); worldwide opening forecast $850M to $976M (Deadline, 12/15). Big-event films still draw | Sports profit +7% to $3,094M, guided up double digits for fiscal 2027. Rate increases brought about $1.03B against about $0.37B lost to fewer homes and viewers |
+| **Size** | Strong against disappointing run: about $690M over the film's life, $350M to $690M in one quarter, 1.8% to 3.5% of yearly segment profit, $0.16 to $0.32 a share (reader's estimate on two unverified rules of thumb). A disappointment alone could exceed CATO's $185M gap to the guidance floor | Sports is 15.7% of segment profit. A year in which rate rises only offset lost subscribers, with programming costs +5%, would cut about $650M (reader's arithmetic). The YouTube TV blackout (2025-10-30 to 11-14) cost about $110M |
+| **When** | Opening actuals Sun 2026-12-20; second-weekend drop 2026-12-27; profit in the report of about 2027-02-01 | Slow. Shows at a carriage fight, date not public. The February quarter laps the blackout, so a strong Sports number then says little |
+| **Reader's odds (unscored)** | worldwide under $1.3B: about 15%; under $1.0B: about 5% | Sports guidance cut before September 2027: 10% to 15%; a blackout of a week or more at a top-5 distributor before October 2027: about 25% |
+
+- **ESPN is the same mechanism as parks:** price rising faster than volume falls. If the consumer or the distributor stops accepting price, both crack together. That is what "several weak legs at once" would look like, and neither shows it yet.
+- **Doomsday is a separate, short, dated bet.** It resolves within three weeks and lands in one quarter. A weak film's shortfall is booked at once; a hit's profit is spread over later quarters.
+- **Film openings have not reliably moved this stock:** in 12 openings since 2022, 8 next-day moves against the market were inside normal noise, and flops did not consistently hurt (Disney rose after The Marvels).
+- ⚠️ **Unresolved:** Nielsen shows ESPN homes −11.5%, but Disney says fewer subscribers cut its fees by only 2%. Until explained, "54M and falling 11.5%" overstates what the fee line is losing.
+- ⚠️ **Sourcing:** no official Doomsday budget or Disney plan; the profit swing rests on rules of thumb; much of Part A is trade press read through syndication.
+- **Both are widely known.** A short that needs either must believe something public forecasts miss: the walk-up audience collapses on the reviews, or a distributor refuses the next ESPN rate increase.
+
 ## 9. Open questions
 
 1. What do the households that take these trips look like in CARL's data? (asked, Wed 12/16)
@@ -117,7 +137,7 @@ Will ordered a standing weekly read of the three "unassigned" rows on 2026-12-15
 
 ## 10. Angles not yet worked
 
-From the brainstorm of 2026-12-15, unverified leads: Florida residents and annual passholders under insurance and housing strain (CORAL); budget-airline seats into Orlando; trips bought on credit and Disney's timeshare loan delinquencies; the multi-year parks and cruise building plan against cash flow; union wage steps and tariffs on merchandise; advertising weakness at the TV networks and ESPN; streaming price rises and churn; Shanghai, Hong Kong and Paris; the film slate as a timing risk; the new chief executive resetting expectations.
+From the brainstorm of 2026-12-15, unverified leads: Florida residents and annual passholders under insurance and housing strain (CORAL); budget-airline seats into Orlando; trips bought on credit and Disney's timeshare loan delinquencies; the multi-year parks and cruise building plan against cash flow; union wage steps and tariffs on merchandise; advertising weakness at the TV networks (ESPN and the film slate are now worked in §8a); streaming price rises and churn; Shanghai, Hong Kong and Paris; the new chief executive resetting expectations.
 
 ## 11. Decisions and hand-offs
 
@@ -134,3 +154,4 @@ From the brainstorm of 2026-12-15, unverified leads: Florida residents and annua
 - **2026-12-15 · prome-737** · 2026-12-15 21:42 ET: Will ruled row 925 A (register MARCO's hotel-tax prediction at 65%) and ordered the standing weekly watch, verbatim "register the hotel tax prediction and set up the weekly watch". §8 and §11 updated. No link in §3 changed state.
 - **2026-12-15 · prome-737** · 2026-12-15 21:48 ET: CATO's independent review folded in (`AGENTS/CATO/runs/2026-12-15_2140_disney-parks-review.md` (CATO 9f1cb04789); Will pasted its summary at 21:47 ET). §5 REWRITTEN: the 23-of-25 finding is accurate but does not forecast; measured from the point a travel decline could be seen, Disney fell in 8 of 25 over the next 20 sessions, median +2.48%. PROME's "8% to 12% off Disney" sentence withdrawn. §1 and §3: cost growth is not fixed; "price, not people" moved from Supported to Mixed (last quarter's combined growth about +7.1%); headline offers are not deepening. §6: watch signals sharpened to like-for-like offers and combined spending with margin; CATO's shelve and escalate tests recorded as a proposal for Will. §7: Easter and New Year's shifts. New evidence: Orlando rooms sold −3.9% in the week ending 12/05 on flat rates.
 - **2026-12-15 · prome-737** · 2026-12-15 21:57 ET: MARCO registered the hotel-tax prediction as MAR-32 and set up the weekly watch (`PROME/inbox/processed/2026-12-15_from-MARCO_925-registered-and-disney-watch-setup.md`). §8: room data and public promotions are set up with baselines; wait times are unavailable (two sites challenged). §11 updated. Will named two further threats at 21:56 ET (Marvel and Avengers: Doomsday; ESPN); a reader is on both, report to `reports/2026-12-15_marvel-and-espn/`.
+- **2026-12-15 · prome-737** · 2026-12-15 22:13 ET: §8a added: Marvel and ESPN, from the second reader's report. Doomsday: flop unlikely on record presales, disappointment open on 50% reviews. ESPN: losing homes, not profit; the same price-over-volume mechanism as parks. No link in §3 changed state.
