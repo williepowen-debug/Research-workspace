@@ -2,6 +2,11 @@
 
 **Written:** 2026-12-15, 22:50 ET start (`date`), by a research reader for PROME (Claude Code, Opus 5.5). **Scope:** signals 1 and 2 of CATO's household-cutback idea, after PROME's scope change at about 22:37 ET; signals 3, 4 and 5 moved to the reader writing `../2026-12-15_optional-spend-and-vacation-club/` (what I had gathered for them is in `handoff_signals_3_4.md`). Research only: no trade view, no change to any watch. The weekly watch belongs to the MARCO desk; changing it is Will's decision.
 
+> ⚠️ **CORRECTIONS after the independent check (2026-12-15 23:03 ET, PROME session prome-737; findings in `CHECK.md` beside this file). The body is unchanged; both verdicts stand.**
+> 1. "Occupancy rose every year" is not right: it was 85% in both fiscal 2023 and 2024.
+> 2. The Orlando week that shows a flat room rate ($213.82, week to 2026-12-05) also shows rooms sold DOWN 3.9% and occupancy 69.2% (−3.4%); the summary quotes the price and leaves that out.
+> 3. Confirmed by the check: Disney's US room base did not shrink once the extra week is allowed for, so the rise in occupancy is not an effect of fewer rooms. The fiscal 2021 and 2022 occupancy and room-night figures are confirmed (42% and 82%; 10,073 and 10,451 thousand).
+
 ## The whole story first
 
 Neither signal can be read cleanly enough to join the weekly watch as proposed.

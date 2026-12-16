@@ -19,10 +19,10 @@ States: QUEUED · RUNNING · REPORTED (PROME has read it) · CHECKED (a second r
 
 | # | Thread | Question | Track | Report folder | State |
 |---|---|---|---|---|---|
-| 1 | The 30-day payment deadline | Do rooms reappear or get cheaper once the balance comes due? | Household A | `reports/2026-12-15_household-cutback-signals/` | REPORTED: DROP proposed; check running |
-| 2 | Keeps the ticket, loses the Disney hotel | Is the family staying off site; are conventions masking it? | Household A | same | REPORTED; check running |
-| 3 | Optional purchases go first | Are paid extras selling out later or being cut in price? | Household B | `reports/2026-12-15_optional-spend-and-vacation-club/` | REPORTED; check running |
-| 4 | Vacation Club strain | Are Disney's most committed customers buying less or selling? | Household B | same | REPORTED; check running |
+| 1 | The 30-day payment deadline | Do rooms reappear or get cheaper once the balance comes due? | Household A | `reports/2026-12-15_household-cutback-signals/` | CHECKED: DROP stands |
+| 2 | Keeps the ticket, loses the Disney hotel | Is the family staying off site; are conventions masking it? | Household A | same | CHECKED: holds with corrections |
+| 3 | Optional purchases go first | Are paid extras selling out later or being cut in price? | Household B | `reports/2026-12-15_optional-spend-and-vacation-club/` | CHECKED: holds with corrections |
+| 4 | Vacation Club strain | Are Disney's most committed customers buying less or selling? | Household B | same | CHECKED: one wrong reading corrected; new thread N7 |
 | 5 | Can Disney keep up its cash returns? | How binding is the gap between free cash flow and buybacks plus dividends? | Stock story A | `reports/2026-12-15_stock-story-threads/` | CHECKED: holds with corrections |
 | 6 | Streaming renewals at full price | Do promotional subscribers stay at the higher price? | Stock story B | `reports/2026-12-15_streaming-and-espn-contracts/` | REPORTED; check running |
 | 7 | ESPN's contract protection | Do guaranteed fees hide subscriber losses until renewal? | Stock story B | same | REPORTED; check running |
@@ -135,6 +135,16 @@ States: QUEUED · RUNNING · REPORTED (PROME has read it) · CHECKED (a second r
 - **Not read:** same-date prices at named nearby hotels (two hotel sites refused); the convention centre's full calendar; Ryman's wording on Gaylord Palms.
 - **Proposal, Will's to decide:** a convention-week flag on MARCO's weekly Orlando hotel row, about 5 minutes a week.
 
+### Check of threads 1 to 4 (2026-12-15 23:03 ET; `reports/2026-12-15_household-cutback-signals/CHECK.md`)
+
+Both household reports hold with corrections; every annual-report figure and every recomputed figure matched. Banners on both reports list the corrections.
+
+- **The one wrong reading (thread 4):** the Vacation Club "buy-backs" are mostly foreclosures: 27 of 36 Riviera deeds in March 2026, 8 or 9 of 12 in October 2026 (DVCNews). A direct monthly reading of defaults among Disney's most committed customers, mislabelled and left out of the proposed monthly line. Taken up as new thread N7.
+- **Thread 4's "+80% resale listings" is weaker than stated:** measured from a December low; the broker says listings were last this high in July 2025.
+- **Thread 2:** occupancy was flat at 85% in fiscal 2024, not up every year; the room base did not shrink, so the rise is real; the Orlando week with a flat room rate also had rooms sold down 3.9%.
+- **Thread 3:** the 2026 party sell-out dates are the dates a fan site updated its page.
+- **Thread 1:** DROP stands. All 36 observation dates check out.
+
 ### Thread 6: streaming renewals. REPORTED 2026-12-15 22:58 ET; check running
 
 **Verdict: the renewal cliff is small; the bigger finding is that streaming is a weaker counterweight than the thesis said.**
@@ -180,3 +190,4 @@ Opened 2026-12-15 22:53 ET on Will's word at 22:52 ET, verbatim: "as you work if
 | N4 | Vacation Club contracts listed for resale at one broker were up 80% on a year earlier, and loan delinquencies on club mortgages were not readable | thread 4 report | noted; inside the proposed monthly line |
 | N5 | Disney stops reporting streaming profit from the February 2027 report, after ending subscriber counts. What else changes in the new segment reporting, and does it hide the lines this thesis watches? | thread 6 report | noted; to be read at the February report |
 | N6 | Which ESPN distribution contract expires in fiscal 2027? Disney's annual report says some do and names none. Comcast (2021 deal) and Dish (2022, in litigation) are candidates only | thread 7 report | noted |
+| N7 | Vacation Club foreclosures: the monthly deeds Disney takes back are mostly foreclosures, a public reading of defaults among its most committed customers | check of thread 4 | TAKEN UP: reader launched 2026-12-15 23:03 ET, `reports/2026-12-15_vacation-club-foreclosures/` |

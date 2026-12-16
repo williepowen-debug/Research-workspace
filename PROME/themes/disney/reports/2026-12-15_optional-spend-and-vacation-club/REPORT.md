@@ -4,6 +4,12 @@
 **Idea tested (CATO's):** families keep going to Disney but spend considerably less with Disney, so attendance looks healthy while profit weakens.
 **Inputs read first:** the thesis `../../theses/2026-12-15_price-outruns-the-consumer.md`; CATO's threads 3 and 4 (`AGENTS/CATO/runs/2026-12-15_2140_disney-parks-review.md`); MARCO's weekly watch spec (not repeated here); the household-cutback reader's handoff (`../2026-12-15_household-cutback-signals/handoff_signals_3_4.md`).
 
+> ⚠️ **CORRECTIONS after the independent check (2026-12-15 23:03 ET, PROME session prome-737; findings in `../2026-12-15_household-cutback-signals/CHECK.md`, section B). The body is unchanged.**
+> 1. **WRONG: the Vacation Club "buy-backs" are mostly FORECLOSURES.** DVCNews's own articles: 27 of 36 Riviera deeds reacquired in March 2026 and 8 or 9 of 12 in October 2026 came through trustee foreclosure or a deed in lieu. This is a direct, readable default signal, which this report mislabels and leaves out of the monthly line it proposes. "Resales do not measure defaults" is true, but these deeds do. A reader is building the series: `../2026-12-15_vacation-club-foreclosures/`.
+> 2. "+80% resale listings" is measured from a December low. The broker itself says listings were last this high in July 2025, so it is a 17-month high, not an unprecedented jump.
+> 3. The 2026 Christmas-party "sold out by" dates are the dates a fan site updated its page, not Disney's dates.
+> 4. Now VERIFIED at the fiscal 2024 annual report: vacation-club loans of $0.7 billion at both 2024-09-28 and 2023-09-30.
+
 ## The whole story
 
 None of the three signals shows families pulling back on extras or on Disney's timeshare, as of mid-December 2026. Paid Christmas-party nights at Magic Kingdom sold out at least as fast as last year at prices about 5.5% higher. Paid line-skipping held its record prices at Christmas, and the top tier rose $50. Disney Vacation Club (the timeshare business) sold 0.7% more points in January to October 2026 than a year earlier, and resale prices are up about 6%. The one figure that moves the other way is the number of Vacation Club contracts listed for resale at one broker: 406, against 226 a year earlier (+80%). That broker sells these contracts and benefits from the listings, and listings are not sales. It is the only reading here worth watching for a turn. These are comparisons, not tests. Each has a confounder that could hide a turn, set out below.
