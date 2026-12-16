@@ -1,2 +1,3 @@
 receipt_date	correction_id	action	note
 2026-12-06T23:31Z	COR-20261205-08	NO-OP	scope=QUBE holds no Citizens Property Insurance (Florida) date or claim. The only Citizens strings under AGENTS/QUBE are unrelated 13F holder names in collection/holders/ and WALTER's own card 007 in inbox/processed/. Nothing QUBE published rests on the board date; 
+2026-12-16T19:29Z	COR-20261215-35	NO-OP	scope=QUBE published no share of Oracle's prepaid cash. The corrected sentence sits under AGENTS/QUBE only in WALTER's own cards 025 and 035. The stack's 12/15 vote used no 10-Q figure.; 

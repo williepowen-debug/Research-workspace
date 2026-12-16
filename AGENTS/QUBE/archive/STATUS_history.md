@@ -389,3 +389,22 @@ Latest: **2026-12-11 close, 2 of 4 DOWN, NO FIRE** (`collection/stack/2026-12-11
 - **CHECKS:** QQQ 631.80 [12/14 settled; fetch.py and yfinance agree 16:15 ET; routine.py appended 16:30 ET]; FRED HY 380 [12/11]; corrections rc 0, ledger staleness rc 0, read cap rc 0; no PREDICTIONS row due. SKIPPED: git pull (brief); Q-advance (Q2 blocked); participation rows (member re-pull waits for 12/21); OBSERVATIONS last-30 and CHART_MARKS / QUESTIONS boot reads (bounded spawn).
 - **DELIVERY:** PROME packets `PROME/inbox/2026-12-14_from-QUBE_pre-open.md` and `PROME/inbox/2026-12-14_from-QUBE_after-close.md`; SendMessage to PROME. No TERRY packet: no trigger, call unchanged (odds re-anchor only).
 - **OPEN:** 12/15 close routine (no QUBE row registered; PROME's call); WEEK bands 12/18; 4A grade 2 12/22; QUB-03/04 12/31, QUB-06 1/12, QUB-01 1/15, QUB-05 2/25.
+
+## Moved 2026-12-16 14:29 EST from STATUS.md (pre-close session; Last Updated header, § Next trigger to its 12/18 and 12/22 lines, and the 12/15 BOTTOM LINE, as they stood at 23ed1683d7), verbatim
+
+**Last Updated: 2026-12-15 16:32 EST (spawned session under PROME prome-436; the 12/15 close routine, DOCKET line 1654).** Prior: 2026-12-14 16:33 EST (qube-95f). Settled close 626.53 [12/15, Yahoo daily bar, routine.py 16:30 ET]. Prior headers: `archive/STATUS_history.md` and `git log -p -- AGENTS/QUBE/STATUS.md`.
+
+## Next trigger
+
+**Written 2026-12-15 16:32 EST:**
+- **Wed 12/16:** card watch (TERRY grades; a close from 652.00 to 664.00 is a trigger, +4.07% from 626.53); grade the 12/16 DAY bands (straddle 614.83-638.23); routine, positioning, options snapshot, stack, THESIS re-anchor; CM-QUB-005 session 4 of 5. FRED HY 12/15 about midday; the credit family stays DOWN at 366 or higher (base 351 [12/01]). Repair needs two closes over ~657, VIX3M/VIX over 1.00 and HY under 365. ⚠️ No QUBE close row is known to QUBE for 12/16 or 12/17: PROME's DOCKET carries any wake; a missed close leaves DAY bands 12/16 gradeable later but no new band written.
+- **Thu 12/17:** CM-QUB-005 outcome row (session 5 of 5); Micron after the close.
+- **Fri 12/18 after the close:** grade the first WEEK bands (EM-QUB-0035..0038), write the next; December expiry and the last session before the reconstitution (index trades at the close). Micron results after the 12/17 close (3.86% of QQQ).
+- **Tue 12/22:** 4A grade 2 (DOCKET line 1421). **After 12/21, before the next `--refresh-members` run:** re-pull the member list (DAEDALUS item 3). Mon 12/21: QQQ ex-dividend ESTIMATED.
+
+## BOTTOM LINE — 2026-12-15 16:32 EST (spawned session, DOCKET line 1654)
+
+- **WORK:** 12/15 settled close 626.53 (−0.83%): card NOT TRIGGERED; DAY bands 4 of 4 INSIDE, 12/16 bands written; routine REL-QUB-122..129; positioning and options snapshot; stack 2 of 4, NO FIRE on a disclosed judgment vote (REL-QUB-130..134); THESIS v7 (B 45 / C 14 / QUB-01 35 / D 70), QUB-01/03/04/05 re-marked; view's odds and levels updated (call unchanged); OBS-QUB-132..136; WALTER cards 008, 009, 017 filed.
+- **CHECKS:** QQQ 626.53 [12/15 settled; fetch.py and yfinance agree 16:15 ET; Nasdaq display 626.34]; FRED HY 385 [12/14]; corrections rc 0, ledger staleness rc 0, read cap rc 0; no PREDICTIONS row due. SKIPPED: git pull and push (brief); Q-advance (Q2 blocked); participation rows (member re-pull waits for 12/21); OBSERVATIONS read as last 12 rows, not 30.
+- **DELIVERY:** PROME packet `PROME/inbox/2026-12-15_from-QUBE_after-close.md`; VULCAN ask; receipt to team-lead. No TERRY packet: no trigger, call unchanged (odds re-anchor only).
+- **OPEN:** VULCAN's answer; WEEK bands 12/18; 4A grade 2 12/22; QUB-03/04 12/31, QUB-06 1/12, QUB-01 1/15, QUB-05 2/25.

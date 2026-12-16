@@ -1,6 +1,6 @@
 # QUBE STATUS
 
-**Last Updated: 2026-12-15 16:32 EST (spawned session under PROME prome-436; the 12/15 close routine, DOCKET line 1654).** Prior: 2026-12-14 16:33 EST (qube-95f). Settled close 626.53 [12/15, Yahoo daily bar, routine.py 16:30 ET]. Prior headers: `archive/STATUS_history.md` and `git log -p -- AGENTS/QUBE/STATUS.md`.
+**Last Updated: 2026-12-16 14:29 EST (spawned pre-close session under PROME prome-20e, DOCKET line 1667; nothing graded on the 12/16 close).** Latest settled close 626.53 [12/15, Yahoo daily bar]. The 12/16 close routine is OWED after 16:15 ET. Prior headers: `archive/STATUS_history.md` and `git log -p -- AGENTS/QUBE/STATUS.md`.
 
 ## RESUME HERE (dated lines; each ends on its own date)
 
@@ -8,13 +8,13 @@
 
 ## Current judgment
 
-**Tue 12/15 close (packet `PROME/inbox/2026-12-15_from-QUBE_after-close.md`):** QQQ **626.53 (−0.83%)** [Yahoo daily bar, settled; Nasdaq's display 626.34], near the day's low. The fall was broad (SPY −1.27%, RSP −1.33%) and QQQ fell less; Nvidia −3.56% while Oracle +9.86% after its report (OBS-QUB-132). **Card (GATE-TERRY-QQQ-BOUNCEPUT-01): NOT TRIGGERED**, 25.47 under 652.00; voids not hit (608.45 is 2.89% under, 672.16 7.28% over). HY spread **385 bp [12/14]**, +5, a 2026 high. The 50-day closed under the 200-day (OBS-QUB-133). THESIS v7 (OBS-QUB-134). **The stack did not fire, and that rests on one judgment vote** (§ The stack).
+**Tue 12/15 close (packet `PROME/inbox/2026-12-15_from-QUBE_after-close.md`):** QQQ **626.53 (−0.83%)** [Yahoo daily bar, settled; Nasdaq's display 626.34], near the day's low. The fall was broad (SPY −1.27%, RSP −1.33%) and QQQ fell less; Nvidia −3.56% while Oracle +9.86% after its report (OBS-QUB-132). **Card (GATE-TERRY-QQQ-BOUNCEPUT-01): NOT TRIGGERED**, 25.47 under 652.00; voids not hit (608.45 is 2.89% under, 672.16 7.28% over). HY spread 385 bp [12/14], then **391 bp [12/15, posted 12/16]**, a 2026 high. The 50-day closed under the 200-day (OBS-QUB-133). THESIS v7 (OBS-QUB-134). **The stack did not fire; its deciding vote is now confirmed by VULCAN** (§ The stack). **Wed 12/16 during the session (not a close):** chips lead a rebound after Beijing's readout of the Trump-Xi dinner, QQQ 639.79 (+2.12%), SMH +5.30% at 14:28 ET; not booked as a policy change (OBS-QUB-137).
 
 - **What QUBE expects (to 2027-02-25):** a broken range that more likely than not re-tests the 11/20 low close 608.45, on a two-way, high-volatility path (`INSTRUMENT_VIEW.md` 12/15, THESIS v4 call, v7 odds: D 70%).
 - **Why:** credit joined the 12/10 fall; QQQ trades as a chip fund (P4, SEEN; SMH/QQQ 63s 1st pctile 12/15; but 12/15's fall was broad, not chip-only); dealers short gamma (proxy); the history from 15-20% under the high leans up over 21 sessions (^NDX lower 33.7%, n 413), so a re-test is about even, not a crash call.
 - **The meaningful alternative:** VIOLET's peak-marker reading of the 12/10 VIX curve inversion; the curve un-inverted on 12/11 (VIX3M/VIX 1.042) and stayed so on 12/14 (1.018) and 12/15 (1.017), one of the three repair conditions.
 - **What would change QUBE's mind:** toward repair, two closes over ~657 with VIX3M/VIX over 1.00 (met 12/11) and the HY spread back under 365 bp; lower than the view, a close under 600.41 (bottom of CM-QUB-006).
-- **Not known:** the cause of the 12/10 fall; whether credit keeps widening (385 [12/14]; 12/15 posts Wed); why Nvidia fell on 12/15 (not looked for; a relayed FT report on its payment terms, OBS-QUB-135, is a candidate only); whether options are cheap (VIOLET's). One vendor.
+- **Not known:** the cause of the 12/10 fall; whether credit keeps widening (391 [12/15]; 12/16 posts Thu); why Nvidia fell on 12/15 (not looked for; a relayed FT report on its payment terms, OBS-QUB-135, is a candidate only); whether options are cheap (VIOLET's). One vendor.
 
 **Base case and odds (`THESIS.md` v7, re-anchored 2026-12-15 16:32 ET by rule v1 on the settled 12/15 close 626.53 at ^VXN 32.04):** by 12/31 at or under 608.45 **45%** (QUB-03, was 40), at or above 672.16 **14%** (QUB-04, was 20); QUB-01 (1/15 at or above 650) **35%** (was 40); QUB-05 (at or under 608.45 by 2/25) **70%** (was 60; unrounded anchor 67.5%); QUB-06 (the 1/12 close below 632.60) held at **45%**, anchor 49.6% beside, history 33.7%. QUB-02 HIT 12/10. Per-view figures `collection/odds/RESULT_2026-12-15.txt`. ⚠️ A judgment rule, not a calibrated forecast.
 
@@ -79,27 +79,27 @@ Fires at 3 of 4 voting families the same way; a fire registers a 21-session call
 |---|---|---|
 | Price (counts once) | DOWN | close 626.53 under the 200-day 686.33, 50-day 683.75 falling; SMH/QQQ −9.83% vs its 50-day, 20-session −6.34%; down/up volume 1.26 |
 | Positioning and volatility | NEUTRAL | net gamma NEGATIVE, flip ~652-654; VIX3M/VIX 1.017 (25.83/25.40), so not DOWN; under 1.00 turns it |
-| Credit | **DOWN (new)** | HY OAS 385 bp [12/14], +25 over 10 observations (base 360 [11/30]); 15 needed |
+| Credit | **DOWN (new 12/15)** | HY OAS 385 bp [12/14], +25 over 10 observations (base 360 [11/30]); 15 needed |
 | Events and fundamentals (judgment) | NEUTRAL | VULCAN's Oracle grade (12/14 17:45 ET), read by QUBE as MIXED; it replaces the Nvidia 10-Q read as REL-QUB-120 said it would |
 | History (baseline, no vote) | — | ^NDX 15-20% under the high: 21 sessions later lower 33.7% / higher 66.3%, median +2.77% (n 413 overlapping days, 1987 on, ex 1999–2003) |
 
-⚠️ **The no-fire rests on the events vote alone.** It was fixed in writing at 15:59 ET, before the close (`collection/stack/2026-12-15/EVENTS_VOTE.md`). On the other reading (Oracle is not in the index; the adverse Nvidia 10-Q grade stays in window to 12/16) it is 3 of 4 and a fire. VULCAN is asked how it reads Oracle for QQQ's chip holdings. Either way the stack fires next if VIX3M/VIX closes under 1.00 with price and credit still DOWN.
+**Settled 12/16:** VULCAN, the owner, reads Oracle as MIXED for Nvidia, Micron, AMD and Broadcom and says the print bears on them (12/15 17:06 ET; it disclosed knowing MIXED meant no fire). Q19 takes the latest dated grade, so **the 12/15 reading stands: 2 of 4, NO FIRE** (REL-QUB-135). VULCAN's adverse Nvidia grade (12/09) leaves the window after the 12/16 close and changes nothing in the count. Expected 12/16 and 12/17: 2 of 4 DOWN. A DOWN fire needs the VIX curve to close inverted, or an adverse Micron grade from 12/18 (`collection/stack/2026-12-16/EVENTS_VOTE.md`).
 
 ## Open asks
 
 | To | Ask | Sent | State |
 |---|---|---|---|
 | TERRY | line E (the 2/19 close at or under 620), QUBE's read of the bounce-put trigger against the re-cut view, CoreWeave's index exit | 2026-12-13 (`AGENTS/TERRY/inbox/2026-12-13_from-QUBE_line-e-and-recon-grade.md`) | SENT; INFO, a card or NO CARD is TERRY's |
-| VULCAN | is the 12/14 Oracle grade adverse, favourable or mixed for QQQ's chip holdings (the stack's events vote) | 2026-12-15 (`AGENTS/VULCAN/inbox/2026-12-15_from-QUBE_oracle-read-for-qqq-chips.md`) | SENT |
+| VULCAN | is the 12/14 Oracle grade adverse, favourable or mixed for QQQ's chip holdings (the stack's events vote) | 2026-12-15 | ANSWERED 2026-12-15 17:06 ET: MIXED (`inbox/processed/2026-12-15_from-VULCAN_oracle-read-for-qqq-chips-answer.md`) |
 
 Closed asks through 12/11 moved verbatim to `archive/STATUS_history.md` (2026-12-13).
 
 ## Next trigger
 
-**Written 2026-12-15 16:32 EST:**
-- **Wed 12/16:** card watch (TERRY grades; a close from 652.00 to 664.00 is a trigger, +4.07% from 626.53); grade the 12/16 DAY bands (straddle 614.83-638.23); routine, positioning, options snapshot, stack, THESIS re-anchor; CM-QUB-005 session 4 of 5. FRED HY 12/15 about midday; the credit family stays DOWN at 366 or higher (base 351 [12/01]). Repair needs two closes over ~657, VIX3M/VIX over 1.00 and HY under 365. ⚠️ No QUBE close row is known to QUBE for 12/16 or 12/17: PROME's DOCKET carries any wake; a missed close leaves DAY bands 12/16 gradeable later but no new band written.
-- **Thu 12/17:** CM-QUB-005 outcome row (session 5 of 5); Micron after the close.
-- **Fri 12/18 after the close:** grade the first WEEK bands (EM-QUB-0035..0038), write the next; December expiry and the last session before the reconstitution (index trades at the close). Micron results after the 12/17 close (3.86% of QQQ).
+**Written 2026-12-16 14:29 EST:**
+- **Wed 12/16 after 16:15 ET (OWED):** `collection/events/pre-event/2026-12-16_close-outcomes.md` says what each close means and the order of work. Trigger 652.00 to 664.00; voids 672.16 or higher, under 608.45; DAY bands EM-QUB-0051..0054; a close of 621.33 or lower breaks CM-QUB-005 today. Stack vote already fixed NEUTRAL (`collection/stack/2026-12-16/EVENTS_VOTE.md`).
+- **Thu 12/17:** Lutnick before Senate Banking; FRED's 12/16 high-yield cell about midday (363 or higher keeps the stack's credit family DOWN; LIQUID expects 386 to 390); CM-QUB-005 outcome row at the close; Micron about 16:02 ET.
+- **Fri 12/18 after the close:** grade the WEEK bands (EM-QUB-0035..0038), write the next; QQQ's first session after Micron; December expiry; index funds trade the reconstitution at the close; VULCAN's Micron grade enters the stack.
 - **Tue 12/22:** 4A grade 2 (DOCKET line 1421). **After 12/21, before the next `--refresh-members` run:** re-pull the member list (DAEDALUS item 3). Mon 12/21: QQQ ex-dividend ESTIMATED.
 - QUB-03, -04 2026-12-31; QUB-06 2027-01-12; QUB-01 2027-01-15; QUB-05 2027-02-25. Proof test: DOCKET line 1389, 2027-01-04.
 - Carried: Q2 blocked; Direxion stopped (12/08); offers to Will unanswered (plain-English base-case page, research report page, the Zarattini VWAP test, his bounce view as a scored call); whiteboard https://claude.ai/artifact/XJbBfxUmFe6UA46T9vET9n not moved past 12/07.
@@ -108,9 +108,9 @@ Closed asks through 12/11 moved verbatim to `archive/STATUS_history.md` (2026-12
 
 Tranche A built 2026-12-02 (prices, holdings, index rules, flows, short data, open interest, event box) plus the fleet index: `collection/DATA_MAP.md`. Next index event: Nasdaq-100 annual reconstitution announcement after the close Fri 12/11, effective Mon 12/21 (derived from Nasdaq's rules). Next top-10 results: Micron 12/17 (vendor date; VULCAN agrees).
 
-## BOTTOM LINE — 2026-12-15 16:32 EST (spawned session, DOCKET line 1654)
+## BOTTOM LINE — 2026-12-16 14:29 EST (spawned pre-close session, DOCKET line 1667)
 
-- **WORK:** 12/15 settled close 626.53 (−0.83%): card NOT TRIGGERED; DAY bands 4 of 4 INSIDE, 12/16 bands written; routine REL-QUB-122..129; positioning and options snapshot; stack 2 of 4, NO FIRE on a disclosed judgment vote (REL-QUB-130..134); THESIS v7 (B 45 / C 14 / QUB-01 35 / D 70), QUB-01/03/04/05 re-marked; view's odds and levels updated (call unchanged); OBS-QUB-132..136; WALTER cards 008, 009, 017 filed.
-- **CHECKS:** QQQ 626.53 [12/15 settled; fetch.py and yfinance agree 16:15 ET; Nasdaq display 626.34]; FRED HY 385 [12/14]; corrections rc 0, ledger staleness rc 0, read cap rc 0; no PREDICTIONS row due. SKIPPED: git pull and push (brief); Q-advance (Q2 blocked); participation rows (member re-pull waits for 12/21); OBSERVATIONS read as last 12 rows, not 30.
-- **DELIVERY:** PROME packet `PROME/inbox/2026-12-15_from-QUBE_after-close.md`; VULCAN ask; receipt to team-lead. No TERRY packet: no trigger, call unchanged (odds re-anchor only).
-- **OPEN:** VULCAN's answer; WEEK bands 12/18; 4A grade 2 12/22; QUB-03/04 12/31, QUB-06 1/12, QUB-01 1/15, QUB-05 2/25.
+- **WORK:** the 12/15 stack reading stands (VULCAN: Oracle MIXED; REL-QUB-135); the 12/16 events vote fixed NEUTRAL and the path to 12/18 set out; outcome table for the 12/16 close and the 12/17 zone row written; OBS-QUB-137..140; ledger headers now list every Status and Basis word in use (DOCKET line 1636); CM-QUB-021 records the zone as MET since 12/10; view's credit and stack lines refreshed (call and odds unchanged); inbox 1 + 3 filed.
+- **CHECKS:** COR-20261215-35 receipted NO-OP; ledger staleness rc 0; read cap rc 0; routine selftest 12 of 12; no PREDICTIONS row due. SKIPPED: git pull (dirty tree, other desks live); the routine, options snapshot, positioning, stack run and Q-advance (after the close; Q2 blocked); `QUESTIONS.md` read from Q19 on, not whole.
+- **DELIVERY:** PROME packet `PROME/inbox/2026-12-16_from-QUBE_pre-close.md`. No TERRY packet: no trigger, call unchanged.
+- **OPEN:** the 12/16 close routine; CM-QUB-005 12/17; WEEK bands 12/18; 4A grade 2 12/22; QUB-03/04 12/31, QUB-06 1/12, QUB-01 1/15, QUB-05 2/25.
