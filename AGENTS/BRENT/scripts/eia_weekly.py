@@ -338,12 +338,14 @@ def extract_metrics(text):
             "spr": "spr",
             "spr level": "spr",
             "total motor gasoline": "gasoline",
+            "total motor gasoline inventories": "gasoline",  # routine label 2026-12-16
             "gasoline inventories": "gasoline",
             # Routine label since 2026-10-28 (parenthetical form); exact match kept on purpose.
             "gasoline inventories (total motor gasoline)": "gasoline",
             "distillate fuel oil": "distillate",
             "distillate inventories": "distillate",
             "refinery utilization": "util",
+            "refinery utilization (national)": "util",  # routine label 2026-12-16
         }
         for cells in rows:
             key = labels.get(cells[0].lower())

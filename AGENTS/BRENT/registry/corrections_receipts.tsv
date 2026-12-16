@@ -66,3 +66,4 @@ receipt_date	correction_id	action	note
 2026-12-15T02:36Z	COR-20261208-24	APPLIED	artifact=AGENTS/BRENT/SCRATCH.md#CHANGES SINCE LAST SESSION Riyadh Kingdom Tower 13 wounded; validation_ref=AGENTS/BRENT/board_log.tsv#SIG-W-20261208-024; 
 2026-12-15T02:36Z	COR-20261209-11	NO-OP	scope=BRENT never contacts centcom.mil and no BRENT file cites it as a fetched source; 
 2026-12-15T16:50Z	COR-20261215-14	APPLIED	artifact=AGENTS/BRENT/docket/CATALYSTS.tsv#combo:gulf-access-cost; validation_ref=AGENTS/BRENT/board_log.tsv#SIG-W-20261215-014; 
+2026-12-16T16:42Z	COR-20261215-29	APPLIED	artifact=AGENTS/BRENT/docket/CATALYSTS.tsv#combo:gulf-access-cost; validation_ref=AGENTS/BRENT/board_log.tsv#SIG-W-20261215-029; 
