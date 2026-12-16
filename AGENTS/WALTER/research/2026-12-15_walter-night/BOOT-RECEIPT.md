@@ -1,4 +1,4 @@
-# WALTER boot receipt, Tue 2026-12-15 night (Will-launched, desktop), written 2026-12-16T00:43:25Z
+# WALTER boot receipt, Tue 2026-12-15 night (Will-launched, LAPTOP), written 2026-12-16T00:43:25Z
 
 **Runtime:** Claude Code, Opus 5.5 (claude-opus-5-5), launched from AGENTS/WALTER, host WilliePOwen, session "WALTER startup and session recovery [9e8035]"; context compacted once mid-boot. Root and desk CLAUDE.md injected (WQ-822 A); AGENTS.md and USER.md read explicitly; there is no local AGENTS.md.
 
@@ -6,7 +6,7 @@
 
 | Gap | Label | Data date |
 |---|---|---|
-| X bookmarks (7h): token refresh failed, rc 1, nothing marked. Cause not established; Will last renewed it 12/14 14:49 ET | WAITING ON WILL | last good scan 2026-12-15 11:42 ET |
+| X bookmarks (7h): token refresh failed, rc 1, nothing marked. Likely cause (Will, 19:47 ET, and the records): the login was renewed on the desktop 12/14, and the laptop still holds its own token from 12/12 20:35 ET | WAITING ON WILL | last good scan 2026-12-15 11:42 ET |
 | European government yields for 12/15 (HANS daily rows T-05, 06, 09, 10, 13): one search and one Trading Economics page gave no usable close | NOT READ | not re-read this boot |
 | Iran guard file: headings and the matching entries read, not the whole file, before cards 029 and 032 | NOT READ | anchor sweep 12/14 |
 | Carried calendar UNKNOWNs (H.8 release check, ICI, BFS, NFIB, BEA state PCE) | DEFERRED BY CHOICE | 12/13 |
@@ -33,3 +33,5 @@
 **Own errors:** (1) WALTER started a collection run at the same second the scheduled one began; WALTER's duplicate fetched, could not push, and is recorded as a failed run (49683627260). The scheduled run succeeded; no data lost. (2) Card 027 was first committed under a cluster name that is not in the taxonomy (JAPAN_BOJ), fixed to ASIA_CHINA before any push.
 
 **For PROME (owed):** first collection after ea4cbf6: google_news attempted 68, succeeded 67, failed 1; failed_by_status {"429": 1}; failed_samples: HTTPError 429 Too Many Requests, Google's "Sorry..." page. RSS 4 of 4.
+
+**Corrected 2026-12-15 19:48 ET:** this session runs on the laptop (host WilliePOwen, per PROME/MACHINE_LOCAL.md; the hardware reports a battery and a laptop model). WALTER had called it the desktop.
