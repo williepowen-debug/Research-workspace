@@ -161,3 +161,13 @@ Frozen rails unchanged; this is a result, not a re-derived rail (ISHM session, P
 ## December 13 Monday-readiness sweep — J2 annotation, rails unchanged
 
 One matured window added to the base-rate sample: August 2026 (Cass +2.06% y/y, freight-up) forward three-month HY widening +78.0bp, August 2.701% to November 3.481% monthly mean (FRED BAMLH0A0HYM2, latest-revised, 21 November observations). August enters no freight-down denominator, so the counts above stand: forward 28/33 at ≤25bp, trailing 26/30. As with the July window, the widening ran while Cass shipments were rising y/y (August +2.06%, September +1.92%, October +5.92%): not freight-led. No Cass month added (November publishes December 14). No band, threshold or credit verdict; LIQUID and RED own the credit read. Detail: research/2026-12-13_monday-readiness/REPORT.md (desk-root relative).
+
+## December 15 result — Cass November; J2 unchanged NOT-MET
+
+Frozen rails unchanged; this is a result, not a re-derived rail. Detail: research/2026-12-15_empire-cass/REPORT.md (desk-root relative).
+
+| Item | Result | Basis |
+|---|---|---|
+| J2 Cass leg, November | **NOT-MET** (the test needs two consecutive negative y/y releases) | Shipments 1.073, +6.9% y/y, fourth straight positive y/y month, +3.7% SA m/m (issuer report and XLSX, published December 14, PRIMARY-VERIFIED). Easy comparison: two-year stack -1.2% |
+| J2 base-rate sample | Counts unchanged: forward 28/33 at ≤25bp, trailing 26/30 | November is freight-up, so it enters no freight-down denominator; trailing three-month HY +78.0bp. The September forward window matures when December completes. No credit verdict; LIQUID and RED own it |
+| R1 context, not a grade | Issuer names restocking "on IEEPA tariff refunds and impending replacement tariffs" | Annotation toward the borrowed side from outside R1's instrument. R1 is graded only on ISM December, January 5, 2027 |

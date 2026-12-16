@@ -1,0 +1,32 @@
+HTTP/2 200 
+date: Wed, 16 Dec 2026 01:21:21 GMT
+content-type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+content-length: 124273
+cf-ray: a6a9deee6a696b81-MIA
+cf-cache-status: HIT
+accept-ranges: bytes
+access-control-allow-origin: *
+age: 127517
+cache-control: s-maxage=2592000, max-age=1209600, stale-while-revalidate=900
+etag: "e82c20c51fe74d9343979c2cb76b8313"
+last-modified: Mon, 14 Dec 2026 13:54:39 GMT
+server: cloudflare
+strict-transport-security: max-age=3628800
+vary: accept-encoding
+via: 1.1 adef7e196300f0ab5286a44dbbcbc5a6.cloudfront.net (CloudFront)
+access-control-allow-methods: GET
+cache-tag: F-66226755120,P-4727104,FLS-ALL
+edge-cache-tag: F-66226755120,P-4727104,FLS-ALL
+timing-allow-origin: d8fk70yj6xfhx.cloudfront.net
+x-amz-cf-id: r1xlyXTocTzmWBzWRORQ06DSCANud1KVtFjUp9L2JRxJ9Ik_I5895g==
+x-amz-cf-pop: MXP53-P2
+x-cache: Miss from cloudfront
+x-hs-alternate-content-type: text/plain
+x-robots-tag: all
+x-hs-cfworker-meta: {"resolver":"HubFsResolver"}
+x-hs-portal-id: 4727104
+set-cookie: __cf_bm=0k3YrrfCLgT8F7IfX7_4SoSaLIYbBMEbsPYi8oPaUHk-1797384081.6740649-1.0.1.1-dKeTqyour7_OGeG.ZHbpq7E.q2jbEi9g45Njo5d0aC4LoYt7aEwS9FEnQUwNPuWx7qoeYnard2y7ui3XAGhyOPgqlf262WRGw2ycaGfA7mjrn3WXJxCbDg9MMWmDbYhX; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=www.cassinfo.com; Expires=Wed, 16 Dec 2026 01:51:21 GMT
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Xe9j1hr5sSBlPaEv3PK%2BbDPtXDxzCpnbUw%2B0mbot%2F8oaQOoxspFfCEmyKljgDu8PivsJus79Ff%2FDk4PeuLQIkFLqk6ZktZf7O6oBQWjwmZx%2FanOHWvLgOXhWZEMlI5DvwlQ%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.01,"max_age":604800}
+alt-svc: h3=":443"; ma=86400
+

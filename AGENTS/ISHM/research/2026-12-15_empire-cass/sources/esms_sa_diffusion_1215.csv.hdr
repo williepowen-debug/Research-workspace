@@ -1,0 +1,16 @@
+HTTP/2 200 
+content-type: text/csv
+pragma: no-cache
+request-context: appId=cid-v1:d281620b-6b44-4d2e-86f2-662eb5529a0e
+cache-control: no-cache, no-store
+expires: Wed, 16 Dec 2026 01:21:22 GMT
+date: Wed, 16 Dec 2026 01:21:22 GMT
+server-timing: cdn-cache; desc=REVALIDATE
+server-timing: edge; dur=16
+server-timing: origin; dur=107
+alt-svc: h3=":443"; ma=93600
+strict-transport-security: max-age=31536000 ; includeSubDomains
+set-cookie: _abck=9160BDD9051F80D2BA94277E6340AE21~-1~YAAQB2nMF56KHPmhAQAAc5JwfBElIpULERqQ7wJ1oAFCYTTgrYAVdJO4RkzpV5XuO5PGpafpNcYhWO4wv+8MfwUnorKW96H9tZD0u79Q+w+1dQmh3DcdBcEMs3eRHVPVEXb5j8C+irIs/utUS3PK8+kjyQjsG1ad7yVHMbiTGXSKqpkKlq37uJ0bTsytqDQpQIPT5S2TG/AuRWRBCpmshOZPvtmiz0m8MUT7sf5OUin+wptz7I9mQ0suG1Mt/Q5JQPX/gkQw4YLzlsnI2jDoHynzG+Vxao2c+9jSOEqC9Hn7p3KMZvCpF9Hs6B3XmPLp8W+UAAlrtrI1PWc7Prgui5llM91PRdYtkTQqSzempfd/u+Du0mUwQNrWuMjwDBMAPsSvWfRFgONiCTOOkPwWeons83OL1sFLZVJi3wXKxjlMCFb3/jv8KSBGKR3CtxfRQZkmoC+2I8PA8Ko=~-1~-1~-1~-1~-1; Domain=.newyorkfed.org; Path=/; Expires=Thu, 16 Dec 2027 01:21:22 GMT; Max-Age=31536000; Secure
+set-cookie: bm_sz=E417BF8D34932BF8570518D1B6244D59~YAAQB2nMF5+KHPmhAQAAdJJwfALo8e8U1YrFMvdP977xL1mmHKc71H7VSv09hPbZlCGwxZYR+tYAIAoeoXnNGh1MpA4tw0T4t3/tIF80tFUkCMllQzpyAnHwOkzm3E/YZh6JM0YwaVnDvltPtGPQh9bgrgQd3ptA+ElXdg/X+poSGsC3gfs2MPWukeOrzRG6ZgzHiOOat5z990oha1NI1BM/qT/GPGWiHV8VYfHNZNRaWvZghP7bRDydE/nRUPDYX3awKfbKxthXw6+JUUt+KPhiRfnASP4U0a3ITOpD54aAgjo5cTMtua+/ZCsClfbCssH9Xp+xeCHIzcUSZWMpCMh3tKJ9jg2KuszwoiKGhCPL1KMIIgiA1NUG/L4k~4601143~4600130; Domain=.newyorkfed.org; Path=/; Expires=Wed, 16 Dec 2026 05:21:21 GMT; Max-Age=14399
+server-timing: ak_p; desc="1797384081874_399272199_3494633879_12246_13520_12_24_15";dur=1
+

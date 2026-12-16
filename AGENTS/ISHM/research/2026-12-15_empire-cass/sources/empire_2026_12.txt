@@ -1,0 +1,1320 @@
+Note: Survey responses were collected between December 2 and December 9.
+
+Business activity grew at a solid pace in 
+New York State in December, according 
+to firms responding to the Empire State 
+Manufacturing Survey. The headline general 
+business conditions index rose eight points 
+to 15.9. New orders and shipments both 
+increased, while unfilled orders were slightly 
+lower. Delivery times lengthened, and 
+supply availability worsened. Inventories 
+moved higher. Employment increased 
+at a record pace. Input price increases 
+accelerated, and selling price increases 
+picked up to the fastest pace in more than 
+four years. Firms remained fairly optimistic 
+that conditions would improve in the 
+months ahead. 
+
+Activity Strengthens 
+Manufacturing activity expanded 
+significantly in New York State, according 
+to the December survey. The general 
+business conditions index climbed eight 
+points to 15.9. The new orders index 
+rose six points to 9.0 and the shipments 
+index rose three points to 12.1, pointing 
+to continued increases in both orders and 
+shipments. Unfilled orders declined slightly, 
+
+E C O N O M I S T   C O M M E N T A R Y
+
+“Manufacturing activity in New York State increased at a solid clip in 
+December. Hiring picked up at a record-setting pace, and selling price 
+increases were the steepest in more than four years.”
+
+ ~Richard Deitz, Economic Research Advisor at the New York Fed
+
+and inventories increased. The delivery 
+times index came in at 7.4, pointing to 
+longer delivery times. The supply availability 
+index fell five points to -13.7, suggesting 
+worsening supply availability. 
+
+Employment Surges and Price  
+Increase Accelerate 
+The index for number of employees rose 
+seven points to 25.0, an all-time high, and 
+the average workweek index stood at 13.7, 
+suggesting robust growth in employment 
+levels and an increase in hours worked. The 
+pace of both input price and selling price 
+increases accelerated: the prices paid index 
+rose twelve points to 58.0, and the prices 
+
+received index increased eight points to 35.5, 
+its highest level since June 2022.  
+
+Firms Remain Fairly Optimistic 
+The index for future business conditions held 
+steady at 28.4, suggesting firms remained 
+fairly optimistic about future conditions. 
+New orders and shipments are expected to 
+increase, and employment is expected to 
+grow. Price increases are expected to remain 
+elevated, and supply availability is expected to 
+worsen. The capital expenditures index came 
+in at 21.1, indicating that capital spending 
+plans remained firm. ■
+
+November 2020Federal Reserve Bank of New York2006|2007|2008|2009|2010|2011|2012|2013|2014|2015|2016|2017|2018|2019|2020|2021|2022|2023|2024|2025|2026|         -80         -60         -40         -20           0          20          40          60Empire StateManufacturing SurveyGeneral Business ConditionsSeasonally AdjustedDiffusion IndexNote: The shaded areas indicate periods designated as recessions by the National Bureau of Economic Research.Federal Reserve Bank of New YorkNumber of Observations =           9514DEC2026 14:11:01December 20262006|2007|2008|2009|2010|2011|2012|2013|2014|2015|2016|2017|2018|2019|2020|2021|2022|2023|2024|2025|2026|         -80         -60         -40         -20           0          20          40          60Empire StateManufacturing SurveyGeneral Business ConditionsSeasonally AdjustedDiffusion IndexNote: The shaded areas indicate periods designated as recessions by the National Bureau of Economic Research.Federal Reserve Bank of New YorkNumber of Observations =           9514DEC2026 14:11:01December 20262006|2007|2008|2009|2010|2011|2012|2013|2014|2015|2016|2017|2018|2019|2020|2021|2022|2023|2024|2025|2026|         -80         -60         -40         -20           0          20          40          60Empire StateManufacturing SurveyGeneral Business ConditionsSeasonally AdjustedDiffusion IndexNote: The shaded areas indicate periods designated as recessions by the National Bureau of Economic Research.Federal Reserve Bank of New YorkNumber of Observations =           9514DEC2026 14:11:01December 20262006|2007|2008|2009|2010|2011|2012|2013|2014|2015|2016|2017|2018|2019|2020|2021|2022|2023|2024|2025|2026|         -80         -60         -40         -20           0          20          40          60Empire StateManufacturing SurveyGeneral Business ConditionsSeasonally AdjustedDiffusion IndexNote: The shaded areas indicate periods designated as recessions by the National Bureau of Economic Research.Federal Reserve Bank of New YorkNumber of Observations =           9514DEC2026 14:11:01December 2026Empire State Manufacturing Survey
+
+Current Indicators
+
+Change from Preceding Month
+
+   General Business Conditions
+          60
+
+          30
+
+           0
+
+         -30
+
+         -60
+
+|
+
+2021
+
+   New Orders
+          50
+
+          25
+
+           0
+
+         -25
+
+         -50
+
+|
+
+2021
+
+   Shipments
+          50
+
+          25
+
+           0
+
+         -25
+
+         -50
+
+|
+
+2021
+
+|
+
+2022
+
+|
+
+2023
+
+|
+
+2024
+
+|
+
+2025
+
+|
+
+2026
+
+|
+
+2022
+
+|
+
+2023
+
+|
+
+2024
+
+|
+
+2025
+
+|
+
+2026
+
+|
+
+2022
+
+|
+
+2023
+
+|
+
+2024
+
+|
+
+2025
+
+|
+
+2026
+
+   Unfilled Orders
+          30
+
+          15
+
+           0
+
+         -15
+
+         -30
+
+|
+
+2021
+
+|
+
+2022
+
+|
+
+2023
+
+|
+
+2024
+
+|
+
+2025
+
+|
+
+2026
+
+   Delivery Time
+          45
+          30
+          15
+           0
+         -15
+         -30
+
+|
+
+2021
+
+|
+
+2022
+
+|
+
+2023
+
+|
+
+2024
+
+|
+
+2025
+
+|
+
+2026
+
+   Inventories
+          30
+
+          15
+
+           0
+
+         -15
+
+         -30
+
+|
+
+2021
+
+|
+
+2022
+
+|
+
+2023
+
+|
+
+2024
+
+|
+
+2025
+
+|
+
+2026
+
+Percent Reporting    
+Higher
+31.0
+41.2
+
+Lower
+23.2
+25.4
+
+Percent Reporting    
+Higher
+28.3
+40.3
+
+Lower
+25.2
+31.4
+
+Percent Reporting    
+Higher
+35.2
+40.7
+
+Lower
+26.4
+28.6
+
+Percent Reporting    
+Higher
+24.1
+17.9
+
+Lower
+13.8
+20.0
+
+Percent Reporting    
+Higher
+21.8
+17.9
+
+Lower
+8.0
+10.5
+
+Percent Reporting    
+Higher
+26.4
+29.5
+
+Lower
+17.2
+16.8
+
+Nov
+Dec
+Change
+
+Nov
+Dec
+Change
+
+Nov
+Dec
+Change
+
+Nov
+Dec
+Change
+
+Nov
+Dec
+Change
+
+Nov
+Dec
+Change
+
+Index
+7.8
+15.9
+8.1
+
+Index
+3.0
+9.0
+6.0
+
+Index
+8.8
+12.1
+3.3
+
+Index
+10.3
+-2.1
+-12.4
+
+Index
+13.8
+7.4
+-6.4
+
+Index
+9.2
+12.6
+3.4
+
+Federal Reserve Bank of New York
+
+December 2026
+
+2
+
+Empire State Manufacturing Survey
+
+Current Indicators, continued
+Change from Preceding Month
+
+   Prices Paid
+         100
+          75
+          50
+          25
+           0
+         -25
+
+|
+
+2021
+
+|
+
+2022
+
+|
+
+2023
+
+|
+
+2024
+
+|
+
+2025
+
+|
+
+2026
+
+   Prices Received
+          60
+
+          40
+
+          20
+
+           0
+
+         -20
+
+|
+
+2021
+
+|
+
+2022
+
+|
+
+2023
+
+|
+
+2024
+
+|
+
+2025
+
+|
+
+2026
+
+   Number of Employees
+          45
+
+          30
+
+          15
+
+           0
+
+         -15
+
+|
+
+2021
+
+|
+
+2022
+
+|
+
+2023
+
+|
+
+2024
+
+|
+
+2025
+
+|
+
+2026
+
+   Average Employee Workweek
+          30
+
+          15
+
+           0
+
+         -15
+
+         -30
+
+|
+
+2021
+
+|
+
+2022
+
+|
+
+2023
+
+|
+
+2024
+
+|
+
+2025
+
+|
+
+2026
+
+   Supply Availability
+          40
+          20
+           0
+         -20
+         -40
+         -60
+         -80
+
+|
+
+|
+
+2021
+
+2022
+
+|
+
+2023
+
+|
+
+2024
+
+|
+
+2025
+
+|
+
+2026
+
+Percent Reporting    
+Higher
+45.9
+59.9
+
+Lower
+0.0
+1.9
+
+Percent Reporting    
+Higher
+27.2
+37.7
+
+Lower
+0.0
+2.2
+
+Percent Reporting    
+Higher
+21.5
+27.7
+
+Lower
+3.4
+2.7
+
+Percent Reporting    
+Higher
+18.2
+19.4
+
+Lower
+4.7
+5.7
+
+Percent Reporting    
+Higher
+4.6
+3.2
+
+Lower
+13.8
+16.8
+
+Nov
+Dec
+Change
+
+Nov
+Dec
+Change
+
+Nov
+Dec
+Change
+
+Nov
+Dec
+Change
+
+Nov
+Dec
+Change
+
+Index
+45.9
+58.0
+12.1
+
+Index
+27.2
+35.5
+8.3
+
+Index
+18.1
+25.0
+6.9
+
+Index
+13.5
+13.7
+0.2
+
+Index
+-9.2
+-13.7
+-4.5
+
+Note: Data are seasonally adjusted. The current supply availability index was added to the report in June 2024 and included a history of data points
+going back to 2021.
+
+Federal Reserve Bank of New York
+
+December 2026
+
+3
+
+Empire State Manufacturing Survey
+
+Forward-Looking Indicators
+
+Expectations Six Months Ahead
+
+   General Business Conditions
+          60
+
+          40
+
+          20
+
+           0
+
+         -20
+
+|
+
+2021
+
+   New Orders
+          60
+
+          40
+
+          20
+
+           0
+
+         -20
+
+|
+
+2021
+
+   Shipments
+          60
+
+          40
+
+          20
+
+           0
+
+         -20
+
+|
+
+2021
+
+|
+
+2022
+
+|
+
+2023
+
+|
+
+2024
+
+|
+
+2025
+
+|
+
+2026
+
+|
+
+2022
+
+|
+
+2023
+
+|
+
+2024
+
+|
+
+2025
+
+|
+
+2026
+
+|
+
+2022
+
+|
+
+2023
+
+|
+
+2024
+
+|
+
+2025
+
+|
+
+2026
+
+   Unfilled Orders
+          20
+          10
+           0
+         -10
+         -20
+         -30
+
+|
+
+|
+
+2021
+
+2022
+
+   Delivery Time
+          30
+          20
+          10
+           0
+         -10
+         -20
+
+|
+
+2021
+
+|
+
+2022
+
+|
+
+2023
+
+|
+
+2024
+
+|
+
+2025
+
+|
+
+2026
+
+|
+
+2023
+
+|
+
+2024
+
+|
+
+2025
+
+|
+
+2026
+
+   Inventories
+          30
+          20
+          10
+           0
+         -10
+         -20
+
+|
+
+2021
+
+|
+
+2022
+
+|
+
+2023
+
+|
+
+2024
+
+|
+
+2025
+
+|
+
+2026
+
+Percent Reporting    
+Higher
+47.1
+45.2
+
+Lower
+18.2
+16.8
+
+Percent Reporting    
+Higher
+45.2
+44.1
+
+Lower
+20.8
+19.7
+
+Percent Reporting    
+Higher
+41.4
+40.2
+
+Lower
+15.6
+23.4
+
+Percent Reporting    
+Higher
+18.4
+22.1
+
+Lower
+16.1
+11.6
+
+Percent Reporting    
+Higher
+18.4
+16.8
+
+Lower
+13.8
+10.5
+
+Percent Reporting    
+Higher
+21.8
+26.3
+
+Lower
+17.2
+20.0
+
+Nov
+Dec
+Change
+
+Nov
+Dec
+Change
+
+Nov
+Dec
+Change
+
+Nov
+Dec
+Change
+
+Nov
+Dec
+Change
+
+Nov
+Dec
+Change
+
+Index
+28.9
+28.4
+-0.5
+
+Index
+24.5
+24.4
+-0.1
+
+Index
+25.8
+16.8
+-9.0
+
+Index
+2.3
+10.5
+8.2
+
+Index
+4.6
+6.3
+1.7
+
+Index
+4.6
+6.3
+1.7
+
+Federal Reserve Bank of New York
+
+December 2026
+
+4
+
+Empire State Manufacturing Survey
+
+Forward-Looking Indicators, continued
+Expectations Six Months Ahead
+
+   Prices Paid
+          80
+          60
+          40
+          20
+           0
+         -20
+
+|
+
+2021
+
+|
+
+2022
+
+|
+
+2023
+
+|
+
+2024
+
+|
+
+2025
+
+|
+
+2026
+
+   Prices Received
+          80
+          60
+          40
+          20
+           0
+         -20
+
+|
+
+|
+
+2021
+
+2022
+
+|
+
+2023
+
+|
+
+2024
+
+|
+
+2025
+
+|
+
+2026
+
+   Number of Employees
+          45
+
+          30
+
+          15
+
+           0
+
+         -15
+
+|
+
+2021
+
+|
+
+2022
+
+|
+
+2023
+
+|
+
+2024
+
+|
+
+2025
+
+|
+
+2026
+
+   Average Employee Workweek
+          30
+          20
+          10
+           0
+         -10
+         -20
+
+|
+
+|
+
+|
+
+2021
+
+2022
+
+2023
+
+|
+
+2024
+
+|
+
+2025
+
+|
+
+2026
+
+   Capital Expenditures
+          45
+
+          30
+
+          15
+
+           0
+
+         -15
+
+|
+
+2021
+
+|
+
+2022
+
+|
+
+2023
+
+|
+
+2024
+
+|
+
+2025
+
+|
+
+2026
+
+   Supply Availability
+          30
+
+          15
+
+           0
+
+         -15
+
+The Empire survey began 
+asking about expected supply 
+availability in May 2024. 
+
+         -30
+
+|
+
+2021
+
+|
+
+2022
+
+|
+
+2023
+
+|
+
+2024
+
+|
+
+2025
+
+|
+
+2026
+
+Percent Reporting    
+Higher
+70.1
+60.0
+
+Lower
+3.4
+2.1
+
+Percent Reporting    
+Higher
+47.2
+48.0
+
+Lower
+6.0
+2.1
+
+Percent Reporting    
+Higher
+27.4
+24.0
+
+Lower
+10.5
+13.8
+
+Percent Reporting    
+Higher
+11.5
+12.6
+
+Lower
+11.5
+9.5
+
+Percent Reporting    
+Higher
+33.3
+31.6
+
+Lower
+10.3
+10.5
+
+Percent Reporting    
+Higher
+10.3
+6.3
+
+Lower
+13.8
+15.8
+
+Nov
+Dec
+Change
+
+Nov
+Dec
+Change
+
+Nov
+Dec
+Change
+
+Nov
+Dec
+Change
+
+Nov
+Dec
+Change
+
+Nov
+Dec
+Change
+
+Index
+66.7
+57.9
+-8.8
+
+Index
+41.2
+45.9
+4.7
+
+Index
+16.8
+10.2
+-6.6
+
+Index
+0.0
+3.2
+3.2
+
+Index
+23.0
+21.1
+-1.9
+
+Index
+-3.4
+-9.5
+-6.1
+
+Note: Data are seasonally adjusted. The expected supply availability index was added to the report in June 2024 and included one additional data point
+from May 2024. The technology spending index was discontinued at this time.
+
+Federal Reserve Bank of New York
+
+December 2026
+
+5
+
+

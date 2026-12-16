@@ -1,0 +1,32 @@
+HTTP/2 103 
+link: </_hcms/cookie-banner/auto-blocking.js?portalId=4727104&domain=www.cassinfo.com>; as=script; rel=preload, <https://7052064.fs1.hubspotusercontent-na1.net/hubfs/7052064/hub_generated/module_assets/1/-2712622/1797357431889/module_search_input.min.css>; as=style; rel=preload, <https://www.cassinfo.com/hubfs/hub_generated/module_assets/1/108175494723/1796133919973/module_global-header.min.css>; as=style; rel=preload, <https://www.cassinfo.com/hubfs/hub_generated/module_assets/1/108520146051/1743721276339/module_global-search-desktop.min.css>; as=style; rel=preload, <https://www.cassinfo.com/hubfs/hub_generated/module_assets/1/187225193988/1774898753244/module_secondary-nav-freight-new.min.css>; as=style; rel=preload, <https://www.cassinfo.com/hubfs/hub_generated/module_assets/1/23270484858/1743721141213/module_FRE_Pillar_Sidebar.min.css>; as=style; rel=preload
+
+HTTP/2 200 
+date: Wed, 16 Dec 2026 01:21:00 GMT
+content-type: text/html; charset=UTF-8
+set-cookie: __cf_bm=JEN.hrC3rHKGUBEafCl6PxGiXGZD8H54dUU97hHdZtQ-1797384059.9963603-1.0.1.1-bY5kps_c2Ed2SIQkcw6oqN73K4YwKuUz7elSLr65L2mqfd0Vw32416bD1PLOp7HwwB6liWBrwsKfRfI3V0_yG0qqqxhW62HLMo0H8or0ZJeMtmvUAFwvYe2A.61HRf_6; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=www.cassinfo.com; Expires=Wed, 16 Dec 2026 01:51:00 GMT
+set-cookie: _cfuvid=.je.dUhkaO.8p96ONl43bM4n.to1jHMKy1CvkCr.SJ8-1797384059.9963603-1.0.1.1-0iTLk7zGWyg6fIcB1l97UxMMOJJIZ2Co50s8.XYQFIs; HttpOnly; SameSite=None; Secure; Path=/; Domain=www.cassinfo.com
+cache-control: s-maxage=36000, max-age=5
+etag: W/"014b40e37c9fcb1720c5ace971c6a579"
+last-modified: Tue, 15 Dec 2026 18:17:47 GMT
+link: </_hcms/cookie-banner/auto-blocking.js?portalId=4727104&domain=www.cassinfo.com>; rel=preload; as=script,<https://7052064.fs1.hubspotusercontent-na1.net/hubfs/7052064/hub_generated/module_assets/1/-2712622/1797357431889/module_search_input.min.css>; rel=preload; as=style,<https://www.cassinfo.com/hubfs/hub_generated/module_assets/1/108175494723/1796133919973/module_global-header.min.css>; rel=preload; as=style,<https://www.cassinfo.com/hubfs/hub_generated/module_assets/1/108520146051/1743721276339/module_global-search-desktop.min.css>; rel=preload; as=style,<https://www.cassinfo.com/hubfs/hub_generated/module_assets/1/187225193988/1774898753244/module_secondary-nav-freight-new.min.css>; rel=preload; as=style,<https://www.cassinfo.com/hubfs/hub_generated/module_assets/1/23270484858/1743721141213/module_FRE_Pillar_Sidebar.min.css>; rel=preload; as=style
+strict-transport-security: max-age=3628800
+content-security-policy: object-src 'none'; script-src 'self' 'strict-dynamic' 'nonce-ItF0gudlA5xNvC2Kx8rzlA=='; upgrade-insecure-requests
+edge-cache-tag: CT-229983466551,P-4727104,L-23267855080,L-23280445053,L-6078685190,L-6628289054,W-1576137490736,W-1576137582434,W-1576139061343,W-1576231006453,W-1576246663588,W-23272984077,W-6103734196,W-6172469922,W-6529271000,CW-102455007364,CW-108175494723,CW-108254916196,CW-108520146051,CW-187225193988,CW-23268298133,CW-23270484858,CW-23332726373,CW-6178294314,CW-6215347830,E-6077634382,E-6099762676,E-6106765219,E-6227319414,E-6306202777,E-6306205339,MENU-6103734196,MENU-6172469922,MENU-6529271000,PGS-ALL,SW-0,GC-108274603705,GC-187278363539,GC-26844719237,GC-31405708202
+referrer-policy: no-referrer-when-downgrade
+x-hs-cf-cache-status: HIT
+x-hs-cache-config: BrowserCache-5s-EdgeCache-180s
+x-hs-cache-control: s-maxage=36000, max-age=0
+x-hs-content-id: 229983466551
+x-hs-hub-id: 4727104
+x-hs-prerendered: Tue, 15 Dec 2026 18:17:47 GMT
+x-hs-cfworker-meta: {"contentType":"SITE_PAGE","resolver":"PreRenderedContentResolver"}
+x-hs-portal-id: 4727104
+vary: accept-encoding
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Z7GQ%2BP7z8Hoc%2F%2FlHVsGW3qLbkAoTPbzt%2F1%2BH%2F0yFIufYbWoxXzzPWwyD5KM%2B0Or1FQmkLo4mXTLk0y9tQ93a6%2Fe8PXhGjA0cwW03HRVPSzqzL%2BOXoIyhDFnzPnZkN3hZx4E%3D"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.01,"max_age":604800}
+server: cloudflare
+cf-ray: a6a9de66f90f4077-MIA
+alt-svc: h3=":443"; ma=86400
+server-timing: earlyhints
+
