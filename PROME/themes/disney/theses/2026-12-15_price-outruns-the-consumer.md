@@ -97,12 +97,12 @@ Source: `AGENTS/CATO/runs/2026-12-15_2140_disney-parks-review.md` (CATO 9f1cb047
 | Disney's cruise offers | Mondays | CRUISE | one read registered for Mon 2026-12-21 (DOCKET) |
 | Orange County hotel tax | monthly, about a 6-week lag | MARCO | at its dated wakes; a scored prediction on November plus December, ruled by Will 12/15 (row 925 A) |
 | Peer reports | dated | CRUISE, MARCO | see `../catalysts.tsv` |
-| Ride wait times | daily | unassigned | **not set up**; sites may refuse automated reads |
-| Disney's promotions calendar | weekly | unassigned | **not set up** |
-| Orlando room rate against rooms sold | weekly | unassigned | **not set up** |
+| Orlando room rate against rooms sold | weekly | MARCO | **SET UP 12/15.** Visit Orlando's weekly figures, read by MARCO's script. Baseline: week ending 12/05 rooms sold −3.9% on a flat $213.82 rate; Thanksgiving week +0.4% rooms, +7.2% rate; the following week's bookings ahead |
+| Disney's promotions | weekly | MARCO | **SET UP 12/15, public offers only.** Like-for-like against last year's terms (CATO's method). Baseline: spring 2027 public offers match 2026's maximum savings and dates; one new item, prepaid nonrefundable rates reaching 12/13 to 12/24. Resident offers sit behind a sign-in and are not seen |
+| Ride wait times | weekly | MARCO | **UNAVAILABLE 12/15.** Both tracker sites showed a challenge (stops); the paid tracker's history is paywalled. One ordinary try at each weekly read. ⚠️ Even when readable, posted waits move with ride capacity, closures and paid line-skipping as well as attendance |
 | Disney on bad travel days | daily | PROME | informal |
 
-Will ordered a standing weekly read of the three "unassigned" rows on 2026-12-15 21:41 ET, owned by MARCO. Until MARCO's watch spec reports which sources answer, those rows stay marked not set up.
+Will ordered a standing weekly read of the three "unassigned" rows on 2026-12-15 21:41 ET, owned by MARCO. Spec: `AGENTS/MARCO/domain/sources/TOURISM/DISNEY_WEEKLY_WATCH_SPEC.md`. First weekly read Mon 2026-12-21. The watch reports readings and sets no trigger.
 
 ## 9. Open questions
 
@@ -123,7 +123,7 @@ From the brainstorm of 2026-12-15, unverified leads: Florida residents and annua
 
 | Item | State |
 |---|---|
-| Decision 925: register MARCO's hotel-tax prediction at 65% | RULED A by Will 2026-12-15 21:41 ET; MARCO registers it (see the log for the encoding) |
+| Decision 925: register MARCO's hotel-tax prediction at 65% | RULED A by Will 2026-12-15 21:41 ET; REGISTERED by MARCO as MAR-32 at 65%: above $68,893,800 for the two months; grade due when December prints (about 2027-02-08), deadline 2027-03-31 |
 | Standing weekly watch (wait times, promotions, Orlando room data; MARCO) | ORDERED by Will 2026-12-15 21:41 ET; first scheduled read Mon 2026-12-21; record `PROME/proposals/2026-12-15_wq925-and-disney-watch-RULED.md` |
 | TERRY | three packets in its inbox, 2026-12-15; answer pending |
 | CARL | Disney household section on its Wed 12/16 wake (DOCKET line 1674) |
@@ -133,3 +133,4 @@ From the brainstorm of 2026-12-15, unverified leads: Florida residents and annua
 - **2026-12-15 · prome-737** · Opened. First pass by MARCO, CRUISE and a filings reader on Will's idea. The tourist-volume versions were answered no; the price-against-cost mechanism (Will's point of 20:45 ET) became the thesis. PROME's first statement that the market was pricing no tourism weakness was corrected by Will at 21:14 ET (cruise and travel stocks were selling off). Will's framing at 21:19 ET set the test: anticipate, not confirm.
 - **2026-12-15 · prome-737** · 2026-12-15 21:42 ET: Will ruled row 925 A (register MARCO's hotel-tax prediction at 65%) and ordered the standing weekly watch, verbatim "register the hotel tax prediction and set up the weekly watch". §8 and §11 updated. No link in §3 changed state.
 - **2026-12-15 · prome-737** · 2026-12-15 21:48 ET: CATO's independent review folded in (`AGENTS/CATO/runs/2026-12-15_2140_disney-parks-review.md` (CATO 9f1cb04789); Will pasted its summary at 21:47 ET). §5 REWRITTEN: the 23-of-25 finding is accurate but does not forecast; measured from the point a travel decline could be seen, Disney fell in 8 of 25 over the next 20 sessions, median +2.48%. PROME's "8% to 12% off Disney" sentence withdrawn. §1 and §3: cost growth is not fixed; "price, not people" moved from Supported to Mixed (last quarter's combined growth about +7.1%); headline offers are not deepening. §6: watch signals sharpened to like-for-like offers and combined spending with margin; CATO's shelve and escalate tests recorded as a proposal for Will. §7: Easter and New Year's shifts. New evidence: Orlando rooms sold −3.9% in the week ending 12/05 on flat rates.
+- **2026-12-15 · prome-737** · 2026-12-15 21:57 ET: MARCO registered the hotel-tax prediction as MAR-32 and set up the weekly watch (`PROME/inbox/processed/2026-12-15_from-MARCO_925-registered-and-disney-watch-setup.md`). §8: room data and public promotions are set up with baselines; wait times are unavailable (two sites challenged). §11 updated. Will named two further threats at 21:56 ET (Marvel and Avengers: Doomsday; ESPN); a reader is on both, report to `reports/2026-12-15_marvel-and-espn/`.
