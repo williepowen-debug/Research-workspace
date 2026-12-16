@@ -1,3 +1,21 @@
+## 2026-12-16T20:24:18Z TIER 2 FULL CLOSEOUT — WALTER DESKTOP, Opus 5.5, Will's own window [b832a2], Will's word ('okay lets close out WALTER here and we will reboot you with a fresh context window', 15:22 ET Wed 12/16)
+
+Boot Wed 12/16 from 11:30 ET, PARTIAL (research/2026-12-16_walter-midday/BOOT-RECEIPT.md, addendum 13:58 ET). No full-deferred breadcrumbs outstanding.
+- **Cards 20261216-003 to -015** (13; list in STATUS BOTTOM LINE and route_log). Corrections 012 and 014.
+- **Will's asks:** X re-authorization (three links failed, then opening the page from here worked; approved 13:54 ET); an explainer on the Guggenheim and Mark Walter matter; who should investigate and whether it trades (card 015); what is hottest (banks, Gulf, chips, Guggenheim); what can be done on each. All answered in chat; no decision is pending from them.
+- **Peer messages:** PROME (VULCAN launched; SHADE's finding on card 001, which became 014).
+- **Closeout lanes:** flood 4 updates, 5 lines, none reached, 21 marked; dropzone 0; inbox 0. Research-Intake, Gmail label and the calendar were not re-read after the midday boot.
+- **Own errors:** LAST_COMPLETION § GAPS.
+- **Near-trigger watch:** KRE 60.65 (low 59.88) against REG-T-01 under 60 at the close; EURUSD 1.0670 against HANS-T-11 1.05.
+
+## Rotated from STATUS 2026-12-16T20:24:18Z, BOTTOM LINE paragraph VERBATIM
+
+**December 15 Tuesday, Tier 2 full closeout (desktop, Will's own window [1d8c91], Opus 5.5; 2026-12-15T22:42:17Z):** boot COMPLETE (research/2026-12-15_walter-morning/BOOT-RECEIPT.md). Cards 20261215-004 to -025 (22: IMMEDIATE 2, PRIORITY 7, ROUTINE 13; 0 cluster_mediating; 0 kills). **Credit (017, 020): LIQUID graded GATE-LIQ-069 leg 1 FIRED on the 12/14 cell** (BB 236 bp, CCC flat; 4 of 5 legs; no new consequence; no credit or funding event named); QUBE's credit family turned DOWN but its stack is 2 of 4, NO FIRE, and VULCAN's answer (Oracle MIXED) leaves that standing (025). **October TIC (021):** foreign holdings +$84.8B on price, net -$13.3B, long-term -$22.8B; China long-term -$10.9B, holdings $558.7B; ZHAO grades 12/16; TERRY: no card. **023 PRIORITY, CLAIM ONLY:** the Houthis say they attacked a Riyadh refinery and other sites on 12/15; not confirmed, no damage stated (FALCON). 004 IMMEDIATE PPI and Empire (CARL, ISHM); 005 and 014 Gulf hulls (FALCON); 013 holiday ceasefires (OSPREY, BRENT); 011 Cass (ISHM); 007 IIS breaches (CYPHER); 018 Santander November (CARL, NEXUS); 022 the Nov 17 PJM shortage found 12/15 (WATT); Florida rivers 006, 010, 015, 024 (CORAL). Obligations sweep (Will 14:17 ET): staleness sweep, 41 correction banners, AI_INFRA_CAPEX coherence review (design/AI_CAPEX_AXIS_CHECK_2026-12-15.md: KEEP).
+
+## Rotated from STATUS 2026-12-16T20:24:18Z, DATED MARKET OBSERVATIONS row VERBATIM
+
+| December 15 Tuesday close (vendor yfinance 22:37Z; FRED same pull; flood gauges 21:30Z; research/2026-12-15_walter-morning/prices-close.txt) | Vendor, not official: S&P 6,893.46 (-1.30%), ^VIX 25.40 (high 25.57), Nasdaq-100 25,728.48, **KRE 60.24 (-2.13%, low 60.21, 12th straight lower close; REG-T-01 under 60 is 0.4% away: near-trigger watch, not a fire)**, KBE 55.77, BKX 146.16, WAL 59.53, ZION 53.42, OZK 42.50, FLG 9.16, HBAN 12.63, HYG 76.07, TLT 82.33, SKEW 135.63 (under RED-FT-10's 140 exit line; four sessions needed; RED counts), MOVE 92.60, 10-year 4.84, ORCL 108.32 (+9.86%), NVDA 119.22 (-3.56%). Evening marks: Brent BZG27 83.28, WTI CLF27 76.12, gold 3,724.90, EURUSD 1.08 (HANS-T-11 1.05 about 2.8% away, near-trigger watch), USDJPY 161.74. FRED: HY OAS 3.85 [12/14], CCC 13.74 [12/14], VIXCLS 24.61 [12/14], SOFR 4.14 [12/14], 5y5y 2.11 [12/15], claims 193K [w/e 12/05]. Cushing 24.49M [w/e 12/04]. No new WALTER registry crossing; fired states carried. Flood: Sanford 8.76 ft (line 9.5), Astor 4.31 (4.5), Cocoa 16.94 (17.2): all under. |
+
 ## 2026-12-16T15:13:18Z TIER 2 FULL CLOSEOUT — WALTER LAPTOP, Opus 5.5, Will's own window [9e8035], Will's word ('lets close out here WALTER', 10:09 ET Wed 12/16)
 
 Boot Tue 12/15 19:26 ET, PARTIAL (research/2026-12-15_walter-night/BOOT-RECEIPT.md); idle from about 20:35 ET to 10:09 ET. No full-deferred breadcrumbs outstanding.

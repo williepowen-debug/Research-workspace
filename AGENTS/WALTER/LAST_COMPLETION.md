@@ -1,59 +1,60 @@
 # WALTER — LAST COMPLETION
 
-**Tier 2 FULL closeout of Tue 2026-12-15 night to Wed 2026-12-16 morning (stamp 2026-12-16T15:13:18Z by `date`), LAPTOP, Claude Code Opus 5.5 (claude-opus-5-5), Will's own WALTER window [9e8035], on Will's word at 10:09 ET 12/16: 'lets close out here WALTER'. The 2026-12-15T22:42:17Z record it replaces is kept verbatim in research/2026-12-16_walter-close/LC-ROTATED.md; its carries are restated below where still open.**
+**Tier 2 FULL closeout of Wed 2026-12-16 midday and afternoon (stamp 2026-12-16T20:24:18Z by `date`), DESKTOP, Claude Code Opus 5.5 (claude-opus-5-5), Will's own WALTER window [b832a2], on Will's word at 15:22 ET 12/16: 'okay lets close out WALTER here and we will reboot you with a fresh context window'. The 2026-12-16T15:13:18Z record it replaces is kept verbatim in research/2026-12-16_walter-close2/LC-ROTATED.md; its carries are restated below where still open. This closeout ran before the 12/16 US close.**
 
 ## RESUME (do these first)
 
-**Sweep state at closeout:** last card **20261216-002**; next number is 20261216-003 (or the new date's 001). Research-Intake marked through data/2026-12-16/news.json as rewritten by the 07:25:33Z collection (receipt c5136737978a); **a collection can rewrite the same file after the mark, so re-scan at boot**. X bookmarks read 12/15 19:58 ET on the laptop. Inbox 0, DEWEY 0, dropzone 0. Gmail label WALTER: 0 messages. Flood alerts marked about 15:12Z; no registered line reached.
+**Sweep state at closeout:** last card **20261216-015**; next number is 20261216-016 (or the new date's 001). Research-Intake last scanned and marked at the midday boot (receipt ee4d2145f66f); **re-scan at boot, a collection can rewrite the same file**. X bookmarks read 13:54 ET 12/16 on the desktop. Inbox 0, DEWEY 0, dropzone 0 at about 15:23 ET. Flood alerts marked about 20:24Z; no registered line reached.
 
 **Time-bound:**
-- **First at the next boot (step 7i from the cutoff below; rewritten at the 12/16 midday boot, record `research/2026-12-16_walter-midday/BOOT-RECEIPT.md`):** (a) **KRE close 12/16 against REG-T-01 under 60:** 60.23 at 11:41 ET, low 59.88; REGINALD grades the close. (b) **Chips after the Trump-Xi dinner** (20261216-011, VULCAN): no US readout found; Lutnick before Senate Banking Thu 12/17. (c) **Houthi Riyadh claim** (20261215-023, FALCON): no Saudi or Aramco statement looked for. (d) **Employment Cost Index** as listed for 12/16: UNKNOWN, probably another release. (e) **Tanker attacks** (20261216-003, FALCON answered: probably ONE ship): send on sight any Iraqi loading statement, ship name or attribution. Iranian order against US warships: 20261216-009. (f) **Florida Realtors November:** not posted at 11:41 ET; CORAL holds it. Cushing read: 24.234M [w/e 12/11].
-- **Later Wed 12/16:** US v. Chu pretrial 11:00 ET (outcome not read); LIQ-12 13:30 ET; Lennar after the close (HOMER, HOM-12); FALCON, ZHAO, LIQUID, BROCK, MIDAS wakes are PROME's; Vanke MTN005 terms (ZHAO).
-- **Thu 12/17:** St. Marys at Macclenny crest 15.8 ft early (16.0 cuts off 20 to 30 Florida homes); ECB and BoE; claims w/e 12/12 (DOCKET 1586); Micron after the close (VULCAN); corrections baseline weekly row at the closeout; MEMORY calendar check; OTTO's Bridgecrest check.
-- **Fri 12/18:** BOJ decision and Japan CPI (SAM-43); the JAPAN_BOJ LOOSE window lapses with it; **Peace at Arcadia 12.4 ft forecast (cut from 12.9) against 13.0 (several dozen homes)**; Carnival Q4; last session before the Nasdaq-100 change; Gmail trial ends, report due (DOCKET 1454). **Sun 12/20:** Santa Fe at Fort White 25.0 ft. **Mon 12/21:** Iran full sweep due. **To 12/24:** WQ-849 trial. **About 12/29:** staleness sweep. **First CCC reading after 12/31:** discount a one-time drop of 5 to 9 bp, or 12 to 21 with Embarq (card 20261216-012), in WALTER's own RED-FT-07 scan too. **About 2027-01-14:** AI_INFRA_CAPEX review.
-- **Near-trigger watches:** **KRE 60.25 against REG-T-01 under 60 (0.4%)**; EURUSD 1.0703 against HANS-T-11 1.05 (about 1.9%).
+- **First at the next boot:** (a) **KRE 12/16 close against REG-T-01 under 60:** 60.65 at 15:23 ET, low 59.88; REGINALD grades the 4:00 PM close from 16:15 ET. (b) **Answers to card 20261216-015** (SHADE on EquiTrust, TERRY on the Guggenheim closed-end funds): Will asked, so tell them when either answers. (c) **Chips after the Trump-Xi dinner** (011, VULCAN): no US readout found by 13:55 ET; Lutnick before Senate Banking Thu 12/17. (d) **Gulf:** send FALCON on sight any Iraqi loading statement, ship name or attribution; any actual attack on a US ship goes to Will and PROME at once (009; PROME has noted FALCON for a Fri 12/18 launch). (e) **Lennar** after the close (HOMER, HOM-12). (f) **QQQ bounce-put card** (TERRY): QQQ 641.08 at about 15:19 ET, trigger a close of 652.00 to 664.00 on an up day; TERRY grades.
+- **Still UNKNOWN from 12/16:** Employment Cost Index as listed for 12/16 (probably another release); Houthi Riyadh claim (20261215-023): no Saudi or Aramco statement looked for; US v. Chu pretrial outcome; Vanke MTN005 terms (ZHAO); Florida Realtors November (CORAL holds it).
+- **Thu 12/17:** St. Marys at Macclenny crest 15.8 ft early (16.0 cuts off 20 to 30 Florida homes); ECB and BoE; claims w/e 12/12 (DOCKET 1586); Fed balance sheet H.4.1; the 12/16 high-yield cell about midday (LIQUID: 391 or wider after an up day is its first sign of credit moving by itself); Lutnick; Micron about 16:02 ET (VULCAN); OSPREY's strike-count grade (card 008); corrections baseline weekly row at the closeout; OTTO's Bridgecrest check.
+- **Fri 12/18:** BOJ decision and Japan CPI (SAM-43); the JAPAN_BOJ LOOSE window lapses with it; **H.8 bank deposits, the first covering the selloff weeks**; Iraq's deadline to three brigades ends about then; Peace at Arcadia 12.4 ft forecast against 13.0 (several dozen homes); Carnival Q4; last session before the Nasdaq-100 change; Gmail trial ends, report due (DOCKET 1454). **Sun 12/20:** Santa Fe at Fort White 25.0 ft. **Mon 12/21:** Iran full sweep due; KRE ex-dividend. **Wed 12/23:** MEMORY calendar check. **To 12/24:** WQ-849 trial. **About 12/29:** staleness sweep. **First CCC reading after 12/31:** discount a one-time drop of 5 to 9 bp, or 12 to 21 with Embarq (card 20261216-012), in WALTER's own RED-FT-07 scan too. **About 2027-01-14:** AI_INFRA_CAPEX review.
+- **Near-trigger watches:** **KRE 60.65 against REG-T-01 under 60 (1.1%)**; EURUSD 1.0670 against HANS-T-11 1.05 (about 1.6%).
 
-1. **ACTION handoffs still in recipients' top-level inboxes at about 15:13Z.** **SHADE 20261216-001**; CORAL 20261214-001, 20261215-006, -010, -015, -024, 20261216-002 (the last supersedes the figures on -024); FALCON 20261215-023, -032; SAM -027; ZHAO -002, -021, -030; REGINALD -038; NEXUS -018, -020, -026; CREED -033, -034; VIOLET -020; MIDAS -031; OSPREY -013. INFO copies: 130 (counted) across the recipient desks. None doorbelled. Delivered is not consumed.
-2. **Calendar (step 7i):** research/2026-12-15_walter-night/CALENDAR-RECONCILIATION.tsv. Still UNKNOWN: Fed H.8, ICI money funds, Census BFS, NFIB November, BEA state PCE, October business inventories, Reclamation 24-Month Study (AEOLUS).
-3. **Iran follow-ups (FALCON owns):** a US statement on Hengam; the Riyadh refinery claim; Iraq's 72-hour deadline to the three brigades (card 032) and Kataib Hezbollah's reported ask for six months.
-4. **Card follow-ups carried, not checked this session:** Velera (article body, client impact); Huntington (8-K, data taken); Principal (restore date); a Ukrainian text on the truces; Mercury wire status (CYPHER 119); Culp v. Principal Life answer; First Brands objection deadline 12/11; Nvidia PwC status (8-K 4.01 or 4.02); American Healthcare Systems Schedule D 12/21; cyber 029 Wells Fargo; ADP calendar gap; CATO's stale handoff from SIG-W-20261019-012. **New:** Brightspeed first-draw approval (Yahoo said approved; LIQUID did not find the order on the court site at 20:20 ET 12/15); Guggenheim's own letter (search summary only); whether a second X login on one app cancels the first.
-5. **CYPHER's standing ask (WAVE-2026-12):** send any named bank, insurer, payment firm or supplier victim of the Microsoft web-server flaw to CYPHER at once.
-6. **Doctor MED carried:** INDEX headings CLIMATE_PHYSICAL, GEOPOL_ENERGY and PRIVATE_CREDIT not in CLUSTER_TAXONOMY. FFIEC token expires 1/31 (DOCKET 1580).
-7. **Closed since the last record:** Japan November trade (027); Research-Intake health lines (PROME told, see receipt); CISA KEV check of CVE-2026-105519 (036); SOFR for 12/15 (4.20, 5 bp over IORB 4.15; REG-T-08 needs over 15 for 3 days).
+1. **ACTION handoffs still in recipients' top-level inboxes at about 15:23 ET:** SHADE 20261216-015; FALCON -009; CARL -010; OSPREY 20261215-013 and 20261216-008; HANS and ISHM 20261216-004; CREED 20261215-033 and -034. TERRY's inbox is closed (BOARD only). 84 handoff files of either kind across all desks. Doorbell rows are in registry/DOORBELL_LOG.tsv; none doorbelled. Delivered is not consumed.
+2. **Calendar (step 7i):** research/2026-12-16_walter-midday/CALENDAR-RECONCILIATION.tsv. Still UNKNOWN: Fed H.8 release check, ICI money funds, Census BFS, NFIB November, BEA state PCE, October business inventories, Reclamation 24-Month Study (AEOLUS).
+3. **Iran follow-ups (FALCON owns):** a US statement on Hengam; the Riyadh refinery claim; Iraq's deadline to the three brigades and Kataib Hezbollah's reported ask for six months; Rezaei's claimed order (009).
+4. **Card follow-ups carried, not checked this session:** Velera (article body, client impact); Huntington (8-K, data taken); Principal (restore date); a Ukrainian text on the truces; Mercury wire status (CYPHER 119); Culp v. Principal Life answer; First Brands objection deadline 12/11; Nvidia PwC status (8-K 4.01 or 4.02); American Healthcare Systems Schedule D 12/21; cyber 029 Wells Fargo; ADP calendar gap; CATO's stale handoff from SIG-W-20261019-012; Brightspeed first-draw approval; whether a second X login on one app cancels the first.
+5. **Mark Walter matter (SHADE owns), open facts:** the Wall Street Journal report of settlement talks was read only through Yahoo Sports; the insurers' 11/09 letter was read only through the company's release; whether Walter or TWG holds a letter is unknown.
+6. **CYPHER's standing ask (WAVE-2026-12):** send any named bank, insurer, payment firm or supplier victim of the Microsoft web-server flaw to CYPHER at once.
+7. **Doctor MED carried:** INDEX headings CLIMATE_PHYSICAL, GEOPOL_ENERGY and PRIVATE_CREDIT not in CLUSTER_TAXONOMY. FFIEC token expires 1/31 (DOCKET 1580).
 8. **Combo:none subjects for PROME, carried:** Uzbekistan gasoline ban, Arkansas hiring freeze (20261214-004); Kenya's ABC Bank receivership, India coal mine collapse (20261215-003); Westpac credit stress (20261215-031). Retirement review next due after about 1/8.
 
-Calendar coverage cutoff: 2026-12-16T16:42Z (step 7i at the 12/16 midday boot).
+Calendar coverage cutoff: 2026-12-16T16:42Z (step 7i at the 12/16 midday boot; not re-run at this closeout).
 Gmail coverage cutoff: 2026-12-16T16:42:00Z (0 messages; message IDs: none).
 
 ## STATUS
 
-Tier 2 full closeout. 15 cards since the last closeout (PRIORITY 5, ROUTINE 10), 20261215-026 to 20261216-002. Filter posture BALANCED, LOOSE on JAPAN_BOJ to the 12/18 decision.
+Tier 2 full closeout. 13 cards since the last closeout (IMMEDIATE 1, PRIORITY 7, ROUTINE 5), 20261216-003 to -015. Filter posture BALANCED, LOOSE on JAPAN_BOJ to the 12/18 decision.
 
 ## CHANGED
 
-- **Cards:** list in STATUS BOTTOM LINE and routed/route_log.tsv. Corrections: 026 (of 018), 029 (012), 034 (033), 035 (025), 036 (007), 037 (011).
-- **X bookmarks:** Will approved the laptop login 19:57 ET 12/15; step 7h works on the laptop.
-- **Records:** REGISTRY 10 rows; DOORBELL_LOG; delivery_log; STATUS, SESSION_LOG, MEMORY (12/15 day note rotated verbatim).
+- **Cards:** list in STATUS BOTTOM LINE and routed/route_log.tsv. Corrections: 012 (of 20261215-038), 014 (of 20261216-001).
+- **X bookmarks:** Will approved the desktop login 13:54 ET; step 7h works on the desktop.
+- **Records:** REGISTRY 23 rows at the closeout, 7 at the boot; DOORBELL_LOG; delivery_log; STATUS, SESSION_LOG, MEMORY (12/15 night note rotated verbatim).
 
 ## RESULT
 
-- **Delaware Life (20261216-001):** SDNY letter dated 11/09, public 12/16; S&P and Fitch cut the insurer in between. SHADE grades.
-- **Brightspeed (028, 038):** LIQUID reads one borrower's default, not a funding event.
+- **Will's questions answered in chat (14:0x to 15:2x ET):** the Guggenheim and Mark Walter story; SHADE leads it and there is no clean trade; attention order is banks, Gulf, chips, Guggenheim; on action, the only live approved new trade is TERRY's QQQ bounce-put, not triggered.
+- **S&P 500 red line** confirmed for 12/14 and red again 12/15 (010, HENRY).
 
 ## GAPS
 
-- **Own errors:** (1) card 033 inferred that apartment prices had not adjusted, from a paywalled first paragraph; MSCI showed the opposite (034, same evening); (2) WALTER called the laptop the desktop through the whole boot; (3) 025 dropped VULCAN's INFERRED label (035, found by CATO); (4) 007 named the wrong software flaw (036, found by CYPHER); (5) 011 carried a trade-press figure in place of Cass's own (037, found by ISHM); (6) a duplicate collection run; (7) card 027 was first committed under a cluster name not in the taxonomy, fixed before the push.
-- **Not run or partial:** no WALTER session from about 20:35 ET to 10:09 ET; step 7i not run, so the 08:30 ET releases are not carded; HANS's European yields and TTF not read since the 12/15 morning boot; 12/16 lane titles were read as titles only except the Delaware Life item.
+- **Own errors:** (1) batch items marked repeats before the earlier cards were checked; Nikolskoye needed card 008; (2) card 003 did not mention Rezaei's claimed order, added by 009; (3) card 001's headline merged two investigations (014, found by SHADE); (4) three X login links failed before the known working method was used; (5) WALTER told Will the insurer problem was one company's so far, then corrected it in the next reply (EquiTrust); (6) a first search for EquiTrust in SHADE's files failed silently and read as 'nothing'; caught before it reached Will or the card.
+- **Not run or partial at this closeout:** no new Research-Intake collection, scan, title skim, Gmail read or calendar pass after the midday boot; the 12/16 close not read; the Houthi Riyadh claim not followed up.
 
 ## WILL_NEEDS
 
-- **A second X login app for the laptop (proposed 12/15 19:50 ET, undecided):** at developer.x.com, a new app 'WALTER-laptop', Read only, Native App, callback `http://localhost:8723/callback`; send WALTER the Client ID (not a secret). Without it, expect to approve a login link after most machine switches; the desktop will probably need one next.
-- **Gmail trial setup (WILL_QUEUE 907, his hands, unchanged):** newsletter subscriptions and one Gmail filter applying the WALTER label. Empty since 12/12; the trial ends Fri 12/18.
+- **Fresh Fidelity and Robinhood position screens, for PROME or TERRY (suggested 15:2x ET, optional):** the mirror is 12/02 for Fidelity and 12/10 for Robinhood.
+- **A second X login app for the laptop (WILL_QUEUE 929):** at developer.x.com, a new app 'WALTER-laptop', Read only, Native App, callback `http://localhost:8723/callback`; send WALTER the Client ID (not a secret). Without it, expect to approve a login after most machine switches.
+- **Gmail trial setup (WILL_QUEUE 907, his hands, unchanged):** newsletter subscriptions and one Gmail filter applying the WALTER label. The trial ends Fri 12/18.
 - **WQ-849 G (DOCKET 1467, was dated Tue 12/15):** a new date to go through the charter rewrite.
 
 ## FOLLOW-UP
 
-Run `hostname` at boot. Regenerate BOARD/INDEX.md before every card commit. Search the owner's series before inferring a direction. Carry an owner's INFERRED label with the figure. Re-read the owner's STATUS in the same minute before telling Will something is ungraded. Take counts from a command's count. Walk every alert in a flood pull. Paste the whole stop list into every helper brief. Stamp from `date` in the same command. Registry Focus cells at or under 225 characters.
+Run `hostname` at boot. For an X login, open the page with Start-Process (MEMORY session note). Prove a search works before reading an empty result as absence. Check the earlier cards before marking a repeat. Regenerate BOARD/INDEX.md before every card commit. Carry an owner's INFERRED label with the figure. Re-read the owner's STATUS in the same minute before telling Will something is ungraded. Take counts from a command's count. Paste the whole stop list into every helper brief. Stamp from `date` in the same command. Registry Focus cells at or under 225 characters.
 
 ## OPEN DESIGN DECISIONS
 
@@ -61,119 +62,111 @@ WQ-849 G approved as amended 12/05, not yet built (DOCKET 1467); H held. WQ-840 
 
 ## CLOSEOUT RECEIPT
 
-Tier 2 FULL closeout, laptop, 2026-12-16T15:13:18Z. Publication: every commit in the list below is an ancestor of origin/master. 004c8f6adb reached origin with another session's push; WALTER's own safe-push at that moment aborted non-fast-forward and nothing was forced. This closeout commit follows by the same script. delivery_log: 13 of 13 rows for 12/16 and 202 of 202 for 12/15 delivered. Delivered is not consumed.
+Tier 2 FULL closeout, desktop, 2026-12-16T20:24:18Z. Publication: every commit in the list below is an ancestor of origin/master. This closeout commit follows by scripts/safe-push.sh. delivery_log: 87 of 87 rows for 12/16 delivered. Delivered is not consumed.
 
-**WQ-849 trial, day 7 (12/15 night and 12/16 morning):**
+**WQ-849 trial, day 7 (12/16 midday and afternoon):**
 | Number | Value | Basis |
 |---|---|---|
 | Boots COMPLETE | 0 of 1 (PARTIAL) | BOOT-RECEIPT.md |
-| Cards by precedence (026 to 20261216-002) | PRIORITY 5 (027, 028, 032, 036, 20261216-001), ROUTINE 10; IMMEDIATE 0, FLASH 0 | BOARD front matter |
-| Corrections | 6 | registry/CORRECTIONS.tsv |
-| Feed to card, IMMEDIATE or higher | none to measure | |
+| Cards by precedence (20261216-003 to -015) | IMMEDIATE 1 (003), PRIORITY 7 (004, 005, 008, 009, 010, 011, 014), ROUTINE 5; FLASH 0 | BOARD front matter |
+| Corrections | 2 | registry/CORRECTIONS.tsv |
 
-**Gmail trial count (step 7k):** emails read 0; cards or folds 0; new 0, repeat 0; text not otherwise readable 0. Label empty at about 19:29 ET 12/15 and 10:10 ET 12/16.
+**Gmail trial count (step 7k):** emails read 0; cards or folds 0; new 0, repeat 0; text not otherwise readable 0. Label empty at 11:42 ET 12/16.
 
-**For PROME (Research-Intake commit ea4cbf6, first newer collection 00:31Z):** google_news attempted 68, succeeded 67, failed 1; failed_by_status {"429": 1}; the sample is Google's 'Sorry' page. RSS 4 of 4.
-
-**Procedure:** registry scan on the 12/16 10:13 ET vendor marks and FRED: RED, REG and the daily equity, VIX and FRED cells read; no new crossing. Session is open, so no close was graded. closeout_check PASS; read_cap rc 0; corrections check rc 0; local memory 83 of 100 lines; orphan check: nothing of WALTER's. closeout_run REVIEW items: the carried doctor MED; two weekday flags on PROME/DOCKET.tsv lines 1558 and 1666 (PROME's rows, year read as 2027); a ledger nudge on kill_log.tsv (0 kills this session). No auto-memory written; no spec changed.
+**Procedure:** registry scan on the 15:23 ET vendor marks, session open, so no close was graded; FRED cells as read at the boot and by LIQUID; no new crossing. closeout_check PASS; read_cap rc 0; corrections check rc 0; local memory 83 of 100 lines; orphan check: nothing of WALTER's. closeout_run REVIEW items: the carried doctor MED, and a LOW (google_news 67 of 68 requests); three weekday flags on PROME/DOCKET.tsv lines 1228, 1558 and 1666 (PROME's rows, years misread by the tool); a ledger nudge on kill_log.tsv (0 kills this session). No auto-memory written; no spec changed.
 
 <!-- CLOSEOUT_RECEIPT_JSON
 {
  "schema": 1,
- "as_of": "2026-12-16T15:13:18Z",
+ "as_of": "2026-12-16T20:24:18Z",
  "next_review": "2026-12-16",
  "publication": [
   {
-   "commit": "cebda94b44",
+   "commit": "89a2c2bb47",
    "state": "published",
-   "note": "WALTER: cards 20261215-026 (corrects 018, OTTO) and -027 (Japan November trade)"
+   "note": "WALTER -> FALCON, ISHM, HANS, HOMER, CORAL, LIQUID: cards 20261216-003 to -007"
   },
   {
-   "commit": "d182561653",
+   "commit": "99a06cfc03",
    "state": "published",
-   "note": "WALTER: cards 20261215-028 (Brightspeed chapter 11), -029 (corrects 012), -030 (China LGFV"
+   "note": "WALTER: doorbell row time corrected (11:40 ET)"
   },
   {
-   "commit": "4054ac571b",
+   "commit": "a452ef5293",
    "state": "published",
-   "note": "WALTER: cards 20261215-031 (small items), -032 (Iraq brigades, Basra tanker); night boot r"
+   "note": "WALTER -> OSPREY: card 20261216-008 (Nikolskoye station named); midday boot records"
   },
   {
-   "commit": "da765cf24e",
+   "commit": "c5f9ac9feb",
    "state": "published",
-   "note": "WALTER: delivery log reconciled, 29 rows delivered (cards 20261215-026 to -032)"
+   "note": "WALTER: delivery log reconciled, card 20261216-008 delivered"
   },
   {
-   "commit": "2a092d6b2d",
+   "commit": "7d5bdc1efa",
    "state": "published",
-   "note": "WALTER: night boot receipt corrected: this session is on the laptop, not the desktop"
+   "note": "WALTER -> FALCON, CARL, VULCAN, REGINALD: cards 20261216-009 to -013; inbox 4 filed"
   },
   {
-   "commit": "3f692e0e37",
+   "commit": "8ce9fa2def",
    "state": "published",
-   "note": "card 20261215-033"
+   "note": "WALTER: delivery log reconciled, cards 20261216-009 to -013 delivered"
   },
   {
-   "commit": "0318f68fb1",
+   "commit": "791d2e6c86",
    "state": "published",
-   "note": "card -034 (corrects 033)"
+   "note": "WALTER: doorbell rows for 20261216-009 and -011 updated from PROME's word"
   },
   {
-   "commit": "19162fa0c0",
+   "commit": "f55df6d562",
    "state": "published",
-   "note": "card -035 (corrects 025)"
+   "note": "WALTER -> SHADE, BROCK, LIQUID, RED: card 20261216-014 corrects 001 (Guggenheim)"
   },
   {
-   "commit": "bc5b9fd74f",
+   "commit": "6303e2ef2e",
    "state": "published",
-   "note": "cards -036 and -037 (correct 007, 011)"
+   "note": "WALTER: delivery log reconciled, card 20261216-014 delivered"
   },
   {
-   "commit": "46b64be989",
+   "commit": "8715578e02",
    "state": "published",
-   "note": "card -038"
+   "note": "WALTER -> SHADE, TERRY, BROCK: 20261216-015, EquiTrust article read; Guggenheim closed-end"
   },
   {
-   "commit": "5b80b610f2",
+   "commit": "f9c30dd01f",
    "state": "published",
-   "note": "delivery reconcile"
-  },
-  {
-   "commit": "004c8f6adb",
-   "state": "published",
-   "note": "cards 20261216-001 and -002; intake and flood marks"
+   "note": "WALTER: 20261216-015 deliveries confirmed on origin"
   }
  ],
  "delivery": {
   "signal_date": "20261216",
-  "total": 13,
-  "delivered": 13
+  "total": 87,
+  "delivered": 87
  },
  "owner_review": {
   "scope": "manual evidence review; no automatic completion",
   "evidence": [
    {
-    "path": "AGENTS/WALTER/research/2026-12-15_walter-night/BOOT-RECEIPT.md",
-    "sha256": "747ed49997e1b2afb87e5bdc4579e6ab30717659d865f35a2e6b8c42707d707c"
+    "path": "AGENTS/WALTER/research/2026-12-16_walter-midday/BOOT-RECEIPT.md",
+    "sha256": "269e8c96508ca8088ec91df0d75d183b79fa6f7f0bfe3a131b47346017613ecc"
    },
    {
-    "path": "AGENTS/WALTER/research/2026-12-15_walter-night/CALENDAR-RECONCILIATION.tsv",
-    "sha256": "c70c9d69d6658b47950cfe54ad2c6b080a57e8cb2ecbe94a729516d530ab760f"
+    "path": "AGENTS/WALTER/research/2026-12-16_walter-midday/CALENDAR-RECONCILIATION.tsv",
+    "sha256": "94b89279b97acefbe062603b83117ee13a651f1d1a094e943379329130a5424f"
    },
    {
-    "path": "AGENTS/WALTER/research/2026-12-16_walter-close/prices-close.txt",
-    "sha256": "0bb8bcffa902eb77b2450484dc2fd653067b44443ddbabca55f8bead2d940861"
+    "path": "AGENTS/WALTER/research/2026-12-16_walter-midday/cards5.json",
+    "sha256": "78b7cbd5566188756ec82d619b50701a1555fa58455f3856b488fc6c0b514f9b"
    },
    {
-    "path": "AGENTS/WALTER/research/2026-12-16_walter-close/cards1.json",
-    "sha256": "8a279435857d4e5d8752e8e5ae4100b529c8613d802e418abaef5b326edea171"
+    "path": "AGENTS/WALTER/research/2026-12-16_walter-close2/prices-close.txt",
+    "sha256": "463e2213d58c0d311eeba1e1a3773073571e5f38145bf0f6205dbbdee735fc72"
    }
   ]
  },
  "procedure": {
   "tier": "full",
-  "boot": "laptop, Will's own window, PARTIAL, Opus 5.5",
-  "session": "15 cards, six corrections, full closeout on Will's word"
+  "boot": "desktop, Will's own window, PARTIAL, Opus 5.5",
+  "session": "13 cards, two corrections, full closeout on Will's word"
  }
 }
 END_CLOSEOUT_RECEIPT -->
