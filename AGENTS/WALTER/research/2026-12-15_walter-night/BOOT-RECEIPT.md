@@ -35,3 +35,5 @@
 **For PROME (owed):** first collection after ea4cbf6: google_news attempted 68, succeeded 67, failed 1; failed_by_status {"429": 1}; failed_samples: HTTPError 429 Too Many Requests, Google's "Sorry..." page. RSS 4 of 4.
 
 **Corrected 2026-12-15 19:48 ET:** this session runs on the laptop (host WilliePOwen, per PROME/MACHINE_LOCAL.md; the hardware reports a battery and a laptop model). WALTER had called it the desktop.
+
+**Addendum 2026-12-15 19:58 ET:** step 7h RUN. Will approved the X login in his browser on the laptop (token saved 19:57 ET); 1 bookmark, partly read (article paywalled after its first paragraph), card 20261215-033 (ROUTINE, CREED action), marked. The desktop's login will probably need renewing at the next switch; a separate X app for the laptop is proposed to Will, not decided.
