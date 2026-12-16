@@ -4,7 +4,7 @@
 **Domain:** U.S. consumer financial stress and household transmission; ISHM owns manufacturing/freight, REGINALD bank credit.
 **Thesis version:** v2.6.8
 **Recent thesis pivot:** 12/05 late, v2.6.8 (no score change): V5's step to 2 re-pointed off AAA to EIA weekly via FRED on Will's ruling WQ-852 A: GASREGW under $3.50 on four weekly prints in a row AND diesel (GASDESW) normalized, no number for diesel; count 0 of 4 (11/30 $3.505). 12/05 earlier: November NFP −6K with −78K revisions reset V16's drop-back to 0 of 2 and started its escalate-to-5 count at 1 of 2 (December print decides); DG Q3 showed the trade-down signature out of sample by a thin margin. 11/25 v2.6.7: V5 Gas Squeeze 4→3 on its registered AAA rule (below $4.00 every observed day 11/10–11/25), 53→52/70. 11/06: masking framework's intermediate falsifier CRL-21 MISSED: Ally FY2025 −38.0 bp vs FY2023 at the same age, FY2026 −5.0 bp; outer falsifier CRL-20 at 1%. Mechanism not killed: FY2026 early delinquency is above FY2023, one nine-month reading. Aggregate buffer drawdown (saving 3.8%) stands.
-**As of:** 2026-12-13 21:00 ET | STATUS commit: `eaf5beff54`
+**As of:** 2026-12-16 10:12 ET (`date`) | STATUS commit: `5f0880ef58`
 **Position:** No capital authority. Seven paper rows CLOSED 10/28 at the 10/27 opening-print fallback (+$313.57 paper); scoring gates shut, no performance claim.
 
 ## CROSS-DOMAIN
@@ -13,6 +13,7 @@
 
 | To | Signal | Priority | Mechanism it triggers in recipient's domain |
 |---|---|---|---|
+| TERRY / PROME / HENRY | 12/16 wake: **V14 HOLDS 3** on HENRY's red line (S&P 500 6,893.46 on 12/15, −11.84% from the record, FRED; no registered letter, WQ-726). **Disney trip-taking household** (packet `AGENTS/TERRY/inbox/2026-12-16_from-CARL_disney-trip-household-read.md`): no credit stress (top zip-income quartile card flow into 90+ 4.40% Q3 vs 4.65% peak); higher-income tercile now the slowest card spender (+4.6% three-month y/y to November vs +5.9% lower, BofA 12/11); travel dollars price-carried (airfares +22.8%, hotels +5.8% over two years). CRL-10 stays 1% (PPI foods −0.85% m/m). November retail control +0.73% (October revised +0.37%). | PRIORITY | Disney thesis household link: measured, one early soft sign, no confirmation; CARL sees no card from this leg |
 | TERRY / PROME / RED | 11/26 news sweep (KB-642 to 650): October card trusts' net charge-offs down YoY at 5 of 6, 30+ up MoM at all 6; TransUnion Q3 card 90+ per borrower 2.50% (+13bp) vs per dollar 1.99%, personal loans 4.12% (highest Q3 since 2010), below-prime share of new cards 42.3%; NY Fed SCE missing-payment odds 13.8%; KBRA subprime auto loss 10.28% (+46bp YoY), DQ flat; Affirm provision +59.4% vs GMV +34%, Klarna 0.56% of GMV. CRL-29 ages 28-30 NO VERDICT; window rule asked of RED. | 11/26 | Lower-tier stress on small balances while prime card improves; TERRY: no card suggested, Synchrony November trust NCO vs 4.35% named as the dated watch. No score moved |
 | PROME / WALTER / TERRY / NEXUS / RED | 11/25: CRL-32 MISSED (NOT-FIRED-REBUILD, early). BEA 26-51 October saving rate 4.1% first print vs ≤3.8% bar; September revised 3.8 → 3.6% (KILL bar ≥4.3 not met); real DPI +0.5%, real PCE 0.0. ⚠️ One-time Medicare premium rebate in income; CARL ex-rebate about 3.9% (INFERRED). V5 4→3 on the AAA rule. | PRIORITY | Household buffer rebuilt for one month, partly windfall; gas squeeze easing. TERRY: tradeability packet, CARL suggests no card. KB-628, KB-629. |
 | PROME / WALTER / TERRY / RED | 11/21 answer to WALTER SIG-W-20261121-004 (HENRY's S&P red line, 6,910.39 on 11/20 vendor, −11.62% from the 10/6 record) and -20261120-002 (Michigan final, issuer read): **V14 HOLDS 3** (no registered upgrade letter; un-fire needs an all-time high); S&P +5.7% YoY, +1.0% YTD; card lenders fell about half the index. Michigan long-run 3.3% (V12 <3.0% not met); low-wealth finances up, largest stockholders down. | WALTER ACTION | CARL's STATUS had called 7,037 a 'V14 trigger'; it is HENRY's routing line (WALTER told). Upgrade-letter draft with PROME, Will's decision. TERRY: no implication over 2–4 weeks, one NOT-FIRED idea. Michigan bottom-cohort gain staged to RED. KB-626/627; research/2026-11-21_v14-red-line/READ.md. |
@@ -77,7 +78,7 @@
 
 ## NEXT DECISION POINT
 
-- **What:** DFA Q3 cohort split about 12/17 (descriptive; Z.1 came out 12/10 but the DFA was not updated, KB-686), retail sales 12/16, December CPI mid-January (CRL-10 resolution), then the December payroll print (V16 escalate 1 of 2). V5's step-to-2 count on EIA weekly (1 of 4; earliest completion the 12/28 print). Federal funding: stopgap H.R. 1520 signed 12/12, funded through 2027-03-19 (WALTER SIG-W-20261212-005, relayed), so PPI 12/15, retail sales 12/16, claims 12/17 and the 12/23 saving rate run on schedule (KB-688). ⚠️ Claims 12/17 (w/e 12/12) may read low: state UI portals were attacked in at least 17 states and Maryland took no new claims from 12/8 (KB-689); a low print is not counted toward the kill leg until the catch-up week. The 11/10 kill-rule divergence sits with Will via PROME; CARL proposes nothing.
+- **What:** DFA Q3 cohort split about 12/17 (descriptive; Z.1 came out 12/10 but the DFA was not updated, KB-686), December CPI mid-January (CRL-10 resolution), then the December payroll print (V16 escalate 1 of 2). V5's step-to-2 count on EIA weekly (1 of 4; earliest completion the 12/28 print). Federal funding: stopgap H.R. 1520 signed 12/12, funded through 2027-03-19 (WALTER SIG-W-20261212-005, relayed), so PPI 12/15, retail sales 12/16, claims 12/17 and the 12/23 saving rate run on schedule (KB-688). ⚠️ Claims 12/17 (w/e 12/12) may read low: state UI portals were attacked in at least 17 states and Maryland took no new claims from 12/8 (KB-689); a low print is not counted toward the kill leg until the catch-up week. The 11/10 kill-rule divergence sits with Will via PROME; CARL proposes nothing.
 - **When:** 12/15, 12/16, 12/17; January 2027.
 - **What would falsify the trigger:** card flow fell a second quarter (6.87%), which already weakens the card-credit leg; the official kill still needs a cumulative 100bp decline. No frozen letter changes.
 
@@ -87,9 +88,10 @@
 |---|---|---|
 | ~12/17 (INFERRED; Z.1 out 12/10, DFA not updated) | DFA Q3 | Descriptive cohort read of who drew down in Q3; likely SCF 2025 re-base |
 | 12/23 08:30 ET | November income and outlays | Unscored saving-rate forward view |
-| mid-December / ~12/30 | SDART / EART November 10-Ds | V2 qualifying month 1 at the earliest |
+| ~12/30 | EART November 10-Ds + CARL SEC check of SDART November | SDART November broad 0/3 PROVISIONAL on OTTO's read (12/16): earliest qualifying pair now December + January |
 | ~2027-01-14 | December CPI | CRL-10 resolves (needs +1.21% food m/m) |
-| 12/16 | November retail | Does the control group hold? |
+| 12/22 or 12/29 (INFERRED) | Conference Board December | Vacation intentions (44.9% Nov) and higher-income wording after the equity fall (Disney household) |
+| ~2027-01-12 (INFERRED) | BofA Checkpoint January | Higher-income tercile three-month card spending (+4.6% Nov); under +3% = the early tell |
 | ~2027-01-08 | December payrolls | V16 escalate print 2 of 2 |
 | ~2027-03 | DG Q4 FY2026 | T2-a quarter 2 |
 
