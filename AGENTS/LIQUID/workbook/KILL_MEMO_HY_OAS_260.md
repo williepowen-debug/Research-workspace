@@ -4,7 +4,7 @@
 
 **Purpose:** Pre-written 1-pager so the decision is mechanical when a level is touched, not re-thought under tape pressure. **Two-sided:** the **kill/exit** side (<260, original) AND the **widening/confirm-escalate** side (>280 X1 decoupling / >320 confirmation) — the live regime is now on the WIDENING side.
 **Built:** 2026-05-18 (revival session — kill side). **X1-confirm side added 2026-06-25.**
-**Drill log current through the November 30 observation (graded 2026-12-01). State navigation reconciled 2026-10-19T13:28:10-04:00:** current readings, HY sustain count and kill count live in STATUS§§1–2; use the named vintage and publication date. X1 stays CLOSED / DON'T-SIZE at the October19 owner return despite its met HY leg; BROCK owns the relative wrapper half. The August state block is preserved in `archive/2026-10-14_staleness-sweep/workbook/KILL_MEMO_HY_OAS_260.md`.
+**Drill log records FIRES ONLY from 2026-12-16 (DAEDALUS Production Review 12); running counts and the latest observation live in `STATUS.md` §§1–2. State navigation reconciled 2026-10-19T13:28:10-04:00:** current readings, HY sustain count and kill count live in STATUS§§1–2; use the named vintage and publication date. X1 stays CLOSED / DON'T-SIZE at the October19 owner return despite its met HY leg; BROCK owns the relative wrapper half. The August state block is preserved in `archive/2026-10-14_staleness-sweep/workbook/KILL_MEMO_HY_OAS_260.md`.
 
 **Prior attribution and adjudication remain binding context:** July’s HY widening was attributed chiefly to broad beta, not bank/CRE recognition (KB-LIQ-091). BROCK’s August28 adjudication ruled that an absolute BDC mark card cannot satisfy X1’s relative wrapper-versus-manager half; its registered re-arm paths and the complete ruling remain in the original preserved block and the BROCK owner record. No re-arm declared here. The scoped funding-seizure path is separate from X1, opens no X1 sizing gate, and its FIRE legs were banded under WQ-535 A October 29 (grade only on ARMED non-calendar days). Use the live GATE079 ARM read in STATUS; do not reuse August’s spread.
 
@@ -221,6 +221,8 @@ Actions taken: [list cuts]. Re-framed positions: [list].
 ---
 
 ## Drill log (when fired)
+
+> **From 2026-12-16 this log takes a new row only when a trigger in this memo FIRES or a fired state ENDS. Running counts, the current high-yield reading and the distance to 260 are read in `STATUS.md` §§1–2, not here.** (LIQUID proposed this 12/01; DAEDALUS accepted 12/16, Production Review 12.) The rows below are dated history. No trigger, level or count rule changed.
 
 | Date | Trigger fired | HY OAS print | Actions taken | Outcome |
 |------|--------------|-------------|---------------|---------|

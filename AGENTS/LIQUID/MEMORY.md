@@ -2,7 +2,13 @@
 
 ## Session Notes
 
-### CURRENT SESSION — 2026-12-15 20:28 ET, start 20:18 ET, PROME prome-737 in-session owner task on Will's word (20:16 ET "Id like to look into this now"), laptop, Claude Code / Opus 5.5
+### CURRENT SESSION — 2026-12-16 13:46 ET, start 13:30 ET, PROME prome-20e wake on D:L1534 (Tier 1, C6), desktop, Claude Code / Opus 5.5
+- **Context:** four boot files read with the bounded reader to eof (root 4 pages, AGENTS 1, USER 3, charter 4). No pull needed (fetch: ahead, not behind). Inbox 4 + 4 → 0 + 0. COR-20261215-36 and -37 receipted NO-OP.
+- **Delivered:** LIQ-12 resolves NO: the four Standing Repo operations of 12/15 and 12/16 took $0.001B in all (YES needed $10.0B); registered 40%, Brier 0.160. 079 NOT ARMED (+12 [12/15]); 069 12/15 cell L1 FIRED second cell; 076 NOT MET; REKILL 0 of 2 (391). Junk widening fits its usual link to stocks, CCC lags unexplained (KB-LIQ-185; script saved). Oracle 5Y 364 to 376 [12/15], before its 10-Q. Brightspeed interim order ENTERED. → `research/2026-12-16_due-row/NOTE.md`.
+- **Corrections:** 076 window called closed too early on 12/14 (legs are dated by observation; W2 as-of 12/09 and W1 as-of 12/15 were unpublished). PFF is not a bank proxy. LIQ-08's NO branch is dead.
+- **Lesson:** a window is closed only when every observation inside it has been PUBLISHED. Check an index fund's holdings before writing a change line on it.
+
+### EARLIER SESSION — 2026-12-15 20:28 ET, start 20:18 ET, PROME prome-737 in-session owner task on Will's word (20:16 ET "Id like to look into this now"), laptop, Claude Code / Opus 5.5
 - **Context:** spawned from `PROME/`; four boot files read with the bounded reader to eof (root 4 pages, AGENTS 1, USER 3, charter 4). No pull (tree carries PROME's work), no push (PROME pushes). Inbox 3 + 2 → 1 + 0 (VULCAN's Oracle packet held for 12/16). Corrections check rc 0.
 - **Delivered:** Brightspeed ch11 read at source (Kroll Docket 5, 6): credit event YES at one named borrower, funding event NO ($2.5B DIP, Barclays fronting, SOFR + 7.39%; 6 outside proposals). 10.50% 2031 notes meet ICE HY rules (membership INFERRED), removed at the 12/31 rebalance; CCC noise about ±10 bp to 12/30, one-time −8 to −24 after. RC15-3 answered (both labels). My 14:28 ET 'no event' corrected. KB-LIQ-183, -184. STATUS rotated to under 70%. → `research/2026-12-15_brightspeed/NOTE.md`.
 - **Lesson:** a bounded event search at 14:28 ET missed a same-day filing; say 'none found by HH:MM in these sources', not 'no event'.
@@ -50,7 +56,7 @@
 
 ### NEXT SESSION
 
-**STATUS §3 is the list.** 12/16 adds (Brightspeed): XCCC holdings as of 12/15, ARCC ex-date, the 12/15 cell's tier labels, interim DIP order. Wed 12/16 wake recommended for 069, 076 (window closed 12/14: only the W3 close of 12/14 left) and 079 together, with LIQ-12 resolving on the 12/16 13:30 ET operation; the 12/15 FRED cell (12/11 and 12/14 graded) and the DTCC 12/15 file. TIC Tue 12/15 16:00 ET runs (funding law signed 12/12). Oracle results Mon 12/14 after the close (D:L1075, VULCAN first): my legs are Oracle 5Y CDS on the DTCC 12/14 to 12/15 files and the HY/IG cells. Repoint `cftc_tff_rates.py` to publicreporting.cftc.gov before the next 076 window (new episode, own read); until then read W1 by hand there. WQ-864 watch: two lines only. PREDICTIONS.tsv rotation likely at LIQ-12's grade (LIQ-04 Kernel-pinned). Prior block: git history of this file.
+**STATUS §3 is the list.** One wake recommended Fri 12/18 about 16:00 ET: 076 by hand (W2 as-of 12/09; W1 as-of 12/15 from publicreporting.cftc.gov, 15:30 ET) on windows ending 12/14 to 12/16; 069 cells 12/16 and 12/17; DTCC 12/16 and 12/17 files (Oracle after its 10-Q). Then 12/29 for 079 and LIQ-10. Repoint `cftc_tff_rates.py` to publicreporting.cftc.gov (new episode, own read). WQ-864 watch: two lines only. PREDICTIONS.tsv rotation likely now that LIQ-12 is graded (LIQ-04 Kernel-pinned). Prior block: git history of this file.
 
 ### EARLIER SESSION — 2026-12-09 11:19 ET (start 11:13 ET), PROME prome-e4 wake on D:L1527 (Tier 1, C6), desktop, Claude Code / Opus 5.5
 
@@ -103,13 +109,7 @@
   - **19:3x ET:** closed out again on Will's 19:29 ET word, relayed by PROME.
 - **Open:** the 12/02 DTCC file and leg (b) are not read; they are the FIRST item of the next session (STATUS §3, row 1). Then the NEXT SESSION list.
 
-### EARLIER SESSION — 2026-12-01, two LIQUID sessions: liquid-2026-12-01-285aad5a 09:5x ET (PROME prome-9a wake on D:L1257, stopped 13:4x ET on Will's word) and Will's own window from 14:13 ET (key-file write-back 2026-12-01T18:26 ET on Will's word; desktop, Claude Code / Opus 5.5)
-
-- **Context:** morning: the freeze-test week, SOFR and facility reads for PROME (memo `PROME/inbox/2026-12-01_from-LIQUID_freeze-test-sofr-srf-crwv.md`, addenda A and B). Afternoon: Will's own window; WALTER cards and TERRY and PROME traffic came by cross-session message. `git pull --rebase` refused on another desk's dirty file at boot: STOPPED per procedure, `git fetch` showed origin had nothing new.
-- **Delivered:** SOFR 4.03 / 99th 4.10 [11/30] meets neither written line. Facility 12/01 $34.009B at 08:15 ET and $1M at 13:30 ET (day $34.010B), graded 14:15 ET: read HELD (calendar plumbing about 60%, squeeze start about 40%, unscored). Collateral read (card 040, KB-LIQ-169): mortgage-bond share 1.7% / 80.3% / 34.3% [11/27, 11/30, 12/01]; the Treasury leg, about $22B, has not receded. Facility day totals re-verified 18:16 ET against FRED (exact). ICE 11/30: HY 360, every tier tighter; gate 069 L1 and L4 NOT FIRED. CoreWeave: 11/30 full file, 5Y 1,235 clean stands; 12/01 slices 1 to 590: 5Y 1,152 and 1,196 clean, under TERRY's 1,200 (TERRY packet bccd9c7daf; TERRY graded WQ-745 leg (b) FAILS, 1e525c3519). Freeze test all SEARCH-NOT-FOUND; Tesouro read (row 58 closed); United Fidelity link tested: coincidence about 90%. WALTER 025 to 030, 035, 036, 039 to 041 drained; COR-20261201-03 and -04 NO-OP; KB-LIQ-153 and -169 appended. STATUS rotated 33,315 to 22,775 B (6efa7bf968), then re-read for stale claims on Will's word (e9de68e0b7: MOF ¥0 added, 079 +20 excluded, 076 re-arm date passed); NEXUS_BRIEF folded and rotated.
-- **Closed out** 18:39 ET on Will's word (Standard tier; watcher stopped before the full file posted). **Open:** the 12/01 DTCC full file, FIRST at the next session; refold NEXUS_BRIEF only if the full file changes a figure it carries; then the NEXT SESSION list.
-
 *Session blocks 11/18 to 11/30 rotated verbatim to `archive/MEMORY_rotated_2026-12-09.md` (9 blocks, crc32 826a405b, 0262de99, 9eaf6ff1, f7133e34, 6a73c8ab, 2b11a1d6, c50c78c9, 53b0b369, c2e5a1bf).*
 
 *Session blocks 11/09 to 11/17 rotated verbatim to `archive/MEMORY_rotated_2026-12-03.md` (crc32 18ff517d).* *The 11/29 block rotated verbatim to `archive/MEMORY_rotated_2026-12-04.md` (crc32 1dc962ac).*
-
+*The 12/01 block rotated verbatim to `archive/MEMORY_rotated_2026-12-16.md` (crc32 14f5b290).*

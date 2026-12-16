@@ -1,0 +1,62 @@
+# STATUS rotations 2026-12-16 (verbatim, from the committed STATUS)
+
+## header (rotated 2026-12-16 13:46 ET, crc32 4d3afed5)
+
+**Last Updated:** 2026-12-15 20:26 ET (LIQUID, PROME prome-737 in-session owner task on Will's word 20:16 ET; laptop, Claude Code / Opus 5.5). **Brightspeed (Connect Holding II) chapter 11 on 12/15 is a credit event at one named borrower, NOT a funding event: it raised $2.5B of committed DIP money (Barclays fronting; 6 outside proposals). My 14:28 ET 'no credit event' is corrected.** LIQ-12 not graded (12/16 13:30 ET). Inbox 3 + 2 → 1 + 0 (VULCAN's Oracle packet held for 12/16). Last real data refresh: 2026-12-15 (Kroll Docket 5 and 6, ICE methodology, FRED to the 12/14 cells, vendor 12/15 closes, XCCC holdings as of 12/14). → `research/2026-12-15_brightspeed/NOTE.md`. Prior header rotated verbatim (crc32 881c7a3c).
+
+## §1 credit line (rotated 2026-12-16 13:46 ET, crc32 f9b83ff3)
+
+**Credit [first-published, read 14:25 ET 12/15]: December 14: HY **385** (+5), BB **236** (+6), B **428** (+7), CCC **1,374** (−6), IG **101** (+2), BBB 126 (+2) bp; HY − IG 284. HY, IG and HY − IG are 2026 highs.** Five sessions from 12/07: BB +19, B +29, CCC +10, IG +5: the middle tiers widen, the weakest does not lead; a broad repricing with stocks, cause UNKNOWN. Since 11/27 (368): HY +17. **CDS (DTCC, PROVISIONAL):** CoreWeave 5Y 1,242 clean / 1,297 dirty [12/14 21:23Z], 1,192 [12/11]; Oracle 5Y about 380 [12/14], about 390 [12/11] (that print precedes its 16:15 ET results). **Preferreds since 11/27 (total return):** PFF 1.42 pp under HYG [12/14 close], 1.66 under [14:27 ET 12/15, intraday]; my change-line is 2. Energy credit unmeasured. Strategy preferreds watch (WQ-864 line $87.06) not re-read. The 12/15 cells post about midday Wed 12/16. Prior line rotated verbatim (crc32 21a8fbea).
+
+## §1 Brightspeed (rotated 2026-12-16 13:46 ET, crc32 e7fc8594)
+
+**Brightspeed (Connect Holding II, Apollo) chapter 11, 12/15 [Kroll Docket 5, 6, read 20:19 ET]:** funded debt $11,987M; bonds: first-out 10.50% 2031 ($2,225M, 144A; 60.48 [12/14, XCCC]) and Embarq 7.995% 2036 ($1,215M); the rest are loans. DIP $2.5B from the first-out holders (steering-committee backstop, Barclays fronting), SOFR + 7.39%, $600M on the interim order; **interim order UNVERIFIED** (not on Kroll's list at 20:20 ET; due by 12/20). **Index mechanics:** the 10.50% notes meet every ICE HY rule read (membership INFERRED); in legal default from 12/15, they stay in the cells to 12/30 and are removed at the 12/31 rebalance (ICE pp.7, 10–11). ⚠️ CCC cells 12/15 to 12/30 carry up to about ±10 bp of Brightspeed price noise; **the first post-rebalance cell carries a one-time CCC drop of about 8 to 24 bp (HY 2 to 4) that is index mechanics, not relief.** No tier window to 12/14 reads DECOMPRESSION. → `research/2026-12-15_brightspeed/NOTE.md`.
+
+## §1 composition (rotated 2026-12-16 13:46 ET, crc32 2bcb471c)
+
+**Rated-CCC composition (WQ-516 A I1, Will 10/23) — NEVER-ROTATE; refresh at each credit read:** XCCC holdings as of **12/02** [BondBloxx issuer page, fetched 15:19 ET 12/03; 171 bonds]: AI builders **0%**; cable, telecom and media **18.27%**; software **6.30%** (4.32% without athenahealth); cash 1.53%; other 75.05%. The buckets are my name screen, not the issuer's; the issuer's sector taxonomy is not on the page. Software is not comparable to 11/04 (5.76%; list not saved); cable 18.71% [11/04]. Fund OAS 1,166 bp, YTW 16.74% (issuer, Bloomberg index; not FRED ICE). Weights are not widening contributions. → `research/2026-12-03_xccc/NOTE.md`.
+
+## §1 persistence (rotated 2026-12-16 13:46 ET, crc32 c66ed49b)
+
+**Credit persistence:** **>320 sustained (WQ-444) MET from the 11/17 observation and still met at 385 [12/14]** (count not re-derived); the first observation at or below 320.0 resets it. REG-T-04 (>350 ×3) FIRED on the 11/23 cell (REGINALD grades). X1 CLOSED / DON'T-SIZE. Persistence proves neither financing restriction nor sizing permission; its end proves no all-clear. Prior line rotated verbatim (crc32 7feff8bb).
+
+## §1 funding (rotated 2026-12-16 13:46 ET, crc32 24dc2d82)
+
+**Funding:** **SOFR above same-date IORB on 23 of 30 sessions 10/28 to 12/10; 10Y 4.92 [12/09, DGS10] (both shown per WQ-874; not escalation lines, not a calm read).** **Newest [read 14:26 ET 12/15]: SOFR 4.14, 99th 4.22 = IORB +7, EFFR 4.14 [12/14]; Standing Repo $0 at both 12/15 operations; reverse repo $0.332B [12/15]. The funding tells are not moving.** **Earlier:** **4.15 [12/10, first post-hike] (75th 4.21, 99th 4.23, $3,303B)**, 3.91 [12/09]; IORB 4.15 from 12/10; EFFR 4.14, TGCR 4.13 [12/10]. SOFR − IORB 0, SOFR99 − IORB **+8 [12/10]**. **Facility (rate 4.25 from 12/10):** 12/10 $0.003B; **12/11 08:15 $0, 13:30 $0.001B; reverse repo $0.376B [12/11]** (NY Fed API, read 20:44 ET 12/13); month-end 11/30 $41.67B. **H.4.1 as-of Wed 12/09 (week averages, first-published):** reserves **$2,992.3B** (+$86.9B; $192B above $2.8T); TGA $867.5B (−$95.2B). **NY Fed Desk (read 16:04 ET 12/11): reserve-management purchases RESTART, about $10B for 12/14/2026 to 1/14/2027, plus about $12.4B reinvestment** (KB-LIQ-179). Dealer net Treasuries $477.0B [as-of 12/02]; delivery fails $88.5B [as-of 12/02] (under the $129B ES-LIQ-04 line). **Read: funding did not follow the 12/10 selloff; calendar squeeze, with the Desk treating reserves as near the floor of ample and adding a little (unscored).** Forward view (unscored except LIQ-12): facility ≥ $10B over 12/15 to 12/16 about 25% (LIQ-12 registered 40%, frozen); 12/31 facility ≥ $25B about 45% (LIQ-11 frozen at 30%), ≥ $50B about 20%; 079 arming on 12/15 to 12/16 about 5%. I change on a facility draw ≥ $5B on a non-calendar, non-tax day, EFFR at or above IORB, a quiet-day 99th ≥ +15, or the Desk raising its purchases mid-period. → `research/2026-12-11_due-row/NOTE.md` §1, §5; `research/2026-12-11_due-row-2/NOTE.md` §1; FOMC 12/09 (hike to 4.00 to 4.25) → `research/2026-12-09_housekeeping/FOMC_IMPLEMENTATION_READ.md`. Prior paragraph rotated verbatim (crc32 9e4443da).
+
+## §1 TIC (rotated 2026-12-16 13:46 ET, crc32 4b4c304c)
+
+**October TIC [Treasury 12/15, WALTER SIG-W-20261215-021, Table 3, not re-read by me]:** Belgium holdings $503.4B, second month above $500B (bare level; SAM holds; no China inference). Net flows, not levels (Rule Zero): total foreign −$13.3B, long-term −$22.8B; China −$12.3B (LT −$10.9B), holdings $558.7B; official LT −$2.5B. ZHAO grades. Prior line rotated verbatim (crc32 80d0ef5d).
+
+## §2 REKILL (rotated 2026-12-16 13:46 ET, crc32 b3377338)
+
+| **GATE-HY-REKILL** (<260 bp strictly, ×2 first-published observations; TERMINAL) | **NOT FIRED 0 of 2 through the 12/10 cell (HY 376 first-published, 116 above 260; 365 [12/09]; graded 11:1x ET 12/11).** Letter unchanged → `workbook/KILL_MEMO_HY_OAS_260.md`. X1 stays CLOSED (price half met, BROCK's relative half ungraded here). Prior row rotated verbatim (crc32 bb2c496c). | December 31, PROME-set |
+
+## §2 076 (rotated 2026-12-16 13:46 ET, crc32 2dd03487)
+
+| **GATE-LIQ-076** (any 2 of W1/W2/W3 inside 14 days) | **Window 12/01 → 12/14 CLOSED NOT MET, 1 of 3 (owner, 17:20 ET 12/14): W3 on the 12/14 close not met (VIX 24.61 [12/14, yfinance via boot.py 17:13 ET, vendor last]; the leg needs VIX < 20 with MOVE > 85).** W3 MET 12/01 to 12/03 only; W2 as-of 12/02 NOT MET; W1 as-of 12/08 NOT MET (net −2,360,060). No write-up owed. The next window is a fresh 14-day read from the next met leg; W2 as-of 12/09 about Thu 12/17, W1 as-of 12/15 Fri 12/18 (Socrata). Prior row rotated verbatim (crc32 441adc69). | **2026-12-16 recommended** (the closed window: the W3 close of 12/14 only; one wake with 079 and LIQ-12) |
+
+## §2 079 (rotated 2026-12-16 13:46 ET, crc32 e3d47fd1)
+
+| **GATE-LIQ-079** (funding ARM ≥+30 bp, ×2 consecutive non-calendar days) | **NOT ARMED (owner, 12/11): SOFR99 − IORB +8 bp [12/10, first post-hike]** (NY Fed 99th 4.23, IORB 4.15, date-matched), +9 [12/09]; 22 short of +30. FIRE not graded while unarmed. Facility $0.003B [12/10]; 12/11 08:15 $0. WQ-535 A bands; n=1. X1 riders unchanged; no sizing permission. Prior row rotated verbatim (crc32 a25efdb8). | **2026-12-16 recommended** (the 12/15 tax date and coupon settlement; PROME sets) |
+
+## §2 069 (rotated 2026-12-16 13:46 ET, crc32 fae73110)
+
+| **GATE-LIQ-069** (AI-HY, ANY 1 of 5; leg counted once) | **12/14 cell (owner, 14:29 ET 12/15; `gate069_legs.py`, FRED first-published): L1 FIRED (BB 236 above 220, CCC 5-session +10, flat; first L1 fire on record); L4 NOT FIRED (HY +5 met, worst IREN −4.31%).** 12/11 cell: neither (graded 12/14). **Legs fired 4 of 5 (L2, L5, L4, L1); no new gate consequence** (the one-leg and two-leg steps ran by 9/26). L1 is the cohort discriminator: NOT FIRED at the 9/26 re-run, now FIRED; NEXUS, VULCAN, VIOLET routed via WALTER 12/15. Limits: single-B widened more than BB, one cell, AI cause not established (KB-LIQ-182). **L2:** CoreWeave 5Y 1,242 clean [12/14 21:23Z], PROVISIONAL; counts once. L3 NO_INSTRUMENT; L5 nothing new reached me. The 12/15 cell holds L1 if BB > 220 and CCC is 1,344 to 1,374. ⚠️ L1's CCC-flat half carries Brightspeed noise (about ±10 bp, 12/15 to 12/30) and a one-time post-rebalance drop (about −8 to −24 bp); Brightspeed is not an AI borrower (`research/2026-12-15_brightspeed/NOTE.md` §5). Prior row rotated verbatim (crc32 07c860fe). | **2026-12-16 recommended** (the 12/15 cell; DTCC 12/15 file, the first after Oracle's results; one wake with 079 and LIQ-12) |
+
+## §3 recurring (rotated 2026-12-16 13:46 ET, crc32 db7aa2b4)
+
+| **Recurring grades, Mon 12/14 to Wed 12/16** (the 12/09 and 12/10 cells graded 12/11, §2) | 069 on the 12/15 cell (12/11 and 12/14 graded, §2) and RED's test on each later BB cell; 076 window 12/01→12/14 CLOSED NOT MET (12/14 17:20 ET, §2); W2 as-of 12/09 (about 12/17); 079 on each SOFR to the 12/15 settlement; DTCC 12/15 file; TeraWulf $5.25B pricing if it prints (069 L3 context). **Funding-lapse CONDITIONAL marks LIFTED 12/13** (stopgap signed Sat 12/12 through 3/19/2027, BOND KB-BND-684, relayed): TIC Tue 12/15 16:00 ET (October data) and CFTC releases run as scheduled. Bill purchases from 12/14: NY Fed API `tsy/purchases/results` (answered 20:44 ET 12/13); read only when a wake asks. PROME sets review_by (owner recommends 12/16 for 069 and 076). Prior row rotated verbatim (crc32 b4fc5402). | LIQUID (PROME re-spawns) |
+
+## §3 Cable One (rotated 2026-12-16 13:46 ET, crc32 a3fab493)
+
+| **about December 16** | Cable One coupon grace ends (BROCK, inferred): read whether the new debt financing priced or failed; financing constraint is the test, not the CCC print. **12/11 8-K (WALTER SIG-W-20261211-015, primary):** CoBank's restraining order on the MBI purchase dissolved; closing tied to a maturity refinancing, 'no assurances'; trustee payment funded 12/11 (BROCK). No financing signed yet. | BROCK owns the credit; LIQUID reads |
+
+## §3 Wed 12/16 row (discharged) (rotated 2026-12-16 13:46 ET, crc32 5e38f88b)
+
+| **Wed 12/16 (forward look 12/08, D:L1529; D:L1533; Desk schedule READ 16:04 ET 12/11 on D:L1617: reserve-management purchases restart, about $10B for 12/14 to 1/14)** | Resolve LIQ-12 on the 12/16 13:30 ET operation (facility 12/15 + 12/16 ≥ $10B YES, < $3B NO). 079 on the 12/15 and 12/16 SOFR prints (the only eligible tight pair before year-end). The Desk's operation results are read only when a wake asks; no polling. **Also at this wake (Brightspeed, 12/15 evening note §4):** XCCC holdings as of 12/15 (the Brightspeed bond's filing-day price and the cable names); ARCC's ex-dividend date (its −5.07% on 12/15); the 12/15 cell's tier labels (both reported where both qualify: RC15-3 answered in that note §2b); whether the interim DIP order was entered. → `research/2026-12-11_due-row-2/NOTE.md` §1. Prior row rotated verbatim (crc32 8413177e). | LIQUID (PROME re-spawns) |
+
+## CALENDAR rows and CATALYSTS twins resolved 12/16 (2026-12-16 13:46 ET; 079 reviewed NOT ARMED, LIQ-12 MISS)
+
+| 2026-12-16 | GATE-LIQ-079 review_by (PROME-set 12/04 on the owner's recommendation) — reviewed 12/04: NOT ARMED (+12 bp [12/03], first non-calendar day); next the 12/15 tax date and coupon settlement (SOFR for 12/15 publishes 12/16 08:00 ET) | REGISTRY_REVIEW: exact criteria/outcome/source limits in machine row |
+| 2026-12-16 | LIQ-12 resolves: Standing Repo total accepted on 12/15 + 12/16 (tax date and coupon settlement) | CONFIRMED: exact criteria/outcome/source limits in machine row |
