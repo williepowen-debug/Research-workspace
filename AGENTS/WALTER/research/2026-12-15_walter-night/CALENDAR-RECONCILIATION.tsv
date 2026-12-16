@@ -1,0 +1,9 @@
+release	period	scheduled	source_row	outcome	evidence
+Window	-	2026-12-15T14:04:48Z to 2026-12-16T00:42Z	cutoff from LAST_COMPLETION	-	step 7i at the 12/15 night boot
+Japan customs trade, November	November 2026	2026-12-15T23:50Z	SAM; PROME DOCKET 1522	PUBLISHED-UNREVIEWED then carded SIG-W-20261215-027	Ministry of Finance PDF 2026114e read
+TIC, October	October 2026	2026-12-15T21:00Z	ZHAO	routed before this boot, SIG-W-20261215-021	prior session
+FRED S&P 500 and HY OAS, 12/14 cells	2026-12-14	2026-12-15	LIQUID; QUBE	routed before this boot, SIG-W-20261215-017, -019, -020	FRED re-read: HY 3.85, CCC 13.74, VIXCLS 24.61
+Business inventories	October 2026	2026-12-15	no owner calendar row found	UNKNOWN: newest FRED cell is September (read 19:37 ET)	fetch.py fred BUSINV
+Santander and Bridgecrest November 10-Ds	November 2026	2026-12-15	OTTO	OWNER-COMPLETED for Santander (corrected, SIG-W-20261215-026); Bridgecrest not on file 18:19 ET	OTTO STATUS
+Reclamation December 24-Month Study	December 2026	about 2026-12-15	AEOLUS; PROME DOCKET 1647	UNKNOWN: AEOLUS found it not posted 12/15; not re-checked	AEOLUS STATUS 17:27 ET
+Carried UNKNOWN	-	-	LAST_COMPLETION	Fed H.8 release check, ICI money funds, Census BFS, NFIB November, BEA state PCE: not re-checked this boot	-

@@ -13,7 +13,7 @@ confidence: 0.95
 confidence_language: "primary tables read; the per-barrel figure and fuel share are WALTER's arithmetic"
 resources: 1
 safety_net: "clear"
-cluster: "JAPAN_BOJ"
+cluster: "ASIA_CHINA"
 domain: "CARRY_TRADE"
 entities: ["Japan Ministry of Finance", "Bank of Japan", "USD/JPY", "VECTOR-5", "Brent"]
 word_count: 413

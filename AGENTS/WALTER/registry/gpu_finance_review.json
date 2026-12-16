@@ -2499,6 +2499,42 @@
         "2026-12-15"
       ],
       "closed": "2026-12-15T14:01:56Z"
+    },
+    "gpu:af8431ec371c": {
+      "title": "Open Source Models Will Beat Frontier Labs | Simran Singh｜MTS - finance.biggo.com",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed",
+      "days": [
+        "2026-12-16"
+      ],
+      "closed": "2026-12-16T00:41:55Z"
+    },
+    "gpu:3099def37fdd": {
+      "title": "Simran Singh: Open Source Models Beat Frontier Labs at 90% Discount as Nvidia's Compute Central Bank Teeters - BigGo Finance",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed",
+      "days": [
+        "2026-12-16"
+      ],
+      "closed": "2026-12-16T00:41:55Z"
+    },
+    "gpu:5e0236bfd6c0": {
+      "title": "Buy Broadcom Under $350: Anthropic and Alphabet Orders Are Pulling Share From Nvidia—Target $410 - 24/7 Wall St.",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed",
+      "days": [
+        "2026-12-16"
+      ],
+      "closed": "2026-12-16T00:41:56Z"
+    },
+    "gpu:6219e32a3423": {
+      "title": "Financing for AI chips surges to $232 billion, with Wall Street forecasting significant expansion next year. - 富途牛牛",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: page is at futunn.com, a stopped site; one search found no source for the 232B figure; folded SIG-W-20261215-031 row 6",
+      "days": [
+        "2026-12-16"
+      ],
+      "closed": "2026-12-16T00:41:56Z"
     }
   }
 }

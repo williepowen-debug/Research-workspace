@@ -23,7 +23,7 @@
 "action":["SAM"],"info":["BRENT","HAWK","HENRY","PROME"],
 "precedence":"PRIORITY","signal_type":"data",
 "confidence":0.95,"confidence_language":"primary tables read; the per-barrel figure and fuel share are WALTER's arithmetic",
-"cluster":"JAPAN_BOJ","domain":"CARRY_TRADE",
+"cluster":"ASIA_CHINA","domain":"CARRY_TRADE",
 "entities":["Japan Ministry of Finance","Bank of Japan","USD/JPY","VECTOR-5","Brent"],
 "dispatch_note":"JAPAN_BOJ LOOSE window to 12/18. Step 7i outcome PUBLISHED-UNREVIEWED; SAM's 12/16 wake is registered at PROME DOCKET 1522.",
 "event_window":"open","route_origin":"WALTER","route_summary":"Japan Nov trade deficit 1.2166T yen vs 602.1B fcst; crude bill +84%, about 19,892 yen/bbl landed, inside SAM estimate; not VECTOR-5 leg b"}
