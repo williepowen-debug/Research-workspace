@@ -385,3 +385,22 @@ As of this ruling, the recorded official run remains 2 of 3 through 2026Q2. Q3 h
 **New predictions get a sidecar row in the same commit that registers them.** A slipped expected event is recorded in the sidecar Notes; the date is never moved silently.
 
 **2026-11-25, WQ-512 rider wording at the 11/23 REG-T-04 fire, corrected (no level, operator, instrument or consequence moves):** the widening looks broader than CSC, but whether the three-close run survives an issuer adjustment is UNMEASURED (CATO RC24-1, accepted 11/25: the first close was 2bp over the line, and at CSC's 0.47% weight a 500bp move is 2.35bp; my +2,770bp bound tested only the last day). The fire and the REG-34, REG-37 grades stand; the rider is a disclosure, not a gate.
+
+## REG-T-01 grading route (written 2026-12-16 14:31 ET; answers DAEDALUS wiring sweep 17 run 6; no level, operator, instrument or consequence changed)
+
+**Letter (unchanged, `THRESHOLDS.tsv`):** KRE regular-session close, unadjusted, per share, strictly under $60.00, one close. Instrument: Yahoo Finance ticker KRE.
+
+| Question | Answer |
+|---|---|
+| Which figure | The 4:00 PM ET regular-session close, rounded to the cent. $60.00 exactly does not fire. Never a live, pre-market, after-hours or intraday price |
+| Which route | **Yahoo's daily bar for that date**, read at or after 16:15 ET. `scripts/market.py`, which the registry cell names, prints a live quote: during the session its figure is not a grade |
+| Same-evening grade | `reports/<date>_after-close/grade_settled.py` (Yahoo daily bar, with Nasdaq's 4:00 PM figure as the witness). Under $60.00 on Yahoo = FIRED, sent to TERRY and PROME the same minute |
+| When Nasdaq is missing or on the other side of $60.00 | The state carries UNCONFIRMED and the message says so. It settles next morning on the revised Yahoo bar and Nasdaq historical (`scripts/settled_bars.py KRE`). Evening bars do move: 12/14 went from $61.53 to $61.55 |
+| Next-morning re-read | Every evening grade, by `settled_bars.py`. A revision that crosses $60.00 is reported as a data correction, dated |
+| What `scripts/thresholds.py` does | Reads the last settled close only, and prints the live quote as "not a grade"; a missing or lagging bar returns rc 2. It never grades the day's own close |
+
+**Ex-dividend days.** KRE goes ex-dividend **Mon 2026-12-21** (record 12/21, payable 12/23), and the schedule holds a "potential excise distribution" date of Thu 12/31 (State Street "Dividend Distribution Schedule, Calendar Year 2026", sha256 `7453b14ef380`, read 2026-12-16; the amount is not announced; the last three December payments were $0.431 in 2023, $0.412 in 2024 and $0.418 in 2025, and the three 2026 quarters paid $0.364, $0.417 and $0.412; Yahoo dividends, read 2026-12-16).
+- **`REG-T-01` is unadjusted, so it makes no allowance for a dividend.** A close under $60.00 on 12/21 fires it, even if the dividend alone explains the fall. The notice then states three figures: the close, the dividend, and the close plus the dividend. If close plus dividend is $60.00 or more it says in words that the dividend alone carried the price under the line and that this is not fresh bank stress.
+- The same holds on every later close: from 12/21 the price sits lower by the dividend, for the $60.00 line and for the $63.00 exit alike.
+- **`REG-39` does not read KRE at all.** Its ten names are bank preferreds and its letter adds back any dividend with an ex-date inside the window. KRE's ex-dividend day cannot make or hide a REG-39 result. PFF, printed beside it, is context; its own ex-dates are not added back.
+- Whether the line should allow for dividends is a change of letter, so it is Will's.
