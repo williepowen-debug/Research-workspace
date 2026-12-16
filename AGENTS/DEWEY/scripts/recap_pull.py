@@ -419,7 +419,7 @@ def cmd_feed(a):
             when = raw or "?"
         rows.append((when, it.findtext("title") or "", it.findtext("description") or "",
                      (it.findtext("link") or "").strip()))
-    rows = [(d, " ".join(t.split())[:80], " ".join(x.split())[:140], l) for d, t, x, l in rows]
+    rows = [(d, " ".join(t.split())[:80], " ".join(x.split()), l) for d, t, x, l in rows]
     dates = sorted(r[0] for r in rows if re.fullmatch(r"\d{4}-\d{2}-\d{2}", r[0]))
     oldest = dates[0] if dates else "?"
     print(f"# FEED WINDOW: {len(rows)} entries, oldest {oldest} — {url}")

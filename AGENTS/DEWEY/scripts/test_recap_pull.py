@@ -67,7 +67,7 @@ def make_atom(n):
         f"<entry><title>Entry #{4000 - i} in Test v. Case</title>"
         f'<link href="https://example/docket#entry-{4000 - i}" rel="alternate"/>'
         f"<published>2026-10-{29 - i % 20:02d}T00:00:00-07:00</published>"
-        f'<summary type="html">Motion {i}</summary>'
+        f'<summary type="html">Motion {i} {"x" * 150} TAIL{i}</summary>'
         f'<link href="https://ecf.example/doc1/{i}" length="0" rel="enclosure" type="None"/></entry>'
         for i in range(n))
     return (f'<?xml version="1.0" encoding="utf-8"?><feed xml:lang="en-us" '
@@ -227,6 +227,8 @@ def main():
           r.returncode == 0 and "30 entries, oldest 2026-10-10" in r.stdout and "AT THE 30-ENTRY CAP" in r.stdout
           and "NOT in this feed" in r.stdout and "#entry-4000" in r.stdout and "ecf.example" not in r.stdout,
           r.stdout.splitlines()[1][:90] if r.stdout else r.stderr[:90])
+    check("T7d feed prints the WHOLE entry text (a 140-character cut hid a hearing date, 2026-12-10)",
+          "TAIL0\t" in r.stdout, "TAIL0 printed" if "TAIL0" in r.stdout else "TAIL0 missing")
     run(["feed", "123"], env)
     check("T7c feed always fetches fresh (2 server hits for 2 runs on docket 123)",
           HITS["/docket/123/feed/"] == 2, f"hits={HITS['/docket/123/feed/']}")
