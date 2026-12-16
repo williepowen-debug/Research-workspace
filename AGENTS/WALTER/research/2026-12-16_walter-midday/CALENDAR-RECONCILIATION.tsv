@@ -1,0 +1,15 @@
+release	period	scheduled	source_row	outcome	evidence
+Window	-	2026-12-16T00:42Z to 2026-12-16T16:42Z	cutoff from LAST_COMPLETION	-	step 7i at the 12/16 midday boot
+Retail sales, Census CB26-203	November 2026	2026-12-16T13:30Z	HENRY calendar; CARL	OWNER-COMPLETED by CARL 10:12 ET; routed to HENRY, SIG-W-20261216-007 row 3	Census PDF read
+Employment Cost Index (as listed)	-	2026-12-16T13:30Z	HENRY calendar line 27	UNKNOWN: Q3 was released 10/30 and Q4 is listed for 1/29/2027, so the 12/16 entry is probably another BLS release; bls.gov is a stopped site	HENRY ECON_CALENDAR lines 27 and 53
+UK consumer prices	November 2026	2026-12-16T07:00Z	HANS	PUBLISHED; core 2.8% against 2.9% expected; routed to HANS, SIG-W-20261216-007 row 6	secondary and title; ONS not opened
+Flash PMIs: US, euro area, Germany, France, UK	December 2026	2026-12-16	ISHM; HANS	PUBLISHED-UNREVIEWED then carded SIG-W-20261216-004	Trading Economics relays
+NAHB builder index	December 2026	2026-12-16T15:00Z	HOMER	PUBLISHED; carded SIG-W-20261216-005; HOMER read it 11:41 ET	NAHB page read
+EIA weekly petroleum	week ending 2026-12-11	2026-12-16T15:30Z	BRENT	OWNER-COMPLETED by BRENT (c9c60882ae); Cushing 24.234M barrels	BRENT memo; EIA file
+FRED credit cells	2026-12-15	2026-12-16	LIQUID; RED	PUBLISHED; carded SIG-W-20261216-007 rows 1 and 2	fetch.py fred: HY 3.91, BB 2.41, CCC 13.70
+Florida Realtors	November 2026	2026-12-16, no hour given	CORAL; MARCO	NOT POSTED at 11:38 ET by the owners and 11:41 ET by WALTER; CORAL holds it	floridarealtors.org/newsroom
+Business inventories	October 2026	2026-12-15 or 12-16	no owner calendar row found	PUBLISHED: FRED carries October 2,898,604 (September 2,877,657, $ millions); no line touched, not carded	fetch.py fred BUSINV
+LIQ-12	2026-12-16	2026-12-16T18:30Z	LIQUID	NOT YET DUE	LIQUID STATUS
+Lennar fiscal Q4	quarter ending 2026-11	2026-12-16 after the close	HOMER	NOT YET DUE	HOM-12
+Cable One grace period; Car-Mart	-	2026-12-16	BROCK	IN HAND: PROME woke BROCK today	ORCH_INFLIGHT
+Carried UNKNOWN	-	-	LAST_COMPLETION	Fed H.8 release check, ICI money funds, Census BFS, NFIB November, BEA state PCE, Reclamation 24-Month Study: not re-checked this boot	-

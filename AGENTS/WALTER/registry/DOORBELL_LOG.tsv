@@ -1230,3 +1230,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-16	HANS	SIG-W-20261216-004	DOCKET HANS wake Thu 12/17 after 05:00 ET	L1-UNKNOWN	NO	NA	NA	NA		Not listed; its own wake precedes the ECB decision, so no doorbell needed
 2026-12-16	CORAL	SIG-W-20261216-006	NONE	IN-FLIGHT	NO	NA	NA	NA		PROME touch opened 12/16 11:36 ET; forecast got better at Arcadia
 2026-12-16	LIQUID	SIG-W-20261216-007	DOCKET LIQ-12 read after 13:30 ET 12/16	L1-UNKNOWN	NO	NA	NA	NA		Not listed; its own dated row today carries it
+2026-12-16	OSPREY	SIG-W-20261216-008	DOCKET line 1614 (OSPREY wake about 12/16) and line 914 (C1 leg A 12/17)	L1-UNKNOWN	NO	NA	NA	NA		Not in ListAgents 11:40 ET; its own dated wake carries it; PROME told by message with the closeout
