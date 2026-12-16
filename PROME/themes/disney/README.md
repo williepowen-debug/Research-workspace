@@ -15,6 +15,9 @@ Are Disney's two largest profit engines, the US parks and ESPN, holding profit g
 | `theses/2026-12-15_price-outruns-the-consumer.md` | **The living thesis ("price over volume").** Updated in place as evidence arrives: current state, evidence for and against, what would change it, open questions, change log. Read this first |
 | `reports/2026-12-15_first-pass/COMBINED_REPORT.md` | The first evening's work assembled in one file (a dated snapshot; not edited afterwards) |
 | `reports/2026-12-15_first-pass/REPORT.md`, `mkt_FINDINGS.md`, `raw_*` | The filings reader's full report, market findings and raw tables |
+| `reports/2026-12-16_synthesis/REPORT.md` | **The readable summary for Will** (2026-12-16): where the idea stands, evidence for and against, what was ruled out, calendar. A dated snapshot |
+| `reports/2026-12-15_marvel-and-espn/REPORT.md` | Avengers: Doomsday and ESPN, the two further threats Will named |
+| `reports/2026-12-15_*/` (seven thread folders) | One folder per research thread run on the night of 2026-12-15, each with `REPORT.md` and an independent `CHECK.md`; every report opens with a banner listing what its check corrected. Index: `THREADS.md` |
 | `THREADS.md` | The board for the research threads in progress: who is on each, its state, its result |
 | `catalysts.tsv` | Dated events that test the thesis, with what each settles |
 | `log.md` | One line per session touch |

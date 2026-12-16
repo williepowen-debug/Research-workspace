@@ -2,7 +2,7 @@
 
 *(File name kept from the first version, "price outruns the consumer", so earlier pointers still resolve.)*
 
-**Opened:** 2026-12-15 by Will's idea. **Last updated:** 2026-12-15 22:33 ET · prior 2026-12-15 21:48 ET · prior 2026-12-15 21:42 ET (`date`), PROME session prome-737. **This file is updated in place.** The change log at the foot says what moved and why. Detail and sources: `../reports/2026-12-15_first-pass/COMBINED_REPORT.md`.
+**Opened:** 2026-12-15 by Will's idea. **Last updated:** 2026-12-16 09:51 ET · prior 2026-12-15 23:46 ET (`date`), PROME session prome-737. **This file is updated in place.** The change log at the foot says what moved and why. Detail and sources: `../reports/2026-12-15_first-pass/COMBINED_REPORT.md`.
 
 **Status: OPEN, EARLY. No position, no card, no approval.** Research only; TERRY constructs, Will approves (root rule #5).
 
@@ -54,7 +54,7 @@ Recorded so the thesis does not drift back to versions the evidence already answ
 | The consumer who takes these trips is weakening | **Not yet measured** | asked of CARL for its Wed 12/16 wake | CARL |
 | Weaker operators have broken first | **Supported** | Six Flags −62% from its high; Universal park profit −17.1%; Carnival North America ticket revenue −$40M | prices; MARCO; CRUISE |
 | Disney's own numbers show it | **No** | attendance, spending, occupancy and bookings all positive to 2026-10-03; bookings "pacing up" on 2026-11-17 | Disney |
-| Disney's share price shows it | **No** | +27.1% since 10/06, 0.7% below its high (to 12/14); −1.9% on 12/15, its first day falling with the travel group | PROME's pull |
+| Disney's share price shows it | **No** | +27.1% since 10/06, 0.7% below its high (to 12/14); −1.9% on 12/15 to $129.72, its first day falling with the travel group. **2026-12-16 about 09:50 ET, twenty minutes into trading: $124.57, −3.97%** (about 0.8 points is the $1.00 dividend going ex, press-sourced, not checked at Disney's notice; roughly −3.2% is a real move). Comcast −2.46%, SPY +0.24%, Carnival −0.60%, Royal Caribbean −0.46%, Expedia +0.12%: Disney fell with Comcast, not with travel. Cause NOT established; one partial morning does not change this row's state | PROME's pull |
 
 ## 4. The strongest case against
 
@@ -226,3 +226,4 @@ Board and full results: `../THREADS.md`. Each report carries a banner listing wh
 - **2026-12-15 · prome-737** · 2026-12-15 23:09 ET: independent check of the streaming and ESPN report filed (`reports/2026-12-15_streaming-and-espn-contracts/CHECK.md`). §1 ESPN volume cell and §8a amended: the −11.5% homes figure carries a like-for-like caveat; the Entertainment-line reading of "+2%" confirmed.
 - **2026-12-15 · prome-737** · 2026-12-15 23:24 ET: §4 gained the $3B savings plan as a cost cushion (new thread N12, worked by PROME from the transcript on disk).
 - **2026-12-15 · prome-737** · 2026-12-15 23:46 ET: §10b added (results of CATO's eight threads and five new ones, all checked); §1 amended (the valuation-gain sentence is unproven; savings plan; hotels); §8 gained two PROPOSED watch rows. Nothing in MARCO's watch changed.
+- **2026-12-16 · prome-737** · 2026-12-16 09:51 ET: readable synthesis for Will filed at `reports/2026-12-16_synthesis/REPORT.md` on his word. §3 share-price row gained the 12/16 morning reading (Disney −3.97% early, about 0.8 points of it the dividend; falling with Comcast, not travel; cause not established). No link changed state. CARL's household read (due today) not yet run.
