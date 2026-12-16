@@ -187,6 +187,19 @@ Entries 2026-10-15 to 2026-11-16 (0 of 5 legs at every entry): `archive/THESIS_h
 
 **LITERAL FIRED-COUNT: 0 of 5 legs ⇒ 🔴 holds.**
 
+### 2026-12-16 — prints since the 12/05 entry (mechanical update only)
+
+| Leg | First print integrated | Fired count |
+|---|---|---|
+| **C1** | none: ICE October First Look still NOT PUBLISHED (11:35 ET 12/16; listing newest = September). Last First Look 10/27 ⇒ the instrument is dead by its own rule (> 45 days) | **UNGRADED from 2026-12-12**; count paused at 0 / 3 (§7 V2) |
+| **C2 · CMBS** | none new (Trepp December ~1/02–06) | **0 / 3** |
+| **C2 · GSE** | none new (Freddie/Fannie November ~12/22–30) | **0 / 3** |
+| **A1** | no new MBA print; ICE December Monitor printed no cure rate (skip 1 of 3) | **UNGRADED stands** (§7 V6) |
+| **A2** | **7.23% [12/10]** (Freddie CSV, issuer); 73bp above the line | **0 / 4** |
+| **A3** | HMI **24** December (NAHB issuer, 12/16) | **0 / 3** |
+
+**LITERAL FIRED-COUNT: 0 of 5 legs; two UNGRADED (C1, A1) ⇒ 🔴 holds, with the residential core unread since September data.** Other evidence on C1, not a grade: HUD FHA October (in foreclosure +49% YoY, claims +61%).
+
 ---
 
 ## 10. FORMAL GRADE — 2026-11-20: moved to `thesis/FORMAL_GRADES.md` (frozen, verbatim)
