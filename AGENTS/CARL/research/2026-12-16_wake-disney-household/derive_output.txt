@@ -1,0 +1,102 @@
+1. Retail sales, November 2026 advance (Census via FRED)
+  IN  RSAFS 2026-11-01 = 748738.0  (FRED last_updated 2026-12-16 07:37:29-06)
+  IN  RSMVPD 2026-11-01 = 137693.0  (FRED last_updated 2026-12-16 07:37:35-06)
+  IN  RSBMGESD 2026-11-01 = 44345.0  (FRED last_updated 2026-12-16 07:37:31-06)
+  IN  RSGASS 2026-11-01 = 64667.0  (FRED last_updated 2026-12-16 07:37:40-06)
+  IN  RSFSDP 2026-11-01 = 94059.0  (FRED last_updated 2026-12-16 07:37:33-06)
+  IN  RSAFS 2026-10-01 = 748693.0  (FRED last_updated 2026-12-16 07:37:29-06)
+  IN  RSMVPD 2026-10-01 = 137724.0  (FRED last_updated 2026-12-16 07:37:35-06)
+  IN  RSBMGESD 2026-10-01 = 44399.0  (FRED last_updated 2026-12-16 07:37:31-06)
+  IN  RSGASS 2026-10-01 = 68261.0  (FRED last_updated 2026-12-16 07:37:40-06)
+  IN  RSFSDP 2026-10-01 = 93301.0  (FRED last_updated 2026-12-16 07:37:33-06)
+  IN  RSAFS 2026-09-01 = 746553.0  (FRED last_updated 2026-12-16 07:37:29-06)
+  IN  RSMVPD 2026-09-01 = 139217.0  (FRED last_updated 2026-12-16 07:37:35-06)
+  IN  RSBMGESD 2026-09-01 = 43999.0  (FRED last_updated 2026-12-16 07:37:31-06)
+  IN  RSGASS 2026-09-01 = 67001.0  (FRED last_updated 2026-12-16 07:37:40-06)
+  IN  RSFSDP 2026-09-01 = 92807.0  (FRED last_updated 2026-12-16 07:37:33-06)
+  IN  RSAFS 2025-11-01 = 704706.0  (FRED last_updated 2026-12-16 07:37:29-06)
+  IN  RSMVPD 2025-11-01 = 136508.0  (FRED last_updated 2026-12-16 07:37:35-06)
+  IN  RSBMGESD 2025-11-01 = 42362.0  (FRED last_updated 2026-12-16 07:37:31-06)
+  IN  RSGASS 2025-11-01 = 54115.0  (FRED last_updated 2026-12-16 07:37:40-06)
+  IN  RSFSDP 2025-11-01 = 87242.0  (FRED last_updated 2026-12-16 07:37:33-06)
+  control group $M: Nov 407,974 Oct 405,008 Sep 403,529 Nov-25 384,479
+  OUT control m/m November: +0.73%
+  OUT control m/m October (revised): +0.37%
+  OUT control y/y November: +6.11%
+  IN  RSAFS 2026-11-01 = 748738.0  (FRED last_updated 2026-12-16 07:37:29-06)
+  IN  RSAFS 2026-10-01 = 748693.0  (FRED last_updated 2026-12-16 07:37:29-06)
+  OUT headline m/m November: +0.01%
+  IN  RSAFS 2026-11-01 = 748738.0  (FRED last_updated 2026-12-16 07:37:29-06)
+  IN  RSAFS 2025-11-01 = 704706.0  (FRED last_updated 2026-12-16 07:37:29-06)
+  OUT headline y/y November: +6.25%
+  IN  RSFSDP 2026-11-01 = 94059.0  (FRED last_updated 2026-12-16 07:37:33-06)
+  IN  RSFSDP 2026-10-01 = 93301.0  (FRED last_updated 2026-12-16 07:37:33-06)
+  OUT food services and drinking places m/m: +0.81%
+  IN  RSFSDP 2026-11-01 = 94059.0  (FRED last_updated 2026-12-16 07:37:33-06)
+  IN  RSFSDP 2025-11-01 = 87242.0  (FRED last_updated 2026-12-16 07:37:33-06)
+  OUT food services and drinking places y/y: +7.81%
+  IN  RSGASS 2026-11-01 = 64667.0  (FRED last_updated 2026-12-16 07:37:40-06)
+  IN  RSGASS 2026-10-01 = 68261.0  (FRED last_updated 2026-12-16 07:37:40-06)
+  OUT gasoline stations m/m: -5.27%
+  IN  RSNSR 2026-11-01 = 128923.0  (FRED last_updated 2026-12-16 07:37:39-06)
+  IN  RSNSR 2026-10-01 = 127755.0  (FRED last_updated 2026-12-16 07:37:39-06)
+  OUT nonstore m/m: +0.91%
+  IN  RSSGHBMS 2026-11-01 = 8971.0  (FRED last_updated 2026-12-16 07:37:25-06)
+  IN  RSSGHBMS 2026-10-01 = 8800.0  (FRED last_updated 2026-12-16 07:37:25-06)
+  OUT sporting goods, hobby, music, books m/m: +1.94%
+2. PPI final demand foods, November 2026 (BLS via FRED)
+  IN  PPIDFS 2026-11-01 = 160.306  (FRED last_updated 2026-12-15 09:10:25-06)
+  IN  PPIDFS 2026-10-01 = 161.673  (FRED last_updated 2026-12-15 09:10:25-06)
+  OUT final demand foods m/m SA (PPIDFS): -0.85%
+  IN  PPIFDF 2026-11-01 = 161.052  (FRED last_updated 2026-12-15 09:10:37-06)
+  IN  PPIFDF 2025-11-01 = 159.859  (FRED last_updated 2026-12-15 09:10:37-06)
+  OUT final demand foods y/y NSA November (PPIFDF): +0.75%
+  IN  PPIFDF 2026-10-01 = 161.154  (FRED last_updated 2026-12-15 09:10:37-06)
+  IN  PPIFDF 2025-10-01 = 158.43  (FRED last_updated 2026-12-15 09:10:37-06)
+  OUT final demand foods y/y NSA October (PPIFDF): +1.72%
+  IN  WPSFD4111 2026-11-01 = 287.048  (FRED last_updated 2026-12-15 09:10:57-06)
+  IN  WPSFD4111 2026-10-01 = 288.044  (FRED last_updated 2026-12-15 09:10:57-06)
+  OUT finished consumer foods m/m SA (WPSFD4111): -0.35%
+  IN  PPIFIS 2026-11-01 = 159.731  (FRED last_updated 2026-12-15 09:10:42-06)
+  IN  PPIFIS 2026-10-01 = 159.931  (FRED last_updated 2026-12-15 09:10:42-06)
+  OUT final demand m/m SA (PPIFIS): -0.13%
+  IN  WPSFD49116 2026-11-01 = 145.355  (FRED last_updated 2026-12-15 09:10:57-06)
+  IN  WPSFD49116 2026-10-01 = 144.839  (FRED last_updated 2026-12-15 09:10:57-06)
+  OUT final demand less foods, energy, trade m/m SA (WPSFD49116): +0.36%
+3. Trip prices, CPI November 2026 (BLS via FRED, NSA)
+  IN  CUUR0000SETG01 2026-11-01 = 330.73  (FRED last_updated 2026-12-10 08:04:49-06)
+  IN  CUUR0000SETG01 2025-11-01 = 254.924  (FRED last_updated 2026-12-10 08:04:49-06)
+  OUT airline fares y/y (Nov-26 vs Nov-25): +29.74%
+  IN  CUUR0000SETG01 2026-11-01 = 330.73  (FRED last_updated 2026-12-10 08:04:49-06)
+  IN  CUUR0000SETG01 2024-11-01 = 269.336  (FRED last_updated 2026-12-10 08:04:49-06)
+  OUT airline fares two-year (Nov-26 vs Nov-24): +22.79%
+  IN  CUUR0000SETG01 2025-11-01 = 254.924  (FRED last_updated 2026-12-10 08:04:49-06)
+  IN  CUUR0000SETG01 2024-11-01 = 269.336  (FRED last_updated 2026-12-10 08:04:49-06)
+  OUT airline fares Nov-25 vs Nov-24 (the base): -5.35%
+  IN  CUUR0000SEHB 2026-11-01 = 189.617  (FRED last_updated 2026-12-10 08:05:04-06)
+  IN  CUUR0000SEHB 2025-11-01 = 171.916  (FRED last_updated 2026-12-10 08:05:04-06)
+  OUT lodging away from home y/y (Nov-26 vs Nov-25): +10.30%
+  IN  CUUR0000SEHB 2026-11-01 = 189.617  (FRED last_updated 2026-12-10 08:05:04-06)
+  IN  CUUR0000SEHB 2024-11-01 = 179.264  (FRED last_updated 2026-12-10 08:05:04-06)
+  OUT lodging away from home two-year (Nov-26 vs Nov-24): +5.78%
+  IN  CUUR0000SEHB 2025-11-01 = 171.916  (FRED last_updated 2026-12-10 08:05:04-06)
+  IN  CUUR0000SEHB 2024-11-01 = 179.264  (FRED last_updated 2026-12-10 08:05:04-06)
+  OUT lodging away from home Nov-25 vs Nov-24 (the base): -4.10%
+  IN  CPIAUCNS 2026-11-01 = 336.04  (FRED last_updated 2026-12-10 08:03:35-06)
+  IN  CPIAUCNS 2025-11-01 = 324.122  (FRED last_updated 2026-12-10 08:03:35-06)
+  OUT CPI-U all items y/y NSA November (CPIAUCNS): +3.68%
+4. Real PCE recreation services (BEA via FRED, chained 2017 $, SAAR, quarterly)
+  IN  DRCARX1Q020SBEA 2026-07-01 = 640.948  (FRED last_updated 2026-11-25 07:57:21-06)
+  IN  DRCARX1Q020SBEA 2026-04-01 = 638.934  (FRED last_updated 2026-11-25 07:57:21-06)
+  OUT Q3-26 vs Q2-26 (not annualized): +0.32%
+  IN  DRCARX1Q020SBEA 2026-04-01 = 638.934  (FRED last_updated 2026-11-25 07:57:21-06)
+  IN  DRCARX1Q020SBEA 2026-01-01 = 622.836  (FRED last_updated 2026-11-25 07:57:21-06)
+  OUT Q2-26 vs Q1-26 (not annualized): +2.58%
+  IN  DRCARX1Q020SBEA 2026-07-01 = 640.948  (FRED last_updated 2026-11-25 07:57:21-06)
+  IN  DRCARX1Q020SBEA 2025-07-01 = 619.653  (FRED last_updated 2026-11-25 07:57:21-06)
+  OUT Q3-26 vs Q3-25: +3.44%
+5. S&P 500 (S&P Dow Jones via FRED SP500) against the 10/6 record close 7,818.93
+  IN  SP500 2026-12-14 = 6984.58  (FRED last_updated 2026-12-15 19:02:06-06)
+  OUT close 2026-12-14 vs 7,818.93: -10.67%
+  IN  SP500 2026-12-15 = 6893.46  (FRED last_updated 2026-12-15 19:02:06-06)
+  OUT close 2026-12-15 vs 7,818.93: -11.84%
