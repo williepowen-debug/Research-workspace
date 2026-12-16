@@ -393,7 +393,7 @@ As of this ruling, the recorded official run remains 2 of 3 through 2026Q2. Q3 h
 | Question | Answer |
 |---|---|
 | Which figure | The 4:00 PM ET regular-session close, rounded to the cent. $60.00 exactly does not fire. Never a live, pre-market, after-hours or intraday price |
-| Which route | **Yahoo's daily bar for that date**, read at or after 16:15 ET. `scripts/market.py`, which the registry cell names, prints a live quote: during the session its figure is not a grade |
+| Which route | **Yahoo's daily bar for that date**, read at or after 16:15 ET. The registry cell names this route since 2026-12-16 (wording only; it named `scripts/market.py`, which prints a live quote, and a live quote is never a grade) |
 | Same-evening grade | `reports/<date>_after-close/grade_settled.py` (Yahoo daily bar, with Nasdaq's 4:00 PM figure as the witness). Under $60.00 on Yahoo = FIRED, sent to TERRY and PROME the same minute |
 | When Nasdaq is missing or on the other side of $60.00 | The state carries UNCONFIRMED and the message says so. It settles next morning on the revised Yahoo bar and Nasdaq historical (`scripts/settled_bars.py KRE`). Evening bars do move: 12/14 went from $61.53 to $61.55 |
 | Next-morning re-read | Every evening grade, by `settled_bars.py`. A revision that crosses $60.00 is reported as a data correction, dated |
