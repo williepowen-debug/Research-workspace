@@ -237,6 +237,24 @@ Both hold with corrections; every Disney percentage the checker could reach matc
 - **New facts for the thesis (secondary unless marked):** the $3B of yearly savings by fiscal 2029 (call transcript, primary) bears on "costs do not flex"; the OpenAI licence of 2025-12-11 was reported ended in March 2026.
 - **What could reverse the group part:** a lasting technology recovery; the reports of late January to early February 2027.
 
+### New thread N7: Vacation Club foreclosures. REPORTED 2026-12-15 23:31 ET; check running
+
+**Verdict: PARTLY readable, monthly, free. Rising from 2023 to 2025; mixed in 2026. Small in dollars.** Report: `reports/2026-12-15_vacation-club-foreclosures/REPORT.md`; series: `dvc_foreclosure_monthly_series.csv` there (aggregates only; no individual is named in either file).
+
+| What | Reading |
+|---|---|
+| Is this new? | No. The fan site began naming the take-backs in 2026; Disney has used trustee foreclosure since at least 2015 |
+| Riviera resort, points Disney took back (rebuilt from the fan site's monthly figures) | 10,351 (2022), 18,240 (2023), 26,005 (2024), 38,610 (2025), 42,051 in January to October 2026 (+25% on the same months of 2025). Flat on a 12-month basis since March 2026 |
+| As a share of Riviera points members hold | 0.30% a year (December 2022), 0.69% (December 2025), 0.77% (October 2026) |
+| All Orange County resorts, loan default notices over 12 months (a Florida newspaper's weekly legal notices) | 402 (2024), 645 (2025), 538 (to November 2026, −13%) |
+| Dues default notices over 12 months | 480, 812, 912 (+42%); 532 of them in September and October 2026 against 83 a year earlier |
+| Dollars | about $14.5M of Disney loan balances entered foreclosure in 2025, against $0.7B of club loans last disclosed (fiscal 2024). The fiscal 2026 annual report no longer gives the figure |
+
+- **Main confounder:** Disney's trustee files in batches, and the loans written from 2019 to 2024 are ageing (median loan 5.2 years old at sale). Neither is household stress today.
+- **How early:** the newspaper notices run about 3 to 4 months ahead of the fan site's deed counts. Disney discloses nothing.
+- **Missing:** Aulani, Disneyland, Vero Beach, Hilton Head; anything before 2024 in the notice series; the time from a missed payment to a notice.
+- **Proposals, Will's to decide:** (1) a monthly reading (about 15 minutes by hand): count the weekly notices, read one fan-site paragraph. (2) The reader's forward check: 26 Riviera loan auctions dated November 2026 imply more Riviera foreclosure deeds in the fan site's November report than October's 8; it could be written down before that report appears.
+
 ## New threads found along the way
 
 Opened 2026-12-15 22:53 ET on Will's word at 22:52 ET, verbatim: "as you work if you discover other promising ideas or threads to investigate please make note of them.  You have permission to expand your research into worthy targets". Each entry: what was noticed, where, and whether it was taken up.
@@ -249,7 +267,7 @@ Opened 2026-12-15 22:53 ET on Will's word at 22:52 ET, verbatim: "as you work if
 | N4 | Vacation Club contracts listed for resale at one broker were up 80% on a year earlier, and loan delinquencies on club mortgages were not readable | thread 4 report | noted; inside the proposed monthly line |
 | N5 | Disney stops reporting streaming profit from the February 2027 report, after ending subscriber counts. What else changes in the new segment reporting, and does it hide the lines this thesis watches? | thread 6 report | noted; to be read at the February report |
 | N6 | Which ESPN distribution contract expires in fiscal 2027? Disney's annual report says some do and names none. Comcast (2021 deal) and Dish (2022, in litigation) are candidates only | thread 7 report | noted |
-| N7 | Vacation Club foreclosures: the monthly deeds Disney takes back are mostly foreclosures, a public reading of defaults among its most committed customers | check of thread 4 | TAKEN UP: reader launched 2026-12-15 23:03 ET, `reports/2026-12-15_vacation-club-foreclosures/` |
+| N7 | Vacation Club foreclosures: the monthly deeds Disney takes back are mostly foreclosures, a public reading of defaults among its most committed customers | check of thread 4 | REPORTED 2026-12-15 23:31 ET, check running. TAKEN UP: reader launched 2026-12-15 23:03 ET, `reports/2026-12-15_vacation-club-foreclosures/` |
 | N8 | Old media and cable rose together with Disney (Charter +60.7%, Comcast +23.0%, TKO +24.1%, Fox +12.1%, 10-06 to 12-14) while the internet platforms fell. A common cause that could reverse as a group? | N2 report | TAKEN UP: reader launched 2026-12-15 23:10 ET, `reports/2026-12-15_old-media-group-move/` |
 | N9 | Capital Group added heavily before the rally (Capital World Investors +46.8% to 21.2M shares in the quarter to 2026-09-30). A concentrated active holder whose exit would matter; its next holdings report is due about 2027-02-16 | N2 report | noted; dated 2027-02-16 |
 | N10 | The largest open option line is the January 2028 $150 calls (35,879 contracts). Bought, or written by holders against their shares? It changes how they behave on a fall | N2 report | noted |
@@ -257,3 +275,5 @@ Opened 2026-12-15 22:53 ET on Will's word at 22:52 ET, verbatim: "as you work if
 | N12 | Disney announced about $3B of yearly run-rate savings by fiscal 2029, "most" to be reinvested. How much of the fiscal 2027 earnings forecast leans on it, and where the cuts fall, bears directly on the thesis's "costs do not flex" leg | N8 report | WORKED by PROME 2026-12-15 23:24 ET: quoted into thesis §4 as a cost cushion. Management says most is reinvested, a portion reaches profit, and plans adjust with conditions. Size by year and how much fiscal 2027 leans on it: not established |
 | N13 | Comcast suspended its buyback (2026-10-22) while Disney raised its dividend 33%. If investors are paying for cash returns, thread 5's gap is the item that would reverse it | N8 report | noted; inside thread 5 |
 | N14 | The merged Paramount and Warner fell 18.8% while Disney rose: a competitor's trouble that helps Disney, or a read-across risk? | N8 report | noted |
+| N15 | The same newspaper carries Marriott's and other timeshare developers' Orange County foreclosure notices: a like-for-like industry series beside Disney's, and a household-stress reading for Florida timeshares generally | N7 report | noted; a worthwhile next step if the check holds |
+| N16 | The wave of unpaid-dues notices in September and October 2026 (532 against 83 a year earlier), with 2027 dues rising a median 4.5%: owners with no loan walking away from the yearly cost | N7 report | noted; the check is testing whether it is batch timing |
