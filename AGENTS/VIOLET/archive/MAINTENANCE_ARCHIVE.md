@@ -847,3 +847,24 @@
 - **⚠️ A DESTRUCTIVE `open()` THAT PRECEDES THE OPERATION THAT CAN FAIL IS NOT ATOMIC.** A `csv.writer` rewrite of `KB.tsv` truncated the file and *then* raised, leaving 22 of 277 lines. Recovered whole from HEAD (the rows were uncommitted). **Ledger rewrites now go temp → verify line and field counts on the temp → `os.replace`.**
 
 ---
+
+## October 21, 2026 — L667 tooling rider: forward-calendar coverage check
+
+**Trigger:** DOCKET L667 ride-along (PROME packet 2026-10-10: Will 10/10 13:45 ET, a warning only this desk can see is not enough; output must be a PROME/inbox packet). PROME catch-up spawn prome-56.
+**What changed:** new `scripts/forward_calendar_check.py` — at least one HIGH/MEDIUM row in (today, today+14] of CATALYSTS.tsv, else rc 1 plus an idempotent `PROME/inbox/{date}_from-VIOLET_EMPTY-FORWARD-calendar.md`; unreadable calendar or unparseable date is rc 2 UNKNOWN. Wired as a boot stage (warns) and closeout_guard BLOCKING contract 11. CLAUDE.md step 10 gains the 14-day closeout clause (C4 own-charter edit). New suite `scripts/tests/test_forward_calendar_check.py` (4 cases). The cheap-tail past-row guard of 10/14 is unchanged and re-verified.
+**Files touched:** scripts/forward_calendar_check.py; scripts/tests/test_forward_calendar_check.py; scripts/boot.py; scripts/closeout_guard.py; CLAUDE.md; workbook/CATALYSTS.tsv and CALENDAR.md (four forward rows).
+**Boot-impact:** one extra offline stage (<0.1 s); a red stage writes one file into PROME/inbox, which the closeout must commit (carve-out 1).
+**Lessons:** PROME's gate is an any-row check that one LOW row silences; the desk-side check counts only HIGH/MEDIUM. Run against the pre-session calendar as-of 10/28 it already read EMPTY-FORWARD — the same gap was one week from recurring.
+
+---
+
+## October19,2026 — WQ410 first-tell retirement
+
+**Trigger:** Will's committed October15 WQ410 APPROVE, read October19.
+**What changed:** removed COR1M>=8.43×2 from SIGNAL_INTAKE's active table; retained a retirement pointer and original history. Context series continues. No successor, tool or numerical replacement.
+**Files touched:** SIGNAL_INTAKE.md; KB/STATUS/thesis and dated follow-through evidence. Ordinary market-data refreshes are not structural changes.
+**Boot-impact:** no new stage; WALTER subscription no longer treats this retired line as an alert.
+**Lessons:** an approved retirement needs an owner encode; a pending-approval phrase must expire on receipt of the ruling.
+
+---
+

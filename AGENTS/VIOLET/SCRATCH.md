@@ -1,42 +1,38 @@
 # VIOLET — session handoff
 
-**As of:** December 13, 2026 (Sunday), 21:09 ET (from `date` in the writing command). PROME spawn (label violet-d2f under prome-d2f, desktop, Claude Code, Opus 5.5), Monday-readiness sweep. Instruction files read through the bounded reader to the end (root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, my charter 4). `git pull` skipped on the brief (PROME pulled 20:06 ET; shared tree).
-- **Canonical numbers:** [STATUS](STATUS.md). KB-VIO-436, -437. Packet `PROME/inbox/2026-12-13_from-VIOLET_monday-readiness.md`.
+**As of:** December 16, 2026 (Wednesday), 14:33 ET (from `date` in the writing command), **pre-close**. PROME spawn (prome-20e, desktop, Claude Code, Opus 5.5), D:L1228. Instruction files read through the bounded reader to the end (root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, my charter 4). No pull: shared tree with other desks' live work; `git fetch` showed nothing incoming.
+- **Canonical numbers:** [STATUS](STATUS.md). KB-VIO-438 to -441. Full read `research/2026-12-16_preclose/READ.md`. Packet `PROME/inbox/2026-12-16_from-VIOLET_preclose-catchup-soq-window-high.md`.
 
-## CHANGES SINCE (12/11 16:3x ET → 12/13 21:0x ET)
+## CHANGES SINCE (12/13 21:0x ET → 12/16 14:3x ET)
 
-- Cboe History 12/11 posted: VIX 23.25, VIX3M/VIX 1.0417, VVIX 106.25, SKEW **140.92** (my TICK row had 140.11; corrected).
-- CFTC report 12/08 out (Fri 12/11): lev-money net −23,489 (p54.5), NORMAL; www.cftc.gov answered one ordinary request (HTTP 200).
-- Stopgap H.R. 1520 signed Sat 12/12 (to 2027-03-19): the 12/12 catalyst row resolved.
-- Nasdaq-100 reconstitution announced 12/11 (relayed): deletions trade into the 12/18 close, with quarterly expiry and the BOJ.
-- FRED HY 12/11 cell not out (376 [12/10] latest).
+- VIX 24.61 [12/14], 25.40 [12/15]; VIX3M/VIX 1.0169; SKEW 135.63; COR1M 27.37; HY 391; S&P 6,893.46 (HENRY).
+- December expiry settled 24.58 [12/16].
 
 ## WHAT I DID
 
-- Inbox 2 → 0: VULCAN packet (noted, KB-VIO-437 combo:VIOLET/index-flows); WALTER SIG-W-20261211-016 row 12 (noted, combo:VIOLET/cta-flows; board_log).
-- Backfilled Cboe History 12/11 (row SETTLE); CFTC 12/08 into `workbook/COT_VIX.tsv` from the saved file (no second request; the stop file still blocks the script).
-- NVDA 12/11 expiry: −3.98% vs ±7.20% implied (0.55x).
-- CATALYSTS: 12/12 row fired to `research/2026-12-13_monday-readiness/catalysts-fired.tsv`; added Oracle 12/14, PPI 12/15, retail sales 12/16, Micron/ECB/claims 12/17, quarterly expiry + Nasdaq-100 + BOJ 12/18. CALENDAR twin matched.
-- Removed two Sunday-dated rows (IMPLIED_CORR, VIX_OPTIONS) the wall-clock defect wrote during boot.
+- Cboe History 12/14, 12/15 into VX_DAILY, IMPLIED_CORR, CHEAP_TAIL; VX_TERM_HISTORY rebuilt to 12/15.
+- VIO-PRED-11 window high through 12/15: **28.29 [11/25]**. Not graded.
+- M1:M2 average re-checked (median 5.77): 5.6 kept.
+- `cftc_cot.py` guard to one try per session (offline test, 16 checks). MAINTENANCE rotated.
+- Inbox 5 → 0.
 
 ## NEXT SESSION
 
-1. **Mon 12/14:** boot; HY 12/11 cell (380+ changes my view); close read after 16:30 ET; History 12/14 in the evening. Do not trust boot's 61 s credit step: run `fred_fetch.py --summary` alone (about 3 min on 12/13).
-2. **Tue 12/15:** Oracle reaction on the surface (VIX, VIX9D/VIX, COR1M).
-3. **Wed 12/16:** SOQ vs Z6 23.2551; VIO-PRED-11 on the History close (D:L1228); L441 recheck.
-4. **By Fri 12/18:** change `cftc_cot.py`'s guard to the one-try-per-session form (D:L1621) to read the 12/15 report; Micron 12/17; expiry + reconstitution + BOJ 12/18.
-5. Republish the two Will-facing artifacts; Will's three studies; tool defects (STATUS queue 7); rotate MAINTENANCE.md (303 lines).
+1. **Tonight after 16:15 ET:** vendor close is provisional. Grade VIO-PRED-11 only on the Cboe History row for 12/16 (about 21:10 ET; else Thu morning). Then PREDICTIONS row, STATUS, thesis CHANGELOG entry, the CATALYSTS row of 12/17.
+2. Grade the unscored 12/11 view to the 12/16 close (23 or lower 50%, 23 to 28 40%, 28 or higher 10%).
+3. Decide whether to register "a VIX close at 30 or more by 1/15" from tonight's close.
+4. **Thu 12/17** HY cell, Micron; **Fri 12/18** expiry, reconstitution, BOJ, CFTC 12/15 report.
+5. Republish the two Will-facing artifacts on the 12/16 close (owed since 12/10). Will's three studies; tool defects (STATUS queue 7).
 
 ## CARRY-FORWARD
 
-- ⛔ Read `PROME/registry/SITE_STOPS.md` before any script's first fetch of the day. Cboe History answered 12/13 21:07 ET; www.cftc.gov answered 12/13 21:05 ET (research-bot/1.0).
-- **Weekend runs:** `boot.py` makes `implied_corr.py` and `vix_options.py` write rows dated the run day; restore those two files from HEAD before committing (or skip those steps).
-- Vendor quotes lag about 15 minutes: the VIX 16:15 close appears about 16:30 ET.
-- Running `backfill.py` intraday creates a blank-basis yfinance row for today; `thresholds.py --supersede` replaces it.
-- Option IVs: solve from mids on the parity forward (`research/2026-12-09_fomc-10q-day/skew.py`).
+- ⛔ Read `PROME/registry/SITE_STOPS.md` before any script's first fetch of the day.
+- `backfill.py --spot-only` run before History posts writes a blank-basis yfinance row for today: delete it (done 12/16).
+- `regime_termination.py` rewrites `research/2026-04-16_regime_termination_analysis.md` on every run: restore it from HEAD.
+- `boot.py` was not run as a whole on 12/16: `thresholds.py` and `implied_corr.py` would have written 12/16 rows before the close. Its steps were run one at a time without logging; `vix_options.py` was not run.
+- Vendor quotes lag about 15 minutes. Cboe revises posted VIX closes now and then (KB-VIO-429).
 - `workbook/KB.tsv` mixed line endings: append in binary with CRLF.
-- A search result is a lead, not a dated event: check the date at WALTER's BOARD before naming a cause.
 
 ## OPEN HYPOTHESES (unscored unless registered)
 
-Registered: VIO-PRED-11 frozen 50% (my view about 1%). Unscored to the 12/16 close: 23 or lower about 50%; 23-28 about 40%; 28 or higher about 10%.
+Registered: VIO-PRED-11 frozen 50%. Unscored to 1/15: a VIX close at 30 or more about 33%; at 20 or less about 40%.

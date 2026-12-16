@@ -381,3 +381,8 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-10T14:36:04-05:00	SIG-W-20261210-009	acted	INBOX_WALTER	Cause follow-up to FLASH 008: no new event after 10:40, steady chip-led slide, TLT up, dollar up, gold and bitcoin down; fits the correlation-shock read; addendum in research/2026-12-10_vix-flash/READ.md
 2026-12-11T16:06:38-05:00	SIG-W-20261210-010	noted	INBOX_WALTER	Row 7 confirms the Microsoft-Nscale UK exit is the 10/18 Telegraph item (DUP SIG-W-20261018-001); already applied in my 12/10 correction 4c8c653c20; RED grades; other rows not VIOLET-owned
 2026-12-13T21:07:57-05:00	SIG-W-20261211-016	noted	INBOX_WALTER	Row 12 (VIOLET-owned): Wells Fargo CTA selling line S&P 500 7,400 vs 7,066.17 at the 12/11 close (Kalshi bookmark, note not read); logged combo:VIOLET/cta-flows in KB-VIO-437, not scored; other rows not VIOLET-owned
+2026-12-16T14:33:23-05:00	SIG-W-20261215-001	noted	INBOX_WALTER	S&P red line 12/14 (HENRY); VIX 24.61 confirmed on Cboe History, no VIOLET line met
+2026-12-16T14:33:23-05:00	SIG-W-20261215-017	noted	INBOX_WALTER	HY 385, BB 236 [12/14]; LIQUID and QUBE graded (card 020); credit vector 3 to 4 on HY 391 [12/15]
+2026-12-16T14:33:23-05:00	SIG-W-20261215-020	acted	INBOX_WALTER	Path-B read done: NOT Path B (HY +31bp over five sessions to 12/15, broad fall, COR1M 27.37); KB-VIO-438, STATUS gate table, NEXUS_BRIEF
+2026-12-16T14:33:23-05:00	SIG-W-20261216-010	noted	INBOX_WALTER	S&P 6,893.46 [12/15] with VIX 25.40: under 11/20 index close, 10.49 VIX points lower; research/2026-12-16_preclose/READ.md
+2026-12-16T14:33:23-05:00	SIG-W-20261216-013	noted	INBOX_WALTER	Rows 1 and 2 logged combo:VIOLET/positioning in KB-VIO-441, secondary, not scored

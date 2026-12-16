@@ -98,25 +98,7 @@ Log material structural changes only — not routine content edits. Template ado
 **Boot-impact:** none.
 **Lessons:** the OVX past-date rebuild must use the tool's own history window, because the Cboe-only window starts in 2009 and moves the WATCH line from 2.95 to 3.01 (KB-VIO-370).
 
-## October 21, 2026 — L667 tooling rider: forward-calendar coverage check
-
-**Trigger:** DOCKET L667 ride-along (PROME packet 2026-10-10: Will 10/10 13:45 ET, a warning only this desk can see is not enough; output must be a PROME/inbox packet). PROME catch-up spawn prome-56.
-**What changed:** new `scripts/forward_calendar_check.py` — at least one HIGH/MEDIUM row in (today, today+14] of CATALYSTS.tsv, else rc 1 plus an idempotent `PROME/inbox/{date}_from-VIOLET_EMPTY-FORWARD-calendar.md`; unreadable calendar or unparseable date is rc 2 UNKNOWN. Wired as a boot stage (warns) and closeout_guard BLOCKING contract 11. CLAUDE.md step 10 gains the 14-day closeout clause (C4 own-charter edit). New suite `scripts/tests/test_forward_calendar_check.py` (4 cases). The cheap-tail past-row guard of 10/14 is unchanged and re-verified.
-**Files touched:** scripts/forward_calendar_check.py; scripts/tests/test_forward_calendar_check.py; scripts/boot.py; scripts/closeout_guard.py; CLAUDE.md; workbook/CATALYSTS.tsv and CALENDAR.md (four forward rows).
-**Boot-impact:** one extra offline stage (<0.1 s); a red stage writes one file into PROME/inbox, which the closeout must commit (carve-out 1).
-**Lessons:** PROME's gate is an any-row check that one LOW row silences; the desk-side check counts only HIGH/MEDIUM. Run against the pre-session calendar as-of 10/28 it already read EMPTY-FORWARD — the same gap was one week from recurring.
-
----
-
-## October19,2026 — WQ410 first-tell retirement
-
-**Trigger:** Will's committed October15 WQ410 APPROVE, read October19.
-**What changed:** removed COR1M>=8.43×2 from SIGNAL_INTAKE's active table; retained a retirement pointer and original history. Context series continues. No successor, tool or numerical replacement.
-**Files touched:** SIGNAL_INTAKE.md; KB/STATUS/thesis and dated follow-through evidence. Ordinary market-data refreshes are not structural changes.
-**Boot-impact:** no new stage; WALTER subscription no longer treats this retired line as an alert.
-**Lessons:** an approved retirement needs an owner encode; a pending-approval phrase must expire on receipt of the ruling.
-
----
+> 📄 *The **2026-10-21** (L667 forward-calendar check) and **2026-10-19** (WQ-410 first-tell retirement) entries moved verbatim to `archive/MAINTENANCE_ARCHIVE.md` on 2026-12-16, ~300-line cap.*
 
 ## October14,2026 — accuracy sweep and daily-basis source repair
 
@@ -301,3 +283,11 @@ Log material structural changes only — not routine content edits. Template ado
 **Files touched:** `scripts/cftc_cot.py`, `workbook/MOVE_SOURCE_STOP.txt`, `workbook/CFTC_SOURCE_STOP.txt`, `workbook/MOVE.tsv`, `workbook/CHEAP_TAIL.tsv`, `CLAUDE.md`, this file.
 **Boot-impact:** boot's CFTC stage fails (rc 2) from the first boot that finds the stored report stale (expected about Fri 12/11); MOVE stage prints the stop and falls back. Both are the intended state.
 **Lessons:** a stop guard keyed on the desk's own refusals misses a stop another desk recorded; read the fleet list before a script's first fetch of the day, not after. The cheap-tail ledger went dark because the write guard is correct and the boot time is daytime; an evening History run, or an `--as-of` regrade, is the fill.
+
+## 2026-12-16 — `cftc_cot.py` stop guard moved to the one-try-per-session form (WQ-897 A)
+
+**Trigger:** owed since 12/13 (STATUS queue item 5): the 12/09 guard refused www.cftc.gov for good, while Will's 12/11 ruling lets a desk try a stopped site once a session, and the host answered on 12/13. The 12/15 report is released Fri 12/18.
+**What changed:** one door (`cftc_get`) for both fetches; `workbook/CFTC_SOURCE_STOP.txt` is now a dated state line (STOPPED or OPEN). A stop dated today sends nothing; an older one allows one request under the same client name; a 401, 403, 429 or HTML page writes a new stop; an unreadable record counts as stopped. A stopped `--backfill` leaves the ledger alone.
+**Files touched:** `scripts/cftc_cot.py`, `scripts/tests/test_cftc_stop_guard.py` (new), this file, `archive/MAINTENANCE_ARCHIVE.md` (two October entries moved in).
+**State:** IMPLEMENTED and TESTED offline; NOT independently verified; no live request sent 12/16 (no new report until Fri 12/18 15:30 ET).
+**Boot-impact:** the first boot after a new report is due sends one request.

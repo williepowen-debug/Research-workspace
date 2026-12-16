@@ -24,19 +24,24 @@ from __future__ import annotations
 import argparse
 import csv
 import io
+import re
 import sys
 import zipfile
 from datetime import date, datetime, timedelta
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 import requests
 
 SCRIPT_DIR = Path(__file__).resolve().parent
 VIOLET_DIR = SCRIPT_DIR.parent
 COT_TSV = VIOLET_DIR / "workbook" / "COT_VIX.tsv"
-# Blocked sites (root CLAUDE.md, WQ-847 B): www.cftc.gov is on the fleet stop list
-# (PROME/registry/SITE_STOPS.md, "CFTC flat file": Cloudflare bot challenge to SAM 11/30).
-# While this file exists, no mode of this script contacts cftc.gov. Never delete it to retry.
+# Blocked sites (root CLAUDE.md § Data Hygiene, WQ-847 B + WQ-897 A, Will 2026-12-11): a stopped
+# site may be tried with ONE ordinary request in a session; if it answers it is open again; a
+# challenge or refusal is a stop again, with no second try that session. This file is the record:
+#   first line "STOPPED <iso ET>"  same ET day -> no request · an earlier day -> one ordinary try
+#   first line "OPEN <iso ET>"     the host answered; used like any other site
+# The ET day stands in for the session (stricter when two sessions share a day).
 STOP_FILE = VIOLET_DIR / "workbook" / "CFTC_SOURCE_STOP.txt"
 
 WEEKLY_URL = "https://www.cftc.gov/dea/newcot/FinFutWk.txt"
@@ -110,11 +115,49 @@ def parse_row(fields: list[str]) -> dict | None:
         return None
 
 
+class SourceStop(RuntimeError):
+    """cftc.gov challenged or refused; no further request this ET day."""
+
+
+def now_et() -> datetime:
+    return datetime.now(ZoneInfo("America/New_York"))
+
+
+def stop_state() -> str:
+    """OPEN | STOPPED_TODAY | STOPPED_EARLIER. An unreadable record counts as STOPPED_TODAY."""
+    if not STOP_FILE.exists():
+        return "OPEN"
+    head = (STOP_FILE.read_text().splitlines() or [""])[0]
+    if head.startswith("OPEN "):
+        return "OPEN"
+    m = re.match(r"STOPPED (\d{4}-\d{2}-\d{2})", head)
+    if not m or m.group(1) >= now_et().date().isoformat():
+        return "STOPPED_TODAY"
+    return "STOPPED_EARLIER"
+
+
+def cftc_get(url: str, timeout: int):
+    """The only door to cftc.gov. One request, honest client name, never a retry."""
+    if stop_state() == "STOPPED_TODAY":
+        raise SourceStop("stopped today; no request sent")
+    r = requests.get(url, timeout=timeout, headers={"User-Agent": "research-bot/1.0"})
+    head = r.content[:4000].lower()
+    page = head.lstrip().startswith((b"<!doctype", b"<html"))
+    if r.status_code in (401, 403, 429) or page:
+        why = f"HTTP {r.status_code}" + (", an HTML page in place of data" if page else "")
+        STOP_FILE.write_text(f"STOPPED {now_et().isoformat(timespec='seconds')}: {why} from {url}. "
+                             "Written by cftc_cot.py. Tell PROME (SITE_STOPS.md).\n")
+        raise SourceStop(why)
+    r.raise_for_status()
+    if stop_state() != "OPEN":
+        STOP_FILE.write_text(f"OPEN {now_et().isoformat(timespec='seconds')}: answered HTTP "
+                             f"{r.status_code} to one ordinary request (WQ-897 A). Written by cftc_cot.py.\n")
+    return r
+
+
 def fetch_weekly() -> dict | None:
     """Latest week. Single VIX row expected."""
-    r = requests.get(WEEKLY_URL, timeout=30,
-                     headers={"User-Agent": "research-bot/1.0"})
-    r.raise_for_status()
+    r = cftc_get(WEEKLY_URL, 30)
     reader = csv.reader(io.StringIO(r.text))
     for fields in reader:
         row = parse_row(fields)
@@ -126,9 +169,7 @@ def fetch_weekly() -> dict | None:
 def fetch_annual(year: int) -> list[dict]:
     """All VIX rows for a given year (one per Tuesday)."""
     url = ANNUAL_URL.format(year=year)
-    r = requests.get(url, timeout=60,
-                     headers={"User-Agent": "research-bot/1.0"})
-    r.raise_for_status()
+    r = cftc_get(url, 60)
     with zipfile.ZipFile(io.BytesIO(r.content)) as zf:
         names = zf.namelist()
         if not names:
@@ -306,8 +347,8 @@ def main(argv=None):
         print_summary(rows)
         return 0
 
-    if STOP_FILE.exists():
-        print("COT VIX: cftc.gov STOPPED for good (" + STOP_FILE.read_text().splitlines()[0][:120] + "); no fetch.")
+    if stop_state() == "STOPPED_TODAY":
+        print("COT VIX: cftc.gov STOPPED this session (" + STOP_FILE.read_text()[:120].strip() + "); no fetch.")
         existing = load_existing()
         if existing:
             print_summary(normalize_loaded(existing))
@@ -322,6 +363,9 @@ def main(argv=None):
                 year_rows = fetch_annual(year)
                 rows.extend(year_rows)
                 print(f"{len(year_rows)} weeks")
+            except SourceStop as e:
+                print(f"STOPPED ({e}); ledger not rewritten")
+                return 2
             except requests.HTTPError as e:
                 print(f"FAILED ({e})")
         # Dedupe by report_date (keep latest if duplicates)
@@ -336,7 +380,13 @@ def main(argv=None):
     # Default: fetch latest week, append if new
     existing = load_existing()
     print(f"Fetching latest week from CFTC...")
-    latest = fetch_weekly()
+    try:
+        latest = fetch_weekly()
+    except SourceStop as e:
+        print(f"  ⛔ cftc.gov STOPPED ({e}); stored data only, tell PROME.")
+        if existing:
+            print_summary(normalize_loaded(existing))
+        return 2
     if latest is None:
         print("  ✗ no VIX row found in weekly file")
         return 1
