@@ -1,6 +1,6 @@
 # HOMER — THESIS + THESIS-LEVEL KILL RAIL
 
-**Kill rail re-derived: 2026-09-29** · **Criteria FROZEN from this commit** · **Formally graded 2026-11-20 (§10: 0 of 5 killed, 🔴 holds)** · Next formal grade: **2027-02-20** · Dated history → `archive/THESIS_history_2026-11-25.md` (blocks A–E) and `archive/THESIS_history_2026-11-25b.md` (blocks F–K) · Fleet registration: **`GATE-HOMER-THESIS-KILL`** in `PROME/GATES.tsv` (PROME, 2026-09-29). This file is the canonical letter; the gate row is a summary and pointer. **If any leg reaches its kill count before the next formal grade, re-date by packet to PROME.**
+**Kill rail re-derived: 2026-09-29** · **Criteria FROZEN from this commit** · **Formally graded 2026-11-20 (§10: 0 of 5 killed, 🔴 holds)** · Next formal grade: **2027-02-20** · Dated history → `archive/THESIS_history_2026-11-25.md` (blocks A–E), `archive/THESIS_history_2026-11-25b.md` (blocks F–K) and `archive/THESIS_history_2026-12-16.md` (blocks L–R) · Fleet registration: **`GATE-HOMER-THESIS-KILL`** in `PROME/GATES.tsv` (PROME, 2026-09-29). This file is the canonical letter; the gate row is a summary and pointer. **If any leg reaches its kill count before the next formal grade, re-date by packet to PROME.**
 
 > ⚠️ **What this file is NOT:** the per-prediction machinery in `PREDICTIONS.tsv` (HOM-01, HOM-02, early-kill arms). That covers **two metrics**. This rail covers the **transmission chain**. A HOM-02 resolution is evidence for leg A1 below, not a thesis grade.
 > **Convergence handle: §8.** Between-grade clarifications: **§7**.
@@ -33,13 +33,14 @@ Text: block F. Live rule kept: "N consecutive prints" counts the **instrument's 
 
 ## 3. The rail — kill criteria per leg (FROZEN)
 
+*Expired "cleanest flip" lines for the Sept/Oct 2026 prints: block L. Upgrade triggers: §8a.*
+
 ### C1 — Residential conversion (CORE)
 - **KILL:** ICE First Look **FC sales YoY ≤ 0%** AND **FC pre-sale inventory YoY ≤ 0%**, on **3 consecutive monthly prints**.
 - **Why this pair, not inventory alone:** flat inventory is ambiguous. It can mean conversion stopped, or that completions sped up (conversion *accelerating*). Only sales and stock both not growing means conversion has stopped.
 - **Satisfiability (the AND):** ✅ **Verified joint window.** ICE March-2025 First Look (pub 2025-04-24): foreclosure inventory and sales "rose annually for the first time in nearly two years". ICE August-2024 (pub 2024-09-25): FC sales **−18.1% YoY**. So both were ≤ 0% YoY together for ~22 months, roughly Q2-2023 → Feb-2025.
 - **Instrument health:** ICE First Look prints signed YoY for both, monthly (~23rd–28th). **Dead if no First Look for > 45 days**; a dead instrument grades UNGRADED, never NOT-FIRED.
 - **Channel vs thesis:** the **HUD ML 2026-08** channel (FHA foreclosure-initiation accelerant, in force 9/21) is a *channel*. If FHA FC starts show no lift by the **December First Look**, that retires the accelerant claim only, not C1.
-- **Cleanest flip at the next print (Sept First Look, ~10/23–28):** *against* = FC inventory falls MoM (Aug was +2K, the smallest build in 9 months) **with** FC sales also down MoM. *For* = FC sales YoY ≥ +20% (Aug +11.7%).
 
 ### C2 — Multifamily realization (CORE, two channels)
 - **CMBS channel KILL:** Trepp CMBS MF delinquency **< 6.00%** on **3 consecutive monthly prints**. Base: ✅ prints below 6% exist (ledger: Mar-24 1.84%, May-24 1.70%; Jul-25 6.15%). No 2026 print is below 6.85%.
@@ -47,7 +48,6 @@ Text: block F. Live rule kept: "N consecutive prints" counts the **instrument's 
 - **LEG KILL = both channels killed at the same grade.** **One channel killed = PARTIAL:** the leg survives on the other. Migration: GSE killed ⇒ C2 rides on CMBS plus realized marks (Arbor REO, BANC HFS, S2). CMBS killed ⇒ C2 rides on the GSE books.
 - ⚠️ **Standing A1 caveat (from CLAUDE.md):** Fannie's headline is modification-suppressible. **Every GSE channel kill must be paired with the same quarter's Fannie MF credit provision** (WQ-853 B, Will 2026-12-05: no precondition on Fannie's prior level; old wording "a GSE channel kill that rests on a Fannie drop" and the reading in §7 V8; which quarter: §7 V9; comparison: §7 V3). If the provision rose, grade the GSE channel HALF, not killed.
 - **Instrument health:** Trepp monthly (~1st); Fannie/Freddie monthly (~24th–30th). Dead if > 45 days without a print.
-- **Cleanest flip at the next print (Trepp Sept, ~10/01):** *for* = CMBS MF **> 7.71%** (a new high above Apr-26). *Against* = CMBS MF **< 6.85%** (below the 2026 floor).
 
 ### A1 — FHA-bottom inflow (AMPLIFIER)
 - **KILL (first conjunct RESTATED 2026-11-24 under WQ-725; old wording in §11):** MBA NDS **FHA seriously delinquent rate (90 or more days past due, or in foreclosure; not seasonally adjusted) falls QoQ in 2 consecutive quarters** AND ICE Mortgage Monitor **serious-DQ cure rate YoY better than −15%** (above the Cure Rates Yellow line) on the latest issue at that grade.
@@ -55,20 +55,17 @@ Text: block F. Live rule kept: "N consecutive prints" counts the **instrument's 
 - **Satisfiability:** ⚠️ **general knowledge, not in my ledger:** the 2021–22 post-forbearance cure period had falling FHA DQ with normal cure rates. **Owed:** pull an MBA NDS FHA SA history to confirm.
 - **Instrument health:** MBA NDS quarterly (~mid-Feb/May/Aug/Nov; primary is 403-gated, CalculatedRisk mirrors same day); ICE Mortgage Monitor monthly (~9th–13th).
 - **Channel vs thesis:** ⚠️ the Oct-2025 FHA process break distorts FHA **YoY**; this kill uses **QoQ**, which is why (restated 2026-11-24: serious DQ is not seasonally adjusted, see §11 D15).
-- **Cleanest flip:** Q3 NDS (~mid-Nov). *For* = FHA SA ≥ 12.00% (also HOM-02's confirm). *Against* = a second QoQ decline (also HOM-02's second early-kill arm).
 
 ### A2 — Rate amplifier (AMPLIFIER)
 - **KILL:** Freddie PMMS 30-yr **≤ 6.50%** (at or below the Orange line) on **4 consecutive weekly prints**.
 - **Satisfiability:** ✅ **verified:** PMMS was ≤ 6.50% in **39 of the 53 weeks** to 9/24/2026, with a longest run of **34** (Freddie `PMMS_history.csv`, read 2026-09-29).
 - **Instrument health:** weekly, Thursday 12:00 ET.
-- **Cleanest flip:** the 10/01 print, pre-registered at `reports/2026-09-29_PMMS-2026-10-01_PRE-REGISTRATION.md` (HOLD ≥ 7.05 · SOFTEN 7.01–7.04 · LIFT ≤ 7.00). **A LIFT is not an A2 kill:** the kill needs ≤ 6.50% for four weeks.
 
 ### A3 — Builder distress (AMPLIFIER)
 - **KILL:** NAHB/Wells Fargo HMI **≥ 40** on **3 consecutive monthly prints**.
 - **Why not existing-home sales:** EHS has sat within ~100K of 4.0M for over a year (Jun 4.09 · Jul 4.06 · Aug 3.98M), so a kill near that line fires on revision noise.
 - **Satisfiability:** ⚠️ **general knowledge, NAHB's table not read:** HMI was 46 · 46 · 47 · 42 in Nov-24 → Feb-25. 2026 so far: Jan 37 · Feb 36 · Mar 38 (search summaries) · Aug 35 · **Sep 32** (issuer). **Owed:** read NAHB's history table.
 - **Instrument health:** monthly, mid-month.
-- **Cleanest flip:** Oct HMI (~10/15–16). *For* = price cutters **> 45%** (RED; Sep 38%). *Against* = HMI ≥ 36 with price cutters falling.
 
 ---
 
@@ -99,12 +96,11 @@ Text: block F. Live rule kept: "N consecutive prints" counts the **instrument's 
 
 ## 6. Defect register (append-only; ships with every grade)
 
-Open rows only; D1, D2, D4 to D11 (block G) need nothing further and still ship with every grade. D13, D14: block I. D15 to D17: §11.
+Open rows only; D1, D2, D4 to D11 (block G) need nothing further and still ship with every grade. D12: block M (see §7 V6). D13, D14: block I. D15 to D17: §11.
 
 | # | Date | Defect | Owed fix |
 |---|---|---|---|
 | D3 | 2026-09-29 | A1 base window is general knowledge | MBA NDS FHA SA history |
-| D12 | 2026-11-16 | **A1 second conjunct has no reading at 11/20.** The kill needs the ICE Mortgage Monitor all-loans cure-rate YoY "on the latest issue at that grade"; the October and November editions did not print it (STATUS, HB-08 UNGRADED). The last printed value was −28% (July), worse than the −15% line. FHA-only −46% does not grade it. Found by HOMER in pre-grade prep; no level or criterion moved | At 11/20 grade A1's second conjunct UNGRADED (§4: not NOT-FIRED) and say so; A1 cannot read FIRED on the first conjunct alone. Whether to name a successor statistic is a between-grade amendment, raised to PROME, never made at grading |
 | D18 | 2026-11-25 | §8a C2 cites special servicing 9.22% and Trepp 8.09% without sizing. Each October rise is about one loan: Cove ~28bp (ex-Cove flows about −3bp: flat, not falling), Blackjack ~69bp (ex-Blackjack ~8.5%, flat). DERIVED on Trepp's August base (`MULTIFAMILY.tsv` 11/25). Score and count unmoved | Read this row with C2; re-score at the 2027-02-20 grade |
 
 ---
@@ -119,14 +115,13 @@ These say what the frozen letter already meant. None moves a kill level, a count
 | **V2** | **Does an UNGRADED month break or pause a 3-print run?** | **It PAUSES the run.** The count neither advances nor resets, and the next graded print continues it. I chose pause because "break" would make my own thesis harder to kill, which is the self-serving direction. ⚠️ A missed release by the *instrument* is UNGRADED. A release I failed to fetch is a HOMER defect, logged as one, and also pauses. |
 | **V3** | **"The provision rose" (C2 Fannie pairing) compared with what?** | **The same quarter's Fannie MF credit-loss provision vs the immediately prior quarter (QoQ)**, both as reported in the 10-Q/10-K for the graded quarter. Example of record: Q2 $259M vs Q1 $174M = rose. |
 | **V4** | **C1 "FC pre-sale inventory YoY": the COUNT or the RATE?** | **The COUNT** (Aug: 298K, +41% YoY), as in the 9/29 grade of record. The pre-sale *rate* (0.54% in August) is an observation and never grades C1. The C2 GSE measure is Fannie MF **serious** DQ; the GATES summary dropped both qualifiers. |
-| **V5** | What can 11/20 return? | Expired with the 11/20 grade (it held: no core leg could reach its count). Text: block K. |
 | **V6** (2026-11-25; PROME answer, C1 and C3) | **A1 at 2027-02-20 if the first half is not met and the cure half is unread?** | **UNGRADED, halves reported separately:** "first half not met (n of 2); cure half unread (ICE printed no all-loans cure rate)". The label records the state of the instruments; the kill was not met on the half that could be read. No replacement instrument. Not covered: first half MET with the cure half unread (PROME, then Will, before the grade). Re-ask PROME if ICE skips its Dec, Jan AND Feb editions. No level, operator, instrument or consequence changed. |
 | **V7** (2026-12-05; WQ-853 B, Will, item 1 as HOMER proposed) | **C2 GSE: which Freddie month pairs with which Fannie month?** | The GSE channel pairs the two books by **DATA month** (the month the figures describe). A data month in which either issuer has not published by the grade is **UNGRADED** and pauses the run (V2). |
 | **V8** (2026-12-05; WQ-853 B, Will, item 2 on the stricter reading, against HOMER's recommendation) | **C2 GSE: what does "rests on a Fannie drop" (§3, the Fannie provision pairing) cover?** | **Every GSE channel kill.** Every kill through this channel is checked against Fannie's MF credit provision (V3, V9), with **no precondition** on Fannie's level in the month before the run. Old wording, frozen 2026-09-29 to 2026-12-05: "A GSE channel kill that rests on a Fannie drop must be paired with the same quarter's Fannie MF credit provision." The rejected reading (provision check only when Fannie was at or above 0.50% in the data month before the run's first print) is recorded here and not in force. ⚠️ This reading makes the thesis harder to kill (a kill can grade HALF more often); HOMER recommended the other reading for that reason; Will chose this one. |
 | **V9** (2026-12-05; WQ-853 B, Will, item 3 as the row words it) | **"The same quarter's" provision when a 3-print run spans two quarters?** | The quarter holding the run's **third** month. If that quarter's filing is not out at the grade, the channel is **UNGRADED** then and re-read at the next grade. (The filing is Fannie's 10-Q or 10-K for that quarter, per V3.) |
 | **V10** (2026-12-05; WQ-853 B, Will, item 4 as HOMER proposed) | **A YoY HOMER computes from rounded counts (a release that prints counts only)?** | It grades only if its **sign is the same at both ends of the rounding range of each count**; otherwise **UNGRADED**, pausing the run (V2). Where ICE First Look prints a signed YoY, that printed value grades (§3 C1, V1). |
 
-V7 to V10: Will's ruling of 2026-12-05 23:29 ET on PROME's WILL_QUEUE row 853, option B (record `PROME/WILL_QUEUE.md` § RECENTLY DONE; packet `inbox/processed/2026-12-05_from-PROME_RULING-wq853-B.md`), encoded 2026-12-05 by HOMER. No level, count or date moved. **No past grade or fired count is re-graded.** V8 and V9 can change a kill to HALF or UNGRADED in a boundary case; V7 and V10 can turn a print UNGRADED. At encode, C2 GSE stands **0 / 3** (October 0.65% against < 0.50%), so none of the four changes any count now.
+V7 to V10: Will, 2026-12-05 (WQ-853 B). No past grade or fired count is re-graded; V8 and V9 can turn a kill HALF or UNGRADED, V7 and V10 a print UNGRADED. Full record: block O.
 
 ---
 
@@ -159,33 +154,7 @@ The handle has two parts: **(i) the universal 5-point handle** that blueprint `m
 
 ## 9. LIVE — fired-count ledger between grades (the only section that changes at a print; mechanical, per §4 "fired counts update at each print"; no criterion touched)
 
-Entries 2026-10-15 to 2026-11-16 (0 of 5 legs at every entry): `archive/THESIS_history_2026-11-25.md` block D. New entries go here. Counts since the 2026-11-20 grade:
-
-### 2026-11-25 — prints since the 11/20 grade (mechanical update only)
-
-| Leg | First print integrated | Fired count |
-|---|---|---|
-| **C1** | none: ICE October First Look 404 at 2026-11-25 09:35 ET | **0 / 3** |
-| **C2 · CMBS** | none (Trepp November ~12/01–05) | **0 / 3** |
-| **C2 · GSE** | Freddie **0.62%**, Fannie **0.65%** October (issuers) ⇒ max 0.65% ≥ 0.50% | **0 / 3** |
-| **A1** | no new MBA print. First conjunct on the §11 wording: **0 of 2**. Cure YoY not printed by ICE | **UNGRADED stands** (11/20; D12). Label answered by PROME 2026-11-25: §7 V6 |
-| **A2** | **7.21% [11/25]** (−7bp; Freddie CSV, issuer); 71bp above the line | **0 / 4** |
-| **A3** | none (December HMI ~12/15–17) | **0 / 3** |
-
-**LITERAL FIRED-COUNT: 0 of 5 legs ⇒ 🔴 holds.**
-
-### 2026-12-05 — prints since the 11/25 entry (mechanical update only)
-
-| Leg | First print integrated | Fired count |
-|---|---|---|
-| **C1** | none: ICE October First Look NOT PUBLISHED (ICE data-reports list newest = September; October page 404 at 21:43 ET 12/05). Last First Look 10/27, so the instrument passes "> 45 days" (dead ⇒ UNGRADED, never NOT-FIRED) on **2026-12-12** (46 days after 10/27) if nothing prints by then | **0 / 3** |
-| **C2 · CMBS** | Trepp **8.25%** November (issuer PDF Table 2, read 12/01) | **0 / 3** |
-| **C2 · GSE** | none new (Freddie/Fannie November ~12/22–30) | **0 / 3** |
-| **A1** | no new MBA print | **UNGRADED stands** (§7 V6) |
-| **A2** | **7.21% [12/03]** (unchanged; Freddie CSV, issuer); 71bp above the line | **0 / 4** |
-| **A3** | none (December HMI ~12/15–17) | **0 / 3** |
-
-**LITERAL FIRED-COUNT: 0 of 5 legs ⇒ 🔴 holds.**
+Entries 2026-10-15 to 2026-11-16 (0 of 5 legs at every entry): `archive/THESIS_history_2026-11-25.md` block D. Entries 2026-11-25 and 2026-12-05 (0 of 5 at both): block P. Last graded core prints: Trepp CMBS MF 8.25% (November); GSE maximum 0.65% (October). New entries go here.
 
 ### 2026-12-16 — prints since the 12/05 entry (mechanical update only)
 
@@ -217,8 +186,6 @@ Entries 2026-10-15 to 2026-11-16 (0 of 5 legs at every entry): `archive/THESIS_h
 | **Old (frozen 2026-09-29 to 2026-11-24)** | MBA NDS **FHA SA total DQ falls QoQ in 2 consecutive quarters** |
 | **New** | MBA NDS **FHA seriously delinquent rate (90 or more days past due, or in foreclosure; not seasonally adjusted) falls QoQ in 2 consecutive quarters** |
 
-**Why this option and not FHA total delinquency plus foreclosure inventory:** MBA states the FHA serious-delinquency change every quarter; the FHA foreclosure rate is not in the Q2 copies HOMER can reach, so the sum could not be graded from sources in hand.
-
 **Reading on the new wording (record, not a grade):** Q2-2026 **−3bps** (MBA Newslink 2026-08-17); Q3-2026 **unchanged** (MBA via CalculatedRisk 2026-11-20). Unchanged resets: **0 of 2**. The old wording had reached 2 of 2. This makes A1 further from its kill, which is the direction that helps the thesis; it is recorded for that reason.
 
 | # | Date | Defect | Owed fix |
@@ -229,6 +196,4 @@ Entries 2026-10-15 to 2026-11-16 (0 of 5 legs at every entry): `archive/THESIS_h
 
 ---
 
-## 12. §1 PARAGRAPH ADOPTED — 2026-11-25 09:33 ET (Will, HOMER's window, "ok go", after CATO's assessment `AGENTS/CATO/runs/2026-11-24_2244_recent-commit-accuracy.md`)
-
-Only the §1 paragraph changed. Old paragraph: block A. Evidence by channel: `reports/2026-11-24_thesis-paragraph-DRAFT.md`. Adoption record and United Fidelity note: block J.
+## 12. §1 paragraph adopted 2026-11-25 (Will): record in blocks J and R
