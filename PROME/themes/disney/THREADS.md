@@ -219,9 +219,9 @@ Both hold with corrections; every Disney percentage the checker could reach matc
 
 - **What it adds to the thesis:** Disney is already replacing a lost visitor (international) with one it buys through offers (the local, the passholder). That is volume held by promotion, with per-visitor spending still up 4% to 5%.
 
-### New thread N8: did old media rise as a group? REPORTED 2026-12-15 23:24 ET; check running
+### New thread N8: did old media rise as a group? CHECKED 2026-12-15 23:32 ET (`CHECK.md` beside the report); REPORTED 2026-12-15 23:24 ET
 
-**Verdict: mostly Disney's own rise; no single common cause.** Report: `reports/2026-12-15_old-media-group-move/REPORT.md`. Prices are one vendor's closes, base 2026-10-06.
+**Verdict after the check: no single common cause, and NOT a sector-wide lift; but how much of the rise is Disney's own cannot be pinned down from prices.** Report: `reports/2026-12-15_old-media-group-move/REPORT.md`. Prices are one vendor's closes, base 2026-10-06.
 
 | What | Reading |
 |---|---|
@@ -231,7 +231,8 @@ Both hold with corrections; every Disney percentage the checker could reach matc
 | The cable names | their own news: Charter's $2B cost plan (11-10), AT&T's fibre warning (12-07 and 12-08). Disney barely moved those days |
 | The one shared day, 11-04 | the day after the 2026-11-03 elections; every media name rose. The press credits the whole market's rally; no media-specific reason found |
 | Old media that FELL | the merged Paramount and Warner −18.8%, Netflix −13.5%, AMC Networks −16.6%, News Corp −9.1% |
-| Shares of Disney's rise (estimates) | Disney's own about 40% to 75%; moved with old media 15% to 45%; market and the move out of technology 0% to 20% |
+| Shares of Disney's rise | NOT ESTABLISHED. The report's "own 40% to 75%" falls to 8% to 40% when the fit starts in July or August 2026, with technology at 28% to 42%; the own part swings about ±11 log points in ordinary windows |
+| A second shared day | 2026-12-07: Disney +2.2% while the equal-weighted fund fell 0.9% (found by the check) |
 
 - **What analysts cite for raised targets:** Disney's results, a $3B savings plan by fiscal 2029, and valuation. None cites peers, rotation or AI.
 - **New facts for the thesis (secondary unless marked):** the $3B of yearly savings by fiscal 2029 (call transcript, primary) bears on "costs do not flex"; the OpenAI licence of 2025-12-11 was reported ended in March 2026.
@@ -268,7 +269,7 @@ Opened 2026-12-15 22:53 ET on Will's word at 22:52 ET, verbatim: "as you work if
 | N5 | Disney stops reporting streaming profit from the February 2027 report, after ending subscriber counts. What else changes in the new segment reporting, and does it hide the lines this thesis watches? | thread 6 report | noted; to be read at the February report |
 | N6 | Which ESPN distribution contract expires in fiscal 2027? Disney's annual report says some do and names none. Comcast (2021 deal) and Dish (2022, in litigation) are candidates only | thread 7 report | noted |
 | N7 | Vacation Club foreclosures: the monthly deeds Disney takes back are mostly foreclosures, a public reading of defaults among its most committed customers | check of thread 4 | REPORTED 2026-12-15 23:31 ET, check running. TAKEN UP: reader launched 2026-12-15 23:03 ET, `reports/2026-12-15_vacation-club-foreclosures/` |
-| N8 | Old media and cable rose together with Disney (Charter +60.7%, Comcast +23.0%, TKO +24.1%, Fox +12.1%, 10-06 to 12-14) while the internet platforms fell. A common cause that could reverse as a group? | N2 report | TAKEN UP: reader launched 2026-12-15 23:10 ET, `reports/2026-12-15_old-media-group-move/` |
+| N8 | Old media and cable rose together with Disney (Charter +60.7%, Comcast +23.0%, TKO +24.1%, Fox +12.1%, 10-06 to 12-14) while the internet platforms fell. A common cause that could reverse as a group? | N2 report | CHECKED 2026-12-15 23:32 ET: holds with corrections; the split is not established. TAKEN UP: reader launched 2026-12-15 23:10 ET, `reports/2026-12-15_old-media-group-move/` |
 | N9 | Capital Group added heavily before the rally (Capital World Investors +46.8% to 21.2M shares in the quarter to 2026-09-30). A concentrated active holder whose exit would matter; its next holdings report is due about 2027-02-16 | N2 report | noted; dated 2027-02-16 |
 | N10 | The largest open option line is the January 2028 $150 calls (35,879 contracts). Bought, or written by holders against their shares? It changes how they behave on a fall | N2 report | noted |
 | N11 | July to September 2026: hotels flat while attendance rose 3%, so off-site and local visits grew that quarter, consistent with visits bought through offers | N1 report | noted; inside MARCO's promotions watch |
