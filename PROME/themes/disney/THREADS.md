@@ -107,7 +107,7 @@ States: QUEUED · RUNNING · REPORTED (PROME has read it) · CHECKED (a second r
 | Contracts listed for resale at one broker | 406 against 226 a year earlier, +80%. Listings are not sales, and the broker benefits from listings |
 
 - **Main confounder:** how much inventory Disney has to sell, and new resort launches.
-- **Not established:** loan delinquencies on club mortgages (the $0.7B loan balance for 2023 to 2024 rests on search summaries, not the filings); resale sales counts.
+- **Not established:** loan delinquencies on club mortgages (the $0.7B loan balance at 2024-09-28 and 2023-09-30 is now verified at the fiscal 2024 annual report: see the correction banner on `reports/2026-12-15_optional-spend-and-vacation-club/REPORT.md`, item 4; corrected 2026-12-16 10:12 ET); resale sales counts.
 - **Proposal, Will's to decide:** a monthly Vacation Club line in MARCO's watch, three public pages, about 15 minutes a month.
 
 ### Thread 1: the 30-day payment deadline. REPORTED 2026-12-15 22:53 ET; CHECKED 2026-12-15 23:03 ET

@@ -2,6 +2,16 @@
 
 **Written:** 2026-12-16 09:50 ET (`date`), PROME session prome-737, for Will. **Status: research only. No position, no card, no approval.** Trade construction is TERRY's; any trade needs Will's approval (root rule #5).
 
+> ⚠️ **CORRECTIONS after the citation audit (2026-12-16 10:11 ET, PROME session prome-737; `../2026-12-16_citation-audit/LEDGER.md`). The body below is unchanged. The current, cited page is `../../FRONT.md`.**
+> 1. **WRONG, section 8:** the report of about 2027-02-01 is the FIRST WITHOUT streaming profit broken out, not the last with it.
+> 2. **WRONG, section 4:** streaming "subscription rates +4%" is a whole-Entertainment figure. Streaming alone gained 3% and 2% from price in the last two quarters.
+> 3. **Too strong, section 4:** ESPN's "7% to 8% in each quarter of fiscal 2025" covers three quarters; Disney stated no figure for the fourth.
+> 4. **Basis dropped:** the $185M cushion is before tax, rests on one vendor's analyst average and on reading "double-digit" as exactly 10% (CATO's reading); with unrounded inputs it is about $193M.
+> 5. **Basis dropped:** Universal's "profit −17.1%" is worldwide adjusted EBITDA. One of the two "slowdown hits profit" quarters was a hurricane quarter.
+> 6. **Labels dropped (all SECONDARY):** hotel tax +8.6% (press); party sell-outs and Vacation Club sales (fan sites); resale prices (a broker with an interest); cruise discounting (a fan site); the $240M advance sales (trade press); 28 of 33 analysts (one vendor, and it was 29 of 33 before the rally).
+> 7. **Now sourced:** the dividend (record date 2026-12-16, press; ex-date today, press); Six Flags (−61.8% from its one-year closing high to 12/14) and the August travel decline (`../../tracker/SOURCED_CHECKS.md`). "A four-year high" on 12/15 is one press report (Kotak Neo); our own files support only a one-year high.
+> 8. The film opens Fri 2026-12-18; Sunday 12/20 is when opening-weekend figures arrive. The 20% is on Experiences segment guidance.
+
 This is the readable synthesis of everything gathered on 2026-12-15 and the night after. The living thesis is `../../theses/2026-12-15_price-outruns-the-consumer.md`; the thread-by-thread board is `../../THREADS.md`. Every figure below is sourced there.
 
 ---

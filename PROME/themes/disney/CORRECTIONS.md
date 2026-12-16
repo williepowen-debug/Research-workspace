@@ -34,4 +34,19 @@ Each report keeps its body unchanged and opens with a banner. The banner is the 
 
 ## C. Corrections from the citation audit
 
-To be filled from `reports/2026-12-16_citation-audit/LEDGER.md` when it is delivered.
+Audit delivered 2026-12-16 about 10:09 ET: 121 figures traced; 81 match, 30 right but missing a period, label or caveat, 2 wrong, 1 superseded, 4 with no source on disk, 3 live prices not tested. Full ledger: `reports/2026-12-16_citation-audit/LEDGER.md`. The synthesis report carries a banner; the thesis was corrected in place.
+
+| # | Where | What was written | What is right | Ledger row |
+|---|---|---|---|---|
+| C1 | synthesis §8; said to Will 2026-12-16 09:50 ET | The February 2027 report is the "last report with streaming profit broken out" | It is the FIRST WITHOUT it | 60 |
+| C2 | thesis §8a | "six Disney Marvel films since 2023": two profits, one loss, three lost or disputed | Seven: two profits, two losses, one probable loss, one unclear, one disputed | 100 |
+| C3 | thesis §8a | Distributors are cutting what they pay programmers 8% to 10% | Superseded: Charter about flat per customer and Comcast +1.4% once streaming-app costs are added back | 106 |
+| C4 | thesis §1; synthesis §4 | Streaming "subscription rates +4%", "ad rates −5%", "ad impressions +4%" | Whole-Entertainment lines. Streaming alone: price added 3% and 2% in the last two quarters | 18, 73, 77 |
+| C5 | thesis §1, §8a; synthesis §4 | ESPN's cable drag was −7% to −8% in each quarter of fiscal 2025 | Three stated quarters; the fourth is not stated; two were read through a third-party copy | 20, 76 |
+| C6 | synthesis §4, §5, §10 | "$185M cushion" with no basis | Before tax; one vendor's analyst average; "double-digit" read as exactly 10% (CATO); about $193M on unrounded inputs | 24, 31, 66 |
+| C7 | thesis §3; synthesis | Universal's park "profit" −17.1% | Worldwide adjusted EBITDA | 23, 28, 86 |
+| C8 | synthesis §3 | "a four-year high" on 2026-12-15 | One press report (Kotak Neo, SECONDARY); our files support a one-year high only | 10 |
+| C9 | thesis §3; synthesis §5 | Six Flags −62% "from its high", no source | −61.8% from its one-year closing high to 2026-12-14; −65.5% to 2026-12-15. Prices now saved: `tracker/SOURCED_CHECKS.md` | 27, 90 |
+| C10 | synthesis, several | SECONDARY labels dropped | See the synthesis banner, item 6 | 29, 35, 36, 37, 47, 49, 55 |
+| C11 | `THREADS.md` line 110 | The $0.7 billion Vacation Club loan balance "rests on search summaries" | Verified at the fiscal 2024 annual report (optional-spend report, banner item 4) | section (b) |
+
