@@ -24,8 +24,8 @@ States: QUEUED · RUNNING · REPORTED (PROME has read it) · CHECKED (a second r
 | 3 | Optional purchases go first | Are paid extras selling out later or being cut in price? | Household B | `reports/2026-12-15_optional-spend-and-vacation-club/` | CHECKED: holds with corrections |
 | 4 | Vacation Club strain | Are Disney's most committed customers buying less or selling? | Household B | same | CHECKED: one wrong reading corrected; new thread N7 |
 | 5 | Can Disney keep up its cash returns? | How binding is the gap between free cash flow and buybacks plus dividends? | Stock story A | `reports/2026-12-15_stock-story-threads/` | CHECKED: holds with corrections |
-| 6 | Streaming renewals at full price | Do promotional subscribers stay at the higher price? | Stock story B | `reports/2026-12-15_streaming-and-espn-contracts/` | REPORTED; check running |
-| 7 | ESPN's contract protection | Do guaranteed fees hide subscriber losses until renewal? | Stock story B | same | REPORTED; check running |
+| 6 | Streaming renewals at full price | Do promotional subscribers stay at the higher price? | Stock story B | `reports/2026-12-15_streaming-and-espn-contracts/` | CHECKED: holds with corrections |
+| 7 | ESPN's contract protection | Do guaranteed fees hide subscriber losses until renewal? | Stock story B | same | CHECKED: holds with corrections |
 | 8 | The rise is a market rotation | Does Disney give back relative strength when technology rebounds? | Stock story A | `reports/2026-12-15_stock-story-threads/` | CHECKED: holds with corrections |
 
 ## Already owned elsewhere (not re-run here)
@@ -177,6 +177,16 @@ Both household reports hold with corrections; every annual-report figure and eve
 - **Size:** rate increases stopping is about $548M a year (2.8% of segment profit); ESPN moved to a sports tier at one distributor $600M to $900M; a 15-day blackout about $110M.
 - **Reader's unscored odds:** some blackout at a US distributor in fiscal 2027 about 40%; a week or more at a top-five distributor about 25%.
 - **Leading signs:** Charter's and Comcast's reports in late January 2027; press reports of a dispute.
+
+### Check of threads 6 and 7 (2026-12-15 23:09 ET; `reports/2026-12-15_streaming-and-espn-contracts/CHECK.md`)
+
+Both hold with corrections; every Disney percentage the checker could reach matched and the arithmetic re-derives. A banner on the report lists the corrections.
+
+- **Confirmed:** the annual report's "+2% from more subscribers" is a revenue effect on the whole Entertainment fee line ($30,680M), not a streaming figure and not a subscriber count.
+- **Wrong (thread 6):** the 38.4% break-even omits advertising; with it, about 47% to 55%, and the step-up range is roughly −$100M to +$100M a year. Still immaterial.
+- **Wrong (thread 7):** last year's blackout warning was written during the YouTube TV blackout, not before it, so it is not a forecast that came true.
+- **Weaker than stated:** the Nielsen step from 61M to 54M homes may not be like for like (one rounded figure for every channel in fiscal 2026, and the footnote on online pay-TV services dropped). "No minimum guarantees" is too strong: UNKNOWN, not ruled out. The fiscal 2025 "price-led" streaming figures sit on a wider line, about a fifth of it Hulu Live TV.
+- **Not checked:** three ESPN quarters at the SEC's own pages (bounded from six- and nine-month figures instead); the Antenna panel figures; press items on carriage terms.
 
 ## New threads found along the way
 
