@@ -1,0 +1,8 @@
+{
+ "DAEDALUS": {
+  "Level": "L4",
+  "Conf": "M",
+  "Gaps": "L4/M retained. Production Review 12 and wiring run 6 ran on their day. Errors this review found in DAEDALUS's own work: 4 wrong claims of 61 checked in the December 2 profiles, one of which told ISHM it needed approval it did not need; conditions for six desks never sent; the REG-T-01 fault called harmless on November 25 with no trigger; a re-date ask that left two trade pages stale under a fresh date. The December 4 and December 11 scorecards were each one day late. The base-rate patch for RC14-6 is built and author-tested, not independently read and not applied. 34 profile bodies of December 2 are read by their drafters only. Self-profile method remains open.",
+  "Next_upgrade": "L5 needs the December 18 scorecard built on its day, two closeouts in a row that leave no tree write after the push, and a Production Review 13 in which no own map or profile claim that steers an owner is found wrong by a reader."
+ }
+}

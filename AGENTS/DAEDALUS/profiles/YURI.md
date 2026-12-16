@@ -1,11 +1,13 @@
 # Agent Profile — YURI
 
-**Profile vintage:** 2026-12-02 (first whole build at cutoff `2d80aedde8`; drafted by DAEDALUS itself, citations checked mechanically; no independent read of the body)
+**Profile vintage:** 2026-12-02 (first whole build at cutoff `2d80aedde8`; drafted by DAEDALUS itself, citations checked mechanically; body read independently 2026-12-16 at Production Review 12, `runs/2026-12-16_PR12/reader_PROFILES.md`: wrong claims corrected below, 2026-12-16 12:10 ET)
 
 **Built by:** DAEDALUS · **Comprehension method:** solo read of the desk at a pinned commit, plus the Production Review 11 reader section (`runs/2026-12-02_PR11/reader_E.md:70`)
 **Sources read:** whole: `CLAUDE.md`, `STATUS.md` (first 380 characters of each long row), `workbook/LEDGER_GLOB` · by head and structure: `workbook/INTENT_LEDGER.tsv` (comment header, and id, dates, status and prob of every row), `scripts/boot.py` (docstring), `NEXUS_BRIEF.md` (to line 6) · listed only: `sources/` (833 files, 178.2 MB, 16 dated folders), `research/` (26), `archive/` (3), `inbox/` (101), `board_log.tsv`
 **Staleness:** refresh when ANY fires — a new `YUR-F0x` row is registered, or the charter's Part B (line 68) is rewritten after WQ-787 · the boot-card read set stops being exactly `STATUS.md`, `CLAUDE.md`, `workbook/INTENT_LEDGER.tsv` · a second file appears in `workbook/` beside the ledger and `LEDGER_GLOB` · a consumer registers against the Score (a `PROME/GATES.tsv` row naming YURI) · day clock: 60 days.
 *Machine-evaluable:* `cd "$(git rev-parse --show-toplevel)" && grep -v '^#' AGENTS/YURI/workbook/INTENT_LEDGER.tsv | cut -f1,10 | grep -E 'F0|OPEN' ; sed -n 68p AGENTS/YURI/CLAUDE.md | cut -c1-90 ; sed -n 94p AGENTS/YURI/CLAUDE.md | grep -o 'AGENTS/YURI/[A-Za-z_/.]*' ; ls AGENTS/YURI/workbook ; grep -c YURI PROME/GATES.tsv`
+
+**Moved since the body (2026-12-16 12:10 ET; the body below is at 12/02):** YUR-010 graded MISS 12/05; YUR-009 is at 8% (12/31); YUR-011 registered 12/10 at 45% (4/1/2027). The desk is judged on its scored predictions (WQ-787 A). Score 3; earliest fall to 2 is 12/25. Level L4 / H since 12/16.
 
 > A Profile is DAEDALUS's durable understanding of a desk. Section tasks read this, not the raw desk. Never a substitute for reading the actual file when applying a change.
 
@@ -60,7 +62,7 @@ There is no `TRADE.md`, no `EXIT_PROTOCOL.md`, no `PREDICTIONS.tsv`, no `KB.tsv`
 | Surface (file) | Kills / flips what | Stamp (in-content) | Fired-state form |
 |---|---|---|---|
 | `workbook/INTENT_LEDGER.tsv` rows `YUR-NNN` | One intent-read each, on its `resolve_by` date | line 1: `Last real data refresh: 2026-11-30`; per row `registered`, `resolve_by`, `resolved` | `status` cell: HIT, MISS, VOID (reason) or STUCK (what was unreachable); the reading keeps its own column |
-| same file, rows `YUR-F0x` (Part B) | The desk itself: fewer than 3 qualifying calls means a retire or re-merge proposal to Will | the row's dates; graded by DAEDALUS (`runs/2026-11-29_YURF02_GRADE.md`) | `status` cell plus the count and citations in the outcome cell |
+| same file, rows `YUR-F0x` (Part B) | The desk itself: fewer than 3 qualifying calls is a MISS; only ZERO calls triggers a retire or re-merge proposal to Will. No live row: the desk test is closed (WQ-787 A) and a new one opens only on Will's word | the row's dates; graded by DAEDALUS (`runs/2026-11-29_YURF02_GRADE.md`) | `status` cell plus the count and citations in the outcome cell |
 | `STATUS.md` Score | Nothing mechanical: no consumer reads it (`STATUS.md:16`) | "set by YURI 2026-11-20" in line 11 | the number, with its written band |
 
 There is no `Kill rail re-derived:` stamp anywhere on this desk; the sweep dates it from the ledger's line 1 through `scorecards/LEDGERS.tsv` (`CLAUDE.md:66`).
@@ -105,7 +107,7 @@ There is no `Kill rail re-derived:` stamp anywhere on this desk; the sweep dates
 | L3 convergence | `STATUS.md:11-16`; rule `CLAUDE.md:74` |
 | L3 exit rules, dated falsification surface | the ledger itself; Part B at `CLAUDE.md:68-71` and ledger line 8 |
 | L3 predictions resolving | ledger `status`, `resolved` and `prob` columns; grade records in `research/` |
-| L4 trade leg | no book by charter (`CLAUDE.md:16`); the consumer check is written down at `STATUS.md:16` (0 GATES rows; no brief or STATUS line of another desk reads the Score) |
+| L4 trade leg | no book by charter (`CLAUDE.md:16`); the consumer check is written down at `STATUS.md:16` (0 GATES rows; YURI's own check of 11/20). **NEXUS does carry the Score:** `AGENTS/NEXUS/STATUS.md` row R9, "YURI 3/5", since 11/25 (`dc3ec2b130`), so a Score move must reach NEXUS |
 | L5 closeouts | `STATUS.md:3`, session log `:54`; last owner session at the cutoff 2026-11-30 |
 
 No `upgrades/YURI_CARD.md` exists.

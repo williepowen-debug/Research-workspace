@@ -1,0 +1,86 @@
+{
+ "PROME": {
+  "Level": "L4",
+  "Conf": "M",
+  "Gaps": "The weekly spine audit is overdue: the last is number 22 on December 3, and no DOCKET row for a 23rd was found. The Sunday December 13 evening session was checkpointed, so its closeout gate and audit did not run; the six end-of-day closeouts from December 9 to 15 each record an audit. Still open from DAEDALUS packets: telling KREW and QUBE their two guard-standard asks (DOCKET line 1636), and the CORAL and WAL ledger-header asks. The November 27 grant to catch up dark desks, logged in AUTONOMY.md, is not mirrored in the PROME charter, which is Will's to change. PROME/proposals/wq890-app-options.md still says 103,000 where the ruled row says 108,000.",
+  "Next_upgrade": "PROME runs its own weekly spine audit 23 and gives the weekly audit a dated DOCKET row. L5 requires DAEDALUS's spine sweep 6, due December 21, to find zero own-rule-unexecuted items, and every end-of-day closeout in the period audited at the time."
+ },
+ "WALTER": {
+  "Level": "L5",
+  "Conf": "M",
+  "Gaps": "Roughly 18 of about 30 boot receipts from December 2 to 16 read PARTIAL, each with its reason. The charter rewrite (WQ-849 G, DOCKET line 1467) was dated December 15 and is not built; a new date is with Will. SESSION_LOG.md is 1,610,484 B; it has no cap and is not a boot read. The two closeouts read for this grade (08041a5748 and ab7a838155) were read by one reader, and their check results are WALTER's own receipts.",
+  "Next_upgrade": "L5 sustain: every Tier 2 closeout completes charter steps 12 to 16 or names the step it skipped. Conf H on a second reader's check of one later Tier 2 closeout, with the delivery log compared at the recipients' inboxes."
+ },
+ "ORACLE": {
+  "Level": "L4",
+  "Conf": "H",
+  "Gaps": "The daily scheduled pulls have no grading owner (WQ-599): the last graded read is December 14, and the December 15 and 16 pulls are ungraded. The STATUS dashboard tables still show the November 26 pull, declared on the page. The reduce-weight rule (charter line 177) names no instrument; the F1 ledger has n of 6 and a mean Brier of 0.224. No gate is encoded for the January Fed meeting. The laptop and desktop scheduled pulls collide. MAINTENANCE.md is 109,767 B.",
+  "Next_upgrade": "ORACLE's own steps: refresh or retire the November 26 dashboard tables, name the instrument in the reduce-weight rule, and encode the January Fed gate. L5 also needs a grading owner for the daily pulls, or a ruling that they are collected ungraded; that is PROME's or Will's to settle."
+ },
+ "DEWEY": {
+  "Level": "L4",
+  "Conf": "H",
+  "Gaps": "Boot step 4 scans only inbox/WALTER, so a commission another desk leaves in the top-level inbox is not in the boot read. Three of 18 reports added from December 2 to 16 have no Source Quality heading (the December 3 Collier and KRE follow-up reports and the December 8 AI loan holders report). Consumption is confirmed at OTTO (133486d008) and TERRY (a4695c1758), both carrying DEWEY's NO VERDICT as written. The L5 closeout leg has not been read.",
+  "Next_upgrade": "DEWEY adds the top-level inbox to boot step 4 and the Source Quality section to every report. L5 needs an outside read of two consecutive closeouts against charter CLOSEOUT steps 7 to 10, including the INDEX.tsv match to output/."
+ },
+ "TERRY": {
+  "Level": "L5",
+  "Conf": "H",
+  "Gaps": "The COMBO-GULF-ESCALATION review was due December 15, is recorded as not done and carries no new date. The December 15 closeout also left its retirement assessment undone, and said so. STATUS is 20,045 B, much of it rotation pointers. Live cards: the QQQ bounce put is approved and not triggered, to December 31; the CoreWeave follow-through card is not approved; the KRE follow-through card is dead. The shared base-rate script has not yet been used on a card, because no new card has been written since December 12.",
+  "Next_upgrade": "L5 sustain: TERRY performs or re-dates every review on its own Carried line at the closeout where it falls due. The first new card carries the base-rate output and the owning desk's line, as TRADE_CARD_TEMPLATE.md lines 5 and 87 require."
+ },
+ "RED": {
+  "Level": "L5",
+  "Conf": "M",
+  "Gaps": "The STATUS weights table quotes high-yield spreads of 377 from November 25 while the trigger table in the same file shows 380 for December 11; closeout_check.py does not test market levels. CHG-RED-059 is due for re-review December 16, with OTTO's companion read and correction in the inbox, and VULCAN's Oracle 10-Q packets for CHG-RED-057 are unread. The challenge table and prediction tally match the ledgers. No program outside RED parses its tables; WALTER's boot reads the scan view whole and RED's calendar, catalysts and trigger rows in part. Open predictions: RED-25, 26, 27, 30, 31, 32.",
+  "Next_upgrade": "RED refreshes the level cells in the weights table, or points them to the trigger table. Conf H on one outside read that finds a single vintage for each level across STATUS CURRENT ASSESSMENT, with its long cells read whole."
+ },
+ "NEXUS": {
+  "Level": "L5",
+  "Conf": "H",
+  "Gaps": "Rows M-09 and R4 in STATUS carry Oracle's customer prepayments as 504 million dollars without VULCAN's December 15 correction, which says the figure is net and that 13.3 billion must be refunded under a US rule; the packet is unread. The brief schema stands at its cap of 12 amendments with two Will-ruled exceptions; its write authority is bounded, because any further change needs Will. STATUS is 23,869 B, 73 percent of the read cap. Matrix numbers stay retired to judgment (WQ-664 B).",
+  "Next_upgrade": "L5 sustain: NEXUS applies an owner's correction to every row that carries the figure at its next session, starting with M-09 and R4, and keeps STATUS under 75 percent of the read cap at closeout."
+ },
+ "CREED": {
+  "Level": "L4",
+  "Conf": "H",
+  "Gaps": "Two STATUS statements are stale: the instrument table is headed re-stamped October 21, and the check row says run November 5 although the checks ran December 3, 5 and 13. creed_selfcheck.py does not test those dates. STATUS is 26,173 B, 80 percent of the read cap. Convergence 30/45. Three predictions are open (PRED-CREED-002, 008, 015); ten graded at the last count, mean Brier 0.306. VX 1.01 to 1.06 and 3.01 have not been checked against the Trepp November PDF by an outside reader.",
+  "Next_upgrade": "CREED corrects the two stale lines and rotates STATUS under 75 percent at its next session. L5 then needs one closeout an outside reader finds with no stale self-statement, plus a spot check of VX 1.01 to 1.06 and 3.01 against the Trepp PDF."
+ },
+ "CYPHER": {
+  "Level": "L2",
+  "Conf": "M",
+  "Gaps": "No CYP prediction has resolved. All eight are open: CYP-03, 05, 06, 07 and 08 resolve December 31, CYP-01 January 8, CYP-02 January 31 and CYP-04 April 30 2027. CYP-08's interim count was 57 on December 11, past its line of 50, and it still resolves only at the December 29 to 31 pull. WAVE-2026-12 opened December 15 with rows 1 and 2 fired and no bank, credit union or core vendor named; WAVE-2026-10 stays mechanical. Composite 26/40 raw, 17/40 adjusted. TRADE.md is frozen with a re-arm condition. Two optional edge cases in the stop-note check are unrepaired.",
+  "Next_upgrade": "L3 needs one CYP prediction resolved on its named instrument; the first can come at the December 29 to 31 pull, carried by DOCKET lines 958 to 961. The other L3 legs pass. Do not infer a resolution from the December 17 wave reviews."
+ },
+ "HANS": {
+  "Level": "L5",
+  "Conf": "H",
+  "Gaps": "closeout_check.py timed out at 300 seconds on December 13, so its steps were run one by one. Gas price levels are vendor bars, not exchange settles. Open predictions: HNS-08, 11, 12, 13, 15 and 16; HNS-13, the European Central Bank decision, resolves December 17. WQ-806 A is encoded and the threshold registry is 23,523 B, 72 percent of the read cap. Fourteen WALTER cards have arrived since the December 13 session. The convergence matrix was not re-read in this pass.",
+  "Next_upgrade": "L5 sustain: the December 17 session grades HNS-13 and starts the T-16 exit count on the final November core print, and closeout_check.py completes in one run or its time limit is fixed."
+ },
+ "LABOR": {
+  "Level": "L5",
+  "Conf": "H",
+  "Gaps": "Composite 24/80; the freeze thesis stays stood down on its letter, and no letter exists to re-arm it. Open predictions: LAB-08 and LAB-12. The charter is 47,819 B against its 50,000 B ceiling. LABOR has no READS declaration and offered on December 13 to write one if PROME sends the form. STATUS is 22,766 B. The December 17 claims print carries a pre-written caveat for state filing outages.",
+  "Next_upgrade": "L5 sustain: grade the December 17 claims print off its frozen card with the outage caveat attached, and move charter history out before the file reaches 50,000 B."
+ },
+ "CARL": {
+  "Level": "L5",
+  "Conf": "M",
+  "Gaps": "TEAM.md still dates DOC and GIG to August 10, while their own files say October 28 and 29. None of DOC, GIG or STUE has refreshed its data since November 14 or earlier, and 26 sub-desk ledgers sit behind STATUS by CARL's own receipt. STUE STATUS is 69,632 B under a scoped read declaration. POLLY's Allstate third-quarter row is marked stale with no refresh date. Score 52/70. Twelve predictions are open: CRL-10, 12, 13, 20, 22, 23, 28, 29, 30, 31, 35 and 36. STATUS is 23,368 B, 72 percent of the read cap.",
+  "Next_upgrade": "CARL brings the TEAM.md rows for DOC and GIG to each child's own date and gives the Allstate refresh a date. Conf H then needs an outside whole read of DOC, GIG and STUE. L5 sustain: STATUS under 75 percent at closeouts."
+ },
+ "MIDAS": {
+  "Level": "L5",
+  "Conf": "M",
+  "Gaps": "The December 15 closeout moved STATUS text to the archive without stating the cost or a measurement, which charter step 4b requires; the December 11 closeout did both. WQ-918 B, Will's December 15 ruling on copper scoring, is in the inbox and not yet encoded. Composite 11/20, with silver and palladium sharing one root. Open predictions: MIDAS-12, 18, 19, 22 and 23. Futures prices are vendor bars, not exchange settles.",
+  "Next_upgrade": "MIDAS encodes WQ-918 B and states the cost and measurement in every commit that rotates a boot-read file. Conf H on an outside read of one closeout that does so without being asked."
+ },
+ "SAM": {
+  "Level": "L4",
+  "Conf": "H",
+  "Gaps": "STATUS is 23,476 B, 72 percent of the read cap; MEMORY is 65 percent. Five items from the December 10 DAEDALUS packets wait on a repair session with no date: the boot failure code for an unreviewed Tokyo Tanshi chart, the charter threshold table that differs from the thesis, a closeout check record, and the decision on and repair of the orientation mode. No convergence matrix was located in STATUS, THESIS, the charter or VX. SAM-33 and SAM-43 are open. CALENDAR and CATALYSTS carry the same 24 events. KURA v2 ran once and all six of its asks were applied. RECONCILIATION.md is dated June 16.",
+  "Next_upgrade": "L5 needs STATUS under 70 percent at a closeout and a DAEDALUS ruling on what satisfies SAM's convergence leg; the prediction and calendar legs are met. SAM dates its repair session and points the charter threshold table to the thesis."
+ }
+}

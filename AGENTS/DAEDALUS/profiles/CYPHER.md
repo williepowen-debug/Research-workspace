@@ -1,11 +1,13 @@
 # Agent Profile — CYPHER
 
-**Profile vintage:** 2026-12-02 (first whole build at cutoff `2d80aedde8`; drafted by DAEDALUS itself, citations checked mechanically; no independent read of the body)
+**Profile vintage:** 2026-12-02 (first whole build at cutoff `2d80aedde8`; drafted by DAEDALUS itself, citations checked mechanically; body read independently 2026-12-16 at Production Review 12, `runs/2026-12-16_PR12/reader_PROFILES.md`: wrong claims corrected below, 2026-12-16 12:10 ET)
 
 **Built by:** DAEDALUS · **Comprehension method:** solo read of the desk at a pinned commit, plus the Production Review 11 reader section (`runs/2026-12-02_PR11/reader_E.md:198`)
 **Sources read:** whole: `CLAUDE.md`, `STATUS.md`, `workbook/EXIT_PROTOCOL.md`, `FILES.md`, `TRADE.md` · by head and structure: `boot.py` (docstring to leg 10), all seven workbook ledgers (header lines, row counts, the prediction Status column), `docket/CATALYSTS.tsv`, `board_log.tsv` · listed only: `inbox/` (165 files), `research/` (97), `archive/` (17), `banking/` (2), `DATA_ROUTES.md`, `NEXUS_BRIEF.md`, `CHARTER_PROVENANCE.md`, `FIRST_SESSION.md`, `scripts/test_boot.py`
 **Staleness:** refresh when ANY fires — the boot-card read set stops being exactly `CLAUDE.md`, `STATUS.md`, `workbook/ESCALATION_WATCH.tsv` · a second `Wave_ID` appears in `ESCALATION_WATCH.tsv` or WAVE-2026-10 is closed · the R0 review of 2026-12-17 changes the desk's form · a file is added to or removed from `workbook/` · day clock: 60 days.
 *Machine-evaluable:* `cd "$(git rev-parse --show-toplevel)" && sed -n 13p AGENTS/CYPHER/CLAUDE.md | grep -o 'AGENTS/CYPHER/[A-Za-z_/.]*' ; grep -v '^#' AGENTS/CYPHER/workbook/ESCALATION_WATCH.tsv | cut -f1 | sort -u ; sed -n 12p AGENTS/CYPHER/workbook/EXIT_PROTOCOL.md | cut -c1-40 ; ls AGENTS/CYPHER/workbook`
+
+**Moved since the body (2026-12-16 12:10 ET; the body below is at 12/02):** both charter debts in the deviation table are fixed (12/03, `8a1e66d7c7`); WAVE-2026-12 opened 12/15 with rows 1 and 2 FIRED; composite 26/40 raw, 17/40 adjusted; R0 is reviewed 12/17. Omitted from the body: Will's 10/29 bank-vendor cluster watch (STATUS, CATALYSTS:3), whose outage limb was met 12/10.
 
 > A Profile is DAEDALUS's durable understanding of a desk. Section tasks read this, not the raw desk. Never a substitute for reading the actual file when applying a change.
 
@@ -39,7 +41,7 @@ Tracked at the cutoff: 303 files, 2,541,733 B. `research/` is 97 files and 1,286
 | `workbook/FLOW.tsv` | 14,687 | Transmission map, 22 mechanisms, each keyed to a vector | which channels have actually transmitted |
 | `workbook/PREDICTIONS.tsv` | 17,385 | Eight rows, CYP-01 to CYP-08 | all open |
 | `workbook/EXIT_PROTOCOL.md` | 9,997 | Dated kill rail: R0 premise, R1 per-wave stance, dated context notes, the 11/20 R1 result | falsification surface |
-| `boot.py` | 37,724 | Boot instrument with ten numbered legs, two of them live network checks (CISA KEV, SEC 8-K) plus a news leg | the heaviest desk boot script in the Tier-2 set |
+| `boot.py` | 37,724 | Boot instrument with ten numbered legs, three of them live network checks (CISA KEV, SEC 8-K Item 1.05, SEC 8-K Item 8.01) plus a news leg | the heaviest desk boot script in the Tier-2 set |
 | `scripts/test_boot.py` | 23,695 | Drill suite for `boot.py`; must pass after any edit | guard |
 | `docket/CATALYSTS.tsv` | 15,716 | Wake register, 14 rows, no comment header | wake path |
 | `board_log.tsv` | 58,018 | WALTER signal dispositions, 147 rows | intake record |
@@ -89,7 +91,7 @@ The scanner reading only the line 3 stamp will see a 41-day-old rail at this cut
 
 1. **Event, not consequence.** CYPHER never grades a bank-credit or insured-loss effect; it hands the fired row to the owner (`CLAUDE.md:39`). All 11 boundary owners confirmed (`STATUS.md:85`).
 2. **"No compromise confirmed" is weak evidence, never an all-clear;** `ATTEMPTS-ONLY` never becomes "no damage" (`CLAUDE.md:14`). The current stance is written as a quiet about names, not damage (`EXIT_PROTOCOL.md:62`).
-3. **Guardrails:** no scanning or probing of named institutions; no list of exposed banks to the BOARD, names stay in research files and packets carry counts (`CLAUDE.md:90-91`). Do not "improve" a packet by adding names.
+3. **Guardrails:** no scanning or probing of named institutions; no list of exposed banks to the BOARD, names on EXPOSURE lists stay in research files and packets to the BOARD carry counts (`CLAUDE.md:90-91`). A CONFIRMED victim is the opposite case: it goes to its owner BY NAME, P1 (`CLAUDE.md:166`). Never strip that name.
 4. **A FALSE row is kept** so the claim is not re-ingested (`CLAUDE.md:46`, `:94`). Do not prune FALSE rows as dead weight.
 5. **The machine flags, the owner sets State** on rows 2 and 4 (`CLAUDE.md:104`). `KEV-SEEN:<CVE>@<date>` tokens in Watch_Keys silence an adjudicated listing (`boot.py:24`).
 6. **Composite arithmetic:** MECHANISM rows only; VX-CYP-07 is a THERMOMETER; VX-CYP-06 is the common antecedent of the bank, payment and insurance rows inside one wave, so the shared-root-adjusted total travels with the raw one (`CLAUDE.md:115`).

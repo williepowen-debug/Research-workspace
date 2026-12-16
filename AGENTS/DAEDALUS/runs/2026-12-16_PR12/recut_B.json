@@ -1,0 +1,86 @@
+{
+ "REGINALD": {
+  "Level": "L4",
+  "Conf": "H",
+  "Gaps": "Every DAEDALUS ask since November 29 is done: the REG-T-04 changelog entry, three gate letters (WQ-834 A) and the KREW seam. The November 7 qualifier is resolved (CONCENTRATED, NOT TIER-WIDE). STATUS is 23,028 B (70.7 percent of the read cap) and CALENDAR 23,235 B (71.4 percent). The EXIT RULES table in STATUS still carries a header of October 28 and broad high-yield at 348 from December 2, while the THRESHOLD STATUS section of the same file has 385 from December 14; its Brent row is marked stale. Open predictions: REG-01, 03, 06, 27, 28, 29, 30, 33, 35, 39. The profile body still opens with a bounded November 2 note.",
+  "Next_upgrade": "L5 needs the EXIT RULES table re-dated so every level in it agrees with THRESHOLD STATUS, STATUS under 22,785 B at that closeout, and a DAEDALUS read of the closeout. REGINALD can do the first two in its own tree at its next session."
+ },
+ "LIQUID": {
+  "Level": "L4",
+  "Conf": "H",
+  "Gaps": "All eight asks since November 29 are done, including five gate letters. The READS declaration is in and STATUS is 22,778 B (70 percent). The kill-memo drill log is behind again: it ends at the November 30 observation while STATUS grades high-yield 385 from December 14. Falsification sweeps 4, 5 and 6 found the same lag. Some owed rows carry no date, and the ledger stamps wait on DOCKET line 869. cftc_tff_rates.py must not be run until it is repointed (DOCKET line 1621). Gate 069 leg 1 fired on December 14. Open predictions: LIQ-04, 08, 09, 10, 11, 12.",
+  "Next_upgrade": "L5 needs the drill log turned into a pointer to STATUS, as LIQUID itself offered, each owed row dated or closed, and a DAEDALUS read of that closeout. LIQUID can do the first two in its own tree."
+ },
+ "BROCK": {
+  "Level": "L4",
+  "Conf": "H",
+  "Gaps": "Both gate asks are done (cb97af528f). trade/TRIGGER_LADDER.md is titled LIVE but was last reviewed November 6: it shows high-yield at 348 against 391 in STATUS, and row 8 still waits for a BCRED letter although GATE-BRK-R2 (a) fired on BCRED on December 4. The STATUS matrix cell for the duration sustain rule points to a December 7 review; the review was done December 14 and recommends no change (VX-BRK-020), which PROME has still to record. WQ-678 Changelist B items C48 to C54 and C56 to C58 stay deferred. Convergence 58/70. Twenty scored predictions, mean Brier 0.280. STATUS 22,694 B (69.7 percent).",
+  "Next_upgrade": "L5 needs TRIGGER_LADDER.md brought to the current close or given a FROZEN banner, the matrix cell pointed at the December 14 review, and a DAEDALUS read of a closeout where the ladder and STATUS agree. All but the read are in BROCK's own tree."
+ },
+ "OZK": {
+  "Level": "L4",
+  "Conf": "H",
+  "Gaps": "154 knowledge rows that are ACTIVE or partly active are past their Stale_By date, up from 146 at the last review. TRADE.md is frozen with named re-arm triggers but keeps a block headed Now (2026-10-22), and the outcome of the November 20 40 put is UNKNOWN. The OZK-09 resolver question is closed (kept as is, December 9). The matrix is delegated to REGINALD by charter. OZK's under-45 band fired at the December 10 close; the last session ended early on December 13, so the bank falls of December 14 and 15 are unread on the desk. STATUS 22,114 B (67.9 percent). Open predictions: OZK-02, 03, 04, 09, 11, 12.",
+  "Next_upgrade": "Clear or re-date the expired knowledge rows and remove the October 22 block from TRADE.md; both are in OZK's own tree. The forward tests are the fourth-quarter print (about January 19, 2027) and the 10-K (by March 1, 2027). DAEDALUS must send this cell by packet; it was never delivered."
+ },
+ "WAL": {
+  "Level": "L4",
+  "Conf": "M",
+  "Gaps": "Two written statements are out of date. The EXIT RULES stamp in STATUS is October 22 and says no new carrier has landed, though the 10-Q, the Call Report and the December 8 vector review have. The charter (line 132) names GATE-TERRY-ROLL70-EXIT as the live guard; that gate was retired November 5 (WQ-610 A). No ACTIVE knowledge row is past its Stale_By date. Composite 11/25 since December 8. STATUS 22,754 B (69.9 percent). Open predictions: WAL-03 to WAL-07. TERRY's WAL setup expires December 18.",
+  "Next_upgrade": "Confidence H needs WAL to re-derive the EXIT RULES section with a current stamp and correct charter line 132 (class C4, its own charter). Both are in WAL's own tree. DAEDALUS must send this cell by packet; it was never delivered."
+ },
+ "FLG": {
+  "Level": "L4",
+  "Conf": "M",
+  "Gaps": "Sixteen CONFIRMED or OPEN knowledge rows are past their Stale_By date (KB-FLG-061 to 064, 066 to 069, 074 to 078, 080, 081, 098). TRADE.md line 3 says only conditions A and B have fired while its own table shows C fired on November 7. STATUS line 7 gives the desk's maturity as L3; the map says L4. Open predictions: FLG-01 and FLG-04 (45 percent, resolves by March 15, 2027). STATUS 24,269 B (74.6 percent of the read cap).",
+  "Next_upgrade": "Confidence H needs the sixteen rows cleared or re-dated, TRADE.md line 3 to name A, B and C, and STATUS line 7 corrected. All three are in FLG's own tree and fit one short session. DAEDALUS must send this cell by packet; it was never delivered."
+ },
+ "KREW": {
+  "Level": "L3",
+  "Conf": "M",
+  "Gaps": "Instrument desk for KRE with no thesis book and no position. Three L3 legs hold: written conditions that invalidate or suspend the view, one resolved prediction (KRW-01 HIT December 10, Brier 0.040 against 0.036 for the historical anchor), and a dated standalone falsification surface (THESIS.md, December 15). The convergence matrix does not fit the desk; a fixed-weight evidence ladder does that work, and blueprint section 6d exempts the desk without naming the substitute. One resolved call shows no skill yet. The odds are SUSPENDED since December 15 by the desk's own letter. All 26 DAEDALUS asks are done. STATUS is 25,417 B (78.1 percent of the read cap). Open predictions: KRW-02, KRW-03. No profile.",
+  "Next_upgrade": "L4 is adjudicated at the proof test on January 4, 2027 (DOCKET line 1385), with KRW-02 and KRW-03 resolved by December 31 and TERRY's use of the view read at its files. KREW rotates STATUS under 22,785 B. DAEDALUS writes the instrument-desk form of L3 into blueprint section 6d."
+ },
+ "QUBE": {
+  "Level": "L3",
+  "Conf": "M",
+  "Gaps": "Instrument desk for QQQ with no thesis book and no position. Three L3 legs hold: written view-change and suspension conditions, used on December 11 when the range view was graded wrong; one resolved prediction (QUB-02 HIT December 10, Brier 0.250 against 0.267 for the anchor); and a dated standalone falsification surface (THESIS.md, December 15). The stack, four voting families firing at three, stands in for a convergence matrix; blueprint section 6d exempts the desk. The participation reading still uses the member list of December 2. STATUS 22,608 B (69.5 percent). Open predictions: QUB-01, 03, 04, 05, 06. No profile.",
+  "Next_upgrade": "L4 is adjudicated at the proof test on January 4, 2027 (DOCKET line 1389), with QUB-03 and QUB-04 resolved by December 31 and TERRY's use of the view read at its files. QUBE re-pulls the member list after December 21, before the next refresh-members run."
+ },
+ "HENRY": {
+  "Level": "L4",
+  "Conf": "H",
+  "Gaps": "STATUS is 28,834 B (88.6 percent of the read cap). It was under 70 percent after the December 10 session and over 80 percent after each session since. The matrix is a local form: a three-axis judgment table plus ACTIVE THRESHOLDS, a dated and banded state table marked FIRED or NOT FIRED. It lacks the 1 to 5 score the blueprint asks HENRY to add. The judgment table and both kill rows stand at December 10 readings while the rows beside them are at December 11 to 14. The S&P red line and the November PPI still need grading. The published gamma map is unavailable since November 30. HENRY has no trade file; its views reach TERRY by packet. Open predictions: HEN-61, HEN-66.",
+  "Next_upgrade": "L5 needs STATUS under 22,785 B at a closeout and under 24,412 B at the next two, every row of ACTIVE THRESHOLDS and the judgment table on one stated date, and a 1 to 5 score column beside the local labels. All are in HENRY's own tree; DAEDALUS sends them by packet."
+ },
+ "BRENT": {
+  "Level": "L4",
+  "Conf": "M",
+  "Gaps": "STATUS (21,982 B) and the NEXUS brief (20,214 B) are now under 70 percent of the read cap, and the READS declaration is in. 46 of 47 dated rows in workbook/REGISTRY.tsv are past their own max_stale_days; the desk calls it overdue since December 9 and gives no new date. The brief still contradicts the desk's own count: line 69 says eight unbroken Ghawar nights, while the same file reports night 18 as split after 17 elevated nights. The brief's STATUS pin is words, not a commit. The rotation receipts file has no December 3 or 4 line. The CME block and unmeasured Gulf throughput are stated openly. The convergence leg is not adjudicated. Open predictions: BRT-07, 32, 34.",
+  "Next_upgrade": "L5 needs the REGISTRY rows re-verified, retired or given a dated reason, and one closeout whose brief agrees with the desk's own graded rows and carries a commit hash as its pin, read by DAEDALUS. The first two are in BRENT's own tree; REGISTRY is already item 5 on its SCRATCH list."
+ },
+ "BOND": {
+  "Level": "L4",
+  "Conf": "H",
+  "Gaps": "workbook/LEDGER_GLOB is absent, and KB, VX, FLOW and PREDICTIONS open on their column header with no data-refresh line, so the staleness check uses its default. The TRADE.md prediction line is correct (BND-35 to BND-37 open). STATUS gives high-yield at 380, a new 2026 high, in its dashboard while matrix rows 4 and 7 and the 350-line gate still read 376; no score changes. STATUS is 24,109 B (74.1 percent) and MEMORY 24,348 B (74.8 percent). Composite 18/35. The desk is FLAT since October 30 with its re-arm state written down.",
+  "Next_upgrade": "L5 needs LEDGER_GLOB declared, a Last real data refresh line on the four ledgers, MEMORY under 22,785 B, and a closeout read by DAEDALUS where the matrix and dashboard carry the same high-yield figure. The first three are in BOND's own tree. DAEDALUS must send this cell by packet; it was never delivered."
+ },
+ "VIOLET": {
+  "Level": "L4",
+  "Conf": "M",
+  "Gaps": "implied_corr.py and vix_options.py still stamp the clock date: on Sunday December 13 both wrote false rows that were removed by hand. KB.tsv has no data-refresh line and no owner statement was found. The MOVE vector, scored 5, rests on yfinance alone since investing.com joined the stop list; equity concentration, also scored 5, was last re-read November 27. Two closeouts in the period corrected their own time stamp. cftc_cot.py still refuses a host that answers again. MEMORY 22,848 B (70.2 percent). Matrix 29/50. Open prediction: VIO-PRED-11, which resolves on the December 16 close.",
+  "Next_upgrade": "L5 needs the two scripts to take the date from the data (observed on a weekend run), a data-refresh line on KB.tsv, and a closeout with no stamp correction, read by DAEDALUS. Confidence H needs a second MOVE source or the vector marked as single-source. DAEDALUS must send this cell by packet; it was never delivered."
+ },
+ "ZHAO": {
+  "Level": "L4",
+  "Conf": "H",
+  "Gaps": "The October TIC was released December 15 and is not graded; WALTER's read says it meets the letter that holds Vector 1 at 5. Source debt is open: GACC tables for October and November (carrier figures only, the site answers HTTP 412), the August China and Belgium residuals, and no CFETS fixing series. Vectors 10 and 11 have no written scoring letter, by the desk's own note. Matrix 29/60. STATUS 24,103 B (74.0 percent). READS is declared. TRADE is frozen with a re-arm rule. Open predictions: ZHA-01, 06, 25, 26, 27; STUCK: ZHA-05, 07, 10. Fifteen inbox items wait.",
+  "Next_upgrade": "ZHAO grades the October TIC against its Vector 1 letter and kill leg F at its next session. L5 then needs a declared substitute for the GACC tables, the August residuals explained or closed as unknown, STATUS under 22,785 B, and a closeout read by DAEDALUS. DAEDALUS must send this cell by packet; it was never delivered."
+ },
+ "OTTO": {
+  "Level": "L5",
+  "Conf": "M",
+  "Gaps": "The two consecutive clean closeouts the row asked for are on record: s059 (December 9) and s060 (December 11), with STATUS pointer, completion record, memory block and brief pin all current. At s061 MEMORY line 3 was left one session behind; s062 to s064 are clean. Owed: thesis fixes C2, C3 and C8, due December 11, and docket/CATALYSTS.tsv (112,309 B) under the read cap by December 31. The sentence on reading predictions by ID is agreed but not in the charter, which is 47,079 B of a 50,000 B ceiling. Composite 31/50, 21 points from one root. TRADE.md is frozen with an unfreeze condition. Open predictions: OTTO-07, 12, 31, 33, 34, 35; OTTO-10 NEEDS_VERIFY; OTTO-11 STUCK.",
+  "Next_upgrade": "Keeps L5 if thesis fixes C2, C3 and C8 are in or re-dated at the next full session, the December 31 grades are made from their named sources, and MEMORY line 3 matches the session at every closeout (adding it to the boot.py hand-off check is OTTO's own edit). A miss on any returns it to L4."
+ }
+}

@@ -1,11 +1,13 @@
 # Agent Profile — ISHM
 
-**Profile vintage:** 2026-12-02 (first whole build at cutoff `2d80aedde8`; drafted by DAEDALUS itself, citations checked mechanically; no independent read of the body)
+**Profile vintage:** 2026-12-02 (first whole build at cutoff `2d80aedde8`; drafted by DAEDALUS itself, citations checked mechanically; body read independently 2026-12-16 at Production Review 12, `runs/2026-12-16_PR12/reader_PROFILES.md`: wrong claims corrected below, 2026-12-16 12:10 ET)
 
 **Built by:** DAEDALUS · **Comprehension method:** solo read of the desk at a pinned commit, plus the Production Review 11 reader section (`runs/2026-12-02_PR11/reader_E.md:7`)
 **Sources read:** whole: `CLAUDE.md`, `STATUS.md` (first 330 characters of each long row), `workbook/EXIT_PROTOCOL.md` (same), `TRADE.md`, `PERIMETER.tsv`, `workbook/PREDICTIONS.tsv`, `companies/README.md` · by head and structure: `boot.py` (docstring), `workbook/PRINTS.tsv`, `VX.tsv`, `FLOW.tsv`, `KB.tsv`, `docket/CATALYSTS.tsv`, `board_log.tsv`, `README.md` · listed only: `research/` (339 files, 38.9 MB), `data/` (7), `inbox/` (80), the eight company files, `DATA_ROUTES.md`, `NEXUS_BRIEF.md`, `FIRST_SESSION.md`, three `RELEASE_PREP_*.md`, `scripts/test_boot.py`
 **Staleness:** refresh when ANY fires — `PERIMETER.tsv` stops being the frozen eight (a Will-gated re-cut) · `workbook/PREDICTIONS.tsv` gains its first row · the `## R1` section of `EXIT_PROTOCOL.md` is re-pointed to a new print (the stamp on line 3 moves) · a file is added to or removed from `workbook/` · day clock: 60 days.
 *Machine-evaluable:* `cd "$(git rev-parse --show-toplevel)" && grep -v '^#' AGENTS/ISHM/PERIMETER.tsv | tail -n +2 | cut -f1 | tr '\n' ' ' ; grep -v '^#' AGENTS/ISHM/workbook/PREDICTIONS.tsv | tail -n +2 | cut -f1,7 ; sed -n 3p AGENTS/ISHM/workbook/EXIT_PROTOCOL.md | cut -c1-36 ; ls AGENTS/ISHM/workbook`
+
+**Moved since the body (2026-12-16 12:10 ET; the body below is at 12/02):** R1 has a live letter again (WQ-825 A, encoded 12/05), keyed to ISM's December report, released 2027-01-05; `archive/` now exists. Still zero prediction rows.
 
 > A Profile is DAEDALUS's durable understanding of a desk. Section tasks read this, not the raw desk. Never a substitute for reading the actual file when applying a change.
 
@@ -36,7 +38,7 @@ Tracked at the cutoff: 459 files, 39,943,838 B, of which `research/` is 339 file
 | `workbook/KB.tsv` | 75,238 | 13-column claim ledger, 92 rows; rows 001 to 004 seeded by the builder; `combo:` theme rows | the record |
 | `workbook/EXIT_PROTOCOL.md` | 19,305 | Kill rail: R0, R1, the inherited ISM trigger, J1, J2, governance, then dated result sections | falsification surface; long |
 | `workbook/VX.tsv` | 10,883 | Convergence matrix, 8 vectors; a HIGH score means evidence the upturn is borrowed | scored except VX-ISH-08 |
-| `workbook/FLOW.tsv` | 4,439 | Transmission map, 8 mechanisms, all seeded UNTESTED by the builder | thin |
+| `workbook/FLOW.tsv` | 4,439 | Transmission map, 8 mechanisms, seeded UNTESTED by the builder; at 12/02 4 were MODELED, 3 UNTESTED, 1 CONFIRMED | thin |
 | `workbook/PREDICTIONS.tsv` | 586 | Header only, zero rows | **empty** |
 | `PERIMETER.tsv` | 2,060 | The frozen eight; boot-read | small and load-bearing |
 | `companies/` | 21,244 | One file per bellwether on the fixed eight-cell checklist, plus a README | per-print |
@@ -57,7 +59,7 @@ Tracked at the cutoff: 459 files, 39,943,838 B, of which `research/` is 339 file
 | Convergence / scoring | `workbook/VX.tsv` | 8 vectors, MECHANISM or THERMOMETER; 18/35 raw, 13/25 shared-root (`STATUS.md:32`), unchanged since 11/06 | form passes; content not re-derived |
 | Invalidation / exit | `workbook/EXIT_PROTOCOL.md` | R1 is a "letter": one named future print with a toward-real and a toward-borrowed branch, graded once at publication | yes |
 | Thresholds | Charter table (`CLAUDE.md:148-152`): one REGISTERED trigger, ISM Manufacturing below 47; every other band OWED | The desk's own recommendation is to register no survey band (`STATUS.md:47`) | one rule |
-| Predictions | `workbook/PREDICTIONS.tsv` | **Zero rows. No open prediction exists.** New rows need approval under WQ-601 unit 4 (`CLAUDE.md:210`) | absent |
+| Predictions | `workbook/PREDICTIONS.tsv` | **Zero rows. No open prediction exists.** An ordinary new row needs NO approval (WQ-601 unit 4, `PROME/proposals/2026-11-04_wq591-601-RULED.md:37`); ISHM registers it itself | absent |
 | Pre-registration | `RELEASE_PREP_<date>.md` | a frozen frame per major print | yes, outside the prediction ledger |
 | Cross-agent routing | `CLAUDE.md:112-131` boundaries; `:233-243` sends | J1 to VULCAN, J2 to LIQUID and RED, cycle turn to six desks | yes |
 | Wake | `docket/CATALYSTS.tsv`, registered in PROME's summons check (`CLAUDE.md:179`) | about 11 monthly prints plus weekly rail | strong |
@@ -78,7 +80,7 @@ Tracked at the cutoff: 459 files, 39,943,838 B, of which `research/` is 339 file
 
 | Deviation | Verdict |
 |---|---|
-| Zero predictions six weeks after build | **Debt**, and the reason the map holds the desk at L2. Not the desk's to fix alone: each row needs approval |
+| Zero predictions six weeks after build | **Debt**, and the reason the map holds the desk at L2. The desk can fix it alone: one ordinary prediction row needs no approval (WQ-601 unit 4) |
 | Falsification is a single-print "letter" that does not roll forward by itself | Equivalent in rigour, weaker in continuity: twice now the letter has been consumed and the desk has waited on a ruling for the next one |
 | `RELEASE_PREP_<date>.md` frames sit at the desk root, outside `workbook/` and outside the prediction ledger | Equivalent to a frozen pre-registration card; three root files so far, the set grows by one per major print |
 | The charter's STATUS rule points at `archive/STATUS_ARCHIVE_<date>.md` (`CLAUDE.md:266`) but no `archive/` folder exists; STATUS points readers at `git log -p` for earlier sessions (`STATUS.md:45`) | Mild debt: STATUS is rewritten, not rotated, so nothing has been lost, but the two rules disagree |

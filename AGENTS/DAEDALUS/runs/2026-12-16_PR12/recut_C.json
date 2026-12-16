@@ -1,0 +1,92 @@
+{
+ "SHADE": {
+  "Level": "L4",
+  "Conf": "M",
+  "Gaps": "TRADE.md is declared flat, dated December 15, with conditions that match the charter's thresholds and registered triggers (read at Production Review 12); one dead pointer, TRADE.md line 12 cites a STATUS section 10 item that no longer lists the dig steps. T-SHADE-01 was graded MET at the December 7 and 11 closes and NOT MET at the December 14 close. TERRY answers SHADE's packets by name (NO CARD, December 5). READS is registered (21 rows). Glued words remain in STATUS lines 74, 76, 100, 125 and 126. thesis/PREDICTIONS.tsv has no Resolve_By column. SHD-04 and SHD-05 are OPEN at 20 percent each, to March 31 2027; SHD-02 and SHD-03 HIT, SHD-01 NO-VERDICT. Five inbox items arrived after the last session. F-SHADE-01 tests March 31 2027. L5 not adjudicated.",
+  "Next_upgrade": "Conf H when SHADE spaces the glued words at the STATUS lines named in Gaps, adds a Resolve_By column to thesis/PREDICTIONS.tsv and repairs the TRADE.md line 12 pointer. No further DAEDALUS read of TRADE.md is owed. L5 then needs a DAEDALUS read of a current closeout."
+ },
+ "VULCAN": {
+  "Level": "L4",
+  "Conf": "H",
+  "Gaps": "TRADE.md carries a December 13 refresh header over a channel table from November 27: S2 at score 2 (STATUS has 3 since December 4), S1 at slot 12 (STATUS slot 14), CoreWeave's loan unlaunched (the same file says priced at SOFR plus 300), and CRWV as the live candidate although VULCAN withdrew that mechanism on December 13. Over the 70 percent rotation target: STATUS 28,705 B, NEXUS_BRIEF 26,034 B, SCRATCH 27,502 B, THESIS 25,936 B. READS registered. Composite 16/25. 26 predictions registered, 17 resolved, 1 void, 8 OPEN: VULCAN-08, 10, 18, 189, 190, 192, 193, 195. S2 has no downgrade rule and no new Micron test; a new rule is Will's word (DOCKET line 1673, December 17). The four-leg thesis kill cannot complete before its leg 4 window is rewritten. Profile body is October 8.",
+  "Next_upgrade": "Owner re-cuts the TRADE.md channel table to STATUS and rotates STATUS, NEXUS_BRIEF, SCRATCH and THESIS under 22,785 B. L5 then requires a DAEDALUS confirm-read of two current closeouts, with the TRADE.md table compared to STATUS row by row."
+ },
+ "WATT": {
+  "Level": "L4",
+  "Conf": "H",
+  "Gaps": "The PJM price feed answers again since December 15 and the tape gap is read. WATT-13 and WATT-16 HIT. WATT-08, 14, 15 and 17 are OPEN; WATT-14 and 15 settle on the capacity auction results due December 22. P1 is back at 3 and the composite is 14/20. Two self-description lines are stale and have passed two closeouts: the KILL_MEMO.md header says last amended September 25 although A2 is dated November 5, and STATUS line 6 states the September 5 grade. No READS rows although STATUS is boot-read whole. The WQ-922 A ruling packet waits for the December 18 wake. The PJM password expires about April 22 2027 (DOCKET line 1665, April 15). Profile body is September 5.",
+  "Next_upgrade": "Owner corrects the KILL_MEMO.md header and STATUS line 6, encodes WQ-922 A, and sends READS rows for PROME to register. L5 then requires a DAEDALUS confirm-read of two current closeouts, the first after the December 22 auction results."
+ },
+ "FERT": {
+  "Level": "L4",
+  "Conf": "H",
+  "Gaps": "GATE-FERT-G5 is FIRED and reads ABOVE (DTN retail MAP 1,005 dollars a ton, December 16; next read December 23). G3 is not fired at its tenth re-read; its leg 2 wording is held by ruling. Convergence 16/40. FERT-15 (42 percent), 16 (40) and 17 (40) are OPEN; FERT-14 MISS. The food-price question closes on the December to February prints (WQ-879 A). TRADE is frozen with a next re-look on January 13 2027 and named early conditions; the kill rail was re-derived December 16. STATUS 21,875 B and TRIGGERS 22,530 B are under the rotation target. Closeouts of December 5 and 16 read clean; those of December 9 and 10 were over the rotate trigger. DAEDALUS has not run the desk's boot or closeout checks. Price reads are by hand. Profile body is September 5.",
+  "Next_upgrade": "L5 requires one more clean, current closeout (the January 13 re-look is the natural one) read by DAEDALUS with the desk's own closeout check output and push receipt, STATUS and TRIGGERS still under 24,412 B."
+ },
+ "FALCON": {
+  "Level": "L4",
+  "Conf": "H",
+  "Gaps": "Two current-state lines are stale: STATUS line 16 says the sweep 4 gate text is not encoded (WQ-819 A was encoded December 2), and EXIT_PROTOCOL section 5 still gives the last full review as December 8 although the December 15 review was held. Carried DAEDALUS findings still standing: 10 (charter lines 143, 223, 290), 11 (no LEDGER_GLOB, casualty ratchet last recomputed November 6) and part of 13 (SOURCES lacks NAVAREA and TankerMap); 12 is mostly moot; all are dated December 31 after a fourth re-date. The thesis kill reads 0 of 7 and cannot complete while condition 3, war-risk premium, has no reachable quote. FAL-08 to FAL-12 are OPEN to December 31. Whole-read surfaces are under the rotate trigger; charter 44,932 B. Profile body is October 30.",
+  "Next_upgrade": "Owner corrects STATUS line 16 and the section 5 review cell, and at the December 31 pass closes items 10, 11 and 13 as done or declined with a reason, with no fifth date. L5 then needs one clean closeout read by DAEDALUS. Condition 3 needs a source or a ruling, not a desk edit."
+ },
+ "HAWK": {
+  "Level": "L4",
+  "Conf": "H",
+  "Gaps": "thesis/FALSIFICATION.md is 45,356 B, over the 32,550 B read cap and 84 percent of the single-read limit; its own size line says 34,306 B, and it is re-read at closeout step 13b. No READS rows. The December 2 closeout tail is finished and derived freshness is recorded PASS on December 15. HAW-22 (65 percent) resolves December 22; HAW-23, 24, 25 and 26 resolve December 31; all five OPEN. C3 stays killed on OSPREY's reads; K2 is partial coverage by ruling. The December 16 backstop checks were done (d80472a490). The trade leg passes on TERRY's NO CARD of December 5. Two sources refuse automated access (ukmto.org, enabbaladi.net). Profile body is October 22.",
+  "Next_upgrade": "L5 needs thesis/FALSIFICATION.md split or rotated under the read cap, or its scoped read declared in READS, and its size line removed or corrected; then a DAEDALUS read of a current closeout. Do not ask for a K2 successor (Will-withdrawn)."
+ },
+ "OSPREY": {
+  "Level": "L4",
+  "Conf": "H",
+  "Gaps": "No trade book, by a charter line of December 2; tradeability packets go to TERRY, which answers them by name, and HAWK and NEXUS carry OSPREY's marks. Marks are 5, 4 and dormant 1. Predictions: 5 CONFIRMED, 4 FAILED, 5 OPEN (OSP-09, 10, 11, 13, 14). C1 leg A is earliest December 17 and leg B is readable and not met; OSP-11 and the GATE-OSPREY-001 grade fall on December 18; the earliest C2 stand-down is January 10 2027. Three files sit at their ceilings: STATUS and thesis/PREDICTIONS.tsv 32,446 B each against 32,550 B, charter 49,934 B against 50,000 B. READS registered (22 rows). Profile body is August 7.",
+  "Next_upgrade": "Owner rotates STATUS and thesis/PREDICTIONS.tsv under 22,785 B and moves charter history out, before the December 18 grades if it can. L5 then requires a DAEDALUS read of a current closeout. Do not reopen the parser reviews or the terminal Azov search."
+ },
+ "YURI": {
+  "Level": "L4",
+  "Conf": "H",
+  "Gaps": "No trade book by charter; the signals leg passes at consumers: NEXUS's state table prints YURI's Score, BRENT logged the December 13 packet as acted and HAWK recorded its reading. Score 3, with a written band per level; earliest fall to 2 is December 25. The charter records the desk test as closed (WQ-787 A). YUR-009 (8 percent, December 31) and YUR-011 (45 percent, April 1 2027) are OPEN; YUR-010 MISS. NEXUS_BRIEF.md is 24,657 B, over the 24,412 B rotate trigger. The desk wakes only on a PROME or Will launch. L5 not adjudicated. Profile body (December 2) not independently read.",
+  "Next_upgrade": "Owner rotates NEXUS_BRIEF.md under 22,785 B. L5 requires a DAEDALUS read of one current closeout, with the December 31 grade of YUR-009 in scope. A new desk test opens only on Will's word."
+ },
+ "ISHM": {
+  "Level": "L2",
+  "Conf": "M",
+  "Gaps": "workbook/PREDICTIONS.tsv has no rows; a new row needs approval under WQ-601 unit 4. R1 now tests ISM's December composition (WQ-825 A, encoded December 5) and is first graded January 5 2027, the same release as the ISM under 47 trigger, so the two are not independent. The R0 usefulness review is January 29 2027. The matrix leg passes on form (18/35 raw, 13/25 shared-root); VX-ISH-08 is unscored. TRADE.md is frozen with a re-arm condition. Packets are consumed by TERRY, RED, LIQUID and CARL. The R0 row in docket/CATALYSTS.tsv has glued words. Changelist B items S-32 to S-35 are still carried. Profile body (December 2) not independently read.",
+  "Next_upgrade": "L3 needs one approved prediction row that resolves on a named print. ISHM drafts it and PROME takes it for approval before January 5 2027 10:00 ET, so that the ISM release can resolve it. Approval is not the desk's to give."
+ },
+ "GIBBS": {
+  "Level": "L2",
+  "Conf": "H",
+  "Gaps": "Floor legs L0 to L2 pass (KB 130 rows). Two predictions are OPEN: GIB-01 at 70 percent and GIB-02 at 20 percent, both resolving by March 15 2027 from the fourth-quarter prints that begin January 14. No convergence matrix: the four-item tag table carries no 1 to 5 score. TRADE.md is frozen, no book by charter, with a re-arm condition. TERRY used the December 5 packet as context for the KRE puts. The December bank-fall read is regional-led by under 1 percentage point with no established cause. Federal Reserve Y-9C and Y-15 data are behind a CAPTCHA and unread. Profile body (December 2) not independently read.",
+  "Next_upgrade": "L2 is this desk's design ceiling under the build ruling: not a defect and nothing owed. Market L3 would need a resolved prediction (GIB-01 or GIB-02, by March 15 2027) and a scored matrix; adding a score changes what Will ruled, so it is his word, not the desk's or DAEDALUS's."
+ },
+ "CORAL": {
+  "Level": "L4",
+  "Conf": "M",
+  "Gaps": "TRADE.md was re-dated December 13 but its trigger row still names the third-quarter bank prints, about late October, as the next observable; those were graded final November 6 with no transmission, and the live observable is the December 31 Call Report. STATUS line 6 still dates the flat mark September 28. STATUS is 23,026 B, 241 B over the rotation target, and MEMORY is 21,631 B. READS registered (25 rows); inbox empty. The seller gauge read 1 of 5 at reading 19; the next is due by December 23. CORAL-01 and 02 are FALSE; CORAL-03 (50 percent) and CORAL-04 (85 percent) are OPEN to December 31. The falsify grade stands at 1.5 of 6, next February 16 2027. Florida figures are reconciled with MARCO and AEOLUS.",
+  "Next_upgrade": "Conf H when CORAL re-reads every TRADE.md trigger row against STATUS, corrects STATUS line 6, and grades CORAL-03 and CORAL-04 on December 31. L5 requires a DAEDALUS read of that closeout."
+ },
+ "MARCO": {
+  "Level": "L4",
+  "Conf": "M",
+  "Gaps": "The BOTTOM LINE heading says reviewed October 25 over bullets dated to December 16. Glued text remains in thesis/THESIS.md at lines 21, 31, 33, 39, 45, 47, 49 and 57. TRADE.md is declared flat, dated December 13, but trigger 1 still quotes August and calls the September airport count pending; STATUS records the Miami two-month leg as met on October 28, so only CORAL's bank rail is missing. The Channel 1 contradiction is resolved (thesis v3.3, outflow ended). MAR-12, 14, 24, 31 and 32 are OPEN; MAR-29 HIT. WQ-773 is encoded. No READS rows. thesis/PREDICTIONS.tsv is 55,235 B, over the single-read limit. Signals reach TERRY and CORAL.",
+  "Next_upgrade": "Conf H after MARCO re-dates the BOTTOM LINE heading, spaces the glued text at the THESIS lines named in Gaps and restates TRADE.md trigger 1 with the leg already met; then a DAEDALUS confirm-read of those three places. READS rows go to PROME to register."
+ },
+ "AEOLUS": {
+  "Level": "L4",
+  "Conf": "M",
+  "Gaps": "TRADE.md is behind STATUS: rows 2, 3 and 5 are dated November 23, and row 2 still forecasts Memphis at minus 7.8 ft by December 21 while STATUS has it cresting at plus 16.02 on December 15. Its calendar still lists the December 8 water-board vote as coming, though AEO-18 was graded HIT on it. The STATUS exit table carries December 1 readings for C5 confirm and both C6 rows. Two exit rows stay ungradeable as written by Will's ruling (WQ-892 A): C4 non-renewals and C5 Rhine freight. Composite 13/30; the C1 kill fired November 30. Nine predictions are OPEN: AEO-02, 03, 07, 08, 10, 12, 13, 17, 19. Charter 48,622 B and STATUS 23,190 B are under their ceilings.",
+  "Next_upgrade": "L5 requires one closeout where the TRADE.md rows and calendar and the STATUS exit-table readings match STATUS's live reads, then a DAEDALUS read of it. The two exit rows Will kept as written are not a gate; do not ask for them again."
+ },
+ "HOMER": {
+  "Level": "L5",
+  "Conf": "H",
+  "Gaps": "The December 16 closeout (d0f4fe7f93) reads clean: STATUS 22,777 B under the desk's 22,785 B tier, HOM-07 and HOM-08 closed NO-VERDICT by their registered clause, the HOM-12 grading rule committed before Lennar's release, and ledger, STATUS and brief agree. HOM-10, 11 and 12 are OPEN. Thesis core C1 (foreclosure completions) is UNGRADED from December 12 because ICE published no October First Look; the 882K pipeline figure is September data. NEXUS_BRIEF.md is 22,822 B. thesis/THESIS.md is 26,515 B and growing, but is registered as read only at the formal grade (next February 20 2027). The trade leg passes on the charter no-book clause. mba.org refuses this box.",
+  "Next_upgrade": "Sustain L5: DAEDALUS reads one closeout per review cycle. Owner rotates thesis/THESIS.md under 22,785 B before the February 20 2027 formal grade, when it is next read whole. C1 is re-read at the next ICE First Look, about December 22 to 31."
+ },
+ "CRUISE": {
+  "Level": "L4",
+  "Conf": "M",
+  "Gaps": "The live read is Norwegian's ticket price per day, deposit quality and leverage (VX-CRU-05 ORANGE 3); composite 9/20. The liquidity leg is closed through 2027, provisional until the FY26 10-K. CRU-12 (45 percent) and CRU-14 (60) grade at Carnival's fourth-quarter print on Friday December 18, call 10:00 ET; CRU-13 (40) grades at Norwegian's FY26 filing, with a deposit-terms confound from December 8. The trade leg rests on WQ-803 A. All four December packets went to PROME; the December 15 Disney cruise read is used in PROME's Disney theme, and no domain desk is shown using a CRUISE finding in the period. STATUS 22,732 B. No script and no READS rows; every read is by hand.",
+  "Next_upgrade": "Conf H when the December 18 session shows the trade row and signals moving: a TERRY decision naming CRUISE's read, or a non-PROME consumer. L5 requires a DAEDALUS read of clean, current closeouts, best taken at that session."
+ }
+}

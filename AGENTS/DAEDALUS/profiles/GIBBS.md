@@ -1,11 +1,13 @@
 # Agent Profile — GIBBS
 
-**Profile vintage:** 2026-12-02 (first whole build at cutoff `2d80aedde8`; drafted by DAEDALUS itself, citations checked mechanically; no independent read of the body)
+**Profile vintage:** 2026-12-02 (first whole build at cutoff `2d80aedde8`; drafted by DAEDALUS itself, citations checked mechanically; body read independently 2026-12-16 at Production Review 12, `runs/2026-12-16_PR12/reader_PROFILES.md`: wrong claims corrected below, 2026-12-16 12:10 ET)
 
 **Built by:** DAEDALUS · **Comprehension method:** solo read of the desk at a pinned commit, plus the Production Review 11 reader section (`runs/2026-12-02_PR11/reader_C1.md:219`)
 **Sources read:** whole: `CLAUDE.md`, `STATUS.md`, `workbook/EXIT_PROTOCOL.md`, `TRADE.md`, `workbook/PREDICTIONS.tsv` · by head and structure: `boot.py` (docstring, function list), `workbook/PERIMETER.tsv`, `READS.tsv`, `KB.tsv`, `docket/CATALYSTS.tsv`, `NEXUS_BRIEF.md`, `board_log.tsv`, `inbox/PROTOCOL.md` · listed only: `inbox/` (147 files), `research/` (9), `archive/` (3), `outbox/` (4), `registry/` (1)
 **Staleness:** refresh when ANY fires — the boot-card read set stops being exactly `CLAUDE.md`, `STATUS.md`, `workbook/PERIMETER.tsv` · `TRADE.md` line 3 stops opening with FROZEN · a file is added to or removed from `workbook/` · the charter's `## ` section list changes · day clock: 60 days.
 *Machine-evaluable:* `cd "$(git rev-parse --show-toplevel)" && sed -n 13p AGENTS/GIBBS/CLAUDE.md | grep -o 'AGENTS/GIBBS/[A-Za-z_/.]*' ; sed -n 3p AGENTS/GIBBS/TRADE.md | cut -c1-20 ; ls AGENTS/GIBBS/workbook ; grep -c '^## ' AGENTS/GIBBS/CLAUDE.md`
+
+**Moved since the body (2026-12-16 12:10 ET; the body below is at 12/02):** GIB-02 registered 12/09 at 20%, resolves 2027-03-15. STATUS was rewritten and rotated, so its line cites below are stale. The judgment is now led by the 11/27 to 12/14 bank-stock fall.
 
 > A Profile is DAEDALUS's durable understanding of a desk. Section tasks read this, not the raw desk. Never a substitute for reading the actual file when applying a change.
 
@@ -52,7 +54,7 @@ Tracked at the cutoff: 176 files, 790,196 B. `inbox/` is 147 files and 366,335 B
 | Thesis structure | No thesis file. `EXIT_PROTOCOL.md` says the desk holds two questions, not a thesis (line 5); the current answer to each is `STATUS.md:11-12` | Q1 and Q2 paragraphs under `## Current judgment` | yes, in STATUS |
 | Convergence / scoring | **None.** The charter rules out thresholds and grades at build (`CLAUDE.md:84`); a 5-point score is required only "once you have one" (`CLAUDE.md:155`) | The Scope_Tag count stands in: 17 INDUSTRY-WIDE, 6 REGIONAL-ONLY, 41 NOT-YET-DETERMINABLE (`STATUS.md:23`) | a classification, not a score |
 | Invalidation / exit | `workbook/EXIT_PROTOCOL.md` | R0 premise row with a struck dormancy consequence; R1 and R2 each carry a bidirectional flip, direction only | yes |
-| Thresholds | None by ruling (WQ-426). No `registry/THRESHOLDS.tsv` exists | n/a | absent by design |
+| Thresholds | None at build; WQ-426 left them not ruled, it did not prohibit them. Adding one needs Will's word. No `registry/THRESHOLDS.tsv` exists | n/a | absent by design |
 | Predictions | `workbook/PREDICTIONS.tsv`, IDs `GIB-NN`; frozen card under `research/` | 1 row; open rows at the ledger's Status column: **GIB-01** (70%, Resolve_By 2027-03-15) | thin |
 | Cross-agent routing | `CLAUDE.md:129-147` send and receive tables; seam paragraph with REGINALD | Packets committed into the recipient's inbox; the BROCK one-figure rule | yes |
 | Wake | `docket/CATALYSTS.tsv`, read by PROME's summons check | six dated rows; next FIRM date 2027-01-14 (Q4 prints) | adequate |
@@ -73,7 +75,7 @@ The scanner should read line 3 of `EXIT_PROTOCOL.md` only. The R1 and R2 "State 
 
 | Deviation | Verdict |
 |---|---|
-| No convergence matrix, no thresholds, no gates | **By ruling** (WQ-426). The map treats L2 as this desk's design ceiling; do not grade the absence as a gap |
+| No convergence matrix, no thresholds, no gates | **Absent at build** (WQ-426 left thresholds not ruled). Adding them needs Will's word. The map treats L2 as this desk's design ceiling; do not grade the absence as a gap |
 | No thesis file; the falsification surface carries questions and flips, not kill levels | Equivalent for a comparison desk; an L3 "exit rules" leg cannot be met in this form and is not asked for |
 | R0 has no consequence since WQ-692 | By Will's ruling. Any new usefulness test goes to Will through PROME (`EXIT_PROTOCOL.md:14`) |
 | `STATUS.md` is 24,448 B, 36 B over the 24,412 B rotation trigger at the cutoff | **Debt**, small: the charter's own rule (`CLAUDE.md:154`) says rotate at 75% until under 70% |
@@ -100,7 +102,7 @@ The scanner should read line 3 of `EXIT_PROTOCOL.md` only. The R1 and R2 "State 
 | L1 current judgment | `STATUS.md:9-19` |
 | L2 structured record, valid schema, accruing | `workbook/KB.tsv` (header lines 1 to 3), `workbook/READS.tsv` (lines 1 to 4), `board_log.tsv`; independent floor acceptance `runs/2026-11-07_GIBBS_RECHECK_REVIEW.md` |
 | L3 convergence, exit rules, predictions resolving, dated falsification surface | not applicable in this build form except: predictions (`PREDICTIONS.tsv:5`, none resolved yet) and the dated rail (`EXIT_PROTOCOL.md:3`) |
-| L4 trade leg (reading A: no book by charter and signals reach a consumer) | `TRADE.md:3`; consumer evidence is the R0 result row, `EXIT_PROTOCOL.md:18` (0 qualifying cites on 2026-11-16) |
+| L4 trade leg (reading A: no book by charter and signals reach a consumer) | `TRADE.md:3`; consumer evidence is the R0 result row, `EXIT_PROTOCOL.md:18` (0 cites that also MOVED something on 2026-11-16; the same row records use by REGINALD and BROCK, so signals do reach a consumer) |
 | L5 closeouts | `STATUS.md:3` and `:51`; the last owner session at the cutoff is 2026-11-29 |
 
 No `upgrades/GIBBS_CARD.md` exists.
