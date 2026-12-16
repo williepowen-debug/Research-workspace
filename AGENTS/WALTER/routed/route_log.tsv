@@ -2780,3 +2780,4 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-16T00:41:40Z	SIG-W-20261215-032	RESEARCH-INTAKE	Iraq dissolves KH brigades 45, 46, 47 with a 72-hour clock, KH refuses; drone hits tanker Pure Point near Basra, minor damage, unattributed	PRIORITY	FALCON	BRENT,HAWK,NEXUS,RED,PROME	0.9
 2026-12-16T00:57:52Z	SIG-W-20261215-033	X-BOOKMARK	Will bookmark: apartment cap rate about 5.4% vs loan rate about 5.7%; second source on CREED's negative-leverage watch item	ROUTINE	CREED	HOMER,REGINALD,FLG,PROME	0.75
 2026-12-16T01:11:13Z	SIG-W-20261215-034	X-BOOKMARK	Correction of 033: apartment prices already falling on MSCI's index; loan quotes 5.76 to 6.71%; rents up slightly; CMBS delinquency 8.25%	ROUTINE	CREED	HOMER,REGINALD,FLG,PROME	0.85
+2026-12-16T01:12:37Z	SIG-W-20261215-035	CATO	Correction of 025 row 2: Oracle refund $6.5B current plus $6.8B longer term; link to the $16.5B received is an assumption	ROUTINE		QUBE,ZHAO,VULCAN,HENRY,PROME	0.95

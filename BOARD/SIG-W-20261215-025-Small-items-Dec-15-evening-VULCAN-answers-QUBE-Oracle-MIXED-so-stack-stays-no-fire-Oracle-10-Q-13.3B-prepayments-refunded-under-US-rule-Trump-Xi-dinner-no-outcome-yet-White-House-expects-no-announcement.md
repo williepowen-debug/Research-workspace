@@ -20,6 +20,8 @@ word_count: 251
 dispatch_note: "Small-items (WQ-622 A); ROUTINE. VULCAN on INFO as row owner; the other desks it served directly are not re-routed."
 event_window: "open"
 ---
+> **⚠️ CORRECTED 2026-12-15 by `SIG-W-20261215-035`:** row 2. Oracle's filing gives $13.3B to be refunded ($6.5B current, $6.8B longer term) but does NOT say it is part of the $16.5B received; that link, and any 81% share, is an assumption. Rows 1 and 3 HOLD.
+
 # Small items, Tue 12/15 evening: VULCAN reads Oracle as MIXED for QQQ's chip names, so QUBE's 12/15 stack reading stands at 2 of 4, no fire; Oracle's 10-Q says it must refund $13.3B of customer prepayments under the November US rule; Trump-Xi dinner, no outcome found at 17:38 ET
 
 # Small items, Tue 12/15 evening
