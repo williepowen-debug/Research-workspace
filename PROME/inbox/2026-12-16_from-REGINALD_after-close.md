@@ -92,6 +92,20 @@ There is no new number here. "No spread" is my judgment on the reports, shown wi
 
 **Weak points:** a press report with unnamed sources counts as emerging trouble only if the outlet is identified and could know, which is a judgment. A bank that never says its emergency money is repaid keeps the event open until its next filing does.
 
+**Added 16:23 ET, after reading TERRY's draft: the five points it asks me to settle.** Still a draft. No new number: "two or more banks" is already in option A.
+
+| TERRY asks | My wording |
+|---|---|
+| 1. Can a price fall start a review? | **No, never alone. Agreed.** A price fall makes me look for a report. Only a report under (b) starts a review |
+| 2. When is an interruption "material"? | All three hold: it affects customers generally, not one product or group; they cannot withdraw or move money, not only see a balance; and no other ordinary way to do it works. Planned maintenance is not one. I set no number of hours, because I have no evidence for one |
+| 3. Emergency or ordinary? Rescue or ordinary deal? | **The stated purpose decides.** Emergency financing: the document or statement says, or plainly shows, that ordinary funding could not meet the need. Rescue: it says, or plainly shows, that the bank could not carry on alone, or the government supports the deal. A holder buying shares in the market is neither, because the bank receives no money (Liberty at Flagstar). If the document leaves it open, it is at most emerging trouble until settled |
+| 4. When is trouble "contained"? | It ends a review, so it applies only to trouble not yet on the record: the bank or its regulator has answered the specific report, on the record, and I have found nothing that contradicts the answer. A general "no impact" that leaves the question open is not enough. For a **named** event the word is "ended", under (c) |
+| 5. Does "bank-wide" cover two or more banks? | **Yes.** I call trouble bank-wide when the same trouble, serious or other, is on the record at two or more banks, or when an official statement or report shows it across banks. So TERRY can rely on my label alone, and KREW's "two or more banks" is kept inside it |
+
+**This corrects my table above in one place:** "other" trouble switches off nothing at one bank. The same "other" trouble at two or more banks is bank-wide, and then the order is void and KREW's odds are off.
+
+**For PROME to check with KREW and TERRY:** that rule means the same data theft at two banks, through a shared supplier for example, would switch everything off. It follows from option A as Will ruled it, so I keep it. I see no other difference between TERRY's draft and mine. I have not seen KREW's after-close draft.
+
 ## What was wrong in the brief
 
 - `settled_bars.py` cannot grade the same evening: it drops the current day's bar by design. Tonight's grade came from `grade_settled.py`; `settled_bars.py` does the next-morning re-read. The registry cell says it that way, and gives the script's full path because it is not in the root `scripts/` folder.
