@@ -72,3 +72,6 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-14T01:58:46Z	SIG-W-20261207-002	acted	INBOX_WALTER	CRUISE line row 11 (NCL upends pricing, deposit and final-payment terms): read in trade press, terms logged with the deposit-leg confound for CRU-13 and VX-CRU-05 (KB-CRU-288 combo:cruise-pricing); answers NEXUS 12/08 item 2. Other rows not CRUISE
 2026-12-14T01:58:46Z	SIG-W-20261211-006	noted	INBOX_WALTER	CRUISE line row 3 (Carnival $10.1M DOJ wastewater settlement): read in press, logged (KB-CRU-289 combo:cruise-legal); immaterial, no 8-K. Other rows not CRUISE
 2026-12-14T01:58:46Z	SIG-W-20261212-004	noted	INBOX_WALTER	CRUISE line row 12 (Carnival $10.1M, NYT title): repeat of 20261211-006 row 3, logged under KB-CRU-289. Other rows not CRUISE
+2026-12-16T01:21:37Z	SIG-W-20261214-004	noted	INBOX_WALTER	CRUISE line row 13 (Norwegian fare structure, title): repeat of KB-CRU-288, logged KB-CRU-294
+2026-12-16T01:21:37Z	SIG-W-20261215-003	noted	INBOX_WALTER	CRUISE line row 14 (Royal Caribbean Icon 8 and 9): issuer release read, conditional on financing, no price (KB-CRU-292 combo:cruise-capacity)
+2026-12-16T01:21:37Z	SIG-W-20261215-016	noted	INBOX_WALTER	CRUISE line row 1 (airport passenger counts -1.46%, 91-day average): logged as an unverified claim (KB-CRU-293 combo:travel-demand); HENRY co-owns
