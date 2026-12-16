@@ -159,6 +159,21 @@ His words: "I do see some other threats to disney.  If the Marvel universe conti
 
 From the brainstorm of 2026-12-15, unverified leads: Florida residents and annual passholders under insurance and housing strain (CORAL); budget-airline seats into Orlando; trips bought on credit and Disney's timeshare loan delinquencies; the multi-year parks and cruise building plan against cash flow; union wage steps and tariffs on merchandise; advertising weakness at the TV networks (ESPN and the film slate are now worked in §8a); streaming price rises and churn; Shanghai, Hong Kong and Paris; the new chief executive resetting expectations.
 
+## 10a. CATO's eight further threads (2026-12-15, CATO a5ed83b5c9)
+
+Source: `AGENTS/CATO/runs/2026-12-15_2140_disney-parks-review.md` § "December 15 · Other research threads". CATO's framing: **start with the family that still goes.** Attendance could look healthy while the family drops the Disney hotel, the paid extras or a day of the trip. CATO checked source availability and the cash arithmetic only; every relationship below is UNTESTED.
+
+| # | Thread | The test | State |
+|---|---|---|---|
+| 1 | The 30-day payment deadline | Do rooms reappear or get cheaper after the balance comes due (30 days before arrival)? Easter 2027-03-28 gives a deadline of 2027-02-26 | scouting read launched 2026-12-15 22:36 ET |
+| 2 | Keeps the ticket, loses the Disney hotel | Disney hotel price against comparable off-site hotels; conventions can mask weak family travel | scouting read launched |
+| 3 | Optional purchases go first | Sell-outs and prices of separately ticketed nights and paid line-skipping | scouting read launched |
+| 4 | Vacation Club (timeshare) strain | Direct sales, resale prices, incentives | scouting read launched |
+| 5 | Can Disney keep up its cash returns? | Fiscal 2026: free cash flow $10.57B against buybacks $9.00B plus dividends $2.63B, a shortfall of $1.06B. Fiscal 2027 plan: $11.0B against $9.0B plus $3.4B, a shortfall of about $1.4B (CATO's arithmetic). Weak earnings together with a slower buyback is the combination | read launched |
+| 6 | Streaming renewals at full price | The $4.99 Black Friday 2025 bundle reverts to $12.99 about now; the 2026 repeat can mask departures | read launched. Bears on whether streaming really is the counterweight (§1) |
+| 7 | ESPN's contract protection | Fixed and minimum guaranteed fees may hide subscriber losses until renewal; may also explain the 11.5% against 2% conflict (§8a) | read launched |
+| 8 | The rise is a market rotation | If technology rebounds, Disney could give back its valuation gain with no business weakness. A SEPARATE explanation from consumer stress, and possibly a sooner one | read launched, with event definitions fixed before results |
+
 ## 11. Decisions and hand-offs
 
 | Item | State |
@@ -176,3 +191,4 @@ From the brainstorm of 2026-12-15, unverified leads: Florida residents and annua
 - **2026-12-15 · prome-737** · 2026-12-15 21:57 ET: MARCO registered the hotel-tax prediction as MAR-32 and set up the weekly watch (`PROME/inbox/processed/2026-12-15_from-MARCO_925-registered-and-disney-watch-setup.md`). §8: room data and public promotions are set up with baselines; wait times are unavailable (two sites challenged). §11 updated. Will named two further threats at 21:56 ET (Marvel and Avengers: Doomsday; ESPN); a reader is on both, report to `reports/2026-12-15_marvel-and-espn/`.
 - **2026-12-15 · prome-737** · 2026-12-15 22:13 ET: §8a added: Marvel and ESPN, from the second reader's report. Doomsday: flop unlikely on record presales, disappointment open on 50% reviews. ESPN: losing homes, not profit; the same price-over-volume mechanism as parks. No link in §3 changed state.
 - **2026-12-15 · prome-737** · 2026-12-15 22:33 ET: §1 REWRITTEN on Will's word at 22:32 ET, verbatim "yes go ahead and rewrite", to PROME's proposal of 22:2x ET. The thesis is now price over volume at the US parks and ESPN (about 53% of segment profit), not tourism weakness. Title changed; file name kept. Streaming checked against the annual report and marked as NOT fitting (subscribers +2%, impressions +4%): PROME's "parks, ESPN and streaming" was an overreach and is corrected here.
+- **2026-12-15 · prome-737** · 2026-12-15 22:36 ET: §10a added: CATO's eight further threads (Will pasted them at 22:34 ET). Two readers launched: one on the stock-story threads (5 to 8), one scouting the household-cutback signals (1 to 4). Nothing in the weekly watch changed; a change to it is Will's.
