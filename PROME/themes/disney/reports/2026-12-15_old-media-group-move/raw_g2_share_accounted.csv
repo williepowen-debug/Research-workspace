@@ -1,0 +1,33 @@
+basket,bench,results_days_removed,slope_source,b,DIS_excess_sum_pts,basket_excess_sum_pts,explained_pts,share_pct
+B1,SPY,False,pre-episode fit (out of sample),0.804,35.079,27.231,21.905,62.446
+B1,SPY,False,long-history fit (out of sample),0.410,35.079,27.231,11.158,31.807
+B1,SPY,False,"episode's own fit (IN SAMPLE, over-reads)",0.680,35.079,27.231,18.524,52.806
+B1,SPY,False,b = 1,1.000,35.079,27.231,27.231,77.627
+B1,SPY,True,pre-episode fit (out of sample),0.804,30.606,27.149,21.840,71.359
+B1,SPY,True,long-history fit (out of sample),0.410,30.606,27.149,11.124,36.347
+B1,SPY,True,"episode's own fit (IN SAMPLE, over-reads)",0.678,30.606,27.149,18.411,60.156
+B1,SPY,True,b = 1,1.000,30.606,27.149,27.149,88.706
+B1,RSP,False,pre-episode fit (out of sample),0.704,25.224,17.376,12.225,48.465
+B1,RSP,False,long-history fit (out of sample),0.286,25.224,17.376,4.969,19.700
+B1,RSP,False,"episode's own fit (IN SAMPLE, over-reads)",0.500,25.224,17.376,8.686,34.437
+B1,RSP,False,b = 1,1.000,25.224,17.376,17.376,68.886
+B1,RSP,True,pre-episode fit (out of sample),0.704,20.471,17.014,11.971,58.476
+B1,RSP,True,long-history fit (out of sample),0.286,20.471,17.014,4.866,23.769
+B1,RSP,True,"episode's own fit (IN SAMPLE, over-reads)",0.497,20.471,17.014,8.462,41.335
+B1,RSP,True,b = 1,1.000,20.471,17.014,17.014,83.114
+B2,SPY,False,pre-episode fit (out of sample),0.738,35.079,30.626,22.592,64.405
+B2,SPY,False,long-history fit (out of sample),0.417,35.079,30.626,12.767,36.394
+B2,SPY,False,"episode's own fit (IN SAMPLE, over-reads)",0.535,35.079,30.626,16.377,46.686
+B2,SPY,False,b = 1,1.000,35.079,30.626,30.626,87.305
+B2,SPY,True,pre-episode fit (out of sample),0.738,30.606,30.656,22.615,73.891
+B2,SPY,True,long-history fit (out of sample),0.417,30.606,30.656,12.779,41.754
+B2,SPY,True,"episode's own fit (IN SAMPLE, over-reads)",0.546,30.606,30.656,16.738,54.688
+B2,SPY,True,b = 1,1.000,30.606,30.656,30.656,100.165
+B2,RSP,False,pre-episode fit (out of sample),0.640,25.224,20.771,13.287,52.677
+B2,RSP,False,long-history fit (out of sample),0.297,25.224,20.771,6.159,24.418
+B2,RSP,False,"episode's own fit (IN SAMPLE, over-reads)",0.311,25.224,20.771,6.463,25.623
+B2,RSP,False,b = 1,1.000,25.224,20.771,20.771,82.346
+B2,RSP,True,pre-episode fit (out of sample),0.640,20.471,20.521,13.128,64.128
+B2,RSP,True,long-history fit (out of sample),0.297,20.471,20.521,6.085,29.726
+B2,RSP,True,"episode's own fit (IN SAMPLE, over-reads)",0.332,20.471,20.521,6.815,33.289
+B2,RSP,True,b = 1,1.000,20.471,20.521,20.521,100.246

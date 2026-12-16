@@ -1,0 +1,123 @@
+ticker  sessions  ret_1006_1214_pct  ret_0701_1006_pct  log_pts  top5_log_pts  top5_share_of_move_pct  top5_share_of_abs_movement_pct  up_days  excess_log_pts_vs_SPY  excess_top5_pts  excess_top5_share_pct             excess_top5_dates
+   DIS        48               27.1                8.7     24.0          15.5                    64.5                            28.4       32                   35.0             11.2                   31.8 11-18;12-07;11-05;11-25;11-23
+ CMCSA        48               23.0               -9.1     20.7          24.0                   115.9                            29.8       25                   31.8             17.9                   56.3 12-08;10-30;11-23;11-05;10-22
+  CHTR        48               60.7              -22.3     47.4          28.9                    60.9                            27.0       27                   58.5             45.5                   77.8 11-10;12-08;11-05;11-25;12-07
+  FOXA        48               12.1               15.2     11.4          14.7                   128.6                            26.1       22                   22.5             15.9                   70.7 11-03;10-22;11-13;12-04;11-12
+   FOX        48               12.2               15.4     11.5          14.1                   122.8                            25.6       22                   22.6             15.8                   70.0 11-03;10-22;11-13;12-04;10-26
+  NWSA        48               -9.1               11.1     -9.5         -13.4                   141.4                            36.6       24                    1.6             -3.5                 -225.8 11-05;10-22;11-13;11-23;12-04
+  NFLX        48              -13.5               -7.4    -14.5          -5.2                    35.8                            24.2       24                   -3.4             -5.9                  170.3 10-21;10-22;10-26;11-06;11-05
+   TKO        48               24.1              -12.5     21.6          10.1                    46.6                            24.2       31                   32.7             15.7                   48.2 12-04;12-14;10-29;11-02;10-30
+   LYV        48               12.7               -6.6     12.0           8.8                    73.5                            30.3       25                   23.0              9.3                   40.5 11-06;11-05;10-29;11-18;12-10
+  AMCX        48              -16.6                4.5    -18.1           0.8                    -4.4                            36.0       19                   -7.1            -11.2                  159.4 10-26;11-11;10-16;10-21;10-29
+  NXST        48               30.1              -12.4     26.3          12.3                    46.7                            25.8       29                   37.4             14.8                   39.5 11-05;12-07;12-11;12-10;11-02
+  SIRI        48               21.8              -11.2     19.7          11.4                    57.9                            35.3       27                   30.8             22.7                   73.9 11-04;10-29;11-05;11-03;10-22
+   OMC        48               19.5               -0.3     17.8           5.8                    32.3                            27.6       27                   28.9             11.7                   40.6 10-29;10-26;11-05;11-02;10-22
+  SBGI        48               31.3              -12.6     27.2          17.9                    65.6                            23.6       29                   38.3             18.2                   47.6 11-10;12-01;12-10;10-21;12-07
+   GTN        48               53.8               18.5     43.0          23.9                    55.7                            27.7       28                   54.1             11.5                   21.3 11-09;12-10;10-09;10-26;11-30
+    VZ        48                7.2               11.4      7.0          -3.9                   -56.3                            34.3       26                   18.0              0.2                    1.0 10-09;11-20;10-22;11-23;11-05
+     T        48               -6.7               20.9     -6.9         -19.0                   276.0                            46.4       27                    4.2            -15.2                 -362.4 10-09;10-23;10-21;11-20;10-22
+   WMG        48               21.3                0.4     19.4          13.4                    69.1                            32.3       29                   30.4             12.2                   40.0 10-15;11-23;11-20;10-16;10-29
+  SPOT        48               26.9                3.3     23.9          22.6                    94.6                            35.5       27                   34.9             25.3                   72.3 10-22;10-30;10-07;10-29;10-27
+ GOOGL        48              -23.3               -3.7    -26.5          -8.3                    31.2                            37.6       21                  -15.4             -9.4                   61.1 10-29;11-30;12-02;11-05;11-16
+  META        48              -10.7               20.6    -11.3           3.7                   -32.4                            28.5       18                   -0.3             11.3                -4156.7 10-22;12-11;12-07;11-25;10-12
+   SPY        48              -10.5                4.7    -11.1          -4.3                    38.4                            38.3       21                    NaN              NaN                    NaN                           NaN
+   RSP        48               -1.0               -0.1     -1.0          -2.9                   294.2                            32.6       24                   10.1              4.7                   47.0 11-23;10-22;11-20;10-29;11-05
+   XLC        48               -2.5                2.1     -2.5           3.9                  -155.2                            24.1       23                    8.5              0.4                    4.4 11-05;12-07;10-26;10-09;12-03
+   XLK        48              -24.2                9.0    -27.7         -16.5                    59.8                            32.5       20                  -16.6             -9.7                   58.6 11-23;11-20;11-05;10-30;11-24
+   XLP        48                8.9               -1.2      8.5           8.7                   103.0                            27.7       24                   19.6             11.2                   57.1 11-23;10-22;11-20;11-05;10-14
+                                                                             tickers   n
+date                                                                                    
+2026-11-04  DIS,CMCSA,FOXA,FOX,NWSA,NFLX,TKO,NXST,SIRI,OMC,SBGI,GTN,WMG,SPOT,XLC,XLP  16
+2026-11-23                                   TKO,LYV,AMCX,GOOGL,META,SPY,RSP,XLC,XLK   9
+2026-10-22                                         CMCSA,FOXA,FOX,VZ,T,SPOT,META,XLP   8
+2026-11-09                                        TKO,AMCX,NXST,GTN,META,SPY,RSP,XLC   8
+2026-11-20                                                 SIRI,META,SPY,RSP,XLC,XLK   6
+2026-12-10                                                     OMC,GOOGL,SPY,RSP,XLK   5
+2026-10-29                                                    LYV,SIRI,OMC,WMG,GOOGL   5
+2026-11-03                                                         FOXA,FOX,SIRI,XLP   4
+2026-11-19                                                         NWSA,TKO,SPOT,XLC   4
+2026-11-05                                                          NWSA,SPY,RSP,XLK   4
+2026-10-30                                                         CMCSA,VZ,SPOT,XLK   4
+2026-12-11                                                            NFLX,NXST,META   3
+2026-11-06                                                             CHTR,NFLX,LYV   3
+2026-10-26                                                               AMCX,OMC,VZ   3
+2026-10-09                                                                  GTN,VZ,T   3
+basket bench                       model                           window   n  alpha_bp_per_day     b  b_se    r2  corr  b_xlk  b_xlk_se
+    B1   SPY          DIS_ex ~ basket_ex    long_2024-01-03_to_2026-10-06 692            -1.256 0.410 0.044 0.113 0.336    NaN       NaN
+    B1   SPY          DIS_ex ~ basket_ex     pre_2026-07-02_to_2026-10-06  67            16.926 0.804 0.099 0.502 0.709    NaN       NaN
+    B1   SPY          DIS_ex ~ basket_ex episode_2026-10-07_to_2026-12-14  48            34.490 0.680 0.085 0.582 0.763    NaN       NaN
+    B1   SPY DIS_ex ~ basket_ex + XLK_ex    long_2024-01-03_to_2026-10-06 692            -0.490 0.300 0.048 0.143   NaN -0.351     0.071
+    B1   SPY DIS_ex ~ basket_ex + XLK_ex     pre_2026-07-02_to_2026-10-06  67            17.271 0.498 0.120 0.596   NaN -0.606     0.157
+    B1   SPY DIS_ex ~ basket_ex + XLK_ex episode_2026-10-07_to_2026-12-14  48            35.929 0.478 0.110 0.639   NaN -0.320     0.120
+    B1   RSP          DIS_ex ~ basket_ex    long_2024-01-03_to_2026-10-06 692            -0.125 0.286 0.050 0.046 0.214    NaN       NaN
+    B1   RSP          DIS_ex ~ basket_ex     pre_2026-07-02_to_2026-10-06  67            17.760 0.704 0.115 0.364 0.603    NaN       NaN
+    B1   RSP          DIS_ex ~ basket_ex episode_2026-10-07_to_2026-12-14  48            34.453 0.500 0.108 0.316 0.562    NaN       NaN
+    B2   SPY          DIS_ex ~ basket_ex    long_2024-01-03_to_2026-10-06 692            -1.649 0.417 0.043 0.118 0.343    NaN       NaN
+    B2   SPY          DIS_ex ~ basket_ex     pre_2026-07-02_to_2026-10-06  67            15.255 0.738 0.094 0.486 0.697    NaN       NaN
+    B2   SPY          DIS_ex ~ basket_ex episode_2026-10-07_to_2026-12-14  48            38.962 0.535 0.088 0.443 0.665    NaN       NaN
+    B2   SPY DIS_ex ~ basket_ex + XLK_ex    long_2024-01-03_to_2026-10-06 692            -0.886 0.305 0.049 0.143   NaN -0.326     0.073
+    B2   SPY DIS_ex ~ basket_ex + XLK_ex     pre_2026-07-02_to_2026-10-06  67            16.301 0.447 0.111 0.592   NaN -0.632     0.155
+    B2   SPY DIS_ex ~ basket_ex + XLK_ex episode_2026-10-07_to_2026-12-14  48            40.793 0.286 0.108 0.558   NaN -0.446     0.130
+    B2   RSP          DIS_ex ~ basket_ex    long_2024-01-03_to_2026-10-06 692            -0.395 0.297 0.049 0.050 0.223    NaN       NaN
+    B2   RSP          DIS_ex ~ basket_ex     pre_2026-07-02_to_2026-10-06  67            16.691 0.640 0.109 0.345 0.587    NaN       NaN
+    B2   RSP          DIS_ex ~ basket_ex episode_2026-10-07_to_2026-12-14  48            39.085 0.311 0.104 0.162 0.403    NaN       NaN
+basket bench  results_days_removed                              slope_source    b  DIS_excess_sum_pts  basket_excess_sum_pts  explained_pts  share_pct
+    B1   SPY                 False           pre-episode fit (out of sample) 0.80               35.08                  27.23          21.91      62.45
+    B1   SPY                 False          long-history fit (out of sample) 0.41               35.08                  27.23          11.16      31.81
+    B1   SPY                 False episode's own fit (IN SAMPLE, over-reads) 0.68               35.08                  27.23          18.52      52.81
+    B1   SPY                 False                                     b = 1 1.00               35.08                  27.23          27.23      77.63
+    B1   SPY                  True           pre-episode fit (out of sample) 0.80               30.61                  27.15          21.84      71.36
+    B1   SPY                  True          long-history fit (out of sample) 0.41               30.61                  27.15          11.12      36.35
+    B1   SPY                  True episode's own fit (IN SAMPLE, over-reads) 0.68               30.61                  27.15          18.41      60.16
+    B1   SPY                  True                                     b = 1 1.00               30.61                  27.15          27.15      88.71
+    B1   RSP                 False           pre-episode fit (out of sample) 0.70               25.22                  17.38          12.22      48.47
+    B1   RSP                 False          long-history fit (out of sample) 0.29               25.22                  17.38           4.97      19.70
+    B1   RSP                 False episode's own fit (IN SAMPLE, over-reads) 0.50               25.22                  17.38           8.69      34.44
+    B1   RSP                 False                                     b = 1 1.00               25.22                  17.38          17.38      68.89
+    B1   RSP                  True           pre-episode fit (out of sample) 0.70               20.47                  17.01          11.97      58.48
+    B1   RSP                  True          long-history fit (out of sample) 0.29               20.47                  17.01           4.87      23.77
+    B1   RSP                  True episode's own fit (IN SAMPLE, over-reads) 0.50               20.47                  17.01           8.46      41.34
+    B1   RSP                  True                                     b = 1 1.00               20.47                  17.01          17.01      83.11
+    B2   SPY                 False           pre-episode fit (out of sample) 0.74               35.08                  30.63          22.59      64.40
+    B2   SPY                 False          long-history fit (out of sample) 0.42               35.08                  30.63          12.77      36.39
+    B2   SPY                 False episode's own fit (IN SAMPLE, over-reads) 0.53               35.08                  30.63          16.38      46.69
+    B2   SPY                 False                                     b = 1 1.00               35.08                  30.63          30.63      87.31
+    B2   SPY                  True           pre-episode fit (out of sample) 0.74               30.61                  30.66          22.61      73.89
+    B2   SPY                  True          long-history fit (out of sample) 0.42               30.61                  30.66          12.78      41.75
+    B2   SPY                  True episode's own fit (IN SAMPLE, over-reads) 0.55               30.61                  30.66          16.74      54.69
+    B2   SPY                  True                                     b = 1 1.00               30.61                  30.66          30.66     100.16
+    B2   RSP                 False           pre-episode fit (out of sample) 0.64               25.22                  20.77          13.29      52.68
+    B2   RSP                 False          long-history fit (out of sample) 0.30               25.22                  20.77           6.16      24.42
+    B2   RSP                 False episode's own fit (IN SAMPLE, over-reads) 0.31               25.22                  20.77           6.46      25.62
+    B2   RSP                 False                                     b = 1 1.00               25.22                  20.77          20.77      82.35
+    B2   RSP                  True           pre-episode fit (out of sample) 0.64               20.47                  20.52          13.13      64.13
+    B2   RSP                  True          long-history fit (out of sample) 0.30               20.47                  20.52           6.09      29.73
+    B2   RSP                  True episode's own fit (IN SAMPLE, over-reads) 0.33               20.47                  20.52           6.81      33.29
+    B2   RSP                  True                                     b = 1 1.00               20.47                  20.52          20.52     100.25
+corr60_SPY latest 0.738 2026-12-14 | pre-episode median 0.331 p10 0.133 p90 0.584 | at 2026-10-06 0.724 | pctile of latest vs all 95.3
+corr60_RSP latest 0.564 2026-12-14 | pre-episode median 0.226 p10 0.01 p90 0.407 | at 2026-10-06 0.636 | pctile of latest vs all 90.6
+slope60_SPY latest 0.676 2026-12-14 | pre-episode median 0.39 p10 0.183 p90 0.664 | at 2026-10-06 0.777 | pctile of latest vs all 86.0
+            corr60_SPY  slope60_SPY  corr60_RSP  slope60_RSP
+Date                                                        
+2025-11-30        0.53         0.62        0.35         0.47
+2025-12-31        0.49         0.69        0.32         0.58
+2026-01-31        0.45         0.68        0.33         0.59
+2026-02-28        0.41         0.57        0.26         0.39
+2026-03-31        0.39         0.50        0.22         0.30
+2026-04-30        0.41         0.33        0.22         0.18
+2026-05-31        0.27         0.27        0.21         0.23
+2026-06-30        0.38         0.32        0.31         0.29
+2026-07-31        0.53         0.53        0.40         0.43
+2026-08-31        0.62         0.64        0.48         0.52
+2026-09-30        0.73         0.76        0.63         0.67
+2026-10-31        0.76         0.72        0.64         0.64
+2026-11-30        0.75         0.69        0.58         0.55
+2026-12-31        0.74         0.68        0.56         0.54
+B1 10-06 to 11-13 basket 12.5%  DIS 14.4%  SPY -3.2%  RSP 4.2%
+B1 11-13 to 11-20 basket -6.1%  DIS -0.8%  SPY -8.6%  RSP -6.2%
+B1 11-20 to 12-14 basket 10.9%  DIS 12.1%  SPY 1.1%  RSP 1.3%
+B1 whole basket 17.3%  DIS 27.1%  SPY -10.5%  RSP -1.0%
+B2 10-06 to 11-13 basket 12.3%  DIS 14.4%  SPY -3.2%  RSP 4.2%
+B2 11-13 to 11-20 basket -6.4%  DIS -0.8%  SPY -8.6%  RSP -6.2%
+B2 11-20 to 12-14 basket 15.2%  DIS 12.1%  SPY 1.1%  RSP 1.3%
+B2 whole basket 21.1%  DIS 27.1%  SPY -10.5%  RSP -1.0%

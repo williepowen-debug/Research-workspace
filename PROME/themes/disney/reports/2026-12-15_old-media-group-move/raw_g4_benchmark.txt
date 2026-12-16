@@ -1,0 +1,6 @@
+normal: median 26.0%  p10 23.1%  p90 29.5%
+t4: median 31.4%  p10 26.6%  p90 38.0%
+DIS own non-overlapping 48-session windows 2024-01 to 2026-10-06 (n=14): median 31.5%, range 25.3% to 44.2%
+CMCSA own non-overlapping 48-session windows 2024-01 to 2026-10-06 (n=14): median 30.2%, range 23.0% to 45.6%
+CHTR own non-overlapping 48-session windows 2024-01 to 2026-10-06 (n=14): median 31.0%, range 22.4% to 44.9%
+FOXA own non-overlapping 48-session windows 2024-01 to 2026-10-06 (n=14): median 32.7%, range 23.8% to 40.5%

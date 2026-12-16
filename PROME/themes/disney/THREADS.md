@@ -219,6 +219,24 @@ Both hold with corrections; every Disney percentage the checker could reach matc
 
 - **What it adds to the thesis:** Disney is already replacing a lost visitor (international) with one it buys through offers (the local, the passholder). That is volume held by promotion, with per-visitor spending still up 4% to 5%.
 
+### New thread N8: did old media rise as a group? REPORTED 2026-12-15 23:24 ET; check running
+
+**Verdict: mostly Disney's own rise; no single common cause.** Report: `reports/2026-12-15_old-media-group-move/REPORT.md`. Prices are one vendor's closes, base 2026-10-06.
+
+| What | Reading |
+|---|---|
+| First leg, 10-06 to 11-13 | Disney +14.4%, old-media basket +12.5%, consumer staples fund +12.9%: money leaving technology for steady cash flow, not a media story |
+| Last leg, 11-20 to 12-14 | Disney +12.1%, the typical old-media name about +4.8%, staples −1.6%: Disney's own |
+| Where Disney's rise came from | results days about 3 of 24 log points; 11-04 about 4; the other 45 days about 17. About 70% came on ordinary days |
+| The cable names | their own news: Charter's $2B cost plan (11-10), AT&T's fibre warning (12-07 and 12-08). Disney barely moved those days |
+| The one shared day, 11-04 | the day after the 2026-11-03 elections; every media name rose. The press credits the whole market's rally; no media-specific reason found |
+| Old media that FELL | the merged Paramount and Warner −18.8%, Netflix −13.5%, AMC Networks −16.6%, News Corp −9.1% |
+| Shares of Disney's rise (estimates) | Disney's own about 40% to 75%; moved with old media 15% to 45%; market and the move out of technology 0% to 20% |
+
+- **What analysts cite for raised targets:** Disney's results, a $3B savings plan by fiscal 2029, and valuation. None cites peers, rotation or AI.
+- **New facts for the thesis (secondary unless marked):** the $3B of yearly savings by fiscal 2029 (call transcript, primary) bears on "costs do not flex"; the OpenAI licence of 2025-12-11 was reported ended in March 2026.
+- **What could reverse the group part:** a lasting technology recovery; the reports of late January to early February 2027.
+
 ## New threads found along the way
 
 Opened 2026-12-15 22:53 ET on Will's word at 22:52 ET, verbatim: "as you work if you discover other promising ideas or threads to investigate please make note of them.  You have permission to expand your research into worthy targets". Each entry: what was noticed, where, and whether it was taken up.
@@ -236,3 +254,6 @@ Opened 2026-12-15 22:53 ET on Will's word at 22:52 ET, verbatim: "as you work if
 | N9 | Capital Group added heavily before the rally (Capital World Investors +46.8% to 21.2M shares in the quarter to 2026-09-30). A concentrated active holder whose exit would matter; its next holdings report is due about 2027-02-16 | N2 report | noted; dated 2027-02-16 |
 | N10 | The largest open option line is the January 2028 $150 calls (35,879 contracts). Bought, or written by holders against their shares? It changes how they behave on a fall | N2 report | noted |
 | N11 | July to September 2026: hotels flat while attendance rose 3%, so off-site and local visits grew that quarter, consistent with visits bought through offers | N1 report | noted; inside MARCO's promotions watch |
+| N12 | Disney announced about $3B of yearly run-rate savings by fiscal 2029, "most" to be reinvested. How much of the fiscal 2027 earnings forecast leans on it, and where the cuts fall, bears directly on the thesis's "costs do not flex" leg | N8 report | noted; to be worked from the 2026-11-17 transcript on disk |
+| N13 | Comcast suspended its buyback (2026-10-22) while Disney raised its dividend 33%. If investors are paying for cash returns, thread 5's gap is the item that would reverse it | N8 report | noted; inside thread 5 |
+| N14 | The merged Paramount and Warner fell 18.8% while Disney rose: a competitor's trouble that helps Disney, or a read-across risk? | N8 report | noted |

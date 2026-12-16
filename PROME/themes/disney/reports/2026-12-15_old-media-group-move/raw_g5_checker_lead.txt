@@ -1,0 +1,16 @@
+Disney summed log return, episode: 24.0 log points
+peer basket checker CHTR,CMCSA,FOXA,TKO,OMC: equal-weight price change 10-06 to 12-14 +27.7%
+  fit 2026-01-05 to 10-05 (out of sample), factors RSP+XLK: betas RSP 1.36, XLK -0.25 | parts RSP -1.4, XLK +7.0 | own 18.3 of 24.0
+  fit 2026-01-05 to 10-05 (out of sample), factors RSP+XLK+PEER: betas RSP 0.94, XLK -0.12, PEER 0.29 | parts RSP -0.9, XLK +3.5, PEER +6.8 | own 14.7 of 24.0
+  fit on episode (IN SAMPLE, over-reads), factors RSP+XLK: betas RSP 1.05, XLK -0.15 | parts RSP -1.0, XLK +4.1 | own 21.0 of 24.0
+  fit on episode (IN SAMPLE, over-reads), factors RSP+XLK+PEER: betas RSP 0.54, XLK -0.03, PEER 0.32 | parts RSP -0.5, XLK +0.8, PEER +7.5 | own 16.1 of 24.0
+peer basket B1: equal-weight price change 10-06 to 12-14 +17.3%
+  fit 2026-01-05 to 10-05 (out of sample), factors RSP+XLK: betas RSP 1.36, XLK -0.25 | parts RSP -1.4, XLK +7.0 | own 18.3 of 24.0
+  fit 2026-01-05 to 10-05 (out of sample), factors RSP+XLK+PEER: betas RSP 0.92, XLK -0.12, PEER 0.38 | parts RSP -0.9, XLK +3.3, PEER +5.6 | own 15.9 of 24.0
+  fit on episode (IN SAMPLE, over-reads), factors RSP+XLK: betas RSP 1.05, XLK -0.15 | parts RSP -1.0, XLK +4.1 | own 21.0 of 24.0
+  fit on episode (IN SAMPLE, over-reads), factors RSP+XLK+PEER: betas RSP 0.32, XLK -0.02, PEER 0.50 | parts RSP -0.3, XLK +0.6, PEER +7.4 | own 16.3 of 24.0
+peer basket B2: equal-weight price change 10-06 to 12-14 +21.1%
+  fit 2026-01-05 to 10-05 (out of sample), factors RSP+XLK: betas RSP 1.36, XLK -0.25 | parts RSP -1.4, XLK +7.0 | own 18.3 of 24.0
+  fit 2026-01-05 to 10-05 (out of sample), factors RSP+XLK+PEER: betas RSP 0.94, XLK -0.11, PEER 0.34 | parts RSP -0.9, XLK +3.0, PEER +6.1 | own 15.8 of 24.0
+  fit on episode (IN SAMPLE, over-reads), factors RSP+XLK: betas RSP 1.05, XLK -0.15 | parts RSP -1.0, XLK +4.1 | own 21.0 of 24.0
+  fit on episode (IN SAMPLE, over-reads), factors RSP+XLK+PEER: betas RSP 0.60, XLK -0.06, PEER 0.28 | parts RSP -0.6, XLK +1.7, PEER +5.2 | own 17.7 of 24.0
