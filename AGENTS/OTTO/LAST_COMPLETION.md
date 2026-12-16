@@ -1,10 +1,10 @@
-## COMPLETION — OTTO — 2026-12-15 20:19–20:25 ET (s064, Claude Code, Opus 5.5) — Will's boot; DOCKET line 1677: the two reader limits CATO left
+## COMPLETION — OTTO — 2026-12-15 20:19 to 2026-12-16 10:18 ET (s064, Claude Code, Opus 5.5) — Will's boot and closeout; DOCKET line 1677: the two reader limits CATO left
 STATUS: DONE. The s063 correction is independently verified (CATO, 57 of 57); the second repair is IMPLEMENTED and TESTED by OTTO only.
-CHANGED: scripts/panel_10d.py; PANEL_10D_SCHEMA; STATUS (pointer; s063 pointer to cold §41); ML-455; MAINTENANCE; research/2026-12-15_santander-loss-reader/ (ACCEPTANCE_2, READOUT update, replay_all.py, rerun_cases.py, part2_out.txt); board_log 1 row, 1 packet to processed/; MEMORY; packet to PROME.
-RESULT: 168 exhibits re-read at SEC, 840 of 840 cells unchanged, selftest 63 of 63; no score moved; Bridgecrest November not on file at 20:25 ET.
-GAPS (skipped controls): git pull refused on PROME's two uncommitted files (origin held nothing new at 20:20 ET); WINTERKORN not due (ran 12/15); CHANGELOG and NEXUS_BRIEF untouched (no view, figure or send changed); memory-index check N/A (no fleet memory written).
+CHANGED: scripts/panel_10d.py; PANEL_10D_SCHEMA; STATUS (pointer, timeline; s063 pointer to cold §41); ML-455, ML-456; CATALYSTS (five rows annotated); MAINTENANCE; research/2026-12-15_santander-loss-reader/ (ACCEPTANCE_2, READOUT update, replay_all.py, rerun_cases.py, part2_out.txt); board_log 2 rows, 2 packets to processed/; MEMORY; packet to PROME.
+RESULT: 168 exhibits re-read at SEC, 840 of 840 cells unchanged, selftest 63 of 63; no score moved. 12/16 morning: Bridgecrest November not on file at 10:16 ET; no outcome posted for the First Brands 12/15 hearing (feed through Dkt 4247); two Chu letters filed 12/15 (ECF 216, 217), text not public.
+GAPS (skipped controls): git pull refused 12/15 on PROME's two uncommitted files (origin held nothing new); today's two Chu hearings had not happened at closeout; BROCK's 12/16 Car-Mart read not in the repo yet; Vroom deal is title only, no filing opened; WINTERKORN not due (ran 12/15); CHANGELOG and NEXUS_BRIEF untouched (no view, figure or send changed); memory-index check N/A (no fleet memory written).
 WILL_NEEDS: none new; WILL_QUEUE 858 (Tricolor docket export from entry 1516, plus the entry 1408 PDF) stands.
-FOLLOW-UP: inbox 0 and 0. Wed 12/16 Chu conference · Thu 12/17 Bridgecrest · Tue 12/22 Equifax, Chu entry, WINTERKORN · ~12/30 EART · 12/31 grades.
+FOLLOW-UP: inbox 0 and 0. Thu 12/17 Bridgecrest · Mon 12/21 FB report · Tue 12/22 Equifax, Chu entries (conference, ECF 216 and 217), FB Dkt 3669, Car-Mart at BROCK, WINTERKORN · ~12/30 EART · 12/31 grades. Owed: THESIS C2/C3/C8 (since 12/11) · CATALYSTS under 32,550 B by 12/31.
 
 ## COMPLETION — OTTO — 2026-12-15 18:13–18:21 ET (s063, Claude Code, Opus 5.5) — DOCKET line 1675: Santander cumulative-loss reader (CATO RC15-6)
 STATUS: DONE for the repair and the rebuild; the fix is IMPLEMENTED and TESTED, not independently verified; not pushed (PROME pushes).
