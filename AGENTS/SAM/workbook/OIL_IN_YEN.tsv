@@ -1,4 +1,4 @@
-# LIVE ledger. Last real data refresh: 2026-12-08. Built by scripts/trade_balance_japan.py --oil-in-yen --write (lib/oil_in_yen.py) from workbook/TRADE_BALANCE.tsv (MOF customs, highest stage per month), FRED DCOILBRENTEU / DCOILWTICO (EIA spot, last obs 2026-12-01) and vendor BZ=F monthly means. Lag window t-1..t-2. Cadence: EVENT-DRIVEN (each customs release). Method and limits: research/outputs/2026-12-08_oil-in-yen/PROXY.md
+# LIVE ledger. Last real data refresh: 2026-12-16. Built by scripts/trade_balance_japan.py --oil-in-yen --write (lib/oil_in_yen.py) from workbook/TRADE_BALANCE.tsv (MOF customs, highest stage per month), FRED DCOILBRENTEU / DCOILWTICO (EIA spot, last obs 2026-12-08) and vendor BZ=F monthly means. Lag window t-1..t-2. Cadence: EVENT-DRIVEN (each customs release). Method and limits: research/outputs/2026-12-08_oil-in-yen/PROXY.md
 Month	Stage	ME_share_pct	Landed_USD_bbl	Landed_JPY_bbl	USDJPY_avg	Fut_lag_USD	Dev_fut_pct	Spot_lag_USD	Dev_spot_pct	WTI_spot_lag_USD	US_share_METI_pct	Slate_ref_USD	Dev_slate_pct	Regime
 2025-04	kakukakuho	94.8	80.8	11690	144.70	73.20	10.4	74.09	9.0	69.89				HIGH_ME
 2025-05	kakukakuho	94.1	74.9	10850	144.80	68.96	8.7	70.43	6.4	65.89				HIGH_ME
@@ -19,3 +19,4 @@ Month	Stage	ME_share_pct	Landed_USD_bbl	Landed_JPY_bbl	USDJPY_avg	Fut_lag_USD	De
 2026-08	kakusoku	62.6	102.8	16325	158.80	84.57	21.6	84.58	21.5	82.63				LOW_ME
 2026-09	kakuho	62.0	101.0	15809	156.50	86.29	17.1	87.42	15.6	82.18				LOW_ME
 2026-10	kakusoku	79.6	113.9	17981	157.90	95.17	19.7	102.62	11.0	90.60				LOW_ME
+2026-11	sokuho	80.3	125.2	19892	158.90	105.30	18.9	119.04	5.2	99.69				LOW_ME

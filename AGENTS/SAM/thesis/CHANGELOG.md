@@ -8,6 +8,12 @@ Tracks all changes to THESIS.md and TIMELINE.md. Reverse chronological. Each ent
 
 ---
 
+## 2026-12-16 11:42 ET — THESIS § OIL-IN-YEN: November landed cost; TIMELINE: customs, food-tax enactment, paths to 12/18 (v1.7 unchanged)
+
+- THESIS: old view, landed cost expected to peak in the November print at an UNSCORED $120–128. New view: printed $125.2–125.7; the futures-plus-premium reference fits better than physical spot on the first out-of-sample month; not conclusive. No level, operator or instrument moved.
+- TIMELINE, unscored paths: rise with no operation first ~70% → ~83%, operation before the decision ~15% → ~10%, hold ~15% → ~7% (Totan 98%, the Fed condition in Reuters' 12/7 sources report cleared, less time). SAM-43 stays 85% as registered.
+- Correction: the 12/13 write called Mimura quiet; he spoke on 12/11. Record `../research/outputs/2026-12-16_customs-and-yen/READ.md` §4.
+
 ## 2026-12-13 (20:49 EST) — TIMELINE: Tankan 12/14 resolved, not against December (v1.7 unchanged)
 
 - TIMELINE: BOJ December Tankan graded at the BOJ PDF (large mfg +27, non-mfg +36, firms' price outlook 2.5/2.5/2.5%); nine completed closes above 160 (12/10 161.614, 12/11 161.370); CFTC 12/8 net +40,557 long; Totan December 96%. Old view → new view: none; SAM-43 stays 85% as registered. Record `../research/outputs/2026-12-13_monday-readiness/READ.md`.

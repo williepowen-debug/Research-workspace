@@ -491,3 +491,18 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-14T01:47:45+00:00	SIG-W-20261211-016	noted	INBOX_WALTER	#16 Bloomberg 'yen hovers near intervention-risk levels' (title, USDJPY 161.56 vendor 12/11) logged KB-SAM-265; 12/11 session C 161.370 on own bars. Rest not SAM's.
 2026-12-14T01:47:45+00:00	SIG-W-20261212-006	noted	INBOX_WALTER	#15 repeat title 'BOJ risks fueling yen weakness' (12/10), already logged from 20261210-016; no new member. Rest not SAM's.
 2026-12-14T01:47:45+00:00	SIG-W-20261213-001	acted	INBOX_WALTER	ACTION graded: Tankan NOT a signal against December (large mfg +27, non-mfg +36, employment tight, firms' price outlook 2.5/2.5/2.5); SAM-43 stays 85%; view-changer not fired; read at tka2612.pdf; record research/outputs/2026-12-13_monday-readiness/READ.md s2; logged KB-SAM-263.
+2026-12-16T16:42:20+00:00	SIG-W-20261213-004	info-only	INBOX_WALTER	G20 and US-China truce: ZHAO lane; October TIC date noted.
+2026-12-16T16:42:20+00:00	SIG-W-20261214-002	info-only	INBOX_WALTER	Gulf: FALCON/BRENT lane. No change to VECTOR-5; oil-in-yen 13,853 on 12/16.
+2026-12-16T16:42:20+00:00	SIG-W-20261214-003	info-only	INBOX_WALTER	Iran weekly sweep: FALCON lane.
+2026-12-16T16:42:20+00:00	SIG-W-20261214-005	info-only	INBOX_WALTER	OPEC MOMR: BRENT lane; Japan consequence none measured.
+2026-12-16T16:42:20+00:00	SIG-W-20261214-006	noted	INBOX_WALTER	#15 USD/JPY 20-week high, 40Y 4.050 (X posts, quote basis): logged KB-SAM-265 and KB-SAM-266; 12/14 session C 161.782 on own bars.
+2026-12-16T16:42:20+00:00	SIG-W-20261215-004	info-only	INBOX_WALTER	US PPI: CARL/HENRY lane. US 5Y 4.66 on 12/15 already in the rate-gap row.
+2026-12-16T16:42:20+00:00	SIG-W-20261215-005	info-only	INBOX_WALTER	LNG carrier: FALCON lane; superseded in part by 20261215-014. SAM cited none of it.
+2026-12-16T16:42:20+00:00	SIG-W-20261215-009	noted	INBOX_WALTER	#19 Bank of Korea minutes (title): logged KB-SAM-263.
+2026-12-16T16:42:20+00:00	SIG-W-20261215-014	noted	INBOX_WALTER	Correction of 005 (COR-20261215-14): SAM cites no Gulf claim from 005; NO-OP, receipted.
+2026-12-16T16:42:20+00:00	SIG-W-20261215-021	noted	INBOX_WALTER	October TIC: Japan net +11.4B (LT +14.8B), buying; counter to a Japan-selling story; in READ.md s7. LIQUID and ZHAO own.
+2026-12-16T16:42:20+00:00	SIG-W-20261215-023	info-only	INBOX_WALTER	Houthi claim: FALCON/BRENT lane.
+2026-12-16T16:42:20+00:00	SIG-W-20261215-027	acted	INBOX_WALTER	ACTION done: ledger rebuilt; landed 19,892 yen, $125.2 (ledger) / $125.7 (Customs rate 158.21); favours the futures reference, narrowly; gap report to PROME. Card figures confirmed at the Customs XML and PDF. research/outputs/2026-12-16_customs-and-yen/READ.md s1-2.
+2026-12-16T16:42:20+00:00	SIG-W-20261216-002	noted	INBOX_WALTER	#6 Korean won down 1% (title): logged KB-SAM-265.
+2026-12-16T16:43:46+00:00	SIG-W-20261216-003	info-only	INBOX_WALTER	Basra and Khafji tanker hits: FALCON/BRENT lane. Arrived mid-session. Brent BZG27 85.42 +2.7% on the card, same level as SAM's 85.43 read: VECTOR-5 leg (b) not met.
+2026-12-16T16:43:46+00:00	SIG-W-20261216-007	noted	INBOX_WALTER	#7 USD/JPY 162.17 vendor 11:36 ET, matches SAM's 162.16; logged KB-SAM-265. Arrived mid-session.

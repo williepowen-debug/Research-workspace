@@ -1,5 +1,15 @@
 # SAM TIMELINE
 
+## 2026-12-14 to 12-16 (ET; block written 2026-12-16 11:42 ET, customs-day wake) — ✅ RESOLVED: the oil bill prints where expected, the food-tax cut becomes law, and the yen grinds past 162
+
+Japan's November trade deficit was ¥1,216.6B; crude landed at ¥19,892 a barrel ($125.2–125.7), inside SAM's unscored range and narrowly on the futures side of the test. On Mon 12/14 the Upper House passed the food-tax cut 126–117 after its committee had rejected it; the funding is left to the budget. USD/JPY closed at 161.782 and 161.829, eleven completed closes above 160 in a row, with a 12/15 high of 162.140, the highest since the 7/30 operation day, in narrowing ranges. Totan prices the 12/18 rise at 98%. 🔧 Correction to the block below: Mimura was not quiet; on 12/11 he said excessive moves 'will naturally be corrected' (Kyodo, Yomiuri, Jiji).
+
+**Why it matters:** the last obstacles to a December rise have cleared, so the event risk moves from the decision to Ueda's pace for 2027 and to what Tokyo does if a priced rise fails to lift the yen. The yen fell this week while the rate gap narrowed, so it is not the gap that is driving it.
+
+**Forward (unscored):** rise with no operation first ~83%, operation before the decision ~10%, hold ~7%; after a hold, an operation within two weeks ~65%; after a rise ~20%. Branch points: 20Y 12/17, BOJ 12/18, CFTC as of 12/15 (12/18), issuance plan ~12/25, MOF total ~12/30. → `../../research/outputs/2026-12-16_customs-and-yen/READ.md`.
+
+---
+
 ## 2026-12-10 to 12-13 (ET; block written 12/13 20:49 EST, Monday-readiness session) — ✅ RESOLVED: the Tankan does not stand in December's way; nine closes above 160 and the speculators' yen long thins out
 
 The 12/10 session closed at 161.614 (high 161.743, the highest since 7/30) and 12/11 at 161.370: nine completed closes above 160 in a row on SAM's own hourly bars, with no 2-yen session. Katayama on 12/11 repeated 'decisive action without hesitation whenever necessary' and added that the US shares the view that an undervalued currency is undesirable (RELAYED via WALTER): still the first rung. Speculators cut their net yen long to +40,557 (CFTC, as of 12/8) from +139,718 two weeks earlier. The JGB long end eased (MOF 12/11 30Y 3.895, 40Y 3.969). The BOJ December Tankan (18:50 ET 12/13) showed large manufacturers +27 (from +24), large non-manufacturers +36 (from +35), labour tight and firms' price outlook 2.5% at one, three and five years; Totan priced December at 96% (12/11).

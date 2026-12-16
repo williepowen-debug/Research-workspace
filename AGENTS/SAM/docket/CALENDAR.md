@@ -32,12 +32,8 @@
 
 | Date | Event | What to Check | Threshold / Signal | Who Cares |
 |---|---|---|---|---|
-| 🟠 Mon Dec 14 2026 | Confirm the food consumption-tax cut bill outcome at the 12/12 Diet session end | Enacted, Lower House two-thirds override, or carried over (Jiji / Kyodo / NHK) | Unfunded ~¥10T over two years; passed the Lower House 11/6; outcome SEARCH-NOT-FOUND 12/13 evening (one search) *(session end: Jiji via nippon.com; seat arithmetic SECONDARY)* | SAM,BOND |
-| ✅ Mon Dec 14 2026 | BOJ Tankan (Dec.), 08:50 JST | Large-manufacturer DI, price and wage expectations | **RESOLVED 12/13 evening ET (SAM): large mfg +27 (+3), non-mfg +36 (+1), firms' price outlook 2.5/2.5/2.5; NOT a signal against December; SAM-43 stays 85%** → `../research/outputs/2026-12-13_monday-readiness/READ.md` §2 *(BOJ tka2612.pdf, PRIMARY)* | SAM |
-| 🟠 Wed Dec 16 2026 | Japan trade balance, November, 08:50 JST | Balance, crude volume, ME crude share; crude landed unit cost, then `trade_balance_japan.py --oil-in-yen --write`; **then report to PROME (`PROME/inbox/`) the gap between VECTOR-5 leg (b)'s proxy and the landed cost, and the further prints wanted before any re-base (WQ-863 A, Will 12/9: one print is not conclusive; DOCKET line 1562)** | Volume not value; ME share 79.6% in October *(OBSERVED, Customs)*. Landed cost vs SAM's UNSCORED $120–128/bbl (futures basis, central $124; physical basis ~$134): ≥~$130 favours the physical reference, ≤~$126 the futures one (`research/outputs/2026-12-08_oil-in-yen/PROXY.md`) | SAM,BRENT |
-| 🟡 Wed Dec 16 2026 | BOJ 25Y+ outright JGB purchase (SAM-33 audit date) | Offer amount vs the purchase plan; any cut, skip or unscheduled add | SAM-33 falsifier check (terms in thesis/PREDICTIONS.tsv); audit only, no grade *(Date per SAM's own mpr261130a.pdf read; KOYOMI Run 26 supplemental, SAM accepted 12/10)* | SAM |
 | 🟠 Thu Dec 17 2026 | JGB 20Y auction (MPM day 1) | BTC, tail vs frozen bars | 20Y 10/20 FIRM, 11/18 SOFT *(OBSERVED)* | SAM,BOND |
-| 🔴 Fri Dec 18 2026 | **BOJ MPM decision (Dec 17-18, no Outlook)**, statement time undecided | Hold 1.25% or hike to 1.5%; votes; guidance | Compare with the latest reviewed Totan chart (Dec 97% on 12/10 15:15 JST; 95% on 12/2; 87% on 11/30 after the press conference; 76% on 11/27). A policy-rate move is not a SAM-33 capping op *(OBSERVED)* | SAM,PROME,HENRY,BOND,LIQUID |
+| 🔴 Fri Dec 18 2026 | **BOJ MPM decision (Dec 17-18, no Outlook)**, statement time undecided | Hold 1.25% or hike to 1.5%; votes; guidance | Compare with the latest reviewed Totan chart (Dec 98% on 12/16 15:15 JST; 97% on 12/10; 95% on 12/2; 87% on 11/30 after the press conference; 76% on 11/27). A policy-rate move is not a SAM-33 capping op *(OBSERVED)* | SAM,PROME,HENRY,BOND,LIQUID |
 | 🟡 Fri Dec 18 2026 | National CPI, November | Headline / core / core-core, 2025 base | 2025-BASE ONLY. Same day as the decision *(OBSERVED)* | SAM |
 | 🟡 Wed Dec 23 2026 | BOJ MPM minutes, Oct 29-30 meeting, 08:50 JST | October hold discussion | Context after 12/18 *(OBSERVED, BOJ MPM schedule)* | SAM |
 | 🟡 Thu Dec 24 2026 | JGB 2Y auction | BTC, tail | Front end after the decision *(OBSERVED)* | SAM,LIQUID |
@@ -52,7 +48,7 @@
 | 🟡 Wed Jan 13 2027 | JGB 5Y auction | BTC, tail | Descriptive *(MOF Jan calendar OBSERVED 12/10)* | SAM |
 | 🟡 Wed Jan 13 2027 | US CPI, December, 08:30 ET | Headline/core vs consensus | Descriptive; US-leg input to the differential *(Date SECONDARY: search summary quoting BLS (BLS refuses automation; not tried))* | SAM,HENRY |
 | 🟠 Tue Jan 19 2027 | JGB 20Y auction | BTC, tail vs frozen bars | 20Y 10/20 FIRM, 11/18 SOFT, 12/17 pending *(MOF Jan calendar OBSERVED 12/10)* | SAM,BOND |
-| 🟡 Thu Jan 21 2027 | Japan trade balance, December (whole month), 08:50 JST | Balance, crude volume, ME crude share, landed unit cost | Descriptive; crude volume not value. Second landed-cost print for the WQ-863 A comparison *(Customs table OBSERVED 12/10)* | SAM,BRENT |
+| 🟡 Thu Jan 21 2027 | Japan trade balance, December (whole month), 08:50 JST | Balance, crude volume, ME crude share, landed unit cost | Descriptive; crude volume not value. Second landed-cost print for the WQ-863 A comparison: UNSCORED $115–124/bbl, central $120; premium over lagged futures 14–21% = stable *(Customs table OBSERVED 12/10)* | SAM,BRENT |
 | 🔴 Fri Jan 22 2027 | BOJ MPM decision (Jan 21-22, Outlook Report) | Decision, votes, guidance, Outlook Bank's View | Next decision after 12/18; no open SAM prediction covers it (SAM-43 resolves 12/31) *(BOJ 2027 MPM table OBSERVED 12/10)* | SAM,PROME,HENRY,BOND,LIQUID |
 | 🟡 Fri Jan 22 2027 | National CPI, December | Headline / core / core-core, 2025 base | 2025-BASE ONLY. Same day as the decision *(Stats Bureau schedule OBSERVED 12/10)* | SAM |
 | 🟠 Mon Jan 25 2027 | NBIM/GPFG bond-index restructure — expert-group report due (JGB weight 4.6% -> 7.4%) | Does the expert group endorse the JGB leg? Any mandate language on phasing | PROPOSAL, not executed flows: JGB benchmark 4.6% to 7.4%; no tenor-specific allocation or implementation date established. Earlier nothing-lands-in-2026 inference withdrawn. | SAM, BOND, LIQUID |
@@ -64,6 +60,8 @@
 ---
 
 ## ✅ RESOLVED — pruned (outcomes in STATUS_ARCHIVE, TIMELINE and Git history)
+
+*Resolved 2026-12-16 11:42 ET (SAM), in sync with `CATALYSTS.tsv`: Tankan 12/14 (graded 12/13, not against December) · food-tax cut bill ENACTED 12/14, Upper House 126–117 · November customs 12/16 (landed ¥19,892 / $125.2–125.7; WQ-863 A gap report sent to PROME) · BOJ 25Y+ purchase 12/16 at plan size ¥75.0B (SAM-33 un-fired) → `../research/outputs/2026-12-16_customs-and-yen/READ.md`.*
 
 *Moved 12/13 evening ET (SAM): the Sat Dec 12 Diet session-end row (food-tax bill in the Upper House); its outcome was not found, so the check is re-filed forward as a Mon Dec 14 row.*
 
