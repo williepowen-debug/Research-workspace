@@ -1,0 +1,10 @@
+dates_2027	event	venue	expected_attendance	source	grade	overlaps_watch_week
+2027-01-07 to 01-10	FUN Show (coin collectors)	OCCC	not stated	expofp.com directory, read 2026-12-15 22:40 ET	secondary directory	none
+2027-01-16 to 01-20	VMX (veterinary)	OCCC	not stated reliably (a directory shows 845 "recorded", not attendance)	Lensmor listing via search summary 2026-12-15; NOT opened	unverified	MLK weekend (not in the four peaks)
+2027-01-26 to 01-29	PGA Show (trade only)	OCCC West Concourse; Demo Day at Orange County National 01-26	"more than 1,150 brands and 30,000+" expected (organiser)	pgashow.com press release via search, 2026-12-15	organiser, read through search summary	no (control week chosen to start 01-30 to avoid it)
+2027-01-26 to 01-29	FETC (education technology)	OCCC	not stated	expofp.com directory	secondary directory	no
+2027-02-11 to 02-13	NAFEM Show (food-service equipment)	OCCC	not stated	expofp.com directory	secondary directory	touches the first night of the Presidents' Day arrival (02-13)
+2027-04-01 to 04-02	AACR Oncology Industry Partnering Event	Orlando	not stated	aacr.org via search summary	organiser	week after Easter
+2027-04-02 to 04-07	AACR Annual Meeting	OCCC	not stated	aacr.org via search summary ("April 2-7, 2027, Orange County Convention Center")	organiser	week after Easter (arrival 04-03): CONVENTION-MASKED week
+2027-05-03 to 05-07	NPE (plastics)	OCCC	not stated	expofp.com directory	secondary directory	none
+# The official calendar (events.occc.net) loads its event list by script; the page itself carries no events (read 2026-12-15 22:40 ET). This list is therefore INCOMPLETE. OCCC publishes fiscal-year totals only: FY2025-26 (Oct 2025-Sep 2026) 185 events, 2.3 million attendees, $5 billion economic impact; FY2024-25 184 events, 2 million attendees, $4.6 billion (OCCC blog 2026-10-16, occc.net/About-Us-Media-Relations-OCCC-Blog/ArticleID/1070). No weekly attendance or hotel room nights are published.

@@ -1,0 +1,7 @@
+week	class	arrival_2027_sat	nights	obs_T_minus_35	obs_T_minus_31_last_day_before_balance_due	obs_T_minus_29	obs_T_minus_25	obs_T_minus_9_room_only_last_free_cancel	obs_T_minus_7	matched_arrival_2026	matched_arrival_2025
+Presidents Day week (holiday Mon 2/15/2027)	peak	2027-02-13	5	2027-01-09	2027-01-13	2027-01-15	2027-01-19	2027-02-04	2027-02-06	2026-02-14	2025-02-15
+Mid-March spring break	peak	2027-03-13	5	2027-02-06	2027-02-10	2027-02-12	2027-02-16	2027-03-04	2027-03-06	2026-03-14	2025-03-15
+Easter week (Easter Sun 3/28/2027; 4/5/2026; 4/20/2025)	peak	2027-03-27	5	2027-02-20	2027-02-24	2027-02-26	2027-03-02	2027-03-18	2027-03-20	2026-04-04	2025-04-19
+Week after Easter (2027 overlaps AACR 4/2-4/7)	peak	2027-04-03	5	2027-02-27	2027-03-03	2027-03-05	2027-03-09	2027-03-25	2027-03-27	2026-04-11	2025-04-26
+Control: ordinary late-January/early-February week	control	2027-01-30	5	2026-12-26	2026-12-30	2027-01-01	2027-01-05	2027-01-21	2027-01-23	2026-01-31	2025-02-01
+Control: ordinary late-April week	control	2027-04-24	5	2027-03-20	2027-03-24	2027-03-26	2027-03-30	2027-04-15	2027-04-17	2026-04-25	2025-04-26

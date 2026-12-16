@@ -19,10 +19,10 @@ States: QUEUED · RUNNING · REPORTED (PROME has read it) · CHECKED (a second r
 
 | # | Thread | Question | Track | Report folder | State |
 |---|---|---|---|---|---|
-| 1 | The 30-day payment deadline | Do rooms reappear or get cheaper once the balance comes due? | Household A | `reports/2026-12-15_household-cutback-signals/` | RUNNING |
-| 2 | Keeps the ticket, loses the Disney hotel | Is the family staying off site; are conventions masking it? | Household A | same | RUNNING |
-| 3 | Optional purchases go first | Are paid extras selling out later or being cut in price? | Household B | `reports/2026-12-15_optional-spend-and-vacation-club/` | REPORTED; check waits for the other household report |
-| 4 | Vacation Club strain | Are Disney's most committed customers buying less or selling? | Household B | same | REPORTED; check waits for the other household report |
+| 1 | The 30-day payment deadline | Do rooms reappear or get cheaper once the balance comes due? | Household A | `reports/2026-12-15_household-cutback-signals/` | REPORTED: DROP proposed; check running |
+| 2 | Keeps the ticket, loses the Disney hotel | Is the family staying off site; are conventions masking it? | Household A | same | REPORTED; check running |
+| 3 | Optional purchases go first | Are paid extras selling out later or being cut in price? | Household B | `reports/2026-12-15_optional-spend-and-vacation-club/` | REPORTED; check running |
+| 4 | Vacation Club strain | Are Disney's most committed customers buying less or selling? | Household B | same | REPORTED; check running |
 | 5 | Can Disney keep up its cash returns? | How binding is the gap between free cash flow and buybacks plus dividends? | Stock story A | `reports/2026-12-15_stock-story-threads/` | REPORTED; check running |
 | 6 | Streaming renewals at full price | Do promotional subscribers stay at the higher price? | Stock story B | `reports/2026-12-15_streaming-and-espn-contracts/` | RUNNING |
 | 7 | ESPN's contract protection | Do guaranteed fees hide subscriber losses until renewal? | Stock story B | same | RUNNING |
@@ -107,4 +107,40 @@ States: QUEUED · RUNNING · REPORTED (PROME has read it) · CHECKED (a second r
 - **Main confounder:** how much inventory Disney has to sell, and new resort launches.
 - **Not established:** loan delinquencies on club mortgages (the $0.7B loan balance for 2023 to 2024 rests on search summaries, not the filings); resale sales counts.
 - **Proposal, Will's to decide:** a monthly Vacation Club line in MARCO's watch, three public pages, about 15 minutes a month.
+
+### Thread 1: the 30-day payment deadline. REPORTED 2026-12-15 22:53 ET; check running
+
+**Verdict: DROP as a watch signal. The mechanism is real; it cannot be read.**
+
+- **Confirmed at Disney's 2027 package terms:** $200 down, the balance due 30 days before arrival, $200 lost for cancelling after that.
+- **Why it cannot be read:** seeing whether a named room is free means submitting Disney's booking search, which a script may not drive. No third-party tracker keeps availability history. No record of last year exists, so there is no comparison before 2028.
+- **A second leak:** room-only guests can cancel free until 8 days out (travel-agency and Disney question-and-answer sources, not Disney's official terms), so rooms come back on several dates, not one.
+- **The one lawful route:** Will running the searches by hand in his own browser, 24 searches between 2026-12-26 and 2027-04-17. It would describe this spring; it would not test anything. Dates: `reports/2026-12-15_household-cutback-signals/raw_observation_calendar_2027_peaks.tsv`. Easter week (arrival 2027-03-27): 2027-02-20 and 2027-03-02.
+
+### Thread 2: keeps the ticket, loses the Disney hotel. REPORTED 2026-12-15 22:53 ET; check running
+
+**Verdict: Disney's own figures show the opposite so far. Corroboration only.**
+
+| What | Reading |
+|---|---|
+| Disney US hotel occupancy (annual report) | 82% fiscal 2022, 85%, 85%, 87%, 88% in the year to 2026-10-03. It rose in fiscal 2025, when US park attendance fell 1% |
+| Spending per occupied room | +4% in fiscal 2026 |
+| Disney's list prices, three hotels | about +5% for 2027 (a fan site's price tables, secondary) |
+| Orlando's realised room rate | flat at $213.82, week to 2026-12-05. This compares Disney's list prices with prices actually paid elsewhere |
+| On-site perks at Walt Disney World | not cut: early entry confirmed through 2027, parking free |
+| Convention-centre attendance | +15% to 2.3 million, year to September 2026: a real mask for weak leisure travel |
+
+- **Not read:** same-date prices at named nearby hotels (two hotel sites refused); the convention centre's full calendar; Ryman's wording on Gaylord Palms.
+- **Proposal, Will's to decide:** a convention-week flag on MARCO's weekly Orlando hotel row, about 5 minutes a week.
+
+## New threads found along the way
+
+Opened 2026-12-15 22:53 ET on Will's word at 22:52 ET, verbatim: "as you work if you discover other promising ideas or threads to investigate please make note of them.  You have permission to expand your research into worthy targets". Each entry: what was noticed, where, and whether it was taken up.
+
+| # | Noticed | Where | Taken up? |
+|---|---|---|---|
+| N1 | Disney's hotel occupancy ROSE to 88% while park attendance was flat to down. Is Disney filling rooms by discounting them (the promotions MARCO now tracks), or is the on-site guest the strong one and the day visitor the weak one? Either answer says where the weakness would show first | thread 2 report | noted |
+| N2 | Who has been buying Disney since October, and how crowded is it? Disney has moved against technology more than on 99% of days since 2014. Short interest, fund ownership changes and options positioning would say whether the "safe" holders could leave together | thread 8 report | noted |
+| N3 | Last year's larger buyback was paid "largely" with one-off cash. This year's plan has no named one-off and $7.4B of debt comes due, with a $5.25B bank line to renew in February 2027 | thread 5 report | noted; covered by thread 5's leading signs |
+| N4 | Vacation Club contracts listed for resale at one broker were up 80% on a year earlier, and loan delinquencies on club mortgages were not readable | thread 4 report | noted; inside the proposed monthly line |
 

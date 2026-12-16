@@ -1,0 +1,19 @@
+week	class	hotel	avg_5_nights_2025	avg_5_nights_2026	avg_5_nights_2027	chg_2026_vs_2025_pct	chg_2027_vs_2026_pct	note
+Presidents Day week (holiday Mon 2/15/2027)	peak	disneys-pop-century-resort	284.6	296.8	306.6	4.3	3.3	
+Presidents Day week (holiday Mon 2/15/2027)	peak	disneys-caribbean-beach-resort	365.2	379.2	387.2	3.8	2.1	room category renamed 2025->2026 (Standard View -> Standard Location)
+Presidents Day week (holiday Mon 2/15/2027)	peak	disneys-contemporary-resort	733.8	771.8	802.2	5.2	3.9	
+Mid-March spring break	peak	disneys-pop-century-resort	284.6	296.2	308.4	4.1	4.1	
+Mid-March spring break	peak	disneys-caribbean-beach-resort	361.2	375.2	385.2	3.9	2.7	room category renamed 2025->2026 (Standard View -> Standard Location)
+Mid-March spring break	peak	disneys-contemporary-resort	733.8	771.8	802.2	5.2	3.9	
+Easter week (Easter Sun 3/28/2027; 4/5/2026; 4/20/2025)	peak	disneys-pop-century-resort	336.0	350.0	354.0	4.2	1.1	
+Easter week (Easter Sun 3/28/2027; 4/5/2026; 4/20/2025)	peak	disneys-caribbean-beach-resort	423.0	440.0	452.0	4.0	2.7	room category renamed 2025->2026 (Standard View -> Standard Location)
+Easter week (Easter Sun 3/28/2027; 4/5/2026; 4/20/2025)	peak	disneys-contemporary-resort	789.0	810.0	872.0	2.7	7.7	
+Week after Easter (2027 overlaps AACR 4/2-4/7)	peak	disneys-pop-century-resort	253.8	271.4	308.4	6.9	13.6	
+Week after Easter (2027 overlaps AACR 4/2-4/7)	peak	disneys-caribbean-beach-resort	342.4	372.8	385.2	8.9	3.3	room category renamed 2025->2026 (Standard View -> Standard Location)
+Week after Easter (2027 overlaps AACR 4/2-4/7)	peak	disneys-contemporary-resort	706.0	756.0	802.2	7.1	6.1	
+Control: ordinary late-January/early-February week	control	disneys-pop-century-resort	197.4	229.2	235.4	16.1	2.7	
+Control: ordinary late-January/early-February week	control	disneys-caribbean-beach-resort	280.0	324.4	347.0	15.9	7.0	room category renamed 2025->2026 (Standard View -> Standard Location)
+Control: ordinary late-January/early-February week	control	disneys-contemporary-resort	614.0	715.4	730.6	16.5	2.1	
+Control: ordinary late-April week	control	disneys-pop-century-resort	253.8	264.0	282.4	4.0	7.0	
+Control: ordinary late-April week	control	disneys-caribbean-beach-resort	342.4	351.2	377.2	2.6	7.4	room category renamed 2025->2026 (Standard View -> Standard Location)
+Control: ordinary late-April week	control	disneys-contemporary-resort	706.0	725.2	756.4	2.7	4.3	

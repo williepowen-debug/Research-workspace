@@ -1,0 +1,11 @@
+metric	q3_2026	q3_2025	change	nine_months_2026	nine_months_2025	change_9m
+revenue_usd_thousands	69,736	66,745	4.5%	255,873	228,251	12.1%
+operating_income_usd_thousands	7,743	7,997	(3.2)%	58,604	45,450	28.9%
+operating_income_margin	11.1%	12.0%	(0.9) pts	22.9%	19.9%	3.0 pts
+adjusted_ebitdare_usd_thousands	17,643	17,803	(0.9)%	88,063	73,986	19.0%
+adjusted_ebitdare_margin	25.3%	26.7%	(1.4) pts	34.4%	32.4%	2.0 pts
+occupancy	65.2%	64.2%	1.0 pts	72.5%	73.0%	(0.5) pts
+adr_usd	232.93	230.01	1.3%	269.80	250.64	7.6%
+revpar_usd	151.97	147.75	2.9%	195.51	182.92	6.9%
+total_revpar_usd	441.21	422.29	4.5%	545.55	486.66	12.1%
+# source: Ryman Hospitality Properties 8-K exhibit 99.1, Q3 2026 results, https://www.sec.gov/Archives/edgar/data/0001040829/000110465926121676/tmb-ex99d1.htm, read 2026-12-15 about 22:41 ET through WebFetch (a summarising reader: figures transcribed by that reader, not by a direct parse; re-check at the filing before citing). Total RevPAR = all hotel revenue (rooms, banquets, food, other) per available room.

@@ -1,0 +1,30 @@
+site	time_et_2026-12-15	how	result	disposition
+disneyworld.disney.go.com/online-package-terms-conditions-2027/	~22:38	WebFetch	answered	used (package terms)
+disneyworld.disney.go.com/faq/resorts/resort-deposit/	~22:38	WebFetch	answered, navigation only	not useful
+disneyworld.disney.go.com/room-only-terms-conditions/	~22:39	WebFetch	404	wrong path, not a stop; official 2027 room-only terms NOT found
+disneyworld.disney.go.com/resorts/caribbean-beach-resort/rates-rooms/	~22:40	WebFetch	answered; date-and-guest form, no prices	booking form NOT driven
+disneyworld.disney.go.com/resorts/benefits/, /guest-services/parking/, /guest-services/early-entry/	~22:46	WebFetch	answered	used
+disneyworld.disney.go.com/lightning-lane-passes/	~22:46	WebFetch	answered, content truncated	not used
+plandisney.disney.go.com (Disney's own Q&A panel)	~22:39	WebFetch	answered	used, labelled secondary (panelist answer)
+smallworldvacations.com (travel agency)	~22:39	WebFetch	answered	used, secondary (2025 room-only terms)
+touringplans.com rate pages	~22:40 to 22:47	WebFetch x3, then curl plain client x9 (one per hotel-year, 3-6 s apart)	all 200	used, secondary (unofficial rack rates)
+sec.gov Ryman 10-Q htm	~22:41	WebFetch	answered; page text truncated at 48,697 characters before the MD&A	not a stop; MD&A not readable this way
+sec.gov Ryman 8-K exhibit 99.1	~22:42	WebFetch	answered	used
+sec.gov Disney FY2024 10-K htm	~22:46	WebFetch x3 (offsets 0, 100000, 200000)	answered; key-metrics table beyond the readable text	not a stop
+thewaltdisneycompany.com annual report PDFs (FY2024, FY2022)	~22:48	WebFetch (PDF saved, parsed locally with pdfminer)	answered (an earlier guess at the FY2022 path gave 404)	used
+occc.net	~22:39	WebFetch	answered	used (newsroom, blog, home)
+occc.net/Calendar	~22:39	WebFetch	404	wrong path
+events.occc.net	22:40:13	WebFetch (answered, empty shell), then curl plain client	curl: HTTP 403 Akamai "Access Denied" page, no other message	JUDGEMENT CALL: treated as a bare 403
+events.occc.net	22:40:17	ONE logged curl try, browser-style client name	200, page shell only; events load by script	no further request; event list not read
+rosencentre.com, expofp.com	~22:41	WebFetch	answered	used, secondary
+luminik.io	~22:41	WebFetch	bare 403	no browser-style try made; not used (not counted as a stop)
+visitorlando.org blog posts	~22:40	WebFetch	answered	used
+hvi.hvs.com	~22:42	WebFetch	answered	used, secondary
+disneytouristblog.com	~22:45	WebFetch	answered	used, secondary
+insidethemagic.net	~22:47	WebFetch	answered	used, secondary
+aol.com article	~22:46	WebFetch	404	not a stop
+disneyfoodblog.com	~22:43	WebFetch bare 403, then ONE logged curl try with browser-style name at 22:43:18	403 with a challenge marker in the page	STOP
+google.com/travel	~22:44	WebFetch	no content returned (truncated)	not readable; not retried
+hilton.com	~22:44	WebFetch bare 403, then ONE logged curl try with browser-style name at 22:44:24	403 error page	STOP
+booking.com	~22:45	WebFetch, one ordinary request	empty page (consistent with a script challenge)	treated as STOP, not retried
+# Not tried (stopped or refused earlier tonight per PROME's list): queue-times.com, thrill-data.com, allears.net, occompt.com, costar.com, Google Trends, forbes.com, axios.com, deadline.com, variety.com, hollywoodreporter.com, puck.news. SEC API not called (SEC_CONTACT not set). CME never. Quartr not called. No sign-in, no account, no booking, no availability search submitted on any site.
