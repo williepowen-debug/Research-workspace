@@ -16,6 +16,11 @@
 
 ---
 
+## December 15, session 54 — `MAR-32` boundary and Disney watch read 0
+
+- **CARRIED (secondary reprints of the Comptroller, read 12/15; primary occompt.com STOPPED):** Orange County TDT Nov-2025 **$34,563,900** (+8.7%; West Orlando News 2026-01-21) · Dec-2025 **$34,329,900** (+8.1%; West Orlando News 2026-02-08 and Visit Orlando blog) ⇒ `MAR-32` illustration **$68,893,800**. Arithmetic cross-check vs county statements: Nov-2024 $31,788,300 × 1.0873; Dec-2024 $31.7M × 1.081 ≈ $34.3M. The `$34,563,900` figure carried since s53 had no recorded source until tonight.
+- **VERIFIED (publisher page, vendor unnamed):** Visit Orlando week ending 2026-12-05 occupancy 69.2% (−3.4%), room night demand −3.9%, ADR $213.82 flat; week ending 11-28 63.6% (+0.9%), demand +0.4%, ADR $191.05 (+7.2%).
+
 ## December 8, session 50 — AZ-01 November grade
 
 - **VERIFIED-PRIMARY:** Realtor.com newest 202611 (S3 Last-Modified 2026-12-07 19:11Z, pulled 12/08 09:31 ET): AZ 32,974 / US 1,161,659 ⇒ excess **+34.6pp** CRITICAL. Sep +31.7 reproduces; Oct revised +35.3 → **+35.4** (AZ 32,340 → 32,353).

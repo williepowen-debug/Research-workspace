@@ -1,6 +1,7 @@
 # MARCO STATUS
-**Last Updated:** 2026-12-15 20:5x ET (session 53, PROME prome-737 in-session owner task on Will's Disney idea, Claude Code / Opus 5.5) | **Thesis:** v3.3 | **Status:** 🟠 ELEVATED
-**This session in one line (s53, Tue 12/15 night):** **Disney short idea, tourism leg (Will 20:25/20:38 ET): no visitor-volume case.** Canadians are **1.46% of Orlando visitors** (1,119,300 of 76.7M, 2025; Florida 2.2%) ⇒ their −13% fall moves Orlando volume ~−0.2%/yr; Orlando demand through Oct 2026 flat-to-up (Orange tourist tax Oct **+8.61%**, B3; MCO Sep **−1.2%**; overseas at MCO YTD **+4.80%**, Brazil +13.7%); softness is Universal and promotions (Comcast parks Q3 EBITDA −17.1%). **StatCan November: Canadian 2-yr stack −22.23%, first month above −25% in 13 (`VX-1.01` BREACHED holds on its ≥15%-for-6-months clause).** Note → `domain/sources/TOURISM/2026-12-15_disney-tourism-leg_orlando-demand.md`; `KB-CAN-58`, `KB-IVF-51/-52`. Stops: BTS TranStats (second dropped connection), occompt.com, CoStar, Google Trends. No score, band, threshold or prediction moved.
+**Last Updated:** 2026-12-15 21:53 ET (session 54, PROME prome-737 in-session owner task on Will's 21:41 ET ruling, Claude Code / Opus 5.5) | **Thesis:** v3.3 | **Status:** 🟠 ELEVATED
+**This session in one line (s54, Tue 12/15 late):** **Will ruled 925 A and ordered a weekly Disney watch (21:41 ET).** `MAR-32` REGISTERED at 65% (locked): Orange County tourist tax Nov + Dec 2026 > Nov + Dec 2025, boundary **$68,893,800** (Nov-25 $34,563,900, Dec-25 $34,329,900; Comptroller via West Orlando News and Visit Orlando; county PDFs stopped), CHOSEN deadline 2027-03-31, fallback order named. Weekly watch spec + read 0 → `domain/sources/TOURISM/DISNEY_WEEKLY_WATCH_SPEC.md`: Orlando rooms **week ending 12/05 −3.9% on a flat $213.82 rate** (Thanksgiving +0.4% / +7.2%) (`KB-IVF-53`); Disney World's public spring 2027 offers match 2026's maximums; wait times UNAVAILABLE tonight (queue-times.com and thrill-data.com challenged; stops). New tool `tools/visit_orlando_weekly.py`. No score, band or threshold moved.
+**Prior session (s53, 12/15 night, Disney tourism leg):** line rotated verbatim 12/15 s54 → `domain/sources/_archive/STATUS_rotated_s53_20261215.md`.
 **Prior sessions (s51–s52, 12/08–12/13):** header lines rotated verbatim → `domain/sources/_archive/STATUS_rotated_s53_20261215.md`.
 **Prior sessions (s43–s50, 11/29–12/08):** pointer list rotated verbatim 12/15 → `domain/sources/_archive/STATUS_rotated_s53_20261215.md`.
 
@@ -56,6 +57,7 @@
 | # | Prediction | Timeframe | Conf | Notes (dated per row) |
 |---|-----------|-----------|------|-------|
 | ✅ | **Resolved: `MAR-29` HIT 12/04 (90%; Nov +573K YoY) · `MAR-28` MISS 12/01 (58%; count −0.32%) · `MAR-30` MISS 12/01 (62%; RevPAR +2.7%) · `MAR-11` CONFIRMED 11/16 (H-2A FY2026 435,980 > 425K)** — Outcome cells in `thesis/PREDICTIONS.tsv`; revision watches on the docket. Archive pass 12/03: MAR-11 row removed from this table. | — | — | Brier 0.0100 / 0.3364 / 0.3844 (MAR-29/28/30); mean of the three 0.2436 |
+| 32 | Orange County tourist tax Nov + Dec 2026 > Nov + Dec 2025 (nominal; > $68,893,800 illustration, recompute on the releases' prior-year figures; equal = NO) | ~2027-02-08; CHOSEN deadline 2027-03-31 | **65%** (locked, WQ-925 A) | New 12/15 s54 on Will's word. Rooms × rate: YES can come on price while visitors fall, so NO is the informative outcome; 2025 shutdown eases the base. Resolver Comptroller release (site stopped 12/15) → fallback Visit Orlando blog → West Orlando News → other press quoting exact dollars. Full letter `thesis/PREDICTIONS.tsv`. |
 | 31 | Census V2026 FL net domestic migration below zero | ~Dec | **35%** | New 11/5. Window closes before Amendment 3. |
 | 14 | CA produce prices +15% | H2 2026 | **6%** ↓ | **Sep fresh F&V +3.85%** — 4th straight sub-6% print, ~11.2pp below the bar. **Oct-2025 has no BLS value ⇒ only Nov + Dec are gradable.** The row's own 'candidate for FAILED at the Oct/Nov prints if <6%' now runs on November alone. Residual is non-Channel-1 (weather). |
 | 12 | Central America remittances −10% (reversal) | H2 2026 | **8%** ↓↓ | 9/24 35→8% on the central banks' own data: regional Jan–Jul **+7.2%**, July **+3.7%** — decelerating, not reversing; Sep–Dec must average **−16.4%**. Resolver ~late Jan 2027. `KB-REM-08`. |
@@ -70,17 +72,16 @@
 **Imminent (next ~7 weeks):**
 | Date | Event | Priority |
 |------|-------|----------|
-| ✅ **Dec 1** | LVCVA October (`MAR-30` MISS) · Banxico October (`MAR-28` MISS) — both graded s46 | 🟡 |
 | 🟡 **~Dec 29 / ~Jan 4 (est.)** | LVCVA November (context) · Banxico November + `MAR-28` revision watch | 🟡 |
 | 🟡 **~Dec 10–14 (est.)** | BTS September (TranStats posts month M in the 2nd week of M+3; `KB-APT-52`) | 🟡 |
 | 🟡 **~Dec 28 (est.)** | NTTO November (first post-flood NTTO month) | 🟡 |
-| ✅ **Dec 4** | **GRADED s48: `MAR-29` HIT, THESIS v3.3** — was: BLS November CPS — `SDL-01`'s next gradable print (`MAR-29`) + the THESIS pre-reg (BLS schedule, verified 10/21; Oct-25 missing; carry `KB-WFD-19`). Run `tools/sdl01_pull.py --month 2026-11`; line 31,955k (Nov-25 32,205k); pull early (shared API limit) | 🔴 |
-| ✅ **Sat Dec 12** | **Federal-lapse risk CLEARED: the stopgap was signed Sat 12/12, funded to 2027-03-19 (relayed from PROME's 12/13 brief, HAWK's lane; not read at the law by MARCO).** BLS state November (12/18), NTTO November, BTS September, Census V2026 (`MAR-31`), the H-2A court dates and the 1/8 CPS no longer wait on a lapse (docket notes 12/13). | 🟢 |
 | 🟠 **Dec 24 / Dec 30** | H-2A court: next joint report (12/24, computed) · DOL's replacement wage rule due and the 2025 rule vacated (12/30) (`KB-WFD-34`) | 🟠 |
+| 🟡 **Mon Dec 21, then weekly** | **Disney weekly watch read 1** (Will-ordered 12/15; reports only, no band) — spec `domain/sources/TOURISM/DISNEY_WEEKLY_WATCH_SPEC.md` | 🟡 |
+| 🟠 **~Jan 8 / ~Feb 8 2027** | Orange County tourist tax November / December 2026 — **`MAR-32` resolves on December** (deadline 2027-03-31) | 🟠 |
 | 🟡 **Jan 8 2027** | BLS December CPS — `SDL-01` monthly letter (line 32,176K on Dec-25 32,426K); first test of the v3.3 "flow ended" reading | 🟡 |
 | 🟡 **~Dec → 2027-02** | **`MAR-24` resolver = BTS Q3** on the first pull dated ≥2027-02-01, carrier-adjusted beside raw | 🟡 |
 
-*Resolved ✅ rows (11/5–11/25) and the ✅ `ID-01` row → s43 archive, verbatim.* *Full forward docket (StatCan travel, FL Realtors, Banxico state-of-origin, OFLC H-2A, FL airports, ICE Q4, Census annual) → `docket/CALENDAR.md`.*
+*Resolved ✅ rows (11/5–11/25) and the ✅ `ID-01` row → s43 archive, verbatim; ✅ Dec 1, Dec 4 and Dec 12 rows → `_archive/STATUS_rotated_s53_20261215.md` (s54), verbatim.* *Full forward docket (StatCan travel, FL Realtors, Banxico state-of-origin, OFLC H-2A, FL airports, ICE Q4, Census annual) → `docket/CALENDAR.md`.*
 
 ---
 

@@ -16,3 +16,9 @@
 
 
 - **A supermajority bar is on votes cast, so read a poll on decided share (11/5, Amendment 3).** MARCO wrote UNF 50/30/14 as "short of the 60% bar" and carried it to STATUS. On the right denominator it was 50/80 = 62.5%, and the 9/17 poll was 45/75 = 60.0%; the result was 62.01%. The polls never said fail. Before grading a poll against a ballot threshold, drop the undecideds first. Same class as the denominator failures above.
+
+## Rotated 2026-12-15 s54 (verbatim)
+
+- **Routes verified 2026-10-14 (s32):** **e-verify.gov reads via WebFetch** (the 403 was curl-only) · **NV GCB PDFs now 301 → `www.gaming.nv.gov`** (curl -L); each report's newest collection month is a PARTIAL first print vs a FINAL comparator · **Realtor.com national = `RDC_Inventory_Core_Metrics_Country_History.csv`** · **BTS T-100 Intl Segment seats = transtats `FJE` scripted POST** (recipe `domain/sources/TOURISM/2026-10-14_TOUR03_BTS_FJE_seats.md`) — ⚠️ foreign-carrier months can be missing as ZERO with no error: hole-check every read · NTTO Advance workbook has NO Table C (Table A = same total) · MIA Traffic Report index now lists through Aug. Municipal-credit routes (EMMA gate, TX Comptroller Socrata, AZ TPT, S&P/Fitch blocks) → cold tier.
+  - *MIAMI Realtors (FLHSMV leg)* — `wp-json/wp/v2/posts?search=` reads article text; upload PDFs 403 (12/03).
+  - *CalculatedRisk / undated housing slugs* — check the YEAR in the URL (April-2025 vs -2026 collision).
