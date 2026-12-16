@@ -9,6 +9,8 @@
 <!-- INSTALLED 2026-10-30 by DAEDALUS (whole-profile refresh, sixth of the accepted nine). Mode-A: three Opus readers (R1 architecture, R2 ledgers/guards, R3 flows/review), read-only, CREED never launched or messaged; DAEDALUS re-verified every 🔴/🟠 at the artifact. Record: runs/2026-10-30_CREED_REFRESH.md; reader reports runs/2026-10-30_CREED_REFRESH_READERS/ (index CREED_REFRESH_READER_REPORTS.md). Prior body (vintage 8/11–8/20 with banners to 10/21) preserved verbatim at profiles/_prior/CREED_2026-10-30_before_refresh.md (crc32 1581636333). -->
 # Agent Profile — CREED
 
+> **⚠️ STALE 2026-12-16: past its own 45-day clock (body 2026-10-30)**
+
 **Profile vintage:** 2026-10-30 (Mode-A, HEAD `461cbcc82`; CREED not live: last CREED commit `be50a6705` 10/28 23:28, `git status -- AGENTS/CREED/` clean throughout)
 
 **Built by:** DAEDALUS · **Comprehension method:** Mode-A — 3 parallel readers over file clusters, synthesis + artifact re-verification by DAEDALUS

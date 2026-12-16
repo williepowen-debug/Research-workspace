@@ -7,6 +7,8 @@
 <!-- INSTALLED 2026-10-30 by DAEDALUS (whole-profile refresh, fifth of the accepted nine). Mode-A: three Opus readers (R1 architecture, R2 ledgers/guards, R3 flows/review) + DAEDALUS re-verification of every 🔴/🟠 at the artifact. Record: runs/2026-10-30_BROCK_REFRESH.md; reader reports runs/2026-10-30_BROCK_REFRESH_READERS/ (index BROCK_REFRESH_READER_REPORTS.md). Prior body preserved verbatim at profiles/_prior/BROCK_2026-10-30_before_refresh.md (crc32 2446963756). -->
 # Agent Profile — BROCK
 
+> **⚠️ STALE 2026-12-16: past its own 45-day clock (body 2026-10-30)**
+
 **Profile vintage:** 2026-10-30 (Mode-A, HEAD `df8b27000`; BROCK not live: last BROCK commit `7f16f99a6` 10/30 09:13, `git status -- AGENTS/BROCK/` clean throughout)
 
 **Built by:** DAEDALUS · **Comprehension method:** Mode-A — 3 parallel readers over file clusters, synthesis + artifact re-verification by DAEDALUS

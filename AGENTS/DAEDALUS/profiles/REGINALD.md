@@ -5,6 +5,8 @@
 <!-- INSTALLED 2026-10-30 by DAEDALUS (whole-profile refresh, seventh of the accepted nine). Mode-A: four Opus readers (R1 architecture, R2 ledgers/guards, R3 flows/review, R4 per-bank tree), read-only, REGINALD never launched or messaged; DAEDALUS re-verified every 🟠 at the artifact. Record: runs/2026-10-30_REGINALD_REFRESH.md; reader reports runs/2026-10-30_REGINALD_REFRESH_READERS/ (index REGINALD_REFRESH_READER_REPORTS.md). Prior body (vintage 2026-08-07 + banners to 10/21) preserved at profiles/_prior/REGINALD_2026-10-30_before_refresh.md (crc32 1434954275). -->
 # Agent Profile — REGINALD
 
+> **⚠️ STALE 2026-12-16: past its own 45-day clock (body 2026-10-30)**
+
 **Profile vintage:** 2026-10-30 · **FULLY REWRITTEN: 2026-10-30** (Mode-A, HEAD `9f0975860`; REGINALD not live during the read: last REGINALD commit `9ebedf3e2` 10/30 09:15, `git status -- AGENTS/REGINALD/` clean at every reader's start and end check 16:41–16:52)
 
 **Built by:** DAEDALUS · **Method:** Mode-A, 4 parallel readers over file clusters; synthesis + artifact re-verification by DAEDALUS
