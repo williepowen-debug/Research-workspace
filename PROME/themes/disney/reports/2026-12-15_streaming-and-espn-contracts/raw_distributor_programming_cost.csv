@@ -1,0 +1,17 @@
+company,quarter,video_customers_end_000,programming_cost_usd_M,netted_streaming_app_cost_usd_M,programming_per_avg_customer_per_month_reported_usd,programming_per_avg_customer_per_month_with_netted_added_back_usd,basis_note,source
+Charter,Q4 2024,12892,2275,37,58.54,59.49,Charter basis,Charter Q4 2025 release 2026-01-30 (SEC Archives)
+Charter,Q1 2025,12711,2302,47,59.94,61.16,Charter basis,Charter Q1 2026 release 2026-04-24
+Charter,Q2 2025,12631,2253,67,59.27,61.03,Charter basis,Charter Q2 2026 release 2026-07-24
+Charter,Q3 2025,12561,2184,UNKNOWN,57.80,UNKNOWN,actual basis; netted figure not read,Charter Q3 2026 release 2026-11-06
+Charter,Q4 2025,12605,2083,165,55.18,59.55,Charter basis,Charter Q4 2025 release 2026-01-30
+Charter,Q1 2026,12545,2088,218,55.35,61.13,Charter basis,Charter Q1 2026 release
+Charter,Q2 2026,12524,2035,251,54.12,60.79,Charter basis,Charter Q2 2026 release
+Charter,Q3 2026 pro forma incl Cox,13801,2346,286,56.50,63.39,pro forma with Cox; not comparable with earlier rows,Charter Q3 2026 release
+Comcast,Q4 2024,12523,4125,,108.45,,Residential Connectivity & Platforms programming includes international (Sky); divided by DOMESTIC video customers; mixed basis,Comcast Q4 2025 release 2026-01-29
+Comcast,Q1 2025,12096,4107,,111.21,,mixed basis,Comcast Q1 2026 release 2026-04-23
+Comcast,Q2 2025,11771,3998,,111.67,,mixed basis,Comcast Q2 2026 release 2026-07-23
+Comcast,Q3 2025,11515,3952,,113.14,,mixed basis,Comcast Q3 2026 release 2026-10-22
+Comcast,Q4 2025,11270,3950,,115.57,,mixed basis,Comcast Q4 2025 release
+Comcast,Q1 2026,10948,3787,,113.63,,mixed basis,Comcast Q1 2026 release
+Comcast,Q2 2026,10668,3698,,114.05,,mixed basis,Comcast Q2 2026 release
+Comcast,Q3 2026,10394,3624,,114.71,,mixed basis,Comcast Q3 2026 release

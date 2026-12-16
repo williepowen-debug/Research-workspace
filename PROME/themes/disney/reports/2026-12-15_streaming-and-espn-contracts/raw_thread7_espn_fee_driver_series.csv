@@ -1,0 +1,11 @@
+quarter,period,basis_of_the_percentages,fee_line_change,fewer_subscribers_pct,higher_effective_rates_pct,other_terms,source,source_class
+Q1 FY25,Oct-Dec 2024,domestic ESPN affiliate fees only (ESPN+ separate),"$2,345M vs $2,339M, flat",-7,+7,ESPN+ fees +3% on rates,Q1 FY25 10-Q via boardroomalpha mirror (MIRROR),PRIMARY text via mirror
+Q2 FY25,Jan-Mar 2025,domestic ESPN affiliate fees only,"$2,392M vs $2,369M, +1%",-7,+8,"ESPN+ fees: -2% subscribers, +5% rates",Q2 FY25 10-Q via boardroomalpha mirror (MIRROR),PRIMARY text via mirror
+Q3 FY25,Apr-Jun 2025,domestic ESPN affiliate fees only,"$2,214M vs $2,239M, -1%",-8,+7,"ESPN+ fees: -4% subscribers, +5% rates","Q3 FY25 10-Q, Disney IR PDF",PRIMARY
+Q4 FY25,Jul-Sep 2025,release wording only,"about $2.18B domestic affiliate (INFERRED: FY25 10-K minus nine months, ESPN+ Q4 estimated)",UNKNOWN (stated: partially offset by fewer subscribers),UNKNOWN,ESPN DTC (ESPN Unlimited) launched 2025-08-21,Q4 FY25 release 2025-11-13,PRIMARY
+FY25,Oct 2024-Sep 2025,domestic ESPN affiliate and subscription fees,"$10,837M vs $10,781M, +1%",-7,+7,,FY25 10-K via mirror,PRIMARY text via mirror
+Q1 FY26,Oct-Dec 2025,"TOTAL Sports subscription and affiliate fees (now includes ESPN DTC, international)","about $2,983M vs $3,057M, about -2% (derived)",-4,+6,-3% YouTube TV carriage suspension; -1% Star India,Q1 FY26 10-Q via mirror; Q1 FY26 call (analyst: 'improvement from the 7% to 8%'),PRIMARY text via mirror
+Q2 FY26,Jan-Mar 2026,total Sports subscription and affiliate fees,"$3,251M vs $3,080M, +6%",-3,+6,+3% NFL Transaction,"Q2 FY26 10-Q, Disney IR PDF",PRIMARY
+Q3 FY26,Apr-Jun 2026,total Sports subscription and affiliate fees,"$3,142M vs $2,899M, +8%","not stated (5 + 4 = 9 vs 8: about -1% unexplained, INFERRED)",+5,"+4% NFL Transaction; a network carriage dispute (Comcast, NFL Network) named in release","Q3 FY26 10-Q, Disney IR PDF",PRIMARY
+Q4 FY26,Jul-Oct 3 2026 (14 weeks),total Sports subscription and affiliate fees,"$3,422M vs $2,908M, +18%",not stated (8 + 6 + 4 = 18),+6,+8% extra week; +4% NFL Transaction,Q4 FY26 release 2026-11-17; Q4 tables on disk,PRIMARY
+FY26,Oct 2025-Oct 3 2026 (53 weeks),total Sports subscription and affiliate fees,"$12,798M vs $11,944M, +7%",-2,+6,+3% NFL; +2% extra week (terms sum to +9 vs +7 actual),FY26 10-K p.37 (raw_fy26_10k.txt line 4008),PRIMARY

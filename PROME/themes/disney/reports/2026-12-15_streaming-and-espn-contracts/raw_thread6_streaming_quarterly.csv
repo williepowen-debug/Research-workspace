@@ -1,0 +1,11 @@
+quarter,line_perimeter,revenue_usd_M,subscription_fees_usd_M,operating_income_usd_M,more_subscribers_pct,higher_effective_rates_pct,other_terms,Disney+_domestic_subs_M,Disney+_intl_subs_M,Hulu_total_subs_M,Disney+_domestic_ARPU,Hulu_SVOD_ARPU,source
+Q1 FY25,DTC (incl Hulu Live),6072 (5546),5065 (4507),293 (-138),+6,+9,FX -2,56.8,67.8,53.6 (sum),7.99,12.52,Q1 FY25 release and 10-Q (mirror)
+Q2 FY25,DTC,6118 (5642),5215 (4805),336 (47),+3,+9,FX -2; Star India -1,57.8,68.2,54.7,8.06,12.36,Q2 FY25 release and 10-Q (mirror)
+Q3 FY25,DTC,6176 (5805),5215 (4729),346 (-19),+4,+8,Star India -1; FX -1,57.8,69.9,55.5,8.09,12.40,Q3 FY25 release and 10-Q
+Q4 FY25,DTC,6248 (5783),about 5277 (4755) derived,352 (253),UNKNOWN,UNKNOWN,"Hulu +8.6M in quarter, tied to Charter deal",59.3 (last),72.4 (last),64.1 (last),8.09,12.20,Q4 FY25 release 2025-11-13
+FY25,DTC,,20772 (18796),,+4,+8,FX -1; Star India -1,,,,,,FY25 10-K (mirror)
+Q1 FY26,"SVOD (excl Hulu Live, Fubo)",5346 (4816),4424 (3928),450 (261),not stated,not stated,,not reported,not reported,not reported,not reported,not reported,Q1 FY26 release 2026-02-02
+Q2 FY26,SVOD,5486 (4862),4708 (UNKNOWN),582 (310),not stated ('subscriber growth'),not stated,FX favourable,n/r,n/r,n/r,n/r,n/r,Q2 FY26 release 2026-05-06
+Q3 FY26,SVOD,5532 (4972),4715 (4116),712 (329),+9,+3,FX +1; ad rates -4,n/r,n/r,n/r,n/r,n/r,Q3 FY26 release 2026-08-05
+Q4 FY26,"SVOD, 14 weeks",6050 (5081),5127 (4201),824 (402),+10,+2,+9 extra week; ad rates -6,n/r,n/r,n/r,n/r,n/r,Q4 FY26 release and tables 2026-11-17
+FY26,SVOD,22414 (recast),18974,2568 (1302),,,margin 11.5%,,,,,,Q4 tables tab 14; reporting-change 8-K

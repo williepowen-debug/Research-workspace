@@ -1,0 +1,28 @@
+Thread 7 reconciliation arithmetic (reader's arithmetic, 2026-12-15; inputs PRIMARY unless marked)
+
+Nielsen point to point Sep 2025 -> Sep 2026: -11.5%  (rounding bounds: -13.0% to -9.9%)
+Nielsen point to point Sep 2024 -> Sep 2025: -7.6%
+Fiscal-year average, straight-line between September points (INFERRED): FY25 63.5, FY26 57.5, change -9.4%
+FY25 domestic ESPN affiliate+subscription $10,837M; Q1-Q3 affiliate 6951, ESPN+ 1270; Q4 combined 2616
+  if Q4 ESPN+/DTC fees were $400M, FY25 domestic linear affiliate fees about $9167M
+  if Q4 ESPN+/DTC fees were $450M, FY25 domestic linear affiliate fees about $9117M
+
+Domestic linear drag at -7.0% of about $9130M = -$639M
+Domestic linear drag at -9.4% of about $9130M = -$858M
+Domestic linear drag at -11.5% of about $9130M = -$1050M
+Disney's stated FY26 'fewer subscribers' -2% of $11,944M = -$239M
+  gap to explain at -7.0%: $400M
+  gap to explain at -9.4%: $619M
+  gap to explain at -11.5%: $811M
+
+Candidate offsets (each a candidate, none tested):
+  ESPN Unlimited at Antenna's 1.7M paying (Oct 2025, SECONDARY) x $29.99 x 12 = $612M a year at list price (upper bound; bundles allocate less)
+  ESPN+ (24.1M at $6.40 ARPU, Jun 2025, last disclosed) = $1851M a year; each +10% of those subscribers = $185M
+  Residual in the FY26 decomposition: terms sum to +9% vs actual 7.15% -> -1.85 points = $-221M unexplained (rounding can be up to about 2 points)
+
+Sizing:
+  One point of Sports subscription and affiliate fees (FY26 $12,798M) = $128M = 0.65% of FY26 segment operating income $19,728M
+  Effective-rate growth 6% -> 0% on about $9.1B domestic linear affiliate = $548M a year = 2.8% of segment OI
+  Tiering removes 5M homes at $10/month (SECONDARY fee estimates) = $600M a year = 3.0% of segment OI
+  Tiering removes 5M homes at $15/month (SECONDARY fee estimates) = $900M a year = 4.6% of segment OI
+  Blackout: YouTube TV about $110M operating income over about 15 days = about $7.3M a day

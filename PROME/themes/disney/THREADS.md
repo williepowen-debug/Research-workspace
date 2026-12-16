@@ -24,8 +24,8 @@ States: QUEUED · RUNNING · REPORTED (PROME has read it) · CHECKED (a second r
 | 3 | Optional purchases go first | Are paid extras selling out later or being cut in price? | Household B | `reports/2026-12-15_optional-spend-and-vacation-club/` | REPORTED; check running |
 | 4 | Vacation Club strain | Are Disney's most committed customers buying less or selling? | Household B | same | REPORTED; check running |
 | 5 | Can Disney keep up its cash returns? | How binding is the gap between free cash flow and buybacks plus dividends? | Stock story A | `reports/2026-12-15_stock-story-threads/` | CHECKED: holds with corrections |
-| 6 | Streaming renewals at full price | Do promotional subscribers stay at the higher price? | Stock story B | `reports/2026-12-15_streaming-and-espn-contracts/` | RUNNING |
-| 7 | ESPN's contract protection | Do guaranteed fees hide subscriber losses until renewal? | Stock story B | same | RUNNING |
+| 6 | Streaming renewals at full price | Do promotional subscribers stay at the higher price? | Stock story B | `reports/2026-12-15_streaming-and-espn-contracts/` | REPORTED; check running |
+| 7 | ESPN's contract protection | Do guaranteed fees hide subscriber losses until renewal? | Stock story B | same | REPORTED; check running |
 | 8 | The rise is a market rotation | Does Disney give back relative strength when technology rebounds? | Stock story A | `reports/2026-12-15_stock-story-threads/` | CHECKED: holds with corrections |
 
 ## Already owned elsewhere (not re-run here)
@@ -135,6 +135,39 @@ States: QUEUED · RUNNING · REPORTED (PROME has read it) · CHECKED (a second r
 - **Not read:** same-date prices at named nearby hotels (two hotel sites refused); the convention centre's full calendar; Ryman's wording on Gaylord Palms.
 - **Proposal, Will's to decide:** a convention-week flag on MARCO's weekly Orlando hotel row, about 5 minutes a week.
 
+### Thread 6: streaming renewals. REPORTED 2026-12-15 22:58 ET; check running
+
+**Verdict: the renewal cliff is small; the bigger finding is that streaming is a weaker counterweight than the thesis said.**
+
+| What | Reading |
+|---|---|
+| The thesis's "subscribers +2%" | NOT a streaming figure: it is the whole Entertainment fee line. PROME's error, corrected in the thesis |
+| Streaming subscription revenue, last two quarters of fiscal 2026 | more subscribers added 9% and 10%; price added 3% and 2%, although list prices rose about 17% to 20% in October 2025 |
+| Why price adds so little | part of the volume is cheap: subscribers handed out inside pay-TV packages (Charter) and promotional sign-ups |
+| The $4.99 to $12.99 step-up for the Black Friday 2025 group | between −$34M and +$128M a year on the reader's assumptions, under 0.7% of segment profit; revenue rises if more than 38% stay |
+| Last year's Black Friday sign-ups, industry-wide | 52% still subscribed at month 10, 36% at month 12 (Antenna, a panel firm, secondary, 2026-12-08) |
+| Disclosure | Disney stops reporting streaming profit from the February 2027 report |
+
+- **Shows first:** streaming revenue in the report of about May 2027; the February report is muddied by the repeated 2026 offer.
+- **Not established:** Disney's own count of Black Friday 2025 sign-ups or their retention.
+
+### Thread 7: ESPN's contracts. REPORTED 2026-12-15 22:58 ET; check running
+
+**Verdict: CATO's mechanism is not supported; a related one is.**
+
+| What | Reading |
+|---|---|
+| Minimum guaranteed fees at ESPN's cable contracts | no evidence found. Disney's accounts say fees follow the distributor's actual customers |
+| What contracts do protect | the rate, and how widely ESPN must be carried (a reported 85%, later 80%, floor at Charter; press only) |
+| The 11.5% against 2% conflict | different measures. Disney's figure now covers all Sports fees including ESPN's own streaming service, so sign-ups offset cable losses inside it (a candidate; Disney does not split it) |
+| Disney's "fewer subscribers" drag | −7% to −8% a quarter in fiscal 2025 on cable fees alone; −4%, −3%, then not stated, in fiscal 2026 on the wider line |
+| Renewals | Disney's annual report: contracts with unnamed distributors expire in fiscal 2027 (to about 2027-10-02). No source dates any single contract |
+| The distributors | Charter's programming cost per customer about flat ($59.5 to $61.2 a month with app costs added back); Comcast's +1.4%; ESPN's rate rose 6% |
+
+- **Size:** rate increases stopping is about $548M a year (2.8% of segment profit); ESPN moved to a sports tier at one distributor $600M to $900M; a 15-day blackout about $110M.
+- **Reader's unscored odds:** some blackout at a US distributor in fiscal 2027 about 40%; a week or more at a top-five distributor about 25%.
+- **Leading signs:** Charter's and Comcast's reports in late January 2027; press reports of a dispute.
+
 ## New threads found along the way
 
 Opened 2026-12-15 22:53 ET on Will's word at 22:52 ET, verbatim: "as you work if you discover other promising ideas or threads to investigate please make note of them.  You have permission to expand your research into worthy targets". Each entry: what was noticed, where, and whether it was taken up.
@@ -145,4 +178,5 @@ Opened 2026-12-15 22:53 ET on Will's word at 22:52 ET, verbatim: "as you work if
 | N2 | Who has been buying Disney since October, and how crowded is it? Disney has moved against technology more than on 99% of days since 2014. Short interest, fund ownership changes and options positioning would say whether the "safe" holders could leave together | thread 8 report | TAKEN UP: same reader |
 | N3 | Last year's larger buyback was paid "largely" with one-off cash. This year's plan has no named one-off and $7.4B of debt comes due, with a $5.25B bank line to renew in February 2027 | thread 5 report | noted; covered by thread 5's leading signs |
 | N4 | Vacation Club contracts listed for resale at one broker were up 80% on a year earlier, and loan delinquencies on club mortgages were not readable | thread 4 report | noted; inside the proposed monthly line |
-
+| N5 | Disney stops reporting streaming profit from the February 2027 report, after ending subscriber counts. What else changes in the new segment reporting, and does it hide the lines this thesis watches? | thread 6 report | noted; to be read at the February report |
+| N6 | Which ESPN distribution contract expires in fiscal 2027? Disney's annual report says some do and names none. Comcast (2021 deal) and Dish (2022, in litigation) are candidates only | thread 7 report | noted |
