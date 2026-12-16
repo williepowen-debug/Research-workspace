@@ -73,6 +73,7 @@ Listed so they are not mistaken for PROME work, and so their standing instructio
 | Git guard | PROME | State and residual: `PROME/tools/tests/ACCEPTANCE_git_guard_reset_2026-11-06.md`; residual row D:L1079 (RESOLVED 2026-11-11: decided LEAVE, no fourth read). |
 | Theme home | PROME (librarian) | **ELLISON** (the Ellison / AI-debt financing web: Oracle credit · Skydance/WBD LBO · the pledged-share collateral loop · SoftBank/OpenAI · Musk) → [`themes/ellison/`](themes/ellison/) — created 2026-10-23 00:1x ET (prome-e7) at Will's word; twelve reader reports + synthesis §1–11 from the 10/22 sweep, one thesis with falsifiers, catalysts.tsv. Lightweight, PROME-owned; VULCAN/LIQUID feed by packet. Not a fleet member. |
 | Theme home | PROME (librarian) | **ASCL** (biotech / pharma / healthcare) → [`themes/ascl/`](themes/ascl/) — created 2026-10-22 (session prome-df) at Will's word; lightweight (no desk, no inbox); eight MRNA-event ideas + two theses + catalysts.tsv. Upgrade path to a full desk documented in its README. Not a fleet member. |
+| Theme home | PROME (librarian) | **DISNEY** (Will's short idea: price outruns the consumer; parks and ESPN) → [`themes/disney/`](themes/disney/) — created 2026-12-15 (session prome-737) at Will's word; read `FRONT.md` first; living thesis, corrections list, registered predictions, price tracker, desk notes, weekly notes from Mon 12/21. Upkeep routine and citation standard: the folder's README. Not a fleet member. |
 
 ---
 

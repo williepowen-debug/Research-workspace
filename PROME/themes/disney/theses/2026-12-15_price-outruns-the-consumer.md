@@ -156,8 +156,8 @@ His words: "I do see some other threats to disney.  If the Marvel universe conti
 2. The wait-time conflict: waits down 6% to 13% this summer against a reported +3% attendance. Which is right?
 3. What drove the 12/14 and 12/15 travel selloff? (candidate only: a Jefferies downgrade of Expedia)
 4. Fiscal 2027 launch and dry-dock costs: not found in Disney's documents.
-5. Is Disney the right vehicle, or Disney against travel names, or a purer name? (TERRY)
-6. What does being early cost to hold until about May 2027? (TERRY)
+5. Is Disney the right vehicle, or Disney against travel names, or a purer name? ANSWERED by TERRY 2026-12-16: Disney outright through a put spread; not against travel (Disney beat travel in all six cases where travel kept falling); not against old media at this size (Comcast is on both sides of an ESPN fight); no purer name exists. `../desk-notes/2026-12-16_TERRY.md`
+6. What does being early cost to hold until about May 2027? ANSWERED by TERRY 2026-12-16: little in time (about $24 on a $390 September-2027 120/110 put spread at an unchanged price, TERRY's model); the larger cost is the bid-ask gap, about $1.05 a spread round trip. TERRY's judgment: NOT YET, no measurable edge (its odds 0.40 against the market's about 0.38).
 7. Disneyland and Southern California: READ 2026-12-16 and checked (`../reports/2026-12-16_disneyland-southern-california/`, banner first). Disney publishes no Disneyland-only figure, so its share of the US parks is UNKNOWN (9.4% of Disney's US hotel rooms; about 36% of the two resorts' park visits on industry estimates). In the October 2026 price round Disney left the lowest and the two highest day tiers, multi-day tickets, annual passes and parking unchanged and raised the four middle tiers by $5 (two fan and trade sources agree; SECONDARY). The $104 lowest day has been unchanged since about 2018, so it is an anchor, not new evidence. Offers were reshuffled toward locals and children in 2026 and are less rich so far for 2027. Anaheim's hotel tax fell 1.5% in the year to June 2025 (city report, PRIMARY); the year since is UNKNOWN. Reading: consistent with pricing power being capped in Anaheim, but competition, the attraction cycle and local politics fit as well and none is tested. It does not move link 4 (§3). ⚠️ The hotel tax in MARCO's prediction MAR-32 is Orange County, FLORIDA; Anaheim is in Orange County, California.
 8. How much of per-visitor growth is list price and how much is given back in discounts? (Disney does not say.)
 
@@ -211,8 +211,8 @@ Board and full results: `../THREADS.md`. Each report carries a banner listing wh
 |---|---|
 | Decision 925: register MARCO's hotel-tax prediction at 65% | RULED A by Will 2026-12-15 21:41 ET; REGISTERED by MARCO as MAR-32 at 65%: above $68,893,800 for the two months; grade due when December prints (about 2027-02-08), deadline 2027-03-31 |
 | Standing weekly watch (wait times, promotions, Orlando room data; MARCO) | ORDERED by Will 2026-12-15 21:41 ET; first scheduled read Mon 2026-12-21; record `PROME/proposals/2026-12-15_wq925-and-disney-watch-RULED.md` |
-| TERRY | three packets in its inbox, 2026-12-15; answer pending |
-| CARL | Disney household section on its Wed 12/16 wake (DOCKET line 1674) |
+| TERRY | ANSWERED 2026-12-16: NOT YET, WAIT; no card; on its WORTH_A_LOOK list with odds locked at 0.40 (CAL-0023), graded 2027-09-17. `../desk-notes/2026-12-16_TERRY.md` |
+| CARL | DELIVERED 2026-12-16: no credit stress, one early soft sign. `../desk-notes/2026-12-16_CARL.md` |
 
 ## Change log
 
@@ -234,3 +234,4 @@ Board and full results: `../THREADS.md`. Each report carries a banner listing wh
 - **2026-12-16 · prome-737** · 2026-12-16 10:23 ET: Disneyland read and checked. §9 item 7 answered; §3 link 4's "Disneyland froze entry and top tiers" made precise. No link changed state.
 - **2026-12-16 · prome-737** · 2026-12-16 10:29 ET: thread N15 (other timeshare lenders in the same newspaper) read and checked; §10b gained its row. No link changed state.
 - **2026-12-16 · prome-737** · 2026-12-16 10:31 ET: Will ruled rows 926 A and 927 B at 10:30 ET, verbatim "926 A and 927 B". §8: three readings added to the watch. §6: the shelve-or-escalate test set, in two halves that close independently; the ESPN shelve condition is still to be written.
+- **2026-12-16 · prome-737** · 2026-12-16 10:36 ET: TERRY's initial judgment filed: not yet, no measurable edge at today's option prices; best shape a September-2027 120/110 put spread, on its watch list with odds locked. §9 questions 5 and 6 answered; §11 updated. No link in §3 moved.

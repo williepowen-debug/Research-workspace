@@ -4,7 +4,7 @@
 
 ## Verdict
 
-The mechanism is supported and nothing has cracked. Disney's US parks and ESPN, together 53.2% of fiscal 2026 segment profit [10K L4571 · QT L18, L20 · P], grow profit by raising price faster than volume falls. The household-cutback route was tested and came back empty. This is a watch with a written test, not a timed trade.
+The mechanism is supported and nothing has cracked; how Disney could become vulnerable is established, that it is worsening is not (CATO's review, 2026-12-16). TERRY's judgment the same day: not yet, no measurable edge at today's option prices. Disney's US parks and ESPN, together 53.2% of fiscal 2026 segment profit [10K L4571 · QT L18, L20 · P], grow profit by raising price faster than volume falls. The household-cutback route was tested and came back empty. This is a watch with a written test, not a timed trade.
 
 ## Scoreboard: the eight links
 
@@ -47,7 +47,7 @@ The mechanism is supported and nothing has cracked. Disney's US parks and ESPN, 
 | Question | Who | When |
 |---|---|---|
 | Does the soft sign at the top income group confirm? | CARL | Conference Board December (12-22 or 12-29); Bank of America January (about 2027-01-12) |
-| Is anything worth holding while waiting, and what does being early cost? | TERRY (six packets, no answer) | not dated |
+| Is anything worth holding while waiting? ANSWERED by TERRY 2026-12-16: not yet. No measurable edge (TERRY's odds 0.40, the option market's about 0.38); best shape a September-17-2027 120/110 put spread, about $390 at risk for up to $610; waits for a green Disney day plus deeper 2027 park discounts, a named ESPN renewal date, or forecasts under $7.62 | `desk-notes/2026-12-16_TERRY.md` · D-TERRY on vendor option quotes, 10:25 ET 12/16 · S | TERRY grades its locked odds 2027-09-17 |
 | Disneyland: read and checked 2026-12-16. Prices look capped in Anaheim (middle tiers +$5, the rest unchanged in October 2026), but competition and the attraction cycle fit as well; Disney publishes no Disneyland-only figure. Moves no link | `reports/2026-12-16_disneyland-southern-california/` (banner first) | closed for now |
 | Is the foreclosure rise Disney's or every lender's? Checked 2026-12-16: the paper carries one law firm's clients only, so no industry answer. Within that group Disney's unpaid-dues notices led in every window by at least 21 points; loans led in most windows, not all | `reports/2026-12-16_timeshare-foreclosures-industry/` (banner first) | open: do these clients' notices also print in other papers? |
 | Which ESPN contract expires in fiscal 2027? | not assigned | not dated |
