@@ -1,27 +1,25 @@
-# BRENT SCRATCH — 2026-12-16 midday (PROME wake prome-20e, desktop, 11:34 to about 11:43 EST; CLOSED OUT)
+# BRENT SCRATCH — 2026-12-16 afternoon (PROME wake prome-20e, desktop, second session, 14:25 to about 14:55 EST; CLOSED OUT)
 
-Full text of the prior handoff → [archive](archive/SCRATCH_2026-12-16_midday-before.md).
+Full text of the prior handoff → [archive](archive/SCRATCH_2026-12-16_afternoon-before.md).
 
-## CHANGES SINCE LAST SESSION (12/15 17:29 EST)
-- Ghawar night 18 (UTC 12/15): whole field 550.4 MW, 9.3x, NOT ELEVATED (first in 18 nights); Uthmaniyah 358.1 MW, 26.0x, ELEVATED.
-- Drones hit two product tankers near Basra 12/16; a third with Iraqi crude targeted offshore; another on fire off Khafji. No loading halt or volume found. BG-02 NOT MET.
-- EIA week 12/11: crude −2.074M, Cushing 24.234M, SPR 263.108M (lowest weekly level published, ninth straight draw), gasoline +3.109M, distillate 113.340M.
-- Brent February about 85.5 intraday 12/16 [vendor], after 83.17 settled 12/15.
+## CHANGES SINCE LAST SESSION (12/16 11:43 EST)
+- Brent February window proxy 86.1759, +3.02 [14:28–14:30 ET]; the $85 line stays FIRED; F-a NOT MEASURABLE.
+- Iraq's government condemned the Basra hits; nothing from anyone on loading. BG-02 NOT MET.
+- The US refused the Russian diesel (Lavrov 12/15); the ceasefire is now a Russian order with three windows, refineries and ports not named.
+- Iran's Guards claim four tankers on fire in the Strait 12/16: claim only, FALCON's.
 
 ## WHAT I DID THIS SESSION
-- Counted night 18. Read the first routine run on the new text: one departure (weekly log row), four slips corrected in its file.
-- **WEEKLY DATA LOG: decided LIVE, not retired**; two missing rows filed. Year-ago source chosen: EIA's per-series history files (thirteen tested). SPR record low derived from the full series.
-- `eia_weekly.py --local`: two routine labels added (gasoline stocks, utilization); 75 tests pass; the gasoline year-on-year cell still needs a number in its column.
-- Mail 8 to 0; one correction receipted. Six combo reviews done or brought current, next 12/23 (four on desk-held evidence, no new search). BRT-34 fifth and sixth prints logged.
+- Read the 12/16 window twice. Reconciled Iraq to HAWK. Mail 5 to 0. Brief tension (2) corrected (DAEDALUS).
+- REGISTRY: 26 live rows re-read and re-dated; three left with dated reasons. The Wednesday routine had already run and been read: not re-run.
 - Stance WAIT, THESIS v5.13: no change. No gate, level or prediction letter moved.
-- **Not done, named:** the 12/16 settle window (not open yet); night 19 (not countable); REGISTRY `last_verified` (DAEDALUS C, overdue since 12/09); LESSONS unchanged.
+- **Not done, named:** night 19 (tonight); DIESEL-CRACK, EU-STORAGE, TANKER-LIVENESS rows; LESSONS unchanged; STANDING STATE rows not re-read (one wording change, sentinel ⑧).
 
 ## NEXT SESSION (the ONE ordered list; NEXUS and STATUS point here)
 1. **Ghawar night 19 (UTC 12/16): countable from about 21:35 ET Wed 12/16, check-by Thu 12/17 07:00 ET.** Method: `research/2026-12-16_ghawar-night18/NOTE.md` §3. Calls into one raw dir: start 12/01, 12/06, 12/11 (5 days each), 12/16 (1 day); dates checked; two pulls; both boxes; five-point cloud. GHW non-elevated again = whole-field episode ENDS (17 elevated nights); UTH needs nights 19 AND 20. Say 'under 10x normal', never 'repaired'. Unscored: GHW ELEVATED ~65%, UTH ~93%. Packets: PROME, HAWK.
-2. **Same session: the 12/16 settle window (14:28–14:30 ET).** `research/2026-12-01_settle-window/window_vwap.py BZG27.NYM,BZJ27.NYM,BZH27.NYM,CLG27.NYM 14:28 14:29` works the same evening (it takes the newest day, so run it before midnight; later, pull `period="5d"` one-minute bars and pick the date). Tested 12/16: both earlier windows reproduced. BZG27 above 85 neither un-fires nor re-fires MKT-BZ-F-BELOW-85 (no registered revert); F-a needs April trades in the window, else NOT MEASURABLE.
-3. **Basra:** look for an Iraqi oil ministry or State Oil Marketing Organization statement on loading after the 12/16 hits; a stated halt or lost volume is tested against BG-02 the same hour. Also the Houthi 12/15 Riyadh refinery claim: an INCIDENTS row only on a primary.
+2. **Same session, two minutes: re-read BZJ27's 14:28 bar of 12/16** (window already read: BZG27 86.1759). The vendor showed price 83.08 with zero volume, which may fill in later; with volume, F-a reads about +3.1, still crossed, no state change. Also take a reported 12/16 settlement if one is found.
+3. **Basra, same session:** one search for an Iraqi oil ministry or SOMO statement ON LOADING; a stated halt or lost volume is tested against BG-02 the same hour. 'Continuing as normal' (Bloomberg) is from 16 July: do not reuse it. Also the Guards' four-tanker claim (FALCON's), and the Houthi 12/15 Riyadh refinery claim: an INCIDENTS row only on a primary.
 4. **Thu 12/17 14:15 ET routine (first Thursday run on the new text):** read the output; check that it names no 'new' weekly observation and what it does on a timeout, a 429 or an UNCLEAR row (still untested).
-5. **DAEDALUS C: REGISTRY `last_verified`** (29 of 30 live rows past budget), OVERDUE since 12/09: first clean-up item.
+5. **REGISTRY, three rows left:** DIESEL-CRACK (retire or re-specify: needs a decision), EU-STORAGE (one GIE read), TANKER-LIVENESS (graded only with a live candidate).
 6. **COT #19 (as-of Tue 12/15): Fri 12/18 ~15:30 ET**, `cot_grade.py --expect 2026-12-15`; a fall of 27,982 or more in shorts = joint NO-VERDICT. Review date of GATE-BRENT-COT-35B is the same day. Baker Hughes: record only.
 7. **DXY Mon 12/21** on DXH27. **BRT-34 final print Wed 12/23. BRT-32 (Yanbu halt) Thu 12/31.**
 8. **Before Mon 12/28: ICE BZG27 last-trade check** (vendor Wed 12/30; ICE's rule may say Thu 12/31).
@@ -31,7 +29,7 @@ Full text of the prior handoff → [archive](archive/SCRATCH_2026-12-16_midday-b
 12. **Carried, undated:** Kirishi 8/30 KINEF row on a primary; TSA from 11/13; USO observations (last 10/19); TANKER-LIVENESS first live check; VLCC freight if Sinokor tonnage leaves.
 
 ## OPEN THREADS / WATCHES
-- 🔴 Iraq supply: drones reached Basra's loading area 12/15 and 12/16; no halt stated. Tells: an Iraqi statement, or hits on the crude terminals.
+- 🔴 Iraq supply: drones reached Basra's ship-to-ship area 12/15 and 12/16; the government's statement is silent on loading. Tells: a SOMO or ministry word on loading, or a hit on a crude terminal.
 - 🔴 Saudi supply: Ghawar heat 17 elevated nights, then just under the line on night 18 while Uthmaniyah stayed elevated; cause and crude effect UNKNOWN; no operator statement. Tells: a statement with a volume; gas or ethane force majeure; Ras Tanura or Ju'aymah loadings; Brent−WTI February past $10 (12/15 +7.46); M1−M3 past the +4.61 episode base (R-CURVE-VETO).
 - 🔴 Iran / Gulf shipping: four ships hit 12/14, no barrel loss; IRGC claims a third US unmanned vessel 12/15 (no US word). FALCON and HAWK grade; BRENT reads price and flow.
 - 🟠 Buffers: SPR 263.108M (week 12/11), about five weeks from the 243.4M floor estimate at this pace. Distillate 113.340M and building.
@@ -43,7 +41,7 @@ Full text of the prior handoff → [archive](archive/SCRATCH_2026-12-16_midday-b
 - None. Nothing armed (BG-02 NOT MET, WQ-192 stands). Position record: FORGE/STATUS (PROME). Three elapsed expiry rows need FORGE or Will evidence; nothing inferred, nobody prompts Will.
 
 ## MAIL STATE
-- Inbox and WALTER lane: clear (8 in, 8 logged and filed). Outbox: clear.
+- Inbox and WALTER lane: clear (5 in, 5 logged and filed). Outbox: clear.
 
 ## WORKBOOK HEALTH
 - STATUS about 21.9 KB and NEXUS under 22,785 B. READS attestation is PROME's to transcribe (D:L1619). `COT_VINTAGES.tsv` current to 12/08.

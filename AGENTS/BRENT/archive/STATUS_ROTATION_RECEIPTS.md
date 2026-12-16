@@ -30,3 +30,4 @@ Each line points to the archive file that holds a rotated STATUS block, with byt
 **Rotated 2026-12-11 14:48 EST:** STATUS housekeeping (b): 12 verbatim sets (7387 B) → [archive](STATUS_dated_2026-12-11b_rotation.md), crc32 per set in its headers. Same session, earlier: the 12/10 NOW rows, 5 sets → [archive](STATUS_dated_2026-12-11_rotation.md).
 **Rotated 2026-12-15 14:52 EST:** DAEDALUS D: 15 verbatim sets (10556 B) → [archive](STATUS_dated_2026-12-15_rotation.md), crc32 per set in its headers.
 **Rotated 2026-12-16 11:43 EST:** NOW heading, Live item and Last-refresh line, 3 verbatim sets (2068 B) → [archive](STATUS_dated_2026-12-16_rotation.md), crc32 per set in its headers.
+**Rotated 2026-12-16 14:47 EST:** NOW heading, Reference Brent row, Live item row and Last-refresh line, 4 verbatim sets (3527 B) → [archive](STATUS_dated_2026-12-16b_rotation.md), crc32 per set in its headers.
