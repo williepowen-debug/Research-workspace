@@ -16,5 +16,23 @@
     "status": 200,
     "bytes": 438,
     "sha256": "aac359c4e81bb3573c160da6a07e012356009bdb745b5b7f6da40d9b60482916"
+  },
+  {
+    "file": "GLD_issuer_archive.xlsx",
+    "url": "https://api.spdrgoldshares.com/api/v1/historical-archive?exchange=NYSE&lang=en&product=gld",
+    "client": "research-bot/1.0",
+    "requested_utc": "2026-12-16T22:01:27.192862+00:00",
+    "status": 200,
+    "bytes": 546177,
+    "sha256": "98a6ad1044baed168fcea8685fa82d3fec1e633b034f7594555785d4224dc340"
+  },
+  {
+    "file": "par_real_current_month.csv",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-real-yield-curve/csv/current-month.csv",
+    "client": "research-bot/1.0",
+    "requested_utc": "2026-12-16T22:01:27.532519+00:00",
+    "status": 200,
+    "bytes": 474,
+    "sha256": "bc567d3184f3d7b531f9a8607d99723c929e948cffa0ba0197dee1886c035d78"
   }
 ]

@@ -1,6 +1,6 @@
 # MIDAS — TRADE
 # LIVE ledger.
-Last real data refresh: 2026-12-15 (outlook-line table: issuer GLD close and tonnes through 12/14, PRIMARY Treasury real 10Y through 12/15, DXY vendor through 12/15; the October 28 channel table below is history).
+Last real data refresh: 2026-12-16 (outlook-line table: the dollar row only, DXY vendor through 12/16; issuer GLD close and tonnes through 12/14 and PRIMARY Treasury real 10Y through 12/15 in the other rows; the October 28 channel table below is history).
 Last attention check: 2026-12-16
 Content reconciliation: 2026-11-30 key-file sweep (scores re-graded on the 11/27 closes, unchanged; the settlement-source line above corrected to Will's 11/29 rulings; the October research paragraphs and October 28 table below remain labelled history). Earlier: 2026-11-29 fix-now session (outlook lines refreshed, three-month lean NEUTRAL since 11/27, position paragraph FROZEN). Earlier: 2026-11-06 WQ-451 grade. Earlier: 2026-10-28 catch-up (Fed hold, close refresh, ICSG/First Quantum/BEA checks, WQ-522 retired); no new broker-position reconciliation.
 
@@ -47,7 +47,7 @@ The October 20 outlook uses GLD $379.69 on October 19, with LOW-confidence ASSUM
 | One-month upside: GLD close **> $391.08** | Not crossed; window closed November 20 (issuer $322.87) | Window closed, not crossed. |
 | Three-month accumulation: trust **< 1,035.70 tonnes** | **CROSSED** November 20 at 1,034.43 tonnes (issuer); below the line at every issuer close since, highest 1,034.43, and 1,028.74 tonnes December 14 | **Fired: the positive three-month lean is withdrawn to NEUTRAL** (KB-293, 11/27); TERRY sent the withdrawal 11/27. MIDAS-12 untouched. |
 | Three-month rates: real 10Y **≥ 3.00% on 5 consecutive Treasury prints** | PRIMARY high 2.95% (December 3); 2.77% December 15 | Not met; the lean is already neutral. |
-| Three-month dollar: DXY **≥ 105 on 5 consecutive closes** | **Four closes in a row:** 105.67, 105.51, 105.92, 105.72 (December 10, 11, 14, 15), vendor daily mirror; December 15 re-read December 16 (105.81 at 17:01 ET on the day) | **One close short.** A close at or above 105.0 on Wednesday December 16 fires it (KB-342). The lean is already neutral, so the score and the lean would not move; the report to PROME and TERRY is owed. |
+| Three-month dollar: DXY **≥ 105 on 5 consecutive closes** | **Five closes in a row:** 105.67, 105.51, 105.92, 105.72, 106.58 (December 10, 11, 14, 15, 16), vendor daily mirror read December 16 17:01 ET | **FIRED December 16 (KB-353).** The lean was already neutral (November 27), so no score, lean, forecast or position moves. Reported to PROME and TERRY December 16. |
 | Three-month selling: a **second LIQUIDATION-class day by November 5 AND cumulative tonnes ≤ −20 since September 30** | Window closed November 5, not met: no second LIQUIDATION-class day (October 30 failed the tonnes leg) and −15.19 tonnes since September 30 | Graded at `gold/research/2026-11-06_WQ451-L1-grade.md`. |
 
 If any existing three-month invalidation fires, the standing action is to withdraw the positive lean to neutral and report to PROME/TERRY. **The accumulation line fired on November 20; the lean was withdrawn to NEUTRAL and reported on November 27.** This review does not grade an unobserved day or reanchor the outlook.
