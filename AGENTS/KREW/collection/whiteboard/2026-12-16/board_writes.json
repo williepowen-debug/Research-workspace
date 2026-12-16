@@ -1,0 +1,39 @@
+[
+ {
+  "written": "2026-12-16 16:36 ET, after the 12/16 close: THESIS v14, odds shown SUSPENDED",
+  "tool": "db_write (two calls)",
+  "slug": "79d29858-befa-413c-927a-9749cc329418",
+  "idempotencyKeys": [
+   "krew-board-close-20261216-v14",
+   "krew-board-close-20261216-v14b"
+  ],
+  "elements_changed": {
+   "e72": "top summary rewritten",
+   "e2": "odds header: SUSPENDED, v14",
+   "e30": "w 13 (3%)",
+   "e31": "3% x 1001",
+   "e36": "w 286 (65%)",
+   "e37": "65% x 1274",
+   "e22": "$60.54 Wed 12/16 close, y 600",
+   "e21": "odds line 3% (suspended)",
+   "e27": "odds line 65% (suspended)",
+   "e135": "65% on 12/16, suspended",
+   "e308": "65% on 12/16, suspended"
+  },
+  "unchanged": "the drawn price path (to 12/04); the date strip",
+  "result_versions": [
+   9,
+   7,
+   7,
+   7,
+   7,
+   7,
+   6,
+   7,
+   7,
+   7,
+   7
+  ],
+  "bar_scale": "width = 440 x odds; label x = 980 + width + 8"
+ }
+]

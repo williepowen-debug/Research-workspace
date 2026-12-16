@@ -1,0 +1,3 @@
+last KRE close 2026-12-16; failures since 2012-01-01: 138; by year {2012: 51, 2013: 24, 2014: 18, 2015: 8, 2016: 5, 2017: 8, 2019: 4, 2020: 4, 2023: 5, 2024: 2, 2025: 2, 2026: 7}
+10-session windows holding the first session after a failure: 849 of 3751 (22.6%; overlapping)
+2026 failures ['2026-01-30', '2026-05-01', '2026-07-10', '2026-07-17', '2026-08-21', '2026-09-25', '2026-11-27']; if odds were off for two weeks after each (REGINALD's United Fidelity example): 65 of 241 sessions (27%)

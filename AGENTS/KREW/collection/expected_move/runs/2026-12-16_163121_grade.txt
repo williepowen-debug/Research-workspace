@@ -1,0 +1,21 @@
+KREW expected moves, run 2026-12-16T16:31:21-05:00; KRE.csv last bar 2026-12-16 close 60.54; ledger 32 rows
+  GRADE EM-KRW-0031 DAY RV20     base 2026-12-15 -> 2026-12-16: move +0.50% vs band ±1.08% = INSIDE (+0.46 sd)
+  GRADE EM-KRW-0032 DAY RV252    base 2026-12-15 -> 2026-12-16: move +0.50% vs band ±1.28% = INSIDE (+0.39 sd)
+  appended 2 GRADE rows
+
+Record (reading rule v2: exact binomial vs 68.3%; DAY floor 20 grades, WEEK 12; continuous grades beside):
+  DAY  STRADDLE 0/1 inside (0%), exact p 0.32, 95% CI 0-98%, detect 55%: 0%, 80%: 0% | mean |sd| 1.20 (0.80), median 1.20 (0.67), beyond 2 sd 0% (4.6%), interval score 5.80 pts | TOO FEW TO SAY (1 of 20)
+  DAY  RV20     2/6 inside (33%), exact p 0.08, 95% CI 4-78%, detect 55%: 7%, 80%: 0% | mean |sd| 1.48 (0.80), median 1.68 (0.67), beyond 2 sd 33% (4.6%), interval score 5.91 pts | TOO FEW TO SAY (6 of 20)
+  DAY  RV252    2/6 inside (33%), exact p 0.08, 95% CI 4-78%, detect 55%: 7%, 80%: 0% | mean |sd| 1.18 (0.80), median 1.36 (0.67), beyond 2 sd 0% (4.6%), interval score 5.35 pts | TOO FEW TO SAY (6 of 20)
+
+Head to head (README v2: interval-score gap A minus B on common dates; floor DAY 40, WEEK 20; paired t with Holm + Wilcoxon):
+  DAY  STRADDLE vs RV20: 1 common dates, mean gap -3.15 pts | TOO FEW TO SAY (1 of 40); gap NOT READ
+  DAY  STRADDLE vs RV252: 1 common dates, mean gap -2.15 pts | TOO FEW TO SAY (1 of 40); gap NOT READ
+  DAY  RV20 vs RV252: 6 common dates, mean gap +0.57 pts | TOO FEW TO SAY (6 of 40); gap NOT READ
+  DAY straddle minus RV252 on common dates: 1 scaled (mean gap -2.15), 0 unscaled (mean gap None) | TOO FEW TO SAY (20 each)
+
+Bands from base 2026-12-16 close 60.54; targets: DAY 2026-12-17; listed expiries 2026-12-18, 2026-12-24, 2026-12-31, 2027-01-08, 2027-01-15 ...
+  DAY  STRADDLE -> 2026-12-17 (N=1): ±1.64%  59.55 .. 61.53  [LAST]  | straddle $1.12 (raw ±1.85% over 2 sessions) strike 61 exp 2026-12-18; call last 0.33 at 16:05, put last 0.79 at 16:12 (bid/ask call 0.31/0.44 put 0.67/1.09)
+  DAY  RV20     -> 2026-12-17 (N=1): ±1.10%  59.87 .. 61.21  [REALIZED]  | daily sd 1.101% over 20 log returns to 2026-12-16 x sqrt(1)
+  DAY  RV252    -> 2026-12-17 (N=1): ±1.28%  59.76 .. 61.32  [REALIZED]  | daily sd 1.280% over 252 log returns to 2026-12-16 x sqrt(1)
+  scorecard rebuilt: collection/expected_move/SCORECARD.md
