@@ -2,7 +2,12 @@
 
 ## Session Notes
 
-### CURRENT SESSION — 2026-12-15 14:29 ET, start 14:25 ET, PROME prome-436 under class C8 (WALTER SIG-W-20261215-017; brief `PROME/plans/2026-12-15_due-row-wakes-BRIEF.md` § LIQUID), desktop, Claude Code / Opus 5.5
+### CURRENT SESSION — 2026-12-15 20:28 ET, start 20:18 ET, PROME prome-737 in-session owner task on Will's word (20:16 ET "Id like to look into this now"), laptop, Claude Code / Opus 5.5
+- **Context:** spawned from `PROME/`; four boot files read with the bounded reader to eof (root 4 pages, AGENTS 1, USER 3, charter 4). No pull (tree carries PROME's work), no push (PROME pushes). Inbox 3 + 2 → 1 + 0 (VULCAN's Oracle packet held for 12/16). Corrections check rc 0.
+- **Delivered:** Brightspeed ch11 read at source (Kroll Docket 5, 6): credit event YES at one named borrower, funding event NO ($2.5B DIP, Barclays fronting, SOFR + 7.39%; 6 outside proposals). 10.50% 2031 notes meet ICE HY rules (membership INFERRED), removed at the 12/31 rebalance; CCC noise about ±10 bp to 12/30, one-time −8 to −24 after. RC15-3 answered (both labels). My 14:28 ET 'no event' corrected. KB-LIQ-183, -184. STATUS rotated to under 70%. → `research/2026-12-15_brightspeed/NOTE.md`.
+- **Lesson:** a bounded event search at 14:28 ET missed a same-day filing; say 'none found by HH:MM in these sources', not 'no event'.
+
+### EARLIER SESSION — 2026-12-15 14:29 ET, start 14:25 ET, PROME prome-436 under class C8 (WALTER SIG-W-20261215-017; brief `PROME/plans/2026-12-15_due-row-wakes-BRIEF.md` § LIQUID), desktop, Claude Code / Opus 5.5
 - **Context:** spawned from `PROME/`, one bounded session. No pull, no push (brief). Inbox 1 + 7 → 0 + 0. Corrections check rc 0.
 - **Delivered:** 069 leg 1 FIRED on the 12/14 cell (BB 236, CCC +10), leg 4 not; 4 of 5 fired, no new gate consequence; the 9/26 discriminator answer superseded on the letter and routed. Event answer NO (TERRY). Nine tells: IG 101 and HY 385 moving (2026 highs), funding quiet. KB-LIQ-181, -182. → `research/2026-12-15_gate069-leg1/NOTE.md`.
 - **Open follow-ups:** the 12/16 wake (069 12/15 cell, 079, LIQ-12); proposal line only: whether leg 1 should carry a single-B term.
@@ -45,7 +50,7 @@
 
 ### NEXT SESSION
 
-**STATUS §3 is the list.** Wed 12/16 wake recommended for 069, 076 (window closed 12/14: only the W3 close of 12/14 left) and 079 together, with LIQ-12 resolving on the 12/16 13:30 ET operation; the 12/15 FRED cell (12/11 and 12/14 graded) and the DTCC 12/15 file. TIC Tue 12/15 16:00 ET runs (funding law signed 12/12). Oracle results Mon 12/14 after the close (D:L1075, VULCAN first): my legs are Oracle 5Y CDS on the DTCC 12/14 to 12/15 files and the HY/IG cells. Repoint `cftc_tff_rates.py` to publicreporting.cftc.gov before the next 076 window (new episode, own read); until then read W1 by hand there. WQ-864 watch: two lines only. PREDICTIONS.tsv rotation likely at LIQ-12's grade (LIQ-04 Kernel-pinned). Prior block: git history of this file.
+**STATUS §3 is the list.** 12/16 adds (Brightspeed): XCCC holdings as of 12/15, ARCC ex-date, the 12/15 cell's tier labels, interim DIP order. Wed 12/16 wake recommended for 069, 076 (window closed 12/14: only the W3 close of 12/14 left) and 079 together, with LIQ-12 resolving on the 12/16 13:30 ET operation; the 12/15 FRED cell (12/11 and 12/14 graded) and the DTCC 12/15 file. TIC Tue 12/15 16:00 ET runs (funding law signed 12/12). Oracle results Mon 12/14 after the close (D:L1075, VULCAN first): my legs are Oracle 5Y CDS on the DTCC 12/14 to 12/15 files and the HY/IG cells. Repoint `cftc_tff_rates.py` to publicreporting.cftc.gov before the next 076 window (new episode, own read); until then read W1 by hand there. WQ-864 watch: two lines only. PREDICTIONS.tsv rotation likely at LIQ-12's grade (LIQ-04 Kernel-pinned). Prior block: git history of this file.
 
 ### EARLIER SESSION — 2026-12-09 11:19 ET (start 11:13 ET), PROME prome-e4 wake on D:L1527 (Tier 1, C6), desktop, Claude Code / Opus 5.5
 

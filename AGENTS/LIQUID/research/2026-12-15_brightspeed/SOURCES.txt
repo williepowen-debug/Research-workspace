@@ -1,0 +1,32 @@
+# Source extracts for NOTE.md (LIQUID 2026-12-15 evening). Fetched 20:19 to 20:22 ET 12/15, one request each, browser-style client name, no proxy.
+
+## Kroll case page, First Day Orders list, fetched 20:20:34 ET 12/15 (https://brightspeed-ch11.kroll.com/FirstDayOrders1.html), text:
+First Day Orders: Docket Number Document Name Filed Date 20 Order for Joint Administration Signed on 12/15/2026 (Related Doc # 3) 12/15/2026 21 Order Granting Complex Chapter 11 Bankruptcy Case Treatment, Signed on 12/15/2026 (Related document(s):2 Notice of Designation as Complex Chapter 11 Bankruptcy Case) 12/15/2026 22 Order Authorizing the Employment and Retention of Kroll Restructuring Administration LLC as Claims , Noticing and Solicitation Agent (Related Doc # 4) Signed on 12/15/2026. 12/15/2026 84 Interim Order (I) Authorizing the Debtors to (A) Continue Operating Their Cash Management System and Maintain Existing Bank Accounts, (B) Honor Certain Prepetition Obligations Related Thereto and (C) Maintain Existing Business Forms and Books and Records; (II) Granting Administrative Expense Priority to Postpetition Intercompany Transactions; and (III) Granting Related Relief, Signed on 12/15/2026 (Related document(s):11 Emergency Motion) Hearing scheduled for 1/11/2027 at 01:00 PM at telephone and video conference. (gc4) (Entered: 12/15/2026) 12/15/2026 85 Order (I) Authorizing the Debtors to (A) Pay Prepetition Employee Wages, Salaries, Other Compensation and Reimbursable Employee Expenses and (B) Continue Compensation and Benefits Programs and (II) Granting Related Relief (Related Doc # 12) Signed on 12/15/2026. (gc4) (Entered: 12/15/2026) 12/15/2026 86 Interim Order (I) Authorizing the Debtors to Pay (A) Lien Claimants, (B) Critical Vendors and (C) 503(b)(9) Claimants; (II) Authorizing the Debtors to Require Customary Trade Terms; and (III) Granting Related Relief, Signed on 12/15/2026 (Related document(s):13 Emergency Motion) Hearing scheduled for 1/11/2027 at 01:00 PM at telephone and video conference. (gc4) (Entered: 12/15/2026) 12/15/2026 87 Interim Order (I) Authorizing the Debtors to Maintain and Administer Their Existing Customer Programs and Honor Certain Prepetition Obligations Related Thereto; and (II) Granting Related Relief, Signed on 12/15/2026 (Related document(s):14 Emergency Motion) 12/15/2026 88 Order (I) Authorizing Payment of Certain Taxes and Fees and (II) Granting Related Relief (Related Doc # 15) Signed on 12/15/2026. (gc4) (Entered: 12/15/2026) 12/15/2026 89 Order (I) Approving the Debtors' Proposed Form of Adequate Assurance of Payment for Future Utility Services; (II) Approving Adequate Assurance Procedures; (III) Prohibiting Utility Providers from Altering, Refusing or Discontinuing Service; and (IV) Granting Related Relief (Related Doc # 17) Signed on 12/15/2026. (gc4) (Entered: 12/15/2026) 12/15/2026 90 Order (I) Authorizing the Debtors to (A) Redact Certain Confidential Customer Information and (B) Redact Personally Identifiable Information; (II) Approving the Manner of Notifying Creditors of the Commencement of These Chapter 11 Cases and Other Information; and (III) Granting Related Relief (Related Doc # 18) Signed on 12/15/2026. (gc4) (Entered: 12/15/2026) 12/15/2026 91 Emergency Order (I) Extending Time to File (A) Schedules of Assets and Liabilities, (B) Schedules of Current Income and Expenditures, (C) Schedules of Executory Contracts and Unexpired Leases and (D) Statements of Financial Affairs and (II) Granting Related Relief (Related Doc # 19) Signed on 12/15/2026. (gc4) (Entered: 12/15/2026) 12/15/2026 
+
+## BondBloxx XCCC page, fetched 20:21:48 ET 12/15, HTTP 200 (page text contains the word 'challenge' once in its scripts; full data served, not a challenge page). Holding row as of 2026-12-14:
+{"as_of_date":"2026-12-14T00:00:00","country":"US","currency":"USD","cusip":"20753PAD3","etfticker":"XCCC","isin":"US20753PAD33","market_value":2460310.61,"maturity_date":"2031-04-03T00:00:00","px_usd":60.476895,"security_name":"CONNECT HOLDING 10.5% 04/03/31","security_number":"20753PAD3","security_type":"CORPORATE BONDS","sedol":"BNC2P09","shares_held":3770000,"ticker":null,"weight":0.0165}
+Option Adjusted Spread 1,198 
+Yield to Worst 16.81% 
+Closing Price as of 12/14/2026 $31.63 
+
+## ICE Bond Index Methodologies (30 April 2025), https://www.ice.com/publicdocs/data/Bond_Index_Methodologies.pdf, fetched 20:20:58 ET 12/15; p.7:
+Rebalancing 
+
+Unless otherwise specified, the Indices are rebalanced on the last calendar day of the month, 
+based on information available up to and including the third business day before the last business 
+day of the month (the “lock-out date”).  New issues must settle on or before the following calendar 
+month end rebalancing date in order to qualify for the coming month.  No changes are made to 
+constituent holdings other than on month end rebalancing dates. 
+
+Accrued interests and cash 
+
+With the exception of
+Default definition 
+
+Securities are considered in default based on their individual legal terms.  In accordance with this, 
+securities covered by a valid stand-still or forbearance agreement are not viewed in default, nor 
+are instances where a court-appointed administration status prevents acceleration.  A rating of 
+“D” by a major rating agency is not a consideration for default status.  
+
+Any preferred securities 
+p.10-11 table: Securities in legal default are removed at the next month-end rebalancing following the default event, provided the event occurs on or before three business days before the last business day of the month (rebalancing lock-out date). Otherwise the security is removed at the following month-end rebalancing. The security is removed from the index at the market price on the date of removal. Treatment The preferr
