@@ -1,0 +1,45 @@
+######## BEFORE the patch
+== control: rc 0, requests 1
+   Reached at some daily close inside the window [$60.00 at or below, -4.06% from the latest close $62.54]: 32.1% (1,204 of 3,745 starting days from 2012-01-03 to 2026-11-23, about 288 non-overlapping windows; counted as the same per
+   Finished at or below the level at the window's last close (session 13), a separate figure [$60.00 at or below, -4.06% from the latest close $62.54]: 18.7% (699 of 3,745 starting days from 2012-01-03 to 2026-11-23, about 288 non-ov
+   Volatility-matched: reached at some daily close inside the window [$60.00 at or below, -4.06% from the latest close $62.54]: 27.7% (393 of 1,421 starting days scattered between 2012-01-23 to 2026-11-20, about 109 window-lengths, n
+   Volatility-matched: finished at or below the level at session 13 [$60.00 at or below, -4.06% from the latest close $62.54]: 16.6% (236 of 1,421 starting days scattered between 2012-01-23 to 2026-11-20, about 109 window-lengths, no
+== flat bar 2026-11-26: rc 0, requests 1
+   Reached at some daily close inside the window [$60.00 at or below, -4.06% from the latest close $62.54]: 32.2% (1,205 of 3,746 starting days from 2012-01-03 to 2026-11-24, about 288 non-overlapping windows; counted as the same per
+   Finished at or below the level at the window's last close (session 13), a separate figure [$60.00 at or below, -4.06% from the latest close $62.54]: 18.7% (699 of 3,746 starting days from 2012-01-03 to 2026-11-24, about 288 non-ov
+   Volatility-matched: reached at some daily close inside the window [$60.00 at or below, -4.06% from the latest close $62.54]: 27.6% (399 of 1,446 starting days scattered between 2012-01-23 to 2026-11-20, about 111 window-lengths, n
+   Volatility-matched: finished at or below the level at session 13 [$60.00 at or below, -4.06% from the latest close $62.54]: 16.4% (237 of 1,446 starting days scattered between 2012-01-23 to 2026-11-20, about 111 window-lengths, no
+== no bar 2026-12-10: rc 0, requests 1
+   note: MISSING SESSIONS since 2024 (weekday, not a holiday, no bar): 2026-12-10.
+   Reached at some daily close inside the window [$60.00 at or below, -4.06% from the latest close $62.54]: 32.1% (1,203 of 3,744 starting days from 2012-01-03 to 2026-11-20, about 288 non-overlapping windows; counted as the same per
+   Finished at or below the level at the window's last close (session 13), a separate figure [$60.00 at or below, -4.06% from the latest close $62.54]: 18.6% (698 of 3,744 starting days from 2012-01-03 to 2026-11-20, about 288 non-ov
+   Volatility-matched: reached at some daily close inside the window [$60.00 at or below, -4.06% from the latest close $62.54]: 29.5% (545 of 1,846 starting days scattered between 2012-01-20 to 2026-11-20, about 142 window-lengths, n
+   Volatility-matched: finished at or below the level at session 13 [$60.00 at or below, -4.06% from the latest close $62.54]: 18.3% (338 of 1,846 starting days scattered between 2012-01-20 to 2026-11-20, about 142 window-lengths, no
+== nan level: rc 0, requests 1
+   Reached at some daily close inside the window [$nan at or below, +nan% from the latest close $62.54]: 0.0% (0 of 3,745 starting days from 2012-01-03 to 2026-11-23, about 288 non-overlapping windows; counted as the same percentage 
+   Finished at or below the level at the window's last close (session 13), a separate figure [$nan at or below, +nan% from the latest close $62.54]: 0.0% (0 of 3,745 starting days from 2012-01-03 to 2026-11-23, about 288 non-overlapp
+   Volatility-matched: reached at some daily close inside the window [$nan at or below, +nan% from the latest close $62.54]: 0.0% (0 of 1,421 starting days scattered between 2012-01-23 to 2026-11-20, about 109 window-lengths, not ind
+   Volatility-matched: finished at or below the level at session 13 [$nan at or below, +nan% from the latest close $62.54]: 0.0% (0 of 1,421 starting days scattered between 2012-01-23 to 2026-11-20, about 109 window-lengths, not inde
+######## AFTER the patch
+== control: rc 0, requests 1
+   note: CALENDAR LIMIT: closed days and missing sessions are checked for 2024 to 2027 only. Outside those years a bar on a closed day, or a session the source left out without a null row, is not detected and is in the counts.
+   Reached at some daily close inside the window [$60.00 at or below, -4.06% from the latest close $62.54]: 32.1% (1,204 of 3,745 starting days from 2012-01-03 to 2026-11-23, about 288 non-overlapping windows; counted as the same per
+   Finished at or below the level at the window's last close (session 13), a separate figure [$60.00 at or below, -4.06% from the latest close $62.54]: 18.7% (699 of 3,745 starting days from 2012-01-03 to 2026-11-23, about 288 non-ov
+   Volatility-matched: reached at some daily close inside the window [$60.00 at or below, -4.06% from the latest close $62.54]: 27.7% (393 of 1,421 starting days scattered between 2012-01-23 to 2026-11-20, about 109 window-lengths, n
+   Volatility-matched: finished at or below the level at session 13 [$60.00 at or below, -4.06% from the latest close $62.54]: 16.6% (236 of 1,421 starting days scattered between 2012-01-23 to 2026-11-20, about 109 window-lengths, no
+== flat bar 2026-11-26: rc 0, requests 1
+   note: CLOSED-DAY BARS dropped: 1 bar(s) dated on a day the NYSE was closed (2026-11-26); none is in any figure.
+   note: CALENDAR LIMIT: closed days and missing sessions are checked for 2024 to 2027 only. Outside those years a bar on a closed day, or a session the source left out without a null row, is not detected and is in the counts.
+   Reached at some daily close inside the window [$60.00 at or below, -4.06% from the latest close $62.54]: 32.1% (1,204 of 3,745 starting days from 2012-01-03 to 2026-11-23, about 288 non-overlapping windows; counted as the same per
+   Finished at or below the level at the window's last close (session 13), a separate figure [$60.00 at or below, -4.06% from the latest close $62.54]: 18.7% (699 of 3,745 starting days from 2012-01-03 to 2026-11-23, about 288 non-ov
+   Volatility-matched: reached at some daily close inside the window [$60.00 at or below, -4.06% from the latest close $62.54]: 27.7% (393 of 1,421 starting days scattered between 2012-01-23 to 2026-11-20, about 109 window-lengths, n
+   Volatility-matched: finished at or below the level at session 13 [$60.00 at or below, -4.06% from the latest close $62.54]: 16.6% (236 of 1,421 starting days scattered between 2012-01-23 to 2026-11-20, about 109 window-lengths, no
+== no bar 2026-12-10: rc 0, requests 1
+   note: MISSING SESSIONS (1; no bar or a null close): 2026-12-10. A starting day whose window crosses one is not counted.
+   note: CALENDAR LIMIT: closed days and missing sessions are checked for 2024 to 2027 only. Outside those years a bar on a closed day, or a session the source left out without a null row, is not detected and is in the counts.
+   Excluded: 1 of 3,744 starting days, because their next 13 closes cross a known missing session, so the window is incomplete.
+   Reached at some daily close inside the window [$60.00 at or below, -4.06% from the latest close $62.54]: 32.1% (1,202 of 3,743 starting days from 2012-01-03 to 2026-11-19, about 287 non-overlapping windows; counted as the same per
+   Finished at or below the level at the window's last close (session 13), a separate figure [$60.00 at or below, -4.06% from the latest close $62.54]: 18.6% (697 of 3,743 starting days from 2012-01-03 to 2026-11-19, about 287 non-ov
+   Volatility-matched: WITHHELD. A known missing session falls inside the latest 21-session volatility, so today's volatility cannot be matched.
+== nan level: rc 2, requests 0
+   REFUSED: give at least one finite positive level with --above or --below; the script never infers the direction of a question from where the level sits.
