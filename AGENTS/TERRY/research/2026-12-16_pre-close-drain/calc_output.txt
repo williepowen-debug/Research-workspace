@@ -1,0 +1,34 @@
+== FXY (spot 56.47, 14:26 ET) : yen operation, SAM unscored odds
+P(operation by about 2 weeks after the decision) = .10+.83*.20+.07*.65 = 0.311
+ op-day move +2.39% -> FXY 57.82
+   57C ask 0.50: worth 1.19 on the day, 0.10 otherwise; EV 0.44 (net -0.06); breakeven odds 37%
+   58C ask 0.20: worth 0.59 on the day, 0.01 otherwise; EV 0.19 (net -0.01); breakeven odds 34%
+ op-day move +2.58% -> FXY 57.93
+   57C ask 0.50: worth 1.27 on the day, 0.10 otherwise; EV 0.46 (net -0.04); breakeven odds 34%
+   58C ask 0.20: worth 0.64 on the day, 0.01 otherwise; EV 0.20 (net +0.00); breakeven odds 31%
+ op-day move +3.50% -> FXY 58.45
+   57C ask 0.50: worth 1.70 on the day, 0.10 otherwise; EV 0.59 (net +0.09); breakeven odds 25%
+   58C ask 0.20: worth 0.95 on the day, 0.01 otherwise; EV 0.30 (net +0.10); breakeven odds 21%
+   57/59C natural 0.45: op-day value 0.99
+
+== HYG (spot 76.01, 14:26 ET)
+ Jan-15 76/75P natural .55-.20 = 0.35; breakeven 75.65; option-implied P(below breakeven at expiry) 0.44
+ Mar-19 76/73P natural 1.17-.35 = 0.82; breakeven 75.18; option-implied P(below breakeven at expiry) 0.45
+ HY 391 -> 395: HYG about 75.92 at duration 3.0, Treasury yields unchanged, before dividends
+ HY 391 -> 400: HYG about 75.80 at duration 3.0, Treasury yields unchanged, before dividends
+ HY 391 -> 405: HYG about 75.69 at duration 3.0, Treasury yields unchanged, before dividends
+ HY 391 -> 425: HYG about 75.23 at duration 3.0, Treasury yields unchanged, before dividends
+ spread widening needed to reach 75.65: 16 bp; 75.18: 36 bp (no Treasury rally)
+
+== LEN (spot 69.48, 14:26 ET), Dec-18 70 straddle
+ mid 4.05 = 5.8% of spot;  natural 4.20 = 6.0%
+ Feb-19 70/60P: natural 4.10, mid 3.88; breakeven natural 65.90 (-5.2%); implied P(below) 0.43
+
+== KRE Jan-15 62/58P, CAL-0022 read 14:26:17 ET
+ natural 3.00-1.13 = 1.87; mid 1.77; line 1.45
+
+== FXY, what the call screen already pays for, and the re-open cases
+ reflection odds of a close at or above 57.82 by 1/15 at IV 8%: about 0.30 (no drift)
+ reflection odds of a close at or above 57.82 by 1/15 at IV 11%: about 0.45 (no drift)
+ timing word or rate check, SAM op about 40%, FXY unchanged: 58C worth 0.61 on an operation day; EV 0.25 against 0.20
+ hold Friday, SAM op about 65%, FXY down 1.0% (assumed), 58C ask 0.12 (assumed): 58C worth 0.36 on an operation day; EV 0.24 against 0.12

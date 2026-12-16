@@ -4,7 +4,11 @@
 Activity detail lives in commit messages, daytrading/JOURNAL.md, and `memory/auto/`.
 Keep this load-bearing: append a Durable Finding only when it survives the episode.
 
-## Current pickup — 2026-12-15 17:04 EST
+## Current pickup — 2026-12-16 14:31 EST (12/16)
+
+Claude Code, Opus 5.5, PROME prome-20e pre-close wake (D:L1696). **Done:** 13 packets, no card; HYG follow-through priced, PASS; Gulf review done; 12/08 angles B and F closed. **Next:** STATUS CURRENT STATE (QQQ row after 16:15 ET). **Lesson (not yet durable):** "none of mine used it" needs a search on the OUTPUT's own words, not the tool's name; a name search missed my 12/15 use of the base-rate script. And a run of results picked because it stands out (Lennar down after 10 of 12 reports) is tested on the full history before it is repeated: 46% over 99. Retirement assessment not done this session.
+
+## Prior pickup — 2026-12-15 17:04 EST
 
 Claude Code, Opus 5.5, Will's own window, 09:33 to 17:0x ET; closed on his word. **Done:** D:L1655 items 1 to 3; KRE watched 09:47 to 15:54 ET (252 reads, `research/2026-12-15_kre-reprice/`), no eligible moment established; KRE card VOID 16:15 ET on REGINALD's Huntington event (card § 8h); re-priced (§ 8i), rec: reinstate order 2 only; row 921 with Will, UNRULED; WQ-911 A encoded; TIC and PJM reads NO CARD; inbox 0. **Next:** STATUS CURRENT STATE (D:L1670). **Lesson (not yet durable):** "0 green reads" was true only from my first readable option quote at 09:47; KRE was green on and off 09:30 to 09:38. State a watch's start time, and check the day's high before saying a condition never held. Retirement assessment not done this session.
 
