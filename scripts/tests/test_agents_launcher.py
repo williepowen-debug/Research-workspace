@@ -58,7 +58,7 @@ class LauncherTests(unittest.TestCase):
                 ' end=time.monotonic()+10\n'
                 ' while not Path(os.environ["WAIT_FOR_RELEASE"]).exists() and time.monotonic()<end: time.sleep(.02)\n'
                 'sys.exit(int(os.environ.get("FAKE_EXIT","0")))\n')
-        for name in ('codex', 'claude', 'kimi'):
+        for name in ('codex', 'claude', 'kimi', 'agy'):
             f = self.bin / name
             f.write_text(fake)
             f.chmod(0o755)
@@ -228,7 +228,7 @@ class LauncherTests(unittest.TestCase):
 
     def test_production_special_cases_preserve_settings(self):
         entries = {e['name']: e for e in agents.load_config(SCRIPTS / 'agents.json')}
-        self.assertEqual(len(entries), 53)
+        self.assertEqual(len(entries), 54)
         for action in ('new', 'resume'):
             walter = agents.build_plan(entries['WALTER'], 'claude', action)
             self.assertNotIn('--channels', walter.argv)
@@ -248,6 +248,24 @@ class LauncherTests(unittest.TestCase):
         for runtime in ('opus', 'fable', 'claude', 'kimi'):
             with self.assertRaises(agents.LaunchError): agents.build_plan(cato, runtime, 'new')
 
+    def test_gemini_interactive_and_continue(self):
+        task = "Review 'quotes'; $(never-run) & special text"
+        result = self.cli('fixture', '--gemini', '--new', '--task', task)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        captured = json.loads(self.capture.read_text())
+        self.assertEqual(captured['args'][:3], ['--model', 'gemini-4-neon-high', '--prompt-interactive'])
+        self.assertIn(task, captured['args'][3])
+        result = self.cli('fixture', '--gemini', '--resume')
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertEqual(json.loads(self.capture.read_text())['args'], ['--model', 'gemini-4-neon-high', '--continue'])
+        entries = {e['name']: e for e in agents.load_config(SCRIPTS / 'agents.json')}
+        plan = agents.build_plan(entries['NEON'], None, 'new')
+        self.assertEqual(plan.cwd, agents.ROOT / 'reviews')
+        self.assertIn('reviews/NEON_BOOT.md', plan.argv[-1])
+        self.assertIn(plan.cwd / 'NEON_BOOT.md', plan.required)
+        with self.assertRaises(agents.LaunchError):
+            agents.build_plan(entries['CATO'], 'gemini', 'new')
+
     def test_explicit_models_new_resume_and_legacy_defaults(self):
         for runtime, model in [('sol', 'gpt-6.1-sol'), ('astra', 'gpt-6-astra'),
                                ('opus', 'opus'), ('fable', 'fable')]:
@@ -262,7 +280,7 @@ class LauncherTests(unittest.TestCase):
             self.assertEqual(agents.build_plan(entries['PROME'], runtime, 'new').runtime, 'fable')
         for entry in entries.values():
             for action in ('new', 'resume'):
-                expected = 'astra' if entry['kind'] == 'cato' else 'opus'
+                expected = entry['default_runtime']
                 self.assertEqual(agents.build_plan(entry, None, action).runtime, expected)
         self.assertEqual(agents.build_plan(entries['PROME'], 'opus', 'new').runtime, 'opus')
         for action in ('new', 'resume'):

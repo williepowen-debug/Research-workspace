@@ -587,3 +587,44 @@ The two Linux wrappers and installed LocalAppData GUI CMD match current installe
 **Disposition:** current repository code is available through the existing laptop shortcut; no update or reinstall needed. Close/reopen the existing window to ensure it loads the current interface. Its in-memory revision was not measured. No app or agent launched, installation performed, preferences changed, or live model/account boot tested. This was author maintenance verification, not independent acceptance. No CATO action remains; existing orient-and-await continuity and unrelated approvals are unchanged. Delivery checks and publication receipt follow in-session.
 
 Delivery checks: all four weekday inputs above existed/readable and passed; scoped whitespace passed. Orphan advisory identified only DAEDALUS's GATE_LOG and evening session report, preserved. No startup, ledger, auto-memory or shared financial figure changed, so their conditional checks do not apply. No code change justified repeating the implementation suite. Only this report is included in CATO delivery.
+
+
+## December 16 — NEON with Gemini 4 Neon High
+
+Will authorized adding NEON to Agent Launcher and preparing laptop use; he confirmed
+Antigravity (`agy`) and Gemini 4 Neon High. Implemented a standalone project entry
+under Research & decisions, cwd `reviews/`, explicit `reviews/NEON_BOOT.md` prompt,
+and required boot/root-file preflight. Included NEON's already-written boot file
+unchanged for Git sync. No fleet registration or owner duties added. Added Gemini
+to terminal/GUI model selection, saved groups and history; CATO remains Codex-only.
+Antigravity uses `--model gemini-4-neon-high --prompt-interactive` for new sessions,
+`--continue` for resume, with ordinary permissions. Read-only is an instruction,
+not a filesystem enforcement claim. Resume means most recent conversation; project
+scoping and cross-machine conversation transfer are not verified. Use New for NEON boot.
+
+Evidence: desktop DESKTOP-BC6EF81; local `agy --help` establishes flags and elevated
+`agy models` returned `gemini-4-neon-high`. Initial models call failed under sandbox;
+approved retry succeeded. No real model turn or owner launch. 44 Python tests pass,
+including fake Antigravity exact model, literal task and resume arguments. Desktop
+new/resume dry-runs pass startup paths and executable checks. Native Windows smoke
+passed at `~/.cache/research-agent-launcher/gui/f61fbeeea8b9478b99195d34ebabc2bc/smoke.json`,
+including Gemini selection, saved-group restoration and history round-trip. First
+smoke exposed a missed saved-group allowlist; repaired before the passing rerun.
+These are author tests, not independent acceptance or demonstrated live boot.
+
+Delivery: sync and reopen the existing laptop launcher; no shortcut reinstall is
+expected from the December 10 installation evidence. Antigravity installation,
+login/model access and actual boot on the laptop remain unverified and machine-local.
+Next observation: on the laptop, check `agy` and model availability, then launch NEON
+with New conversation. No automatic installation or account transfer is claimed.
+
+Checks: 12 intended inputs existed/readable. Read-cap passed CATO AGENTS/CHARTER/
+CONTINUITY, root CLAUDE/USER/AGENTS and NEON_BOOT. Weekday check covered PROME
+DOCKET/GATES/WILL_QUEUE, this report and scripts/AGENT_LAUNCHER.md. Three DOCKET
+advisories inspected: January 15 is the forward 2027 horizon; December 18 is 2026,
+with 2027 referring to the forecast subject. No date correction needed. Scoped
+whitespace passed. Orphan advisory labels shared paths by location: launcher edits
+are CATO-authored and authorized; NEON_BOOT is NEON-authored, included as a required
+portable dependency under Will's launcher/laptop request. Concurrent PROME edits
+preserved. No financial figure, ledger or auto-memory changed. Publication receipt
+is delivered in chat; other-owner commits carried by the push are reported there.

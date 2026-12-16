@@ -595,7 +595,7 @@ function Refresh-SelectionTray {
         $card.Enabled=-not $script:busy
         if ($card -is [Windows.Forms.Panel]) {
             $setting=$script:settings[[string]$card.Tag]
-            $label=@{sol='Codex Sol';claude='Claude (model unrecorded)';astra='Codex Astra';opus='Claude Opus';fable='Claude Fable';kimi='Kimi K3.1 Pro'}[$setting.runtime]
+            $label=@{sol='Codex Sol';claude='Claude (model unrecorded)';astra='Codex Astra';opus='Claude Opus';fable='Claude Fable';kimi='Kimi K3.1 Pro';gemini='Gemini 4 Neon High'}[$setting.runtime]
             $text='Default startup instructions'
             if (-not [string]::IsNullOrWhiteSpace($setting.task)) {$text=($setting.task -replace '\s+',' ')}
             if ($text.Length -gt 110) {$text=$text.Substring(0,107)+'...'}
@@ -632,7 +632,7 @@ function Read-Groups {
             if ($g.members -isnot [Array] -or $g.members.Count -eq 0) {throw 'Saved group has no valid member list. The file was not changed.'}
             $members=@{}
             foreach ($m in $g.members) {
-                if ($m.name -isnot [string] -or $m.name -notmatch '^[A-Z][A-Z0-9_-]*$' -or $m.runtime -notin @('sol','claude','astra','opus','fable','kimi') -or $members.ContainsKey($m.name)) {throw 'Saved group has an invalid or duplicate agent. The file was not changed.'}
+                if ($m.name -isnot [string] -or $m.name -notmatch '^[A-Z][A-Z0-9_-]*$' -or $m.runtime -notin @('sol','claude','astra','opus','fable','kimi','gemini') -or $members.ContainsKey($m.name)) {throw 'Saved group has an invalid or duplicate agent. The file was not changed.'}
                 $members[$m.name]=$true
             }
             $found+=$g
@@ -687,7 +687,7 @@ function Apply-Group($g) {
     foreach ($member in $g.members) {
         $entry=@($data.agents | Where-Object {$_.name -eq $member.name})
         if ($entry.Count -ne 1) {throw ('This group includes '+$member.name+', which is no longer configured. Your current selection was kept.')}
-        $allowed=@('sol','astra','opus','fable','claude','kimi')
+        $allowed=@('sol','astra','opus','fable','claude','kimi','gemini')
         if ($entry[0].kind -eq 'cato') {$allowed=@('astra','sol')}
         if ($member.runtime -notin $allowed) {throw ('Unsupported saved runtime for '+$member.name+'. Your current selection was kept.')}
     }
@@ -798,7 +798,7 @@ function Validate-LocalRecords($document,$kind) {
             $seen[$item.name]=$true
         } else {
             $timestamp=[DateTimeOffset]::MinValue
-            if ($item.name -isnot [string] -or $item.name -notmatch '^[A-Z][A-Z0-9_-]*$' -or $item.runtime -notin @('sol','claude','astra','opus','fable','kimi') -or $item.action -notin @('new','resume') -or $item.outcome -notin @('Opened','Not confirmed','Cancelled') -or $item.message -isnot [string] -or $item.task -isnot [string] -or -not [DateTimeOffset]::TryParse([string]$item.time,[ref]$timestamp)) {throw 'Invalid launch history. The original file was kept.'}
+            if ($item.name -isnot [string] -or $item.name -notmatch '^[A-Z][A-Z0-9_-]*$' -or $item.runtime -notin @('sol','claude','astra','opus','fable','kimi','gemini') -or $item.action -notin @('new','resume') -or $item.outcome -notin @('Opened','Not confirmed','Cancelled') -or $item.message -isnot [string] -or $item.task -isnot [string] -or -not [DateTimeOffset]::TryParse([string]$item.time,[ref]$timestamp)) {throw 'Invalid launch history. The original file was kept.'}
         }
     }
 }
@@ -926,7 +926,7 @@ function Select-History {
     $historyOpen.Enabled=($null -ne $historyList.SelectedItem -and -not $script:busy)
     if ($null -eq $historyList.SelectedItem) {$historyDetail.Text='Launches will appear here after you start a conversation.'; return}
     $record=$historyList.SelectedItem.Record
-    $label=@{sol='Codex Sol';claude='Claude (model unrecorded)';astra='Codex Astra';opus='Claude Opus';fable='Claude Fable';kimi='Kimi K3.1 Pro'}[$record.runtime]
+    $label=@{sol='Codex Sol';claude='Claude (model unrecorded)';astra='Codex Astra';opus='Claude Opus';fable='Claude Fable';kimi='Kimi K3.1 Pro';gemini='Gemini 4 Neon High'}[$record.runtime]
     $text=$record.task; if (-not $text) {$text='Follow the agent startup instructions'}
     $historyDetail.Text=$record.name+' | '+$label+' | '+$record.action+"`r`n"+$record.time+"`r`n`r`n"+$record.outcome+': '+$record.message+"`r`n`r`nInstructions:`r`n"+$text+"`r`n`r`nThis is a launch record, not a live work-status report."
 }
@@ -979,7 +979,7 @@ function Show-RecentDetails {
     $launchText='No launch recorded here'
     if (-not $script:historyHealthy) {$launchText='History unavailable (see Activity)'}
     elseif ($launch) {
-        $label=@{sol='Codex Sol';claude='Claude (model unrecorded)';astra='Codex Astra';opus='Claude Opus';fable='Claude Fable';kimi='Kimi K3.1 Pro'}[$launch.runtime]
+        $label=@{sol='Codex Sol';claude='Claude (model unrecorded)';astra='Codex Astra';opus='Claude Opus';fable='Claude Fable';kimi='Kimi K3.1 Pro';gemini='Gemini 4 Neon High'}[$launch.runtime]
         $launchText=([DateTimeOffset]::Parse($launch.time)).LocalDateTime.ToString('MMM d, yyyy HH:mm')+' | '+$label+' | '+$launch.action
         if ((Activity-Age $launch.time).label -eq 'Clock ahead') {$launchText+=' (clock ahead)'}
     }
@@ -1202,8 +1202,8 @@ function Sync-Editors {
         $runtime.Items.Clear(); $instructionRuntime.Items.Clear()
         $task.Clear()
         if ($names.Count -eq 0) {return}
-        $labels=@{sol='Codex Sol';astra='Codex Astra';opus='Claude Opus';fable='Claude Fable';kimi='Kimi K3.1 Pro'}
-        $choices=@('sol','opus','astra','fable','kimi')
+        $labels=@{sol='Codex Sol';astra='Codex Astra';opus='Claude Opus';fable='Claude Fable';kimi='Kimi K3.1 Pro';gemini='Gemini 4 Neon High'}
+        $choices=@('sol','opus','astra','fable','kimi','gemini')
         $cato=@($data.agents | Where-Object {$_.name -in $names -and $_.kind -eq 'cato'}).Count -gt 0
         if ($cato) {$choices=@('astra','sol')}
         foreach ($value in $choices) {
@@ -1229,6 +1229,10 @@ function Sync-Editors {
             $instructionHint.Text+=' Kimi: type Start in its new window to run your prepared instructions.'
             $hint.Text+=' Kimi: type Start in its new window.'
         }
+        if (@($models | Where-Object {$_ -eq 'gemini'}).Count -gt 0) {
+            $instructionHint.Text+=' Gemini Resume continues the most recent conversation.'
+            $hint.Text+=' Gemini Resume continues the most recent conversation.'
+        }
         $tooltip.SetToolTip($runtime,$instructionHint.Text)
         $tooltip.SetToolTip($usePreset,'Apply this preset to '+$scope+', then edit the instructions as needed.')
     } finally {$script:loading=$false; Update-Buttons}
@@ -1248,6 +1252,7 @@ function Save-Settings($field) {
     if ($runtime.Text -eq 'Claude Opus') {$value='opus'}
     if ($runtime.Text -eq 'Claude Fable') {$value='fable'}
     if ($runtime.Text -eq 'Codex Astra') {$value='astra'}
+    if ($runtime.Text -eq 'Gemini 4 Neon High') {$value='gemini'}
     if ($runtime.Text -eq 'Kimi K3.1 Pro') {$value='kimi'}
     foreach ($key in $names) {$script:settings[$key].runtime=$value}
     $script:loading=$true
@@ -1361,7 +1366,7 @@ function Selected-Requests {
 function Preview-Text($items) {
     $lines=New-Object Collections.Generic.List[string]
     foreach ($item in $items) {
-        $label=@{sol='Codex Sol';claude='Claude (model unrecorded)';astra='Codex Astra';opus='Claude Opus';fable='Claude Fable';kimi='Kimi K3.1 Pro'}[$item.runtime]
+        $label=@{sol='Codex Sol';claude='Claude (model unrecorded)';astra='Codex Astra';opus='Claude Opus';fable='Claude Fable';kimi='Kimi K3.1 Pro';gemini='Gemini 4 Neon High'}[$item.runtime]
         $lines.Add($item.name+'  |  '+$label)
         $entry=@($data.agents | Where-Object {$_.name -eq $item.name})[0]
         if ($entry.prome_touch.state -ne 'available') {$lines.Add('PROME touch evidence unavailable; current activity unknown.')}
@@ -1678,7 +1683,7 @@ if ($SmokeTest) {
             if (($script:settings | ConvertTo-Json -Depth 8 -Compress) -cne $initialSettings) {throw 'Browsing changed default settings'}
             Test-Step 'Opus startup defaults'
             foreach ($entry in $data.agents) {
-                $expected='opus'; if ($entry.kind -eq 'cato') {$expected='astra'}
+                $expected=$entry.default_runtime
                 if ($script:settings[$entry.name].runtime -ne $expected) {throw ('Incorrect startup model for '+$entry.name)}
             }
             Focus-Agent 'PROME' 'Agents'
@@ -1937,6 +1942,15 @@ if ($SmokeTest) {
             [void](Write-LocalRecords $script:historyPath 'history' @($kimiRecord) '' $true)
             $kimiSaved=Read-LocalRecords $script:historyPath 'history'
             if (@($kimiSaved.records | Where-Object {$_.runtime -eq 'kimi' -and $_.message -eq 'Kimi fixture'}).Count -ne 1) {throw 'Kimi history did not round-trip'}
+            Focus-Agent 'NEON' 'Instructions'
+            $instructionRuntime.SelectedItem='Gemini 4 Neon High'
+            if ($runtime.Text -ne 'Gemini 4 Neon High' -or $script:settings['NEON'].runtime -ne 'gemini') {throw 'Gemini selection failed'}
+            Apply-Group @{name='Gemini';members=@(@{name='NEON';runtime='gemini'})}
+            if ($script:settings['NEON'].runtime -ne 'gemini') {throw 'Gemini group restore failed'}
+            $geminiRecord=@{time=[DateTimeOffset]::Now.ToString('o');name='NEON';runtime='gemini';action='new';task='';outcome='Opened';message='Gemini fixture'}
+            [void](Write-LocalRecords $script:historyPath 'history' @($geminiRecord) '' $true)
+            $geminiSaved=Read-LocalRecords $script:historyPath 'history'
+            if (@($geminiSaved.records | Where-Object {$_.runtime -eq 'gemini'}).Count -ne 1) {throw 'Gemini history did not round-trip'}
             $legacyGroup=@{name='Legacy';members=@(@{name='PROME';runtime='claude'},@{name='CARL';runtime='claude'})}
             Apply-Group $legacyGroup
             if ($script:settings['PROME'].runtime -ne 'fable' -or $script:settings['CARL'].runtime -ne 'opus') {throw 'Legacy Claude group defaults failed'}

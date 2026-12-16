@@ -31,7 +31,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CONFIG = Path(__file__).with_name('agents.json')
 RUNTIME_LABELS = {'sol': 'Codex Sol', 'astra': 'Codex Astra',
                   'opus': 'Claude Opus', 'fable': 'Claude Fable', 'claude': 'Claude',
-                  'kimi': 'Kimi K3.1 Pro'}
+                  'kimi': 'Kimi K3.1 Pro', 'gemini': 'Gemini 4 Neon High'}
 KIMI_MODEL = 'kimi-code/k3.1-pro'
 
 
@@ -145,7 +145,7 @@ def build_plan(entry: dict, runtime: str | None, action: str,
         raise LaunchError('Task text contains a null character.')
     cwd = resolve_folder(entry['path'], root, home)
     name, kind = entry['name'], entry['kind']
-    if runtime not in ('sol', 'astra', 'opus', 'fable', 'kimi'):
+    if runtime not in ('sol', 'astra', 'opus', 'fable', 'kimi', 'gemini'):
         raise LaunchError(f'Unknown runtime: {runtime}')
     if kind == 'cato' and runtime not in ('astra', 'sol'):
         raise LaunchError('CATO uses Codex Astra or Sol with its existing workspace policy.')
@@ -191,6 +191,9 @@ def build_plan(entry: dict, runtime: str | None, action: str,
         argv += ['--model', runtime]
         if action == 'new':
             argv += ['--', prompt]
+    elif runtime == 'gemini':
+        argv = ['agy', '--model', 'gemini-4-neon-high']
+        argv += ['--continue'] if action == 'resume' else ['--prompt-interactive', prompt]
     elif runtime == 'kimi':
         executable = kimi_executable()
         helper = Path(__file__).with_name('kimi_launcher.py')
@@ -218,7 +221,7 @@ def validate_plan(plan: Plan) -> None:
                 stream.read(1)
         except OSError as exc:
             raise LaunchError(f'{plan.name}: required startup file is unreadable: {path}: {exc}') from exc
-    executable = (kimi_executable() if plan.runtime == 'kimi' else
+    executable = ('agy' if plan.runtime == 'gemini' else kimi_executable() if plan.runtime == 'kimi' else
                   'codex' if plan.runtime in ('sol', 'astra') else 'claude')
     if shutil.which(executable) is None:
         raise LaunchError(f'{executable} is not on PATH. Install or enable it before launching {plan.name}.')
@@ -497,6 +500,7 @@ def choose_runtime(entry: dict) -> str:
     if entry['kind'] != 'cato':
         menu_choice('O', 'Claude Opus', 'Default' if default == 'opus' else '')
         menu_choice('F', 'Claude Fable', 'Default' if default == 'fable' else '')
+        menu_choice('G', 'Gemini 4 Neon High', 'Default' if default == 'gemini' else '')
         menu_choice('K', 'Kimi K3.1 Pro', 'Type Start after the interactive window opens.')
     print()
     menu_text(f'Enter  Use {runtime_label(default)}    Q  Quit', 'muted')
@@ -508,6 +512,7 @@ def choose_runtime(entry: dict) -> str:
             if value in ('o', 'opus'): return 'opus'
             if value in ('f', 'fable'): return 'fable'
             if value in ('k', 'kimi'): return 'kimi'
+            if value in ('g', 'gemini'): return 'gemini'
         if value in ('a', 'astra'): return 'astra'
         if value in ('s', 'sol'): return 'sol'
         menu_text('Choose a listed model, or Enter.', 'warning')
@@ -537,6 +542,7 @@ def main(argv: list[str] | None = None) -> int:
     runtimes.add_argument('--astra', action='store_const', const='astra', dest='runtime')
     runtimes.add_argument('--opus', action='store_const', const='opus', dest='runtime')
     runtimes.add_argument('--fable', action='store_const', const='fable', dest='runtime')
+    runtimes.add_argument('--gemini', action='store_const', const='gemini', dest='runtime')
     runtimes.add_argument('--kimi', action='store_const', const='kimi', dest='runtime')
     runtimes.add_argument('--claude', action='store_const', const='claude', dest='runtime')
     actions = parser.add_mutually_exclusive_group()

@@ -47,6 +47,22 @@
       "short_description": "Research synthesis"
     },
     {
+      "name": "NEON",
+      "path": "reviews",
+      "purpose": "Will-directed independent review and pre-decision challenge.",
+      "group": "Research & decisions",
+      "kind": "project",
+      "default_runtime": "gemini",
+      "short_description": "Independent review",
+      "prompt": "You are NEON. Resolve the Git root and read reviews/NEON_BOOT.md from that root. Follow its startup instructions. If Will supplied a question, proceed; otherwise await his direction.",
+      "required": [
+        "NEON_BOOT.md",
+        "../CLAUDE.md",
+        "../AGENTS.md",
+        "../USER.md"
+      ]
+    },
+    {
       "name": "RED",
       "path": "AGENTS/RED",
       "purpose": "Adversarial review and thesis challenges.",

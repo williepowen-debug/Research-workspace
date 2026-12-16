@@ -8,6 +8,11 @@
 
 **Other open matters.** Disney WQ-928 remains with Will. TERRY should resolve DIS-5 on dividend timing before reusing its estimates. PROME owns the December 17 comparison and OTTO owns the remaining Santander repairs. [December 16 owner updates and earlier approvals](TASK_INDEX.md#december-16--owner-updates-and-earlier-approvals) preserve the trade limits, review evidence and handoffs. These dates do not trigger CATO work.
 
+**NEON launcher delivered December 16:** Gemini 4 Neon High through Antigravity;
+boot file included for sync. Desktop author tests pass. Laptop installation/login
+and live boot remain unverified; on Will's laptop follow-up check `agy models` and
+launch New conversation. [Delivery and limits](runs/2026-10-26_2115_agent-launcher.md#december-16--neon-with-gemini-4-neon-high).
+
 ## Surviving work and approval boundaries
 
 - **CATO forecast pilot — HELD:** enrollment closed, 20/20 originals; effort **44/120 minutes**, 76 remaining. Resume only on Will's direction; no replacements, automatic job or new desk obligations. December 31 process assessment and unresolved 2027 endpoints survive the hold. [Exact scope, earlier observations and limits](TASK_INDEX.md#forecast-pilot).

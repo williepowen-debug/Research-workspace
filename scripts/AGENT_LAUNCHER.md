@@ -4,10 +4,10 @@ Double-click **Agent Launcher.cmd** on the Windows desktop for the graphical
 app, or run `agents-gui` from WSL. Search by name or topic, select **Claude Opus**,
 **Claude Fable**, **Codex Astra**, or **Codex Sol**, then start a new conversation
 or resume. Claude Opus is the starting choice for all agents, including PROME,
-except CATO, which defaults to Astra and offers Sol as well. Loading a saved group
+except CATO (Astra) and NEON (Gemini 4 Neon High). Loading a saved group
 restores its saved model choices. An optional task applies to a new conversation; clear
 the task box to enable Resume. Resume opens the selected runtime's saved-session
-picker in its terminal. The app stays open for more launches; closing it leaves
+picker in its terminal, except Gemini, which continues the latest conversation. The app stays open for more launches; closing it leaves
 the agent windows running.
 
 Choose **Favorites**, **All agents**, or a category on the left. Each agent row
@@ -275,7 +275,7 @@ new model choices and history format. Agent terminal sessions can remain open.
 
 ## Defaults and scope
 
-- The app and terminal launcher default to **Claude Opus**, except CATO.
+- The app and terminal launcher default to **Claude Opus**, except CATO and NEON.
 - Choosing Codex Sol uses **gpt-6.1-sol** with full access and approval prompts disabled.
 - Claude uses `--dangerously-skip-permissions` and an explicit `--model opus`
   or `--model fable` for both new and resumed conversations. The selection
@@ -309,7 +309,7 @@ new model choices and history format. Agent terminal sessions can remain open.
   New and resumed sessions launch without Telegram channel flags.
 - CARL's specialists use their nested folders. Project folders and startup files
   are checked; the launcher never creates missing desks or substitutes another.
-- The configuration contains 53 launch targets, including KREW and QUBE
+- The configuration contains 54 launch targets, including KREW and QUBE
   (Markets & instruments), CYPHER (Industry & technology), YURI
   (Politics & conflicts), and VIRGIL
   (Personal learning). ARCHITECT, CAREER and ZION remain removed from the menu;
@@ -414,3 +414,22 @@ to bypass that shell. Live model/account startup remains the next observation.
 
 Windows Terminal behavior uses Microsoft's documented
 [`-w new`, titles, and `--suppressApplicationTitle`](https://learn.microsoft.com/en-us/windows/terminal/command-line-arguments).
+
+## NEON and Gemini (Antigravity)
+
+NEON appears under Research & decisions and defaults to Gemini 4 Neon High.
+It launches `agy --model gemini-4-neon-high --prompt-interactive <instructions>`
+in `reviews/`, explicitly loading `reviews/NEON_BOOT.md`. Optional task text is
+appended. It is a standalone reviewer, with no fleet registration. Antigravity's
+normal permission prompts remain enabled; the read-only default is an instruction,
+not an enforced filesystem sandbox. Resume uses `--continue`, continuing the most
+recent conversation, not a session picker. Use New for a fresh boot.
+Gemini is also available in the model selectors and terminal menu (`--gemini`);
+CATO keeps its existing Codex-only choices. Saved groups and history retain Gemini.
+
+On the laptop, sync the repository and reopen the existing launcher. The boot file
+travels with Git. Antigravity itself and its login do not: `agy` must be installed
+and on the laptop's WSL PATH, with access to `gemini-4-neon-high` (`agy models`).
+If absent, launch preflight reports the missing executable. Desktop conversations
+and authentication are not transferred by this update. No shortcut reinstall is
+needed for an existing launcher pointed at this checkout.
