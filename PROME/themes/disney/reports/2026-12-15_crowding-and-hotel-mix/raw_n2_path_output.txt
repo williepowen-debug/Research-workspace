@@ -1,0 +1,50 @@
+days 48 alpha/day 0.0045 beta_RSP 1.06 beta_XLK -0.15 R2 0.44
+sum of log DIS returns 0.240 ; explained by RSP+XLK betas 0.029 ; residual 0.211
+
+Top 8 DIS days:
+            DIS_pct  RSP_pct  XLK_pct  DIS_minus_RSP  DIS_cum_pct
+Date                                                             
+2026-11-18     4.63    -0.15     0.34           4.79        17.62
+2026-11-04     4.18     1.86    -0.01           2.32        14.34
+2026-11-25     2.52     0.83    -0.83           1.69        20.73
+2026-12-07     2.24    -0.91    -2.23           3.15        27.79
+2026-10-08     2.17     0.60    -1.79           1.56         2.87
+2026-11-09     2.03     2.27     3.73          -0.24        14.51
+2026-11-02     1.96     0.76    -2.95           1.19         8.73
+2026-11-23     1.94     2.59     8.97          -0.65        15.61
+
+Worst 5 DIS days:
+            DIS_pct  RSP_pct  XLK_pct  DIS_minus_RSP  DIS_cum_pct
+Date                                                             
+2026-11-20    -1.89    -1.98    -7.27           0.09        13.41
+2026-10-26    -1.88     0.35     1.69          -2.23         6.12
+2026-11-19    -1.72    -1.76    -1.90           0.04        15.59
+2026-11-17    -1.48    -1.45    -0.91          -0.03        12.41
+2026-11-05    -1.45    -2.89    -8.00           1.44        12.68
+2026-10-06 -> 2026-11-13 {'DIS': np.float64(14.36), 'SPY': np.float64(-3.17), 'RSP': np.float64(4.16), 'XLK': np.float64(-15.7), 'XLC': np.float64(-2.65), 'XLP': np.float64(12.9), 'META': np.float64(-13.15), 'GOOGL': np.float64(-14.93), 'NFLX': np.float64(-9.52), 'CMCSA': np.float64(18.51), 'CHTR': np.float64(27.38)}
+2026-11-13 -> 2026-11-20 {'DIS': np.float64(-0.83), 'SPY': np.float64(-8.56), 'RSP': np.float64(-6.2), 'XLK': np.float64(-12.49), 'XLC': np.float64(-7.97), 'XLP': np.float64(-2.05), 'META': np.float64(-12.6), 'GOOGL': np.float64(-10.31), 'NFLX': np.float64(-8.72), 'CMCSA': np.float64(-1.03), 'CHTR': np.float64(-6.98)}
+2026-11-20 -> 2026-12-14 {'DIS': np.float64(12.06), 'SPY': np.float64(1.1), 'RSP': np.float64(1.34), 'XLK': np.float64(2.81), 'XLC': np.float64(8.82), 'XLP': np.float64(-1.56), 'META': np.float64(17.62), 'GOOGL': np.float64(0.57), 'NFLX': np.float64(4.72), 'CMCSA': np.float64(4.86), 'CHTR': np.float64(35.59)}
+   Ticker     Weight  ret_1006_1214
+0    META  21.451566         -10.72
+1   GOOGL   9.600782         -23.26
+2    GOOG   7.673301         -23.61
+3     APP   6.716109          54.94
+4     DIS   6.019619          27.09
+5   CMCSA   5.036573          22.99
+6    TTWO   4.721168           3.76
+7      VZ   4.628925           7.21
+8       T   4.252998          -6.65
+9    TMUS   4.217766          -4.30
+10    LYV   4.095289          12.70
+11   NFLX   3.706459         -13.51
+12    OMC   3.287219          19.49
+13   FOXA   3.055027          12.10
+14   CHTR   2.605472          60.67
+15   RDDT   1.835846         -36.82
+16    TKO   1.746404          24.10
+17   ECHO   1.732331          -6.30
+18   NWSA   1.249562          -9.07
+19    FOX   1.118295          12.16
+20   SKYD   0.563453         -18.78
+21    NWS   0.464580          -7.36
+24  XASH7  -0.003017            NaN

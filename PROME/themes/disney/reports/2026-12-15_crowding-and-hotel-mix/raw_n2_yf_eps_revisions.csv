@@ -1,0 +1,5 @@
+period,upLast7days,upLast30days,downLast30days,downLast7Days,currency
+0q,0,8,2,0,USD
++1q,0,5,4,0,USD
+0y,1,14,2,0,USD
++1y,6,10,3,2,USD

@@ -1,0 +1,21 @@
+GradeDate,Firm,ToGrade,FromGrade,Action,priceTargetAction,currentPriceTarget,priorPriceTarget
+2026-10-16 20:35:59,Citigroup,Buy,Buy,main,Raises,140.0,135.0
+2026-10-09 11:36:40,Needham,Buy,Buy,reit,Maintains,125.0,125.0
+2026-10-05 17:26:23,Raymond James,Outperform,Outperform,main,Lowers,119.0,120.0
+2026-09-28 12:25:53,Guggenheim,Buy,Buy,reit,Maintains,120.0,120.0
+2026-08-06 17:22:38,Wells Fargo,Overweight,Overweight,main,Raises,132.0,125.0
+2026-08-06 16:12:25,Argus Research,Buy,Buy,reit,Maintains,134.0,134.0
+2026-08-06 15:00:26,Benchmark,Buy,Buy,reit,Maintains,115.0,115.0
+2026-08-06 14:54:56,Barclays,Overweight,Overweight,main,Raises,115.0,110.0
+2026-08-06 14:15:58,Guggenheim,Buy,Buy,reit,Maintains,120.0,120.0
+2026-08-06 12:16:56,Rosenblatt,Buy,Buy,main,Maintains,126.0,126.0
+2026-07-29 13:31:32,Citigroup,Buy,Buy,main,Lowers,135.0,145.0
+2026-07-20 11:55:40,UBS,Buy,Buy,main,Lowers,133.0,138.0
+2026-07-14 11:30:26,Barclays,Overweight,Overweight,main,Lowers,110.0,135.0
+2026-07-13 12:53:06,Benchmark,Buy,,init,Announces,115.0,0.0
+2026-07-13 12:01:41,Wells Fargo,Overweight,Overweight,main,Lowers,125.0,146.0
+2026-07-07 11:05:20,Rosenblatt,Buy,Buy,main,Maintains,126.0,126.0
+2026-07-02 13:52:28,Raymond James,Outperform,Outperform,main,Lowers,111.0,119.0
+2026-06-30 15:37:00,JP Morgan,Overweight,Overweight,main,Raises,140.0,139.0
+2026-06-12 12:01:50,Needham,Buy,Buy,reit,Maintains,125.0,125.0
+2026-06-05 14:39:33,Rosenblatt,Buy,Buy,main,Raises,126.0,121.0

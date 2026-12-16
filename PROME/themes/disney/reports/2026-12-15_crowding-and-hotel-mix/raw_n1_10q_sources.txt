@@ -1,0 +1,10 @@
+Disney 10-Q primary documents downloaded 2026-12-15 23:03-23:04 ET (EDGAR public filing archive):
+Oct-Dec 2023 (FY24 Q1) https://www.sec.gov/Archives/edgar/data/1744489/000174448924000081/dis-20231230.htm
+Jan-Mar 2024 (FY24 Q2) https://www.sec.gov/Archives/edgar/data/1744489/000174448924000152/dis-20240330.htm
+Apr-Jun 2024 (FY24 Q3) https://www.sec.gov/Archives/edgar/data/1744489/000174448924000232/dis-20240629.htm
+Oct-Dec 2024 (FY25 Q1) https://www.sec.gov/Archives/edgar/data/1744489/000174448925000067/dis-20241228.htm
+Jan-Mar 2025 (FY25 Q2) https://www.sec.gov/Archives/edgar/data/1744489/000174448925000098/dis-20250329.htm
+Apr-Jun 2025 (FY25 Q3) https://www.sec.gov/Archives/edgar/data/1744489/000174448925000136/dis-20250628.htm
+Oct-Dec 2025 (FY26 Q1) https://www.sec.gov/Archives/edgar/data/1744489/000174448926000019/dis-20251227.htm
+Jan-Mar 2026 (FY26 Q2) https://www.sec.gov/Archives/edgar/data/1744489/000174448926000037/dis-20260328.htm
+Apr-Jun 2026 (FY26 Q3) https://www.sec.gov/Archives/edgar/data/1744489/000174448926000057/dis-20260627.htm

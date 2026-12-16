@@ -188,16 +188,50 @@ Both hold with corrections; every Disney percentage the checker could reach matc
 - **Weaker than stated:** the Nielsen step from 61M to 54M homes may not be like for like (one rounded figure for every channel in fiscal 2026, and the footnote on online pay-TV services dropped). "No minimum guarantees" is too strong: UNKNOWN, not ruled out. The fiscal 2025 "price-led" streaming figures sit on a wider line, about a fifth of it Hulu Live TV.
 - **Not checked:** three ESPN quarters at the SEC's own pages (bounded from six- and nine-month figures instead); the Antenna panel figures; press items on carriage terms.
 
+### New thread N2: who is buying Disney, and how crowded. REPORTED 2026-12-15 23:10 ET; check running
+
+**Verdict: not crowded on positioning; crowded in analyst opinion. The "everyone rushes for the exit" version of the short is slightly weakened.** Report: `reports/2026-12-15_crowding-and-hotel-mix/REPORT.md`.
+
+| What | Reading |
+|---|---|
+| Short interest | 24.2M shares, 1.42% of tradable shares, +24% since 2026-09-30 (FINRA, 2026-11-30): rising into the rally, so the rise was not short sellers buying back |
+| Trading volume during the rise | ordinary |
+| Index funds | the two checked held fewer Disney shares on 12-14 than on 10-31 (the sector fund's count −6.7%) |
+| How much of the rise is Disney's own | about 21 of 24 log points on the reader's fit (an estimate; being checked) |
+| Analysts | 28 of 33 rate it a buy; the fiscal 2027 earnings forecast is up only 1.8% in 30 days, so targets are following the price |
+| Insiders since October | sellers of expiring options; no buyers seen (6 of 28 filings read in full) |
+
+- **The reader's inference, not a measurement:** active fund managers did the buying. The quarterly holdings reports due about 2027-02-16 will show who.
+- **Not established:** fund flows, membership of defensive-style funds, option positioning history.
+
+### New thread N1: hotels fuller while parks were flat. REPORTED 2026-12-15 23:10 ET; check running
+
+**Verdict: neither simple story fits; the hotels show the thesis's own price-over-volume pattern.**
+
+| What | Reading |
+|---|---|
+| Room base | did not shrink, fiscal 2022 to 2026 |
+| The soft quarter, January to March 2026 | occupancy 89% against 92%; occupied nights about −3%; spending per room +7%. Disney let rooms go empty to hold price |
+| When the gap opened | mostly April to June 2025, with hotel growth credited to room nights, not rate |
+| Who is the weak visitor | management names international visitors (who mostly stay off site) and says US tourists and locals grew, helped by targeted offers. Management's words, not measurements; Disney gives no split by guest type |
+| Size | each 5% fall in off-site visitors costs about $0.2B to $0.4B of the $7.40B US parks profit (the reader's rough estimate) |
+
+- **What it adds to the thesis:** Disney is already replacing a lost visitor (international) with one it buys through offers (the local, the passholder). That is volume held by promotion, with per-visitor spending still up 4% to 5%.
+
 ## New threads found along the way
 
 Opened 2026-12-15 22:53 ET on Will's word at 22:52 ET, verbatim: "as you work if you discover other promising ideas or threads to investigate please make note of them.  You have permission to expand your research into worthy targets". Each entry: what was noticed, where, and whether it was taken up.
 
 | # | Noticed | Where | Taken up? |
 |---|---|---|---|
-| N1 | Disney's hotel occupancy ROSE to 88% while park attendance was flat to down. Is Disney filling rooms by discounting them (the promotions MARCO now tracks), or is the on-site guest the strong one and the day visitor the weak one? Either answer says where the weakness would show first | thread 2 report | TAKEN UP: reader launched, `reports/2026-12-15_crowding-and-hotel-mix/` |
-| N2 | Who has been buying Disney since October, and how crowded is it? Disney has moved against technology more than on 99% of days since 2014. Short interest, fund ownership changes and options positioning would say whether the "safe" holders could leave together | thread 8 report | TAKEN UP: same reader |
+| N1 | Disney's hotel occupancy ROSE to 88% while park attendance was flat to down. Is Disney filling rooms by discounting them (the promotions MARCO now tracks), or is the on-site guest the strong one and the day visitor the weak one? Either answer says where the weakness would show first | thread 2 report | REPORTED; check running. `reports/2026-12-15_crowding-and-hotel-mix/` |
+| N2 | Who has been buying Disney since October, and how crowded is it? Disney has moved against technology more than on 99% of days since 2014. Short interest, fund ownership changes and options positioning would say whether the "safe" holders could leave together | thread 8 report | REPORTED; check running |
 | N3 | Last year's larger buyback was paid "largely" with one-off cash. This year's plan has no named one-off and $7.4B of debt comes due, with a $5.25B bank line to renew in February 2027 | thread 5 report | noted; covered by thread 5's leading signs |
 | N4 | Vacation Club contracts listed for resale at one broker were up 80% on a year earlier, and loan delinquencies on club mortgages were not readable | thread 4 report | noted; inside the proposed monthly line |
 | N5 | Disney stops reporting streaming profit from the February 2027 report, after ending subscriber counts. What else changes in the new segment reporting, and does it hide the lines this thesis watches? | thread 6 report | noted; to be read at the February report |
 | N6 | Which ESPN distribution contract expires in fiscal 2027? Disney's annual report says some do and names none. Comcast (2021 deal) and Dish (2022, in litigation) are candidates only | thread 7 report | noted |
 | N7 | Vacation Club foreclosures: the monthly deeds Disney takes back are mostly foreclosures, a public reading of defaults among its most committed customers | check of thread 4 | TAKEN UP: reader launched 2026-12-15 23:03 ET, `reports/2026-12-15_vacation-club-foreclosures/` |
+| N8 | Old media and cable rose together with Disney (Charter +60.7%, Comcast +23.0%, TKO +24.1%, Fox +12.1%, 10-06 to 12-14) while the internet platforms fell. A common cause that could reverse as a group? | N2 report | TAKEN UP: reader launched 2026-12-15 23:10 ET, `reports/2026-12-15_old-media-group-move/` |
+| N9 | Capital Group added heavily before the rally (Capital World Investors +46.8% to 21.2M shares in the quarter to 2026-09-30). A concentrated active holder whose exit would matter; its next holdings report is due about 2027-02-16 | N2 report | noted; dated 2027-02-16 |
+| N10 | The largest open option line is the January 2028 $150 calls (35,879 contracts). Bought, or written by holders against their shares? It changes how they behave on a fall | N2 report | noted |
+| N11 | July to September 2026: hotels flat while attendance rose 3%, so off-site and local visits grew that quarter, consistent with visits bought through offers | N1 report | noted; inside MARCO's promotions watch |
