@@ -26,7 +26,7 @@
 | Travel names | Royal Caribbean +0.03%, Carnival −0.18%, Norwegian −0.76%, Marriott −0.54%, Hilton −0.50%, Delta −0.93%, United −1.79%, Booking −1.63%, Expedia +0.32% (10:27:20) | LIVE-Y · S |
 | Disney realised volatility | 27.4% (20 sessions), 23.5% (60), 26.4% (250), to 12/15 | RV · D, TERRY |
 | Disney put implied volatility | February-19-2027 strikes 105 to 125: 37.5% to 28.2%; June-17-2027: 34.4% to 27.6%; September-17-2027: 31.0% to 27.2% | CH-FEB, CH-JUN, CH-SEP · S |
-| Held Disney lines | none on `FORGE/STATUS.md` (grep 10:2x EST, no Disney row); `[POSITION_STATE_UNKNOWN]` beyond the mirror | FORGE mirror · S |
+| Held Disney lines | none on `FORGE/STATUS.md` (grep in this session, no Disney row); `[POSITION_STATE_UNKNOWN]` beyond the mirror | FORGE mirror · S |
 
 **Read of today:** Disney fell with Comcast, not with travel (travel −1.8% to +0.3%). That matches the tracker: Disney's daily return in excess of SPY has correlated +0.71 (20 sessions) and +0.78 (40) with old media, +0.19 and +0.40 with travel (`tracker/TRACKER.md` lines 47 to 48; D, PROME's script on Yahoo closes). Cause of today's fall NOT established.
 
