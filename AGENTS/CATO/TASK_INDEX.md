@@ -2,6 +2,14 @@
 
 Read only entries relevant to Will's current assignment. This is historical evidence and retained authority, not an automatic task queue. Moved from CONTINUITY.md on October 1, 2026; pre-move record at `c8a8fb86a969688c4b8e9ee25b130770d40be0c2`. Current resume point: [CONTINUITY.md](CONTINUITY.md). Dates and owner states below are last-checked observations, not fresh verification. Moving a record neither closes a finding nor revokes its approval.
 
+## December 16 — Neon outside reviews
+
+Will wants to keep using Neon in a separate window for occasional read-only challenges and bringing its findings to CATO for a second opinion. Will selects the question. No standing launch, routing or implementation authority. For the Flagstar discussion, distinguish [TERRY considering the name on September 11](../TERRY/archive/STATUS_ARCHIVE_2026-09-14b.md#L31) and [receiving the September 29 warning](../TERRY/inbox/processed/2026-09-29_from-REGINALD_WILL-ASK-card-for-adding-KRE-puts-regional-selloff-sized.md#L49) from a request to price a separate Flagstar idea. The October 12 quotes for shorter expirations remain unknown.
+
+Optional prompt for Will to reuse with a live decision:
+
+> Read only. Give me your independent view of [decision] using information available by [cutoff]. Name the strongest counterexample to your preferred answer. Cite the original dated records, including any evidence against your conclusion. If something appears missing, say where you looked. Finish with what would change my decision and what would change your mind. Keep it under 300 words.
+
 ## December 10 — delivered reviews and laptop launcher
 
 **Orient and await Will. Session closed December 10.** [HANS improvement assignment closed](runs/2026-12-10_1050_hans-review.md#december-10--assignment-closed-and-cato-reboot): final wording/packet corrections and publication at `6e86e8248a` are owner-reported, not independently reverified. Ordinary HANS/TERRY research remains theirs; no CATO audit pending. [YURI review](runs/2026-12-10_1040_yuri-review.md) remains delivered advice; implementation not assessed here, no new desk test or CATO implementation assignment. [Stop-list assessment](runs/2026-12-09_2338_stop-list-scope.md) remains delivered with PROME/WALTER follow-through. No new charter rule, checker or recurring review was created.
