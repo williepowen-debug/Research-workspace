@@ -1,0 +1,4 @@
+cells 774 2024-01-03 to 2026-12-15 last 391
+last 60: need +9; past 3-day paths 32/58 = 55%; resampled 53%; if 12/16 prints 388, 2-day paths 21/59 = 36%
+last 250: need +9; past 3-day paths 62/248 = 25%; resampled 27%; if 12/16 prints 388, 2-day paths 29/249 = 12%
+last 773: need +9; past 3-day paths 155/771 = 20%; resampled 23%; if 12/16 prints 388, 2-day paths 75/772 = 10%

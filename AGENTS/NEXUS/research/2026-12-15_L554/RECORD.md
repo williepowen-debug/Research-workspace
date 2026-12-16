@@ -34,3 +34,9 @@ Effective N 1 established (R1) + 2 candidates (R3, AI Root B), unchanged. The ba
 ## Letters (BOOT 0b, 3)
 
 PRED-41 (DOCKET L1100), PRED-51 (L1218), PRED-52 (L1219), rollup #8 (L1270): rows present, none due. L13 stays EXHAUSTED. PRED-24: HY leg met, fire-sale leg not.
+
+## CORRECTION 2026-12-16T14:01:05-05:00 (added in the DOCKET L1678 pass; the text above is as first written)
+
+- **Finding 4, Oracle:** "prepayments fell to $504M" is withdrawn as evidence that AI credit is sorting by borrower. $504M is a net figure. Oracle's 10-Q (filed 12/15, VULCAN) says $13.3B of customer prepayments must be refunded ($6.5B current, $6.8B longer term) under a November US rule. The finding now rests on two names, Nscale and CoreWeave.
+- **The 85% view's window:** fixed at test windows ending by 12/18. See `research/2026-12-16_L1678/RECORD.md` § 2.
+- **HENRY's "three risk-off days carried all the junk widening"** (used on STATUS, R7) is withdrawn by HENRY 12/16: 4 of 11 sessions, not 3.

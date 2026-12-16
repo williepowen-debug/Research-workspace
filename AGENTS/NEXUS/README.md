@@ -1,6 +1,6 @@
 # NEXUS
 
-**Latest pass December 10:** [brief read, all 31 briefs](research/2026-12-10_brief-read/RECORD.md), on top of the same day's cross-desk pass (summary in [STATUS.md](STATUS.md) under NARRATIVE GAP). Earlier passes are dated folders under `research/`; the November 2 and November 4 reports named below are historical.
+**Latest pass December 16:** [correction and due-row pass](research/2026-12-16_L1678/RECORD.md), on top of the December 15 [weekly pass, all 31 briefs](research/2026-12-15_L554/RECORD.md) (summary in [STATUS.md](STATUS.md) under NARRATIVE GAP). Earlier passes are dated folders under `research/`; the November 2 and November 4 reports named below are historical.
 
 Cross-domain synthesis: convergence, contradictions, transmission and falsifiers. Domain desks retain ownership of their evidence and grades.
 
