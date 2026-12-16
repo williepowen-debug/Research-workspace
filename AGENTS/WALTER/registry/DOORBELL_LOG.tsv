@@ -1223,3 +1223,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-15	CREED	SIG-W-20261215-033	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE; not live per ListAgents 12/15 about 19:58 ET (cloud and other machines not visible)
 2026-12-15	CREED	SIG-W-20261215-034	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE correction; not live per ListAgents 12/15 about 19:58 ET (cloud and other machines not visible)
 2026-12-15	REGINALD	SIG-W-20261215-038	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE; caveat starts with the 12/15 reading, posted 12/16 (cloud and other machines not visible)
+2026-12-16	SHADE	SIG-W-20261216-001	NONE	L1-UNKNOWN	NO	NA	NA	NA		PRIORITY; not live per ListAgents 12/16 about 10:11 ET (cloud and other machines not visible); PROME told by message at closeout
+2026-12-16	CORAL	SIG-W-20261216-002	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE; not live per ListAgents 12/16 about 10:11 ET (cloud and other machines not visible); no registered line reached; reads at next CORAL boot
