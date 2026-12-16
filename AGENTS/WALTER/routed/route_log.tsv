@@ -2783,3 +2783,4 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-16T01:12:37Z	SIG-W-20261215-035	CATO	Correction of 025 row 2: Oracle refund $6.5B current plus $6.8B longer term; link to the $16.5B received is an assumption	ROUTINE		QUBE,ZHAO,VULCAN,HENRY,PROME	0.95
 2026-12-16T01:28:15Z	SIG-W-20261215-036	CYPHER	Correction of 007: government breaches came through CVE-2026-142748, not 105519; MetLife and Allstate cyber 8-Ks added from CYPHER	PRIORITY		CYPHER,SHADE,VULCAN,LIQUID,REGINALD,HAWK,PROME	0.95
 2026-12-16T01:28:15Z	SIG-W-20261215-037	ISHM	Correction of 011: Cass's page gives December shipments +10% y/y on normal seasonality, not +6 to 7%	ROUTINE		ISHM,CARL,LIQUID,RED,HENRY	0.95
+2026-12-16T01:31:09Z	SIG-W-20261215-038	LIQUID	CCC readings carry about 10 bp of Brightspeed noise to 12/30, then a one-time 8 to 24 bp drop after the 12/31 rebalance; not healing	ROUTINE	REGINALD	HENRY,BOND,BROCK,RED,PROME	0.8
