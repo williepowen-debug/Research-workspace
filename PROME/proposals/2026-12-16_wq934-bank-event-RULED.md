@@ -74,7 +74,11 @@ Each block is the owner's own wording, copied from its memo: REGINALD `PROME/inb
 >
 > **Serious:** (1) a failure or seizure; (2) a run by depositors or lenders; (3) a capital shortfall or a missed payment; (4) emergency financing: money raised to meet withdrawals, a payment or a capital need that the bank's ordinary funding could not meet; (5) a rescue: a sale, merger or investment made because the bank could not carry on alone, or with government support; (6) a material interruption to deposit access: customers generally cannot withdraw or move their money.
 >
-> **Other:** any other trouble at one bank that is on the record, such as a statement that data were taken or accounts were reached.
+> **Other:** a filing, or a statement by the bank or its regulator, that data were taken, accounts were reached or service stopped; or that the bank has a deposit, funding, loss or capital problem that is not one of the six serious kinds. *(REGINALD's replacement of 16:39 ET: its first wording, "any other trouble at one bank that is on the record", was wider than option A as shown to Will.)*
+>
+> **Candidate (names nothing):** a price fall, an anonymous post, a claim nobody who could know supports, or a confirmed incident where nobody on the record has said that data, accounts or service were affected.
+>
+> **End of an "other" event:** REGINALD writes a dated line when the bank or its regulator has said what was affected and that it is over. It does not wait for the Fed's two weekly reports, because an "other" event at one bank switches nothing off.
 >
 > Each event is labelled serious or other, and one-bank or bank-wide. A price fall alone never names an event.
 
@@ -106,6 +110,8 @@ It ends when the fact goes on the record (it is then named), when the bank or it
 >
 > **Credible emerging trouble.** The odds stay on and unchanged. Directly beside them, the reader sees a caution: the bank, what is reported, who reported it, when REGINALD called it, and the words "these odds come from KRE's ordinary history and do not include this". KREW does not shade the number. The caution comes off when REGINALD withdraws the call or says the trouble is contained. If REGINALD names a serious event, the odds go off. An "other" event at one bank gets the same caution until REGINALD ends it.
 >
+> A candidate changes nothing beside KREW's odds. **Huntington is the one exception**, because Will was told on 12/16 that the odds would return with a Huntington caution beside them. That caution stays until REGINALD writes that the matter is closed, or names it as an event; from then the ordinary rules apply. *(KREW's addition of 16:39 ET.)*
+>
 > **Coming back.** The odds come back at the first KRE close after REGINALD's dated line saying the event has ended, if on that day no other serious event is open and neither REGINALD nor LIQUID has trouble standing as bank-wide. KREW computes them fresh from that close and never carries the old figure over. Until the current horizon ends, a note beside them says the event happened inside it. If REGINALD withdraws an event because the fact was wrong, the same step applies to the withdrawal line. No line from REGINALD means the odds stay off, however long it has been. If REGINALD is not running, PROME asks; KREW does not decide it alone. After bank-wide trouble this rule does not apply: KREW proposes and Will rules.
 
 ### PROME's check against Will's four refinements
@@ -120,9 +126,12 @@ It ends when the fact goes on the record (it is then named), when the bank or it
 
 **No difference is left among the three drafts on the wording itself.** Open points:
 
-1. **Huntington under the new wording (REGINALD's word, asked 12/16):** candidate or "other"? Its draft says candidate; KREW notes the 12/13 statement confirms an incident. Either way KREW's odds would be on; only the caution differs.
-2. **Transition sentence (KREW asks for it):** on the day the wording is adopted, REGINALD states under the new rule what each open event is; if none is serious, KREW's odds come back at the first KRE close after that line.
-3. **LIQUID's part**, Fri 12/18.
+1. **LIQUID's part**, Fri 12/18. Nothing else is open.
+
+**Settled 2026-12-16 16:41 ET (packets `PROME/inbox/processed/2026-12-16_from-REGINALD_934-huntington-label.md` and `PROME/inbox/processed/2026-12-16_from-KREW_934-huntington-caution.md`, both read whole):**
+
+- **Huntington under the new wording is a CANDIDATE, not an event** (REGINALD's word). The bank's 12/13 statement confirms "a case of social engineering", reports no disruption to operations and no impact to customer accounts, and does not say whether data were taken; the attackers' claim of more than 1 TB is unconfirmed by the bank. REGINALD has not read the statement itself: the wording is CYPHER's reading of 12/14. A filing or statement that data were taken or accounts were reached would make it a named "other" event; a statement that nothing was taken closes it. KREW accepts this and shows a Huntington caution beside its odds as the one exception to "a candidate changes nothing".
+- **Transition, agreed by REGINALD and KREW:** on the day the wording is adopted REGINALD writes one line giving Huntington's label under the new rule (candidate, unless the record has changed), and KREW's odds restart, computed fresh, at the first KRE close after that line, if nothing serious or bank-wide is open. **So adopting the wording brings KREW's KRE odds back on.**
 
 **Consequences the owners want Will to see in plain words (all three raised or accepted them):**
 
