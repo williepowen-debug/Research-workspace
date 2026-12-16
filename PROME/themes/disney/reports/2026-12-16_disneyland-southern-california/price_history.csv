@@ -1,0 +1,20 @@
+item,price_before_2024-10-09,price_from_2024-10-09,price_from_2025-10-08,price_from_2026-10-06,change_2024_round,change_2025_round,change_2026_round,basis,source_2024_round,source_2025_round,source_2026_round,class,retrieved
+1-day 1-park Tier 0,104,104,104,104,0.0%,0.0%,0.0%,adult list price USD per day; change DERIVED vs prior round,https://www.disneytouristblog.com/price-increases-on-park-tickets-annual-passes-lightning-lanes-at-disneyland/,https://www.disneytouristblog.com/disneyland-price-increases-tickets-annual-passes-lightning-lanes-late-2025-2026/,https://disneytouristblog.com/disneyland-raises-prices-on-some-park-tickets-lightning-lanes-surprisingly-skips-increases-on-others/,SECONDARY (fan site),2026-12-16
+1-day 1-park Tier 1,119,126,129,134,+5.9%,+2.4%,+3.9%,same,same,same,same,SECONDARY,2026-12-16
+1-day 1-park Tier 2,134,142,149,154,+6.0%,+4.9%,+3.4%,same,same,same,same,SECONDARY,2026-12-16
+1-day 1-park Tier 3,154,164,169,174,+6.5%,+3.0%,+3.0%,same,same,same,same,SECONDARY,2026-12-16
+1-day 1-park Tier 4,169,180,184,189,+6.5%,+2.2%,+2.7%,same,same,same,same,SECONDARY,2026-12-16
+1-day 1-park Tier 5,184,196,199,199,+6.5%,+1.5%,0.0%,same,same,same,same,SECONDARY,2026-12-16
+1-day 1-park Tier 6,194,206,224,224,+6.2%,+8.7%,0.0%,same; Tier 6 days cut to holiday weeks only in 2025 and 2026 rounds; none after 2026-01-03 (2025 round) or 2027-01-02 (2026 round),same,same,same,SECONDARY,2026-12-16
+Simple average of 7 tiers,,,,,+5.4%,+3.3%,+1.8%,DERIVED: unweighted mean of the seven tier changes; days per tier not published so NOT a weighted price change,,,,DERIVED,2026-12-16
+2-day 1-park,310,330,335,335,+6.5%,+1.5%,0.0%,adult USD total,same,same,same,SECONDARY,2026-12-16
+3-day 1-park,390,415,425,425,+6.4%,+2.4%,0.0%,adult USD total,same,same,same,SECONDARY,2026-12-16
+4-day 1-park,445,474,480,480,+6.5%,+1.3%,0.0%,adult USD total,same,same,same,SECONDARY,2026-12-16
+5-day 1-park,480,511,520,520,+6.5%,+1.8%,0.0%,adult USD total; KTLA confirms 511 to 520 in 2025,same,same; https://ktla.com/news/theme-parks/disneyland/disneyland-resort-increases-prices-on-most-theme-park-tickets-magic-keys-2/amp/,same,SECONDARY,2026-12-16
+Park Hopper add-on,UNKNOWN,from 65,UNKNOWN,from 75 up to 140 (raised; old prices not given),UNKNOWN,UNKNOWN,raised (size UNKNOWN),USD per ticket add-on; 5-day hopper 660 after 2026 round,same,not given,same,SECONDARY,2026-12-16
+Lightning Lane Multi Pass pre-arrival,30,32,34,35,+6.7%,+6.3%,+2.9%,USD per day,same,same,same,SECONDARY,2026-12-16
+Magic Key Inspire,1649,1749,1899,1899,+6.1%,+8.6%,0.0%,USD annual pass,same; https://abc7.com/post/disneyland-prices-are-going-up-six-percent/15413199/,same,same; Disney passes page https://disneyland.disney.go.com/passes/ shows 1899.00,SECONDARY (2026 cell also PRIMARY: Disney price page),2026-12-16
+Magic Key Believe,1249,1374,1474,1474,+10.0%,+7.3%,0.0%,USD annual pass,same,same,same; Disney passes page shows 1474.00,SECONDARY / PRIMARY,2026-12-16
+Magic Key Enchant then Explore,849,974,974,999 (Explore replaced Enchant 2026-01-13),+14.7%,0.0%,+2.6% (product swap; fewer June-July blockouts),USD annual pass,same,same,https://wdwnt.com/2025/12/explore-key-replace-enchant-key-disneyland/ ; Disney passes page shows Explore 999.00,SECONDARY / PRIMARY,2026-12-16
+Magic Key Imagine (SoCal residents only),499,599,599,599,+20.0%,0.0%,0.0%,USD annual pass; NOT shown on Disney passes page read 2026-12-16 (on sale or not: UNKNOWN),same,same,same,SECONDARY,2026-12-16
+Parking car or motorcycle,UNKNOWN,35,40,40,UNKNOWN,+14.3%,0.0%,USD per day; one outlet (Mouse Planet) reported a $10 rise in 2025,not given,same; https://www.foxla.com/news/disneyland-ticket-prices-increase,same,SECONDARY,2026-12-16

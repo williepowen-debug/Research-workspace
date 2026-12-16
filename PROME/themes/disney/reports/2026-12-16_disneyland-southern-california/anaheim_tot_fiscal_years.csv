@@ -1,0 +1,13 @@
+fiscal_year_ended_june_30,tot_revenue_usd_thousands,change_vs_prior_year,basis,source,class,retrieved
+2016,137570,,City of Anaheim transient occupancy tax (15% of room rent on stays under 30 days) governmental activities accrual basis,City of Anaheim ACFR FY2025 statistical section Governmental Activities Tax Revenues By Source (PDF page 183) https://ocauditor.gov/wp-content/uploads/2026/03/City-of-Anaheim.pdf,PRIMARY,2026-12-16
+2017,149566,+8.7%,same; change DERIVED,same,PRIMARY,2026-12-16
+2018,154925,+3.6%,same,same,PRIMARY,2026-12-16
+2019,161948,+4.5%,same,same,PRIMARY,2026-12-16
+2020,122735,-24.2%,same (COVID),same,PRIMARY,2026-12-16
+2021,29797,-75.7%,same (COVID period),same,PRIMARY,2026-12-16
+2022,177057,+494.2%,same,same,PRIMARY,2026-12-16
+2023,224352,+26.7%,same,same,PRIMARY,2026-12-16
+2024,247584,+10.4%,same,same,PRIMARY,2026-12-16
+2025,243757,-1.5% (ACFR text rounds to -2%: -3827),same; ACFR MD&A (PDF page 35): market slowed around the 2024 election; strong dollar; lower rates and a slight dip in occupancy,same,PRIMARY,2026-12-16
+2026,UNKNOWN (DERIVED estimate about 243700 implied by the FY2027 budget),about 0% (DERIVED),253000/1.038 = 243738; the FY2027 adopted budget expects hotel tax up 3.8% to 253 million (Voice of OC 2026-06-24) so the city's FY2026 estimate is about flat on FY2025 actual,https://voiceofoc.org/2026/06/anaheims-budget-deficit-eats-half-of-120-million-in-expected-new-tax-revenue/,SECONDARY + DERIVED,2026-12-16
+2027 budget,253000,+3.8% vs FY2026 estimate,adopted budget figure as reported,same,SECONDARY,2026-12-16
