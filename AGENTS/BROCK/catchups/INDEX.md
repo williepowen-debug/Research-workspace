@@ -1,10 +1,11 @@
 # BROCK catch-ups — INDEX
 
-**CURRENT:** `catchups/2026-12-15.md` (PROME prome-737 evening spawn on Will's word: Brightspeed Ch 11 holders and read, KB-BRK-633 to 638 · BDC holders first-out only, each ≤2.1% NA · candidate, not explanation, for the 12/15 fall · WQ-916 A deferred to 12/16; no score change)
+**CURRENT:** `catchups/2026-12-16.md` (PROME prome-20e due-row wake: WQ-916 A encoded, VX-BRK-008 ORANGE · Cable One funded, unconfirmed, stock -40% in two sessions · Car-Mart notes $249.3M · KB-BRK-639 to 643; no score change)
 
 **Rule (since the 2026-10-02 split):** ONE FILE PER DAY — a later session the same day appends its own `## <time> session` section to that day's file. Each session's narrative — stamps, superseded BOTTOM LINEs, closed calendar rows, pre-grade records — goes to `catchups/YYYY-MM-DD.md`, never into STATUS. Mark the new file CURRENT here and move the previous line to *Superseded*. STATUS keeps only current state.
 
 ## Superseded catch-ups
+- `catchups/2026-12-15.md` (PROME prome-737 evening spawn on Will's word: Brightspeed Ch 11 holders and read, KB-BRK-633 to 638 · BDC holders first-out only, each ≤2.1% NA · candidate, not explanation, for the 12/15 fall · WQ-916 A deferred to 12/16; no score change)
 - `catchups/2026-12-14.md` (resident day under PROME prome-95f: Carlyle Tactical mini-tender not a gate (KB-BRK-626) · Athene no read-through (KB-BRK-628) · APO -3.93% with all managers, BDCs up (KB-BRK-631) · VX review, VX-BRK-008 index to Will · D:L1641 done; no score change)
 - `catchups/2026-12-13.md` (PROME prome-d2f Monday-readiness sweep: inbox 1/1 · Octus Q3 non-accruals 2.01% at cost, adjusted 3.36% (KB-BRK-623) · FSSL into FSCO (KB-BRK-624) · Car-Mart NT 10-Q found (KB-BRK-625); no score change)
 - `catchups/2026-12-12.md` (PROME prome-e5b banking-and-credit inbox read: Cable One TRO dissolved 12/11, odds 35/55/10 · First Brands trial to 5/3/2027 · median 31.88% [12/11] · inbox 1+5 drained · KB-BRK-616 to 621; no score change)
