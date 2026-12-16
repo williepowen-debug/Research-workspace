@@ -50,3 +50,15 @@ Audit delivered 2026-12-16 about 10:09 ET: 121 figures traced; 81 match, 30 righ
 | C10 | synthesis, several | SECONDARY labels dropped | See the synthesis banner, item 6 | 29, 35, 36, 37, 47, 49, 55 |
 | C11 | `THREADS.md` line 110 | The $0.7 billion Vacation Club loan balance "rests on search summaries" | Verified at the fiscal 2024 annual report (optional-spend report, banner item 4) | section (b) |
 
+## D. Corrections from CATO's review of the 2026-12-16 morning update
+
+| # | Where | What was written | What is right | Source |
+|---|---|---|---|---|
+| D1 | WILL_QUEUE row 926's caveat; `FRONT.md`; thesis §10b; said to Will 2026-12-15 night and 2026-12-16 morning | The foreclosure series' 2026 direction is unresolved, "down 13% or up 10% to 24%" | That range is loan DEFAULT notices, a subset. The proposed watch reads notices of SALE: loans 451 against 470 (−4.0%) and unpaid dues 467 against 388 (+20.4%) for the twelve months to November 2026; dues are up in every window ending June to November | CATO, pasted by Will 2026-12-16 10:21 ET; recomputed by PROME from `reports/2026-12-15_vacation-club-foreclosures/dvc_foreclosure_monthly_series.csv` |
+
+| Series (all Orange County resorts; our count of printed notices) | 12 months to Nov 2025 | 12 months to Nov 2026 | Change | Range of the change for windows ending June to November |
+|---|---|---|---|---|
+| Loan default notices (a subset: printed only when the mailed notice failed) | 615 | 538 | −12.5% | −12.5% to +23.9% |
+| Loan notices of sale (the complete series; what the watch would read) | 470 | 451 | −4.0% | −4.0% to +13.6% |
+| Dues default notices (a subset) | 642 | 912 | +42.1% | +22.3% to +99.4% |
+| Dues notices of sale (complete; what the watch would read) | 388 | 467 | +20.4% | +3.9% to +20.4%, up in every window |
