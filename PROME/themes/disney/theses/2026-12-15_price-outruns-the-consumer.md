@@ -14,6 +14,8 @@
 
 Disney's two largest profit engines, the US parks and ESPN, are both growing profit by raising price faster than volume is falling or flat, against costs that are largely committed. Together they earned about 53% of segment profit in fiscal 2026. That works for as long as the people paying, the park guest and the pay-TV distributor, keep accepting the increases. Investors have rewarded Disney for that resilience, paying 17.0 times next year's earnings against 13.9 ten weeks earlier, just as the resilience is becoming more expensive to maintain (CATO's wording). The thesis is that one or both payers refuse before the market expects it, profit falls faster than revenue because the costs do not flex as fast, and the valuation gain comes back. The aim is to be positioned before that is visible in Disney's own numbers.
 
+⚠️ **Amended 2026-12-15 23:46 ET after the threads work (§10b):** "investors have rewarded Disney for that resilience" is NOT established. Three price studies tonight could not pin down why Disney rose 27.1% from 10/06 to 12/14. Part moved with everything that is not technology, part with old-media stocks, part is Disney's own, and the split changes with the method (Disney's own share anywhere from 8% to 75%). Read the sentence as "Disney's valuation rose", cause unproven. Two further amendments: Disney has a $3B savings plan it says it can redirect (§4), so costs flex more at the company level than at the parks; and the hotels show the same price-over-volume pattern as the parks (January to March 2026: occupancy 89% against 92%, spending per room +7%).
+
 **The legs, side by side** (fiscal 2026; sources in §3 and §8a):
 
 | | US parks and cruise | ESPN | Streaming, film and TV |
@@ -123,6 +125,8 @@ Source: `AGENTS/CATO/runs/2026-12-15_2140_disney-parks-review.md` (CATO 9f1cb047
 | Disney's promotions | weekly | MARCO | **SET UP 12/15, public offers only.** Like-for-like against last year's terms (CATO's method). Baseline: spring 2027 public offers match 2026's maximum savings and dates; one new item, prepaid nonrefundable rates reaching 12/13 to 12/24. Resident offers sit behind a sign-in and are not seen |
 | Ride wait times | weekly | MARCO | **UNAVAILABLE 12/15.** Both tracker sites showed a challenge (stops); the paid tracker's history is paywalled. One ordinary try at each weekly read. ⚠️ Even when readable, posted waits move with ride capacity, closures and paid line-skipping as well as attendance |
 | Disney on bad travel days | daily | PROME | informal |
+| Charter's and Comcast's video customers and programming cost | quarterly, next late January 2027 | not assigned | **PROPOSED 2026-12-15 23:46 ET** in place of Disney's "fewer subscribers" figure, which now nets streaming sign-ups against cable losses (§8a, §10b thread 7) |
+| Vacation Club foreclosure notices of sale and the fan site's monthly Riviera paragraph | monthly | not assigned | **PROPOSED 2026-12-15 23:46 ET**, Will's to decide (§10b N7). Notices of sale are the complete series; default notices are a subset |
 
 Will ordered a standing weekly read of the three "unassigned" rows on 2026-12-15 21:41 ET, owned by MARCO. Spec: `AGENTS/MARCO/domain/sources/TOURISM/DISNEY_WEEKLY_WATCH_SPEC.md`. First weekly read Mon 2026-12-21. The watch reports readings and sets no trigger.
 
@@ -176,6 +180,30 @@ Source: `AGENTS/CATO/runs/2026-12-15_2140_disney-parks-review.md` § "December 1
 | 7 | ESPN's contract protection | Fixed and minimum guaranteed fees may hide subscriber losses until renewal; may also explain the 11.5% against 2% conflict (§8a) | read launched |
 | 8 | The rise is a market rotation | If technology rebounds, Disney could give back its valuation gain with no business weakness. A SEPARATE explanation from consumer stress, and possibly a sooner one | read launched, with event definitions fixed before results |
 
+## 10b. What the threads found (2026-12-15 23:46 ET; every report read by PROME and checked by a second reader)
+
+Board and full results: `../THREADS.md`. Each report carries a banner listing what its check corrected. Verdicts after checking:
+
+| # | Thread | Result | Bearing on the thesis |
+|---|---|---|---|
+| 1 | The 30-day payment deadline | Real mechanism, cannot be read without driving Disney's booking search. DROP | none |
+| 2 | Keeps the ticket, loses the Disney hotel | Disney's figures show the opposite: US hotel occupancy 82% (fiscal 2022) to 88% (fiscal 2026), room base unchanged | against the "family that still goes but spends less" version |
+| 3 | Optional purchases go first | No pullback seen: party nights sold out at prices about 5.5% higher. Weak evidence either way (caps undisclosed) | none yet |
+| 4 | Vacation Club | Sales +0.7%, resale prices +5.8%; led to the foreclosure series (N7) | see N7 |
+| 5 | Cash returns | No near-term break. Halving the buyback keeps earnings growth above 10%; stopping it does not, under some assumptions. New borrowing room about $8B | the case against stands; the cushion above guidance is thin (about $185M) |
+| 6 | Streaming renewals | The step-up from $4.99 is immaterial (about −$100M to +$100M). Streaming grows on cheap volume, and Disney stops reporting its profit from February 2027 | streaming is a weaker counterweight than §1 first said |
+| 7 | ESPN's contracts | Guaranteed fees UNKNOWN. Disney's "fewer subscribers" figure now nets streaming sign-ups against cable losses. Unnamed contracts expire in fiscal 2027 | supports the ESPN leg; changes what to watch |
+| 8 | Market rotation | No reliable historical give-back; the anti-technology reading is shared by everything that is not technology | a separate way the stock could fall, to be graded apart |
+| N1 | Hotels fuller than parks | Price over volume at the hotels in the soft quarter; management says the weak visitor is international and that locals were bought with offers | supports the mechanism |
+| N2 | Who is buying | Short interest small and rising (1.42%); 28 of 33 analysts positive on forecasts up only 1.8%; Disney's own buyback is the largest named buyer | not a crowded position; a crowded opinion |
+| N7 | Vacation Club foreclosures | Readable monthly and free. Rose 2023 to 2025; 2026 direction unresolved; dollars small | a candidate early signal on Disney's most committed customer, not yet a finding |
+| N8 | Old media rose together | Not sector-wide, no single cause; the share that is Disney's own is not established | the valuation-gain leg of §1 is weaker than written |
+| N12 | The $3B savings plan | Most to be reinvested, a portion to profit, plans "adjust" with conditions | against the "costs do not flex" leg |
+
+**Net effect.** The thesis survives but is narrower. Supported: price over volume at the parks, now also at the hotels, and at ESPN. Weakened: the household-cutback route (no sign in hotels, extras or the Vacation Club's sales), the assumption that costs cannot flex, and the claim that the market paid up for Disney specifically. Opened: two readings nobody else appears to watch (Vacation Club foreclosure notices; the distributors' own video-customer counts in place of Disney's netted figure), and one dated test Disney names itself (ESPN contracts expiring in fiscal 2027).
+
+**Proposals awaiting Will (none acted on):** a monthly Vacation Club line, including foreclosure notices of sale (about 20 minutes a month); a convention-week flag on MARCO's weekly Orlando row (about 5 minutes a week); writing down the foreclosure reader's forward check before the fan site's November report; CATO's exit test (§6).
+
 ## 11. Decisions and hand-offs
 
 | Item | State |
@@ -197,3 +225,4 @@ Source: `AGENTS/CATO/runs/2026-12-15_2140_disney-parks-review.md` § "December 1
 - **2026-12-15 · prome-737** · 2026-12-15 22:58 ET: CORRECTION of PROME's own figure in §1: "subscribers +2%" was the whole Entertainment fee line, not streaming (found by the streaming and ESPN reader, `reports/2026-12-15_streaming-and-espn-contracts/REPORT.md`). §1 streaming cells and the §8a unresolved line rewritten; an independent check of that report is running.
 - **2026-12-15 · prome-737** · 2026-12-15 23:09 ET: independent check of the streaming and ESPN report filed (`reports/2026-12-15_streaming-and-espn-contracts/CHECK.md`). §1 ESPN volume cell and §8a amended: the −11.5% homes figure carries a like-for-like caveat; the Entertainment-line reading of "+2%" confirmed.
 - **2026-12-15 · prome-737** · 2026-12-15 23:24 ET: §4 gained the $3B savings plan as a cost cushion (new thread N12, worked by PROME from the transcript on disk).
+- **2026-12-15 · prome-737** · 2026-12-15 23:46 ET: §10b added (results of CATO's eight threads and five new ones, all checked); §1 amended (the valuation-gain sentence is unproven; savings plan; hotels); §8 gained two PROPOSED watch rows. Nothing in MARCO's watch changed.
