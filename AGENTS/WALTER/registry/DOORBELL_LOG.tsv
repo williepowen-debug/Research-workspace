@@ -1235,3 +1235,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-16	CARL	SIG-W-20261216-010	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not in ListAgents 13:55 ET; confirmation of a fire already sent, nothing decays
 2026-12-16	VULCAN	SIG-W-20261216-011	WILL_QUEUE row 932 (wake VULCAN today?)	IN-FLIGHT	NO	NA	NA	NA		Running as PROME's in-session agent (not visible in ListAgents); PROME says it passed the card to VULCAN about 13:59 ET; consumption not seen by WALTER
 2026-12-16	REGINALD	SIG-W-20261216-012	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not in ListAgents 13:55 ET; nothing due before 12/31
+2026-12-16	SHADE	SIG-W-20261216-015	NONE	L1-UNKNOWN	NO	NA	NA	NA		PROME runs desk agents in its own session; liveness not visible to WALTER, 14:34 ET
+2026-12-16	TERRY	SIG-W-20261216-015	NONE	L1-UNKNOWN	NO	NA	NA	NA		PROME runs desk agents in its own session; liveness not visible to WALTER, 14:34 ET
