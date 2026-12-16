@@ -1,0 +1,44 @@
+# DISNEY: the short idea (theme home)
+
+**Created:** 2026-12-15 21:37 ET (`date`) by PROME session prome-737 (laptop) on Will's word, verbatim: "I want us to create a subfolder where we can continue to assemble and adjust our thesis and research for Disney". Placed under `PROME/themes/` like ASCL and ELLISON because no desk owns Disney and the thread crosses desks. One `git mv` moves it under a desk if Will prefers.
+**Status:** Lightweight THEME folder. Not a fleet desk. No STATUS, no inbox, no spawn protocol, no roster entry.
+**Owner:** PROME (research librarian). MARCO owns the Florida tourism evidence, CRUISE the cruise evidence, CARL the consumer, TERRY constructs any trade, Will decides. Desks feed this folder by packet and keep their own records.
+
+## The question
+
+Is Disney the travel and leisure name that has not yet sold off but will, because it is holding revenue through price on flat volume while its US park costs keep rising, and the consumer is weakening? Will's framing (2026-12-15 21:19 ET): "I am trying to \"skate to where the puck is going\".  Trying to anticipate the risk/movement before it is obvious."
+
+## Where to start
+
+| File | What it is |
+|---|---|
+| `theses/2026-12-15_price-outruns-the-consumer.md` | **The living thesis.** Updated in place as evidence arrives: current state, evidence for and against, what would change it, open questions, change log. Read this first |
+| `reports/2026-12-15_first-pass/COMBINED_REPORT.md` | The first evening's work assembled in one file (a dated snapshot; not edited afterwards) |
+| `reports/2026-12-15_first-pass/REPORT.md`, `mkt_FINDINGS.md`, `raw_*` | The filings reader's full report, market findings and raw tables |
+| `catalysts.tsv` | Dated events that test the thesis, with what each settles |
+| `log.md` | One line per session touch |
+
+## What belongs here
+
+- `theses/`: the standing thesis and any variant (updated, not duplicated).
+- `reports/`: dated research, one file or folder per piece. A report is a snapshot and is not rewritten; corrections go in the thesis and the log.
+- `catalysts.tsv`: dated events and their readings once they print.
+- `log.md`: what changed and when.
+
+## What does NOT belong here
+
+- Trade construction and cards (TERRY, on its own card, with Will's approval under root rule #5).
+- Position truth (off-repo; `FORGE/STATUS.md` is the mirror).
+- The desks' own evidence files: MARCO's, CRUISE's and CARL's notes stay in their directories; this folder links to them.
+- Live prices. Every price here is a dated vendor close; re-check before any fill.
+
+## Rules that travel with the folder
+
+- Will's 12/12 standard: a named cause is a candidate, not an explanation; a comparison is evidence, not the test.
+- Every number keeps its date, its basis and whose it is.
+- Odds are marked unscored unless registered under `FORGE/PREDICTION_DISCIPLINE.md`.
+- Blocked sites: a refusal is a stop for that request; no retries, no proxy, no varied client name (root `CLAUDE.md`, Data Hygiene).
+
+## Note on the move
+
+Tonight's report folder was created at `PROME/reports/2026-12-15_disney-parks-idea/` and moved here the same evening. Packets written before the move (three in TERRY's inbox, and ledger rows) name the old path; a pointer file is left there.
