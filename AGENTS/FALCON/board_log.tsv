@@ -518,3 +518,6 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-16T11:49:29-05:00	SIG-W-20261215-032	acted	WALTER	ACTION answered: PURE POINT = VI-0143; 12/18 clock set beside the 12/20 report and the six-month ask; indicator 4 next rung NOT ESTABLISHED (no attribution). KB-709, KB-711.
 2026-12-16T11:49:29-05:00	SIG-W-20261216-002	noted	WALTER	Row 3 Kataib Hezbollah six months, title only: KB-711. Other rows not my theater.
 2026-12-16T11:49:29-05:00	SIG-W-20261216-003	acted	WALTER	IMMEDIATE, ACTION answered: (1) VI-0144..0146; offshore tanker and Khafji tanker PROBABLY ONE, not established; (2) recorded ship hit to 12/22 = YES; (3) no registered line moves. KB-709..713, KB-719.
+2026-12-16T17:04:53-05:00	SIG-W-20261216-020	acted	WALTER	IMMEDIATE, ACTION answered: (1) override TRIGGERED as the review trigger, enforcement NOT YET GRADEABLE; (2) exclusion clause not met, would be if attributed; (3) VI-0147, losses 7 to 8. KB-721..723, KB-726.
+2026-12-16T17:04:53-05:00	SIG-W-20261216-009	acted	WALTER	ACTION answered: a claimed order moves no indicator; first act defined as on-record Iranian fire at a US warship after 12/14. KB-725.
+2026-12-16T17:04:53-05:00	SIG-W-20261216-013	info-only	WALTER	Row 9 Russia truce: OSPREY theater. KB-726.

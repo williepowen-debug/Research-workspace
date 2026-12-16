@@ -40,6 +40,10 @@ class T(unittest.TestCase):
                     {"code": 429, "message": "quota"}, {"code": 500, "message": "x"},
                     {"code": 400, "message": "Token Required"},
                     {"code": 400, "message": "Invalid query parameters", "details": ["token required"]},
+                    {"code": 400, "message": "Invalid query parameters. Complete the captcha"},
+                    {"code": 400, "message": "Invalid query parameters. Not authorized"},
+                    {"code": 400, "message": "Invalid query parameters", "details": ["Login required"]},
+                    {"code": 400, "message": "Cannot perform query. Invalid query parameters."},
                     {"message": "no code"}, "a string"):
             n, out = run([{"error": err}])
             self.assertEqual(n, 1, err)
