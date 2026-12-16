@@ -1,25 +1,31 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-16T00:58:03Z",
-  "items": 1,
+  "checked_at": "2026-12-16T18:57:42Z",
+  "items": 6,
   "scan": {
-    "checked_at": "2026-12-16T00:57:21Z",
-    "head_checked_at": "2026-12-16T00:57:20Z",
+    "checked_at": "2026-12-16T18:54:31Z",
+    "head_checked_at": "2026-12-16T18:54:31Z",
     "head_checked_this_run": true,
     "incomplete": false,
     "attempts": 2
   },
   "review_recorded": true,
   "read_counts": {
-    "partly_read": 1
+    "fully_read": 4,
+    "partly_read": 2
   },
   "dispositions": {
-    "DISPATCH": 1
+    "DUP": 1,
+    "FOLD": 5
   },
   "follow_ups": [
     {
-      "id": "2132965420013351050",
-      "ref": "BOARD/SIG-W-20261215-033-Will-bookmark-CRE-Report-apartments-yield-about-5.4pct-while-new-loans-cost-about-5.7pct-after-Fed-hike-negative-leverage-same-theme-as-CRED-iQ-81pct-CREED.md"
+      "id": "2133002627919102423",
+      "ref": "BOARD/SIG-W-20261216-013-Small-items-Dec-16-afternoon-Will-bookmarks-BofA-survey-hedge-fund-exposure-lowest-since-2009-others-all-in-cash-3.5pct-56pct-expect-AI-capex-cut-bank-buybacks-claim-one-case-IMO-167-truce-order-at-source.md"
+    },
+    {
+      "id": "2133002949898993703",
+      "ref": "BOARD/SIG-W-20261216-013-Small-items-Dec-16-afternoon-Will-bookmarks-BofA-survey-hedge-fund-exposure-lowest-since-2009-others-all-in-cash-3.5pct-56pct-expect-AI-capex-cut-bank-buybacks-claim-one-case-IMO-167-truce-order-at-source.md"
     }
   ],
   "requests": []

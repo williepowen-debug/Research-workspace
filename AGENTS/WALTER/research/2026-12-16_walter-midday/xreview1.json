@@ -1,0 +1,49 @@
+{
+ "schema": 2,
+ "staged_at": 1797447272.2411056,
+ "items": [
+  {
+   "id": "2133216959982338324",
+   "disposition": "DUP",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2132984993639235634",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2133001048222757207",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2133002111344623755",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2133002627919102423",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261216-013-Small-items-Dec-16-afternoon-Will-bookmarks-BofA-survey-hedge-fund-exposure-lowest-since-2009-others-all-in-cash-3.5pct-56pct-expect-AI-capex-cut-bank-buybacks-claim-one-case-IMO-167-truce-order-at-source.md",
+   "ask_user": null
+  },
+  {
+   "id": "2133002949898993703",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261216-013-Small-items-Dec-16-afternoon-Will-bookmarks-BofA-survey-hedge-fund-exposure-lowest-since-2009-others-all-in-cash-3.5pct-56pct-expect-AI-capex-cut-bank-buybacks-claim-one-case-IMO-167-truce-order-at-source.md",
+   "ask_user": null
+  }
+ ],
+ "stage_id": "1954d28a16da4cfea47c7223cbdde5d6"
+}

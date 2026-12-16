@@ -1231,3 +1231,7 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-16	CORAL	SIG-W-20261216-006	NONE	IN-FLIGHT	NO	NA	NA	NA		PROME touch opened 12/16 11:36 ET; forecast got better at Arcadia
 2026-12-16	LIQUID	SIG-W-20261216-007	DOCKET LIQ-12 read after 13:30 ET 12/16	L1-UNKNOWN	NO	NA	NA	NA		Not listed; its own dated row today carries it
 2026-12-16	OSPREY	SIG-W-20261216-008	DOCKET line 1614 (OSPREY wake about 12/16) and line 914 (C1 leg A 12/17)	L1-UNKNOWN	NO	NA	NA	NA		Not in ListAgents 11:40 ET; its own dated wake carries it; PROME told by message with the closeout
+2026-12-16	FALCON	SIG-W-20261216-009	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not in ListAgents 13:55 ET; worked at about 11:59 ET; a Monday statement with no act found; PROME told by message
+2026-12-16	CARL	SIG-W-20261216-010	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not in ListAgents 13:55 ET; confirmation of a fire already sent, nothing decays
+2026-12-16	VULCAN	SIG-W-20261216-011	WILL_QUEUE row 932 (wake VULCAN today?)	L1-UNKNOWN	NO	NA	NA	NA		Not in ListAgents 13:55 ET; the wake is already in front of Will as WQ-932; PROME told by message
+2026-12-16	REGINALD	SIG-W-20261216-012	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not in ListAgents 13:55 ET; nothing due before 12/31

@@ -29,3 +29,5 @@
 **Own error:** items 60 and 101 of batch 03 were marked repeats before the earlier cards were checked. 60 is a repeat (20261215-030). 101 was not: Ukraine had since named the station, so card 008 went out.
 
 **For PROME:** newarab.com returned HTTP 403 to one request under the browser-style name on 12/16: a stop, not retried.
+
+**Addendum 2026-12-16 13:58 ET:** step 7h RUN. Will approved the X login on the desktop at 13:54 ET after three links failed: X answered twice with invalid_request, cause not established; opening the page from here with Start-Process worked first time (the method in X_BOOKMARKS_ACCEPTANCE § 9, which WALTER should have used at the start). 6 bookmarks, marked (2 partly read). Four inbox packets dispositioned. Cards 009 to 013. Found late: Rezaei's claimed order (12/14) was not on BOARD, and card 003 did not mention it; the dinner readout was out late Tue 12/15, and WALTER's 12/16 morning search missed it.
