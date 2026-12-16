@@ -139,8 +139,8 @@ Opened 2026-12-15 22:53 ET on Will's word at 22:52 ET, verbatim: "as you work if
 
 | # | Noticed | Where | Taken up? |
 |---|---|---|---|
-| N1 | Disney's hotel occupancy ROSE to 88% while park attendance was flat to down. Is Disney filling rooms by discounting them (the promotions MARCO now tracks), or is the on-site guest the strong one and the day visitor the weak one? Either answer says where the weakness would show first | thread 2 report | noted |
-| N2 | Who has been buying Disney since October, and how crowded is it? Disney has moved against technology more than on 99% of days since 2014. Short interest, fund ownership changes and options positioning would say whether the "safe" holders could leave together | thread 8 report | noted |
+| N1 | Disney's hotel occupancy ROSE to 88% while park attendance was flat to down. Is Disney filling rooms by discounting them (the promotions MARCO now tracks), or is the on-site guest the strong one and the day visitor the weak one? Either answer says where the weakness would show first | thread 2 report | TAKEN UP: reader launched, `reports/2026-12-15_crowding-and-hotel-mix/` |
+| N2 | Who has been buying Disney since October, and how crowded is it? Disney has moved against technology more than on 99% of days since 2014. Short interest, fund ownership changes and options positioning would say whether the "safe" holders could leave together | thread 8 report | TAKEN UP: same reader |
 | N3 | Last year's larger buyback was paid "largely" with one-off cash. This year's plan has no named one-off and $7.4B of debt comes due, with a $5.25B bank line to renew in February 2027 | thread 5 report | noted; covered by thread 5's leading signs |
 | N4 | Vacation Club contracts listed for resale at one broker were up 80% on a year earlier, and loan delinquencies on club mortgages were not readable | thread 4 report | noted; inside the proposed monthly line |
 
