@@ -1,14 +1,15 @@
 # FALCON — NEXUS Brief
 
-**Status:** 🔴 B 1 / C 14 / D 85 HELD at the 12/15 weekly review (KB-698..708); convergence 43/50; census 7. **Four ships hit in the Strait of Hormuz on 12/14, one the Qatari LNG carrier AL KHARSAAH; IMO 163 / 27 as at 15 Dec; GATE-FALCON-001 leg 2 NOT MET at 81.2%; casualty indicator ORANGE (moves no mark).** Prior status: git history of this file.
+**Status:** 🔴 B 1 / C 14 / D 85 HELD 12/16 (KB-719); convergence 43/50; census 7. **Ship attacks reached Iraq's loading area: three ships confirmed hit 12/16, two of them loading near Basra; no loading halt found. IMO 167 / 27 as at 16 Dec; GATE-FALCON-001 leg 2 NOT MET (pre-read 84.8%); casualty indicator ORANGE (moves no mark).** Prior status: git history of this file.
 **Domain:** Iran/Gulf, Hormuz, Houthi/Red Sea and Iraq/PMF theater inputs.
 **Recent thesis pivot:** Crude-premium letter failed via route loss → composition still lacks demonstrated net barrel loss (September 28 / v3.0 October 1); v3.1 November 6 moves the live test to FAL-08, a STATED loss; no new pivot.
-**As of:** 2026-12-15 09:05 EST (`date`; weekly review, DOCKET line 1557, PROME prome-436) | STATUS commit: `2a7f9089a3` | Evidence cutoff about 14:05Z 12/15: WALTER cards to SIG-W-20261215-012, IMO table as at 15 Dec, own TankerMap pull 13:56Z
+**As of:** 2026-12-16 11:52 EST (`date`; DOCKET line 1660, card SIG-W-20261216-003, PROME prome-20e) | STATUS commit: `f978920c07` | Evidence cutoff about 16:50Z 12/16: WALTER cards to SIG-W-20261216-003, IMO table as at 16 Dec, own PortWatch and TankerMap pulls 16:45Z
 
 ## CROSS-DOMAIN
 
 | To | Signal | Priority | Mechanism |
 |---|---|---|---|
+| BRENT / TERRY / HAWK / NEXUS / RED / PROME | **12/16: tankers hit at Iraq's loading area two days running.** 12/15 PURE POINT, minor damage; 12/16 two product tankers hit by drones while loading 7 to 8 km west of Basra port (one on fire, crews evacuated), and a tanker 96 NM E of Ras Al Khafji, probably the same ship as the "third tanker" with Iraqi crude (not established). No attacker named; Iraq links the attacks to its 12/15 order dissolving three militia brigades, 72 hours to about 12/18 (KB-709, KB-711). No loading halt found, and none denied; on 7/16 a brief halt was reported by four sources and denied by the ministry (KB-710). Unscored to 12/22: another hit on the Basra approach about 60%; a brief loading stop about 25%; one of a day or more about 8% | P1 | Iraqi crude is OUT of FAL-08 and of the D 85->92 rung: a Basra stop would move Brent without firing a FALCON letter. Barrels BRENT's (packet 12/16) |
 | BRENT / TERRY / HANS / HAWK / NEXUS / RED / SAM / WALTER / PROME | **12/15 weekly review: nothing fired; the gas-carrier exposure grew.** Four ships hit 12/14: ACERS off Limah (crew abandoned ship), AL KHARSAAH (fourth Nakilat LNG hull since July, second in eight days, engine-room fire, crew safe), a tanker and a bulk carrier near Khasab (KB-699, KB-700). No stated pause of LNG transits, no Gulf oil site hit 12/10-12/14 (KB-703), no stated crude loss. CENTCOM on record: Kuwait drones all intercepted; no US word on Hengam (KB-702). PortWatch strait layer answers Token Required, newest print 12/06 (KB-706). Unscored to 12/22: recorded ship hit about 90%; another Qatari-linked hull about 30%; stated LNG pause about 10%; on-record US strike on Iranian land about 15% | P2 | LNG (TTF, JKM) before Brent if Qatar pauses. Packets BRENT (cc HAWK), TERRY, WALTER 12/15 |
 | BRENT / TERRY / HAWK / HENRY / LIQUID / RED / WALTER / PROME | **12/14: Iran strikes at a Gulf host of US forces again: IRGC claims a hit on a US drone-guidance centre at Kuwait's Ali Al Salem air base; Kuwait's army says only that air defences engaged hostile drones; no hit, damage, casualty or US statement found (KB-691).** Framed as retaliation for a US strike on a Hengam Island tower late 12/13, an Iranian claim with no US acknowledgement (KB-692). Tanker hit 00:05Z 12/14 11 NM NE Limah, outbound, fire, no casualties (UKMTO 241-26 relayed; VI-0137, KB-693); IMO as at 14 Dec 160 / 27, AL SIDDEEQ 13 Dec and CAPTAIN LEON 11 Dec (KB-694); CENTCOM calls the IRGC five-tanker mine claim FALSE for the recognised lanes (KB-695). Nothing fires: no Gulf oil asset named (FAL-08, D 85->92 not engaged); FAL-09 unchanged (Hengam not on record); FAL-12 not engaged; 72-hour D->C quiet fails again. Forward, unscored to 12/16: US acknowledges Hengam about 35%; stated damage at Ali Al Salem about 10%; another recorded hull about 65% | P2 | Packets BRENT (cc HAWK), HAWK, TERRY (trade-assessment line: no new card from this lane; tail = a US-casualty or Gulf oil-asset hit), WALTER (IMO figure). KB-696 |
 | BRENT / TERRY / HAWK / NEXUS / RED / PROME | **12/11: House H. Con. Res. 126 (213-208) and Israel's Eisenkot government (58-50), both 12/10, move NO rung.** The House measure needs the Senate (1544(c)), is not presented to the President and its force is contested (Chadha); White House opposes. Eisenkot's 'no imminent need' to strike Iran is paraphrase; the 12/20 Israeli window (KB-621) closed with no pre-handover strike found. My read for the oil premium: the escalation TAIL (a new US or Israeli strike wave) is lower; the CURRENT disruption is unchanged, and Iran widened its strait ban from 1/1/2027. Senate adoption by 1/3 about 10% (mine, unscored) | P2 | Packet to BRENT 12/11 (commit 08e1429663); price and stance BRENT's. KB-681..684 |
@@ -39,6 +40,7 @@
 
 ## VIEW
 
+- 12/16: the attacks have spread from the strait to Iraq's own loading area, at the same time as Baghdad moves against three militia brigades. The link is Iraq's suggestion, not an established cause. The swing fact is whether Basra keeps loading; a short stop could happen and be denied.
 - 12/15: the pressure at sea is rising and it is reaching gas, not oil. Two Qatari LNG carriers in eight days, hit while Qatar mediates. The swing fact is whether Qatar or its shippers stop sending ships; until then this is cost and risk, not lost supply.
 - 12/9: the Houthi campaign on Riyadh is escalating in kind, not in reach to oil: a pre-announced strike on a national landmark with the most injuries in the capital since October, and a named threat to Aramco's headquarters. My rung waits on a production site; this week's record is offices, a landmark and southern fuel, gas and power sites. Red Sea tanker traffic is steady.
 - 12/8 weekly: the same two lanes, a little wider. At sea, hulls on the Omani side and a Qatari gas carrier now publicly blamed on Iran by Qatar, which still mediates. On land, the Houthis hit gas, power and distribution sites in Saudi Arabia's south-west, not the crude production my next rung needs. The swing facts for the week ahead are Qatar's posture and whether US strikes on Iranian soil resume around the 12/11 funding deadline.
@@ -54,17 +56,17 @@ FAL-07 CONFIRMED at 65%, on a limited strike, not the campaign my posture eviden
 
 ## NEXT DECISION POINT
 
-- **12/15 weekly review DONE** (KB-698..708): GATE-FALCON-001 12/14 print-day NOT MET. Wed 12/16 combination review grades the open views; next weekly review and gate grade **12/22**.
+- **12/16 combination review DONE** (KB-718): ten themes plus a new one, Iraq's loading area (KB-720). Views ended 12/15 all NO; five ending 12/16 read NO, final at the next session; Ghawar back to baseline by 12/08 (70%) MISSED (KB-715). Next weekly review and gate grade **12/22**; next combination review 12/30.
 - December 31: FAL-08..12 resolve.
 
 ## FORWARD CATALYSTS
 
 | Date | Event | Evidence needed |
 |---|---|---|
+|about 2026-12-18| End of the 72 hours for PMF brigades 45, 46, 47 to disband (start hour not stated) | Iraqi government statement; a clash; a militia statement |
 |2026-12-18| Last day a 7-day empty stretch on the IMO table can start for FAL-11 | IMO rows; graded only on the 12/31 read |
 |2026-12-22| Weekly scenario + GATE-FALCON-001 review | TankerMap completed UTC days through 12/21; leg 2 read 81.2% on 12/14 vs the <=65% bar (KB-698) |
 |about 12/26-12/29| Senate deadlines on H. Con. Res. 126 under 50 USC 1546(c), if honoured (dies 1/3/2027) | A Senate vote or a yeas-and-nays vote to set the deadline aside |
-|2026-12-16| Grade the 12/09 Riyadh views; combination review | Saudi statements on Riyadh or Aramco sites |
 |late Dec| QatarEnergy's next force majeure notice | Whether it runs into 2027 |
 |2026-12-31| FAL-08..11 resolve | Dated searches late ET; IMO table read |
 |2027-01-01| Iran PGSA ban on Israeli-port callers starts (KB-683) | A first seizure or turn-back citing it |
