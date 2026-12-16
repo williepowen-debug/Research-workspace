@@ -20,6 +20,8 @@ word_count: 279
 dispatch_note: "OTTO's ask: route to CARL and NEXUS. New month, not a correction of 20261201-038. OTTO packeted RED and PROME directly."
 event_window: "closed"
 ---
+> **⚠️ CORRECTED 2026-12-15 by `SIG-W-20261215-026`:** cumulative losses are 10.42% (2024-1) against 9.37% (2023-1), not 10.22% against 9.19% (OTTO read the opening balance). 'About 11% more', the turn rule, V4 orange and 31/50 all HOLD.
+
 # OTTO: Santander's November auto-loan filings. The 'turn' rule did not fire, by 0.02 of a point; same-age delinquency is better for the first time but losses are about 11% higher; OTTO's V4 goes red to orange and its composite 32/50 to 31/50
 
 # OTTO: Santander November collections

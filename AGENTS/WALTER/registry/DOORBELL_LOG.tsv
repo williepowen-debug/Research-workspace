@@ -1212,3 +1212,6 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-15	ZHAO	SIG-W-20261215-021	NONE	L1-UNKNOWN	NO	NA	NA	NA		PRIORITY; not live per ListAgents 12/15 about 16:45 ET; PROME told by message with a wake recommendation (registered letter due on this print)
 2026-12-15	FALCON	SIG-W-20261215-023	NONE	L1-UNKNOWN	NO	NA	NA	NA		PRIORITY, claim only; FALCON not live per ListAgents 12/15 about 17:01 ET; its own views on this resolve at its 12/16 session; PROME told in the closeout message
 2026-12-15	CORAL	SIG-W-20261215-024	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE; no registered line reached; reads at next CORAL boot
+2026-12-15	CARL	SIG-W-20261215-026	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE correction; not live per ListAgents 12/15 about 19:38 ET (cloud and other machines not visible); CARL wake already registered for 12/16 (PROME DOCKET 1674)
+2026-12-15	NEXUS	SIG-W-20261215-026	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE correction; not live per ListAgents 12/15 about 19:38 ET (cloud and other machines not visible); OTTO wrote NEXUS directly; wake registered 12/17 (PROME DOCKET 1678)
+2026-12-15	SAM	SIG-W-20261215-027	NONE	L1-UNKNOWN	NO	NA	NA	NA		PRIORITY; not live per ListAgents 12/15 about 19:38 ET (cloud and other machines not visible); SAM wake already registered for 12/16 on this print (PROME DOCKET 1522)
