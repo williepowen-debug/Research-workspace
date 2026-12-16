@@ -526,3 +526,4 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-15T20:23:24-05:00	SIG-W-20261215-025	noted	INBOX_WALTER	Row 2 is my own Oracle read; its '$13.3B of the $16.5B' link is corrected by card 035 and KB-600.
 2026-12-15T20:23:24-05:00	SIG-W-20261215-031	noted	INBOX_WALTER	TeraWulf 8.5625% exhibit logged KB-601; no S5 band read until a primary prints the price. Row 6 title only, not used.
 2026-12-15T20:23:24-05:00	SIG-W-20261215-035	acted	INBOX_WALTER	Correction applied to STATUS, brief, report and KB-600; packets to TERRY, RED, BROCK, GIBBS, NEXUS.
+2026-12-16T09:58:32-05:00	SIG-W-20261215-036	info-only	INBOX_WALTER	Corrects card 007 (government breaches = CVE-2026-142748). No VULCAN record names either CVE; no AI-capex, supply or financing read; CYPHER owns. Receipted COR-20261215-36 NO-OP.

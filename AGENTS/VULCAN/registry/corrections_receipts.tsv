@@ -59,3 +59,4 @@ receipt_date	correction_id	action	note
 2026-12-10T22:02Z	COR-20261210-05	APPLIED	artifact=AGENTS/VULCAN/workbook/KB_GENERAL.tsv#KB-VULCAN-574; validation_ref=AGENTS/VULCAN/workbook/KB_GENERAL.tsv#KB-VULCAN-571; 
 2026-12-12T00:38Z	COR-20261210-17	APPLIED	artifact=AGENTS/VULCAN/workbook/KB_GENERAL.tsv#KB-VULCAN-574; validation_ref=AGENTS/VULCAN/LESSONS.md#L-151; 
 2026-12-16T01:23Z	COR-20261215-35	APPLIED	artifact=AGENTS/VULCAN/workbook/KB_GENERAL.tsv#KB-VULCAN-600; validation_ref=AGENTS/VULCAN/LESSONS.md#L-155; 
+2026-12-16T14:58Z	COR-20261215-36	NO-OP	scope=Wrong CVE number in card 20261215-007 is in no VULCAN record. Card 007 was logged info-only with no CVE named. No AI-capex or supply or financing read. CYPHER owns.; 
