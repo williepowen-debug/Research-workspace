@@ -1,0 +1,19 @@
+Wed Dec 16 16:55:34 EST 2026
+S=129.87 p_bad=0.4 bad=-8% good=+3% vol=0.36: payoff 4.93  EV vs 4.30 natural +63  vs 3.58 mid +135  P(<=120.70) 0.39
+S=129.87 p_bad=0.3 bad=-8% good=+3% vol=0.36: payoff 4.53  EV vs 4.30 natural +23  vs 3.58 mid +95  P(<=120.70) 0.36
+S=129.87 p_bad=0.5 bad=-10% good=+3% vol=0.36: payoff 5.75  EV vs 4.30 natural +145  vs 3.58 mid +217  P(<=120.70) 0.44
+S=129.87 p_bad=0.4 bad=-5% good=+2% vol=0.36: payoff 4.62  EV vs 4.30 natural +32  vs 3.58 mid +104  P(<=120.70) 0.37
+S=129.87 p_bad=0.4 bad=-8% good=+5% vol=0.36: payoff 4.62  EV vs 4.30 natural +32  vs 3.58 mid +104  P(<=120.70) 0.36
+S=129.87 p_bad=0.4 bad=-8% good=+3% vol=0.414: payoff 5.31  EV vs 4.30 natural +101  vs 3.58 mid +174  P(<=120.70) 0.41
+S=132.73 p_bad=0.4 bad=-8% good=+3% vol=0.36: payoff 4.25  EV vs 4.30 natural -5  vs 3.58 mid +67  P(<=120.70) 0.34
+S=132.73 p_bad=0.3 bad=-8% good=+3% vol=0.36: payoff 3.87  EV vs 4.30 natural -43  vs 3.58 mid +30  P(<=120.70) 0.31
+S=132.73 p_bad=0.5 bad=-10% good=+3% vol=0.36: payoff 5.03  EV vs 4.30 natural +73  vs 3.58 mid +146  P(<=120.70) 0.39
+S=132.73 p_bad=0.4 bad=-5% good=+2% vol=0.36: payoff 3.93  EV vs 4.30 natural -37  vs 3.58 mid +35  P(<=120.70) 0.32
+S=132.73 p_bad=0.4 bad=-8% good=+5% vol=0.36: payoff 3.96  EV vs 4.30 natural -34  vs 3.58 mid +38  P(<=120.70) 0.32
+S=132.73 p_bad=0.4 bad=-8% good=+3% vol=0.414: payoff 4.68  EV vs 4.30 natural +38  vs 3.58 mid +111  P(<=120.70) 0.36
+S=135 p_bad=0.4 bad=-8% good=+3% vol=0.36: payoff 3.73  EV vs 4.30 natural -57  vs 3.58 mid +16  P(<=120.70) 0.30
+S=135 p_bad=0.3 bad=-8% good=+3% vol=0.36: payoff 3.39  EV vs 4.30 natural -91  vs 3.58 mid -18  P(<=120.70) 0.27
+S=135 p_bad=0.5 bad=-10% good=+3% vol=0.36: payoff 4.50  EV vs 4.30 natural +20  vs 3.58 mid +92  P(<=120.70) 0.35
+S=135 p_bad=0.4 bad=-5% good=+2% vol=0.36: payoff 3.42  EV vs 4.30 natural -88  vs 3.58 mid -15  P(<=120.70) 0.28
+S=135 p_bad=0.4 bad=-8% good=+5% vol=0.36: payoff 3.49  EV vs 4.30 natural -81  vs 3.58 mid -9  P(<=120.70) 0.28
+S=135 p_bad=0.4 bad=-8% good=+3% vol=0.414: payoff 4.21  EV vs 4.30 natural -9  vs 3.58 mid +64  P(<=120.70) 0.33

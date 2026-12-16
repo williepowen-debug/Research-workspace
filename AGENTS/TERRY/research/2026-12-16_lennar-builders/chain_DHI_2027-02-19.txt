@@ -1,0 +1,48 @@
+TERRY live option-chain fetch
+=============================
+Data only — no broker access, no execution recommendation.
+
+Underlying: DHI  Spot: 132.73 (as-of 2026-12-16 16:55)
+Expiry: 2027-02-19  Type: all  Rows: 14
+Greeks (Delta/Theta): N/A — yfinance does not provide them.
+
+Strike   Mny%    T  Bid    Ask    Mark   Sprd%   IV%     Vol    OI     Flag      LastTrade
+-------  ------  -  -----  -----  -----  ------  ------  -----  -----  --------  ----------------
+ 120.00    -9.6  C  16.10  18.00  17.05   11.14   48.73      2      2  -         2026-12-08 10:48
+ 130.00    -2.1  C   9.80  11.40  10.60   15.09   44.82      5     35  -         2026-11-11 14:06
+ 135.00     1.7  C   7.30   8.40   7.85   14.01   41.85     15    115  -         2026-12-16 14:53
+ 140.00     5.5  C   5.00   6.80   5.90   30.51   43.37      4     34  -         2026-12-09 14:46
+ 145.00     9.2  C   3.50   4.70   4.10   29.27   40.89      1    143  -         2026-12-15 15:32
+ 150.00    13.0  C   2.35   3.50   2.92   39.32   41.00      3    284  -         2026-12-16 15:10
+ 115.00   -13.4  P   1.90   2.85   2.38   40.00   43.42      1     18  -         2026-12-08 14:11
+ 120.00    -9.6  P   3.40   4.10   3.75   18.67   42.46      3     52  -         2026-12-16 10:19
+ 125.00    -5.8  P   4.90   5.70   5.30   15.09   41.44     10     29  -         2026-12-16 15:08
+ 130.00    -2.1  P   6.80   7.90   7.35   14.97   41.35      8    113  -         2026-12-16 15:30
+ 135.00     1.7  P   9.00  10.50   9.75   15.38   41.10      6    193  -         2026-12-15 15:40
+ 140.00     5.5  P  11.50  13.60  12.55   16.73   41.25      5    143  -         2026-12-15 15:40
+ 145.00     9.2  P  14.80  17.40  16.10   16.15   42.98      1     69  -         2026-12-15 10:21
+ 150.00    13.0  P  18.50  20.90  19.70   12.18   41.71     10     91  -         2026-12-16 14:08
+
+TERRY liquidity flags
+- Wide spread rows >15% of mark: 10
+- Thin OI rows <100 OI: 8
+
+TERRY quote sanity
+  ✓ no quote defects: no locked, crossed, dead or no-bid rows; strike monotonicity holds
+
+Freshness: freshest trade in set = 2026-12-16 15:49 (fetch 2026-12-16 16:55).
+
+⚠️  BID/ASK AGE IS UNKNOWN AND UNKNOWABLE FROM THIS FEED.
+   The spot above is Yahoo-declared real-time. The option bid/ask carries NO
+   timestamp and no delay flag, and is NOT proven contemporaneous with it.
+   ⛔ THESE ARE SCREENING MARKS, NOT FIRE-TIME MARKS. Take the price you
+      actually transact on from the BROKER chain. (2026-09-11: this tool read
+      ~10% high on the bid vs the broker, on the side being sold.)
+Trade-card reminder: feed these into a fire card's LIVE-MARKS block; execution still requires Will approval.
+
+TERRY leg gate (--legs)
+  ✓ usable       125.00 P  bid 4.90 / ask 5.70  [-]
+  ✓ usable       110.00 P  bid 1.40 / ask 2.05  [-]
+  🔴 DEFECTIVE    110.00 C  bid 0.00 / ask 0.00  [DEAD]
+
+⛔ EXIT 2 — a requested leg is unusable. DO NOT compute a net debit off this pull. Re-pull; if it persists, the leg is untradeable and that is a NO TRADE, not a number to work around.
