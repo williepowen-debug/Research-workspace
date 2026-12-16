@@ -6,13 +6,13 @@
 
 ## The question
 
-Is Disney the travel and leisure name that has not yet sold off but will, because it is holding revenue through price on flat volume while its US park costs keep rising, and the consumer is weakening? Will's framing (2026-12-15 21:19 ET): "I am trying to \"skate to where the puck is going\".  Trying to anticipate the risk/movement before it is obvious."
+Are Disney's two largest profit engines, the US parks and ESPN, holding profit growth through price increases that their payers (the park guest, the pay-TV distributor) will stop accepting before the market expects, against costs that are largely committed? The question began on 2026-12-15 as "weaker tourism hits the parks"; the evidence answered that no and left the price-over-volume mechanism, which the ESPN read then showed a second time. Will's framing (2026-12-15 21:19 ET): "I am trying to \"skate to where the puck is going\".  Trying to anticipate the risk/movement before it is obvious."
 
 ## Where to start
 
 | File | What it is |
 |---|---|
-| `theses/2026-12-15_price-outruns-the-consumer.md` | **The living thesis.** Updated in place as evidence arrives: current state, evidence for and against, what would change it, open questions, change log. Read this first |
+| `theses/2026-12-15_price-outruns-the-consumer.md` | **The living thesis ("price over volume").** Updated in place as evidence arrives: current state, evidence for and against, what would change it, open questions, change log. Read this first |
 | `reports/2026-12-15_first-pass/COMBINED_REPORT.md` | The first evening's work assembled in one file (a dated snapshot; not edited afterwards) |
 | `reports/2026-12-15_first-pass/REPORT.md`, `mkt_FINDINGS.md`, `raw_*` | The filings reader's full report, market findings and raw tables |
 | `catalysts.tsv` | Dated events that test the thesis, with what each settles |

@@ -1,6 +1,8 @@
-# Disney thesis: price outruns the consumer
+# Disney thesis: price over volume
 
-**Opened:** 2026-12-15 by Will's idea. **Last updated:** 2026-12-15 21:48 ET · prior 2026-12-15 21:42 ET (`date`), PROME session prome-737. **This file is updated in place.** The change log at the foot says what moved and why. Detail and sources: `../reports/2026-12-15_first-pass/COMBINED_REPORT.md`.
+*(File name kept from the first version, "price outruns the consumer", so earlier pointers still resolve.)*
+
+**Opened:** 2026-12-15 by Will's idea. **Last updated:** 2026-12-15 22:33 ET · prior 2026-12-15 21:48 ET · prior 2026-12-15 21:42 ET (`date`), PROME session prome-737. **This file is updated in place.** The change log at the foot says what moved and why. Detail and sources: `../reports/2026-12-15_first-pass/COMBINED_REPORT.md`.
 
 **Status: OPEN, EARLY. No position, no card, no approval.** Research only; TERRY constructs, Will approves (root rule #5).
 
@@ -8,7 +10,25 @@
 
 ## 1. The thesis in one paragraph
 
-Investors have rewarded Disney for consumer resilience just as that resilience is becoming more expensive to maintain (CATO's wording, 12/15). Disney's US parks have leaned on price in their soft quarters, and their costs have grown 5.5% to 7% a year. Part of that cost growth follows volume, new ships and inflation and is not fixed (corrected 12/15 after CATO's review). The consumer who pays those prices may be weakening, and the weaker travel and leisure operators have already shown strain. If Disney has to give up price or attendance while costs keep growing, US park profit falls faster than revenue, and a share price that has risen about 27% on a higher valuation, not higher forecasts, has to come back. The aim is to be positioned before that is visible in Disney's own numbers.
+*Rewritten 2026-12-15 22:33 ET on Will's word ("yes go ahead and rewrite"), after the Marvel and ESPN read showed the same mechanism outside the parks. The earlier paragraph is in the change log's commit history.*
+
+Disney's two largest profit engines, the US parks and ESPN, are both growing profit by raising price faster than volume is falling or flat, against costs that are largely committed. Together they earned about 53% of segment profit in fiscal 2026. That works for as long as the people paying, the park guest and the pay-TV distributor, keep accepting the increases. Investors have rewarded Disney for that resilience, paying 17.0 times next year's earnings against 13.9 ten weeks earlier, just as the resilience is becoming more expensive to maintain (CATO's wording). The thesis is that one or both payers refuse before the market expects it, profit falls faster than revenue because the costs do not flex as fast, and the valuation gain comes back. The aim is to be positioned before that is visible in Disney's own numbers.
+
+**The legs, side by side** (fiscal 2026; sources in §3 and §8a):
+
+| | US parks and cruise | ESPN | Streaming, film and TV |
+|---|---|---|---|
+| Share of segment profit | 37.5% | 15.7% | 27.6% |
+| Price | spending per visitor +4% | affiliate rates +6%, ad rates +7% | subscription rates +4%; ad rates −5% |
+| Volume | attendance about +1% to +3%; −1% in the soft quarters | homes −11.5% (Nielsen); Disney says fewer subscribers cost fees 2% | subscribers +2%; ad impressions +4% |
+| Costs | grew 5.5% to about 6.7% a year; partly flex with volume | programming +4.8%; $11.2B of rights committed for fiscal 2027 | not worked |
+| Who has to keep paying | the family taking the trip | the pay-TV distributor, then the household | the subscriber |
+| How it would break | discounts deepen, spending per visitor slows, margin falls | a carriage fight, or rate increases that only offset lost homes | churn after price rises (untested) |
+| Does it fit the mechanism? | **Yes, in soft quarters; not last quarter** | **Yes, clearly** | **No, on the 10-K's figures.** Volume is growing and it is the counterweight |
+
+- **What is NOT part of the thesis:** tourists staying away (§2), and Avengers: Doomsday, which is a separate three-week event (§8a).
+- **Honest limit:** PROME told Will the thread ran "across parks, ESPN and streaming". The annual report does not support streaming: subscribers and viewing grew in fiscal 2026. Streaming is the main reason the thesis could be right about parks and ESPN and still wrong about the stock.
+- **What has to be true:** (1) the payer weakens or refuses; (2) costs do not flex down fast enough; (3) streaming and buybacks do not cover the gap; (4) the market has not already priced it. On tonight's evidence (1) has early signs only, (2) is partly supported, (3) is the strongest case against, (4) is open.
 
 ## 2. What it is NOT
 
@@ -155,3 +175,4 @@ From the brainstorm of 2026-12-15, unverified leads: Florida residents and annua
 - **2026-12-15 · prome-737** · 2026-12-15 21:48 ET: CATO's independent review folded in (`AGENTS/CATO/runs/2026-12-15_2140_disney-parks-review.md` (CATO 9f1cb04789); Will pasted its summary at 21:47 ET). §5 REWRITTEN: the 23-of-25 finding is accurate but does not forecast; measured from the point a travel decline could be seen, Disney fell in 8 of 25 over the next 20 sessions, median +2.48%. PROME's "8% to 12% off Disney" sentence withdrawn. §1 and §3: cost growth is not fixed; "price, not people" moved from Supported to Mixed (last quarter's combined growth about +7.1%); headline offers are not deepening. §6: watch signals sharpened to like-for-like offers and combined spending with margin; CATO's shelve and escalate tests recorded as a proposal for Will. §7: Easter and New Year's shifts. New evidence: Orlando rooms sold −3.9% in the week ending 12/05 on flat rates.
 - **2026-12-15 · prome-737** · 2026-12-15 21:57 ET: MARCO registered the hotel-tax prediction as MAR-32 and set up the weekly watch (`PROME/inbox/processed/2026-12-15_from-MARCO_925-registered-and-disney-watch-setup.md`). §8: room data and public promotions are set up with baselines; wait times are unavailable (two sites challenged). §11 updated. Will named two further threats at 21:56 ET (Marvel and Avengers: Doomsday; ESPN); a reader is on both, report to `reports/2026-12-15_marvel-and-espn/`.
 - **2026-12-15 · prome-737** · 2026-12-15 22:13 ET: §8a added: Marvel and ESPN, from the second reader's report. Doomsday: flop unlikely on record presales, disappointment open on 50% reviews. ESPN: losing homes, not profit; the same price-over-volume mechanism as parks. No link in §3 changed state.
+- **2026-12-15 · prome-737** · 2026-12-15 22:33 ET: §1 REWRITTEN on Will's word at 22:32 ET, verbatim "yes go ahead and rewrite", to PROME's proposal of 22:2x ET. The thesis is now price over volume at the US parks and ESPN (about 53% of segment profit), not tourism weakness. Title changed; file name kept. Streaming checked against the annual report and marked as NOT fitting (subscribers +2%, impressions +4%): PROME's "parks, ESPN and streaming" was an overreach and is corrected here.
