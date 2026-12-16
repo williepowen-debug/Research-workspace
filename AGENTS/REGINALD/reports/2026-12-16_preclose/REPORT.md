@@ -71,5 +71,5 @@ Unscored and unchanged from the 12/15 close: KRE closes under $60 by 12/31 about
 
 ## Not done
 
-- Research-retirement sweep (7 retired, 188 unjudged): not started.
+- Research-retirement sweep: PARTIAL. The 31 old files with no file-name reference are judged (1 moved, 30 kept); 257 with a reference are not (`archive/RETIREMENT_2026-12-16.md`).
 - The 12/16 close: owed after 16:15 ET.
