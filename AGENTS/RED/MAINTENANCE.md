@@ -5,6 +5,13 @@ Reverse-chronological log of **structural** changes to RED's docs, folders, sche
 ---
 
 
+## S83 — 2026-12-16 12:03 ET (from `date`; desktop, PROME prome-20e due-row wake)
+
+- **Trigger:** CHG-RED-059 re-review; log size.
+- **What changed:** (1) new read-only `research/2026-12-16_chg059_loss_vs_dq.py` (same-age loss flow beside delinquency, on OTTO's panel). (2) `board_log.tsv` rotated once, 21 rows. (3) VX.tsv header pin moved from 2026-10-15 to 2026-11-06, the new oldest live review.
+- **Files:** as named, plus `archive/board_log_pre-2026-12-04.tsv` and the two S83 folds in `reports/`.
+- **Boot-impact:** none.
+
 ## S82 — 2026-12-15 09:01 ET (from `date`; desktop, PROME prome-436 due-row wake)
 
 - **Trigger:** DAEDALUS staleness sweep 8 (12/02), asks 1 and 3.
