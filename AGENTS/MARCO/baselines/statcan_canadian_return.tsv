@@ -4,10 +4,9 @@
 # ⚠️ Daily data summed to months; a month with any missing day is DROPPED, not partially summed.
 # ⚠️ gap_auto_minus_air is the quantity ID-01 is written on. NEGATIVE = land worse than air.
 # ⚠️ Score on the 2-yr STACK, not YoY — YoY is base-effect-corrupted (VX-MARCO-1.01's own rule).
-# Last real data refresh: 2026-10-01   <- NEWEST DATA MONTH, not the pull date (PAT-044).
-# pulled=2026-11-25 months=36 newest=2026-10 dropped_incomplete=AIR:2023-10(4d),LAND_AUTO:2023-10(4d)
+# Last real data refresh: 2026-11-01   <- NEWEST DATA MONTH, not the pull date (PAT-044).
+# pulled=2026-12-15 months=36 newest=2026-11 dropped_incomplete=AIR:2023-11(4d),LAND_AUTO:2023-11(4d)
 period	air	air_yoy	air_stack2y	land_auto	land_auto_yoy	land_auto_stack2y	gap_auto_minus_air
-2023-11	660056			1690490			
 2023-12	612630			1732854			
 2024-01	701758			1555649			
 2024-02	673968			1513156			
@@ -19,7 +18,7 @@ period	air	air_yoy	air_stack2y	land_auto	land_auto_yoy	land_auto_stack2y	gap_aut
 2024-08	566824			2942346			
 2024-09	510443			2140425			
 2024-10	574764			1997762			
-2024-11	577234	-12.55		1791317	5.96		
+2024-11	577234			1791317			
 2024-12	578953	-5.50		1847338	6.61		
 2025-01	600306	-14.46		1541611	-0.90		
 2025-02	585663	-13.10		1164526	-23.04		
@@ -31,7 +30,7 @@ period	air	air_yoy	air_stack2y	land_auto	land_auto_yoy	land_auto_stack2y	gap_aut
 2025-08	423055	-25.36		1944300	-33.92		
 2025-09	372031	-27.12		1396529	-34.75		
 2025-10	437282	-23.92		1387976	-30.52		
-2025-11	465799	-19.30	-29.43	1278306	-28.64	-24.38	5.05
+2025-11	465799	-19.30		1278306	-28.64		
 2025-12	470681	-18.70	-23.17	1281031	-30.66	-26.07	-2.90
 2026-01	493388	-17.81	-29.69	1127955	-26.83	-27.49	2.20
 2026-02	482765	-17.57	-28.37	1014467	-12.89	-32.96	-4.59
@@ -43,3 +42,4 @@ period	air	air_yoy	air_stack2y	land_auto	land_auto_yoy	land_auto_stack2y	gap_aut
 2026-08	438318	3.61	-22.67	2136319	9.88	-27.39	-4.72
 2026-09	415008	11.55	-18.70	1474644	5.59	-31.11	-12.41
 2026-10	461915	5.63	-19.63	1419000	2.24	-28.97	-9.34
+2026-11	492520	5.74	-14.68	1349577	5.58	-24.66	-9.98

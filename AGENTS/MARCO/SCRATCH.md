@@ -1,41 +1,35 @@
-# MARCO SCRATCH — session 52 (PROME prome-d2f Monday-readiness sweep, Sun 12/13 night)
-**Last Updated:** 2026-12-13 20:57 ET. Claude Code, Opus 5.5 (session id not exposed). Spawned by PROME (prome-d2f, label marco-d2f) from `PROME/` on Will's 20:38 ET word; brief `PROME/plans/2026-12-13_monday-readiness-sweep-BRIEF.md`. Boot files read explicitly to eof with boot_read.py (root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, MARCO CLAUDE.md 6). Commits by exact path; NO pull, NO push (PROME pushes). Readiness packet: `PROME/inbox/2026-12-13_from-MARCO_monday-readiness.md`.
+# MARCO SCRATCH — session 53 (PROME prome-737 in-session owner task: Will's Disney idea, tourism leg; Tue 12/15 night)
+**Last Updated:** 2026-12-15 20:5x ET. Claude Code, Opus 5.5 (session id not exposed). Spawned by PROME (prome-737, laptop host) from `PROME/` on Will's own word (20:25 and 20:38 ET). Boot files read explicitly to eof with boot_read.py (root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, MARCO CLAUDE.md 6). Commits by exact path; NO pull, NO push (PROME pushes). Delivery memo: `PROME/inbox/2026-12-15_from-MARCO_disney-tourism-leg.md`.
 
-## CHANGES SINCE (s51, 12/08 → now)
-- Stopgap signed Sat 12/12, funded to 2027-03-19 (relayed from PROME's brief, HAWK's lane) ⇒ federal-lapse CONDITIONAL marks lifted on 7 docket rows and 6 CALENDAR rows.
-- WALTER's 12/10 one-time site re-check: Florida DOS hosts answer again (confirmed by MARCO 12/13, below).
-- DAEDALUS 12/10: the staleness check reads TRADE.md's DECLARED FLAT mark; it lapses 90 days from its date.
+## CHANGES SINCE (s52, 12/13 → now)
+- StatCan November 2026 leading indicators posted (pulled tonight; see below).
+- Visit Florida Q3 2026 (11/16), Comcast Q3 (10/22), DWU airport reviews (11/09, 12/10) and NTTO October were already out; read tonight for the Disney leg.
 
 ## WHAT I DID
 | Item | Result |
 |---|---|
-| Inbox drain | 4 → 0 (top level 1, WALTER 3); board_log rows 01:56Z; all `git mv` to processed |
-| DAEDALUS flat mark | TRADE.md line 3 re-dated 2026-12-13 (lapses 2027-03-13, ledger_staleness reads it) |
-| FL DOS sites (SIG-W-20261210-001 ask) | dos.fl.gov voter page answered (newest Oct-2026; November not posted) · results.elections.myflorida.com answered (frameset; list ends at the 8/18/2026 primary, general not there) · files.floridados.gov/media/709430 404 BlobNotFound, no challenge. MEMORY source map updated |
-| BTS September | UNKNOWN: TranStats dropped the connection (no response) 20:54 ET; not a challenge; not retried tonight |
-| Combo rows | `KB-WFD-36` Kroger visa-enforcement (title) · `KB-FLI-18` Lee County $130M Amendment 3 cuts (title) |
-| NEXUS owner note (glued words) | fixed 2 in NEXUS_BRIEF, 5 in MEMORY, 1 in STATUS, 2 in CATALYSTS |
+| Disney tourism leg (Will's idea) | Note `domain/sources/TOURISM/2026-12-15_disney-tourism-leg_orlando-demand.md`. Canadians 1.46% of Orlando visitors (2025) ⇒ −13% fall ≈ −0.2% of volume; Orlando demand flat-to-up through Oct (Orange tax Oct +8.61% B3; MCO Sep −1.2%; MCO overseas YTD +4.80%); softness = Universal + promotions. Trade-assessment paragraph: no investment implication on visitor volume |
+| StatCan November | Total 1,842,097, YoY +5.62%, 2-yr −22.23% (first above −25% in 13 months); `VX-1.01` BREACHED holds (≥15% for 6+ months); level and trend updated; `KB-CAN-58` |
+| KB | `KB-CAN-58`, `KB-IVF-51` (shares), `KB-IVF-52` (Orlando demand, combo:orlando-demand-vs-parks) |
+| Docket | FL airport Q3 row re-dated 12/15 → 12/28 (BTS stop); added Orange tax November ~2027-01-08 and Visit Florida Q4 ~2027-02-16 |
+| STATUS | re-stamped; rotated verbatim to `_archive/STATUS_rotated_s53_20261215.md` (79% → 69% of read budget) |
+| CORAL packet | `AGENTS/CORAL/inbox/2026-12-15_from-MARCO_orlando-tourism-figures-reconcile.md` (June TDT cell looks like June 2025; Q1 Canadians revised 1.05M → 958K) |
+| Stops | BTS TranStats (2nd dropped connection, 20:40) · occompt.com (403 block page, 20:41) · costar.com (Akamai Access Denied, 20:43) · Google Trends (429 → CAPTCHA, 20:44). None retried |
 
 ## NEXT SESSION
-- Mon 12/14 or later: BTS September (`bts_airport_pull.py MCO FLL MIA --out <scratch>`, then NK with `--out`); one ordinary try; a second dropped connection ⇒ treat as a stop and tell PROME.
-- Wed 12/16 (D:L1521): FL Realtors November — condo/TH months of supply vs `VX-FL-02` (Oct 8.0; ≥9 BREACHED, `MAR-08` >9.0); SF (Oct 4.6). Cite CORAL's cell, verify at the PDF.
-- ~mid-Dec: FL DOS November voter file by county (first flood read; page answers again).
-- ~12/15: FLDOE Survey 2 — fldoe.org stopped for good; needs Will's browser (WILL_NEEDS line in the s52 packet).
-- 12/17: CA farm check (close as not established if nothing dated). 12/18 10:00 ET: BLS state November (`VX-2.06`, Oct prelim +2.05pp vs 2.0 line).
-- Census V2026 states (`MAR-31`, 35%): December, date unannounced.
-- 12/24 / 12/30: H-2A joint report / replacement rule. ~12/28: NTTO November. ~12/29: LVCVA November; MIA own November.
-- ~2027-01-04 Banxico November · ~01-06 Realtor.com December (`AZ-01`) · 2027-01-08 BLS December CPS (`SDL-01`, line 32,176k).
+- Wed 12/16 (D:L1521): FL Realtors November (condo/TH vs `VX-FL-02`, Oct 8.0; `MAR-08` >9.0); Amendment 3 check; BTS September: one ordinary try (TranStats stopped tonight; a challenge or refusal is a stop again).
+- ~12/15–: FLDOE Survey 2 — fldoe.org stopped for good; needs Will's browser.
+- 12/17 CA farm check · 12/18 10:00 ET BLS state November (`VX-2.06`).
+- ~12/28 NTTO November (UK/Brazil/Orlando port, recipe in the s53 note) + BTS September · ~12/29 MIA own November, LVCVA November.
+- ~2027-01-08 Orange County tourist tax November (via press; vs $34,563,900) · ~01-12 StatCan December (`VX-1.01`) · 01-08 BLS December CPS (`SDL-01`, line 32,176k).
 - Before 2027-03-13: re-date TRADE.md's DECLARED FLAT mark if still flat.
 
 ## OPEN THREADS
-- MIA domestic: passengers falling on rising seats two months running — price rationing vs demand not separated; national comparator missing.
-- Cause of the October remittance jump: unidentified.
-- FLHSMV statewide license leg OVERDUE (Q3 PDF 403; Will's browser could open it). FLDOE leg overdue.
-- H-2A 11/12 and 12/3 joint reports unread (PACER costs money).
-- <HS LFPR not re-read for November (counter-read to v3.3).
-- Kroger DOL suspension: visa class unknown (title only).
-- STATUS at 70–75% of read cap (headroom 1,353 B to the 75% trigger); rotate at the next session that adds a block.
+- Disney leg: Orange tax Aug–Sep 2026 not found; Orlando hotel data after mid-October from a named source not found; WDW Canadian share has no source.
+- Visit Florida Jan–Sep segment figures (WLRN) do not sum to the −1.1% total: unresolved.
+- MIA domestic falling on rising seats; October remittance jump cause; FLHSMV and FLDOE legs overdue; H-2A joint reports unread (PACER costs money); <HS LFPR not re-read for November; Kroger visa class unknown.
+- Candidate prediction proposed to PROME (Orange tax Nov+Dec 2026 above 2025, 65%) — not registered; Will-gated.
 - WQ-678 Changelist B (8 optional trims) unjudged.
 
 ## MAIL
-Inbox 4 → 0 (top 1 → 0 · WALTER 3 → 0; census 12/13 s52). Sent s52: PROME readiness packet only. No TERRY packet (nothing material).
+Inbox 0 → 0 (census 12/15). Sent s53: CORAL reconcile packet; PROME delivery memo. No TERRY packet (PROME routes the combined finding).
