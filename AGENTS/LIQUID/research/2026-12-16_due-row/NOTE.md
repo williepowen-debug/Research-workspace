@@ -55,7 +55,7 @@ On 12/14 I wrote "window 12/01 to 12/14 CLOSED NOT MET". That was early. The let
 
 ## 5. What is widening junk spreads, and why
 
-**Answer: the stock selloff and the rally in Treasuries. Adjusted for both, junk as a whole has widened slightly LESS than it usually would. The odd part is the weakest tier, which has barely moved.**
+**Answer: the widening is the size that this stock selloff and Treasury rally usually bring. Set against both, junk as a whole has widened slightly LESS than it usually would. The odd part is the weakest tier, which has barely moved.**
 
 | Window | HY | BB | B | CCC | HY yield | Treasury part | S&P 500 |
 |---|---|---|---|---|---|---|---|
