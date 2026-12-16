@@ -54,6 +54,9 @@ TARGETS = {
     "WAL":  {"route": "sec", "cik": "1212545", "match": "WESTERN ALLIANCE"},
     "ZION": {"route": "sec", "cik": "109380",  "match": "ZIONS"},
     "VLY":  {"route": "sec", "cik": "714310",  "match": "VALLEY NATIONAL"},
+    # Added 2026-12-16: two names this desk reads were missing (BKU filed 12/16 and only a manual sweep caught it).
+    "BKU":  {"route": "sec", "cik": "1504008", "match": "BANKUNITED"},
+    "HBAN": {"route": "sec", "cik": "49196",   "match": "HUNTINGTON BANCSHARES"},
 }
 
 # Every listed bank files an earnings 8-K each quarter; no filing at a route for this long means

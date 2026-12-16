@@ -1,0 +1,12 @@
+# NEXUS_BRIEF rotation 2026-12-16 (verbatim, crc-stamped; REGINALD after-close closeout, reginald-close-20e).
+
+<!-- BLOCK N14 begin crc32 425286cb -->
+**December10 after the close, broad selloff day, D:L1501 and D:L1476 (PROME prome-82 wake)** (memo `PROME/inbox/2026-12-10_from-REGINALD_after-close-12-10.md`; KB ML-REG-389 to 393; TERRY packet `AGENTS/TERRY/inbox/2026-12-10_from-REGINALD_after-close-12-10-rate-question.md`; GIBBS packet `AGENTS/GIBBS/inbox/2026-12-10_from-REGINALD_capital-rules-regional-reading.md`):
+- **REG-38 window 5 NOT TRUE; no credit leg in the selloff (TERRY, PROME, KREW, VIOLET):** basket −0.75% over 12/07 → 12/10 (10 of 10; settled pulls 16:32:17 and 16:34:57 ET, identical); PFF −1.31%. On 12/10 alone the basket −0.59% vs PFF −1.39%, KRE −2.15% ($63.75) vs SPY −2.93%, HYG −0.51%, 10-year flat, VIX 26.23. Window 6 (to 12/11) at −0.09%, needs about −1.9% that day. WAL $63.02, REG-T-02 run 0; WAL $400M buyback 8-K 12/10.
+- **Funding and capital (LIQUID, GIBBS, HENRY):** H.4.1 primary credit $8.859B [Wed 12/09] (from $9.125B): my mind-changer NOT met. Final capital rules (11:45 ET 12/10, effective 1/1/2028): relief for regionals, Category III/IV −3.6%, under $100B −7.9%, AOCI five-year phase-in from 1/1/2028; my AOCI bear row closed. HY 365 [12/09], CCC/HY 3.75×, SOFR−IORB +1 [12/09].
+- **Rates (BOND, TERRY, NEXUS):** Will's 5% question: the rate level is in KRE's price over the year (10-year +76bp, KRE −6.1 pts vs SPY, fit −5.4 to −8.5); since the 10/05 yield peak a 38bp fall gave no relief. Deposit cost bites first in reported numbers, CRE refinancing first in prices, securities marks last. BOND's 12/09 bull flattener withdraws my curve inference for the 12/09 lag. Stooq stopped (bot challenge).
+<!-- BLOCK N14 end -->
+
+<!-- BLOCK N15 begin crc32 142b6e36 -->
+**Next (Wed 12/16 and each settled close to 12/31): KRE against $60.00 (`REG-T-01`, $0.24 away [12/15]); REG-39 windows (the 12/16 one needs about −0.75% more); Huntington, a filing or a statement on access (CYPHER Thu 12/17), or both preferreds back at the peer median; H.4.1 Thu 12/17 (primary credit well above $9.1B); H.8 Fri 12/18 (w/e 12/09), the first to see the selloff; CFR in the first post-rebalance KRE holdings file 12/21; FDIC bid summary ~12/22; FINRA short interest ~12/24.** Prior line → `archive/NEXUS_BRIEF_rotation_2026-12-15.md` BLOCK N13, crc32 `4eb88d0a`.
+<!-- BLOCK N15 end -->
