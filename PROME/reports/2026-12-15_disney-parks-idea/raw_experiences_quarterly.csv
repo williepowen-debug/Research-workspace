@@ -1,0 +1,11 @@
+quarter,domestic_rev_musd,domestic_oi_musd,domestic_margin_pct,intl_rev,intl_oi,cp_rev,cp_oi,experiences_oi,domestic_attendance_yoy,domestic_percap_yoy,source
+FY24Q3,5820,1347,23.1,1602,435,964,440,2222,comparable (release text),slightly higher (release text),8-K 2024-08-07 EX-99.1
+FY24Q4,5521,847,15.3,1583,299,1136,513,1659,comparable (release text),n/a,8-K 2024-11-14 EX-99.1
+FY25Q1,6432,1982,30.8,1646,420,1337,708,3110,lower (hurricanes; release text),higher (release text),8-K 2025-02-05 EX-99.1
+FY25Q2,6499,1823,28.1,1441,225,949,443,2491,higher (release text),higher (release text),8-K 2025-05-07 EX-99.1
+FY25Q3,6403,1650,25.8,1691,422,992,444,2516,n/a in release,n/a in release,8-K 2025-08-06 EX-99.1
+FY25Q4,5857,920,15.7,1742,375,1167,583,1878,n/a in release,n/a in release,8-K 2025-11-13 EX-99.1
+FY26Q1,6910,2149,31.1,1753,428,1343,732,3309,+1%,+4%,8-K 2026-02-02 EX-99.1
+FY26Q2,6917,1909,27.6,1596,227,974,479,2615,-1%,+5%,8-K 2026-05-06 EX-99.1
+FY26Q3,7116,2088,29.3,1787,369,1065,560,3017,+3%,+4%,8-K 2026-08-05 EX-99.1
+FY26Q4,6974,1252,18.0,1820,347,1311,651,2250,+11% (+3% ex 53rd week),+4%,8-K 2026-11-17 EX-99.1; Q4 tables xlsx
