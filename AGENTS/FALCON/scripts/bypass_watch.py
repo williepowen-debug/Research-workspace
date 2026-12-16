@@ -50,11 +50,12 @@ kharg_loadings_watch.py.
 """
 import json
 import sys
-import time
 import urllib.parse
 import urllib.request
 from datetime import datetime, timezone
 from pathlib import Path
+
+from _arcgis_query import query
 
 BASE = ("https://services9.arcgis.com/weJ1QsnbMYJlCHdG/ArcGIS/rest/services/"
         "Daily_Ports_Data/FeatureServer/0/query")
@@ -80,15 +81,8 @@ def fetch_port(pid, n=90):
     req = urllib.request.Request(
         f"{BASE}?{params}",
         headers={"User-Agent": "research-bot/1.0"})
-    # 2026-10-29: server-side 400 flake on ~half of identical requests; retry.
-    for attempt in range(6):
-        with urllib.request.urlopen(req, timeout=30) as resp:
-            d = json.loads(resp.read())
-        if "error" not in d:
-            break
-        time.sleep(2)
-    else:
-        raise RuntimeError(f"ArcGIS error ({pid}) after 6 attempts: {d['error']}")
+    # Repeats only on the 400 flake; a refusal is one request (see _arcgis_query).
+    d = query(req, label=pid)
     rows = []
     for f in d.get("features", []):
         a = f["attributes"]
