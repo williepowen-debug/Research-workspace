@@ -43,8 +43,11 @@ AVG_STEEPNESS = 5.6
 # p90 12.0). 5.6 sits between mean and median; kept. VIOLET owns the recompute rule (each quarterly
 # VIX expiry; replace with the median rounded to 0.1 if |delta| > 0.5pp) and re-stamps the vintage.
 # Past AVG_STEEPNESS_RECHECK_BY with no re-stamp the classification prints UNVERIFIED (fail-closed).
-AVG_STEEPNESS_VINTAGE = "2026-09-24"
-AVG_STEEPNESS_RECHECK_BY = "2026-12-16"
+# Re-checked 2026-12-16 by VIOLET at the December VIX expiry (AGENTS/VIOLET/research/2026-12-16_preclose/
+# READ.md section 6): extended to 12/15, n=3,418, mean 5.36 / median 5.77; |5.77 - 5.6| = 0.17pp, inside
+# the 0.5pp rule, so 5.6 is kept. Next re-check: the March expiry. Stamped by PROME on VIOLET's packet.
+AVG_STEEPNESS_VINTAGE = "2026-12-16"
+AVG_STEEPNESS_RECHECK_BY = "2027-03-17"
 
 
 def avg_steepness_status(today: "date | None" = None) -> str:
