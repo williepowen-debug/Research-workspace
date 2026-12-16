@@ -77,3 +77,9 @@ Scope: 628 tracked TERRY files outside archives and processed inboxes; 185 last 
 > **Cards on one bank's own stock.** Any event REGINALD names at that bank voids the order.
 
 **Still open:** LIQUID's confirmation, and KREW's draft, which I have not seen. No number added.
+
+## 7. Late memos and the 934 confirmation, 2026-12-16 16:40 EST
+- **QUBE after-close memo: NO CARD.** It supports no new trade beyond the approved QQQ card. Its odds of a close at or under 608.45 by 2/25 are 55% (70% on 12/15), and of a 1/15 close at or above 650 are 45%. It and I agree: not triggered, not void. No card term changes.
+- **KREW after-close memo: NO CARD.** It states no new investment implication; its odds stay suspended; the KRE card stays DEAD.
+- **REGINALD's close grades (message, 16:20 ET): NO CARD.** No line fired.
+- **934:** my text in the ruling record's side-by-side matches § 6 word for word (5 of 5 paragraphs compared by script). CONFIRMED to PROME, with no conflict in KREW's text. Nothing encoded.
