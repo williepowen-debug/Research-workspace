@@ -1,0 +1,23 @@
+# FROZEN - rows rotated VERBATIM from board_log.tsv by scripts/board_log_append.py --rotate; read-only history. boot.py section 5 reads this file.
+timestamp_read	signal_id	disposition	source	notes
+2026-12-01T21:44:50-05:00	SIG-W-20261201-029	info-only	BOARD	S75: Trepp CMBS DQ 7.73, BROCK/SHADE own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-030	acted	BOARD	S75: TERRY card narrowed WQ-786 A (verified TERRY 6a5c28efb2); CHG-RED-058 converge candidate; receipt DEFERRED 12/04
+2026-12-01T21:44:50-05:00	SIG-W-20261201-031	info-only	BOARD	S75: California flooding, SHADE owns
+2026-12-01T21:44:50-05:00	SIG-W-20261201-032	info-only	BOARD	S75: St Johns river, AEOLUS owns
+2026-12-01T21:44:50-05:00	SIG-W-20261201-033	noted	BOARD	S75: Exeter Oct recovery mean 21.00; OTTO grades
+2026-12-01T21:44:50-05:00	SIG-W-20261201-034	info-only	BOARD	S75: California flooding, SHADE owns
+2026-12-01T21:44:50-05:00	SIG-W-20261201-035	info-only	BOARD	S75: euro HICP flash, BOND/LIQUID own
+2026-12-01T21:44:50-05:00	SIG-W-20261201-036	noted	BOARD	S75: USDJPY 160.84 vendor bar, WL-07 display FIRING; SAM grades
+2026-12-01T21:44:50-05:00	SIG-W-20261201-037	info-only	BOARD	S75: small items titles only, ISHM owns
+2026-12-01T21:44:50-05:00	SIG-W-20261201-038	noted	BOARD	S75: OTTO-36 FALSIFIED, no card; CARL V2 read
+2026-12-01T21:44:50-05:00	SIG-W-20261201-039	info-only	BOARD	S75: CU vendor outages, REGINALD owns
+2026-12-01T21:44:50-05:00	SIG-W-20261201-040	noted	BOARD	S75: SRF day totals fell 18pct after month-end; memo item 1 input
+2026-12-01T21:44:50-05:00	SIG-W-20261201-041	noted	BOARD	S75: bookmarks; OpenAI 20B raise struggling (title only) = CHG-RED-057 input 12/04
+2026-12-01T21:44:50-05:00	SIG-W-20261201-042	noted	BOARD	S75: Trump not seeking Iran agreement; Brent 94.79 settle per BRENT; War watch, no weight
+2026-12-01T21:44:50-05:00	SIG-W-20261201-043	info-only	BOARD	S75: California flooding, SHADE owns
+2026-12-01T21:44:50-05:00	SIG-W-20261201-044	info-only	BOARD	S75: OTTO EART 2026-5 shelf, CARL owns
+2026-12-01T21:44:50-05:00	2026-12-01_from-FALCON_gas-plant-class-answer	acted	INBOX_GENERAL	S75: FAL-08 only by design, no class change; RED accepts; Ghawar night 3, claim only
+2026-12-04T10:24:23-05:00	SIG-W-20261204-002	acted	BOARD	S76: 10-Q delay report unconfirmed; RED EDGAR 10:15 ET no 10-Q or NT; CHG-057 graded MODERATE
+2026-12-04T10:24:23-05:00	SIG-W-20261204-003	acted	BOARD	S76: CRWV loan sealed below talk, headline only; CHG-057 bull letter met on headline
+2026-12-04T10:24:23-05:00	SIG-W-20261204-004	acted	BOARD	S76: Kress 12/1 more diligence; probe and delay kept separate; CHG-057 leg 2 UNREAD
+2026-12-04T10:24:23-05:00	SIG-W-20261204-001	noted	BOARD	S76: Nov payrolls -6K; re-derivation input, deferred to next RED session (LABOR grades)

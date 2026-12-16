@@ -4,6 +4,14 @@
 
 ---
 
+## S83 — 2026-12-16 12:01 ET (from `date`; desktop, PROME prome-20e due-row wake, D:L1065 / L1443) — **NO HYPOTHESIS WEIGHT MOVED. HOLD 72 · net-bear 68. One prediction and one challenge resolved; two trigger-state cells updated.**
+
+- **RED-31:** Old view (S82): "reads FALSE so far; the near miss is the Nscale Texas option." New view: "EVENT FALSE, CORRECT (modal 70pct). The nearer miss was Nscale's S-1/A of 11/12 ($3.22B Microsoft order terminated, grid power), excluded because the exit was reported 10/18. S82 missed it (ML-RED-360)."
+- **CHG-RED-059:** Old view (12/01): "57 of 57 is mostly aging; small fading deterioration at Santander, none at Exeter." New view: "RESOLVED-CONVERGED at orange. Santander's delinquency convergence is mostly real but its losses run about 11% higher; 'none at Exeter' was too strong (ML-RED-361)."
+- **CHG-RED-057:** STRONG unchanged on Oracle's 10-Q; S82's 'customers paid only $0.5B ahead' withdrawn as worded (a net figure).
+- **FT-10:** exit count 0 of 4 → 1 of 4 (SKEW 135.63 [Cboe 12/15]). **FT-11:** 12/07→12/14 NO-VERDICT. Neither moves a weight.
+- **VX-RED-005 leg B:** Old view: "open, awaiting the final rule." New view: "settled for the bull: final rule of 12/10 keeps the offsets (REGINALD)." Weights held.
+
 ## S82 — 2026-12-15 09:01 ET (from `date`; desktop, PROME prome-436 due-row wake, D:L1443 / L1065) — **NO HYPOTHESIS WEIGHT MOVED. HOLD 72 · net-bear 68. One registered-object state changed: FT-11.**
 
 - **FT-11:** Old view (S76): "no precondition window through 11/24→12/02." New view: "precondition met on three windows: 12/02→12/09 (30Y −11, 2Y −8, breakeven −5) and 12/03→12/10 (−12, 2Y −8) FUNDAMENTAL, clean; 12/04→12/11 (−11, 2Y −5) NO-VERDICT. Banks nothing (Guard 6)." The first two were readable from 12/10 and were not read at S81.

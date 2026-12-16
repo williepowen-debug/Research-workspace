@@ -158,3 +158,6 @@ receipt_date	correction_id	action	note
 2026-12-10T14:12Z	COR-20261208-24	NO-OP	scope=RED carries no live claim on the Kingdom Tower figures and War 15 was not argued on card 019, FALCON owns the kinetic grade; 
 2026-12-14T02:03Z	COR-20261210-17	APPLIED	artifact=AGENTS/RED/workbook/KB.tsv#KB-RED-123; validation_ref=NONE; 
 2026-12-14T02:03Z	COR-20261210-05	NO-OP	scope=superseded by COR-20261210-17 (card 20261210-017) which RED applied at KB-RED-123, no RED record rests on 005 alone; 
+2026-12-16T17:01Z	COR-20261215-26	APPLIED	artifact=AGENTS/RED/workbook/CHALLENGES.tsv#CHG-RED-059; validation_ref=NONE; 
+2026-12-16T17:01Z	COR-20261215-37	APPLIED	artifact=AGENTS/RED/workbook/KB.tsv#KB-RED-121; validation_ref=NONE; 
+2026-12-16T17:01Z	COR-20261215-14	NO-OP	scope=RED carries no claim on the militia deadline or the second LNG ship or the IMO count; 
