@@ -2,8 +2,8 @@
   "schema": 3,
   "verdict": "FROZEN",
   "baseline": "eeaeef0acd0b3b19ac901a2d44d55f9124cf03c3",
-  "head": "4faaa810358e034d6727647ae3eef7676a290e6f",
-  "recorded_at": "2026-12-16T15:41:29.732286+00:00",
+  "head": "eac647f014b965b10ae4455b3ff8623082ad13a0",
+  "recorded_at": "2026-12-16T15:43:31.438170+00:00",
   "contract": {
     "policy": {
       "language": "argus-path-v1",
@@ -192,7 +192,7 @@
       ]
     },
     "baseline": "eeaeef0acd0b3b19ac901a2d44d55f9124cf03c3",
-    "anchor": "4faaa810358e034d6727647ae3eef7676a290e6f",
+    "anchor": "eac647f014b965b10ae4455b3ff8623082ad13a0",
     "delivered": {
       "AGENTS/AEOLUS/inbox/2026-12-15_from-PROME_wq924-RULED-A.md": {
         "sha256": "d8062771d58cc17e1ac9e1ce471cd871a6d070502ec5479d94e765715827f961",
@@ -381,12 +381,14 @@
       },
       "PROME/ACTIVE_DECISIONS.md": {
         "sha256": "158d993019d13d3f338afaa4aac963cda50d1de8d062768eb2d00b4e43dd5855",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): pending at freeze",
-        "versions": {}
+        "provenance": "auto (WQ-583 AC6, OWNED lane): eac647f01 PROME: intra-day closeout Wed 12/16 (prome-737); TERRY's Disney judgme",
+        "versions": {
+          "eac647f014b965b10ae4455b3ff8623082ad13a0": "158d993019d13d3f338afaa4aac963cda50d1de8d062768eb2d00b4e43dd5855"
+        }
       },
       "PROME/DOCKET.tsv": {
         "sha256": "1f2ad4ea1d12cdcb7e62c7593195fabc2c718b95625c625c515850d9ecd758bc",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): 0f87217c4 PROME: closeout bookkeeping for Tue 12/15: audit baseline, review reco; e2da6ab62 PROME: laptop evening boot (prome-737); WALTER's night cards and CATO'; bfa64364f PROME: WILL_QUEUE 922 and 924 RULED A (Will 20:13 ET 12/15); record, q; 6eb77a18c PROME: CYPHER's evening packet filed; its NemesIIS and insurer re-chec; +11 more PROME commits; pending at freeze",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 0f87217c4 PROME: closeout bookkeeping for Tue 12/15: audit baseline, review reco; e2da6ab62 PROME: laptop evening boot (prome-737); WALTER's night cards and CATO'; bfa64364f PROME: WILL_QUEUE 922 and 924 RULED A (Will 20:13 ET 12/15); record, q; 6eb77a18c PROME: CYPHER's evening packet filed; its NemesIIS and insurer re-chec; +12 more PROME commits",
         "versions": {
           "0f87217c416725ed0535c7bd90bbca84a3726148": "91cc2280f98bfdcf3e73d65996edd87c3f048f622d3c39d908e433dc916aef8c",
           "e2da6ab62bc944967131018fb9c947b9dc05d774": "660217bb0133c347255cfc1ff950614cd130d6e537a6edbfe5b599deb352fb9c",
@@ -402,17 +404,20 @@
           "9cbea6cd31a7162bde3673bb1b239f1c8684a655": "eb5951ad436a5dc311dd69fac5074daf7093701319a761e9ef04e2bfa47ea634",
           "bda90c0f789a9571b7336b10496d625eaf9d6220": "baafca3980fffc6fd7ed638325b76e071e833124bd423287c7935a98e5bb273c",
           "70e0831ff9675573838ddaa0628178bad3b4bb8d": "8838240c495fcfa414718b474df397b5e306035d0485a08772ced59c44a9c12c",
-          "1809ec2cf461454bd9c7a606ef0ddff0341ed36e": "31e347ef05dd4b9a0160c8099d9ca6fc00bc6398fab7afaa0b0a1c8aabf248b6"
+          "1809ec2cf461454bd9c7a606ef0ddff0341ed36e": "31e347ef05dd4b9a0160c8099d9ca6fc00bc6398fab7afaa0b0a1c8aabf248b6",
+          "eac647f014b965b10ae4455b3ff8623082ad13a0": "1f2ad4ea1d12cdcb7e62c7593195fabc2c718b95625c625c515850d9ecd758bc"
         }
       },
       "PROME/GATES.tsv": {
         "sha256": "f4ed19646ca0013ccddfdc0f2876669c0f0454f82a69fafe6d8ae2527e57b3f7",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): pending at freeze",
-        "versions": {}
+        "provenance": "auto (WQ-583 AC6, OWNED lane): eac647f01 PROME: intra-day closeout Wed 12/16 (prome-737); TERRY's Disney judgme",
+        "versions": {
+          "eac647f014b965b10ae4455b3ff8623082ad13a0": "f4ed19646ca0013ccddfdc0f2876669c0f0454f82a69fafe6d8ae2527e57b3f7"
+        }
       },
       "PROME/SCRATCH.md": {
         "sha256": "452d0d24e026f58dd0de7849d1da65c16afa286a8a8e96cc34877505e9fb6145",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): 0f87217c4 PROME: closeout bookkeeping for Tue 12/15: audit baseline, review reco; e2da6ab62 PROME: laptop evening boot (prome-737); WALTER's night cards and CATO'; bfa64364f PROME: WILL_QUEUE 922 and 924 RULED A (Will 20:13 ET 12/15); record, q; d237bace7 PROME: Disney idea, the filings reader's report filed; WILL_QUEUE 925 ; +3 more PROME commits; pending at freeze",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 0f87217c4 PROME: closeout bookkeeping for Tue 12/15: audit baseline, review reco; e2da6ab62 PROME: laptop evening boot (prome-737); WALTER's night cards and CATO'; bfa64364f PROME: WILL_QUEUE 922 and 924 RULED A (Will 20:13 ET 12/15); record, q; d237bace7 PROME: Disney idea, the filings reader's report filed; WILL_QUEUE 925 ; +4 more PROME commits",
         "versions": {
           "0f87217c416725ed0535c7bd90bbca84a3726148": "08b0cfc79fa8fb2e62276e704ee522440e3b5ebfd5aaa80765b0b9e1e7515022",
           "e2da6ab62bc944967131018fb9c947b9dc05d774": "b2e7cf54f7afe6bfb6ada76d79e3c38553121a3d9d84ab5591cdf34eb5a39289",
@@ -420,13 +425,16 @@
           "d237bace73263a1ff4e020f8244509d046aba1fa": "079555dcc12dc89cbaf1618cb27c1f6b3a4988eabfdd1f69f4329bd751183eb8",
           "3b5aad927fbd5fced8861c895ea2e84fa791b194": "e66d3abcb6b1b70e33c7bea499143f5279f324ec7e4c3baee738faa34b79597a",
           "5c5ce060481b32eca4562de05912cd2fcc51ab35": "3ef9c3145c53c41c9bdc8bcff304b84eab314183fed2e687aed8f3668c9c8bdf",
-          "1809ec2cf461454bd9c7a606ef0ddff0341ed36e": "c1b9892310d5ec02b59153302a551774a1fdd388bf7fbd3f210b2d4704786fce"
+          "1809ec2cf461454bd9c7a606ef0ddff0341ed36e": "c1b9892310d5ec02b59153302a551774a1fdd388bf7fbd3f210b2d4704786fce",
+          "eac647f014b965b10ae4455b3ff8623082ad13a0": "452d0d24e026f58dd0de7849d1da65c16afa286a8a8e96cc34877505e9fb6145"
         }
       },
       "PROME/STATUS.md": {
         "sha256": "71df4cfb7fe1ef24c87860cbfb5a1bc46d50651c75870ee9079f1d1c29d955d2",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): pending at freeze",
-        "versions": {}
+        "provenance": "auto (WQ-583 AC6, OWNED lane): eac647f01 PROME: intra-day closeout Wed 12/16 (prome-737); TERRY's Disney judgme",
+        "versions": {
+          "eac647f014b965b10ae4455b3ff8623082ad13a0": "71df4cfb7fe1ef24c87860cbfb5a1bc46d50651c75870ee9079f1d1c29d955d2"
+        }
       },
       "PROME/WILL_QUEUE.md": {
         "sha256": "b8b71b8004060e222a1fbd84b7f5da7c51aaf6fc072a25d21689494f48950e4a",
@@ -751,7 +759,7 @@
       },
       "PROME/state/CALENDAR.md": {
         "sha256": "bb86bc52f61111243ee7c2edc656770e60918a0e75cd3b12884c724c11dadea5",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): 0f87217c4 PROME: closeout bookkeeping for Tue 12/15: audit baseline, review reco; e2da6ab62 PROME: laptop evening boot (prome-737); WALTER's night cards and CATO'; bfa64364f PROME: WILL_QUEUE 922 and 924 RULED A (Will 20:13 ET 12/15); record, q; 6eb77a18c PROME: CYPHER's evening packet filed; its NemesIIS and insurer re-chec; +11 more PROME commits; pending at freeze",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 0f87217c4 PROME: closeout bookkeeping for Tue 12/15: audit baseline, review reco; e2da6ab62 PROME: laptop evening boot (prome-737); WALTER's night cards and CATO'; bfa64364f PROME: WILL_QUEUE 922 and 924 RULED A (Will 20:13 ET 12/15); record, q; 6eb77a18c PROME: CYPHER's evening packet filed; its NemesIIS and insurer re-chec; +12 more PROME commits",
         "versions": {
           "0f87217c416725ed0535c7bd90bbca84a3726148": "51caf0c4782c958302684db913c864fb1a35a5e776731a1359f07650f02afabf",
           "e2da6ab62bc944967131018fb9c947b9dc05d774": "029c77cf25f76147793971756e236a7309930f61aeed6ac1e95ed3cf5858bc00",
@@ -767,12 +775,13 @@
           "9cbea6cd31a7162bde3673bb1b239f1c8684a655": "53044cad0142dd168f2dc18bea5f567d4076207d8f29e0e30e935d44425d0ed3",
           "bda90c0f789a9571b7336b10496d625eaf9d6220": "51d70be2172999f625433d2e1fa35a8dd52245d4909d7f12f761e95dd7d4db29",
           "70e0831ff9675573838ddaa0628178bad3b4bb8d": "32092daaa37a4f7cf0c862a3fc60f8583eac931531ac83fd26ef6bb1a5fb6309",
-          "1809ec2cf461454bd9c7a606ef0ddff0341ed36e": "e96d657be20cb2ce2e58ba7ad06e9cb02ddd9a3bc1a22f05611e710514d68af3"
+          "1809ec2cf461454bd9c7a606ef0ddff0341ed36e": "e96d657be20cb2ce2e58ba7ad06e9cb02ddd9a3bc1a22f05611e710514d68af3",
+          "eac647f014b965b10ae4455b3ff8623082ad13a0": "bb86bc52f61111243ee7c2edc656770e60918a0e75cd3b12884c724c11dadea5"
         }
       },
       "PROME/state/ORCH_INFLIGHT.md": {
         "sha256": "5319ea09e346889d612b2816737d8899ca60033f35925f67be25f164e39ab3f5",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): 0f87217c4 PROME: closeout bookkeeping for Tue 12/15: audit baseline, review reco; 6eb77a18c PROME: CYPHER's evening packet filed; its NemesIIS and insurer re-chec; d6107adc6 PROME: BROCK's and LIQUID's Brightspeed memos filed; receipts; DOCKET ; db3d84c80 PROME: Disney idea, CRUISE and MARCO memos filed; launch and receipt r; +30 more PROME commits; pending at freeze",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 0f87217c4 PROME: closeout bookkeeping for Tue 12/15: audit baseline, review reco; 6eb77a18c PROME: CYPHER's evening packet filed; its NemesIIS and insurer re-chec; d6107adc6 PROME: BROCK's and LIQUID's Brightspeed memos filed; receipts; DOCKET ; db3d84c80 PROME: Disney idea, CRUISE and MARCO memos filed; launch and receipt r; +31 more PROME commits",
         "versions": {
           "0f87217c416725ed0535c7bd90bbca84a3726148": "22c1f35cb1642913c2fc8546de709f5a394cf05a0c9b192d5b9ed91bd8e5561f",
           "6eb77a18ca9d34e1cee3298af3c437551456459c": "c937bbd57651ff4c2168d4a9ee621705eaba0f07b70003379f26d354d54c7b53",
@@ -807,12 +816,13 @@
           "e89c3c077dadae119769571a68731648d276022a": "673a8facb910ecae5fa25aa5552766fcb1bddd97fbbe6e171a38c397662c04ae",
           "70e0831ff9675573838ddaa0628178bad3b4bb8d": "90d7de72e5b3898a01ee723f9d3e4304091f10c9a77046dabe0372646be619dc",
           "c08be47b53ad2a17ab64aa4b3d6474582546a954": "c6041bcabebf710c5d44bbd85de3ec5717101851a3dca025ebe5241db8c28670",
-          "ffeb5daba81d3e49c7d4669b5804e8c47f494335": "3aa132de8770fefa0781922d6a34b36b38ec801e2f2d41c38fa86c07052690cc"
+          "ffeb5daba81d3e49c7d4669b5804e8c47f494335": "3aa132de8770fefa0781922d6a34b36b38ec801e2f2d41c38fa86c07052690cc",
+          "eac647f014b965b10ae4455b3ff8623082ad13a0": "5319ea09e346889d612b2816737d8899ca60033f35925f67be25f164e39ab3f5"
         }
       },
       "PROME/state/ORCH_LOG.tsv": {
         "sha256": "7250fd0e8ff8b93d6d81bbb522dd9fe9aa749741732ccb2b3aa3412c53aa467a",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): 0f87217c4 PROME: closeout bookkeeping for Tue 12/15: audit baseline, review reco; 6eb77a18c PROME: CYPHER's evening packet filed; its NemesIIS and insurer re-chec; d6107adc6 PROME: BROCK's and LIQUID's Brightspeed memos filed; receipts; DOCKET ; db3d84c80 PROME: Disney idea, CRUISE and MARCO memos filed; launch and receipt r; +30 more PROME commits; pending at freeze",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 0f87217c4 PROME: closeout bookkeeping for Tue 12/15: audit baseline, review reco; 6eb77a18c PROME: CYPHER's evening packet filed; its NemesIIS and insurer re-chec; d6107adc6 PROME: BROCK's and LIQUID's Brightspeed memos filed; receipts; DOCKET ; db3d84c80 PROME: Disney idea, CRUISE and MARCO memos filed; launch and receipt r; +31 more PROME commits",
         "versions": {
           "0f87217c416725ed0535c7bd90bbca84a3726148": "755a056208ec51ff513b6dfe751fe6f53fd018ad6c1e466c6e820f802570fc54",
           "6eb77a18ca9d34e1cee3298af3c437551456459c": "d093351d3df8e866b75a06c9fe504d1fa221038e5404dc2e546776e0dcd2a9ef",
@@ -847,7 +857,8 @@
           "e89c3c077dadae119769571a68731648d276022a": "428edd7a0feccdf62ae17be8113723390200800277f6001c2a3bb2f29ebbc4bf",
           "70e0831ff9675573838ddaa0628178bad3b4bb8d": "eb20079a7c95b2bb159ce229b2ec4b1cf122ec00933368eea6c968860bd53ccf",
           "c08be47b53ad2a17ab64aa4b3d6474582546a954": "1a7a440d0da7ef341fc361a2418816de08cca72a6cf9c5444bea33dda34510e9",
-          "ffeb5daba81d3e49c7d4669b5804e8c47f494335": "77178e5c01179e7e4802fcecf8027667db082eaff31cb29e9605faee12518888"
+          "ffeb5daba81d3e49c7d4669b5804e8c47f494335": "77178e5c01179e7e4802fcecf8027667db082eaff31cb29e9605faee12518888",
+          "eac647f014b965b10ae4455b3ff8623082ad13a0": "7250fd0e8ff8b93d6d81bbb522dd9fe9aa749741732ccb2b3aa3412c53aa467a"
         }
       },
       "PROME/state/board_consumed.tsv": {
@@ -877,14 +888,15 @@
       },
       "PROME/themes/disney/FRONT.md": {
         "sha256": "8ea5226b43d2f36fcdf1e9b02be74cd06279fdb4fbb96b28b6eaa8145d73cb3d",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): add8f0f5f PROME: Disney citation audit applied; cited front sheet; two figures r; 9cbea6cd3 PROME: CARL's household read filed into the Disney folder; DOCKET line; 70e0831ff PROME: Disney foreclosure caveat corrected to notices of sale; TERRY w; c08be47b5 PROME: Disneyland report checked, figures hold, four readings do not; ; +2 more PROME commits; pending at freeze",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): add8f0f5f PROME: Disney citation audit applied; cited front sheet; two figures r; 9cbea6cd3 PROME: CARL's household read filed into the Disney folder; DOCKET line; 70e0831ff PROME: Disney foreclosure caveat corrected to notices of sale; TERRY w; c08be47b5 PROME: Disneyland report checked, figures hold, four readings do not; ; +3 more PROME commits",
         "versions": {
           "add8f0f5fb00cab450b8d91b1399d5864e4f2b53": "28bc9e57b1030ec97e812d502110870fb9e86ed0a66866be8fa675093290a7de",
           "9cbea6cd31a7162bde3673bb1b239f1c8684a655": "915ff2b5fd645cb68ffb8d4ae614991fe71667578a5946703d80a1d1ffa65a87",
           "70e0831ff9675573838ddaa0628178bad3b4bb8d": "d04b6d561957706a40ad45b9f9b4141471681171b39cdd3e99b80254f2c78967",
           "c08be47b53ad2a17ab64aa4b3d6474582546a954": "078ae487ab8e91a1b48eae79a57088ce47e9e9d7ea5187bb5224960975788aee",
           "ffeb5daba81d3e49c7d4669b5804e8c47f494335": "a4db025d0b307901ce139945e8ea1753eb8528530e1ee390459a3e19959af412",
-          "1809ec2cf461454bd9c7a606ef0ddff0341ed36e": "48ea2d762dbab3646148ce575ad5e2d1fd98a6fe83cd98239a1ec850344e14cb"
+          "1809ec2cf461454bd9c7a606ef0ddff0341ed36e": "48ea2d762dbab3646148ce575ad5e2d1fd98a6fe83cd98239a1ec850344e14cb",
+          "eac647f014b965b10ae4455b3ff8623082ad13a0": "8ea5226b43d2f36fcdf1e9b02be74cd06279fdb4fbb96b28b6eaa8145d73cb3d"
         }
       },
       "PROME/themes/disney/PREDICTIONS.md": {
@@ -954,8 +966,10 @@
       },
       "PROME/themes/disney/desk-notes/2026-12-16_TERRY.md": {
         "sha256": "c5c70f69feeffeaa65096e2599d0a742dbe6fc3e0f79d029cdbc18dd149b4974",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): pending at freeze",
-        "versions": {}
+        "provenance": "auto (WQ-583 AC6, OWNED lane): eac647f01 PROME: intra-day closeout Wed 12/16 (prome-737); TERRY's Disney judgme",
+        "versions": {
+          "eac647f014b965b10ae4455b3ff8623082ad13a0": "c5c70f69feeffeaa65096e2599d0a742dbe6fc3e0f79d029cdbc18dd149b4974"
+        }
       },
       "PROME/themes/disney/log.md": {
         "sha256": "12d9a612ec49bdbe770580748a0595974995df3e567856ca5d3f22d309bd446d",
@@ -2064,7 +2078,7 @@
       },
       "PROME/themes/disney/theses/2026-12-15_price-outruns-the-consumer.md": {
         "sha256": "4af23b05430636d51b74d1884c9e3ea9bdae5f01bddaf4fe5231befadad961b5",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): a2d8ac7f9 PROME: Disney theme folder created on Will's word (21:37 ET 12/15); to; 3b5aad927 PROME: WILL_QUEUE 925 RULED A; the weekly Disney watch ordered by Will; e30b58ab7 PROME: Disney thesis corrected after CATO's review (9f1cb04789); banne; 4f793e0ec PROME: MARCO's 925 and weekly-watch memo filed; DOCKET row for MAR-32;; +14 more PROME commits; pending at freeze",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): a2d8ac7f9 PROME: Disney theme folder created on Will's word (21:37 ET 12/15); to; 3b5aad927 PROME: WILL_QUEUE 925 RULED A; the weekly Disney watch ordered by Will; e30b58ab7 PROME: Disney thesis corrected after CATO's review (9f1cb04789); banne; 4f793e0ec PROME: MARCO's 925 and weekly-watch memo filed; DOCKET row for MAR-32;; +15 more PROME commits",
         "versions": {
           "a2d8ac7f94b87ad31874c276f88450b6d2bb66db": "8dcfc579f22b6a9b2dae2827f2857efca43ffc29a2577065ab3030216cd0853d",
           "3b5aad927fbd5fced8861c895ea2e84fa791b194": "feb1029b4e47427343e88d55981eb587a941223204621051a31a0b459014ea70",
@@ -2083,7 +2097,8 @@
           "70e0831ff9675573838ddaa0628178bad3b4bb8d": "c03c56567a449872de59567acc717f1b7ca92c6de5e5614a4f97617e80ee276c",
           "c08be47b53ad2a17ab64aa4b3d6474582546a954": "5703b919dd9f0a857ba142cae7089512c5e806655068c05d6536ec691d8223c2",
           "ffeb5daba81d3e49c7d4669b5804e8c47f494335": "d48f056735814a76867a2a7c78019391b953d2451e8b26f621afc6f07e41948a",
-          "1809ec2cf461454bd9c7a606ef0ddff0341ed36e": "4ebcce9a50b345be2b8a897b943e27df5a75d0b5b742607fff90e13d57f2ceec"
+          "1809ec2cf461454bd9c7a606ef0ddff0341ed36e": "4ebcce9a50b345be2b8a897b943e27df5a75d0b5b742607fff90e13d57f2ceec",
+          "eac647f014b965b10ae4455b3ff8623082ad13a0": "4af23b05430636d51b74d1884c9e3ea9bdae5f01bddaf4fe5231befadad961b5"
         }
       },
       "PROME/themes/disney/tracker/SOURCED_CHECKS.md": {
@@ -2131,7 +2146,84 @@
       "memory/2026-12-16.md": {
         "sha256": "e391f00f6a433c2c6e65d89e180200be9a8613a241af572ddbb8a0ce3a38f40a",
         "provenance": "PROME's daily session account for prome-737, authored at this closeout",
-        "versions": {}
+        "versions": {
+          "eac647f014b965b10ae4455b3ff8623082ad13a0": "e391f00f6a433c2c6e65d89e180200be9a8613a241af572ddbb8a0ce3a38f40a"
+        }
+      },
+      "PROME/inbox/2026-12-15_from-ISHM_empire-cass.md": {
+        "sha256": null,
+        "provenance": "Consumption move by PROME at this closeout: ISHM's packet, read and dispositioned, filed with git mv; this leg is the deletion from the inbox top level",
+        "versions": {
+          "5a0ceeeec7492b42332117e45c7424b362a69cec": "d1e351ac6834ec3d6c1b72aedac1b62a6cb0ff2fb793c259cf74680dc3535c4c",
+          "eac647f014b965b10ae4455b3ff8623082ad13a0": null
+        }
+      },
+      "PROME/inbox/processed/2026-12-15_from-ISHM_empire-cass.md": {
+        "sha256": "d1e351ac6834ec3d6c1b72aedac1b62a6cb0ff2fb793c259cf74680dc3535c4c",
+        "provenance": "Consumption move by PROME at this closeout: ISHM's packet, bytes unchanged from ISHM's own commit, filed with git mv to processed/",
+        "versions": {
+          "eac647f014b965b10ae4455b3ff8623082ad13a0": "d1e351ac6834ec3d6c1b72aedac1b62a6cb0ff2fb793c259cf74680dc3535c4c"
+        }
+      },
+      "PROME/inbox/2026-12-15_from-OTTO_reader-limits-closed.md": {
+        "sha256": null,
+        "provenance": "Consumption move by PROME at this closeout: OTTO's packet, read and dispositioned, filed with git mv; this leg is the deletion from the inbox top level",
+        "versions": {
+          "362c905edd40344ac237dd7ede2cc42e74e7181f": "70566628084cfb83d0969d9497500cf4a3280cba63c8005897e5f9299ed167bd",
+          "eac647f014b965b10ae4455b3ff8623082ad13a0": null
+        }
+      },
+      "PROME/inbox/processed/2026-12-15_from-OTTO_reader-limits-closed.md": {
+        "sha256": "70566628084cfb83d0969d9497500cf4a3280cba63c8005897e5f9299ed167bd",
+        "provenance": "Consumption move by PROME at this closeout: OTTO's packet, bytes unchanged from OTTO's own commit, filed with git mv to processed/",
+        "versions": {
+          "eac647f014b965b10ae4455b3ff8623082ad13a0": "70566628084cfb83d0969d9497500cf4a3280cba63c8005897e5f9299ed167bd"
+        }
+      },
+      "PROME/inbox/2026-12-15_from-VULCAN_oracle-wording-corrected.md": {
+        "sha256": null,
+        "provenance": "Consumption move by PROME at this closeout: VULCAN's packet, read and dispositioned, filed with git mv; this leg is the deletion from the inbox top level",
+        "versions": {
+          "ac3feb347417ca42f90692eaf5633c2579ab36f5": "f18aec9391e0aaa2de7184af1385ecfb707e460b39a331e54ec93b7a874eaa76",
+          "eac647f014b965b10ae4455b3ff8623082ad13a0": null
+        }
+      },
+      "PROME/inbox/processed/2026-12-15_from-VULCAN_oracle-wording-corrected.md": {
+        "sha256": "f18aec9391e0aaa2de7184af1385ecfb707e460b39a331e54ec93b7a874eaa76",
+        "provenance": "Consumption move by PROME at this closeout: VULCAN's packet, bytes unchanged from VULCAN's own commit, filed with git mv to processed/",
+        "versions": {
+          "eac647f014b965b10ae4455b3ff8623082ad13a0": "f18aec9391e0aaa2de7184af1385ecfb707e460b39a331e54ec93b7a874eaa76"
+        }
+      },
+      "PROME/inbox/2026-12-16_from-TERRY_wake-and-disney-assessment.md": {
+        "sha256": null,
+        "provenance": "Consumption move by PROME at this closeout: TERRY's packet, read and dispositioned, filed with git mv; this leg is the deletion from the inbox top level",
+        "versions": {
+          "ffff10cadcd4a6039ed2139016c2080d23190592": "f97d4e207c7b6409cfc2929495ea40f30ab2d7953ee5c98fa979347998059c8e",
+          "eac647f014b965b10ae4455b3ff8623082ad13a0": null
+        }
+      },
+      "PROME/inbox/processed/2026-12-16_from-TERRY_wake-and-disney-assessment.md": {
+        "sha256": "f97d4e207c7b6409cfc2929495ea40f30ab2d7953ee5c98fa979347998059c8e",
+        "provenance": "Consumption move by PROME at this closeout: TERRY's packet, bytes unchanged from TERRY's own commit, filed with git mv to processed/",
+        "versions": {
+          "eac647f014b965b10ae4455b3ff8623082ad13a0": "f97d4e207c7b6409cfc2929495ea40f30ab2d7953ee5c98fa979347998059c8e"
+        }
+      },
+      "PROME/inbox/2026-12-16_from-VULCAN_closeout.md": {
+        "sha256": null,
+        "provenance": "Consumption move by PROME at this closeout: VULCAN's packet, read and dispositioned, filed with git mv; this leg is the deletion from the inbox top level",
+        "versions": {
+          "a1088b77c1b9c62e656c2b0991f2a644557249a1": "f4052c65f7cfa8d45ae1d2f6db4c4ca096f0de31eda4482a4e4001478b41098c",
+          "eac647f014b965b10ae4455b3ff8623082ad13a0": null
+        }
+      },
+      "PROME/inbox/processed/2026-12-16_from-VULCAN_closeout.md": {
+        "sha256": "f4052c65f7cfa8d45ae1d2f6db4c4ca096f0de31eda4482a4e4001478b41098c",
+        "provenance": "Consumption move by PROME at this closeout: VULCAN's packet, bytes unchanged from VULCAN's own commit, filed with git mv to processed/",
+        "versions": {
+          "eac647f014b965b10ae4455b3ff8623082ad13a0": "f4052c65f7cfa8d45ae1d2f6db4c4ca096f0de31eda4482a4e4001478b41098c"
+        }
       }
     },
     "evidence": [],
@@ -2239,7 +2331,7 @@
     },
     "reused": {}
   },
-  "contract_sha256": "67176ae0a44676c343e5cb43b2e070482bac1c8850991f7bee458beacfcc5b07",
+  "contract_sha256": "80cb3847c09909c4cc69121018d8938850b8159dbe4a2a072460b2e282a5213e",
   "observed": {},
   "inventory": {
     "AGENTS/AEOLUS/inbox/2026-12-15_from-PROME_wq924-RULED-A.md": {
@@ -5613,12 +5705,12 @@
       "commit_sha256": "4cc23ceb0b607ae606a883016ab569980e035b35a1bf57509d1ac5160092c5e6"
     },
     "PROME/ACTIVE_DECISIONS.md": {
-      "commits": [],
-      "pending": [
-        " M"
+      "commits": [
+        "eac647f014b965b10ae4455b3ff8623082ad13a0"
       ],
+      "pending": [],
       "working_sha256": "158d993019d13d3f338afaa4aac963cda50d1de8d062768eb2d00b4e43dd5855",
-      "commit_sha256": "dfd41dcc87685fdcbaf868142d46b6820747b0d028d233dfa4de07a8f2e354b9"
+      "commit_sha256": "158d993019d13d3f338afaa4aac963cda50d1de8d062768eb2d00b4e43dd5855"
     },
     "PROME/DOCKET.tsv": {
       "commits": [
@@ -5636,21 +5728,20 @@
         "9cbea6cd31a7162bde3673bb1b239f1c8684a655",
         "bda90c0f789a9571b7336b10496d625eaf9d6220",
         "70e0831ff9675573838ddaa0628178bad3b4bb8d",
-        "1809ec2cf461454bd9c7a606ef0ddff0341ed36e"
+        "1809ec2cf461454bd9c7a606ef0ddff0341ed36e",
+        "eac647f014b965b10ae4455b3ff8623082ad13a0"
       ],
-      "pending": [
-        " M"
-      ],
+      "pending": [],
       "working_sha256": "1f2ad4ea1d12cdcb7e62c7593195fabc2c718b95625c625c515850d9ecd758bc",
-      "commit_sha256": "31e347ef05dd4b9a0160c8099d9ca6fc00bc6398fab7afaa0b0a1c8aabf248b6"
+      "commit_sha256": "1f2ad4ea1d12cdcb7e62c7593195fabc2c718b95625c625c515850d9ecd758bc"
     },
     "PROME/GATES.tsv": {
-      "commits": [],
-      "pending": [
-        " M"
+      "commits": [
+        "eac647f014b965b10ae4455b3ff8623082ad13a0"
       ],
+      "pending": [],
       "working_sha256": "f4ed19646ca0013ccddfdc0f2876669c0f0454f82a69fafe6d8ae2527e57b3f7",
-      "commit_sha256": "174e52b74681e8c0365e7151822bcbb5a658de59ce2f1a9b2091a3d43019993d"
+      "commit_sha256": "f4ed19646ca0013ccddfdc0f2876669c0f0454f82a69fafe6d8ae2527e57b3f7"
     },
     "PROME/SCRATCH.md": {
       "commits": [
@@ -5660,21 +5751,20 @@
         "d237bace73263a1ff4e020f8244509d046aba1fa",
         "3b5aad927fbd5fced8861c895ea2e84fa791b194",
         "5c5ce060481b32eca4562de05912cd2fcc51ab35",
-        "1809ec2cf461454bd9c7a606ef0ddff0341ed36e"
+        "1809ec2cf461454bd9c7a606ef0ddff0341ed36e",
+        "eac647f014b965b10ae4455b3ff8623082ad13a0"
       ],
-      "pending": [
-        " M"
-      ],
+      "pending": [],
       "working_sha256": "452d0d24e026f58dd0de7849d1da65c16afa286a8a8e96cc34877505e9fb6145",
-      "commit_sha256": "c1b9892310d5ec02b59153302a551774a1fdd388bf7fbd3f210b2d4704786fce"
+      "commit_sha256": "452d0d24e026f58dd0de7849d1da65c16afa286a8a8e96cc34877505e9fb6145"
     },
     "PROME/STATUS.md": {
-      "commits": [],
-      "pending": [
-        " M"
+      "commits": [
+        "eac647f014b965b10ae4455b3ff8623082ad13a0"
       ],
+      "pending": [],
       "working_sha256": "71df4cfb7fe1ef24c87860cbfb5a1bc46d50651c75870ee9079f1d1c29d955d2",
-      "commit_sha256": "e25da32a5604de70336b9d155fc1fd2d19198023f164c704bf9d38396fdf20de"
+      "commit_sha256": "71df4cfb7fe1ef24c87860cbfb5a1bc46d50651c75870ee9079f1d1c29d955d2"
     },
     "PROME/WILL_QUEUE.md": {
       "commits": [
@@ -5726,13 +5816,12 @@
     },
     "PROME/inbox/2026-12-15_from-ISHM_empire-cass.md": {
       "commits": [
-        "5a0ceeeec7492b42332117e45c7424b362a69cec"
+        "5a0ceeeec7492b42332117e45c7424b362a69cec",
+        "eac647f014b965b10ae4455b3ff8623082ad13a0"
       ],
-      "pending": [
-        " D"
-      ],
+      "pending": [],
       "working_sha256": null,
-      "commit_sha256": "d1e351ac6834ec3d6c1b72aedac1b62a6cb0ff2fb793c259cf74680dc3535c4c"
+      "commit_sha256": null
     },
     "PROME/inbox/2026-12-15_from-LIQUID_brightspeed-event-or-funding-stress.md": {
       "commits": [
@@ -5763,23 +5852,21 @@
     },
     "PROME/inbox/2026-12-15_from-OTTO_reader-limits-closed.md": {
       "commits": [
-        "362c905edd40344ac237dd7ede2cc42e74e7181f"
+        "362c905edd40344ac237dd7ede2cc42e74e7181f",
+        "eac647f014b965b10ae4455b3ff8623082ad13a0"
       ],
-      "pending": [
-        " D"
-      ],
+      "pending": [],
       "working_sha256": null,
-      "commit_sha256": "70566628084cfb83d0969d9497500cf4a3280cba63c8005897e5f9299ed167bd"
+      "commit_sha256": null
     },
     "PROME/inbox/2026-12-15_from-VULCAN_oracle-wording-corrected.md": {
       "commits": [
-        "ac3feb347417ca42f90692eaf5633c2579ab36f5"
+        "ac3feb347417ca42f90692eaf5633c2579ab36f5",
+        "eac647f014b965b10ae4455b3ff8623082ad13a0"
       ],
-      "pending": [
-        " D"
-      ],
+      "pending": [],
       "working_sha256": null,
-      "commit_sha256": "f18aec9391e0aaa2de7184af1385ecfb707e460b39a331e54ec93b7a874eaa76"
+      "commit_sha256": null
     },
     "PROME/inbox/2026-12-16_from-CARL_wake-and-disney-household.md": {
       "commits": [
@@ -5792,23 +5879,21 @@
     },
     "PROME/inbox/2026-12-16_from-TERRY_wake-and-disney-assessment.md": {
       "commits": [
-        "ffff10cadcd4a6039ed2139016c2080d23190592"
+        "ffff10cadcd4a6039ed2139016c2080d23190592",
+        "eac647f014b965b10ae4455b3ff8623082ad13a0"
       ],
-      "pending": [
-        " D"
-      ],
+      "pending": [],
       "working_sha256": null,
-      "commit_sha256": "f97d4e207c7b6409cfc2929495ea40f30ab2d7953ee5c98fa979347998059c8e"
+      "commit_sha256": null
     },
     "PROME/inbox/2026-12-16_from-VULCAN_closeout.md": {
       "commits": [
-        "a1088b77c1b9c62e656c2b0991f2a644557249a1"
+        "a1088b77c1b9c62e656c2b0991f2a644557249a1",
+        "eac647f014b965b10ae4455b3ff8623082ad13a0"
       ],
-      "pending": [
-        " D"
-      ],
+      "pending": [],
       "working_sha256": null,
-      "commit_sha256": "f4052c65f7cfa8d45ae1d2f6db4c4ca096f0de31eda4482a4e4001478b41098c"
+      "commit_sha256": null
     },
     "PROME/inbox/processed/2026-12-15_from-BROCK_brightspeed-holders-and-read.md": {
       "commits": [
@@ -5843,12 +5928,12 @@
       "commit_sha256": "4485171387ed3b8da89ad02148f53a77e47970894cd978006466ead87b9ecb4d"
     },
     "PROME/inbox/processed/2026-12-15_from-ISHM_empire-cass.md": {
-      "commits": [],
-      "pending": [
-        "R "
+      "commits": [
+        "eac647f014b965b10ae4455b3ff8623082ad13a0"
       ],
+      "pending": [],
       "working_sha256": "d1e351ac6834ec3d6c1b72aedac1b62a6cb0ff2fb793c259cf74680dc3535c4c",
-      "commit_sha256": null
+      "commit_sha256": "d1e351ac6834ec3d6c1b72aedac1b62a6cb0ff2fb793c259cf74680dc3535c4c"
     },
     "PROME/inbox/processed/2026-12-15_from-LIQUID_brightspeed-event-or-funding-stress.md": {
       "commits": [
@@ -5875,20 +5960,20 @@
       "commit_sha256": "9120dda7cadb052bf7f6c37cbda09988a87a7e76ff21e23e5563f393f3c69e04"
     },
     "PROME/inbox/processed/2026-12-15_from-OTTO_reader-limits-closed.md": {
-      "commits": [],
-      "pending": [
-        "R "
+      "commits": [
+        "eac647f014b965b10ae4455b3ff8623082ad13a0"
       ],
+      "pending": [],
       "working_sha256": "70566628084cfb83d0969d9497500cf4a3280cba63c8005897e5f9299ed167bd",
-      "commit_sha256": null
+      "commit_sha256": "70566628084cfb83d0969d9497500cf4a3280cba63c8005897e5f9299ed167bd"
     },
     "PROME/inbox/processed/2026-12-15_from-VULCAN_oracle-wording-corrected.md": {
-      "commits": [],
-      "pending": [
-        "R "
+      "commits": [
+        "eac647f014b965b10ae4455b3ff8623082ad13a0"
       ],
+      "pending": [],
       "working_sha256": "f18aec9391e0aaa2de7184af1385ecfb707e460b39a331e54ec93b7a874eaa76",
-      "commit_sha256": null
+      "commit_sha256": "f18aec9391e0aaa2de7184af1385ecfb707e460b39a331e54ec93b7a874eaa76"
     },
     "PROME/inbox/processed/2026-12-16_from-CARL_wake-and-disney-household.md": {
       "commits": [
@@ -5899,20 +5984,20 @@
       "commit_sha256": "0ef19207d34a4c888d50bd27bdb93a8454318f7baae69d41bf0b16def36c6bc7"
     },
     "PROME/inbox/processed/2026-12-16_from-TERRY_wake-and-disney-assessment.md": {
-      "commits": [],
-      "pending": [
-        "R "
+      "commits": [
+        "eac647f014b965b10ae4455b3ff8623082ad13a0"
       ],
+      "pending": [],
       "working_sha256": "f97d4e207c7b6409cfc2929495ea40f30ab2d7953ee5c98fa979347998059c8e",
-      "commit_sha256": null
+      "commit_sha256": "f97d4e207c7b6409cfc2929495ea40f30ab2d7953ee5c98fa979347998059c8e"
     },
     "PROME/inbox/processed/2026-12-16_from-VULCAN_closeout.md": {
-      "commits": [],
-      "pending": [
-        "R "
+      "commits": [
+        "eac647f014b965b10ae4455b3ff8623082ad13a0"
       ],
+      "pending": [],
       "working_sha256": "f4052c65f7cfa8d45ae1d2f6db4c4ca096f0de31eda4482a4e4001478b41098c",
-      "commit_sha256": null
+      "commit_sha256": "f4052c65f7cfa8d45ae1d2f6db4c4ca096f0de31eda4482a4e4001478b41098c"
     },
     "PROME/proposals/2026-12-15_wq922-924-RULED.md": {
       "commits": [
@@ -6142,13 +6227,12 @@
         "9cbea6cd31a7162bde3673bb1b239f1c8684a655",
         "bda90c0f789a9571b7336b10496d625eaf9d6220",
         "70e0831ff9675573838ddaa0628178bad3b4bb8d",
-        "1809ec2cf461454bd9c7a606ef0ddff0341ed36e"
+        "1809ec2cf461454bd9c7a606ef0ddff0341ed36e",
+        "eac647f014b965b10ae4455b3ff8623082ad13a0"
       ],
-      "pending": [
-        " M"
-      ],
+      "pending": [],
       "working_sha256": "bb86bc52f61111243ee7c2edc656770e60918a0e75cd3b12884c724c11dadea5",
-      "commit_sha256": "e96d657be20cb2ce2e58ba7ad06e9cb02ddd9a3bc1a22f05611e710514d68af3"
+      "commit_sha256": "bb86bc52f61111243ee7c2edc656770e60918a0e75cd3b12884c724c11dadea5"
     },
     "PROME/state/ORCH_INFLIGHT.md": {
       "commits": [
@@ -6185,13 +6269,12 @@
         "e89c3c077dadae119769571a68731648d276022a",
         "70e0831ff9675573838ddaa0628178bad3b4bb8d",
         "c08be47b53ad2a17ab64aa4b3d6474582546a954",
-        "ffeb5daba81d3e49c7d4669b5804e8c47f494335"
+        "ffeb5daba81d3e49c7d4669b5804e8c47f494335",
+        "eac647f014b965b10ae4455b3ff8623082ad13a0"
       ],
-      "pending": [
-        " M"
-      ],
+      "pending": [],
       "working_sha256": "5319ea09e346889d612b2816737d8899ca60033f35925f67be25f164e39ab3f5",
-      "commit_sha256": "3aa132de8770fefa0781922d6a34b36b38ec801e2f2d41c38fa86c07052690cc"
+      "commit_sha256": "5319ea09e346889d612b2816737d8899ca60033f35925f67be25f164e39ab3f5"
     },
     "PROME/state/ORCH_LOG.tsv": {
       "commits": [
@@ -6228,13 +6311,12 @@
         "e89c3c077dadae119769571a68731648d276022a",
         "70e0831ff9675573838ddaa0628178bad3b4bb8d",
         "c08be47b53ad2a17ab64aa4b3d6474582546a954",
-        "ffeb5daba81d3e49c7d4669b5804e8c47f494335"
+        "ffeb5daba81d3e49c7d4669b5804e8c47f494335",
+        "eac647f014b965b10ae4455b3ff8623082ad13a0"
       ],
-      "pending": [
-        " M"
-      ],
+      "pending": [],
       "working_sha256": "7250fd0e8ff8b93d6d81bbb522dd9fe9aa749741732ccb2b3aa3412c53aa467a",
-      "commit_sha256": "77178e5c01179e7e4802fcecf8027667db082eaff31cb29e9605faee12518888"
+      "commit_sha256": "7250fd0e8ff8b93d6d81bbb522dd9fe9aa749741732ccb2b3aa3412c53aa467a"
     },
     "PROME/state/board_consumed.tsv": {
       "commits": [
@@ -6271,13 +6353,12 @@
         "70e0831ff9675573838ddaa0628178bad3b4bb8d",
         "c08be47b53ad2a17ab64aa4b3d6474582546a954",
         "ffeb5daba81d3e49c7d4669b5804e8c47f494335",
-        "1809ec2cf461454bd9c7a606ef0ddff0341ed36e"
+        "1809ec2cf461454bd9c7a606ef0ddff0341ed36e",
+        "eac647f014b965b10ae4455b3ff8623082ad13a0"
       ],
-      "pending": [
-        " M"
-      ],
+      "pending": [],
       "working_sha256": "8ea5226b43d2f36fcdf1e9b02be74cd06279fdb4fbb96b28b6eaa8145d73cb3d",
-      "commit_sha256": "48ea2d762dbab3646148ce575ad5e2d1fd98a6fe83cd98239a1ec850344e14cb"
+      "commit_sha256": "8ea5226b43d2f36fcdf1e9b02be74cd06279fdb4fbb96b28b6eaa8145d73cb3d"
     },
     "PROME/themes/disney/PREDICTIONS.md": {
       "commits": [
@@ -6350,12 +6431,12 @@
       "commit_sha256": "9f45b67785b80c62207b45447a69791e925ba90afbc31adca40bc9969ef1e51c"
     },
     "PROME/themes/disney/desk-notes/2026-12-16_TERRY.md": {
-      "commits": [],
-      "pending": [
-        "??"
+      "commits": [
+        "eac647f014b965b10ae4455b3ff8623082ad13a0"
       ],
+      "pending": [],
       "working_sha256": "c5c70f69feeffeaa65096e2599d0a742dbe6fc3e0f79d029cdbc18dd149b4974",
-      "commit_sha256": null
+      "commit_sha256": "c5c70f69feeffeaa65096e2599d0a742dbe6fc3e0f79d029cdbc18dd149b4974"
     },
     "PROME/themes/disney/log.md": {
       "commits": [
@@ -7636,13 +7717,12 @@
         "70e0831ff9675573838ddaa0628178bad3b4bb8d",
         "c08be47b53ad2a17ab64aa4b3d6474582546a954",
         "ffeb5daba81d3e49c7d4669b5804e8c47f494335",
-        "1809ec2cf461454bd9c7a606ef0ddff0341ed36e"
+        "1809ec2cf461454bd9c7a606ef0ddff0341ed36e",
+        "eac647f014b965b10ae4455b3ff8623082ad13a0"
       ],
-      "pending": [
-        " M"
-      ],
+      "pending": [],
       "working_sha256": "4af23b05430636d51b74d1884c9e3ea9bdae5f01bddaf4fe5231befadad961b5",
-      "commit_sha256": "4ebcce9a50b345be2b8a897b943e27df5a75d0b5b742607fff90e13d57f2ceec"
+      "commit_sha256": "4af23b05430636d51b74d1884c9e3ea9bdae5f01bddaf4fe5231befadad961b5"
     },
     "PROME/themes/disney/tracker/SOURCED_CHECKS.md": {
       "commits": [
@@ -7693,12 +7773,12 @@
       "commit_sha256": "58b7d769bdb44afc8a91cb02cde7863dfd264f26a4ef338c27ef4625860ff4f8"
     },
     "memory/2026-12-16.md": {
-      "commits": [],
-      "pending": [
-        "??"
+      "commits": [
+        "eac647f014b965b10ae4455b3ff8623082ad13a0"
       ],
+      "pending": [],
       "working_sha256": "e391f00f6a433c2c6e65d89e180200be9a8613a241af572ddbb8a0ce3a38f40a",
-      "commit_sha256": null
+      "commit_sha256": "e391f00f6a433c2c6e65d89e180200be9a8613a241af572ddbb8a0ce3a38f40a"
     }
   },
   "attributed_by_commit": {
@@ -9137,128 +9217,7 @@
       ]
     ]
   },
-  "foreign_at_freeze": {
-    "PROME/inbox/2026-12-15_from-ISHM_empire-cass.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [
-          "5a0ceeeec7492b42332117e45c7424b362a69cec"
-        ],
-        "pending": [
-          " D"
-        ],
-        "working_sha256": null,
-        "commit_sha256": "d1e351ac6834ec3d6c1b72aedac1b62a6cb0ff2fb793c259cf74680dc3535c4c"
-      }
-    },
-    "PROME/inbox/2026-12-15_from-OTTO_reader-limits-closed.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [
-          "362c905edd40344ac237dd7ede2cc42e74e7181f"
-        ],
-        "pending": [
-          " D"
-        ],
-        "working_sha256": null,
-        "commit_sha256": "70566628084cfb83d0969d9497500cf4a3280cba63c8005897e5f9299ed167bd"
-      }
-    },
-    "PROME/inbox/2026-12-15_from-VULCAN_oracle-wording-corrected.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [
-          "ac3feb347417ca42f90692eaf5633c2579ab36f5"
-        ],
-        "pending": [
-          " D"
-        ],
-        "working_sha256": null,
-        "commit_sha256": "f18aec9391e0aaa2de7184af1385ecfb707e460b39a331e54ec93b7a874eaa76"
-      }
-    },
-    "PROME/inbox/2026-12-16_from-TERRY_wake-and-disney-assessment.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [
-          "ffff10cadcd4a6039ed2139016c2080d23190592"
-        ],
-        "pending": [
-          " D"
-        ],
-        "working_sha256": null,
-        "commit_sha256": "f97d4e207c7b6409cfc2929495ea40f30ab2d7953ee5c98fa979347998059c8e"
-      }
-    },
-    "PROME/inbox/2026-12-16_from-VULCAN_closeout.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [
-          "a1088b77c1b9c62e656c2b0991f2a644557249a1"
-        ],
-        "pending": [
-          " D"
-        ],
-        "working_sha256": null,
-        "commit_sha256": "f4052c65f7cfa8d45ae1d2f6db4c4ca096f0de31eda4482a4e4001478b41098c"
-      }
-    },
-    "PROME/inbox/processed/2026-12-15_from-ISHM_empire-cass.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [],
-        "pending": [
-          "R "
-        ],
-        "working_sha256": "d1e351ac6834ec3d6c1b72aedac1b62a6cb0ff2fb793c259cf74680dc3535c4c",
-        "commit_sha256": null
-      }
-    },
-    "PROME/inbox/processed/2026-12-15_from-OTTO_reader-limits-closed.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [],
-        "pending": [
-          "R "
-        ],
-        "working_sha256": "70566628084cfb83d0969d9497500cf4a3280cba63c8005897e5f9299ed167bd",
-        "commit_sha256": null
-      }
-    },
-    "PROME/inbox/processed/2026-12-15_from-VULCAN_oracle-wording-corrected.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [],
-        "pending": [
-          "R "
-        ],
-        "working_sha256": "f18aec9391e0aaa2de7184af1385ecfb707e460b39a331e54ec93b7a874eaa76",
-        "commit_sha256": null
-      }
-    },
-    "PROME/inbox/processed/2026-12-16_from-TERRY_wake-and-disney-assessment.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [],
-        "pending": [
-          "R "
-        ],
-        "working_sha256": "f97d4e207c7b6409cfc2929495ea40f30ab2d7953ee5c98fa979347998059c8e",
-        "commit_sha256": null
-      }
-    },
-    "PROME/inbox/processed/2026-12-16_from-VULCAN_closeout.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [],
-        "pending": [
-          "R "
-        ],
-        "working_sha256": "f4052c65f7cfa8d45ae1d2f6db4c4ca096f0de31eda4482a4e4001478b41098c",
-        "commit_sha256": null
-      }
-    }
-  },
+  "foreign_at_freeze": {},
   "paths": {
     "AGENTS/AEOLUS/inbox/2026-12-15_from-PROME_wq924-RULED-A.md": "d8062771d58cc17e1ac9e1ce471cd871a6d070502ec5479d94e765715827f961",
     "AGENTS/LIQUID/inbox/2026-12-15_from-PROME_cato-rc15-3-two-labels.md": null,
@@ -9504,10 +9463,20 @@
     "PROME/themes/disney/tracker/price_tracker.py": "1ba7423658f74e579b863800c4faacf9d606288c6dd1c90f788cff4bd3fc9722",
     "PROME/themes/disney/tracker/raw_sourced_checks_closes.csv": "4a91b9c00e72321ba2fbf1cc6dd38013cadd4c0adb9fa9cb14f665d9963d7514",
     "PROME/themes/disney/tracker/sourced_checks.py": "58b7d769bdb44afc8a91cb02cde7863dfd264f26a4ef338c27ef4625860ff4f8",
-    "memory/2026-12-16.md": "e391f00f6a433c2c6e65d89e180200be9a8613a241af572ddbb8a0ce3a38f40a"
+    "memory/2026-12-16.md": "e391f00f6a433c2c6e65d89e180200be9a8613a241af572ddbb8a0ce3a38f40a",
+    "PROME/inbox/2026-12-15_from-ISHM_empire-cass.md": null,
+    "PROME/inbox/processed/2026-12-15_from-ISHM_empire-cass.md": "d1e351ac6834ec3d6c1b72aedac1b62a6cb0ff2fb793c259cf74680dc3535c4c",
+    "PROME/inbox/2026-12-15_from-OTTO_reader-limits-closed.md": null,
+    "PROME/inbox/processed/2026-12-15_from-OTTO_reader-limits-closed.md": "70566628084cfb83d0969d9497500cf4a3280cba63c8005897e5f9299ed167bd",
+    "PROME/inbox/2026-12-15_from-VULCAN_oracle-wording-corrected.md": null,
+    "PROME/inbox/processed/2026-12-15_from-VULCAN_oracle-wording-corrected.md": "f18aec9391e0aaa2de7184af1385ecfb707e460b39a331e54ec93b7a874eaa76",
+    "PROME/inbox/2026-12-16_from-TERRY_wake-and-disney-assessment.md": null,
+    "PROME/inbox/processed/2026-12-16_from-TERRY_wake-and-disney-assessment.md": "f97d4e207c7b6409cfc2929495ea40f30ab2d7953ee5c98fa979347998059c8e",
+    "PROME/inbox/2026-12-16_from-VULCAN_closeout.md": null,
+    "PROME/inbox/processed/2026-12-16_from-VULCAN_closeout.md": "f4052c65f7cfa8d45ae1d2f6db4c4ca096f0de31eda4482a4e4001478b41098c"
   },
   "candidate": {
-    "sha": "fe0fac7da9d6bf9beb636636012b86d583c62e10",
+    "sha": "60737aa416e28c8c9aa399e75b6a9abc824f62a3",
     "ref": "refs/prome/argus-candidate",
     "paths": {
       "AGENTS/AEOLUS/inbox/2026-12-15_from-PROME_wq924-RULED-A.md": "d8062771d58cc17e1ac9e1ce471cd871a6d070502ec5479d94e765715827f961",
@@ -9754,7 +9723,17 @@
       "PROME/themes/disney/tracker/price_tracker.py": "1ba7423658f74e579b863800c4faacf9d606288c6dd1c90f788cff4bd3fc9722",
       "PROME/themes/disney/tracker/raw_sourced_checks_closes.csv": "4a91b9c00e72321ba2fbf1cc6dd38013cadd4c0adb9fa9cb14f665d9963d7514",
       "PROME/themes/disney/tracker/sourced_checks.py": "58b7d769bdb44afc8a91cb02cde7863dfd264f26a4ef338c27ef4625860ff4f8",
-      "memory/2026-12-16.md": "e391f00f6a433c2c6e65d89e180200be9a8613a241af572ddbb8a0ce3a38f40a"
+      "memory/2026-12-16.md": "e391f00f6a433c2c6e65d89e180200be9a8613a241af572ddbb8a0ce3a38f40a",
+      "PROME/inbox/2026-12-15_from-ISHM_empire-cass.md": null,
+      "PROME/inbox/processed/2026-12-15_from-ISHM_empire-cass.md": "d1e351ac6834ec3d6c1b72aedac1b62a6cb0ff2fb793c259cf74680dc3535c4c",
+      "PROME/inbox/2026-12-15_from-OTTO_reader-limits-closed.md": null,
+      "PROME/inbox/processed/2026-12-15_from-OTTO_reader-limits-closed.md": "70566628084cfb83d0969d9497500cf4a3280cba63c8005897e5f9299ed167bd",
+      "PROME/inbox/2026-12-15_from-VULCAN_oracle-wording-corrected.md": null,
+      "PROME/inbox/processed/2026-12-15_from-VULCAN_oracle-wording-corrected.md": "f18aec9391e0aaa2de7184af1385ecfb707e460b39a331e54ec93b7a874eaa76",
+      "PROME/inbox/2026-12-16_from-TERRY_wake-and-disney-assessment.md": null,
+      "PROME/inbox/processed/2026-12-16_from-TERRY_wake-and-disney-assessment.md": "f97d4e207c7b6409cfc2929495ea40f30ab2d7953ee5c98fa979347998059c8e",
+      "PROME/inbox/2026-12-16_from-VULCAN_closeout.md": null,
+      "PROME/inbox/processed/2026-12-16_from-VULCAN_closeout.md": "f4052c65f7cfa8d45ae1d2f6db4c4ca096f0de31eda4482a4e4001478b41098c"
     }
   }
 }
