@@ -4,7 +4,7 @@
 
 ## RESUME (do these first)
 
-**Sweep state at closeout:** last card **20261216-015**; next number is 20261216-016 (or the new date's 001). Research-Intake last scanned and marked at the midday boot (receipt ee4d2145f66f); **re-scan at boot, a collection can rewrite the same file**. X bookmarks read 13:54 ET 12/16 on the desktop. Inbox 0, DEWEY 0, dropzone 0 at about 15:23 ET. Flood alerts marked about 20:24Z; no registered line reached.
+**Sweep state at closeout:** last card **20261216-019** (late-afternoon boot, research/2026-12-16_walter-evening/BOOT-RECEIPT.md); next number is 20261216-020 (or the new date's 001). Research-Intake last scanned and marked at the midday boot (receipt ee4d2145f66f); **re-scan at boot, a collection can rewrite the same file**. X bookmarks read to 15:47 ET 12/16 on the desktop (24, all marked). Inbox 0, dropzone 0; DEWEY 0 after one handoff was filed (the 15:23 ET count of 0 was wrong). Flood alerts marked about 20:24Z; no registered line reached.
 
 **Time-bound:**
 - **First at the next boot:** (a) **KRE 12/16 close against REG-T-01 under 60:** 60.65 at 15:23 ET, low 59.88; REGINALD grades the 4:00 PM close from 16:15 ET. (b) **Answers to card 20261216-015** (SHADE on EquiTrust, TERRY on the Guggenheim closed-end funds): Will asked, so tell them when either answers. (c) **Chips after the Trump-Xi dinner** (011, VULCAN): no US readout found by 13:55 ET; Lutnick before Senate Banking Thu 12/17. (d) **Gulf:** send FALCON on sight any Iraqi loading statement, ship name or attribution; any actual attack on a US ship goes to Will and PROME at once (009; PROME has noted FALCON for a Fri 12/18 launch). (e) **Lennar** after the close (HOMER, HOM-12). (f) **QQQ bounce-put card** (TERRY): QQQ 641.08 at about 15:19 ET, trigger a close of 652.00 to 664.00 on an up day; TERRY grades.
@@ -13,7 +13,7 @@
 - **Fri 12/18:** BOJ decision and Japan CPI (SAM-43); the JAPAN_BOJ LOOSE window lapses with it; **H.8 bank deposits, the first covering the selloff weeks**; Iraq's deadline to three brigades ends about then; Peace at Arcadia 12.4 ft forecast against 13.0 (several dozen homes); Carnival Q4; last session before the Nasdaq-100 change; Gmail trial ends, report due (DOCKET 1454). **Sun 12/20:** Santa Fe at Fort White 25.0 ft. **Mon 12/21:** Iran full sweep due; KRE ex-dividend. **Wed 12/23:** MEMORY calendar check. **To 12/24:** WQ-849 trial. **About 12/29:** staleness sweep. **First CCC reading after 12/31:** discount a one-time drop of 5 to 9 bp, or 12 to 21 with Embarq (card 20261216-012), in WALTER's own RED-FT-07 scan too. **About 2027-01-14:** AI_INFRA_CAPEX review.
 - **Near-trigger watches:** **KRE 60.65 against REG-T-01 under 60 (1.1%)**; EURUSD 1.0670 against HANS-T-11 1.05 (about 1.6%).
 
-1. **ACTION handoffs still in recipients' top-level inboxes at about 15:23 ET:** SHADE 20261216-015; FALCON -009; CARL -010; OSPREY 20261215-013 and 20261216-008; HANS and ISHM 20261216-004; CREED 20261215-033 and -034. TERRY's inbox is closed (BOARD only). 84 handoff files of either kind across all desks. Doorbell rows are in registry/DOORBELL_LOG.tsv; none doorbelled. Delivered is not consumed.
+1. **ACTION handoffs still in recipients' top-level inboxes at about 15:23 ET:** CYPHER 20261216-016; OTTO -017; ISHM -018 (all sent 15:52 ET); SHADE 20261216-015; FALCON -009; CARL -010; OSPREY 20261215-013 and 20261216-008; HANS and ISHM 20261216-004; CREED 20261215-033 and -034. TERRY's inbox is closed (BOARD only). 84 handoff files of either kind across all desks. Doorbell rows are in registry/DOORBELL_LOG.tsv; none doorbelled. Delivered is not consumed.
 2. **Calendar (step 7i):** research/2026-12-16_walter-midday/CALENDAR-RECONCILIATION.tsv. Still UNKNOWN: Fed H.8 release check, ICI money funds, Census BFS, NFIB November, BEA state PCE, October business inventories, Reclamation 24-Month Study (AEOLUS).
 3. **Iran follow-ups (FALCON owns):** a US statement on Hengam; the Riyadh refinery claim; Iraq's deadline to the three brigades and Kataib Hezbollah's reported ask for six months; Rezaei's claimed order (009).
 4. **Card follow-ups carried, not checked this session:** Velera (article body, client impact); Huntington (8-K, data taken); Principal (restore date); a Ukrainian text on the truces; Mercury wire status (CYPHER 119); Culp v. Principal Life answer; First Brands objection deadline 12/11; Nvidia PwC status (8-K 4.01 or 4.02); American Healthcare Systems Schedule D 12/21; cyber 029 Wells Fargo; ADP calendar gap; CATO's stale handoff from SIG-W-20261019-012; Brightspeed first-draw approval; whether a second X login on one app cancels the first.
@@ -22,8 +22,8 @@
 7. **Doctor MED carried:** INDEX headings CLIMATE_PHYSICAL, GEOPOL_ENERGY and PRIVATE_CREDIT not in CLUSTER_TAXONOMY. FFIEC token expires 1/31 (DOCKET 1580).
 8. **Combo:none subjects for PROME, carried:** Uzbekistan gasoline ban, Arkansas hiring freeze (20261214-004); Kenya's ABC Bank receivership, India coal mine collapse (20261215-003); Westpac credit stress (20261215-031). Retirement review next due after about 1/8.
 
-Calendar coverage cutoff: 2026-12-16T16:42Z (step 7i at the 12/16 midday boot; not re-run at this closeout).
-Gmail coverage cutoff: 2026-12-16T16:42:00Z (0 messages; message IDs: none).
+Calendar coverage cutoff: 2026-12-16T20:53Z (step 7i at the 12/16 late-afternoon boot).
+Gmail coverage cutoff: 2026-12-16T20:47:00Z (0 messages; message IDs: none).
 
 ## STATUS
 
