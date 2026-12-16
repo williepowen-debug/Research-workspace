@@ -2,7 +2,7 @@
 
 ## Next session
 
-**December 15 — orient and await Will.** [Evening review](runs/2026-11-24_2244_recent-commit-accuracy.md#december-15--evening-review) through `4054ac571b` covers the independent Santander read (DOCKET 1677), remaining OTTO work and ORACLE's AI contract clarification. WQ-922 and 924 are open. HOMER owns the Lennar clarification before release. [Earlier systems review](runs/2026-12-15_0022_older-systems-review.md) delivered as advice. No CATO follow-up, implementation or routing assigned.
+**December 15 — orient and await Will.** [Disney review](runs/2026-12-15_2140_disney-parks-review.md) delivered as advice. WQ-925 A ruled. MARCO owns the hotel-tax forecast and weekly watch, CRUISE one December 21 read. No trade or CATO monitoring authorized by that ruling. [Evening review](runs/2026-11-24_2244_recent-commit-accuracy.md#december-15--evening-review) retains the Santander read (DOCKET 1677) and owner actions. WQ-922 and 924 ruled A. HOMER owns the Lennar clarification before release. [Earlier systems review](runs/2026-12-15_0022_older-systems-review.md) delivered as advice. No CATO follow-up, implementation or routing assigned.
 
 **Approvals after the close.** WQ-921 B dropped both KRE orders. WQ-900 F, 908 B and 909 A ceased to authorize entry at 16:15 ET December 15. Prior fills retain exits. No placement or fill verified. WQ-919 A, 918 B and 923 A ruled. WQ-911, 914 and 916 ruled A. WQ-912 withdrawn. WQ-910 A encoded by MIDAS. [December 14](runs/2026-11-24_2244_recent-commit-accuracy.md#december-14--recent-system-review) retains CoreWeave's unapproved status, WQ-896 A and 898 C limits and unapproved starter trial B.
 
