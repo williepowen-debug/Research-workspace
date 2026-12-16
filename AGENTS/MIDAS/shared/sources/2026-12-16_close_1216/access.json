@@ -1,0 +1,20 @@
+[
+  {
+    "file": "GLD_issuer_archive.xlsx",
+    "url": "https://api.spdrgoldshares.com/api/v1/historical-archive?exchange=NYSE&lang=en&product=gld",
+    "client": "research-bot/1.0",
+    "requested_utc": "2026-12-16T19:27:50.830503+00:00",
+    "status": 200,
+    "bytes": 546177,
+    "sha256": "98a6ad1044baed168fcea8685fa82d3fec1e633b034f7594555785d4224dc340"
+  },
+  {
+    "file": "par_real_current_month.csv",
+    "url": "https://home.treasury.gov/resource-center/data-chart-center/interest-rates/current-month/par-real-yield-curve/csv/current-month.csv",
+    "client": "research-bot/1.0",
+    "requested_utc": "2026-12-16T19:27:51.096526+00:00",
+    "status": 200,
+    "bytes": 438,
+    "sha256": "aac359c4e81bb3573c160da6a07e012356009bdb745b5b7f6da40d9b60482916"
+  }
+]

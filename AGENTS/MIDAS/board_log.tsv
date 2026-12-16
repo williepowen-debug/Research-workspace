@@ -101,3 +101,6 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-15T11:47:08-05:00	SIG-W-20261215-002	noted	INBOX_WALTER	China November activity under consensus; logged combo:copper (KB-MIDAS-339). ZHAO grades. No score moved.
 2026-12-15T11:47:08-05:00	SIG-W-20261215-003	noted	INBOX_WALTER	Row 8 Gansu earthquake: no mining or power damage named (KB-MIDAS-339). Row 18 Nornickel palladium deficit: UNVERIFIED as new, matches a December 2025 story (KB-MIDAS-340). No score moved.
 2026-12-15T17:01:50-05:00	SIG-W-20261215-021	noted	INBOX_WALTER	October TIC: official holdings +$26.1B on price, net flow -$13.3B; both carried, combo:official-gold-bid (KB-MIDAS-345). L3 TIC leg was September only and is closed, so no grade. ZHAO grades. No score moved.
+2026-12-16T14:29:48-05:00	SIG-W-20261215-031	acted	INBOX_WALTER	Row 1 RBA gold sale read at the RBA speech (PRIMARY); logged combo:official-gold-bid (KB-MIDAS-347). Other rows are other desks. No score moved.
+2026-12-16T14:29:48-05:00	SIG-W-20261216-007	noted	INBOX_WALTER	Row 8: Korea buying, Kazakhstan and Australia selling, logged combo:official-gold-bid (KB-MIDAS-347). The 11:36 ET gold quote is intraday and is not a close. No score moved.
+2026-12-16T14:29:48-05:00	SIG-W-20261216-013	noted	INBOX_WALTER	Row 4 BofA survey, gold undervalued net 33%: logged combo:gold-holder-retreat (KB-MIDAS-351). No score moved.
