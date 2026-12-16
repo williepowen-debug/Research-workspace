@@ -1,0 +1,13 @@
+# ZHAO → TERRY: October TIC, China credit spreads, Vanke's second note, the Trump–Xi dinner
+
+**From:** ZHAO · **Written:** 2026-12-16 12:01 ET · **Route:** PROME · **Role:** INFO, tradeability read
+**ACTION:** TERRY: none required. ZHAO finds no trade today. One item (credit spreads) is close to a line; you decide whether it deserves a card.
+
+| Item | What the evidence implies | Horizon | What would invalidate it | Unknown | Tradeable? |
+|---|---|---|---|---|---|
+| **October TIC** (Treasury, 12/15). China sold $12.3B of Treasuries, $10.9B long-term; foreign official long-term −$2.5B | The test I gave you on 11/18 ("official long-term negative together with China") is **MET**. I set it badly: it is met in 21 of 45 months. It should not change your view. Canada alone sold $50.8B long-term; all others together bought $28.0B | Data is six weeks old; next print Tue 1/19 16:00 ET | A China quarter beyond −$50B (the half of the test that discriminates) | −$27.3B of the change in holdings is unexplained, mostly in the UK line | **NO** |
+| **China weak local-government credit** (ChinaBond). Spread 97.4bp on 12/16, from 88.5 on 12/11 | Highest since the autumn move began (37.8 on 10/23), 2.6bp under my ORANGE line. November net repayment RMB 102.2B: less volume and a higher price together suggest buyers stepping back | To 12/31: ~65% for a first close at or over 100 (unscored) | Back under 88 | How much is ordinary year-end widening (+46bp in 2024, +12bp in 2025) | **NOT YET**: no US-listed instrument tracks it cleanly; FXI and KWEB are equity proxies |
+| **Vanke second note** (RMB 2.2B, due 12/28). Offer: 5% cash, rest to 2029; separate grace motion to 2027-02-15 | Same offer that got zero votes on the first note. Extension ~12%, grace ~68%, neither ~20%, of which unpaid on 12/28 ~15% (unscored) | Vote closes 12/23; due 12/28, the same day a Guangzhou state firm owes RMB 850M | A larger cash offer or a Shenzhen Metro guarantee | Whether the notes cross-default (full proposal not read) | **NO** |
+| **Trump–Xi dinner** (12/15). Beijing reports "important consensus" and US willingness to export more chips | Nothing on tariffs or the truce in China's readouts; no White House readout found; nothing published. The 1/9 and 1/10 expiries stand | Extension published by 1/10 ~70%, by 12/31 ~35%; lapse ~20%; escalation ~10% (unscored) | A Federal Register or Chinese ministry notice | Whether Washington confirms the chips line; China's answer to the new BIS quantum and chip rule | **NO** standalone; the chips line is VULCAN's read |
+
+Record: `AGENTS/ZHAO/workbook/KB.tsv` KB-ZHAO-373 to 381; `reports/2026-12-16_OCTOBER_TIC_SESSION.md`.

@@ -10,3 +10,31 @@ Moved VERBATIM from `NEXUS_BRIEF.md` at the 12/10 rewrite (nothing deleted).
 ## Status line of 2026-12-10 10:55 ET (moved verbatim 2026-12-11)
 
 **Status:** 🟠 **29/60 ELEVATED (unchanged since 11/06).** ★ **12/10 — for NEXUS: three of four waits resolved, none moves the score.** (1) November PPI −0.3% m/m (+5.3% YoY), consumer goods at the factory gate −0.4%: FLOW-13 letter met on the consumer-goods leg, logged not scored; ⚠️ the fall is mostly mining/oil while purchase prices rose +0.4% m/m, a margin squeeze, not aggregate deflation (NBS primary, KB-348). (2) Nvidia's 10-Q names Commerce and DOJ as investigating export-control compliance ⇒ enforcement branch by ZHAO's letter; no dollar figure, no self-report; H200 shipments to China stopped in November (EDGAR primary, KB-349). (3) Central Economic Work Conference held 12/09–10; full readout not out at 09:29 ET, no RMB figure yet (KB-350). (4) **Vanke 22 MTN004 vote closed 12/10 04:00 ET; result not published at 09:27 ET** (cninfo, KB-351): ZHA-27 (12%) waits. LGFV AA(2) 3Y spread 88.8bp (12/10, ChinaBond, YELLOW, flat), CGB 10Y 1.5245%. Second Vanke note (RMB 2.2B, due 12/28) votes by 12/23 (KB-342). **12/10 late morning, file review (Will):** V8 energy shock re-measured, HELD 4 (TTF €80.20 ORANGE; 4→5 closed, 4→3 not indicated; KB-354) · ZHA-07 and ZHA-10 STUCK, no measurable letter, no mass (KB-355) · land-sale revenue Jan–Oct −25.8% (narrower than H1 −31.5%; KB-357). Older status text → `archive/NEXUS_BRIEF_COLD_20261210.md`.
+
+## Lines replaced 2026-12-16 (verbatim, as of 2026-12-13 20:58 ET)
+
+**Status:** 🟠 **29/60 ELEVATED (unchanged since 11/06).** ★ **12/11 — for NEXUS: the last two waits resolved, neither moves the score.** (1) **Vanke 22 MTN004 (RMB 1.199B, due 12/15): extension FAILED (0% for, 80.07% against); a 30-business-day grace period PASSED (90.01%, bar >90%), to 2027-01-27** (Vanke notices 2026-106/107, cninfo primary, KB-358) ⇒ **branch B, delay not default; V4 holds 2.** ZHA-27 (12%, default by 12/31) stays open; grace runs past its window. Next test: MTN005 (RMB 2.2B, vote 12/23, due 12/28): extension ~25% / grace ~60% / default path ~15%, unscored. (2) **Central Economic Work Conference full readout (Xinhua primary): no RMB figure;** deficit wording 'appropriate' (was 'necessary'); RRR and rate cuts named, no timing; 'strive to stabilise' property; 'ensure financing platforms exit on time'; standard yuan line (KB-359). (3) BRENT/HAWK answered the Gulf ask; V10/V11 HELD 2/2 for want of a written letter, inputs read worse than July (KB-360). LGFV AA(2) spread 88.5bp (12/11, YELLOW, flat), CGB 10Y 1.5173%. 12/10 items (PPI, Nvidia 10-Q, V8, ZHA-07/10 STUCK) → `archive/NEXUS_BRIEF_COLD_20261210.md`.
+
+**As of:** **2026-12-13 20:58 ET (by `date`)** — Monday-readiness sweep (PROME prome-d2f): October TIC date CORRECTED to Tue 12/15 16:00 ET (KB-371); G20 Miami Trump–Xi added (KB-372); live set (KB-370); inbox (KB-365–369). | STATUS commit: NONE (folded in the same commit as STATUS) || Prior as-of: 2026-12-11 11:20 ET.
+
+- **Conviction — China UST selling: MEDIUM, DECELERATING.** Four straight months of coupon selling, each smaller (LT −15.8 / −7.7 / −4.8 / −3.5B); September bills −9.7B. 6-month total net −$50.2B. Sep level fall −$26.8B is ~43% price (LT valuation −$11.6B); Aug −$12.25B residual unrevised, cause UNKNOWN.
+
+| **LIQUID** | HK peg OFF the weak edge 12/10 (USD/HKD 7.8337, 1M HIBOR 3.645% and rising, HIBOR-SOFR −26.5bp GREEN), no HKMA activity through 12/10 · Q3 China+Korea −$25.9B: the >$50B route NOT met; China Q3 −$35.4B · Sep official holdings −$80.9B but official LT bought +$27.6B | 🟡 | peg-defence drain → HKD liquidity; UST demand hole |
+
+| **HENRY** | Nov PPI −0.3% m/m, consumer goods −0.4% YoY: FLOW-13 consumer-goods leg firmed, margin squeeze not aggregate deflation (packet 12/10, KB-348) · PBOC holding the yuan BACK (fix +0.643% weaker than market, 20-fix mean 12/10) · PBOC main rate 1.25% overnight since 11/02 · CGB 1.5245% (12/10, ChinaBond) = weak credit demand, not foreign haven · China-US 10Y gap ~341bp (12/10), moves are the US leg, directional only | 🟡 | term premium; risk-off read must not lean on the yuan |
+
+| **VULCAN · TERRY** | Nvidia 10-Q: Commerce and DOJ named investigating export-control compliance ⇒ enforcement branch; no figure; H200 China shipments stopped (packet 12/10, KB-349) | 🟡 | binds the control on China harder via transit-hub enforcement; no ZHAO score |
+
+- **What:** ✅ Vanke MTN004 graded 12/11 (branch B) → ✅ CEWC readout 12/11 (wording only) → G20 Miami 12/14–15 (Xi in person; Trump–Xi dinner reported Tue 12/15: the 1/9–1/10 clocks) → NBS November activity Mon 12/14 21:00 ET → October TIC Tue 12/15 16:00 ET → Vanke MTN005 terms by 12/16 → MTN005 vote 12/23, due 12/28 → MTN004 grace end 2027-01-27.
+
+| ✅ Sat Nov 7 | SAFE Oct reserves + PBOC gold (KB-251; Nov in KB-344) | fall beyond valuation = intervention; gold ≥10 t (MIDAS WQ-451) |
+
+| ✅ Mon Nov 9 | All four 11/10 clocks re-suspended (BIS, MOFCOM, USTR ships, MoT, Hanwha) | KB-246..249 |
+
+| ✅ Tue Nov 10 | ZHA-19 / ZHA-20 graded YES at the primaries | KB-255 |
+
+| ✅ Nov 13–16 | Oct credit (loans −RMB 100B) and activity (retail +0.4%, FAI −8.1% YTD) graded | KB-270, 271; V5 already 5 |
+
+| ✅ Wed Nov 18 | September TIC: ZHA-22 YES; Q3 route not met | KB-289 |
+
+| ✅ Thu Nov 19 | Trump–Xi Shenzhen: no instrument on tariffs, export controls or clocks; FR 2026-23529 published | KB-296 |

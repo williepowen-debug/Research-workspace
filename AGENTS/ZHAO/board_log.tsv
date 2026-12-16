@@ -161,3 +161,16 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-14T01:56:38Z	SIG-W-20261212-004	noted	INBOX_WALTER	Row 10: CR Land $3B rights issue (Bloomberg title 12/09), unverified. State-backed developer raising equity: not a stress signal alone. KB-ZHAO-367, combo:property. No line moved.
 2026-12-14T01:56:38Z	SIG-W-20261212-006	noted	INBOX_WALTER	Row 14: fix titles 6.7088 (12/11) and 6.7053 (12/10) match the CFETS primary (VERIFIED 12/13); 12/07 fix ~410 pips weaker than the Reuters survey = the A-side leaning V6 already shows (3·A, not counted). CFETS 12/14 fix 6.7057. KB-ZHAO-368, combo:cny-fixing.
 2026-12-14T01:56:38Z	SIG-W-20261213-003	acted	INBOX_WALTER	Row 15: 'US-China AI dialogue stalled before the Xi-Trump meeting in Miami' (titles). The meeting had no ZHAO catalyst row: G20 Doral 12/14-15, Xi attending, dinner reported Tue 12/15; row added to docket/CATALYSTS.tsv, KB-ZHAO-369/372, TERRY packet. Canada-India tariffs are CARL's.
+2026-12-16T17:01:59Z	SIG-W-20261213-004	noted	INBOX_WALTER	G20 and January clocks: own lead returned; dinner outcome logged KB-ZHAO-379. No clock moved.
+2026-12-16T17:01:59Z	SIG-W-20261214-004	noted	INBOX_WALTER	Rows 9, 10: HIBOR 3.71% and Xi on de-Sinicising. KB-ZHAO-383, combo:hibor, combo:trade-war.
+2026-12-16T17:01:59Z	SIG-W-20261215-002	acted	INBOX_WALTER	NBS November read at the primary. V5 holds 5 (cut rule keys on construction PMI), V5b holds 3 by judgment. KB-ZHAO-378.
+2026-12-16T17:01:59Z	SIG-W-20261215-003	noted	INBOX_WALTER	Row 8 Gansu quake, row 13 India/Vietnam deals. KB-ZHAO-383.
+2026-12-16T17:01:59Z	SIG-W-20261215-009	noted	INBOX_WALTER	Rows 2-5: November credit, PBOC 900B title (net unverified), HIBOR 3.74%, truce. KB-ZHAO-383.
+2026-12-16T17:01:59Z	SIG-W-20261215-016	noted	INBOX_WALTER	Row 7: dinner, no outcome then. Superseded by KB-ZHAO-379.
+2026-12-16T17:01:59Z	SIG-W-20261215-021	acted	INBOX_WALTER	October TIC graded at Treasury tables: Vector 1 HOLDS 5. Card figures match; on price alone is too narrow (residual -27.3B). 11/18 line MET, 21 of 45 months reproduced. KB-ZHAO-373, 374.
+2026-12-16T17:01:59Z	SIG-W-20261215-025	noted	INBOX_WALTER	Row 3: dinner, no outcome at 17:38 ET. Superseded by KB-ZHAO-379. Row 2 corrected by card 035.
+2026-12-16T17:01:59Z	SIG-W-20261215-030	acted	INBOX_WALTER	Net repayment RMB 102.2B set beside the spread: 97.4bp on 12/16, up from 88.5 on 12/11. 12/28 row added to CATALYSTS. KB-ZHAO-376, 381.
+2026-12-16T17:01:59Z	SIG-W-20261215-031	noted	INBOX_WALTER	Row 3: extension-announced claim NOT confirmed; no instrument found. KB-ZHAO-379.
+2026-12-16T17:01:59Z	SIG-W-20261215-035	noted	INBOX_WALTER	COR-20261215-35: ZHAO had not carried the wrong link. Receipted NO-OP. KB-ZHAO-382.
+2026-12-16T17:01:59Z	SIG-W-20261216-002	noted	INBOX_WALTER	Row 2: CGB 10Y under 1.5% NOT confirmed at ChinaBond (1.5010 on 12/15, 1.5018 on 12/16). KB-ZHAO-376.
+2026-12-16T17:01:59Z	SIG-W-20261216-007	noted	INBOX_WALTER	Row 15: TE 1.52% vs ChinaBond primary 1.5018. KB-ZHAO-376, combo:cgb-yield.

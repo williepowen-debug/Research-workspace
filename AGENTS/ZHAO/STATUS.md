@@ -1,9 +1,9 @@
 # ZHAO STATUS
 
-**Updated:** 2026-12-13 20:57 ET (by `date`) — **Monday-readiness sweep (PROME prome-d2f, label zhao-d2f, desktop), in-session agent, Claude Code Opus 5.5; bounded one-touch session, no pull, no push.** ★ **CORRECTION, own date: October TIC releases Tue 12/15 16:00 ET (Treasury schedule page, read 20:54 ET), not ~12/17** (KB-371); Vector 1 letter applies on that print. ★ **New to the desk: G20 at Trump Doral, Miami, Mon–Tue 12/14–15; Xi attends in person (China MFA 12/11); a Trump–Xi dinner reported for Tue 12/15 after the close** (secondaries, KB-372). It bears on the January clocks (1/9 Chinese suspensions; 1/10 BIS Affiliates Rule stay and 公告2026年第58号). Forward view unscored: ~50% an instrument extending them by 12/31 / ~40% nothing this week / ~10% escalation. TERRY packet sent. Live 12/13 20:52–20:54 ET (= Mon morning Beijing): **CFETS fix 12/14 6.7057** (12/11 6.7088); PBOC overnight 1.25% unchanged (公告[2026]第242号, 12/14); no MTN005 proposal at cninfo yet (KB-370). Fed hiked 12/09 to 4.00–4.25 (HENRY's file); HK base rate 4.50% fits the HKMA formula (KB-365). Inbox 5 WALTER cards → 0 (KB-365–369). **Score 29/60 unchanged; no line moved.** Memo `PROME/inbox/2026-12-13_from-ZHAO_monday-readiness.md`. 12/11 header → `archive/STATUS_COLD_20261210.md` §ⓚ.
-📌 **NEXT, IN ORDER OF WHAT MATTERS (all times ET unless marked):** ① **G20 Doral Mon–Tue 12/14–15; Trump–Xi dinner reported Tue evening** — read whitehouse.gov, the MOFCOM home page and article pages, Federal Register for any instrument on the 1/9–1/10 clocks (KB-372). ② **NBS November activity Mon 12/14 21:00 ET (= Tue 10:00 Beijing)**: retail, FAI, industrial output, property investment and sales, 70-city prices. ③ **October TIC Tue 12/15 16:00 ET**: Vector 1 letter (hold 5 if China total ≤ −$10B or LT ≤ −$5B; 4 if both fade; 3 if both ≥ 0). ④ **Vanke 22 MTN005: supplementary proposals by 05:00 ET Mon 12/14 (18:00 Beijing), final terms by 12/16, registration 12/18, meeting 12/21, vote closes 12/23 17:00 Beijing, principal due 12/28** (DOCKET wakes 12/16 and 12/23); MTN004 grace runs 12/16 to 2027-01-27. **VX-6.16 read at each session** (ChinaBond `searchYc`, form in KB-352). ⑤ LPR Mon 12/21 (date unconfirmed; the 20th is a Sunday). ⑥ **Before 12/31: a named data source for each year-end forecast (ZHA-01, 06); ZHA-05, 07, 10 STUCK.** ⑦ **A V10/V11 scoring letter** (KB-360). ⑧ December PMI ~12/31: next V5 cut test. ⑨ January cluster: 1/5 s.301 comments · 1/9 ships and three Chinese 2-month texts · 1/10 BIS stay and 公告2026年第58号 · 1/25 hearing · 1/27 46号 clause 2 and the MTN004 grace end. **Live (boot.py 12/13 20:52 ET; vendor bars, basis UNKNOWN on a Sunday evening):** USD/CNY 6.68 · CFETS fix **6.7057 (12/14)** · USD/HKD 7.8313 · USD/KRW 1,318.96 · Brent `BZ=F` $83.52 (BRENT owns).
+**Updated:** 2026-12-16 12:02 ET (by `date`) — **due-row session (DOCKET line 1615, class C6), launched by PROME (prome-20e, desktop) as an in-session agent, Claude Code Opus 5.5.** ★ **October TIC graded at Treasury's tables: VECTOR 1 HOLDS 5.** China net **−$12.3B**, long-term **−$10.9B** (both hold legs met); holdings $558.7B, lowest in the table (KB-373). The 11/18 "what would change it" line is MET but weak (21 of 45 months); no card (KB-374). ★ **China weak local-government spread 97.4bp on 12/16 (88.5 on 12/11), 2.6bp under ORANGE** (KB-376); November net repayment RMB 102.2B beside it (KB-381). ★ **Vanke 22 MTN005 terms: 5% cash on 12/28, 95% to 2029-12-28; separate grace motion to 2027-02-15** (secondary relay of the convenor's summary; KB-375). ★ **Trump–Xi dinner held: nothing on tariffs or the truce in China's readouts, nothing from the White House found; all January clocks stand** (KB-379). NBS November: property worse on every line (KB-378); V5 holds 5, V5b holds 3. **V10/V11 scoring letters registered** (KB-377), first applied to the next readings. Inbox 2 + 13 WALTER → 0; COR-20261215-35 receipted. **Score 29/60 unchanged.** Memo `PROME/inbox/2026-12-16_from-ZHAO_oct-tic-vanke-terms-nbs-dinner.md`. 12/13 header → `archive/STATUS_COLD_20261210.md` §ⓛ.
+📌 **NEXT, IN ORDER OF WHAT MATTERS (all times ET unless marked):** ① **Credit spread `VX-6.16` at every session** (ChinaBond `searchYc`, form in KB-352): a close ≥100 = first ORANGE; V4 2→3 needs two ORANGE closes ≥5 business days apart. ② **Vanke 22 MTN005: vote closes 12/23 17:00 Beijing** (DOCKET wake), unscored view extension ~12% / grace ~68% / neither ~20% (of which unpaid on 12/28 ~15%); **12/28 also brings Guangzhou Science City's RMB 850M bond.** ③ **January clocks: any instrument at the Federal Register, MOFCOM home page or 税委会** (1/9 ships and three Chinese 2-month texts · 1/10 BIS stay and 公告2026年第58号); unscored: published by 1/10 ~70%, by 12/31 ~35%, lapse ~20%, escalation ~10%. Watch China's answer to the new BIS quantum and chip rule (KB-380). ④ LPR Mon 12/21 (date unconfirmed). ⑤ **Before 12/31: a named data source for ZHA-01 and ZHA-06; ZHA-05, 07, 10 STUCK.** ⑥ December PMI ~12/31: next V5 cut test. ⑦ **A fresh Vector 1 letter before the November TIC, Tue 2027-01-19 16:00** (the 12/02 letter covered October only); V10 first scored that day. ⑧ 1/5 s.301 comments · 1/25 hearing · 1/27 46号 clause 2 and the MTN004 grace end. **Live (boot.py 12/16 11:50 ET, vendor bars intraday):** USD/CNY 6.70 · CFETS fix **6.7061** · USD/HKD 7.8349 · USD/KRW 1,356.61 · Brent `BZ=F` $84.01 (BRENT owns).
 🧊 Rotations: see the READ-CAP line below (#19 = `archive/STATUS_COLD_20261210.md`).
-**Overall Status:** 🟠 ELEVATED — **29/60** (+1 on 11/06, V5; two-sided shadow 32). **September TIC: China $563.9B; LT −$3.5B, a fourth month of selling, the smallest; 6-month net −$50.2B.** Thesis kill re-specified 10/29 (Belgium leg retired → China flow leg F). Proxy falsified (rho +0.048, n=44); rotation refuted three times.
+**Overall Status:** 🟠 ELEVATED — **29/60** (two-sided shadow 31). **October TIC: China $558.7B; LT −$10.9B, a fifth month of selling, and the fade is over; 6-month net −$63.7B.** Thesis kill re-specified 10/29 (China flow leg F). Proxy falsified (rho +0.055, n=45); rotation refuted again.
 
 > 🧊 **READ-CAP rotations (verbatim moves, nothing deleted):** #1–#18 listed in `archive/STATUS_COLD_20261210.md` §ⓗ · **#19 `…_20261210.md` (§ⓐ–ⓗ)**
 
@@ -16,7 +16,7 @@
 ## ▶️ RESUME NOTES (live obligations only; the 12/02 catch-up notes as they stood 12/08 → `archive/STATUS_COLD_20261210.md` §ⓑ)
 
 - **Year-end forecasts (12/10):** ZHA-06 resolver named (NFRA-basis exits, fallback the wider announced count); ZHA-07 and ZHA-10 STUCK (no measurable letter, KB-355); ZHA-05 STUCK since 10/29; ZHA-01 reads CFETS/market USD/CNY. Grade 06 and 01 only after 12/31. Odds not moved.
-- **Still owed (by 12/07):** reader rows 3 (V10/V11 Gulf inputs: ✅ ANSWERED 12/10 by BRENT and HAWK, KB-360; scores held for want of a written letter, letter owed), 4 (Vector 1 waits October TIC), ✅ 6 (old VX rows, done 12/10, KB-357), 8 rest (CFETS series, the Chinese-clock VX row; ✅ ChinaBond primary DONE 12/02, KB-329) · household-loan split and 70-city prices · MIDAS's copper question (KB-305) · NEXT ACTIONS 12, 15 · a primary for the bank interbank deposit-rate cut (titles only).
+- **Still owed:** CFETS series and the Chinese-clock VX row · MIDAS's copper question (KB-305) · NEXT ACTIONS 12, 15 · a primary for the bank interbank deposit-rate cut (titles only). ✅ Closed 12/16: V10/V11 letter (KB-377), Vector 1 on October TIC (KB-373), household-loan split (KB-383, secondary) and 70-city prices (KB-378).
 - **Unverified, do not cite as fact:** LGFV issuance 'near a decade low' (one title; search found only Bloomberg's Oct-2025 'lowest since 2020') · trade-weighted yuan strongest since April 2022 (one secondary) · RatingDog 51.6 rests on one carrier (TradingEconomics); the S&P Global primary 403'd WALTER and is not retried.
 - ⛔ **Access (root Data Hygiene, blocked sites):** MOFCOM's list API and SAMR's news list (HTTP 403, 11/17) are never re-tried; MOFCOM is read from its home page and article pages (worked 11/29 and 11/30). ccdi.gov.cn served a CAPTCHA 11/25: never re-tried. gov.cn's news list did not render to a plain client 11/29 (not a refusal). stats.gov.cn and chinamoney.com.cn answered the plain client 11/29 20:52–20:54 ET.
 
@@ -30,12 +30,13 @@
 
 | Metric | Value | Threshold | Status | Record |
 |--------|-------|-----------|--------|--------|
-| China Official UST | **$563.9B** (Sep, **−$26.8B MoM**; lowest since 2020) | <$650B = RED | 🔴 **4th month below** | TIC Sep'26 T3, pull 11/18 16:10 ET — net **−$13.1B**, LT **−$3.5B**, ST **−$9.7B**; LT valuation −$11.6B (≈43% of the fall is price), residual −$2.1B; Aug unrevised. ZHA-22 **YES** · KB-289 |
-| China UST — trailing 12m | **−$105.3B net sold** (Oct-25→Sep-26; LT −$58.9B, ST −$46.4B) | — | 🔴 | 6-month −$50.2B (kill leg F) · `VX-1.03` |
-| Belgium TIC (proxy) | **$507.9B** (Sep, +$17.3B MoM) | >$500B = **FYI only** | 🟠 **above the line, FYI** | net **+$16.4B** (LT +$10.8B), residual +$0.9B: this month the rise is transactions. YoY **+9.55%**. **No China inference** · `VX-1.01`/`1.04`, KB-289 |
-| **Belgium↔China flow rho** | **+0.048 (n=44)** · 24m +0.029 · LT +0.068 (as of 11/18) | rho < −0.5 = usable | 🟢 **PROXY STILL FALSIFIED** | ~zero every window; Sept again China sold while Belgium bought, at chance frequency · `VX-1.09`, KB-151, KB-289 |
-| Combined Anchor Selling | **Sep: China −$13.1B, Korea +$8.8B ⇒ −$4.3B** · **Q3 −$25.9B** | >$50B/qtr = 🔴 LIQUID | 🟢 **Q3 route NOT met** | China Q3 alone −$35.4B · Korea Sep **$139.9B** · `VX-7.01`/`2.07`, KB-289 |
-| Brent crude | **$83.32** (`BZ=F`, fetch.py last trade 12/11 11:06 ET; a contract roll flagged, day change withheld, contract UNKNOWN; BRENT's Feb future 88.69 at 21:23 ET 12/10) | Asia shock transmission | 🟠 | boot.py `BZ=F`. **HAWK/BRENT own the price** |
+| China Official UST | **$558.7B** (Oct, **−$5.2B MoM**; lowest since 2020) | <$650B = RED | 🔴 **5th month below** | TIC Oct'26 T3, pull 12/16 11:51 ET — net **−$12.3B**, LT **−$10.9B**, ST −$1.4B; LT valuation +$7.6B, residual −$0.5B: the level understates the selling · KB-373 |
+| China UST — trailing 12m | **−$102.6B net sold** (Nov-25→Oct-26; LT −$58.5B, ST −$44.1B) | — | 🔴 | 6-month −$63.7B (kill leg F) · `VX-1.03` |
+| Belgium TIC (proxy) | **$503.4B** (Oct, −$4.5B MoM) | >$500B = **FYI only** | 🟠 **above the line, FYI** | net −$10.2B; YoY +8.14%. **No China inference** · `VX-1.01`/`1.04`, KB-373 |
+| **Belgium↔China flow rho** | **+0.055 (n=45)** · 24m +0.090 · LT +0.071 (as of 12/16) | rho < −0.5 = usable | 🟢 **PROXY STILL FALSIFIED** | ~zero every window · `VX-1.09`, KB-373 |
+| Combined Anchor Selling | **Oct: China −$12.3B, Korea +$0.2B ⇒ −$12.1B** (Q3 −$25.9B) | >$50B/qtr = 🔴 LIQUID | 🟢 **route NOT met** | Korea Oct $143.1B · `VX-7.01`/`2.07`, KB-373 |
+| **Gulf net Treasury flow** (Saudi+UAE+Kuwait) | **−$23.6B Oct · −$25.7B over 3 months** | letter: −10 / −25 / −40 | 🟠 shown, **not scored until 1/19** | worst of 43 windows since 2023-04; cause unknown · `VX-7.03`, KB-374, 377 |
+| Brent crude | **$84.01** (`BZ=F`, boot.py 12/16 11:50 ET, contract UNKNOWN) | Asia shock transmission | 🟠 | **HAWK/BRENT own the price** |
 | Property / LGFV / banking | **source of truth = `workbook/VX.tsv`** | mixed | 🟠 | land sales, LGFV, NPL 🧊 |
 
 ### Currency / HK Peg
@@ -44,11 +45,11 @@
 
 | Metric | Value | Threshold | Status | Record |
 |--------|-------|-----------|--------|--------|
-| USD/CNY | **6.68** (yfinance bar, boot.py 12/13 20:52 ET, basis UNKNOWN) · CFETS fix **6.7057** (12/14, chinamoney primary read 20:53 ET 12/13; 6.7088 on 12/11) | >7.30 = 🟠 | 🟢 **CORRECT BUT UNINFORMATIVE** | ★ Fix WEAKER than market ⇒ PBOC leans against appreciation: V6 **3·A** (g20 +0.635%), V9 **2·A** (c60 −1.00%, boot.py 12/11). CEWC 12/10: standard 'basically stable at a reasonable, balanced level' wording (KB-359) · `VX-2.01/2.10/2.11`, KB-362 |
-| USD/KRW | **1,326.10** (12/11 vendor bar, boot.py 11:17 ET, intraday; 1,327.10 on 12/10) · BoK +25bp to 3.25% 11/26 (secondaries; SAM's) | >1,500 = BoK selling | 🟢 **EASED THROUGH** | 177 from the line. ⚠️ two 8/3 caveats UNVERIFIED · `VX-2.05`, KB-352 |
-| HK Aggregate Balance | **HK$54,065M** (12/13 read, HKMA API via boot.py; unchanged since 12/10) · HK base rate 4.50% after the Fed's 12/09 hike (formula fit, INFERRED, KB-365) | <$45B = 🟡 | 🟢 | No HKMA market activity since 2025-08-15 (none in the last 5 days at 12/11). USD/HKD **7.8301** (12/11 vendor bar, intraday), **0.0199** from the 7.85 edge · `VX-2.03`, ZHA-25, KB-362 |
-| 1-mo HIBOR | **3.67952%** (12/11 read, HKMA via boot.py; 3.645 on 12/10, 2.59452 on 11/11) | — | 🟢 | +108bp since 11/11; WALTER title 12/09: 'highest in over a year' (AAstocks). Drivers (year-end funding, equity inflows) NOT established; combo:hibor (KB-353) |
-| HIBOR-SOFR Spread | **−26.5bps** (HIBOR 3.645 12/10 − SOFR 3.91% 12/09, FRED; −40 on 12/04) | worse than −200bps = 🟠 | 🟢 (>−100) | carry pressure on the peg's weak side keeps easing; legs one business day apart · `VX-2.04`, KB-356 |
+| USD/CNY | **6.70** (12/16 11:50 ET, vendor bar) · CFETS fix **6.7061** (12/16, primary) | >7.30 = 🟠 | 🟢 **CORRECT BUT UNINFORMATIVE** | ★ Fix WEAKER than market ⇒ PBOC leans against appreciation: V6 **3·A** (g20 +0.583%), V9 **1·A** (c60 −0.90%, was 2·A) · `VX-2.01/2.10/2.11`, KB-376 |
+| USD/KRW | **1,356.61** (12/16 vendor bar, intraday; 1,327.10 on 12/10) · BoK 3.25% (secondaries; SAM's) | >1,500 = BoK selling | 🟢 | 143 from the line; weaker by ~30 won in four sessions. ⚠️ two 8/3 caveats UNVERIFIED · `VX-2.05`, KB-376 |
+| HK Aggregate Balance | **HK$54,113M** (12/16 read, HKMA API) · HK base rate 4.50% (formula fit, INFERRED, KB-365) | <$45B = 🟡 | 🟢 | No HKMA market activity in the last 5 days. USD/HKD **7.8349**, **0.0151** from the 7.85 edge · `VX-2.03`, ZHA-25, KB-376 |
+| 1-mo HIBOR | **3.72964%** (12/16 boot.py, HKMA; 3.645 on 12/10) | — | 🟢 | rising; drivers NOT established; combo:hibor (KB-383) |
+| HIBOR-SOFR Spread | **−47.0bps** (HIBOR 3.730 − SOFR 4.20% 12/15, FRED) | worse than −200bps = 🟠 | 🟢 (>−100) | wider than −26.5 on 12/10 because SOFR rose with the Fed hike · `VX-2.04`, KB-376 |
 
 ### Domestic Stress
 
@@ -64,9 +65,10 @@
 | **Nov trade (nominal $)** | exports **+30.2%** (Oct +35.2%; poll +30.5%) · imports **+41.8%** · surplus **~$117.5B** (cons ~$122B; Oct $105.3B) · Jan–Nov **$1.16T** (record pace) · US surplus ~$33.0B, exports to US +40.2% (low base) | 🟠 ⚠️ nominal, carriers not GACC tables (HTTP 412) | KB-344 (Oct: KB-260) |
 | **Debt swap program** | **94% utilized** (~1.62T RMB H1'26) | 🟢 the 6% headroom is the number to watch | `VX-6.08` (detail → COLD_20261210 §ⓘ) |
 | **PBOC main rate / LPR** | **1.25% overnight reverse repo, main policy rate since 11/02** (7d was 1.40%) / **LPR 3.00–3.50%, 18th month held (11/20, secondary, KB-296)** | 🟠 Not a conventional cut; lowers the framework floor 15bp. Overnight 1.25% matches PBOC 公告[2026]第240号 12/10 (boot.py). Next LPR fixing ~12/21 (date unconfirmed). Notice history → `archive/STATUS_COLD_20261210.md` §ⓘ | `VX-6.06`, KB-238, 337 |
-| **China 10Y CGB** | **1.5173%** (12/11, **ChinaBond primary**; 1.5245 on 12/10, 1.5461 on 12/08) | 🟠 **ORANGE held, 8.3bp inside the 1.60 line**; part of the fall is flight to quality from credit (VX-6.16); bands provisional. Lower = weak credit + cheaper funding, **not** haven demand. | `VX-2.08`, KB-329, 346, 362 |
-| **LGFV 3Y AA(2) spread** | **88.5bp** (12/11; 88.8 on 12/10, 87.1 on 12/08, 95.7 on 12/01, 37.8 on 10/23) · Dec-2022 peak 222.8 | 🟡 **YELLOW** (provisional: <60 / 60–100 / 100–150 / >150); flat for a fifth read; the 12/11 curve predates the Vanke notice. ⚠️ Titles (12/09): LGFV bond cancellations rising on Zhuhai Huafa worries — not yet in pricing (combo:lgfv, KB-353) | ChinaBond primary · `VX-6.16`, KB-330, 336, 346, 362 |
-| **China-US 10Y gap** | **~341bp** (US 4.939% `^TNX` 12/10 intraday − China 1.5245% ChinaBond 12/10; ~347 on 12/08) | 🟠 widening is all the US leg. ⛔ **NOT a yuan-pressure signal** (the yuan firmed the same days; `CLAUDE.md` §CGB). ⛔ **DIRECTIONAL ONLY** | `VX-2.09`, KB-307 |
+| **China 10Y CGB** | **1.5018%** (12/16, **ChinaBond primary**; 1.5010 on 12/15, 1.5173 on 12/11) | 🟠 **ORANGE**; not under 1.50 at the primary; bands provisional. Lower = weak credit + cheaper funding, **not** haven demand. | `VX-2.08`, KB-376 |
+| **LGFV 3Y AA(2) spread** | **97.4bp** (12/16; 95.9 on 12/15, 90.5 on 12/14, 88.5 on 12/11, 37.8 on 10/23) · Dec-2022 peak 222.8 | 🟡 **YELLOW, 2.6bp under ORANGE** (provisional: <60 / 60–100 / 100–150 / >150); widest of this move. November LGFV net repayment RMB 102.2B, issuance −32.6% y/y: volume down, price up. Year-end widening is normal (+46bp 2024, +12bp 2025) | ChinaBond primary · `VX-6.16`, KB-376, 381 |
+| **China-US 10Y gap** | **~337bp** (US 4.875% `^TNX` 12/16 intraday − China 1.5018% ChinaBond 12/16) | 🟠 ⛔ **NOT a yuan-pressure signal** (`CLAUDE.md` §CGB). ⛔ **DIRECTIONAL ONLY** | `VX-2.09`, KB-376 |
+| **NBS activity (NOV)** | output +4.6% · retail +0.5% (ex-auto +2.8%) · services +4.3% · FAI Jan–Nov **−8.9%** (Oct −8.1) · property investment **−22.1%** (−21.6) · sales area −14.6% (−13.7) · 70 cities: new homes −0.16% m/m, existing −0.29% | 🔴 property worse on every line; V5 at its cap, V5b held 3 (judgment) | NBS primary 12/15, KB-378 |
 
 ## CONVERGENCE MATRIX
 
@@ -74,26 +76,26 @@
 
 | # | Vector | Score | As-Of |
 |---|---|---|---|
-| 1 | Four-Anchor UST Selling | 🔴 5 | TIC **Sep'26**, pull 11/18 — ⚠️ held, not re-scored: China coupon selling fading (−$3.5B), Korea buying; no written rule moves it; rescore question owed |
-| 2 | Korea Crisis | 🟢 1 | won **12/02** (1,325.57); TIC **Sep'26** (Korea +$8.8B bought, KB-289), held · WALTER's Jan–Aug −$23.8B is LT-only; all-Treasury Feb–Aug −$3.6B, bills bought (KB-223) |
-| 3 | Custodial Arb. | 🟡 2 | Belgium **Sep'26** ($507.9B, FYI only, rho +0.048; KB-289), held |
-| 4 | LGFV/Banks | 🟡 2 | **12/11: Vanke MTN004 graded BRANCH B (grace to 2027-01-27), not C ⇒ HELD by the letter** (KB-358) · market leg LGFV AA(2) 88.5bp YELLOW (`VX-6.16`; 2→3 needs two ORANGE closes or branch C) · CEWC: 'ensure financing platforms exit on time' (KB-359) · **rural-bank NPL 2.895% Q3-26, rising; the ≥2.9 watch NOT MET** (`VX-6.15`, KB-295); Guizhou/Zhengzhou canaries 🧊; swap Jun'26 |
-| 5 | Property Zombification | 🔴 **5** | **Nov 30**: cut rule NOT met (construction new orders 45.5 < 47; KB-309) · re-raised 11/6 (KB-227) |
-| 5b | Domestic Demand / Broad Activity | 🟠 **3** | **Rescored 11/30, HELD** on the Oct cluster (credit, retail, FAI) + Nov PMI (composite 50.0, services 49.7); judgment, no written rule (KB-309) |
-| 6 | PBOC currency management (two-way, `VX-2.10`) | 🟢 1 **(shows 3·A)** | g20 **+0.643%** 12/10 boot (CFETS 6.7053) — fix set WEAKER than market every month since Dec-2025; A-side not counted |
-| 7 | HK Peg Channel | 🟢 1 | **12/10** — no HKMA activity, USD/HKD 7.8325, aggregate balance HK$54,065M; 1M HIBOR 3.645 rising; HELD, rescore if HKMA intervenes |
+| 1 | Four-Anchor UST Selling | 🔴 5 | **Graded 12/16 on TIC Oct'26 by the 12/02 letter: HOLD 5** (total −$12.3B, LT −$10.9B; KB-373). That letter is spent: a new one is owed before 1/19 |
+| 2 | Korea Crisis | 🟢 1 | won **12/16** (1,356.61); TIC **Oct'26** (Korea +$0.2B, KB-373), held |
+| 3 | Custodial Arb. | 🟡 2 | Belgium **Oct'26** ($503.4B, FYI only, rho +0.055; KB-373), held |
+| 4 | LGFV/Banks | 🟡 2 | **12/16: HELD by the letter.** Vanke MTN004 branch B (KB-358); MTN005 vote 12/23 · market leg LGFV AA(2) **97.4bp** YELLOW (`VX-6.16`; 2→3 needs two ORANGE closes or branch C) · CEWC: 'ensure financing platforms exit on time' (KB-359) · **rural-bank NPL 2.895% Q3-26, rising; the ≥2.9 watch NOT MET** (`VX-6.15`, KB-295); Guizhou/Zhengzhou canaries 🧊; swap Jun'26 |
+| 5 | Property Zombification | 🔴 **5** | 12/16: NBS November worse on every line (KB-378), at the cap · **Nov 30**: cut rule NOT met (construction new orders 45.5 < 47; KB-309) · re-raised 11/6 (KB-227) |
+| 5b | Domestic Demand / Broad Activity | 🟠 **3** | **12/16 HELD** on NBS November: retail and FAI weak, output +4.6% and services +4.3% still growing; judgment, no written rule (KB-378) |
+| 6 | PBOC currency management (two-way, `VX-2.10`) | 🟢 1 **(shows 3·A)** | g20 **+0.583%** 12/16 boot (CFETS 6.7061) — fix set WEAKER than market every month since Dec-2025; A-side not counted |
+| 7 | HK Peg Channel | 🟢 1 | **12/16** — no HKMA activity, USD/HKD 7.8349, aggregate balance HK$54,113M; 1M HIBOR 3.730 rising; HELD, rescore if HKMA intervenes |
 | 8 | LNG/Energy Shock | 🔴 **4** | **12/11** on HANS's 12/10 refresh: TTF **€77.99** (12/10 bar, not a settle) ORANGE by its bands, the RED letter (TTF >90 with Qatar FM) not met · EU storage 59.39%, −20.14pp to norm (gas day 12/08) (KB-360) · **4→5 closed; 4→3 not indicated** (the 4 was set 9/17 at TTF €71.96, KB-146); Qatar FM decision ~end-Dec (HANS) · KB-354 |
-| 9 | USD/CNY pressure (two-way, `VX-2.11`) | 🟢 1 **(shows 2·A)** | fix **−1.06%** over 60 fixes (boot 12/10); A-side not counted |
-| 10 | Gulf Recycl. | 🟡 2 | **Inputs re-anchored 12/10 (BRENT, HAWK; KB-360):** Gulf exports ex-Oman 18.4 mb/d Oct, −26% vs pre-war (IEA); Saudi Nov output 8.50 mb/d vs 10.10 (EIA estimate). **HELD: no written letter maps volumes to recycling $; direction up only if lower volumes cut Gulf surpluses (price offsets part). Letter owed** |
-| 11 | Gulf Infra | 🟡 2 | **Inputs re-anchored 12/10 (KB-360):** Ghawar field-wide flaring 13 nights, cause UNKNOWN, not a confirmed outage (BRENT); Hormuz open at 38–46 transits/day, hulls hit on the Omani route 12/04–12/07, war-risk quote STALE (HAWK/FALCON). **HELD: no letter; direction up. Letter owed** |
+| 9 | USD/CNY pressure (two-way, `VX-2.11`) | 🟢 1 **(shows 1·A)** | fix **−0.90%** over 60 fixes (boot 12/16); A-side not counted |
+| 10 | Gulf Recycl. | 🟡 2 | **HELD. Letter registered 12/16** (`reports/2026-12-16_PREREGISTRATION_V10-V11_scoring-letter.md`): three-month Gulf net Treasury flow; today's −$25.7B is shown, not scored; **first scored 1/19** (KB-374, 377) |
+| 11 | Gulf Infra | 🟡 2 | **HELD. Letter registered 12/16** (same file): Gulf exports ex-Oman shortfall to pre-war (−26% Oct, IEA via BRENT, KB-360); first scored on BRENT's next IEA figure |
 
 > 📄 Per-vector commentary → `archive/STATUS_COLD_20261111.md` §ⓘ (and the cold files it names). V6 and V9 count the depreciation-defence side only; A-side intensity is shown, not added (KB-219).
 
-**Total: 29/60 — 🟠 ELEVATED** *(computed FROM the rows, never carried: 5+1+2+2+5+3+1+1+4+1+2+2 = **29** across 12 vectors × 5.)* **Two-sided shadow total, counting A-side intensity: 32** (V6 3·A, V9 2·A) — not the stress figure. ⚠️ **The +1 is a pre-registered tripwire applied by its letter** — the headline disputes it (KB-227). `[[finding_loadbearing_number_must_be_reproducible]]`
+**Total: 29/60 — 🟠 ELEVATED** *(computed FROM the rows, never carried: 5+1+2+2+5+3+1+1+4+1+2+2 = **29** across 12 vectors × 5.)* **Two-sided shadow total, counting A-side intensity: 31** (V6 3·A, V9 1·A) — not the stress figure. ⚠️ **The +1 is a pre-registered tripwire applied by its letter** — the headline disputes it (KB-227). `[[finding_loadbearing_number_must_be_reproducible]]`
 
 ## CROSS-AGENT TRANSMISSION
 
-Routing history → cold files (11/06 state: `archive/STATUS_COLD_20261210.md` §ⓖ). 12/10 packets: VULCAN+TERRY, HENRY+MIDAS (PROME f3d9949827), BRENT+HAWK (PROME ad518e23b5); all in `outbox/delivered/`. 12/11: TERRY packet in `outbox/` (Vanke delay-not-default, MTN005 forward view), PROME routes. **12/13: TERRY packet direct (carve-out ①, sweep brief): G20 Trump–Xi and the January clocks.**
+Routing history → cold files (11/06 state: `archive/STATUS_COLD_20261210.md` §ⓖ). 12/10 packets: VULCAN+TERRY, HENRY+MIDAS (PROME f3d9949827), BRENT+HAWK (PROME ad518e23b5); all in `outbox/delivered/`. 12/11: TERRY packet in `outbox/` (Vanke delay-not-default, MTN005 forward view), PROME routes. 12/13: TERRY packet direct. **12/16: three packets in `outbox/`, PROME routes: TERRY (four items, no trade) · VULCAN+HAWK (chips line, BIS rule, Oracle reply) · LIQUID+HANS+SAM+MIDAS (October TIC).**
 
 ---
 
@@ -101,15 +103,15 @@ Routing history → cold files (11/06 state: `archive/STATUS_COLD_20261210.md` �
 
 ### Thesis Kill · old letters → COLD_20260917 §⑨-b, COLD_20260918b §ⓟ, COLD_20261029 §ⓒ
 
-**The kill letter — RE-SPECIFIED 2026-10-29 (KB-219; spec `reports/2026-10-29_RESPEC_belgium-kill-leg_and_V6-V9-two-directional.md`).** Killed only when ALL legs meet: **F** China TIC total net flow, trailing-6-month sum **≥ +$2,000M on 2 consecutive releases** (first-published; base rate 1 of 38 windows, never twice) — now **−$50.2B** (Sep) · **L** China **>$700B on 3 consecutive releases** — now **$563.9B** · **S** fiscal >5% GDP with full LGFV backstop — not met. **Neither close.**
+**The kill letter — RE-SPECIFIED 2026-10-29 (KB-219; spec `reports/2026-10-29_RESPEC_belgium-kill-leg_and_V6-V9-two-directional.md`).** Killed only when ALL legs meet: **F** China TIC total net flow, trailing-6-month sum **≥ +$2,000M on 2 consecutive releases** (first-published; base rate 1 of 38 windows, never twice) — now **−$63.7B** (Oct) · **L** China **>$700B on 3 consecutive releases** — now **$558.7B** · **S** fiscal >5% GDP with full LGFV backstop — not met. **Neither close.**
 
 🪦 **Belgium leg RETIRED 2026-10-29** (no state separation, rho +0.067, n=43; FYI only; returns only via rho < −0.5 rolling 24m + fresh registration). Paragraph → `archive/STATUS_COLD_20261111.md` §ⓗ.
 
 ### Live tripwires
-- **China TIC >$680B for 2 consecutive months** ⇒ the selling was noise. *(Far away — $563.9B.)*
-- **COMPOSITION, NOT LEVEL — ✅ run 11/18:** China LT/coupon **−$3.5B** ⇒ ZHA-22 **YES** (below 0): a 4th month, smallest of four. Next: October TIC Tue 12/15 16:00 ET (Treasury schedule, KB-371).
+- **China TIC >$680B for 2 consecutive months** ⇒ the selling was noise. *(Far away — $558.7B.)*
+- **COMPOSITION, NOT LEVEL — ✅ run 12/16:** China LT/coupon **−$10.9B**, a 5th month, largest since June. Next: November TIC Tue 2027-01-19 16:00 ET.
 - **Belgium proxy:** reinstate the migration reading **only if rho < −0.5** rolling 24m (`VX-1.09`). Until then the level is **not evidence in either direction.**
-- ✅ Korea KRW <1,450 fired 8/12, graded 8/21 (text → `archive/STATUS_COLD_20261210.md` §ⓖ). **USD/CNY 7.30 near-invalidated** at 6.67.
+- ✅ Korea KRW <1,450 fired 8/12, graded 8/21 (text → `archive/STATUS_COLD_20261210.md` §ⓖ). **USD/CNY 7.30 near-invalidated** at 6.70.
 - ✅ Property leg re-raised 11/6 (V5 4→5, KB-227). **Cut again only if** construction new orders clear 47 with the headline above 47.5; November NOT met (KB-309). Next test: December PMI ~12/31. (Full text → `archive/STATUS_COLD_20261210.md` §ⓘ.)
 - 🆕 **The China-US gap refusal EXPIRES IF CONTROLS LOOSEN** — it rests on the differential being un-arbitrageable (`VX-1.08` capital-control integrity, KB-171).
 
@@ -119,19 +121,17 @@ Routing history → cold files (11/06 state: `archive/STATUS_COLD_20261210.md` �
 
 | Date | Event | P |
 |------|-------|---|
-| ✅ Wed Dec 9 (NBS, read 12/10) | November CPI/PPI: FLOW-13 letter met on the consumer-goods leg, logged not scored (KB-348) | ✅ |
-| ✅ Wed Dec 9 16:41 ET (EDGAR) | Nvidia 10-Q: enforcement branch by the letter (agency named), packet VULCAN+TERRY (KB-349) | ✅ |
-| ✅ Fri Dec 11 (cninfo, 11:14 ET) | Vanke 22 MTN004 vote: BRANCH B, extension 0% for, grace 90.01% for, grace ends 2027-01-27 (KB-358) | ✅ |
-| ✅ Dec 10 (Xinhua, read 12/11) | Central Economic Work Conference: no RMB figure, wording only (KB-359) | ✅ |
-| Mon–Tue Dec 14–15 (Doral, Miami) | G20; Xi in person; Trump–Xi dinner reported Tue evening: any instrument on the 1/9–1/10 clocks (KB-372) | 🟠 |
-| Mon Dec 14 21:00 ET (= Tue 10:00 Beijing) | NBS November activity (Vanke MTN004 original payment date 12/15: now inside grace) | 🟡 |
-| **Tue Dec 15 16:00 ET (Treasury schedule, confirmed 12/13)** | October TIC: Vector 1 letter (hold 5 / 4 / 3) (KB-371) | 🟠 |
-| Wed Dec 23 17:00 Beijing (primary) | Vanke 22 MTN005 vote closes (RMB 2.2B, due 12/28; terms by 12/16; meeting 12/21) (KB-342) | 🟡 |
+| ✅ Dec 15–16 | Dinner held, no instrument (KB-379) · NBS November (KB-378) · October TIC, Vector 1 holds 5 (KB-373) | ✅ |
+| Mon Dec 21 (unconfirmed) | LPR fixing | 🟡 |
+| Wed Dec 23 17:00 Beijing (primary) | Vanke 22 MTN005 vote closes: 5% offer and a grace motion (KB-375) | 🟠 |
+| Mon Dec 28 | Vanke MTN005 RMB 2.2B due · Guangzhou Science City RMB 850M due (KB-381) | 🟠 |
+| ~Dec 31 | December PMI: V5 cut test | 🟡 |
+| Tue Jan 19, 2027 16:00 ET | November TIC: V10 first scored; new Vector 1 letter owed before it | 🟠 |
 | Jan 5 → Jan 27, 2027 | s.301 comments and hearing; five China-US clocks (1/9, 1/10, 1/27), ⛔ DO-NOT-MERGE: see 📌 NEXT ⑧ and `docket/CATALYSTS.tsv`; **Vanke MTN004 grace ends 1/27** | 🟠 |
 
 *(The old November-window paragraph, overtaken on its US leg by the 11/05 stay, moved VERBATIM → `archive/STATUS_COLD_20261106.md` §ⓗ. WATT's channel keys on the MOFCOM instrument, not the date.)*
 
-## PREDICTIONS (status Dec 13)
+## PREDICTIONS (status Dec 16)
 
 *(**OPEN rows only** — resolved rows live in `workbook/PREDICTIONS.tsv`.)*
 
@@ -147,11 +147,11 @@ Routing history → cold files (11/06 state: `archive/STATUS_COLD_20261210.md` �
 
 ## NEXT ACTIONS
 
-**Owed carries (items 5, 6, 9-bis, 9, 10, 11, 12, 15; full text VERBATIM → `archive/STATUS_COLD_20261210.md` §ⓓ):** primary for `VX-2.09` · CFETS parity SERIES · Aug residuals and Vector 1 rescore question · V5b, SoftBank/ABB, Vector 8, ZHA-05 successor, ZHA-10 `Date_Made` · low-priority carries · HK peg watch at each boot · a `VX` row for the Chinese clock · s.301 annex reads. The dated, live items are in 📌 NEXT at the top.
+**Owed carries (items 5, 6, 9-bis, 9, 10, 11, 12, 15; full text VERBATIM → `archive/STATUS_COLD_20261210.md` §ⓓ):** primary for `VX-2.09` · CFETS parity SERIES · Aug residuals · V5b, SoftBank/ABB, Vector 8, ZHA-05 successor, ZHA-10 `Date_Made` · low-priority carries · HK peg watch at each boot · a `VX` row for the Chinese clock · s.301 annex reads. The dated, live items are in 📌 NEXT at the top.
 
 ## BOTTOM LINE
 
-**DEC 13 — Nothing in the five weekend items moves a line; the week's China risk is two scheduled events, and one date was wrong.** The score stays 29/60. Xi is in Miami for the G20 on Monday and Tuesday, with a Trump–Xi dinner reported for Tuesday evening: the first chance to extend the trade truce whose pieces start to lapse on 9 and 10 January. The desk's unscored view is about even odds of a published extension by year-end, with a small escalation tail. The October US Treasury holdings data come out Tuesday at 4 p.m. ET, two days earlier than this desk had written; that print sets the China-selling score by a rule written on 12/02. China's November activity data land Monday at 9 p.m. ET, and Vanke's second note (RMB 2.2B, due 28 December) should show its terms by Wednesday. Monday's yuan fixing, 6.7057, is again set weaker than the market, the central bank still leaning against a stronger yuan. *(DEC 11 paragraph → `archive/STATUS_COLD_20261210.md` §ⓚ.)*
+**DEC 16 — Four scheduled events landed and the score stays 29/60; the one thing moving is the price of weak Chinese local-government debt.** China sold $12.3B of Treasuries in October, $10.9B of it long-term, so the China-selling score holds at 5 by the rule written on 12/02. That rule is met in more than half of all months, so it confirms the standing view and adds no alarm. The spread on weak local-government borrowers widened from 88.5 to 97.4bp in three trading days, while November bond sales fell by a third and borrowers repaid RMB 102.2B more than they raised: buyers look to be stepping back. ORANGE is at 100. Vanke offered holders of its 28 December note the same 5% they refused last week; a grace period to mid-February is the likeliest result. Trump and Xi dined in Doral and neither government published anything on the trade truce, whose pieces lapse on 9 and 10 January; the desk expects a late extension, as in November. China's property figures worsened again on every line. *(DEC 13 paragraph → `archive/STATUS_COLD_20261210.md` §ⓛ.)*
 
 
 ---
