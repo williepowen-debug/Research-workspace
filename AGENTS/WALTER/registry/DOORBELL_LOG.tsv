@@ -1221,3 +1221,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-15	MIDAS	SIG-W-20261215-031	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE; MIDAS wake registered 12/16 after the close (PROME DOCKET 1671); not live per ListAgents 12/15 about 19:38 ET (cloud and other machines not visible)
 2026-12-15	FALCON	SIG-W-20261215-032	NONE	L1-UNKNOWN	NO	NA	NA	NA		PRIORITY; FALCON wake registered 12/16 (PROME DOCKET 1660); PROME told by message; not live per ListAgents 12/15 about 19:38 ET (cloud and other machines not visible)
 2026-12-15	CREED	SIG-W-20261215-033	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE; not live per ListAgents 12/15 about 19:58 ET (cloud and other machines not visible)
+2026-12-15	CREED	SIG-W-20261215-034	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE correction; not live per ListAgents 12/15 about 19:58 ET (cloud and other machines not visible)

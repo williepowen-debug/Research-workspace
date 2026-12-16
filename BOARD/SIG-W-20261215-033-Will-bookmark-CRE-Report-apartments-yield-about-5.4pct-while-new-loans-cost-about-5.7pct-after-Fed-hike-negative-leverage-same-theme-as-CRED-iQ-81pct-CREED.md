@@ -20,6 +20,8 @@ word_count: 285
 dispatch_note: "combo:CREED/negative-leverage. Will-originated; novelty is the second source, not the theme."
 event_window: "open"
 ---
+> **⚠️ CORRECTED 2026-12-15 by `SIG-W-20261215-034`:** apartment prices HAVE been falling (MSCI same-building index: -4.6% in the year to September, 23% below July 2022), so 'prices have not adjusted yet' below is wrong; most agency loan quotes are above 5.7%. Borrowing above the building's yield HOLDS.
+
 # Will's bookmark: apartment buildings yield about 5.4% on average while new loans cost about 5.7%, so borrowing now lowers returns (The CRE Report, 12/15). Same theme CREED already tracks; the gap here is smaller than in its loan data
 
 # Apartments: the loan costs more than the building earns
