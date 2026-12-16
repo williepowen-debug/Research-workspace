@@ -56,3 +56,6 @@ receipt_date	correction_id	action	note
 2026-12-09T22:30Z	COR-20261208-20	NO-OP	scope=HAWK carries no theater event claim from card 010 kinetic row, the Riyadh tower hits are FALCON's and no HAWK STATUS VX FLOW or aggregate line says interceptions only, 12/09 aggregate pass cites FALCON's own grade; 
 2026-12-09T22:30Z	COR-20261208-24	NO-OP	scope=card 024 supersedes card 019 figures (Kingdom Tower, 13 wounded), HAWK never carried 019's no-casualties wording, 12/09 aggregate pass records the event once as FALCON graded it (OUT of every rung); 
 2026-12-09T22:36Z	COR-20261209-11	NO-OP	scope=HAWK did not contact centcom.mil and already recorded CENTCOM as a stop in KB-HAWK-615, the Jask grade (UNVERIFIED) and routing are unchanged; 
+2026-12-16T16:58Z	COR-20261215-14	APPLIED	artifact=AGENTS/HAWK/workbook/KB.tsv#KB-HAWK-637; validation_ref=AGENTS/HAWK/workbook/KB.tsv#KB-HAWK-640; 
+2026-12-16T16:58Z	COR-20261215-29	APPLIED	artifact=AGENTS/HAWK/workbook/KB.tsv#KB-HAWK-646; validation_ref=NONE; 
+2026-12-16T16:58Z	COR-20261215-36	NO-OP	scope=HAWK carried no CVE number or patch date, only that no bank victim is named, which stands; 
