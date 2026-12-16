@@ -20,6 +20,8 @@ word_count: 188
 dispatch_note: "PRIORITY leg 2: ISHM registered rows CASS-SHIP and J2 base-rate sample, both due 12/14. Closes the UNKNOWN carried from the 12/14 calendar file."
 event_window: "open"
 ---
+> **⚠️ CORRECTED 2026-12-15 by `SIG-W-20261215-037`:** Cass's own page puts December shipments at about **+10%** y/y on a normal season, not +6% to 7%. November figures HOLD.
+
 # Cass Freight Index, November: shipments +6.9% y/y (October +5.9%), a fourth positive month; freight spending +31.4%; truckload linehaul rates +11.8%
 
 # Cass Freight Index, November 2026
