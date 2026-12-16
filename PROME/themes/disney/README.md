@@ -15,6 +15,7 @@ Are Disney's two largest profit engines, the US parks and ESPN, holding profit g
 | `theses/2026-12-15_price-outruns-the-consumer.md` | **The living thesis ("price over volume").** Updated in place as evidence arrives: current state, evidence for and against, what would change it, open questions, change log. Read this first |
 | `reports/2026-12-15_first-pass/COMBINED_REPORT.md` | The first evening's work assembled in one file (a dated snapshot; not edited afterwards) |
 | `reports/2026-12-15_first-pass/REPORT.md`, `mkt_FINDINGS.md`, `raw_*` | The filings reader's full report, market findings and raw tables |
+| `THREADS.md` | The board for the research threads in progress: who is on each, its state, its result |
 | `catalysts.tsv` | Dated events that test the thesis, with what each settles |
 | `log.md` | One line per session touch |
 
