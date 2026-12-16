@@ -23,10 +23,10 @@ States: QUEUED · RUNNING · REPORTED (PROME has read it) · CHECKED (a second r
 | 2 | Keeps the ticket, loses the Disney hotel | Is the family staying off site; are conventions masking it? | Household A | same | RUNNING |
 | 3 | Optional purchases go first | Are paid extras selling out later or being cut in price? | Household B | `reports/2026-12-15_optional-spend-and-vacation-club/` | RUNNING |
 | 4 | Vacation Club strain | Are Disney's most committed customers buying less or selling? | Household B | same | RUNNING |
-| 5 | Can Disney keep up its cash returns? | How binding is the gap between free cash flow and buybacks plus dividends? | Stock story A | `reports/2026-12-15_stock-story-threads/` | RUNNING |
+| 5 | Can Disney keep up its cash returns? | How binding is the gap between free cash flow and buybacks plus dividends? | Stock story A | `reports/2026-12-15_stock-story-threads/` | REPORTED; check running |
 | 6 | Streaming renewals at full price | Do promotional subscribers stay at the higher price? | Stock story B | `reports/2026-12-15_streaming-and-espn-contracts/` | RUNNING |
 | 7 | ESPN's contract protection | Do guaranteed fees hide subscriber losses until renewal? | Stock story B | same | RUNNING |
-| 8 | The rise is a market rotation | Does Disney give back relative strength when technology rebounds? | Stock story A | `reports/2026-12-15_stock-story-threads/` | RUNNING |
+| 8 | The rise is a market rotation | Does Disney give back relative strength when technology rebounds? | Stock story A | `reports/2026-12-15_stock-story-threads/` | REPORTED; check running |
 
 ## Already owned elsewhere (not re-run here)
 
@@ -41,3 +41,41 @@ States: QUEUED · RUNNING · REPORTED (PROME has read it) · CHECKED (a second r
 ## Results
 
 *(one short entry per thread as it lands: verdict, the number that matters, what would close it)*
+
+### Thread 5: cash returns. REPORTED 2026-12-15 22:46 ET; independent check running
+
+**Verdict: not a near-term break; the signal risk stays open.** Figures are the reader's from the fiscal 2026 annual report (as of 2026-10-03) and the 2026-11-17 release.
+
+| What | Figure |
+|---|---|
+| Fiscal 2027 buybacks plus dividends over free cash flow | $1.4B on the guided items; about $2.45B counting payments to minority partners and staff share withholding (estimate) |
+| What covers it | cash $6.7B; unused bank lines $12.25B ($5.25B of it expires February 2027); ratings A2 and A, stable |
+| Borrowings | $44.47B, +$2.4B in the year; $7.4B due in fiscal 2027, about $4.3B of it short-term paper normally rolled over |
+| Earnings per share if the buyback is halved | growth about 10.7% against 11.2% (estimate): the buyback is not what holds up the forecast |
+| One-off cash | the finance chief, 2026-08-05: the rise from $7B to $9B was "largely" from cash set aside for the OpenAI deal and the A+E sale. No such one-off is named for fiscal 2027 |
+| Precedent | none for a cut over a slowly softening business; 2018 (Fox purchase) and 2020 (pandemic) were shocks |
+
+- **Shows first:** the report of about 2027-02-01 (estimated date): about $2.25B bought in the quarter is on pace.
+- **Before that:** new bond issues, the February 2027 bank-line renewal, a rating-outlook change.
+- **Closes it:** $9B reaffirmed with about $2B or more bought in the quarter.
+- **Not established:** how much of the $60B parks plan is under contract; any leverage target; the rating agencies' downgrade thresholds.
+- Reader's unscored odds that Disney lowers the fiscal 2027 buyback target before September 2027: about 10%.
+
+### Thread 8: market rotation. REPORTED 2026-12-15 22:46 ET; independent check running
+
+**Verdict: no reliable historical pattern; a real present-day exposure. A separate explanation from consumer stress.** Prices are one vendor's adjusted closes to 2026-12-14.
+
+| What | Figure |
+|---|---|
+| Past technology rebounds, first definition | 10 completed cases; Disney trailed the S&P 500 fund in 5 over 20 sessions and 5 over 60 |
+| Cases most like today (Disney had led during the technology fall) | 3 cases, trailed in 2 (first definition); 7 cases, trailed in 3 (second). The answer flips with the definition, so it is not a finding |
+| This episode | Disney led by 24.87 points during the technology fall, against a previous maximum of 5.70 since 2014: outside the range of history |
+| Rebounds so far this episode | two; Disney kept its lead in both |
+| Disney against technology, relative to the market, 60 sessions | −0.685 on 2026-12-14, lower than 99% of days since 2014 |
+| How much of the rise fits the pattern | about 10 of 35 points (estimate, fitted on the same window it explains) |
+| If technology's relative loss fully reversed | about 9 to 10 points given back, about $12 to $13 a share (estimate) |
+
+- **Limits:** few and clustered cases; nearly every 60-session window contains a Disney report; the second definition was declared after the first one's results had been seen.
+- **Shows first:** market data, daily. Open windows complete about 2026-12-30, 2027-02-09 and 2027-03-01.
+- **Closes it:** a lasting technology recovery with Disney holding its lead (closes it); Disney giving back about the implied amount on steady operating news (confirms a rotation effect, not the thesis).
+

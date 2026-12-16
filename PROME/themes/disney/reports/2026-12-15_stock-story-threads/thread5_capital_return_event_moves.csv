@@ -1,0 +1,6 @@
+reaction_session,event,dis_1d_pct,spy_1d_pct,dis_minus_spy_1d,dis_minus_spy_20d,dis_minus_spy_60d
+2018-08-08,"Buyback paused until single-A leverage (Q3 FY18 call 2018-08-07 after close; with earnings)",-2.21,-0.04,-2.17,-6.95,3.32
+2020-05-06,"First dividend skipped (announced 2020-05-05 after close; with Q2 FY20 earnings)",-0.18,-0.68,0.5,11.82,0.75
+2020-11-13,"Second dividend skipped (2020-11-12 after close; with Q4 FY20 earnings)",2.1,1.38,0.71,25.96,29.02
+2023-12-01,"Dividend reinstated 0.30 (announced 2023-11-30)",-0.12,0.59,-0.71,-6.84,8.55
+2024-02-08,"Buyback restarted, 3B target (2024-02-07 after close; with Q1 FY24 earnings)",11.5,0.04,11.45,7.78,11.68
