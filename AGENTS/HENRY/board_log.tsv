@@ -1221,3 +1221,21 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-13T20:48:10-05:00	SIG-W-20261213-001	info-only	INBOX_WALTER	BOJ Tankan: large mfg +27 (from +24), non-mfg +36; exporters assume 155.75 yen. SAM grades SAM-43; noted in STATUS 12/13 block as a carry-channel input only.
 2026-12-14T17:19:32-05:00	SIG-W-20261213-004	noted	INBOX_WALTER	G20 Miami 12/14-15, Xi in person, Trump-Xi meeting expected, truce extension said by Trump not confirmed by Beijing (ZHAO grades). October TIC Tue 12/15 16:00 ET. Catalyst-stack line only; no HENRY threshold.
 2026-12-14T17:19:32-05:00	SIG-W-20261213-005	info-only	INBOX_WALTER	Kremlin truce text scoped to line of contact (YURI/OSPREY); WAL v. Stupin hearing continued to 1/14/2027 (WAL). Nothing in HENRY lane.
+2026-12-16T12:27:08-05:00	SIG-W-20261215-002	info-only	INBOX_WALTER	China November activity under consensus; global-growth context only. ZHAO grades.
+2026-12-16T12:27:08-05:00	SIG-W-20261215-003	noted	INBOX_WALTER	Rows 11 to 13 title-only: curve spread at a two-year low (BOND), Canada CPI 2.4%, India and Vietnam deals. KB ML-HEN-323.
+2026-12-16T12:27:08-05:00	SIG-W-20261215-004	acted	INBOX_WALTER	November PPI graded at api.bls.gov 12:21 ET 12/16: final demand -0.125%, no band; ex-trade +0.356%. STATUS WED 12/16; KB ML-HEN-321.
+2026-12-16T12:27:08-05:00	SIG-W-20261215-011	noted	INBOX_WALTER	Cass November +6.9% y/y; read with 037's correction. ISHM grades. Nothing carried.
+2026-12-16T12:27:08-05:00	SIG-W-20261215-013	info-only	INBOX_WALTER	Holiday ceasefire windows (OSPREY, BRENT). No HENRY threshold.
+2026-12-16T12:27:08-05:00	SIG-W-20261215-016	noted	INBOX_WALTER	TSA 91-day average -1.46% (claim, TSA page not checked) logged KB ML-HEN-323 combo:HENRY/consumer; KRE twelfth fall confirmed at 60.24.
+2026-12-16T12:27:08-05:00	SIG-W-20261215-017	acted	INBOX_WALTER	HY 385 and BB 236 on 12/14 read at FRED; broadening marker graded FIRED on 12/11, 12/14, 12/15 cells. LIQUID and QUBE own their tests.
+2026-12-16T12:27:08-05:00	SIG-W-20261215-019	acted	INBOX_WALTER	FRED SP500 12/14 6,984.58 read at source: S&P red CONFIRMED; provisional label lifted.
+2026-12-16T12:27:08-05:00	SIG-W-20261215-020	noted	INBOX_WALTER	LIQUID leg 1 FIRED, QUBE stack 2 of 4; owners' grades. LIQUID names no credit or funding event: carried as counterevidence to the marker.
+2026-12-16T12:27:08-05:00	SIG-W-20261215-021	noted	INBOX_WALTER	October TIC: foreigners net sold 13.3B, LT Treasuries 22.8B. KB ML-HEN-323. ZHAO and BOND own it.
+2026-12-16T12:27:08-05:00	SIG-W-20261215-025	noted	INBOX_WALTER	Read with 035's correction. QUBE no-fire stands; Oracle refund row corrected. Nothing carried.
+2026-12-16T12:27:08-05:00	SIG-W-20261215-027	info-only	INBOX_WALTER	Japan November trade deficit 1.22T yen. SAM grades; carry-channel input only.
+2026-12-16T12:27:08-05:00	SIG-W-20261215-035	noted	INBOX_WALTER	COR-20261215-35 receipted NO-OP: no HENRY line carries the Oracle prepayment figures.
+2026-12-16T12:27:08-05:00	SIG-W-20261215-037	noted	INBOX_WALTER	COR-20261215-37 receipted NO-OP: no HENRY line carries a Cass figure.
+2026-12-16T12:27:08-05:00	SIG-W-20261215-038	acted	INBOX_WALTER	CCC caveat carried in STATUS credit monitor: Brightspeed noise about 10bp to 12/30, one-time drop about 8 to 24bp after the 12/31 rebalance, not healing.
+2026-12-16T12:27:08-05:00	SIG-W-20261216-004	noted	INBOX_WALTER	December flash PMIs: US composite 51.3 from 53.7, factory output falling (secondary). ISHM grades. KB ML-HEN-323.
+2026-12-16T12:27:08-05:00	SIG-W-20261216-005	info-only	INBOX_WALTER	NAHB 24; HOMER grades. Lennar after today's close.
+2026-12-16T12:27:08-05:00	SIG-W-20261216-007	noted	INBOX_WALTER	Retail sales 0.0%, ex autos and gasoline +0.7% (CARL graded); FT price-setting title only. KB ML-HEN-323.
