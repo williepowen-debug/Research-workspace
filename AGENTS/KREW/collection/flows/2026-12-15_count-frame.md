@@ -18,3 +18,6 @@ Two redemption legs: 12/09 count 58,952,585 -> 12/10 56,102,585 (-2.85M) -> 12/1
 ## 3. Unknowns the count cannot settle
 - **Holders leaving (A) or lending inventory unwound (B)** (the 12/08 addendum, accepted): a low count fits both. What separates them is FINRA shares short at the 12/15 settlement (published about 12/23-24): flat or higher = A; down by roughly the redemption's size = B. Last held: 89,801,762 short at the 11/30 settlement (OBS-KRW-129), 155.4% of that day's shares.
 - **Bank credit:** not shown by any outcome (REGINALD's).
+
+## Addendum, 2026-12-16 14:28 ET (after both counts; nothing above is changed)
+Read: 12/14 46.00M, 12/15 51.10M at NAV $60.20: **EXIT LEG MET** (`2026-12-16_count-1215/README.md`). § 3's line that FINRA's short count "separates" reading A from reading B is too strong (CATO RC15-1): covering and new shorts can offset, so it can favor one reading and cannot settle it alone.

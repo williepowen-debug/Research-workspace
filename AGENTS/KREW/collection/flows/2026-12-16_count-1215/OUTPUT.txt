@@ -1,0 +1,65 @@
+                  NAV  Shares Outstanding  Total Net Assets
+Date                                                       
+2026-12-04  66.815461          45502585.0      3.040276e+09
+2026-12-07  65.636180          45652585.0      2.996461e+09
+2026-12-08  65.575959          53552585.0      3.511762e+09
+2026-12-09  65.065957          58952585.0      3.835806e+09
+2026-12-10  63.691756          56102585.0      3.573272e+09
+2026-12-11  62.580792          50552585.0      3.163621e+09
+2026-12-14  61.487129          46002585.0      2.828567e+09
+2026-12-15  60.204368          51102585.0      3.076599e+09
+
+count 2026-12-15: 51,102,585; NAV 60.204368; TNA/(NAV x shares)-1 = +5.60e-09
+class (advance test, strict: below 52.07M AND NAV below 62.58; refill 54.75M+): EXIT LEG MET; 0.97M under the noise line, 3.65M under the refill line
+one-day change +5,100,000 (+11.09%); share of one-day changes since 2012 below it 99.3% of 3763
+from 12/09 -13.3% (-7.85M); returned since 12/14: 39.4% of the three legs
+21 sessions: shares -20.65%, NAV -17.19%
+
+2014-10-07 row INCLUDED as published: 4 of 23 three-count falls of 15%+ rose 13.2%+ at the next count
+   2014-10-07 three-count -30.4%, next count +39.6% REBOUND
+   2016-01-25 three-count -15.1%, next count -1.6% 
+   2016-03-31 three-count -20.9%, next count -0.5% 
+   2016-04-01 three-count -19.9%, next count +0.1% 
+   2016-04-04 three-count -15.9%, next count +18.1% REBOUND
+   2019-03-22 three-count -16.5%, next count -1.6% 
+   2019-03-25 three-count -15.1%, next count +9.2% 
+   2020-04-02 three-count -16.6%, next count +1.8% 
+   2020-04-16 three-count -19.6%, next count -12.4% 
+   2020-04-17 three-count -29.7%, next count +6.0% 
+   2020-04-20 three-count -21.3%, next count +8.3% 
+   2020-06-12 three-count -16.3%, next count -7.1% 
+   2020-06-15 three-count -21.3%, next count +12.1% 
+   2023-03-22 three-count -17.3%, next count -9.9% 
+   2025-10-17 three-count -18.1%, next count +13.9% REBOUND
+   2025-11-03 three-count -17.8%, next count -1.5% 
+   2026-02-25 three-count -15.5%, next count +5.8% 
+   2026-03-16 three-count -16.2%, next count +3.4% 
+   2026-11-18 three-count -17.0%, next count -4.2% 
+   2026-11-19 three-count -18.2%, next count -14.5% 
+   2026-11-20 three-count -25.8%, next count +11.9% 
+   2026-12-04 three-count -19.6%, next count +0.3% 
+   2026-12-07 three-count -21.9%, next count +17.3% REBOUND
+
+2014-10-07 row EXCLUDED: 3 of 22 three-count falls of 15%+ rose 13.2%+ at the next count
+   2016-01-25 three-count -15.1%, next count -1.6% 
+   2016-03-31 three-count -20.9%, next count -0.5% 
+   2016-04-01 three-count -19.9%, next count +0.1% 
+   2016-04-04 three-count -15.9%, next count +18.1% REBOUND
+   2019-03-22 three-count -16.5%, next count -1.6% 
+   2019-03-25 three-count -15.1%, next count +9.2% 
+   2020-04-02 three-count -16.6%, next count +1.8% 
+   2020-04-16 three-count -19.6%, next count -12.4% 
+   2020-04-17 three-count -29.7%, next count +6.0% 
+   2020-04-20 three-count -21.3%, next count +8.3% 
+   2020-06-12 three-count -16.3%, next count -7.1% 
+   2020-06-15 three-count -21.3%, next count +12.1% 
+   2023-03-22 three-count -17.3%, next count -9.9% 
+   2025-10-17 three-count -18.1%, next count +13.9% REBOUND
+   2025-11-03 three-count -17.8%, next count -1.5% 
+   2026-02-25 three-count -15.5%, next count +5.8% 
+   2026-03-16 three-count -16.2%, next count +3.4% 
+   2026-11-18 three-count -17.0%, next count -4.2% 
+   2026-11-19 three-count -18.2%, next count -14.5% 
+   2026-11-20 three-count -25.8%, next count +11.9% 
+   2026-12-04 three-count -19.6%, next count +0.3% 
+   2026-12-07 three-count -21.9%, next count +17.3% REBOUND

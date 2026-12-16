@@ -34,7 +34,7 @@
 2. **Flows carry no direction:** across the full history, after a five-session share drop past 15% (46 clusters), NAV over the next 21 sessions had a median of +0.6% and rose 51% of the time, against +0.9% and 55% for all windows. The count typically refills (median +14.6% in the next five sessions). The 11/20 drop is the 18th most negative five-session change since 12/2006, not a record; it was the largest since 2015.
 3. **Short interest exceeds the share count:** 72.6M shares short on 11/13 against 64.4M outstanding (112.7%); 159.1% on 10/15, the highest in FINRA's file since 2017; 31 settlement dates at or above 100% since 2019. For an ETF this is possible because shares are lent on and new ones can be created; it is not by itself a squeeze signal.
 4. **Options are mostly puts:** 1.71M put contracts against 0.47M calls open (ratio 3.64). Biggest lines: Jan-15-2027 puts at 62, 65, 58; Dec-18-2026 puts at 69 and 65. Plain open interest only; what it means for dealer positioning is HENRY's to say, and implied volatility is VIOLET's.
-5. **December mechanics:** index rebalance Fri 12/18 (verified from the prospectus rule), the same day as the quarterly options expiry; secondary reweighting Tue 12/29; next distribution expected Mon 12/21 (pattern, not announced).
+5. **December mechanics:** index rebalance Fri 12/18 (verified from the prospectus rule), the same day as the quarterly options expiry; secondary reweighting Tue 12/29; next distribution ex-date Mon 12/21 (CONFIRMED on State Street's 2026 schedule, read 2026-12-16: `2026-12-16_distribution/`; amount not declared).
 
 ## Gaps
 
