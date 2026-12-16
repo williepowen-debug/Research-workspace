@@ -1,6 +1,6 @@
-# WILL_QUEUE 934: what counts as a bank event (PROPOSAL, not ruled)
+# WILL_QUEUE 934: what counts as a bank event (RULED A WITH REFINEMENTS; wording not yet reconciled, nothing encoded)
 
-**Written:** 2026-12-16 14:44 ET (`date`) by PROME session prome-20e (context 20e5f701, desktop). **Status:** OPEN with Will. Nothing here is in force until he rules; no desk file was changed for it.
+**Written:** 2026-12-16 14:44 ET (`date`) by PROME session prome-20e (context 20e5f701, desktop). **Status:** RULED by Will 2026-12-16 15:50 ET (prompt clock), A with four refinements; see § Ruling at the end. The owners reconcile one wording before any desk encodes it; until then each desk's present letter stays in force. The text between here and § Ruling is the proposal as it was shown to him.
 
 ## Why the question exists
 
@@ -33,3 +33,33 @@ All three recommend the two A rules together.
 - **C:** no change: any event REGINALD names counts, price alone included.
 
 If A or B is ruled, each desk encodes its own wording in its own file and PROME verifies; LIQUID's confirmation is collected first for the part that names it.
+
+## Ruling
+
+**Will, in PROME's chat, 2026-12-16 15:50 ET (prompt clock), verbatim, whole message:**
+
+> I favor WQ-934 A with the following refinements.
+>
+> Recognize documented emergency financing, rescue transactions and material interruptions to deposit access.
+> Allow credible emerging trouble to trigger a temporary review of an unfilled trade without automatically invalidating KREW's statistical odds.
+> Retain the conservative treatment of confirmed bank failures regardless of size, but specify how and when ordinary-regime odds can resume after an isolated event.
+> Preserve LIQUID's authority over its own funding and credit indicators, subject to its scheduled confirmation.
+>
+> Have the owners reconcile this wording before implementation. Keep it simple and avoid introducing additional numerical thresholds without evidence.
+
+Recorded 2026-12-16 15:51 ET (`date`) by PROME session prome-20e (context 20e5f701, desktop).
+
+**PROME's reading, labelled as a reading.** Option A is the base: an event is named only on a fact on the record, and of named events only serious trouble switches anything off. His four refinements, in his order:
+
+| # | His words, short | What the owners have to word | Owner of that part |
+|---|---|---|---|
+| 1 | Recognize documented emergency financing, rescue transactions and material interruptions to deposit access | Add these three to the kinds of trouble that count, each on a document or statement. Whether they sit in the list that NAMES an event, the list that SWITCHES OFF, or both, is for the owners to settle together | REGINALD (naming), KREW and TERRY (switch-off) |
+| 2 | Credible emerging trouble triggers a temporary review of an unfilled trade, without automatically invalidating KREW's odds | A middle state between "nothing" and "switched off": an unfilled order is put under review, and KREW's odds stay published. Who reviews, what ends the review, and what Will is told are theirs to word | TERRY (the order), KREW (the odds), REGINALD (what counts as credible emerging trouble) |
+| 3 | Confirmed bank failures stay conservative at any size; specify how and when ordinary odds resume after an isolated event | A confirmed failure switches off at any size (A already says so). New: a stated condition for KREW's ordinary odds to come back after an isolated event | KREW, with REGINALD for when an event ends |
+| 4 | LIQUID keeps authority over its own funding and credit indicators, subject to its scheduled confirmation | TERRY's line does not apply REGINALD's fact test to what LIQUID names from its own indicators unless LIQUID words it so. LIQUID confirms at its wake Fri 12/18 (DOCKET line 1711) | LIQUID |
+
+**His constraints on the wording:** the owners reconcile it before implementation; keep it simple; no additional numerical thresholds without evidence.
+
+**Not decided by this ruling, and not assumed:** the Huntington event's status tonight. REGINALD's present condition, KREW's present suspension and TERRY's present void line stay in force until the reconciled wording is encoded in each desk's own file. The KRE card stays DEAD (WILL_QUEUE 921 B).
+
+**Procedure PROME follows:** REGINALD, KREW and TERRY each draft their own part at their after-close sessions on 12/16, with this record open. PROME lays the three side by side, checks them against the four refinements and for any new number, and returns differences to the owners. LIQUID confirms its part Fri 12/18. PROME shows Will the one reconciled wording in chat before any desk encodes it; a point the owners cannot settle, or a number one of them wants, goes to him as a question. Tracked on the DOCKET row registered with this ruling.
