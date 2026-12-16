@@ -17,7 +17,7 @@ The mechanism is supported and nothing has cracked; how Disney could become vuln
 | 5 | The trip-taking household is weakening | **Measured: no stress; one early soft sign** | 2026-12-16 | Card balances going 90+ days late, top income quarter of zip codes: 4.40% (2026 Q3) against a 4.65% peak. Higher-income third now the slowest card spender: +4.6% against +5.9% for the lower third, three months to November. Disney US hotel occupancy 82% (fiscal 2022) to 88% (fiscal 2026) | [CARL L36, L46, L47 · P, New York Fed] [CARL L37, L49 · S, one bank's customers] [10K L4320 to L4352 · P] |
 | 6 | Weaker operators broke first | **Supported** | 2026-12-15 | Six Flags −61.8% from its one-year closing high to 2026-12-14, −65.5% to 12-15 | [SC · S, one vendor] |
 | 7 | Disney's own numbers show it | **No** | 2026-12-15 | Walt Disney World resort bookings "pacing up" on 2026-11-17 | [T4 L852 to L854 · P] |
-| 8 | Disney's share price shows it | **No; two down days** | 2026-12-16 | +27.1% from 10-06 to 12-14; −1.88% on 12-15 to $129.72; −3.97% at about 09:50 ET on 12-16, of which about 0.8 points is the $1.00 dividend | [TR 2026-10-06, 12-14, 12-15 · S] [LIVE 09:50 ET · S] [10K L5342 · P for the $1.00; record date RTTNews · S] |
+| 8 | Disney's share price shows it | **No; two down days** | 2026-12-16 | +27.1% from 10-06 to 12-14; −1.88% on 12-15 to $129.72; 12-16 close $126.24: −2.68% raw, about −1.91% with the $1.00 dividend added back (vendor had not booked it; ex-date from press), about 3.0 points worse than SPY | [TR 2026-10-06, 12-14, 12-15, 12-16 · S] [10K L5342 · P for the $1.00; record date RTTNews · S] |
 
 ## The two legs, in numbers (fiscal 2026)
 
