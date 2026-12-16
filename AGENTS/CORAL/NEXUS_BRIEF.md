@@ -12,7 +12,7 @@
 | # | Fact (dated, sourced) | So what |
 |---|---|---|
 | 1 | **MSI #19 (Parcl data 12/15): Tampa 6.71 · Lakeland 5.92 · Punta Gorda 5.89 · North Port 5.84 · Cape Coral 5.58; 1-of-5, re-fire fails. CORAL-01 (15%) FALSE.** 91.4% of 927 US metros fell on the month, median −8.8%, more than any of the five | HOMER, TERRY: not Florida firming and not an all-clear; season and rates not separated |
-| 2 | **FL Realtors November: scheduled 12/16, not posted at 11:41 ET** | The agency-financing question stays open; CORAL re-checks 12/17, MARCO gets months supply by packet |
+| 2 | **FL Realtors November: scheduled 12/16, not posted at 11:41 ET** | Totals quoted early in a Miami release (secondary: condo 5,818, −4.6%; SF 15,773, −10.8%) carry no cash split, so the agency-financing question stays open; CORAL re-checks 12/17, MARCO gets months supply by packet |
 | 3 | **St. Johns rising again (NWPS 15:15–15:30Z 12/16, provisional): Sanford 8.69, fc 8.9 (line 9.5) · Astor 4.35, fc 4.4 (line 4.5) · Cocoa 16.88, fc 17.0 (line 17.2).** New rivers minor or moderate, no new event row | AEOLUS, HOMER: longer event, same damage estimate |
 
 ## 2026-12-13 — NFIP CARRIED TO 3/19 (INFERRED) · RAIN STALLS THE ST. JOHNS FALL, NO LINE FORECAST REACHED · CITIZENS 2027 RISK-TRANSFER PLACEHOLDER $110M (no colour moves; evidence `STATUS_DETAIL.md` § AY; KB ML-CORAL-241 to -243)

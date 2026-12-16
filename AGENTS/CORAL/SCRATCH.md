@@ -26,6 +26,10 @@
 - **First January session:** FLOOD RE-SIZE 2; OLD-FILE RETIREMENT (charter step 18b).
 - **Carried:** Lake IH (to 12/22); OIR 2026-109; FDIC P&A United Fidelity; Pembroke Lakes; ATTOM refresh; Census V2026; Governor's FY27-28 budget; COVERAGE refresh; Popular Q4 late Jan.
 
+## ADDED AFTER FIRST CLOSEOUT (11:45 ET)
+
+- November statewide totals found in a secondary (PR Newswire 302968829): no cash split; bound in STATUS_DETAIL § AZ4. At the primary, check the totals 5,818 / 15,773 first. MARCO agreed CORAL is the only puller; year-ago condo 9.4 months, 68,656 listings; SF 4.9 months, 104,460 (MARCO, Nov-2025 PDFs).
+
 ## OPEN THREADS
 
 - St. Marys at Macclenny fc 15.8 vs 16.0 and Horse Creek 13.8 vs 14.0: closest home-access and building levels; neither opens an event row unless major is observed or a declaration names a county.
