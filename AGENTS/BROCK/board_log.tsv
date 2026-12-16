@@ -638,3 +638,4 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-15T20:30:38-05:00	SIG-W-20261215-031	noted	INBOX_WALTER	rows 2 (TeraWulf exhibit 8.5625% net of Covered Interest Costs), 6 (chip financing $232B vs $48B, definitions unknown) -> KB-BRK-638
 2026-12-16T11:41:01-05:00	SIG-W-20261215-038	noted	INBOX_WALTER	CCC caveat (Brightspeed noise to 12/30, one-time 8-24 bp drop after the rebalance) carried beside my CCC/BB watch on STATUS; LIQUID's estimate, REGINALD's action -> KB-BRK-643
 2026-12-16T11:41:01-05:00	SIG-W-20261216-001	info-only	INBOX_WALTER	Delaware Life and Guggenheim declinations: SHADE's ladder; no Apollo, Athene or BDC link stated; Athene/insurance vector not met, no rescore
+2026-12-16T11:44:12-05:00	SIG-W-20261216-007	acted	INBOX_WALTER	row 4 BlackRock Private Credit Fund checked at EDGAR: 3.89% tendered, under the 5% cap; June offer was prorated at 95.2% -> KB-BRK-644. HY 391 / BB 241 already in KB-BRK-643
