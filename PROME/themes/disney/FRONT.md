@@ -63,8 +63,8 @@ The mechanism is supported and nothing has cracked. Disney's US parks and ESPN, 
 
 ## Decisions with Will
 
-- **WQ-926** (by 2026-12-21): add foreclosure notices, a convention-week flag and distributors' customer counts to the watch. PROME recommends all three. ⚠️ CORRECTED 2026-12-16 10:23 ET (CATO's review, recomputed by PROME): the "−13% or +10% to +24%" first quoted here is loan DEFAULT notices, a subset the watch would not read. On notices of SALE, which the watch reads: loans are about flat (−4.0% for the twelve months to November 2026; −4.0% to +13.6% across windows ending June to November) and unpaid dues are up in every window (+20.4% to November; +3.9% to +20.4%). Whether the dues rise is household strain, more owners or a change in collection practice is unresolved [VF dvc_foreclosure_monthly_series.csv · P, our count of printed notices; arithmetic PROME's].
-- **WQ-927** (by 2027-02-01): the shelve-or-escalate test. PROME recommends CATO's test with an ESPN trigger added.
+- **WQ-926: RULED A, 2026-12-16 10:30 ET.** Three readings added to the watch: Vacation Club notices of sale (monthly, PROME), a convention-week flag (weekly, MARCO), distributors' video-customer counts (quarterly, PROME). Baseline for the first: loans 451 against 470, unpaid dues 467 against 388, twelve months to November 2026 against a year earlier [VF dvc_foreclosure_monthly_series.csv · P, our count; arithmetic PROME's].
+- **WQ-927: RULED B, 2026-12-16 10:30 ET.** The shelve-or-escalate test is set in two halves, parks and ESPN, that close independently (thesis §6). Open: the ESPN half's shelve condition is not yet written; PROME's draft is in `/home/willi/Research-workspace/PROME/proposals/2026-12-16_wq926-wq927-RULED.md`.
 
 ## Registered predictions (`PREDICTIONS.md`, odds locked 2026-12-16)
 
