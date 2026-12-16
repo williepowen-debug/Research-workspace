@@ -12,7 +12,7 @@
 | **C1** | UNGRADED from 12/12, THESIS §9 entry 12/16; count paused 0 / 3 |
 | NAHB Dec (issuer) | HMI 24, cutters 42% (Orange, 3pp below Red), average cut 7%, incentives 64%; HB-10 reading cell updated |
 | MBA wk 12/11 · Redfin gap Nov · Miami-Dade condo Nov · Las Vegas fallthrough Nov | Ledger rows; figures on STATUS |
-| Inbox | 7 drained (6 WALTER, 1 PROME); COR-20261215-34 receipted APPLIED (MSCI apartment row) |
+| Inbox | 8 drained (7 WALTER, 1 PROME; the NAHB card 20261216-005 came after the first drain); COR-20261215-34 receipted APPLIED (MSCI apartment row) |
 
 ## Stops and gaps
 
@@ -23,7 +23,7 @@
 
 ## Due next (in order)
 
-1. **At the Lennar release (tonight, or Thu 12/17): grade HOM-12** on new orders in homes as first released, against 20,018. Show any restated prior year and the stated year-over-year change beside the grade. A doubt about comparability of the homes figure goes to Will. Then the BUILDER row: gross margin against the 15.5–16.0% guide, incentives, cancellations, next-quarter guide. DOCKET 1516.
+1. **At the Lennar release (tonight, or Thu 12/17): grade HOM-12** on new orders in homes as first released, against 20,018. Show any restated prior year and the stated year-over-year change beside the grade. A doubt about comparability of the homes figure goes to Will. Then the BUILDER row: gross margin against the 15.5–16.0% guide and incentives, read beside NAHB's 7% average cut (WALTER 20261216-005), cancellations, next-quarter guide. DOCKET 1516.
 2. **Thu 12/17:** PMMS (A2 ≤6.50 vs 7.23%); NAR pending Nov 10:00 ET (63.0 Oct); Census starts ~12/17; Lennar call 11:00 ET. THESIS.md rotation.
 3. ~12/22–30 Fannie/Freddie MF Nov (HOM-11); ~12/22–31 ICE First Look Nov, if ICE publishes one; 12/23 new-home sales and BEA; 12/29 Case-Shiller Oct (HOM-10), FHFA, combination review; ~12/29–31 FMHPI Nov, Apartment List Dec.
 4. Every session until out: ATTOM Q3/Sept/Oct (one search), ICE First Look Oct, Toll 10-K.
