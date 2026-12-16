@@ -27,8 +27,13 @@ and basis; one-day moves of 30% or more are listed for a second-source check. Se
 night (`PROME/reports/2026-12-12_reader-ledger_base-rate-amendment.md`, W1 to W7): every figure
 line also carries its level, side and distance; weekend-dated series and non-positive closes are
 refused (rc 2).
+Amended 2026-12-16 on CATO's RC14-6 (`AGENTS/DAEDALUS/builds/base_rate_2026-12-16/`): a level that is
+not a finite number is refused; a bar dated on a known closed day is dropped and named; a starting
+day whose window or 21-session volatility crosses a known missing session is not counted; the years
+the calendar check does not cover are stated.
 """
 import argparse, math, sys, pathlib
+from bisect import bisect
 from datetime import date, datetime, timedelta
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -110,6 +115,37 @@ def is_session(d):
     return d.weekday() < 5 and d.isoformat() not in fetch.US_MARKET_HOLIDAYS
 
 
+def table_years():
+    years = [int(h[:4]) for h in fetch.US_MARKET_HOLIDAYS]
+    return min(years), max(years)
+
+
+def known_missing(dates, nulls=()):
+    """Sessions known to be absent between the first and last close: a session of a holiday-table year
+    with no bar, or a date the source returned with a null close (closed days excepted)."""
+    if not dates:
+        return []
+    y0, y1 = table_years()
+    have = set(dates)
+    miss = {d for d in nulls if dates[0] < d < dates[-1] and d not in have
+            and (is_session(d) or not y0 <= d.year <= y1)}
+    d, stop = max(dates[0], date(y0, 1, 1)), min(dates[-1], date(y1, 12, 31))
+    while d <= stop:
+        if is_session(d) and d not in have:
+            miss.add(d)
+        d += timedelta(days=1)
+    return sorted(miss)
+
+
+def crossing(dates, missing, back, ahead):
+    """Indices i with a missing session between the closes at i - back and i + ahead."""
+    out = set()
+    for m in missing:
+        p = bisect(dates, m)   # m falls between the closes at p - 1 and p
+        out.update(range(max(p - ahead, 0), min(p + back, len(dates))))
+    return out
+
+
 def expected_latest_session(now_et):
     """The last NYSE session whose close is finished at now_et; None outside the holiday table."""
     years = {int(h[:4]) for h in fetch.US_MARKET_HOLIDAYS}
@@ -145,11 +181,22 @@ def clean(dates, closes, now_et, since=None):
     if wk:
         raise Refused(f"REFUSED: the series has {len(wk)} bar(s) dated on a weekend (first {wk[0]}); it trades "
                       f"outside NYSE sessions, so session counts and closes here would be wrong. Not supported.")
-    bad = [d for d, c in zip(dates, closes) if c is not None and not math.isnan(c) and c <= 0]
+    bad = [d for d, c in zip(dates, closes) if c is not None and not math.isnan(c) and (c <= 0 or math.isinf(c))]
     if bad:
-        raise Refused(f"REFUSED: {len(bad)} close(s) at or below zero (first {bad[0]}); a percentage move from "
-                      f"such a close is undefined. No rate computed; use another source.")
+        raise Refused(f"REFUSED: {len(bad)} close(s) at or below zero or infinite (first {bad[0]}); a percentage "
+                      f"move from such a close is undefined. No rate computed; use another source.")
+    order = [b for a, b in zip(dates, dates[1:]) if b <= a]
+    if order:
+        raise Refused(f"REFUSED: {len(order)} bar(s) repeat or precede the date before them (first {order[0]}); one "
+                      f"session would be counted twice or out of order. No rate computed; use another source.")
     notes, d2, c2 = [], [], []
+    y0, y1 = table_years()
+    closed = [d for d in dates if y0 <= d.year <= y1 and not is_session(d)]
+    if closed:
+        notes.append(f"CLOSED-DAY BARS dropped: {len(closed)} bar(s) dated on a day the NYSE was closed "
+                     f"({', '.join(map(str, closed[:5]))}{' ...' if len(closed) > 5 else ''}); none is in any figure.")
+        closes = [c for d, c in zip(dates, closes) if d not in closed]
+        dates = [d for d in dates if d not in closed]
     nulls = [d for d, c in zip(dates, closes) if c is None or math.isnan(c)]
     for d, c in zip(dates, closes):
         if not (c is None or math.isnan(c)):
@@ -163,20 +210,17 @@ def clean(dates, closes, now_et, since=None):
     if gaps:
         shown = "; ".join(f"{a} to {b}" for a, b in gaps[:3])
         notes.append(f"GAPS over 5 calendar days (a source gap or a real market closure; not told "
-                     f"apart here): {len(gaps)} ({shown}); single missing sessions before 2024 are "
-                     f"not detectable here.")
-    yrs = {int(h[:4]) for h in fetch.US_MARKET_HOLIDAYS}
-    have = set(d2)
-    miss = []
-    if d2:
-        d = max(d2[0], date(min(yrs), 1, 1))
-        while d < d2[-1]:
-            if d.weekday() < 5 and d.isoformat() not in fetch.US_MARKET_HOLIDAYS and d not in have:
-                miss.append(d.isoformat())
-            d += timedelta(days=1)
+                     f"apart here): {len(gaps)} ({shown}).")
+    miss = known_missing(d2, nulls)
     if miss:
-        notes.append(f"MISSING SESSIONS since {min(yrs)} (weekday, not a holiday, no bar): "
-                     f"{', '.join(miss[:5])}{' ...' if len(miss) > 5 else ''}.")
+        notes.append(f"MISSING SESSIONS ({len(miss)}; no bar or a null close): "
+                     f"{', '.join(map(str, miss[:5]))}{' ...' if len(miss) > 5 else ''}. A starting day whose "
+                     f"window crosses one is not counted.")
+    first = max(d2[0], since) if d2 and since else (d2[0] if d2 else None)
+    if first and (first.year < y0 or d2[-1].year > y1):
+        notes.append(f"CALENDAR LIMIT: closed days and missing sessions are checked for {y0} to {y1} only. Outside "
+                     f"those years a bar on a closed day, or a session the source left out without a null row, is not "
+                     f"detected and is in the counts.")
     big = [(d2[i], c2[i] / c2[i - 1] - 1) for i in range(1, len(c2))
            if abs(c2[i] / c2[i - 1] - 1) >= BIG_MOVE and (since is None or d2[i] >= since)]
     if big:
@@ -235,7 +279,7 @@ def fig(name, k, n, H, span, what, unit="non-overlapping windows", between="from
             f"close, not as the dollar level)")
 
 
-def report(ticker, dates, closes, H, levels, since, horizon_note, notes, now_et):
+def report(ticker, dates, closes, H, levels, since, horizon_note, notes, now_et, nulls=()):
     out = [f"BASE RATE — {ticker} — historical frequency from daily closes; not a forecast; no desk lean",
            f"Source: Yahoo daily bars via yfinance (MIRROR), pulled {now_et:%Y-%m-%d %H:%M} ET; "
            f"closes split-adjusted, NOT dividend-adjusted (an ex-dividend drop counts as a fall, as it "
@@ -246,11 +290,19 @@ def report(ticker, dates, closes, H, levels, since, horizon_note, notes, now_et)
     out.append(f"Window: {H} NYSE sessions after the latest close{horizon_note}.")
     s0 = next((i for i, d in enumerate(dates) if d >= since), len(dates)) if since else 0
     v = closes
-    idx = list(range(s0, len(v) - H))
+    every = range(s0, len(v) - H)
+    missing = known_missing(dates, nulls)
+    cut = crossing(dates, missing, 0, H)
+    idx = [i for i in every if i not in cut]
+    if len(idx) < len(every):
+        out.append(f"Excluded: {len(every) - len(idx):,} of {len(every):,} starting days, because their next {H} "
+                   f"closes cross a known missing session, so the window is incomplete.")
     if idx:
         out.append(f"Sample: closes {dates[s0]} to {ld}; {len(idx):,} starting days (about {len(idx) // H:,} "
                    f"non-overlapping {H}-session windows). Each starting day's next {H} closes are "
                    f"compared with its own close.")
+    elif every:
+        out.append(f"Sample: 0 starting days: every window crosses a known missing session.")
     elif since and s0 >= len(v) - H and len(v) > H:
         out.append(f"Sample: 0 starting days: --since {since} leaves no starting day with {H} later "
                    f"closes (history {dates[0]} to {ld}, {len(v):,} closes).")
@@ -259,8 +311,10 @@ def report(ticker, dates, closes, H, levels, since, horizon_note, notes, now_et)
                    f"longer than the {H}-session window).")
     out.append(MINIMUM_REASON)
     rv = realized_vol(v)
-    rv_now = rv[-1]
-    vm = [i for i in idx if rv_now and rv[i] is not None and abs(rv[i] - rv_now) <= 0.25 * rv_now]
+    vol_cut = crossing(dates, missing, 21, 0)
+    vol_now_cut = len(v) - 1 in vol_cut
+    rv_now = None if vol_now_cut else rv[-1]
+    vm = [i for i in idx if rv_now and rv[i] is not None and i not in vol_cut and abs(rv[i] - rv_now) <= 0.25 * rv_now]
     any_figure = False
     for L, below in levels:
         d = L / last - 1
@@ -289,7 +343,10 @@ def report(ticker, dates, closes, H, levels, since, horizon_note, notes, now_et)
         out.append("  " + fig(reached, r, n, H, span, what))
         out.append("  " + fig(f"Finished {side.lower()} the level at the window's last close "
                               f"(session {H}), a separate figure", f, n, H, span, what))
-        if rv_now is None:
+        if vol_now_cut:
+            out.append("  Volatility-matched: WITHHELD. A known missing session falls inside the latest 21-session "
+                       "volatility, so today's volatility cannot be matched.")
+        elif rv_now is None:
             out.append("  Volatility-matched: not computed (fewer than 22 closes for a 21-session volatility).")
         elif not enough(len(vm), H):
             out.append(f"  Volatility-matched (21-session realized volatility {rv_now:.1f}, within ±25%): "
@@ -327,8 +384,8 @@ def main(argv=None):
     try:
         check_symbol(a.ticker)
         levels = [(x, False) for x in a.above] + [(x, True) for x in a.below]
-        if not levels or any(x <= 0 for x, _ in levels):
-            raise Refused("REFUSED: give at least one positive level with --above or --below; the script "
+        if not levels or any(not math.isfinite(x) or x <= 0 for x, _ in levels):
+            raise Refused("REFUSED: give at least one finite positive level with --above or --below; the script "
                           "never infers the direction of a question from where the level sits.")
         if a.sessions is not None and not 1 <= a.sessions <= MAX_SESSIONS:
             raise Refused(f"REFUSED --sessions {a.sessions}: allowed 1 to {MAX_SESSIONS}.")
@@ -340,6 +397,7 @@ def main(argv=None):
                   f"period max). The null means an unknown symbol or an empty answer; it is not a zero rate. "
                   f"No rate computed.")
             return 2
+        nulls = [d for d, c in zip(dates, closes) if c is None or math.isnan(c)]
         dates, closes, notes = clean(dates, closes, now, since)
         if not closes:
             print(f"NO DATA: every bar for '{a.ticker}' was null or unfinished. No rate computed.")
@@ -354,7 +412,7 @@ def main(argv=None):
                          f"window's last close, 'session {H}', is {end}, not {a.date}")
         else:
             H, note = a.sessions, ""
-        text, any_fig = report(a.ticker.upper(), dates, closes, H, levels, since, note, notes, now)
+        text, any_fig = report(a.ticker.upper(), dates, closes, H, levels, since, note, notes, now, nulls)
         print(text)
         return 0 if any_fig else 1
     except Refused as e:
