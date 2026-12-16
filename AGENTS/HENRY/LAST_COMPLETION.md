@@ -1,41 +1,37 @@
-# HENRY — 2026-12-14 (Mon) post-close, plus Will's one-driver question (Claude Code, Opus 5.5, desktop; PROME spawn prome-95f, label henry-95f; Will's word to PROME 17:11 ET and DOCKET line 1626)
+# HENRY — 2026-12-16 (Wed) midday wake (Claude Code, Opus 5.5, desktop; PROME spawn prome-20e, label henry-wake-20e; DOCKET line 1705)
 
-**Status:** COMPLETE. Boot 17:13 ET; frame committed 17:15 ET before any data; closes read 17:17–17:24 ET; closeout 17:25 ET (`date`). No push (PROME pushes).
+**Status:** COMPLETE. Boot 12:18 ET; data read 12:18 to 12:25 ET; closeout 2026-12-16 12:28 ET (`date`).
 
 ## CHANGED
-`research/2026-12-14_one-driver/` (FRAME.md written first, scripts, raw pulls, outputs) · `STATUS.md` (§ MON 12/14 CLOSE; KRE, SPX, VIX, HY, CCC, 10Y, 2Y/30Y rows; header, session line, Next) · `STATUS_COLD.md` (ROT-12/14a: the FRI 12/11 CLOSE block, verbatim) · `workbook/KB.tsv` (ML-HEN-320) · `workbook/MARKET_DATA.tsv` (12/14 row) · `board_log.tsv` (2 rows) · `MEMORY.md` · `NEXUS_BRIEF.md` · this file. Packets: PROME ×2, TERRY ×2, WALTER ×1 (signal); one `AGENTS/SIGNALS.md` row.
+`STATUS.md` (§ WED 12/16 MIDDAY; thresholds, vol, credit, releases) · `STATUS_COLD.md` (ROT-12/16a, 16b) · `workbook/KB.tsv` (ML-HEN-321 to 323) · `workbook/MARKET_DATA.tsv` (12/15 row) · `board_log.tsv` (18 rows) · `registry/corrections_receipts.tsv` (2) · `research/2026-12-16_wake/` · `MEMORY.md` · `NEXUS_BRIEF.md` · this file. Packets: WALTER (signal), TERRY (correction), PROME; one `AGENTS/SIGNALS.md` row.
 
 ## RESULT
-The S&P 500 closed more than 10% below its October record for the second time (6,984.58 vendor; FRED posts Tuesday). Regional banks fell for an eleventh day, through my $62 warning line, to about $61.55. On Will's question: the banks are falling on their own story, not with the AI stocks or junk bonds, and nobody has named why.
+Monday's S&P 500 alert is confirmed by the official record (6,984.58), and Tuesday closed lower still, 6,893.46, 11.8% under the October record. Regional banks closed at $60.24 on Tuesday, 24 cents above my $60 alert line.
 
 ## Session Work
 | Item | Outcome |
 |---|---|
-| One driver or several (Will 17:11 ET) | **TWO STORIES**, by a frame committed first (31f7b27241). Together-down on 3 of 11 sessions, which is normal; KRE −10.9 points beyond its SPY beta, cause UNKNOWN; the AI names and HY moved on three risk-off days. UNSCORED |
-| KRE orange, 12/14 | **FIRED** (61.55 vendor; 61.52 to 61.55 on every route seen); red 1.55 away |
-| S&P red, 12/14 | **FIRED** (6,984.58 vendor, 52.46 under; PROVISIONAL until FRED); WALTER signal sent |
-| VIX 12/11 | 23.25 confirmed on FRED VIXCLS |
-| WALTER lane | 2 → 0 (G20 and TIC noted; Kremlin truce text and Stupin info-only) |
+| S&P red, 12/14 | **CONFIRMED** (FRED = vendor) |
+| S&P, 12/15 | **RED** (6,893.46, 143.58 under) |
+| KRE, 12/15 | settled 60.24: orange stands, **red NOT FIRED** |
+| November PPI | final demand −0.1%: no band; ex-trade core +0.36% |
+| Broadening marker | **FIRED** 12/11, 12/14, 12/15 (12/11 graded late) |
+| One-driver count | corrected 3 to 4 of 11; TWO STORIES stands at its edge |
+| Inbox | 3 → 0; WALTER lane 18 → 0 |
 
 ## GAPS / Still pending
-- FRED SP500, VIXCLS and HY for 12/14, and Nasdaq historical KRE 12/14: not posted at 17:24 ET; Tuesday.
-- What started each risk-off day, and the cause of the bank selling: UNKNOWN.
-- SKIPPED, with reasons:
-  - `git pull`: PROME's brief; the tree is shared with live sessions.
-  - Boot step 3b (WATT power cost): bounded session, no power-cost question.
-  - The `gamma_flip.py --both` publication check: nothing published (Cboe stopped).
-  - Dashboard republish: bounded session.
-  - Consumer check 1c: N/A; no threshold, flip or band level was superseded, only band states and readings.
-  - Memory-index check 1d: N/A; no auto-memory written.
+- The 12/16 close is not graded (PROME's brief).
+- PPI release text and any consensus: not read (www.bls.gov is stopped). Bank cause: UNKNOWN.
+- SKIPPED: `git pull` (not needed, origin was level at boot); dashboard republish (bounded session, not run since 12/09); gamma publication (Cboe stopped).
 
 ## COMMITS
-`31f7b27241` frame · `8188ef2acf` one-driver packet, TERRY packet, research, WALTER lane · `efe4c6b81a` STATUS, ledgers, WALTER signal, SIGNALS row, TERRY packet · closeout commit (NEXUS_BRIEF, LAST_COMPLETION, PROME post-close packet).
+`fbbfc506aa` WALTER signal, TERRY correction, SIGNALS row · `d871c6ab1d` STATUS, ledgers, inbox · closeout commits (MEMORY, NEXUS_BRIEF, this file; PROME packet).
 
 ## NEXT SESSION FOLLOW-UP
-Tue 12/15: FRED second route for the S&P red grade, PPI 08:30 ET · KRE under $60 would be my formal alert · Fri 12/18 quarterly options expiry and Bank of Japan decision.
+Tonight about 17:30 ET: regional banks against $60 · Thu 12/17 midday: junk spreads against 400 · Fri 12/18 options expiry and Bank of Japan.
 
-## THESIS SNAPSHOT (frozen at close 12/14)
-The S&P is 10.7% under its October peak with VIX about 24.6 and dealers short gamma on an unpublished read. Regional banks have fallen eleven sessions and sit $1.55 above $60. Junk spreads are at a 2026 high (380bp) but are moving with stocks, not ahead of them. Yields fell today. The bank story stands apart and has no named cause.
+## THESIS SNAPSHOT (frozen 12/16 midday)
+Stocks are about 11% under the October record and dealers' hedging is likely making moves larger (unpublished read). Junk spreads are at 391, a 2026 high, and have widened five sessions running, mostly in the middle grades. Banks have not had an up close since 11/27 and nobody has established why. Producer prices fell on gasoline, but the core is still firm.
 
 ## WILL_NEEDS
 None.

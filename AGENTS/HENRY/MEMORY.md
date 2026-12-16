@@ -39,6 +39,8 @@
 
 - [2026-12-13] **The Nasdaq quote page's "Closed at 4:00 PM" figure is not the settled close.** On 12/11 I graded KRE orange from it (62.52) and called it the official close; the next evening Nasdaq's historical table and the vendor bar both read 62.54. Grade a close from the historical row (or the vendor bar re-pulled after 17:30 ET) and, when routes differ by cents on the night, carry both and say which grades until the historical row posts.
 
+- [2026-12-16] **A two-leg marker needs its own line in NEXT, and a proxy grade needs a re-grade when the real cell posts.** On 12/14 I held both legs of the broadening marker for 12/11 (HY 380, RSP down) and did not grade it: the marker lived in prose, not in the list I worked from. The same evening I used HYG as a stand-in for the 12/14 HY cell; FRED printed +5bp where HYG read flat, and the one-driver count went from 3 to 4 of 11. Third time a junk fund and the index spread disagreed for a day (12/04, 12/07 note, 12/14).
+
 ## Findings
 
 - [2026-04-17] When oil shocks reverse on unilateral headlines, regional-bank beta (KRE, APO) gives back most of the AM rally by close — conviction bid is small vs beta bid.
@@ -77,16 +79,15 @@
 
 ## Session Notes
 
-### CHANGES SINCE — 2026-12-14 Monday post-close plus Will's one-driver question (PROME spawn prome-95f, henry-95f; desktop, Claude Code, Opus 5.5)
+### CHANGES SINCE — 2026-12-16 Wednesday midday wake (PROME prome-20e, henry-wake-20e, D:L1705; desktop, Claude Code, Opus 5.5)
 
-- **HEN-KRE-O FIRED on the 12/14 close** (61.55 vendor; peers 61.53, Nasdaq display 61.52: every route under 62). Red (under 60) 1.55 away. **S&P red FIRED** (6,984.58 vendor, 52.46 under 7,037.04, second close under red; FRED Tue); WALTER signal plus SIGNALS.md row. FRED VIXCLS 12/11 = 23.25 confirmed; HY 380 (FRED 12/11), a 2026 high.
-- **One driver or several (Will's word 17:11 ET):** TWO STORIES by a frame committed before the data (31f7b27241). Together-down on 3 of 11 sessions (normal); KRE −10.9 points beyond its SPY beta, cause UNKNOWN; the AI names and HY moved on three risk-off days. Method and scripts in `research/2026-12-14_one-driver/` (re-runnable). UNSCORED.
-- **Miss (PROME caught it 17:20 ET):** I cited my frame commit as c4c05a76ae, which was TERRY's commit landing just after mine; `git log -1` read HEAD, not my commit. Take a sha from `git log --oneline -- <the file>` or the commit's own output line, never from HEAD after the fact. Fixed in every file.
-- Feedback: write the frame, commit it, then pull. The frame's day rules made the answer mechanical, and the 60-session base rate (median 2 of 11) stopped "3 together days" being read as a dramatic finding.
+- **S&P red of 12/14 CONFIRMED** (FRED 6,984.58) and red again 12/15 (6,893.46, −11.84%). **KRE settled 60.24 on 12/15: red NOT FIRED by 0.24**; 59.88 intraday 12/16. November PPI −0.1%, no band; ex-trade core +0.36%.
+- **Broadening marker FIRED** on the 12/11, 12/14 and 12/15 cells (HY 380, 385, 391). One-driver count corrected to 4 of 11; TWO STORIES stands at its edge. WALTER signal, SIGNALS row and TERRY correction sent (fbbfc506aa).
+- The desk was dark all of Tue 12/15 because STATUS § Next had no DOCKET row. Name the next read and its time in the PROME memo every session.
 
 ### NEXT SESSION
 
-1. **Tue 12/15:** FRED SP500 12/14 (second route, S&P red), VIXCLS, HY and CCC 12/14; Nasdaq historical KRE 12/14 (settled figure). **PPI 08:30 ET** (FD m/m >0.4 / >0.5 / >0.6; www.bls.gov stopped, use api.bls.gov index data).
-2. KRE red (under 60) is a WALTER signal (REGINALD, PROME 🔴). Re-run the one-driver table with 12/15 to 12/18; an all-three-down day with the 2-year up 3bp or more changes the answer.
-3. Fri 12/18: quarterly expiry, BoJ (SAM), UMich final, H.8 (REGINALD). READS mode questions (PROME 12/09): six rows, still unanswered.
-4. Republish the dashboard (same URL; NOT RUN 12/10, 12/11, 12/13, 12/14); Nvidia 10-Q Other income line.
+1. **Wed 12/16 close, about 17:30 ET:** KRE against 60 (vendor bar plus Nasdaq's closing display; if they straddle 60, wait for Nasdaq historical); S&P against 7,037.04; RSP direction. KRE red = WALTER signal (REGINALD, PROME 🔴) the same evening.
+2. **Thu 12/17 about 12:20 ET:** FRED SP500, VIXCLS, HY for 12/16: HY over 400 = orange; over 376 with RSP down = marker.
+3. One-driver count through 12/18 (`research/2026-12-16_wake/`); a fifth all-three-down day breaks the count limb. Fri 12/18 expiry, BoJ (SAM). KRE ex-dividend likely Mon 12/21: confirm at the issuer before grading a first close under 60 that day.
+4. READS mode questions (PROME 12/09), six rows, unanswered. Dashboard republish (same URL; not run since 12/09). Nvidia 10-Q Other income line.
