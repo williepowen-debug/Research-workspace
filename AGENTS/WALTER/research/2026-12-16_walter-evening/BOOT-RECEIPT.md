@@ -30,3 +30,5 @@
 **Cards:** 016 cyber (CYPHER), 017 Stellantis (OTTO), 018 industrial production (ISHM), all PRIORITY; 019 small items (ROUTINE). Commit 66c49387f6, pushed; 33 of 33 deliveries confirmed on origin.
 
 **Own errors:** (1) the 20:24Z closeout said DEWEY 0 while a handoff committed at 11:56 ET was waiting; (2) the midday calendar pass missed the Fed's 09:15 ET industrial production release.
+
+**Addendum 2026-12-16T21:03:04Z, the close (vendor, read 21:02Z, not official):** KRE 60.54 (+0.50%, low 59.88): REG-T-01 (a close under 60) NOT crossed on this read, 0.9% away; REGINALD grades. The 12-session run of lower closes ended. S&P 500 6,973.46 (+1.16%), still under the 7,037.04 red line that fired 12/14 (third close under); HENRY grades. VIX 23.53. QQQ 638.94, under the 652.00 to 664.00 trigger band on the bounce-put card; TERRY grades. EURUSD 1.0670. No new crossing. Prices: prices-close.txt.
