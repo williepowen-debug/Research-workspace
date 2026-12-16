@@ -1,7 +1,7 @@
 # CORAL — Florida Real Estate Stress Monitor
 ## Comprehensive Florida Agent | 10 pillars (real estate · insurance · banks · migration · tourism · fiscal · labor · climate)
 
-**Last Updated:** 2026-12-13 20:53 ET (**coral-1213**: PROME prome-d2f Monday-readiness drain, Will's word 20:38 ET). Inbox 13 drained; NFIP to 3/19 (INFERRED); no flood line forecast reached. Nothing moved. Prior header → STATUS_DETAIL § AY0.
+**Last Updated:** 2026-12-16 11:4x ET (Wed, **coral-1216**: PROME prome-20e due-row wake, D:L1047 + D:L1177). MSI #19 1-of-5; CORAL-01 FALSE; FL Realtors November not posted yet. Nothing moved. Prior header → STATUS_DETAIL § AZ0.
 
 **File map:** **`STATUS.md`** = state, colours, levels, owed actions (boot-read whole) · **`STATUS_DETAIL.md`** = evidence, sources, vintages + rotated blocks verbatim (latest § AW3) · **`archive/STATUS_SESSIONS_20260721-20260823.md`** = 7/17→8/23 narrative. **State disagreement ⇒ this file wins; provenance ⇒ `STATUS_DETAIL.md` wins; either is a defect.** · **`TRADE.md`** = FLAT (9/28) · **`tools/bkcy/`** = bankruptcy instrument.
 
@@ -17,7 +17,7 @@ Mechanism, rails, timing gates → `thesis/THESIS.md` v1.1. **Household/condo st
 
 | Channel | Level (dated) | Status |
 |---|---|---|
-| **🟠 MSI supply-side leg** | **Reading #18 (Parcl data date 12/09; build 20261210T101224Z; current series): 2-of-5 > 6.00** — Tampa 6.80 · Lakeland 6.09 · North Port 5.90 · Punta Gorda 5.84 · **Cape Coral 5.63** ⇒ re-fire fails, clock at zero. All five at series lows; the fall is national (89.5% of 927 US metros down on the month) and in every segment (split → research 12/10 § 2). Revisions to 12/01 +0.01 to +0.04 (n=8); #17 stands. ⛔ Not an all-clear, not bank evidence. Letter → OQ §A / §A2 / §A3; evidence § AX1 | 🟠 |
+| **🟠 MSI supply-side leg** | **Reading #19 (Parcl data date 12/15; build 20261216T101200Z; current series): 1-of-5 > 6.00** — Tampa 6.71 · Lakeland 5.92 · Punta Gorda 5.89 · North Port 5.84 · **Cape Coral 5.58** ⇒ re-fire fails, clock at zero; narrowest of 19. The monthly fall is national (91.4% of 927 US metros down, median −8.8%; the five −3.7% to −7.5%). **CORAL-01 FALSE (12/16).** ⛔ Not an all-clear, not bank evidence. Letter → OQ §A / §A2 / §A3; evidence § AZ1 | 🟠 |
 | FL foreclosure — H1 cumulative | #1 of 50, **0.27%** (ATTOM, 7/17) — ⚠️ not refreshed since 7/17 | 🔴 |
 | FL REO completions | FL Q1 **1,014, +108% YoY**; nat'l H1 +33% | 🟠 |
 | Condo/TH median (**mix**) | **$290K, −3.3% YoY (Oct)**; sales **6,862, −5.0%**; mix toward cheap stock. Full row → § AS0 | 🟡 |
@@ -41,14 +41,14 @@ Mechanism, rails, timing gates → `thesis/THESIS.md` v1.1. **Household/condo st
 | **Bankruptcy** (`tools/bkcy/`) | **M.D.+S.D. 225.9/100k, +21.3% YoY (12 mo to 9/30/26, AOUSC F-2)**; FL/US **1.256×**, widening. Level trigger RETIRED (WQ-322). Full row → § AU0 | 🟠 canary |
 | Hurricane season 2026 | **Season over** (AEOLUS AEO-01 HIT 12/02). **Isaias** (Destin 10/9, Cat 2): OIR 68,071 claims / $735.5M insured (11/06); DR-4955 PA at **75.00% federal**; FEMA FR notice check-by 1/15 (owed Z, AB). Panhandle ⇒ held 🟡. Full row → § AV0 | 🟡 |
 | Sargassum (SE FL) | ~**38M MT** Jul, record tier — ⚠️ NOAA SIR band unretrievable since 7/21 | 🟠 |
-| Coastal flooding + fall rain | Ledger `workbook/FLOOD_EVENTS.tsv`: FL-FLOOD-2026-11 OPEN. **Re-size 1 (12/10): homes damaged ESTIMATE ~6,400 (3,300–10,700); damage ~$0.4B ($0.13–1.1B), one figure with AEOLUS.** **NWPS 00:30–01:15Z 12/14 (provisional; fc issued 16:33Z 12/13):** Sanford 8.41 (fc max 8.5; line 9.5) · Astor 3.88 (fc 4.2 Tue 06Z, back to major 4.0; line 4.5) · Cocoa 16.94 (fc max 17.0; line 17.2, under since ~12/10). Rain 2–4 in Sun–Tue (AEOLUS 12/11: stall or rises of tenths; ~10% Sanford back near 9.24 by 12/28). New minor warnings (Santa Fe, St. Marys): **no new event row** (KB ML-CORAL-241). Full row → § AY0; evidence § AY1 | 🟡 |
+| Coastal flooding + fall rain | Ledger `workbook/FLOOD_EVENTS.tsv`: FL-FLOOD-2026-11 OPEN. **Re-size 1 (12/10): homes damaged ESTIMATE ~6,400 (3,300–10,700); damage ~$0.4B ($0.13–1.1B), one figure with AEOLUS.** **Second rise, NWPS 15:15–15:30Z 12/16 (provisional):** Sanford 8.69 (fc 8.9 Sat; line 9.5; event crest 9.24) · Astor 4.35 (fc 4.4; line 4.5) · Cocoa 16.88 (fc 17.0; line 17.2) ⇒ longer event, same estimate. New rivers minor or moderate (St. Marys at Macclenny fc 15.8, access to homes cut at 15.0; Peace at Arcadia fc 12.4 vs 13.0 homes): **no new event row** (KB ML-CORAL-245). Evidence § AZ2 | 🟡 |
 
 ## WHOLE-FLORIDA PILLARS — detail → `COVERAGE.md`
 
 | Pillar | Read | Signal |
 |---|---|---|
 | **Migration (7)** | Net domestic **+22,517** (2025, −93% from 2022 peak); intl **+178,674, −37.0% same-vintage** (V2025). School enrollment → VX-CORAL-ENRL-01, ⛔ a CONFOUNDED proxy, not domestic out-migration. Full row → § AS0 | 🔴 |
-| **Tourism/snowbird (8)** | MARCO-owned. Airport demand **CONFOUNDED** (Spirit); Canadian return trips 2-yr Oct −26.88% (MARCO 11/16); Canadian owner sales ~1% of Gulf sales, at market (DEWEY; one figure with MARCO 12/02). Full row → § AV0 | 🟠 |
+| **Tourism/snowbird (8)** | MARCO-owned. Airport demand **CONFOUNDED** (Spirit); Canadian return trips 2-yr **Nov −22.23%** (Oct −26.88%; MARCO 12/15); Canadian owner sales ~1% of Gulf sales, at market (DEWEY; one figure with MARCO 12/02). Full row → § AV0 | 🟠 |
 | **Single-family (2)** | See the SF rows in the dashboard above (Oct). Full row → § AS0 | 🟡 |
 | **CRE (4)** | Broward MF occupancy **94.2%**, effective rents −1.5% YoY (C&W Q2). Trepp Oct: zero named FL loans. CORAL owes the Pembroke Lakes check; Wymore 360 in special servicing. Fort Myers 400-unit agency apartment loan reported 30 days delinquent (CRED iQ post, unnamed, unverifiable; KB ML-CORAL-220). Full row → § AS0 | 🟡 |
 | **FL banks (6)** | Rail **NOT met, NOT armed**. Q3 FINAL (REGINALD 11/06): **NO TRANSMISSION**; ⚠️ BKU MIXED (CRE 60-89 $21.3M, re-read at the 12/31 Call Report). Association lenders: only USCB prints a loan balance ($137M, Q3 deck); **UCC sample 12/10 (80 Miami-Dade + Broward associations): listed banks file 23 of 24 non-equipment filings since 2021, Popular 9 (38%); 0 City National, credit unions or private lenders** ⇒ the bank half has a named address; sizes and performance unobservable (research 12/10 § 1). Q3 loss rates → § AU4. Full row → § AX0 | 🟡 |
@@ -77,7 +77,7 @@ Mechanism, rails, timing gates → `thesis/THESIS.md` v1.1. **Household/condo st
 > **Scope:** the supply-side price-discovery leg ONLY. The bank-transmission rail and CORAL's overall colour are untouched whether it fires or stands down.
 > **Ruling:** Will, 2026-09-28 ~15:1x ET, verbatim record `PROME/WILL_QUEUE.md` WQ-241 (PROME commit `c0cfe7ba6`). Proposal history (incl. the measured-move table, not part of this letter): `PROME/inbox/processed/…WQ-241-and-WQ-321-tightened-letters.md` (`9655ceaf3`).
 
-**State:** leg **🟠 since 2026-09-13** (stood down on a COUNT, not because Florida improved). Reading #18 (data date 12/09, 2-of-5, Cape Coral 5.63, re-fire fails, clock at zero) → dashboard row above. #10–#17 stand as recorded (WQ-475 (c); §A3 (d)). **Next reading #19 by 2026-12-17.** Prior paragraph → § AX0; pull evidence § AX1.
+**State:** leg **🟠 since 2026-09-13** (stood down on a COUNT, not because Florida improved). Reading #19 (data date 12/15, 1-of-5, Cape Coral 5.58, re-fire fails, clock at zero) → dashboard row above. #10–#18 stand as recorded (WQ-475 (c); §A3 (d)). **Next reading #20 by 2026-12-23** (weekly cadence). Prior paragraph → § AZ0; pull evidence § AZ1.
 
 **A2. ✅ INSTRUMENT BASIS — RULED (Will 2026-10-21 22:46 ET, verbatim "Approve 472 A, 473 A, 474 A, 475 A, 476 A" = WQ-475 option A; packet `inbox/processed/2026-10-21_from-PROME_WQ475-RULED-A.md`). The ruled letter for identity and series:**
 > **(a) Reading identity** = the **data date of one Parcl build carrying all five metros** (the retired page stamp is gone for good). Two pulls of one build are one reading.
@@ -98,7 +98,7 @@ Consequence: readings #1–#17 stand as recorded; nothing re-graded. ⚠️ Dire
 |---|---|---|---|
 | B | Miami discriminator — needs a **submarket concession cut** (coordinate HOMER); Redfin's Miami #1 stays a model swing on the condo leg (10/21). Full row → § AS0 | open | QUESTION; refuter checked, not met |
 | C | FL hotel portfolio identity — only path = CMBS deal-level remittance. Silence ≠ cure. CREED Aug: **zero FL named** | open | fate UNKNOWN |
-| D | **Warrantability spread = DOCKET L227 leg (a)**, FINANCED closed sales in units: ✅ Oct condo 3,266 (−8.34%) vs SF 13,502 (−12.43%) ⇒ **CORAL-02 FALSE**; ratio 23.3 per 100. ⚠️ Rate-confounded from Nov. Full row → § AW0 | **FL Realtors Nov: Wed 12/16** | CORAL-02 ✅ FALSE; L227 CLOSE proposed (PROME's) |
+| D | **Warrantability spread = DOCKET L227 leg (a)**, FINANCED closed sales in units: ✅ Oct condo 3,266 (−8.34%) vs SF 13,502 (−12.43%) ⇒ **CORAL-02 FALSE**; ratio 23.3 per 100. ⚠️ Rate-confounded from Nov. Full row → § AW0 | **FL Realtors Nov: scheduled Wed 12/16, NOT POSTED at 11:41 ET; next check after ~14:15 ET today if woken, else Thu 12/17** | CORAL-02 ✅ FALSE; L227 CLOSE proposed (PROME's) |
 | D2 | SEL-2026-05 loosening — effective dates UNKNOWN | open | flagged, not adopted |
 | D3 | GSE reserve funding **10% → 15%** (Full Review, applications on/after) — **PRIMARY: Fannie LL-2026-03 (3/18/26) p.3, retrieved by CATO `a0fb85230`**; the current Guide still reads 10% | **2027-01-04** | dated |
 | F | Ocala June-2026 metro UR — next route FloridaCommerce LMS; normal June shape +0.6pp | owed | 3 routes dead |
@@ -126,10 +126,10 @@ Consequence: readings #1–#17 stand as recorded; nothing re-graded. ⚠️ Dire
 
 ## BOTTOM LINE
 
-**12/13 (Sunday readiness drain):** nothing in thirteen items moves a level, gate or score. The 12/11 NFIP cliff passed (carried to 3/19, INFERRED). The St. Johns is falling but the Sun–Tue rain is forecast to stall it, with Astor back in major flood by Tuesday; no homes or apartment line is forecast to be reached, so the open event lengthens, not grows. Small items: insurance easing (Citizens' 2027 risk-transfer placeholder $110M, −58%), county budgets tightening (Lee $130M). Forward (unscored): Popular Q4 clean ~85%; MSI re-fire confirmed by 2/28/2027 ~10%; a new flood event row by 12/31 ~15%. ⛔ No loss, bank or price conclusion. Prior line → § AY0.
+**12/16 (due-row wake):** the seller gauge fell to one of five metros above 6.00, the narrowest yet; Cape Coral's highest first print in the window was 5.84, so CORAL-01 is FALSE. The fall is national and larger elsewhere: not Florida firming. Does the agency financing channel do what the credit channel did not? **Still open**: November's report is not posted. The St. Johns is rising again, forecast under its early-December crest and every homes line. Forward (unscored): November condo financed per 100 SF above 22.2 ~90%; the Oct–Dec ratio at or below 22.2 ~5%; MSI re-fire confirmed by 2/28/2027 ~7% (was ~10%); Popular Q4 clean ~85%; a new flood event row by 12/31 ~15%. ⛔ No loss, bank or price conclusion. Prior line → § AZ0.
 
 **What would change the read:** a named flood-hit association with an assessment, or any past-due in USCB's or Avidia's association books (Q4, late Jan) · Citizens' 2027 rate recommendation above zero, or a PR-M forced-flood count · household aid for Lake; first PA or IHP dollars after inspections; county borrowing · BKU's $21.3M at 90+, non-accrual or charged off (12/31 Call Report) · FL Realtors Nov–Dec condo financed per 100 SF ≤ 22.2 (rate-confounded) · MSI back to 4-of-5 within two readings, or Cape Coral >6.00 with the other four held · a county or rating action citing Amendment 3. Full line → § AW0.
 
-**Next (dates → `CALENDAR.md`; boot.py lists every open row by urgency):** **Mon 12/14** NWPS river forecasts after the rain (PROME D:L1609) · **12/16** FL Realtors Nov + CORAL-01 + row D · **12/17** MSI #19 · **12/31** SIRS · **1/1** Citizens flood mandate · **first January session** FLOOD RE-SIZE 2. Full line → § AY0.
+**Next (dates → `CALENDAR.md`; boot.py lists every open row by urgency):** **12/17** FL Realtors Nov re-check + D:L1404 piece 3 · **12/23** MSI #20 · **12/31** SIRS, CORAL-03 and -04 · **1/1** Citizens flood mandate · **first January session** FLOOD RE-SIZE 2 · **1/14** FL Realtors Dec. Full line → § AZ0.
 
 *CORAL: tracking the bleaching of Florida's condo market. Evidence → `STATUS_DETAIL.md` · session history → `archive/STATUS_SESSIONS_20260721-20260823.md`.*

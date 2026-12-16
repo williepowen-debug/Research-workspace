@@ -320,3 +320,15 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-13T20:53:21-05:00	2026-12-10_from-DAEDALUS_declared-flat-mark-now-read-and-lapses	acted	INBOX_LEGACY	TRADE.md DECLARED FLAT mark re-dated 2026-12-13 (next lapse 90d); no position
 2026-12-13T20:53:21-05:00	2026-12-10_from-PROME_RULING-wq884-A	acted	INBOX_LEGACY	WQ-884 A encoded: mask tool replaced 1+1 occurrences, --count 0 and 0; matches table; no hash/manifest covers the files
 2026-12-13T20:53:21-05:00	2026-12-11_from-AEOLUS_st-johns-rain-sun-tue	acted	INBOX_LEGACY	forward view logged KB ML-CORAL-241; no line reached on CORAL's 12/14 01:52Z read; no reply owed
+2026-12-16T11:39:47-05:00	SIG-W-20261214-001	acted	INBOX_WALTER	flood rule re-checked on live NWPS 12/16: no new event row -> KB ML-CORAL-245
+2026-12-16T11:39:47-05:00	SIG-W-20261214-004	noted	INBOX_WALTER	row 14 condo safety title -> KB ML-CORAL-248
+2026-12-16T11:39:47-05:00	SIG-W-20261214-006	noted	INBOX_WALTER	row 12 condo records posting rule -> KB ML-CORAL-248
+2026-12-16T11:39:47-05:00	SIG-W-20261215-003	noted	INBOX_WALTER	row 16 Citizens flood requirement 1/1, already carried at statute -> KB ML-CORAL-248
+2026-12-16T11:39:47-05:00	SIG-W-20261215-006	acted	INBOX_WALTER	read with its correction 010 and superseded by 015, 024, 20261216-002; live gauges used -> KB ML-CORAL-245
+2026-12-16T11:39:47-05:00	SIG-W-20261215-010	acted	INBOX_WALTER	CORRECTION COR-20261215-10: High Springs flood stage 35 not 33; no CORAL surface carried 33 (grep 12/16), NO-OP receipt
+2026-12-16T11:39:47-05:00	SIG-W-20261215-015	acted	INBOX_WALTER	lowered crests, replaced by live read -> KB ML-CORAL-245
+2026-12-16T11:39:47-05:00	SIG-W-20261215-024	acted	INBOX_WALTER	St. Marys and Peace figures, replaced by live read -> KB ML-CORAL-245
+2026-12-16T11:39:47-05:00	SIG-W-20261216-002	acted	INBOX_WALTER	row 1 re-read live: Arcadia forecast since lowered 12.9 to 12.4, Macclenny 15.8 unchanged -> KB ML-CORAL-245; row 9 Martin County -> ML-CORAL-248
+2026-12-16T11:39:47-05:00	2026-12-15_from-AEOLUS_florida-tide-flood-days-2026	noted	INBOX_LEGACY	tide-flood day counts -> KB ML-CORAL-246; St. Johns one figure with AEOLUS
+2026-12-16T11:39:47-05:00	2026-12-15_from-MARCO_orlando-tourism-figures-reconcile	acted	INBOX_LEGACY	both corrections adopted: STATUS tourism row, STATUS_DETAIL 7/21 cell bracketed, KB ML-CORAL-247
+2026-12-16T11:41:46-05:00	SIG-W-20261216-006	acted	INBOX_WALTER	Arcadia 12.4, Holder 35.2, Anclote 20.0 match CORAL live NWPS read 16:38Z; Horse Creek fc 13.8 vs 14.0 Hidden Oak buildings the closest after Macclenny; no new event row -> KB ML-CORAL-245
