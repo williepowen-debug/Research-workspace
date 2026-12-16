@@ -4,7 +4,11 @@
 Activity detail lives in commit messages, daytrading/JOURNAL.md, and `memory/auto/`.
 Keep this load-bearing: append a Durable Finding only when it survives the episode.
 
-## Current pickup — 2026-12-16 14:31 EST (12/16)
+## Current pickup — 2026-12-16 16:19 EST
+
+Claude Code, Opus 5.5, PROME prome-20e after-close leg (D:L1696). **Done:** QQQ NOT TRIGGERED; PB-0010 closed as of 12/04 (missed exit); Flagstar read; 934 draft; 4 files retired. **Next:** STATUS CURRENT STATE. **Lesson (not yet durable):** the follow-through rule (`RISK_SCORING.md` § 1b) also covers lines Will holds without a card; scan the mirror for lines that have turned profitable, since nothing prompts it.
+
+## Prior pickup — 2026-12-16 14:31 EST (12/16)
 
 Claude Code, Opus 5.5, PROME prome-20e pre-close wake (D:L1696). **Done:** 13 packets, no card; HYG follow-through priced, PASS; Gulf review done; 12/08 angles B and F closed. **Next:** STATUS CURRENT STATE (QQQ row after 16:15 ET). **Lesson (not yet durable):** "none of mine used it" needs a search on the OUTPUT's own words, not the tool's name; a name search missed my 12/15 use of the base-rate script. And a run of results picked because it stands out (Lennar down after 10 of 12 reports) is tested on the full history before it is repeated: 46% over 99. Retirement assessment not done this session. **2026-12-16 14:52 EST, checkpoint stop:** a 14th packet (REGINALD) read, no card; yen idea added to WORTH_A_LOOK after PROME asked. **Second lesson:** before writing NO CARD on an idea I priced, check the "worth a look" line of `CLAUDE.md`: a bad shape stays off, an unproven one goes on the list.
 
