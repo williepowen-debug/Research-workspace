@@ -20,6 +20,8 @@ word_count: 109
 dispatch_note: "For FALCON's 12/15 GATE-FALCON-001 grade: the override letter needs a Houthi Bab hull attack; this is neither Bab nor an attack as reported. FALCON decides."
 event_window: "open"
 ---
+> **⚠️ CORRECTED 2026-12-15 by `SIG-W-20261215-029`:** the ship WAS boarded (UKMTO Update 002 via Middle East Eye, 22:56 GMT); four boarders left, the crew regained control, damage reported. Position HOLDS: Gulf of Aden, not Bab el-Mandeb; no official attribution.
+
 # Gulf of Aden, Tue 12/15: a small craft approached a westbound bulk carrier 98 nautical miles south of Nishtun, Yemen; crew went to the safe room, no shots or damage reported, nobody blamed; not Bab el-Mandeb
 
 # Gulf of Aden approach, Tue 12/15

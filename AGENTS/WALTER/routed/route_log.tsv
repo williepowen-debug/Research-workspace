@@ -2773,3 +2773,6 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-15T22:40:36Z	SIG-W-20261215-025	closeout sweep	VULCAN: Oracle MIXED, QUBE no fire stands; Oracle 13.3B refunds; Trump-Xi dinner no outcome yet	ROUTINE		QUBE,ZHAO,VULCAN,HENRY,PROME	0.85
 2026-12-16T00:38:02Z	SIG-W-20261215-026	OTTO	Correction of 018: SDART 2024-1 CNL 10.42 vs 9.37 (was 10.22 vs 9.19); no conclusion changed	ROUTINE	CARL,NEXUS	BROCK,REGINALD,RED,PROME	0.95
 2026-12-16T00:38:02Z	SIG-W-20261215-027	WALTER	Japan Nov trade deficit 1.2166T yen vs 602.1B fcst; crude bill +84%, about 19,892 yen/bbl landed, inside SAM estimate; not VECTOR-5 leg b	PRIORITY	SAM	BRENT,HAWK,HENRY,PROME	0.95
+2026-12-16T00:40:56Z	SIG-W-20261215-028	RESEARCH-INTAKE	Brightspeed Ch 11 filed 12/15, $12.0B funded debt, $2.5B DIP, first-out credit bid wipes out $6.6B below; follow-up to 20261202-045	PRIORITY	BROCK,LIQUID	BOND,SHADE,RED,PROME	0.95
+2026-12-16T00:40:56Z	SIG-W-20261215-029	RESEARCH-INTAKE	Correction of 012: the Gulf of Aden bulk carrier was boarded and damaged; boarders left; no attribution	ROUTINE		FALCON,HAWK,BRENT	0.85
+2026-12-16T00:40:56Z	SIG-W-20261215-030	RESEARCH-INTAKE	LGFV net repayment 102.2B yuan in November; two Guangzhou state firms defer bonds; Science City 850M due Dec 28	ROUTINE	ZHAO	BOND,PROME	0.85
