@@ -1,0 +1,5 @@
+Wed Dec 16 16:15:58 EST 2026
+spot 638.94 (12/16 regular-session close, Yahoo daily bar; fetch.py and yfinance agree at 16:15 ET; Nasdaq's quote display shows 638.85 'Closed at Dec 16, 2026 4:00 PM ET', 0.09 lower)
+45d005aa8a
+277503f0f99aa30f70feedee4a144acd0f6047fbb87673c10a05dae14ced39c7  AGENTS/HENRY/scripts/gamma_flip.py
+chain: Yahoo (yfinance), pulled after the 12/16 close; open interest = OCC's prior-session figure (12/15 trading), not verified per contract; Cboe not contacted (blocked since 11/20). QUBE's read, not HENRY's; free-tier proxy, flip and sign only

@@ -1,0 +1,8 @@
+QQQ straddle term split, read 2026-12-16T16:30:25-05:00; base close 638.94
+ASSUMES: the days' variances add (no time-of-day or event weighting); one vendor (Yahoo), mids, one minute; the market's price read by QUBE, cheap or rich is VIOLET's. Descriptive only: not a band, not graded.
+
+2026-12-17 strike 639: straddle 9.21 (±1.44% cumulative) | added since now: ±$9.21 (±1.44%) | call 4.66/4.69 put 4.52/4.54
+2026-12-18 strike 639: straddle 13.58 (±2.13% cumulative) | added since 2026-12-17: ±$9.98 (±1.56%) | call 6.92/7.01 put 6.58/6.65
+2026-12-21 strike 639: straddle 17.14 (±2.68% cumulative) | added since 2026-12-18: ±$10.47 (±1.64%) | call 8.22/8.42 put 8.74/8.91
+2026-12-22 strike 639: straddle 19.30 (±3.02% cumulative) | added since 2026-12-21: ±$8.87 (±1.39%) | call 9.28/9.47 put 9.86/10.0
+2026-12-23 strike 640: straddle 21.05 (±3.30% cumulative) | added since 2026-12-22: ±$8.40 (±1.32%) | call 9.62/9.87 put 11.22/11.4
