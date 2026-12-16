@@ -2,11 +2,13 @@
 >
 > **Re-looked 2026-11-16 (D:L579, due 11/15, run one day late): freeze EXTENDED again, no row revived, no fresh book.** Record: `reports/2026-11-16_L579-trade-exit-relook.md`.
 >
-> **Next mandatory re-look: 2026-12-16** (or immediately if the EXIT_PROTOCOL §2 bullish flip fires — a China quota cut or floor reimposition above prevailing international FOB — or an India AWARD above $600/mt CFR, or the phosphate channel kill).
+> **Re-looked 2026-12-16 (D:L1151, on time): freeze EXTENDED again, no row revived, no fresh book.** Record: `reports/2026-12-16_L1151-trade-exit-relook.md`.
+>
+> **Next mandatory re-look: 2027-01-13** (or immediately if the EXIT_PROTOCOL §2 bullish flip fires — a China quota cut or floor reimposition above prevailing international FOB — or an India AWARD above $600/mt CFR, or the phosphate channel kill).
 
 # FERT — Trade Recommendations
 
-**Last Updated:** 2026-03-20 · **Re-looked and freeze-extended:** 2026-08-17 · 2026-11-16
+**Last Updated:** 2026-03-20 · **Re-looked and freeze-extended:** 2026-08-17 · 2026-11-16 · 2026-12-16
 
 ---
 
@@ -36,6 +38,16 @@ FERT holds zero capital and proposes zero trades; trade construction is TERRY's.
 | Has the nitrogen channel re-opened? | No. No India tender to award (IPL page primary, 11/16 10:09 ET); Pink Sheet urea $420.0/mt Oct vs $856.9/mt Apr |
 | Does the live phosphate leg have a FERT expression? | No FERT-built one. Retail MAP is rising while the international leading edge is flat, so a G5 fire would confirm a lagging series, not start a new move. Mosaic (not CF) is the phosphate single-name; passed to TERRY via PROME for a tradeability read, not recommended by FERT |
 | Does transmission give a trade? | No. October food at home +0.4% was beef- and snacks-led; cereals and bakery 0.0 |
+
+## 2026-12-16 Re-look — why the freeze holds
+
+FERT holds zero capital and proposes zero trades; trade construction is TERRY's. Full record: `reports/2026-12-16_L1151-trade-exit-relook.md`.
+
+| Question | Answer 2026-12-16 |
+|---|---|
+| Has the nitrogen channel re-opened? | No. No India award, and no lowest offer reported for the NFL tender by 11:40 ET 12/16; DTN retail urea $637/ton, down $18 in a week [DTN 12/16] |
+| Does the phosphate leg have a FERT expression? | No. Retail MAP $1,005/ton [DTN 12/16] is flat since the 11/25 fire while wholesale and rock fell. The 11/16 Mosaic lean is WITHDRAWN to neutral: cheaper sulfur and cheaper phosphate offset, and FERT has no margin model |
+| Does transmission give a trade? | No. November food at home +0.648% was broad, with fertilizer causation not established; the new window opens with the December print, 1/13/27 |
 
 ## Active Recommendations — ⛔ ALL DEAD (see re-look table above). Historical record only.
 

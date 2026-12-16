@@ -1,0 +1,233 @@
+SOURCE: https://www.dtnpf.com/agriculture/web/ag/crops/article/2026/12/16/fertilizer-prices-slightly-higher
+FETCHED: 2026-12-16 between 11:35 and 11:40 ET, plain curl, browser-style name, HTTP 200
+RAW: 183550 B, sha256 8d640f623ff1e3338a25292c12213fe7dbb1bad3b028812b243e35171400c242
+JSON-LD: "dateModified":"2026-12-16T14:09:00+0000" "datePublished":"2026-12-16T14:09:00+0000"
+TEXT EXTRACT (page markup removed; not the whole page):
+
+OMAHA (DTN) -- Most nutrient prices moved marginally higher during the first week of December 2026, according to fertilizer retailers surveyed by DTN.
+For the second week in a row, five nutrient prices were just slightly higher than a month earlier, while prices for the remaining three were slightly lower. As has been the case in recent months, no fertilizer saw a significant price move, which DTN designates as anything 5% or more.
+The five slightly more expensive nutrients were MAP with an average price of $1,005 per ton, potash $508/ton, anhydrous $1,013/ton, UAN28 $431/ton and UAN32 $486/ton.
+The remaining three nutrients were slightly less expensive looking back a month. DAP had an average price of $943/ton, urea $637/ton and 10-34-0 $703/ton.
+On a price per pound of nitrogen basis, the average urea price was $0.69/lb.N, anhydrous $0.62/lb.N, UAN28 $0.77/lb.N and UAN32 $0.76/lb.N.
+P[L1] D[0x0] M[300x250] OOP[F] ADUNIT[] T[]
+More Recommended for You
+Recommended for You
+CHS, OCP PHOSPHATE PLANT TARGETS 2028 START DATE
+The Waggaman phosphate plant planned by CHS and OCP North America is targeting a 2028 start date, according to Fertilizer Daily. The estimated $450 million project in Jefferson Parish, Louisiana, remains subject to project and regulatory approvals.
+The companies first announced the project last September. The new facility would be the first new U.S. phosphate granulation plant built in more than four decades.
+At full production, it is designed to make 1.3 million metric tons (mmt) of fertilizer annually, including DAP, MAP and specialty phosphate products. OCP would supply phosphoric acid, while ammonia, sulfur, zinc and other inputs would come from Louisiana and elsewhere in the U.S.
+All eight fertilizers are now higher in price compared to one year earlier.
+Both DAP and potash are 4% more expensive; 10-34-0, UAN28 and UAN32 are all 5% higher; urea is 9% more expensive; MAP is 10% higher and anhydrous is 17% more expensive looking back to last year.
+DTN gathers fertilizer price bids from agriculture retailers each week to compile the DTN Fertilizer Index. DTN first began reporting data in November 2008.
+In addition to national averages, MyDTN subscribers can access the full DTN Fertilizer Index, which includes state averages, here:
+https://www.mydtn.com/…
+.
+The Fertilizer Institute (TFI) applauded the U.S. House of Representatives' passage of the Bipartisan American Affordability and Jobs Act of 2026 (BAAJA). You can read about here:
+https://www.dtnpf.com/…
+.
+DRY
+Date Range
+DAP
+MAP
+POTASH
+UREA
+Dec 8-12 2025
+910
+917
+489
+584
+Jan 5-9 2026
+847
+877
+484
+567
+Feb 2-6 2026
+851
+879
+488
+596
+Mar 2-6 2026
+850
+882
+487
+625
+Mar 30-Apr 3 2026
+863
+917
+489
+838
+Apr 27-May 1 2026
+901
+939
+492
+866
+May 25-29 2026
+914
+953
+494
+823
+Jun 22-26 2026
+910
+954
+494
+720
+Jul 20-24 2026
+913
+958
+494
+683
+Aug 17-21 2026
+916
+959
+495
+664
+Sep 14-18 2026
+925
+967
+495
+659
+Oct 12-16 2026
+937
+981
+503
+674
+Nov 9-13 2026
+947
+995
+504
+657
+Dec 7-11 2026
+943
+1005
+508
+637
+LIQUID
+Date Range
+10-34-0
+ANHYD
+UAN28
+UAN32
+Dec 8-12 2025
+671
+867
+410
+464
+Jan 5-9 2026
+674
+869
+410
+465
+Feb 2-6 2026
+665
+860
+410
+464
+Mar 2-6 2026
+663
+895
+412
+467
+Mar 30-Apr 3 2026
+714
+1060
+496
+564
+Apr 27-May 1 2026
+722
+1116
+526
+595
+May 25-29 2026
+723
+1118
+530
+585
+Jun 22-26 2026
+725
+1076
+506
+534
+Jul 20-24 2026
+718
+962
+473
+461
+Aug 17-21 2026
+715
+943
+436
+458
+Sep 14-18 2026
+718
+945
+421
+458
+Oct 12-16 2026
+702
+987
+441
+486
+Nov 9-13 2026
+704
+997
+427
+483
+Dec 7-11 2026
+703
+1013
+431
+486
+Russ Quinn can be reached at
+Russ.Quinn@dtn.com
+Follow him on social platform X @RussQuinnDTN
+(c) Copyright 2026 DTN, LLC. All rights reserved.
+P[] D[728x170] M[320x75] OOP[F] ADUNIT[] T[]
+P[L2] D[728x90] M[320x50] OOP[F] ADUNIT[] T[]
+DIM[1x3] LBL[] TMPL[feature] T[]
+Related Content
+P[R1] D[300x250] M[300x250] OOP[F] ADUNIT[] T[]
+Recommended for You
+P[R2] D[300x250] M[320x50] OOP[F] ADUNIT[] T[]
+DIM[1x3] LBL[article-box] SEL[] IDX[] TMPL[standalone] T[]
+P[R3] D[300x250] M[0x0] OOP[F] ADUNIT[] T[]
+Russ Quinn
+About the Author
+Connect with Russ:
+@RussQuinnDTN
+facebook
+twitter
+youtube
+linkedin
+Log in
+or
+Join our community
+Contact Us
+Customer Support
+Sales
+Advertise with DTN
+About DTN
+DTN delivers accurate, objective, real-time, and actionable insights to increase our 2 million customers’ confidence and support their business decisions. In a data-rich world, our actionable insights in weather and financial analytics make sense of the information, drive change in processes and help businesses prosper. They empower our agriculture, energy and transportation customers – those who work endlessly to feed, fuel and protect our world. We believe that when our customers are supported with the most reliable and innovative information to the Nth Degree, they prosper and we all win. DTN is based in Minneapolis with offices globally.
+Privacy Policy
+Terms of Use
+© 2026 DTN, all rights reserved.  "DTN" and the degree symbol logo are trademarks of DTN.  All other trademarks are the properties of their respective owners.
+Top
+menu
+Markets
+News
+News Home
+World & Policy
+Business & Inputs
+Farm Life
+Weather
+Livestock
+Crops
+Equipment
+Magazine
+Magazine Home
+Your Land
+Your Farm
+Your Life
+CattleLink
+Columns
+Special Sections
+Past Iss

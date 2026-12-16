@@ -1,0 +1,19 @@
+SOURCE: https://www.tooraktimesgeelong.com.au/weekly-update-global-fertiliser-markets-w-e-03-07-2026/
+FETCHED: 2026-12-16 between 11:35 and 11:40 ET, plain curl, browser-style name, HTTP 200
+RAW: 612836 B, sha256 c023ca4412ddab2d6d3318d854561c7e5a0bc03c5e9c2155bb56acb23e5fe77b
+JSON-LD: "dateModified":"2026-11-16T04:27:39+00:00" "datePublished":"2026-07-06T03:41:49+00:00"
+TEXT EXTRACT (page markup removed; not the whole page):
+
+Indicative Range: USD 410–440/t CFR
+Market Searching for a Floor as Brazilian Demand Begins to Stir
+There are early indications the international urea market may finally be finding a pricing floor after several weeks of persistent declines. While buying activity remains subdued across most regions, Brazilian importers are beginning to re-enter the market ahead of the Safrinha purchasing season, providing the first meaningful signs of renewed demand.
+The dominant theme at this week’s International Fertilizer Association (IFA) Annual Conference in Monaco remained global supply security following the continuing disruption to shipping through the Strait of Hormuz. Producers located west of the Strait continue to offer export tonnes, but elevated freight costs, prohibitive war-risk insurance premiums and ongoing navigational risks continue to restrict normal trade flows.
+Market activity elsewhere remains seasonally quiet. Europe and North America have largely entered their traditional off-season, leaving trading volumes thin. Argentina has reportedly secured cargoes around USD 430-440/t CFR, while offers into Brazil are now being heard around USD 410-420/t CFR as buyers cautiously begin evaluating forward requirements.
+Attention also remains firmly focused on India following the recent NFL tender. Approximately twenty vessels have now been nominated, although further nominations are still required to complete the awarded volume. Persistent market rumours continue regarding several Chinese cargoes potentially reaching India despite Beijing’s ongoing export restrictions. Meanwhile, China has effectively established new export floor prices around USD 420/t FOB for prilled urea and USD 430/t FOB for granular product into destinations other than India.
+Australia continues to experience a highly unusual two-tier domestic market following the introduction of the Export Finance Australia guaranteed pricing program covering several major importers. While growers without forward commitments have benefited from sharply lower replacement costs, many wholesalers and distributors remain locked into significantly higher-priced inventory purchased during the market peak. Domestic urea prices have now fallen from around A$1,450/t in April to below A$900/t, with daily declines of up to A$20/t recently recorded.
+“Sentiment remains cautiously bearish,” said AFC CEO Mr. Stein Haugan. “The emergence of Brazilian buying, combined with any improvement in Middle East shipping conditions or another significant Indian tender, could provide the catalyst for market stabilisation in the coming weeks.”
+PROCESSED PHOSPHATES
+Indicative Range: DAP USD 920–935/t CFR | MAP USD 880–900/t CFR
+Tight Supply Meets Severe Affordability Constraints
+Global processed phosphate markets remained largely unchanged this week as exceptionally tight supply continued to collide with increasingly constrained buyer affordability.
+Despite record-high sulphur prices and ongoing production constraints, liquidity remains limited across most major importing regions. Discussions throughout the IFA conference reflected growing expectations that phosphate prices may soften modestly in coming weeks, not becau

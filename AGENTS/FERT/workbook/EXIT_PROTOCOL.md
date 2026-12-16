@@ -6,7 +6,8 @@
 **Amended 2026-11-10 (WQ-665 B, then WQ-666 A; level UNCHANGED):** §1 Channel C QUESTION-CLOSE re-worded to the per-month reading, then given the Will-ruled window Nov 2026–Jan 2027 (ends 2027-02-11); the transmission line below aligned. No level, band, score or card moved.
 **Amended 2026-12-10 (WQ-879 A, Will 2026-12-10 11:56 ET in FERT's window, verbatim "879 A"; level UNCHANGED):** §1 Channel C window replaced by December 2026 to February 2027, after November printed +0.648% and the Nov 2026–Jan 2027 window lapsed; a print missed in a shutdown now pauses the count. No level, band, score or card moved.
 **Re-derived 2026-11-16 (D:L579, one day late; rules UNCHANGED):** every rail and both flip reads re-checked against current instruments; no level, leg, count or channel state moved. Record: `reports/2026-11-16_L579-trade-exit-relook.md`.
-**Next mandatory re-derivation: 2026-12-16** — or immediately on any channel state change below.
+**Re-derived 2026-12-16 (D:L1151, on time; rules UNCHANGED):** every rail and both flip reads re-checked against current instruments; no level, leg, count or channel state moved. Record: `reports/2026-12-16_L1151-trade-exit-relook.md`.
+**Next mandatory re-derivation: 2027-01-13** — or immediately on any channel state change below.
 
 > This file carries the DURABLE RULES. It deliberately carries **no live values** — the live read lives in `STATUS.md` with `[src M/D]` (anti-drift split, blueprint §3). If you are reading a price here, the file is malformed.
 

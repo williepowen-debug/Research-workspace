@@ -1,0 +1,36 @@
+SOURCE: https://www.tooraktimesgeelong.com.au/weekly-update-global-fertiliser-markets-w-e-12-06-2026-urea-price-collapse/
+FETCHED: 2026-12-16 between 11:35 and 11:40 ET, plain curl, browser-style name, HTTP 200
+RAW: 610714 B, sha256 4b767682f334b6ccdf30e87c75086b2846167578e860f4592652a8be917aa712
+JSON-LD: "dateModified":"2026-11-16T04:28:46+00:00" "datePublished":"2026-06-15T07:57:50+00:00"
+TEXT EXTRACT (page markup removed; not the whole page):
+
+UREA PRICES COLLAPSE;
+China removed export floor price prior to the India tender, triggering aggressive short selling and wiping approximately USD 100 PMT from global values almost overnight. China has since reinstated floor prices, but the damage has already been done.
+•
+PHOSPHATE MARKETS MIXED;
+US DAP and MAP values moving lower while Brazilian map prices remained stable. Supply fundamentals remain extremely tight; China still absent from export markets.
+•
+POTASH PRICES REMAIN FIRM;
+suppliers largely committed through August. Limited availability to support higher prices over the coming months.
+•
+AMMONIA MARKETS CONTINUE TO SOFTEN;
+additional supply available from North America, Southeast Asia and China.
+UREA
+Indicative Range: USD 445 – 495/t
+If ever there is a chance that the urea industry will be depicted in a comedy show on Broadway, this week’s events would provide an excellent script.
+The international market was hit by a bombshell this week when China removed export floor prices immediately prior to the latest Indian NFL tender. The move created substantial short positions among traders and triggered one of the sharpest corrections seen this year, with approximately USD 100 PMT wiped from global urea values almost overnight.
+NFL subsequently disqualified the lowest offers, resulting in accepted values of USD 449.30 PMT CFR for India’s west coast and USD 444.90 PMT CFR for the east coast. Letters of Intent have reportedly been issued through to L4 suppliers, securing approximately 2.72 million tonnes against the original requirement of 1.7 million tonnes.
+Chinese authorities have since reinstated export floor prices at significantly higher levels, reportedly setting granular urea at USD 510 PMT FOB and prilled urea at USD 500 PMT FOB for Indian business. Additional reports suggest minimum export pricing of USD 490 PMT FOB for smaller non-Indian shipments and USD 480 PMT FOB for larger cargoes.
+Outside India, the tender’s pricing impact is being felt globally. Brazilian CFR offers have reportedly fallen to around USD 445 PMT CFR for Algerian product, while Nigerian material from Onne reportedly traded at around USD 410 PMT FOB. Egyptian producer MOPCO has reportedly sold prompt tonnes at USD 475 PMT FOB, with later shipments achieving closer to USD 495 PMT FOB.
+Less than sixty days ago, India’s April tender was transacting near USD 950 PMT CFR. Today, values below USD 450 PMT CFR are being discussed. Given the closure of the Strait of Hormuz, escalating US-Iran tensions and ongoing uncertainty surrounding Chinese exports, most observers would have expected firmer pricing. Instead, trader positioning and policy confusion have dictated market direction.
+“When asked ‘What’s the Chinese floor price for urea?’ a trader was heard to quip ‘Which day?’” joked AFC CEO Mr. Stein Haugan.
+PHOSPHATES
+Indicative Range: USD 900–935/t CFR
+Phosphate fertiliser price movements were mixed this week but limited overall, with soft demand pushing down some price benchmarks despite an exceptionally grim supply outlook.
+US DAP and MAP prices declined across both NOLA and Midwest markets as sellers sought liquidity while buyers showed limited appetite amid poor affordability. The NOLA MAP barge assessment fell approximately 3% during the week and is now at a five-week low.
+Spot MAP prices into Brazil remained unchanged at USD 900 PMT CFR for the eighth consecutive week. While buyers continue pushing for lower prices due to affordability concerns, limited global availability has prevented any meaningful correction.
+India’s DAP assessment was also steady at USD 930-935 PMT CFR. Recent HURL enquiries reportedly attracted offers slightly above prevailing market levels, reflecting the ongoing tightness in available supply.
+“Granular phosphate prices may remain stable over the short term as buyers remain cautious. However, exceptionally tight availability of both finished product and raw materials is expected to place upward pressure on prices over coming weeks and months. Poor affordability remains the primary factor limiting further upside,” commented Mr. Haugan.
+POTASH
+Indicative Range: USD 380–423/t CFR
+The global potash market diverged across

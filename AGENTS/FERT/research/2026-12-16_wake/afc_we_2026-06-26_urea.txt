@@ -1,0 +1,21 @@
+SOURCE: https://www.tooraktimesgeelong.com.au/weekly-update-global-fertiliser-markets-w-e-26-06-2026-global-fertiliser-markets-heavily-influenced-by/
+FETCHED: 2026-12-16 between 11:35 and 11:40 ET, plain curl, browser-style name, HTTP 200
+RAW: 613455 B, sha256 43258fe16b71e6ea1924418ac408a6e27b0b932285efab444760e0d096026cd7
+JSON-LD: "dateModified":"2026-11-16T04:27:58+00:00" "datePublished":"2026-06-30T06:00:58+00:00"
+TEXT EXTRACT (page markup removed; not the whole page):
+
+Indicative Range: USD 380–460/t CFR (Market Softening)
+The global urea market remains one of the most difficult commodity markets to read, with multiple geopolitical and commercial factors influencing price direction simultaneously.
+The reopening of shipping through the Strait of Hormuz has provided the market with its first meaningful sign of normalisation. Approximately 500,000 tonnes of urea are reported to have transited the Strait in recent days, easing concerns that had briefly driven prices sharply higher. The key question facing buyers is no longer whether supply will move, but how far prices may retreat over coming weeks.
+China continues to add uncertainty. While exports to India have effectively resumed, China’s administered export floor prices remain above prevailing international buying interest, limiting trade volumes. Reports of Australian business being concluded around USD 460/t FOB suggest Chinese sellers remain reluctant to discount heavily despite softer global sentiment.
+Seasonality is also becoming a headwind. Europe and North America are entering their traditional low-demand period, while Brazil’s major Safrinha purchasing programme remains several months away. Thin buying interest has left India as the only consistently liquid import market following its recent tender securing approximately 1.7 million tonnes.
+“The longer-term wildcard remains Iran,” said Australian Fertilizer Corporation, CEO Stein Haugan.
+“With approximately nine million tonnes of annual urea production capacity, any meaningful easing of international sanctions would materially reshape global nitrogen trade flows,” said Mr. Haugan.
+“Greater market transparency would undoubtedly benefit buyers through increased competition, although access to international banking and trade finance remains a significant unknown that could continue to restrict participation,” Mr. Haugan continued.
+Affordability pressures continue to influence farm purchasing decisions worldwide. Recent surveys of European growers indicate many producers intend reducing nitrogen application rates over the next two seasons, while shifting cropping programs towards less nitrogen-intensive alternatives. Similar behaviour is increasingly evident in Australia, where growers continue seeking ways to reduce reliance on imported nitrogen as commodity prices remain under pressure.
+Current trading activity reflects this uncertainty. Brazil is trading around USD 380–420/t CFR depending on shipment timing, Southeast Asian values remain near USD 420/t FOB for larger cargoes, while Chinese offers continue to struggle attracting buying interest around current export floor prices.
+“The reopening of the Strait of Hormuz removes one major source of market anxiety,” said Mr. Haugan, “However, evolving Chinese export policy and the potential return of Iranian product suggest volatility is likely to remain elevated.”
+“AFC expects urea prices to continue easing over the coming weeks as supply normalises and seasonal demand weakens.”
+PROCESSED PHOSPHATES
+Indicative Range: MAP USD 880–900/t CFR | DAP USD 920–935/t CFR (Stable to Firm)
+Global phosphate markets softened modestly this week as buyers continued dela
