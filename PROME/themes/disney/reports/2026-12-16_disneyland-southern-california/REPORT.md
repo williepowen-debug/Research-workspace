@@ -1,5 +1,18 @@
 # Disneyland Resort (Anaheim) on the price-over-volume question
 
+> ⚠️ **CORRECTIONS after the independent check (2026-12-16 10:23 ET, PROME session prome-737; findings in `CHECK.md` beside this file). The body is unchanged. The figures hold; four readings do not.**
+> 1. **WRONG: the $104 day as a three-year freeze.** It has been $104 since about 2018 or 2019 (KTLA: "since 2018"; a fan site in 2024: "not gone up in 5 years"), through the 2021 to 2023 boom. It is a long-standing price anchor, not a sign of local guests refusing price.
+> 2. **TOO STRONG: "discounts got richer through 2026".** Partly a change of timing and product: the resident offer dropped its $199 one-park option, the children's offer moved from early in the year to summer, and the 2025 summer deal for adults disappeared. The fair word is "reshuffled toward locals and children".
+> 3. **NO SOURCE: Anaheim's hotel tax "about flat" for the year to June 2026.** The article gives the 2027 budget ($253 million, +3.8%) without saying what the 3.8% is measured against. The year to June 2026 is UNKNOWN. The year to June 2025 ($243.757 million, −1.5%) is confirmed at the city's own report.
+> 4. **MISSING: the tier calendar moved both ways.** The same fan-site article says there are now more days in the middle tiers, the ones that went up. The real average price change is UNKNOWN.
+> 5. "Disney moved price to the add-ons" rests on a $1 rise in the paid line-skipping pass; sources disagree on the park-hopper add-on.
+> 6. An early-2025 hotel offer did exist (up to 25% off stays of four nights or more, 2025-01-07 to 03-20). The direction still holds: richer in 2026, less rich so far for 2027.
+> 7. The chief executive's "local resident growth" covers both US resorts, not Anaheim alone.
+> 8. The union contract covers about 14,000 workers (CBS LA, SECONDARY), not "nearly 9,000"; the old contracts ended on different dates, so the new ones likely run out between June and September 2027.
+> 9. **The verdict survives only in a weaker form.** A freeze fits "pricing power is capped", but so do Southern California competition (2025 attendance: Universal Studios Hollywood −8%, Knott's −4.2%, Disneyland +0.4%, industry estimates), a pause before new attractions, a breather after 2025's increases, and local politics. None is tested. Nothing here shows guests refusing the price, and the volume evidence counts hotel guests, not day visitors.
+> 10. Confirmed: Disney publishes no Disneyland-only figure of any kind; the October 2026 price round; the price table across three rounds; the union wage steps ($19.90 to $24 to $26 an hour, Disney's own page); every derived figure reproduces. Several figures lack a link or date: list in `CHECK.md`.
+
+
 **Reader:** research reader for PROME, 2026-12-16 (run started about 09:57 ET; written 10:13 ET by `date`). **Scope:** one bounded task, question 7 of the thesis's open list (`../../theses/2026-12-15_price-outruns-the-consumer.md` §9). **No git writes.** Every web figure below was retrieved 2026-12-16 unless stated. Class: PRIMARY = company filing, transcript or official government data; SECONDARY = press, trade press, fan site, vendor summary; DERIVED = my arithmetic, shown.
 
 Raw tables beside this file: `price_history.csv` (list prices, three rounds), `offers_like_for_like.csv` (discount offers 2025 to 2027), `anaheim_tot_fiscal_years.csv` (Anaheim hotel tax, ten years).

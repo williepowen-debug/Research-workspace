@@ -30,6 +30,7 @@ Each report keeps its body unchanged and opens with a banner. The banner is the 
 | `2026-12-15_streaming-and-espn-contracts` | 6 | The streaming break-even is 47% to 55% with advertising, not 38.4%. Minimum guaranteed fees at ESPN are UNKNOWN, not absent. Last year's contract warning was written during the YouTube TV blackout |
 | `2026-12-15_crowding-and-hotel-mix` | 7 | Profit sensitivity is $143 million to $446 million per 5% fall in off-site visitors. The hotel gap opened July to September 2025 |
 | `2026-12-15_old-media-group-move` | 5 | The split of Disney's rise cannot be pinned down from prices. 2026-12-07 was a shared day with old media |
+| `2026-12-16_disneyland-southern-california` | 10 | The $104 day is unchanged since about 2018, not a three-year freeze. Discounts were reshuffled, not simply richer. Anaheim's hotel tax for the year to June 2026 is UNKNOWN. PROME gave Will the first two as provisional at 10:17 ET 12/16 before the check |
 | `2026-12-15_vacation-club-foreclosures` | 7 | The 2026 direction of loan defaults is unresolved (window-dependent). Default notices are a subset; notices of sale are the complete series. The $14.5 million is whole debt, about 1.22 times principal |
 
 ## C. Corrections from the citation audit
