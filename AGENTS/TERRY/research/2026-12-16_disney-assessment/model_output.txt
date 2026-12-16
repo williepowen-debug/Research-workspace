@@ -1,0 +1,21 @@
+spot 125.2  r 0.041
+Jun 125/110 PS   T=0.501 nat $555 mid $497 BE 119.45 (-4.6%) maxgain $945 | RN P(<BE) 0.40 | TERRY P(profit) 0.43 EV payoff $589 vs cost $555 -> EV/fill $+34
+Jun 120/105 PS   T=0.501 nat $526 mid $435 BE 114.74 (-8.4%) maxgain $974 | RN P(<BE) 0.35 | TERRY P(profit) 0.34 EV payoff $459 vs cost $526 -> EV/fill $-67
+Jun 125/115 PS   T=0.501 nat $420 mid $372 BE 120.80 (-3.5%) maxgain $580 | RN P(<BE) 0.42 | TERRY P(profit) 0.45 EV payoff $437 vs cost $420 -> EV/fill $+17
+Jun 120/110 PS   T=0.501 nat $400 mid $317 BE 116.00 (-7.3%) maxgain $600 | RN P(<BE) 0.37 | TERRY P(profit) 0.37 EV payoff $348 vs cost $400 -> EV/fill $-52
+Jun 110 P        T=0.501 nat $495 mid $455 BE 105.05 (-16.1%) maxgain  | RN P(<BE) 0.23 | TERRY P(profit) 0.18 EV payoff $274 vs cost $495 -> EV/fill $-221
+Sep 120/110 PS   T=0.753 nat $390 mid $338 BE 116.10 (-7.3%) maxgain $610 | RN P(<BE) 0.38 | TERRY P(profit) 0.41 EV payoff $392 vs cost $390 -> EV/fill $+2
+Sep 120/105 PS   T=0.753 nat $520 mid $473 BE 114.80 (-8.3%) maxgain $980 | RN P(<BE) 0.36 | TERRY P(profit) 0.39 EV payoff $528 vs cost $520 -> EV/fill $+8
+Feb 120/110 PS   T=0.178 nat $261 mid $236 BE 117.39 (-6.2%) maxgain $739 | RN P(<BE) 0.31 | TERRY P(profit) 0.27 EV payoff $220 vs cost $261 -> EV/fill $-41
+Feb 115 P        T=0.178 nat $259 mid $251 BE 112.41 (-10.2%) maxgain  | RN P(<BE) 0.21 | TERRY P(profit) 0.16 EV payoff $147 vs cost $259 -> EV/fill $-112
+Jun 120/110 on 2026-12-28: flat 2.78  -5% 3.63  +5% 2.07
+Jun 120/110 on 2027-02-02: flat 2.70  -5% 3.65  +5% 1.93
+Jun 120/110 on 2027-05-12: flat 1.80  -5% 3.41  +5% 0.81
+Jun 125/115 on 2026-12-28: flat 3.16  -5% 4.14  +5% 2.33
+Jun 125/115 on 2027-02-02: flat 3.18  -5% 4.28  +5% 2.26
+Jun 125/115 on 2027-05-12: flat 2.87  -5% 4.94  +5% 1.38
+Sep 120/110 on 2026-12-28: flat 2.86  -5% 3.60  +5% 2.22
+Sep 120/110 on 2027-02-02: flat 2.83  -5% 3.63  +5% 2.16
+Sep 120/110 on 2027-05-12: flat 2.62  -5% 3.66  +5% 1.79
+Jun 120/110 BS today 2.8
+Jun 125/115 BS today 3.15

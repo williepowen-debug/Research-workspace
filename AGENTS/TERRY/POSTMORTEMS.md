@@ -657,3 +657,16 @@ Also found: the WAL Sep-18 70P and 67.5P pair (entry 2026-09-24 above, "EXPECTED
 | IDEA-ORCL-PUTSPREAD-OCT23 (2026-11-20, line 605) | PROME, ELLISON theme (received 2026-11-27 12:43 ET, recorded 12:4x EST) | **MIXED for the card's window (10/23 to 11/20)** | Direction RIGHT: ORCL 126.16 [10/23] to 101.19 [11/20], −19.8%, the window's low close, under the 115 long strike. Mechanism NOT CONFIRMED: every DTCC 5Y read on file sat at or under 314 [10/22] (293 [10/30], 305 [11/5], ~295 [11/12]); none after 11/12, so 11/13–11/20 is UNKNOWN; the gap closed from the equity side, the counter-case the card named in § 7. Attribution PARTLY: QQQ −13.6% over the same closes; ORCL also traded 144.54 [10/28], +14.6% against the thesis first. PROME's lesson for the theme: the next statement should say which side it expects to move. |
 
 **TERRY's note (one line, not a re-grade):** three of the nine grades (PUTWALL ×2, VIXCS) turn on the same point — negative dealer gamma was present each time and never supplied the move by itself; it is a condition on move size, not a direction. That is the reason the 11/21 red-line read is NO CARD (`research/2026-11-21_red-line-close-read/NOTE.md` §1). **Tags:** none; recorded.
+
+## 2026-12-16 — IDEA-KRE-FOLLOW-DEC11 KRE Jan-15-2027 62/58P, two ×1 orders (WQ-900 F) — **VOID 12/15 16:15 ET by its own line, then DROPPED by Will (WQ-921 B, 12/15 17:22 ET). Never entered on our records, $0.**
+
+**Record:** approved NOT-FIRED 12/12 (order 1 ≤ $1.05, green, KRE $61.00 to $64.50; order 2 ≤ $1.45, KRE $60.00 to $61.99, through 12/31). Void line: a bank, credit or funding event named by REGINALD or LIQUID. Written 2026-12-16 10:32 EST, TERRY (PROME prome-737 wake).
+
+| Leg | Grade |
+|---|---|
+| Thesis (owners: KREW direction, REGINALD credit) | Not graded here. Tape only: KRE $62.54 [12/11] → $61.55 [12/14] → $60.24 [12/15] (vendor closes, card § 9b); the direction the card followed kept moving its way while no order existed |
+| Trigger | Order 1: never eligible (the one green-session read, 09:51 ET 12/14, natural debit $1.31 against $1.05). Order 2: NOT ESTABLISHED as eligible on 12/15 (green 09:30 to 09:38 ET with no option quote readable) |
+| Void | Fired 16:15 ET 12/15 by the letter (REGINALD named Huntington; it calls its own evidence weak). Graded by the letter, not re-litigated (durable finding 12) |
+| Structure | Not tested |
+
+**Lesson:** a void keyed on "an event named by another desk" fires on that desk's naming threshold, which this desk does not control; the question of what counts as an event is with Will, not ruled. Recorded, no rule changed. **Tags:** none; recorded.

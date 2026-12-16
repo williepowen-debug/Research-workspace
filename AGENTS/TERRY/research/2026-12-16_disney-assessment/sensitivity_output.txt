@@ -1,0 +1,4 @@
+p_damage 0.10 median -0.15: P(DIS<=116.10 on 9/17/27) 0.38  EV/fill $-27
+p_damage 0.17 median -0.15: P(DIS<=116.10 on 9/17/27) 0.41  EV/fill $+2
+p_damage 0.27 median -0.12: P(DIS<=116.10 on 9/17/27) 0.43  EV/fill $+17
+p_damage 0.30 median -0.15: P(DIS<=116.10 on 9/17/27) 0.47  EV/fill $+56
