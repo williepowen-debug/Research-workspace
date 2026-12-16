@@ -3,6 +3,15 @@
 **Prepared:** 2026-12-15, 23:03 to about 23:35 ET (`date`), by a research reader for PROME (Claude Code, Opus 5.5). Read-only except this folder. No trade recommendation.
 **Files:** `REPORT.md` (this file); `dvc_foreclosure_monthly_series.csv` (93 months, April 2019 to December 2026, one row per month, with sources).
 
+> ⚠️ **CORRECTIONS after the independent check (2026-12-15 23:45 ET, PROME session prome-737; findings in `CHECK.md` beside this file). The body is unchanged. The counts hold; the reading of the 2026 trend does not.**
+> 1. **WRONG: "loan default notices −13%, dues default notices +42%" for 2026.** Both depend on where the 12-month window ends. Ending anywhere from June to October 2026, loan notices are UP 10% to 24%; only the November end gives −13%. Dues grow about 25% from one wave of notices to the next, not 42%. **The 2026 direction for loans is unresolved.**
+> 2. **WRONG: the newspaper carries "every" Disney notice.** Florida law has a default notice printed only when the mailed notice did not reach the owner. Only notices of sale are always printed, so sale notices are the complete series and default notices are a subset.
+> 3. **The $14.5 million is the whole debt needed to clear each default** (principal plus interest and charges, about 1.22 times principal), not principal alone.
+> 4. **The Riviera series counts every take-back, buy-backs included,** not foreclosures alone; and its "matches in all 8 months" test is not independent (all 8 months are in 2025 and 2026).
+> 5. **"Ageing and batching, not household stress" is asserted, not tested:** there are no default rates by the year a loan was written. The waves of dues notices start earlier each cycle (January 2024, December 2024, then August 2026).
+> 6. The comparison with Hilton Grand Vacations' write-off rate is not like for like. Disney's court foreclosures appear in the newspaper in every 2026 week sampled and are not counted here.
+> 7. Confirmed: an independent count of September 2026 matched (dues 363 against 362; loans 25 against 25); the arithmetic reproduces; eight monthly fan-site figures matched.
+
 ## The whole story
 
 Disney Vacation Club (DVC, Disney's timeshare business) takes back owners' contracts when they stop paying their Disney loan or their annual dues. The fan site DVCNews began naming these take-backs for one resort, Riviera, only in 2026. That was a change in what the site reports, not a new event. Its own monthly figures let me rebuild the Riviera series back to 2019, and the rebuilt figure matches the site's stated number in all 8 months where both exist. Riviera take-backs rose from about 10,000 to 18,000 points a year in 2022 and 2023 to about 26,000 in 2024, 38,600 in 2025 and 42,100 in January to October 2026 (+25% on the same months of 2025). As a share of Riviera points owned by members, that is 0.30% a year at December 2022, 0.69% at December 2025 and 0.77% at October 2026. The rise has flattened since about March 2026.
