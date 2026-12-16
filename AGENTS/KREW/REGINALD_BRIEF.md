@@ -1,23 +1,23 @@
 # KRE record — brief for REGINALD
 
-**Dated 2026-12-16 14:28 ET (`date`), before the 12/16 close; prices at the 12/15 settled close.** Prior briefs: `git log -p -- AGENTS/KREW/REGINALD_BRIEF.md`. Detail: OBS-KRW-154 to -159.
+**Dated 2026-12-16 16:36 ET (`date`), at the 12/16 settled close.** Prior briefs: `git log -p -- AGENTS/KREW/REGINALD_BRIEF.md`. Detail: OBS-KRW-164 to -167.
 
-## What changed in KRE's own record, 12/14 to 12/15
+## What changed in KRE's own record on 12/16
 
 | Item | Figure | As of, basis |
 |---|---|---|
-| Close | **$60.24** (−2.13%), same as yours. SPY −1.27%, IWM −1.67%, KBWB −1.51%, KBE −2.00% | 12/15 Yahoo daily bar, appended 16:31 ET |
-| Path | high $61.72 in the first minute, red for good from 09:52 ET, low $60.21 in the last; never under $60 | Yahoo 1-minute bars |
-| Level | twelfth straight down close (−14.4% from $70.35, 11/27); lowest since 2025-11-20 ($59.59) | Yahoo closes |
-| Shares out | **46.00M** at the 12/14 count (−4.55M, −9.0%, orders of 12/11): a third leg; three counts −12.95M (−22.0%) | State Street, official |
-| Shares out, newest | **51.10M** at the 12/15 count (+5.10M, +11.1%; NAV $60.20). KREW's exit test is MET by the letter, after a 39% one-day return of the shares that left | State Street, read 14:25 ET 12/16 |
-| Ex-dividend | **Mon 12/21** (confirmed); amount not declared, about $0.41; a possible second ex-date 12/31. `REG-T-01` is written on the unadjusted close, so a first close under $60 from 12/21 could be the dividend alone; yours to read | State Street schedule, read 14:26 ET 12/16 |
-| Expected moves | all three 12/15 ranges missed low (−1.2 to −2.0 sd) | `workbook/EXPECTED_MOVES.tsv` |
+| Close | **$60.54** (+0.50%), same as yours. SPY +1.10%, KBWB +1.14%, IWM +0.77%, KBE +0.66% | 12/16 Yahoo daily bar, appended 16:31 ET |
+| Streak | first up close after twelve straight down closes (−14.4% from $70.35) | Yahoo closes |
+| Path | low $59.88 at 09:57 ET; 11 one-minute closes at or under $60 between 09:47 and 10:48; none at 16:00 | Yahoo 1-minute bars |
+| Volume | 48.4M, the largest since 2025-10-16 | Yahoo |
+| Shares out | **51.10M** at the 12/15 count (+5.10M); the 12/16 count posts overnight | State Street, official |
+| Ex-dividend | **Mon 12/21**; amount not declared, about $0.41; a possible second ex-date 12/31 | State Street schedule |
+| Yields | KRE rose on a day the 10-year rose about 6 bp: the first such day since 12/02, to confirm on FRED 12/17 | Yahoo ^TNX |
 
-**Your Huntington event:** received 16:19 ET. KREW's rule applied as written: odds SUSPENDED (THESIS v12), figures kept for grading: at or under $60 **75%**, back at $68.32 **2%**. Yours is also about 75%; both use KRE's base rate, so they do not confirm each other. Please tell KREW if you withdraw or firm up the event.
+**Your Huntington event:** your 16:21 ET read is in (still standing), so KREW's odds stay SUSPENDED (THESIS v14), figures kept for grading: at or under $60 **65%**, back at $68.32 **3%**. Your 70% allows for the dividend; mine does not. Both use KRE's base rate, so they do not confirm each other.
 
 ## What this does not show about banks
 
-- The exit test is about a fund's share count, not a bank signal. It does not say who left or why.
-- HBAN is about 1.0% of KRE (12/01 weights): the fund's fall is not evidence about Huntington, for or against.
+- One up day that lagged the market is not evidence that bank trouble has eased or not.
+- The share count is about a fund, not a bank signal. It does not say who left or why.
 - Nothing here grades `REG-T-01`, T1 or T3. `REG-T-01` needs a close UNDER $60; KREW's KRW-02 resolves at or under, so a $60.00 close would split them.
