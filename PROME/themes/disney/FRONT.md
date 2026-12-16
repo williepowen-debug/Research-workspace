@@ -14,7 +14,7 @@ The mechanism is supported and nothing has cracked. Disney's US parks and ESPN, 
 | 2 | Costs keep growing | **Partly** | 2026-12-15 | US parks costs +5.5%, then about +6.7% excluding the extra week (the second is a reader's estimate). A $3B savings plan by fiscal 2029 that management says it will "adjust" | [RC L1590 to L1700 · P; FP L139 · D-reader] [T4 L424 to L426, L1128 to L1153 · P] |
 | 3 | A slowdown hits profit hard | **Supported, two cases plus Universal** | 2026-12-15 | Revenue +2% to +3% went with US parks profit −5% to −6% (Apr to Jun 2024; Oct to Dec 2024, a hurricane quarter). Universal's parks Jul to Sep 2026: revenue −$120M, adjusted EBITDA −$160M (−17.1%), worldwide | [FP L71, L73 · P cited, filings not on disk] [CATO L51 · P cited, not on disk] |
 | 4 | Price power is cracking | **Early signs only** | 2026-12-15 | 2027 public offers match 2026's ($40 / $75 / $150 a night; room-only maximum 25%). Spending-per-visitor growth slowed from +5% (fiscal 2025) to +4% (fiscal 2026) | [CATO L41 to L43 · P, Disney's offer pages] [10K L4320 to L4352 · P] |
-| 5 | The trip-taking household is weakening | **Not yet measured** | opened 2026-12-15 | CARL's read launched 2026-12-16 10:02 ET; not delivered. Tests so far found no cutback: Disney US hotel occupancy 82% (fiscal 2022) to 88% (fiscal 2026) | [10K L4320 to L4352 · P; HH raw_disney_domestic_hotel_metrics_10k.tsv · P] |
+| 5 | The trip-taking household is weakening | **Measured: no stress; one early soft sign** | 2026-12-16 | Card balances going 90+ days late, top income quarter of zip codes: 4.40% (2026 Q3) against a 4.65% peak. Higher-income third now the slowest card spender: +4.6% against +5.9% for the lower third, three months to November. Disney US hotel occupancy 82% (fiscal 2022) to 88% (fiscal 2026) | [CARL L36, L46, L47 · P, New York Fed] [CARL L37, L49 · S, one bank's customers] [10K L4320 to L4352 · P] |
 | 6 | Weaker operators broke first | **Supported** | 2026-12-15 | Six Flags −61.8% from its one-year closing high to 2026-12-14, −65.5% to 12-15 | [SC · S, one vendor] |
 | 7 | Disney's own numbers show it | **No** | 2026-12-15 | Walt Disney World resort bookings "pacing up" on 2026-11-17 | [T4 L852 to L854 · P] |
 | 8 | Disney's share price shows it | **No; two down days** | 2026-12-16 | +27.1% from 10-06 to 12-14; −1.88% on 12-15 to $129.72; −3.97% at about 09:50 ET on 12-16, of which about 0.8 points is the $1.00 dividend | [TR 2026-10-06, 12-14, 12-15 · S] [LIVE 09:50 ET · S] [10K L5342 · P for the $1.00; record date RTTNews · S] |
@@ -46,7 +46,7 @@ The mechanism is supported and nothing has cracked. Disney's US parks and ESPN, 
 
 | Question | Who | When |
 |---|---|---|
-| Is the trip-taking household weakening? | CARL | running today |
+| Does the soft sign at the top income group confirm? | CARL | Conference Board December (12-22 or 12-29); Bank of America January (about 2027-01-12) |
 | Is anything worth holding while waiting, and what does being early cost? | TERRY (six packets, no answer) | not dated |
 | Disneyland and Southern California | a reader | running today |
 | Is the foreclosure rise Disney's or every timeshare lender's? | a reader | running today |
@@ -97,6 +97,7 @@ All paths are under `PROME/themes/disney/` unless absolute. "L" is a line number
 | ME | `reports/2026-12-15_marvel-and-espn/REPORT.md` |
 | TR | `tracker/closes.csv` (Yahoo Finance via yfinance, dividend-adjusted, one vendor) |
 | SC | `tracker/SOURCED_CHECKS.md` and `tracker/raw_sourced_checks_closes.csv` |
+| CARL | `/home/willi/Research-workspace/AGENTS/CARL/research/2026-12-16_wake-disney-household/REPORT.md`; summary at `desk-notes/2026-12-16_CARL.md` |
 | LIVE | a live vendor pull at the stated time; cannot be re-checked on disk |
 | LEDGER | `reports/2026-12-16_citation-audit/LEDGER.md` (row or probe named) |
 
