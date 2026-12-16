@@ -95,7 +95,7 @@ Wed 12/16 the routine and bands; a KRE close at or under $60.00 (KRW-02); index 
 
 ## BOTTOM LINE — 2026-12-16 14:28 ET (Wed 12/16 before the close, krew-20e; PROME prome-20e)
 
-- **WORK:** DOCKET line 1668, the part that does not need today's close: the 12/15 share count (exit leg MET), THESIS v13, view, brief, CATO RC15-1 fixed, ex-dividend date confirmed and the letters' readings written, file labels (line 1636), OBS-KRW-160..163, inbox 2 to 0.
+- **WORK:** DOCKET line 1668, the part that does not need today's close: the 12/15 share count (exit leg MET), THESIS v13, view, brief, CATO RC15-1 fixed, ex-dividend date confirmed and the letters' readings written, file labels (line 1636), OBS-KRW-160..163, inbox 3 to 0.
 - **CHECKS:** corrections rc 0, ledger staleness rc 0, read cap rc 0 (boot); KRW-02, -03 OPEN, resolve 12/31. Not graded today.
 - **DELIVERY:** `PROME/inbox/2026-12-16_from-KREW_preclose-exit-met-exdividend.md`; TERRY packet `AGENTS/TERRY/inbox/2026-12-16_from-KREW_view-v13-exit-test-met.md`; REGINALD reads the brief.
-- **OPEN:** the 12/16 close routine (tonight); Huntington event still stands, so the odds stay suspended; the event-rule question is with Will; whiteboard two closes behind; CBSH basis in OBS-KRW-152.
+- **OPEN:** the 12/16 close routine (tonight); Huntington event STILL STANDS (REGINALD, 14:27 ET 12/16; re-tested after tonight's close), so the odds stay suspended; the event-rule question is with Will; whiteboard two closes behind; CBSH basis in OBS-KRW-152.
