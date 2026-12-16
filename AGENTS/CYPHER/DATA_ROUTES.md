@@ -13,7 +13,7 @@
 | NVD API 2.0 | REACHABLE (DEWEY pulled Q3 counts) | Disclosure volume. ⚠️ NVD's 2026 severity counts are unusable (scoring backlog): never cite a 2026 "critical CVE" count |
 | Vendor advisories · CERT/NCSC pages · Mozilla Bugzilla | Mixed per host | Event confirmation |
 | Verisk PCS cyber catastrophe designations | ⛔ subscription — expect `MIRROR-WALLED` | Row 6 (SHADE's consequence) |
-| NYDFS industry letters (`dfs.ny.gov/industry_guidance/industry_letters/`) | **REACHABLE by WebFetch** (CYPHER read the 10/22 PHP letter); the 10/22 403 was **curl-specific** (DEWEY) | Row 5. Re-recorded 2026-10-22 — no longer a data wall |
+| NYDFS industry letters (`dfs.ny.gov/industry_guidance/industry_letters/`) | **REACHABLE by WebFetch** (CYPHER read the 10/22 PHP letter); the 10/22 403 was **curl-specific** (DEWEY) | Row 5. Re-recorded 2026-10-22 — no longer a data wall. **Refused on 2026-12-15 evening** (`research/2026-12-15_evening-boot/RECORD.md`): one ordinary try per session (root Blocked sites rule), else another source |
 | X / social posts | Leads only | Never confirmation (guardrail 3) |
 
 ## Reader quirks recorded 2026-10-22 (first live session)
