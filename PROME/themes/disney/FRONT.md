@@ -49,7 +49,7 @@ The mechanism is supported and nothing has cracked. Disney's US parks and ESPN, 
 | Does the soft sign at the top income group confirm? | CARL | Conference Board December (12-22 or 12-29); Bank of America January (about 2027-01-12) |
 | Is anything worth holding while waiting, and what does being early cost? | TERRY (six packets, no answer) | not dated |
 | Disneyland: read and checked 2026-12-16. Prices look capped in Anaheim (middle tiers +$5, the rest unchanged in October 2026), but competition and the attraction cycle fit as well; Disney publishes no Disneyland-only figure. Moves no link | `reports/2026-12-16_disneyland-southern-california/` (banner first) | closed for now |
-| Is the foreclosure rise Disney's or every timeshare lender's? | a reader | running today |
+| Is the foreclosure rise Disney's or every lender's? Checked 2026-12-16: the paper carries one law firm's clients only, so no industry answer. Within that group Disney's unpaid-dues notices led in every window by at least 21 points; loans led in most windows, not all | `reports/2026-12-16_timeshare-foreclosures-industry/` (banner first) | open: do these clients' notices also print in other papers? |
 | Which ESPN contract expires in fiscal 2027? | not assigned | not dated |
 
 ## Next dates

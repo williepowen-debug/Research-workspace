@@ -31,6 +31,7 @@ Each report keeps its body unchanged and opens with a banner. The banner is the 
 | `2026-12-15_crowding-and-hotel-mix` | 7 | Profit sensitivity is $143 million to $446 million per 5% fall in off-site visitors. The hotel gap opened July to September 2025 |
 | `2026-12-15_old-media-group-move` | 5 | The split of Disney's rise cannot be pinned down from prices. 2026-12-07 was a shared day with old media |
 | `2026-12-16_disneyland-southern-california` | 10 | The $104 day is unchanged since about 2018, not a three-year freeze. Discounts were reshuffled, not simply richer. Anaheim's hotel tax for the year to June 2026 is UNKNOWN. PROME gave Will the first two as provisional at 10:17 ET 12/16 before the check |
+| `2026-12-16_timeshare-foreclosures-industry` | 8 | Do not quote "Disney +54% against others −11%": it is the widest of twelve windows. Disney's 2026 loan notices are flat, not −5%. PROME gave Will both as provisional at 10:18 ET 12/16 before the check |
 | `2026-12-15_vacation-club-foreclosures` | 7 | The 2026 direction of loan defaults is unresolved (window-dependent). Default notices are a subset; notices of sale are the complete series. The $14.5 million is whole debt, about 1.22 times principal |
 
 ## C. Corrections from the citation audit
