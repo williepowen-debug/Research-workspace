@@ -1225,3 +1225,8 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-15	REGINALD	SIG-W-20261215-038	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE; caveat starts with the 12/15 reading, posted 12/16 (cloud and other machines not visible)
 2026-12-16	SHADE	SIG-W-20261216-001	NONE	L1-UNKNOWN	NO	NA	NA	NA		PRIORITY; not live per ListAgents 12/16 about 10:11 ET (cloud and other machines not visible); PROME told by message at closeout
 2026-12-16	CORAL	SIG-W-20261216-002	NONE	L1-UNKNOWN	NO	NA	NA	NA		ROUTINE; not live per ListAgents 12/16 about 10:11 ET (cloud and other machines not visible); no registered line reached; reads at next CORAL boot
+2026-12-16	FALCON	SIG-W-20261216-003	DOCKET line 1660 (FALCON wake due 12/16); USO held, US market open	L1.L2.L3a	YES	NA	NA	NA		Not in ListAgents 12:40 ET; no FALCON touch open in ORCH_INFLIGHT for 12/16; last authored commit 12/15 09:06 ET; cloud and other machines not visible. Pointer sent to PROME after the commit
+2026-12-16	ISHM	SIG-W-20261216-004	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not listed; last closeout 12/16 10:08 ET. Monthly data, nothing decays today
+2026-12-16	HANS	SIG-W-20261216-004	DOCKET HANS wake Thu 12/17 after 05:00 ET	L1-UNKNOWN	NO	NA	NA	NA		Not listed; its own wake precedes the ECB decision, so no doorbell needed
+2026-12-16	CORAL	SIG-W-20261216-006	NONE	IN-FLIGHT	NO	NA	NA	NA		PROME touch opened 12/16 11:36 ET; forecast got better at Arcadia
+2026-12-16	LIQUID	SIG-W-20261216-007	DOCKET LIQ-12 read after 13:30 ET 12/16	L1-UNKNOWN	NO	NA	NA	NA		Not listed; its own dated row today carries it
