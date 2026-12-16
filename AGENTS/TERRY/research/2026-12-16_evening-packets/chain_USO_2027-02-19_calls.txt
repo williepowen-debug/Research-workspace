@@ -1,0 +1,60 @@
+Wed Dec 16 17:39:47 EST 2026
+TERRY live option-chain fetch
+=============================
+Data only — no broker access, no execution recommendation.
+
+Underlying: USO  Spot: 132.34 (as-of 2026-12-16 17:39)
+Expiry: 2027-02-19  Type: call  Rows: 25
+Greeks (Delta/Theta): N/A — yfinance does not provide them.
+
+Strike   Mny%    T  Bid    Ask    Mark   Sprd%   IV%     Vol    OI     Flag      LastTrade
+-------  ------  -  -----  -----  -----  ------  ------  -----  -----  --------  ----------------
+ 110.00   -16.9  C  24.10  24.50  24.30    1.65   45.89     17     42  -         2026-12-15 10:39
+ 115.00   -13.1  C  19.85  20.20  20.02    1.75   42.98     10    360  -         2026-12-16 12:23
+ 120.00    -9.3  C  15.95  16.30  16.12    2.17   41.13      2     26  -         2026-12-15 12:16
+ 125.00    -5.5  C  12.50  12.85  12.68    2.76   39.87     50     93  -         2026-12-16 12:19
+ 130.00    -1.8  C   9.55   9.95   9.75    4.10   39.27     32    191  -         2026-12-16 15:34
+ 135.00     2.0  C   7.25   7.40   7.33    2.05   38.25      8     82  -         2026-12-16 15:57
+ 140.00     5.8  C   5.25   5.60   5.42    6.45   38.62    150    318  -         2026-12-16 15:45
+ 141.00     6.5  C   4.95   5.30   5.12    6.83   38.76     30     17  -         2026-12-16 09:33
+ 142.00     7.3  C   4.65   5.00   4.83    7.25   38.82     13     35  -         2026-12-16 15:51
+ 143.00     8.1  C   4.35   4.70   4.53    7.73   38.81     60    104  -         2026-12-15 14:44
+ 144.00     8.8  C   4.15   4.45   4.30    6.98   38.97      1     37  -         2026-12-16 15:16
+ 145.00     9.6  C   3.90   4.20   4.05    7.41   39.06     52   2858  -         2026-12-16 15:16
+ 146.00    10.3  C   3.65   3.95   3.80    7.89   39.10     42     20  -         2026-12-16 12:14
+ 147.00    11.1  C   3.40   3.75   3.58    9.79   39.33      3     35  -         2026-12-14 12:28
+ 148.00    11.8  C   3.20   3.55   3.38   10.37   39.49     14     23  -         2026-12-16 09:44
+ 149.00    12.6  C   3.05   3.30   3.17    7.87   39.33     14     81  -         2026-12-16 09:44
+ 150.00    13.3  C   2.90   3.15   3.02    8.26   39.66    142   1851  -         2026-12-16 15:41
+ 151.00    14.1  C   2.73   2.98   2.85    8.76   39.82      6    168  -         2026-12-16 09:44
+ 152.00    14.9  C   2.58   2.79   2.69    7.82   39.81      8     54  -         2026-12-16 09:44
+ 153.00    15.6  C   2.44   2.66   2.55    8.63   40.10      9     42  -         2026-12-16 14:19
+ 154.00    16.4  C   2.30   2.52   2.41    9.13   40.28      1     12  -         2026-12-14 09:30
+ 155.00    17.1  C   2.18   2.37   2.28    8.35   40.36     68    282  -         2026-12-16 15:39
+ 156.00    17.9  C   2.06   2.25   2.16    8.82   40.56      1     21  -         2026-12-15 10:50
+ 157.00    18.6  C   1.95   2.16   2.06   10.22   40.93     23     36  -         2026-12-16 12:03
+ 158.00    19.4  C   1.85   2.06   1.96   10.74   41.20     22     67  -         2026-12-15 14:00
+
+TERRY liquidity flags
+- Wide spread rows >15% of mark: 0
+- Thin OI rows <100 OI: 17
+
+TERRY quote sanity
+  ✓ no quote defects: no locked, crossed, dead or no-bid rows; strike monotonicity holds
+
+Freshness: freshest trade in set = 2026-12-16 15:57 (fetch 2026-12-16 17:39).
+
+⚠️  BID/ASK AGE IS UNKNOWN AND UNKNOWABLE FROM THIS FEED.
+   The spot above is Yahoo-declared real-time. The option bid/ask carries NO
+   timestamp and no delay flag, and is NOT proven contemporaneous with it.
+   ⛔ THESE ARE SCREENING MARKS, NOT FIRE-TIME MARKS. Take the price you
+      actually transact on from the BROKER chain. (2026-09-11: this tool read
+      ~10% high on the bid vs the broker, on the side being sold.)
+
+🔴 DIRINC — 1 row(s) moved OPPOSITE the printed spot since the last --no-cache pull:
+        265.0 C  spot -4.049 but mark +0.010  [prev pull 10:50:23]
+     Delta has a sign; this is the shape of a quote reflecting an OLDER market state.
+     ⚠️  ADVISORY, never fatal — an IV move can do this legitimately. It is evidence,
+        not proof, and a flag cannot recover the true bid. Go to the broker.
+Trade-card reminder: feed these into a fire card's LIVE-MARKS block; execution still requires Will approval.
+Wed Dec 16 17:39:50 EST 2026

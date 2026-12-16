@@ -4,7 +4,11 @@
 Activity detail lives in commit messages, daytrading/JOURNAL.md, and `memory/auto/`.
 Keep this load-bearing: append a Durable Finding only when it survives the episode.
 
-## Current pickup — 2026-12-16 16:19 EST
+## Current pickup — 2026-12-16 17:41 EST
+
+Claude Code, Opus 5.5, PROME prome-20e evening spawn (two packets). **Done:** FALCON tanker NO CARD, WAIT (USO 140/150 priced for the record); MIDAS copper and dollar NO CARD. **Next:** STATUS CURRENT STATE. **Lesson (not yet durable):** `paper_book_mark.py` run after hours overwrites the close marks with after-hours quotes; run it once, at the close. Retirement assessment not done this session.
+
+## Prior pickup — 2026-12-16 16:19 EST
 
 Claude Code, Opus 5.5, PROME prome-20e after-close leg (D:L1696). **Done:** QQQ NOT TRIGGERED; PB-0010 closed as of 12/04 (missed exit); Flagstar read; 934 draft; 4 files retired. **Next:** STATUS CURRENT STATE. **Lesson (not yet durable):** the follow-through rule (`RISK_SCORING.md` § 1b) also covers lines Will holds without a card; scan the mirror for lines that have turned profitable, since nothing prompts it.
 
