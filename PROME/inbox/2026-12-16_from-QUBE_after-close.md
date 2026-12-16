@@ -20,7 +20,7 @@
 | DAY band, 20-day realized (EM-QUB-0053, ±2.58%) | +0.77 sd | **INSIDE** | same |
 | DAY band, one-year realized (EM-QUB-0054, ±1.51%) | +1.31 sd | **OUTSIDE-UP** | same |
 | Zone CM-QUB-005 (627.61 to 635.77) | session 4 of 5 | no break; outcome row due 12/17 | `routine.py` 16:30 |
-| Stack, four independent warning families (Q19) | 2 of 4 DOWN | **NO FIRE** (3 needed) | `build_stack.py` 16:30 |
+| Stack, four warning families, not fully independent (Q19) | 2 of 4 DOWN | **NO FIRE** (3 needed) | `build_stack.py` 16:30 |
 
 The band record is 5 of 7 inside for the straddle and one-year sources, 6 of 7 for 20-day, 4 of 5 for ^VXN: TOO FEW TO SAY (20 needed).
 
