@@ -94,11 +94,12 @@ LOOKBACK_DAYS = 7
 CONTROL_DAYS = 120           # build check: 18 Item 1.05 8-Ks in 2026-07-01..10-22
 KEV_URL = "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json"
 EDGAR_URL = "https://efts.sec.gov/LATEST/search-index"
-CYBER_801_Q = '"cybersecurity incident" OR ransomware OR "unauthorized third party" OR "threat actor"'
+CYBER_801_Q = ('"cybersecurity incident" OR ransomware OR "unauthorized third party" OR "threat actor" OR '
+               '"security event"')  # 2026-12-15: "security event" added (MetLife 8-K missed, CYB-INC-131)
 CYBER_801_ITEMS = {"8.01", "7.01", "9.01"}   # build check 2026-10-23: 468 term hits / 120d -> ~45 kept, Quest 10/22 among them
 EDGAR_PAGE, EDGAR_MAX_PAGES = 100, 5
 # Leg 9 boilerplate test (calibration 2026-10-29: research/2026-10-29_wave-recheck/BOOT_LEG9_CALIBRATION.md).
-CYBER_TERM_RE = re.compile(r"cybersecurity incident|ransomware|unauthorized third part|threat actor", re.I)
+CYBER_TERM_RE = re.compile(r"cybersecurity incident|ransomware|unauthorized third part|threat actor|security event", re.I)
 INCIDENT_NEAR_RE = re.compile(
     r"\b(discover(ed|y)|detect(ed|ion)|identified|became aware|becoming aware|learned|experienced|sustained|"
     r"gained (unauthorized )?access|exfiltrat\w*|activated (its|the)|incident response|notified law enforcement|"

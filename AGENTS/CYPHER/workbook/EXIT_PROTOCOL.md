@@ -61,3 +61,13 @@ CISA KEV v2026.10.26 lists both PHP2Shell root CVEs (dateAdded 10/26): row 2 FIR
 - **R1 state: MECHANICAL (Log4Shell-shaped).** Per the rule, rows stay open and nothing is closed; a row 1 FIRE after 11/20 flips the stance back the same session.
 - **Disagreement recorded (the rule applied as written):** the quiet is a quiet about NAMES. Under it sit three vendor-confirmed but unnamed compromise sets (Palo Alto/Dream ~.02% of installed base, CYB-INC-047; Check Point with a wiper, CYB-INC-070). Read: mechanical for banks, with confirmed unnamed compromises outstanding, never "no damage". The late-naming tail is graded by CYP-07 (45%, 12/31) and CYP-02 (2027-01-31).
 - No score, band or gate moved (VX 25/40 raw, 16/40 adjusted). No P1 packets owed (the MOVEit branch carries them). Evidence: `research/2026-11-20_r1-flip-test/RECORD.md`.
+
+## R1 — WAVE-2026-12 (NemesIIS, CVE-2026-142748): opened 2026-12-15
+
+| Field | Content |
+|---|---|
+| State 2026-12-15 | **SYSTEMIC-WATCH for organisations at large; mechanical for banks so far.** The October wave's toward-MOVEit test (a named victim by disclosure +30 days) is already met here at +7 days (Trend Micro, CYB-INC-134), so it cannot serve as this wave's forward test |
+| Question still open | Does it reach a US bank, credit union or core / digital-banking vendor? Prior: no (0 of 5 past waves systemic for banks, KB-CYP-001); MOVEit did reach about 132 banks, through suppliers (KB-CYP-004) |
+| Flip toward the bank channel | Row 3 or row 4 of WAVE-2026-12 moves from its 2026-12-15 NOT-FIRED to FIRED on or before **2027-01-07** (disclosure +30 days). Consequence: P1 REGINALD, GIBBS, SHADE, PROME the same session |
+| Flip toward mechanical-for-banks | At **2027-01-07** rows 3 and 4 are both still NOT-FIRED from that state, each with a dated re-check inside 2026-12-31..2027-01-07. Outside that window = NO-VERDICT. A later fire flips it back |
+| Basis | PROVISIONAL, written by CYPHER 2026-12-15; no gate or prediction is registered on it |
