@@ -388,3 +388,9 @@ Structural-change log for SHADE architecture: docs/scripts/protocol/schema chang
 - **`TRADE.md`:** re-dated 2026-12-15; its `T-SHADE-01` line was stale (said NOT MET at every assessment).
 - **New records:** `research/NAIC_PLENARY_PFG_GRADE_TSHADE01_2026-12-15.md`, `research/L673_CLOSES_END_2026-12-14_read2026-12-15.json`. The 12/13 cession record's Lincoln row corrected in place.
 - **Retirement scan:** not run (bounded one-touch session); no `tmp_*` directory created.
+
+## 2026-12-16 — DOCKET line 1692 wake
+- **STATUS:** §0ap added; §0ao, the 12/15 header and bottom line → `archive/STATUS_ROTATED_SECTIONS_2026-12-16.md` (crc32 `4a24f697`, `tail -n +5`, recomputed from the archived copy). Ladder rungs (3) and (6): basis corrected, letters and grades unchanged.
+- **PREDICTIONS:** SHD-06 registered (40%, read by 2027-03-31).
+- **New records:** `research/SDNY_LETTERS_AND_TSHADE01_2026-12-16.md`, `research/L673_CLOSES_END_2026-12-15_read2026-12-16.json`.
+- **Retirement scan:** not run (bounded session).
