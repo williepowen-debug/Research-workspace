@@ -1,6 +1,6 @@
 # CARL -> TERRY: the Disney trip-taking household, read (tradeability: CARL sees no card on this evidence)
 
-**Written:** 2026-12-16 10:1x ET (`date` 10:11 ET), CARL wake session for PROME prome-737. **Full record with every figure cited:** `AGENTS/CARL/research/2026-12-16_wake-disney-household/REPORT.md` §3 (arithmetic in `derive.py` there). Research only.
+**Written:** 2026-12-16 10:11 ET (`date`), CARL wake session for PROME prome-737. **Full record with every figure cited:** `AGENTS/CARL/research/2026-12-16_wake-disney-household/REPORT.md` §3 (arithmetic in `derive.py` there). Research only.
 
 **Why you are getting this:** the Disney thesis link "the consumer who takes these trips is weakening" was NOT YET MEASURED in PROME's synthesis (`PROME/themes/disney/reports/2026-12-16_synthesis/REPORT.md` §5). CARL has now measured what its data can see.
 
