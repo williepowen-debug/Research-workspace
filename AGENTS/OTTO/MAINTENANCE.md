@@ -15,6 +15,10 @@ routine content edits. Archive to `archive/` if it grows past ~300 lines (SAM ca
 ---
 
 
+### 2026-12-15 s064 — `panel_10d.py`: rounding, signs, and a worse re-read (PROME D:L1677, CATO RC15-6 residue)
+
+**Trigger:** CATO's independent read of the s063 repair left two limits. **What changed:** the 0.0051 tolerance is replaced by exact two-decimal rounding; a value printed as a negative is refused on every field of all three issuers; `merge()` keeps the earlier row when the same filing comes back with a figure missing, lists it, and an amendment's blank stands unfilled; new flag `--accept-blanks`; the run now ends with code 1 when a filing was not read, came back worse, or blanked a figure (it was 0). `--selftest` 43 → 63. Conditions written first: `research/2026-12-15_santander-loss-reader/ACCEPTANCE_2.md`. **Files touched:** `scripts/panel_10d.py`, `workbook/PANEL_10D_SCHEMA.md`; the ledger is byte-identical. **Boot-impact:** none. **Lessons:** the overwrite hole was patched once on 8/27 for an all-blank read only; a partial blank passed through it for three and a half months.
+
 ### 2026-12-15 s063 — `panel_10d.py` Santander loss reader repaired (PROME D:L1675, CATO RC15-6)
 
 **Trigger:** CATO found the reader takes the opening cumulative loss. **What changed:** the "(end of period)" qualifier is part of the label; the issuer's printed ratio is read and must agree with closing dollars / original pool, else the cell is EMPTY with a named miss; a label carrying two values is refused; the live positive control went from one Exeter exhibit to three (two Santander, one per line-number layout); `--selftest` went from 12 to 43 checks, 15 saved exhibits included. Acceptance conditions written first: `research/2026-12-15_santander-loss-reader/ACCEPTANCE.md`. **Files touched:** `scripts/panel_10d.py`, `workbook/PANEL_10D.tsv` (57 rows through the writer), `workbook/PANEL_10D_SCHEMA.md`. **Boot-impact:** none. The selftest reads `research/2026-10-19_quickwins/sources/SDART_*` and `research/2026-12-15_10d-november/raw/SDART_*`: do not archive them. **Lessons:** the control tested one shelf and was reported as if it covered the panel.

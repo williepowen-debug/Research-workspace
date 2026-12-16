@@ -1,6 +1,6 @@
 # OTTO MEMORY
 
-**Updated:** 2026-12-15, s063. Boot navigation and continuity; live metrics belong to STATUS/workbooks. Mistake patterns live in boot-read `LESSONS.md`. Prior memory preserved byte-for-byte in `archive/MEMORY_2026-10-19_pre-s031.md`; old entries are history, not pending work.
+**Updated:** 2026-12-15, s064. Boot navigation and continuity; live metrics belong to STATUS/workbooks. Mistake patterns live in boot-read `LESSONS.md`. Prior memory preserved byte-for-byte in `archive/MEMORY_2026-10-19_pre-s031.md`; old entries are history, not pending work.
 
 ## Desk boundaries
 - OTTO owns auto-fraud mechanisms, collateral evidence and identification of exposed counterparties. REGINALD owns bank sizing; BROCK owns CRMT financing grades and BDC marks; TERRY constructs trades and Will decides.
@@ -40,18 +40,17 @@
 
 - **SEC contact (WQ-600 A, moved 12/07 s058):** `scripts/panel_10d.py` and `scripts/shelf_halt_monitor.py` read the contact from the shared helper `scripts/sec_contact.py` (repo root; value in the gitignored `FORGE/tools/market-data/.env`); never print it. One test request 12/07 returned HTTP 200. The four 10/19 research scripts (`research/2026-10-19_quickwins/fetch_mtb.py`, `research/2026-10-19_L708/primary_evidence.py`, `.../collect_sources.py`, `research/2026-10-19_readiness/collect.py`) still hard-code the old address: dated records, left as they are, never run as they stand. EDGAR is no longer held.
 
-## LAST SESSION — s063, Tue 2026-12-15 18:13–18:21 ET (Claude Code, Opus 5.5; spawned by PROME prome-436, DOCKET line 1675)
-- **CATO RC15-6 confirmed, 15 of 15 exhibits:** `panel_10d.py` read Santander's OPENING cumulative loss. Repaired; 57 of 57 SDART `cnl_pct` cells up 0.06 to 0.39pp; nothing else in the panel moved (ML-454, `research/2026-12-15_santander-loss-reader/READOUT.md`).
-- **No conclusion changed:** V4 🟠 3, composite 31, turn not fired on Santander; same-age loss gap +1.05pp (10.42 vs 9.37), still about 11% more.
-- Fix tested by OTTO, **not independently verified**. Corrections sent to RED, NEXUS, WALTER (card 018), PROME. Bridgecrest still not on file at 18:19 ET.
+## LAST SESSION — s064, Tue 2026-12-15 20:19–20:25 ET (Claude Code, Opus 5.5; Will's window)
+- **The s063 Santander correction is independently verified:** CATO, 57 of 57 cells at the SEC exhibits (5dd6916cd1).
+- **CATO's two reader limits closed (ML-455):** exact rounding, negatives refused on every field, a worse re-read of the same filing keeps the earlier row and exits 1 (`--accept-blanks` overrides). 168 exhibits re-read, 840 of 840 cells unchanged. This second repair is tested by OTTO only.
+- No score moved. Bridgecrest not on file at 20:25 ET.
 
-## SESSION BEFORE — s062, 2026-12-15 midday: Santander November 10-Ds, turn not fired (mean +0.47, smallest +0.017); V4 🔴 → 🟠 on the same-age read; Chu conference continued to 12/16; Bridgecrest not on file; WINTERKORN run.
+## SESSION BEFORE — s063, 2026-12-15 18:13–18:21 ET: CATO RC15-6 confirmed; `panel_10d.py` had read Santander's opening loss balance; 57 of 57 cells up 0.06 to 0.39pp; same-age gap +1.05pp (10.42 vs 9.37); corrections sent to RED, NEXUS, WALTER, PROME (ML-454).
 
 ## NEXT SESSION — keep last
-0. **Inbox:** census first; 0 and 0 at s063. Will owes the Tricolor export from Dkt 1516 on, plus the Dkt 1408 PDF (WILL_QUEUE 858): without it the 12/10 mediation, the 12/16 D&O hearing and Holman's November application stay ungraded.
+0. **Inbox:** census first; 0 and 0 at s064. Will owes the Tricolor export from Dkt 1516 on, plus the Dkt 1408 PDF (WILL_QUEUE 858): without it the 12/10 mediation, the 12/16 D&O hearing and Holman's November application stay ungraded.
 1. **Thu 12/17 (or first wake after Bridgecrest files):** `panel_10d.py --only BLAST`, grade the turn rule's CARVANA leg. Deadline about 12/30.
 2. **Chu:** all three docket ids for the 12/16 conference (the last entry took six days). Open: rulings' content (transcript), NPA witness (ECF 208), written trial date.
 3. **Tue 12/22:** Equifax `-dec-2026` / `-december-2026` (OTTO-10); WINTERKORN run due; FB MOR 12/21; FB Dkt 3669 outcome.
 4. **Dated:** 12/28 FB admin-claim hearing · ~12/30 EART November (OTTO-34; Exeter same-age pairs) · 12/31 grades (OTTO-33 at 15%: if FALSIFIED, V3's downgrade trigger fires).
-5. **Owed by 12/22:** an independent read of the s063 Santander reader fix (PROME or CATO to assign); decide whether a re-read that loses a field may overwrite a good cell in `panel_10d.py`.
-6. **Owed:** THESIS C2/C3/C8 since 12/11 (V1's override reason included; add residue R2) · CATALYSTS under 32,550 B by 12/31 · D2 THESIS restructure 2027-01-08 · B1 2027-01-31 · charter residue (Law360/Kroll pointers).
+5. **Owed:** THESIS C2/C3/C8 since 12/11 (V1's override reason included; add residue R2) · CATALYSTS under 32,550 B by 12/31 · D2 THESIS restructure 2027-01-08 · B1 2027-01-31 · charter residue (Law360/Kroll pointers).

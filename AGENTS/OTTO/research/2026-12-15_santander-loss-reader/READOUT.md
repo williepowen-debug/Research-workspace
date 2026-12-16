@@ -39,5 +39,16 @@ The only cumulative-loss control was an Exeter exhibit, reported as "control PAS
 ## 6. Repair state
 - **IMPLEMENTED:** the "(end of period)" label is required; the cell carries the issuer's printed ratio only if closing dollars / original pool reproduces it; missing, conflicting or disagreeing values leave it EMPTY with a named miss.
 - **TESTED (by its author):** selftest 43 of 43: 15 saved texts, the 9 saved HTML files, both line-number layouts, 6 counterexamples. Live controls pass on 3 exhibits. `ACCEPTANCE.md` A1 to A7 met.
-- **INDEPENDENTLY VERIFIED: no.** CATO verified the fault, not this fix.
-- **STILL UNRESOLVED:** (a) that independent read, next by 2026-12-22; (b) a re-read that loses a field can still overwrite a good older cell with an empty one (pre-existing, visible as OK-PARTIAL; none occurred here), same date.
+- **INDEPENDENTLY VERIFIED: yes, since the evening of 12/15** (CATO 5dd6916cd1; see the s064 update below). At the first writing it was not.
+- **Still unresolved at 18:20 ET, both closed the same night:** the independent read, and a worse re-read overwriting a good cell (s064 update below).
+
+## Update, s064, 2026-12-15 20:25 ET: both open items closed
+
+**(a) The independent read is done.** CATO checked all 57 corrected cells against the SEC exhibits (42 fetched by CATO, 15 from the saved texts): every one equals the issuer's printed ratio, and all 54 month-to-month balances join to the cent (CATO 5dd6916cd1, RC15-6 evening review). The correction of section 2 is VERIFIED.
+
+**(b) CATO's two limits are repaired** in `scripts/panel_10d.py`; conditions and result in `ACCEPTANCE_2.md`, output in `part2_out.txt`.
+- **Rounding:** the 0.0051 tolerance is gone. Cent amounts are rounded to two decimals and must equal the printed ratio.
+- **Signs:** a value printed as a negative is refused with a named miss, on every field of all three issuers, not only Santander's loss. Real exhibits do print negatives ("-$3,192,712.05", "(5,377.63 )"), so far never on a line the panel reads.
+- **History:** the same filing re-read with a blank keeps the earlier row, prints what was lost, and ends with code 1. An amendment's blank stands and is listed; it is never filled from the older report. `--accept-blanks` is the one route for a deliberate tightening.
+
+No figure, score or conclusion changed. Part 2 is tested by its author only.

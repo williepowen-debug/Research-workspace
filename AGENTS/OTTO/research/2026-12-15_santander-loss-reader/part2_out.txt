@@ -1,0 +1,34 @@
+# python3 replay_all.py <scripts/panel_10d.py> <cache folder>: 168 exhibits at the ledger's SEC addresses, fetched 2026-12-15 between 20:20 and 20:25 ET
+168 rows, 840 cells, 0 differ, 0 errors
+
+# rerun_cases.py: main() on a COPY of the ledger, controls stubbed
+/home/willi/Research-workspace/AGENTS/OTTO/workbook/PANEL_10D.tsv 34e05c07b54ae82084d9f6e039dc6f4a7f4efe75
+== clean re-read: rc=0 rows=168 changed=[]
+
+== CATO blank re-read: rc=1 rows=168 changed=[]
+  ⚠ RE-READ CAME BACK WORSE: earlier row KEPT, new read NOT written:
+       SDART 2024-1 2026-11-01/2026-11-30 filed 2026-12-15: cnl_pct was 10.42, now blank [OK-PARTIAL: cnl_stated]
+== CATO blank, --accept-blanks: rc=1 rows=168 changed=[('2026-11-01/2026-11-30', 'cnl_pct', '10.42', ''), ('2026-11-01/2026-11-30', 'status', 'OK', 'OK-PARTIAL'), ('2026-11-01/2026-11-30', 'parse_misses', '', 'cnl_stated')]
+  ⚠ BLANK WRITTEN over a figure (a later filing, or --accept-blanks):
+       SDART 2024-1 2026-11-01/2026-11-30 filed 2026-12-15: cnl_pct was 10.42, now blank [OK-PARTIAL: cnl_stated]
+== CATO rounding 167,806,000.00: rc=1 rows=168 changed=[]
+  ⚠ RE-READ CAME BACK WORSE: earlier row KEPT, new read NOT written:
+       SDART 2024-1 2026-11-01/2026-11-30 filed 2026-12-15: cnl_pct was 10.42, now blank [OK-PARTIAL: cnl-computed-disagrees-with-issuer-ratio]
+== amendment with blank: rc=1 rows=168 changed=[('2026-11-01/2026-11-30', 'filing_date', '2026-12-15', '2026-12-28'), ('2026-11-01/2026-11-30', 'cnl_pct', '10.42', ''), ('2026-11-01/2026-11-30', 'status', 'OK', 'OK-PARTIAL'), ('2026-11-01/2026-11-30', 'parse_misses', '', 'cnl_stated'), ('2026-11-01/2026-11-30', 'source_url', 'https://www.sec.gov/Archives/edgar/data/1383094/000119312526496348/d191215dex991.htm', 'https://www.sec.gov/Archives/edgar/data/1383094/000119312526499999/d191215dex991.htm')]
+  ⚠ BLANK WRITTEN over a figure (a later filing, or --accept-blanks):
+       SDART 2024-1 2026-11-01/2026-11-30 filed 2026-12-28: cnl_pct was 10.42, now blank [OK-PARTIAL: cnl_stated]
+== fetch error: rc=1 rows=168 changed=[]
+  ⚠ NOT READ this run: any earlier row stands:
+       SDART 2024-1 filed 2026-12-15: exhibit not fetched (RuntimeError)
+== nothing readable: rc=1 rows=168 changed=[]
+  ⚠ NOT READ this run: any earlier row stands:
+       SDART 2024-1 filed 2026-12-15: no headline figure read
+/home/willi/Research-workspace/AGENTS/OTTO/workbook/PANEL_10D.tsv 34e05c07b54ae82084d9f6e039dc6f4a7f4efe75
+
+# each guard broken in turn; --selftest must fail
+1 ['FAIL  closing dollars at 10.425041% beside a printed 10.42: cell EMPTY, mis'] <- ratio.quantize(Decimal("0.01"), ROUND_HALF_UP) == Decimal(st
+1 ['FAIL  two closing values, equal but one negative: cell EMPTY, miss named'] <- elif any(signed(txt, m) for m in hits):
+1 ["FAIL  net loss printed '-$1,234.56' reads None", "FAIL  net loss printed '(1,234.56 )' reads None", "FAIL  net loss printed '$ (1,234.56 )' reads None", "FAIL  net loss printed '− 1,234.56' reads None", 'FAIL  closing value printed negative: cell EMPTY, miss named', 'FAIL  two closing values, equal but one negative: cell EMPTY, miss named'] <- elif any(signed(txt, m) for m in hits):
+1 ['FAIL  same filing re-read with a blank: earlier row KEPT and the loss liste', 'FAIL    same, matched on filing date when a row has no address', 'FAIL    same, for a lost months_seasoned'] <- or lost and same and not accept_blanks
+1 ['FAIL  amendment with a blank replaces; its blank is NOT filled from the old', 'FAIL    same for an amendment filed the same day (higher accession)'] <- lost and same and not
+1 ['FAIL    same for an amendment filed the same day (higher accession)'] <-  and na and oa and na < oa)

@@ -55,6 +55,7 @@ import time
 import urllib.parse
 import urllib.request
 from datetime import datetime
+from decimal import Decimal, ROUND_HALF_UP
 from pathlib import Path
 
 OTTO_DIR = Path(__file__).resolve().parent.parent
@@ -478,25 +479,35 @@ def exhibit_text(cik, accession):
 # Fields whose label must resolve to ONE value. If the document carries the label with two
 # different values the read is ambiguous, and the field is rejected as a named miss.
 UNIQUE = {"santander": ("cum_loss_dollars", "cnl_stated", "initial_pool")}
-CNL_TOL = 0.0051      # the issuer prints two decimals, so a true match is within half of 0.01
+
+# A negative is printed "(5,377.63 )", "$ (144,092.71 )" or "-$3,192,712.05" in these exhibits.
+# The value patterns skip the sign, so a negative would be read as a positive: refuse it on
+# every field (CATO RC15-6 residue, 2026-12-15). The em dash is an empty cell, not a sign, and
+# a line reference "(46 )" closes before the value, so neither matches.
+SIGNED = re.compile(r"[(\-\u2212\u2013]\s*\$?\s*$")
+
+
+def signed(txt, m):
+    i = m.start("v")
+    return bool(SIGNED.search(txt[max(0, i - 40):i]))
 
 
 def parse(txt, issuer):
     spec = SPECS[issuer]
     vals, misses = {}, []
     for field, pat in spec.items():
-        if field in UNIQUE.get(issuer, ()):
-            found = {_num(m.group("v")) for m in re.finditer(pat, txt, re.I)}
-            if len(found) > 1:
-                misses.append(f"{field}-conflicting-values")
-                vals[field] = None
-                continue
-        m = re.search(pat, txt, re.I)
-        if not m:
+        hits = list(re.finditer(pat, txt, re.I))
+        if field not in UNIQUE.get(issuer, ()):
+            hits = hits[:1]
+        vals[field] = None
+        if not hits:
             misses.append(field)
-            vals[field] = None
-            continue
-        vals[field] = _num(m.group("v"))
+        elif any(signed(txt, m) for m in hits):
+            misses.append(f"{field}-signed-value-unsupported")
+        elif len({_num(m.group("v")) for m in hits}) > 1:
+            misses.append(f"{field}-conflicting-values")
+        else:
+            vals[field] = _num(hits[0].group("v"))
     if issuer == "santander" and santander_cnl(vals) is None \
             and all(vals[k] is not None for k in ("cum_loss_dollars", "cnl_stated", "initial_pool")):
         misses.append("cnl-computed-disagrees-with-issuer-ratio")
@@ -505,11 +516,13 @@ def parse(txt, issuer):
 
 def santander_cnl(v):
     """The issuer's printed month-end ratio, returned ONLY if closing dollars / original pool
-    reproduces it. Any input missing, or a disagreement -> None, never the other figure."""
+    reproduces it to the two decimals printed (cent amounts, rounded half up; no tolerance).
+    Any input missing, or a disagreement -> None, never the other figure."""
     cl, ip, st = v.get("cum_loss_dollars"), v.get("initial_pool"), v.get("cnl_stated")
-    if cl is None or not ip or st is None or abs(cl / ip * 100 - st) > CNL_TOL:
+    if cl is None or not ip or st is None:
         return None
-    return st
+    ratio = Decimal(str(cl)) / Decimal(str(ip)) * 100
+    return st if ratio.quantize(Decimal("0.01"), ROUND_HALF_UP) == Decimal(str(st)) else None
 
 
 def derive(v, issuer):
@@ -617,15 +630,32 @@ def read_ledger(path=None):
     return order, existing
 
 
-def merge(order, existing, rows):
+# Fields a re-read may not lose without saying so.
+KEEP_FIELDS = ("months_seasoned", "dq_60plus_pct", "cnl_pct", "anl_pct", "recovery_pct", "ext_rate_pct")
+
+
+def accession(rec):
+    """The filing's accession folder in source_url, or "" when the row carries no URL."""
+    parts = rec.get("source_url", "").split("/")
+    return parts[-2] if len(parts) > 2 else ""
+
+
+def merge(order, existing, rows, accept_blanks=False):
     """Upsert `rows` into (order, existing) on ledger_key. SUPERSEDE RULE: a row replaces
     the one on file only if its filing_date is the SAME OR LATER (a re-parse of the same
     report after a parser fix, or a 10-D/A amending it) AND it is not INVALID while the
     row on file is good. An older filing never overwrites its own amendment, whatever
     order the run fetched them in (runs fetch newest-first, so without this the ORIGINAL
-    10-D would be written last and win)."""
+    10-D would be written last and win).
+
+    A WORSE RE-READ (CATO RC15-6 residue, 2026-12-15): if the SAME filing comes back with a
+    blank where a good row holds a figure, the whole earlier row stays and the failed re-read
+    is listed in stats["worse"]; main() prints it and exits non-zero. accept_blanks=True is
+    the one route for a deliberate tightening that should blank an old figure. A LATER filing
+    that has a blank replaces the row and its blank STANDS, listed in stats["blanked"]: an
+    amendment is never filled from the report it amends."""
     order, existing = list(order), dict(existing)
-    stats = {"added": 0, "replaced": 0, "kept": 0}
+    stats = {"added": 0, "replaced": 0, "kept": 0, "worse": [], "blanked": []}
     for r in rows:
         new = {c: str(r.get(c, "")) for c in COLUMNS}
         k = ledger_key(new)
@@ -633,11 +663,23 @@ def merge(order, existing, rows):
         if old is None:
             order.append(k); existing[k] = new; stats["added"] += 1
             continue
-        older = new["filing_date"] < old.get("filing_date", "")
-        degrades = new["status"] == "INVALID" and old.get("status", "").startswith("OK")
-        if older or degrades:
+        na, oa = accession(new), accession(old)
+        older = new["filing_date"] < old.get("filing_date", "") or \
+            (new["filing_date"] == old.get("filing_date", "") and na and oa and na < oa)
+        if older:
             stats["kept"] += 1
             continue
+        good = old.get("status", "").startswith("OK")
+        same = na == oa if na and oa else new["filing_date"] == old.get("filing_date", "")
+        lost = [c for c in KEEP_FIELDS if old.get(c, "") != "" and new[c] == ""] if good else []
+        note = (f"{new['deal']} {new['collection_period'] or 'no period'} filed {new['filing_date']}: "
+                + (", ".join(f"{c} was {old[c]}, now blank" for c in lost) or "no figure lost")
+                + f" [{new['status']}: {new['parse_misses'] or 'no miss named'}]")
+        if good and new["status"] == "INVALID" or lost and same and not accept_blanks:
+            stats["kept"] += 1; stats["worse"].append(note)
+            continue
+        if lost:
+            stats["blanked"].append(note)
         existing[k] = new; stats["replaced"] += 1
     return order, existing, stats
 
@@ -734,6 +776,49 @@ def selftest():
     skip = [gap[0], row("SDART 2024-1", "2026-01-15", "2025-12-01/2025-12-31", 25, 1)]
     t("a seasoning skip across one month FAILS", len(check_seasoning(merge([], {}, skip)[1])) == 1)
     t("an OK row with empty months_seasoned FAILS", len(check_seasoning(merge([], {}, [row("X", "2026-01-15", "2025-12-01/2025-12-31", "", 1)])[1])) == 1)
+
+    # A worse re-read of the same filing (CATO RC15-6 residue, 2026-12-15).
+    U = "https://www.sec.gov/Archives/edgar/data/1383094/{}/x.htm"
+    good = row("SDART 2024-1", "2026-12-14", "2026-11-01/2026-11-30", 35, 10.09) | {"cnl_pct": "10.42", "source_url": U.format("000119312526496348")}
+    blank = good | {"cnl_pct": "", "status": "OK-PARTIAL", "parse_misses": "cnl_stated"}
+    ks = ("SDART 2024-1", "2026-11-01/2026-11-30")
+    og, eg, _ = merge([], {}, [good])
+    _, e6, s6 = merge(og, eg, [blank])
+    t("same filing re-read with a blank: earlier row KEPT and the loss listed",
+      e6[ks] == {c: str(good.get(c, "")) for c in COLUMNS} and len(s6["worse"]) == 1
+      and "cnl_pct was 10.42" in s6["worse"][0] and "cnl_stated" in s6["worse"][0])
+    _, e6b, s6b = merge(og, eg, [{k: v for k, v in blank.items() if k != "source_url"}])
+    t("  same, matched on filing date when a row has no address", e6b[ks]["cnl_pct"] == "10.42" and len(s6b["worse"]) == 1)
+    _, e6c, s6c = merge(og, eg, [good | {"months_seasoned": ""}])
+    t("  same, for a lost months_seasoned", e6c[ks]["months_seasoned"] == "35" and len(s6c["worse"]) == 1)
+    _, e7, s7 = merge(og, eg, [blank], accept_blanks=True)
+    t("  --accept-blanks writes the blank and lists it", e7[ks]["cnl_pct"] == "" and len(s7["blanked"]) == 1 and not s7["worse"])
+    _, e8, s8 = merge(og, eg, [good | {"cnl_pct": "10.43"}])
+    t("same filing re-read with a CHANGED figure still replaces", e8[ks]["cnl_pct"] == "10.43" and s8["replaced"] == 1 and not s8["worse"])
+    later = blank | {"filing_date": "2026-12-28", "source_url": U.format("000119312526499999")}
+    _, e9, s9 = merge(og, eg, [later, good])
+    t("amendment with a blank replaces; its blank is NOT filled from the older report",
+      e9[ks]["cnl_pct"] == "" and e9[ks]["filing_date"] == "2026-12-28" and len(s9["blanked"]) == 1 and s9["kept"] == 1)
+    sameday = later | {"filing_date": "2026-12-14"}
+    _, e10, s10 = merge(og, eg, [sameday, good])
+    t("  same for an amendment filed the same day (higher accession)", e10[ks]["cnl_pct"] == "" and len(s10["blanked"]) == 1 and s10["kept"] == 1)
+    _, e11, s11 = merge(*merge([], {}, [good | {"status": "INVALID"}])[:2], [blank])
+    t("an INVALID earlier row is not protected", e11[ks]["cnl_pct"] == "" and not s11["worse"])
+    _, e12, s12 = merge(og, eg, [later | {"status": "INVALID"}])
+    t("an INVALID amendment keeps the good row and is listed", e12[ks]["cnl_pct"] == "10.42" and len(s12["worse"]) == 1)
+
+    # Signs, in the printed forms found across the 168 ledger exhibits.
+    ex = "Net losses during period     {95} "
+    for form, want in (("$1,234.56", 1234.56), ("-$1,234.56", None), ("(1,234.56 )", None), ("$ (1,234.56 )", None), ("\u2212 1,234.56", None)):
+        v, miss = parse(ex + form, "exeter")
+        t(f"net loss printed {form!r} reads {want}", v["net_loss_period"] == want
+          and ("net_loss_period-signed-value-unsupported" in miss) == (want is None))
+    bl = "Net Charged-Off Receivables losses occurring in current Collection Period     (46 )     "
+    v, _ = parse(bl + "$ 144,092.71", "bridgecrest")
+    t("a line reference (46 ) is not read as a sign", v["net_loss_period"] == 144092.71)
+    v, _ = parse(bl + "$ (144,092.71 )", "bridgecrest")
+    t("  the same line printed negative is refused", v["net_loss_period"] is None)
+
     selftest_santander_cnl(t)
     n_fail = results.count(False)
     print(f"\n  selftest: {len(results) - n_fail}/{len(results)} PASS")
@@ -784,18 +869,26 @@ def selftest_santander_cnl(t):
     rejects("printed ratio missing", base.replace(stated, "{101} —"), "cnl_stated")
     rejects("printed ratio disagrees with the dollars", base.replace(stated, "{101} 10.22 %"), "cnl-computed-disagrees")
     rejects("two different closing values", base + " Cumulative Net losses since Cut-off Date " + end.replace("167,", "164,"), "cum_loss_dollars-conflicting")
+    rejects("closing dollars at 10.425041% beside a printed 10.42", base.replace(end, "(end of period) {100} 167,806,000.00"), "cnl-computed-disagrees")
+    got = cnl(base.replace(end, "(end of period) {100} 167,805,337.00"))     # 10.424999%
+    t("  just under the rounding boundary is still read", got == (10.42, []))
+    rejects("closing value printed negative", base.replace(end, "(end of period) {100} (167,720,297.14 )"), "cum_loss_dollars-signed")
+    rejects("two closing values, equal but one negative",
+            base + " Cumulative Net losses since Cut-off Date (end of period) {100} (167,720,297.14 )", "cum_loss_dollars-signed")
     rejects("labels swapped (end label on opening dollars)",
             base.replace("(end of period) {100}", "(X) {100}").replace("(beginning of period) {97}", "(end of period) {97}"),
             "cnl-computed-disagrees")
 
 
-USAGE = """usage: panel_10d.py [--dry-run] [--only <deal substring>] [--history <N>] [--backfill] | --selftest | --help
+USAGE = """usage: panel_10d.py [--dry-run] [--only <deal substring>] [--history <N>] [--backfill] [--accept-blanks] | --selftest | --help
   (no flag)   full refresh: fetch the latest 10-D per deal and rewrite workbook/PANEL_10D.tsv
   --dry-run   fetch and print, write nothing
   --only S    restrict to deals whose name contains S (case-insensitive)
   --history N fetch the last N filings per deal
   --backfill  re-parse every filing already on the ledger, plus anything newer
+  --accept-blanks  let a re-read of the SAME filing blank a figure on file (a deliberate tightening)
   --selftest  run the offline tests, no network
+Exit code: 0 clean; 1 written, but a read failed, came back worse or blanked a figure (listed); 2 refused or not written.
 Any other argument is refused before any fetch (rc 2)."""
 
 
@@ -804,7 +897,7 @@ def check_args(argv):
     2026-12-01, DAEDALUS changelist item 3: a misspelled --dryrun or a --help used to
     fall through to a full refresh that rewrites the LIVE ledger). Returns an rc or None."""
     takes_value = {"--history", "--only"}
-    bare = {"--dry-run", "--selftest", "--backfill"}
+    bare = {"--dry-run", "--selftest", "--backfill", "--accept-blanks"}
     i = 0
     while i < len(argv):
         a = argv[i]
@@ -874,7 +967,7 @@ def main():
     print(f"\n{'='*104}\n  OTTO 10-D Performance Panel — {run_ts}   ({want} filing(s)/deal)")
     print(f"  FIXED PANEL of named deals — NOT an index. Tiers stay separate by design.\n{'='*104}")
 
-    rows, control_ok = [], None
+    rows, control_ok, unread = [], None, []
     for deal, phrase, tier, issuer in PANEL:
         if only and only not in deal.lower():
             continue
@@ -887,6 +980,7 @@ def main():
         try:
             filings, first_date = deal_filings(phrase, want, since=backfill_since.get(deal))
         except Exception as e:
+            unread.append(f"{deal}: filings not resolved ({type(e).__name__})")
             print(f"  {deal:14s} ERROR resolving filings: {type(e).__name__}"); continue
         if not filings:
             rows.append(dict(run_ts=run_ts, deal=deal, tier=tier, issuer=issuer, status="INVALID",
@@ -900,6 +994,7 @@ def main():
             try:
                 txt, url = exhibit_text(cik, acc)
             except Exception as e:
+                unread.append(f"{deal} filed {fdate}: exhibit not fetched ({type(e).__name__})")
                 print(f"  {deal:14s} {fdate}  ERROR fetching exhibit: {type(e).__name__}"); continue
             v, misses = parse(txt, issuer)
             d = derive(v, issuer)
@@ -916,6 +1011,7 @@ def main():
             # partial read: report it and DROP it, so the good row on disk survives.
             headline = ("dq_60plus_pct", "cnl_pct", "anl_pct", "recovery_pct", "ext_rate_pct")
             if all(d[k] is None for k in headline):
+                unread.append(f"{deal} filed {fdate}: no headline figure read")
                 print(f"  {deal:14s} {tier:5s} {fdate}  ⛔ PARSE FAILURE — zero of "
                       f"{len(headline)} headline metrics resolved; row DROPPED, not upserted "
                       f"(protects any existing row). source={url}")
@@ -988,7 +1084,14 @@ def main():
     # 2026-09-17, acceptance condition 4): key on the DISCLOSED collection period, which is
     # the stable identity of a servicer report. See merge() for the supersede rule.
     order, existing = read_ledger()
-    order, existing, stats = merge(order, existing, rows)
+    order, existing, stats = merge(order, existing, rows, "--accept-blanks" in sys.argv)
+    for title, notes in (("RE-READ CAME BACK WORSE: earlier row KEPT, new read NOT written", stats["worse"]),
+                         ("BLANK WRITTEN over a figure (a later filing, or --accept-blanks)", stats["blanked"]),
+                         ("NOT READ this run: any earlier row stands", unread)):
+        if notes:
+            print(f"\n  ⚠ {title}:")
+            for n in notes:
+                print(f"       {n}")
     bad = check_seasoning(existing)
     if bad:
         print("\n  ⛔ SEASONING CHECK FAILED — ledger NOT written (fails closed):")
@@ -997,9 +1100,9 @@ def main():
         return 2
     write_ledger(order, existing)
     print(f"\n  {LEDGER.name}: {stats['added']} new row(s), {stats['replaced']} replaced, "
-          f"{stats['kept']} kept (an older or INVALID read never overwrites a newer good row), "
+          f"{stats['kept']} kept (an older, INVALID or worse read never overwrites a good row), "
           f"{len(order)} total (upsert on deal+collection_period); seasoning check PASS\n")
-    return 0
+    return 1 if stats["worse"] or stats["blanked"] or unread else 0
 
 
 if __name__ == "__main__":
