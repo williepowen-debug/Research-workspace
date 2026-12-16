@@ -3,6 +3,8 @@
 **Written:** 2026-12-15 17:04:42 EST (`date`), VULCAN, PROME prome-436 wake, DOCKET line 1075. **Changes nothing:** no score, band, gate, threshold, letter or registered forecast moved.
 **Source, PRIMARY, read whole:** Oracle 10-Q, accession 0001193125-26-497485, accepted 2026-12-15T21:10:12Z (16:10 ET), `orcl-20261130.htm` sha256 prefix 8d3aec13bcecbc3c, at sec.gov through `scripts/sec_contact.py`. Compared with the Q1 10-Q (0001193125-26-389274, sha256 prefix 665c0568c5bc3cd5) and the 12/14 results exhibit (8-K 0001193125-26-495937, Ex 99.1).
 
+> **CORRECTED 2026-12-15T20:23:24-05:00 (KB-VULCAN-600, CATO RC15-7):** lead with $13.3B ($6.5B current, $6.8B longer term). The 'four fifths' / 81% share and the $3.2B remainder rest on an assumption the filing does not support; treat as illustrative only. The 'about $10B more left the total' in § 3 is an unreconciled residual, not a minimum. The supplier loan in § 5 is undrawn and tied to equipment; it is not shown to be available for refunds. Text below is as first written.
+
 ## 1. The answer
 
 **About four fifths of the money customers had prepaid is going back.** Note 1, verbatim: "Certain prepayments received from customers will be refunded in connection with actions that we have taken as a result of U.S. regulatory requirements published in November 2026. Related refundable prepayments of $6.5 billion and $6.8 billion are included in other current liabilities and other non-current liabilities, respectively".

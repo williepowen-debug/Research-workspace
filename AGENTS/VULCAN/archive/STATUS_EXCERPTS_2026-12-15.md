@@ -49,3 +49,7 @@ Anthropic original S-1 describes a recent pretraining delay exceeding one month 
 ## THESIS: S5 stage 1 row before 12/15
 
 | 1 | Borrowing, off-BS leases and vendor guarantees fund AI buildout | Confirmed; Oracle not-yet-commenced leases$288B [August31,10-Q September11]. The$3.3B lessor guarantee's status is UNKNOWN after its stated September maturity, next~December15 filing. Absence is not resolution [KB-168]. |
+
+## Bottom line as written 17:07 ET 12/15, superseded 2026-12-15T20:23:24-05:00 (KB-VULCAN-600, L-155)
+
+🆕 **12/15 Oracle's 10-Q (filed after the close):** nothing moved a score; composite 16/25. The question was who stood behind the customer prepayments that paid for Oracle's build this summer. The answer: mostly foreign-headquartered customers that a November US rule now shuts out. Oracle must give back $13.3B, about four fifths of what it had collected, and it is replacing that money with up to $15.7B borrowed from an unnamed equipment supplier. That is policy taking away customer cash, not US payers stepping back: Oracle's orders to suppliers nearly doubled to $62.2B. Not known: the customers' names, the refund dates, and how much backlog the rule removed. Next: Micron 12/17, slot 15 on 12/18, the rule's 90-day window (2027-02-17); THESIS rewrite owed before 12/17. Prior bottom line → `archive/STATUS_EXCERPTS_2026-12-15.md`.

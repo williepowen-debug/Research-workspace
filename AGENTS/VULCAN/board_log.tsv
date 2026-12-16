@@ -523,3 +523,6 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-15T17:05:44-05:00	SIG-W-20261215-016	acted	INBOX_WALTER	Oracle row: the 10-Q filed 16:10 ET and read whole, KB-595 to KB-597.
 2026-12-15T17:05:44-05:00	SIG-W-20261215-017	info-only	INBOX_WALTER	LIQUID and QUBE graded the same day (card 020); no VULCAN letter keys on BB or HY levels.
 2026-12-15T17:05:44-05:00	SIG-W-20261215-020	acted	INBOX_WALTER	CoreWeave 5Y 1,242 and Oracle 5Y about 380 read for S1 and S5: no letter (KB-599). QUBE question answered by packet 12/15.
+2026-12-15T20:23:24-05:00	SIG-W-20261215-025	noted	INBOX_WALTER	Row 2 is my own Oracle read; its '$13.3B of the $16.5B' link is corrected by card 035 and KB-600.
+2026-12-15T20:23:24-05:00	SIG-W-20261215-031	noted	INBOX_WALTER	TeraWulf 8.5625% exhibit logged KB-601; no S5 band read until a primary prints the price. Row 6 title only, not used.
+2026-12-15T20:23:24-05:00	SIG-W-20261215-035	acted	INBOX_WALTER	Correction applied to STATUS, brief, report and KB-600; packets to TERRY, RED, BROCK, GIBBS, NEXUS.
