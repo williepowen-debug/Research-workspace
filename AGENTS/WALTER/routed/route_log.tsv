@@ -2797,3 +2797,4 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-16T18:57:41Z	SIG-W-20261216-011	WALTER-SCAN	Beijing: US willing to export more chips; no US readout; Nvidia paused China shipments; Lutnick 12/17	PRIORITY	VULCAN	ZHAO,HAWK,QUBE,LIQUID,SAM,HENRY,NEXUS,RED,PROME	0.85
 2026-12-16T18:57:41Z	SIG-W-20261216-012	LIQUID	Correction of 038: CCC rebalance drop 5 to 9 bp, or 12 to 21 with Embarq (was 8 to 24)	ROUTINE	REGINALD	HENRY,BOND,BROCK,RED,PROME	0.8
 2026-12-16T18:57:41Z	SIG-W-20261216-013	X-BOOKMARK	Small items: BofA survey split, AI capex-cut poll, bank-buyback claim (one case), IMO 167/27, truce order at source	ROUTINE		VIOLET,HENRY,NEXUS,SAM,RED,VULCAN,LIQUID,BROCK,MIDAS,REGINALD,KREW,CARL,BRENT,HAWK,FALCON,WAL,PROME	0.75
+2026-12-16T19:01:58Z	SIG-W-20261216-014	SHADE	Correction of 001: Guggenheim cleared in one matter only; WSJ: Walter and TWG in talks to avoid indictment	PRIORITY		SHADE,BROCK,LIQUID,RED,PROME	0.93
