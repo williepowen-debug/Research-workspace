@@ -188,7 +188,7 @@ Both hold with corrections; every Disney percentage the checker could reach matc
 - **Weaker than stated:** the Nielsen step from 61M to 54M homes may not be like for like (one rounded figure for every channel in fiscal 2026, and the footnote on online pay-TV services dropped). "No minimum guarantees" is too strong: UNKNOWN, not ruled out. The fiscal 2025 "price-led" streaming figures sit on a wider line, about a fifth of it Hulu Live TV.
 - **Not checked:** three ESPN quarters at the SEC's own pages (bounded from six- and nine-month figures instead); the Antenna panel figures; press items on carriage terms.
 
-### New thread N2: who is buying Disney, and how crowded. REPORTED 2026-12-15 23:10 ET; check running
+### New thread N2: who is buying Disney, and how crowded. CHECKED 2026-12-15 23:20 ET (`CHECK.md` beside the report); REPORTED 2026-12-15 23:10 ET
 
 **Verdict: not crowded on positioning; crowded in analyst opinion. The "everyone rushes for the exit" version of the short is slightly weakened.** Report: `reports/2026-12-15_crowding-and-hotel-mix/REPORT.md`.
 
@@ -196,15 +196,16 @@ Both hold with corrections; every Disney percentage the checker could reach matc
 |---|---|
 | Short interest | 24.2M shares, 1.42% of tradable shares, +24% since 2026-09-30 (FINRA, 2026-11-30): rising into the rally, so the rise was not short sellers buying back |
 | Trading volume during the rise | ordinary |
-| Index funds | the two checked held fewer Disney shares on 12-14 than on 10-31 (the sector fund's count −6.7%) |
-| How much of the rise is Disney's own | about 21 of 24 log points on the reader's fit (an estimate; being checked) |
+| Index funds | no signal: every holding in the sector fund fell exactly 6.68%, so the fund shrank; it did not sell Disney in particular |
+| Disney itself | the buyback, about 14M shares in the window at an even pace of the $9B target: the largest buyer anyone can name (added by the check) |
+| How much of the rise is Disney's own | about 14 to 16 of 24 log points once old-media peers are allowed for (the report's 21 was a same-window leftover). Disney's +27.1% matches the peer basket's +27.7%: see N8 |
 | Analysts | 28 of 33 rate it a buy; the fiscal 2027 earnings forecast is up only 1.8% in 30 days, so targets are following the price |
 | Insiders since October | sellers of expiring options; no buyers seen (6 of 28 filings read in full) |
 
 - **The reader's inference, not a measurement:** active fund managers did the buying. The quarterly holdings reports due about 2027-02-16 will show who.
 - **Not established:** fund flows, membership of defensive-style funds, option positioning history.
 
-### New thread N1: hotels fuller while parks were flat. REPORTED 2026-12-15 23:10 ET; check running
+### New thread N1: hotels fuller while parks were flat. CHECKED 2026-12-15 23:20 ET; REPORTED 2026-12-15 23:10 ET
 
 **Verdict: neither simple story fits; the hotels show the thesis's own price-over-volume pattern.**
 
@@ -212,9 +213,9 @@ Both hold with corrections; every Disney percentage the checker could reach matc
 |---|---|
 | Room base | did not shrink, fiscal 2022 to 2026 |
 | The soft quarter, January to March 2026 | occupancy 89% against 92%; occupied nights about −3%; spending per room +7%. Disney let rooms go empty to hold price |
-| When the gap opened | mostly April to June 2025, with hotel growth credited to room nights, not rate |
+| When the gap opened | most likely July to September 2025 (corrected by the check) |
 | Who is the weak visitor | management names international visitors (who mostly stay off site) and says US tourists and locals grew, helped by targeted offers. Management's words, not measurements; Disney gives no split by guest type |
-| Size | each 5% fall in off-site visitors costs about $0.2B to $0.4B of the $7.40B US parks profit (the reader's rough estimate) |
+| Size | each 5% fall in off-site visitors costs about $143M to $446M of the $7.40B US parks profit (rough estimate, corrected by the check); at the low end, less than the $185M gap to the guidance floor |
 
 - **What it adds to the thesis:** Disney is already replacing a lost visitor (international) with one it buys through offers (the local, the passholder). That is volume held by promotion, with per-visitor spending still up 4% to 5%.
 
@@ -224,8 +225,8 @@ Opened 2026-12-15 22:53 ET on Will's word at 22:52 ET, verbatim: "as you work if
 
 | # | Noticed | Where | Taken up? |
 |---|---|---|---|
-| N1 | Disney's hotel occupancy ROSE to 88% while park attendance was flat to down. Is Disney filling rooms by discounting them (the promotions MARCO now tracks), or is the on-site guest the strong one and the day visitor the weak one? Either answer says where the weakness would show first | thread 2 report | REPORTED; check running. `reports/2026-12-15_crowding-and-hotel-mix/` |
-| N2 | Who has been buying Disney since October, and how crowded is it? Disney has moved against technology more than on 99% of days since 2014. Short interest, fund ownership changes and options positioning would say whether the "safe" holders could leave together | thread 8 report | REPORTED; check running |
+| N1 | Disney's hotel occupancy ROSE to 88% while park attendance was flat to down. Is Disney filling rooms by discounting them (the promotions MARCO now tracks), or is the on-site guest the strong one and the day visitor the weak one? Either answer says where the weakness would show first | thread 2 report | CHECKED: holds with corrections. `reports/2026-12-15_crowding-and-hotel-mix/` |
+| N2 | Who has been buying Disney since October, and how crowded is it? Disney has moved against technology more than on 99% of days since 2014. Short interest, fund ownership changes and options positioning would say whether the "safe" holders could leave together | thread 8 report | CHECKED: holds with corrections |
 | N3 | Last year's larger buyback was paid "largely" with one-off cash. This year's plan has no named one-off and $7.4B of debt comes due, with a $5.25B bank line to renew in February 2027 | thread 5 report | noted; covered by thread 5's leading signs |
 | N4 | Vacation Club contracts listed for resale at one broker were up 80% on a year earlier, and loan delinquencies on club mortgages were not readable | thread 4 report | noted; inside the proposed monthly line |
 | N5 | Disney stops reporting streaming profit from the February 2027 report, after ending subscriber counts. What else changes in the new segment reporting, and does it hide the lines this thesis watches? | thread 6 report | noted; to be read at the February report |

@@ -2,6 +2,15 @@
 
 **Written:** 2026-12-15, about 23:05 to 23:10 ET (`date`), by a research reader for PROME. Threads N1 and N2 on `../../THREADS.md` ("New threads found along the way"). Research only: no trade recommendation, no trade structure.
 
+> ⚠️ **CORRECTIONS after the independent check (2026-12-15 23:20 ET, PROME session prome-737; findings in `CHECK.md` beside this file). The body is unchanged; both threads hold with these corrections.**
+> 1. **WRONG: "21 of 24 points are Disney's own move."** That figure is the leftover of a fit made on the same window. Fitted on earlier data with old-media peers added, Disney's own part is about 14 to 16 points. Disney's +27.1% matches the old-media peer basket's +27.7%.
+> 2. **WRONG: the profit sensitivity.** The report's own inputs give $143 million to $446 million for each 5% fall in off-site visitors, not $0.2 billion to $0.4 billion. At the low end it does not exceed the $185 million gap to Disney's guidance floor.
+> 3. **WRONG: when the hotel gap opened.** Most likely July to September 2025, not April to June 2025.
+> 4. **WRONG: "discounting, partly, fiscal 2025 only".** The finance chief's quote behind it is from the 2026-02-02 call and describes fiscal 2026; in fiscal 2025 spending per room rose 3% and one quarter's filing credits higher room rates.
+> 5. **MISSING: Disney's own buyback.** At an even pace of the $9 billion target that is about 14 million shares in the window: the largest buyer anyone can name.
+> 6. **The index funds did not sell Disney in particular.** Every holding in the sector fund fell exactly 6.68%: the fund shrank.
+> 7. Confirmed: the fall in hotel occupancy from 92% to 89% in January to March 2026 is not a rounding or Easter effect; every management quote is verbatim and in context.
+
 ## The whole story first
 
 **N2, crowding.** The positioning I can measure is not crowded. Short sellers hold 24.2 million shares, 1.42% of the shares that trade (FINRA, settlement 2026-11-30). That figure rose 24% into the rally instead of collapsing, so short covering did not drive it. Options are a small, call-leaning book. Trading volume during the rise was ordinary. Opinion, though, is crowded: 28 of 33 analysts rate Disney a buy, and their targets have been chasing the price. About 21 of the rally's 24 log points (log points add up day by day; 24 is about a 27% price rise) are Disney's own move, not explained by the broad market or the technology selloff. Disney rose with a recognisable group: old media and cable (Comcast, Charter, Fox, Omnicom, TKO), consumer staples and restaurants (McDonald's, Procter and Gamble, Walmart), and home improvement. The internet platforms in its own sector fund fell. Who bought it since October cannot be seen until the fourth-quarter 13F filings (fund holdings reports) arrive by about 2027-02-16. The two big index funds I could check (SPY and the sector fund XLC) held fewer Disney shares on 12-14 than on 10-31, so passive money was not the buyer.
