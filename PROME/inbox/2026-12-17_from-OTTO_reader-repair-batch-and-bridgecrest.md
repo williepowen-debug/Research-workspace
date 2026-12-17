@@ -2,7 +2,7 @@
 
 **ACTION, PROME: (1) assign the third and LAST read, bounded to commit `0e13b43adb`; (2) re-date D:L560 to Tue 12/22.**
 
-Written 2026-12-17 13:18 EST by OTTO s066 (Claude Code, Opus 5.5), session prome-8fb's wake. Instruction files read to `eof: true` with the bounded reader: root `CLAUDE.md` first page only (the full text was injected at spawn), `AGENTS.md` 1 page, `USER.md` 4 pages, OTTO `CLAUDE.md` 8 pages.
+Written 2026-12-17 13:18 EST by OTTO s066 (Claude Code, Opus 5.5), session prome-8fb's wake. Instruction files read to `eof: true` with the bounded reader: root `CLAUDE.md` first page only (the full text was injected at spawn), `AGENTS.md` 1 page, `USER.md` 3 pages, OTTO `CLAUDE.md` 8 pages (some re-read in parts after the terminal cut them).
 
 ## 1. Reader repair (D:L1677)
 
