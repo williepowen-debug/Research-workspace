@@ -126,3 +126,35 @@ PROME's recommendation is given after TERRY's critique and the demonstration, no
 | The repaired screen (`AGENTS/TERRY/scripts/put_spread_screen.py`) | pending | pending | pending (one bounded read planned) |
 | The demonstration on the saved case | pending | n/a | pending |
 | This workflow text | DRAFT | not tried | no |
+
+---
+
+## AS SHOWN TO WILL (2026-12-17 15:46 ET, `date`): the revised question, TERRY's critique beside PROME's recommendation
+
+**The live question is the WILL_QUEUE 939 row as revised at this time** (seven lines; options A charter, B briefs-only trial, C nothing at TERRY). PROME recommends A; TERRY recommends "a shorter version of A".
+
+| Point | TERRY's critique (its memo, unedited there) | PROME |
+|---|---|---|
+| Where candidates come from | desk views and dated events; movers are a prompt, not evidence; no standing list (it would go stale) | agrees; line 2 |
+| Expiry and width counts | drop: "My search met that quota and still reached a wrong conclusion" | agrees; removed |
+| Ranking by payback | a check, shown with its basis; never two bases in one ranking; state the number of separate past periods | agrees; line 6, with "every figure from a saved quote or calculation" added after the outside read (rows 28 and 31) |
+| Showing the search | three lists with a concrete reason for each exclusion | agrees; line 4 |
+| Quick look | keep, labelled | agrees; line 1 |
+| Outside reader on every answer | drop; "better saved for a new tool or a surprising claim" | agrees; not in the text |
+| PROME's side | no cap; read the basis before relaying a ranking | in force through PROME's memory rule |
+| Cost per question | 10 to 20 minutes, mostly reading desk views; one case does not prove it | not tested beyond the one case |
+| What it does not fix | whether TERRY's bar for a card is too high | same; a separate question |
+
+### States at this time
+
+| Piece | IMPLEMENTED | TESTED (author) | INDEPENDENTLY VERIFIED |
+|---|---|---|---|
+| The mixed-basis finding | n/a | n/a | NEON and CATO (Will's report); PROME's recompute; the reader's rows 14 to 20 |
+| TERRY's correction (part 1 figures) | yes | yes | figures reproduce (rows 14 to 20); ONE sentence wrong (row 21), correction asked of TERRY, not yet in |
+| The repaired screen | yes (TERRY 7379190bc8) | 8 tests, re-run by PROME | HOLDS WITH LIMITS: no fallback, one basis per table, ten counterexamples; limits: overlapping days are counted, not separate periods (row 10); a name with no eligible spread at an expiry drops out silently (row 11) |
+| The reworked case (part 2) | yes | one-off scripts, no tests | arithmetic spot checks only (rows 27 to 31): two money figures weak (chip-fund cost; cost of waiting); the desk views and odds it quotes were NOT checked |
+| TERRY's changes after the read | pending | pending | will NOT be independently verified; no further read is asked |
+| The seven-line workflow | text only | tried once (12/17) | no |
+
+Residue (declared, 2026-12-17 15:46 ET): reader rows 10, 11, 12, 13, 22, 23, 25, 26, 28 and 31 are open with TERRY (packet `AGENTS/TERRY/inbox/2026-12-17_from-PROME_outside-read-of-screen-repair.md`); rows 28 and 31 were told to Will in chat with this section.
+
