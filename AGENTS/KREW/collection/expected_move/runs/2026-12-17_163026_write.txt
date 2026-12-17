@@ -1,0 +1,21 @@
+KREW expected moves, run 2026-12-17T16:30:26-05:00; KRE.csv last bar 2026-12-17 close 61.33; ledger 40 rows
+  nothing to grade
+
+Record (reading rule v2: exact binomial vs 68.3%; DAY floor 20 grades, WEEK 12; continuous grades beside):
+  DAY  STRADDLE 1/2 inside (50%), exact p 0.53, 95% CI 1-99%, detect 55%: 0%, 80%: 0% | mean |sd| 1.00 (0.80), median 1.00 (0.67), beyond 2 sd 0% (4.6%), interval score 4.54 pts | TOO FEW TO SAY (2 of 20)
+  DAY  RV20     2/7 inside (29%), exact p 0.04, 95% CI 4-71%, detect 55%: 15%, 80%: 0% | mean |sd| 1.44 (0.80), median 1.50 (0.67), beyond 2 sd 29% (4.6%), interval score 5.56 pts | TOO FEW TO SAY (7 of 20)
+  DAY  RV252    2/7 inside (29%), exact p 0.04, 95% CI 4-71%, detect 55%: 15%, 80%: 0% | mean |sd| 1.15 (0.80), median 1.25 (0.67), beyond 2 sd 0% (4.6%), interval score 4.97 pts | TOO FEW TO SAY (7 of 20)
+
+Head to head (README v2: interval-score gap A minus B on common dates; floor DAY 40, WEEK 20; paired t with Holm + Wilcoxon):
+  DAY  STRADDLE vs RV20: 2 common dates, mean gap -1.66 pts | TOO FEW TO SAY (2 of 40); gap NOT READ
+  DAY  STRADDLE vs RV252: 2 common dates, mean gap -0.78 pts | TOO FEW TO SAY (2 of 40); gap NOT READ
+  DAY  RV20 vs RV252: 7 common dates, mean gap +0.59 pts | TOO FEW TO SAY (7 of 40); gap NOT READ
+  DAY straddle minus RV252 on common dates: 2 scaled (mean gap -0.78), 0 unscaled (mean gap None) | TOO FEW TO SAY (20 each)
+
+Bands from base 2026-12-17 close 61.33; targets: DAY 2026-12-18; listed expiries 2026-12-18, 2026-12-24, 2026-12-31, 2027-01-08, 2027-01-15 ...
+  DAY  STRADDLE -> 2026-12-18 (N=1): UNAVAILABLE  | strike 61 exp 2026-12-18: call 0.32/0.79 last 12-17 16:01; put 0.14/0.42 last 12-17 15:29
+  DAY  RV20     -> 2026-12-18 (N=1): ±1.19%  60.60 .. 62.06  [REALIZED]  | daily sd 1.194% over 20 log returns to 2026-12-17 x sqrt(1)
+  DAY  RV252    -> 2026-12-18 (N=1): ±1.28%  60.54 .. 62.12  [REALIZED]  | daily sd 1.283% over 252 log returns to 2026-12-17 x sqrt(1)
+
+appended 3 BAND rows (0 already present)
+  scorecard rebuilt: collection/expected_move/SCORECARD.md
