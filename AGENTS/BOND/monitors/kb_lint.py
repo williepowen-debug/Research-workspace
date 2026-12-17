@@ -313,7 +313,8 @@ def lint_flow(report, rows=None) -> int:
     return n
 
 
-PRED_STATUS = {"OPEN", "TRUE", "FALSE", "VOID"}
+PRED_STATUS = {"OPEN", "TRUE", "FALSE", "NO-VERDICT", "VOID"}
+# NO-VERDICT added 2026-12-17: BND-35 to 37 register it as a branch apart from VOID.
 # Declared here 2026-08-21 because it was declared NOWHERE. PREDICTIONS.tsv had
 # been carrying BOTH "FAILED" (x4) and "FALSE" (x5) for one state, and no schema
 # file covers that surface -- so nothing could ever have caught it. Two tokens
@@ -347,7 +348,7 @@ def lint_predictions(report) -> int:
         if st and st not in PRED_STATUS:
             report(f"{rid}: PREDICTIONS Status='{st}' is not in {sorted(PRED_STATUS)}")
             n += 1
-        resolved = st in ("TRUE", "FALSE", "VOID")
+        resolved = st in ("TRUE", "FALSE", "NO-VERDICT", "VOID")
         if resolved and not (r.get("Date_Resolved") or "").strip():
             report(f"{rid}: resolved ({st}) with NO Date_Resolved")
             n += 1

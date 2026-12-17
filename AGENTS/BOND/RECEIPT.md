@@ -1,13 +1,12 @@
-# BOND receipt — 2026-12-17 Thursday, due-row wake by PROME (prome-8fb): D:L1612 and D:L1321
+# BOND receipt — 2026-12-17 Thursday evening, due-row wake by PROME (prome-8fb): D:L1612
 
-Claude Code, model `claude-opus-5-5`, Linux/WSL, spawned by PROME (desktop) from PROME/. Written 2026-12-17 12:58 ET (date).
+Claude Code, model `claude-opus-5-5`, Linux/WSL, spawned by PROME (desktop) from PROME/. Written 2026-12-17 16:41 ET (date).
 
 | Item | Action | Workbook rows | STATUS change |
 |---|---|---|---|
-| BND-36 / FR2004 as-of 12/09 | NOT POSTED 12:55 ET; stays OPEN | KB-BND-693 | header, dealers, calendar |
-| 12/17 announcement | 20Y-R and 5Y TIPS-R bars FROZEN | KB-BND-692 | auction section |
-| PMMS 12/17 | READ 7.15; VX-BND-17 2 to 1 | KB-BND-691 | dashboard, matrix note |
-| Curve 12/14 to 12/16, ICE 12/14 to 12/16 | READ | KB-BND-689, 690 | dashboard, judgment, forward view |
-| RED FT-11 packet (12/15) | READ, no action asked | none | none |
-| WALTER cards, 15 (12 at the brief's census counting RED's, 4 more landed 12/17) | dispositioned in `board_log.tsv` | KB-BND-694 and the rows above | CCC year-end caveat |
-| COR-20261216-12 | APPLIED | none | credit paragraph |
+| BND-36 / FR2004 as-of 12/09 | RESOLVED NO-VERDICT, $155.158B | KB-BND-695, VX-BND-04 | header, dealers, dashboard, matrix |
+| H.4.1 custody as-of 12/16 | READ $2,551.187B, +$28.767B | KB-BND-696 | Japan custody leg |
+| 12/17 official curve | READ 10Y 4.99, 30Y 5.38 | KB-BND-697 | judgment, forward view |
+| HANS: ECB and Bank of England path | INTEGRATED | KB-BND-699 | judgment (shared driver, inferred) |
+| CYPHER: payment-vendor correction | LOG_ONLY; no BOND line rested on it | KB-BND-699 | none |
+| REGINALD's CSC Holdings note (to LIQUID, read there) | READ; step-down leg only | KB-BND-698 | credit paragraph |
