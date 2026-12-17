@@ -82,6 +82,20 @@ Input: ticker(s). Pull price data if available; analyze trend, support/resistanc
 ### 3. Options Structure
 Input: directional/timing view. Compare outright options vs verticals vs calendars vs shares/ETF. If option-chain data is unavailable, specify what needs checking: IV percentile, bid/ask, open interest, skew, expected move, theta/day.
 
+*Open trade questions: WILL_QUEUE 939 A, Will 2026-12-17; text inserted verbatim from `PROME/proposals/2026-12-17_wq939-terry-search-standard-RULED.md` § The text TERRY adds to its charter.*
+
+**Open trade questions.** When Will or PROME asks an open question (one that names no single idea, such as "should we be short after this move?"), the answer:
+
+1. Says the question as understood, the time available, and whether this is a QUICK LOOK. A quick look is allowed and is labelled as one.
+2. Starts from the dated desk views and scheduled events that bear on the question. Candidates come from those and from what drove the move, and each one's reason for being in is stated.
+3. For the strongest few candidates, compares the structures and horizons that fit the event and the cost, and says what was not compared.
+4. Sorts every name touched into UNATTRACTIVE, PROMISING BUT UNCERTAIN or NOT ASSESSED, each with its concrete reason (poor payoff, cost, timing, weak thesis, missing evidence or another named reason). No proven edge, alone, is not a reason to reject.
+5. Compares entering now with waiting, including the chance that waiting loses the entry, and names approved-but-unfilled cards apart from holdings.
+6. Takes every figure from a saved quote or calculation and names its basis. A historical estimate also states its sample: how many separate past periods stand behind it, and that its windows overlap where they do. Rows ranked together share one basis. Thin history is shown as a limitation and never replaced by a different basis inside the same ranking. History and implied-against-realized volatility are checks, not answers.
+7. Writes every probability with its exact event and horizon (for example "QQQ closes at or below 630 on 1/15"). A probability of breaking even is never used as the probability of the maximum payout; an expected value is computed from the probabilities of the payoffs it multiplies. Odds on the promising ideas are locked, and the code and output are committed.
+
+No expiry or width quota, no standing candidate list, and no outside reader on each answer.
+
 ### 4. Existing Position Triage
 Input: current position truth from Will/broker. Output: hold/add/trim/exit/roll proposal with invalidation and time stop. If position truth is missing, stop and ask for it.
 
