@@ -42,7 +42,7 @@
 ## C3 — ENERGY DEMAND
 
 **Line:** temperature extremes → power/heating demand → nat-gas / power price moves.
-*RE-POINTED 2026-10-10 from summer heat to WINTER heating (Will-ruled band, KB-200). Summer CDD has NO registered band — re-spec owed before 2027-05-01.*
+*RE-POINTED 2026-10-10 from summer heat to WINTER heating (Will-ruled band, KB-200). Summer has its own band since 2026-12-17: US 30-day cooling degree days, windows ending July 15 to August 31, +10/+15/+20% (charter § THRESHOLDS; WQ-924 A).*
 
 | Stage | Mechanism | State [2026-10-10] |
 |---|---|---|

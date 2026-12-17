@@ -1,6 +1,6 @@
 # Proposal: a summer cooling-demand band for C3 (owed before 2027-05-01)
 
-**Status:** PROPOSED, not registered. Needs Will's word. **Written:** 2026-12-15 17:26 ET by AEOLUS. **Finding:** KB-AEO-415.
+**Status:** REGISTERED 2026-12-17 in the charter § THRESHOLDS. RULED A by Will 2026-12-15 20:13 ET, with the summer contribution ending after August 31 (`PROME/proposals/2026-12-15_wq922-924-RULED.md`; KB-AEO-425). The charter row governs; the text below is the proposal as offered. **Written:** 2026-12-15 17:26 ET by AEOLUS. **Finding:** KB-AEO-415.
 
 **Why:** the winter heating band was registered 2026-10-10. The old symmetric ±10/20/30% row was unreachable at season scale and was retired, so C3 has had no summer line since.
 
