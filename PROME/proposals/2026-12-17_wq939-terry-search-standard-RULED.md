@@ -158,3 +158,39 @@ PROME's recommendation is given after TERRY's critique and the demonstration, no
 
 Residue (declared, 2026-12-17 15:46 ET): reader rows 10, 11, 12, 13, 22, 23, 25, 26, 28 and 31 are open with TERRY (packet `AGENTS/TERRY/inbox/2026-12-17_from-PROME_outside-read-of-screen-repair.md`); rows 28 and 31 were told to Will in chat with this section.
 
+
+---
+
+## RULED A WITH TWO CLARIFICATIONS (Will, 2026-12-17 18:14 ET prompt clock; recorded 2026-12-17 18:16 ET, `date`)
+
+**His whole message, verbatim (it arrived as pasted text in PROME's chat, nothing typed around it):**
+
+> I support revised A with two clarifications: apply sample-size and overlap requirements specifically to historical estimates, and make every recorded probability name its exact event and horizon. Explain or withdraw the “$375 fair value” calculation; probability of breaking even must not be treated as probability of maximum payout.
+>
+> Then encode the workflow and close this repair with the existing verification limits preserved. No additional broad audit or recurring reader. We will judge whether it helps on the next ordinary trade question.
+
+**What PROME takes from it.** (1) Option A: TERRY writes the workflow into its charter. (2) Line 6 changes: the sample-size and overlap statement attaches to historical estimates, not to every figure. (3) Line 7 changes: every recorded probability names its exact event and horizon, and a probability of breaking even is never used as the probability of the maximum payout. (4) TERRY explains or withdraws the "$375" figure (its addendum of 12/17, item 1: "At my own 25% odds it is worth only about $375", the chip-fund 440/425 put spread; 25% of the $1,500 maximum payout is $375). (5) The repair closes with its states as they stand in the section above: nothing is upgraded to independently verified. (6) No broad audit and no recurring reader. The two bounded reads of this text that the 939 row named (one before TERRY's edit, one after) are single reads of one short text, not a recurring reader; they are the last reads of this repair.
+
+### The text TERRY adds to its charter (final; lines 1 to 5 are as shown to Will; lines 6 and 7 carry his clarifications)
+
+**Open trade questions.** When Will or PROME asks an open question (one that names no single idea, such as "should we be short after this move?"), the answer:
+
+1. Says the question as understood, the time available, and whether this is a QUICK LOOK. A quick look is allowed and is labelled as one.
+2. Starts from the dated desk views and scheduled events that bear on the question. Candidates come from those and from what drove the move, and each one's reason for being in is stated.
+3. For the strongest few candidates, compares the structures and horizons that fit the event and the cost, and says what was not compared.
+4. Sorts every name touched into UNATTRACTIVE, PROMISING BUT UNCERTAIN or NOT ASSESSED, each with its concrete reason (poor payoff, cost, timing, weak thesis, missing evidence or another named reason). No proven edge, alone, is not a reason to reject.
+5. Compares entering now with waiting, including the chance that waiting loses the entry, and names approved-but-unfilled cards apart from holdings.
+6. Takes every figure from a saved quote or calculation and names its basis. A historical estimate also states its sample: how many separate past periods stand behind it, and that its windows overlap where they do. Rows ranked together share one basis. Thin history is shown as a limitation and never replaced by a different basis inside the same ranking. History and implied-against-realized volatility are checks, not answers.
+7. Writes every probability with its exact event and horizon (for example "QQQ closes at or below 630 on 1/15"). A probability of breaking even is never used as the probability of the maximum payout; an expected value is computed from the probabilities of the payoffs it multiplies. Odds on the promising ideas are locked, and the code and output are committed.
+
+No expiry or width quota, no standing candidate list, and no outside reader on each answer.
+
+### Invariants for the two reads
+- Nothing in the text sets a minimum number of names, expiries, widths or minutes, or requires a reader.
+- Nothing in it changes TERRY's bar for a card, any sizing rule, any gate, or who approves a trade (root rule #5 stands).
+- Lines 1 to 5 say what the 939 row's lines 1 to 5 said.
+- Line 6's sample statement applies to historical estimates only.
+- Line 7 covers every recorded probability, not only locked odds.
+
+### States at the ruling (unchanged from the section above, as Will directed)
+The repaired screen: IMPLEMENTED, TESTED by TERRY (tests re-run by PROME), one independent read HOLDS WITH LIMITS; TERRY's second pass after that read is NOT independently verified. The reworked case: arithmetic spot checks only. This workflow: tried once, 12/17, and that try needed correcting. Whether it helps is judged on the next ordinary trade question (Will).
