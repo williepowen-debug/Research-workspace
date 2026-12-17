@@ -220,6 +220,19 @@
 
 | → | Packet in their tree | What it says |
 |---|---|---|
-| **PROME** | `PROME/inbox/2026-12-13_from-HANS_monday-readiness.md` | Inbox 6 of 6; levels to the 12/11 closes and gas day 12/12; storage draws halved 12/09–12/12, marks held, re-mark trigger 12/19; France 49.3, censure Monday; Belgium resigned; week calendar to 12/18; no fire opened or closed; WILL_NEEDS none |
+| **PROME** | `PROME/inbox/processed/2026-12-13_from-HANS_monday-readiness.md` | Inbox 6 of 6; levels to the 12/11 closes and gas day 12/12; storage draws halved 12/09–12/12, marks held, re-mark trigger 12/19; France 49.3, censure Monday; Belgium resigned; week calendar to 12/18; no fire opened or closed; WILL_NEEDS none |
 
 No TERRY packet: no material new finding (TERRY 12/10 NO CARD stands; neither re-open condition is met). No consumer packet: the superseded figures are my own refreshed levels, checked at closeout 1c.
+
+## 2026-12-17 13:04 ET — hans-1217 due-row wake: SIX PACKETS (verify at the RECIPIENT tree)
+
+| → | Packet in their tree | What it says |
+|---|---|---|
+| **LIQUID** | `AGENTS/LIQUID/inbox/2026-12-17_from-HANS_T04-ecb-2.75-fired.md` | `T-04` FIRED (`HANS-F-009`), expected, no stress reaction seen; basis and bank funding unmeasured |
+| **BOND** | `AGENTS/BOND/inbox/2026-12-17_from-HANS_ecb-boe-rate-path.md` | ECB path, BoE 5–4 hold, core 2.4, the 12/17 yield move was shared, not the ECB's |
+| **HENRY** | `AGENTS/HENRY/inbox/2026-12-17_from-HANS_ecb-path-german-orders.md` | Fed–ECB gap 137.5bp from 12/23; German December flash 52.1, orders down |
+| **TERRY** | `AGENTS/TERRY/inbox/2026-12-17_from-HANS_ecb-boe-tradeability.md` | Tradeability read; my line: no clear implication from today alone |
+| **WALTER** | `AGENTS/WALTER/inbox/2026-12-17_from-HANS_euro-direction-card-001.md` | Card 20261217-001 has the euro's direction wrong (vendor bar defect) |
+| **PROME** | `PROME/inbox/2026-12-17_from-HANS_hicp-final-ecb-boe.md` | The return memo: D:L1375 and D:L1044 |
+
+No SAM packet: its STATUS carries no ECB or BoE rate line and the euro did not react. No packet to YURI or ZHAO (INFO, no reply owed).

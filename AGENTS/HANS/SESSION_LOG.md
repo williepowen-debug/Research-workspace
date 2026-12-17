@@ -387,3 +387,15 @@ CATO reviewed the day's work and produced counterexamples against several of thi
 - What I nearly got wrong: the Montel title "record early-December withdrawals" read as current; the primary series shows the record phase ended 12/08 and draws halved after. A title describes its own window.
 - Marks held on purpose: four days of slow draws against 19- and 109-day windows; the calibration note says the storage pair is the one to watch for a turn, and this is the first candidate turn, so the re-mark trigger is written down (owed #55) rather than acted on.
 - Searches (standard/extended): France 49.3 12/11 (cnews, franceinfo summaries), Belgium resignation (Yahoo, Particle summaries), UK Oct GDP (ITV, LBC), ECB expectations (MarketPulse, Commerzbank, Irish Times), Spain formal count (not found), week calendar (ActionForex, TalkMarkets, TE week-ahead).
+
+## 2026-12-17 13:04 ET, hans-1217: due-row wake, ECB / BoE / November final HICP (PROME prome-8fb, class C6; D:L1375, D:L1044)
+
+- Boot: bounded reads to EOF (root CLAUDE 4 pages, AGENTS 1, USER 3, charter 5); boot.py rc1 (attention); R1 rc1 on COR-20261215-14, receipted NO-OP, then rc0. Pull skipped: other desks' uncommitted work in the tree. Runtime Claude Code, Opus 5.5.
+- Grades, each at its primary on 12/17: T-04 FIRED (ECB mp261217, 2.75, effective 12/23; HANS-F-009). HNS-13 HIT, Brier 0.0144 at 88 percent. T-16 exit clock 1 of 2 (Eurostat 2-17122026-ap, core 2.4). T-15 (b) NOT-MET (CP0722 -5.8 m/m against Brent -12.5 percent). T-17 NOT-MET (ONS DKO8 2.8). BoE held 4.00 on 5-4, no registered letter. The 12/03 PMI finals were already recorded by hans-1205; the December flashes grade nothing.
+- T-04 has no exit letter. I did not write one: raised as a WILL_NEEDS line.
+- Re-mark: HNS-16 10 to 2 percent (TTFF27 69.30 needs +44 percent in nine sessions). HNS-12 and HNS-15 held: the written trigger (EU 7-day average under 0.30 through gas day 12/19) reads 0.37 at 12/15.
+- Forward views are unscored and sit under the market on the ECB (about 60 percent by 3/18 against about 80 cited by TE). My first draft said 55; I moved it to 60 because the staff core path (2.8 in 2027) is the stronger evidence for a hike.
+- What I nearly got wrong: (1) STATUS called CP0722 "liquid fuels"; that is CP0453, CP0722 is motor fuel. The code governs and both fell. (2) The EU 7-day draw average was first written as 0.38; it is 0.374. (3) A Belgium line said "no move since the resignation" on one day's reading; narrowed. (4) The Bund's +9bp looked like an ECB reaction; gilts and US 10Y moved the same.
+- Cross-desk consumer check, owed since it timed out 12/13: run to completion standalone. Seven hits flagged as live surfaces, all history on reading: NEXUS's 12/08 digest (dated), WALTER's 11/06 and 11/11 scan notes (dated), KREW's liquidity CSV (digit coincidence). No packet sent.
+- THRESHOLDS.tsv size note in D:L1375 (29,645 B, 91 percent, on 12/04): already met by the 12/05 rotation; 72 percent today.
+- Blocked or unread: investing.com refused (403), stopped for the session. Not read: censure vote counts, outcome of the 12/16 motions, ECB vote split, S&P PMI primary.

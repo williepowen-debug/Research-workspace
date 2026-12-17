@@ -279,3 +279,20 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-14T01:58Z	SIG-W-20261211-016	noted	INBOX_WALTER	Mine: row 20 Polish banks SKD provisions x5 (title) -> KB-HANS-268, combo:european-credit-funding; no euro-area bank named, T-14 NOT-MET. Rest not mine
 2026-12-14T01:58Z	SIG-W-20261212-006	noted	INBOX_WALTER	Mine: row 4 Belgium government resigned 12/12, caretaker -> KB-HANS-266 (combo:europe-politics-defence, fiscal strand; no Belgian threshold); row 13 Meloni blocks ETS extension (title) -> KB-HANS-269. Rest not mine
 2026-12-14T01:58Z	SIG-W-20261213-003	noted	INBOX_WALTER	Mine: row 5 ECB hike 12/17 'locked in', BoE hold by narrow majority (titles) -> KB-HANS-263; HNS-13 stays 88%, T-04 grades at the 12/17 release. Rest not mine
+2026-12-17T17:59Z	SIG-W-20261214-003	noted	INBOX_WALTER	Not mine (FALCON ladder); gas context only: Hormuz transits 14.0 a day, no oil-asset hit confirmed, T-15 leg (a) NOT-MET
+2026-12-17T17:59Z	SIG-W-20261214-004	noted	INBOX_WALTER	Mine: row 10 Xi de-Sinicising trade (title) -> KB-HANS-280, combo:eu-china. Rest not mine
+2026-12-17T17:59Z	SIG-W-20261214-005	noted	INBOX_WALTER	Saudi Nov crude: self-report down 12 percent, secondary sources up 308k. No European allocation notice: T-15 leg (a) NOT-MET. BRENT owns crude
+2026-12-17T17:59Z	SIG-W-20261214-006	noted	INBOX_WALTER	Mine: row 16 four central banks priced to hike; priced odds are ORACLE ground. Outcome: ECB hiked, BoE held
+2026-12-17T17:59Z	SIG-W-20261215-003	noted	INBOX_WALTER	Mine: row 5 AJ Bell data access -> KB-HANS-280; row 10 euro low near 1.0750 -> T-11 read on hourly bars, NOT-MET
+2026-12-17T17:59Z	SIG-W-20261215-005	noted	INBOX_WALTER	Al Kharsaah LNG carrier hit -> KB-HANS-280; TTF fell through it. Corrected by -014
+2026-12-17T17:59Z	SIG-W-20261215-009	noted	INBOX_WALTER	Mine: rows 6 and 7 UK pay/unemployment and car-finance redress -> KB-HANS-280, combo:uk-cost-squeeze. Rest not mine
+2026-12-17T17:59Z	SIG-W-20261215-013	noted	INBOX_WALTER	Holiday ceasefire windows -> KB-HANS-280; energy sites not named, no European gas read changes
+2026-12-17T17:59Z	SIG-W-20261215-014	noted	INBOX_WALTER	CORRECTION of -005 read: one LNG hull not two, Iraq deadline possibly 12/20. No HANS surface carried the retired text; receipted NO-OP
+2026-12-17T17:59Z	SIG-W-20261215-016	noted	INBOX_WALTER	Mine: row 6 US-India interim trade deal, terms not given; no European read. Rest not mine
+2026-12-17T17:59Z	SIG-W-20261215-021	noted	INBOX_WALTER	October TIC read at primary slt_table5 12/17 -> VX-HANS-1.01 to 1.05. UK, Belgium and others custody centres, no owner inference
+2026-12-17T17:59Z	SIG-W-20261215-031	noted	INBOX_WALTER	Mine as tagged: row 5 Westpac credit stress (title); Australian bank, not European: not logged to a theme
+2026-12-17T17:59Z	SIG-W-20261216-004	acted	INBOX_WALTER	December flash PMIs read at TE 12/17 -> KB-HANS-274; flashes move no T-01/02/03 row. HNS-13 graded on the ECB release instead: HIT. HENRY packeted on German orders
+2026-12-17T17:59Z	SIG-W-20261216-007	noted	INBOX_WALTER	Mine: row 6 UK core 2.8 -> T-17 NOT-MET at ONS primary, KB-HANS-273; row 7 euro/yen is SAM ground
+2026-12-17T17:59Z	SIG-W-20261216-017	noted	INBOX_WALTER	Stellantis supplier payments -> KB-HANS-278, combo:european-credit-funding; T-14 NOT-MET
+2026-12-17T17:59Z	SIG-W-20261217-001	acted	INBOX_WALTER	T-04 FIRED (HANS-F-009), HNS-13 HIT at ECB mp261217 primary. Card says the euro fell on the day: vendor daily-bar defect, hourly bars show +0.4 percent; WALTER packeted
+2026-12-17T17:59Z	SIG-W-20261217-002	acted	INBOX_WALTER	T-16 exit clock 1 of 2, T-15 leg (b) NOT-MET, BoE 5-4 hold -> KB-HANS-271, -272; all read at primary

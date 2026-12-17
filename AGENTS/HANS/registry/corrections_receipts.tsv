@@ -35,3 +35,4 @@ receipt_date	correction_id	action	note
 2026-12-10T14:25Z	COR-20261208-13	NO-OP	scope=Khasab location of the UMM SLAL hit is FALCON scope, grep of AGENTS/HANS excl. inbox and archive for the corrected phrases found no HANS artifact carrying them; 
 2026-12-10T14:25Z	COR-20261208-20	NO-OP	scope=Riyadh tower hits are commercial not production assets, T-15 leg (a) unaffected, grep of AGENTS/HANS excl. inbox and archive for the corrected phrases found no HANS artifact carrying them; 
 2026-12-10T14:25Z	COR-20261208-24	NO-OP	scope=Kingdom Tower figures are FALCON scope, no energy asset, T-15 leg (a) unaffected, grep of AGENTS/HANS excl. inbox and archive for the corrected phrases found no HANS artifact carrying them; 
+2026-12-17T17:59Z	COR-20261215-14	NO-OP	scope=T-15 leg (a) and Gulf gas context, grep of AGENTS/HANS excl. inbox for the kill strings and Al Kharsaah found no HANS artifact carrying them before 12/17, KB-HANS-280 written on the corrected one-hull reading; 

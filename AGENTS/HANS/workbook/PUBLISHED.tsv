@@ -1,4 +1,4 @@
-# Status: LIVE. Last real data refresh: 2026-12-12 (content-derived — newest asof cell in this file). Two-clock header per PAT-044; scripts/ledger_staleness.py reads THIS line first, never mtime.
+# Status: LIVE. Last real data refresh: 2026-12-17 (content-derived — newest asof cell in this file). Two-clock header per PAT-044; scripts/ledger_staleness.py reads THIS line first, never mtime.
 # HANS PUBLISHED.tsv — the numbers THIS desk publishes that other desks consume. Read by scripts/consumer_check.py --agent HANS --from-ledger.
 # CREATED 2026-09-05. Until today this desk had NO published-figure ledger, so every consumer_check run needed the superseded value passed by hand — which means a figure I retired and forgot was structurally un-checkable. Append-only; NEVER edit or delete a prior row (the superseded values ARE the instrument).
 # `vectors` (added 2026-09-05) declares which VX row is the METRIC SURFACE for each metric. It exists because doc_audit.py C2 matched on the BARE VALUE and flagged VX-HANS-4.08 (UK CPI 2.9%) against EA_FLASH_HICP_YOY_PCT 2.9% — two different series, same digits. An unqualified identifier is a defect waiting for a reader [[finding_unqualified_identifier_is_a_defect_waiting_for_a_reader]]. An EMPTY vectors cell means 'no VX surface declared' and C2 skips the row rather than guessing.
@@ -276,3 +276,19 @@ FRANCE_10Y_OAT_PCT	4.46	2026-12-11	CURRENT - ideal-investisseur daily row 12/11.
 FRANCE_GERMANY_10Y_SPREAD_BP	132.5	2026-12-11	CURRENT - ideal-investisseur daily row 12/11 (131.3 [12/10]). Supersedes 129.5 [12/09].	VX-HANS-3.02
 ITALY_10Y_BTP_PCT	4.15	2026-12-11	CURRENT - TE last quote 12/11. Supersedes 4.18 [12/10 intraday].	VX-HANS-3.09
 ITALY_GERMANY_10Y_SPREAD_BP	103.0	2026-12-11	CURRENT - TE-derived 4.15 - 3.12 [12/11]. Supersedes 103.1 [12/10].	VX-HANS-3.01
+GERMAN_10Y_BUND_PCT	3.19	2026-12-17	CURRENT - TE last quote 12:54 ET. Supersedes 3.12 [12/11].	VX-HANS-3.05
+UK_10Y_GILT_PCT	5.05	2026-12-17	CURRENT - TE last quote 12:54 ET. Supersedes 5.03 [12/11].	VX-HANS-3.06
+UK_30Y_GILT_PCT	5.58	2026-12-17	CURRENT - TE last quote 12:54 ET. Supersedes 5.50 [12/11].	VX-HANS-3.08
+TTF_FRONT_MONTH_EUR_MWH	69.30	2026-12-17	CURRENT - TTFF27.NYM vendor last, not a settle. Supersedes 74.67 [12/11].	VX-HANS-8.01
+EU_STORAGE_FILL_PCT	56.76	2026-12-15	CURRENT - GIE AGSI+ gas day 12/15. Supersedes 57.69 [12/12].	VX-HANS-8.02
+EU_STORAGE_GAP_TO_5YR_NORM_PP	-19.42	2026-12-15	CURRENT - GIE AGSI+ gas day 12/15, mean norm 76.18. Supersedes -19.97 [12/12].	VX-HANS-8.07
+GERMANY_STORAGE_FILL_PCT	44.86	2026-12-15	CURRENT - GIE AGSI+ country=DE gas day 12/15. Supersedes 45.17 [12/12].	
+FRANCE_10Y_OAT_PCT	4.49	2026-12-17	CURRENT - ideal-investisseur daily row 12/17. Supersedes 4.46 [12/11].	VX-HANS-3.07
+FRANCE_GERMANY_10Y_SPREAD_BP	134.8	2026-12-17	CURRENT - ideal-investisseur daily row 12/17. Supersedes 132.5 [12/11].	VX-HANS-3.02
+ITALY_10Y_BTP_PCT	4.23	2026-12-17	CURRENT - TE last quote 12:54 ET. Supersedes 4.15 [12/11].	VX-HANS-3.09
+ITALY_GERMANY_10Y_SPREAD_BP	104.0	2026-12-17	CURRENT - TE-derived 4.23 - 3.19. Supersedes 103.0 [12/11].	VX-HANS-3.01
+ECB_DEPOSIT_RATE_PCT	2.75	2026-12-17	CURRENT - ECB mp261217 (PRIMARY), effective 12/23. Supersedes 2.50.	VX-HANS-4.01
+EA_FLASH_HICP_YOY_PCT	3.7	2026-12-17	CURRENT - Nov FINAL (Eurostat 2-17122026-ap, PRIMARY; name kept, value is the FINAL). Supersedes 4.0.	VX-HANS-4.10
+EA_CORE_HICP_YOY_PCT	2.4	2026-12-17	CURRENT - Nov FINAL (Eurostat 2-17122026-ap, PRIMARY). T-16 exit clock 1 of 2. Supersedes 2.6.	VX-HANS-4.11
+UK_CORE_CPI_YOY_PCT	2.8	2026-12-17	CURRENT - ONS Nov, DKO8 (released 12/16). Same value as Oct.	VX-HANS-4.12
+EURUSD	1.0717	2026-12-17	CURRENT - Yahoo hourly bar 12:56 ET, intraday. Supersedes 1.08 [12/10].	VX-HANS-2.01
