@@ -39,11 +39,12 @@ The card is also cancelled by a close under $608.45, which is not in play today.
 - **Trade: NO CARD.** Wednesday's reason stands: the HYG Jan-15 76/75 put spread needed spreads about 16 bp wider (not re-priced today).
 - **Next:** the 12/17 cell, about midday Friday, is the better test because it follows a much larger up day. No easing after a rally this size would be the odd result; LIQUID owns the expected figure. The row's written review is also Friday.
 
-## 3. Inbox: 1 of 1 read and filed, plus one signal
+## 3. Inbox: 2 of 2 read and filed, plus one signal
 
 - **BRENT, the sunk tanker LILAC:** its oil-loss gate (BG-02) is NOT MET, so Wednesday's NO CARD stands. The ship was probably empty, on one account.
 - **WALTER SIG-W-20261216-015, Guggenheim's listed funds (GOF, GUG, GBAB) at widening discounts: NO CARD.** The vendor lists no options on any of them, a share short has no defined loss, and GOF pays about 27% a year on price. It reopens if SHADE finds the funds hold Walter-linked paper, or a payout cut is announced. This signal named TERRY on 12/16 and had not been answered.
-- **HOMER's Lennar packet has not arrived** (checked 12:56 ET). D.R. Horton stays WAIT.
+- **HOMER, after the Lennar call (arrived 12:56 ET; added 12:57 ET): still WAIT on D.R. Horton, no card.** HOMER says the fall in orders is the whole group, but the size of the margin collapse is mainly Lennar's own. My four conditions: the group read is split, so not fully met; Horton's date is confirmed (Tue 1/19, before the open); Horton is up today; the price is not there ($4.20 at the worse side against my $3.75).
+- **KB Home, priced because its date is now confirmed (Tue 12/22, after the close): PASS.** One Jan-15 40 put costs $200 and breaks even 6.8% lower. A 10% fall makes only about $129. Its orders are the next test of the Horton idea: down 15% or more helps it, down less than 10% weakens it.
 
 ## 4. Corrections to the brief
 
@@ -52,8 +53,8 @@ The card is also cancelled by a close under $608.45, which is not in play today.
 
 ## COMPLETION
 STATUS: PARTIAL (pre-close leg done; HOLDING for the close leg)
-CHANGED: QQQ card § 9 pre-close read; STATUS, SIGNALS, SETUPS, board_log; BRENT packet filed
-RESULT: QQQ $664.34 at 12:54 ET, $0.34 above the band: in-band close triggers, $664.01 to $672.15 nothing, $672.16 or higher cancels. Spread $4.07 worst case vs $4.85 cap. Verdict unchanged, CONDITIONAL. Credit 389 bp, usual relation, NO CARD.
-GAPS: vendor screen only, no broker quote; Will's QQQ and KRE lines unknown; HOMER packet not in; paper-book marks left for the close leg; cause of today's rally not tested
+CHANGED: QQQ card § 9 pre-close read; STATUS, SIGNALS, SETUPS, board_log, Lennar NOTE § 6; BRENT and HOMER packets filed
+RESULT: QQQ $664.34 at 12:54 ET, $0.34 above the band: in-band close triggers, $664.01 to $672.15 nothing, $672.16 or higher cancels. Spread $4.07 worst case vs $4.85 cap. Verdict unchanged, CONDITIONAL. Credit 389 bp, usual relation, NO CARD. Horton WAIT; KB Home PASS.
+GAPS: vendor screen only, no broker quote; Will's QQQ and KRE lines unknown; paper-book marks left for the close leg; cause of today's rally not tested
 WILL_NEEDS: none before the close; if it triggers, any Friday order is his hand
 FOLLOW-UP: PROME messages TERRY after 16:00 ET for the § 9 row, paper marks and gate mirror; QUBE's after-close view read the same evening

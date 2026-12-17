@@ -37,3 +37,15 @@ All four, on fresh live quotes:
 
 ## 5. What my earlier call cost
 At 14:27 ET I passed on a Dec-18 70 put at $2.35. At the after-hours $63.41 it would be worth about $6.59 at expiry, a gain of about $424 a contract, if the price holds. My reasons then: 46% down over 99 reports, and a red day. One result does not overturn them, but HOMER's 60% odds of a low margin guide pointed the right way and I gave them little weight.
+
+## 6. After the 12/17 Lennar call: still WAIT (2026-12-17 12:57 EST, TERRY; HOMER packet 12/17 12:56 ET)
+| Condition (§ 4) | 12/17 state |
+|---|---|
+| 1. The group, not mainly Lennar | **SPLIT, so NOT MET in full.** Orders: the group. Size of the margin fall: mainly Lennar's own; HOMER says do not carry 11% to Horton. Its Horton odds: margin at or below 17.5% still 40%, orders down about 85% (was 80%), unscored |
+| 2. Horton's date at the issuer | **MET:** Tue 2027-01-19 before the open (HOMER, Horton's release page) |
+| 3. Green DHI session | Green when read: $133.27, +0.4%, 12:56 ET (a moment reading) |
+| 4. $3.75 or less natural | **NOT MET:** $4.20 natural (125P 4.40/5.30, 110P 1.10/1.80), $3.40 mid, vendor screen 12:56 ET |
+
+**Next test before Horton:** KB Home, Tue 12/22 after the close (HOMER, company release), same September to November months as Lennar. Orders down 15% or more supports "the group" (HOMER about 50%); down less than 10% says more of it is Lennar's and weakens this idea.
+
+**KB Home itself, re-opened because its date is now confirmed: PASS.** KBH $40.79 (+1.8%, 12:56 ET). Jan-15-2027 40 put $1.80/$2.00, volatility about 51%: $200 at risk, break-even $38.00 (−6.8%). A 10% fall by expiry makes only about $129; making $200 needs about −11.7%. On 32 reports since January 2019 (vendor dates and bars) the next-day move was lower 20 times, 5% or more lower 8 times, and that large once. Costs too much for its payoff. No usable lower strike showed on the screen for a spread.
