@@ -77,3 +77,52 @@ No rule now. The reader study offered on 12/16 runs first (the last two weeks of
 - **The numbers are PROME's draft.** "Three expiries, three widths" and the contents of the standing list are not tested; TERRY's view on them goes to Will beside PROME's.
 - **Review class.** The edit adds a rule and an evidence requirement to a desk charter: one blind read of this text before the edit and one of the result. TERRY's charter is 26,000 B by `measure.py` against its 50,000 B ceiling.
 - **One instance plus one near-instance.** The basis is 12/17 and the 12/16 yen idea; no count of how often TERRY's searches have been narrow exists (option D would produce one).
+
+---
+
+## REVISED RECOMMENDATION, PROME's DRAFT (2026-12-17 15:35 ET, `date`; written BEFORE TERRY's critique and before the demonstration; both may change it)
+
+**States:** this section is a DRAFT. Nothing in it is installed anywhere. It becomes the live question only when it is shown to Will with TERRY's critique beside it.
+
+### What changed from the first version, and why
+
+| First version (14:05 ET) | Now | Reason |
+|---|---|---|
+| "three expiries or more and three widths or more" per name | removed | Will: no arbitrary expiration or width quotas. The 14:07 ET search met a breadth count (35 names, 1,196 spreads) and still ranked on two bases |
+| Option C, an outside reader before every answer | removed | Will: no mandatory outside reader as the definition of diligence |
+| A standing screen list as the starting point | the starting point is the desk views and catalysts that bear on the question; a list is a convenience | Will's order for the demonstration: views and catalysts first, then candidates with reasons |
+| "Rank by cost against payoff" | a score is shown with its basis and count, on one basis for every ranked row; a name without comparable history is shown as that, unranked; all-days history and implied against realized volatility sit beside it as checks | Will's item 5 |
+| Verdicts ACT, WAIT, PASS only | each candidate also lands in one of UNATTRACTIVE, PROMISING BUT UNCERTAIN, NOT ASSESSED, with the concrete reason | Will's items 3 and 4; his 12/03 "worth a look, then grade" |
+| nothing on timing or on the book | entering against waiting, including waiting losing the entry; approved-but-unfilled cards apart from holdings | Will's item 3 |
+
+Kept, in his words: "scope disclosure, saved calculations and clearly labelled quick looks".
+
+### The workflow proposed (seven lines; an answer to an open trade question shows these)
+
+1. **Views and catalysts first.** The dated desk views and the scheduled events that bear on the question, each with its source. A view that is missing or stale is said to be so.
+2. **Candidates, each with its reason for being in.** From line 1 and from what drove the move. Names considered and left out are listed with why.
+3. **Structure and horizon chosen to suit each strong candidate.** The expiry follows the catalyst or the thesis's timing; the structure follows the payoff wanted. The answer says why this one and what else was compared. No count is required.
+4. **Scope.** What was assessed, what was not, and the time spent. An answer given at once is labelled QUICK LOOK and says what a fuller answer would add.
+5. **Saved calculations, one basis.** Every figure names its basis and count; code and output are committed. Rows ranked together are scored the same way. A name without enough comparable history is shown as a limitation. Cross-checks are shown as checks.
+6. **Each candidate classed, with the concrete reason.** UNATTRACTIVE (poor payoff, cost, timing or weak thesis) · PROMISING BUT UNCERTAIN (listed with odds and payoff; the odds are locked and graded later) · NOT ASSESSED (and why). "No proven edge" alone is not a reason.
+7. **Entering against waiting, and the book.** What waiting risks, including losing the entry; what entering now risks. Approved-but-unfilled cards are named apart from holdings.
+
+**PROME's side (its own conduct, already binding on PROME through `memory/auto/feedback_open_trade_question_gets_a_search_not_a_look.md`):** the brief asks for the above and sets no cap; before relaying a ranking or a "best / only / expensive" claim PROME reads the basis line and tells Will what the answer does not establish.
+
+### Where it would live (the choice that is Will's; nothing here is a permanent change until he rules)
+
+- **A.** A short section in TERRY's charter (the seven lines). A charter rule change: one read of the text before the edit and one of the result under PROME's own review rule; no reader on later answers.
+- **B.** A one-page working note in TERRY's own directory, used on its next open trade questions, with no charter edit; Will looks at one real answer made with it and then decides whether to encode it.
+- **C.** Nothing written at TERRY. PROME's briefs carry the seven lines each time.
+
+PROME's recommendation is given after TERRY's critique and the demonstration, not before: the first version was recommended before it was tried, and that is the error being repaired.
+
+### States of the pieces (filled in as they land)
+
+| Piece | IMPLEMENTED | TESTED (author) | INDEPENDENTLY VERIFIED |
+|---|---|---|---|
+| The mixed-basis finding | n/a | n/a | found by NEON, confirmed by CATO (Will's report; their files are not in the repository); PROME recomputed it from `wide_screen_all_spreads.tsv` |
+| TERRY's correction memo | pending | pending | pending |
+| The repaired screen (`AGENTS/TERRY/scripts/put_spread_screen.py`) | pending | pending | pending (one bounded read planned) |
+| The demonstration on the saved case | pending | n/a | pending |
+| This workflow text | DRAFT | not tried | no |
