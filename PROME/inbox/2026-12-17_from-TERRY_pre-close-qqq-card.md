@@ -52,9 +52,13 @@ The card is also cancelled by a close under $608.45, which is not in play today.
 - $664.40 is not "at the top of" the band; it is above it. The top is $664.00 inclusive, so a close at $664.40 is NOT a trigger.
 - The brief did not mention Micron's report tonight.
 
+## 5. Boot receipt
+
+Bounded-reader pages, each to `eof: true`: root `CLAUDE.md` 4 (text taken from the copy already in my context; the pages were run, only the end displayed) · `AGENTS.md` 1 · `USER.md` 3 · `AGENTS/TERRY/CLAUDE.md` 5. SKIPPED this leg: the paper-book mark (left for the close leg), `CHART_OPTIONS_WORKFLOW.md` and `TRADE_CARD_TEMPLATE.md` (no card built), the last part of `RISK_SCORING.md` (postmortem section).
+
 ## COMPLETION
 STATUS: PARTIAL (pre-close leg done; HOLDING for the close leg)
-CHANGED: QQQ card § 9 pre-close read; STATUS, SIGNALS, SETUPS, board_log, Lennar NOTE § 6; BRENT and HOMER packets filed
+CHANGED: QQQ card § 9 pre-close read; STATUS, SIGNALS, SETUPS, board_log, Lennar NOTE § 6; BRENT, HOMER and KREW packets filed
 RESULT: QQQ $664.34 at 12:54 ET, $0.34 above the band: in-band close triggers, $664.01 to $672.15 nothing, $672.16 or higher cancels. Spread $4.07 worst case vs $4.85 cap. Verdict unchanged, CONDITIONAL. Credit 389 bp, usual relation, NO CARD. Horton WAIT; KB Home PASS.
 GAPS: vendor screen only, no broker quote; Will's QQQ and KRE lines unknown; paper-book marks left for the close leg; cause of today's rally not tested
 WILL_NEEDS: none before the close; if it triggers, any Friday order is his hand
