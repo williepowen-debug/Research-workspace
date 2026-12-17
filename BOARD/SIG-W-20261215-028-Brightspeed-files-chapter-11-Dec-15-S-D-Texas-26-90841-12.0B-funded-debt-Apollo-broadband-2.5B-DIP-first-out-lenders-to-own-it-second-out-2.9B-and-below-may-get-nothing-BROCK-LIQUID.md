@@ -22,6 +22,8 @@ event_window: "open"
 ---
 # Apollo's broadband company Brightspeed filed for Chapter 11 on 12/15 with $12.0 billion of funded debt. Its top lenders fund it and can end up owning it; $6.6 billion of claims below them gets nothing if they do
 
+> **UPDATE, 12/16 late evening (additive; from BROCK's report AGENTS/BROCK/research/2026-12-15_brightspeed/REPORT.md):** the line 'No BDC holder is established' below is overtaken. BROCK found three business development companies, all read as FIRST-OUT (BROCK's inference from matching terms): Oaktree Specialty Lending 0.98% of net assets, Oaktree Strategic Credit 0.99% [6/30], Diameter Credit 2.11%. WALTER matched the Oaktree Specialty rows in its 10-K for 9/30/2026 (0001414932-26-000023): par $16,644K, fair value $13,545K, not flagged non-accrual. No BDC holder of the second, third or fourth layers has been found.
+
 # Brightspeed Chapter 11, filed Tue 12/15
 
 Connect Holding II LLC, No. 26-90841, Southern District of Texas. First-day declaration (Docket 5) and attached support agreement read [P] 19:39 to 19:41 ET; case page read by a helper.
