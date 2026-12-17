@@ -1,0 +1,63 @@
+{
+ "schema": 2,
+ "staged_at": 1797476282.963463,
+ "items": [
+  {
+   "id": "2133314190609674412",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261216-029-Small-items-Dec-16-late-Will-bookmarks-Sherman-Texas-hospital-shut-Dec-8-400-plus-jobs-after-American-Healthcare-Systems-Chapter-11-Oz-hospital-bond-sale-was-Oct-2026-Robinhood-trust-charter-Canada-cash-guide.md",
+   "ask_user": null
+  },
+  {
+   "id": "2133320339849699721",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261216-029-Small-items-Dec-16-late-Will-bookmarks-Sherman-Texas-hospital-shut-Dec-8-400-plus-jobs-after-American-Healthcare-Systems-Chapter-11-Oz-hospital-bond-sale-was-Oct-2026-Robinhood-trust-charter-Canada-cash-guide.md",
+   "ask_user": null
+  },
+  {
+   "id": "2130799666224828765",
+   "disposition": "DUP",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2133353229010583692",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261216-029-Small-items-Dec-16-late-Will-bookmarks-Sherman-Texas-hospital-shut-Dec-8-400-plus-jobs-after-American-Healthcare-Systems-Chapter-11-Oz-hospital-bond-sale-was-Oct-2026-Robinhood-trust-charter-Canada-cash-guide.md",
+   "ask_user": null
+  },
+  {
+   "id": "2133313970329309547",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261216-029-Small-items-Dec-16-late-Will-bookmarks-Sherman-Texas-hospital-shut-Dec-8-400-plus-jobs-after-American-Healthcare-Systems-Chapter-11-Oz-hospital-bond-sale-was-Oct-2026-Robinhood-trust-charter-Canada-cash-guide.md",
+   "ask_user": null
+  },
+  {
+   "id": "2133348102664863956",
+   "disposition": "DUP",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2133316302521672011",
+   "disposition": "DUP",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2133297368913055828",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261216-029-Small-items-Dec-16-late-Will-bookmarks-Sherman-Texas-hospital-shut-Dec-8-400-plus-jobs-after-American-Healthcare-Systems-Chapter-11-Oz-hospital-bond-sale-was-Oct-2026-Robinhood-trust-charter-Canada-cash-guide.md",
+   "ask_user": null
+  }
+ ],
+ "stage_id": "f510d752e6264f52b04964677ec1025b"
+}

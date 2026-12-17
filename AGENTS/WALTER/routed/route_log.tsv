@@ -2812,3 +2812,4 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-17T00:06:19Z	SIG-W-20261216-026	RESEARCH-INTAKE	First Abrigo client notice found: SCU Credit Union, SSNs may be exposed (CYB-INC-060)	PRIORITY	CYPHER	REGINALD,GIBBS,RED,PROME	0.75
 2026-12-17T00:06:19Z	SIG-W-20261216-027	RESEARCH-INTAKE	Night small items: PJM state complaint, Resy outage, states sue AI labs, Panama and PHL headlines	ROUTINE		WATT,VULCAN,CYPHER,GIBBS,AEOLUS,FALCON,SHADE,RED,PROME	0.85
 2026-12-17T01:04:47Z	SIG-W-20261216-028	WALTER own reads	Mulberry named, US official says Iran hit it, 3 missing; Marisks: three tankers hit off Fujairah 12/16; SS Merak 12/15	PRIORITY	FALCON	BRENT,HAWK,SAM,NEXUS,RED,PROME	0.75
+2026-12-17T03:00:01Z	SIG-W-20261216-029	x-bookmark	Sherman TX hospital shut 12/08 after AHS Chapter 11; Oz bond sale was Oct 2026, collapse claim unsupported; Robinhood trust charter; Canada guide	ROUTINE		SHADE,CREED,BROCK,REGINALD,CYPHER,RED,PROME	0.7

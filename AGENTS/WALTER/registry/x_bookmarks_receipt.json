@@ -1,37 +1,43 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-16T20:52:33Z",
-  "items": 24,
+  "checked_at": "2026-12-17T03:00:03Z",
+  "items": 8,
   "scan": {
-    "checked_at": "2026-12-16T20:47:11Z",
-    "head_checked_at": "2026-12-16T20:47:11Z",
+    "checked_at": "2026-12-17T02:58:02Z",
+    "head_checked_at": "2026-12-17T02:58:02Z",
     "head_checked_this_run": true,
     "incomplete": false,
     "attempts": 2
   },
   "review_recorded": true,
   "read_counts": {
-    "fully_read": 21,
-    "partly_read": 3
+    "partly_read": 4,
+    "fully_read": 4
   },
   "dispositions": {
-    "DUP": 1,
-    "FOLD": 17,
-    "NOTE": 2,
-    "DISPATCH": 4
+    "FOLD": 5,
+    "DUP": 3
   },
   "follow_ups": [
     {
-      "id": "2132952359244365974",
-      "ref": "BOARD/SIG-W-20261216-019-Small-items-Dec-16-late-Will-bookmarks-bank-share-falls-checked-12-day-streak-ending-JPMorgan-BofA-21B-chip-plants-Japan-guaranteed-apartment-floaters-MSTR-yen-FHA-SPR-Invitation-Homes-is-November.md"
+      "id": "2133314190609674412",
+      "ref": "BOARD/SIG-W-20261216-029-Small-items-Dec-16-late-Will-bookmarks-Sherman-Texas-hospital-shut-Dec-8-400-plus-jobs-after-American-Healthcare-Systems-Chapter-11-Oz-hospital-bond-sale-was-Oct-2026-Robinhood-trust-charter-Canada-cash-guide.md"
     },
     {
-      "id": "2133291611622932485",
-      "ref": "BOARD/SIG-W-20261216-016-Cyber-Dec-16-self-spreading-worm-exploits-NemesIIS-Microsoft-confirms-Forbes-Justice-Department-alert-system-breached-Schwab-thinkorswim-desktop-down-since-0429-ET-no-cause-stated-cyberattack-claim-unsupported-CYPHER.md"
+      "id": "2133320339849699721",
+      "ref": "BOARD/SIG-W-20261216-029-Small-items-Dec-16-late-Will-bookmarks-Sherman-Texas-hospital-shut-Dec-8-400-plus-jobs-after-American-Healthcare-Systems-Chapter-11-Oz-hospital-bond-sale-was-Oct-2026-Robinhood-trust-charter-Canada-cash-guide.md"
     },
     {
-      "id": "2133183066332082213",
-      "ref": "BOARD/SIG-W-20261216-019-Small-items-Dec-16-late-Will-bookmarks-bank-share-falls-checked-12-day-streak-ending-JPMorgan-BofA-21B-chip-plants-Japan-guaranteed-apartment-floaters-MSTR-yen-FHA-SPR-Invitation-Homes-is-November.md"
+      "id": "2133353229010583692",
+      "ref": "BOARD/SIG-W-20261216-029-Small-items-Dec-16-late-Will-bookmarks-Sherman-Texas-hospital-shut-Dec-8-400-plus-jobs-after-American-Healthcare-Systems-Chapter-11-Oz-hospital-bond-sale-was-Oct-2026-Robinhood-trust-charter-Canada-cash-guide.md"
+    },
+    {
+      "id": "2133313970329309547",
+      "ref": "BOARD/SIG-W-20261216-029-Small-items-Dec-16-late-Will-bookmarks-Sherman-Texas-hospital-shut-Dec-8-400-plus-jobs-after-American-Healthcare-Systems-Chapter-11-Oz-hospital-bond-sale-was-Oct-2026-Robinhood-trust-charter-Canada-cash-guide.md"
+    },
+    {
+      "id": "2133297368913055828",
+      "ref": "BOARD/SIG-W-20261216-029-Small-items-Dec-16-late-Will-bookmarks-Sherman-Texas-hospital-shut-Dec-8-400-plus-jobs-after-American-Healthcare-Systems-Chapter-11-Oz-hospital-bond-sale-was-Oct-2026-Robinhood-trust-charter-Canada-cash-guide.md"
     }
   ],
   "requests": []
