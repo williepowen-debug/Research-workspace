@@ -194,3 +194,10 @@ No expiry or width quota, no standing candidate list, and no outside reader on e
 
 ### States at the ruling (unchanged from the section above, as Will directed)
 The repaired screen: IMPLEMENTED, TESTED by TERRY (tests re-run by PROME), one independent read HOLDS WITH LIMITS; TERRY's second pass after that read is NOT independently verified. The reworked case: arithmetic spot checks only. This workflow: tried once, 12/17, and that try needed correcting. Whether it helps is judged on the next ordinary trade question (Will).
+
+### The read before the edit (2026-12-17 18:18 ET, `date`): 0 wrong, 4 cautions; the text above is unchanged
+One blind read-only reader (Opus, name wq939-plan-reader), six questions and five counterexamples of its own. Reads on this text: 1 of 3. Nothing was fixed, because nothing was marked wrong. **Declared residue, each caution as the reader gave it:**
+- **The expected-value sentence in line 7 is PROME's wording, not Will's.** It applies his point and adds no rule, but he did not say it, and it is awkward ("an expected value does not multiply anything"). The reader's meaning-neutral rewording, on record and not applied: "in an expected value, each payoff is multiplied by the probability of that same payoff."
+- **Line 6's "saved quote" does not say the quote must be dated or current.** A literal reader could reuse an old saved chain. TERRY's Hard Boundary 4 ("Pull live market data before citing price/level/vol") and root rule #4 sit beside it and still govern.
+- **Line 1 allows a QUICK LOOK and does not say which lines it may skip.** One reading lets it skip lines 6 and 7. This wording is as Will saw it.
+- **The neighbour of the error Will named is not caught.** A session can take the probability of the full-payout event, multiply it by the maximum payout, and leave out the partial payouts between the strikes and the premium paid. That obeys line 7 and still misstates value. A stricter sentence (outcomes that cover every case, premium netted or the result labelled gross) would add two requirements Will did not rule; it is his to add. Told to Will in chat with the encoding report.
