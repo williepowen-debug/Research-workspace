@@ -20,3 +20,10 @@ Share price only: MU, SPY, IWM, RSP, KRE, HYG. No screen of other names. Not com
 | Any day since 1999 | 45% | 38% |
 
 So the next-day lean is weaker than stated, and "beyond the next day, history does not favour shorts" was too strong. NVDA: the memo showed the wide set (34% lower at 19 sessions); the narrow set is 21% (n 19). The verdict, NO NEW CARD today, is unchanged: it rests on the unused approved card, Micron tonight and QUBE's odds predating the jump.
+
+## Wider search and the reusable tool (added 2026-12-17 14:09 ET)
+Memo: `PROME/inbox/2026-12-17_from-TERRY_shorts-wider-search.md`. `wide_screen.py` and `wide_screen_narrow.py` here are the frozen scripts behind it. The reusable version is `AGENTS/TERRY/scripts/put_spread_screen.py` (names, expiries, cost cap, widths and strike range as arguments; session counts from the NYSE calendar; names with no eligible spread and failed names are printed).
+
+**Defect found while generalizing:** the frozen script counts 61 sessions to 2027-03-19; the calendar gives 62. January (19) and February (42) are right. No March spread is in the memo's table. A March-only re-run with 62 sessions, minutes later and on fresh quotes, (14:09 ET, the 27 names in the table) has a highest payback of 0.90 (HOOD), so the count error does not put a March spread above 1.00 and the memo's ranking stands.
+
+**Tests run on the reusable version:** matches the frozen run's method and ranking on QQQ, SPY, NVDA and KRE (quotes moved between runs); reports an invalid ticker as ERROR; a name over the cap as NO ELIGIBLE SPREAD; refuses an expiry that is not after today; exits plainly when nothing qualifies. Not independently reviewed.
