@@ -2,6 +2,14 @@
 
 **Written:** 2026-12-17 14:05 ET (`date`) by PROME session prome-8fb (context 8fbba34d, desktop). **Status:** PROPOSAL, not ruled. Nothing in TERRY's files changes until Will rules; the charter edit is TERRY's own, after one blind read of this text (the plan read) and one of the result.
 
+## ⏸ 2026-12-17 15:34 ET (`date`): WITHDRAWN AS WRITTEN on Will's word; revision in progress
+
+Will, PROME's chat 15:32 ET 12/17, on this proposal (his whole message is quoted in `AGENTS/TERRY/inbox/2026-12-17_from-PROME_will-1532-screen-correction-and-demonstration.md`): "Revise WQ-939 before asking me to adopt it. Keep scope disclosure, saved calculations and clearly labelled quick looks. Do not make arbitrary expiration/width quotas or mandatory outside readers the definition of diligence."
+
+Effect on the text below: Option A's item 2 ("three expiries or more and three widths or more") and Option C (a reader before every answer) are not to be offered as the definition of diligence. Options A to D below are kept as the record of what was first shown at 14:05 ET and are NOT the live question. The revised recommendation is written in a new section of this file after TERRY's critique lands (DOCKET line 1738), and is shown to Will with that critique beside it.
+
+Correction to the basis: the wider search that followed this proposal (`AGENTS/TERRY/research/2026-12-17_shorts-off-the-jump/wide_screen.py`) scored 19 names on volatility-matched days and 8 on all days in one ranked column; its comparative conclusion is withdrawn (PROME to Will in chat, in the minutes after his 15:32 ET message 12/17; the stamp "15:36 ET" that PROME typed on that message was not read from the clock). A search standard that asks only for breadth would have passed that search.
+
 ## Will's words
 
 PROME's chat, verbatim, 14:03 ET 12/17: "okay regardless of whether we place any trades or not we need to fix this aspect of TERRY because I do not think it did its due dilligence in investigating possible trades"
