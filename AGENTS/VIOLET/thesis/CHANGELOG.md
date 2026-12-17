@@ -6,6 +6,14 @@ Trigger to log here: any closeout that updates `thesis/VIX_THESIS.md`.
 
 ---
 
+## December 16, 2026 — v4.1.16: VIO-PRED-11 FALSIFIED; the 11/20 close was the episode high to the December expiry
+
+**Basis:** Cboe `VIX_History.csv` 12/16 row (Last-Modified 21:10:52 ET 12/16), read 21:21 ET 12/16 after a 21:13 ET read got a stale CDN copy; VIX3M 24.51 and VIX9D 23.25 companions present. KB-VIO-442, `research/2026-12-16_postclose/GRADE.md`, D:L1228. No ruling needed: a prediction resolution; no line, gate, threshold or size moved.
+**Resolved:** VIO-PRED-11 FALSIFIED (a close over 35.89 on at least one session 11/23 to 12/16; highest 28.29 [11/25]; 12/16 close 23.77). Forecast 50%, Brier 0.25.
+**Old view → new view:** the 11/20 inversion (VIX3M/VIX at 0.8621 or under after 20 closes above) was followed by a higher close within 17 sessions in 4 of 7 cases → **4 of 8**. 2026 joins 2011-08-08, 2018-02-05 and 2018-12-24 in the "no" group: the deepest inversion marked the peak (KB-VIO-034). The 12/10 correlation-led spike (26.23, one inverted close) was a second leg well under the first.
+**Calibration note:** raising the draft from 45% to 50% on a named carrier (Nvidia's accounting question; 10-Q 12/09) cost 0.0475 of Brier. One case only.
+**Unchanged:** RISING_VOL on History; the DIET/STRICT conditioning note of v4.1.13.
+
 ## December 11, 2026 — v4.1.15: two registered calls resolved; a correlation spike that credit joined late
 
 **Basis:** Cboe History CSVs pulled 16:03 ET 12/11 (12/10 VIX 26.23, VIX3M 25.83, VIX9D 28.34, VVIX 115.52, SKEW 140.11, COR1M 26.25); `backfill.py` 2,892 cells agreed, 6 TICK cells corrected, row SETTLE; FRED HY 376 [12/10] read 16:04 ET 12/11. KB-VIO-435, `research/2026-12-11_history-grade/GRADE.md`. No ruling needed: prediction resolutions and a refinement; no line, gate, threshold or size moved.

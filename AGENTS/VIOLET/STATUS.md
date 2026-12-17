@@ -1,10 +1,11 @@
 # VIOLET STATUS
 
-**As of:** December 16, 2026 (Wednesday), 14:33 ET (from `date` in the writing command), **BEFORE the close**. PROME spawn (prome-20e, desktop, Claude Code, Opus 5.5), pre-close catch-up on Will's word 14:22 ET (D:L1228). **No 12/16 closing level is graded or recorded here.**
+**As of:** December 16, 2026 (Wednesday), 21:23 ET (from `date`), after the close. PROME spawn (prome-f70, laptop, Claude Code, Opus 5.5), D:L1228 grade wake. **VIO-PRED-11 GRADED FALSIFIED on Cboe History** (Brier 0.25; [grade](research/2026-12-16_postclose/GRADE.md)). **12/16 Cboe History:** VIX **23.77** (−6.42%), VIX9D 23.25 (9D/VIX 0.9781), VIX3M 24.51 (3M/VIX **1.0311**). **12/16 vendor only (fetch.py 21:13 ET, PROVISIONAL):** VIX6M 25.09, VVIX 99.89, SKEW 139.52 (SKEW History had no 12/16 row at 21:22 ET); S&P 6,974.08 (+1.17%, HENRY owns). Body below is the pre-close read of 14:33 ET unless marked.
+- **Source events 12/16:** `cdn.cboe.com/api/global/us_indices/...` now answers 307 to **`cdn-api.cboe.com`** (same path); the History file there answered 200, but a 21:13 ET read got a stale CDN copy ending 12/15 although the file was changed 21:10:52 ET; the 21:21 ET read had the row. Check Last-Modified before calling a row unposted. Cboe's delayed-quote path (already STOPPED) got one ordinary try under WQ-897 A and returned a Cloudflare block page (403 "Attention Required!"): stopped again, not retried this session.
 - **Close basis:** Cboe History **12/15 complete** (VIX **25.40**, VIX9D/VIX 1.0252, VIX3M/VIX **1.0169**, VVIX 105.82, SKEW **135.63**; pulled 14:24 ET 12/16). The vendor's 25.40 at the 12/15 close agreed. VX settles 12/15; December final settlement 12/16.
 - **Credit:** HY **391 [12/15]**, CCC 13.70 [12/15] (FRED read 14:26 ET 12/16) [LIQUID owns].
 - **Sources:** Cboe History and settlement files and FRED answered 12/16. ⛔ investing.com and Cboe's quote service stay on the stop list; MOVE is **yfinance only, UNCORROBORATED**. www.cftc.gov is open again (WQ-897 A); `cftc_cot.py` now allows one ordinary try per session after a stop (TESTED offline, not independently verified; no live request yet).
-- **Last real data refresh:** 2026-12-16 (Cboe History through 12/15; December settlement 12/16; CFTC report 12/08; FRED through 12/15). Thesis **v4.1.15** (12/11). Last KB-VIO-441.
+- **Last real data refresh:** 2026-12-16 (Cboe History VIX, VIX3M, VIX9D through 12/16, others through 12/15; December settlement 12/16; CFTC report 12/08; FRED through 12/15). Thesis **v4.1.16** (12/16). Last KB-VIO-442.
 
 ## BOTTOM LINE
 
@@ -18,7 +19,7 @@
 
 **Forward view (unscored, written before the 12/16 close).** To Fri 1/15: at least one VIX close at 30 or more **about 33%** (base 30%); at least one at 20 or less **about 40%** (base 43%). To Fri 12/18: 28 or more about 8%, under 20 about 7%. **Why the small lean to stress:** credit, breadth and a new index low. Three earlier cases of a new correction low with a calmer VIX (2001, 2008 twice) reached 32.84, 31.01 and 28.54 within 21 sessions; n = 3, filter chosen after the fact. **Against:** VIX was falling this afternoon, no crowded VIX short, January future 23.75 [12/15], holiday weeks. **Changes my mind:** VIX3M/VIX under 1.00, HY over 400 or VVIX over 120; the other way, the S&P over 7,037 with HY under 376. The 12/11 view to the 12/16 close (23 or lower 50%, 23 to 28 40%, 28 or higher 10%) is graded after the close.
 
-**VIO-PRED-11** (a close over 35.89, 11/23 to 12/16, frozen 50%): **highest close through 12/15 is 28.29 [11/25]; one cell left, the 12/16 close.** My view well under 1%. The Cboe file takes its row about 21:10 ET.
+**VIO-PRED-11** (a close over 35.89, 11/23 to 12/16, frozen 50%): **FALSIFIED 12/16 on Cboe History:** highest close 11/23 to 12/16 is 28.29 [11/25]; 12/16 close 23.77. Forecast 50%, **Brier 0.25**. The 11/20 inversion marked the episode high to the December expiry; base set now 4 of 8. My unscored 12/11 view landed in its 23-to-28 bin (40%).
 
 **Tradeable: NO new trade.** No Will decision, threshold or letter change; $0 moved.
 
@@ -43,10 +44,10 @@
 
 | Instrument | State | Existing letter / limit |
 |---|---|---|
-| VIX regime line 30 (SETTLE) | FIRED 11/20 (35.89); **NOT re-fired** (25.40 [12/15]) | |
+| VIX regime line 30 (SETTLE) | FIRED 11/20 (35.89); **NOT re-fired** (23.77 [12/16 History]) | |
 | VIX regime line 40 | **NOT FIRED** | |
-| VIX +30% in 5 days, credit flat | **NOT MET** (to 12/14 +5.8%; to 12/15 +16.4%, 21.83 → 25.40) | 🔴 HENRY, RED: no send. Line for 12/16: a close over 26.95 (base 20.73 [12/09]) with HY ≤ 390. |
-| VIX3M/VIX cash inversion | MET 12/10 only (0.9848); **1.0169 [12/15]** | 🔴 LIQUID, HENRY as a peak-marker: sent 12/11. |
+| VIX +30% in 5 days, credit flat | **NOT MET** (to 12/14 +5.8%; to 12/15 +16.4%, 21.83 → 25.40; to 12/16 +14.7%, 20.73 → 23.77 History) | 🔴 HENRY, RED: no send. |
+| VIX3M/VIX cash inversion | MET 12/10 only (0.9848); **1.0311 [12/16 History]** | 🔴 LIQUID, HENRY as a peak-marker: sent 12/11. |
 | VVIX 120 daily | **NOT MET** (105.82 [12/15]) | |
 | Credit +50bp, VIX unmoved | **NOT MET** (HY +43bp from 348 [12/03]; VIX moved 18.46 → 25.40) | |
 | RED-FT-10 / FT-06 / RED-29; WL-01, WL-02 | **RED-owned** | SKEW 135.63, VIX 25.40 [12/15]. |
@@ -58,7 +59,7 @@
 | Cheap-tail alert | **DORMANT** (2/4 [12/14], 1/4 [12/15]) | OPEN (4/4) is Will's decision via TERRY. |
 | DIET / STRICT coiled spring | **NOT MET** (SKEW under 140 [12/15]) | KB-VIO-418. |
 | GATE-LIQ-076 leg W3 | VIX over 20 on every History close 12/04 to 12/15 | LIQUID grades. |
-| VIO-PRED-11 | OPEN: window high 28.29 [11/25]; resolves on the 12/16 History close | `workbook/PREDICTIONS.tsv`; D:L1228. |
+| VIO-PRED-11 | **FALSIFIED** 12/16 on History: high 28.29 [11/25], 12/16 23.77; Brier 0.25 | [grade](research/2026-12-16_postclose/GRADE.md); D:L1228. |
 | VIO-PRED-12 / -13 | **FALSIFIED / CONFIRMED** 12/11 | [grade](research/2026-12-11_history-grade/GRADE.md). |
 | BIN-A / BIN-B | **STUCK / BLOCK ACTIVE** | CCC 13.70% [12/15]. |
 
@@ -91,7 +92,7 @@ Position truth is off-repo (Will and the broker), with the separately dated FORG
 
 ## RESEARCH QUEUE AND OPERATING LIMITS
 
-1. **Tonight, Wed 12/16 after 16:15 ET:** vendor close (provisional), then the Cboe History row (about 21:10 ET; 12/15's landed 21:10:57) grades **VIO-PRED-11** (D:L1228). Grade my unscored 12/11 view. +30% row: over 26.95 with HY ≤ 390.
+1. **Thu 12/17 morning:** write the 12/16 `VX_DAILY` row from Cboe History once SKEW's 12/16 row is posted (all six closes, SETTLE basis); VVIX, SKEW, VIX6M, COR1M 12/16 History closes. Fetch at `cdn-api.cboe.com` (the old host redirects); the quote service stays stopped, so `thresholds.py` needs its quote leg skipped or it re-requests a stopped path.
 2. **Thu 12/17:** HY 12/16 cell about midday (over 400 changes my view); Micron after the close, read NVDA and SMH implied moves and VIX9D/VIX before it.
 3. **Fri 12/18:** quarterly expiry, Nasdaq-100 reconstitution trade, BOJ; CFTC 12/15 report after 15:30 ET (`cftc_cot.py --boot`, the first live use of the new guard). Post-expiry surface again Mon 12/21.
 4. **Register or not:** a dated forecast on a VIX close at 30 or more by 1/15, once the 12/16 close fixes the starting point.
@@ -100,5 +101,7 @@ Position truth is off-repo (Will and the broker), with the separately dated FORG
 7. **OPEN tool defects:** `implied_corr.py` and `vix_options.py` stamp the wall-clock date: on a weekend run they write a row dated the run day with Friday's data (12/13: both rows removed before commit; KB-VIO-395 class). `backfill.py` writes a blank-basis yfinance row for today when run intraday.
 8. **Will-facing artifacts:** the vol cheat-sheet and Operating Picture have not been republished since the 12/10 spike; owed.
 9. **C2:** validator cannot check ledgers other than KB (known limitation).
+
+**Done 12/16 (after close, 21:13 to 21:23 ET, prome-f70):** VIO-PRED-11 graded FALSIFIED on Cboe History (Brier 0.25); thesis v4.1.16; no line or gate fired on 12/16; inbox 0 → 0; KB-VIO-442. **Closeout guard: VX_DAILY gapcheck RED for 12/16 is CORRECT and intended**: SKEW's History row for 12/16 was not posted at 21:22 ET, and the tool writes a SETTLE row only with all six closes; its suggested repair (`backfill.py --spot-only`) writes a vendor-basis row. The row is written from History on Thu 12/17.
 
 **Done 12/16 (pre-close):** 12/14 and 12/15 on History; window high for VIO-PRED-11; December settlement; M1:M2 average re-checked, 5.6 kept (KB-VIO-440); inbox 5 → 0; CFTC guard changed and MAINTENANCE rotated; catalysts fired and three added.
