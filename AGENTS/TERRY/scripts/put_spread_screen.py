@@ -1,79 +1,147 @@
-"""put_spread_screen.py: price put debit spreads across many names and rank them by cost against payoff. Read-only, $0, no order.
-Usage (repo root):
-  .venv/bin/python AGENTS/TERRY/scripts/put_spread_screen.py QQQ,SPY,NVDA --expiries 2027-01-15,2027-02-19 [--cap 500] [--min-width 3] [--max-width 15] [--otm 8] [--out all.tsv]
-Each spread: long strike 0 to --otm % under spot, width --min-width to --max-width % of spot, natural (ask long minus bid short) x100 + $1.30 <= --cap,
+"""put_spread_screen.py: price put debit spreads across many names and show what each would have returned, one history basis per table.
+Read-only, $0, no order. It ranks PRICE against past moves. It holds no view, reads no news, and does not choose the names.
+
+Live:    .venv/bin/python AGENTS/TERRY/scripts/put_spread_screen.py QQQ,SPY,NVDA --expiries 2027-01-15,2027-02-19 [--cap 500] [--out all.tsv]
+Replay:  .venv/bin/python AGENTS/TERRY/scripts/put_spread_screen.py --replay saved.tsv --asof 2026-12-17     (saved quotes, no option fetch)
+
+SPREAD RULES: long strike 0 to --otm % under spot; width --min-width to --max-width % of spot; natural (ask long minus bid short) x100 + $1.30 <= --cap;
 each leg two-sided, open interest >= 100, quote width <= 15% of mid or <= $0.10.
-val = average expiry payoff on the name's own history / cost. History: same number of sessions ahead, closes since 2004 (or listing),
-21-session volatility within 25% of now if 250 or more windows, else all days. Over 1.00 = returned more than it cost. Windows overlap.
-jn / ja = share finishing at or under break-even after a day up >= 0.875 x today's move; jn: since 2004 and prior close >= 8% under its 60-day high; ja: all since 1999. Blank when today's move is under +2%.
-LIMITS: vendor screening quotes (Yahoo), the broker chain decides; the best of many is flattered by selection; puts only; held to expiry; no news or desk-view check; unadjusted closes.
-A name with no eligible spread is printed, never dropped. Origin: research/2026-12-17_shorts-off-the-jump/ (frozen copy and first output)."""
-import argparse, warnings, datetime as dt
-import numpy as np, pandas as pd, yfinance as yf
-from concurrent.futures import ThreadPoolExecutor
-warnings.filterwarnings('ignore')
+PAYBACK = average payoff at expiry on the name's own past moves over the same number of sessions, divided by cost. Over 1.00 returned more than it cost.
+  pay_vm   MATCHED DAYS: only past days when 21-session realized volatility was within 25% of today's. n_vm windows, ep_vm of them non-overlapping.
+  pay_all  ALL DAYS since 2004 or listing (since = first year). n_all windows.
+A name is ranked on matched days only where n_vm >= --min-n at that expiry. Otherwise it is listed NOT RANKED with its thin figure. There is no fallback.
+CHECKS, not answers: pay_all; iv_rv = implied volatility of the long strike / realized 21-session volatility (over 1 = options price more movement than recent days showed);
+  pb_* = share of past windows finishing at or under break-even; jn / ja = the same after a day up >= 0.875 x today's move
+  (jn: since 2004 with the prior close >= 8% under its 60-day high; ja: all since 1999), blank when today's move is under +2%.
+LIMITS: vendor screening quotes, the broker chain decides; the best of many is flattered by selection; puts only; held to expiry; unadjusted closes; windows overlap;
+matched days lean on the past resembling today, all days on a calmer average. Neither is a forecast.
+Acceptance conditions and the defect repaired 2026-12-17: research/2026-12-17_shorts-off-the-jump/REPAIR_ACCEPTANCE.md. Tests: test_put_spread_screen.py."""
+import argparse, math, warnings, datetime as dt
+import numpy as np, pandas as pd
 from zoneinfo import ZoneInfo
-from pandas.tseries.holiday import AbstractHolidayCalendar, Holiday, nearest_workday, GoodFriday, USMartinLutherKingJr, USPresidentsDay, USMemorialDay, USLaborDay, USThanksgivingDay
+from pandas.tseries.holiday import (AbstractHolidayCalendar, Holiday, nearest_workday, GoodFriday, USMartinLutherKingJr,
+                                    USPresidentsDay, USMemorialDay, USLaborDay, USThanksgivingDay)
+warnings.filterwarnings('ignore')
+FEE, RATE, BAND = 1.30, 0.04, .25
+
 class NYSE(AbstractHolidayCalendar):
-    rules=[Holiday('NY',month=1,day=1,observance=lambda d: d+pd.Timedelta(days=1) if d.weekday()==6 else d),USMartinLutherKingJr,USPresidentsDay,GoodFriday,USMemorialDay,
-           Holiday('J',month=6,day=19,observance=nearest_workday),Holiday('I',month=7,day=4,observance=nearest_workday),USLaborDay,USThanksgivingDay,Holiday('X',month=12,day=25,observance=nearest_workday)]
-P=argparse.ArgumentParser(description='Rank put debit spreads across names'); P.add_argument('names'); P.add_argument('--expiries',required=True)
-for f,v in (('cap',500),('min-width',3),('max-width',15),('otm',8)): P.add_argument('--'+f,type=float,default=v)
-P.add_argument('--out'); A=P.parse_args()
-TODAY=pd.Timestamp(dt.datetime.now(ZoneInfo('America/New_York')).date())
-def sessions(e): return int(np.busday_count(TODAY.date(),pd.Timestamp(e).date(),holidays=NYSE().holidays(TODAY,pd.Timestamp(e)).values.astype('datetime64[D]')))
-EXP={e:sessions(e) for e in A.expiries.split(',')}
-if min(EXP.values())<1: raise SystemExit('an expiry is not after today')
-NAMES=[x.strip().upper() for x in A.names.split(',') if x.strip()]
-def one(t):
-    try:
-        k=yf.Ticker(t); h=k.history(start='1999-03-01',auto_adjust=False)['Close'].dropna()
-        h.index=h.index.tz_localize(None).normalize(); h=h[h.index<TODAY]; c=h.values; prev=c[-1]
-        S=float(k.fast_info.last_price); mv=S/prev-1
-        lr=np.log(h).diff(); rv=(lr.rolling(21).std()*252**.5).values; now=rv[-1]
-        d=h.pct_change().values; dd=(h/h.rolling(60).max()-1).shift(1).values; s4=h.index>='2004-01-01'
-        th=.875*mv; jall=np.where(d>=th)[0] if mv>=.02 else np.array([],int)
-        jn=np.where((d>=th)&(dd<=-.08)&s4)[0] if mv>=.02 else np.array([],int)
-        hist={}
-        for e,n in EXP.items():
-            if len(c)<=n+60: continue
-            g=c[n:]/c[:-n]-1; b=s4[:-n]; v=b&(abs(rv[:-n]/now-1)<=.25); use=v if v.sum()>=250 else b
-            hist[e]=(g[b],g[use],'vol-matched' if v.sum()>=250 else 'all days',
-                     np.array([c[j+n]/c[j]-1 for j in jn if j+n<len(c)]),np.array([c[j+n]/c[j]-1 for j in jall if j+n<len(c)]))
-        try: ed=[str(x.date()) for x in k.get_earnings_dates(limit=8).index if x.tz_localize(None)>=TODAY]
-        except Exception: ed=[]
-        rows=[];cnt=0; opts=k.options
-        for e,n in EXP.items():
-            if e not in opts or e not in hist: continue
-            p=k.option_chain(e).puts; stamp=dt.datetime.now().strftime('%H:%M:%S')
-            p=p[(p.bid>0)&(p.ask>p.bid)&(p.openInterest.fillna(0)>=100)].copy(); p['mid']=(p.bid+p.ask)/2
-            p=p[((p.ask-p.bid)/p.mid<=.15)|((p.ask-p.bid)<=.101)]
-            allp=p.sort_values('strike'); gb,gu,lab,gn,ga=hist[e]
-            for _,L in p[(p.strike<=S)&(p.strike>=S*(1-A.otm/100))].iterrows():
-                for _,Q in p[(p.strike<=L.strike-A.min_width/100*S)&(p.strike>=L.strike-A.max_width/100*S)].iterrows():
-                    cost=L.ask-Q.bid
-                    if cost<=0.1 or cost*100+1.30>A.cap: continue
-                    cnt+=1; w=L.strike-Q.strike; be=L.strike-cost; x=be/S-1
-                    pay=lambda g: np.clip(L.strike-S*(1+g),0,w).mean() if len(g) else np.nan
-                    # implied P(finish<=BE): put-price slope across strikes around BE
-                    ks=allp.strike.values; ms=allp.mid.values; lo=ks[ks<=be]; hi=ks[ks>be]
-                    ip=(ms[ks==hi[0]][0]-ms[ks==lo[-1]][0])/(hi[0]-lo[-1]) if len(lo) and len(hi) else np.nan
-                    f=lambda g: float(np.mean(g<=x)) if len(g) else np.nan
-                    rows.append(dict(t=t,S=round(S,2),mv=round(mv*100,1),exp=e,L=L.strike,K=Q.strike,Lb=L.bid,La=L.ask,Qb=Q.bid,Qa=Q.ask,time=stamp,
-                      cost=round(cost*100+1.30,0),mid=round((L.mid-Q.mid)*100,0),gain=round(w*100-cost*100-1.30,0),ratio=round((w*100-cost*100-1.3)/(cost*100+1.3),2),be=round(be,2),bepct=round(x*100,1),
-                      imp=round(ip*100,0) if ip==ip else None,hall=round(f(gb)*100),hvm=round(f(gu)*100),basis=lab,n=len(gu),jn=round(f(gn)*100) if len(gn) else None,nn=len(gn),ja=round(f(ga)*100) if len(ga) else None,na=len(ga),
-                      val=round(pay(gu)*100/(cost*100+1.3),2),val_all=round(pay(gb)*100/(cost*100+1.3),2),val_ja=round(pay(ga)*100/(cost*100+1.3),2) if len(ga) else None,val_jn=round(pay(gn)*100/(cost*100+1.3),2) if len(gn) else None,earn=ed[-1:] if ed else []))
-        return t,S,mv,now,cnt,ed,rows
-    except Exception as ex: return t,None,None,None,0,[],str(ex)[:150]
-with ThreadPoolExecutor(6) as ex: R=list(ex.map(one,NAMES))
-best=[]
-print('run',dt.datetime.now().isoformat(timespec='seconds'))
-for t,S,mv,now,cnt,ed,rows in R:
-    if S is None or not rows: print(t,'NO ELIGIBLE SPREAD' if S else 'ERROR',S,None if mv is None else round(mv*100,1),rows if isinstance(rows,str) else ''); continue
-    b=max(rows,key=lambda r:r['val']); b['cands']=cnt; best.append(b)
-allr=[r for x in R if not isinstance(x[6],str) for r in x[6]]
-if A.out: pd.DataFrame(allr).drop(columns='earn',errors='ignore').to_csv(A.out,sep='\t',index=False)
-print('sessions to expiry',EXP)
-if not best: raise SystemExit('no eligible spread on any name')
-B=pd.DataFrame(best).sort_values('val',ascending=False); pd.set_option('display.width',330,'display.max_columns',60,'display.max_rows',99)
-print(B.drop(columns=['mid','val_all','Qa','Lb']).to_string(index=False)); print('spreads tested',int(B.cands.sum()))
+    rules = [Holiday('NY', month=1, day=1, observance=lambda d: d + pd.Timedelta(days=1) if d.weekday() == 6 else d), USMartinLutherKingJr, USPresidentsDay,
+             GoodFriday, USMemorialDay, Holiday('J', month=6, day=19, observance=nearest_workday), Holiday('I', month=7, day=4, observance=nearest_workday),
+             USLaborDay, USThanksgivingDay, Holiday('X', month=12, day=25, observance=nearest_workday)]
+
+def sessions(today, expiry):
+    e = pd.Timestamp(expiry)
+    return int(np.busday_count(today.date(), e.date(), holidays=NYSE().holidays(today, e).values.astype('datetime64[D]')))
+
+def put_price(S, K, T, v, r=RATE):
+    d1 = (math.log(S / K) + (r + v * v / 2) * T) / (v * math.sqrt(T)); d2 = d1 - v * math.sqrt(T)
+    N = lambda x: .5 * (1 + math.erf(x / math.sqrt(2)))
+    return K * math.exp(-r * T) * N(-d2) - S * N(-d1)
+
+def put_iv(price, S, K, T):
+    """Implied volatility, or nan when the price has no solution between 1% and 500%."""
+    if not (price > 0 and T > 0) or price <= put_price(S, K, T, .01) or price >= put_price(S, K, T, 5): return np.nan
+    lo, hi = .01, 5.
+    for _ in range(60):
+        m = (lo + hi) / 2
+        if put_price(S, K, T, m) < price: lo = m
+        else: hi = m
+    return (lo + hi) / 2
+
+def history(closes, n, mv):
+    """Past n-session moves of ONE name, by basis. closes: settled daily closes before today."""
+    c = closes.values
+    if len(c) < n + 60: return None
+    rv = (np.log(closes).diff().rolling(21).std() * 252 ** .5).values; now = rv[-1]
+    g = c[n:] / c[:-n] - 1; s4 = closes.index >= '2004-01-01'; b = s4[:-n]
+    v = b & (abs(rv[:-n] / now - 1) <= BAND)
+    ep, last = 0, -10 ** 9
+    for i in np.where(v)[0]:
+        if i - last >= n: ep += 1; last = i
+    d = closes.pct_change().values; dd = (closes / closes.rolling(60).max() - 1).shift(1).values; th = .875 * mv
+    pick = lambda m: np.array([c[j + n] / c[j] - 1 for j in np.where(m)[0] if j + n < len(c)]) if mv >= .02 else np.array([])
+    return dict(all=g[b], vm=g[v], ep=ep, rv=now, since=int(closes.index[s4][0].year), jn=pick((d >= th) & (dd <= -.08) & s4), ja=pick(d >= th))
+
+def payback(moves, S, L, K, cost):
+    return float(np.clip(L - S * (1 + moves), 0, L - K).mean() * 100 / cost) if len(moves) else np.nan
+
+def score(row, h, T):
+    """row: t S exp L K Lb La Qb Qa. Adds every history column under a name that states its basis."""
+    S, L, K = row['S'], row['L'], row['K']; debit = row['La'] - row['Qb']; cost = debit * 100 + FEE; be = L - debit; x = be / S - 1
+    f = lambda g: round(float(np.mean(g <= x)) * 100) if len(g) else np.nan
+    iv = put_iv((row['Lb'] + row['La']) / 2, S, L, T)
+    return dict(row, cost=round(cost), gain=round((L - K) * 100 - cost), be=round(be, 2), bepct=round(x * 100, 1),
+                pay_vm=round(payback(h['vm'], S, L, K, cost), 2), n_vm=len(h['vm']), ep_vm=h['ep'], pay_all=round(payback(h['all'], S, L, K, cost), 2), n_all=len(h['all']), since=h['since'],
+                iv=round(iv * 100) if iv == iv else np.nan, rv=round(h['rv'] * 100), iv_rv=round(iv / h['rv'], 2) if iv == iv else np.nan,
+                pb_vm=f(h['vm']), pb_all=f(h['all']), jn=f(h['jn']), n_jn=len(h['jn']), ja=f(h['ja']), n_ja=len(h['ja']))
+
+def tables(df, min_n):
+    """Per expiry: (ranked on matched days, not ranked, all-days check). A name+expiry is in exactly one of the first two."""
+    out = {}
+    for e, x in df.groupby('exp'):
+        ok = x[x.n_vm >= min_n]; thin = x[x.n_vm < min_n]
+        best = lambda q, col: q.loc[q.groupby('t')[col].idxmax()] if len(q) else q
+        out[e] = (best(ok, 'pay_vm').sort_values('pay_vm', ascending=False), best(thin, 'pay_all').sort_values('t'), best(x, 'pay_all').sort_values('pay_all', ascending=False))
+    return out
+
+def show(df, min_n):
+    pd.set_option('display.width', 300, 'display.max_columns', 60, 'display.max_rows', 200)
+    A = ['t', 'S', 'L', 'K', 'La', 'Qb', 'cost', 'gain', 'bepct']; C = ['pay_vm', 'n_vm', 'ep_vm', 'pb_vm', 'pay_all', 'pb_all', 'n_all', 'since', 'iv', 'rv', 'iv_rv', 'jn', 'n_jn', 'ja', 'n_ja']
+    for e, (r, thin, chk) in tables(df, min_n).items():
+        print(f'\n=== {e}: RANKED ON MATCHED DAYS ({min_n}+ windows). Not comparable with another expiry.'); print(r[A + C].to_string(index=False) if len(r) else '(none)')
+        print(f'--- {e}: NOT RANKED, fewer than {min_n} matched windows. pay_vm here is THIN. Alphabetical; the spread shown is the best on ALL DAYS.'); print(thin[A + C].to_string(index=False) if len(thin) else '(none)')
+        print(f'--- {e}: CHECK, ALL DAYS basis only, every name'); print(chk[A + ['pay_all', 'pb_all', 'n_all', 'since', 'iv_rv']].to_string(index=False))
+
+def closes_for(t, today):
+    import yfinance as yf
+    h = yf.Ticker(t).history(start='1999-03-01', auto_adjust=False)['Close'].dropna()
+    if h.empty: raise ValueError('no price history')
+    h.index = h.index.tz_localize(None).normalize(); return h[h.index < today]
+
+def live_rows(t, prev, exps, a):
+    import yfinance as yf
+    k = yf.Ticker(t); S = float(k.fast_info.last_price); rows = []; opts = k.options
+    for e in exps:
+        if e not in opts: continue
+        p = k.option_chain(e).puts; stamp = dt.datetime.now(ZoneInfo('America/New_York')).strftime('%H:%M:%S')
+        p = p[(p.bid > 0) & (p.ask > p.bid) & (p.openInterest.fillna(0) >= 100)].copy(); w = p.ask - p.bid
+        p = p[(w / ((p.bid + p.ask) / 2) <= .15) | (w <= .101)]
+        for _, L in p[(p.strike <= S) & (p.strike >= S * (1 - a.otm / 100))].iterrows():
+            for _, Q in p[(p.strike <= L.strike - a.min_width / 100 * S) & (p.strike >= L.strike - a.max_width / 100 * S) & (p.strike < L.strike)].iterrows():
+                if .1 < L.ask - Q.bid and (L.ask - Q.bid) * 100 + FEE <= a.cap:
+                    rows.append(dict(t=t, S=round(S, 2), mv=round((S / prev - 1) * 100, 1), exp=e, L=L.strike, K=Q.strike, Lb=L.bid, La=L.ask, Qb=Q.bid, Qa=Q.ask, time=stamp))
+    return rows
+
+def main():
+    P = argparse.ArgumentParser(description='Rank put debit spreads across names, one history basis per table'); P.add_argument('names', nargs='?'); P.add_argument('--expiries')
+    for f, v in (('cap', 500), ('min-width', 3), ('max-width', 15), ('otm', 8)): P.add_argument('--' + f, type=float, default=v)
+    P.add_argument('--min-n', type=int, default=250); P.add_argument('--replay'); P.add_argument('--asof'); P.add_argument('--out'); a = P.parse_args()
+    if a.replay and not a.asof: P.error('--replay needs --asof (the date of the saved quotes)')
+    if not a.replay and not (a.names and a.expiries): P.error('give names and --expiries, or --replay and --asof')
+    today = pd.Timestamp(a.asof or dt.datetime.now(ZoneInfo('America/New_York')).date()); saved = None
+    if a.replay:
+        saved = pd.read_csv(a.replay, sep='\t')[['t', 'S', 'mv', 'exp', 'L', 'K', 'Lb', 'La', 'Qb', 'Qa', 'time']]; saved['exp'] = saved.exp.astype(str).str[:10]
+        names = [x.strip().upper() for x in a.names.split(',')] if a.names else list(dict.fromkeys(saved.t)); exps = sorted(saved.exp.unique())
+    else:
+        names = list(dict.fromkeys(x.strip().upper() for x in a.names.split(',') if x.strip())); exps = a.expiries.split(',')
+    N = {e: sessions(today, e) for e in exps}
+    if min(N.values()) < 1: raise SystemExit('an expiry is not after today')
+    print('quotes:', f'SAVED {a.replay}' if a.replay else 'LIVE', '| run', dt.datetime.now(ZoneInfo('America/New_York')).strftime('%Y-%m-%d %H:%M:%S ET'), '| sessions to expiry', N); out = []
+    for t in names:
+        try:
+            c = closes_for(t, today); rows = saved[saved.t == t].to_dict('records') if a.replay else live_rows(t, c.values[-1], exps, a); H = {}; got = 0
+            for r in rows:
+                e = r['exp']
+                if e not in H: H[e] = history(c, N[e], r['mv'] / 100)
+                if H[e] is None: continue
+                out.append(score(r, H[e], (pd.Timestamp(e) - today).days / 365)); got += 1
+            if not rows: print(t, 'NO ELIGIBLE SPREAD')
+            elif not got: print(t, 'TOO LITTLE PRICE HISTORY for any expiry')
+            else:
+                short = [e for e in H if H[e] is None]
+                if short: print(t, 'TOO LITTLE PRICE HISTORY for', short)
+        except Exception as ex: print(t, 'ERROR', str(ex)[:150])
+    if not out: raise SystemExit('no eligible spread on any name')
+    df = pd.DataFrame(out); show(df, a.min_n); print('\nspreads priced', len(df))
+    if a.out: df.to_csv(a.out, sep='\t', index=False)
+if __name__ == '__main__': main()
