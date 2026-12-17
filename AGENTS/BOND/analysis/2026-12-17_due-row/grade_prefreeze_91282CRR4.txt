@@ -1,0 +1,26 @@
+[grade] corpus: 45 FRN row(s) EXCLUDED from the 2Y pool (floating-rate notes are not nominal 2Y)
+[grade] ⚠️ TA_WS returned 250 rows = AT CAP. Its date filter is inoperative; this feed is used for RECENT PRINTS ONLY, never for benchmarks.
+[grade] corpus: 360 rows through 2026-09-24 | +19 newer print(s) overlaid from TA_WS
+[grade] ⚠️ 91282CRR4 is a REOPENING with a PENDING auction (2026-12-23). The auctioned record dated 2026-10-22 is the ORIGINAL ISSUE, not the pending print — reporting PRE-PRINT bars instead of grading stale results.
+==============================================================================
+PRE-PRINT — no results published yet. Reporting the BARS.
+  4-Year 10-Month  91282CRR4  $24B  tips=Yes  reopening=Yes  auction 2026-12-23
+  ⚠️ TIPS — different buyer base. Never benchmarked against nominals.
+  I' NOT DEFINED FOR TIPS — registered spec excludes TIPS
+
+  ROLLING BENCHMARK AUDIT — 5-Year TIPS (displayed 2dp)
+    method : trailing-12 SAME-TENOR SAME-TIPS auctions, strictly prior,
+             % of COMPETITIVE ACCEPTED (PD+direct+indirect)
+    window : 2023-12-21 -> 2026-10-22   n=12
+    RAW ROLLING AUDIT: {'ind_min': 51.434667901752235, 'dlr_max': 25.416612997083114, 'btc_min': 2.1, 'p15': None, 'p15_reopen': None}
+    BTC        median    2.52 | mean    2.47 | min    2.10 | max    2.62
+    indirect%  median   70.61 | mean   69.01 | min   51.43 | max   79.14
+    dealer%    median    6.35 | mean    8.89 | min    2.33 | max   25.42
+
+    ⇒ COMPOSITION-FAILURE test : indirect < 51.43%  AND  dealer > 25.42%
+    ⇒ COVER-MARKER test        : BTC < 2.10 with composition intact
+    ⇒ I' (MATRIX_V2)           : NOT DEFINED FOR TIPS — registered spec excludes TIPS
+                                 (KB-BND-304; L410 decision 2026-10-01: tool brought to the spec).
+
+  ⇒ Freeze these published 2dp bars NOW, before the print; retain source and identity.
+==============================================================================

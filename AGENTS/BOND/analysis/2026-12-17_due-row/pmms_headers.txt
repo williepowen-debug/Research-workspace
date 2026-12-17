@@ -1,0 +1,28 @@
+HTTP/1.1 200 OK
+Date: Thu, 17 Dec 2026 17:54:45 GMT
+Content-Type: text/csv; charset=utf-8
+Content-Length: 98600
+Connection: keep-alive
+Server: cloudflare
+fmweb2: true
+cache-control: max-age=0, public
+Last-Modified: Thu, 17 Dec 2026 13:58:56 GMT
+Content-Disposition: inline; filename=PMMS_history.csv
+etag: "+nNnZC+xKALcnv7e/aQ7IQ=="
+Content-language: en
+X-Content-Type-Options: nosniff
+Content-Security-Policy: object-src 'none'; script-src 'self' 'unsafe-inline' 'unsafe-eval' www.youtube.com js-agent.newrelic.com bam.nr-data.net cdn.cookielaw.org *.mindbreeze.com *.google.com *.googletagmanager.com *.google-analytics.com *.analytics.google.com www.gstatic.com *.company-target.com snap.licdn.com cdnjs.cloudflare.com *.clarity.ms connect.facebook.net tag.demandbase.com ucm-us.verint-cdn.com js.adsrvr.org static.cloudflareinsights.com tag.brandcdn.com static.ads-twitter.com adservices.brandcdn.com *.googleapis.com unpkg.com/@googlemaps *.freddiemac.com code.jquery.com live.rezync.com cdn.boomtrain.com c1.rfihub.net secure.adnxs.com *.kampyle.com *.custhelp.com googleads.g.doubleclick.net *.visualwebsiteoptimizer.com www.googleadservices.com *.qualtrics.com https://cdn.jsdelivr.net https://cdn.siteimprove.net https://cdnjs.cloudflare.com https://challenges.cloudflare.com; style-src 'self' 'unsafe-inline' use.typekit.net fonts.googleapis.com fast.fonts.net p.typekit.net tag.demandbase.com *.mindbreeze.com maxcdn.bootstrapcdn.com cdn.cookielaw.org ucm-us.verint-cdn.com *.kampyle.com www.gstatic.com *.googletagmanager.com *.custhelp.com *.visualwebsiteoptimizer.com https://cdnjs.cloudflare.com https://use.typekit.net; worker-src 'self' blob:; frame-ancestors 'self' *.freddiemac.com *.fhlmc.com *.fmrei.com *.consumerfinance.gov *.fhfa.gov *.fmacnp.com
+X-XSS-Protection: 1; mode=block
+Strict-Transport-Security: max-age=1000
+Referrer-Policy: strict-origin-when-cross-origin
+Accept-Ranges: bytes
+X-Request-ID: v-62f1a992-fa3b-11f1-aca4-4fa4356153d5
+X-AH-Environment: 01live
+X-Cache: MISS
+Via: varnish
+Age: 37
+cf-cache-status: HIT
+Vary: accept-encoding
+set-cookie: __cf_bm=y1OFG6_X5NTNS3A8WjDlndyb2zhnjgEiFvUW8CcoA9g-1797530085.4473927-1.0.1.1-IqOTixTNKMgv0zQvPoXbWEIzMhj6efNHGK16p3e_KSjYiy_kyh6M9qfdGwgobQdZSL4MKxy6RZoATgpZhlKm25jhSEjoOD82p2_WO0aF3goK06Vrghc02Gcj0PY_qN_T; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=www.freddiemac.com; Expires=Thu, 17 Dec 2026 18:24:45 GMT
+CF-RAY: a6b7cb7968aaa753-MIA
+

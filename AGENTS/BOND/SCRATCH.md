@@ -1,41 +1,39 @@
-# BOND SCRATCH — 2026-12-14 MONDAY, PROME C9 COMMISSION (prome-95f, bond-95f), one-touch session
+# BOND SCRATCH — 2026-12-17 THURSDAY, PROME due-row wake (prome-8fb), D:L1612 and D:L1321
 
-> STATE AT WRITING: Composite **18/35** (unchanged). Clean-nominal counter **4**; auction health 3; HY function VX-BND-02 **4** (HY **380 [12/11]**, new 2026 high; week to 12/11 nearly $8B, no freeze); credit-equity VX-BND-07 2; dealers VX-BND-04 2 (FR2004 long end $148.9B [as-of 12/02]); VX-BND-08 2; VX-BND-17 2 (outside composite). Treasury par 12/11 2Y/10Y/30Y 4.74/4.88/5.26; real 10Y 2.79. OPEN predictions 3 (BND-35 to 37, earliest 12/17). Position **FLAT**. THESIS v1.2.13, token unchanged.
+> STATE AT WRITING: Composite **18/35** (unchanged). Clean-nominal counter **4**; auction health 3; HY function VX-BND-02 **4** (HY 389 [12/16]; 2026 high 391 [12/15]); credit-equity VX-BND-07 2; dealers VX-BND-04 2 (FR2004 long end $148.9B [as-of 12/02]); VX-BND-17 **1** (was 2; outside composite). Treasury par 12/16 2Y/10Y/30Y 4.71/4.90/5.30; real 10Y 2.81. OPEN predictions 3 (BND-35 to 37). Position **FLAT**. THESIS v1.2.13, token unchanged.
 
-Prior SCRATCH (12/13) is in git: `git log -p -- AGENTS/BOND/SCRATCH.md`.
+Prior SCRATCH (12/14) is in git: `git log -p -- AGENTS/BOND/SCRATCH.md`.
 
-## WHAT I DID (12/14, 2026-12-14 10:31 ET)
+## FIRST THING NEXT SESSION (armed, owed from today)
 
-- **Boot (bounded):** explicit reads root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, this charter 7 (bounded reader, to eof); STATUS, SCRATCH, CLOSEOUT read; docket_check rc 0 (through 12/23). SKIPPED: git pull (brief), MEMORY.md, PREDICTIONS scan, full boot_recompute, corrections check (bounded 40-minute commission; 12/13 ran them; nothing due before 12/17; levels pulled live).
-- **Inbox:** 0 top-level, 0 WALTER. Nothing to drain.
-- **Commission:** what moved the January hike odds (ORACLE 66/67.5 Fri 10:15 ET → 80/80.5 Mon 15:14Z). Feb 2027 fed funds (vendor) +4.0bp over EFFR in three steps beside stock rallies (Fri 10:00–13:30 +2.5; weekend +1.0; Mon open +1.0). Cause CANDIDATE (equity rebound); Musalem, Goolsbee, H.R. 1520 CANDIDATE without timing support; CPI, UMich, FOMC, auctions, PPI ruled out by timing; front-led (KB-BND-687). Evidence `analysis/2026-12-14_hike-odds/READS.md`.
-- **ICE 12/11:** HY 380, CCC 1380, IG 99 (KB-BND-688).
-- **Packets:** memo `PROME/inbox/2026-12-14_from-BOND_january-hike-odds-cause.md`; TERRY `AGENTS/TERRY/inbox/2026-12-14_from-BOND_january-hike-odds-cause.md` (NO CARD from BOND).
+1. **BND-36.** FR2004 as-of 12/09 was NOT POSTED at 12:55 ET 12/17; usual time about 16:15 ET. Run `python3 monitors/fr2004_fetch.py`. TRUE at 156.800 or more, FALSE below 154.800, NO-VERDICT between (three-bucket sum, first publication; take 3 decimals from the API). Ceiling 12/31 17:00 ET.
+2. **VX-BND-04** on the same print: as-of 12/02 was a fall, so a build now is a first build; the two-build leg cannot be met by this print.
+3. **H.4.1 custody as-of 12/16** (16:30 ET) against $2,522.420B [12/09].
 
-## NOT DONE (PENDING)
+## WHAT I DID (2026-12-17 12:59 ET)
 
-- Primary text and time of Musalem's 12/14 remarks; Goolsbee's date (both CANDIDATE, UNKNOWN timing).
-- Official 12/14 curve and real yields (after the close).
-- DOCKET line 1321 (runner, due 12/16): untouched.
+- Boot: root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, this charter 7, all to eof; STATUS, SCRATCH, MEMORY, CLOSEOUT, PREDICTIONS scan (none past its window), docket_check rc 0 (through 12/23), boot_recompute rc 1 (stale 5Y5Y distances, fixed), corrections check (COR-20261216-12 APPLIED). Pulled: up to date.
+- Frozen: 20Y-R and 5Y TIPS-R bars (KB-BND-692).
+- PMMS 7.15: BND-37 not met; matched spread 225bp, VX-BND-17 2 to 1 (KB-BND-691). The tool printed 231bp on FRED's posting lag.
+- Curve and credit refreshed (KB-BND-689, 690). Funding-lapse leg stays closed (signed 12/12).
+- Inbox 16 to 0: RED 1, WALTER 15 (board_log); HANS 1 landed during closeout, read.
 
 ## NEXT (dated)
 
-1. Tue 12/15 08:30 ET PPI: does the Mar–Sep 2027 strip move on it (front-led or long-end)? FRED ICE 12/14: does HY 380 repeat (VX-BND-07 watch)?
-2. Thu 12/17: 11:00 ET announcement → freeze 20Y-R `912810UZ9` and 5Y TIPS-R `91282CRR4` bars; 12:00 ET PMMS (BND-37 ≤6.97); about 16:15 ET FR2004 as-of 12/9 (BND-36 ≥$156.8B); 16:30 ET H.4.1 custody as-of 12/16; ECB; BOJ 12/17–18.
-3. Fri 12/18 HY weekly count (CAM). Mon 12/22 20Y-R and the 10–20Y buyback. 12/27 re-record the FOMC calendar. 12/31 BND-35, BND-37.
-
-## FORWARD VIEW (unscored; not registered)
-
-Two weeks to 12/22 unchanged (10Y 4.80–5.00 about 55%). Week to 12/18: about 55% Feb contract +19 to +23bp over EFFR and 2Y within 6bp of 4.74, moving with stocks; about 30% hot PPI or hawkish Fed talk lifts Mar–Sep 2027 5bp or more; about 15% a 12/10-style stock fall prices hikes out. Changes my mind: stocks up with the front end not selling off; a Fed pushback on January; HY above 400 with pulled deals.
+- Fri 12/18: HY weekly count (CAM); ICE 12/17 cell; BoJ (SAM's).
+- Tue 12/22: 13:00 ET 20Y-R on frozen bars; 10–20Y buyback 13:40. Wed 12/23: 5Y TIPS-R. Freeze 2Y, 5Y, 7Y bars once announced (about 12/23; sales 12/28 and 12/29). About 12/24: VX-BND-13 steps down to 2 if no below-MIN registered print.
+- 12/24 and 12/31: PMMS for BND-37. 12/27: re-record the FOMC calendar. 12/31: BND-35.
 
 ## OPEN THREADS
 
-- WQ (offered, not opened): two consecutive refunding I′ fires and the auction-health score; a written step-down for VX-BND-08.
+- Runner (D:L1321), run on a busy tree today. Declared as the score change (VX-BND-17, two to one): consumer and freeze steps RAN while other desks committed. Declared as 231bp to 225bp: FINDINGS on 9 dated records (old analysis folders, KB, VX) that are correct as history; the parser exempted all 41 of the runner's own lines. No quiet session is needed. Results: `registry/CLOSEOUT_LOG.tsv`, PROME memo.
+- rates_context.py takes FRED's DGS10 for the mortgage spread; on a Thursday before FRED posts, it can be one close behind Treasury's file. Not changed today; read Treasury's CSV on PMMS day.
+- WQ (offered, not opened): consecutive refunding I′ fires and the auction-health score; a step-down for VX-BND-08.
 - KB-BND-619 non-month-end repo-draw leg; true CDX and the pulled-deal census (GAP).
 
-## CLOSEOUT (standard tier, 12/14)
+## CLOSEOUT (standard tier)
 
-C1 STATUS (header and 12/11 paragraph rotated to `archive/2026-12-14_STATUS_rotation.md` with the curve-links note and the 12/7, 12/8 rows; judgment, Fed path and HY rows, forward view, calendar, bottom line) · C2 KB-BND-687, 688; no row past Stale_By; VX no-op (no indicator changed score); FLOW no-op (a co-movement, not a confirmed channel) · C3 no-op (nothing DUE) · C4 no-op (token unchanged) · C5 CATALYSTS: PPI 12/15 row added · C6 TRADE no-op (no gate or position change) · C7 this file · C8 RECEIPT overwritten; board_log no-op (no WALTER card) · C9 no promotion · C10 not this tier · C11 NEXUS_BRIEF rewritten (HY and Fed path figures changed), touched last · C12 runner; no pull or push (PROME pushes).
+C1 STATUS (rotated to `archive/2026-12-17_STATUS_rotation.md`) · C2 KB-BND-689 to 694, ten rows flipped, VX 02/07/17; FLOW no-op (no channel confirmed) · C3 no-op (BND-36 unpublished, OPEN inside its ceiling) · C4 no-op (token unchanged) · C5 CATALYSTS: three rows fired to `docket/archive/CATALYSTS_fired_2026-12.tsv` · C6 TRADE no-op · C7 this file · C8 RECEIPT, board_log 15 rows · C9 no promotion · C10 not this tier · C11 NEXUS_BRIEF rewritten, last · C12 runner.
 
 ## POSITION
 
@@ -43,4 +41,4 @@ FLAT on this thesis. BOND executes nothing; no expiry reminders.
 
 ## MAIL
 
-Inbox 0 → 0. Packets out: PROME memo; TERRY trade-assessment line (NO CARD).
+Inbox 16 → 0, plus HANS. Packets out: PROME memo; TERRY (NO CARD); HOMER (spread 225bp; HOMER logged it INTEGRATED 12/17, same figure as its own). A HANS packet (ECB and Bank of England path) landed 13:02 ET: read, used in STATUS.

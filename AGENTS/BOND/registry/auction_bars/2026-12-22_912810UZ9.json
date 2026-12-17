@@ -1,0 +1,14 @@
+{
+  "cusip": "912810UZ9",
+  "auction_date": "2026-12-22",
+  "term": "20-Year",
+  "tips": false,
+  "frozen_on": "2026-12-17",
+  "source": "AGENTS/BOND/analysis/2026-12-17_due-row/grade_prefreeze_912810UZ9.txt (pre-print run 2026-12-17 12:54 ET, .venv python; reopening announced 12/17; no same-tenor auction before 2026-12-22, so trailing-12 cannot change); docket/CATALYSTS.tsv; PROME D:L1612",
+  "n": 12,
+  "ind_min": 52.47,
+  "dlr_max": 17.59,
+  "btc_min": 2.36,
+  "p15": 57.11,
+  "p15_reopen": 61.71
+}

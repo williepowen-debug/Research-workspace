@@ -1,0 +1,14 @@
+{
+  "cusip": "91282CRR4",
+  "auction_date": "2026-12-23",
+  "term": "5-Year",
+  "tips": true,
+  "frozen_on": "2026-12-17",
+  "source": "AGENTS/BOND/analysis/2026-12-17_due-row/grade_prefreeze_91282CRR4.txt (pre-print run 2026-12-17 12:54 ET, .venv python; reopening announced 12/17; no same-tenor auction before 2026-12-23, so trailing-12 cannot change); docket/CATALYSTS.tsv; PROME D:L1612",
+  "n": 12,
+  "ind_min": 51.43,
+  "dlr_max": 25.42,
+  "btc_min": 2.1,
+  "p15": null,
+  "p15_reopen": null
+}
