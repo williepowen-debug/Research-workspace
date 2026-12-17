@@ -13,6 +13,17 @@ changes (those live in `MAINTENANCE.md`).
 
 **Format:** reverse-chronological. Each entry: `### YYYY-MM-DD — headline`, then **Was → Is**, **Trigger**, **Touches**, and any calibration note. *(Un-fused from the first entry heading 2026-08-14 — the sentence had been concatenated onto an entry title since the v1.2 pass, so the newest entry always inherited the words "Format: reverse-chronological. Each entry:" as part of its heading.)*
 
+### 2026-12-17 — s066 headlines narrowed to what was measured (CATO C2, C3, C8); no view moved
+
+**Was → Is:**
+- **Recovery headline:** "near zero, Tricolor ~3%, First Brands <2%" → auction cash at Tricolor about 3% of debt; First Brands loans marked at roughly 7 to 10 cents by two holders in mid-2026; no creditor distribution observed in either case. The "<2%" had no stated basis and is dropped.
+- **Transmission headline:** "not infecting the system" → OTTO has not established broad funding stress or a widening set of bank counterparties in the windows it measured. Further losses at banks already named were never measured here.
+- **STATUS lead:** the 31/50 total → three separate reads (cases, consumer loans, spread); the matrix stays as triage.
+
+**Trigger:** CATO's 12/01 architecture review (OA5), accepted 12/01, owed since 12/11.
+
+**Touches:** THESIS conviction lines and ONE-LINER, THESIS_HISTORY, STATUS, NEXUS_BRIEF. No conviction, score, test, trigger or probability moved.
+
 ### 2026-12-15 — s062 V4 subprime collateral 🔴 → 🟠 (4 → 3), composite 32 → 31: not worse at the same age
 
 **Was → Is:**

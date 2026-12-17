@@ -65,3 +65,10 @@ Old line 135:
 
 - **Recovery rate normalization to pre-pandemic (~43%)** alongside Cockroach-magnitude losses — would suggest the cases are isolated fraud, not a systemic discovery problem (but this contradicts current data: 32.64% YE2025).
 
+## 2026-12-17 wording scope (s066, CATO 12/01 items C2, C3, C8): lines replaced in THESIS, verbatim
+
+- Conviction, recovery: "**Fraud-recovery magnitude (idiosyncratic): HIGH** — Tricolor ~3% vehicle recovery, ABS notes <10¢, First Brands debt 0.4¢ second-lien."
+- Conviction, consequence: "The honest 2026 shape of this thesis is therefore: *the cases are as bad as documented, and they are not infecting the system.*" and "OTTO measured that and it did not happen."
+- ONE-LINER: "Working thesis: the subprime/non-prime auto-finance ecosystem has been hiding multi-billion-dollar fraud for 5+ years and is now surfacing it in a recognizable pattern. Each new "cockroach" (Tricolor, First Brands, MFS, PrimaLend) revealed the next, and **recoveries are running near zero — Tricolor ~3%, First Brands <2%.**"
+
+Why: "~3%" is auction cash over debt, "<10¢" and "0.4¢" are market marks, and "<2%" had no stated basis; none is a creditor distribution. "Not infecting the system" claimed more than a bank-name scan and selected deal prices can show. No score, test, trigger or probability moved.

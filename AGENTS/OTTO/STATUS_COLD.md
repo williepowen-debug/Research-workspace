@@ -1186,3 +1186,11 @@ Cell text moved out of live rows (OTTO-33; auto transition-to-90+; Exeter recove
 - Oct was 206.8, +2% YoY on a low base.
 - the alert proxy covers 2025, not H2-2026 or proven prevalence; Point Predictive's Q3 edition (checked 12/01) has no H2 application rate.
 - 8 of 8 shelves issued in 2026 (12/01 run, ML-414), not proof of current access; EART 2026-5 on file 11/25, candidate retired (ML-405)
+
+## 43. December 17 s066 rotation: the s065 pointer, Next line and lead line (verbatim; hot STATUS wins)
+
+**Signal Status:** 🔴🔴 fraud-leg CRITICAL (charged lender conduct at Tricolor; First Brands in Ch.7, order entered 9/1, Dkt 3748) / systemic legs DISCONFIRMED (funding 🟢 7/4 · bank contagion 🟠 fired-then-closed 8/14) | **Convergence 31/50**, 21 of it one root | **Last Updated:** 2026-12-16 15:32 EST (s065, no score moved; V4 🟠 3 since s062; Bridgecrest pending)
+
+> **s065 (Wed 12/16, DOCKET line 1677): the panel reader's sign check of 12/15 did not hold and is replaced.** An independent reader showed it skipped a negative in parentheses and read the next number instead. **No figure on file was affected:** 168 of 168 exhibits, 0 negatives in 1,686 prints on the fields read; 840 of 840 cells unchanged (ML-457; `research/2026-12-15_santander-loss-reader/ACCEPTANCE_3.md`). **Tested by OTTO only; a second independent read is owed.** **No score moved:** V4 🟠 3, composite 31/50. RED closed its challenge, orange stands; Exeter now carries its losses (ML-458). Bridgecrest November PENDING. s064 pointer cold §42.
+
+> **Next:** **Bridgecrest November 10-Ds** (BLAST 2023-1, 2024-1; legal deadline about 12/30): grade the turn rule's CARVANA leg; next check Thu 12/17 · Equifax December edition, weekly (next 12/22) · FB Dkt 3669 D&O hearing 12/15 15:00 CT, no outcome posted by 12/16 morning; next read 12/22 · **Wed 12/16, two separate Chu events:** SDNY final pretrial conference continued 11:00 ET (entries can take a week to appear); Tricolor D&O hearing 11:00 CT, unreadable without Will's export (WILL_QUEUE 858). Then: 12/21 FB MOR · 12/28 FB admin-claim hearing · ~12/30 EART November (OTTO-34, and Exeter's same-age pairs) · grades 12/31. Owed: THESIS C2/C3/C8 (since 12/11) · CATALYSTS under 32,550 B by 12/31. History → cold §20–29.

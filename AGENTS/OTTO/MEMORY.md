@@ -1,6 +1,6 @@
 # OTTO MEMORY
 
-**Updated:** 2026-12-16, s065. Boot navigation and continuity; live metrics belong to STATUS/workbooks. Mistake patterns live in boot-read `LESSONS.md`. Prior memory preserved byte-for-byte in `archive/MEMORY_2026-10-19_pre-s031.md`; old entries are history, not pending work.
+**Updated:** 2026-12-17, s066. Boot navigation and continuity; live metrics belong to STATUS/workbooks. Mistake patterns live in boot-read `LESSONS.md`. Prior memory preserved byte-for-byte in `archive/MEMORY_2026-10-19_pre-s031.md`; old entries are history, not pending work.
 
 ## Desk boundaries
 - OTTO owns auto-fraud mechanisms, collateral evidence and identification of exposed counterparties. REGINALD owns bank sizing; BROCK owns CRMT financing grades and BDC marks; TERRY constructs trades and Will decides.
@@ -40,18 +40,17 @@
 
 - **SEC contact (WQ-600 A, moved 12/07 s058):** `scripts/panel_10d.py` and `scripts/shelf_halt_monitor.py` read the contact from the shared helper `scripts/sec_contact.py` (repo root; value in the gitignored `FORGE/tools/market-data/.env`); never print it. One test request 12/07 returned HTTP 200. The four 10/19 research scripts (`research/2026-10-19_quickwins/fetch_mtb.py`, `research/2026-10-19_L708/primary_evidence.py`, `.../collect_sources.py`, `research/2026-10-19_readiness/collect.py`) still hard-code the old address: dated records, left as they are, never run as they stand. EDGAR is no longer held.
 
-## LAST SESSION — s065, Wed 2026-12-16 15:18 to 15:33 ET (Claude Code, Opus 5.5; PROME wake, DOCKET line 1677)
-- **The s064 sign check did not hold** (independent read): the reader searched past a negative in parentheses and returned the next number. `panel_10d.py` now reads a figure only from its own cell, else blank by name; ceilings behind it; exit code 3 = something listed (ML-457, `ACCEPTANCE_3.md`). Tested by OTTO only; a second reader is owed.
-- **No figure was ever affected:** 168 of 168 ledger exhibits scanned, 0 negatives on a field read; 840 of 840 cells replay. The exhibits are saved at `research/2026-12-16_sign-repair/exhibits_168.tar.xz` (never archive: the selftest reads it).
-- RED closed CHG-RED-059, orange stands; Exeter is never cited without its losses (ML-458). Car-Mart ABS notes $249.3M at petition (ML-459). No score moved.
+## LAST SESSION — s066, Thu 2026-12-17 13:04 ET on (Claude Code, Opus 5.5; PROME wake, DOCKET lines 560 and 1677)
+- **Reader batch `0e13b43adb`:** the second read's findings 1 to 4 fixed (plus 5, 7, 9); 6 and 8 accepted as limits. A row needs its line number on both sides of the label; only an issuer's real follow-on text may stand after a figure (`NEXT` in the script). Tested by OTTO only; the third and LAST read is PROME's to assign, bounded to that commit.
+- **Pool factor `bf2cce7d8f`:** ten Santander annualised-loss cells −0.01; CARL told. Not inside the third read's scope.
+- Bridgecrest November not filed (13:15 ET); Equifax -dec-2026 404. Chu conference held 12/16, text not public (ML-465). THESIS C2/C3/C8 done (ML-464). Stellantis supplier list routed to WALTER and TERRY (ML-463). No score moved.
 
-## SESSION BEFORE — s064, 2026-12-15 20:19 to 12-16 10:18 ET: s063's Santander correction independently verified by CATO, 57 of 57 (ML-454, 455); rounding and worse-re-read limits closed; Vroom deal logged, title only (ML-456).
+## SESSION BEFORE — s065, 2026-12-16 15:18 to 15:33 ET: the 12/15 sign check did not hold; reader rebuilt to read a figure only from its own cell; 0 of 168 exhibits affected (ML-457). Exhibits saved at `research/2026-12-16_sign-repair/exhibits_168.tar.xz` (never archive: the selftest reads it). RED closed CHG-RED-059; Exeter is never cited without its losses (ML-458).
 
 ## NEXT SESSION — keep last
-0. **Inbox:** census first; 0 and 0 at s065's close. Will owes the Tricolor export from Dkt 1516 on, plus the Dkt 1408 PDF (WILL_QUEUE 858): without it the 12/10 mediation, the 12/16 D&O hearing and Holman's November application stay ungraded.
-1. **Thu 12/17 (or first wake after Bridgecrest files):** `panel_10d.py --only BLAST`, grade the turn rule's CARVANA leg. Expect code 0 and a clean row; code 3 prints what was refused, so open the exhibit and read that line by eye. Deadline about 12/30.
-2. **Chu:** all three docket ids for the 12/16 conference (the last entry took six days). Open: ECF 216 and 217 (letters of 12/15), rulings' content (transcript), NPA witness (ECF 208), written trial date.
-3. **Tue 12/22:** Equifax `-dec-2026` / `-december-2026` (OTTO-10); WINTERKORN run due; FB MOR 12/21; FB Dkt 3669 outcome.
-4. **Dated:** 12/28 FB admin-claim hearing · ~12/30 EART November (OTTO-34; Exeter same-age pairs) · 12/31 grades (OTTO-33 at 15%: if FALSIFIED, V3's downgrade trigger fires).
-5. **Reader:** the second independent read of 27ac16384b (PROME assigns). After it: Santander `anl_pct` uses a pool factor cut to four decimals, 10 of 57 cells 0.01pp high; repair and rebuild through the writer, then tell CARL.
-6. **Owed:** THESIS C2/C3/C8 since 12/11 (V1's override reason included; add residue R2) · CATALYSTS under 32,550 B by 12/31 · D2 THESIS restructure 2027-01-08 · B1 2027-01-31 · charter residue (Law360/Kroll pointers).
+0. **Inbox:** census first; 0 and 0 at s066's close. Will owes the Tricolor export from Dkt 1516 on, plus the Dkt 1408 PDF (WILL_QUEUE 858): without it the 12/10 mediation, the 12/16 D&O hearing and Holman's November application stay ungraded.
+1. **Tue 12/22, Bridgecrest:** `panel_10d.py --dry-run --only BLAST` first. Compare the November labels with October's, then run live; grade the turn rule's CARVANA leg. Code 3: read the exhibit line by eye. Do the sum by hand: the month's net loss must equal the change in cumulative loss (the script cannot see a wrong figure of ordinary size). Deadline about 12/30.
+2. **Tue 12/22, others:** Equifax `-dec-2026` AND `-december-2026` (OTTO-10) · Chu text of the 12/16 entry and ECF 216 to 218, all three docket ids, written trial date, NPA witness (ECF 208) · WINTERKORN due · FB MOR 12/21 · FB Dkt 3669 outcome.
+3. **Dated:** 12/28 FB admin-claim hearing · ~12/30 EART November (OTTO-34; Exeter same-age pairs) · 12/31 grades (OTTO-33 at 15%: if FALSIFIED, V3's downgrade trigger fires).
+4. **Reader:** the third read's findings, if any. Run after any reader change: `python3 AGENTS/OTTO/research/2026-12-16_sign-repair/run_acceptance.py` (offline, about a minute).
+5. **Owed:** CATALYSTS under 32,550 B by 12/31 · D2 THESIS restructure 2027-01-08 · B1 2027-01-31 · combo:supplier-volume review 2027-01-15 · charter residue (Law360/Kroll pointers).

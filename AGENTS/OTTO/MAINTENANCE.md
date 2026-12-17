@@ -15,6 +15,14 @@ routine content edits. Archive to `archive/` if it grows past ~300 lines (SAM ca
 ---
 
 
+### 2026-12-17 — s066: the panel reader's second-read batch, the pool factor, and STATUS's lead line
+
+**Trigger:** PROME's packet of 12/16 (second independent read, HOLDS WITH LIMITS; DOCKET line 1677); CATO's C8, accepted 12/01.
+**What changed:** `panel_10d.py` matches a row only with its own line number on both sides of the label, and accepts after a figure only the text listed per issuer in `NEXT`; bytes are decoded without dropping any; replaced figures on INVALID rows are listed; the pool factor is used as printed. The acceptance runner and the negative scan in `research/2026-12-16_sign-repair/` were extended in place. STATUS leads with three separate assessments in place of the matrix total.
+**Files touched:** scripts/panel_10d.py, workbook/PANEL_10D.tsv, PANEL_10D_SCHEMA.md, research/2026-12-16_sign-repair/ (runner, scan, README), research/2026-12-17_reader-batch/, STATUS, NEXUS_BRIEF.
+**Boot-impact:** none. A new label or heading at an issuer now gives a named blank and exit code 3 sooner than before; fix `NEXT` or the label by hand after reading the exhibit.
+**Lessons:** LESSONS, last row.
+
 ### 2026-12-16 s065 — `panel_10d.py`: a figure is read only from its own cell (PROME D:L1677, independent read of the s064 repair)
 
 **Trigger:** the reader refuted the s064 sign check (findings 1 to 3) and showed four gaps in what a run reports. **What changed:** the forward-searching patterns and the sign list are replaced by whole label + one line reference + a plain positive figure directly after; per-metric ceilings as a backstop; the delinquency buckets and their fallback removed; every print of a row must agree; a blank always has a named miss; same-day filings from two agents are never ordered by guess; changed, blanked, kept, partial and INVALID rows are all listed; exit codes 0, 2 and **3** (listed; was 1, which is also Python's crash code). `--selftest` 63 → 95. **Files touched:** `scripts/panel_10d.py`, `workbook/PANEL_10D_SCHEMA.md`, `research/2026-12-16_sign-repair/` (the 168 exhibits, the offline run); the ledger is byte-identical. **Boot-impact:** none. The selftest reads `research/2026-12-16_sign-repair/exhibits_168.tar.xz`: do not archive it. **Lessons:** LESSONS, last row.
