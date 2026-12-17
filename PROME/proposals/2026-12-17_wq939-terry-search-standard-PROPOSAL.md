@@ -1,0 +1,71 @@
+# WQ-939 PROPOSAL: a search standard for open trade questions at TERRY
+
+**Written:** 2026-12-17 14:05 ET (`date`) by PROME session prome-8fb (context 8fbba34d, desktop). **Status:** PROPOSAL, not ruled. Nothing in TERRY's files changes until Will rules; the charter edit is TERRY's own, after one blind read of this text (the plan read) and one of the result.
+
+## Will's words
+
+PROME's chat, verbatim, 14:03 ET 12/17: "okay regardless of whether we place any trades or not we need to fix this aspect of TERRY because I do not think it did its due dilligence in investigating possible trades"
+
+Earlier, same subject, 14:35 ET 12/16 (record `PROME/reports/2026-12-16_how-terry-decides/NOTE.md`): "How does TERRY decide what is worth a trade or not?  I think I would like to investigate that and decide if we agree with how it is set up currently"
+
+## What happened (12/17, from the committed files and TERRY's own account)
+
+| Fact | Source |
+|---|---|
+| Will asked at 13:44 ET whether to enter shorts off the day's jump. PROME's brief reached TERRY about 13:45 ET with a 15:10 ET deadline | ORCH_LOG TERRY touch 2 |
+| TERRY's memo is stamped 13:47 ET and committed 13:48:10: about three minutes of 85 available | commit d091284bb0 |
+| Names priced: QQQ, Nvidia, the chip fund SMH. SMH was priced and left out of the memo. No screen of the day's gainers; AMD, Broadcom, Micron options, the index funds and banks were not priced | TERRY's message 14:02 ET; `PROME/inbox/processed/2026-12-17_from-TERRY_shorts-method-and-correction.md` |
+| The one idea shown (QQQ Feb-19 630/610 put spread) was already on its list from 12/03, re-priced; "I did not test whether it was the best pair". Other widths, later months, single puts and calendars were not compared | same |
+| Two history figures (69% lower next day; 37% lower a month later) came from one narrow definition; the wider one gives 52% and 47%. The code was not saved at first | same; `AGENTS/TERRY/research/2026-12-17_shorts-off-the-jump/` |
+| PROME relayed the answer and the figures to Will at 13:49 ET without asking what had been searched | this session |
+
+## Classification (instruction, situation, action, consequence)
+
+| Part | Finding |
+|---|---|
+| What TERRY's charter asks and was skipped | Mode 3 (Options Structure): "Compare outright options vs verticals vs calendars vs shares/ETF". The card template asks for "Alternatives considered". Neither was done for the idea shown |
+| What the charter never asks | Which NAMES to look at when a question gives a view and no instrument. The charter and `RISK_SCORING.md` § 1b judge one named idea (ACT, WAIT, PASS); nothing tells TERRY to search. No screening tool exists in `AGENTS/TERRY/scripts/` |
+| What PROME's brief got wrong | It asked "is anything beyond the approved card justified" and capped the answer at two candidates. It asked for no screen and no scope statement |
+| Consequence | Will received "no new short" resting on a three-name look and on history figures stronger than the data. No trade was placed or missed on it; he asked before acting |
+| Kind | Part omission against a written line (structures), part a gap in the rules (names), part PROME's brief |
+
+Related, not the same: on 12/16 PROME noted that a fairly priced idea tends to become a "no" at TERRY (the note above, observations 2 and 3). A search standard does not change TERRY's bar; it changes what is put in front of the bar.
+
+## Option A (PROME recommends): the search standard, the tool, and PROME's side
+
+**Text for `AGENTS/TERRY/CLAUDE.md`, a new mode after Mode 3, inserted by TERRY in one edit:**
+
+> ### 3b. Open trade question: search before you answer (WQ-939, Will 2026-12-17)
+> An open question gives a view and no instrument ("should we short this jump?"). Its answer is a search.
+> 1. **Names.** Screen the standing list (`setups/SCREEN_LIST.md`: the index and sector funds; every name a desk holds a dated view on in that direction; the names Will holds, where known) and the day's largest movers in the direction of the question. `scripts/screen.py` runs it.
+> 2. **Structures.** For each name that survives the screen, price spreads at three expiries or more and three widths or more, the single option, and shares. Rank by cost against payoff.
+> 3. **Show the search.** The answer carries a table of every name: priced · looked at and not priced · not looked at, and the time spent. Anything priced and left out of the recommendation is listed with its reason.
+> 4. **History figures.** Each states its definition and count, with one other reasonable definition beside it. The code and its output are committed with the answer.
+> 5. **Quick look.** When an answer is wanted at once, give it, label it QUICK LOOK, and say what the full search would add and how long it takes. While time remains before the stated deadline, a QUICK LOOK is followed by the search without a further ask.
+> The verdict rules are unchanged (ACT, WAIT, PASS; `RISK_SCORING.md` § 1b), and NO CARD is a full answer after a search.
+
+**The tool.** TERRY turns the code from today's wider search into `AGENTS/TERRY/scripts/screen.py` and writes `setups/SCREEN_LIST.md`, so the standard costs minutes. TERRY's estimate for about 25 names: 10 to 15 minutes.
+
+**PROME's side (PROME's own conduct, stated here so it is on the record).** A brief that carries an open trade question asks for the search and sets no cap on candidates. PROME does not relay a trade answer to Will without the table in item 3, and says how long the desk spent.
+
+## Option B: disclosure only
+
+Items 3, 4 and 5 of the text. TERRY may still look at three names, but must say so, label it QUICK LOOK, and save its history code. No required breadth, no tool.
+
+## Option C: A, and an independent reader before the answer reaches Will
+
+Every answer to an open trade question from Will is read by an outside reader (Opus) before PROME relays it. Adds roughly 10 to 20 minutes and one launch per question.
+
+## Option D: decide after a look-back
+
+No rule now. The reader study offered on 12/16 runs first (the last two weeks of TERRY's passes: did each cite an allowed reason, how wide was each search), and the rule is written from its findings.
+
+## Cautions (they hold for A unless stated)
+
+- **Slower answers.** A full search takes 10 to 15 minutes by TERRY's estimate, untested; a quick look still comes first when asked.
+- **More ideas is not more trades.** The sizing gate is closed and the default is $500 a card. A screen ranks structures by price; it does not test whether the view is right, and TERRY does not own views.
+- **It does not address "fair becomes no".** If Will's concern is also that TERRY's bar is too high, that is a second question (the 12/16 note) and this proposal leaves it open.
+- **Vendor quotes.** The screen runs on vendor option quotes; the broker's chain decides any order.
+- **The numbers are PROME's draft.** "Three expiries, three widths" and the contents of the standing list are not tested; TERRY's view on them goes to Will beside PROME's.
+- **Review class.** The edit adds a rule and an evidence requirement to a desk charter: one blind read of this text before the edit and one of the result. TERRY's charter is 26,000 B by `measure.py` against its 50,000 B ceiling.
+- **One instance plus one near-instance.** The basis is 12/17 and the 12/16 yen idea; no count of how often TERRY's searches have been narrow exists (option D would produce one).
