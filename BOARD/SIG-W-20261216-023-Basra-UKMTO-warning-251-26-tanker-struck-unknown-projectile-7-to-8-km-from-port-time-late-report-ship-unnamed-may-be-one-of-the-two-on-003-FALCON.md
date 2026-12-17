@@ -22,6 +22,8 @@ event_window: "open"
 ---
 # Iraq: UKMTO warning 251-26 says a tanker was struck by an unknown projectile near Basra port; it is a late report, the ship is unnamed, and it may be one of the two already on card 003
 
+> **SOURCE NOTE, 12/16 evening (additive, WALTER's own slip):** the pages cited here were read about 19:04 ET, not 19:05 to 19:10. No figure changes.
+
 # UKMTO warning 251-26: a tanker struck near Basra (posted Wed 12/16, carried 21:17 GMT)
 
 | Point | What is stated | Source |

@@ -22,6 +22,8 @@ event_window: "open"
 ---
 # Abrigo, the lending-software supplier shut by an intrusion on 10/30: a Massachusetts credit union (SCU) says the intruder reached its Sageworks platform and may have accessed customer Social Security and account numbers
 
+> **SOURCE NOTE, 12/16 evening (additive, WALTER's own slip):** the pages cited here were read about 19:04 ET, not 19:05 to 19:10. No figure changes.
+
 # The October Abrigo intrusion now has a client reporting exposed customer data
 
 | Point | What is stated | Source |

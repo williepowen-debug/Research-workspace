@@ -22,6 +22,8 @@ event_window: "open"
 ---
 # Small items, Wed 12/16 night: all 13 PJM states and DC ask federal regulators to change how the grid operator is run; American Express's Resy taken offline; four states sue AI companies; two headlines
 
+> **SOURCE NOTE, 12/16 evening (additive, WALTER's own slip):** the pages cited here were read about 19:04 ET, not 19:05 to 19:10. No figure changes.
+
 # Small items, Wed 12/16 night (Research-Intake collection of 22:41Z)
 
 | # | Item | Standing | Owner |

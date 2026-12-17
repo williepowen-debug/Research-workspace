@@ -22,6 +22,8 @@ event_window: "open"
 ---
 # AI finance, Wed 12/16: Nvidia and Wall Street lenders are in talks on about $17B of debt to buy chips for Anthropic, the first deal under Nvidia's $500B financing plan, with Nvidia backing up to 25% of the chips' residual value; nothing is signed
 
+> **SOURCE NOTE, 12/16 evening (additive, WALTER's own slip):** the investingLive article's time is 19:27 GMT (14:27 ET), not 19:27 ET; and the pages cited here were read about 19:04 ET, not 19:05 to 19:10. No figure changes.
+
 # AI finance, Wed 12/16 evening
 
 | # | Item | Standing |
