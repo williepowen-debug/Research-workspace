@@ -43,3 +43,14 @@ Every scenario uses last year's comparable counts and full-week absence; Marylan
 ## 4. What I do not know
 
 Restoration dates; which outages are attacks vs precautions; any count of claims not filed or fraudulent claims filed; whether DOL will flag the week; this year's seasonal factor for w/e Dec 12. CYPHER re-checks the state pages Mon 12/14 and packets any change.
+
+---
+
+## 5. Addendum, written after the 08:30 ET release time but BEFORE I read any claims figure
+
+**Written:** 2026-12-17 12:52 ET (`date`), LABOR, PROME wake prome-8fb (D:L1586). §1 to §4 above are unchanged and were committed before the print (`24c92001ab`, 2026-12-13 20:50 ET). **No band, level, operator or treatment changes here.**
+
+- **New fact since §1 (CYPHER packet 12/15 20:26 ET, reading The Record 12/14):** Social Security said Sat 12/12 it was "temporarily suspending connections with state unemployment insurance systems" (identity checks); 17 state systems were affected over the prior week and at least 7 shut down entirely. CYPHER holds no state-by-state restoration list and no count of delayed claims.
+- **Effect on w/e Dec 12:** the suspension was stated on the week's last day, so it bears mainly on w/e Dec 19 and later (INFERRED from the date alone). "At least 7 shut down" is wider than my four confirmed states and inside the nine-state outer bound of §2; the seven are not named, so **§2's range stands: 3,314 to 10,804, outer bound 25,750.**
+- **Treatment stays §3 as written:** the band grades the published headline; a band-A print is graded band A and carries the caveat; nothing is attributed to the outages without DOL state figures.
+- **Carried to the w/e Dec 19 card:** the identity-check suspension (can hold filings or processing down) and the backdated catch-up (can push them up) work in opposite directions on that week. I will write both before that print.
