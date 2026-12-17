@@ -53,8 +53,11 @@ SCRIPTS_DIR = Path(__file__).resolve().parent
 DATA_DIR = SCRIPTS_DIR / "data"
 FILINGS_TSV = DATA_DIR / "ABS_FILINGS.tsv"
 
-# Required EDGAR User-Agent header (SEC policy)
-EDGAR_UA = "CARL Research carl@research.local"
+# Required EDGAR User-Agent header (SEC policy). WQ-600: the SEC contact lives in the
+# gitignored local .env, read by scripts/sec_contact.py (repo root); never write it here.
+sys.path.append(str(next(p for p in SCRIPTS_DIR.parents if (p / "scripts" / "sec_contact.py").is_file()) / "scripts"))
+from sec_contact import sec_ua
+EDGAR_UA = sec_ua("CARL Research {}")
 
 # ABS trusts to monitor
 # Two registration patterns exist on EDGAR:
