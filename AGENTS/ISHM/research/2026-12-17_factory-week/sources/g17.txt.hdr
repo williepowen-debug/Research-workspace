@@ -1,0 +1,15 @@
+HTTP/2 200 
+date: Thu, 17 Dec 2026 17:54:57 GMT
+content-type: text/plain
+content-length: 158671
+set-cookie: __cf_bm=0f7eRLDAyYnwdu8PnQz9CrDCk80G1CNllOASzVQkvcg-1797530097.457904-1.0.1.1-cQkzk6PQ4dxcEBNoDZ6Hk5sut4Wu7wJRXAa8ZKAWZuFgZn9sQQQmSjLIssZr4toFaywwPgu0tn_29E5ZGEOI0cs_3iPwMOlUAAwpNkAinD1aDbbHQbXy1pdGfICzHu56; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=federalreserve.gov; Expires=Thu, 17 Dec 2026 18:24:57 GMT
+set-cookie: _cfuvid=De.G7.NqiKD6Z3bZI9SMbd70eCQDPPM1GlZwEguSJWw-1797530097.457904-1.0.1.1-eMV7TviyHirtmFzpeXDrBZs_CsoSUWjJ3ZQVZrzxHEc; HttpOnly; SameSite=None; Secure; Path=/; Domain=federalreserve.gov
+cf-ray: a6b7cbc51f0770ab-MIA
+cf-cache-status: REVALIDATED
+accept-ranges: bytes
+etag: "e554fade678ddd1:0"
+last-modified: Wed, 16 Dec 2026 14:15:15 GMT
+server: cloudflare
+x-frame-options: SAMEORIGIN
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+

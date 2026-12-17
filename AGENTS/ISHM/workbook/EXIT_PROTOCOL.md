@@ -171,3 +171,14 @@ Frozen rails unchanged; this is a result, not a re-derived rail. Detail: researc
 | J2 Cass leg, November | **NOT-MET** (the test needs two consecutive negative y/y releases) | Shipments 1.073, +6.9% y/y, fourth straight positive y/y month, +3.7% SA m/m (issuer report and XLSX, published December 14, PRIMARY-VERIFIED). Easy comparison: two-year stack -1.2% |
 | J2 base-rate sample | Counts unchanged: forward 28/33 at ≤25bp, trailing 26/30 | November is freight-up, so it enters no freight-down denominator; trailing three-month HY +78.0bp. The September forward window matures when December completes. No credit verdict; LIQUID and RED own it |
 | R1 context, not a grade | Issuer names restocking "on IEEPA tariff refunds and impending replacement tariffs" | Annotation toward the borrowed side from outside R1's instrument. R1 is graded only on ISM December, January 5, 2027 |
+
+## December 17 result — G.17 November, Philadelphia December; no letter graded, rails unchanged
+
+Frozen rails unchanged; this is a result, not a re-derived rail. Detail: research/2026-12-17_factory-week/REPORT.md (desk-root relative).
+
+| Item | Result | Basis |
+|---|---|---|
+| R1 | **Not graded**; live print January 5, 2027 | Neither print is R1's instrument. The S&P flash is a different panel and never substitutes |
+| ISM <47 | **No new print**; November 55.4 stands, NOT-FIRED | Next ISM January 5, 2027 |
+| J1 | **NOT-MET, unchanged** | No J1 leg printed. Business-equipment output fell 1.1% in November, but computers, communications equipment and semiconductors rose; G.17 is not a J1 leg |
+| J2 | **NOT-MET, unchanged** | Class 8 November final not posted at ACT (page re-dated December 17, text still the December 3 preliminary) |

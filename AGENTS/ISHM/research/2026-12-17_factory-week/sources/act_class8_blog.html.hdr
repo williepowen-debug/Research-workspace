@@ -1,0 +1,13 @@
+HTTP/2 200 
+server: nginx
+date: Thu, 17 Dec 2026 17:54:58 GMT
+content-type: text/html; charset=utf-8
+content-length: 91069
+last-modified: Thu, 17 Dec 2026 15:17:09 GMT
+vary: Accept-Encoding
+etag: "6b23fcf5-163bd"
+x-frame-options: SAMEORIGIN
+x-xss-protection: 1; mode=block
+x-content-type-options: nosniff
+accept-ranges: bytes
+

@@ -1,0 +1,15 @@
+2026-12-17 12:54:58 EST	g17_current.htm	https://www.federalreserve.gov/releases/g17/current/default.htm	200 116604 https://www.federalreserve.gov/releases/g17/current/default.htm
+2026-12-17 12:54:58 EST	g17.txt	https://www.federalreserve.gov/releases/g17/current/g17.txt	200 158671 https://www.federalreserve.gov/releases/g17/current/g17.txt
+2026-12-17 12:54:59 EST	bos1226.pdf	https://www.philadelphiafed.org/-/media/frbp/assets/surveys-and-data/mbos/2026/bos1226.pdf	200 389434 https://www.philadelphiafed.org/-/media/frbp/assets/surveys-and-data/mbos/2026/bos1226.pdf
+2026-12-17 12:54:59 EST	kc_survey.html	https://www.kansascityfed.org/surveys/manufacturing-survey/	curl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)
+000 0 https://www.kansascityfed.org/surveys/manufacturing-survey/
+2026-12-17 12:55:00 EST	act_class8_blog.html	https://www.actresearch.net/resources/blog/north-america-class-8-blog	200 91069 https://www.actresearch.net/resources/blog/north-america-class-8-blog
+2026-12-17 12:55:39 EST	relay_kc_dshort.html	https://www.advisorperspectives.com/dshort/updates/2026/12/17/kansas-city-fed-manufacturing-index-december-2026	403 5477 https://www.advisorperspectives.com/dshort/updates/2026/12/17/kansas-city-fed-manufacturing-index-december-2026
+2026-12-17 12:55:39 EST	relay_flash_stockanalysis.html	https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/	200 79283 https://stockanalysis.com/news/sp-global-flash-us-pmi-december-2026/
+2026-12-17 12:55:39 EST	relay_flash_zh.html	https://www.zerohedge.com/markets/soft-data-finally-catches-down-us-manufacturing-pmi-plunges-10-month-low-factory-output	200 318592 https://www.zerohedge.com/markets/soft-data-finally-catches-down-us-manufacturing-pmi-plunges-10-month-low-factory-output
+2026-12-17 12:55:39 EST	fred_ipman.csv	https://fred.stlouisfed.org/graph/fredgraph.csv?id=IPMAN	curl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)
+000 0 https://fred.stlouisfed.org/graph/fredgraph.csv?id=IPMAN
+2026-12-17 12:55:39 EST	fred_ipbuseq.csv	https://fred.stlouisfed.org/graph/fredgraph.csv?id=IPBUSEQ	curl: (92) HTTP/2 stream 1 was not closed cleanly: INTERNAL_ERROR (err 2)
+000 0 https://fred.stlouisfed.org/graph/fredgraph.csv?id=IPBUSEQ
+2026-12-17 12:56:17 EST	g17_dates.htm	https://www.federalreserve.gov/releases/g17/release_dates.htm	200 117274
+2026-12-17 12:56:17 EST	fed_calendar.json	https://www.federalreserve.gov/json/calendar.json	200 553581

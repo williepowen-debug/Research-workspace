@@ -1,0 +1,18 @@
+HTTP/2 200 
+content-type: application/pdf
+content-length: 389434
+accept-ranges: bytes
+pragma: no-cache
+request-context: appId=cid-v1:f9022a67-4930-4cc0-ba44-662b99235122
+cross-origin-resource-policy: same-origin
+permissions-policy: accelerometer=(), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(), publickey-credentials-get=(), screen-wake-lock=(), sync-xhr=(self), usb=(), web-share=(), xr-spatial-tracking=(), clipboard-read=(), clipboard-write=(), gamepad=(), hid=(), idle-detection=(), interest-cohort=(), serial=()
+x-content-type-options: nosniff
+x-permitted-cross-domain-policies: none
+accept-ch: Sec-CH-UA-Full-Version-List,Sec-CH-UA-Platform-Version,Sec-CH-UA-Arch,Sec-CH-UA-Model,Sec-CH-UA-Bitness
+content-disposition: inline; filename="bos1226.pdf"
+cache-control: no-cache, no-store
+expires: Thu, 17 Dec 2026 17:54:58 GMT
+date: Thu, 17 Dec 2026 17:54:58 GMT
+alt-svc: h3=":443"; ma=93600
+strict-transport-security: max-age=31536000 ; includeSubDomains
+

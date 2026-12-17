@@ -1,0 +1,17 @@
+HTTP/2 200 
+date: Thu, 17 Dec 2026 17:55:37 GMT
+content-type: text/html
+cf-ray: a6b7ccbf0d6fefa6-MIA
+cf-cache-status: HIT
+accept-ranges: bytes
+cache-control: public, max-age=0, s-maxage=3600, must-revalidate
+last-modified: Thu, 17 Dec 2026 17:55:37 GMT
+server: cloudflare
+vary: Accept-Encoding, Cookie
+x-zh-edge-worker-cache: HIT
+cdn-cache-control: public, s-maxage=3600, stale-while-revalidate=60, stale-if-error=86400
+x-zh-cache-bucket: unpaid
+x-zh-revision: zh-cr-prod-nextjs-00097-s5d
+report-to: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=sERtd9lTSeNyWGQTyLRRe4tTMb7eBZgfpYGagsCFR2SH5Z6qljA72LSx1jHo1tO1GhkBO3ct1%2FiCHwFyZSLpqMZp4wP1p%2F80b67aEHI%2BJ6pg%2FeSlXvICZbhEuuflmeEtyoZS"}]}
+nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+
