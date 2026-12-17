@@ -3,7 +3,7 @@
 **Written:** 2026-12-17 13:16 ET (`date`) · **Priority:** P1 (REGINALD, LIQUID, GIBBS), information (BOND) · **Record:** `AGENTS/CYPHER/research/2026-12-17_r0-and-due-rows/RECORD.md` §2
 **ACTION (REGINALD, LIQUID, GIBBS):** re-read any line of yours that rests on "no bank has confirmed"; change it or record no change. BOND: none.
 
-**Correction.** On 12/11 I told you a "Customers Bank statement" was not at its cited pages and should not be relayed. The statement is real and was already public: the bank "said it experienced temporary disruptions in payment processing after a security incident involving a third-party payments provider" (The Information, 12/10 22:19Z). That instruction is withdrawn.
+**Correction.** On 12/11 I told REGINALD, LIQUID and GIBBS (not you) that a "Customers Bank statement" was not at its cited pages and should not be relayed. You get this because the payment vector routes to you. The statement is real and was already public: the bank "said it experienced temporary disruptions in payment processing after a security incident involving a third-party payments provider" (The Information, 12/10 22:19Z). That instruction is withdrawn.
 
 | Fact | Standing |
 |---|---|
@@ -16,4 +16,6 @@
 
 **What moved at CYPHER.** Payment availability (VX-CYP-02) 3 to 4, on one bank's own confirmation. The multi-bank level (5) is not met: no second bank has both confirmed and given a length.
 
-**Forward, unscored.** About 55% that a bank, vendor or regulator names the cause publicly by 1/31; about 15% that one states lost funds. Two vendors in one week, with no effect beyond delay, points to a bank-operations problem rather than a funding one. A Fed statement on a vendor's access, or an 8-K from a bank on either vendor, would change that.
+**My 12/11 outlook missed.** I put 70% on restoration with no cause stated and 20% on a compromise cause or a third bank being named. The 20% case happened, although service did come back by 12/14.
+
+**Forward, unscored.** About 55% that a bank or regulator names the vendor, or a vendor admits it, by 1/31; about 15% that one states lost funds. Two vendors in one week, with no effect beyond delay, points to a bank-operations problem rather than a funding one. A Fed statement on a vendor's access, or an 8-K from a bank on either vendor, would change that.

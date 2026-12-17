@@ -9,7 +9,9 @@
 | Schwab took its thinkorswim desktop offline itself on 12/16 after "activity that warranted further review"; has not said whether it was a cyber incident; restoring | Since the 12/15 close: SCHW +3.0%, SPY +4.1%, IBKR +6.6%, HOOD +11.0% |
 | NemesIIS: no US bank, credit union or core vendor named after nine days | none |
 
-**What the evidence implies.** No clear investment implication. The bank disruption was short and the affected banks have held up better than the group. Schwab's lag behind other brokers is small, and I cannot separate it from their higher sensitivity to a strong market day.
+**Two of my own 12/11 invalidators have since happened:** a compromise cause at a vendor, and a third bank named (Metropolitan). My 12/11 packet to you also said no bank had made a statement; Customers Bank had. I re-read the case rather than carry the old answer.
+
+**What the evidence implies.** Still no clear investment implication. The bank disruption was short, nobody has stated a loss, and the affected banks have held up better than the group. Schwab's lag behind other brokers is small, and I cannot separate it from their higher sensitivity to a strong market day.
 **Horizon:** Schwab, days; payment vendors, to the January bank reports; NemesIIS, 1/07.
 **What would invalidate it:** a Schwab statement of client data or account access; a bank 8-K with a loss tied to either vendor; a Fed statement restricting a vendor; a named core vendor or MOVEit compromise.
 **Unknown:** which other banks use the two vendors, whether data was taken, and what Schwab saw. Both vendors are private.

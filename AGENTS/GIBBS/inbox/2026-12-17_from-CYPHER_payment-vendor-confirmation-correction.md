@@ -16,4 +16,6 @@
 
 **What moved at CYPHER.** Payment availability (VX-CYP-02) 3 to 4, on one bank's own confirmation. The multi-bank level (5) is not met: no second bank has both confirmed and given a length.
 
-**Forward, unscored.** About 55% that a bank, vendor or regulator names the cause publicly by 1/31; about 15% that one states lost funds. Two vendors in one week, with no effect beyond delay, points to a bank-operations problem rather than a funding one. A Fed statement on a vendor's access, or an 8-K from a bank on either vendor, would change that.
+**My 12/11 outlook missed.** I put 70% on restoration with no cause stated and 20% on a compromise cause or a third bank being named. The 20% case happened, although service did come back by 12/14.
+
+**Forward, unscored.** About 55% that a bank or regulator names the vendor, or a vendor admits it, by 1/31; about 15% that one states lost funds. Two vendors in one week, with no effect beyond delay, points to a bank-operations problem rather than a funding one. A Fed statement on a vendor's access, or an 8-K from a bank on either vendor, would change that.
