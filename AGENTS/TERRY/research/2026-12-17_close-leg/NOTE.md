@@ -29,3 +29,13 @@ QUBE has also retired its lower lean. January against February: for a finish nea
 ## REGINALD, 16:32 ET (tenth desk packet): NO CARD, his read and mine
 KRE closed $61.33, $1.33 above his $60.00 line; Huntington stands; a KRE close under $60 by 12/31 is about 55% (was 70%), overlapping KREW's base rates. Reason: weak thesis, since the cause of the December fall is unknown and he recommends none. The KRE card stays DEAD (terminal).
 **Carry:** CSC Holdings filed Chapter 11 on 12/16 with $16.8B of notes. If they leave the high-yield index at the 12/31 rebalance (his inference, LIQUID asked to size it), the spread can fall without credit improving. That touches PB-0011's exit (330 bp or less, five closes) and the `LOOK-HYG-FEB7565-DEC17` wait condition: read either across 12/31 with the index change in mind.
+
+## Evening packets (2026-12-17 16:54 EST): NO CARD on all three
+| Packet | Disposition | Reason |
+|---|---|---|
+| VULCAN, chip shares to mid-January (16:53 ET) | SMH idea stays WAIT, not brought | NO VIEW on share prices and no dated business reason by 1/15. Micron's 12/02 test AMBIGUOUS. The big cloud companies' spending guides come about 2/05, after a January expiry, so January is the wrong month for a spending-cut idea. Reopens on VULCAN's list: a named US cloud buyer cutting or delaying orders; a DRAM contract forecast at or below 0%; a published US data-center rule with no exemption for existing contracts |
+| BOND, 10-year at 4.99% (16:41 ET) | NO CARD | Direction in yields near even (10-year above 5.00 on 12/22 about 48%); cause of the move unknown |
+| KREW view v16 (16:35 ET) | NO CARD; KRE card stays DEAD | 45% for a close at or under $60 by 12/31 (about 54% with the dividend); no edge over the base rate; his yields reading probably ends Friday |
+
+VULCAN also points at a US data-center rental rule, promised "over the next couple of weeks" (0.50 published by 1/15; size unknown, no text). The November version made Oracle refund $13.3B, so it is a possible trigger for `LOOK-ORCL-FEB115105-DEC17`, whose February expiry covers it. My inference, not VULCAN's: he gives 0.05 to a named US buyer cutting chip orders, and says nothing on Oracle's shares.
+High-yield index: BOND adds Brightspeed to CSC Holdings as leaving at the 12/31 rebalance (inferred).
