@@ -265,6 +265,12 @@ Every new print below was taken only after the SAME pull reproduced the figure M
 | **Section 338 (Canada) scope from 9/15** | stacks on §232 (verbatim, Proc. 11065 cl. 1); 9903.03.15 = dairy goods only; Ch.87 at 50% = 8711.50.00, 8703.10.50, 8703.21.01; 8703.22+/8704/8708 absent | eff. 2026-09-15 | Federal Register 2026-18839 + CBP CSMS #69851916 + HTS list docx | HAWK (Canada trade) · `KB-CAN-50` |
 | **H-2A newest disclosure** | still `FY2026_Q3` (no Q4) — value 349,867 unchanged | FY26 thru Q3 | OFLC performance page, live | `VX-MARCO-H2A-01` |
 
+### 12/17 — session 56 (PROME due-row wake)
+
+| Figure | Value | Data period | Source / check | Canonical owner |
+|---|---|---|---|---|
+| **FL months of supply** | condo/TH **8.2** (Nov-25 9.4) · SF **4.6** (4.9) | Nov 2026 | CORAL packet 12/17 (Florida Realtors PDFs); NOT re-pulled by MARCO; printed % changes reproduced | **CORAL** (canonical) · `VX-MARCO-FL-02` · `KB-FLI-20` |
+
 ## 4. RETRACTED — and what the accurate number is instead
 
 **This is the section that matters most for "are we documenting the real numbers."**

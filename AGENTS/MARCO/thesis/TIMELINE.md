@@ -140,3 +140,7 @@ Miami-Dade Sep 2026: −1.82% YoY (2-yr −5.85%) after Aug −5.69% ⇒ charter
 ## 2026-12-08 — session 51 (PROME prome-92 next-step wake, D:L1521, written 2026-12-08 12:58 ET)
 - **Amendment 3 certified, reported Tue 2026-11-17 (secondary grade, B3):** two independent named secondaries (Fighting Right Substack 11/17 20:04 ET; Momentum Realty tracker, 62.0% yes / 38.0% no, effective 2027-01-01). No state artifact reachable: dos.fl.gov, results.elections.myflorida.com and files.floridados.gov all now serve a bot challenge (stops). No recount or post-election contest found. Docket row (12/16 check) pruned here; nothing moves (`KB-FLI-17`).
 - BTS September not posted (latest August, pull 12:57 ET); FL Realtors November scheduled Wed 12/16 (their schedule, updated 12/02), not posted. Nothing pre-graded.
+
+## 2026-12-17 — session 56 (PROME prome-8fb due-row wake, D:L1521)
+- **Florida Realtors November GRADED:** condo/TH 8.2 months, SF 4.6 ⇒ `VX-FL-02` CRITICAL, unchanged (`KB-FLI-20`, CORAL's figures). Second monthly condo rise; still below a year ago (9.4).
+- **California farm disruption thread CLOSED as NOT ESTABLISHED:** nothing dated after 10/21 at the third check (`KB-WFD-37`). Not evidence of recovery.

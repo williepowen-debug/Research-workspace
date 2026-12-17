@@ -1,17 +1,19 @@
 # MARCO — TRADE surface
 
-> **DECLARED FLAT — 2026-12-13. No position, by design. Not stale: this is the maintained state.**
+> **DECLARED FLAT — 2026-12-17. No position, by design. Not stale: this is the maintained state.**
 > MARCO carries no positions. Position truth is off-repo (Will / broker); trade construction is TERRY's (root rule #5: proposals → Will approves). This file states the **domain condition** that would make an expression worth sending to TERRY — nothing here is a trade.
 
 ## Why flat
 MARCO's channels express **downstream** (REGINALD bank/CRE · CARL consumer · LABOR employment), and none currently has a confirmed bridge to a tradeable P&L: Channel 1 transmission is undemonstrated after three pre-registered nulls (v3.0); Channel 4 (border munis, the old IBOC idea) is **LOW** at v3.2 (Will-ruled 2026-09-24); Channel 2 (Canadian / international visitor withdrawal) is the strongest channel but is national and diffuse, and the FL airport legs are confounded by Spirit's liquidation.
 
 ## The re-arm conditions (each is an EXISTING registered letter — no new threshold)
-| Trigger (owner file) | Consequence |
-|---|---|
-| **MIA negative YoY 2 consecutive months on MIA's own count** (charter send-table + airport block item 3; Aug −5.69%, Sep report ~late Oct) **and** CORAL's bank rail met in the same window (`AGENTS/CORAL/TRADE.md`) | MARCO packets TERRY + REGINALD + CORAL with the demand-vs-capacity caveat; TERRY decides whether and how to construct. |
-| **FL population decline, domestic + international** (charter send-table, 🔴 → PROME) | Packet PROME + TERRY + CORAL: the FL demand base itself is contracting. |
-| **Channel 4 re-mark UP** — a border tax-base decline the state average does not share, or a rating action whose stated driver is revenue loss tied to cross-border activity (`thesis/THESIS.md` Channel 4) | Re-opens the border-bank question (history below); packet REGINALD + TERRY. |
+*All three rows re-read against STATUS and CORAL's STATUS on 2026-12-17; none has fired.*
+
+| Trigger (owner file) | State 2026-12-17 | Consequence |
+|---|---|---|
+| **MIA negative YoY 2 consecutive months on MIA's own count** (charter send-table + airport block item 3) **and** CORAL's bank rail met in the same window (`AGENTS/CORAL/TRADE.md`) | **ONE OF TWO LEGS MET.** Miami leg MET 2026-10-28 (Aug −5.69%, Sep −1.82%) and continued in October (−2.67%); cause CONFOUNDED (Spirit's exit, airfares about +23% on two years earlier), so it is a threshold met, not a demand verdict. Bank leg **NOT met, NOT armed** (CORAL: Q3 re-test final 11/06, no transmission; next look is the 12/31 Call Report). Only the bank leg now separates this row from a packet. | MARCO packets TERRY + REGINALD + CORAL with the demand-vs-capacity caveat; TERRY decides whether and how to construct. |
+| **FL population decline, domestic + international** (charter send-table, 🔴 → PROME) | **NOT met.** Newest Census year is 2025: net domestic +22,517, net international +178,674. Next: Census Vintage 2026, first release (`MAR-31`). | Packet PROME + TERRY + CORAL: the FL demand base itself is contracting. |
+| **Channel 4 re-mark UP** — a border tax-base decline the state average does not share, or a rating action whose stated driver is revenue loss tied to cross-border activity (`thesis/THESIS.md` Channel 4) | **NOT met.** Channel 4 LOW since 2026-09-24; nothing re-marked. | Re-opens the border-bank question (history below); packet REGINALD + TERRY. |
 
 **Not triggers on their own:** remittance 2-yr stack, `SDL-01`, airfares (`ENR-02`), Canadian stack, condo inventory. They raise pressure; they do not establish a bridge to a P&L.
 
