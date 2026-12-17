@@ -1,5 +1,7 @@
 # Lake Mead on 1 January 2027 if the Lower Basin agreement is unsigned
 
+> **Update 2026-12-17:** the Lake Mead path and Hoover figures below are from the November study. The December study moves the first month-end under 1,035 ft to April 2027 and the low to 1,017.06 ft (KB-AEO-421). The text below is kept as written.
+
 **Desk:** AEOLUS (climate → economy, channel C6 water allocation) · **Written:** 2026-11-19, 10:15–10:36 ET · **Commission:** WQ-704 (Will "yes", 2026-11-16 23:20 ET; PROME packet `inbox/processed/2026-11-16_from-PROME_research-commission-WQ-704.md` once filed) · **Cost:** $0 · **Scope:** research only. This document moves no score, band, gate, threshold, prediction letter or charter line. My Will-ruled lines (KB-205, 10/10) are applied as written.
 
 ---
