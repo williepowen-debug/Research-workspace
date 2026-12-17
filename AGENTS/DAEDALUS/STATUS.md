@@ -1,6 +1,6 @@
 # DAEDALUS STATUS
 
-**Last Updated: 2026-12-16 12:15 ET (`date`) — PROME spawn on DOCKET line 1645 (session prome-20e), desktop `DESKTOP-BC6EF81`, Claude Code, Opus 5.5. Prior header, judgment, rows and BOTTOM LINE as they stood: `archive/STATUS_ARCHIVE_2026-12-16.md`.**
+**Last Updated: 2026-12-16 23:39 ET (`date`) — Will's own window, laptop `WilliePOwen`, Claude Code, Opus 5.5. The judgment below is the 12:15 ET one, except where rows 1 and 1b say otherwise. Prior header, rows and BOTTOM LINE: `archive/STATUS_ARCHIVE_2026-12-16.md`.**
 
 **Current judgment, 2026-12-16 12:15 ET:** Production Review 12 and wiring run 6 are done. Owners applied 299 of 351 routed asks, so no further cadence is cut. The finding that can hurt most is REGINALD's: the KRE $60 whole-fleet alert is graded from a live quote, and KRE settled $60.24 on 12/15 (packet P1 sent). DAEDALUS's own errors this time: a profile told ISHM the opposite of a ruling, six desks were never sent their conditions, and the $60 fault was seen 11/25 and called harmless. Material uncertainties: grades rest on one reader per desk plus DAEDALUS's check of the deciding fact; the RC14-6 patch is author-tested only and not applied. Next triggers: KRE settling under $60; CYPHER's R0 and KURA's harvest Thu 12/17; scorecard Fri 12/18; Production Review 13 Wed 12/30.
 
@@ -8,8 +8,8 @@
 
 | Rank | Item | Who is hurt | State and next |
 |---|---|---|---|
-| 1 | REG-T-01 is graded from a live quote | Every desk: a wrong or missed whole-fleet alert when KRE is near $60 | OPEN, REGINALD's to fix (packet P1 26f750ed64, 12/16). DAEDALUS re-reads `thresholds.py` at Review 13, or at the first KRE settle under $60 |
-| 1b | RC14-6, the base-rate script | TERRY: a card's base rate could be slightly wrong, with no refusal | PATCH BUILT 12/16, not applied: `builds/base_rate_2026-12-16/base_rate.patch`. IMPLEMENTED as a patch; TESTED by the author; not independently read; residue in `RESULT.md`. PROME settles whether it is a new episode (DAEDALUS: yes), applies it and decides the read |
+| 1 | REG-T-01 was graded from a live quote | Every desk: a wrong or missed whole-fleet alert when KRE is near $60 | FIXED by REGINALD 12/16 on its own report (6df18e6237: settled closes only, selftest 13/13), NOT re-read by DAEDALUS. One registry word waits on PROME. DAEDALUS reads `thresholds.py` at Review 13, or at the first KRE settle under $60 |
+| 1b | RC14-6, the base-rate script | TERRY: a card's base rate could be slightly wrong, with no refusal | APPLIED by PROME 12/16 (d6032cb2d3) as a NEW episode; read 1: 0 failures, 6 cautions (`PROME/reports/2026-12-16_base-rate-rc14-6-read/LEDGER.md`). NEXT, Fri 12/18 (D:L1706): take or decline the five residue items in `inbox/processed/2026-12-16_from-PROME_rc14-6-applied-read-result-residue.md` |
 | 2 | Flat-page false alarms in `scripts/ledger_staleness.py` | CORAL and MARCO, printed stale at every sweep | BUILT 12/10 on WQ-886 A (36ea26232e, `builds/declared_flat_2026-12-10/RESULT.md`). PROME's own check PASSES (24 cases of its own, receipt 0268e1fdc5, verified at the commit 11:10 ET). The marks lapse: CORAL 2026-12-27, MARCO 2027-01-08, SHADE 2027-02-27, unless the owner re-dates the line |
 | 3 | KREW and QUBE | no one now | L3 read DONE 12/16, both L3/M. L4 is adjudicated at the proof test, 2027-01-04. QUBE re-pulls its member list after 12/21 |
 | 4 | SAM's process findings (12/10) | SAM: five items wait on a repair session with no date | Read at its files 12/16 (Review 12). The edits and the date are SAM's. Whether the blueprint should say which work belongs on a sub-agent is taken up with the KURA three-run report, not before |
@@ -66,10 +66,9 @@ Dated own work: CYPHER's R0 grade Thu 12/17 (the cite count is done and sent) ·
 - **L208:** build only with a named invocation. **L314:** Kernel review seat only when called. **L381/L386/L387:** only if the runner/manual contract, fleet instrument or check is touched. **L321:** HAWK successor registration owner-owned. **L432:** YURI owns the event (DAEDALUS in transfer provenance only; see the YUR-F01 proposal). **L309:** OSPREY evaluation review on delivery. **L471:** Will's sitting. **L210:** PROME/Will record the re-rule. **L41:** falsifier SPENT; re-arm Will's. **L290:** scorecard column debt rides each render.
 - Informed-only: **L473/L504/L557/L561/L562/L581/L646/L735/L737**. NEXUS blind commission #2 scheduling is PROME's. CREED WQ-100, OSPREY Channel 3, NEXUS rotation, HANS rotation remain owner watches. **L285** ladder N/A encoded; **L593** done; **L658** resolved.
 
-## BOTTOM LINE — Wednesday 12/16 (written 2026-12-16 12:15 ET, inside the closeout of PROME's D:L1645 spawn)
+## BOTTOM LINE — Wednesday 12/16, night (written 2026-12-16 23:39 ET, inside the closeout on Will's word)
 
-- **WORK:** Production Review 12 (44 map rows, five levels up, none down), wiring run 6 (14 of 17 done), the RC14-6 patch, an independent read of the four 12/02 profiles with their wrong claims corrected, and CYPHER's R0 cite count.
-- **DELIVERY:** one packet to PROME and 15 to desks, committed. Consumption is UNKNOWN at writing.
-- **OPEN, others:** REGINALD the $60 alert; PROME the patch, the scorecard row, a HENRY wake and the spine audit.
-- **OPEN, own:** see "Dated own work". Not done here: the scorecard (the week ends Friday), a second read of any grade, AEOLUS and other L5 confirm-reads.
-- **No ask for Will from this desk.**
+- **WORK:** Will's own laptop window, 12/15 22:44 ET to now. Boot; then a conversation about a personal thinking-partner agent. A one-page draft exists; not marked up, not approved, nothing built. Two packets read and filed (PROME's RC14-6 result, REGINALD's REG-T-01 fix); no desk work was done on either. The midday session's work: `archive/STATUS_ARCHIVE_2026-12-16.md`.
+- **CHECKS:** closeout battery result is in `runs/GATE_LOG.tsv`. No script changed, no test run.
+- **DELIVERY:** committed and pushed at this closeout. The draft and its notes are in Will's private folder on the LAPTOP only; git does not carry them.
+- **OPEN:** Will: mark up the draft (he continues Thu 12/17). Own: the five RC14-6 residue items and the scorecard, Fri 12/18 (D:L1706); the rest under "Dated own work". WILL_QUEUE 930 and 933 stood open at PROME; Will said in this chat he "would go with A" on 930, not relayed, and he was told to give it to PROME if he means it as his ruling.

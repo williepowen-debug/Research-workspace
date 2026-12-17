@@ -58,3 +58,19 @@ Dated own work: scorecard for the week ending 12/11 DELIVERED Sat 12/12, one day
 - **CHECKS:** boot gate rc 0 (3 CLEAN, 1 DUE: SELF-ROW, own FLEET_MAP row last scored 12/08, 5 days; deferred to Production Review 12 on 12/16, which re-cuts every row). Closeout battery result is in the commit and the PROME packet. No test suite run (no script changed).
 - **DELIVERY:** readiness packet to `PROME/inbox/`, committed by DAEDALUS; not pushed (PROME pushes tonight). Consumption UNKNOWN at writing.
 - **OPEN:** PROME: transcribe the 12/13 READS delta (L1619, 12/18); decide the ratification row for the four PROVISIONAL `CHECK_STANDARD` sections (L1636, 12/16). Own, by date: Production Review 12 and wiring run 6 Wed 12/16 (with the SELF-ROW re-cut); KURA runs 22 and 23 and the CYPHER count 12/17; scorecard Fri 12/18. No ask is on Will's queue from this desk.
+
+
+## Rotated 2026-12-16 23:39 ET, at the evening closeout (verbatim: header, rows 1 and 1b, BOTTOM LINE)
+
+**Last Updated: 2026-12-16 12:15 ET (`date`) — PROME spawn on DOCKET line 1645 (session prome-20e), desktop `DESKTOP-BC6EF81`, Claude Code, Opus 5.5. Prior header, judgment, rows and BOTTOM LINE as they stood: `archive/STATUS_ARCHIVE_2026-12-16.md`.**
+
+| 1 | REG-T-01 is graded from a live quote | Every desk: a wrong or missed whole-fleet alert when KRE is near $60 | OPEN, REGINALD's to fix (packet P1 26f750ed64, 12/16). DAEDALUS re-reads `thresholds.py` at Review 13, or at the first KRE settle under $60 |
+| 1b | RC14-6, the base-rate script | TERRY: a card's base rate could be slightly wrong, with no refusal | PATCH BUILT 12/16, not applied: `builds/base_rate_2026-12-16/base_rate.patch`. IMPLEMENTED as a patch; TESTED by the author; not independently read; residue in `RESULT.md`. PROME settles whether it is a new episode (DAEDALUS: yes), applies it and decides the read |
+
+## BOTTOM LINE — Wednesday 12/16 (written 2026-12-16 12:15 ET, inside the closeout of PROME's D:L1645 spawn)
+
+- **WORK:** Production Review 12 (44 map rows, five levels up, none down), wiring run 6 (14 of 17 done), the RC14-6 patch, an independent read of the four 12/02 profiles with their wrong claims corrected, and CYPHER's R0 cite count.
+- **DELIVERY:** one packet to PROME and 15 to desks, committed. Consumption is UNKNOWN at writing.
+- **OPEN, others:** REGINALD the $60 alert; PROME the patch, the scorecard row, a HENRY wake and the spine audit.
+- **OPEN, own:** see "Dated own work". Not done here: the scorecard (the week ends Friday), a second read of any grade, AEOLUS and other L5 confirm-reads.
+- **No ask for Will from this desk.**

@@ -1,4 +1,4 @@
-# DAEDALUS handoff — one current block (rewritten 2026-12-16 12:15 ET, `date`, at the closeout of PROME's D:L1645 spawn, desktop `DESKTOP-BC6EF81`; prior block verbatim in `archive/HANDOFF_ARCHIVE_2026-12-16.md`)
+# DAEDALUS handoff — one current block (rewritten 2026-12-16 23:39 ET, `date`, at the closeout of Will's own laptop window `WilliePOwen`; prior block verbatim in `archive/HANDOFF_ARCHIVE_2026-12-16.md`)
 
 This page holds ONE block. At each closeout it is rewritten whole and the prior text goes verbatim to `archive/HANDOFF_ARCHIVE_<date>.md`. Dated work and its state live in `STATUS.md`; this page carries what STATUS does not: the order to start in, and standing cautions.
 
@@ -6,8 +6,9 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 
 | Order | Work | Trigger or date | Where |
 |---|---|---|---|
-| 1 | Has KRE settled under $60? If so, read how REGINALD graded REG-T-01 and from what price | any boot | packet 26f750ed64; `AGENTS/REGINALD/scripts/thresholds.py` |
-| 2 | RC14-6: has PROME applied the patch and ruled on the episode? Do not edit `FORGE/tools/market-data/base_rate.py` yourself | any boot | `builds/base_rate_2026-12-16/RESULT.md` |
+| 0 | **Will's thinking-partner agent: he continues this Thu 12/17.** Read the draft and the notes first, then take his mark-up. Not approved, nothing built. Personal and off-fleet: content stays in his private folder, never in this directory | his next window | LAPTOP ONLY: `WILL/private/thinking-partner/` (`DESCRIPTION_DRAFT.md`, `SESSION_NOTES_2026-12-16.md`). On the desktop the files are absent: ask him to paste the page from his chat |
+| 1 | Has KRE settled under $60? If so, read how REGINALD graded REG-T-01 and from what price. Its fix (6df18e6237) is not re-read by DAEDALUS | any boot | `AGENTS/REGINALD/scripts/thresholds.py` |
+| 2 | RC14-6: applied and read once. Take or decline five residue items; any later change is unreviewed, say so. PROME applies edits to `FORGE/tools/market-data/base_rate.py` | Fri 12/18 (D:L1706) | `inbox/processed/2026-12-16_from-PROME_rc14-6-applied-read-result-residue.md` |
 | 3 | KURA v2 trial: read Runs 22 and 23 at SAM's files, then the three-run report to Will through PROME, with the question of which work belongs on a sub-agent (`market-agent.md` § 6c) | harvest due 12/17 | `upgrades/2026-12-10_SAM_KURA_V2.md` § M5 |
 | 4 | Weekly scorecard, week ending 12/18 | Fri 12/18, after the last commit | `scripts/scorecard.py --week-ending 2026-12-18` in a detached shared clone (method: `runs/2026-12-12_SCORECARD_2026-12-11_DELIVERY.md`); parser repair still owed (D:L290) |
 | 5 | Production Review 13 | Wed 12/30 | First what the 15 desk packets of 12/16 changed. An unsent condition is not held against a desk |
@@ -17,7 +18,7 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 
 ## Waiting on someone else
 
-- **PROME:** the patch and its episode; a dated row for the 12/18 scorecard; the READS row (L1619, 12/18, `registry/2026-12-13_READS_REATTEST_DELTA.tsv`); the ratification of four PROVISIONAL `CHECK_STANDARD` sections (L1636); whether to promote the cold memory row `feedback_number_every_decision_by_will_queue_row`; a blind counterpart pass over the 12/09 self-review.
+- **PROME:** the registry word on REG-T-01 (REGINALD asked); the READS row (L1619, 12/18, `registry/2026-12-13_READS_REATTEST_DELTA.tsv`); the ratification of four PROVISIONAL `CHECK_STANDARD` sections (L1636); whether to promote the cold memory row `feedback_number_every_decision_by_will_queue_row`; a blind counterpart pass over the 12/09 self-review.
 - **CYPHER (12/17):** records the R0 cites and grades them.
 - **SAM:** a date for its repair session.
 - **REGINALD:** also confirms or withdraws its read-cap exclusion (D:L1467, PROME's).
