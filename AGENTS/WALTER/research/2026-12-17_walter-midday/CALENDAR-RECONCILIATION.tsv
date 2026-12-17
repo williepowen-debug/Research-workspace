@@ -1,0 +1,21 @@
+release	period	scheduled	source_row	outcome	evidence
+Window	-	2026-12-17T01:05:35Z to 2026-12-17T17:57:02Z	cutoff from LAST_COMPLETION	-	step 7i, 12/17 midday boot
+ECB decision	December	2026-12-17T13:15Z	DOCKET HNS-13; HANS-T-04	CARDED SIG-W-20261217-001; HANS grades	ECB mp261217, is261217
+Bank of England decision	December	2026-12-17T12:00Z	HANS row	CARDED SIG-W-20261217-002	bankofengland.co.uk
+Euro-area HICP final	2026-11	2026-12-17T10:00Z	HANS wake row	CARDED SIG-W-20261217-002; HANS grades T-16, T-15	Eurostat release and API
+Initial and continuing claims	w/e 2026-12-12 and 12-05	2026-12-17T13:30Z	DOCKET 1586, LABOR card	CARDED SIG-W-20261217-006; LABOR grades	FRED ICSA, CCSA; DOL not opened
+Housing starts and permits	2026-11	2026-12-17T13:30Z	HOMER	CARDED SIG-W-20261217-006	Census CB26-201
+Philadelphia Fed	2026-12	2026-12-17T13:30Z	ISHM wake row	CARDED SIG-W-20261217-006	philadelphiafed.org
+Import and export prices	2026-11	2026-12-17T13:30Z	HENRY ECON_CALENDAR line 28	PUBLISHED, read at FRED, not carded: imports +0.8% m/m, exports -0.7% (WALTER arithmetic); held for the evening small-items card	fred-boot.txt
+Mortgage rate, Freddie Mac	w/e 2026-12-17	2026-12-17T17:00Z	-	CARDED SIG-W-20261217-006 (7.15)	FRED MORTGAGE30US
+Florida Realtors	2026-11	2026-12-16	DOCKET 1177, 1521	CARDED SIG-W-20261217-007; CORAL has read it (151826f94b)	PR Newswire
+EIA weekly petroleum, Cushing	w/e 2026-12-11	2026-12-16T15:30Z	BRENT	CARDED SIG-W-20261217-009 row 5	EIA API
+EIA gas storage	w/e 2026-12-11	2026-12-17T15:30Z	BRENT, AEOLUS	PUBLISHED: -55 Bcf to 3,756, 6.2% over the five-year average; held for the evening small-items card	ir.eia.gov
+Lennar call	fiscal Q4	2026-12-17T16:00Z	DOCKET HOMER row 1718	UNKNOWN: no text of the call found by 12:55 ET; HOMER holds the read	two searches
+Fed Distributional Financial Accounts	2026 Q3	about 2026-12-17T17:00Z (inferred date)	DOCKET 861, CARL	NOT POSTED at 12:54 ET; page still says last update September 18, 2026	federalreserve.gov DFA page
+Reclamation 24-Month Study	2026-12	about 2026-12-15 (AEOLUS estimate)	AEOLUS wake row	UNKNOWN: the standing file address served a July 2026 copy; AEOLUS wakes today	usbr.gov
+CPC monthly and seasonal outlook	January, JFM	2026-12-17T13:30Z	AEOLUS wake row	NOT CHECKED; AEOLUS wakes today	-
+Kansas City Fed manufacturing	2026-12	2026-12-17T16:00Z	ISHM	UNKNOWN: site gave no response, search found nothing	-
+Accenture fiscal Q1	quarter ending 2026-11	date not confirmed	-	UNKNOWN: search found no release	one search
+H.4.1	w/e 2026-12-16	2026-12-17T21:30Z	LIQUID	NOT YET DUE	-
+Micron fiscal Q1	quarter ending 2026-11	2026-12-17 about 21:02Z	VULCAN wake row	NOT YET DUE	-

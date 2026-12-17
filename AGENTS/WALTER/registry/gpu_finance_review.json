@@ -2571,6 +2571,33 @@
         "2026-12-16"
       ],
       "closed": "2026-12-17T01:04:49Z"
+    },
+    "gpu:dc9ce2a264ae": {
+      "title": "Nvidia Lost $2.9 Trillion in 49 Trading Days. The Real Risk Is Who Pays for the AI Boom. - Vocal",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; opinion piece, no deal named",
+      "days": [
+        "2026-12-17"
+      ],
+      "closed": "2026-12-17T17:55:58Z"
+    },
+    "gpu:2d632a6acfe4": {
+      "title": "AI Chip-Backed Debt Hits $232 Billion: Could Nvidia's GPU Boom Become a Credit Risk? - WEEX",
+      "disposition": "DUP",
+      "ref": "SIG-W-20261214-004 (FT tally) and SIG-W-20261217-009 row 4; Dealroom summary of the FT article read 2026-12-17",
+      "days": [
+        "2026-12-17"
+      ],
+      "closed": "2026-12-17T17:55:58Z"
+    },
+    "gpu:f0f6bbfdcf42": {
+      "title": "Korea Development Bank arranges W2.2tr in financing for Hyundai Motor's physical AI push - 헤럴드경제",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; corporate loan, no chip collateral in title",
+      "days": [
+        "2026-12-17"
+      ],
+      "closed": "2026-12-17T17:55:59Z"
     }
   }
 }
