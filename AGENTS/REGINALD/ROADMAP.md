@@ -1,5 +1,5 @@
 # REGINALD ROADMAP — "Where are we"
-**Updated:** 2026-12-16 16:19 ET: after the 12/16 close (PROME prome-20e, desktop): REG-T-01 registry wording done; WQ-934 wording drafted, not encoded; no thread opened or closed. Prior line → `archive/ROADMAP_rotation_2026-12-16.md` BLOCK R40, crc32 `bb9d7e1d`. Each row keeps its own observation dates; dated items live in `CALENDAR.md` only.
+**Updated:** 2026-12-17 16:31 ET: after the 12/17 close (PROME prome-8fb, desktop): D:L798 read in part (rest Mon 12/21 or later, D:L1714); WQ-934 wording still not encoded; no thread opened or closed. Prior line → `archive/ROADMAP_rotation_2026-12-17.md` BLOCK R41, crc32 `9b9cf54e`. Each row keeps its own observation dates; dated items live in `CALENDAR.md` only.
 
 October20 key-file audit: `reports/2026-10-20_key-file-sweep/REPORT.md` inventories owed work and stale reminders; rows below retain their dates. Persistent state-of-REGINALD tracker across sessions. **SCRATCH** = loose notes, intra-day workspace. **MEMORY.md Session Notes** = session-bridge handoff (what just happened, what's next). **STATUS** = live dashboard. **ROADMAP** = what threads are open, what data we're waiting on, what questions are unresolved, what we want to investigate next, what just got done.
 

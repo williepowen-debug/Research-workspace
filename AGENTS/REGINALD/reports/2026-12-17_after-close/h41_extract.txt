@@ -1,0 +1,8 @@
+Fed H.4.1, release date December 17, 2026, https://www.federalreserve.gov/releases/h41/current/default.htm, read 2026-12-17 16:30:28 ET, page sha256 cfbf46e8a57e889e6e169425b2e719d1c40066e5367ed51752e11380af05bde2. $ millions.
+row | average, week ended 12/16 | change from week ended 12/09 | change from 12/17/2025 | level Wed 12/16
+Primary credit | 8,746 | +67 | -104 | 8,921
+Secondary credit | 1 | +1 | +1 | 0
+Seasonal credit | 7 | +2 | +1 | 12
+Loans | 8,761 | +69 | -159 | 8,941
+Reserve balances | 2,995,713 | +3,418 | +36,669 | 2,919,473
+Wednesday level change for primary credit: 8,921 - 8,859 (12/09, release of 12/10) = +62.

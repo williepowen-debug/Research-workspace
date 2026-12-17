@@ -1,0 +1,100 @@
+Next-morning re-read of the 12/16 closes, run late: 2026-12-17 16:04 ET
+== KRE
+  2026-12-09  65.15   nasdaq    65.15   agree
+  2026-12-10  63.75   nasdaq    63.75   agree
+  2026-12-11  62.54   nasdaq    62.54   agree
+  2026-12-14  61.55   nasdaq    61.55   agree
+  2026-12-15  60.24   nasdaq    60.24   agree
+  2026-12-16  60.54   nasdaq    60.54   agree
+rc 0
+== WAL
+  2026-12-09  64.25   nasdaq    64.25   agree
+  2026-12-10  63.02   nasdaq    63.02   agree
+  2026-12-11  61.65   nasdaq    61.65   agree
+  2026-12-14  61.19   nasdaq    61.19   agree
+  2026-12-15  59.53   nasdaq    59.53   agree
+  2026-12-16  60.75   nasdaq    60.75   agree
+rc 0
+== FLG
+  2026-12-09  9.57   nasdaq     9.57   agree
+  2026-12-10  9.34   nasdaq     9.34   agree
+  2026-12-11  9.13   nasdaq     9.13   agree
+  2026-12-14  9.11   nasdaq     9.11   agree
+  2026-12-15  9.16   nasdaq     9.16   agree
+  2026-12-16  9.14   nasdaq     9.14   agree
+rc 0
+== ZIONP
+  2026-12-09  15.99   nasdaq    15.99   agree
+  2026-12-10  15.78   nasdaq    15.78   agree
+  2026-12-11  15.99   nasdaq    15.99   agree
+  2026-12-14  15.80   nasdaq     15.8   agree
+  2026-12-15  15.70   nasdaq     15.7   agree
+  2026-12-16  15.95   nasdaq    15.95   agree
+rc 0
+== WAL-PA
+  2026-12-09  24.29   nasdaq      n/a   —
+  2026-12-10  24.00   nasdaq      n/a   —
+  2026-12-11  24.10   nasdaq      n/a   —
+  2026-12-14  23.99   nasdaq      n/a   —
+  2026-12-15  23.45   nasdaq      n/a   —
+  2026-12-16  23.43   nasdaq      n/a   —
+  ⚠️  second route unavailable (no rows returned) — single-route closes; label them so in any grade
+rc 2
+== OZKAP
+  2026-12-09  14.50   nasdaq     14.5   agree
+  2026-12-10  14.46   nasdaq    14.46   agree
+  2026-12-11  14.47   nasdaq    14.47   agree
+  2026-12-14  14.33   nasdaq    14.33   agree
+  2026-12-15  14.35   nasdaq    14.35   agree
+  2026-12-16  14.23   nasdaq    14.23   agree
+rc 0
+== VLYPO
+  2026-12-09  23.15   nasdaq    23.15   agree
+  2026-12-10  23.15   nasdaq    23.15   agree
+  2026-12-11  23.35   nasdaq  23.3499   agree
+  2026-12-14  23.37   nasdaq    23.37   agree
+  2026-12-15  22.72   nasdaq    22.72   agree
+  2026-12-16  22.62   nasdaq  22.6199   agree
+rc 0
+== VLYPP
+  2026-12-09  24.09   nasdaq    24.09   agree
+  2026-12-10  24.19   nasdaq    24.19   agree
+  2026-12-11  24.38   nasdaq    24.38   agree
+  2026-12-14  24.44   nasdaq    24.44   agree
+  2026-12-15  23.59   nasdaq    23.59   agree
+  2026-12-16  23.73   nasdaq    23.73   agree
+rc 0
+== CFG-PE
+  2026-12-09  16.85   nasdaq      n/a   —
+  2026-12-10  16.73   nasdaq      n/a   —
+  2026-12-11  16.80   nasdaq      n/a   —
+  2026-12-14  16.80   nasdaq      n/a   —
+  2026-12-15  16.61   nasdaq      n/a   —
+  2026-12-16  16.56   nasdaq      n/a   —
+  ⚠️  second route unavailable (no rows returned) — single-route closes; label them so in any grade
+rc 2
+== HBANL
+  2026-12-09  24.74   nasdaq    24.74   agree
+  2026-12-10  24.63   nasdaq    24.63   agree
+  2026-12-11  24.25   nasdaq    24.25   agree
+  2026-12-14  23.99   nasdaq    23.99   agree
+  2026-12-15  23.82   nasdaq    23.82   agree
+  2026-12-16  24.54   nasdaq    24.54   agree
+rc 0
+== HBANM
+  2026-12-09  18.20   nasdaq   18.205   agree
+  2026-12-10  17.97   nasdaq    17.97   agree
+  2026-12-11  18.07   nasdaq    18.07   agree
+  2026-12-14  17.97   nasdaq    17.97   agree
+  2026-12-15  17.72   nasdaq    17.72   agree
+  2026-12-16  17.75   nasdaq    17.75   agree
+rc 0
+== TFC-PR
+  2026-12-09  15.85   nasdaq      n/a   —
+  2026-12-10  15.68   nasdaq      n/a   —
+  2026-12-11  15.54   nasdaq      n/a   —
+  2026-12-14  15.51   nasdaq      n/a   —
+  2026-12-15  15.28   nasdaq      n/a   —
+  2026-12-16  15.29   nasdaq      n/a   —
+  ⚠️  second route unavailable (no rows returned) — single-route closes; label them so in any grade
+rc 2

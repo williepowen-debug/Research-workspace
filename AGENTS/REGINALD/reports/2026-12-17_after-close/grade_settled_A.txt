@@ -1,0 +1,219 @@
+pulled 2026-12-17 16:15:07 ET; bars to 2026-12-18
+
+=== issuer dividends
+  WAL-PA 2026-12-15: Yahoo none; issuer dividend 0.5225 added
+  VLYPP 2026-12-15: Yahoo dividend 0.517 posted; issuer 0.517321 not added
+  VLYPO 2026-12-15: Yahoo dividend 0.5 posted; issuer 0.500132 not added
+
+=== dividends in the pulled range, per name (ex-date: amount)
+ZIONP   {'2026-12-01': 0.295507}
+WAL-PA  {'2026-12-15': 0.5225}
+OZKAP   none
+VLYPO   {'2026-12-15': 0.5}
+VLYPP   {'2026-12-15': 0.517}
+CFG-PE  none
+HBANL   none
+HBANM   none
+KEY-PI  {'2026-11-30': 0.382813}
+TFC-PR  none
+
+=== REG-38 window 2026-12-01 -> 2026-12-04
+ZIONP   16.425 -> 16.217 div 0.0000 -1.268%
+WAL-PA  24.380 -> 24.470 div 0.0000 +0.369%
+OZKAP   14.390 -> 14.560 div 0.0000 +1.181%
+VLYPO   23.450 -> 23.300 div 0.0000 -0.640%
+VLYPP   24.400 -> 24.120 div 0.0000 -1.148%
+CFG-PE  17.340 -> 16.650 div 0.0000 -3.979%
+HBANL   24.860 -> 24.690 div 0.0000 -0.684%
+HBANM   18.690 -> 18.410 div 0.0000 -1.498%
+KEY-PI  24.970 -> 24.965 div 0.0000 -0.020%
+TFC-PR  16.520 -> 16.260 div 0.0000 -1.574%
+REG-38: n=10 mean -0.9259% rounded -0.93% FALSE
+  Yahoo dividends only (context, not the grade): -0.9259% FALSE
+PFF  27.87 -> 27.53 -1.22%
+HYG  76.24 -> 76.35 +0.14%
+KRE  68.89 -> 66.77 -3.08%
+SPY  739.05 -> 728.08 -1.48%
+
+=== REG-38 window 2026-12-02 -> 2026-12-07
+ZIONP   16.460 -> 16.030 div 0.0000 -2.612%
+WAL-PA  24.430 -> 24.480 div 0.0000 +0.205%
+OZKAP   14.560 -> 14.530 div 0.0000 -0.206%
+VLYPO   23.350 -> 23.110 div 0.0000 -1.028%
+VLYPP   24.370 -> 24.120 div 0.0000 -1.026%
+CFG-PE  17.490 -> 16.650 div 0.0000 -4.803%
+HBANL   24.900 -> 24.900 div 0.0000 +0.000%
+HBANM   18.910 -> 18.200 div 0.0000 -3.755%
+KEY-PI  24.970 -> 24.970 div 0.0000 +0.000%
+TFC-PR  16.650 -> 16.020 div 0.0000 -3.784%
+REG-38: n=10 mean -1.7009% rounded -1.70% FALSE
+  Yahoo dividends only (context, not the grade): -1.7009% FALSE
+PFF  27.93 -> 27.39 -1.93%
+HYG  76.33 -> 76.16 -0.22%
+KRE  68.45 -> 65.72 -3.99%
+SPY  738.86 -> 721.14 -2.40%
+
+=== REG-38 window 2026-12-03 -> 2026-12-08
+ZIONP   16.310 -> 16.029 div 0.0000 -1.722%
+WAL-PA  24.510 -> 24.400 div 0.0000 -0.449%
+OZKAP   14.400 -> 14.250 div 0.0000 -1.042%
+VLYPO   23.310 -> 23.150 div 0.0000 -0.686%
+VLYPP   24.210 -> 24.080 div 0.0000 -0.537%
+CFG-PE  17.070 -> 16.530 div 0.0000 -3.163%
+HBANL   24.750 -> 24.650 div 0.0000 -0.404%
+HBANM   18.450 -> 18.070 div 0.0000 -2.060%
+KEY-PI  24.960 -> 24.970 div 0.0000 +0.040%
+TFC-PR  16.360 -> 15.720 div 0.0000 -3.912%
+REG-38: n=10 mean -1.3934% rounded -1.39% FALSE
+  Yahoo dividends only (context, not the grade): -1.3934% FALSE
+PFF  27.73 -> 27.26 -1.69%
+HYG  76.33 -> 76.21 -0.16%
+KRE  67.02 -> 65.63 -2.07%
+SPY  739.18 -> 724.36 -2.00%
+
+=== REG-38 window 2026-12-04 -> 2026-12-09
+ZIONP   16.217 -> 15.990 div 0.0000 -1.399%
+WAL-PA  24.470 -> 24.290 div 0.0000 -0.736%
+OZKAP   14.560 -> 14.500 div 0.0000 -0.412%
+VLYPO   23.300 -> 23.150 div 0.0000 -0.644%
+VLYPP   24.120 -> 24.090 div 0.0000 -0.124%
+CFG-PE  16.650 -> 16.850 div 0.0000 +1.201%
+HBANL   24.690 -> 24.740 div 0.0000 +0.203%
+HBANM   18.410 -> 18.205 div 0.0000 -1.114%
+KEY-PI  24.965 -> 24.980 div 0.0000 +0.060%
+TFC-PR  16.260 -> 15.850 div 0.0000 -2.522%
+REG-38: n=10 mean -0.5486% rounded -0.55% FALSE
+  Yahoo dividends only (context, not the grade): -0.5486% FALSE
+PFF  27.53 -> 27.41 -0.44%
+HYG  76.35 -> 76.34 -0.01%
+KRE  66.77 -> 65.15 -2.43%
+SPY  728.08 -> 724.75 -0.46%
+
+=== REG-38 window 2026-12-07 -> 2026-12-10
+ZIONP   16.030 -> 15.780 div 0.0000 -1.560%
+WAL-PA  24.480 -> 24.000 div 0.0000 -1.961%
+OZKAP   14.530 -> 14.460 div 0.0000 -0.482%
+VLYPO   23.110 -> 23.150 div 0.0000 +0.173%
+VLYPP   24.120 -> 24.190 div 0.0000 +0.290%
+CFG-PE  16.650 -> 16.730 div 0.0000 +0.480%
+HBANL   24.900 -> 24.630 div 0.0000 -1.084%
+HBANM   18.200 -> 17.970 div 0.0000 -1.264%
+KEY-PI  24.970 -> 24.970 div 0.0000 +0.000%
+TFC-PR  16.020 -> 15.680 div 0.0000 -2.122%
+REG-38: n=10 mean -0.7529% rounded -0.75% FALSE
+  Yahoo dividends only (context, not the grade): -0.7529% FALSE
+PFF  27.39 -> 27.03 -1.31%
+HYG  76.16 -> 75.95 -0.28%
+KRE  65.72 -> 63.75 -3.00%
+SPY  721.14 -> 703.50 -2.45%
+
+=== REG-38 window 2026-12-08 -> 2026-12-11
+ZIONP   16.029 -> 15.990 div 0.0000 -0.245%
+WAL-PA  24.400 -> 24.100 div 0.0000 -1.230%
+OZKAP   14.250 -> 14.470 div 0.0000 +1.544%
+VLYPO   23.150 -> 23.350 div 0.0000 +0.864%
+VLYPP   24.080 -> 24.380 div 0.0000 +1.246%
+CFG-PE  16.530 -> 16.800 div 0.0000 +1.633%
+HBANL   24.650 -> 24.250 div 0.0000 -1.623%
+HBANM   18.070 -> 18.070 div 0.0000 +0.000%
+KEY-PI  24.970 -> 24.980 div 0.0000 +0.040%
+TFC-PR  15.720 -> 15.540 div 0.0000 -1.145%
+REG-38: n=10 mean +0.1085% rounded +0.11% FALSE
+  Yahoo dividends only (context, not the grade): +0.1085% FALSE
+PFF  27.26 -> 27.00 -0.95%
+HYG  76.21 -> 76.12 -0.12%
+KRE  65.63 -> 62.54 -4.71%
+SPY  724.36 -> 705.29 -2.63%
+
+=== REG-39 window 2026-12-09 -> 2026-12-14
+ZIONP   15.990 -> 15.800 div 0.0000 -1.188%
+WAL-PA  24.290 -> 23.990 div 0.0000 -1.235%
+OZKAP   14.500 -> 14.330 div 0.0000 -1.172%
+VLYPO   23.150 -> 23.370 div 0.0000 +0.950%
+VLYPP   24.090 -> 24.440 div 0.0000 +1.453%
+CFG-PE  16.850 -> 16.800 div 0.0000 -0.297%
+HBANL   24.740 -> 23.990 div 0.0000 -3.032%
+HBANM   18.205 -> 17.970 div 0.0000 -1.291%
+KEY-PI  24.980 -> 25.000 div 0.0000 +0.080%
+TFC-PR  15.850 -> 15.510 div 0.0000 -2.145%
+REG-39: n=10 mean -0.7877% rounded -0.79% FALSE
+  Yahoo dividends only (context, not the grade): -0.7877% FALSE
+  ex-HBAN basket (context beside the letter, not a grade; 8 names, so one missing bar makes it UNCOUNTABLE): n=8 FALSE mean -0.4443% rounded -0.44%
+PFF  27.41 -> 26.90 -1.86%
+HYG  76.34 -> 76.10 -0.31%
+KRE  65.15 -> 61.55 -5.53%
+SPY  724.75 -> 697.43 -3.77%
+
+=== REG-39 window 2026-12-10 -> 2026-12-15
+ZIONP   15.780 -> 15.700 div 0.0000 -0.507%
+WAL-PA  24.000 -> 23.450 div 0.5225 -0.115%
+OZKAP   14.460 -> 14.350 div 0.0000 -0.761%
+VLYPO   23.150 -> 22.720 div 0.5000 +0.302%
+VLYPP   24.190 -> 23.590 div 0.5170 -0.343%
+CFG-PE  16.730 -> 16.610 div 0.0000 -0.717%
+HBANL   24.630 -> 23.820 div 0.0000 -3.289%
+HBANM   17.970 -> 17.720 div 0.0000 -1.391%
+KEY-PI  MISSING bar
+TFC-PR  15.680 -> 15.280 div 0.0000 -2.551%
+REG-39: n=9 mean -1.0412% rounded -1.04% FALSE
+  Yahoo dividends only (context, not the grade): -1.2831% FALSE
+  ex-HBAN basket (context beside the letter, not a grade; 8 names, so one missing bar makes it UNCOUNTABLE): n=7 UNCOUNTABLE 
+PFF  27.03 -> 26.73 -1.11%
+HYG  75.95 -> 76.07 +0.16%
+KRE  63.75 -> 60.24 -5.51%
+SPY  703.50 -> 688.57 -2.12%
+
+=== REG-39 window 2026-12-11 -> 2026-12-16
+ZIONP   15.990 -> 15.950 div 0.0000 -0.250%
+WAL-PA  24.100 -> 23.430 div 0.5225 -0.612%
+OZKAP   14.470 -> 14.230 div 0.0000 -1.659%
+VLYPO   23.350 -> 22.620 div 0.5000 -0.985%
+VLYPP   24.380 -> 23.730 div 0.5170 -0.546%
+CFG-PE  16.800 -> 16.560 div 0.0000 -1.429%
+HBANL   24.250 -> 24.540 div 0.0000 +1.196%
+HBANM   18.070 -> 17.750 div 0.0000 -1.771%
+KEY-PI  MISSING bar
+TFC-PR  15.540 -> 15.290 div 0.0000 -1.609%
+REG-39: n=9 mean -0.8515% rounded -0.85% FALSE
+  Yahoo dividends only (context, not the grade): -1.0924% FALSE
+  ex-HBAN basket (context beside the letter, not a grade; 8 names, so one missing bar makes it UNCOUNTABLE): n=7 UNCOUNTABLE 
+PFF  27.00 -> 26.90 -0.37%
+HYG  76.12 -> 76.08 -0.05%
+KRE  62.54 -> 60.54 -3.20%
+SPY  705.29 -> 696.15 -1.30%
+
+=== REG-39 window 2026-12-14 -> 2026-12-17
+ZIONP   15.800 -> 15.650 div 0.0000 -0.949%
+WAL-PA  23.990 -> 23.450 div 0.5225 -0.073%
+OZKAP   14.330 -> 14.150 div 0.0000 -1.256%
+VLYPO   23.370 -> 22.950 div 0.5000 +0.342%
+VLYPP   24.440 -> 23.820 div 0.5170 -0.421%
+CFG-PE  16.800 -> 16.680 div 0.0000 -0.714%
+HBANL   23.990 -> 24.470 div 0.0000 +2.001%
+HBANM   17.970 -> 17.880 div 0.0000 -0.501%
+KEY-PI  MISSING bar
+TFC-PR  15.510 -> 15.510 div 0.0000 +0.000%
+REG-39: n=9 mean -0.1746% rounded -0.17% FALSE
+  Yahoo dividends only (context, not the grade): -0.4166% FALSE
+  ex-HBAN basket (context beside the letter, not a grade; 8 names, so one missing bar makes it UNCOUNTABLE): n=7 UNCOUNTABLE 
+PFF  26.90 -> 27.34 +1.64%
+HYG  76.10 -> 76.26 +0.21%
+KRE  61.55 -> 61.33 -0.36%
+SPY  697.43 -> 719.14 +3.11%
+
+KRE   last 2026-12-17 close 61.330 prev 60.540 day +1.30% vol 29104624
+WAL   last 2026-12-17 close 62.310 prev 60.750 day +2.57% vol 1232860
+SPY   last 2026-12-17 close 719.140 prev 696.150 day +3.30% vol 69793334
+IWM   last 2026-12-17 close 264.920 prev 258.540 day +2.47% vol 28143613
+KBWB  last 2026-12-17 close 78.350 prev 76.310 day +2.67% vol 6542327
+KBE   last 2026-12-17 close 56.950 prev 56.140 day +1.44% vol 6583813
+XLF   last 2026-12-17 close 54.250 prev 53.170 day +2.03% vol 44584021
+PFF   last 2026-12-17 close 27.340 prev 26.900 day +1.64% vol 7737239
+HYG   last 2026-12-17 close 76.260 prev 76.080 day +0.24% vol 41514367
+
+=== Nasdaq witness (4:00 PM close: secondaryData after hours, primaryData if it says Closed at)
+KRE {"primary": {"lastSalePrice": "$61.33", "netChange": "", "percentageChange": "", "deltaIndicator": "unch", "lastTradeTimestamp": "Dec 17, 2026 4:15 PM ET", "isRealTime": true, "bidPrice": "$61.20", "askPrice": "$61.68", "bidSize": "75", "askSize": "1", "volume": "29,104,624.013373", "currency": null}, "secondary": {"lastSalePrice": "$61.33", "netChange": "+0.79", "percentageChange": "+1.30%", "deltaIndicator": "up", "lastTradeTimestamp": "Closed at Dec 17, 2026 4:00 PM ET", "isRealTime": false, "bidPrice": "", "askPrice": "", "bidSize": "", "askSize": "", "volume": "", "currency": null}, "status": "Global Trading Session"}
+WAL {"primary": {"lastSalePrice": "$62.31", "netChange": "+0.01", "percentageChange": "+0.02%", "deltaIndicator": "up", "lastTradeTimestamp": "Dec 17, 2026 4:15 PM ET", "isRealTime": true, "bidPrice": "$61.09", "askPrice": "$65.70", "bidSize": "32", "askSize": "16", "volume": "1,232,860.778336", "currency": null}, "secondary": {"lastSalePrice": "$62.30", "netChange": "+1.55", "percentageChange": "+2.55%", "deltaIndicator": "up", "lastTradeTimestamp": "Closed at Dec 17, 2026 4:00 PM ET", "isRealTime": true, "bidPrice": "", "askPrice": "", "bidSize": "", "askSize": "", "volume": "", "currency": null}, "status": "Global Trading Session"}
+
+=== REG-T-01 (KRE regular-session close under 60.00, unadjusted)
+2026-12-17 Yahoo 61.3300 -> 61.33; Nasdaq 4:00 PM 61.33; NOT FIRED. Evening figure: confirm on both daily histories next morning.
