@@ -1,21 +1,20 @@
 # HENRY — NEXUS Brief
 
-**As of:** 2026-12-17 12:57 ET | STATUS commit: `2bfab4d100`
+**As of:** 2026-12-17 17:33 ET | STATUS commit: `1dd98c2116`
 
-**Owner fold:** Thursday midday (D:L1710, PROME prome-8fb, Claude Code, Opus 5.5, desktop). Official 12/16 cells graded. **No 12/17 close is graded here;** that read is tonight (D:L1720).
+**Owner fold:** Thursday close read (D:L1720, PROME prome-8fb, Claude Code, Opus 5.5, desktop). Rewritten under WQ-719 A: the S&P band state changed.
 
-**View:** KRE closed **60.54** on 12/16, 0.54 over its red line and its first up close since 11/27. The S&P 500 rose to **6,974.08** (FRED) and was still **62.96 under its red line 7,037.04**. The bounce was led by chips, with banks least. Stocks, yields, the dollar and oil rose together; cause not established.
+**View:** the S&P 500 closed **7,196.60** on 12/17 (+3.19%, vendor, PROVISIONAL until FRED Fri), **159.56 over its red line 7,037.04**: red is no longer in force; the state is **yellow**, 3.40 under 7,200. KRE closed **61.33**, red NOT FIRED. Stocks, yields and oil rose together; cause not established. Banks lagged.
 
-- **KRE:** orange stands (fired 12/14). **Red (under 60) NOT FIRED:** 60.54 on Nasdaq historical and the vendor bar. Intraday trades under 60 do not count. Ex-dividend Mon 12/21 (REGINALD); my letter makes no dividend allowance.
-- **S&P bands (cash):** red on the 12/14, 12/15 and 12/16 closes. No new signal.
-- **Broadening marker (unscored; HY over 376 on an RSP-down day):** fired 12/11, 12/14, 12/15. **NOT MET on 12/16:** HY 389, but RSP rose 0.73%.
-- **Credit (FRED 12/16, latest):** HY **389bp** (−2), 11 under orange, NOT FIRED; BB 239, B 437, CCC 1,370, CCC−BB 1,131. First narrower HY cell since 12/08.
-- **One driver or several (UNSCORED): TWO STORIES, at the edge of its rule:** 4 of 13 sessions through 12/16 (the 12/16 brief said 4 of 12, my error); a fifth by 12/18 breaks the count limb. KRE cause UNKNOWN to HENRY.
-- **November PPI (12/15):** final demand −0.1%, no band; less foods, energy and trade +0.36%.
+- **KRE:** orange stands (fired 12/14; 0.67 under 62). **Red (under 60) NOT FIRED:** 61.33 on the vendor bar and Nasdaq's 4:00 PM display. Ex-dividend Mon 12/21 (REGINALD); my letter makes no dividend allowance (from 61.33 the dividend alone gives about 60.9).
+- **S&P bands (cash):** red on the 12/14, 12/15 and 12/16 closes; **yellow on 12/17.** Under the 50-day (7,477) and 200-day (7,375).
+- **Broadening marker (unscored; HY over 376 on an RSP-down day):** fired 12/11, 12/14, 12/15; not met 12/16 or 12/17 (RSP +0.73%, +1.73%).
+- **Credit (FRED 12/16, latest):** HY **389bp**, 11 under orange; BB 239, B 437, CCC 1,370, CCC−BB 1,131. 12/17 posts Fri. ⚠️ CSC Holdings (Chapter 11, 12/16) may lower the HY index at the 12/31 rebalance with no healing (REGINALD and BOND infer; LIQUID sizes).
+- **One driver or several (UNSCORED): TWO STORIES, at the edge of its rule:** 4 of 14 sessions through 12/17 (the 12/16 brief said 4 of 12, my error).
 - **HEN-66 (January hike, scored 0.40):** DISCRETIONARY **0.42, held**.
-- **Rates (Treasury par 12/16):** 2Y 4.71 (red), 10Y 4.90 (orange), **30Y 5.30 (back to orange)**. **VIX:** 23.77 (FRED 12/16), yellow; VIOLET broadcasts.
-- **Gamma:** no usable read after the close. Last usable 12/16 12:24 ET, NOT PUBLISHED: flip about 7,182 to 7,189, negative; both walls withheld.
-- **To Fri 12/18 (DISCRETIONARY, unscored):** KRE close under 60 about 10%; S&P under 7,037 on Friday about 15%; HY over 400 about 8%. These rest on the 12/17 12:54 ET vendor tape (S&P about +2.9%, not a close) and are re-marked tonight.
-- **Next:** KRE and S&P closes Thu and Fri; FRED HY for 12/17 on Fri; Fri 12/18 quarterly expiry and BoJ (SAM).
+- **Rates (Treasury par 12/17):** 2Y 4.81 (red), **10Y 4.99 (orange, 1bp under red)**, 30Y 5.38 (orange). **VIX:** 20.38 (settle), under 23; VIOLET broadcasts.
+- **Gamma:** no read tonight. Last usable 12/16 12:24 ET, NOT PUBLISHED.
+- **To Fri 12/18 (DISCRETIONARY, unscored):** KRE close under 60 about 6%; S&P under 7,037 on Friday about 10%; HY over 400 dated by 12/18 about 5%.
+- **Next:** FRED cells for 12/17 Fri midday; KRE and S&P closes Fri; Fri 12/18 quarterly expiry and BoJ (SAM); Mon 12/21 KRE ex-dividend.
 
-No threshold LEVEL changed. No signal sent.
+No threshold LEVEL changed. No signal sent: nothing fired.
