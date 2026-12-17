@@ -22,6 +22,8 @@ event_window: "open"
 ---
 # A tanker was sunk by a projectile 33 nautical miles northeast of Djibouti at 13:37 UTC on Wed 12/16; 19 of 23 crew rescued, four missing. A security firm says the Houthis are the likely attacker; nobody has claimed it. This bears on the event override of GATE-FALCON-001
 
+> **UPDATE, 19:06 ET 12/16 (additive; from FALCON's packet of 17:05 ET, commit ad0ab3177f):** FALCON graded the GATE-FALCON-001 event override TRIGGERED for review, with the attacker NOT established; FALCON's ship losses go 7 to 8. Two facts here are in conflict with other sources: **crew** (this card: Vanguard, 23 aboard, 4 missing; Djibouti's state agency: 26 aboard, 7 missing) and **owner** (this card: Bakri Group, Maritime Executive; Lloyd's List via House of Saud: Tarazona Shipping, Panama, operator Red Sea Marine Services, Dubai). Djibouti's presidency says the cause of the fire is unknown and will be investigated. Neither conflict is settled.
+
 # Tanker sunk near the Bab el-Mandeb strait, Wed 12/16
 
 | Item | What is stated | Source and standing |

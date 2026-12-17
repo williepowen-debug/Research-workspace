@@ -2806,3 +2806,8 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-16T21:54:28Z	SIG-W-20261216-020	WALTER-SWEEP	Tanker LILAC sunk off Djibouti 12/16 13:37Z, 4 missing, Houthis likely, unclaimed; GATE-FALCON-001 event override for FALCON	IMMEDIATE	FALCON	BRENT,HAWK,SAM,OSPREY,NEXUS,RED,PROME	0.9
 2026-12-16T21:54:28Z	SIG-W-20261216-021	WALTER-SWEEP	Evening small items: Lennar Q4 (HOMER graded), Caesarstone Ch 11, Fervo and NY retail condo headlines	ROUTINE		HOMER,CARL,REGINALD,ISHM,LABOR,CORAL,BROCK,WATT,CREED,RED,PROME	0.8
 2026-12-16T21:55:50Z	SIG-W-20261216-022	WALTER-SWEEP	New FL flood warning, Little Withlacoochee at Rerdell, minor; St. Marys now forecast to fall	ROUTINE	CORAL	AEOLUS,RED,PROME	0.95
+2026-12-17T00:06:19Z	SIG-W-20261216-023	RESEARCH-INTAKE	UKMTO 251-26: tanker struck near Basra, late report, may be one of the two on 003	PRIORITY	FALCON	BRENT,CARL,RED,PROME	0.75
+2026-12-17T00:06:19Z	SIG-W-20261216-024	RESEARCH-INTAKE	Nvidia-Anthropic $17B chip debt in talks, 25% residual backstop; Bowman warning; Apple-Micron $8.5B	PRIORITY	VULCAN	BROCK,LIQUID,GIBBS,HENRY,REGINALD,CARL,RED,PROME	0.8
+2026-12-17T00:06:19Z	SIG-W-20261216-025	RESEARCH-INTAKE	Landlords appeal NYC rent-freeze ruling; FLG T-12 appeal watch met; no stay found	PRIORITY	FLG	CREED,REGINALD,RED,PROME	0.85
+2026-12-17T00:06:19Z	SIG-W-20261216-026	RESEARCH-INTAKE	First Abrigo client notice found: SCU Credit Union, SSNs may be exposed (CYB-INC-060)	PRIORITY	CYPHER	REGINALD,GIBBS,RED,PROME	0.75
+2026-12-17T00:06:19Z	SIG-W-20261216-027	RESEARCH-INTAKE	Night small items: PJM state complaint, Resy outage, states sue AI labs, Panama and PHL headlines	ROUTINE		WATT,VULCAN,CYPHER,GIBBS,AEOLUS,FALCON,SHADE,RED,PROME	0.85

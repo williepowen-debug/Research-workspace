@@ -586,3 +586,4 @@ BOND-SIG-008-ANSWERED	2026-09-14T18:51:40Z	WALTER	consumed	BOND answered SIG-W-2
 2026-12-16	2026-12-16_from-HENRY_SPX-red-confirmed-12-14-and-red-12-15.md	WALTER	consumed in live session (WALTER b832a2, 2026-12-16T18:58:20Z): read whole; routed as SIG-W-20261216-010
 2026-12-16	2026-12-16_from-LIQUID_card-038-ccc-rebalance-range.md	WALTER	consumed in live session (WALTER b832a2, 2026-12-16T18:58:20Z): read whole; routed as SIG-W-20261216-012, COR-20261216-12
 2026-12-16	SIG-YURI-WALTER-20261216a_ceasefire-order-at-primary.md	WALTER	consumed in live session (WALTER b832a2, 2026-12-16T18:58:20Z): read whole; row 9 of SIG-W-20261216-013
+2026-12-16	2026-12-16_from-FALCON_lilac-grade-and-conflicts.md	WALTER	consumed in live session (WALTER b832a2, 2026-12-17T00:06:50Z): read whole; update note added to SIG-W-20261216-020; standing ask carried in LAST_COMPLETION
