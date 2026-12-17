@@ -60,8 +60,7 @@ L.append("**Source and basis:** Yahoo Finance daily closes via yfinance, adjuste
          "Travel = equal-weighted " + " ".join(tm) + ". Old media = equal-weighted " + " ".join(mm) + ". "
          "Raw closes: `closes.csv`. Not a live price: re-check before any fill. "
          "**Ex-dividend days:** the vendor can take a day or more to book a dividend; until it does, that day's move for the "
-         "paying stock is the raw price move, dividend not added back. Disney's $1.00 (ex-date 2026-12-16 per press, SECONDARY) "
-         "was not booked at the vendor on 2026-12-16 16:30 ET, so the 12/16 Disney row reads about 0.77 points too low until it is.\n")
+         "paying stock is the raw price move, dividend not added back.\n")
 if missing: L.append("**Vendor returned nothing for:** " + ", ".join(missing) + "\n")
 L.append("## Cumulative return\n")
 L.append("| From | Disney | S&P 500 fund (SPY) | Equal-weighted S&P (RSP) | Technology fund (XLK) | Travel group | Old media group | Disney minus SPY | Disney minus travel | Disney minus old media |")
