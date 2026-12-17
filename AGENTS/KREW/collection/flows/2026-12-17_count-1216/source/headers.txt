@@ -1,0 +1,22 @@
+HTTP/2 200 
+content-length: 250587
+content-type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+last-modified: Thu, 17 Dec 2026 06:30:28 GMT
+etag: "0x8DF5C073DD15583"
+x-ms-access-tier: Hot
+x-ms-access-tier-inferred: true
+access-control-allow-origin: *
+accept-ranges: bytes
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+x-vhost: ssmp
+content-security-policy: img-src 'self' data: https:; font-src 'self' data: https:; connect-src 'self' https:; frame-src 'self' https:; frame-ancestors 'self' https://myfunds.ssga.com.au; object-src 'self';
+x-served-by: cache-mia-kmia1760033-MIA
+x-timer: S1797496341.115443,VS0,VS0,VE236
+cache-control: public, private, no-cache, no-store, must-revalidate
+date: Thu, 17 Dec 2026 17:53:00 GMT
+set-cookie: akas_id=C34DA4746D997238B34BB020FD1871AD43F15A535B40786B93017BBD5B26479D; path=/; secure; HttpOnly
+strict-transport-security: max-age=86400
+testing-akamai-edgescape-headers: Georegion=251; Country_Code=US; City=NORTHPALMBEACH; Lat=26.8566; Long=-80.0556; Areacode=561; Zip=33408; Net=att
+set-cookie: ssmpuc=2650118e6a8e42c4bc106803cab7a354; path=/; domain=.www.ssga.com; Secure
+

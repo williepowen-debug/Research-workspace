@@ -1,0 +1,47 @@
+                  NAV  Shares Outstanding  Total Net Assets
+Date                                                       
+2026-12-07  65.636180          45652585.0      2.996461e+09
+2026-12-08  65.575959          53552585.0      3.511762e+09
+2026-12-09  65.065957          58952585.0      3.835806e+09
+2026-12-10  63.691756          56102585.0      3.573272e+09
+2026-12-11  62.580792          50552585.0      3.163621e+09
+2026-12-14  61.487129          46002585.0      2.828567e+09
+2026-12-15  60.204368          51102585.0      3.076599e+09
+2026-12-16  60.531033          65302585.0      3.952833e+09
+
+count 2026-12-16: 65,302,585; NAV 60.531033; TNA/(NAV x shares)-1 = +7.71e-09
+one-day +14,200,000 (+27.8%), about $860M at NAV; refill line 54.75M: REFILL AFTER THE CALL, +10.55M
+against 12/09 +6.35M, 12/03 +6.80M; 21 sessions: shares +4.3%, NAV -16.2%
+rank among one-day % changes since 2012: 4 of 3764 (the 2014-10-08 rise is the misprint's echo, OBS-KRW-112); highest count since 2026-07-17
+one-day rises of 15% or more since 2012 and the change over the next 5 counts:
+   2014-10-08 +39.6% next 1 -2.4%, next 5 -5.8%
+   2016-04-05 +18.1% next 1 -0.6%, next 5 -7.6%
+   2020-03-13 +23.1% next 1 +2.1%, next 5 -2.1%
+   2020-11-10 +15.2% next 1 -1.7%, next 5 -4.1%
+   2021-06-17 +17.6% next 1 -3.1%, next 5 -11.4%
+   2023-03-15 +51.3% next 1 -1.0%, next 5 +0.6%
+   2023-03-17 +22.8% next 1 -13.5%, next 5 -30.9%
+   2024-11-07 +32.8% next 1 -7.9%, next 5 -2.2%
+   2025-09-19 +17.4% next 1 +3.5%, next 5 -4.9%
+   2025-10-21 +20.6% next 1 -5.1%, next 5 -9.4%
+   2026-10-16 +16.5% next 1 -2.1%, next 5 -3.1%
+   2026-11-24 +20.4% next 1 -0.3%, next 5 -0.9%
+   2026-12-08 +17.3% next 1 +10.1%, next 5 -4.6%
+   2026-12-16 +27.8% n/a
+
+HOLDINGS CROSS-CHECK (shares held per KRE share, 12/16 file against 12/02 file)
+2026-12-02 to 2026-12-16: median change in shares held +27.73%, count change +11.72%, names 167; spread of the ratio: min 1.276 max 1.283
+per KRE share, largest moves: {'HBCP': 1.142, 'HBT': 1.142, 'MCB': 1.142, 'AROW': 1.147, 'CCBG': 1.147, 'PFIS': 1.148}
+count implied by the median holding: 74,663,037
+
+QUARTERLY REBALANCE AND EXPIRY WINDOWS (third Friday T; count at T+k; DESCRIPTIVE, found after looking)
+59 windows; all days since 2012: rises 46%, median +0.00%
+     rises    median  rises of 10%+
+T-3     27  0.000000              2
+T-2     40  0.005931              1
+T-1     30  0.001840              3
+T+0     22 -0.003452              2
+T+1     21 -0.002250              0
+T+2     45  0.022283              3
+T+3     32  0.003587              0
+T+2 rises: 2012-18 20 of 28 | 2019-26 25 of 31

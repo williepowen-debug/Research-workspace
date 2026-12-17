@@ -1,0 +1,5 @@
+files dated: ['2026-10-09', '2026-10-30', '2026-12-01', '2026-12-02', '2026-12-16']
+2026-10-09 to 2026-10-30: held x1.0153 (middle half 1.0152 to 1.0176) | count same dates x1.0621 | count one later x1.0152
+2026-10-30 to 2026-12-01: held x1.0961 (middle half 1.0937 to 1.0973) | count same dates x1.0180 | count one later x1.0935
+2026-12-01 to 2026-12-02: held x1.0009 (middle half 1.0009 to 1.0009) | count same dates x1.0327 | count one later x1.0009
+2026-12-02 to 2026-12-16: held x1.2773 (middle half 1.2771 to 1.2779) | count same dates x1.1172 | count one later UNKNOWN; held implies a next count of 74,726,904

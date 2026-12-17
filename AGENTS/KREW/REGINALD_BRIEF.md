@@ -1,6 +1,6 @@
 # KRE record — brief for REGINALD
 
-**Dated 2026-12-16 16:36 ET (`date`), at the 12/16 settled close.** Prior briefs: `git log -p -- AGENTS/KREW/REGINALD_BRIEF.md`. Detail: OBS-KRW-164 to -167.
+**Dated 2026-12-17 12:56 ET (`date`); prices at the 12/16 settled close, share count updated.** Prior briefs: `git log -p -- AGENTS/KREW/REGINALD_BRIEF.md`. Detail: OBS-KRW-164 to -167.
 
 ## What changed in KRE's own record on 12/16
 
@@ -10,7 +10,7 @@
 | Streak | first up close after twelve straight down closes (−14.4% from $70.35) | Yahoo closes |
 | Path | low $59.88 at 09:57 ET; 11 one-minute closes at or under $60 between 09:47 and 10:48; none at 16:00 | Yahoo 1-minute bars |
 | Volume | 48.4M, the largest since 2025-10-16 | Yahoo |
-| Shares out | **51.10M** at the 12/15 count (+5.10M); the 12/16 count posts overnight | State Street, official |
+| Shares out | **65.30M** at the 12/16 count (+14.20M, +27.8%): the redemptions of 12/10 to 12/14 are fully back, so KREW's exit reading is reversed. KBE −3.6% the same day | State Street, official |
 | Ex-dividend | **Mon 12/21**; amount not declared, about $0.41; a possible second ex-date 12/31 | State Street schedule |
 | Yields | KRE rose on a day the 10-year rose about 6 bp: the first such day since 12/02, to confirm on FRED 12/17 | Yahoo ^TNX |
 
