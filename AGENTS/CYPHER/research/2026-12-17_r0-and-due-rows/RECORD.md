@@ -31,7 +31,7 @@ Written 2026-12-17 13:13 ET (`date`). PROME spawn prome-8fb, class C6, D:L1396. 
 
 ## 2. Two US banks' payment disruption: my 12/11 hold was wrong, and VX-CYP-02 moves 3 to 4
 
-- **What I missed.** Customers Bank "said it experienced temporary disruptions in payment processing after a security incident involving a third-party payments provider" (The Information, published 12/10 22:19Z, page description read; body behind a login). My 12/11 record called that statement absent from its cited pages and told readers not to relay it. True of those two pages, wrong as a conclusion: the statement was already public.
+- **What I missed.** Customers Bank "said it experienced temporary disruptions in payment processing after a security incident involving a third-party payments provider" (The Information, published 12/10 22:19Z, page description read; body behind a login). My 12/11 record called that statement absent from its cited pages and told REGINALD, LIQUID and GIBBS not to relay it; KREW, TERRY and PROME were told no bank had made a statement. True of those two pages, wrong as a conclusion: the statement was already public.
 - **Second bank.** Metropolitan Commercial Bank "publicly acknowledged" disruptions (Fintech Business Weekly, 12/13, read). Its own notice and the duration were not found; its homepage is silent today.
 - **The two disruptions had two vendors, not one.** Multiple sources told Fintech Business Weekly that Finzly is behind the Customers and Metropolitan side. Choice uses PortX; emails that newsletter reviewed say PortX found "suspicious activity" from 12/07 about 11:00 PT, removed unauthorized access at 04:00 PT on 12/08, hired Kroll and restored core infrastructure by 12/09. Neither vendor has said so publicly. Opened as CYB-INC-137.
 - **Not verified:** that payment-rail operators paused Finzly after "an onslaught of fraudulent transactions" (one source; the newsletter could not verify it; the Fed answered "We will get back to you"). Do not relay as fact.
@@ -46,7 +46,9 @@ Written 2026-12-17 13:13 ET (`date`). PROME spawn prome-8fb, class C6, D:L1396. 
 
 Composite **27/40 raw (was 26)**. Shared-root-adjusted **21/40 (was 17)**: 1 point is the score; the other 3 are accounting, because the vector now rests on an off-wave event and leaves the PHP2Shell cluster that is counted once. It is not a four-point rise in danger. No loss of funds, no effect at LIQUID's aggregates (KB-LIQ-178), service restored.
 
-**Cluster watch (Will 10/29):** count limb MET again inside 30 days: MeridianLink (123, 11/23, vendor-confirmed) and the Finzly-side incident (bank-confirmed); PortX would be a third. P1 sent to REGINALD, LIQUID, GIBBS, BOND, TERRY.
+**Cluster watch (Will 10/29):** count limb MET again inside 30 days: MeridianLink (123, 11/23, vendor-confirmed) and the Finzly-side incident (bank-confirmed); PortX would be a third. Packets sent to REGINALD, LIQUID, GIBBS, BOND, TERRY, KREW.
+
+**My 12/11 outlook missed:** 70% on restoration with no cause stated; the 20% case (a compromise cause stated, or a third bank named) is what happened, though service was back by 12/14.
 
 ## 3. Schwab's thinkorswim desktop (new, CYB-INC-138)
 
