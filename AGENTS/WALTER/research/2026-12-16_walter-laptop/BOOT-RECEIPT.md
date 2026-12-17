@@ -28,3 +28,5 @@
 | 9a, 9b | corrections none owed; PROME live, DAEDALUS idle |
 
 **Card:** SIG-W-20261216-028, PRIORITY, FALCON action (Mulberry named; one unnamed US official says Iran; three tankers reported hit off Fujairah). Guard file read whole. Committed locally; push at closeout.
+
+**Addendum, 2026-12-17T04:44:42Z:** X bookmarks (7h) done: Will approved the login about 21:57 ET, scan 02:58Z, 8 items read and marked (card SIG-W-20261216-029). That gap is closed; the verdict stays PARTIAL for the others. Card 028 is published (f0ee46b57c).

@@ -1,3 +1,20 @@
+## 2026-12-17T04:44:42Z TIER 2 FULL CLOSEOUT — WALTER LAPTOP, Opus 5.5, Will's own window [69de6b], Will's word ('lets close out here', 23:40 ET Wed 12/16)
+
+Boot Wed 12/16 evening, PARTIAL (AGENTS/WALTER/research/2026-12-16_walter-laptop/BOOT-RECEIPT.md). No full-deferred breadcrumbs outstanding.
+- **Cards 20261216-028 to -031** (4; list in STATUS BOTTOM LINE and route_log). No corrections; additive note on 20261215-028.
+- **Will's asks:** boot; the X login link (approved about 21:57 ET, 8 bookmarks read); a screenshot of Oaktree Specialty Lending's Brightspeed rows; this closeout.
+- **Closeout lanes:** inbox 0; DEWEY 0; dropzone 0; Research-Intake unchanged since 22:41Z; Gmail label 0; flood 17 alerts read, one newly issued (031), marked.
+- **Own errors:** LAST_COMPLETION § GAPS (the Guards Navy claim carded about ten hours late).
+- **Near-trigger watch:** KRE 60.54 against REG-T-01 under 60.
+
+## Rotated from STATUS 2026-12-17T04:44:42Z, BOTTOM LINE paragraph VERBATIM
+
+**December 16 Wednesday midday and afternoon, Tier 2 full closeout (DESKTOP, Will's own window [b832a2], Opus 5.5; 2026-12-16T20:24:18Z):** boot PARTIAL (research/2026-12-16_walter-midday/BOOT-RECEIPT.md; X bookmarks completed 13:54 ET). Cards 20261216-003 to -015 (13: IMMEDIATE 1, PRIORITY 7, ROUTINE 5; 0 cluster_mediating; 0 kills). **003 IMMEDIATE: drones hit two tankers loading near Basra and a tanker off Khafji; no loading halt found** (FALCON: three ships confirmed, nothing moved); **009 PRIORITY: Iran's Rezaei claimed on 12/14 an order to strike US warships; no attack found** (FALCON, unread). **010: HENRY's S&P red line confirmed for 12/14 and red again 12/15 (6,893.46)** (CARL, unread). 011 Beijing says Trump is willing to sell more chips, not confirmed by the US as of 13:55 ET; Reuters says Nvidia paused China shipments (VULCAN). 004 flash PMIs (ISHM, HANS); 005 NAHB (HOMER); 008 Nikolskoye station named (OSPREY); 006 Florida rivers (CORAL); 007 and 013 small items. **Two corrections:** 012 (of 20261215-038, LIQUID's lower CCC range), 014 (of 001: Guggenheim cleared in one matter only). **015 from Will's questions on Mark Walter:** EquiTrust's $12.3B read in an article; Guggenheim closed-end funds at wider discounts than the peers checked (SHADE, TERRY; no answer yet). Will was told: regional banks first, the Gulf second, chips third, Guggenheim fourth; nothing needs a decision.
+
+## Rotated from STATUS 2026-12-17T04:44:42Z, DATED MARKET OBSERVATIONS row VERBATIM
+
+| December 16 Wednesday, 15:23 ET, INTRADAY (vendor yfinance 20:23:31Z; flood gauges 19:30Z; research/2026-12-16_walter-close2/prices-close.txt) | Vendor, not official, session open: S&P 6,988.07 (+1.37%), ^VIX 23.39 (high 25.36), Nasdaq-100 26,332.43 (+2.35%), **KRE 60.65 (+0.68%, low 59.88; REG-T-01 grades the 4:00 PM close, not read; 1.1% away, near-trigger watch)**, KBE 56.22, BKX 148.10, WAL 60.95, ZION 53.93, OZK 42.52, FLG 9.23, HBAN 12.87, HYG 76.05, TLT 81.57, MOVE 87.08, 10-year 4.90, ORCL 111.70, NVDA 123.37, MU 803.79 (+8.1%), LEN 69.46, Brent February BZG27 86.65 (+4.2%), WTI January 78.78, gold 3,663.70, EURUSD 1.0670 (HANS-T-11 1.05 about 1.6% away, near-trigger watch), USDJPY 162.20. FRED: HY OAS 391, BB 241, CCC 1,370 [12/15]; SOFR 4.20 [12/15]. Cushing 24.234M [w/e 12/11]. No new WALTER registry crossing; fired states carried. Flood: Sanford 8.68 ft (line 9.5), Astor 4.33 (4.5), Cocoa 16.91 (17.2): all under. |
+
 ## 2026-12-17T00:09:00Z TIER 2 FULL CLOSEOUT — WALTER DESKTOP, Opus 5.5, Will's own window [b832a2], Will's word ('Okay lets close out WALTER here.  We will be switching to lap top', 19:02 ET Wed 12/16)
 
 Boot Wed 12/16 late afternoon, PARTIAL (AGENTS/WALTER/research/2026-12-16_walter-evening/BOOT-RECEIPT.md). Clears the one full-deferred breadcrumb (2026-12-16T21:56:09Z).
