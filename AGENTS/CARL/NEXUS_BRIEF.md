@@ -4,7 +4,7 @@
 **Domain:** U.S. consumer financial stress and household transmission; ISHM owns manufacturing/freight, REGINALD bank credit.
 **Thesis version:** v2.6.8
 **Recent thesis pivot:** 12/05 late, v2.6.8 (no score change): V5's step to 2 re-pointed off AAA to EIA weekly via FRED on Will's ruling WQ-852 A: GASREGW under $3.50 on four weekly prints in a row AND diesel (GASDESW) normalized, no number for diesel; count 0 of 4 (11/30 $3.505). 12/05 earlier: November NFP −6K with −78K revisions reset V16's drop-back to 0 of 2 and started its escalate-to-5 count at 1 of 2 (December print decides); DG Q3 showed the trade-down signature out of sample by a thin margin. 11/25 v2.6.7: V5 Gas Squeeze 4→3 on its registered AAA rule (below $4.00 every observed day 11/10–11/25), 53→52/70. 11/06: masking framework's intermediate falsifier CRL-21 MISSED: Ally FY2025 −38.0 bp vs FY2023 at the same age, FY2026 −5.0 bp; outer falsifier CRL-20 at 1%. Mechanism not killed: FY2026 early delinquency is above FY2023, one nine-month reading. Aggregate buffer drawdown (saving 3.8%) stands.
-**As of:** 2026-12-16 10:12 ET (`date`) | STATUS commit: `5f0880ef58`
+**As of:** 2026-12-17 12:58 ET (`date`) | STATUS commit: `4607b4741f`
 **Position:** No capital authority. Seven paper rows CLOSED 10/28 at the 10/27 opening-print fallback (+$313.57 paper); scoring gates shut, no performance claim.
 
 ## CROSS-DOMAIN
@@ -53,7 +53,7 @@
 - 11/06 catch-up: October payrolls firm, V16 1 of 2 toward 3, a hiring read, not a layoffs read. V2 September 0/4 deep, 0/3 broad, verified at SEC. SLOOS: banks more likely to approve prime card applicants, less likely subprime, small banks driving it (text only). Q3 platforms and Dave show no break among gig and small-dollar users; driver supply not read.
 - 11/06 close (Michigan superseded by the 11/20 final, below): G.19 September revolving +14.5% after −4.4%, mostly rebound, no delinquency read; Q3 nonrevolving pickup is credit unions, finance companies and auto. Manheim 206.8, YoY mostly a low base.
 - Concentrated strain persists; broad collapse is still not established. October Conference Board rebounded across the present-situation and expectations indexes. Its six-month average rises only for under-35 and $100K+ households, and write-ins on prices, groceries and diesel rose. These are attitudes, not outlays.
-- Fuel (refreshed 12/08): EIA weekly regular $3.464 w/e 12/07 and on-highway diesel $5.286 w/e 12/07 (read at eia.gov 12/08; $3.505 and $5.474 on 11/30; $4.153 and $6.292 at 11/02). ⛔ AAA's gas page is a STOP for automation from 12/05 (403, then a Cloudflare challenge on the one WQ-847 B try), AAA-era reads (day 1 at $3.489 on 12/01) are not re-graded. Will ruled WQ-852 A 12/05 23:29 ET: V5's step to 2 now counts EIA weekly prints (four in a row under $3.50); 1 of 4 at 12/08 (12/07 $3.464), earliest completion the 12/28 print. HY OAS 376bp 12/10, +28bp in a week (348 on 12/03; FRED, KB-691). Diesel down about $1.01 in five weeks, +$1.62 a year, not normalized. October trade deficit $120.3B (BEA/Census 12/08) is AI capital goods; consumer-goods imports +1.9% on a 3-month y/y basis (KB-674); G.19 October revolving −2.6% annual rate (KB-675).
+- Fuel (refreshed 12/17): EIA weekly regular $3.393 and on-highway diesel $5.015 w/e 12/14 (FRED; $3.464 and $5.286 on 12/07; $4.153 and $6.292 at 11/02). ⛔ AAA's gas page is a STOP for automation from 12/05 (403, then a Cloudflare challenge on the one WQ-847 B try), AAA-era reads (day 1 at $3.489 on 12/01) are not re-graded. Will ruled WQ-852 A 12/05 23:29 ET: V5's step to 2 now counts EIA weekly prints (four in a row under $3.50); 2 of 4 at 12/17, earliest completion the 12/28 print (KB-702). HY OAS 389bp 12/16 (376 on 12/10, 348 on 12/03; FRED). Diesel +$1.41 a year, not normalized. November import prices ex-fuel +0.87% m/m but consumer goods −0.09% (KB-701). October trade deficit $120.3B (BEA/Census 12/08) is AI capital goods; consumer-goods imports +1.9% on a 3-month y/y basis (KB-674); G.19 October revolving −2.6% annual rate (KB-675).
 - 12/05 catch-up: jobs weakened (November −6K, Sep+Oct −78K, U-3 4.0% on lower participation), real hourly pay −0.68% y/y on the actual November CPI (CPI-W −0.62%; KB-682, 12/10); households steadier: Michigan December 55.7 up across income and wealth groups, Cyber Monday $15.6B record (Adobe via press), DG traffic +1.4% with an inflation-adjusted ticket −0.17 to −0.70pp. Section 301 notices published 12/03, no effective date, hearing from 2027-01-25.
 - Corporate credit: 11/05 HY 348bp (318 on 10/27) with CCC−B narrowing to 953bp from 999, reversing the 10/27 split; three sessions, one shock. RED/REGINALD own the thresholds; CARL's L708 found consumer-facing B/CCC names did not lead.
 - Single-name items (True Food Ch.11, JetBlue fuel-driven loss, Carvana unit growth) are context, not breadth evidence.
@@ -78,15 +78,15 @@
 
 ## NEXT DECISION POINT
 
-- **What:** DFA Q3 cohort split about 12/17 (descriptive; Z.1 came out 12/10 but the DFA was not updated, KB-686), December CPI mid-January (CRL-10 resolution), then the December payroll print (V16 escalate 1 of 2). V5's step-to-2 count on EIA weekly (1 of 4; earliest completion the 12/28 print). Federal funding: stopgap H.R. 1520 signed 12/12, funded through 2027-03-19 (WALTER SIG-W-20261212-005, relayed), so PPI 12/15, retail sales 12/16, claims 12/17 and the 12/23 saving rate run on schedule (KB-688). ⚠️ Claims 12/17 (w/e 12/12) may read low: state UI portals were attacked in at least 17 states and Maryland took no new claims from 12/8 (KB-689); a low print is not counted toward the kill leg until the catch-up week. The 11/10 kill-rule divergence sits with Will via PROME; CARL proposes nothing.
-- **When:** 12/15, 12/16, 12/17; January 2027.
+- **What:** DFA Q3 cohort split, still not posted 12/17, expected Fri 12/18 (INFERRED from FRED's release calendar; descriptive, KB-700), December CPI mid-January (CRL-10 resolution), then the December payroll print (V16 escalate 1 of 2). V5's step-to-2 count on EIA weekly (2 of 4; earliest completion the 12/28 print). ⚠️ Claims w/e 12/12 printed 181K and may be undercounted: state UI portals were attacked in at least 17 states and Maryland took no new claims from 12/8 (KB-689, KB-703); not counted toward the kill leg until the 12/24 print. The 11/10 kill-rule divergence sits with Will via PROME; CARL proposes nothing.
+- **When:** 12/18, 12/23, 12/24; January 2027.
 - **What would falsify the trigger:** card flow fell a second quarter (6.87%), which already weakens the card-credit leg; the official kill still needs a cumulative 100bp decline. No frozen letter changes.
 
 ## FORWARD CATALYSTS
 
 | Date | Event | Threshold / Signal |
 |---|---|---|
-| ~12/17 (INFERRED; Z.1 out 12/10, DFA not updated) | DFA Q3 | Descriptive cohort read of who drew down in Q3; likely SCF 2025 re-base |
+| ~12/18 (INFERRED; not posted 12/17 12:53 ET) | DFA Q3 | Descriptive cohort read of who drew down in Q3; likely SCF 2025 re-base |
 | 12/23 08:30 ET | November income and outlays | Unscored saving-rate forward view |
 | ~12/30 | EART November 10-Ds + CARL SEC check of SDART November | SDART November broad 0/3 PROVISIONAL on OTTO's read (12/16): earliest qualifying pair now December + January |
 | ~2027-01-14 | December CPI | CRL-10 resolves (needs +1.21% food m/m) |
