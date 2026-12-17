@@ -1737,3 +1737,33 @@ Why the break wins: the buckets ask whether the 7,000 floor failed and what drov
 ## ROT-12/17a — forward view of the 12/16 close, verbatim from STATUS.md (superseded 12/17 midday)
 
 **Forward view (DISCRETIONARY, unscored, to the Fri 12/18 close).** **Expect:** KRE closes under 60 on Thu or Fri **about 40%** (was 60% with three sessions left; the part due today did not happen; base rate 35 to 39%); S&P under 7,037 on Friday's close **about 65%** (was 70; base 65 to 76%); an HY cell over 400 dated by 12/18 **about 25%** (was 35; base 19 to 24%). I sit slightly over the KRE base because banks rose least on a strong day and long yields went up. **More likely than not:** KRE does not close under 60 by Friday (about 60%). **Alternative on the downside:** Friday's expiry and the Bank of Japan meet a market still under its red line, and 60 goes. **Changes my mind:** toward repair, an S&P close over 7,037 with HY back under 376, or KRE over 62; toward stress, HY over 400 with RSP down, or KRE down on a day yields fall.
+
+## ROT-12/17b — the § WED 12/16 MIDDAY block (D:L1705), verbatim from STATUS.md (12/17 close)
+
+## WED 12/16 MIDDAY — S&P RED OF 12/14 CONFIRMED ON FRED AND RED AGAIN ON 12/15; KRE SETTLED 60.24, RED NOT FIRED BY 0.24; NOVEMBER PPI −0.1%, NO BAND; BROADENING MARKER FIRED THREE CELLS RUNNING (D:L1705; data read 12:18 to 12:25 ET 12/16; the 12/16 close is NOT graded here)
+
+| Item | Read [source] | Grade |
+|---|---|---|
+| **S&P 500 12/14, second route** | **6,984.58 [FRED SP500 12/14] = vendor** | **RED FIRED: CONFIRMED.** 52.46 under 7,037.04. The PROVISIONAL label is lifted |
+| **S&P 500 12/15** | **6,893.46 (−1.30%) [FRED SP500 12/15 = vendor]** | **RED, second session running, third close under red**: 143.58 under, −11.84% from 7,818.93. Lowest close since 4/13 (6,886.24, FRED) |
+| **KRE 12/14 settled** | **61.55 [Nasdaq historical = vendor]** | Orange FIRED stands; my vendor figure was the settled one |
+| **KRE 12/15 settled** | **60.24 (−2.13%) [Nasdaq historical = vendor, `settled_bars.py`]** | **RED (under 60) NOT FIRED, 0.24 over (0.40%).** Orange stays fired. Twelfth straight lower close, the longest run since the fund's first bar in 2006 (previous longest 8; vendor closes) |
+| KRE 12/16, intraday, not a grade | low **59.88** in the 09:55 bar; 60.40 at 12:20 ET [vendor] | Traded under 60 today; only the 16:00 close counts |
+| VIX 12/14 and 12/15 | 24.61 and **25.40 [FRED VIXCLS]** | Yellow both days; 2.60 under orange |
+| Credit 12/15 | **HY 391 (+6), BB 241, B 437, CCC 1,370 [FRED]** | HY yellow, 9 under the 400 line; highest since 4/30/2025 (394). CCC red |
+| Treasury par 12/15 | 2Y 4.67 (−5), 10Y 4.84 (−2), 30Y 5.24 (0) | 2Y red, 10Y orange (4bp over 4.8), 30Y yellow (1bp under 5.25) |
+| **November PPI (12/15 08:30 ET)** | **final demand −0.1% (−0.125) [api.bls.gov index levels, pulled 12:21 ET 12/16; release text not read]** | **NOT FIRED on any band** (over 0.4 / 0.5 / 0.6). October revised +0.3 → **+0.1** |
+
+**PPI, what is under it:** energy −6.8% and foods −0.8% made the headline. Less foods, energy and trade **+0.4% (+0.356)**, 4.9% on the year, 4.9% annualised over three months; less foods and energy +0.4% (+0.443), helped by trade margins +0.75 after −1.33; services +0.5%. **A soft headline over firm core.** Futures fell about 0.3% in ten minutes (ES 7,112.75 at the 08:25 bar, 7,089.75 at 08:35, March contract, vendor); the 10-year did not move. No consensus source was read.
+
+**Broadening marker (HY over 376 on a day RSP falls): FIRED on the 12/11 cell** (380; RSP −0.16%), and again 12/14 (385; −0.79%) and 12/15 (391; −1.33%). **My miss: both 12/11 legs were in hand on 12/14 and I did not grade it.** The marker carries no gate; it moves my view toward credit-led broadening. Since 12/08 HY is +31, BB +27, B +40, CCC +11: the middle of junk, not the tail.
+
+**One-driver count corrected:** FRED's 12/14 cell (+5bp) replaces my HYG proxy, so 12/14 was a day all three groups fell: **4 of 11 sessions, not 3.** TWO STORIES stands, at the edge of its rule (4 or fewer). 12/15 was not one (Oracle +9.9%). HY has now widened on 12/11, 12/14 and 12/15 as well, so "three risk-off days carry all the widening" no longer holds. KRE was −14.37% from 11/27 at the 12/15 close; cause UNKNOWN to me (REGINALD names Huntington only, on price). `research/2026-12-16_wake/`.
+
+**Gamma (vendor chain, 14 and 35 days, 12:24 ET, NOT PUBLISHED):** flip about 7,182 to 7,189, spot 6,933 about 250 under, negative at both horizons. Both walls WITHHELD (horizons disagree on the call; put equals call at 35 days). No wall signal sent.
+
+**Forward view of midday 12/16: SUPERSEDED by § WED 12/16 CLOSE;** verbatim in `STATUS_COLD.md` § ROT-12/16c.
+
+## ROT-12/17c — forward view of 12/17 midday, verbatim from STATUS.md (superseded at the 12/17 close)
+
+**Forward view to the Fri 12/18 close (DISCRETIONARY, unscored; rests on the intraday tape, re-marked after tonight's close).** KRE closes under 60 on Thu or Fri **about 10%** (was 40); S&P closes Friday under 7,037 **about 15%** (was 65); an HY cell over 400 dated by 12/18 **about 8%** (was 25). **Why:** from the intraday levels KRE needs −2.6% and the S&P −1.9% in one session; history gives 3 to 7% and 4 to 10%; HY needs 12bp in two cells, 10 to 17%, less on a strong equity day. I sit over the two equity rates because the close is not in and Friday holds the expiry and the Bank of Japan. **Alternative:** the rally fades and Friday reverses it; it runs with yields and oil UP, so it is not rate relief. **Changes my mind:** an S&P close under 7,037 tonight, or HY wider on a day stocks rise.

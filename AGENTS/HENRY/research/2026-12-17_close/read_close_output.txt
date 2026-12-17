@@ -1,0 +1,29 @@
+START 2026-12-17 17:30:21 ET
+KRE     2026-12-17 close 61.3300 prior 2026-12-16 60.5400 chg +1.305% low 60.8700 high 61.7550 vol 30079614
+RSP     2026-12-17 close 212.5700 prior 2026-12-16 208.9600 chg +1.728% low 209.6300 high 212.6300 vol 9636332
+SPY     2026-12-17 close 719.1400 prior 2026-12-16 696.1500 chg +3.302% low 704.8700 high 719.2400 vol 74581650
+^GSPC   2026-12-17 close 7196.6001 prior 2026-12-16 6974.0801 chg +3.191% low 7055.4702 high 7198.5000 vol 3752076000
+^VIX    2026-12-17 close 20.3800 prior 2026-12-16 23.7700 chg -14.262% low 20.0500 high 22.7600 vol 0
+^VIX9D  2026-12-17 close 19.4800 prior 2026-12-16 23.2500 chg -16.215% low 18.4700 high 20.7400 vol 0
+^VIX3M  2026-12-17 close 22.0100 prior 2026-12-16 24.5100 chg -10.200% low 21.8600 high 23.2100 vol 0
+HYG     2026-12-17 close 76.2600 prior 2026-12-16 76.0800 chg +0.237% low 76.1000 high 76.2700 vol 44505819
+JNK     2026-12-17 close 91.2900 prior 2026-12-16 91.0200 chg +0.297% low 91.0900 high 91.3500 vol 8711632
+QQQ     2026-12-17 close 667.3900 prior 2026-12-16 638.9400 chg +4.453% low 650.1900 high 667.6800 vol 58032734
+SMH     2026-12-17 close 468.2800 prior 2026-12-16 432.2900 chg +8.325% low 447.8640 high 468.8800 vol 14082950
+ORCL    2026-12-17 close 120.0100 prior 2026-12-16 112.4200 chg +6.751% low 116.4910 high 121.0350 vol 46383549
+KBE     2026-12-17 close 56.9500 prior 2026-12-16 56.1400 chg +1.443% low 56.4387 high 57.2800 vol 7696414
+KBWB    2026-12-17 close 78.3500 prior 2026-12-16 76.3100 chg +2.673% low 77.0800 high 78.5500 vol 6542406
+IWM     2026-12-17 close 264.9200 prior 2026-12-16 258.5400 chg +2.468% low 260.2600 high 264.9300 vol 29127950
+VENDOR 2026-12-17 17:30:24 ET
+KRE 1m last bars:
+                                 High        Low      Close  Volume
+Datetime                                                          
+2026-12-17 15:57:00-05:00  61.305000  61.259998  61.275002  133384
+2026-12-17 15:58:00-05:00  61.305000  61.270000  61.305000  341835
+2026-12-17 15:59:00-05:00  61.330002  61.244999  61.330002  551572
+KRE minutes with low < 60: 0 []
+KRE display 2026-12-17 17:30:24 ET {"marketStatus": "Global Trading Session", "primaryData": {"lastSalePrice": "$61.4233", "netChange": "+0.0933", "percentageChange": "+0.15%", "deltaIndicator": "up", "lastTradeTimestamp": "Dec 17, 2026 5:30 PM ET", "isRealTime": true, "bidPrice": "$61.32", "askPrice": "$61.57", "bidSize": "100", "askSize": "100", "volume": "30,153,342.013373", "currency": null}, "secondaryData": {"lastSalePrice": "$61.33", "netChange": "+0.79", "percentageChange": "+1.30%", "deltaIndicator": "up", "lastTradeTimestamp": "Closed at Dec 17, 2026 4:00 PM ET", "isRealTime": false, "bidPrice": "", "askPrice": "", "bidSize": "", "askSize": "", "volume": "", "currency": null}}
+KRE historical 2026-12-17 17:30:24 ET [{"date": "12/16/2026", "close": "60.54", "volume": "48,917,060", "open": "60.33", "high": "60.73", "low": "59.88"}, {"date": "12/15/2026", "close": "60.24", "volume": "41,385,480", "open": "61.485", "high": "61.74", "low": "60.21"}]
+RSP display 2026-12-17 17:30:25 ET {"marketStatus": "Global Trading Session", "primaryData": {"lastSalePrice": "$212.0438", "netChange": "-0.5262", "percentageChange": "-0.25%", "deltaIndicator": "down", "lastTradeTimestamp": "Dec 17, 2026 5:30 PM ET", "isRealTime": true, "bidPrice": "$212.00", "askPrice": "$225.40", "bidSize": "20", "askSize": "5", "volume": "9,664,091.518333", "currency": null}, "secondaryData": {"lastSalePrice": "$212.57", "netChange": "+3.61", "percentageChange": "+1.73%", "deltaIndicator": "up", "lastTradeTimestamp": "Closed at Dec 17, 2026 4:00 PM ET", "isRealTime": false, "bidPrice": "", "askPrice": "", "bidSize": "", "askSize": "", "volume": "", "currency": null}}
+RSP historical 2026-12-17 17:30:25 ET [{"date": "12/16/2026", "close": "208.96", "volume": "11,184,750", "open": "207.215", "high": "209.72", "low": "206.51"}, {"date": "12/15/2026", "close": "207.44", "volume": "10,873,670", "open": "210.98", "high": "211.40", "low": "207.37"}]
+END 2026-12-17 17:30:25 ET

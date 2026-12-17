@@ -1,0 +1,3 @@
+KRE under 60 on 12/18: 2026-12-17 61.33, line 60.0, needs -2.17%, 20d vol 1.19% | next close under: all 9.3% (n=5134), vol-matched 5.6% (n=1939), after a +2.5% day 19.2% (n=375); normal 3.4%
+S&P under 7,037.04 on 12/18: 2026-12-17 7196.60, line 7037.04, needs -2.22%, 20d vol 1.93% | next close under: all 2.9% (n=24831), vol-matched 10.0% (n=2038), after a +2.5% day 11.6% (n=482); normal 12.5%
+HY last 2026-12-16 389; over 400 in the next 2 cells needs > 11bp: all 10% (n=784); from 340+ 17% (n=103)

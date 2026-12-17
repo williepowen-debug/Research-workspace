@@ -1250,3 +1250,4 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-17T12:56:40-05:00	SIG-W-20261217-003	noted	INBOX_WALTER	Tanker count, Brent February up 3.2% intraday: reaches HENRY through oil and yields. FALCON and BRENT own. KB ML-HEN-327.
 2026-12-17T12:56:40-05:00	SIG-W-20261217-005	deferred	INBOX_WALTER	ACTION (grade the 12/17 S&P close against 7,037.04) is owed tonight under D:L1720, STATUS Next (1); no 12/17 close graded at midday by PROME's brief.
 2026-12-17T12:56:40-05:00	SIG-W-20261217-006	noted	INBOX_WALTER	Claims 181K, permits -8.2%, Philadelphia Fed 2.3; LABOR, HOMER, ISHM grade. KB ML-HEN-327.
+2026-12-17T17:32:42-05:00	SIG-W-20261217-005	acted	INBOX_WALTER	ACTION done at the 12/17 close (D:L1720): S&P 7,196.60 vendor, 159.56 over 7,037.04, red not in force, yellow (3.40 under 7,200); PROVISIONAL until FRED Fri. Earlier row: deferred.

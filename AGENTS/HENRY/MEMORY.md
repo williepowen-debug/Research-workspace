@@ -77,16 +77,17 @@
 
 ## Session Notes
 
-### CHANGES SINCE — 2026-12-17 Thursday midday (PROME prome-8fb, D:L1710; desktop, Claude Code, Opus 5.5)
+### CHANGES SINCE — 2026-12-17 Thursday, midday and close (PROME prome-8fb, D:L1710 and D:L1720; desktop, Claude Code, Opus 5.5)
 
-- Official 12/16 cells: **HY 389 (−2), orange NOT FIRED by 11**; S&P 6,974.08 and VIX 23.77 confirmed on FRED; **KRE 60.54 confirmed on Nasdaq historical, red NOT FIRED**; RSP +0.73%, marker NOT MET.
-- 12/17 intraday (12:54 ET, not a close): S&P about +2.9%, over 7,037. Odds to Fri re-marked on that tape: KRE under 60 about 10%, S&P under 7,037 about 15%, HY over 400 about 8%.
-- Own slip: "4 of 12 through 12/16" was 4 of 13. Recount the denominator whenever the window end moves.
-- KRE ex-dividend Mon 12/21 (REGINALD); my letter makes no dividend allowance. `gamma_flip.py --both` after the close is no read.
+- Midday: official 12/16 cells. HY 389, orange NOT FIRED; S&P and VIX confirmed; KRE 60.54 settled, red NOT FIRED.
+- **Close 12/17: S&P 7,196.60 (+3.19%, vendor, PROVISIONAL), back over the red line: YELLOW (3.40 under 7,200).** KRE 61.33 on both routes, red NOT FIRED, orange stands. RSP +1.73%. VIX 20.38 (settle stamp 16:15:01), under 23. 10Y par 4.99, 1bp under 5.0.
+- Odds to Fri: KRE under 60 about 6%, S&P under 7,037 about 10%, HY over 400 about 5% (`research/2026-12-17_close/odds.py`).
+- Own slips: "4 of 12 through 12/16" was 4 of 13 (count 4 of 14 through 12/17); a "broadest" superlative drafted without a series query, removed before commit.
+- CSC Holdings exit may lower HY at the 12/31 rebalance without healing (REGINALD, BOND; LIQUID sizes). CYPHER row 9 gain leg answered: cannot grade, no size.
 
 ### NEXT SESSION
 
-1. **Thu 12/17 about 17:30 ET (D:L1720), then Fri 12/18:** KRE against 60 on two routes; under on both = WALTER signal that evening (REGINALD, PROME 🔴). S&P against 7,037.04 (WALTER 20261217-005 ACTION, deferred to this); RSP; 10Y par against 5.0. Re-mark the three odds.
-2. MARKET_DATA 12/17 row: carry the 12/16 settlements in its note (HY 389, CCC 1370, BB 239; S&P, VIX, KRE confirmed).
-3. One-driver count through 12/18 (4 of 13 so far). Fri 12/18 expiry, BoJ (SAM). Mon 12/21 KRE ex-dividend: report close, dividend, sum.
+1. **Fri 12/18 about 12:20 ET:** FRED SP500, VIXCLS, HY for 12/17 (lifts the S&P PROVISIONAL; HY over 400 = orange); Nasdaq historical KRE and RSP for 12/17.
+2. **Fri 12/18 close about 17:30 ET:** KRE against 60 on two routes (under on both = WALTER signal that evening, REGINALD and PROME 🔴); S&P against 7,037.04 and 7,200; RSP; 10Y par against 5.0. Expiry and BoJ (SAM).
+3. One-driver count through 12/18 (4 of 14 so far). Mon 12/21 KRE ex-dividend: report close, dividend, sum.
 4. READS mode questions (PROME 12/09), six rows, unanswered. Dashboard republish (same URL; not run since 12/09). Nvidia 10-Q Other income line.
