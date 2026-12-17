@@ -8,10 +8,11 @@
 
 **Other open matters.** Disney WQ-928 remains with Will. TERRY should resolve DIS-5 on dividend timing before reusing its estimates. PROME owns the December 17 comparison and OTTO owns the remaining Santander repairs. [December 16 owner updates and earlier approvals](TASK_INDEX.md#december-16--owner-updates-and-earlier-approvals) preserve the trade limits, review evidence and handoffs. These dates do not trigger CATO work.
 
-**NEON launcher delivered December 16:** Gemini 4 Neon High through Antigravity;
-boot file included for sync. Desktop author tests pass. Laptop installation/login
-and live boot remain unverified; on Will's laptop follow-up check `agy models` and
-launch New conversation. [Delivery and limits](runs/2026-10-26_2115_agent-launcher.md#december-16--neon-with-gemini-4-neon-high).
+**NEON launcher current on the laptop, December 16:** shortcuts and repository
+files match; Antigravity 1.5.32, Google sign-in, Gemini 4 Neon High availability
+and new/resume launch preflights verified. Will reports setup complete. Live NEON
+boot remains untested by CATO; use New conversation at next ordinary use. No CATO
+action remains. [Evidence and limits](runs/2026-10-26_2115_agent-launcher.md#december-16--laptop-launcher-and-neon-readiness-verified).
 
 ## Surviving work and approval boundaries
 

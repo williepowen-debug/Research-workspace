@@ -628,3 +628,56 @@ are CATO-authored and authorized; NEON_BOOT is NEON-authored, included as a requ
 portable dependency under Will's launcher/laptop request. Concurrent PROME edits
 preserved. No financial figure, ledger or auto-memory changed. Publication receipt
 is delivered in chat; other-owner commits carried by the push are reported there.
+
+## December 16 — laptop launcher and NEON readiness verified
+
+**Outcome, 21:03 ET:** Will asked to ensure Agent Launcher was updated on the
+laptop, then said he thought setup was complete. The checks agree: the current
+launcher, installed shortcut, Antigravity sign-in and requested model are ready
+for ordinary use. No launcher code or shortcut change was needed. This is CATO
+author maintenance verification, not independent acceptance or a live NEON boot.
+
+**Inspected scope:** WILLIEPOWEN / WSL Ubuntu / willi, checkout `f0ee46b57c`.
+A fresh origin fetch succeeded. No HEAD/origin differences were present in
+`scripts/agents.py`, `agents.json`, `agents_gui.py`, `agents_gui.ps1`,
+`agents_gui_bootstrap.ps1`, `install_agents.py`, `kimi_launcher.py`,
+`scripts/assets/`, `scripts/AGENT_LAUNCHER.md` or `reviews/NEON_BOOT.md`.
+The Linux `agents` and `agents-gui` wrappers and LocalAppData GUI CMD match current
+installer output byte-for-byte; the installed ICO matches the repository asset.
+Native Windows inspection confirmed the existing OneDrive desktop shortcut's
+target, empty arguments, working directory, icon and window style. The generated
+catalogue contains 54 entries, including NEON under Research & decisions.
+
+**Dependency gap closed:** initial NEON preflight found no `agy` on WSL PATH.
+CATO read Google's [official installation instructions](https://antigravity.google/docs/getting-started/?app=antigravity&tab=cli)
+and downloaded and inspected its installer. By the time the approved installer
+ran, `/home/willi/.local/bin/agy` existed; the installer refused to replace it and
+exited successfully. CATO does not claim to have installed it. Subsequent checks
+returned version **1.5.32**, successful Google OAuth sign-in, and
+`gemini-4-neon-high` in `agy models`. Authentication output was redacted in chat;
+no credential was copied or committed. Windows inspection and the network checks
+used approved sandbox retries where required. NEON new and resume dry-runs both
+passed folder, required startup-file and executable checks, with the exact model
+and respective `--prompt-interactive` / `--continue` arguments.
+
+**Stopping point and limits:** laptop installation, sign-in and model-availability
+uncertainties are closed at this observation. An existing launcher window was
+present, opened at 19:56 ET; CATO neither restarted it nor rechecked its displayed
+dependency notice after `agy` appeared. Reopen once if that old notice remains.
+No model turn, research-agent launch, live NEON boot or cross-machine conversation
+transfer was exercised. Use New for the next ordinary NEON boot. The unchanged
+desktop author tests above remain applicable at their recorded scope; no code
+change justified repeating the suite. No CATO follow-up is assigned, and unrelated
+owner work and approvals remain unchanged.
+
+**Delivery checks:** all intended inputs existed and were readable. Read-cap passed
+`AGENTS/CATO/AGENTS.md`, `AGENTS/CATO/CHARTER.md`, `AGENTS/CATO/CONTINUITY.md`,
+root `CLAUDE.md`, `USER.md` and `AGENTS.md`. Weekday checking covered
+`PROME/DOCKET.tsv`, `PROME/GATES.tsv`, `PROME/WILL_QUEUE.md`, CATO `CONTINUITY.md`
+and this report. Its only three advisories were the existing DOCKET cases:
+line 1228 looks forward to January 15, 2027; lines 1558 and 1666 refer to
+December 18, 2026. Both are Fridays; the checked context needs no correction.
+CATO has no catalyst, calendar or status file. Orphan advisory and scoped
+whitespace checks passed. No financial figure, ledger, auto-memory or launcher
+implementation changed. Exact delivery paths are this report and CATO
+`CONTINUITY.md`; publication receipt and any carried owner commits are in chat.
