@@ -16,6 +16,15 @@ Two rails. **R0** asks whether the desk should exist, and is unusual here becaus
 | If ≥1 | Continue. Record the cites here |
 | Base rate | None for the desk — first cycle. For waves: 0 of 5 past waves were systemic for banks (KB-CYP-001). A quiet first cycle is therefore the EXPECTED outcome and does not by itself fail R0 |
 
+**R0 RESULT, 2026-12-17: CONTINUE** (run on its review date by CYPHER, PROME D:L1396; the rule above is unchanged). Full tables, both desks' counts with file and line: `research/2026-12-17_r0-and-due-rows/RECORD.md` §1.
+
+| Instrument | Result |
+|---|---|
+| Cites that moved a judgment | **1:** REGINALD ML-REG-399 (`AGENTS/REGINALD/workbook/KB.tsv:466`) cites CYB-INC-127 and corrected an input of ML-REG-397. Shared with WALTER SIG-W-20261211-018. GIBBS KB-GIB-025 and HENRY ML-HEN-232 cite my rows but are grades, not moves. DAEDALUS (12/16) also reaches at least one, by a longer chain (ML-REG-416, TERRY's voided KRE card) that I do not claim |
+| Watch rows moved before WALTER | **1 clear:** WAVE-2026-10 row 2, f76f7ef9b5 at 22:55 ET against 72a1d9e9c1 at 23:26 ET, 10/26 |
+| Against the premise | Both counts are thin. WALTER was first on Huntington and on the NemesIIS breaches; VX-CYP-02 was held wrongly from 12/11 to 12/17 |
+| Next R0 date | None is written in this rule. PROME and Will decide whether there is one |
+
 ## R1 — WAVE-2026-10 (PHP2Shell / "Black October"): mechanical or systemic? (per wave)
 
 | Field | Content |
@@ -71,3 +80,5 @@ CISA KEV v2026.10.26 lists both PHP2Shell root CVEs (dateAdded 10/26): row 2 FIR
 | Flip toward the bank channel | Row 3 or row 4 of WAVE-2026-12 moves from its 2026-12-15 NOT-FIRED to FIRED on or before **2027-01-07** (disclosure +30 days). Consequence: P1 REGINALD, GIBBS, SHADE, PROME the same session |
 | Flip toward mechanical-for-banks | At **2027-01-07** rows 3 and 4 are both still NOT-FIRED from that state, each with a dated re-check inside 2026-12-31..2027-01-07. Outside that window = NO-VERDICT. A later fire flips it back |
 | Basis | PROVISIONAL, written by CYPHER 2026-12-15; no gate or prediction is registered on it |
+
+**First re-check 2026-12-17:** rows 3 and 4 NOT-FIRED; no row changed state. This check is outside the 12/31 to 1/07 window, so it does not count toward the mechanical-for-banks flip. Evidence: `research/2026-12-17_r0-and-due-rows/RECORD.md` §4.
