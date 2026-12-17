@@ -210,9 +210,9 @@ NEXT = {
 }
 USD  = r"\s*(?:\$\s*)?(?P<v>(?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2})"
 PCT  = r"\s*(?P<v>\d{1,3}\.\d{2})\s*%"
-# Pool factor, printed to 6 decimals; the figure kept is cut to 4, as it has been since 2026-07.
-# KNOWN, NOT REPAIRED HERE (2026-12-16): the cut lifts 10 of 57 Santander ANL cells by 0.01pp.
-RATE = r"\s*(?P<v>[01]\.\d{4})\d{0,4}"
+# Pool factor, used as printed (6 decimals). Cut to 4 until 2026-12-17, which put 10 of 57
+# Santander ANL cells 0.01pp high.
+RATE = r"\s*(?P<v>[01]\.\d{4,8})"
 
 
 def cell_pattern(figure, issuer):
@@ -914,7 +914,7 @@ def selftest_cells(t):
         base, miss0 = parse(txt, issuer)
         met0, _ = read_exhibit(txt, issuer)
         t(f"{issuer}: the saved exhibit reads clean, every field as typed", not miss0 and set(fields) == set(SPECS[issuer])
-          and all(base[k] == _num(v.strip("$% ")[:6] if k == "pool_factor" else v.strip("$% ")) for k, (_, v) in fields.items()))
+          and all(base[k] == _num(v.strip("$% ")) for k, (_, v) in fields.items()))
         for field, (words, cell) in fields.items():
             i = txt.index(cell, txt.index(words)); num = cell.strip("$% "); pc = "%" if "%" in cell else ""
             forms = [x.format(num + pc) for x in BEFORE + AFTER] + list(NOFIGURE)

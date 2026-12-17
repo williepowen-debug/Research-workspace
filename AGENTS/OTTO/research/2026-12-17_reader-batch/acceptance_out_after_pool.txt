@@ -1,0 +1,173 @@
+/home/willi/Research-workspace/AGENTS/OTTO/research/2026-12-16_sign-repair/run_acceptance.py:41: SyntaxWarning: invalid escape sequence '\s'
+  AFTER = ('return re.compile(figure + r"(?=\s+(?:" + NEXT[issuer] + r"))")', "return re.compile(figure)")    # stop checking what follows the figure
+/home/willi/Research-workspace/AGENTS/OTTO/research/2026-12-16_sign-repair/run_acceptance.py:42: SyntaxWarning: invalid escape sequence '\{'
+  LEFT = [('return r"\{(?P<n>\d+)\}\s*(?i:" + label + r")\s*\{(?P=n)\}"', 'return r"(?i:" + label + r")\s*\{\d+\}"'),   # stop checking what stands before the label
+/home/willi/Research-workspace/AGENTS/OTTO/research/2026-12-16_sign-repair/run_acceptance.py:42: SyntaxWarning: invalid escape sequence '\s'
+  LEFT = [('return r"\{(?P<n>\d+)\}\s*(?i:" + label + r")\s*\{(?P=n)\}"', 'return r"(?i:" + label + r")\s*\{\d+\}"'),   # stop checking what stands before the label
+/home/willi/Research-workspace/AGENTS/OTTO/research/2026-12-16_sign-repair/run_acceptance.py:43: SyntaxWarning: invalid escape sequence '\('
+  ('return r"\(\s*(?P<n>\d+)\s*\)\s*(?i:" + label + r")\s*" + between + r"\(\s*(?P=n)\s*\)"', 'return r"(?i:" + label + r")\s*" + between + r"\(\s*\d+\s*\)"'),
+/home/willi/Research-workspace/AGENTS/OTTO/research/2026-12-16_sign-repair/run_acceptance.py:43: SyntaxWarning: invalid escape sequence '\s'
+  ('return r"\(\s*(?P<n>\d+)\s*\)\s*(?i:" + label + r")\s*" + between + r"\(\s*(?P=n)\s*\)"', 'return r"(?i:" + label + r")\s*" + between + r"\(\s*\d+\s*\)"'),
+/home/willi/Research-workspace/AGENTS/OTTO/research/2026-12-16_sign-repair/run_acceptance.py:44: SyntaxWarning: invalid escape sequence '\s'
+  ('r"Pool\s+Balance\s+Initial Purchase', 'r"Initial Purchase')]
+1. C4: every ledger cell, from the saved exhibits
+      168 rows, 840 metric cells and 504 period/age/miss cells compared, 0 differ, 0 exhibits absent, 0 hash mismatches; ledger sha1 f8f5286b7e91d0a0756f0670e25823cdefef6c06
+  PASS  840 metric cells and 504 others equal the ledger
+2. C1, C2, C5 to C9: the script's own self-test
+  PASS  selftest: 138/138 PASS
+3. C3: each guard disabled in turn; the tests that name it must fail
+  PASS  [the figure must stand directly after the row] off: test of exeter.dq_60plus_direct fails  -> NOT refused: 46, first ['(10.89%)', '( 10.89% )', '$(10.89%)'] reads 40.0
+  PASS  [the figure must stand directly after the row] off: test of exeter.cnl_pct fails  -> NOT refused: 46, first ['(18.36%)', '( 18.36% )', '$(18.36%)'] reads 1.61
+  PASS  [the figure must stand directly after the row] off: test of exeter.ext_rate fails  -> NOT refused: 10, first ['-5.44%', '-$5.44%', '$-5.44%'] reads 5.44
+  PASS  [the figure must stand directly after the row] off: test of exeter.net_loss_period fails  -> NOT refused: 42, first ['(3,960,186.74)', '( 3,960,186.74 )', '$(3,960,186.74)'] reads 128951542.11
+  PASS  [the figure must stand directly after the row] off: test of exeter.beg_balance fails  -> NOT refused: 9, first ['-271,249,252.19', '-$271,249,252.19', '$-271,249,252.19'] reads 271249252.19
+  PASS  [the figure must stand directly after the row] off: test of exeter.liquidated fails  -> NOT refused: 9, first ['-5,639,852.98', '-$5,639,852.98', '$-5,639,852.98'] reads 5639852.98
+  PASS  [the figure must stand directly after the row] off: test of exeter.liq_proceeds fails  -> NOT refused: 42, first ['(1,679,666.24)', '( 1,679,666.24 )', '$(1,679,666.24)'] reads 3960186.74
+  PASS  [the figure must stand directly after the row] off: test of santander.dq_60plus_direct fails  -> NOT refused: 46, first ['(10.09%)', '( 10.09% )', '$(10.09%)'] reads 24.0
+  PASS  [the figure must stand directly after the row] off: test of santander.cum_loss_dollars fails  -> NOT refused: 9, first ['-167,720,297.14', '-$167,720,297.14', '$-167,720,297.14'] reads 167720297.14
+  PASS  [the figure must stand directly after the row] off: test of santander.cnl_stated fails  -> NOT refused: 10, first ['-10.42%', '-$10.42%', '$-10.42%'] reads 10.42
+  PASS  [the figure must stand directly after the row] off: test of santander.net_loss_period fails  -> NOT refused: 9, first ['-3,143,885.16', '-$3,143,885.16', '$-3,143,885.16'] reads 3143885.16
+  PASS  [the figure must stand directly after the row] off: test of santander.initial_pool fails  -> NOT refused: 42, first ['(1,609,643,527.83)', '( 1,609,643,527.83 )', '$(1,609,643,527.83)'] reads 13040090.49
+  PASS  [the figure must stand directly after the row] off: test of santander.pool_factor fails  -> NOT refused: 42, first ['(0.250289)', '( 0.250289 )', '$(0.250289)'] reads 0.212426
+  PASS  [the figure must stand directly after the row] off: test of bridgecrest.dq_60plus_direct fails  -> NOT refused: 46, first ['(16.67%)', '( 16.67% )', '$(16.67%)'] reads 22.83
+  PASS  [the figure must stand directly after the row] off: test of bridgecrest.cum_loss_dollars fails  -> NOT refused: 42, first ['(187,127,770.95)', '( 187,127,770.95 )', '$(187,127,770.95)'] reads 64170418.27
+  PASS  [the figure must stand directly after the row] off: test of bridgecrest.original_pool fails  -> NOT refused: 42, first ['(700,000,143.00)', '( 700,000,143.00 )', '$(700,000,143.00)'] reads 47311087.1
+  PASS  [the figure must stand directly after the row] off: test of bridgecrest.net_loss_period fails  -> NOT refused: 42, first ['(4,962,038.63)', '( 4,962,038.63 )', '$(4,962,038.63)'] reads 187127770.95
+  PASS  [the figure must stand directly after the row] off: test of bridgecrest.pool_balance fails  -> NOT refused: 42, first ['(239,829,137.48)', '( 239,829,137.48 )', '$(239,829,137.48)'] reads 0.0
+  PASS  [the figure must stand directly after the row] off: test of bridgecrest.ext_balance fails  -> NOT refused: 42, first ['(11,307,966.73)', '( 11,307,966.73 )', '$(11,307,966.73)'] reads 239829137.48
+  PASS  [what follows the figure] off: test of exeter.dq_60plus_direct fails  -> NOT refused: 18, first ['10.89%-', '10.89% -', '10.89% −'] reads 10.89
+  PASS  [what follows the figure] off: cut-off test of exeter.dq_60plus_direct fails
+  PASS  [what follows the figure] off: test of exeter.cnl_pct fails  -> NOT refused: 18, first ['18.36%-', '18.36% -', '18.36% −'] reads 18.36
+  PASS  [what follows the figure] off: cut-off test of exeter.cnl_pct fails
+  PASS  [what follows the figure] off: test of exeter.ext_rate fails  -> NOT refused: 18, first ['5.44%-', '5.44% -', '5.44% −'] reads 5.44
+  PASS  [what follows the figure] off: cut-off test of exeter.ext_rate fails
+  PASS  [what follows the figure] off: test of exeter.net_loss_period fails  -> NOT refused: 18, first ['3,960,186.74-', '3,960,186.74 -', '3,960,186.74 −'] reads 3960186.74
+  PASS  [what follows the figure] off: cut-off test of exeter.net_loss_period fails
+  PASS  [what follows the figure] off: test of exeter.beg_balance fails  -> NOT refused: 18, first ['271,249,252.19-', '271,249,252.19 -', '271,249,252.19 −'] reads 271249252.19
+  PASS  [what follows the figure] off: cut-off test of exeter.beg_balance fails
+  PASS  [what follows the figure] off: test of exeter.liquidated fails  -> NOT refused: 18, first ['5,639,852.98-', '5,639,852.98 -', '5,639,852.98 −'] reads 5639852.98
+  PASS  [what follows the figure] off: cut-off test of exeter.liquidated fails
+  PASS  [what follows the figure] off: test of exeter.liq_proceeds fails  -> NOT refused: 18, first ['1,679,666.24-', '1,679,666.24 -', '1,679,666.24 −'] reads 1679666.24
+  PASS  [what follows the figure] off: cut-off test of exeter.liq_proceeds fails
+  PASS  [what follows the figure] off: test of santander.dq_60plus_direct fails  -> NOT refused: 18, first ['10.09%-', '10.09% -', '10.09% −'] reads 10.09
+  PASS  [what follows the figure] off: cut-off test of santander.dq_60plus_direct fails
+  PASS  [what follows the figure] off: test of santander.cum_loss_dollars fails  -> NOT refused: 18, first ['167,720,297.14-', '167,720,297.14 -', '167,720,297.14 −'] reads 167720297.14
+  PASS  [what follows the figure] off: cut-off test of santander.cum_loss_dollars fails
+  PASS  [what follows the figure] off: test of santander.cnl_stated fails  -> NOT refused: 18, first ['10.42%-', '10.42% -', '10.42% −'] reads 10.42
+  PASS  [what follows the figure] off: cut-off test of santander.cnl_stated fails
+  PASS  [what follows the figure] off: test of santander.net_loss_period fails  -> NOT refused: 18, first ['3,143,885.16-', '3,143,885.16 -', '3,143,885.16 −'] reads 3143885.16
+  PASS  [what follows the figure] off: cut-off test of santander.net_loss_period fails
+  PASS  [what follows the figure] off: test of santander.initial_pool fails  -> NOT refused: 18, first ['1,609,643,527.83-', '1,609,643,527.83 -', '1,609,643,527.83 −'] reads 1609643527.83
+  PASS  [what follows the figure] off: cut-off test of santander.initial_pool fails
+  PASS  [what follows the figure] off: test of santander.pool_factor fails  -> NOT refused: 18, first ['0.250289-', '0.250289 -', '0.250289 −'] reads 0.250289
+  PASS  [what follows the figure] off: cut-off test of santander.pool_factor fails
+  PASS  [what follows the figure] off: test of bridgecrest.dq_60plus_direct fails  -> NOT refused: 18, first ['16.67%-', '16.67% -', '16.67% −'] reads 16.67
+  PASS  [what follows the figure] off: cut-off test of bridgecrest.dq_60plus_direct fails
+  PASS  [what follows the figure] off: test of bridgecrest.cum_loss_dollars fails  -> NOT refused: 18, first ['187,127,770.95-', '187,127,770.95 -', '187,127,770.95 −'] reads 187127770.95
+  PASS  [what follows the figure] off: cut-off test of bridgecrest.cum_loss_dollars fails
+  PASS  [what follows the figure] off: test of bridgecrest.original_pool fails  -> NOT refused: 18, first ['700,000,143.00-', '700,000,143.00 -', '700,000,143.00 −'] reads 700000143.0
+  PASS  [what follows the figure] off: cut-off test of bridgecrest.original_pool fails
+  PASS  [what follows the figure] off: test of bridgecrest.net_loss_period fails  -> NOT refused: 18, first ['4,962,038.63-', '4,962,038.63 -', '4,962,038.63 −'] reads 4962038.63
+  PASS  [what follows the figure] off: cut-off test of bridgecrest.net_loss_period fails
+  PASS  [what follows the figure] off: test of bridgecrest.pool_balance fails  -> NOT refused: 18, first ['239,829,137.48-', '239,829,137.48 -', '239,829,137.48 −'] reads 239829137.48
+  PASS  [what follows the figure] off: cut-off test of bridgecrest.pool_balance fails
+  PASS  [what follows the figure] off: test of bridgecrest.ext_balance fails  -> NOT refused: 18, first ['11,307,966.73-', '11,307,966.73 -', '11,307,966.73 −'] reads 11307966.73
+  PASS  [what follows the figure] off: cut-off test of bridgecrest.ext_balance fails
+  PASS  [the line number before the label] off: test of exeter.dq_60plus_direct fails  -> FAILED [('Prior period', 'current row intact', None), ('Prior period', 'current row relabelled', 20.89)]
+  PASS  [the line number before the label] off: test of exeter.cnl_pct fails  -> FAILED [('Prior period', 'current row intact', None), ('Prior period', 'current row relabelled', 28.36)]
+  PASS  [the line number before the label] off: test of exeter.ext_rate fails  -> FAILED [('Prior period', 'current row intact', None), ('Prior period', 'current row relabelled', 1.44)]
+  PASS  [the line number before the label] off: test of exeter.net_loss_period fails  -> FAILED [('Prior period', 'current row intact', None), ('Prior period', 'current row relabelled', 1960186.74)]
+  PASS  [the line number before the label] off: test of exeter.beg_balance fails  -> FAILED [('Prior period', 'current row intact', None), ('Prior period', 'current row relabelled', 171249252.19)]
+  PASS  [the line number before the label] off: test of exeter.liquidated fails  -> FAILED [('Prior period', 'current row intact', None), ('Prior period', 'current row relabelled', 1639852.98)]
+  PASS  [the line number before the label] off: test of exeter.liq_proceeds fails  -> FAILED [('Prior period', 'current row intact', None), ('Prior period', 'current row relabelled', 2679666.24)]
+  PASS  [the line number before the label] off: test of santander.dq_60plus_direct fails  -> FAILED [('Prior period', 'current row intact', None), ('Prior period', 'current row relabelled', 20.09)]
+  PASS  [the line number before the label] off: test of santander.cum_loss_dollars fails  -> FAILED [('Prior period', 'current row intact', None), ('Prior period', 'current row relabelled', 267720297.14)]
+  PASS  [the line number before the label] off: test of santander.cnl_stated fails  -> FAILED [('Prior period', 'current row intact', None), ('Prior period', 'current row relabelled', 20.42)]
+  PASS  [the line number before the label] off: test of santander.net_loss_period fails  -> FAILED [('Prior period', 'current row intact', None), ('Prior period', 'current row relabelled', 1143885.16)]
+  PASS  [the line number before the label] off: test of santander.initial_pool fails  -> FAILED [('Prior period', 'current row intact', None), ('Prior period', 'current row relabelled', 2609643527.83)]
+  PASS  [the line number before the label] off: test of santander.pool_factor fails  -> FAILED [('Prior period', 'current row intact', None), ('Prior period', 'current row relabelled', 1.250289)]
+  PASS  [the line number before the label] off: test of bridgecrest.dq_60plus_direct fails  -> FAILED [('Prior period', 'current row intact', None), ('Prior period', 'current row relabelled', 26.67)]
+  PASS  [the line number before the label] off: test of bridgecrest.cum_loss_dollars fails  -> FAILED [('Prior period', 'current row intact', None), ('Prior period', 'current row relabelled', 287127770.95)]
+  PASS  [the line number before the label] off: test of bridgecrest.original_pool fails  -> FAILED [('Prior period', 'current row intact', None), ('Prior period', 'current row relabelled', 100000143.0)]
+  PASS  [the line number before the label] off: test of bridgecrest.net_loss_period fails  -> FAILED [('Prior period', 'current row intact', None), ('Prior period', 'current row relabelled', 1962038.63)]
+  PASS  [the line number before the label] off: test of bridgecrest.pool_balance fails  -> FAILED [('Prior period', 'current row intact', None), ('Prior period', 'current row relabelled', 139829137.48)]
+  PASS  [the line number before the label] off: test of bridgecrest.ext_balance fails  -> FAILED [('Prior period', 'current row intact', None), ('Prior period', 'current row relabelled', 21307966.73)]
+  PASS  [conflict] off: 'two different closing values' fails  (1 failed)
+  PASS  [ceiling] off: 'backstop:' fails  (6 failed)
+  PASS  [named] off: 'a zero denominator' fails  (1 failed)
+  PASS  [rival] off: 'same-day filing from ANOTHER agent' fails  (1 failed)
+  PASS  [keep] off: 'same filing re-read with a blank' fails  (4 failed)
+  PASS  [changed] off: 'same filing, changed figure: listed' fails  (3 failed)
+  PASS  [ceilings] off: 'the five ceiling values' fails  (1 failed)
+  PASS  [decode] off: 'a minus sent as the single byte' fails  (2 failed)
+  PASS  [invalid] off: 'and a figure it held that a clean re-read changes' fails  (1 failed)
+  PASS  [invalid2] off: 'but a figure it held and lost is listed' fails  (1 failed)
+  PASS  [partial] off: 'a NEW row with a named miss' fails  (1 failed)
+4. Earlier versions on the same planted cells: e4bbfed05b (first read) and 27ac16384b (second read)
+      e4bbfed05b exeter.dq_60plus_direct: 34 of 34 unreadable prints read as a figure, e.g. '(10.89%)' reads 40.0
+      e4bbfed05b exeter.cnl_pct: 23 of 34 unreadable prints read as a figure, e.g. '[18.36%]' reads 18.36
+      e4bbfed05b exeter.ext_rate: 23 of 34 unreadable prints read as a figure, e.g. '[5.44%]' reads 5.44
+      e4bbfed05b exeter.net_loss_period: 23 of 34 unreadable prints read as a figure, e.g. '[3,960,186.74]' reads 3960186.74
+      e4bbfed05b exeter.beg_balance: 34 of 34 unreadable prints read as a figure, e.g. '(271,249,252.19)' reads 271249252.19
+      e4bbfed05b exeter.liquidated: 23 of 34 unreadable prints read as a figure, e.g. '[5,639,852.98]' reads 5639852.98
+      e4bbfed05b exeter.liq_proceeds: 23 of 34 unreadable prints read as a figure, e.g. '[1,679,666.24]' reads 1679666.24
+      e4bbfed05b santander.dq_60plus_direct: 18 of 34 unreadable prints read as a figure, e.g. '10.09%-' reads 10.09
+      e4bbfed05b santander.cum_loss_dollars: 23 of 34 unreadable prints read as a figure, e.g. '[167,720,297.14]' reads 167720297.14
+      e4bbfed05b santander.cnl_stated: 18 of 34 unreadable prints read as a figure, e.g. '10.42%-' reads 10.42
+      e4bbfed05b santander.net_loss_period: 23 of 34 unreadable prints read as a figure, e.g. '[3,143,885.16]' reads 3143885.16
+      e4bbfed05b santander.initial_pool: 18 of 34 unreadable prints read as a figure, e.g. '1,609,643,527.83-' reads 1609643527.83
+      e4bbfed05b santander.pool_factor: 23 of 34 unreadable prints read as a figure, e.g. '[0.250289]' reads 0.2502
+      e4bbfed05b bridgecrest.dq_60plus_direct: 23 of 34 unreadable prints read as a figure, e.g. '[16.67%]' reads 16.67
+      e4bbfed05b bridgecrest.cum_loss_dollars: 28 of 34 unreadable prints read as a figure, e.g. '(187,127,770.95)' reads 266545196.63
+      e4bbfed05b bridgecrest.original_pool: 28 of 34 unreadable prints read as a figure, e.g. '(700,000,143.00)' reads 32.73
+      e4bbfed05b bridgecrest.net_loss_period: 28 of 34 unreadable prints read as a figure, e.g. '(4,962,038.63)' reads 187127770.95
+      e4bbfed05b bridgecrest.pool_balance: 28 of 34 unreadable prints read as a figure, e.g. '(239,829,137.48)' reads 0.0
+      e4bbfed05b bridgecrest.ext_balance: 28 of 34 unreadable prints read as a figure, e.g. '(11,307,966.73)' reads 13257.0
+  PASS  e4bbfed05b misreads 469 of 646; this version 0 (section 2)
+      27ac16384b exeter.dq_60plus_direct: 7 of 34 unreadable prints read as a figure, e.g. '10.89% CREDIT' reads 10.89
+      27ac16384b exeter.cnl_pct: 7 of 34 unreadable prints read as a figure, e.g. '18.36% CREDIT' reads 18.36
+      27ac16384b exeter.ext_rate: 7 of 34 unreadable prints read as a figure, e.g. '5.44% CREDIT' reads 5.44
+      27ac16384b exeter.net_loss_period: 7 of 34 unreadable prints read as a figure, e.g. '3,960,186.74 CREDIT' reads 3960186.74
+      27ac16384b exeter.beg_balance: 7 of 34 unreadable prints read as a figure, e.g. '271,249,252.19 CREDIT' reads 271249252.19
+      27ac16384b exeter.liquidated: 7 of 34 unreadable prints read as a figure, e.g. '5,639,852.98 CREDIT' reads 5639852.98
+      27ac16384b exeter.liq_proceeds: 7 of 34 unreadable prints read as a figure, e.g. '1,679,666.24 CREDIT' reads 1679666.24
+      27ac16384b santander.dq_60plus_direct: 7 of 34 unreadable prints read as a figure, e.g. '10.09% CREDIT' reads 10.09
+      27ac16384b santander.cum_loss_dollars: 7 of 34 unreadable prints read as a figure, e.g. '167,720,297.14 CREDIT' reads 167720297.14
+      27ac16384b santander.cnl_stated: 7 of 34 unreadable prints read as a figure, e.g. '10.42% CREDIT' reads 10.42
+      27ac16384b santander.net_loss_period: 7 of 34 unreadable prints read as a figure, e.g. '3,143,885.16 CREDIT' reads 3143885.16
+      27ac16384b santander.initial_pool: 7 of 34 unreadable prints read as a figure, e.g. '1,609,643,527.83 CREDIT' reads 1609643527.83
+      27ac16384b santander.pool_factor: 7 of 34 unreadable prints read as a figure, e.g. '0.250289 CREDIT' reads 0.2502
+      27ac16384b bridgecrest.dq_60plus_direct: 7 of 34 unreadable prints read as a figure, e.g. '16.67% CREDIT' reads 16.67
+      27ac16384b bridgecrest.cum_loss_dollars: 7 of 34 unreadable prints read as a figure, e.g. '187,127,770.95 CREDIT' reads 187127770.95
+      27ac16384b bridgecrest.original_pool: 7 of 34 unreadable prints read as a figure, e.g. '700,000,143.00 CREDIT' reads 700000143.0
+      27ac16384b bridgecrest.net_loss_period: 7 of 34 unreadable prints read as a figure, e.g. '4,962,038.63 CREDIT' reads 4962038.63
+      27ac16384b bridgecrest.pool_balance: 7 of 34 unreadable prints read as a figure, e.g. '239,829,137.48 CREDIT' reads 239829137.48
+      27ac16384b bridgecrest.ext_balance: 7 of 34 unreadable prints read as a figure, e.g. '11,307,966.73 CREDIT' reads 11307966.73
+  PASS  27ac16384b misreads 133 of 646; this version 0 (section 2)
+5. C6, C8 to C10: main() end to end on a copy of the ledger, controls run for real from the archive
+  PASS  clean re-read: code 0, row identical  rc=0
+  PASS  reader's finding 1, same filing: code 3, earlier row whole, print shown  rc=3
+  PASS    same, a NEW month: loss rate blank, OK-PARTIAL, code 3  rc=3 miss=net_loss_period-cell-refused[$ (4,754,697.17 )]
+  PASS    then read clean: the figure replaces the blank  rc=3
+  PASS    and once more: nothing listed, code 0  rc=0
+  PASS  backstop alone, forward search back on: the neighbour's number is refused  miss=anl_pct-implausible[1004.98, bound 0 to 55]
+  NOTE  both cell guards off: anl_pct reads 24.9, code 0; the backstop does not see a lost sign on an ordinary-sized figure
+  PASS  reader's finding 4: 60+ rate unreadable, 10.09 kept, not 9.43  rc=3
+  PASS  same filing, changed figure: replaced and listed, code 3  rc=3
+  PASS  later ordinary 10-D, same period: listed with its form, code 3  rc=3
+  PASS  amendment with a blank: the blank stands and is listed, code 3  rc=3
+  PASS  same day, another agent: earlier row kept, listed, code 3  rc=3
+  PASS  control fails on a new month: INVALID row listed, code 3 (was 0)  rc=3
+  PASS  dry run, clean: code 0  rc=0
+  PASS  dry run, a refused figure: code 3  rc=3
+  PASS  live run, nothing readable: row not touched, NOT READ listed, code 3  rc=3
+  PASS  D5: an INVALID row's 9.99, then a clean read: replaced, listed, code 3  rc=3
+  PASS    an INVALID row's figure lost on the re-read: blank written, listed, code 3  rc=3
+  PASS    an INVALID row with the same figures: validated, code 0  rc=0
+  PASS  D7: byte 0x96 before the figure, through the script's own fetch(): loss rate blank, named  miss=['net_loss_period-cell-refused[$ –4,754,697.17 (]']
+  PASS  dry run, nothing readable: code 3 (was 0)  rc=3
+  PASS  blank amendment plus an age defect: code 2, nothing written, no 'BLANK WRITTEN' line  rc=2
+  PASS  a crash while writing is Python's code 1, never 3
+  PASS  the real ledger file is byte-identical  sha1 f8f5286b7e91d0a0756f0670e25823cdefef6c06
+
+ALL PASS
