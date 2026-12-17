@@ -1732,3 +1732,14 @@ date	instrument	value	unit	source	pulled_at	notes
 2026-12-16	datong_q	20200	m3_s	CJH-DATONG-Q	2026-12-15 17:26 ET	06:00 CST 12/16
 2026-12-14	mead_elev	1041.86	ft	USBR-921-49	2026-12-15 17:26 ET	csv tail
 2026-12-14	hoover_total_release	7639.21	cfs	USBR-921-42	2026-12-15 17:26 ET	daily mean; instrument adopted 12/15 (owed #19)
+2026-12-16	mead_elev	1041.88	ft	USBR-921-49	2026-12-17 13:11 ET	csv tail
+2026-12-16	powell_elev	3541.92	ft	USBR-919-49	2026-12-17 13:11 ET	csv tail
+2027-07-31	mead_24ms_proj_min12	1017.06	ft	USBR-24MS-DEC26-MP6	2026-12-17 13:11 ET	Most Probable 6 maf; 12-month minimum month-end; December 2026 vintage; 7 maf scenario 1023.54 [June]
+2027-04-30	mead_24ms_proj_apr	1028.64	ft	USBR-24MS-DEC26-MP6	2026-12-17 13:11 ET	first month-end at or below 1,035 in this study; same in the 7 maf scenario
+2026-12-17	sanford_stage	8.63	ft	NWPS-SNFF1	2026-12-17 13:11 ET	16:30Z provisional; fc (13:47Z) max 8.8 on 12/24
+2026-12-17	memphis_stage	14.5	ft	NWPS-MEMT1	2026-12-17 13:11 ET	17:00Z provisional; fc (16:14Z) 6.6 on 12/28, 1.4 on 12/31
+2026-12-16	kaub_stage	198	cm	WSV-PEGELONLINE	2026-12-17 13:11 ET	BASIS=DAILY_MEAN local day n=96; unrounded 198.00
+2026-12-16	duisburg_ruhrort_stage	421	cm	WSV-PEGELONLINE	2026-12-17 13:11 ET	BASIS=DAILY_MEAN local day n=96; unrounded 421.09
+2026-12-15	usda_barge_rate_pct	509.7222	pct_of_1976_tariff	USDA-AMS-deqi-uken	2026-12-17 13:11 ET	St. Louis; = $20.34/ton (benchmark 3.99)
+2026-12-15	usdm_conus_d1d4	32.67	pct	USDM-API-CONUS	2026-12-17 13:11 ET	CONUS; mapDate 2026-12-15
+2026-12-15	usdm_conus_d4	1.59	pct	USDM-API-CONUS	2026-12-17 13:11 ET	CONUS; mapDate 2026-12-15

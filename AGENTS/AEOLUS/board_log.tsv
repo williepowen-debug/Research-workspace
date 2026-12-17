@@ -205,3 +205,9 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-15T11:48ET	SIG-W-20261215-010	noted	INBOX_WALTER	Correction of 006 (High Springs flood stage 35, not 33). Never used here; receipt COR-20261215-10 NO-OP.
 2026-12-15T11:48ET	SIG-W-20261215-015	noted	INBOX_WALTER	FL midday: Fort White 25.2, High Springs 36.2, Holder 34.6, all lowered; seven new SW FL and Steinhatchee warnings = CORAL's. Sanford 8.8 (alert text) vs 9.0 (gauge service): my read uses the gauge service, KB-AEO-405.
 2026-12-15T18:10ET	SIG-W-20261215-024	noted	INBOX_WALTER	FL evening rivers: St. Marys 15.5 Thu, Peace at Arcadia 12.6 Fri (13.0 floods several dozen homes); CORAL's. KB-AEO-420.
+2026-12-17T13:11ET	SIG-W-20261216-002	noted	INBOX_WALTER	FL rivers morning; superseded by 20261217-008. Read into KB-AEO-424.
+2026-12-17T13:11ET	SIG-W-20261216-006	noted	INBOX_WALTER	FL rivers 11:09 ET; superseded by 20261217-008. CORAL action.
+2026-12-17T13:11ET	SIG-W-20261216-022	noted	INBOX_WALTER	FL rivers 15:54 ET; Rerdell warning. CORAL action.
+2026-12-17T13:11ET	SIG-W-20261216-027	acted	INBOX_WALTER	Row 4, Panama transit cap headline: one search, gCaptain 12/15; logged KB-AEO-427, ungraded, no ACP advisory found.
+2026-12-17T13:11ET	SIG-W-20261216-031	noted	INBOX_WALTER	FL rivers late evening; superseded by 20261217-008.
+2026-12-17T13:11ET	SIG-W-20261217-008	acted	INBOX_WALTER	Gauges and alerts re-read at source: same Sanford, Astor, Cocoa; Broward warning extended to 14:00 ET, 4-5 in. KB-AEO-424.

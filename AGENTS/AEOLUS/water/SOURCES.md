@@ -109,7 +109,7 @@ curl -sL "https://www.usbr.gov/uc/water/crsp/studies/index.html" | grep -oiE 'hr
 # Current-month Lower Colorado copy (Mead + Powell in one file):
 curl -sL "https://www.usbr.gov/lc/region/g4000/24mo.pdf" -o 24mo.pdf
 ```
-⚠️ **Aug-2026 = TWO files** `24Month_08_6.pdf` / `24Month_08_7.pdf` (6 / 7 maf release). ⚠️ `24mo.pdf` served the JULY study on 8/27 — **check the title line.**
+⚠️ **Aug-2026 = TWO files** `24Month_08_6.pdf` / `24Month_08_7.pdf` (6 / 7 maf release). 🔴 **Since then every month is `24Month_<MM>_6.pdf` / `_7.pdf`: check those two names first.** `24Month_<MM>.pdf` without the suffix is LAST YEAR's study, and `DECyy.pdf` on the LC archive posts later (404 on 12/17). Missing this made me report the December study as unposted 1 h 43 min after it went up (KB-428). ⚠️ `24mo.pdf` served the JULY study on 8/27 — **check the title line.**
 **Read:** anchor on an ACTUAL (Mead 2025-12-31 = **1062.24**), end-of-month, verify ≥6 months; 🔴 **READ THE PATH** — "at any point" grades on the window MINIMUM (L-36).
 **Aug-2026:** Powell release **7.48→6.00 maf** · Powell below **3,510 ft** in WY2027 · Mead Dec-2026 **1,034.74 ft** (< binding 1,035).
 

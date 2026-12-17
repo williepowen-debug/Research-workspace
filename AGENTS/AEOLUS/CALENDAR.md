@@ -74,8 +74,9 @@ The successor regime to the 2007 Interim Guidelines — governs Lake Powell + La
 | **🔴 2026-12-08** | **MWD board item 8-7, Lower Basin Interim Operating Plan Agreement 2027-28: CONDITIONAL authority to execute** (21-6461, retitled 12/04, board letter posted 12/04, KB-363; closed session 8-1 unnamed litigation) | C6 | confirmed (Legistar re-read 12/05) | **read the vote the same day or next session; packet TERRY, WATT, PROME** · ✅ **HELD 12/08: board voted a conditional 818,000 AF contribution (MWD release 12/09, KB-371); Legistar record unreadable (stopped 12/10)** |
 | **2026-12-10** | *Nevada v. Burgum* federal answer · CPC ENSO discussion · WASDE (C2 both bands) · AEO-14 grade | C6 · ENSO · C2 · C3 | confirmed (ECF 34 relayed; CPC; USDA; DOCKET L1013) | four reads; court text blocked, press only · **12/10 09:09 ET: AEO-14 ✅ graded MISS (KB-370); CPC ENSO read (KB-372); WASDE 12:00 ET and the federal answer NOT read this session** |
 | **2026-12-11 (backstop 12/18)** | AEO-18 grade: MWD board vote on item 8-7, **graded on MWD's Board Summary Report for 12/08 (WQ-882 RULED C 12/10; Legistar blocked)** | C6 | registered 11/24 (WQ-741 A) | ✅ **GRADED HIT 2026-12-13** on the Board Summary Report (posted 12/11), item 8-7 conditional authority to execute (KB-AEO-401) |
-| **~2026-12-15** | December 24-Month Study | C6 | estimated (November's was dated 11/16) | leg 2 + AEO-10; scan every month for the minimum |
-| **2026-12-17** | CPC seasonal outlook (JFM) | C3 · C4 | confirmed (CPC) | temperature and rain points |
+| **2026-12-15** | December 24-Month Study | C6 | posted 15:34 ET 12/15 | ✅ graded 12/17: min 1,017.06, leg 2 NOT FIRED (KB-421) |
+| **~2027-01-15** | January 24-Month Study (`24Month_01_6.pdf`) | C6 | estimated | leg 2; end-April against 1,035; scan every month for the minimum |
+| **2026-12-17** | CPC seasonal outlook (JFM) | C3 · C4 | confirmed (CPC) | ✅ read 12/17 (KB-423); next ~2027-01-21 |
 | ~~2026-12-20~~ | **SUPERSEDED 11/24 (WQ-743 A): AEO-17 now reads at the first OND print, NO-VERDICT backstop 2027-01-20.** Old text: ⚠️ **AEO-17 registered cutoff.** The instrument (RONI OND) is expected **~early January 2027** (KB-285, estimated: the file prints about 5 days after a season ends), so on the letter no row by 12/20 = NO-VERDICT. The earlier "~12/7" expectation was wrong | ENSO | cutoff registered · print estimated | **unresolved discrepancy; D:L1205 governs; registered terms unchanged here** |
 | **2026-12-21** | End of the 11/23 NWPS Memphis run (−7.8 ft) | C5 | forecast | compare, no grade |
 | **2026-12-22 → 25** | King tides (Coastal Commission 12/23–25; NorCal also 12/22). SF astronomical 7.18 ft MLLW on 12/24 vs 7.02 on 11/25; **re-read 12/15: excess has shrunk to ~+0.8 at high tide ≈ 8.0 before any storm, record 8.66 (KB-410; was ~+1.2 and 8.4, KB-328)** | C4 | confirmed (CO-OPS predictions, KB-313) | alerts + gauges |
@@ -88,6 +89,7 @@ The successor regime to the 2007 Interim Guidelines — governs Lake Powell + La
 | **2027-01-15 · 03-01 · 03-15 · 04-30** | AEO-03 · AEO-08 · AEO-07 · AEO-12 resolve | C1 · C3 · C5 | registered | grade |
 | **~late Feb 2027** | SA CEC first 2027 forecast | C2 | estimated | AEO-13 lead read |
 | **~2027-03-10 (backstop 04/15)** | AEO-19 grade: Florida Dec–Feb rain vs 9.78 in, first NCEI climdiv release with Feb 2027 | C4 · ENSO | registered 11/24 (WQ-741 A) | grade on first release; packet CORAL |
+| **2027-07-15 → 08-31** | Summer cooling band window (first possible reading 7/15) | C3 | confirmed (charter, WQ-924 A) | grade daily windows; contribution ends after 8/31 |
 | **EACH SESSION** | C5 →5 test (Kaub ≤40 AND Duisburg ≤180, 3 complete days) · alerts command | C5 · C4 | charter | not fired since the window ending 11/13 |
 | **Thursdays 10:30 ET** | EIA gas storage (BRENT's) · GTR barge rates | C3 · C5 | weekly; holiday weeks shift | context only |
 

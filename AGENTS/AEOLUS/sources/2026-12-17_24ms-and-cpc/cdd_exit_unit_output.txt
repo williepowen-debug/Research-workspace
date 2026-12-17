@@ -1,0 +1,13 @@
+10 22 of 46 
+15 9 of 46 [1983, 1988, 1995, 2006, 2007, 2011, 2012, 2016, 2024]
+20 1 of 46 [1988]
+2026 max (datetime.date(2026, 8, 31), 11.87214611872145)
+1983 first orange 1983-08-27 15.02 exit consecutive None exit cumulative None
+1988 first orange 1988-08-04 15.57 exit consecutive None exit cumulative None
+1995 first orange 1995-08-18 15.73 exit consecutive None exit cumulative None
+2006 first orange 2006-08-06 16.42 exit consecutive 2006-08-28 exit cumulative 2006-08-28
+2007 first orange 2007-08-31 15.13 exit consecutive None exit cumulative None
+2011 first orange 2011-07-30 15.34 exit consecutive None exit cumulative None
+2012 first orange 2012-07-15 16.92 exit consecutive 2012-08-20 exit cumulative 2012-08-20
+2016 first orange 2016-08-14 15.60 exit consecutive None exit cumulative None
+2024 first orange 2024-07-15 18.26 exit consecutive 2024-07-25 exit cumulative 2024-07-25

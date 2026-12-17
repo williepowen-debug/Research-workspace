@@ -8,7 +8,17 @@
 **Maintain first-class tracking on MAJOR RIVER water shortages — especially where they affect SHIPPING / TRADE.** Will confirmed C6 water stays inside AEOLUS (no standalone agent for now) AND named the river→navigation→freight nexus as a priority. Coverage split: **C5 = river NAVIGATION→freight** (Rhine, Mississippi/Ohio; the "affects shipping/trade" leg; current score in STATUS); **C6 = water ALLOCATION** (Colorado reservoirs/shortage-tiers/hydropower). Keep a standing scan on the major navigable trade rivers: **Rhine, Mississippi/Ohio, Yangtze, Danube, Paraná** + Panama chokepoint. An empty river read is a gap to close (the #1 guard applies to this watch).
 *(August trade lines resolved 8/12 → `archive/SCRATCH_ARCHIVE_2026-11-23_august-trade-lines.md`. No live trade instruction stands here; TRADE.md row 1 = not armed.)*
 
-## 🔴 NEXT SESSION — START HERE (2026-12-15 17:27 ET, owed register worked on Will's word, Claude Code Opus 5.5)
+## 🔴 NEXT SESSION — START HERE (2026-12-17 13:12 ET, PROME wake D:L1647, session prome-8fb, Claude Code Opus 5.5)
+
+1. **~12/21:** last West Coast tide read before 12/23–25, with the NWS forecast: `sources/2026-12-15_owed-items/westcoast_residual_dec24.py` (change its two week windows). View in KB-410.
+2. **12/30:** C3 winter window opens, `scripts/c3_winter_grade.py <cache dir>` each session. **12/31:** AEO-02 and AEO-10 (Mead 6.88 ft clear on 12/16).
+3. **1/1:** Colorado agreement band RED if unsigned; Gatún; reinsurance renewal. Swiss Re preliminary ~12/20.
+4. **~1/15:** January 24-Month Study. Check `24Month_01_6.pdf` first, then the title page (KB-428: I missed December's for 1 h 43 min). Compare end-April with 1,028.64. Next CPC seasonal ~1/21.
+5. Summer band is in the charter (KB-425); nothing to grade before July 15. Charter 49,219 of 50,000 B: move history out before adding anything.
+6. St. Johns: re-read only on a Sanford forecast above 9.0 or 3+ in of basin rain in the midweek trough (12/23–24). Panama: look for an ACP advisory cutting slots to 32 (KB-427).
+Domains spawned: none (reads done directly; logs in water/ and regime/).
+
+## (prior) NEXT SESSION — START HERE (2026-12-15 17:27 ET, owed register worked on Will's word, Claude Code Opus 5.5)
 
 1. **Thu 12/17:** December 24-Month Study (re-grade C6 leg 2 and AEO-10) and the CPC outlook. Not posted 17:17 ET 12/15.
 2. **~12/21:** last West Coast tide read before 12/23–25, with the NWS forecast: `sources/2026-12-15_owed-items/westcoast_residual_dec24.py` (change its two week windows). Today's view in KB-410.
@@ -37,16 +47,8 @@ Domains spawned this session: none (reads done directly; logs in water/, regime/
 5. Still carried: DAEDALUS exit-leg re-key (needs a brief that allows rule changes); hurricane #13; water #19; CDD re-spec.
 Domains spawned this session: none (reads done directly; logs in water/).
 
-## (prior) NEXT SESSION — START HERE (2026-12-11 11:2x ET close, PROME due-row wake D:L1259, session prome-5b, Claude Code Opus 5.5)
-
-1. **AEO-18 still ungraded:** MWD's December Board Summary Report not posted at 11:14 ET 12/11 (board page lists only November's; KB-397). Re-look each session; NO-VERDICT on 12/18 if absent or no item 8-7 sentence. Never Legistar.
-2. **St. Johns (#24):** Sanford 8.63 / DeLand 6.20 / Astor 4.08 [15:30Z 12/11], all major, falling; **2–4 in (locally 6) Sun night 12/13 to Tue 12/15** (NWS MLB). Read Monday's SERFC forecast (today's likely lacks that rain). Forward view: no line this weekend; Sanford 9.5 by 12/28 ~10% (KB-400). Packet CORAL sent. CORAL ledger row D:L1399 is 12/16.
-3. Memphis +12.92 [12/11] rising, fc crest 15.4 on 12/14 (KB-399); *Nevada v. Burgum* answer not found (public RECAP nothing after ECF 35; KB-398). Done 12/10 already: WASDE (KB-377), Memphis C5 3→2 (KB-378), Burgum search (KB-379).
-4. Still carried: DAEDALUS exit-leg re-key (needs a brief that allows rule changes); December 24MS ~12/15; CPC 12/17; West Coast residual by 12/22; Swiss Re prelim ~mid-Dec.
-5. domain_log_check flags wildfire/ for KB-400 (C4 tag = flood leg, logged in water/): checked, same as 12/10. SCRATCH 12/02 block can rotate next pass.
-Domains spawned this session: none (reads done directly; logs in water/).
-
 ### ⬇️ ROTATED — history lives in `archive/`
+- `archive/SCRATCH_ARCHIVE_2026-12-17_12-11-block.md` — the 12/11 pickup block, verbatim (rotated 12/17).
 - `archive/SCRATCH_ARCHIVE_2026-12-15b_12-10-evening-blocks.md` — the 12/10 17:0x and 16:0x pickup blocks, verbatim (rotated 12/15 evening).
 - `archive/SCRATCH_ARCHIVE_2026-12-15_12-10-noon-and-morning-blocks.md` — the 12/10 12:5x and 09:09 pickup blocks, verbatim (rotated 12/15).
 - `archive/SCRATCH_ARCHIVE_2026-12-13_12-02-and-12-05-blocks.md` — the 12/05 and 12/02 pickup blocks, verbatim (rotated 12/13).
