@@ -29,6 +29,8 @@ Counter-evidence: Census new-home sales were 701,000 in October, +7.5% YoY (not 
 
 It is also the best test of answer 1, because KB's quarter covers the same September to November months as Lennar's. My unscored odds: KB orders down year on year about 85%; down 15% or more about 50%. Down 15% or more supports "the group". Down less than 10% says more of this is Lennar's.
 
+**What this implies, in my words:** weaker orders across the volume builders for one to two quarters, with margins under pressure at all of them but nowhere near Lennar's 11%. **What would change my mind:** KB orders down less than 10% on 12/22, Horton inside its guide with orders flat or up on 1/19, or NAHB traffic at 20 or higher (16 now). **Unknown:** cancellations and the bulk-buyer share.
+
 ## The other things the call said
 
 | Question | Answer |
