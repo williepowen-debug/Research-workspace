@@ -78,8 +78,8 @@ I looked closely only at names where a desk gives a reason or a dated event.
 
 | Name | What I compared | Result |
 |---|---|---|
-| QQQ | January, February and March put spreads; single puts; selling a call spread | **January put spread.** Later months cost similar money for a bigger required fall. The nearest single put under $500 is the 615, which needs about an 8% fall. Selling the Jan 670/675 call spread risks $259 to make $241 and loses if QQQ simply keeps rising |
-| Chip fund | The same | **January put spread.** The only February spread near $500 needs almost a 9% fall. A 395 single put needs about a 16% fall |
+| QQQ | January, February and March put spreads; single puts; selling a call spread | **January put spread.** For similar money, later months scored lower on both measures: on similar periods, about 0.75 for February and 0.65 for March, against 1.10. The nearest single put under $500 is the 615, which needs about an 8% fall. Selling the Jan 670/675 call spread risks $259 to make $241 and loses if QQQ simply keeps rising |
+| Chip fund | The same | **January put spread.** February 440/430 costs $496 to make $504, against $491 to make $1,009 in January, and both need about a 6% fall. A 395 single put needs about a 16% fall |
 | Oracle | The same | **February 115/105.** March costs more and still ends about a week after the vendor's earnings date, which Oracle has not confirmed. Selling the Jan 125/130 call spread risks $336 to make $164 |
 
 **Enter now, or wait?** Today is an up day, so your rule would allow puts until 16:00 ET. Model values for the QQQ 650/630 spread, worth about $457 now at mid-quote:
