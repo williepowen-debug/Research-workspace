@@ -2949,3 +2949,55 @@ Miami-Dade condo, HOMER's read of the same release: 13.1 months (Oct 12.7), 788 
 **12/13 bottom line:** **12/13 (Sunday readiness drain):** nothing in thirteen items moves a level, gate or score. The 12/11 NFIP cliff passed (carried to 3/19, INFERRED). The St. Johns is falling but the Sun–Tue rain is forecast to stall it, with Astor back in major flood by Tuesday; no homes or apartment line is forecast to be reached, so the open event lengthens, not grows. Small items: insurance easing (Citizens' 2027 risk-transfer placeholder $110M, −58%), county budgets tightening (Lee $130M). Forward (unscored): Popular Q4 clean ~85%; MSI re-fire confirmed by 2/28/2027 ~10%; a new flood event row by 12/31 ~15%. ⛔ No loss, bank or price conclusion. Prior line → § AY0.
 
 **next line:** **Next (dates → `CALENDAR.md`; boot.py lists every open row by urgency):** **Mon 12/14** NWPS river forecasts after the rain (PROME D:L1609) · **12/16** FL Realtors Nov + CORAL-01 + row D · **12/17** MSI #19 · **12/31** SIRS · **1/1** Citizens flood mandate · **first January session** FLOOD RE-SIZE 2. Full line → § AY0.
+
+## BA. 2026-12-17 (Thu, from 12:5x ET) — coral-1217: PROME prome-8fb due-row wake on D:L1177 (FL Realtors November) and D:L1404 (go-deeper piece 3); inbox 1 top-level + 5 WALTER — evidence
+
+### BA1. Florida Realtors November 2026 (four PDFs, HTTP 200, stamped 12:26–12:28 ET 12/16, read 12:53 ET 12/17, PRIMARY)
+| | Condo/TH | YoY | SF | YoY |
+|---|---|---|---|---|
+| Months supply | 8.2 (Oct 8.0; Nov-25 9.4) | −12.8% | 4.6 (4.6; 4.9) | −6.1% |
+| Active listings | 63,400 | −7.7% | 98,714 | −5.5% |
+| Closed / cash / financed | 5,818 / 3,134 (53.9%) / 2,684 | −4.6% / +1.5% / −10.9% | 15,773 / 4,901 (31.1%) / 10,872 | −10.8% / +2.5% / −15.7% |
+| New pendings / new listings | 6,238 / 11,498 | −13.6% / −6.3% | 17,326 / 23,455 | −11.7% / −4.0% |
+| Median / average | $295,000 / $459,243 | −1.4% / +3.3% | $416,185 / $651,843 | +1.5% / +11.4% |
+| % of original list / days to contract | 93.3% (92.7%) / 64 (69) | | 95.5% (95.0%) / 46 (53) | |
+| REO / short sales | 39 (50) / 18 (14) | | 177 (157) / 89 (45) | |
+
+**Reading guide (WQ-704; not a rule):** November 24.7 vs the year-ago 23.4 (single-month line 21.9) = no break. Second clause fails too: condo cash beat condo financed by 12.4 points, SF by 18.2. Oct+Nov 24.4 vs 23.2; Oct–Dec ≤22.2 needs December about 18.1 to 18.5. Both types: financed falls faster than cash, SF more, consistent with a common mortgage-rate effect; cause not isolated. Checks: year-ago cells equal the series; months supply reproduces (8.19, 4.61); 12/16 secondary totals matched. Counter-signal: condo pendings −13.6% vs SF −11.7%, reversing October. Series: `research/2026-11-17_WQ704_financed-series.tsv`. Packet to MARCO 151826f94b.
+
+### BA2. Property-tax cut, Brevard, Seminole, Volusia → `research/2026-12-17_property-tax-squeeze-and-condo-insurance.md` §§ 1–2; KB ML-CORAL-252, -253
+### BA3. Condo building insurance → same file § 3; KB ML-CORAL-251. Criterion 4 (scored NOT MET 11/16) has new evidence for 2/16/2027: half would take 1.5 to 2.0, full to 2.5; both hold 🟠 and must name the criteria (WQ-691 A). Not graded here.
+### BA4. Site refusals 12/17, none retried: citizenportal.ai 403 (12:55:04), brevardfl.gov budget PDF 403 (12:55:50), oviedocommunitynews.org 429 (12:56:44), floridatrib.org 429 (12:58:25; same article read at WUWF).
+
+### BA0. Rotated from STATUS 2026-12-17, verbatim
+**header:** **Last Updated:** 2026-12-16 11:4x ET (Wed, **coral-1216**: PROME prome-20e due-row wake, D:L1047 + D:L1177). MSI #19 1-of-5; CORAL-01 FALSE; FL Realtors November not posted yet. Nothing moved. Prior header → STATUS_DETAIL § AZ0.
+
+**condo median:** | Condo/TH median (**mix**) | **$290K, −3.3% YoY (Oct)**; sales **6,862, −5.0%**; mix toward cheap stock. Full row → § AS0 | 🟡 |
+
+**condo velocity:** | Condo realization / velocity | orig-list **93.3% vs 92.3%**; contract **64d vs 76d** (Oct) — both FIRMER, 3rd straight month | 🟡 |
+
+**SF median:** | SF median (**mix**) | **$420K, +2.2% YoY (Oct)**; 4.6 mo (5.1); sales **−10.1%**; new pendings **−15.7%** (3rd negative month); short sales 95 vs 48 | 🟡 |
+
+**condo inventory:** | Condo inventory (statewide) | **8.0 mo (Oct; 9.3 a year ago)**; active listings 61,983, −8.8% — ⚠️ trailing-12 sales denominator | 🟡 |
+
+**GSE:** | GSE warrantability | **PRIMARY.** Full Review since 8/3; binding FL constraint = pass/fail inspection + **>$50K/unit master deductible**; HOA in bankruptcy/receivership ⇒ **ineligible** (B4-2.1-03). **Oct: CORAL-02 FALSE, no financed-unit shortfall (ratio 23.3 per 100 = 2025; § AH2).** Full row → § AS0 | 🟠 |
+
+**condo-assoc insurance:** | Citizens commercial / condo-assoc | Commercial **+10.4% capped** eff 7/1/26 (a RATE); private MF insurance cost eased (Trepp: −6.2% median 2025); **condo master-policy layer still unmeasured** (§ R8). Full row → § AS0 | 🟠 amplifier |
+
+**flooding:** | Coastal flooding + fall rain | Ledger `workbook/FLOOD_EVENTS.tsv`: FL-FLOOD-2026-11 OPEN. **Re-size 1 (12/10): homes damaged ESTIMATE ~6,400 (3,300–10,700); damage ~$0.4B ($0.13–1.1B), one figure with AEOLUS.** **Second rise, NWPS 15:15–15:30Z 12/16 (provisional):** Sanford 8.69 (fc 8.9 Sat; line 9.5; event crest 9.24) · Astor 4.35 (fc 4.4; line 4.5) · Cocoa 16.88 (fc 17.0; line 17.2) ⇒ longer event, same estimate. New rivers minor or moderate (St. Marys at Macclenny fc 15.8, access to homes cut at 15.0; Peace at Arcadia fc 12.4 vs 13.0 homes): **no new event row** (KB ML-CORAL-245). Evidence § AZ2 | 🟡 |
+
+**SF pillar:** | **Single-family (2)** | See the SF rows in the dashboard above (Oct). Full row → § AS0 | 🟡 |
+
+**migration:** | **Migration (7)** | Net domestic **+22,517** (2025, −93% from 2022 peak); intl **+178,674, −37.0% same-vintage** (V2025). School enrollment → VX-CORAL-ENRL-01, ⛔ a CONFOUNDED proxy, not domestic out-migration. Full row → § AS0 | 🔴 |
+
+**state fiscal:** | **State fiscal (9)** | **Amendment 3 certified Tue 11/17, ~62.0% yes, as reported (MARCO 12/08, two named secondaries, B3; state hosts are a stop)**; unofficial 61.98%. Local revenue (REC 7/10): **−$4.93B FY27-28 · −$11.83B recurring**; counties 65%. County figures in press (to 12/03, estimates): Broward ~$195M cuts planned, Miami-Dade ~$386M loss, Orange to $275M, Hillsborough to $300M, Palm Beach $35M cut. **Governor dropped the special session (Spectrum 13, 12/03)**; Legislature 3/2/2027. No rating action found. **11/03, press (KB ML-CORAL-235):** Donalds (R) governor from 1/5/2027, ~50.1%; reserve-fund Amendment 1 FAILED (40.9% yes, state page 11/06; press split 59.3% vs ~40%, unresolved). Full row → § AW0, evidence § AU5 | 🟠 |
+
+**owed row D:** | D | **Warrantability spread = DOCKET L227 leg (a)**, FINANCED closed sales in units: ✅ Oct condo 3,266 (−8.34%) vs SF 13,502 (−12.43%) ⇒ **CORAL-02 FALSE**; ratio 23.3 per 100. ⚠️ Rate-confounded from Nov. Full row → § AW0 | **FL Realtors Nov: scheduled Wed 12/16, NOT POSTED at 11:41 ET; next check after ~14:15 ET today if woken, else Thu 12/17**; totals out early, no cash split (§ AZ4) | CORAL-02 ✅ FALSE; L227 CLOSE proposed (PROME's) |
+
+**owed row AC:** | AC | **Amendment 3 + floods** (done items → § AW3): **owed: IH for Lake; first PA dollars; Citizens 2027 rate recommendation (next board 3/31/2027); NFIP load after 11/16; county borrowing (Volusia repair-fee waiver 12/01, press); OIR order 2026-109 (scanned, unread); Citizens PR-M flood count; MIAMI REALTORS Nov; Space Coast MLS Nov.** | Lake watch to **12/22** · **12/31** SIRS · **3/2/2027** session · **3/31/2027** Citizens board | OPEN |
+
+**bottom line:** **12/16 (due-row wake):** the seller gauge fell to one of five metros above 6.00, the narrowest yet; Cape Coral's highest first print in the window was 5.84, so CORAL-01 is FALSE. The fall is national and larger elsewhere: not Florida firming. Does the agency financing channel do what the credit channel did not? **Still open**: November's report is not posted; statewide totals quoted early (condo 5,818, −4.6%; SF 15,773, −10.8%; secondary) have no cash split but make a break unlikely. The St. Johns is rising again, forecast under its early-December crest and every homes line. Forward (unscored): November condo financed per 100 SF above 22.2 ~97%; the Oct–Dec ratio at or below 22.2 ~5%; MSI re-fire confirmed by 2/28/2027 ~7% (was ~10%); Popular Q4 clean ~85%; a new flood event row by 12/31 ~15%. ⛔ No loss, bank or price conclusion. Prior line → § AZ0.
+
+**change line:** **What would change the read:** a named flood-hit association with an assessment, or any past-due in USCB's or Avidia's association books (Q4, late Jan) · Citizens' 2027 rate recommendation above zero, or a PR-M forced-flood count · household aid for Lake; first PA or IHP dollars after inspections; county borrowing · BKU's $21.3M at 90+, non-accrual or charged off (12/31 Call Report) · FL Realtors Nov–Dec condo financed per 100 SF ≤ 22.2 (rate-confounded) · MSI back to 4-of-5 within two readings, or Cape Coral >6.00 with the other four held · a county or rating action citing Amendment 3. Full line → § AW0.
+
+**next line:** **Next (dates → `CALENDAR.md`; boot.py lists every open row by urgency):** **12/17** FL Realtors Nov re-check + D:L1404 piece 3 · **12/23** MSI #20 · **12/31** SIRS, CORAL-03 and -04 · **1/1** Citizens flood mandate · **first January session** FLOOD RE-SIZE 2 · **1/14** FL Realtors Dec. Full line → § AZ0.

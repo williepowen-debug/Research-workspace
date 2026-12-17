@@ -332,3 +332,9 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-16T11:39:47-05:00	2026-12-15_from-AEOLUS_florida-tide-flood-days-2026	noted	INBOX_LEGACY	tide-flood day counts -> KB ML-CORAL-246; St. Johns one figure with AEOLUS
 2026-12-16T11:39:47-05:00	2026-12-15_from-MARCO_orlando-tourism-figures-reconcile	acted	INBOX_LEGACY	both corrections adopted: STATUS tourism row, STATUS_DETAIL 7/21 cell bracketed, KB ML-CORAL-247
 2026-12-16T11:41:46-05:00	SIG-W-20261216-006	acted	INBOX_WALTER	Arcadia 12.4, Holder 35.2, Anclote 20.0 match CORAL live NWPS read 16:38Z; Horse Creek fc 13.8 vs 14.0 Hidden Oak buildings the closest after Macclenny; no new event row -> KB ML-CORAL-245
+2026-12-17T13:02:25-05:00	2026-12-16_from-DAEDALUS_trade-trigger-row-out-of-date	acted	INBOX_LEGACY	TRADE.md first trigger cell re-cut to the 12/31 Call Report; STATUS file map date fixed to 12/13
+2026-12-17T13:02:25-05:00	SIG-W-20261216-021	noted	INBOX_WALTER	Lennar orders -20%: HOMER owns; no CORAL surface moves
+2026-12-17T13:02:25-05:00	SIG-W-20261216-022	noted	INBOX_WALTER	rivers 12/16, superseded by SIG-W-20261217-008
+2026-12-17T13:02:25-05:00	SIG-W-20261216-031	noted	INBOX_WALTER	rivers late 12/16, superseded by SIG-W-20261217-008 as it instructs
+2026-12-17T13:02:25-05:00	SIG-W-20261217-007	acted	INBOX_WALTER	ratio rebuilt from the primary: 24.7 vs 23.4; figures match -> KB ML-CORAL-250; packet to MARCO 151826f94b
+2026-12-17T13:02:25-05:00	SIG-W-20261217-008	acted	INBOX_WALTER	Broward flash flood and river rows logged -> KB ML-CORAL-254; no new flood event row
