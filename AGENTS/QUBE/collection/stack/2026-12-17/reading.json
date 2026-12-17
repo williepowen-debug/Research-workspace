@@ -1,0 +1,58 @@
+{
+ "asof": "2026-12-17",
+ "qqq_close": 667.39,
+ "depth_vs_252_high": -0.1215,
+ "price": {
+  "family": "DOWN",
+  "trend": "DOWN",
+  "close": 667.39,
+  "sma200": 686.8,
+  "sma50": 679.53,
+  "sma50_10ago": 700.03,
+  "leadership": "NEUTRAL",
+  "smh_qqq_vs_50d": -0.0247,
+  "smh_qqq_20d": 0.007,
+  "flows": "DOWN",
+  "vol_down_over_up_20d": 1.242
+ },
+ "positioning_vol": {
+  "family": "NEUTRAL",
+  "gamma": "POSITIVE",
+  "gamma_src": "QUBE positioning 12/17 close run 16:15 ET (collection/positioning/2026-12-17_close/), free-chain proxy, sign only: POSITIVE both horizons, flip ~658 14d / ~658 35d",
+  "vix_asof": "2026-12-17",
+  "vix": 20.38,
+  "vix3m": 22.01,
+  "vix3m_over_vix": 1.08
+ },
+ "credit": {
+  "family": "DOWN",
+  "hy_oas_bp": 389.0,
+  "hy_asof": "2026-12-16",
+  "hy_10obs_change_bp": 41.0,
+  "hy_10obs_ago": "2026-12-02",
+  "ten_year": 4.9,
+  "ten_asof": "2026-12-16"
+ },
+ "events": {
+  "family": "NEUTRAL",
+  "src": "VULCAN's latest dated grade on QQQ's top holdings in the window is MIXED (Oracle, 12/14, confirmed 12/15 17:06 ET); Micron's grade counts from the 12/18 close. Vote fixed before the close read in collection/stack/2026-12-17/EVENTS_VOTE.md (6edc6ef19e)"
+ },
+ "votes": {
+  "PRICE": "DOWN",
+  "POSITIONING_VOL": "NEUTRAL",
+  "CREDIT": "DOWN",
+  "EVENTS": "NEUTRAL"
+ },
+ "stack": "2 of 4 DOWN, 0 of 4 UP",
+ "state": "NONE",
+ "prev_state_used": "NONE",
+ "prev_state_source": "2026-12-16",
+ "fire": false,
+ "baseline": {
+  "bucket": "10-15",
+  "n_days": 844,
+  "share_down": 0.342,
+  "share_up": 0.658,
+  "median_21d": 0.0252
+ }
+}

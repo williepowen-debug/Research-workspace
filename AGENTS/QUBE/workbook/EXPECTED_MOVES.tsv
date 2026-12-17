@@ -1,4 +1,4 @@
-# LIVE — Last real data refresh: 2026-12-16 (12/16 DAY grades EM-QUB-0055..0058; 12/17 DAY bands EM-QUB-0059..0062, written 16:30 ET) | Next: the 12/17 close (DAY grades); the 12/18 close (WEEK grades EM-QUB-0035..0038).
+# LIVE — Last real data refresh: 2026-12-17 (12/17 DAY grades EM-QUB-0063..0066; 12/18 DAY bands EM-QUB-0067..0070, written 16:30 ET) | Next: the 12/18 close (DAY grades EM-QUB-0067..0070 and WEEK grades EM-QUB-0035..0038).
 # APPEND-ONLY. Rules: collection/expected_move/README.md (written 2026-12-07 10:37 ET before any band). Kind BAND = written once, never edited; Kind GRADE = a new row citing the BAND ID in Ref. Honest target for every source: 68.3% INSIDE. Descriptive only: never a gate, trigger or rule.
 ID	Kind	Ref	Written_ET	Horizon	Source	Base_Date	Base_Close	Target_Date	Sessions	Band_pct	Band_Low	Band_High	Raw	Basis	Outcome	Target_Close	Move_pct	Move_sd	Notes
 EM-QUB-0001	BAND		2026-12-07 16:31	DAY	STRADDLE	2026-12-07	644.16	2026-12-08	1	1.792	632.62	655.70	straddle $9.21 (raw ±1.43%) strike 644 exp 2026-12-08; call 4.67/4.73 put 4.49/4.53	MID	OPEN				the market's price, read by QUBE; cheap or rich is VIOLET's. Quotes read after the close; strike off the close by 0.16
@@ -63,3 +63,11 @@ EM-QUB-0059	BAND		2026-12-16 16:30	DAY	STRADDLE	2026-12-16	638.94	2026-12-17	1	1
 EM-QUB-0060	BAND		2026-12-16 16:30	DAY	VXN	2026-12-16	638.94	2026-12-17	1	1.921	626.66	651.22	^VXN 30.50 on 2026-12-16 x sqrt(1/252)	INDEX	OPEN				30-day NDX index applied to QQQ
 EM-QUB-0061	BAND		2026-12-16 16:30	DAY	RV20	2026-12-16	638.94	2026-12-17	1	2.626	622.16	655.72	daily sd 2.626% over 20 log returns to 2026-12-16 x sqrt(1)	REALIZED	OPEN				
 EM-QUB-0062	BAND		2026-12-16 16:30	DAY	RV252	2026-12-16	638.94	2026-12-17	1	1.516	629.26	648.62	daily sd 1.516% over 252 log returns to 2026-12-16 x sqrt(1)	REALIZED	OPEN				
+EM-QUB-0063	GRADE	EM-QUB-0059	2026-12-17 16:30	DAY	STRADDLE	2026-12-16	638.94	2026-12-17		1.806					OUTSIDE-UP	667.39	+4.45	+2.47	Yahoo daily bar Close, unadjusted (collection/prices/QQQ.csv)
+EM-QUB-0064	GRADE	EM-QUB-0060	2026-12-17 16:30	DAY	VXN	2026-12-16	638.94	2026-12-17		1.921					OUTSIDE-UP	667.39	+4.45	+2.32	Yahoo daily bar Close, unadjusted (collection/prices/QQQ.csv)
+EM-QUB-0065	GRADE	EM-QUB-0061	2026-12-17 16:30	DAY	RV20	2026-12-16	638.94	2026-12-17		2.626					OUTSIDE-UP	667.39	+4.45	+1.70	Yahoo daily bar Close, unadjusted (collection/prices/QQQ.csv)
+EM-QUB-0066	GRADE	EM-QUB-0062	2026-12-17 16:30	DAY	RV252	2026-12-16	638.94	2026-12-17		1.516					OUTSIDE-UP	667.39	+4.45	+2.94	Yahoo daily bar Close, unadjusted (collection/prices/QQQ.csv)
+EM-QUB-0067	BAND		2026-12-17 16:30	DAY	STRADDLE	2026-12-17	667.39	2026-12-18	1	1.707	656.00	678.78	straddle $9.09 (raw ±1.36%) strike 667 exp 2026-12-18; call 3.5/3.55 put 5.51/5.62	MID	OPEN				the market's price, read by QUBE; cheap or rich is VIOLET's. Quotes read after the close; strike off the close by 0.39
+EM-QUB-0068	BAND		2026-12-17 16:30	DAY	VXN	2026-12-17	667.39	2026-12-18	1	1.708	655.99	678.79	^VXN 27.12 on 2026-12-17 x sqrt(1/252)	INDEX	OPEN				30-day NDX index applied to QQQ
+EM-QUB-0069	BAND		2026-12-17 16:30	DAY	RV20	2026-12-17	667.39	2026-12-18	1	2.812	648.63	686.15	daily sd 2.812% over 20 log returns to 2026-12-17 x sqrt(1)	REALIZED	OPEN				
+EM-QUB-0070	BAND		2026-12-17 16:30	DAY	RV252	2026-12-17	667.39	2026-12-18	1	1.540	657.11	677.67	daily sd 1.540% over 252 log returns to 2026-12-17 x sqrt(1)	REALIZED	OPEN				

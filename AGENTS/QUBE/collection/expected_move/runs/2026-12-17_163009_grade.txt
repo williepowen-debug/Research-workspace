@@ -1,0 +1,27 @@
+QUBE expected moves, run 2026-12-17T16:30:09-05:00; QQQ.csv last bar 2026-12-17 close 667.39; ledger 62 rows
+  GRADE EM-QUB-0059 DAY STRADDLE base 2026-12-16 -> 2026-12-17: move +4.45% vs band ±1.81% = OUTSIDE-UP (+2.47 sd)
+  GRADE EM-QUB-0060 DAY VXN     base 2026-12-16 -> 2026-12-17: move +4.45% vs band ±1.92% = OUTSIDE-UP (+2.32 sd)
+  GRADE EM-QUB-0061 DAY RV20    base 2026-12-16 -> 2026-12-17: move +4.45% vs band ±2.63% = OUTSIDE-UP (+1.70 sd)
+  GRADE EM-QUB-0062 DAY RV252   base 2026-12-16 -> 2026-12-17: move +4.45% vs band ±1.52% = OUTSIDE-UP (+2.94 sd)
+  appended 4 GRADE rows
+
+Head to head (Score reading rule v1: interval-score gap A minus B on common dates; floor DAY 40, WEEK 20; paired t with Holm + Wilcoxon):
+  DAY  STRADDLE vs VXN: 6 common dates, mean gap -0.05 pts | TOO FEW TO SAY (6 of 40); gap NOT READ
+  DAY  STRADDLE vs RV20: 8 common dates, mean gap -0.22 pts | TOO FEW TO SAY (8 of 40); gap NOT READ
+  DAY  STRADDLE vs RV252: 8 common dates, mean gap -0.10 pts | TOO FEW TO SAY (8 of 40); gap NOT READ
+  DAY  VXN vs RV20: 6 common dates, mean gap +0.28 pts | TOO FEW TO SAY (6 of 40); gap NOT READ
+  DAY  VXN vs RV252: 6 common dates, mean gap -0.32 pts | TOO FEW TO SAY (6 of 40); gap NOT READ
+  DAY  RV20 vs RV252: 8 common dates, mean gap +0.12 pts | TOO FEW TO SAY (8 of 40); gap NOT READ
+
+Record (reading rule v2: exact binomial vs 68.3%; DAY floor 20 grades, WEEK 12; continuous grades beside):
+  DAY  STRADDLE 5/8 inside (62%), exact p 0.71, 95% CI 24-91%, detect 55%: 9%, 80%: 0% | mean |sd| 0.93 (0.80), median 0.61 (0.67), beyond 2 sd 12% (4.6%), interval score 6.96 pts | TOO FEW TO SAY (8 of 20)
+  DAY  VXN      4/6 inside (67%), exact p 1.00, 95% CI 22-96%, detect 55%: 7%, 80%: 0% | mean |sd| 1.13 (0.80), median 0.84 (0.67), beyond 2 sd 17% (4.6%), interval score 8.10 pts | TOO FEW TO SAY (6 of 20)
+  DAY  RV20     6/8 inside (75%), exact p 1.00, 95% CI 35-97%, detect 55%: 9%, 80%: 0% | mean |sd| 0.70 (0.80), median 0.50 (0.67), beyond 2 sd 0% (4.6%), interval score 7.18 pts | TOO FEW TO SAY (8 of 20)
+  DAY  RV252    5/8 inside (62%), exact p 0.71, 95% CI 24-91%, detect 55%: 9%, 80%: 0% | mean |sd| 1.21 (0.80), median 0.86 (0.67), beyond 2 sd 25% (4.6%), interval score 7.06 pts | TOO FEW TO SAY (8 of 20)
+
+Bands from base 2026-12-17 close 667.39; targets: DAY 2026-12-18
+  DAY  STRADDLE -> 2026-12-18 (N=1): ±1.71%  656.00 .. 678.78  [MID]  | straddle $9.09 (raw ±1.36%) strike 667 exp 2026-12-18; call 3.5/3.55 put 5.51/5.62
+  DAY  VXN      -> 2026-12-18 (N=1): ±1.71%  655.99 .. 678.79  [INDEX]  | ^VXN 27.12 on 2026-12-17 x sqrt(1/252)
+  DAY  RV20     -> 2026-12-18 (N=1): ±2.81%  648.63 .. 686.15  [REALIZED]  | daily sd 2.812% over 20 log returns to 2026-12-17 x sqrt(1)
+  DAY  RV252    -> 2026-12-18 (N=1): ±1.54%  657.11 .. 677.67  [REALIZED]  | daily sd 1.540% over 252 log returns to 2026-12-17 x sqrt(1)
+  scorecard rebuilt: collection/expected_move/SCORECARD.md
