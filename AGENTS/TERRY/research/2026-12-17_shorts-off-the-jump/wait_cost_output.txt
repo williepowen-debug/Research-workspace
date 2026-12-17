@@ -1,0 +1,5 @@
+buy now (natural, model) 463
+narrow: since 2004, 8%+ under high | next day red: n 36, no up day 0, extra cost $ median 53, worst quarter 248+, worst tenth 576+, over the $4.95 limit 53%, cheaper than now 47%
+narrow: since 2004, 8%+ under high | every case: n 52, no up day 0, extra cost $ median -42, worst quarter 187+, worst tenth 515+, over the $4.95 limit 37%, cheaper than now 63%
+all since 1999 | next day red: n 82, no up day 0, extra cost $ median 31, worst quarter 290+, worst tenth 699+, over the $4.95 limit 50%, cheaper than now 45%
+all since 1999 | every case: n 152, no up day 0, extra cost $ median -66, worst quarter 41+, worst tenth 374+, over the $4.95 limit 27%, cheaper than now 70%

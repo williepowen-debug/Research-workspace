@@ -13,3 +13,11 @@ reads: 0
 7. **Repeatable.** The saved 14:03 ET table can be replayed without fetching option quotes, and the all-days figures then match the saved ones.
 
 **Neighbour cases:** ordinary (a name with enough matched days is ranked); overlap (a name with enough matched days at one expiry and too few at another appears in both places, correctly); wrong owner (a basis must not take another name's history: each name is computed on its own closes); missing information (no history, no volatility, an option price with no solvable implied volatility: shown blank, never filled); concurrent activity N/A (one read-only process, no shared file written).
+
+## Second pass, conditions written before the edit: 2026-12-17 15:47 ET
+reads: 1 (2026-12-17 15:41 to 15:45 ET, `PROME/reports/2026-12-17_reader-ledger_terry-screen-repair.md`, HOLDS WITH LIMITS). This pass answers its rows 10, 11, 13, 22 and is NOT independently verified.
+
+8. **Separate periods gate the ranking.** A name is ranked only with `--min-n` matched windows AND `--min-ep` separate periods (default 20) at that expiry. Both numbers are judgment, untested.
+9. **The spread of the estimate is shown.** Every matched payback carries a 5% to 95% range from resampling whole separate periods (fixed seed, so it repeats). The range always sits beside the figure.
+10. **Absence is stated per expiry.** Each expiry names every requested name with no eligible spread there.
+11. `--min-n` or `--min-ep` under 1 is refused with a plain message.

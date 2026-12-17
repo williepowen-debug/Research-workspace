@@ -9,7 +9,8 @@ each leg two-sided, open interest >= 100, quote width <= 15% of mid or <= $0.10.
 PAYBACK = average payoff at expiry on the name's own past moves over the same number of sessions, divided by cost. Over 1.00 returned more than it cost.
   pay_vm   MATCHED DAYS: only past days when 21-session realized volatility was within 25% of today's. n_vm windows, ep_vm of them non-overlapping.
   pay_all  ALL DAYS since 2004 or listing (since = first year). n_all windows.
-A name is ranked on matched days only where n_vm >= --min-n at that expiry. Otherwise it is listed NOT RANKED with its thin figure. There is no fallback.
+A name is ranked on matched days only where n_vm >= --min-n AND ep_vm >= --min-ep at that expiry (both judgment, untested). Otherwise it is listed NOT RANKED with its thin figure. There is no fallback.
+vm_lo / vm_hi = 5% to 95% range of pay_vm from resampling whole separate periods. Ranks whose ranges overlap are not told apart.
 CHECKS, not answers: pay_all; iv_rv = implied volatility of the long strike / realized 21-session volatility (over 1 = options price more movement than recent days showed);
   pb_* = share of past windows finishing at or under break-even; jn / ja = the same after a day up >= 0.875 x today's move
   (jn: since 2004 with the prior close >= 8% under its 60-day high; ja: all since 1999), blank when today's move is under +2%.
@@ -55,42 +56,52 @@ def history(closes, n, mv):
     rv = (np.log(closes).diff().rolling(21).std() * 252 ** .5).values; now = rv[-1]
     g = c[n:] / c[:-n] - 1; s4 = closes.index >= '2004-01-01'; b = s4[:-n]
     v = b & (abs(rv[:-n] / now - 1) <= BAND)
-    ep, last = 0, -10 ** 9
+    ep, last, grp = 0, -10 ** 9, []
     for i in np.where(v)[0]:
         if i - last >= n: ep += 1; last = i
+        grp.append(ep - 1)
     d = closes.pct_change().values; dd = (closes / closes.rolling(60).max() - 1).shift(1).values; th = .875 * mv
     pick = lambda m: np.array([c[j + n] / c[j] - 1 for j in np.where(m)[0] if j + n < len(c)]) if mv >= .02 else np.array([])
-    return dict(all=g[b], vm=g[v], ep=ep, rv=now, since=int(closes.index[s4][0].year), jn=pick((d >= th) & (dd <= -.08) & s4), ja=pick(d >= th))
+    return dict(all=g[b], vm=g[v], grp=np.array(grp, int), ep=ep, rv=now, since=int(closes.index[s4][0].year), jn=pick((d >= th) & (dd <= -.08) & s4), ja=pick(d >= th))
 
 def payback(moves, S, L, K, cost):
     return float(np.clip(L - S * (1 + moves), 0, L - K).mean() * 100 / cost) if len(moves) else np.nan
+
+def spread_range(moves, grp, S, L, K, cost, draws=2000):
+    """5% and 95% of the average payback when whole separate periods are resampled. nan with fewer than 2 periods."""
+    if len(moves) == 0 or grp.max() < 1: return np.nan, np.nan
+    v = np.clip(L - S * (1 + moves), 0, L - K) * 100 / cost; tot = np.bincount(grp, v); cnt = np.bincount(grp)
+    pick = np.random.default_rng(0).integers(0, len(cnt), (draws, len(cnt)))
+    return tuple(np.percentile(tot[pick].sum(1) / cnt[pick].sum(1), [5, 95]))
 
 def score(row, h, T):
     """row: t S exp L K Lb La Qb Qa. Adds every history column under a name that states its basis."""
     S, L, K = row['S'], row['L'], row['K']; debit = row['La'] - row['Qb']; cost = debit * 100 + FEE; be = L - debit; x = be / S - 1
     f = lambda g: round(float(np.mean(g <= x)) * 100) if len(g) else np.nan
+    lo, hi = spread_range(h['vm'], h['grp'], S, L, K, cost)
     iv = put_iv((row['Lb'] + row['La']) / 2, S, L, T)
     return dict(row, cost=round(cost), gain=round((L - K) * 100 - cost), be=round(be, 2), bepct=round(x * 100, 1),
-                pay_vm=round(payback(h['vm'], S, L, K, cost), 2), n_vm=len(h['vm']), ep_vm=h['ep'], pay_all=round(payback(h['all'], S, L, K, cost), 2), n_all=len(h['all']), since=h['since'],
+                pay_vm=round(payback(h['vm'], S, L, K, cost), 2), vm_lo=round(lo, 2), vm_hi=round(hi, 2), n_vm=len(h['vm']), ep_vm=h['ep'], pay_all=round(payback(h['all'], S, L, K, cost), 2), n_all=len(h['all']), since=h['since'],
                 iv=round(iv * 100) if iv == iv else np.nan, rv=round(h['rv'] * 100), iv_rv=round(iv / h['rv'], 2) if iv == iv else np.nan,
                 pb_vm=f(h['vm']), pb_all=f(h['all']), jn=f(h['jn']), n_jn=len(h['jn']), ja=f(h['ja']), n_ja=len(h['ja']))
 
-def tables(df, min_n):
+def tables(df, min_n, min_ep=20):
     """Per expiry: (ranked on matched days, not ranked, all-days check). A name+expiry is in exactly one of the first two."""
     out = {}
     for e, x in df.groupby('exp'):
-        ok = x[x.n_vm >= min_n]; thin = x[x.n_vm < min_n]
+        m = (x.n_vm >= min_n) & (x.ep_vm >= min_ep); ok = x[m]; thin = x[~m]
         best = lambda q, col: q.loc[q.groupby('t')[col].idxmax()] if len(q) else q
         out[e] = (best(ok, 'pay_vm').sort_values('pay_vm', ascending=False), best(thin, 'pay_all').sort_values('t'), best(x, 'pay_all').sort_values('pay_all', ascending=False))
     return out
 
-def show(df, min_n):
+def show(df, min_n, min_ep, names):
     pd.set_option('display.width', 300, 'display.max_columns', 60, 'display.max_rows', 200)
-    A = ['t', 'S', 'L', 'K', 'La', 'Qb', 'cost', 'gain', 'bepct']; C = ['pay_vm', 'n_vm', 'ep_vm', 'pb_vm', 'pay_all', 'pb_all', 'n_all', 'since', 'iv', 'rv', 'iv_rv', 'jn', 'n_jn', 'ja', 'n_ja']
-    for e, (r, thin, chk) in tables(df, min_n).items():
-        print(f'\n=== {e}: RANKED ON MATCHED DAYS ({min_n}+ windows). Not comparable with another expiry.'); print(r[A + C].to_string(index=False) if len(r) else '(none)')
-        print(f'--- {e}: NOT RANKED, fewer than {min_n} matched windows. pay_vm here is THIN. Alphabetical; the spread shown is the best on ALL DAYS.'); print(thin[A + C].to_string(index=False) if len(thin) else '(none)')
+    A = ['t', 'S', 'L', 'K', 'La', 'Qb', 'cost', 'gain', 'bepct']; C = ['pay_vm', 'vm_lo', 'vm_hi', 'n_vm', 'ep_vm', 'pb_vm', 'pay_all', 'pb_all', 'n_all', 'since', 'iv', 'rv', 'iv_rv', 'jn', 'n_jn', 'ja', 'n_ja']
+    for e, (r, thin, chk) in tables(df, min_n, min_ep).items():
+        print(f'\n=== {e}: RANKED ON MATCHED DAYS ({min_n}+ windows and {min_ep}+ separate periods). Overlapping vm_lo to vm_hi ranges are not told apart. Not comparable with another expiry.'); print(r[A + C].to_string(index=False) if len(r) else '(none)')
+        print(f'--- {e}: NOT RANKED, fewer than {min_n} matched windows or {min_ep} separate periods. pay_vm here is THIN. Alphabetical; the spread shown is the best on ALL DAYS.'); print(thin[A + C].to_string(index=False) if len(thin) else '(none)')
         print(f'--- {e}: CHECK, ALL DAYS basis only, every name'); print(chk[A + ['pay_all', 'pb_all', 'n_all', 'since', 'iv_rv']].to_string(index=False))
+        gone = [t for t in names if t not in set(chk.t)]; print(f'--- {e}: NO ELIGIBLE SPREAD OR NO HISTORY AT THIS EXPIRY:', ', '.join(gone) if gone else '(none)')
 
 def closes_for(t, today):
     import yfinance as yf
@@ -115,7 +126,8 @@ def live_rows(t, prev, exps, a):
 def main():
     P = argparse.ArgumentParser(description='Rank put debit spreads across names, one history basis per table'); P.add_argument('names', nargs='?'); P.add_argument('--expiries')
     for f, v in (('cap', 500), ('min-width', 3), ('max-width', 15), ('otm', 8)): P.add_argument('--' + f, type=float, default=v)
-    P.add_argument('--min-n', type=int, default=250); P.add_argument('--replay'); P.add_argument('--asof'); P.add_argument('--out'); a = P.parse_args()
+    P.add_argument('--min-n', type=int, default=250); P.add_argument('--min-ep', type=int, default=20); P.add_argument('--replay'); P.add_argument('--asof'); P.add_argument('--out'); a = P.parse_args()
+    if min(a.min_n, a.min_ep) < 1: P.error('--min-n and --min-ep must be 1 or more')
     if a.replay and not a.asof: P.error('--replay needs --asof (the date of the saved quotes)')
     if not a.replay and not (a.names and a.expiries): P.error('give names and --expiries, or --replay and --asof')
     today = pd.Timestamp(a.asof or dt.datetime.now(ZoneInfo('America/New_York')).date()); saved = None
@@ -142,6 +154,6 @@ def main():
                 if short: print(t, 'TOO LITTLE PRICE HISTORY for', short)
         except Exception as ex: print(t, 'ERROR', str(ex)[:150])
     if not out: raise SystemExit('no eligible spread on any name')
-    df = pd.DataFrame(out); show(df, a.min_n); print('\nspreads priced', len(df))
+    df = pd.DataFrame(out); show(df, a.min_n, a.min_ep, names); print('\nspreads priced', len(df))
     if a.out: df.to_csv(a.out, sep='\t', index=False)
 if __name__ == '__main__': main()
