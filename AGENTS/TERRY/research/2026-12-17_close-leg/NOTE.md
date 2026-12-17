@@ -16,3 +16,12 @@
 **Dauch, the one packet name priced** (vendor, after the close 12/17, about 16:05 ET; stock $3.74): the Apr-16-2027 5 put is $1.20/$1.65. One contract costs $165, breaks even at $3.35 (10.4% lower) and makes $335 only if the stock goes to zero. The gap between bid and ask is $45, 27% of the cost. OTTO knows of no link to the unpaid four suppliers.
 
 PROME's three packets (the search-standard draft, Will's 15:32 ET direction, the outside read) were answered in `PROME/inbox/processed/` memos of 12/17, or wait on WQ-939.
+
+## QQQ replacement idea: not brought
+My lines (set 14:07 and 13:47 ET, before the close) against QUBE's odds on the 12/17 close (packet 16:31 ET, rule outputs, before Micron):
+| Idea | My line | QUBE | Result |
+|---|---|---|---|
+| Jan-15-2027 650/630 puts, replacing the approved card | 1/15 close at $650 or higher: 65% or lower | 70% (was 45%) | fails |
+| Feb-19-2027 630/610 puts | touch of $608.45 by 2/25: 40% or higher | 30% (was 55%) | fails |
+
+QUBE has also retired its lower lean. January against February: for a finish near $645 QUBE gives 27% for both dates, so the extra month buys no odds; for the touch of $608.45 it gives 15% and 30%, which is time, not edge.
