@@ -1250,3 +1250,11 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-16	FALCON	SIG-W-20261216-030	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 23:40 ET: only PROME visible on the laptop; no FALCON commit since 17:06 ET
 2026-12-16	BRENT	SIG-W-20261216-030	NONE	L1-UNKNOWN	NO	NA	NA	NA		Last commit 21:43 ET as a PROME wake; not listed as its own session at 23:40 ET
 2026-12-16	CORAL	SIG-W-20261216-031	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents 23:40 ET; 022 still unread
+2026-12-17	LIQUID	SIG-W-20261217-001	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents 12:50 ET; PROME (12:53 ET message) does not list it live
+2026-12-17	FALCON	SIG-W-20261217-003	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents 12:50 ET; PROME (12:53 ET message) does not list it live; PROME says FALCON is not live
+2026-12-17	BRENT	SIG-W-20261217-003	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents 12:50 ET; PROME (12:53 ET message) wakes it later today (tonight)
+2026-12-17	FALCON	SIG-W-20261217-004	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents 12:50 ET; PROME (12:53 ET message) does not list it live; PROME says FALCON is not live
+2026-12-17	VULCAN	SIG-W-20261217-005	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents 12:50 ET; PROME (12:53 ET message) wakes it later today (after the close)
+2026-12-17	ISHM	SIG-W-20261217-006	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents 12:50 ET; PROME (12:53 ET message) wakes it later today
+2026-12-17	CORAL	SIG-W-20261217-007	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents 12:50 ET; PROME (12:53 ET message) wakes it later today
+2026-12-17	CORAL	SIG-W-20261217-008	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents 12:50 ET; PROME (12:53 ET message) wakes it later today

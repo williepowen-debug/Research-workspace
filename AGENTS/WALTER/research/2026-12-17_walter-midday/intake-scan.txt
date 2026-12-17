@@ -1,0 +1,57 @@
+RESEARCH-INTAKE scan — 2026-12-17 17:46Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-17T11:03:45Z (0 missed weekday runs, 0 calendar days)
+  OK   news search items saved: 179 (trailing median 123 over 10 batches)
+  OK   data/2026-12-17/news.json: 2 of 205 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+
+[news batches scanned — 1: 2026-12-17..2026-12-17]  (catch-up from last_marked_batch data/2026-12-16/news.json)
+
+[NEW breaches to ROUTE — 10]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  PRIORITY  ACTION -> (per-item agents field)  [1 NEW_ALERT]
+      1 NEW_ALERT item(s) — read data/2026-12-17/news.json
+  ROUTINE   INFO   -> (per-item agents field)  [4 NEW_WATCH]
+      4 NEW_WATCH item(s) — read data/2026-12-17/news.json
+  PRIORITY  ACTION -> BRENT  [WATCH_HIT [BRENT:'Trump diesel export'] [STALE: pubDate 78 days before collection]]
+      Why a Diesel Export Ban Would Backfire on Trump - East Daley
+  PRIORITY  ACTION -> FLG  [WATCH_HIT [FLG:'rent freeze appeal']]
+      NYC Landlords Appeal Ruling Upholding Mamdani’s Rent Freeze - VINnews
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Amazon CEO resigns']]
+      Amazon Pay's India CEO resigns - cfo.economictimes.indiatimes.com
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia CEO resigns'] [STALE: pubDate 33 days before collection]]
+      Nvidia Stock Falls Below $165 After Its CEO Resigns: Is It a Bargain Buy? - The Motley Fool
+  PRIORITY  ACTION -> HOMER  [WATCH_HIT [HOMER:'Lennar Reports']]
+      Lennar (LEN) Reports Q4 Earnings: What Key Metrics Have to Say - Yahoo Finance
+  PRIORITY  ACTION -> HOMER  [WATCH_HIT [HOMER:'Lennar Reports']]
+      Lennar Corporation Reports Fourth Quarter and Fiscal 2026 Results - Nasdaq
+  PRIORITY  ACTION -> HOMER  [WATCH_HIT [HOMER:'Lennar Reports']]
+      Lennar Corporation reports results for the quarter ended November 30 - Earnings Summary - TradingView
+  PRIORITY  ACTION -> HOMER  [WATCH_HIT [HOMER:'Lennar Reports']]
+      Lennar Reports Fourth Quarter and Fiscal 2026 Results - Quantisnow
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 3 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:dc9ce2a264ae  1 row(s), 2026-12-17..2026-12-17
+      Nvidia Lost $2.9 Trillion in 49 Trading Days. The Real Risk Is Who Pays for the AI Boom. - Vocal
+      https://news.google.com/rss/articles/CBMisAFBVV95cUxQdTZZU050a0N3WjU3RDV3NWJ5LTMtd2prVGo3V0p2M3BaX044QkZfWXJKQzFrRDFqSFB4TjNPaWZHSHYzQk1mdllJUXVhWWlpUFVrVndLbWpCbC1RandqTkYtSHFYOWN2M1FSTjJvSk9MbF9ldXVCaGFYSnpveTJtZEl6OHBUU3hKVUNTQXk1ZnhCdWw0OHkyMG5fX1IyVlVXUm5meTlodlRROXIxTUU3LQ?oc=5
+  gpu:2d632a6acfe4  1 row(s), 2026-12-17..2026-12-17
+      AI Chip-Backed Debt Hits $232 Billion: Could Nvidia's GPU Boom Become a Credit Risk? - WEEX
+      https://news.google.com/rss/articles/CBMihwFBVV95cUxOMVJ6X3dWNE0wQVE3QWhoVFRWWGJ4dVlsMTVHazJtZk5VN0YtSExPQm9tS1dpWFpfUVlnTkJlNV9CUzdkRVRsUVNqbkhhbERRTU8tSnNnTmx4dTd3WmFRNVNtR21aSGRoRER6aWxEQU5KTWdxOWVkY19odVlBQ3o0aWcySXNueFk?oc=5
+  gpu:f0f6bbfdcf42  1 row(s), 2026-12-17..2026-12-17
+      Korea Development Bank arranges W2.2tr in financing for Hyundai Motor's physical AI push - 헤럴드경제
+      https://news.google.com/rss/articles/CBMiV0FVX3lxTFBZeUdjWkF5cXMyZl9yOWJPbUFuV2lGdGZDNnhGcFROdXVmZ1UzUzBZMHhmOXRhTVVjRExQNDNFMkVja0pkRHVxcTdhUk53dWFCYTAtamVSMA?oc=5
+
+[suppressed — still-true, already seen — 4]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=48.0 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.23 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=391.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=391bps [red] >280 X1-trigger reading (strictly abo)
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-17/news.json  38036a6b1662
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-17/news.json --receipt bae921d4b8f8
