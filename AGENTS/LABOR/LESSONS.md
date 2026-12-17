@@ -5,7 +5,7 @@ LABOR-specific mistake-patterns to avoid. Read at boot (B3); written at closeout
 
 ---
 
-> 🔒 **HOT / COLD** — the 3 most recent lessons in FULL below; every older lesson keeps its RULE(s) in the index, its worked case in `archive/`. **Rotation 6 (2026-11-26, Will "go" on the file sweep):** L-36 and L-37 moved up to full (each was only ever written as one entry, moved verbatim); **L-32, L-33 and L-34 demoted, every rule retained**, worked cases verbatim → `archive/LESSONS_ARCHIVE_2026-11-26_L32_L33_L34_worked_cases.md`. **Rotation 5 (2026-09-29, Will-approved):** 32,285 B → under the rule-5 stop; **L-27, L-28 and L-29 demoted, every rule retained**; rotation log 1–4 and all three worked cases moved verbatim → `archive/LESSONS_ARCHIVE_2026-09-29_L27_L28_and_rotation_log.md`. Earlier worked cases: L-18–L-20 → `archive/LESSONS_ARCHIVE_2026-09-04_L18-L20_worked_cases.md`; L-01–L-17 and L-24 → the full pre-split file (CRC32 `671ad173`) `archive/LESSONS_ARCHIVE_2026-08-28_pre-split.md`.
+> 🔒 **HOT / COLD** — the 4 most recent lessons in FULL below; every older lesson keeps its RULE(s) in the index, its worked case in `archive/`. **Rotation 6 (2026-11-26, Will "go" on the file sweep):** L-36 and L-37 moved up to full (each was only ever written as one entry, moved verbatim); **L-32, L-33 and L-34 demoted, every rule retained**, worked cases verbatim → `archive/LESSONS_ARCHIVE_2026-11-26_L32_L33_L34_worked_cases.md`. **Rotation 5 (2026-09-29, Will-approved):** 32,285 B → under the rule-5 stop; **L-27, L-28 and L-29 demoted, every rule retained**; rotation log 1–4 and all three worked cases moved verbatim → `archive/LESSONS_ARCHIVE_2026-09-29_L27_L28_and_rotation_log.md`. Earlier worked cases: L-18–L-20 → `archive/LESSONS_ARCHIVE_2026-09-04_L18-L20_worked_cases.md`; L-01–L-17 and L-24 → the full pre-split file (CRC32 `671ad173`) `archive/LESSONS_ARCHIVE_2026-08-28_pre-split.md`.
 > 📅 **Re-measure at any append** (`python3 scripts/read_cap_check.py --agent LABOR`). Operating budget 32,550 B (read-cap canon) · rotate at ≥24,412 B · stop <22,785 B.
 
 ## COLD INDEX — rules retained; worked cases in the archive (newest first)
@@ -46,6 +46,10 @@ LABOR-specific mistake-patterns to avoid. Read at boot (B3); written at closeout
 - **L-01** — Company-tier revenue ≠ industry employment
 
 ---
+
+## L-38 — Before calling a rule "unwritten", read its first commit; and a scenario about missing data must ask who fills the hole
+
+*(2026-12-17, claims w/e Dec 12)* — ① I told PROME on 12/3 and 12/10 that Kill B's reset rule was unwritten, and built two cards around the gap. The first committed letter (2026-03-06) said "5+ **consecutive clean** sessions + WARN <200 active notices"; a nightly auto-commit of 3/26 had shortened the line, and I only ever read the short one. **Rule: before flagging a letter as silent, run `git log -S` on it and read its first committed form; a shortened line is a paraphrase of a rule, not the rule.** ② My pre-print scenario sized an undercount by assuming dark states report nothing. They did not go missing: DOL and the states filled Maryland, Kansas and New Jersey with estimates near the prior week, and the largest hole was in Texas, which I had listed as unverified; a netted group total then hid Wisconsin's shortfall behind the estimates, so read the states one by one. **Rule: a missing-data scenario names who estimates the gap, and the check covers every named state, not only the confirmed ones. Compare advance with advance: the revised prior week is on a different basis (nine states: 57,919 advance, 60,287 revised).**
 
 ## L-37 — Move the files you dispositioned by name, never by glob: the lane is live while you work
 

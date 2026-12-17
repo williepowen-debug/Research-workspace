@@ -149,3 +149,44 @@ Arithmetic re-run in python at freeze: `767,000/4 = 191,750`; trio 565,000; boun
 ## §9 — GRADE (write 2026-12-17 off this frozen card — never re-read a band)
 
 *Blank until print. Order: ① regenerate the four §4 quantities on the as-published vintage · ② grade §2 · §5a · §5b · §5c · §5d separately · ③ write into `STATUS.md` (KEY THRESHOLDS, matrix v13 if band C+ or R13-a, score, calendar) · ④ `git mv` to `docket/graded/` and build the next card the same session (w/e Dec 19, Thu 12/24 — Christmas Eve; check DOL's holiday release day before modeling it). If no release posts (lapse): grade UNKNOWN and roll this card forward.*
+
+**Graded 2026-12-17 12:57 ET (`date`), LABOR on PROME wake prome-8fb (D:L1586).** FRED ICSA / IC4WSA / CCSA read 12:53 ET 12/17 (obs 2026-12-12 and 2026-12-05); DOL/ETA advance release Thu 2026-12-17 08:30 ET agrees to the thousand (`https://www.dol.gov/ui/data.pdf`, ONE ordinary logged request, `research-bot/1.0`, HTTP 200, 540,707 B, sha256 `b48a5987a37ac248`; `--expect` 181,000 · 195,000 · 187,000 · 1,683,000 all FOUND). Pre-print caveat committed before the print (`24c92001ab`, 12/13) and its addendum before I read any figure (`a00618d570`, 12:52 ET 12/17).
+
+**① The four quantities, regenerated on the as-published vintage (L-02):** w/e Dec 5 revised 193,000 → **195,000**; `R = 202,000` did not revise.
+- ΔMA ✅ `(181,000 − 202,000)/4 = −5,250` = DOL's published "decrease of 5,250" exactly.
+- MA ✅ `(191,000 + 181,000 + 195,000 + 181,000)/4 = 748,000/4 = 187,000` = DOL's published MA. The trio is `567,000`, not the frozen 565,000.
+- T-01 bound re-solved `1,000,000 − 567,000 = 433,000` (frozen 435,000).
+- R13-c minimum: FRED IC4WSA, the 52 weeks w/e 2025-12-13 to 2026-12-05, minimum **192,250 (w/e Dec 5, revised from 191,750)**.
+
+**② Grades, each axis separately:**
+
+| Axis | Print | Cell | Assignment applied |
+|---|---|---|---|
+| §2 single print | **181,000** | **A** (≤185,000; `185,000 − 181,000 = 4,000` under) | **Kill B leg.** Both readings recorded, neither chosen, as the card commits: **2 of 5** if the 12/10 band-B print did not reset the count, **1 of 5** if it did. Kill B does not fire under either |
+| §5a T-01 MA axis | 181,000 | **T01-a** | MA 187,000 ≤ 250,000 ⇒ does not fire; `250,000 − 187,000 = 63,000` away |
+| §5b v13 run | 181,000 | **V13-a** (≤199,000) | trailing w/e Dec 5 is 195,000 revised, still `<200,000` ⇒ run **3 → 4**, record only |
+| §5c CC w/e Dec 5 | **1,683,000** | **CC-1** (<1,750,000) | w/e Nov 28 revised 1,661,000 → 1,653,000 ⇒ run **3 → 4**, record only. `1,750,000 − 1,683,000 = 67,000` inside |
+| §5d R13-c | MA 187,000 | **R13-b** | `rel = 187,000 / 192,250 = 0.9727` < 1.15 ⇒ no action |
+
+**Score: no vector moves; total stays 24/80.** T-02 `300,000 − 181,000 = 119,000` away. Routing: band A ⇒ STATUS only.
+
+**③ The pre-print caveat, applied as written (§3 of `docket/PREPRINT_CAVEAT_20261217_claims.md`).** The band stands. Margin `4,000`, beside the pre-committed range "intake outage in MD/KS/NJ/WI could account for 3,314 to 10,804 of the margin (25,750 outer bound)": **the range covers the margin.** DOL's text carries no note on outages. Its state table marks six estimates: **state estimates** Connecticut, **Maryland, New Jersey**; **DOL estimates** **Kansas**, Maine, Mississippi. None of the nine states is above 2× its comparable 2025 week (largest: Maryland `2,231 / 1,981 = 1.13×`).
+
+| What DOL's state figures show (advance against advance, NSA; 2025 comparison from FRED) | w/e Dec 5 → Dec 12, 2026 | Same step 2025 | Shortfall against the rest of the country, SA |
+|---|---|---|---|
+| Four states I had confirmed (MD, KS, NJ, WI) | 20,818 → 17,103 (−17.8%) | −20.6% | **none as a group** (`−947`), but that nets **Wisconsin short 1,069** (6,638 → 3,269, reported) against Maryland, Kansas and New Jersey, whose **estimates** run 1,487 high |
+| **Texas alone** | 15,047 → 7,309 (**−51.4%**) | −17.7% | **4,376** |
+| All nine AP-named states | 57,919 → 39,234 (−32.3%) | −21.6% | **5,463** ⇒ the headline would have been about **186,500** |
+| Rest of the country | 206,348 → 169,347 (−17.9%) | −18.1% | (the yardstick) |
+
+Method: expected = advance w/e Dec 5 × the state group's 2025 step × (rest-of-country 2026 step ÷ its 2025 step); NSA to SA on this week's factor `208,581 / 181,000 = 1.1524`. **What it does and does not show:** (a) my pre-print scenario was wrong about WHERE: as a group the four confirmed states show no hole, because three are estimates that stayed near the prior week; only Wisconsin reported a drop; (b) the largest hole is in Texas (then Wisconsin 1,069, Pennsylvania 943, Missouri 797), whose filing outage I carried only as an unverified title on this card's §4; (c) a gap this size for the nine is not rare (`23 / 275 = 8.4%` of weeks since 2021-09 were as low or lower), while Texas's own drop is (`1 / 275 = 0.4%`); (d) **I do not attribute the print to the outages.** The figures are consistent with a Texas filing outage, and the ordinary second-week giveback explains the fall too (−14,000, inside the 11,000 to 16,000 of the four years read). ⚠️ The Texas row was picked out after seeing the table.
+
+**§4 lines checked against the print (record):** NSA fell 58,093 (−21.8%) where the factors expected −42,496 (−15.9%); NSA `208,581 / 255,177 − 1 = −18.3%` on the comparable 2025 week, but the rest of the country ran `169,347 / 196,510 − 1 = −13.8%`, the same pace as the week before (−14.0%): outside the nine states the trend did not improve. Texas continued claims fell 136,040 → 107,574 (−20.9%) in w/e Dec 5 (record; no base rate read). UCFE initial 840 (+319, w/e Dec 5). No state on Extended Benefits.
+
+**Maryland:** w/e Dec 5 revised 2,232 → 2,194, identical to w/e Nov 28, and its continued claims read 21,273 in both advance releases: a carried-forward figure (INFERRED). Maryland's numbers are not a measurement this month.
+
+**My unscored forward view (12/10 memo) against the print:** I said about 178,000 to 192,000, band A about as likely as not; 181,000 is inside, near the low end.
+
+**🔴 Correction found at this grade: the Kill B reset rule was not "unwritten".** The letter as first committed (2026-03-06 to 03-07, `cc0d0ab9e0` and `e164785b5c`, STATUS and TRADE) reads: *"Initial claims ≤185K for 5+ **consecutive clean** sessions + WARN <200 active notices → exit all."* A nightly auto-commit of 2026-03-26 (`5b68f248f6`) shortened STATUS to "≤185K x5 clean sessions", dropping "consecutive" and the WARN leg; no reason or ruling is recorded there (SEARCH-NOT-FOUND). My 12/3 and 12/10 flags read only the shortened line. "Clean" then meant a week not distorted by a filing disruption (STATUS 3/7: "DHS suppression intact — not clean until Mar 12"). I install nothing: the options are in the 12/17 memo for Will.
+
+**④ Written into STATUS 2026-12-17 · moved to `docket/graded/` this session; next card `docket/GRADING_CARD_20261224_claims.md`.**
