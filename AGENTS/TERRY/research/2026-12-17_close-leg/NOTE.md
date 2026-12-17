@@ -1,0 +1,18 @@
+# Close leg, Thu 2026-12-17 (TERRY, D:L1696)
+
+## Nine desk packets of 12/17: NO CARD on all nine
+| Packet | Disposition | Concrete reason | What would reopen it |
+|---|---|---|---|
+| AEOLUS, Lake Mead and a warm winter | NO CARD | Missing instrument: AEOLUS names no listed winner or loser from Mead. The gas leg is energy, stood down (WQ-192) | A contract or ticker that carries the Mead path, from WATT or AEOLUS |
+| BOND, long yields and junk spreads | NO CARD | Weak thesis: BOND reads credit as moving with stocks. The HYG idea is already listed (`LOOK-HYG-FEB7565-DEC17`, CAL-0030) | Junk spreads wider on days stocks rise, two days running (BOND's line) |
+| CORAL, Florida condo insurance | NO CARD | It weakens the Florida bank short. ACIC is a fact, not an idea: its valuation and reinsurance savings are unread | A named bank's association loan going bad |
+| CYPHER, payment vendors and Schwab | NO CARD | Weak thesis: short outages, no stated loss, affected banks held up better than KRE | A Schwab statement of client data or account access; a bank 8-K with a loss |
+| HANS, ECB, Bank of England, gas | NO CARD | Missing instrument for the one candidate (one more ECB hike by 3/18: HANS 60%, about 80% priced, second-hand). Gas is stood down | A listed instrument plus a first-hand read of the priced odds (ORACLE's ground) |
+| ISHM, softer factories | NO CARD | Weak thesis: the readings disagree and no ISHM trigger fired | ISM orders and production both contracting, 1/05 |
+| LABOR, jobless claims | NO CARD, one caution kept | No bearish labor signal. A catch-up in Texas filings could fake a layoff scare on 12/24, 12/31 or 1/07 | Before any card on a claims jump: read the Texas line first (LABOR) |
+| OSPREY, Ryazan refinery | NO CARD | Energy is stood down; no crude direction from OSPREY | Will lifting the stand-down |
+| OTTO, Stellantis suppliers | NO CARD | Cost. Dauch (DCH) is the most exposed and was priced: see below | A supplier citing the cuts or late payment, or longer Ram pauses, with a tighter market |
+
+**Dauch, the one packet name priced** (vendor, after the close 12/17, about 16:05 ET; stock $3.74): the Apr-16-2027 5 put is $1.20/$1.65. One contract costs $165, breaks even at $3.35 (10.4% lower) and makes $335 only if the stock goes to zero. The gap between bid and ask is $45, 27% of the cost. OTTO knows of no link to the unpaid four suppliers.
+
+PROME's three packets (the search-standard draft, Will's 15:32 ET direction, the outside read) were answered in `PROME/inbox/processed/` memos of 12/17, or wait on WQ-939.
