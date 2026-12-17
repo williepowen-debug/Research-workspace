@@ -1246,3 +1246,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-16	VULCAN	SIG-W-20261216-024	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 19:06 ET: no other session on this machine; PROME closed out 18:56 ET. Cloud and laptop sessions not visible
 2026-12-16	FLG	SIG-W-20261216-025	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 19:06 ET: no other session on this machine; PROME closed out 18:56 ET. Cloud and laptop sessions not visible
 2026-12-16	CYPHER	SIG-W-20261216-026	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 19:06 ET: no other session on this machine; PROME closed out 18:56 ET. Cloud and laptop sessions not visible
+2026-12-16	FALCON	SIG-W-20261216-028	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 20:03 ET on the laptop: PROME and DAEDALUS only; FALCON not listed. Cloud and other machines not visible

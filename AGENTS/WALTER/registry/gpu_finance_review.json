@@ -2544,6 +2544,33 @@
         "2026-12-16"
       ],
       "closed": "2026-12-16T15:12:29Z"
+    },
+    "gpu:355a1b7a89e8": {
+      "title": "Is Elon Musk Wrong About CoreWeave? $4.3 Billion Financing Deal Challenges AI Infrastructure Skeptics - Rebellion Research",
+      "disposition": "DUP",
+      "ref": "SIG-W-20261215-003",
+      "days": [
+        "2026-12-16"
+      ],
+      "closed": "2026-12-17T01:04:48Z"
+    },
+    "gpu:5ad55c099a4a": {
+      "title": "Before Buying More GPUs, Rethink AI Inference - HPCwire",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: HPCwire opinion piece",
+      "days": [
+        "2026-12-16"
+      ],
+      "closed": "2026-12-17T01:04:48Z"
+    },
+    "gpu:40222d2477bf": {
+      "title": "AI Infrastructure May Need $1.5 Trillion in Funding, Big Tech’s Off-Book Debt Risks Loom [fn Market Watch] - 파이낸셜뉴스",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: Korean FN commentary on AI needing 1.5T and off-book debt",
+      "days": [
+        "2026-12-16"
+      ],
+      "closed": "2026-12-17T01:04:49Z"
     }
   }
 }

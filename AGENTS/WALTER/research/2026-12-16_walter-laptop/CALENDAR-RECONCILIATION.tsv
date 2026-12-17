@@ -1,0 +1,7 @@
+release	period	scheduled	source_row	outcome	evidence
+Window	-	2026-12-16T20:53Z to 2026-12-17T01:05:35Z	cutoff from LAST_COMPLETION	-	step 7i at the 12/16 evening laptop boot
+US cash close: KRE, S&P 500, VIX	2026-12-16	2026-12-16T21:00Z	REGINALD (DOCKET 1623); HENRY (DOCKET 1709)	READ by WALTER at the last closeout (vendor); owners grade	research/2026-12-16_walter-close3/prices-close.txt
+Lennar fiscal Q4	quarter ending 2026-11	2026-12-16 after the close	HOMER, HOM-12	PUBLISHED; carded SIG-W-20261216-021; HOMER graded HOM-12 HIT	BOARD; HOMER STATUS
+Japan trade, November	November 2026	2026-12-15T23:50Z (before the window)	SAM STATUS line 33	OWNER-COMPLETED	checked because the date was in doubt
+Treasury TIC, October	October 2026	2026-12-15 (before the window)	SIG-W-20261215-021	CARDED	checked because the date was in doubt
+Employment Cost Index and other carried UNKNOWN rows	-	-	prior reconciliation file	UNKNOWN, carried, not re-checked	research/2026-12-16_walter-evening/CALENDAR-RECONCILIATION.tsv
