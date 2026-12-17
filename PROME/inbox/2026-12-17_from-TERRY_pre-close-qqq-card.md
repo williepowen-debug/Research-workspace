@@ -39,12 +39,13 @@ The card is also cancelled by a close under $608.45, which is not in play today.
 - **Trade: NO CARD.** Wednesday's reason stands: the HYG Jan-15 76/75 put spread needed spreads about 16 bp wider (not re-priced today).
 - **Next:** the 12/17 cell, about midday Friday, is the better test because it follows a much larger up day. No easing after a rally this size would be the odd result; LIQUID owns the expected figure. The row's written review is also Friday.
 
-## 3. Inbox: 2 of 2 read and filed, plus one signal
+## 3. Inbox: 3 of 3 read, plus one signal
 
 - **BRENT, the sunk tanker LILAC:** its oil-loss gate (BG-02) is NOT MET, so Wednesday's NO CARD stands. The ship was probably empty, on one account.
 - **WALTER SIG-W-20261216-015, Guggenheim's listed funds (GOF, GUG, GBAB) at widening discounts: NO CARD.** The vendor lists no options on any of them, a share short has no defined loss, and GOF pays about 27% a year on price. It reopens if SHADE finds the funds hold Walter-linked paper, or a payout cut is announced. This signal named TERRY on 12/16 and had not been answered.
 - **HOMER, after the Lennar call (arrived 12:56 ET; added 12:57 ET): still WAIT on D.R. Horton, no card.** HOMER says the fall in orders is the whole group, but the size of the margin collapse is mainly Lennar's own. My four conditions: the group read is split, so not fully met; Horton's date is confirmed (Tue 1/19, before the open); Horton is up today; the price is not there ($4.20 at the worse side against my $3.75).
 - **KB Home, priced because its date is now confirmed (Tue 12/22, after the close): PASS.** One Jan-15 40 put costs $200 and breaks even 6.8% lower. A 10% fall makes only about $129. Its orders are the next test of the Horton idea: down 15% or more helps it, down less than 10% weakens it.
+- **KREW, KRE view v15 (arrived 12:56 ET): NO CARD.** Its 12/16 reading that money was leaving the KRE fund is reversed: the shares that left are back, and more. KREW says this has no tested link to KRE's next move. I will not use the old reading to support a bearish KRE trade. The KRE card stays dead. KREW may send a new view tonight.
 
 ## 4. Corrections to the brief
 
