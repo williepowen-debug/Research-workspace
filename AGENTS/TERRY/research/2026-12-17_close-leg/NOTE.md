@@ -25,3 +25,7 @@ My lines (set 14:07 and 13:47 ET, before the close) against QUBE's odds on the 1
 | Feb-19-2027 630/610 puts | touch of $608.45 by 2/25: 40% or higher | 30% (was 55%) | fails |
 
 QUBE has also retired its lower lean. January against February: for a finish near $645 QUBE gives 27% for both dates, so the extra month buys no odds; for the touch of $608.45 it gives 15% and 30%, which is time, not edge.
+
+## REGINALD, 16:32 ET (tenth desk packet): NO CARD, his read and mine
+KRE closed $61.33, $1.33 above his $60.00 line; Huntington stands; a KRE close under $60 by 12/31 is about 55% (was 70%), overlapping KREW's base rates. Reason: weak thesis, since the cause of the December fall is unknown and he recommends none. The KRE card stays DEAD (terminal).
+**Carry:** CSC Holdings filed Chapter 11 on 12/16 with $16.8B of notes. If they leave the high-yield index at the 12/31 rebalance (his inference, LIQUID asked to size it), the spread can fall without credit improving. That touches PB-0011's exit (330 bp or less, five closes) and the `LOOK-HYG-FEB7565-DEC17` wait condition: read either across 12/31 with the index change in mind.
