@@ -185,24 +185,38 @@ def run_control():
 #   ROW  = the whole label and the line reference printed after it: "Net losses during period
 #          {95}", "Net Charged-Off ... {formula} (49 )". Any number is accepted as the
 #          reference (tag numbers move between shelves and months), but only ONE reference.
-#   CELL = the figure standing directly after the row, plain and positive, followed by the
-#          start of another item. Anything else there is REFUSED, whatever it is: the rule
+#   CELL = the figure standing directly after the row, plain and positive, followed by what
+#          that issuer prints next (NEXT). Anything else there is REFUSED, whatever it is: the rule
 #          lists what a good cell looks like, not the ways a negative can be printed.
-# Labels ignore case; what follows a figure does not. Measured on all 168 ledger exhibits.
+# Labels ignore case; NEXT does not. Measured on all 168 ledger exhibits.
+# TIGHTENED 2026-12-17 (second independent read, findings 1 and 3):
+#   BEFORE the label: these reports print a row's line number on BOTH sides of its label, the
+#          same number each time (1,233 of 1,233 numbered prints). Without the one in front, a
+#          "Prior period ..." or "Average ..." row passed for the current one.
+#   AFTER the figure: only what that issuer really prints there (NEXT). It was a list of bad
+#          words (CR, Credit ...), and a word not on it (CREDIT, NEGATIVE) let a sign through.
 def _row(label):
-    return r"(?i:" + label + r")\s*\{\d+\}"
+    return r"\{(?P<n>\d+)\}\s*(?i:" + label + r")\s*\{(?P=n)\}"
 
 
 def _brow(label, between=r""):          # Bridgecrest prints "(49 )" and, on some rows, a formula or "(B)"
-    return r"(?i:" + label + r")\s*" + between + r"\(\s*\d+\s*\)"
+    return r"\(\s*(?P<n>\d+)\s*\)\s*(?i:" + label + r")\s*" + between + r"\(\s*(?P=n)\s*\)"
 
 
-_NEXT = r"(?=\s*$|\s+(?:\{\d|\((?:\d{1,3}|[a-z])\s*\)|(?!(?:CR|DR|Cr|Dr|Credit|Debit)\b)[A-Z]))"
-USD  = re.compile(r"\s*(?:\$\s*)?(?P<v>(?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2})" + _NEXT)
-PCT  = re.compile(r"\s*(?P<v>\d{1,3}\.\d{2})\s*%" + _NEXT)
+NEXT = {
+    "exeter":      r"\{\d+\}\s*[A-Z]|Collection\s+Period\s+principal\s+amounts|X\.\s+DELINQUENCY|By:",
+    "santander":   r"\{\d+\}\s*[A-Z]|\(a\)\s+Unit\s+count|Total\s+\d|II\.\s+NOTE|X\.\s+CREDIT\s+RISK|There\s+was\s+no\s+material\s+change",
+    "bridgecrest": r"\(\s*\d{1,3}\s*\)\s*[A-Z]|\(d\)\s+Historical",
+}
+USD  = r"\s*(?:\$\s*)?(?P<v>(?:\d{1,3}(?:,\d{3})+|\d+)\.\d{2})"
+PCT  = r"\s*(?P<v>\d{1,3}\.\d{2})\s*%"
 # Pool factor, printed to 6 decimals; the figure kept is cut to 4, as it has been since 2026-07.
 # KNOWN, NOT REPAIRED HERE (2026-12-16): the cut lifts 10 of 57 Santander ANL cells by 0.01pp.
-RATE = re.compile(r"\s*(?P<v>[01]\.\d{4})\d{0,4}" + _NEXT)
+RATE = r"\s*(?P<v>[01]\.\d{4})\d{0,4}"
+
+
+def cell_pattern(figure, issuer):
+    return re.compile(figure + r"(?=\s+(?:" + NEXT[issuer] + r"))")
 
 # The 61-90 / 91-120 / 120+ day buckets were read until 2026-12-16 as a fallback for the 60+
 # rate. The fallback is gone: it filled a lost issuer figure with a differently defined one
@@ -227,8 +241,9 @@ SPECS = {
         "cum_loss_dollars": (_row(r"Cumulative\s+Net\s+losses\s+since\s+Cut-off\s+Date\s*\(\s*end\s+of\s+period\s*\)"), USD),
         "cnl_stated":       (_row(r"Cumulative\s+Net\s+Loss\s+Ratio\s*\(\s*Net\s+losses\s+since\s+the\s+Cut-off\s+Date[^){]*\)"), PCT),
         "net_loss_period":  (_row(r"Net losses during period"), USD),
-        # Initial Purchase row: units, cut-off date, closing date, THEN the balance.
-        "initial_pool":     (r"Initial Purchase\s+[\d,]+\s+\d\d/\d\d/\d{4}\s+\d\d/\d\d/\d{4}", USD),
+        # Initial Purchase row (no line number; it follows the heading "Pool Balance"):
+        # units, cut-off date, closing date, THEN the balance.
+        "initial_pool":     (r"Pool\s+Balance\s+Initial Purchase\s+[\d,]+\s+\d\d/\d\d/\d{4}\s+\d\d/\d\d/\d{4}", USD),
         # Pool FACTOR (current balance / original). Needed because ANL computed off the
         # INITIAL pool understates a seasoned deal by the amortisation factor, ~6x here.
         "pool_factor":      (_row(r"Pool Factor\s*\(\{\d+\}\s*/\s*Original Pool Balance\)"), RATE),
@@ -375,13 +390,22 @@ def _num(s):
     return float(s.replace(",", "")) if s else None
 
 
+def decode(raw):
+    """UTF-8, else Windows-1252. No byte is ever dropped: until 2026-12-17 an undecodable one
+    was, so a minus sent as the single byte 0x96 vanished and left a plain positive figure."""
+    try:
+        return raw.decode("utf-8")
+    except UnicodeDecodeError:
+        return raw.decode("cp1252", "replace")
+
+
 def fetch(url, timeout=45):
     last = None
     for a in range(RETRIES):
         try:
             time.sleep(DELAY)
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
-                return r.read().decode("utf-8", "ignore")
+                return decode(r.read())
         except Exception as e:
             last = e
             time.sleep(1.5 * (a + 1))
@@ -495,7 +519,8 @@ def parse(txt, issuer):
     miss shows what was printed there, so a genuine negative (recoveries above losses) can be
     read off the run's output."""
     vals, misses = {}, []
-    for field, (row, cell) in SPECS[issuer].items():
+    for field, (row, figure) in SPECS[issuer].items():
+        cell = cell_pattern(figure, issuer)
         ends = [m.end() for m in re.finditer(row, txt)]
         cells = [cell.match(txt, e) for e in ends]
         vals[field] = None
@@ -660,8 +685,9 @@ def merge(order, existing, rows, accept_blanks=False):
                blank where the row holds a figure (accept_blanks=True is the one route for a
                deliberate tightening), an INVALID read, or another filing of the same date from
                a different filing agent (accession numbers do not order across agents).
-      changed  written: the same filing re-read to a different figure, or any later filing for
-               a period already on file. The note gives old -> new and the later filing's form,
+      changed  written: the same filing re-read to a different figure (an INVALID earlier row
+               included: it is not protected, but its replacement is listed), or any later
+               filing for a period already on file. The note gives old -> new and the later filing's form,
                because a later ordinary 10-D is not an amendment.
       blanked  written: a figure became blank. A later filing's blank STANDS; an amendment is
                never filled from the report it amends.
@@ -687,8 +713,8 @@ def merge(order, existing, rows, accept_blanks=False):
             continue
         good = old.get("status", "").startswith("OK")
         same = na == oa if na and oa else sameday
-        lost = [c for c in KEEP_FIELDS if old.get(c, "") != "" and new[c] == ""] if good else []
-        moved = [c for c in KEEP_FIELDS if old.get(c, "") != new[c] and c not in lost] if good else []
+        lost = [c for c in KEEP_FIELDS if old.get(c, "") != "" and new[c] == ""]
+        moved = [c for c in KEEP_FIELDS if old.get(c, "") != new[c] and c not in lost]
         note = (head + (", ".join([f"{c} was {old[c]}, now blank" for c in lost]
                                   + [f"{c} {old[c] or 'blank'} -> {new[c]}" for c in moved]) or "no figure changed")
                 + ("" if same else f"; a different filing ({r.get('form') or 'form not stated'}, {na or 'no address'})") + read)
@@ -697,7 +723,7 @@ def merge(order, existing, rows, accept_blanks=False):
             continue
         if lost:
             stats["blanked"].append(note)
-        elif good and (moved or not same):
+        elif moved or good and not same:
             stats["changed"].append(note)
         elif new["status"] != "OK":
             stats["partial"].append(note)
@@ -825,6 +851,10 @@ def selftest():
     t("  same for an amendment filed the same day (higher accession)", e10[ks]["cnl_pct"] == "" and len(s10["blanked"]) == 1 and s10["kept"] == 1)
     _, e11, s11 = merge(*merge([], {}, [good | {"status": "INVALID"}])[:2], [blank])
     t("an INVALID earlier row is not protected", e11[ks]["cnl_pct"] == "" and not s11["worse"])
+    t("  but a figure it held and lost is listed", "cnl_pct was 10.42" in (s11["blanked"] + [""])[0])
+    inv = merge([], {}, [good | {"status": "INVALID", "cnl_pct": "9.99"}])[:2]
+    _, e11b, s11b = merge(*inv, [good])
+    t("  and a figure it held that a clean re-read changes is replaced and listed", e11b[ks]["cnl_pct"] == "10.42" and "cnl_pct 9.99 -> 10.42" in (s11b["changed"] + [""])[0])
     _, e12, s12 = merge(og, eg, [later | {"status": "INVALID"}])
     t("an INVALID amendment keeps the good row and is listed", e12[ks]["cnl_pct"] == "10.42" and len(s12["worse"]) == 1)
 
@@ -868,7 +898,8 @@ CELL_TESTS = {
         "pool_balance": ("Beginning Pool Balance", "$ 239,829,137.48"), "ext_balance": ("Principal Balance of receivables extended", "$ 11,307,966.73")}),
 }
 BEFORE = ("({})", "( {} )", "$({})", "$ ({} )", "({} )", "[{}]", "(US${})", "-{}", "-${}", "$-{}", "- {}", "\u2212{}", "\u2013 {}", "\u2010{}", "\u2011{}", "\u2014 {}")
-AFTER = ("{}-", "{} -", "{} \u2212", "{} CR", "{} (CR)", "{} Cr")
+AFTER = ("{}-", "{} -", "{} \u2212", "{} CR", "{} (CR)", "{} Cr", "{} DR", "{} Credit", "{} CREDIT", "{} credit", "{} NEGATIVE",
+         "{} Net Recovery", "{} (1)", "{} (a)", "{} (1) (a)", "{}*", "{} *", "{} Zzz")
 NOFIGURE = ("", "\u2014", "$ \u2014", "N/A", "(50 )", "$ (50 )", "(50)%", "50")
 
 
@@ -898,6 +929,29 @@ def selftest_cells(t):
                         or any(met[k] not in (None, met0[k]) for k in met0):
                     bad.append(form)
             t(f"{issuer}.{field}: {len(forms)} unreadable cells refused by name" + (f"; NOT refused: {len(bad)}, first {bad[:3]} reads {parse(txt[:i] + bad[0] + txt[i + len(cell):], issuer)[0][field]}" if bad else ""), not bad)
+        # A differently named row may not stand in for the current one (2026-12-17). Every print of the
+        # row gets a neighbour "{n} Prior period <label> {n} <other figure>"; then the current row is
+        # renamed too ("Net (current) losses ..."). Field tests are named "<issuer>.<field> ..." so the acceptance run can find them.
+        for field, (words, cell) in fields.items():
+            row, figure = SPECS[issuer][field]; bad = []
+            whole = re.compile("(?P<row>" + row + r")\s*(?P<cell>" + figure.replace("?P<v>", "?:") + ")")
+            for word in ("Prior period", "Average"):
+                for intact in (True, False):
+                    def sub(m):
+                        pat = r"(?:\{\d+\}|\(\s*\d+\s*\)|Pool\s+Balance)\s*"; own = re.match(pat, m["row"])     # no `own` when that guard is off
+                        lead = (own or re.search(pat + "$", txt[:m.start()])).group(0); rest = m["row"][len(lead) if own else 0:]
+                        c = m["cell"]; j = re.search(r"\d", c).start(); other = c[:j] + ("2" if c[j] == "1" else "1") + c[j + 1:]
+                        # an un-numbered row (Initial Purchase) is followed by "Total <units>"; numbered ones by "{n} Next"
+                        gap = " " if lead[0] in "{(" else " Total 1 Pool Balance "
+                        return f"{lead if own else ''}{word} {rest} {other}{gap}{lead}" + f"{rest if intact else rest.replace(' ', ' (current) ', 1)} {c}"
+                    u, k = whole.subn(sub, txt); v, miss = parse(u, issuer); met, _ = read_exhibit(u, issuer)
+                    good = (v == base and not miss) if intact else (v[field] is None and any(m.startswith(field) for m in miss)
+                           and all(met[x] in (None, met0[x]) for x in met0))
+                    if not k or not good:
+                        bad.append((word, "current row intact" if intact else "current row relabelled", v[field]))
+            t(f"{issuer}.{field} row identity: a 'Prior period' or 'Average' row never stands in" + (f"; FAILED {bad[:2]}" if bad else ""), not bad)
+            e = txt.index(cell, txt.index(words)) + len(cell); v, miss = parse(txt[:e], issuer)
+            t(f"{issuer}.{field} cut-off: a document that stops at the figure is not read", v[field] is None)
     v, miss = parse(txt[:i] + cell + txt[i + len(cell):], "bridgecrest")
     t("a line reference, a count, (B) and a {formula} before a real cell do not stop it", not miss and v["ext_balance"] == 11307966.73)
     j = txt.index("$ 4,962,038.63"); neg = txt[:j] + "$ (4,962,038.63 )" + txt[j + 14:]
@@ -910,6 +964,11 @@ def selftest_cells(t):
     t("  no tab or semicolon from the exhibit reaches the miss", len(miss) == 1 and not set(miss[0]) & set(";\t\n"))
     d, miss = read_exhibit(txt[:j] + "$ 187,127,770.95" + txt[j + 14:], "bridgecrest")
     t("backstop: the reader's 936.31 loss rate, fed as a clean positive cell, is refused", d["anl_pct"] is None and any("936.31" in m for m in miss))
+    t("the five ceiling values are the ones chosen 2026-12-16", CEILING == {"dq_60plus_pct": 35, "cnl_pct": 60, "anl_pct": 55, "recovery_pct": 80, "ext_rate_pct": 30})
+    u = (txt[:j] + "\u2013" + txt[j:]).encode("cp1252")
+    d, miss = read_exhibit(flatten(decode(u)), "bridgecrest")
+    t("a minus sent as the single byte 0x96 is kept and refused, not dropped", b"\x96$ 4,962" in u and d["anl_pct"] is None and any("net_loss_period" in m for m in miss))
+    t("  a byte undefined in Windows-1252 too is marked, not dropped", decode(b"\x81\x96 1.00") == "\ufffd\u2013 1.00" and decode("\u2212 1.00".encode()) == "\u2212 1.00")
     for k, top in CEILING.items():
         real = globals()["derive"]
         try:
@@ -967,13 +1026,13 @@ def selftest_santander_cnl(t):
     rejects("closing cell is a dash", base.replace(end, "(end of period) {100} —"), "cum_loss_dollars-cell-refused")
     rejects("printed ratio missing", base.replace(stated, "{101} —"), "cnl_stated")
     rejects("printed ratio disagrees with the dollars", base.replace(stated, "{101} 10.22 %"), "cnl-computed-disagrees")
-    rejects("two different closing values", base + " Cumulative Net losses since Cut-off Date " + end.replace("167,", "164,"), "cum_loss_dollars-conflicting")
+    rejects("two different closing values", base + " {100} Cumulative Net losses since Cut-off Date " + end.replace("167,", "164,") + " {101} Cumulative", "cum_loss_dollars-conflicting")
     rejects("closing dollars at 10.425041% beside a printed 10.42", base.replace(end, "(end of period) {100} 167,806,000.00"), "cnl-computed-disagrees")
     got = cnl(base.replace(end, "(end of period) {100} 167,805,337.00"))     # 10.424999%
     t("  just under the rounding boundary is still read", got == (10.42, []))
     rejects("closing value printed negative", base.replace(end, "(end of period) {100} (167,720,297.14 )"), "cum_loss_dollars-cell-refused")
     rejects("two closing values, equal but one negative",
-            base + " Cumulative Net losses since Cut-off Date (end of period) {100} (167,720,297.14 )", "cum_loss_dollars-cell-refused")
+            base + " {100} Cumulative Net losses since Cut-off Date (end of period) {100} (167,720,297.14 ) {101} Cumulative", "cum_loss_dollars-cell-refused")
     rejects("labels swapped (end label on opening dollars)",
             base.replace("(end of period) {100}", "(X) {100}").replace("(beginning of period) {97}", "(end of period) {97}"),
             "cnl-computed-disagrees")
@@ -988,7 +1047,8 @@ USAGE = """usage: panel_10d.py [--dry-run] [--only <deal substring>] [--history 
   --accept-blanks  let a re-read of the SAME filing blank a figure on file (a deliberate tightening)
   --selftest  run the offline tests, no network
 Exit code: 0 every row read clean and no figure on file changed; 2 refused or not written; 3 something is listed (a read failed,
-was refused or INVALID, came back worse, changed or blanked a figure; with --dry-run, a row not read clean). 1 is a Python crash.
+was refused or INVALID, came back worse, changed or blanked a figure; with --dry-run, a row not read clean: a dry run does NOT
+compare its figures with the ledger). 1 is a Python crash.
 Any other argument is refused before any fetch (rc 2)."""
 
 

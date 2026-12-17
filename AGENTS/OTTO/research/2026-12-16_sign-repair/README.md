@@ -10,4 +10,6 @@ Conditions, result and limits: `../2026-12-15_santander-loss-reader/ACCEPTANCE_3
 | `exhibits_168.tar.xz` | the 168 exhibits behind the ledger as filed at the SEC (public), fetched 15:19 to 15:20 ET 12/16, with addresses and SHA-256 in `ex/INDEX.tsv`; the 14 control exhibits are among them |
 | `fetch_exhibits.py` | how the archive was fetched |
 
+**Since 2026-12-17** `run_acceptance.py` and `scan_negatives.py` also carry part 4 (`../2026-12-17_reader-batch/`, conditions, result and current outputs there). `acceptance_out.txt` and `scan_out.txt` here are the 12/16 outputs; the 12/16 scan could not see a sign printed after a figure.
+
 **Do not archive this folder:** `panel_10d.py --selftest` reads `exhibits_168.tar.xz`.

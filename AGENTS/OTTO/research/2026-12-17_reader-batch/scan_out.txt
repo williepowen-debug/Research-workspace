@@ -1,0 +1,71 @@
+exhibits scanned: {'santander': 57, 'bridgecrest': 36, 'exeter': 75} total 168
+  santander      57 prints in 57 exhibits  Delinquency Percentage as of the End of the Collection Period
+  santander      57 prints in 57 exhibits  Cumulative Net losses since Cut-off Date (end of period)
+  santander      57 prints in 57 exhibits  Cumulative Net Loss Ratio (Net losses since the Cut-off Date / Pool Balance as of the Cut-off Date)
+  santander     114 prints in 57 exhibits  Net losses during period
+  santander      57 prints in 57 exhibits  Initial Purchase
+  santander      57 prints in 57 exhibits  Pool Factor ({9}/ Original Pool Balance)
+  santander      57 prints in 57 exhibits  61-90 days
+  santander      57 prints in 57 exhibits  91-120 days
+  santander      57 prints in 57 exhibits  121 + days delinquent
+  bridgecrest    36 prints in 36 exhibits  Receivables greater than 60 days delinquent at end of Collection Period
+  bridgecrest    36 prints in 36 exhibits  The aggregate amount of Net Charged-Off Receivables losses as of the last day of the current Collect
+  bridgecrest    36 prints in 36 exhibits  Original Pool Balance as of Cutoff Date
+  bridgecrest    36 prints in 36 exhibits  Net Charged-Off Receivables losses occurring in current Collection Period
+  bridgecrest    36 prints in 36 exhibits  Beginning Pool Balance of the Collection Period
+  bridgecrest    36 prints in 36 exhibits  Principal Balance of receivables extended in Collection Period (B)
+  exeter         75 prints in 75 exhibits  Delinquency Rate as of the end of the Collection Period
+  exeter         75 prints in 75 exhibits  Cumulative net loss ratio
+  exeter         75 prints in 75 exhibits  Extension Rate
+  exeter         75 prints in 75 exhibits  Net losses during period
+  exeter        150 prints in 75 exhibits  Beginning of period Aggregate Principal Balance
+  exeter        150 prints in 75 exhibits  Receivables becoming Liquidated Receivables during period (including Cram Down Losses)
+  exeter         75 prints in 75 exhibits  Net Liquidation Proceeds collected during period
+  exeter         75 prints in 75 exhibits  61-90 days
+  exeter         75 prints in 75 exhibits  91-120 days
+  exeter         75 prints in 75 exhibits  over 120 days
+label not found: none
+PASS 1. prints on a read field that are not plain positive figures: 0 of 1686
+PASS 2. exhibits with at least one negative figure anywhere: {'santander': 50, 'bridgecrest': 36, 'exeter': 75}
+  bridgecrest   36 exhibits  e.g. (147,498.67 )      after: quidation Expenses incurred in the current Collection Period
+  bridgecrest   32 exhibits  e.g. -4.1               after: penses including any unpaid from prior periods Greater of or
+  bridgecrest   27 exhibits  e.g. -4.5               after: Available Funds A Servicing Fee
+  bridgecrest   21 exhibits  e.g. -0.1               after: ange from Prior Period Total Deposited to Collection Account
+  bridgecrest   18 exhibits  e.g. -3.2               after: Regular Allocation of Principal pursuant to b of Indenture
+  bridgecrest   15 exhibits  e.g. -13.5              after: rvicing Fees Servicer Liquidation Reimbursements
+  bridgecrest   15 exhibits  e.g. -100.0             after: o rata based on Percentage Interest of each Certficateholder
+  bridgecrest   13 exhibits  e.g. -9.3               after: r Liquidation Reimbursements Available Funds
+  bridgecrest   13 exhibits  e.g. -18.2              after: A Notes based on interest due to each class of Class A Notes
+  bridgecrest   12 exhibits  e.g. -20.9              after: ursuant to b of Indenture Class C Note Interest
+  bridgecrest   10 exhibits  e.g. -10.6              after: ollection Account Supplemental Servicing Fees
+  bridgecrest    8 exhibits  e.g. -11.4              after: ursuant to b of Indenture Class B Note Interest
+  bridgecrest    7 exhibits  e.g. -1.7               after: Collection Account Supplemental Servicing Fees
+  bridgecrest    5 exhibits  e.g. -42.6              after: pursuant to b of Indenture Class B Note Interest
+  bridgecrest    5 exhibits  e.g. -4.2               after: vicing Fees Servicer Liquidation Reimbursements
+  bridgecrest    4 exhibits  e.g. -3.3               after: er Liquidation Reimbursements Available Funds
+  bridgecrest    3 exhibits  e.g. -10.5              after: Liquidation Reimbursements Available Funds
+  bridgecrest    3 exhibits  e.g. -100.0             after: ustee and Grantor Trust Trustee capped at /year in aggregate
+  bridgecrest    3 exhibits  e.g. -6.0               after: llection Account Supplemental Servicing Fees
+  bridgecrest    2 exhibits  e.g. -100.0             after: ipal pursuant to b of Indenture Class B Note Interest
+  bridgecrest    2 exhibits  e.g. -2.0               after: ervicing Fees Servicer Liquidation Reimbursements
+  bridgecrest    2 exhibits  e.g. -100.0             after: Fee Servicing Fees unpaid from prior periods*
+  bridgecrest    1 exhibits  e.g. -3.6               after: Available Funds A Servicing Fee*
+  bridgecrest    1 exhibits  e.g. -100.0             after: Fee* Servicing Fees unpaid from prior periods
+  bridgecrest    1 exhibits  e.g. -28.0              after: vailable Funds A Servicing Fee
+  bridgecrest    1 exhibits  e.g. -4.2               after: Available Funds A Servicing Fee *
+  bridgecrest    1 exhibits  e.g. -16.5              after: ailable Funds A Servicing Fee*
+  bridgecrest    1 exhibits  e.g. -3.9               after: ilable Funds A Servicing Fee
+  bridgecrest    1 exhibits  e.g. -40.5              after: Servicing Fees unpaid from prior periods*
+  exeter        75 exhibits  e.g. -$4,388,069.31     after: s on Receivables Less amounts allocable to interest and fees
+  exeter        38 exhibits  e.g. -$65,842.25        after: tal amount transferred to Collection Account Available Funds
+  exeter        37 exhibits  e.g. -$22,656.91        after: t Earnings transferred to Collection Account Available Funds
+  exeter         5 exhibits  e.g. -$141.02           after: ased Receivables during period Other Receivables adjustments
+  exeter         5 exhibits  e.g. -$141.02           after: Fees collected during period Other Amounts Received
+  santander     43 exhibits  e.g. (299.17 )          after: rent period Repossessed vehicle adjustment in current period
+  santander     25 exhibits  e.g. (42,919.22 )       after: Receivables Cram Down Losses and Other Principal Adjustments
+  santander     23 exhibits  e.g. (42,919.22 )       after: bles during period Cram Down Losses occurring during period
+  santander      2 exhibits  e.g. (0.04 )            after:  Repurchased Receivables Interest on Repurchased Receivables
+  santander      2 exhibits  e.g. (53,532.25 )       after: Net losses during period Other Adjustments
+  santander      1 exhibits  e.g. (199.70 )          after: ables during period Cram Down Losses occurring during period
+  santander      1 exhibits  e.g. (16,170.11 )       after: les during period Cram Down Losses occurring during period
+PASS 3. planted negatives listed: 400 of 400

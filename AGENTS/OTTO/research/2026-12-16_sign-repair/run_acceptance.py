@@ -1,4 +1,4 @@
-"""Acceptance run for ACCEPTANCE_3.md. No network: fetch() is replaced by the saved archive and anything else raises. Nothing in the
+"""Acceptance run for ACCEPTANCE_3.md and, since 2026-12-17, ../2026-12-17_reader-batch/ACCEPTANCE_4.md (its D1 to D8). No network: fetch() is replaced by the saved archive and anything else raises. Nothing in the
 repository is written; main() runs on a copy of the ledger in a temporary folder. Exit 0 only if every check passes.
 usage, from the repository root:  python3 AGENTS/OTTO/research/2026-12-16_sign-repair/run_acceptance.py"""
 import contextlib, csv, hashlib, importlib.util, io, re, shutil, subprocess, sys, tarfile, tempfile
@@ -11,7 +11,7 @@ def load(text, tag):
     """Import a version of the script from text, placed so its own paths still resolve."""
     f = TMP / f"{tag}.py"; f.write_text(text.replace("Path(__file__).resolve()", f"Path({str(SRC)!r})"))
     s = importlib.util.spec_from_file_location(tag, f); m = importlib.util.module_from_spec(s); s.loader.exec_module(m)
-    m.fetch = fetch; return m
+    m.real_fetch = m.fetch; m.fetch = fetch; return m
 tar = tarfile.open(HERE / "exhibits_168.tar.xz")
 IDX = {r["url"]: r for r in csv.DictReader(io.StringIO(tar.extractfile("ex/INDEX.tsv").read().decode()), delimiter="\t")}
 def fetch(url, timeout=0):
@@ -38,33 +38,42 @@ def mutant(tag, *pairs):
         assert t.count(a) == 1, (tag, t.count(a), a); t = t.replace(a, b)
     return load(t, tag)
 DIRECT = ("cell.match(txt, e)", "cell.search(txt, e)")                    # go back to searching forward for a figure
-i = src.index("_NEXT = "); AFTER = (src[i:src.index("\n", i)], '_NEXT = r""')    # stop checking what follows the figure
-for tag, pairs, what in (("direct", [DIRECT], "the figure must stand directly after the row"), ("after", [AFTER], "what follows the figure")):
+AFTER = ('return re.compile(figure + r"(?=\s+(?:" + NEXT[issuer] + r"))")', "return re.compile(figure)")    # stop checking what follows the figure
+LEFT = [('return r"\{(?P<n>\d+)\}\s*(?i:" + label + r")\s*\{(?P=n)\}"', 'return r"(?i:" + label + r")\s*\{\d+\}"'),   # stop checking what stands before the label
+        ('return r"\(\s*(?P<n>\d+)\s*\)\s*(?i:" + label + r")\s*" + between + r"\(\s*(?P=n)\s*\)"', 'return r"(?i:" + label + r")\s*" + between + r"\(\s*\d+\s*\)"'),
+        ('r"Pool\s+Balance\s+Initial Purchase', 'r"Initial Purchase')]
+for tag, pairs, what in (("direct", [DIRECT], "the figure must stand directly after the row"), ("after", [AFTER], "what follows the figure"), ("left", LEFT, "the line number before the label")):
     bad = selftest(mutant(tag, *pairs))[1]
     for f in FIELDS:
-        hit = [b for b in bad if b.startswith(f + ":")]
+        hit = [b for b in bad if b.startswith(f + ":")] if tag != "left" else [b for b in bad if b.startswith(f + " row identity") and "relabelled" in b]
         ok(f"[{what}] off: test of {f} fails", bool(hit), "  ->" + hit[0].split(";", 1)[1][:150] if hit else "")
+        if tag == "after": ok(f"[{what}] off: cut-off test of {f} fails", any(b.startswith(f + " cut-off") for b in bad))
 for tag, pair, want in (
     ("conflict", (") > 1:\n            misses.append(f\"{field}-conflicting", ") > 99:\n            misses.append(f\"{field}-conflicting"), "two different closing values"),
     ("ceiling", ("not 0 <= out[k] <= top", "False"), "backstop:"),
     ("named", ("    if not misses:  ", "    if False:  "), "a zero denominator"),
     ("rival", ("or rival or lost", "or lost"), "same-day filing from ANOTHER agent"),
     ("keep", ("lost and same and not accept_blanks", "False"), "same filing re-read with a blank"),
-    ("changed", ("elif good and (moved or not same):", "elif False:"), "same filing, changed figure: listed"),
+    ("changed", ("elif moved or good and not same:", "elif False:"), "same filing, changed figure: listed"),
+    ("ceilings", ('"ext_rate_pct": 30}     # 7.85', '"ext_rate_pct": 300}     # 7.85'), "the five ceiling values"),
+    ("decode", ('return raw.decode("cp1252", "replace")', 'return raw.decode("utf-8", "ignore")'), "a minus sent as the single byte"),
+    ("invalid", ("elif moved or good and not same:", "elif good and (moved or not same):"), "and a figure it held that a clean re-read changes"),
+    ("invalid2", ("and new[c] == \"\"]\n", "and new[c] == \"\"] if good else []\n"), "but a figure it held and lost is listed"),
     ("partial", ('            if new["status"] != "OK":\n                stats["partial"]', '            if False:\n                stats["partial"]'), "a NEW row with a named miss")):
     bad = selftest(mutant(tag, pair))[1]; ok(f"[{tag}] off: '{want}' fails", any(b.strip().startswith(want) for b in bad), f"  ({len(bad)} failed)")
 
-print("4. The version the independent reader tested (commit e4bbfed05b), on the same planted cells")
-old = load(subprocess.run(["git", "-C", str(OTTO), "show", "e4bbfed05b:AGENTS/OTTO/scripts/panel_10d.py"], capture_output=True, text=True, check=True).stdout, "old")
-tot = wrong = 0
-for iss, (name, fields) in p.CELL_TESTS.items():
-    txt = " ".join(p.flatten(tar.extractfile(name).read().decode()).split())
-    for f, (words, cell) in fields.items():
-        i = txt.index(cell, txt.index(words)); num = cell.strip("$% "); pc = "%" if "%" in cell else ""
-        got = {x.format(num + pc): old.parse(txt[:i] + x.format(num + pc) + txt[i + len(cell):], iss)[0][f] for x in p.BEFORE + p.AFTER}
-        w = [k for k, v in got.items() if v is not None]; tot += len(got); wrong += len(w)
-        print(f"      {iss}.{f}: {len(w)} of {len(got)} negative prints read as a figure" + (f", e.g. {w[0]!r} reads {got[w[0]]}" if w else ""))
-ok(f"the old version misreads {wrong} of {tot} negative prints; the repaired one 0 (section 2)", wrong > 0)
+print("4. Earlier versions on the same planted cells: e4bbfed05b (first read) and 27ac16384b (second read)")
+for sha in ("e4bbfed05b", "27ac16384b"):
+    old = load(subprocess.run(["git", "-C", str(OTTO), "show", sha + ":AGENTS/OTTO/scripts/panel_10d.py"], capture_output=True, text=True, check=True).stdout, "old" + sha)
+    tot = wrong = 0
+    for iss, (name, fields) in p.CELL_TESTS.items():
+        txt = " ".join(p.flatten(tar.extractfile(name).read().decode()).split())
+        for f, (words, cell) in fields.items():
+            i = txt.index(cell, txt.index(words)); num = cell.strip("$% "); pc = "%" if "%" in cell else ""
+            got = {x.format(num + pc): old.parse(txt[:i] + x.format(num + pc) + txt[i + len(cell):], iss)[0][f] for x in p.BEFORE + p.AFTER}
+            w = [k for k, v in got.items() if v is not None]; tot += len(got); wrong += len(w)
+            print(f"      {sha} {iss}.{f}: {len(w)} of {len(got)} unreadable prints read as a figure" + (f", e.g. {w[0]!r} reads {got[w[0]]}" if w else ""))
+    ok(f"{sha} misreads {wrong} of {tot}; this version 0 (section 2)", wrong > 0)
 
 print("5. C6, C8 to C10: main() end to end on a copy of the ledger, controls run for real from the archive")
 rows = list(csv.DictReader(LED.open(), delimiter="\t", quoting=csv.QUOTE_NONE))
@@ -110,6 +119,19 @@ rc, n, r, o = run(p, S, moved, acc="000092963826000001"); ok("same day, another 
 rc, n, r, o = run(p, S, drop=True, ctrl=False); ok("control fails on a new month: INVALID row listed, code 3 (was 0)", rc == 3 and n["status"] == "INVALID", f"  rc={rc}")
 rc, n, r, o = run(p, S, args=["--dry-run"]); ok("dry run, clean: code 0", rc == 0, f"  rc={rc}")
 rc, n, r, o = run(p, S, lost, args=["--dry-run"]); ok("dry run, a refused figure: code 3", rc == 3 and same(n, r), f"  rc={rc}")
+rc, n, r, o = run(p, S, lambda t: "garbage"); ok("live run, nothing readable: row not touched, NOT READ listed, code 3", rc == 3 and same(n, r) and "NOT READ this run" in o, f"  rc={rc}")
+def hold(status, **kw):    # a copy of the ledger whose SDART 2024-1 last row carries `status` and the figures in kw
+    L = TMP / "led.tsv"; r = last_row(S); x = dict(r) | {"status": status} | kw
+    L.write_text("".join("\t".join(x[c] for c in p.COLUMNS) + "\n" if r["source_url"] in l else l for l in LED.open()))
+hold("INVALID", cnl_pct="9.99"); rc, n, r, o = run(p, S, led=True); ok("D5: an INVALID row's 9.99, then a clean read: replaced, listed, code 3", rc == 3 and same(n, r) and "cnl_pct 9.99 -> " + r["cnl_pct"] in o, f"  rc={rc}")
+hold("INVALID"); rc, n, r, o = run(p, S, lost, led=True); ok("  an INVALID row's figure lost on the re-read: blank written, listed, code 3", rc == 3 and n["dq_60plus_pct"] == "" and "dq_60plus_pct was " + r["dq_60plus_pct"] in o, f"  rc={rc}")
+hold("INVALID"); rc, n, r, o = run(p, S, led=True); ok("  an INVALID row with the same figures: validated, code 0", rc == 0 and same(n, r), f"  rc={rc}")
+class Resp(io.BytesIO): pass
+raw = tar.extractfile("ex/" + IDX[last_row(B)["source_url"]]["file"]).read(); cell = nl.group(2).encode(); assert raw.count(cell) >= 1
+keep = p.urllib.request.urlopen; k = raw.index(cell, raw.index(b"Net Charged-Off Receivables losses occurring")); p.urllib.request.urlopen = lambda *a, **kw: Resp(raw[:k] + b"\x96" + raw[k:])
+try: got = p.read_exhibit(p.flatten(p.real_fetch("https://www.sec.gov/stub")), "bridgecrest")
+finally: p.urllib.request.urlopen = keep
+ok("D7: byte 0x96 before the figure, through the script's own fetch(): loss rate blank, named", got[0]["anl_pct"] is None and any(m.startswith("net_loss_period") for m in got[1]), f"  miss={got[1]}")
 rc, n, r, o = run(p, S, lambda t: "garbage", args=["--dry-run"]); ok("dry run, nothing readable: code 3 (was 0)", rc == 3, f"  rc={rc}")
 age = lambda t: lost(t).replace("Months Seasoned:", "Months Seasoned: 9 ")
 rc, n, r, o = run(p, S, age, date="2026-12-28", acc="000119312526499999", form="10-D/A"); ok("blank amendment plus an age defect: code 2, nothing written, no 'BLANK WRITTEN' line", rc == 2 and same(n, r) and "BLANK WRITTEN" not in o, f"  rc={rc}")
