@@ -77,16 +77,16 @@
 
 ## Session Notes
 
-### CHANGES SINCE — 2026-12-16 Wednesday close read (PROME prome-20e, henry-close-20e, D:L1709; desktop, Claude Code, Opus 5.5)
+### CHANGES SINCE — 2026-12-17 Thursday midday (PROME prome-8fb, D:L1710; desktop, Claude Code, Opus 5.5)
 
-- **KRE closed 60.54** (vendor; Nasdaq display 60.565): **red NOT FIRED, 0.54 over.** First up close since 11/27. Intraday trades under 60 do not count. **S&P 6,974.08, still RED** (62.96 under). **RSP +0.73%**, so the 12/16 marker cell cannot fire. 30Y par 5.30: orange again.
-- Forward view to Fri: KRE under 60 about 40%, S&P under 7,037 about 65%, HY over 400 about 25%. Base rates: `research/2026-12-16_close/odds.py`.
-- KRE ex-dividend Mon 12/21 is confirmed (REGINALD). My letter makes no dividend allowance.
-- **`gamma_flip.py --both` run after the close returned nonsense walls (call 5,750, put 7,845) and labelled them PUBLISH.** Run it in session only; treat an after-hours vendor read as no read.
+- Official 12/16 cells: **HY 389 (−2), orange NOT FIRED by 11**; S&P 6,974.08 and VIX 23.77 confirmed on FRED; **KRE 60.54 confirmed on Nasdaq historical, red NOT FIRED**; RSP +0.73%, marker NOT MET.
+- 12/17 intraday (12:54 ET, not a close): S&P about +2.9%, over 7,037. Odds to Fri re-marked on that tape: KRE under 60 about 10%, S&P under 7,037 about 15%, HY over 400 about 8%.
+- Own slip: "4 of 12 through 12/16" was 4 of 13. Recount the denominator whenever the window end moves.
+- KRE ex-dividend Mon 12/21 (REGINALD); my letter makes no dividend allowance. `gamma_flip.py --both` after the close is no read.
 
 ### NEXT SESSION
 
-1. **Thu 12/17 about 12:20 ET (D:L1710):** FRED SP500, VIXCLS, HY for 12/16 (HY over 400 = orange; marker cannot fire); Nasdaq historical KRE and RSP for 12/16. Lifts two PROVISIONAL labels (S&P, VIX).
-2. **Thu and Fri closes about 17:30 ET:** KRE against 60 on two routes; under on both = WALTER signal that evening (REGINALD, PROME 🔴). S&P against 7,037.04; RSP.
-3. One-driver count through 12/18 (4 of 12 so far). Fri 12/18 expiry, BoJ (SAM). Mon 12/21 KRE ex-dividend: report close, dividend, sum.
+1. **Thu 12/17 about 17:30 ET (D:L1720), then Fri 12/18:** KRE against 60 on two routes; under on both = WALTER signal that evening (REGINALD, PROME 🔴). S&P against 7,037.04 (WALTER 20261217-005 ACTION, deferred to this); RSP; 10Y par against 5.0. Re-mark the three odds.
+2. MARKET_DATA 12/17 row: carry the 12/16 settlements in its note (HY 389, CCC 1370, BB 239; S&P, VIX, KRE confirmed).
+3. One-driver count through 12/18 (4 of 13 so far). Fri 12/18 expiry, BoJ (SAM). Mon 12/21 KRE ex-dividend: report close, dividend, sum.
 4. READS mode questions (PROME 12/09), six rows, unanswered. Dashboard republish (same URL; not run since 12/09). Nvidia 10-Q Other income line.

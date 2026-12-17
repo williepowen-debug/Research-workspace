@@ -1,0 +1,10 @@
+^GSPC INTRADAY vendor last 2026-12-17 12:54:45 ET 7174.42 (+2.87% vs 12/16 6974.08)
+KRE INTRADAY vendor last 2026-12-17 12:54:46 ET 61.59 (+1.73% vs 12/16 60.54)
+RSP INTRADAY vendor last 2026-12-17 12:54:47 ET 212.20 (+1.55% vs 12/16 208.96)
+^VIX INTRADAY vendor last 2026-12-17 12:54:48 ET 20.63 (-13.21% vs 12/16 23.77)
+SMH INTRADAY vendor last 2026-12-17 12:54:48 ET 462.99 (+7.10% vs 12/16 432.29)
+KBWB INTRADAY vendor last 2026-12-17 12:54:49 ET 78.41 (+2.75% vs 12/16 76.31)
+HYG INTRADAY vendor last 2026-12-17 12:54:50 ET 76.22 (+0.19% vs 12/16 76.08)
+KRE under 60 on Fri 12/18, if Thu closes at the intraday level: from 61.59 to 60.0 needs -2.58%; ONE full session ahead under line: all 7% (n=5133), vol-matched 3% (n=1718); 20d daily vol 1.10%
+S&P under 7,037.04 on Fri 12/18, if Thu closes at the intraday level: from 7174.42 to 7037.04 needs -1.91%; ONE full session ahead under line: all 4% (n=24830), vol-matched 10% (n=2462); 20d daily vol 1.77%
+HY last 2026-12-16 389; over 400 within 2 cells (12/17, 12/18) needs > 11bp: all 10% (n=784); from 340+ 17% (n=103)

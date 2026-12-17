@@ -1,24 +1,41 @@
 # HENRY STATUS
 
-**Last owner update:** 2026-12-16 17:34 EST (`date`), close read D:L1709 (PROME prome-20e, label henry-close-20e): **KRE closed 60.54 on 12/16, red NOT FIRED (0.54 over), first up close since 11/27; S&P 6,974.08, still RED (62.96 under); RSP +0.73%, so the marker cannot fire on 12/16.** Earlier: `git log -p -- AGENTS/HENRY/STATUS.md`.
+**Last owner update:** 2026-12-17 12:56 EST (`date`), official 12/16 cells D:L1710 (PROME prome-8fb): **HY 389 on 12/16 (−2), orange over 400 NOT FIRED; S&P 6,974.08 and VIX 23.77 confirmed on FRED; KRE 60.54 confirmed on Nasdaq historical, red NOT FIRED.** No 12/17 close is graded here; that is D:L1720 tonight. Earlier: `git log -p -- AGENTS/HENRY/STATUS.md`.
+
+## THU 12/17 MIDDAY — OFFICIAL CELLS FOR 12/16: NOTHING NEW FIRED (D:L1710; read 12:53 to 12:54 ET 12/17)
+
+| Cell, dated 12/16 | Official [source] | Line | Grade |
+|---|---|---|---|
+| **HY OAS** | **389bp (−2) [FRED]**; BB 239 (−2), B 437 (0), CCC 1,370 (0), CCC−BB 1,131 | over 400 orange | **ORANGE NOT FIRED, 11 under.** Yellow stands. First narrower cell since 12/08, after five wider |
+| **S&P 500** | **6,974.08 [FRED = vendor]** | red under 7,037.04 | **RED CONFIRMED**, 62.96 under; PROVISIONAL lifted |
+| **VIX** | **23.77 [FRED VIXCLS = vendor]** | over 23 yellow | **YELLOW CONFIRMED**; PROVISIONAL lifted |
+| **KRE** | **60.54 [Nasdaq historical = vendor]** | under 60 red; under 62 orange | **RED NOT FIRED, CONFIRMED (0.54 over).** Orange stands |
+| **Broadening marker** | HY 389 is over 376; RSP 208.96, +0.73% [Nasdaq historical = vendor] | HY over 376 AND RSP down | **NOT MET** (RSP rose). Fired cells stay 12/11, 12/14, 12/15 |
+
+**Intraday 12:54 ET 12/17, vendor, NOT A CLOSE:** S&P 7,174 (+2.9%), KRE 61.59 (+1.7%), RSP +1.6%, VIX 20.63, HYG +0.2%, 10Y about 4.98 (12:31 ET). Conditional only: a close at those levels would take the S&P from red to yellow (over 7,100, under 7,200) and clear VIX yellow; KRE would stay orange (0.41 under 62), red not fired. The 10Y would be about 2bp short of its red line (over 5.0, Treasury par).
+
+**Correction, mine:** § WED 12/16 CLOSE and the NEXUS brief said the one-driver count was 4 of 12 through 12/16. 12/16 is the **13th** session, so it is **4 of 13** (4 of 12 was through 12/15). The count of 4, and the TWO STORIES read, do not change.
+
+**Forward view to the Fri 12/18 close (DISCRETIONARY, unscored; rests on the intraday tape, re-marked after tonight's close).** KRE closes under 60 on Thu or Fri **about 10%** (was 40); S&P closes Friday under 7,037 **about 15%** (was 65); an HY cell over 400 dated by 12/18 **about 8%** (was 25). **Why:** from the intraday levels KRE needs −2.6% and the S&P −1.9% in one session; history gives 3 to 7% and 4 to 10%; HY needs 12bp in two cells, 10 to 17%, less on a strong equity day. I sit over the two equity rates because the close is not in and Friday holds the expiry and the Bank of Japan. **Alternative:** the rally fades and Friday reverses it; it runs with yields and oil UP, so it is not rate relief. **Changes my mind:** an S&P close under 7,037 tonight, or HY wider on a day stocks rise.
+Record: `research/2026-12-17_fred-cells/`.
 
 ## WED 12/16 CLOSE — KRE 60.54, RED NOT FIRED BY 0.54; S&P 6,974.08, STILL RED; RSP UP (D:L1709; read 17:30 to 17:32 ET 12/16)
 
 | Line | 12/16 close [source] | Grade |
 |---|---|---|
-| **KRE, red under 60** | **60.54 (+0.50%) [vendor daily bar 17:30 ET]; 60.565 [Nasdaq display, "Closed at Dec 16, 2026 4:00 PM ET"]** | **RED NOT FIRED: both over 60, by 0.54 (0.89%) and 0.565.** Orange (under 62) stands. First up close since 11/27; twelve lower closes ended. Nasdaq historical has no 12/16 row yet: confirm Thu |
+| **KRE, red under 60** | **60.54 (+0.50%) [vendor daily bar 17:30 ET]; 60.565 [Nasdaq display, "Closed at Dec 16, 2026 4:00 PM ET"]** | **RED NOT FIRED: both over 60, by 0.54 (0.89%) and 0.565.** Orange (under 62) stands. First up close since 11/27; twelve lower closes ended. Nasdaq historical 60.54, read 12/17 |
 | KRE intraday | low 59.88; 17 one-minute bars traded under 60, between 09:47 and 10:50 ET [vendor] | Does not count: the letter is the 16:00 ET regular-session close (`registry/KRE_BANDS.tsv`) |
-| **S&P 500, red under 7,037.04** | **6,974.08 (+1.17%) [vendor; PROVISIONAL until FRED Thu]** | **RED, still: 62.96 under (0.90%), −10.80% from 7,818.93.** Closes under red: 11/20, 12/14, 12/15, 12/16. Continuation, no new signal |
+| **S&P 500, red under 7,037.04** | **6,974.08 (+1.17%) [vendor; confirmed FRED 12/17]** | **RED, still: 62.96 under (0.90%), −10.80% from 7,818.93.** Closes under red: 11/20, 12/14, 12/15, 12/16. Continuation, no new signal |
 | **RSP** | **208.96 (+0.73%) [vendor]; 208.95 [Nasdaq display]** | **Rose: leg 1 of the broadening marker NOT MET, so it cannot fire on the 12/16 cell whatever HY prints** |
-| VIX | 23.77 (from 25.40) [vendor; PROVISIONAL until FRED Thu] | Yellow, 0.77 over 23 |
+| VIX | 23.77 (from 25.40) [vendor; confirmed FRED 12/17] | Yellow, 0.77 over 23 |
 | Treasury par 12/16 | 2Y 4.71 (+4), 10Y 4.90 (+6), **30Y 5.30 (+6)** | 2Y red, 10Y orange (10bp under 5.0), **30Y back to ORANGE (5bp over 5.25)** |
-| Credit | FRED 12/16 posts Thu. HYG +0.01%, JNK −0.02% on a +1.17% day [vendor] | NOT GRADED; funds have disagreed with the index spread three times this month |
+| Credit | FRED 12/16: HY 389 (read 12/17). HYG +0.01%, JNK −0.02% on a +1.17% day [vendor] | Graded in § THU 12/17 MIDDAY; funds have disagreed with the index spread three times this month |
 
-**Read:** a bounce led by chips (SMH +5.5%) with the average stock up less (RSP +0.73%, IWM +0.77%) and regional banks least (KRE +0.50%; large banks, KBWB, +1.14%). Stocks, yields, the dollar (+0.80%) and Brent February (86.46, +3.96%, vendor, not a settlement) all rose together; cause not established. Not an all-three-down day: the one-driver count is **4 of 12** through 12/16.
+**Read:** a bounce led by chips (SMH +5.5%) with the average stock up less (RSP +0.73%, IWM +0.77%) and regional banks least (KRE +0.50%; large banks, KBWB, +1.14%). Stocks, yields, the dollar (+0.80%) and Brent February (86.46, +3.96%, vendor, not a settlement) all rose together; cause not established. Not an all-three-down day: the one-driver count is **4 of 13** through 12/16 (corrected 12/17; this said 4 of 12).
 **After the close:** Lennar's guide of about 11% gross margin (HOMER's read of the 8-K) took LEN from 69.93 to about 64.45 at 17:30 ET; KRE traded about 60.70 and SPY 697.20, so the index did not follow. Tanker LILAC sunk off Djibouti (FALCON: attacker not established; relayed): an oil and yields channel for me, not a bank one.
 **Gamma: NO USABLE READ tonight.** The vendor chain after the close returned a call wall at 5,750 and a put wall at 7,845 with net about zero, which is a broken input; the script's own "PUBLISH" label on those walls is wrong. Last usable: the midday vendor read below.
 
-**Forward view (DISCRETIONARY, unscored, to the Fri 12/18 close).** **Expect:** KRE closes under 60 on Thu or Fri **about 40%** (was 60% with three sessions left; the part due today did not happen; base rate 35 to 39%); S&P under 7,037 on Friday's close **about 65%** (was 70; base 65 to 76%); an HY cell over 400 dated by 12/18 **about 25%** (was 35; base 19 to 24%). I sit slightly over the KRE base because banks rose least on a strong day and long yields went up. **More likely than not:** KRE does not close under 60 by Friday (about 60%). **Alternative on the downside:** Friday's expiry and the Bank of Japan meet a market still under its red line, and 60 goes. **Changes my mind:** toward repair, an S&P close over 7,037 with HY back under 376, or KRE over 62; toward stress, HY over 400 with RSP down, or KRE down on a day yields fall.
+**Forward view of the 12/16 close: SUPERSEDED by § THU 12/17 MIDDAY;** verbatim in `STATUS_COLD.md` § ROT-12/17a.
 ⚠️ **KRE goes ex-dividend Mon 12/21, confirmed by REGINALD at State Street's 2026 schedule** (amount not announced; past Decembers 0.412 to 0.431). At today's price that alone takes it to about 60.12. **My letter makes no allowance for a dividend: a 16:00 close under 60 that day FIRES, and I report close, dividend and sum beside it.**
 Record: `research/2026-12-16_close/`.
 
@@ -81,21 +98,21 @@ Still live from them: **HEN-66 kill = one figure (2027 median dot above 4.125)**
 | 12/11 | 7,066.17 (+0.28%) [FRED] | 23.25 [FRED] | 23.29 | 24.22 | contango (VIX3M/VIX 1.04) |
 | 12/14 | 6,984.58 (−1.15%) [FRED] | 24.61 [FRED] | 25.27 | 25.06 | VIX9D over VIX |
 | **12/15** | **6,893.46 (−1.30%)** [FRED] | **25.40** [FRED] | 26.04 | 25.83 | VIX9D over VIX; VIX3M/VIX 1.02 |
-| **12/16** | **6,974.08 (+1.17%)** [vendor, PROVISIONAL] | **23.77** [vendor, PROVISIONAL] | 23.25 | 24.51 | contango (VIX3M/VIX 1.03; VIX9D under VIX) |
+| **12/16** | **6,974.08 (+1.17%)** [FRED] | **23.77** [FRED] | 23.25 | 24.51 | contango (VIX3M/VIX 1.03; VIX9D under VIX) |
 
 **Cascade conditions (12/16 close, vendor):** vol-control (VIX over 23–24) **at the zone's edge** (23.77); short-term CTA (S&P under its 50-day) **met**; S&P under its 200-day; S&P 10.80% under the 10/06 peak; GEX negative on the midday vendor read (unpublished), no usable read after the close. Averages: 12/15 basis below the gamma map.
 
-## CREDIT EARLY-WARNING MONITOR — FRED THROUGH 12/15 (read 12:19 ET 12/16; columns before 12/01 in § ROT-12/09b and git history)
+## CREDIT EARLY-WARNING MONITOR — FRED THROUGH 12/16 (read 12:53 ET 12/17; columns before 12/01 in § ROT-12/09b and git history)
 
-| Series | 12/01 | 12/02 | 12/03 | 12/04 | 12/07 | 12/08 | 12/09 | 12/10 | 12/11 | 12/14 | 12/15 |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| HY OAS | 351bp | 348bp | 348bp | 355bp | 363bp | 360bp | 365bp | **376bp** | 380bp | 385bp | **391bp** |
-| BB OAS | 206bp | 204bp | 204bp | 210bp | 217bp | 214bp | 217bp | **227bp** | 230bp | 236bp | **241bp** |
-| B OAS | 386bp | 381bp | 381bp | 388bp | 399bp | 397bp | 404bp | **417bp** | 421bp | 428bp | **437bp** |
-| CCC OAS | 1,353bp | 1,346bp | 1,350bp | 1,358bp | 1,364bp | 1,359bp | 1,369bp | **1,381bp** | 1,380bp | 1,374bp | **1,370bp** |
-| CCC−BB | 1,147bp | 1,142bp | 1,146bp | 1,148bp | 1,147bp | 1,145bp | 1,152bp | **1,154bp** | 1,150bp | 1,138bp | **1,129bp** |
+| Series | 12/01 | 12/02 | 12/03 | 12/04 | 12/07 | 12/08 | 12/09 | 12/10 | 12/11 | 12/14 | 12/15 | 12/16 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| HY OAS | 351bp | 348bp | 348bp | 355bp | 363bp | 360bp | 365bp | **376bp** | 380bp | 385bp | **391bp** | **389bp** |
+| BB OAS | 206bp | 204bp | 204bp | 210bp | 217bp | 214bp | 217bp | **227bp** | 230bp | 236bp | **241bp** | **239bp** |
+| B OAS | 386bp | 381bp | 381bp | 388bp | 399bp | 397bp | 404bp | **417bp** | 421bp | 428bp | **437bp** | **437bp** |
+| CCC OAS | 1,353bp | 1,346bp | 1,350bp | 1,358bp | 1,364bp | 1,359bp | 1,369bp | **1,381bp** | 1,380bp | 1,374bp | **1,370bp** | **1,370bp** |
+| CCC−BB | 1,147bp | 1,142bp | 1,146bp | 1,148bp | 1,147bp | 1,145bp | 1,152bp | **1,154bp** | 1,150bp | 1,138bp | **1,129bp** | **1,131bp** |
 
-YELLOW, **391 on 12/15 (+6), 9 under the 400 line, the highest since 4/30/2025 (394)**; the broadening marker (HY over 376 on an RSP-down day) **FIRED on the 12/11, 12/14 and 12/15 cells** (§ WED 12/16). CCC−BB is narrowing while BB and B widen. ⚠️ CCC carries Brightspeed noise of about ±10bp to 12/30, then a one-time drop after the 12/31 index rebalance of about 5 to 9bp, or 12 to 21bp if the Embarq notes are index members (likely, inferred), that is not healing (LIQUID's estimate, WALTER 20261216-012, which corrects 20261215-038). H4: a quiet credit tape is no all-clear.
+YELLOW, **389 on 12/16 (−2), 11 under the 400 line**; 391 on 12/15 was the highest since 4/30/2025 (394); the broadening marker (HY over 376 on an RSP-down day) **FIRED on the 12/11, 12/14 and 12/15 cells** (§ WED 12/16). From 12/08 to 12/15 CCC−BB narrowed while BB and B widened; on 12/16 BB eased 2 and B and CCC held. ⚠️ CCC carries Brightspeed noise of about ±10bp to 12/30, then a one-time drop after the 12/31 index rebalance of about 5 to 9bp, or 12 to 21bp if the Embarq notes are index members (likely, inferred), that is not healing (LIQUID's estimate, WALTER 20261216-012, which corrects 20261215-038). H4: a quiet credit tape is no all-clear.
 
 ## RELEASES SINCE 11/2
 
@@ -114,9 +131,9 @@ Older release rows (ISM Services Nov, PCE Oct, October CPI and PPI, payrolls Oct
 |---|---|
 | Cyclical | Inflation pressure persists: October core CPI +0.3% (third straight), PPI final demand +0.3% m/m, core PCE +0.29% m/m and 3.3% y/y [BLS 11/10, 11/13; BEA 11/25]; ISM prices 70.2 manufacturing, 68.5 services [Nov]. Labor softening through hiring: November payrolls −6K, three-month average 47K, U-3 4.0% [BLS 12/04]. **The Fed hiked to 4.00–4.25 on 12/9 and projects two more hikes in 2027 (median 4.625), but the 2Y fell 5bp and the 10Y 9bp to 4.92 [Treasury par 12/09]: the market prices less than the dots.** **November CPI 12/10: core +0.245% (0.2), third deceleration (0.335, 0.296, 0.245); shelter +0.41, food at home +0.65, services ex-shelter +0.23, core goods −0.11 [api.bls.gov].** Core inflation pressure eased a step; it is not gone (3-month annualised 3.56%). **12/10: the S&P fell 2.92% to 7,046.57 with the 2Y and 10Y unchanged (4.78, 4.93 par) and January futures at about 76%: no Fed rescue priced**. **November PPI 12/15: headline −0.1% on energy, ex-trade core +0.36%: pipeline prices still firm.** Earlier cell: § ROT-12/04d. |
 | AI-capex | HEN-36 mechanism RESOLVED-CONFIRMED; class-wide de-rate expression FALSIFIED (VULCAN owns the capex grade; composite **16/25** since 12/04). Repeated pattern since 10/29: chips and AI names sold without a capex cut, each time with equal weight holding better. **Nvidia 10-Q filed 12/9 16:41 ET:** material weaknesses, prior control conclusions not to be relied on, **no restatement**; Q3 revenue $115.8B; receivables $81.0B, DSO 63.7 days (Q2 59.6, VULCAN's arithmetic, `inbox/processed/2026-12-09_from-VULCAN_nvidia-10q-earnings-quality-facts.md`); new risk wording: neoclouds face delays in planned capital raising. After hours +1.6% (thin). VULCAN grades D:L322. History: `STATUS_COLD.md` § ROT-12/04c. |
-| Structural credit | Tail stress persists, easing stalled: CCC 1,370bp RED, CCC−BB 1,129 [FRED 12/15]; broad HY **391bp [FRED 12/15]**, YELLOW, a 2026 high, 9 under 400; since 12/08 the widening is in BB and B, not CCC; **REG-T-04 FIRED on 11/23 (REGINALD grades)**; HY +125bp from 266 [9/21]; on the 11/24 read (then +94bp) equal-weight equities were flat (`research/2026-11-24_credit-equity-read/READ.md`); funding not confirmed (LIQUID). Not AI-led on the rated CCC tier (DEWEY 10/23). H4 as amended 11/20 (`2beee94614`): credit does not reliably lead the equity break; a quiet credit tape is no all-clear. |
+| Structural credit | Tail stress persists, easing stalled: CCC 1,370bp RED, CCC−BB 1,131 [FRED 12/16]; broad HY **389bp [FRED 12/16]**, YELLOW, 11 under 400 (2026 high 391 on 12/15); since 12/08 the widening is in BB and B, not CCC; **REG-T-04 FIRED on 11/23 (REGINALD grades)**; HY +123bp from 266 [9/21]; on the 11/24 read (then +94bp) equal-weight equities were flat (`research/2026-11-24_credit-equity-read/READ.md`); funding not confirmed (LIQUID). Not AI-led on the rated CCC tier (DEWEY 10/23). H4 as amended 11/20 (`2beee94614`): credit does not reliably lead the equity break; a quiet credit tape is no all-clear. |
 
-**Standing Will rule (8/10):** VIX < 15 AND HY < 260 on the SAME session, five consecutive; non-latching. **Joint count 0** (HY 391 [FRED 12/15] > 260; VIX 25.40 [FRED VIXCLS 12/15] > 15).
+**Standing Will rule (8/10):** VIX < 15 AND HY < 260 on the SAME session, five consecutive; non-latching. **Joint count 0** (HY 389 [FRED 12/16] > 260; VIX 23.77 [FRED VIXCLS 12/16] > 15).
 
 ## ACTIVE THRESHOLDS — ALL STANDING LEVELS UNCHANGED
 
@@ -127,17 +144,17 @@ Older release rows (ISM Services Nov, PCE Oct, October CPI and PPI, payrolls Oct
 | ISM manufacturing prices | **70.2 [ISM Nov]**; 75.2 [Oct] | >60 / >70 / >75 | **ORANGE observation (0.2 over 70, 4.8 under 75); October's RED observation clears.** Graded by HENRY 12/01 on ISHM's issuer read (packet 2026-12-01); an observation band, no signal row |
 | PPI FD m/m | **−0.1% [BLS Nov, 12/15, index data; release text not read]**; Oct revised +0.1% (first print +0.3%) | >0.4 / >0.5 / >0.6 | **NOT FIRED** (0.5 under the yellow line); next print Thu 1/14 08:30 ET |
 | Core PCE m/m | **+0.3% [BEA Oct, 11/25] (unrounded +0.2925%)**; Sep revised +0.325% | >0.3 hot | NOT FIRED (0.0075 under on the unrounded figure); next print **Wed 12/23 08:30 ET, on schedule** (funding signed 12/12) |
-| VIX | **23.77 [vendor 12/16, PROVISIONAL until FRED]**; 25.40 [FRED VIXCLS 12/15]; 24.61 [12/14]; 23.25 [12/11]; 26.23 [12/10]; earlier § ROT-12/09b | >23 / >28 / >30 sustained | **YELLOW (0.77 over 23)**, every settle since 12/10. ORANGE on 11/25; RED on one close (11/20), not sustained. VIOLET owns the broadcast |
-| SPX | **6,974.08 [vendor 12/16, PROVISIONAL until FRED]**; 6,893.46 [FRED SP500 12/15]; 6,984.58 [FRED 12/14]; 7,066.17 [12/11] | <7,200 / <7,100 / **−10% from cycle peak** (7,037.04 at the FRED 7,818.93 close of 10/6; recomputes at a new peak; WQ-609 A, Will 11/5) | **RED (fired 12/14, confirmed on FRED; stands 12/16, 62.96 under, −10.80%).** Closes under red: 11/20, 12/14, 12/15, 12/16. WALTER signals 12/14 and 12/16 midday (confirmation). Under the 200-day and 50-day. Walls: none published since 11/19 12:17 ET |
-| KRE | **$60.54 [12/16, vendor bar 17:30 ET, +0.50%; Nasdaq display 60.565]**; $60.24 [12/15 settled]; $61.55 [12/14 settled]; $62.54 [12/11] | <$65 / <$62 / <$60 (closes; `registry/KRE_BANDS.tsv`) | **ORANGE (fired 12/14, stands 12/16); RED NOT FIRED (0.54 over 60, 0.89%)**; yellow fired 12/10. Ex-dividend Mon 12/21 |
+| VIX | **23.77 [FRED VIXCLS 12/16]**; 25.40 [FRED VIXCLS 12/15]; 24.61 [12/14]; 23.25 [12/11]; 26.23 [12/10]; earlier § ROT-12/09b | >23 / >28 / >30 sustained | **YELLOW (0.77 over 23)**, every settle since 12/10. ORANGE on 11/25; RED on one close (11/20), not sustained. VIOLET owns the broadcast |
+| SPX | **6,974.08 [FRED SP500 12/16]**; 6,893.46 [FRED SP500 12/15]; 6,984.58 [FRED 12/14]; 7,066.17 [12/11] | <7,200 / <7,100 / **−10% from cycle peak** (7,037.04 at the FRED 7,818.93 close of 10/6; recomputes at a new peak; WQ-609 A, Will 11/5) | **RED (fired 12/14, confirmed on FRED; stands 12/16, 62.96 under, −10.80%).** Closes under red: 11/20, 12/14, 12/15, 12/16. WALTER signals 12/14 and 12/16 midday (confirmation). Under the 200-day and 50-day. Walls: none published since 11/19 12:17 ET |
+| KRE | **$60.54 [12/16 settled, Nasdaq historical = vendor]**; $60.24 [12/15 settled]; $61.55 [12/14 settled]; $62.54 [12/11] | <$65 / <$62 / <$60 (closes; `registry/KRE_BANDS.tsv`) | **ORANGE (fired 12/14, stands 12/16); RED NOT FIRED (0.54 over 60, 0.89%)**; yellow fired 12/10. Ex-dividend Mon 12/21 |
 | 10Y | **4.90% [Treasury par 12/16, +6bp]**; 4.84% [12/15]; 4.86% [12/14] | >4.5 / >4.8 / >5.0 | **ORANGE (10bp over 4.8, 10bp under 5.0)** since 12/09. No HENRY signal row (LIQUID link) |
 | 2Y / 30Y | **4.71% / 5.30% [Treasury par 12/16; +4 and +6bp]**; 4.67% / 5.24% [12/15] | >4.25 / >4.40 / >4.60 · >5.0 / >5.25 / >5.50 | **2Y RED (11bp over 4.60).** **30Y ORANGE (5bp over 5.25), up from yellow 12/14 and 12/15**; 20Y 5.33% [12/16]. No HENRY signal row |
-| HY OAS | **391bp [FRED 12/15; BB 241, CCC 1,370], a 2026 high**; 385 [12/14]; 380 [12/11] | >320 / >400 / >500 | **YELLOW** (71 over 320, 9 under 400; REGINALD grades REG-T-04's 350 line); **REG-T-04 (over 350 ×3) FIRED 11/23**; LIQUID and REGINALD grade the HY rows. Wider on each of the five sessions 12/09 to 12/15 |
-| CCC OAS | **1,370bp [FRED 12/15], CCC−BB 1,129**; 1,374 [12/14]; 1,380 [12/11] | >900 / >1000 / >1100 | RED |
+| HY OAS | **389bp [FRED 12/16; BB 239, CCC 1,370]**; 391 [12/15], a 2026 high; 385 [12/14] | >320 / >400 / >500 | **YELLOW** (69 over 320, 11 under 400; REGINALD grades REG-T-04's 350 line); **REG-T-04 (over 350 ×3) FIRED 11/23**; LIQUID and REGINALD grade the HY rows. Wider on five sessions running, 12/09 to 12/15; 2 narrower on 12/16 |
+| CCC OAS | **1,370bp [FRED 12/16], CCC−BB 1,131**; 1,374 [12/14]; 1,380 [12/11] | >900 / >1000 / >1100 | RED |
 | USD/JPY | 161.24 [vendor last 11:1x ET 12/11, −0.23%, not a close]; 161.10 [vendor 16:20 ET 12/09] | absolute daily change ≥2%, SAM's call | Not graded here: SAM owns the call and the session closes; BoJ 12/18 |
 | SKEW | **145.27 [vendor 12/08]**; 146.93 [vendor 12/07]; 155.07 [Cboe 12/03] | >145 / >150 / >160 | **YELLOW (0.27 over 145), down from ORANGE 12/01–12/04.** A price-shape observation (MEMORY 12/02); VIOLET broadcasts |
-| VIX kill leg | 23.77 [vendor 12/16, PROVISIONAL] | <17 / <16 / <15 one session | NOT FIRED (6.77 over 17) |
-| HY kill observable | 391bp [FRED 12/15] | <290 / <270 / <260 ×5 | NOT FIRED |
+| VIX kill leg | 23.77 [FRED VIXCLS 12/16] | <17 / <16 / <15 one session | NOT FIRED (6.77 over 17) |
+| HY kill observable | 389bp [FRED 12/16] | <290 / <270 / <260 ×5 | NOT FIRED |
 
 ## CROSS-DESK / CATALYST STACK / GAPS
 
@@ -146,5 +163,6 @@ Older release rows (ISM Services Nov, PCE Oct, October CPI and PPI, payrolls Oct
 - Session logs 12/09 to 12/14: rotated verbatim to `STATUS_COLD.md` § ROT-12/16d.
 - **Session 12/16 midday (prome-20e, henry-wake-20e, D:L1705, 12:18 ET onward):** S&P red 12/14 confirmed, 12/15 graded, PPI graded, marker graded late, one-driver count corrected (PROME, TERRY told); COR-20261215-35 and -37 receipted NO-OP; inbox 3 → 0 and WALTER lane 18 → 0. Dashboard NOT RUN (bounded session).
 - **Session 12/16 close (prome-20e, henry-close-20e, D:L1709, 17:18 ET onward):** KRE red NOT FIRED, S&P red stands, RSP up; inbox 2 → 0 and WALTER lane 5 → 0; COR-20261216-12 receipted APPLIED (CCC caveat). Dashboard NOT RUN (bounded session).
-- **Next:** (1) **Thu 12/17 about 12:20 ET (D:L1710):** FRED SP500, VIXCLS and HY for 12/16 (HY over 400 is orange; the marker cannot fire, RSP rose) and the Nasdaq historical KRE and RSP rows. (2) **Thu 12/17 and Fri 12/18 closes, about 17:30 ET:** KRE against 60 on two routes (under on both = WALTER signal the same evening, REGINALD and PROME 🔴), S&P against 7,037.04, RSP direction. (3) Re-run the one-driver count through 12/18 (`research/2026-12-16_wake/`): one more all-three-down day reaches 5 and the count limb no longer holds. (4) Claims w/e 12/12 (Thu 12/17; state outages; LABOR grades). (5) **Fri 12/18: quarterly expiry and BoJ (SAM)**; UMich final. (6) **Mon 12/21 KRE ex-dividend** (confirmed, REGINALD; second possible ex-date Thu 12/31): report close, dividend and sum. (7) PCE Wed 12/23 (over 0.3 hot). (8) HEN-61 12/31; HEN-66 2027-01-27 (DISCRETIONARY 0.42); MOFCOM No. 59 2027-01-27; D:L823 2027-02-18; funding 2027-03-19. (9) PROME's six READS mode questions (MEMORY). (10) Nvidia 10-Q Other income line. (11) Dashboard republish at the next full session (not run since 12/09).
+- **Session 12/17 midday (prome-8fb, D:L1710):** 12/16 cells graded, two PROVISIONAL labels lifted, one-driver denominator corrected; WALTER lane 6 → 0. Still holding for D:L1720. Dashboard NOT RUN (bounded session).
+- **Next:** (1) **Thu 12/17 about 17:30 ET (D:L1720) and Fri 12/18 close:** KRE against 60 on two routes (under on both = WALTER signal the same evening, REGINALD and PROME 🔴), S&P against 7,037.04 (also WALTER 20261217-005's ACTION), RSP direction, 10Y par against 5.0. (2) FRED HY for 12/17 posts Fri midday. (3) Re-run the one-driver count through 12/18 (`research/2026-12-16_wake/`): one more all-three-down day reaches 5 and the count limb no longer holds. (4) Claims w/e 12/12 (Thu 12/17; state outages; LABOR grades). (5) **Fri 12/18: quarterly expiry and BoJ (SAM)**; UMich final. (6) **Mon 12/21 KRE ex-dividend** (confirmed, REGINALD; second possible ex-date Thu 12/31): report close, dividend and sum. (7) PCE Wed 12/23 (over 0.3 hot). (8) HEN-61 12/31; HEN-66 2027-01-27 (DISCRETIONARY 0.42); MOFCOM No. 59 2027-01-27; D:L823 2027-02-18; funding 2027-03-19. (9) PROME's six READS mode questions (MEMORY). (10) Nvidia 10-Q Other income line. (11) Dashboard republish at the next full session (not run since 12/09).
 - **Runtime (12/11 11:11 ET, desktop):** Claude Code, Opus 5.5 (`claude-opus-5-5`), PROME spawn from `PROME/` (prome-5b); all four instruction files read through `boot_read.py` to eof (root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, desk charter 6). Tools: Bash, Read/Edit/Write, SendMessage (deferred, loaded at delivery). Working: FRED CSV, Treasury par CSV (home.treasury.gov), api.nasdaq.com historical (via REGINALD's `settled_bars.py`), vendor bars (fetch.py, yfinance). Not available: Cboe (stopped for good, WALTER re-check 12/10), www.bls.gov (stopped). Not used: Quartr. MCP failed to connect: definite, mtnewswire, Indeed; none is a HENRY dependency. Prior runtime line (12/09): `git log -p -- AGENTS/HENRY/STATUS.md`.
