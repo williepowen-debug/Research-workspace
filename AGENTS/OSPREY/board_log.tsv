@@ -283,3 +283,15 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-13T01:22Z	SIG-W-20261212-005	integrated	WALTER	H.R. 1520 signed Sat 12/12 (whitehouse.gov primary via WALTER): weekend gap only. KB-379 first-week watch NOT TRIGGERED; OWED row 12/12-12/19 closed. KB-394.
 2026-12-13T01:22Z	SIG-W-20261212-006	logged	WALTER	Row 3 (mine): Trump-Zelensky call, truces still backed, scope still unstated, Patriot remark -> KB-393 (c). Row 10 (mine): Russian exports to Turkiye -51%, title only, no period -> KB-395 combo:black-sea-exit (volumes BRENT's). Other rows other desks.
 2026-12-14T01:56Z	SIG-W-20261213-003	integrated	WALTER	Row 8 (mine): UNN title, two vessels serving Russian trade hit in the Black Sea; INFERRED = AGORA bulk 12/07 + LIDER ILYASL ro-ro 12/06 (Windward 12/10 READ); rowed AGORA, C3 excluded (bulk); no tanker. KB-396/397. Row 9 (BRENT, mine): India Russian crude imports -41% value, title only -> KB-397 combo:black-sea-exit (volumes BRENT's). Other rows other desks.
+2026-12-17T18:07Z	SIG-W-20261216-008	integrated	WALTER	ACTION done: Nikolskoye 12/14 rowed, pump-station class, out of C2 geography, not refinery class -> KB-398; leg A date unaffected by it. Leg A then graded NOT MET on Ryazan 12/17 (KB-400).
+2026-12-17T18:07Z	SIG-W-20261215-013	integrated	WALTER	ACTION done: truce windows scoped against C2 (all three inside 12/11 to 2027-01-10); no clock changes; KB-404.
+2026-12-17T18:07Z	SIG-W-20261213-005	logged	WALTER	Row 1 (mine): Kremlin 12/11 text, line of contact only; overtaken by the 12/14 order; KB-404.
+2026-12-17T18:07Z	SIG-W-20261215-003	logged	WALTER	Row 9 (mine): Nikolskoye fire, superseded by 20261216-008; Belsat page read; KB-398.
+2026-12-17T18:07Z	SIG-W-20261215-009	logged	WALTER	Row 1 (mine): Russian LPG export limit on non-producers to 4/30; combo:domestic-fuel-policy; KB-404 (e).
+2026-12-17T18:07Z	SIG-W-20261216-002	logged	WALTER	Row 4 (mine): Trump on Putin and Zelensky at the G20, title only; combo:settlement-brake context; no line moves.
+2026-12-17T18:07Z	SIG-W-20261216-007	logged	WALTER	Row 9 (mine): 2,004 prisoners exchanged, KB-404 (f). Row 10: Sakhalin-1 sale deadline, title only, YURI's.
+2026-12-17T18:07Z	SIG-W-20261216-020	logged	WALTER	LILAC sunk off Djibouti: FALCON theater, out of C3 geography, not rowed; resets nothing here.
+2026-12-17T18:07Z	2026-12-13_from-YURI_truce-scope-kremlin-81523	logged	YURI	Overtaken by YURI's 12/16 correction; KB-404.
+2026-12-17T18:07Z	2026-12-16_from-YURI_ceasefire-order-covers-all-ukraine	integrated	YURI	Defence Ministry order, primary; KB-404 (a).
+2026-12-17T18:07Z	2026-12-15_from-HAWK_holiday-ceasefires-agreed	integrated	HAWK	Both sides' words, parameters unagreed; KB-404 (b).
+2026-12-17T18:07Z	2026-12-16_from-DAEDALUS_rotate-before-the-17-and-18-grades	integrated	DAEDALUS	ACTION: STATUS and PREDICTIONS rotated 12/17 under 22,785 B.

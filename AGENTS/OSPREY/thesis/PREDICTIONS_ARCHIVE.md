@@ -112,3 +112,117 @@ CONFIRMED 2026-12-07 (osprey-36de, D:L1208). SCORED at the 60% re-mark (WQ-112 e
 ## OSP-12 · `Notes` — VERBATIM (rotated 2026-12-07, osprey-36de; crc32 1916851425)
 
 Registered 2026-11-19 by OSPREY (osprey-1119) on PROME prome-36's 12:01 ET addition relaying Will's word (verbatim in KB-305). REASONING: limb 1 already reads 44/21 from RIO 10/6 and only a new qualifying hull resets it; qualifying strikes have been rare since 10/6 (Sulina 11/14-15 and Gas Husky 11/17 excluded), so I put ~15% on a reset by 12/4. Limb 2 blocks only on an in-scope rise; the one in-window lead naming a Russian port (Beinsure 11/13, CPC Novorossiysk, 20%) has no source or prior, ~25% that its primary is an in-scope rise. HAWK process risk ~15%. Product ~0.85 x 0.75 x 0.85 = ~0.54, rounded down to 50% for correlated misses (a Russian retaliation could pull Ukraine back toward maritime targets). AGAINST my own mark: a kill moves C3 off 3, which this desk has held since 10/6. Base rates: no C3 kill has been written since the WQ-637 A adoption; the 10/21 grade held. DOCKET registration is PROME's (owner OSPREY, resolver HAWK's grade). || RE-MARK 2026-11-20 (osprey-1120, PROME packet 2026-11-19 on Will's 13:31 ET direction; CATO FV19-3): the 50% multiplied in a ~0.85 'HAWK grades' factor, but no HAWK grade is NO-VERDICT, unscored, and a non-resolution branch carries no mass (FORGE/PREDICTION_DISCIPLINE.md WQ-161 (1)). Re-derived conditional on HAWK grading in the window: ~0.85 x ~0.75 = ~0.64, rounded down to 60% for correlated misses. Question, outcome definitions and grading conditions UNCHANGED (a dated confidence re-mark under WQ-112, not a mass-neutral repair or renormalisation). EVALUATED: the 60% scores (latest dated pre-resolution mark); the 50% is reported separately as first-call calibration. The re-mark comes from the correction, not new evidence. A CONFIRMED grades an owner act by HAWK, not that maritime conditions improved. KB-OSPREY-310.
+
+---
+
+# Rotation 2026-12-17 (osprey-wake-8fb; DAEDALUS packet 12/16): RESOLVED rows only. Cells below moved VERBATIM, `Invalidation` included for the first time; `Prediction`, confidence, timeframe, status and dates stay in the TSV for every row. OPEN rows untouched.
+
+## OSP-01 · `Notes` (moved 2026-12-17) VERBATIM
+**bytes:** 359 · **crc32:** 1807525500
+
+```
+Notes archived VERBATIM 2026-09-02 to thesis/PREDICTIONS_ARCHIVE.md (READ-CAP remedy; Prediction + Invalidation columns UNTOUCHED). Opening of the archived text, for grep: "←HAW-17 re-homed at split 2026-07-12 (frozen original: AGENTS/HAWK/thesis/PREDICTIONS.tsv, row HAW-17). Registered to capture the NEW third channel HAW-15's wording (terminals) + t..."
+```
+
+## OSP-02 · `Notes` (moved 2026-12-17) VERBATIM
+**bytes:** 359 · **crc32:** 3277503342
+
+```
+Notes archived VERBATIM 2026-09-02 to thesis/PREDICTIONS_ARCHIVE.md (READ-CAP remedy; Prediction + Invalidation columns UNTOUCHED). Opening of the archived text, for grep: "GAPS-lens registration (PROME/packets/DOMAIN_SWEEP_LENSES.md item 2 — mechanically gradable resolver for a <3wk catalyst). Mechanically gradable: RF government/Novak statement, sou..."
+```
+
+## OSP-03 · `Notes` (moved 2026-12-17) VERBATIM
+**bytes:** 359 · **crc32:** 2684647119
+
+```
+Notes archived VERBATIM 2026-09-02 to thesis/PREDICTIONS_ARCHIVE.md (READ-CAP remedy; Prediction + Invalidation columns UNTOUCHED). Opening of the archived text, for grep: "GAPS-lens registration — operationalizes CLAUDE.md's existing Channel-1 Upgrade Trigger ("a >40% capacity-offline sourced aggregate") which currently has no dated resolver. Registe..."
+```
+
+## OSP-04 · `Invalidation` (moved 2026-12-17) VERBATIM
+**bytes:** 1751 · **crc32:** 1907267009
+
+```
+SELF-RULED 2026-08-10 (DELEGATION_TIER): this row could be CONFIRMED by my own inaction — resolution requires establishing a NEGATIVE (no post-July print exists), so if I simply never searched, the aggregates would stay dark and I would book a CONFIRMED. The row paid me for not doing the work it monitors. -> ADDED SEARCH-ATTEMPT GUARD: a CONFIRMED verdict now REQUIRES a dated, recorded search attempt against the named sources logged in KB.tsv on or after 2026-08-24; absent that record the row resolves NO-CALL, never CONFIRMED. Tests 1-5 PASS. Riders: R1 (dated), R2 (superseded text preserved below), R3 (confidence held at 60pct — NOT moved in this edit). ⚠️ SCOPE OF THIS RULING IS THIS ROW ONLY. The general question — should every negative-existence prediction fleet-wide require an attempt record? — is a registration-time design question for Will/DAEDALUS and is EXPLICITLY NOT RULED HERE (it would fail test 5: that subject belongs to the fleet, not to my instrument). || SUPERSEDED 2026-08-10: "An independent post-July-2026 print for BOTH aggregates published and logged by 8/31 = FAILED (they came back to life); either one still carrying a pre-August vintage at 8/31 = CONFIRMED (DARK mark justified and must persist)" || IN FORCE from 2026-08-10: An independent post-July-2026 print for BOTH aggregates published and logged by 8/31 = FAILED (they came back to life); either one still carrying a pre-August vintage at 8/31 AND a dated search attempt recorded = CONFIRMED (DARK mark justified and must persist); either one still dark at 8/31 with NO recorded search attempt = NO-CALL (the desk cannot claim a negative it never tested). This makes the row STRICTLY HARDER to pass, which is the required delegation direction.
+```
+
+## OSP-04 · `Notes` (moved 2026-12-17) VERBATIM
+**bytes:** 402 · **crc32:** 596854748
+
+```
+Notes archived VERBATIM 2026-09-02 to thesis/PREDICTIONS_ARCHIVE.md (READ-CAP remedy; the IN-FORCE ruling text in the Invalidation column is UNTOUCHED and remains canonical). Resolution session: 2026-09-02 full owner session. Cross: KB-OSPREY-026 (DARK registration), KB-OSPREY-057/058 (the graded search attempts), STATUS.md Predictions table, domain/energy-strikes/ANALYSIS_2026-09-02.md §2 and §7.
+```
+
+## OSP-05 · `Notes` (moved 2026-12-17) VERBATIM
+**bytes:** 634 · **crc32:** 1765077227
+
+```
+Post-mortem prose archived VERBATIM 2026-09-02 to thesis/PREDICTIONS_ARCHIVE.md (READ-CAP remedy; registered letter in cols Prediction/Invalidation UNTOUCHED). Headline lesson retained here: AN ENUMERATED-MECHANISM TEST IS AN IMPLICIT CLAIM THAT THE MECHANISM LIST IS COMPLETE — the row graded 0-of-2 in the very week the outcome it was built to detect arrived (3.46-3.58 M bpd), because the loss came via a THIRD mechanism, DETERRENCE OF OFFTAKE, that neither leg enumerated. LESSONS.md item 6; fleet canon finding_enumerated_mechanism_test_hides_a_completeness_claim. Successor: OSP-06, which names its instrument at registration.
+```
+
+## OSP-06 · `Invalidation` (moved 2026-12-17) VERBATIM
+**bytes:** 846 · **crc32:** 1070477760
+
+```
+CONFIRMED = no Bloomberg tanker-tracking 4-wk-average print >=3.9 M bpd is published with an as-of date on or before 2026-10-15. FAILED = any such print >=3.9 M bpd is published in the window. VOID PATH: if Bloomberg discontinues or suspends the weekly series, or publishes no 4-wk-average figure at all between 2026-09-02 and 2026-10-15, the row VOIDS on premise failure (the named instrument went dark) — it does NOT resolve CONFIRMED on the absence, because a negative established only by the instrument's silence is the OSP-04 defect repeated. SEARCH-ATTEMPT GUARD, ADOPTED PROSPECTIVELY FROM OSP-04'S LESSON AND WITH THE CEILING OSP-04 LACKED: a CONFIRMED verdict requires a dated recorded search for the named series logged in KB.tsv WITHIN the window and no earlier than 2026-10-08; an attempt dated after 2026-10-15 does NOT satisfy it.
+```
+
+## OSP-07 · `Outcome` (moved 2026-12-17) VERBATIM
+**bytes:** 896 · **crc32:** 3619220824
+
+```
+CONFIRMED 2026-11-18 (osprey-1118, graded on the registered date). Qualifying row: RU-20261103-YANOS-YAROSLAVL, event 2026-11-03, refinery-class (crude refinery, primary distillation); the Yaroslavl governor Evraev named Ukrainian drones and Moscow Times 2026-11-03 a94162 reports he 'confirmed that the local oil refinery was struck' = the Russian-official branch of the letter, attacker Ukraine uncontested. Corroborating in-window rows: Volgograd 11/13 (governor confirms fires in the southern industrial zone and 4 killed; ASTRA and the General Staff identify the refinery), Kirishi 11/9 (governor), Novokuibyshevsk 10/30 (Deputy PM Novak via TASS: three refineries attacked). 13 refinery-class rows dated 10/30-11/15 at the ledger. Calibration: the campaign resumed on day 1 of the window, so 60% was UNDER-confident; the 'external brake' discount did not bind in this window. KB-OSPREY-296.
+```
+
+## OSP-07 · `Invalidation` (moved 2026-12-17) VERBATIM
+**bytes:** 1105 · **crc32:** 1948087706
+
+```
+CONFIRMED = a STRIKES.tsv refinery-class row with an event date in 10/30-11/15, where the event (a strike causing a fire, damage or a halt at the named refinery) is confirmed by EITHER a Russian official (governor, mayor, MoD naming the facility) OR two independent outlets that do not relay one another; attacker = Ukraine (claim, or Russian attribution uncontested). A Ukrainian claim ALONE is NOT sufficient. Interception claims with debris 'on the territory' count if a fire or damage at the refinery is confirmed. FAILED = no such row after the PRE-REGISTERED SWEEP: (1) strike_feed.py runs covering the window; (2) date-by-date name-free EN + RU queries ('НПЗ атака' / 'refinery drone') for every day 10/30-11/15; (3) a time-indexed list (Reuters factbox or Kyiv Independent/Kyiv Post roundup) covering the window; (4) at least one query with no facility name (LESSONS 7). NO VOID PATH: the prediction is unconditional. A US-Ukraine or Russia-Ukraine agreement that stops the strikes is exactly what FAILED would mean, not a premise failure. A strike dated 10/29 or earlier is out of window.
+```
+
+## OSP-07 · `Notes` (moved 2026-12-17) VERBATIM
+**bytes:** 1624 · **crc32:** 2466528321
+
+```
+Registered 2026-10-29 13:29 ET (from `date`) by OSPREY (osprey-5d), key-file review item 7 (Will: 'lets do 4-7 now'). Rubric pre-registered BEFORE any search for the window (HAW-08/09). BASE RATE, stated before the confidence: in STRIKES.tsv 58 distinct refinery-row dates 3/21-10/15; since the ledger became dense (June) the longest gap was 10 days (5/31-6/10; 7/13-7/22 9 days), and every 17-day window from June to mid-October contained a refinery strike. The two older gaps of 15 and 30 days (March-May) sit in the HAWK-migrated, known-incomplete span and are not trusted. The CURRENT gap (10/15 -> at least 10/29, 14 days) is already the longest of the dense era, so the tempo base rate (~100%) does NOT apply as-is: the regime has a new term (US leverage, FLOW-OSPREY-06). FOR resumption: no halt order (Zelensky 10/27-29); 80% of Ukrainians back refinery strikes even if US support is cut (KI poll 10/28); the 10/11 pause lasted only ~72 hours; capability is intact (deep strikes on steel/chemical continue). AGAINST: the substitution is deliberate and sustained 14 days; the Starlink lever is operational; a diesel/US-policy interest backs the pressure. 60% = resumption more likely than not inside 17 days, discounted from the tempo base rate for a regime with a live external brake. DIRECTION for this desk: a CONFIRMED resets C1 §1b leg A and supports the 5 mark; a FAILED supports a downgrade path. The desk's interest is in CONFIRMED, so the rubric demands a Russian official or two independent outlets, not a Ukrainian claim. Consumer: BRENT (products/cracks), HAWK. Ties to THESIS v1.1 §3 (brake falsifier).
+```
+
+## OSP-08 · `Outcome` (moved 2026-12-17) VERBATIM
+**bytes:** 557 · **crc32:** 3025710262
+
+```
+FAILED at 55% (Brier 0.3025). In-window in-geography C2-class row at the ledger on 11/20: RU-20261111-UST-LUGA-PORT (Baltic port zone, fire confirmed by the Leningrad region governor), counted for C2 by Will's WQ-669 A (2026-11-11 10:01 ET). Mechanism-level look 11/20 (strike_feed 11/20, EN/RU name-free port/terminal/tanker queries 11/17-11/20) changes nothing. Grades the limb-1 strike clock only, not a C2 kill. Caveat: the FAILED rests on Will's class ruling; without it the struck section (Novatek condensate per OSINT) would not count. KB-OSPREY-309.
+```
+
+## OSP-08 · `Invalidation` (moved 2026-12-17) VERBATIM
+**bytes:** 619 · **crc32:** 1949717038
+
+```
+CONFIRMED = no such row at the ledger on 11/20 after a mechanism-level sweep (refineries AND terminals AND tankers AND pipeline, per EXIT RULES §1 and HAW-15): Palaemon 2-9 and 9-16 Nov bulletins read, strike_feed.py run, name-free EN + RU port queries for 11/7-11/17. FAILED = a row exists, confirmed by a Russian official or two independent outlets that do not relay one another; a Ukrainian claim alone does not fail it. NO-VERDICT = both Palaemon bulletins unavailable on 11/20 AND no other time-indexed list. A later backfill that adds an in-window row after the grade is recorded as a correction, not a re-grade.
+```
+
+## OSP-08 · `Notes` (moved 2026-12-17) VERBATIM
+**bytes:** 708 · **crc32:** 4201386215
+
+```
+Registered 2026-11-06 by OSPREY (osprey-1106), commit f4414148c 11:16:28 ET; stamp corrected from a narrative "~11:50 ET" the same day, no letter or probability changed under PROME/reports/2026-11-05_prediction-registration-brief.md. BASE RATE at the ledger: 16 distinct in-geography dates 6/8-10/18 (132 days, one per ~8 days) gives ~26% for 11 clear days; 9/10-11/6 has one date in 58 days, which gives ~83%. 55% sits between: the slow regime is the recent one, but Kpler 10/28 names a shift to export infrastructure as its first scenario and the campaign is hot. Comparison: no published forecast. DIRECTION for this desk: CONFIRMED moves C2 toward a kill and against this desk's 5. Consumer: BRENT, HAWK.
+```
+
+## OSP-12 · `Outcome` (moved 2026-12-17) VERBATIM
+**bytes:** 1193 · **crc32:** 40934367
+
+```
+CONFIRMED 2026-12-07 on HAWK's in-window limb-2 grade (11/27, (c) NOT MEASURED, eaad1fcb4d) and the C3 kill written 11/27 (KB-OSPREY-317); scored at 60% (Brier 0.16), first call 50% (0.25). LETTER DEFECT: 'HAWK writes' names the wrong scribe (OSPREY writes the kill); strict reading = UNSCORED, never FAILED; PROME verifies. Reopens only on an in-window qualifying-tanker correction (Palaemon 30 Nov-6 Dec). KB-OSPREY-372. [full cell verbatim → thesis/PREDICTIONS_ARCHIVE.md § OSP-12 Outcome (2026-12-07), crc32 1885391031] || WQ-857 RULED A (Will, PROME's chat, 2026-12-07 23:18 ET, verbatim '857 A approved.'; verified at PROME/WILL_QUEUE.md RECENTLY DONE row 857; encoded 2026-12-09 osprey-1209): THE HIT STANDS, CONFIRMED. MARKED ① WORDING FLAW: the registered words name 'a kill written by HAWK'; under CLAUDE.md §1 OSPREY writes the kill (HAWK grades limb 2). MARKED ② OWN-ACT CONFLICT: OSPREY counted the tanker strikes and wrote the kill, so part of the confirming act was the forecaster's own; a calibration study may exclude this row. RESIDUAL CLOSED 12/09: Palaemon 30 Nov-6 Dec READ, no qualifying tanker in the 11/27-12/04 window; the grade does not reopen. KB-OSPREY-377.
+```
+
+## OSP-12 · `Invalidation` (moved 2026-12-17) VERBATIM
+**bytes:** 438 · **crc32:** 4141723218
+
+```
+CONFIRMED = a C3 kill written by HAWK with a grade date in the window, from either limb-2 branch (b) SATISFIED or (c) NOT MEASURED. FAILED = HAWK grades in the window and does not kill (a new qualifying tanker strike resets limb 1, or an in-scope rise blocks under rule (a)). NO-VERDICT = no HAWK grade in the window (process miss: logged, not scored). A kill later reversed under rule (d) still CONFIRMS this row; the reversal is logged.
+```
+
+## Header stamp 2026-12-09 VERBATIM (crc32 885218860)
+```
+# As of 2026-12-09: 5 CONFIRMED / 4 FAILED / 0 PARTIALLY / 0 VOIDED / 5 OPEN (OSP-12 CONFIRMED stands under WQ-857 RULED A, Will 2026-12-07 23:18 ET, with the wording flaw and the own-act conflict marked on its row; Palaemon residual closed 12/09, KB-OSPREY-377; open OSP-09, -10, -11, -13, -14). Prior stamp: As of 2026-12-07: 5 CONFIRMED / 4 FAILED / 0 PARTIALLY / 0 VOIDED / 5 OPEN (OSP-12 resolved CONFIRMED 12/07 on HAWK's in-window grade, KB-OSPREY-372, with a letter defect logged; open OSP-09, -10, -11, -13, -14). Prior stamp 2026-12-02 -> archive/PREDICTIONS_HEADER_ROTATED_2026-12-02.md (appended 12/07).
+```
