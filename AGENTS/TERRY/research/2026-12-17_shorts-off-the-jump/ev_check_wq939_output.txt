@@ -1,0 +1,29 @@
+Saved quotes 12/17 15:34 ET; locked odds unchanged. $ per 1 spread (x100).
+
+QQQ 2027-01-15 650/630P  width $2000  cost paid $464  (CAL-0027: P(close <= 645.22) = 0.28)
+  wrong form: locked p x max payout = 0.28 x 2000 = $560; binary hurdle cost/max = 464/2000 = 23.2%
+  market: P(<= 630) 0.17 | P(630 to 650) 0.12 | P(> 650) 0.71 | worth (mid) $457
+  my odds, implied vol 26%: P(<= 630) 0.18 -> $364 | P(630 to 650) 0.13 -> $127 partial | P(> 650) 0.69 -> $0 | worth $491 gross, $+27 after the $464 paid
+  my odds, realized vol 41%: P(<= 630) 0.21 -> $430 | P(630 to 650) 0.09 -> $85 partial | P(> 650) 0.70 -> $0 | worth $515 gross, $+51 after the $464 paid
+
+SMH 2027-01-15 440/425P  width $1500  cost paid $491  (CAL-0028: P(close <= 435.1) = 0.25)
+  wrong form: locked p x max payout = 0.25 x 1500 = $375; binary hurdle cost/max = 491/1500 = 32.7%
+  market: P(<= 425) 0.28 | P(425 to 440) 0.03 | P(> 440) 0.70 | worth (mid) $405
+  my odds, implied vol 50%: P(<= 425) 0.20 -> $300 | P(425 to 440) 0.08 -> $55 partial | P(> 440) 0.72 -> $0 | worth $356 gross, $-135 after the $491 paid
+  my odds, realized vol 85%: P(<= 425) 0.22 -> $330 | P(425 to 440) 0.05 -> $34 partial | P(> 440) 0.73 -> $0 | worth $363 gross, $-128 after the $491 paid
+
+ORCL 2027-02-19 115/105P  width $1000  cost paid $371  (CAL-0029: P(close <= 111.3) = 0.33)
+  wrong form: locked p x max payout = 0.33 x 1000 = $330; binary hurdle cost/max = 371/1000 = 37.1%
+  market: P(<= 105) 0.30 | P(105 to 115) 0.13 | P(> 115) 0.57 | worth (mid) $360
+  my odds, implied vol 58%: P(<= 105) 0.25 -> $248 | P(105 to 115) 0.13 -> $65 partial | P(> 115) 0.62 -> $0 | worth $313 gross, $-58 after the $371 paid
+  my odds, realized vol 82%: P(<= 105) 0.27 -> $271 | P(105 to 115) 0.09 -> $47 partial | P(> 115) 0.63 -> $0 | worth $318 gross, $-53 after the $371 paid
+
+HYG 2027-02-19 75/65P  width $1000  cost paid $41  (CAL-0030: P(close <= 74.6) = 0.13)
+  wrong form: locked p x max payout = 0.13 x 1000 = $130; binary hurdle cost/max = 41/1000 = 4.1%
+  market: P(<= 65) -0.00 | P(65 to 75) 0.21 | P(> 75) 0.80 | worth (mid) $35
+  my odds, implied vol 8%: P(<= 65) 0.00 -> $0 | P(65 to 75) 0.17 -> $22 partial | P(> 75) 0.83 -> $0 | worth $22 gross, $-19 after the $41 paid
+  my odds, realized vol 3%: P(<= 65) 0.00 -> $0 | P(65 to 75) 0.24 -> $13 partial | P(> 75) 0.76 -> $0 | worth $13 gross, $-28 after the $41 paid
+
+QQQ Jan-15 650/630 entry condition check (limit $4.95, about $496 with fees)
+  vol 26%: worth $496 when P(close < 650 on 1/15) = 0.32
+  vol 41%: worth $496 when P(close < 650 on 1/15) = 0.29
