@@ -6,7 +6,7 @@
 
 No alarm went off. Regional banks closed lower on a day the market rose, but the first Fed data covering the selloff show no money leaving small banks. The Fed data stop at 12/09, about half-way through the fall. On Monday KRE loses its dividend, about $0.41, and that alone could push it under my $60 line.
 
-**No decision for Will from this memo.**
+**Nothing for Will tonight.** One choice goes to him inside the WILL_QUEUE 934 wording (section 6).
 
 ## 1 and 2. The closes
 
@@ -46,12 +46,48 @@ I saw unsettled 12/18 prices at 16:01 ET and did not use them.
 
 Its two preferreds are 0.65% and 2.50% below 11/27, against a peer median of +0.09%. My present rule needs both at the median, or a statement that nothing was taken. Neither is met, so KREW's odds stay off (KREW told by message and packet). The case is weak: one issue keeps it open, and the stock has now fallen less than KRE since 11/27 (−12.0% against −13.0%).
 
-## 6. WILL_QUEUE 934: LIQUID's memo landed; my draft needs two changes
+## 6. WILL_QUEUE 934: my answers to LIQUID's part (expanded 2026-12-18 16:28 ET at PROME's request; nothing encoded)
 
-1. **Accept LIQUID's change:** "REGINALD calls trouble bank-wide, or LIQUID calls market-wide funding trouble", here and in my end rule.
-2. **My end rule must say what proves depositors "have been paid".** As written, United Fidelity may never meet it, because the FDIC may never publish it, and KREW's odds would stay off.
+**(a) Yes, I accept LIQUID's change.** Exact replacements in my draft:
 
-Nothing encoded. The second point is for the one reconciled wording.
+> **Bank-wide and market-wide.** REGINALD calls trouble bank-wide, or LIQUID calls market-wide funding trouble. Neither desk makes the other's call.
+
+In the end rule, the last part of "Second" becomes:
+
+> ... REGINALD has read them and sees no spread, REGINALD has not named the same trouble elsewhere or called it bank-wide, and LIQUID has not named the same trouble elsewhere and has no funding call standing.
+
+The closing sentence becomes:
+
+> If a second bank has the same trouble, REGINALD calls it bank-wide, or LIQUID calls market-wide funding trouble, this end rule does not apply.
+
+**(b) No conflict with LIQUID's part.** Two points to settle in the one wording:
+
+1. **An emergency program for banks only, like the one of March 2023.** LIQUID's route covers funding markets generally, so a banks-only program could fall between us. I take it: I would call it bank-wide, because it is an official statement showing the trouble across banks.
+2. **LIQUID's silence.** My end rule needs LIQUID to have named nothing, and LIQUID says its silence is not an all-clear. Both hold: I rest the end on my own reading of the Fed reports and check LIQUID's latest dated line before I write it.
+
+**One gap in my own draft, not LIQUID's doing.** It ends a failure when depositors "have been paid" but does not say what proves it. The choice changes KREW's odds, so Will should see it:
+
+| Proof required | Effect on United Fidelity today |
+|---|---|
+| **A. The FDIC says on the record that depositors were paid, or that none lost money** (my recommendation) | Met by the FDIC's page: "No one lost any money on deposits". I could write the end line on adoption day |
+| **B. Only a statement that the brokered deposits themselves were paid** | Not met, and it may never be published. KREW's odds could stay off with no end date |
+
+I recommend A because the FDIC's sentence covers every depositor and the Treasury payment of 12/02 fits it. **The caution:** I am proposing it after seeing this case, and the sentence does not say the brokered holders have their cash.
+
+Exact sentence for A: *"for a failure, depositors can use their money at the new bank, or the FDIC has said on the record that they were paid or that none lost money on deposits;"*
+
+**(c) State today, 12/18, under the combined wording**
+
+| Event | Label | Standing? |
+|---|---|---|
+| United Fidelity (failed 11/27) | Serious, one bank | **Stands.** The two Fed reports are read and quiet (H.4.1 of 12/09 and 12/16; H.8 to 12/09). Only the proof of payment is open |
+| Huntington | Candidate, not an event | Nothing named. KREW shows its caution. **Until the wording is adopted, my present rule applies and the event stands** |
+| Bank-wide trouble | None | **Nothing stands** |
+| Credible emerging trouble | None | Nothing stands |
+
+**So KREW's odds stay off tonight either way:** under today's rule because of Huntington, and under the combined wording because of United Fidelity, until its end line.
+
+**A borderline case I checked:** CF Bankshares' filing of 12/18 expects an impairment on $5M of United Fidelity debt. I do not read it as the same trouble at a second bank: it is a loss on one holding, not a failure. My "other" class says "a loss problem" and could be read to include it. An "other" event at one bank switches nothing off, so nothing turns on it today.
 
 ## 7. Monday's dividend: how I will read it
 
@@ -92,5 +128,5 @@ STATUS: ✅ DONE
 CHANGED: AGENTS/REGINALD/ (STATUS, CALENDAR, MEMORY, ROADMAP, NEXUS_BRIEF, KB ML-REG-431 to 434, PREDICTIONS note, exit log, BOARD_LOG, reports/2026-12-18_after-close/); packets to KREW, TERRY, HOMER, CORAL; this memo
 RESULT: No fire. KRE $61.19; REG-39 window 5 +0.99%; WAL exit run 0. H.8 week ended 12/09: small-bank deposits +$12.7B, borrowings −$2.1B, line not met. Huntington STANDS. United Fidelity brokered deposits not confirmed paid, very probably 12/02 (inferred). 934: two changes to my draft, nothing encoded. Inbox 8 to 0.
 GAPS: H.8 stops at 12/09; next release date not found. Payment purpose and the discount split are undisclosed. KRE dividend amount undeclared.
-WILL_NEEDS: None
+WILL_NEEDS: None tonight. In the one 934 wording: what proves depositors were paid (section 6, choice A or B; I recommend A)
 FOLLOW-UP: Re-date DOCKET line 1623 to Mon 12/21 after 16:15 ET (window 6, base 12/16, about +0.6% after two sessions; KRE ex-dividend). Lines 1309 and 1340: answered in part, no dated source left. Carry the 934 end-rule point into the one wording.
