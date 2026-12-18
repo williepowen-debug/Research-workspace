@@ -23,7 +23,7 @@ out = [f"QQQ straddle term split, read {now.isoformat(timespec='seconds')}; base
 prev_var, prev_e = 0.0, None
 for e in exps:
     ch = t.option_chain(e)
-    k = min(ch.calls.strike, key=lambda x: abs(x - S))
+    k = min(sorted(set(ch.calls.strike) & set(ch.puts.strike)), key=lambda x: abs(x - S))  # listed on both sides (12/18: an expiry had a 678 call and no 678 put)
     c = ch.calls[ch.calls.strike == k].iloc[0]; p = ch.puts[ch.puts.strike == k].iloc[0]
     if min(c.bid, c.ask, p.bid, p.ask) <= 0:
         out.append(f"{e} strike {k:g}: a zero quote, skipped"); continue

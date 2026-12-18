@@ -1,0 +1,58 @@
+{
+ "asof": "2026-12-18",
+ "qqq_close": 677.9,
+ "depth_vs_252_high": -0.1076,
+ "price": {
+  "family": "NEUTRAL",
+  "trend": "DOWN",
+  "close": 677.9,
+  "sma200": 687.14,
+  "sma50": 678.13,
+  "sma50_10ago": 698.3,
+  "leadership": "NEUTRAL",
+  "smh_qqq_vs_50d": -0.0318,
+  "smh_qqq_20d": 0.0007,
+  "flows": "NEUTRAL",
+  "vol_down_over_up_20d": 1.189
+ },
+ "positioning_vol": {
+  "family": "UP",
+  "gamma": "POSITIVE",
+  "gamma_src": "QUBE positioning 12/18 close run 16:15 ET (collection/positioning/2026-12-18_close/), free-chain proxy, sign only: POSITIVE both horizons, flip ~660 14d / ~662 35d; expired 12/18 contracts excluded",
+  "vix_asof": "2026-12-18",
+  "vix": 17.39,
+  "vix3m": 20.29,
+  "vix3m_over_vix": 1.167
+ },
+ "credit": {
+  "family": "DOWN",
+  "hy_oas_bp": 371.0,
+  "hy_asof": "2026-12-17",
+  "hy_10obs_change_bp": 23.0,
+  "hy_10obs_ago": "2026-12-03",
+  "ten_year": 4.99,
+  "ten_asof": "2026-12-17"
+ },
+ "events": {
+  "family": "NEUTRAL",
+  "src": "VULCAN's latest dated grade on QQQ's top holdings is MIXED (Micron, 12/17 16:53 ET, 614f952b6e; unchanged 12/18 15:57 ET after the call's questions and the 10-Q, e0dd20f3fe). Vote fixed before the close read in collection/stack/2026-12-18/EVENTS_VOTE.md (71918e8546)"
+ },
+ "votes": {
+  "PRICE": "NEUTRAL",
+  "POSITIONING_VOL": "UP",
+  "CREDIT": "DOWN",
+  "EVENTS": "NEUTRAL"
+ },
+ "stack": "1 of 4 DOWN, 1 of 4 UP",
+ "state": "NONE",
+ "prev_state_used": "NONE",
+ "prev_state_source": "2026-12-17",
+ "fire": false,
+ "baseline": {
+  "bucket": "10-15",
+  "n_days": 844,
+  "share_down": 0.342,
+  "share_up": 0.658,
+  "median_21d": 0.0252
+ }
+}
