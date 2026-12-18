@@ -1260,3 +1260,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-17	CORAL	SIG-W-20261217-008	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents 12:50 ET; PROME (12:53 ET message) wakes it later today
 2026-12-17	LIQUID	SIG-W-20261217-012	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents 21:00 ET 12/17 (only PROME listed); other machines not visible
 2026-12-17	BROCK	SIG-W-20261217-012	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents 21:00 ET 12/17 (only PROME listed); other machines not visible
+2026-12-18	CYPHER	SIG-W-20261218-003	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents about 15:42 ET (only PROME listed); not on the PROME wake list for today
