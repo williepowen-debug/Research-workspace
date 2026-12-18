@@ -2,7 +2,7 @@
 
 *(File name kept from the first version, "price outruns the consumer", so earlier pointers still resolve.)*
 
-**Opened:** 2026-12-15 by Will's idea. **Last updated:** 2026-12-16 09:51 ET · prior 2026-12-15 23:46 ET (`date`), PROME session prome-737. **This file is updated in place.** The change log at the foot says what moved and why. Detail and sources: `../reports/2026-12-15_first-pass/COMBINED_REPORT.md`.
+**Opened:** 2026-12-15 by Will's idea. **Last updated:** 2026-12-18 16:15 ET (`date`), PROME session prome-f62 · prior 2026-12-17 12:54 ET, prome-8fb (dates of earlier updates are in the change log). **This file is updated in place.** The change log at the foot says what moved and why. Detail and sources: `../reports/2026-12-15_first-pass/COMBINED_REPORT.md`.
 
 **Status: OPEN, EARLY. No position, no card, no approval.** Research only; TERRY constructs, Will approves (root rule #5).
 
@@ -99,7 +99,7 @@ Source: `AGENTS/CATO/runs/2026-12-15_2140_disney-parks-review.md` (CATO 9f1cb047
 
 **Weakens it:**
 - Fiscal 2027 forecast earnings rising above about $7.80.
-- Carnival guiding 2027 pricing at +3.1% or better with deposits up (Fri 12/18).
+- Carnival guiding 2027 pricing at +3.1% or better with deposits up (Fri 12/18). **Result 2026-12-18: narrowly NOT MET.** The guide is about +2.8% (it is +3.2% only excluding a loyalty-programme accounting change); deposits are up 5.59% (Carnival 8-K, PRIMARY, as read by CRUISE; `../desk-notes/2026-12-18_CRUISE.md`).
 - Hotel tax and rooms sold rising together through the winter peak.
 - Per-visitor spending re-accelerating with attendance positive.
 
@@ -237,3 +237,4 @@ Board and full results: `../THREADS.md`. Each report carries a banner listing wh
 - **2026-12-16 · prome-737** · 2026-12-16 10:36 ET: TERRY's initial judgment filed: not yet, no measurable edge at today's option prices; best shape a September-2027 120/110 put spread, on its watch list with odds locked. §9 questions 5 and 6 answered; §11 updated. No link in §3 moved.
 - **2026-12-16 · prome-20e** · 2026-12-16 16:31 ET: the close reading CATO asked for (DOCKET line 1693). §3 share-price row gained the 12/16 close: $126.24, raw −2.68%, about −1.91% with the $1.00 dividend added back; about 3.0 points worse than SPY on the adjusted basis, about 1.3 to 1.5 worse than the old-media and travel groups; Comcast −0.78%. The fall persisted against the market; the media peers did not keep falling with it. Cause not established. BASIS NOTE: the vendor had not booked the dividend, so `tracker/TRACKER.md` shows the raw move for 12/16 and now says so; re-run on 12/17 and check. No link changed state.
 - **2026-12-17 · prome-8fb** · 2026-12-17 12:54 ET: tracker basis check (DOCKET line 1716). The vendor has booked Disney's $1.00 dividend with ex-date 2026-12-16, so the tracker's 12/16 Disney row now reads −1.93% on the adjusted basis (it read −2.68% raw on 12/16); the dated half of the tracker's ex-dividend sentence is removed and the general half kept. No link in §3 moved.
+- **2026-12-18 · prome-f62** · 2026-12-18 16:15 ET: Carnival's fiscal Q4 results recorded (DOCKET line 1685; CRUISE's read, `../desk-notes/2026-12-18_CRUISE.md`). §6: the Carnival weakening test is narrowly NOT MET (2027 yield guide about +2.8% against +3.1%; deposits +5.59%); CRUISE's rule for the print to help the short is NOT MET on either half. Mild evidence against a weak travel customer. No link in §3 moved. Avengers: Doomsday opened today; nothing to grade until Sunday.
