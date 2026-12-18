@@ -64,7 +64,7 @@ WQ-849 G approved as amended 12/05, not yet built (DOCKET 1467); H held. WQ-840 
 
 ## CLOSEOUT RECEIPT
 
-Tier 2 FULL closeout, desktop, 2026-12-18T02:07:16Z. Publication: 2beaa61c8e, 9390476883 and 030c9d5792 are ancestors of origin/master; e71e67b90c is pending until safe-push confirms it. This closeout commit follows by scripts/safe-push.sh. delivery_log for 12/17: see the JSON below after reconciliation. Delivered is not consumed.
+Tier 2 FULL closeout, desktop, 2026-12-18T02:07:16Z. Publication: 2beaa61c8e, 9390476883, 030c9d5792, e71e67b90c and the closeout commit a3f2fd6354 are on origin/master (safe-push: 'Pushed. CONFIRMED: HEAD a3f2fd6354 is on origin/master (fresh fetch).'). This receipt-only commit follows by scripts/safe-push.sh. delivery_log for 12/17: 87 of 87 rows delivered after reconciliation. Delivered is not consumed.
 
 **WQ-849 trial, day 8 (12/17):**
 | Number | Value | Basis |
@@ -86,9 +86,9 @@ Tier 2 FULL closeout, desktop, 2026-12-18T02:07:16Z. Publication: 2beaa61c8e, 93
   {"commit": "2beaa61c8e", "state": "published", "note": "cards 20261217-001 to -009"},
   {"commit": "9390476883", "state": "published", "note": "delivery log reconciled after the midday push"},
   {"commit": "030c9d5792", "state": "published", "note": "boot receipt, intake marked, site-stop packet"},
-  {"commit": "e71e67b90c", "state": "pending", "note": "cards 20261217-010 to -013; 12 bookmarks; 5 inbox packets"}
+  {"commit": "e71e67b90c", "state": "published", "note": "cards 20261217-010 to -013; 12 bookmarks; 5 inbox packets"}
  ],
- "delivery": {"signal_date": "20261217", "total": 0, "delivered": 0},
+ "delivery": {"signal_date": "20261217", "total": 87, "delivered": 87},
  "owner_review": {
   "scope": "manual evidence review; no automatic completion",
   "evidence": [
