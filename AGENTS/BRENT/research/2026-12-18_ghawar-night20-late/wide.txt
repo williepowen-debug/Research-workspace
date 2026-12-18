@@ -1,0 +1,46 @@
+VIIRS_NOAA20_NRT http 200 bytes 169164
+('2026-12-16', '2053') n 2 lat 27.2-36.5 lon 60.7-61.9 | within 3deg of Ghawar: 0 FRP 0.0
+('2026-12-16', '2231') n 44 lat 35.2-40.1 lon 40.8-61.9 | within 3deg of Ghawar: 0 FRP 0.0
+('2026-12-16', '2233') n 275 lat 25.6-35.3 lon 40.4-56.9 | within 3deg of Ghawar: 73 FRP 214.9
+('2026-12-16', '2235') n 258 lat 19.3-26.7 lon 38.3-57.8 | within 3deg of Ghawar: 153 FRP 578.3
+('2026-12-16', '2237') n 30 lat 13.4-20.7 lon 33.8-55.9 | within 3deg of Ghawar: 0 FRP 0.0
+('2026-12-16', '2239') n 54 lat 12.1-13.9 lon 36.0-44.9 | within 3deg of Ghawar: 0 FRP 0.0
+('2026-12-17', '2214') n 94 lat 31.4-36.0 lon 43.8-56.5 | within 3deg of Ghawar: 0 FRP 0.0
+('2026-12-17', '2216') n 363 lat 22.7-31.4 lon 39.1-59.4 | within 3deg of Ghawar: 31 FRP 130.5
+('2026-12-17', '2218') n 52 lat 17.0-24.0 lon 38.2-57.8 | within 3deg of Ghawar: 0 FRP 0.0
+('2026-12-17', '2220') n 17 lat 12.1-18.2 lon 35.8-49.1 | within 3deg of Ghawar: 0 FRP 0.0
+('2026-12-17', '2354') n 26 lat 35.7-41.3 lon 30.0-44.0 | within 3deg of Ghawar: 0 FRP 0.0
+('2026-12-17', '2356') n 34 lat 28.9-34.9 lon 30.3-44.8 | within 3deg of Ghawar: 0 FRP 0.0
+('2026-12-17', '2358') n 12 lat 21.2-28.3 lon 30.9-39.4 | within 3deg of Ghawar: 0 FRP 0.0
+VIIRS_NOAA21_NRT http 200 bytes 177758
+('2026-12-16', '2133') n 25 lat 35.4-40.1 lon 52.7-61.9 | within 3deg of Ghawar: 0 FRP 0.0
+('2026-12-16', '2135') n 106 lat 28.2-32.4 lon 46.8-61.3 | within 3deg of Ghawar: 0 FRP 0.0
+('2026-12-16', '2137') n 317 lat 21.3-29.0 lon 48.0-61.4 | within 3deg of Ghawar: 186 FRP 1590.2
+('2026-12-16', '2140') n 23 lat 15.6-20.6 lon 45.8-56.5 | within 3deg of Ghawar: 0 FRP 0.0
+('2026-12-16', '2142') n 2 lat 13.4-13.4 lon 45.3-45.3 | within 3deg of Ghawar: 0 FRP 0.0
+('2026-12-16', '2313') n 9 lat 38.6-41.2 lon 32.6-54.3 | within 3deg of Ghawar: 0 FRP 0.0
+('2026-12-16', '2316') n 184 lat 30.2-39.6 lon 32.4-53.8 | within 3deg of Ghawar: 0 FRP 0.0
+('2026-12-16', '2318') n 132 lat 24.0-31.5 lon 30.3-51.6 | within 3deg of Ghawar: 104 FRP 844.6
+('2026-12-16', '2320') n 11 lat 17.6-26.3 lon 32.3-44.3 | within 3deg of Ghawar: 0 FRP 0.0
+('2026-12-16', '2322') n 57 lat 12.0-17.9 lon 30.9-46.0 | within 3deg of Ghawar: 0 FRP 0.0
+('2026-12-17', '2118') n 11 lat 25.5-27.2 lon 53.1-56.1 | within 3deg of Ghawar: 0 FRP 0.0
+('2026-12-17', '2120') n 88 lat 18.0-25.4 lon 51.6-58.3 | within 3deg of Ghawar: 2 FRP 5.1
+('2026-12-17', '2122') n 2 lat 15.6-17.0 lon 49.1-54.0 | within 3deg of Ghawar: 0 FRP 0.0
+('2026-12-17', '2256') n 11 lat 35.7-41.3 lon 30.3-45.0 | within 3deg of Ghawar: 0 FRP 0.0
+('2026-12-17', '2258') n 343 lat 27.0-36.9 lon 30.3-56.1 | within 3deg of Ghawar: 20 FRP 225.1
+('2026-12-17', '2301') n 58 lat 22.5-28.9 lon 31.0-54.0 | within 3deg of Ghawar: 6 FRP 8.3
+('2026-12-17', '2303') n 25 lat 15.4-21.3 lon 39.2-49.1 | within 3deg of Ghawar: 0 FRP 0.0
+('2026-12-17', '2305') n 41 lat 12.1-13.6 lon 30.1-37.9 | within 3deg of Ghawar: 0 FRP 0.0
+200 data_id,min_date,max_date
+MODIS_NRT,2026-11-01,2026-12-18
+MODIS_SP,2000-11-01,2026-10-31
+VIIRS_NOAA20_NRT,2026-10-01,2026-12-18
+VIIRS_NOAA20_SP,2018-04-01,2026-09-30
+VIIRS_NOAA21_NRT,2024-01-17,2026-12-18
+VIIRS_NOAA21_SP,2023-03-01,2026-09-30
+VIIRS_SNPP_NRT,2026-10-01,2026-11-02
+VIIRS_SNPP_SP,2012-01-20,2026-09-30
+LANDSAT_NRT,2022-06-20,2026-12-18
+GOES_NRT,2022-08-09,2026-12-18
+BA_MODIS,2000-11-01,2026-10-01
+BA_VIIRS,2012-03-01,2026-09-01
