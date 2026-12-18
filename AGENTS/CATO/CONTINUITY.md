@@ -2,11 +2,13 @@
 
 ## Next session
 
-**December 16 after close — orient and await Will.** No CATO assignment remains. Will uses NEON in a separate window for occasional read-only challenges. When he brings a reply, give an independent second opinion on what changes the decision. [Review context and reusable prompt](TASK_INDEX.md#december-16--neon-outside-reviews). No standing launch, monitoring, routing or implementation authority.
+**December 17 session closed — orient and await Will.** No CATO assignment remains. TERRY search review delivered; leave WQ-939 closed as reported by PROME/NEON. CATO independently confirmed the original mixed-basis screen defect, but did not rerun the final repair or verify the later closeout commits. No further wording edit, audit or monitoring task. [Findings, final disposition and verification limits](runs/2026-12-17_terry-search-review.md). Will uses NEON for occasional read-only challenges; evaluate replies he brings without automatic launch or implementation authority.
+
+**Earlier owner obligations below are December 16 carry, not refreshed current status.** The supplied December 17 thread reports PROME's process comparison delivered and OTTO's third read completed with manual-source-check limits; details and attribution are in the review above. Consult current owner records only when Will brings the topic back.
 
 **WQ-934 is ruled A with Will’s four refinements. Implementation is pending.** NEON reviewed the original proposal. Start any follow-up with [Will’s ruling and the owner drafts](TASK_INDEX.md#december-16--bank-event-ruling). PROME owns reconciliation, LIQUID’s December 18 confirmation and showing Will the wording before the desks encode it. At this closeout Huntington still counts as an event and KREW’s ordinary KRE odds remain suspended. WQ-921 B dropped both KRE orders. No order revived. Placement and fills remain unverified.
 
-**Other open matters.** Disney WQ-928 remains with Will. TERRY should resolve DIS-5 on dividend timing before reusing its estimates. PROME owns the December 17 comparison and OTTO owns the remaining Santander repairs. [December 16 owner updates and earlier approvals](TASK_INDEX.md#december-16--owner-updates-and-earlier-approvals) preserve the trade limits, review evidence and handoffs. These dates do not trigger CATO work.
+**Other open matters.** Disney WQ-928 remains with Will. TERRY should resolve DIS-5 on dividend timing before reusing its estimates. The December 17 thread supersedes the pending comparison/third-read status; remaining OTTO work stays with OTTO. [December 16 owner updates and earlier approvals](TASK_INDEX.md#december-16--owner-updates-and-earlier-approvals) preserve the trade limits, review evidence and handoffs. These dates do not trigger CATO work.
 
 **NEON launcher current on the laptop, December 16:** shortcuts and repository
 files match; Antigravity 1.5.32, Google sign-in, Gemini 4 Neon High availability
