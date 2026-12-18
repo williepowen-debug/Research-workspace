@@ -1,5 +1,7 @@
 # NOTE: the 12/15 to 12/16 funding dates, the gates, and what is widening junk spreads
 
+> **Superseded in part, 2026-12-18:** the post-rebalance CCC figures here (−5 to −9 and −12 to −21 bp) are withdrawn; current sizing in `../2026-12-18_due-row/NOTE.md` section 5.
+
 **Session:** LIQUID, woken by PROME prome-20e on DOCKET line 1534, Wed 2026-12-16, start 13:30 ET, desktop, Claude Code / Opus 5.5.
 **Sources (read 13:31 to 13:47 ET 12/16):** NY Fed Markets API (repo and reverse repo results, SOFR, TGCR, BGCR, EFFR, OBFR with percentiles, Treasury purchase results); FRED (ICE tiers and effective yields, RPONTTLD, SP500, VIXCLS, DGS10; first-published for gate grades, latest-revised elsewhere); DTCC public files 12/10 to 12/15; BondBloxx XCCC page (holdings as of 12/15); Kroll first-day orders page; vendor prices (`fetch.py`, yfinance; 12/16 prices are intraday). No level, operator, instrument or consequence of any gate, band or forecast is changed here.
 

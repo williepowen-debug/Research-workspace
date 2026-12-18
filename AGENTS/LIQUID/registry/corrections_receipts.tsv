@@ -103,3 +103,5 @@ receipt_date	correction_id	action	note
 2026-12-11T21:07Z	COR-20261211-09	NO-OP	scope=LIQUID desk tree grepped 2026-12-11 16:06 ET: no file carried the withdrawn weeks-not-days inference, the 007 log row carries only the filing date, KB-LIQ-178 unchanged; 
 2026-12-16T18:35Z	COR-20261215-36	NO-OP	scope=No LIQUID file outside the inbox names NemesIIS or either CVE (grep 13:35 ET 12/16); 
 2026-12-16T18:35Z	COR-20261215-37	NO-OP	scope=LIQUID cites only November Cass shipments (+6.9% y/y) in the 12/15 Brightspeed note, which the correction leaves standing; 
+2026-12-18T21:06Z	COR-20261216-14	APPLIED	artifact=AGENTS/LIQUID/board_log.tsv#SIG-W-20261216-014; validation_ref=NONE; 
+2026-12-18T21:06Z	COR-20261217-10	NO-OP	scope=No LIQUID file outside the inbox carried the wrong euro direction on ECB day (grep 2026-12-18 16:05 ET), and the 12/18 note uses the corrected rise; 

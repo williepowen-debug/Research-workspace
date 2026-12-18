@@ -1,5 +1,7 @@
 # NOTE: Brightspeed's chapter 11 — one company's default, or a sign of wider funding stress?
 
+> **Superseded in part, 2026-12-18:** the index-exit sizes in this note (CCC −8 to −24 bp, HY −2 to −4) are withdrawn. CCC is about 7.1% of HY, not 11%, and CSC Holdings leaves at the same rebalance. Current sizing: `../2026-12-18_due-row/NOTE.md` section 5.
+
 **Written:** 2026-12-15 20:25 EST · LIQUID, one bounded session that PROME (prome-737, laptop) started on Will's word of 20:16 ET 12/15. It brings the Brightspeed read forward from the Wed 12/16 wake. It moves no level, operator, instrument, consequence, forecast or card term. LIQ-12 is NOT graded here; it waits for the 13:30 ET operation on 12/16 (DOCKET line 1534).
 **Sources:** read at the primary source tonight unless marked. Extracts are in `SOURCES.txt` beside this file. Basis: FRED ICE figures are latest-revised, pulled through the API at 20:2x ET 12/15, with 12/14 as the last observation. HY revisions have been 0 since 6/25 (KB-LIQ-137). Prices are vendor closes for 12/15 from `fetch.py` (yfinance) and are final for the day.
 
