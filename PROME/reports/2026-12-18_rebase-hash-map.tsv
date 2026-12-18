@@ -1,0 +1,28 @@
+# Hash map for the non-ff recovery of 2026-12-18 16:39 ET (`date`), PROME session prome-f62. Origin held BRENT's scheduled routine commit c434c35772; 26 local commits were rebased onto it (root Git Protocol session-end step 3: overlap check clean, the only dirty path was reviews/NEON_BOOT.md, restored byte-identical) and pushed (receipt: HEAD a6e92c7053 on origin/master). Ledger rows, memos and messages written before the rebase cite the OLD hash; the commit on origin is the NEW one. Matched by position and subject (subjects identical, checked by diff).
+old_hash	new_hash	subject
+3f6df369f0	8438cf6103	PROME: WALTER Friday packet filed; Gmail trial ended (907 rewritten); six site refusals
+6407c2ad5b	32a008d3bb	PROME: stop list: www.eia.gov is a stop (block page to WALTER), five others stay unclassed
+eede4bc607	9134445235	TERRY -> LIQUID: HYG's 12/18 fall very likely its dividend date; 934 part accepted
+b4a1aee3ae	14dc2506f1	TERRY: 12/18 after-close grades, paper closes, both combo reviews, 934 answer, 8 packets
+20010dc49e	f3af5812d0	REGINALD: 12/18 after-close grades, H.8 to 12/9, United Fidelity evidence, three cards filed
+6267caec45	b431150dbc	REGINALD: 12/18 brief for peers and the index-exit correction receipt
+7977e14bf3	b0d021c74c	REGINALD -> KREW, TERRY, HOMER, CORAL: 12/18 after-close packets
+5b7861adda	df0294d516	REGINALD -> PROME: after-close memo 12/18 (DOCKET line 1623)
+3f13405221	2511574d0f	REGINALD -> PROME: 934 answers to LIQUID part, with one end-rule choice for Will
+931084babb	1df6ba810d	PROME: REGINALD filed; DOCKET line 1623 re-dated to 12/21 with its ex-dividend reading
+d35a25f3ac	7531480556	TERRY: QQQ close re-read unchanged at 16:31 ET; REGINALD packet drained, NO CARD
+a0882c93cd	d0fa2ef1bb	TERRY -> PROME: after-close memo 12/18 (DOCKET line 1741): QQQ gate VOID, grades, 934 answer
+09c6b89f51	0d7d102cdd	QUBE -> TERRY: odds re-anchored on the 12/18 close (608.45 by 2/25 25%, 1/15 at 650+ 80%)
+03a2a6444d	0ac3c6ef14	VIOLET -> LIQUID, TERRY: W3 inputs meet on 12/18; VIX low against realized, not shown mispriced
+870372575e	a0bb416344	VIOLET: Micron and quarterly expiry rows graded, 12/16-17 ledgers filled, VIO-PRED-14 registered
+af1e4f9a28	62150eec38	VIOLET: NEXUS brief for 12/18, LOW_VOL provisional
+6351ffb285	98aff4ba12	VIOLET -> PROME: Micron and quarterly expiry rows graded; VIO-PRED-14 needs a DOCKET row
+a4afaac972	0ce7c0b0dd	KREW: 12/18 close, old view ended as written, THESIS v17 (DOCKET line 1668)
+adbf37fcdd	eec6021b5a	KREW -> PROME, TERRY: 12/18 after-close memo and view v17 packet
+0a7f7d43b4	d77399894d	PROME: TERRY and VIOLET filed; DOCKET lines 1741 and 1026 resolved; Monday wakes rowed
+078d8aa17b	87312dada4	KREW -> PROME: 934 exact wording added to the 12/18 memo, nothing encoded
+b5022a99fe	7292a3e4f3	TERRY: VIOLET, QUBE and KREW late packets drained, NO CARD; no QQQ successor on 12/18 odds
+0f31e7d58f	6d7eae869d	PROME: KREW filed; DOCKET line 1668 re-dated to 12/21; all four 934 answers are in (line 1715)
+1235fb28b6	8bf4955746	QUBE (orch): 12/18 close routine (DOCKET line 1667); QQQ 677.90, QUB-04 HIT, THESIS v10
+fbab2ff681	ef056fe5f5	QUBE -> PROME: 12/18 after-close memo (DOCKET line 1667); QQQ 677.90, card VOID, no edge unchanged
+c8d5e912e0	a6e92c7053	PROME: the one reconciled 934 wording assembled in the record; WQ-943 registered
