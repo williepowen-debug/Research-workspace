@@ -17,7 +17,7 @@ cluster: "IRAN_HORMUZ"
 domain: "GEOPOL_ENERGY"
 entities: ["Kataib Hezbollah", "Jurf al-Sakhar", "Iraq", "PMF", "Ali Al Zaidi"]
 word_count: 196
-dispatch_note: "ROUTINE: de-escalation on a tracked deadline; no registered line."
+dispatch_note: "ROUTINE: de-escalation on a tracked deadline; no registered line. not correction-class: a later event that updates 20261215-032 and 20261216-002; no published figure changed."
 event_window: "open"
 ---
 # Iraq says its forces control Jurf al-Sakhar after Kataib Hezbollah withdrew without fighting on Thu 12/17, a day before the deadline; whether the group has really disbanded is open

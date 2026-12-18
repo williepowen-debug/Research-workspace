@@ -1,3 +1,20 @@
+## 2026-12-18T02:07:16Z TIER 2 FULL CLOSEOUT — WALTER DESKTOP, Opus 5.5, Will's own window [c21e1b], Will's word ('Okay lets close out WALTER here', 21:03 ET Thu 12/17)
+
+Boot Thu 12/17 midday, PARTIAL (AGENTS/WALTER/research/2026-12-17_walter-midday/BOOT-RECEIPT.md). No full-deferred breadcrumbs outstanding.
+- **Cards 20261217-001 to -013** (13; list in STATUS BOTTOM LINE and route_log). Corrections 010 (of 001, euro direction) and 011 (of 20261216-018 title), both WALTER's own errors caught by owners; R1 rows COR-20261217-10 and -11.
+- **Will's asks:** boot; whether the bookmark reader works (the desktop X login expired; two approval pages timed out at 15:37 and 15:42 ET with Will away; the third, opened in his browser at 20:54 ET, worked; 12 bookmarks read); this closeout.
+- **Closeout lanes:** five inbox packets (CYPHER, HANS, ISHM, REGINALD, OTTO) read and processed at about 21:00 ET, four to eight hours after they arrived; DEWEY 0; Gmail label 0 at the boot; flood: six Florida updates read, none card-worthy, marked.
+- **Own errors:** LAST_COMPLETION § GAPS.
+- **Corrections baseline:** week from Thu 12/10 written, 13 corrections of 126 cards (10.3%), 9 owner-caught (research/2026-12-10_process-review/CORRECTIONS-BASELINE.tsv).
+
+## Rotated from STATUS 2026-12-18T02:07:16Z, BOTTOM LINE paragraph VERBATIM
+
+**December 16 Wednesday late afternoon and evening, Tier 2 full closeout before a switch to the laptop (DESKTOP, Will's own window [b832a2], Opus 5.5; 2026-12-17T00:09:00Z):** boot PARTIAL (AGENTS/WALTER/research/2026-12-16_walter-evening/BOOT-RECEIPT.md). Cards 20261216-016 to -027 (12: IMMEDIATE 1, PRIORITY 7, ROUTINE 4; 0 cluster_mediating; 0 kills; no corrections). **020 IMMEDIATE: a Saudi-linked tanker, LILAC, was sunk off Djibouti** (FALCON: gate override TRIGGERED for review, attacker not established, ship losses 7 to 8; TERRY: NO CARD). 023 PRIORITY: a late UKMTO report of a tanker struck off Basra, possibly one of the two on 003 (FALCON, unread). 024: Nvidia and lenders in talks on about $17B of chip debt for Anthropic, not signed (VULCAN, unread). 025: landlords reported to have appealed the rent-freeze ruling (FLG T-12, unread). 026: first Abrigo client found to report exposed customer data (CYPHER, unread). 016 NemesIIS (CYPHER, unread); 017 Stellantis supplier payments (OTTO, unread); 018 Fed industrial production (ISHM, unread); 022 Florida rivers (CORAL, unread); 019, 021 and 027 small items. Lennar graded by HOMER (HOM-12 HIT). Nothing from WALTER needs a decision from Will.
+
+## Rotated from STATUS 2026-12-18T02:07:16Z, DATED MARKET OBSERVATIONS row VERBATIM
+
+| December 16 Wednesday close (vendor yfinance pulled 00:07Z 12/17; FRED as read at the 20:49Z boot; flood gauges 23:30Z; AGENTS/WALTER/research/2026-12-16_walter-close3/prices-close.txt) | Vendor, not official: S&P 6,974.08 (+1.17%; HENRY's red still on, provisional until FRED Thu), ^VIX 23.77 (high 25.36), Nasdaq-100 26,252.68 (+2.04%), QQQ 638.94, **KRE 60.54 (+0.50%, low 59.88; REG-T-01 under 60 NOT fired, 0.9% away, near-trigger watch)**, KBE 56.14, BKX 147.89, WAL 60.75, ZION 53.90, OZK 42.48, FLG 9.14, HBAN 12.84, HYG 76.08, TLT 81.64, SKEW 139.52 (second session under RED-FT-10's 140 exit line; four needed; RED counts), MOVE 86.56, 10-year 4.90, ORCL 112.42, NVDA 123.28, MU 801.79 (+7.9%), LEN 69.93 ($63.50 after hours at 16:53 ET). Evening marks: Brent BZG27 86.47, WTI CLF27 78.82, gold 3,679.50, EURUSD 1.0676 (HANS-T-11 1.05 about 1.6% away, near-trigger watch), USDJPY 162.11. FRED: HY OAS 391, BB 241, CCC 1,370 [12/15]. Cushing 24.234M [w/e 12/11]. No new WALTER registry crossing; fired states carried. Flood: Sanford 8.68 ft (line 9.5), Astor 4.32 (4.5), Cocoa 16.89 (17.2): all under. |
+
 ## 2026-12-17T04:44:42Z TIER 2 FULL CLOSEOUT — WALTER LAPTOP, Opus 5.5, Will's own window [69de6b], Will's word ('lets close out here', 23:40 ET Wed 12/16)
 
 Boot Wed 12/16 evening, PARTIAL (AGENTS/WALTER/research/2026-12-16_walter-laptop/BOOT-RECEIPT.md). No full-deferred breadcrumbs outstanding.

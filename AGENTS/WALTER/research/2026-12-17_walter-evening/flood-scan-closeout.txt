@@ -1,0 +1,22 @@
+16 watched alert(s) live, 6 new or updated since the last mark
+FL | UPDATE | Flood Warning | Dixie, FL; Taylor, FL | 2026-12-17T20:41 | Update | None | 
+FL | UPDATE | Flood Warning | Alachua, FL; Columbia, FL | 2026-12-17T20:37 | Update | None | 
+FL | UPDATE | Flood Warning | Columbia, FL; Gilchrist, FL | 2026-12-17T20:37 | Update | None | 
+FL | UPDATE | Flood Warning | Alachua, FL; Union, FL | 2026-12-17T20:37 | Update | None | 
+FL | UPDATE | Flood Warning | Alachua, FL; Columbia, FL | 2026-12-17T20:37 | Update | None | 
+FL | UPDATE | Flood Warning | Baker, FL; Nassau, FL; Charlton, GA | 2026-12-17T20:35 | Update | None | 
+5 registered line(s) live
+LINE |  | SNFF1 St. Johns River near Sanford | AEOLUS wake line: NWS impact table as read 2026-11-27 (water encroaches on Sanford Landing Apartments) | line 9.5 ft | obs 8.61 2026-12-18T00:30 | forecast max 8.8 2026-12-18T18:00 | not reached
+LINE |  | ASTF1 St. Johns River at Astor | AEOLUS homes flood: NWS impact table (water surrounds and enters homes on Riverview Drive and Claire Street) | line 4.5 ft | obs 4.27 2026-12-18T00:30 | forecast max 4.3 2026-12-17T18:00 | not reached
+LINE |  | COCF1 St. Johns River near Cocoa | AEOLUS homes flood: NWS impact table (water enters homes, Lake Poinsett, Silver Pines, Shakespeare Park) | line 17.2 ft | obs 16.85 2026-12-18T01:15 | forecast max 16.9 2026-12-17T18:00 | not reached
+LINE |  | SNFF1 St. Johns River near Sanford | CORAL wake line: Sanford Landing Apartments (water encroaches 9.5, enters 10.0; NWS impact table as read 2026-11-25 to 11-27; rows above 9.0 no longer published 2026-12-02 16:55 ET) | line 9.5 ft | obs 8.61 2026-12-18T00:30 | forecast max 8.8 2026-12-18T18:00 | not reached
+LINE |  | ASTF1 St. Johns River at Astor | CORAL wake line: homes flood (most low-lying homes uninhabitable; water enters homes on Riverview Drive and Claire Street; NWS impact table live 2026-12-02 16:55 ET) | line 4.5 ft | obs 4.27 2026-12-18T00:30 | forecast max 4.3 2026-12-17T18:00 | not reached
+
+WALTER read of the six UPDATE alerts (api.weather.gov, 2026-12-18 ~02:05Z), against 7j (a)-(e):
+- Steinhatchee near Steinhatchee: 22.1 ft at 20:00 ET (flood stage 19.5), no forecast; minor; water under houses on River Road NE. Existing warning.
+- Santa Fe near Worthington Springs 61.4 ft (FS 59.0), falling to 59.5 Tue. Existing.
+- Santa Fe near High Springs 33.6 ft, forecast above FS 35.0 Fri evening, crest 35.8 Sun. Existing warning, minor.
+- Santa Fe at Fort White 22.3 ft, forecast above FS 23.0 Fri afternoon, crest 24.8 Mon (12/16 card 002 carried a 25.0 forecast). Minor.
+- Santa Fe near O'Leno 46.4 ft (FS 43.0), crest 47.6 Sat. Minor.
+- St Marys at Macclenny 14.9 ft (FS 12.0), falling to 13.6 Sun. Minor.
+None is a record, a flash flood emergency, a new Florida warning, a registered line, or names a multifamily building. No card; fold onto the next small-items card. Lines: Sanford 8.61 (line 9.5), Astor 4.27 (4.5), Cocoa 16.85 (17.2): not reached.
