@@ -59,7 +59,7 @@ Source: `publicreporting.cftc.gov`, primary, 17:03 ET; totals reconcile. Context
 | Silver, platinum, palladium funds against 200-day averages | −33.23%, −24.31%, −27.96% on 12/18: all still red, scores stay 4 and 4. Palladium is 3 points from its exit (−25%) and platinum 4.3 (−20%); both must clear |
 | Gold/silver ratio, March contracts | 85.31, yellow (line 85); no score effect |
 | Contract map | Platinum stays on January: 27,165 lots against April's 15,286 on 12/18, a lead down from 4.2 times (12/10) to 1.8. Other metals unchanged. Next review Thu 12/24, before January's first notice at month end |
-| WILL_QUEUE 902 A | **Already encoded on 12/12** (commit 8f9efd1057): `AGENTS/MIDAS/STATUS.md` rule 3, line 17; `AGENTS/MIDAS/THESIS.md` § Standing rules, line 41, and its dated note, line 5. I re-read both against the ruling; nothing was missing |
+| WILL_QUEUE 902 A | **Already encoded on 12/12** (commit 8f9efd1057): `AGENTS/MIDAS/STATUS.md` rule 3, line 17; `AGENTS/MIDAS/THESIS.md` § Standing rules, line 43, and its dated note, line 5. I re-read both against the ruling; nothing was missing |
 | MIDAS-22 | Not graded (Mon 12/21) |
 
 **Copper theme review: where the metal is.** The build is still outside China. Shanghai exchange stocks were 39,506 t on 12/18, down 554 t on the week, with 13,406 t on warrant, up 2,126 t (Shanghai exchange weekly report, primary). That is about a ninth of LME's. Chinese smelters proposed cutting output by at least 10% of capacity (Mysteel 12/15; I found no document from the smelters themselves). It names no deadline, and three of the members that made the same pledge a year ago guided to roughly flat or higher output (The Deep Dive, 12/14). I read it as a fight over ore fees, not a shortage of metal. No score moves.
@@ -81,7 +81,7 @@ None: nothing refused or challenged me. Two things to log:
 
 ## COMPLETION — MIDAS — 2026-12-18
 STATUS: ✅ DONE; GLD's close is provisional until the issuer posts it (Mon 12/21)
-CHANGED: this memo; AGENTS/MIDAS desk files follow in the next commit
+CHANGED: AGENTS/MIDAS STATUS, OPEN_ITEMS, SCRATCH, THESIS, TRADE, NEXUS_BRIEF, KB (356–364) and views, VX, COT ledgers, board_log, metals_watch.py (review date only), archives, gold/research/2026-12-18_rail-1127-1218-grade.md, shared/sources/2026-12-18_close_1218/ (1b5dc14817); packet to ZHAO (d82327bb3e)
 RESULT: Gold test 11/27 to 12/18 NOT MET (real +5 bp, GLD $333.99 against $334.40), score 2. Copper $5.47 against $5.496 = red, 3. Total 13/20. Positioning 12/14 and 12/16 read. 902 A was already encoded.
 GAPS: Exchange settlements not available (CME never contacted). CFTC release read by LIQUID, not me. No smelter document found.
 WILL_NEEDS: None. For PROME: MIDAS-23's date no longer exists (section 3); I recommend leaving the row untouched.
