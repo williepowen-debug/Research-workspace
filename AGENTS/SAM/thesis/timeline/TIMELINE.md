@@ -1,5 +1,15 @@
 # SAM TIMELINE
 
+## 2026-12-17 to 12-18 (ET; block written 2026-12-18 15:51 ET, BOJ-decision wake, after the fact) — ✅ RESOLVED: the BOJ raises to 1.5%; the yen jumps the evening before for no established reason, then drifts back
+
+The BOJ raised to 1.5% at 11:53 JST on 12/18, 7–2, Asada and Sato for no change. The statement says rises will continue and gives weight to inflation going above 2%; Ueda gave no pace and said each meeting, January included, will be decided on its data. USD/JPY went 161.05 → 161.41 → 160.77 and was back above 161.7 by the New York afternoon. The evening before (07:45–08:00 ET 12/17) it fell 0.69 yen in 15 minutes on heavy futures volume; traders talked of a rate check or an operation, nobody reported one, and the BOJ's projection for the settlement day shows no drain. Closes: 12/16 162.136, 12/17 161.496, thirteen above 160 in a row. Speculators are almost flat (+4,824, CFTC 12/16).
+
+**Why it matters:** the rise was priced and did not lift the yen, the same as the three before it. That leaves Tokyo. One brake on an operation (speculators long the yen) has nearly gone; the others (no second-rung words, no US partner in sight) hold.
+
+**Forward (unscored):** an operation by 1/4/2027 ~20%; ~35% after a close above 163; ~40% on a timing word or a reported rate check. Branch points: Ueda 12/24, issuance plan ~12/25, MOF total ~12/30 (covers 12/17), BOJ 1/22. → `../../research/outputs/2026-12-18_boj-decision/READ.md`.
+
+---
+
 ## 2026-12-14 to 12-16 (ET; block written 2026-12-16 11:42 ET, customs-day wake) — ✅ RESOLVED: the oil bill prints where expected, the food-tax cut becomes law, and the yen grinds past 162
 
 Japan's November trade deficit was ¥1,216.6B; crude landed at ¥19,892 a barrel ($125.2–125.7), inside SAM's unscored range and narrowly on the futures side of the test. On Mon 12/14 the Upper House passed the food-tax cut 126–117 after its committee had rejected it; the funding is left to the budget. USD/JPY closed at 161.782 and 161.829, eleven completed closes above 160 in a row, with a 12/15 high of 162.140, the highest since the 7/30 operation day, in narrowing ranges. Totan prices the 12/18 rise at 98%. 🔧 Correction to the block below: Mimura was not quiet; on 12/11 he said excessive moves 'will naturally be corrected' (Kyodo, Yomiuri, Jiji).

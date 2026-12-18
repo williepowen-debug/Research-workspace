@@ -8,6 +8,11 @@ Tracks all changes to THESIS.md and TIMELINE.md. Reverse chronological. Each ent
 
 ---
 
+## 2026-12-18 15:51 ET — THESIS CURRENT STATE and PREDICTIONS: BOJ at 1.5%; TIMELINE: decision resolved (v1.7 unchanged)
+
+- Old view: a December rise likely (SAM-43 85%; unscored ~92%). New view: raised to 1.5% on 12/18, 7–2; SAM-43 CONFIRMED; no pace for 2027. No level, operator or instrument moved.
+- Unscored: an operation by 1/4/2027 ~20%; next rise January ~7%, by end-April ~80%. The intervention leg stays LIVE. The 12/17 yen jump is unexplained. Record `../research/outputs/2026-12-18_boj-decision/READ.md`.
+
 ## 2026-12-16 11:42 ET — THESIS § OIL-IN-YEN: November landed cost; TIMELINE: customs, food-tax enactment, paths to 12/18 (v1.7 unchanged)
 
 - THESIS: old view, landed cost expected to peak in the November print at an UNSCORED $120–128. New view: printed $125.2–125.7; the futures-plus-premium reference fits better than physical spot on the first out-of-sample month; not conclusive. No level, operator or instrument moved.

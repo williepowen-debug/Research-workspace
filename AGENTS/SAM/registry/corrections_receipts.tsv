@@ -64,3 +64,4 @@ receipt_date	correction_id	action	note
 2026-12-09T22:18Z	COR-20261208-20	NO-OP	scope=Riyadh tower confirmations are FALCON lane - no SAM artifact cited card 20261207-010 kinetic row (board_log info-only); 
 2026-12-09T22:18Z	COR-20261208-24	NO-OP	scope=Kingdom Tower figures supersede card 019 - no SAM artifact carried card 019 figures (board_log info-only); 
 2026-12-16T16:42Z	COR-20261215-14	NO-OP	scope=SAM surfaces cite no Gulf shipping or Iraq claim from SIG-W-20261215-005, so nothing to correct; 
+2026-12-18T20:51Z	COR-20261217-10	NO-OP	scope=SAM surfaces cite no euro move on ECB day from SIG-W-20261217-001, so nothing to correct; 

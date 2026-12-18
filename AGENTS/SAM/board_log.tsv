@@ -506,3 +506,16 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-16T16:42:20+00:00	SIG-W-20261216-002	noted	INBOX_WALTER	#6 Korean won down 1% (title): logged KB-SAM-265.
 2026-12-16T16:43:46+00:00	SIG-W-20261216-003	info-only	INBOX_WALTER	Basra and Khafji tanker hits: FALCON/BRENT lane. Arrived mid-session. Brent BZG27 85.42 +2.7% on the card, same level as SAM's 85.43 read: VECTOR-5 leg (b) not met.
 2026-12-16T16:43:46+00:00	SIG-W-20261216-007	noted	INBOX_WALTER	#7 USD/JPY 162.17 vendor 11:36 ET, matches SAM's 162.16; logged KB-SAM-265. Arrived mid-session.
+2026-12-18T20:51:44+00:00	SIG-W-20261216-009	info-only	INBOX_WALTER	Iran order claim against US warships: FALCON lane; no SAM line moved.
+2026-12-18T20:51:44+00:00	SIG-W-20261216-011	info-only	INBOX_WALTER	Chips after Trump-Xi: VULCAN lane. No SoftBank re-roll: Arm move intraday, not a close.
+2026-12-18T20:51:44+00:00	SIG-W-20261216-013	noted	INBOX_WALTER	#7 20Y 3.450% logged KB-SAM-266; #1 BofA survey: long dollar most crowded trade, noted, owner VIOLET.
+2026-12-18T20:51:44+00:00	SIG-W-20261216-019	noted	INBOX_WALTER	#10 logged KB-SAM-265 as the poster's claim; #4 combo:SAM/dollar-funding: JBIC and Japan's export insurer on up to $21B New York chip loans (Nikkei via Reuters), noted here, no KB row.
+2026-12-18T20:51:44+00:00	SIG-W-20261216-020	info-only	INBOX_WALTER	LILAC tanker sunk off Djibouti: FALCON/BRENT lane. VECTOR-5 leg (b) re-read 12/18: not met.
+2026-12-18T20:51:44+00:00	SIG-W-20261216-028	info-only	INBOX_WALTER	Gulf ship names: FALCON lane.
+2026-12-18T20:51:44+00:00	SIG-W-20261216-030	info-only	INBOX_WALTER	Guards Navy claim, unverified: FALCON/BRENT lane.
+2026-12-18T20:51:44+00:00	SIG-W-20261217-001	noted	INBOX_WALTER	ECB to 2.75%. Its euro sentence is WRONG (see 20261217-010): the euro rose. Used only for the clock: the yen jump came before the 08:15 ET decision.
+2026-12-18T20:51:44+00:00	SIG-W-20261217-003	info-only	INBOX_WALTER	Eight tankers in 24 hours (Reuters sources): FALCON/BRENT lane; Brent input to VECTOR-5 leg (b), not met 12/18.
+2026-12-18T20:51:44+00:00	SIG-W-20261217-009	info-only	INBOX_WALTER	Small items, none in SAM's lane; #3 Hong Kong money rate is ZHAO's.
+2026-12-18T20:51:44+00:00	SIG-W-20261217-010	acted	INBOX_WALTER	Correction taken: euro rose about 0.4% on ECB day. No SAM surface carried the wrong direction; COR-20261217-10 receipted NO-OP. SAM reads FX from own hourly bars already.
+2026-12-18T20:53:00+00:00	SIG-W-20261218-001	acted	INBOX_WALTER	BOJ to 1.5%, 7-2: matches SAM's own read of the statement PDF. SAM-43 graded CONFIRMED 12/18 at thesis/PREDICTIONS.tsv. CPI and yen levels agree. Arrived mid-session.
+2026-12-18T20:53:46+00:00	SIG-W-20261218-004	info-only	INBOX_WALTER	Houthi claims on Saudi sites, no lost barrel reported: FALCON/BRENT lane. Brent settle $90.01 (Reuters) keeps VECTOR-5 leg (b) far from its line. Arrived mid-session.

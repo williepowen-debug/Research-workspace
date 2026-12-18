@@ -2,6 +2,17 @@
 
 Cold history; not a boot read.
 
+## 2026-12-16 session notes rotated out 2026-12-18 15:52 ET (verbatim)
+
+### CHANGES SINCE LAST SESSION
+- 12/13 20:43 → 12/16 11:35 ET: closes 12/14 161.782 and 12/15 161.829 (H 162.140, highest since 7/30): ELEVEN above 160. Totan 12/16 Dec 98. Food-tax cut ENACTED 12/14 (126–117). November customs out: landed ¥19,892/bbl. MOF 12/15 30Y 3.879. US–JP 5Y gap 2.605 (−10bp in two days). Brent Feb ~85.4. 15 WALTER cards.
+
+### LAST SESSION
+- **2026-12-16 11:42 ET (`date`), customs-day owner session (PROME launch prome-20e, DOCKET line 1522):** November landed cost graded against the UNSCORED estimate (inside; narrowly favours the futures reference); WQ-863 A gap report sent to PROME (no re-base recommended). 12/14–12/15 sessions graded. SAM-33 audited 12/10–12/16, un-fired. Totan 12/16 ingested. Paths to 12/18 moved, unscored (83 / 10 / 7). 15 cards drained. Record `research/outputs/2026-12-16_customs-and-yen/READ.md`. Lessons: **search Mimura by name as well as Katayama at every wake** (12/13 called him quiet; he spoke 12/11). **Copy trigger words from the playbook, do not widen them** (12/9 added 'excessive', which the playbook never had, and it then fired). **Customs' own average rate is in the release PDF `gaiyo<YYYY>_<MM>.pdf`; quote both dollar bases when the result sits near a line.**
+
+**FIRST at the next wake (Fri 12/18 JST, DOCKET 1378):** (a) **BOJ statement PDF** (`boj.or.jp/en/mopo/mpmdeci/`, k26MMDDa.pdf): grade SAM-43, votes, guidance, then Ueda's press conference (15:30 JST = 01:30 ET Fri) for the 2027 pace (January priced 8%). (b) Grade 12/16, 12/17 (and 12/18 if complete) vs 160 and close the 160 row. (c) **Search Katayama AND Mimura by name 12/16–12/18**; a timing word or rate check is the marker. (d) 20Y 12/17 on the frozen bars (a SOFT grade completes KB-266's matters-if); MOF weekly 12/6–12/12. (e) National CPI 12/18; CFTC as of 12/15 (Fri, net near flat?). (f) Branches and odds → `research/outputs/2026-12-16_customs-and-yen/READ.md` §8. (g) Successor frame after 12/18 (separate session); it owes a January 22 prediction. (h) Customs: second stage late December, December print 1/21 08:50 JST, January print mid to late February (date not yet on the docket): re-read the VECTOR-5 gap at each. (i) Bloomberg 12/1 and 12/9 bodies still unread.
+
+
 ## 2026-12-13 session notes rotated out 2026-12-16 11:42 ET (verbatim)
 
 - 12/10 09:24 → 12/13 20:43 ET: 12/10 closed 161.614 (H 161.743, highest since 7/30), 12/11 161.370: NINE closes above 160. CFTC 12/8 net +40,557 long (−50,058; −99,161 in two weeks). MOF 12/11 curve lower (10Y 2.586, 30Y 3.895, 40Y 3.969). Totan 12/11 Dec 96. Brent Feb fell ~$5 on 12/11 to ~85. Katayama 12/11 first rung + 'US shares the view' (RELAYED). Tankan out 18:50 ET 12/13. Food-tax bill outcome at the 12/12 Diet end not found. 8 WALTER cards.

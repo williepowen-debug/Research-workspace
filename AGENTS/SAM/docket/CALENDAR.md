@@ -32,9 +32,6 @@
 
 | Date | Event | What to Check | Threshold / Signal | Who Cares |
 |---|---|---|---|---|
-| 🟠 Thu Dec 17 2026 | JGB 20Y auction (MPM day 1) | BTC, tail vs frozen bars | 20Y 10/20 FIRM, 11/18 SOFT *(OBSERVED)* | SAM,BOND |
-| 🔴 Fri Dec 18 2026 | **BOJ MPM decision (Dec 17-18, no Outlook)**, statement time undecided | Hold 1.25% or hike to 1.5%; votes; guidance | Compare with the latest reviewed Totan chart (Dec 98% on 12/16 15:15 JST; 97% on 12/10; 95% on 12/2; 87% on 11/30 after the press conference; 76% on 11/27). A policy-rate move is not a SAM-33 capping op *(OBSERVED)* | SAM,PROME,HENRY,BOND,LIQUID |
-| 🟡 Fri Dec 18 2026 | National CPI, November | Headline / core / core-core, 2025 base | 2025-BASE ONLY. Same day as the decision *(OBSERVED)* | SAM |
 | 🟡 Wed Dec 23 2026 | BOJ MPM minutes, Oct 29-30 meeting, 08:50 JST | October hold discussion | Context after 12/18 *(OBSERVED, BOJ MPM schedule)* | SAM |
 | 🟡 Thu Dec 24 2026 | JGB 2Y auction | BTC, tail | Front end after the decision *(OBSERVED)* | SAM,LIQUID |
 | 🟠 Thu Dec 24 2026 | Ueda speech at the Keidanren Councillors meeting, time undecided | First words after the 12/18 decision; guidance on the next rise | Guidance event for any branch after 12/18, above all a hold *(BOJ calendar OBSERVED 12/10 (KOYOMI Run 26 supplemental, SAM accepted))* | SAM,PROME,HENRY |
@@ -47,9 +44,9 @@
 | 🟡 Tue Jan 12 2027 | MOF investor-type securities flows, December | Life insurers' and trust banks' net foreign bond purchases | Descriptive; the monthly cross-check on the weekly flows *(MOF schedule OBSERVED 12/10 (KOYOMI Run 26 supplemental, SAM accepted))* | SAM,LIQUID |
 | 🟡 Wed Jan 13 2027 | JGB 5Y auction | BTC, tail | Descriptive *(MOF Jan calendar OBSERVED 12/10)* | SAM |
 | 🟡 Wed Jan 13 2027 | US CPI, December, 08:30 ET | Headline/core vs consensus | Descriptive; US-leg input to the differential *(Date SECONDARY: search summary quoting BLS (BLS refuses automation; not tried))* | SAM,HENRY |
-| 🟠 Tue Jan 19 2027 | JGB 20Y auction | BTC, tail vs frozen bars | 20Y 10/20 FIRM, 11/18 SOFT, 12/17 pending *(MOF Jan calendar OBSERVED 12/10)* | SAM,BOND |
+| 🟠 Tue Jan 19 2027 | JGB 20Y auction | BTC, tail vs frozen bars | 20Y 10/20 FIRM, 11/18 SOFT, 12/17 AMBIGUOUS (PRECISION-LIMITED) *(MOF Jan calendar OBSERVED 12/10)* | SAM,BOND |
 | 🟡 Thu Jan 21 2027 | Japan trade balance, December (whole month), 08:50 JST | Balance, crude volume, ME crude share, landed unit cost | Descriptive; crude volume not value. Second landed-cost print for the WQ-863 A comparison: UNSCORED $115–124/bbl, central $120; premium over lagged futures 14–21% = stable *(Customs table OBSERVED 12/10)* | SAM,BRENT |
-| 🔴 Fri Jan 22 2027 | BOJ MPM decision (Jan 21-22, Outlook Report) | Decision, votes, guidance, Outlook Bank's View | Next decision after 12/18; no open SAM prediction covers it (SAM-43 resolves 12/31) *(BOJ 2027 MPM table OBSERVED 12/10)* | SAM,PROME,HENRY,BOND,LIQUID |
+| 🔴 Fri Jan 22 2027 | BOJ MPM decision (Jan 21-22, Outlook Report) | Decision, votes, guidance, Outlook Bank's View | Policy rate 1.5% since 12/21. Totan 12/18: January 8%. No open SAM prediction covers it *(BOJ 2027 MPM table OBSERVED 12/10)* | SAM,PROME,HENRY,BOND,LIQUID |
 | 🟡 Fri Jan 22 2027 | National CPI, December | Headline / core / core-core, 2025 base | 2025-BASE ONLY. Same day as the decision *(Stats Bureau schedule OBSERVED 12/10)* | SAM |
 | 🟠 Mon Jan 25 2027 | NBIM/GPFG bond-index restructure — expert-group report due (JGB weight 4.6% -> 7.4%) | Does the expert group endorse the JGB leg? Any mandate language on phasing | PROPOSAL, not executed flows: JGB benchmark 4.6% to 7.4%; no tenor-specific allocation or implementation date established. Earlier nothing-lands-in-2026 inference withdrawn. | SAM, BOND, LIQUID |
 | 🟡 Tue Jan 26 2027 | JGB 40Y auction | BTC, highest yield | Descriptive only; no frozen bar at this tenor *(MOF Jan calendar OBSERVED 12/10)* | SAM,BOND |
@@ -60,6 +57,8 @@
 ---
 
 ## ✅ RESOLVED — pruned (outcomes in STATUS_ARCHIVE, TIMELINE and Git history)
+
+*Resolved 2026-12-18 15:51 ET (SAM), in sync with `CATALYSTS.tsv`: 20Y auction 12/17 AMBIGUOUS, PRECISION-LIMITED (BTC 3.731×, tail 1.9bp) · BOJ 12/18 raised to 1.5%, 7–2 (SAM-43 CONFIRMED) · National November CPI 2.5 / 2.6 / 2.2 → `../research/outputs/2026-12-18_boj-decision/READ.md`.*
 
 *Resolved 2026-12-16 11:42 ET (SAM), in sync with `CATALYSTS.tsv`: Tankan 12/14 (graded 12/13, not against December) · food-tax cut bill ENACTED 12/14, Upper House 126–117 · November customs 12/16 (landed ¥19,892 / $125.2–125.7; WQ-863 A gap report sent to PROME) · BOJ 25Y+ purchase 12/16 at plan size ¥75.0B (SAM-33 un-fired) → `../research/outputs/2026-12-16_customs-and-yen/READ.md`.*
 
@@ -99,7 +98,7 @@ Live observations belong in STATUS; evidence and source limits in `../reports/20
 
 | Indicator | Threshold | Significance |
 |---|---|---|
-| JGB 30Y | **4.0% = demand FLOOR with a named bid under it** (Meiji Yasuda) — not a clean disorderly trigger | SAM-26 trap / CH-014. Aggregate auction strength does not identify named buyers; use the current JGB supply/demand owner assessment. **20Y: 10/20 FIRM, 11/18 SOFT; next 20Y December 17. 30Y: 11/10 SOFT, 12/8 AMBIGUOUS (BTC 4.432×, tail 1.3bp); next 30Y January 7, 2027 (MOF calendar). Frozen bars and precision ruling unchanged.** |
+| JGB 30Y | **4.0% = demand FLOOR with a named bid under it** (Meiji Yasuda) — not a clean disorderly trigger | SAM-26 trap / CH-014. Aggregate auction strength does not identify named buyers; use the current JGB supply/demand owner assessment. **20Y: 10/20 FIRM, 11/18 SOFT, 12/17 AMBIGUOUS (BTC 3.731×, tail 1.9bp, PRECISION-LIMITED); next 20Y January 19, 2027. 30Y: 11/10 SOFT, 12/8 AMBIGUOUS (BTC 4.432×, tail 1.3bp); next 30Y January 7, 2027 (MOF calendar). Frozen bars and precision ruling unchanged.** |
 | JGB 30Y | **4.5% disorderly** | v1.6.7 J-GAAP statutory-impairment **TAIL** — mid-cap impairment-mechanism watch; precursor only, not an entry trigger. Fukoku now plans H2 20Y/30Y buying; do not carry ongoing 30Y avoidance (STATUS October 20) |
 | JGB 10Y | >2.40% = stress crossover | Structural watch only; current level and applicability belong in STATUS. |
 | Lifer long-end demand | absence = J-ICS amplifier active | DOMESTIC mechanism; **not** transmitting to foreign-asset selling — that is the whole reason Ch1 retired |
