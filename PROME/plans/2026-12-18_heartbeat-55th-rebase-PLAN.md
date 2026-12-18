@@ -175,12 +175,12 @@ One blind reader (coldreader, Sonnet) read the candidate, the demoted file and t
 
 **The error, and its fix:** two pointers on the candidate named things that did not yet exist (the 12/18 snapshot, cold §KOS.21 and §KOS.21-H). Install creates both; the result read checks them.
 
-**Three sentences PROME changed in the candidate before install** (each from a caution PROME checked at source and found unsupported or overtaken; the result read covers all three):
+**Three sentences PROME changed in the candidate before install** (the first two on PROME's mistaken finding that they had no source, see each row; the third on TERRY's later record; the result read covers all three as they now stand):
 
 | Where | Was | Now | Why |
 |---|---|---|---|
-| Channel 1 | "up over 6% on the week, cause not established" | "cause of the rise since 12/16 not established" | No BRENT, FALCON or WALTER memo carries a weekly figure; the writer did not name its two figures when asked. The rise is on the record: 86 on the last page, 89.66 on 12/17, 90.01 on 12/18. |
-| Missing links | "(about 12/24 to 12/28, date not found)" | "(release date not found)" | The window was the writer's inference; REGINALD's memo says only that the date was not found. |
+| Channel 1 | "up over 6% on the week, cause not established" | "cause of the rise since 12/16 not established" | **PROME's reason here was WRONG (corrected 2026-12-18 17:51 ET).** The figure has a source: Reuters, relayed by two WALTER cards (`BOARD/SIG-W-20261218-007…` "up over 6% on the week"; `BOARD/SIG-W-20261218-004…` "The week's gain, over 6%"). PROME and the plan reader searched the desks' memos and not the card files, and PROME installed before the writer's answer arrived. The removal leaves the page saying less, not something false; the clause may return at the next amendment with "(Reuters, by WALTER)". Neither card gives the prior Friday's settlement. |
+| Missing links | "(about 12/24 to 12/28, date not found)" | "(release date not found)" | **PROME's reason here was WRONG (corrected 2026-12-18 17:51 ET).** The window is REGINALD's own estimate: its 12/18 after-close memo, line 32, reads "I did not find the next release's date (about 12/24 to 12/28)", with no basis given. PROME read a search result cut short of that clause. The removal leaves the page saying less; the estimate may return at the next amendment marked as REGINALD's. |
 | Thresholds, Cards | "nine desk packets" | "twelve desk packets" | TERRY's after-close memo (16:31 ET) says nine; its status page, committed 16:36 ET after three late packets, says twelve, NO CARD on all. |
 
 **Declared residue (cautions not fixed):**
