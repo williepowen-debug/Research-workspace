@@ -18,6 +18,7 @@
 - Customer deposits growing under 3% at 2/28.
 - North America ticket prices falling again in the FY26 10-K (Q3 was -$40M, KB-CRU-138).
 - Norwegian or Royal Caribbean guiding 2027 yields down.
+- For earnings, not demand: fuel staying near the $934 a ton paid in Q4. The guide assumes $781; the gap is about $0.30 of the $2.50 EPS guide (ESTIMATE, KB-CRU-308).
 
 **What remains unknown.**
 - Regional ticket prices: management says every region is expected up, with no figure.
@@ -28,4 +29,4 @@
 - **Norwegian puts (my `TRADE.md` row 1, WATCH / NO CARD, conviction 2):** unchanged. Norwegian rose with Carnival on 12/18 without news of its own that I found on EDGAR (no Norwegian filing dated 12/11 or later, checked 15:44 ET). Its own test is the Q4 print, due by 3/15.
 - **Disney put spread (your 12/16 WAIT):** the rule I set on 12/15 for this print to help the short was not met.
 
-Detail: `AGENTS/CRUISE/research/2026-12-18_ccl-q4/RESULT.md`; KB-CRU-300 to 306.
+Detail: `AGENTS/CRUISE/research/2026-12-18_ccl-q4/RESULT.md`; KB-CRU-300 to 308.
