@@ -15,7 +15,11 @@
 | 🟢 **GREEN** | 30 days with zero confirmed killed in scope | same |
 **Revision policy:** bands change only through PROME to Will with the ledger evidence; the ledger itself is append-only (corrections as new rows with pointers). **Scope exclusions (registered):** Iranian military/IRGC combatants; Israel-front casualties (HAWK's); claim-only counts from Iranian or Houthi media without a second route.
 
-## 3. Current computed grade — 2026-12-15
+## 3. Current computed grade — 2026-12-18
+
+**ORANGE** on limb (i), narrowly. 30 days 11/19-12/18: 4 killed, 51 injured; prior 30 days 10/20-11/18: 6 killed, 23 injured (2.2 times, line 2.0). Rate-step NOT MET, class-step NOT MET (no US hostile death on or after 9/8 found). Unknown cells excluded. KB-FALCON-737.
+
+**Prior grade 2026-12-15:**
 
 **ORANGE** on limb (i). 30 days 11/16-12/15: 4 killed, 59 injured; prior 30 days 10/17-11/15: 6 killed, 13 injured. Rate-step NOT MET, class-step NOT MET. Unknown cells and the sensitivity are in KB-FALCON-704.
 

@@ -521,3 +521,12 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-16T17:04:53-05:00	SIG-W-20261216-020	acted	WALTER	IMMEDIATE, ACTION answered: (1) override TRIGGERED as the review trigger, enforcement NOT YET GRADEABLE; (2) exclusion clause not met, would be if attributed; (3) VI-0147, losses 7 to 8. KB-721..723, KB-726.
 2026-12-16T17:04:53-05:00	SIG-W-20261216-009	acted	WALTER	ACTION answered: a claimed order moves no indicator; first act defined as on-record Iranian fire at a US warship after 12/14. KB-725.
 2026-12-16T17:04:53-05:00	SIG-W-20261216-013	info-only	WALTER	Row 9 Russia truce: OSPREY theater. KB-726.
+2026-12-18T16:00:58-05:00	SIG-W-20261216-023	acted	WALTER	UKMTO 251-26 is PROBABLY one of the two Basra ships already counted; no new row. KB-730.
+2026-12-18T16:00:58-05:00	SIG-W-20261216-027	info-only	WALTER	Row 4 only (Panama Canal), headline only, AEOLUS's. KB-738.
+2026-12-18T16:00:58-05:00	SIG-W-20261216-028	acted	WALTER	(1) VI-0146 named MULBERRY; one unnamed US official does not meet the attribution standard. (2) VI-0149..0151 added; SS MERAK names VI-0140. (3) SUMER is in the Basra pair, not the Khafji ship. KB-730, KB-732.
+2026-12-18T16:00:58-05:00	SIG-W-20261216-030	acted	WALTER	(1) Claim only, not rowed; overlap likely, not established. (2) Mostly a restatement; new: liability after transit and reach to transfers. (3) No indicator moves; FAL-12 not engaged. KB-733.
+2026-12-18T16:00:58-05:00	SIG-W-20261217-003	acted	WALTER	Eight reconciled to my rows by inference; the Hormuz hit is two ships, NAVIG8 12/16 20:00Z and DIAMOND SHINE 12/17. KB-732.
+2026-12-18T16:00:58-05:00	SIG-W-20261217-004	acted	WALTER	Iraq row updated; no source ties the drone seizure to the Basra attacks. KB-729.
+2026-12-18T16:00:58-05:00	SIG-W-20261217-009	info-only	WALTER	Row 6 logged, combo:iran-economy. KB-738.
+2026-12-18T16:00:58-05:00	SIG-W-20261218-004	acted	WALTER	Claims logged; heat check at Hawiyah and the Riyadh refinery: nothing unusual to 12/16, 12/17-12/18 unreadable; GI-20261216-JIZANPP and GI-20261218-MADAYA added. KB-736.
+2026-12-18T16:00:58-05:00	SIG-W-20261218-007	acted	WALTER	NAVIG8 PRESTIGE JKB = VI-0152. LILAC denial unverified. KB-731, KB-732, KB-738.
