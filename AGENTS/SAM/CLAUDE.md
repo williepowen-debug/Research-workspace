@@ -187,7 +187,7 @@ Discriminate mechanism, not just threshold (auto-memory `[[finding_threshold_vs_
 | Carry-unwind probability | >75% | Escalate to PROME |
 | JGB 30Y | >4.0% | Insurer-stress / J-ICS long-end zone |
 | JGB 10Y | >2.40% | Stress crossover |
-| BOJ rate | >0.75% | Mortgage-ceiling political zone (crossed; the rate is 1.25% since 9/18; kept as the political-collision reference) |
+| BOJ rate | >0.75% | Mortgage-ceiling political zone (crossed; the rate is 1.5% from 2026-12-21, raised 12/18; kept as the political-collision reference) |
 | MOF weekly foreign LT debt | >¥1.5T selling in one week | Stress flow |
 
 Oil/yen mechanism → `thesis/THESIS.md` § OIL-IN-YEN STRUCTURAL DYNAMIC.
