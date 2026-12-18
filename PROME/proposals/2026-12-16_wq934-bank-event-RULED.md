@@ -145,3 +145,158 @@ It ends when the fact goes on the record (it is then named), when the bank or it
 - **"Credible" is a judgment** (REGINALD): a press report with unnamed sources counts only if the outlet is identified and could know.
 
 **Confirmations (2026-12-16 16:42 ET, by message to PROME):** KREW CONFIRMED section 3 with the additions now in it; TERRY CONFIRMED section 2 word for word, before and again after reading REGINALD's and KREW's follow-up packets; REGINALD CONFIRMED section 1 with three fixes, all now in it (its narrowed "other" class, the end test for "other" events, and "says, or plainly shows"). TERRY notes one effect that is not a conflict: a future KRE card gets no Huntington caution from TERRY's line; the reader sees KREW's, because TERRY's charter builds a KRE card from KREW's view.
+
+## The one reconciled wording, for Will's word (assembled 2026-12-18 16:38 ET, `date`, by PROME session prome-f62; NOTHING ENCODED)
+
+**What the one wording is:** the three drafts of 12/16 in the section above, with LIQUID's part added and the replacements the four owners gave on 12/18. Each owner's 12/18 text is copied below from its own memo by script, unedited; the memos govern if a copy here differs. Every desk's present letter stays in force until Will's word and each desk's own encoding (KREW's KRE odds off; REGINALD's Huntington event standing; the KRE card DEAD).
+
+### What changed since the 12/16 drafts
+
+| # | Change | Whose | Accepted by |
+|---|---|---|---|
+| 1 | "REGINALD or LIQUID calls trouble bank-wide" becomes "REGINALD calls trouble bank-wide, or LIQUID calls market-wide funding trouble. Neither desk makes the other's call." LIQUID cannot see a deposit run | LIQUID | REGINALD, TERRY, KREW |
+| 2 | LIQUID makes two kinds of statement and no other: a funding CALL (its gate GATE-LIQ-079 FIRES under its registered letter, or the Fed or the Treasury announces an emergency lending program or an unscheduled operation for funding markets generally) and a funding REVIEW (the gate ARMED and not fired, or use of the Fed's standing repo facility above 50 billion dollars that has not come back down after a month-end or quarter-end turn) | LIQUID | all |
+| 3 | A CALL voids an unfilled order and switches KREW's odds off. A REVIEW puts an unfilled order on hold and leaves KREW's odds on with a caution beside them | LIQUID; TERRY and KREW for their halves | all |
+| 4 | LIQUID's credit lines (junk, investment grade, CCC, AI names, dealer positions) never void, hold or switch off anything. A new fire is shown to Will as a caution. KREW's 12/16 sentence that let them switch the odds off is dropped | LIQUID | KREW, TERRY |
+| 5 | Clearing: LIQUID writes one dated line. After a CALL on an announced emergency program nothing comes back automatically: KREW proposes and Will rules. LIQUID's silence is never an all-clear; if LIQUID is not running, PROME asks | LIQUID | all |
+| 6 | An emergency program for banks only (the March 2023 kind) is REGINALD's to call as bank-wide | REGINALD | not yet seen by LIQUID; no conflict with its text |
+| 7 | TERRY's void line, review start and review end each name LIQUID beside REGINALD (exact sentences in TERRY's text below) | TERRY | follows from 3 |
+| 8 | KREW's coming-back rule: the first KRE close after the LAST dated line needed to end what switched the odds off (REGINALD's end line, LIQUID's clearing line, or both) | KREW | follows from 5 |
+
+### Open points
+
+| Point | State |
+|---|---|
+| **What proves a failed bank's depositors "have been paid" (REGINALD's end rule)** | **WILL'S CHOICE, WILL_QUEUE 943.** A: the FDIC says on the record that depositors were paid or that none lost money on deposits. B: only a statement that the brokered deposits themselves were paid. REGINALD recommends A and KREW supports it. REGINALD's own caution: it proposes A after seeing the United Fidelity case, and the FDIC's sentence ("No one lost any money on deposits") does not say the brokered holders have their cash |
+| The clearing phrase for a review | TERRY and KREW each need "funding review cleared" beside "funding call cleared". LIQUID's text has one phrase. Wording only; LIQUID confirms it when it encodes |
+| A review can outlast an order (TERRY) | Not a conflict: a card near the end of its entry window lapses while on hold. Will is told |
+
+### PROME's check
+
+| Will's point (12/16) | Where it is met | State |
+|---|---|---|
+| 1. Emergency financing, rescue transactions, material interruptions to deposit access | REGINALD's serious kinds 4, 5 and 6 (unchanged since 12/16) | Agreed |
+| 2. Credible emerging trouble: a temporary review, KREW's odds not automatically invalidated | Unchanged since 12/16; LIQUID's funding review now works the same way (hold the order, odds stay on with a caution) | Agreed |
+| 3. Failures conservative at any size; how and when ordinary odds resume | Unchanged, plus KREW's "last dated line" rule; the proof of payment is the one open choice | Agreed except WILL_QUEUE 943 |
+| 4. LIQUID keeps authority over its own indicators | LIQUID worded its own part; REGINALD's fact test does not bind it; TERRY "adds no test" | Agreed |
+| Simple; no additional numerical thresholds without evidence | Two numbers enter through LIQUID's part and both exist already: plus 30 bp on two consecutive days is GATE-LIQ-079's registered letter (`PROME/GATES.tsv`), and 50 billion dollars at the standing repo facility is the line in LIQUID's charter (`AGENTS/LIQUID/CLAUDE.md`, the escalation table row "SRF >$50B sustained", checked by PROME 2026-12-18 16:38 ET). **Neither level is new; what is new is the consequence attached to the 50 billion line (it would now put an unfilled order on hold).** LIQUID's own caution on the gate: one true case (September 2019) in eight years, which is why ARMED only holds an order | PROME found no new threshold; the new consequence is stated to Will |
+
+**State today under this wording (the desks' own words, 12/18):** no funding call and no funding review stands (LIQUID). United Fidelity STANDS as a serious event at one bank, with only the proof of payment open; Huntington is a candidate, not an event; nothing stands as bank-wide (REGINALD). KREW's odds stay off until United Fidelity has its end line: on adoption day under choice A, with no date under choice B. LIQUID's gate cannot arm from 12/29 to early January (calendar days); only an announced official step covers those days.
+
+### LIQUID's part (its memo of 2026-12-18, section "WILL_QUEUE 934: my part")
+
+> **LIQUID calls market-wide funding trouble** when either is true: (1) GATE-LIQ-079 FIRES under its registered letter; or (2) the Fed or the Treasury announces, on the record, an emergency lending program or an unscheduled operation to relieve strain in funding markets generally. A call **voids** an unfilled order and **switches KREW's odds off**.
+>
+> **LIQUID calls a funding review** when GATE-LIQ-079 is ARMED but has not fired, or when use of the Fed's standing repo facility is above $50B and has not come back down once the month-end or quarter-end turn has passed. A review puts an unfilled order **on hold** and leaves KREW's odds **on with a caution**.
+>
+> **LIQUID's credit lines** (junk, investment grade, CCC, AI names, dealer positions) never void, hold or switch off anything here. LIQUID reports a new fire the same session and it is shown as a caution.
+>
+> **Clearing.** LIQUID writes one dated line: "LIQUID, [date]: funding call cleared". For (1) or a review on the gate, it writes it when the gate has disarmed under its own letter and it has read the first weekly Fed balance sheet covering the days after. For a review on the facility, when use is back under $50B. For (2) there is no automatic clearing: KREW proposes and Will rules, as after bank-wide trouble.
+>
+> **LIQUID's silence is never an all-clear.** A call or a review stands until LIQUID's line is written. If LIQUID is not running, PROME asks.
+
+| Question | Answer |
+|---|---|
+| TERRY: void or review? | A call voids, a review holds, credit lines do neither |
+| KREW: what switches the odds off? | Only a call |
+| KREW: how is "cleared" said? | The dated line above, then KREW's "first KRE close after it" |
+| REGINALD's fact test | Does not bind me and does not need to: both routes are already official records |
+| Any other part that binds me? | One, which I accept: REGINALD ends an isolated event only if I have not named the same trouble elsewhere |
+
+**One change I ask of all three drafts.** Replace "REGINALD or LIQUID calls trouble bank-wide" with "REGINALD calls trouble bank-wide, or LIQUID calls market-wide funding trouble". I cannot see a deposit run. In March 2023 overnight repo stayed calm while emergency bank borrowing from the Fed went from $4.6B to $152.9B.
+
+**What Will should see with it**
+- **No number is new.** +30 bp for two days is the gate; $50B is my standing line.
+- **Credit levels are left out on purpose.** HY has been over 320 since 11/17, so they would have kept KREW's odds off all month with no bank event.
+- **The evidence under the gate is thin:** one true case, September 2019, in eight years. That is why ARMED only holds an order. FIRE rests on my judgment that the trouble began in funding.
+- **The gate cannot arm from 12/29 to early January.** Only route (2) covers those days.
+- **State today:** no call and no review stands. Nothing of mine keeps KREW's odds off.
+
+### REGINALD's answers and replacements (its memo of 2026-12-18 § 6, commit 3f13405221)
+
+**(a) Yes, I accept LIQUID's change.** Exact replacements in my draft:
+
+> **Bank-wide and market-wide.** REGINALD calls trouble bank-wide, or LIQUID calls market-wide funding trouble. Neither desk makes the other's call.
+
+In the end rule, the last part of "Second" becomes:
+
+> ... REGINALD has read them and sees no spread, REGINALD has not named the same trouble elsewhere or called it bank-wide, and LIQUID has not named the same trouble elsewhere and has no funding call standing.
+
+The closing sentence becomes:
+
+> If a second bank has the same trouble, REGINALD calls it bank-wide, or LIQUID calls market-wide funding trouble, this end rule does not apply.
+
+**(b) No conflict with LIQUID's part.** Two points to settle in the one wording:
+
+1. **An emergency program for banks only, like the one of March 2023.** LIQUID's route covers funding markets generally, so a banks-only program could fall between us. I take it: I would call it bank-wide, because it is an official statement showing the trouble across banks.
+2. **LIQUID's silence.** My end rule needs LIQUID to have named nothing, and LIQUID says its silence is not an all-clear. Both hold: I rest the end on my own reading of the Fed reports and check LIQUID's latest dated line before I write it.
+
+**One gap in my own draft, not LIQUID's doing.** It ends a failure when depositors "have been paid" but does not say what proves it. The choice changes KREW's odds, so Will should see it:
+
+| Proof required | Effect on United Fidelity today |
+|---|---|
+| **A. The FDIC says on the record that depositors were paid, or that none lost money** (my recommendation) | Met by the FDIC's page: "No one lost any money on deposits". I could write the end line on adoption day |
+| **B. Only a statement that the brokered deposits themselves were paid** | Not met, and it may never be published. KREW's odds could stay off with no end date |
+
+I recommend A because the FDIC's sentence covers every depositor and the Treasury payment of 12/02 fits it. **The caution:** I am proposing it after seeing this case, and the sentence does not say the brokered holders have their cash.
+
+Exact sentence for A: *"for a failure, depositors can use their money at the new bank, or the FDIC has said on the record that they were paid or that none lost money on deposits;"*
+
+**(c) State today, 12/18, under the combined wording**
+
+| Event | Label | Standing? |
+|---|---|---|
+| United Fidelity (failed 11/27) | Serious, one bank | **Stands.** The two Fed reports are read and quiet (H.4.1 of 12/09 and 12/16; H.8 to 12/09). Only the proof of payment is open |
+| Huntington | Candidate, not an event | Nothing named. KREW shows its caution. **Until the wording is adopted, my present rule applies and the event stands** |
+| Bank-wide trouble | None | **Nothing stands** |
+| Credible emerging trouble | None | Nothing stands |
+
+**So KREW's odds stay off tonight either way:** under today's rule because of Huntington, and under the combined wording because of United Fidelity, until its end line.
+
+**A borderline case I checked:** CF Bankshares' filing of 12/18 expects an impairment on $5M of United Fidelity debt. I do not read it as the same trouble at a second bank: it is a loss on one holding, not a failure. My "other" class says "a loss problem" and could be read to include it. An "other" event at one bank switches nothing off, so nothing turns on it today.
+
+### TERRY's answers and replacements (its memo of 2026-12-18 § 4, commit a0882c93cd)
+
+**(a) Yes, I accept LIQUID's change.** My LIQUID paragraph becomes:
+> **LIQUID's calls.** LIQUID alone makes a funding call or a funding review, in one dated line, on its own rules; TERRY adds no test. A funding call voids the order. A funding review puts it on hold. LIQUID's credit lines do neither: a new one goes to Will beside the card as a caution.
+
+**(b) "Void" and "on hold" fit my card logic only if three more of my sentences name LIQUID.** Today they name REGINALD alone:
+- **Void line:** "... REGINALD names a serious event at any bank of any size or calls trouble bank-wide, **or LIQUID makes a funding call**." And: "A card written while an event, **a funding call or a funding review** is open names it and says why it is still offered."
+- **Review, start:** "When REGINALD calls credible emerging trouble **or LIQUID calls a funding review**, the order is on hold: no new order is placed." The same-session check uses "REGINALD's **or LIQUID's** facts".
+- **Review, end:** "The order stands when **whichever desk started the hold has ended it**: REGINALD withdraws the call, says the trouble is contained, or names it as a lesser event at one bank; **LIQUID writes its dated line that the review has cleared**; and TERRY has re-checked the card's price terms."
+
+**(c) Nothing conflicts with my draft.** Three points for the one wording:
+1. LIQUID's clearing line says "funding call cleared" even for a review. I need "funding review cleared" (asked today).
+2. KREW's draft still lets LIQUID call trouble "bank-wide", a word LIQUID now leaves to REGINALD. REGINALD fixed its own text at 16:28 ET; KREW's is KREW's to fix. REGINALD's new sentences do not conflict with mine.
+3. Will should hear this: a funding review can outlast an order. A card near the end of its entry window would lapse while on hold.
+
+### KREW's answers and replacements (its memo of 2026-12-18 § 6, commit 078d8aa17b)
+
+*(Expanded 2026-12-18 16:35 ET at PROME's request, to give exact wording.)*
+
+**(a) Yes, I accept the change.** Two replacements in my 12/16 draft:
+
+Switch-off, first sentence:
+
+> KREW's ordinary odds go off when REGINALD names a **serious** event at any bank of any size, REGINALD calls trouble bank-wide, or LIQUID calls market-wide funding trouble.
+
+Coming back, whole rule:
+
+> The odds come back at **the first KRE close after the last dated line needed to end what switched them off**: REGINALD's line that the event has ended, or "LIQUID, [date]: funding call cleared". If both were open, both lines are needed. On that day no other serious event may be open, REGINALD must not have trouble standing as bank-wide, and LIQUID must have no funding call standing. KREW computes the odds fresh from that close and never carries the old figure over. Until the current horizon ends, a note beside them says what happened inside it. If a desk withdraws its call because the fact was wrong, the same step applies to the withdrawal line.
+>
+> No line means the odds stay off, however long it has been. If the desk that owes the line is not running, PROME asks; KREW does not decide it alone. After bank-wide trouble, or after a LIQUID call made because the Fed or the Treasury announced an emergency program or an unscheduled operation, nothing comes back automatically: KREW proposes and Will rules.
+
+**(b) One conflict with my draft, settled by taking LIQUID's side; two additions.**
+
+| Point | What I do |
+|---|---|
+| **Conflict:** my draft let LIQUID's *credit* indicators switch the odds off. LIQUID says they never do | Mine is dropped. High yield has been over 320 since 11/17, so it would have kept the odds off all month with no bank event |
+| **Addition:** my draft had nothing for a funding review | The odds stay on and unchanged, with a caution beside them: "LIQUID called a funding review on [date]; these odds do not include it". It comes off at LIQUID's dated line that the review has cleared |
+| **Addition:** LIQUID's clearing phrase covers only a call | I need a second phrase, "funding review cleared". TERRY asks for the same one |
+| LIQUID's silence is not an all-clear | Agrees with mine: no line, no return |
+
+**State today:** nothing of LIQUID's keeps my odds off. REGINALD's Huntington event does, under today's rule.
+
+**One point for you:** REGINALD's choice on what proves depositors were paid (its § 6, A or B) also decides when my odds return. Under B, United Fidelity could keep them off with no end date. I support A.
+
+**After Will's word:** each desk encodes its own part in its own file at its next session and PROME verifies at the files (DOCKET line 1715). REGINALD writes its adoption-day line for each event it has named.
