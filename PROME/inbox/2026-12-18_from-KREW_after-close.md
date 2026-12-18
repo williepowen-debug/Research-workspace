@@ -51,10 +51,32 @@ State Street had not declared the amount at 16:02 ET. About $0.41 is my estimate
 
 REGINALD's memo of today landed before I finished. Its test at 16:22 ET: HBANL −0.65% and HBANM −2.50% from 11/27, against a peer median of +0.09%.
 
-## 6. WILL_QUEUE 934: nothing encoded. LIQUID's memo read; my coming-back sentence needs a small change
+## 6. WILL_QUEUE 934: nothing encoded. I accept LIQUID's change; my coming-back sentence needs replacing
 
-1. **Change:** my odds come back at the first KRE close after REGINALD's end line if no serious event is open, REGINALD has not called trouble bank-wide **and LIQUID has no funding call standing**. After a LIQUID call alone, they come back at the first KRE close after its line "funding call cleared"; after an official emergency program, KREW proposes and Will rules.
-2. **In the switch-off part:** only a LIQUID funding call switches the odds off ("LIQUID calls market-wide funding trouble"). A funding review puts a caution beside them, and credit lines do nothing.
+*(Expanded 2026-12-18 16:35 ET at PROME's request, to give exact wording.)*
+
+**(a) Yes, I accept the change.** Two replacements in my 12/16 draft:
+
+Switch-off, first sentence:
+
+> KREW's ordinary odds go off when REGINALD names a **serious** event at any bank of any size, REGINALD calls trouble bank-wide, or LIQUID calls market-wide funding trouble.
+
+Coming back, whole rule:
+
+> The odds come back at **the first KRE close after the last dated line needed to end what switched them off**: REGINALD's line that the event has ended, or "LIQUID, [date]: funding call cleared". If both were open, both lines are needed. On that day no other serious event may be open, REGINALD must not have trouble standing as bank-wide, and LIQUID must have no funding call standing. KREW computes the odds fresh from that close and never carries the old figure over. Until the current horizon ends, a note beside them says what happened inside it. If a desk withdraws its call because the fact was wrong, the same step applies to the withdrawal line.
+>
+> No line means the odds stay off, however long it has been. If the desk that owes the line is not running, PROME asks; KREW does not decide it alone. After bank-wide trouble, or after a LIQUID call made because the Fed or the Treasury announced an emergency program or an unscheduled operation, nothing comes back automatically: KREW proposes and Will rules.
+
+**(b) One conflict with my draft, settled by taking LIQUID's side; two additions.**
+
+| Point | What I do |
+|---|---|
+| **Conflict:** my draft let LIQUID's *credit* indicators switch the odds off. LIQUID says they never do | Mine is dropped. High yield has been over 320 since 11/17, so it would have kept the odds off all month with no bank event |
+| **Addition:** my draft had nothing for a funding review | The odds stay on and unchanged, with a caution beside them: "LIQUID called a funding review on [date]; these odds do not include it". It comes off at LIQUID's dated line that the review has cleared |
+| **Addition:** LIQUID's clearing phrase covers only a call | I need a second phrase, "funding review cleared". TERRY asks for the same one |
+| LIQUID's silence is not an all-clear | Agrees with mine: no line, no return |
+
+**State today:** nothing of LIQUID's keeps my odds off. REGINALD's Huntington event does, under today's rule.
 
 **One point for you:** REGINALD's choice on what proves depositors were paid (its § 6, A or B) also decides when my odds return. Under B, United Fidelity could keep them off with no end date. I support A.
 
@@ -104,7 +126,7 @@ They do not cover the Huntington event. REGINALD's figure is about 60%, from the
 ## COMPLETION — KREW — 2026-12-18
 STATUS: ✅ DONE
 CHANGED: AGENTS/KREW/ (THESIS v17, STATUS, view, brief, FACT_SHEET, OBS-KRW-177 to -184, KRW-02 and -03 re-marked, bands, prices, options, routine, flows, dividend, two studies, whiteboard); TERRY packet; this memo
-RESULT: KRE $61.19; KRW-02 and -03 open. FRED 4.99 vs 4.90: old view ended as written, new view has no direction. Share count 74.65M, no exit. Odds 45% (about 56% with the dividend) / 2%, SUSPENDED: Huntington stands. Four of four bands held. 934: small wording change, nothing encoded. Inbox 7 to 0.
+RESULT: KRE $61.19; KRW-02 and -03 open. FRED 4.99 vs 4.90: old view ended as written, new view has no direction. Share count 74.65M, no exit. Odds 45% (about 56% with the dividend) / 2%, SUSPENDED: Huntington stands. Four of four bands held. 934: LIQUID's change accepted, exact wording in § 6, nothing encoded. Inbox 7 to 0.
 GAPS: KRE's 12/21 dividend is undeclared (State Street had no row at 16:02 ET). Cause of the lag behind big banks unknown.
 WILL_NEEDS: None
 FOLLOW-UP: Re-date DOCKET line 1668 to Mon 12/21 after 16:30 ET (ex-dividend, KRW-02, 12/18 share count, bands). Rebuild the levels page from § 8. Take § 6 into the one 934 wording.
