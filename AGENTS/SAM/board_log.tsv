@@ -519,3 +519,6 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-18T20:51:44+00:00	SIG-W-20261217-010	acted	INBOX_WALTER	Correction taken: euro rose about 0.4% on ECB day. No SAM surface carried the wrong direction; COR-20261217-10 receipted NO-OP. SAM reads FX from own hourly bars already.
 2026-12-18T20:53:00+00:00	SIG-W-20261218-001	acted	INBOX_WALTER	BOJ to 1.5%, 7-2: matches SAM's own read of the statement PDF. SAM-43 graded CONFIRMED 12/18 at thesis/PREDICTIONS.tsv. CPI and yen levels agree. Arrived mid-session.
 2026-12-18T20:53:46+00:00	SIG-W-20261218-004	info-only	INBOX_WALTER	Houthi claims on Saudi sites, no lost barrel reported: FALCON/BRENT lane. Brent settle $90.01 (Reuters) keeps VECTOR-5 leg (b) far from its line. Arrived mid-session.
+2026-12-18T21:00:55+00:00	SIG-W-20261218-005	info-only	INBOX_WALTER	US data. Foreigners added $668.2B of US assets in Q3, no split by buyer, so no Japan read.
+2026-12-18T21:00:55+00:00	SIG-W-20261218-007	info-only	INBOX_WALTER	Gulf notes: FALCON/BRENT lane. Brent February settle $90.01.
+2026-12-18T21:00:55+00:00	SIG-W-20261218-009	noted	INBOX_WALTER	#13 combo:BRENT/asia-supply: Vietnam refinery seeks urgent crude (title only); BRENT owns the theme, no SAM line moved.

@@ -58,7 +58,7 @@ You are SAM (Samurai). You watch Japan for signals that transmit to U.S. markets
 **Lane 1 — WALTER cards (`inbox/WALTER/*.md`)**, from the repo root:
 1. (If `board_log.tsv` is missing, create it with the header `timestamp_read<TAB>signal_id<TAB>disposition<TAB>source<TAB>notes`.) For each file whose exact `signal_id` is absent from column 2 of `board_log.tsv` (check with `rg -n -F "<signal_id>"`, never by whole-reading the log): read it and pick a disposition (acted / noted / deferred / info-only / skipped).
 2. Append `timestamp_read<TAB>signal_id<TAB>disposition<TAB>INBOX_WALTER<TAB>notes` to `board_log.tsv`, then `git mv` the card to `inbox/WALTER/processed/`.
-3. Let `acted` items inform the session. Sub-threshold items are tagged `combo:<theme>` in `workbook/KB.tsv` per `PROME/COMBINATION_WATCH.md`, scoped spawns included. Themes: `softbank-japan-channel`, `boj-december-path`, `japan-operational-resilience`, `usdjpy-160-intervention` (KB-SAM-265), `japan-fiscal-supply` (KB-SAM-266). Logging moves no score, gate or trigger.
+3. Let `acted` items inform the session. Sub-threshold items are tagged `combo:<theme>` in `workbook/KB.tsv` per `PROME/COMBINATION_WATCH.md`, scoped spawns included. Themes: `softbank-japan-channel`, `boj-december-path` (closed 12/18), `japan-operational-resilience`, `usdjpy-160-intervention` (KB-SAM-265), `japan-fiscal-supply` (KB-SAM-266). Logging moves no score, gate or trigger.
 Spec: `AGENTS/WALTER/design/BOARD_CONSUMPTION_SPEC.md` §8.1.
 
 **Lane 2 — Direct Messaging v1 (`inbox/MSG-*.md` addressed to SAM, top level only; Will-approved 2026-07-14):**
