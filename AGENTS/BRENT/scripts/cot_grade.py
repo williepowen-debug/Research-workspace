@@ -181,7 +181,8 @@ def append_ledger(path, rd, shorts, longs, oi, note):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--expect", required=True,
-                    help="expected report_date (as-of Tuesday), YYYY-MM-DD")
+                    help="expected report_date, YYYY-MM-DD (from 2026-12-16: Monday for a Wednesday release, "
+                         "Wednesday for a Friday release; as-of Tuesday before that)")
     ap.add_argument("--ledger", default=LEDGER_DEFAULT, help="vintage ledger path (re-issue watch)")
     ap.add_argument("--no-record", action="store_true", help="do not append the graded row to the ledger")
     a = ap.parse_args()
