@@ -1,25 +1,24 @@
-# BRENT SCRATCH — 2026-12-16 night (PROME wake prome-f70, laptop, third session, 21:35 to about 21:45 EST; CLOSED OUT)
+# BRENT SCRATCH — 2026-12-17 night (PROME wake prome-8fb, desktop, 20:56 to about 21:55 EST; CLOSED OUT)
 
-Full text of the prior handoff → [archive](archive/SCRATCH_2026-12-16_night-before.md).
+Full text of the prior handoff → [archive](archive/SCRATCH_2026-12-17_night-before.md).
 
-## CHANGES SINCE LAST SESSION (12/16 14:47 EST)
-- Ghawar night 19 ELEVATED in both boxes (GHW 1,356.5 MW 22.9x; UTH 943.2 MW 65.7x): the episode goes on, 18 elevated nights in 19.
-- LILAC (7,500 dwt, probably empty) sunk 33 NM NE of Djibouti 12/16: BG-02 NOT MET.
-- The vendor filled April's 14:28 bar (0 → 444 lots): F-a +3.10, still crossed. No reported 12/16 Brent settlement found.
-- Gulf hulls named (Mulberry, US official says Iran; three Fujairah tankers per one security firm); UKMTO 251-26 near Basra. No loading halt anywhere.
+## CHANGES SINCE LAST SESSION (12/16 21:45 EST)
+- Brent February settled 89.66, +3.48 (+4.0%) 12/17 [Reuters relays]; 12/16 settle 86.18 now found. Reuters sources: at least eight tankers hit in 24 hours, six with crude. No loading halt anywhere.
+- LILAC: Djibouti's minister says its cargo was discharged at Djibouti; no claim. BG-02 NOT MET.
+- Thursday 14:15 routine: NO NEW CORE OBSERVATION (week 12/11 stands); IEA OMR 403.
 
 ## WHAT I DID THIS SESSION
-- Night 19 counted (two pulls, nights 1 to 18 reproduced, five-point cloud, viewing angle). Note: `research/2026-12-16_ghawar-night19/NOTE.md`.
-- BG-02 graded on LILAC; packets to TERRY (grade), FALCON (no Yanbu figure), HAWK (night 19), PROME (memo).
-- Mail 6 to 0 (2 top-level, 4 WALTER), logged and filed. Three combo rows updated (yanbu-bypass, paper-physical-gap, gulf-access-cost).
-- STATUS NOW box, NEXUS brief, CATALYSTS (night 19 graded, night 20 row added), calendar re-rendered.
-- **Not run, named:** `scripts/boot.py` and the boot checks (6c, 6d): third session today on a narrow brief; the morning session ran them. LESSONS unchanged.
+- Night 20 pulled at 21:32 ET: NOT POSTED (no VIIRS night pass for 12/17 in the feed). Note: `research/2026-12-17_ghawar-night20/NOTE.md`.
+- LILAC and Yanbu re-searched (§4); 12/17 settle window read (§5); December STEO read (§6, nothing moves a gate).
+- Mail 7 to 0 (2 top-level, 5 WALTER), logged and filed. Two combo rows updated (yanbu-bypass, gulf-access-cost).
+- STATUS NOW box, NEXUS brief, CATALYSTS (night 20 row: NOT POSTED), calendar re-rendered. Packet to PROME.
+- **Not run, named:** `scripts/boot.py` and boot checks 6c, 6d (short night wake on a narrow brief); no git pull (tree carries WALTER's and PROME's uncommitted files). HAWK packet not sent (nothing counted). LESSONS unchanged.
 
 ## NEXT SESSION (the ONE ordered list; NEXUS and STATUS point here)
-1. **Ghawar night 20 (UTC 12/17): countable from about 21:35 ET Thu 12/17, check-by Fri 12/18 07:00 ET.** Method: `research/2026-12-16_ghawar-night19/NOTE.md` §3 (calls start 12/01, 12/06, 12/11 at 5 days, 12/16 at 2 days; one raw dir; two pulls; both boxes; five-point cloud). **Forecast HEAVY cloud (read point 100% total, 40-49% low, 21-23Z)**: a non-elevated read would be NO READING. End test: nights 20 AND 21 both non-elevated; night 21 check-by Sat 12/19 07:00 ET. Unscored: GHW ELEVATED ~75%. Packets: PROME, HAWK.
-2. **Thu 12/17 14:15 ET routine (first Thursday run on the new text):** read the output; check that it names no 'new' weekly observation and what it does on a timeout, a 429 or an UNCLEAR row (still untested).
-3. **Thu 12/17 window, 14:28 to 14:30 ET:** BZG27 against the 85 line (FIRED 12/11, no revert) and F-a if April trades. Take a reported 12/16 and 12/17 settlement if one is found (none found 12/16 night).
-4. **Basra and Bab:** a SOMO or ministry word on loading; any December Yanbu loading or routing figure (none found 12/16); a LILAC primary on cargo (re-read BG-02 only if cargo shown aboard).
+1. **Ghawar night 20 (UTC 12/17): NOT POSTED at 21:32 ET 12/17 (and at the second look, 21:50 ET); check-by Fri 12/18 07:00 ET.** Method: `research/2026-12-17_ghawar-night20/pull.sh` (remove its 21:32 gate or keep; four calls, one raw dir, two pulls), then both boxes. **Modeled cloud HEAVY over the core at 21-23Z (mid/high 88-100%, low 0-7%; `cloud_five_points.txt`)**: a non-elevated read would be NO READING (earliest end then nights 21 AND 22, check-by Sun 12/20 07:00 ET). Night 21 (UTC 12/18) check-by Sat 12/19 07:00 ET. Unscored: GHW ELEVATED ~70%. Packets: PROME, HAWK.
+2. **Fri 12/18 window, 14:28 to 14:30 ET:** BZG27 (12/17 reported settle 89.66) against the 85 line (FIRED 12/11, no revert) and F-a if April trades in the window (NOT MEASURABLE 12/14, 12/15, 12/17).
+3. **Thursday routine follow-up (carried):** the 12/17 run named NO NEW CORE OBSERVATION correctly; its handling of a timeout, a 429 or an UNCLEAR row is still untested.
+4. **Basra and Bab:** a SOMO or ministry word on loading; any December Yanbu loading or routing figure (none found 12/16, 12/17); a LILAC claim or attribution (cargo discharged at Djibouti per its minister: BG-02 re-read only if cargo shown aboard). IEA December OMR: refused 12/17 twice (routine 403; night session 403 bot challenge): stop for those sessions.
 5. **REGISTRY, three rows left:** DIESEL-CRACK (needs a decision), EU-STORAGE (one GIE read), TANKER-LIVENESS (graded only with a live candidate).
 6. **COT #19 (as-of Tue 12/15): Fri 12/18 ~15:30 ET**, `cot_grade.py --expect 2026-12-15`; a fall of 27,982 or more in shorts = joint NO-VERDICT. Review date of GATE-BRENT-COT-35B the same day. Baker Hughes: record only.
 7. **DXY Mon 12/21** on DXH27. **BRT-34 final print Wed 12/23. BRT-32 (Yanbu halt) Thu 12/31.**
@@ -31,7 +30,7 @@ Full text of the prior handoff → [archive](archive/SCRATCH_2026-12-16_night-be
 
 ## OPEN THREADS / WATCHES
 - 🔴 Saudi supply: Ghawar 18 elevated nights in 19, night 19 back at 22.9x; cause and crude effect UNKNOWN; no operator statement. Tells: a statement with a volume; gas or ethane force majeure; Ras Tanura or Ju'aymah loadings; Brent−WTI February past $10; M1−M3 past the +4.61 episode base (R-CURVE-VETO).
-- 🔴 Red Sea bypass: first corroborated hit on the Bab approach since 8/24 (LILAC, empty). Tells: a laden hull hit, a Houthi claim naming Yanbu traffic, a reroute or insurance change.
+- 🔴 Red Sea bypass: first corroborated hit on the Bab approach since 8/24 (LILAC, cargo discharged at Djibouti per its minister; unclaimed). Tells: a laden hull hit, a Houthi claim naming Yanbu traffic, a reroute or insurance change.
 - 🔴 Iraq supply: drones at Basra's transfer area 12/15 and 12/16, UKMTO 251-26; the government's statement is silent on loading. Tells: a SOMO or ministry word on loading, or a hit on a crude terminal.
 - 🔴 Iran / Gulf shipping: Orbital Risk counts 15 named ships struck 12/01 to 12/14 (10 in the same November days). FALCON and HAWK grade; BRENT reads price and flow.
 - 🟠 Buffers: SPR 263.108M (week 12/11), about five weeks from the 243.4M floor estimate at this pace. Distillate 113.340M and building.
@@ -43,7 +42,7 @@ Full text of the prior handoff → [archive](archive/SCRATCH_2026-12-16_night-be
 - None. Nothing armed (BG-02 NOT MET, WQ-192 stands). Position record: FORGE/STATUS (PROME).
 
 ## MAIL STATE
-- Inbox and WALTER lane: clear (6 in, 6 logged and filed). Outbox: clear. Sent tonight: TERRY, FALCON, HAWK, PROME.
+- Inbox and WALTER lane: clear (7 in, 7 logged and filed). Outbox: clear. Sent tonight: PROME only.
 
 ## WORKBOOK HEALTH
 - STATUS and NEXUS sizes: `PROME/tools/measure.py` (both well under the 32,550 B cap tonight). READS attestation is PROME's to transcribe (D:L1619).
