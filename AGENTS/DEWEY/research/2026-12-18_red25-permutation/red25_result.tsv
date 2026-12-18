@@ -1,0 +1,7 @@
+cut	prem_minus_mid_median_gap	p_two_sided	n_premium	n_mid	shuffles	seed
+C0_CARL	-7.60	0.6562	11	13	20000	7
+C0_EXT	+13.02	0.5963	11	13	20000	7
+C0_YTD	-3.92	1.0000	11	13	20000	7
+C1	-3.02	0.7456	11	13	20000	7
+C1b	-4.30	0.6640	11	13	20000	7
+C2	+2.99	1.0000	11	13	20000	7

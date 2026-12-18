@@ -1,0 +1,77 @@
+{
+ "last_row": "10:30",
+ "median_abs_err": 3.85,
+ "p_abs_err": 0.0896,
+ "gate": "FAIL",
+ "fails": [
+  "C0_YTD p 0.3141 vs 0.39"
+ ],
+ "rows": [
+  {
+   "cut": "C0_CARL",
+   "PREMIUM": -22.98,
+   "VALUE": -9.93,
+   "LOWINC": -18.2,
+   "MID": -15.38,
+   "VM_gap": 5.45,
+   "VM_p": 0.7104,
+   "PM_gap": -7.6,
+   "n": 47
+  },
+  {
+   "cut": "C0_EXT",
+   "PREMIUM": -19.94,
+   "VALUE": -20.38,
+   "LOWINC": -27.47,
+   "MID": -32.85,
+   "VM_gap": 12.47,
+   "VM_p": 0.29365,
+   "PM_gap": 12.91,
+   "n": 47
+  },
+  {
+   "cut": "C0_YTD",
+   "PREMIUM": -25.48,
+   "VALUE": -16.96,
+   "LOWINC": -30.74,
+   "MID": -23.72,
+   "VM_gap": 6.75,
+   "VM_p": 0.3141,
+   "PM_gap": -1.76,
+   "n": 47
+  },
+  {
+   "cut": "C1",
+   "PREMIUM": -36.07,
+   "VALUE": -5.26,
+   "LOWINC": -59.42,
+   "MID": -33.05,
+   "VM_gap": 27.79,
+   "VM_p": 0.0004,
+   "PM_gap": -3.02,
+   "n": 47
+  },
+  {
+   "cut": "C1b",
+   "PREMIUM": -45.49,
+   "VALUE": -6.84,
+   "LOWINC": -62.58,
+   "MID": -42.23,
+   "VM_gap": 35.39,
+   "VM_p": 0.001,
+   "PM_gap": -3.26,
+   "n": 47
+  },
+  {
+   "cut": "C2",
+   "PREMIUM": -23.6,
+   "VALUE": -3.02,
+   "LOWINC": -45.67,
+   "MID": -26.58,
+   "VM_gap": 23.56,
+   "VM_p": 0.02305,
+   "PM_gap": 2.99,
+   "n": 47
+  }
+ ]
+}

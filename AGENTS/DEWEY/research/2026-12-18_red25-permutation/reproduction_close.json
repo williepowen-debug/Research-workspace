@@ -1,0 +1,77 @@
+{
+ "last_row": "close",
+ "gate": "FAIL",
+ "fails": [
+  "C0_EXT p 0.36555 vs 0.28",
+  "C0_YTD MID -18.97 vs -22.4",
+  "C0_YTD p 0.5214 vs 0.39"
+ ],
+ "rows": [
+  {
+   "cut": "C0_CARL",
+   "PREMIUM": -22.98,
+   "VALUE": -9.93,
+   "LOWINC": -17.89,
+   "MID": -15.38,
+   "VM_gap": 5.45,
+   "VM_p": 0.7104,
+   "PM_gap": -7.6,
+   "n": 46
+  },
+  {
+   "cut": "C0_EXT",
+   "PREMIUM": -19.58,
+   "VALUE": -19.95,
+   "LOWINC": -25.12,
+   "MID": -32.75,
+   "VM_gap": 12.8,
+   "VM_p": 0.36555,
+   "PM_gap": 13.16,
+   "n": 46
+  },
+  {
+   "cut": "C0_YTD",
+   "PREMIUM": -24.85,
+   "VALUE": -16.12,
+   "LOWINC": -25.5,
+   "MID": -18.97,
+   "VM_gap": 2.85,
+   "VM_p": 0.5214,
+   "PM_gap": -5.88,
+   "n": 46
+  },
+  {
+   "cut": "C1",
+   "PREMIUM": -36.07,
+   "VALUE": -5.26,
+   "LOWINC": -58.75,
+   "MID": -33.05,
+   "VM_gap": 27.79,
+   "VM_p": 0.0004,
+   "PM_gap": -3.02,
+   "n": 46
+  },
+  {
+   "cut": "C1b",
+   "PREMIUM": -44.97,
+   "VALUE": -7.31,
+   "LOWINC": -58.92,
+   "MID": -41.22,
+   "VM_gap": 33.91,
+   "VM_p": 0.00065,
+   "PM_gap": -3.75,
+   "n": 46
+  },
+  {
+   "cut": "C2",
+   "PREMIUM": -23.6,
+   "VALUE": -3.02,
+   "LOWINC": -44.91,
+   "MID": -26.58,
+   "VM_gap": 23.56,
+   "VM_p": 0.02305,
+   "PM_gap": 2.99,
+   "n": 46
+  }
+ ]
+}
