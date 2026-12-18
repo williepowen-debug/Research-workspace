@@ -670,3 +670,16 @@ Also found: the WAL Sep-18 70P and 67.5P pair (entry 2026-09-24 above, "EXPECTED
 | Structure | Not tested |
 
 **Lesson:** a void keyed on "an event named by another desk" fires on that desk's naming threshold, which this desk does not control; the question of what counts as an event is with Will, not ruled. Recorded, no rule changed. **Tags:** none; recorded.
+
+## 2026-12-18 — IDEA-QQQ-BOUNCEPUT-DEC08 QQQ Jan-15-2027 650/635P ×1 — **VOID before a fill at the 12/18 close ($677.90 against the 672.16 line). Never entered on our records, $0.**
+
+**Record:** approved by Will 12/08, limit $4.85. Written 2026-12-18 16:20 EST, TERRY (PROME prome-f62 after-close leg).
+
+| Leg | Grade |
+|---|---|
+| Thesis (a bounce that fades) | Wrong through 12/18 on price: QQQ went up through the void line. QUBE had retired its lower lean on 12/17; the rest was Will's own view. No owner grade asked |
+| Trigger | Met once, at the 12/09 close; the one order window, 12/10, passed with the best read $5.09 worst case against the $4.85 cap |
+| Void | Fired by the letter, one vendor |
+| Structure | Not tested. For scale only: the same spread screened $2.17 worst case after the 12/18 close, so a fill at the cap would be down about $268 (indicative, after-close quotes) |
+
+**Lesson:** the price cap kept this card out of a losing entry by $0.24 on one observed morning. One case; no rule changed. **Tags:** none; recorded.
