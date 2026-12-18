@@ -1767,3 +1767,46 @@ Why the break wins: the buckets ask whether the 7,000 floor failed and what drov
 ## ROT-12/17c — forward view of 12/17 midday, verbatim from STATUS.md (superseded at the 12/17 close)
 
 **Forward view to the Fri 12/18 close (DISCRETIONARY, unscored; rests on the intraday tape, re-marked after tonight's close).** KRE closes under 60 on Thu or Fri **about 10%** (was 40); S&P closes Friday under 7,037 **about 15%** (was 65); an HY cell over 400 dated by 12/18 **about 8%** (was 25). **Why:** from the intraday levels KRE needs −2.6% and the S&P −1.9% in one session; history gives 3 to 7% and 4 to 10%; HY needs 12bp in two cells, 10 to 17%, less on a strong equity day. I sit over the two equity rates because the close is not in and Friday holds the expiry and the Bank of Japan. **Alternative:** the rally fades and Friday reverses it; it runs with yields and oil UP, so it is not rate relief. **Changes my mind:** an S&P close under 7,037 tonight, or HY wider on a day stocks rise.
+
+## ROT-12/18a — the § THU 12/17 MIDDAY block (D:L1710), verbatim from STATUS.md (12/18 leg 1)
+
+## THU 12/17 MIDDAY — OFFICIAL CELLS FOR 12/16: NOTHING NEW FIRED (D:L1710; read 12:53 to 12:54 ET 12/17)
+
+| Cell, dated 12/16 | Official [source] | Line | Grade |
+|---|---|---|---|
+| **HY OAS** | **389bp (−2) [FRED]**; BB 239 (−2), B 437 (0), CCC 1,370 (0), CCC−BB 1,131 | over 400 orange | **ORANGE NOT FIRED, 11 under.** Yellow stands. First narrower cell since 12/08, after five wider |
+| **S&P 500** | **6,974.08 [FRED = vendor]** | red under 7,037.04 | **RED CONFIRMED**, 62.96 under; PROVISIONAL lifted |
+| **VIX** | **23.77 [FRED VIXCLS = vendor]** | over 23 yellow | **YELLOW CONFIRMED**; PROVISIONAL lifted |
+| **KRE** | **60.54 [Nasdaq historical = vendor]** | under 60 red; under 62 orange | **RED NOT FIRED, CONFIRMED (0.54 over).** Orange stands |
+| **Broadening marker** | HY 389 is over 376; RSP 208.96, +0.73% [Nasdaq historical = vendor] | HY over 376 AND RSP down | **NOT MET** (RSP rose). Fired cells stay 12/11, 12/14, 12/15 |
+
+**Intraday 12:54 ET 12/17, vendor, NOT A CLOSE:** S&P 7,174 (+2.9%), KRE 61.59 (+1.7%), RSP +1.6%, VIX 20.63, HYG +0.2%, 10Y about 4.98 (12:31 ET). Conditional only: a close at those levels would take the S&P from red to yellow (over 7,100, under 7,200) and clear VIX yellow; KRE would stay orange (0.41 under 62), red not fired. The 10Y would be about 2bp short of its red line (over 5.0, Treasury par).
+
+**Correction, mine:** § WED 12/16 CLOSE and the NEXUS brief said the one-driver count was 4 of 12 through 12/16. 12/16 is the **13th** session, so it is **4 of 13** (4 of 12 was through 12/15). The count of 4, and the TWO STORIES read, do not change.
+
+**Forward view of 12/17 midday: SUPERSEDED by § THU 12/17 CLOSE;** verbatim in `STATUS_COLD.md` § ROT-12/17c.
+Record: `research/2026-12-17_fred-cells/`.
+
+
+## ROT-12/18b — the § WED 12/16 CLOSE block (D:L1709), verbatim from STATUS.md (12/18 leg 1)
+
+## WED 12/16 CLOSE — KRE 60.54, RED NOT FIRED BY 0.54; S&P 6,974.08, STILL RED; RSP UP (D:L1709; read 17:30 to 17:32 ET 12/16)
+
+| Line | 12/16 close [source] | Grade |
+|---|---|---|
+| **KRE, red under 60** | **60.54 (+0.50%) [vendor daily bar 17:30 ET]; 60.565 [Nasdaq display, "Closed at Dec 16, 2026 4:00 PM ET"]** | **RED NOT FIRED: both over 60, by 0.54 (0.89%) and 0.565.** Orange (under 62) stands. First up close since 11/27; twelve lower closes ended. Nasdaq historical 60.54, read 12/17 |
+| KRE intraday | low 59.88; 17 one-minute bars traded under 60, between 09:47 and 10:50 ET [vendor] | Does not count: the letter is the 16:00 ET regular-session close (`registry/KRE_BANDS.tsv`) |
+| **S&P 500, red under 7,037.04** | **6,974.08 (+1.17%) [vendor; confirmed FRED 12/17]** | **RED, still: 62.96 under (0.90%), −10.80% from 7,818.93.** Closes under red: 11/20, 12/14, 12/15, 12/16. Continuation, no new signal |
+| **RSP** | **208.96 (+0.73%) [vendor]; 208.95 [Nasdaq display]** | **Rose: leg 1 of the broadening marker NOT MET, so it cannot fire on the 12/16 cell whatever HY prints** |
+| VIX | 23.77 (from 25.40) [vendor; confirmed FRED 12/17] | Yellow, 0.77 over 23 |
+| Treasury par 12/16 | 2Y 4.71 (+4), 10Y 4.90 (+6), **30Y 5.30 (+6)** | 2Y red, 10Y orange (10bp under 5.0), **30Y back to ORANGE (5bp over 5.25)** |
+| Credit | FRED 12/16: HY 389 (read 12/17). HYG +0.01%, JNK −0.02% on a +1.17% day [vendor] | Graded in § THU 12/17 MIDDAY; funds have disagreed with the index spread three times this month |
+
+**Read:** a bounce led by chips (SMH +5.5%) with the average stock up less (RSP +0.73%, IWM +0.77%) and regional banks least (KRE +0.50%; large banks, KBWB, +1.14%). Stocks, yields, the dollar (+0.80%) and Brent February (86.46, +3.96%, vendor, not a settlement) all rose together; cause not established. Not an all-three-down day: the one-driver count is **4 of 13** through 12/16 (corrected 12/17; this said 4 of 12).
+**After the close:** Lennar's guide of about 11% gross margin (HOMER's read of the 8-K) took LEN from 69.93 to about 64.45 at 17:30 ET; KRE traded about 60.70 and SPY 697.20, so the index did not follow. Tanker LILAC sunk off Djibouti (FALCON: attacker not established; relayed): an oil and yields channel for me, not a bank one.
+**Gamma: NO USABLE READ tonight.** The vendor chain after the close returned a call wall at 5,750 and a put wall at 7,845 with net about zero, which is a broken input; the script's own "PUBLISH" label on those walls is wrong. Last usable: the midday vendor read below.
+
+**Forward view of the 12/16 close: SUPERSEDED by § THU 12/17 MIDDAY;** verbatim in `STATUS_COLD.md` § ROT-12/17a.
+⚠️ **KRE goes ex-dividend Mon 12/21, confirmed by REGINALD at State Street's 2026 schedule** (amount not announced; past Decembers 0.412 to 0.431). At today's price that alone takes it to about 60.12. **My letter makes no allowance for a dividend: a 16:00 close under 60 that day FIRES, and I report close, dividend and sum beside it.**
+Record: `research/2026-12-16_close/`.
+
