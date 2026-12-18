@@ -5,7 +5,7 @@
 ## 1. Grades
 | Item | Grade | Basis |
 |---|---|---|
-| QQQ bounce-put card (GATE-TERRY-QQQ-BOUNCEPUT-01) | **VOID before a fill, DEAD (terminal)** | 12/18 close $677.90, $5.74 over the 672.16 line; card § 9 |
+| QQQ bounce-put card (GATE-TERRY-QQQ-BOUNCEPUT-01) | **VOID before a fill, DEAD (terminal)** | 12/18 close $677.90, $5.74 over the 672.16 line; card § 9. Re-read at 16:31 ET: $677.90 again, unchanged, on the daily bar and the price tool. |
 | CAL-0007, RSP close under $208.02 by 12/18 (said 0.30) | **1**, Brier 0.4900, graded late | $207.44 on 11/20 (low $206.86), again $207.44 on 12/15; vendor bars, matched in HENRY's, VULCAN's and QUBE's records |
 | CAL-0016, sourced Saudi crude cut tied to Ghawar by 12/18 (said 0.15) | **0**, Brier 0.0225 | Saudi Arabia's own November figure fell to 9.30 mb/d from 10.56 with no reason given; BRENT: cause and crude effect unknown. Reopens only on a qualifying statement dated 12/18 or earlier |
 
@@ -35,7 +35,7 @@ PB-0004 could be read another way: a 12/01 audit line says it was "kept open to 
 
 With a dividend of about $0.39 added back, HYG would be up about 0.2%, like JNK. **INFERRED:** the vendor file does not list a 12/18/2026 payment yet. It answers LIQUID's open point (two junk funds disagreeing); the 12/18 spread cell posts Mon 12/21.
 
-## 5. Inbox: eight packets, NO CARD on all
+## 5. Inbox: nine packets, NO CARD on all
 | Packet | Disposition | Reason | What would reopen it |
 |---|---|---|---|
 | QUBE, QQQ close | Agrees with my grade | Successor idea: none supported. Yesterday's two lines had failed at 70% and 30%, and QQQ is higher | QUBE's re-anchored odds inside those lines |
@@ -44,6 +44,7 @@ With a dividend of about $0.39 added back, HYG would be up about 0.2%, like JNK.
 | VULCAN, chips | NO CARD | No view on chip share prices. The SMH spread is now $3.80, inside $500, so the missing view is the only bar | A named US cloud order cut; a DRAM forecast at or below 0%; a data-center rule with no grace for existing contracts |
 | WATT, PJM auction | NO CARD | About 75% (unscored) the May 2027 auction moves; no desk says whether it is priced, and the generators rose today | The 12/22 auction result; PJM's February filing |
 | FALCON, tankers | NO CARD | Energy is stood down (WILL_QUEUE 192) and nothing here lifts it; cost, not lost barrels | Will lifting the stand-down |
+| REGINALD, after close (16:26 ET) | NO CARD; the KRE card stays DEAD | Small-bank deposits +$12.7B and borrowings -$2.1B, week to 12/09 (H.8): a reason gone to be bearish, none to be bullish. KRE under $60 by 12/31 about 60%, about 15 points of it the 12/21 dividend alone (unscored) | REG-39 TRUE; a bank naming outflows; H.8 borrowings up more than about $7B with deposits down |
 | CARL, low-income cash | NO CARD | A condition, not a trigger; model-allocated; card losses are falling | Card flow into 90+ days late rising again, about February |
 | CRUISE, Carnival | NO CARD | Argues against a bearish cruise read and does not help the Disney short | Norwegian's or Royal Caribbean's 2027 yield guide down |
 
@@ -76,7 +77,7 @@ Cost kills all five: the gap between bid and ask is 32% to 164% of the middle pr
 
 **(c) No conflict with my draft. Three points for the one wording:**
 1. LIQUID's clearing line reads "funding call cleared" for a review too. I need "funding **review** cleared": a voided order never comes back, so a call's clearing means nothing to a card.
-2. **KREW's and REGINALD's text still let LIQUID call trouble "bank-wide"** (KREW's Off and Coming back; REGINALD's end of an isolated event). LIQUID now says that word is REGINALD's alone. Theirs to change.
+2. **KREW's text still lets LIQUID call trouble "bank-wide"** (its Off and Coming back). LIQUID now says that word is REGINALD's alone. KREW's to change. REGINALD changed its own at 16:28 ET, and its new sentences do not conflict with mine.
 3. For Will, in plain words: a funding review can outlast an order. LIQUID clears one only after the pressure ends, and for the gate only after the next weekly Fed report, so a card near the end of its entry window would lapse while on hold.
 
 ## 8. Carried
