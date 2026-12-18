@@ -1,0 +1,22 @@
+release	period	scheduled	source_row	outcome	evidence
+Window	-	2026-12-17T17:57:02Z to 2026-12-18T21:00Z	cutoff from LAST_COMPLETION	-	step 7i, 12/18 desktop boot
+EIA gas storage	w/e 2026-12-11	2026-12-17T15:30Z	BRENT, AEOLUS	CARDED SIG-W-20261217-013 row 15	prior session
+Micron fiscal Q1	to 2026-11	2026-12-17 about 21:02Z	VULCAN wake	OWNER COMPLETED: VULCAN-190 NO-VERDICT, grade MIXED after the call and 10-Q	VULCAN b4bdac3e3b, e0dd20f3fe
+H.4.1	w/e 2026-12-16	2026-12-17T21:30Z	LIQUID, BOND	OWNER COMPLETED at BOND (custody +$28.8B) and REGINALD (discount window)	BOND 607f0e773f
+FR2004 dealer positions	as-of 2026-12-09	2026-12-17T21:15Z	BOND BND-36	OWNER COMPLETED: NO-VERDICT, $155.158B	BOND 607f0e773f
+Nike fiscal Q2	to 2026-11-30	2026-12-17T21:15Z	-	CARDED SIG-W-20261218-009 row 7	8-K 0000320187-26-000222
+Accenture fiscal Q1	to 2026-11-30	2026-12-17T11:41Z	earlier UNKNOWN	PUBLISHED, resolved today: revenue $19.4B +4%, bookings $21.5B +2%; outlook 3 to 6% kept; no watched line, NO-ACTION	8-K 0001467373-26-000056
+CPC monthly and seasonal outlook	January, JFM	2026-12-17T13:30Z	AEOLUS wake	OWNER COMPLETED	AEOLUS 3611670d52, KB-423
+Reclamation 24-Month Study	2026-12	about 2026-12-15	AEOLUS	OWNER COMPLETED: leg 2 NOT FIRED	AEOLUS 3611670d52, KB-421
+Fed Distributional Financial Accounts	2026 Q3	2026-12-18T17:00Z	DOCKET 861	OWNER COMPLETED	CARL 85df41e2ce
+Bank of Japan decision	December	2026-12-18 about 03:30Z	DOCKET 1378	CARDED SIG-W-20261218-001; OWNER COMPLETED	SAM 2d39442a91
+Japan national CPI	2026-11	2026-12-17T23:30Z	DOCKET 1378	OWNER COMPLETED, SAM session	SAM 2d39442a91
+Carnival fiscal Q4	to 2026-11-30	2026-12-18 premarket	DOCKET 1608	CARDED SIG-W-20261218-002; OWNER COMPLETED	CRUISE ec02ebf75b
+US international transactions	2026 Q3	2026-12-18T13:30Z	HENRY ECON_CALENDAR line 29	CARDED SIG-W-20261218-005	BEA release
+State employment, Florida	2026-11	2026-12-18T15:00Z	HENRY ECON_CALENDAR line 30	CARDED SIG-W-20261218-005; CARL has read it	FRED FLUR
+University of Michigan final	2026-12	2026-12-18T15:00Z	HENRY ECON_CALENDAR line 30	CARDED SIG-W-20261218-005; CARL has read it	UMich page
+Quarterly options expiry	-	2026-12-18	HENRY ECON_CALENDAR line 31	CARDED SIG-W-20261218-009 row 10	-
+PJM load adjustments	2027 forecast	2026-12-18	DOCKET 1666	OWNER COMPLETED: WATT-17 HIT	WATT 7733bdf909
+Kansas City Fed manufacturing	2026-12	2026-12-17T16:00Z	ISHM	UNKNOWN: release page cut off before the results; search shows no December figure	kansascityfed.org read once
+CFTC positioning	as-of 2026-12-15	2026-12-18T20:30Z	BRENT, MIDAS, SAM	NOT CHECKED: cftc.gov is a stop; owners use their own permitted route	-
+H.8 bank assets and liabilities	w/e 2026-12-09	2026-12-18T21:15Z	REGINALD, LIQUID	NOT YET DUE at this cutoff; read timed for 16:17 ET	-
