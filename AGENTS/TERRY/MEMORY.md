@@ -6,7 +6,7 @@ Keep this load-bearing: append a Durable Finding only when it survives the episo
 
 ## Current pickup — 2026-12-18 16:21 EST
 
-Claude Code, Opus 5.5, PROME prome-f62 after-close leg (D:L1741). **Done:** QQQ card VOID and DEAD; CAL-0007 and CAL-0016 graded; PB-0014 and PB-0004 closed, P&L blank; both combination reviews; 934 answer; 9 packets, no card; retirement check done (17 files moved). **Next:** STATUS CURRENT STATE. **Lessons (not yet durable):** an exit or an "on at least one session" claim has to be checked against every close since the last look, not the latest price: PB-0004 sat open four months past its kill and CAL-0007 four weeks past its answer. A fund's price fall near a month-end or in the second half of December is checked against its dividend date and a fund from another issuer first.
+Claude Code, Opus 5.5, PROME prome-f62 after-close leg (D:L1741). **Done:** QQQ card VOID and DEAD; CAL-0007 and CAL-0016 graded; PB-0014 and PB-0004 closed, P&L blank; both combination reviews; 934 answer; 12 packets, no card; retirement check done (17 files moved). **Next:** STATUS CURRENT STATE. **Lessons (not yet durable):** an exit or an "on at least one session" claim has to be checked against every close since the last look, not the latest price: PB-0004 sat open four months past its kill and CAL-0007 four weeks past its answer. A fund's price fall near a month-end or in the second half of December is checked against its dividend date and a fund from another issuer first.
 
 ## Prior pickup — 2026-12-17 16:54 EST
 

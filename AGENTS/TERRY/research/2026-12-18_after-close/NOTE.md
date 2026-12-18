@@ -83,3 +83,20 @@ Cost kills all five: the gap between bid and ask is 32% to 164% of the middle pr
 ## 8. Carried
 - **Research-retirement check: done.** 153 files older than 60 days, in 66 units. Four units (17 files) had no live reference and no pending dated event and moved to `archive/` and `setups/_archive/`: the 10/12 refiner construction folder, the 10/14 desk-repair folder and boot note and the Huntington October decision memo. A fifth, the QQQ 744 put note of 10/13, was moved and put back: the ledger sweep still reads it. The rest are named by a live file and stay.
 - The paper-book question on ideas listed without exit lines is still open; the rows of 12/16 and 12/17 have none.
+
+## 9. Addendum, 2026-12-18 16:35 EST: VIOLET's packet (16:31 ET), the tenth. NO CARD
+VIX closed 17.39 (vendor, provisional), 0.59 of what the S&P 500 just did. **VIOLET's own answer is that this is not an edge:** in 12 earlier cases under 0.70, the market moved more than VIX implied once, in 2008 (her filter was set after seeing today).
+
+**It bears on one listed idea, the February VIX 25/35 call spread.** The cost fell to $0.76 from $0.91 (vendor screen 16:32 ET, after the close). On my locked 0.15 it is worth roughly $60 to $75 by my model, so it is near fair, not cheap. It stays WAIT; CAL-0015 is unchanged. It reopens if S&P realized volatility holds above about 18 into the first week of January. Her second finding, Micron's options priced about right, has no implication.
+
+## 10. Addendum, 2026-12-18 16:36 EST: QUBE's odds and KREW's view v17 (eleventh and twelfth). NO CARD on both
+**QUBE (16:32 ET): no successor to the QQQ card, now on today's close.** These replace the 12/17 figures in § 5.
+
+| My line for a new QQQ short | QUBE, 12/18 close | 12/17 | Result |
+|---|---:|---:|---|
+| Close at or under 608.45 by 2/25: 40% or higher | 25% | 30% | fails |
+| 1/15 close at 650 or higher: 65% or lower | 80% | 70% | fails |
+
+They are outputs of a judgment rule, not a calibrated forecast. QUBE sees no case for a long either. Reopens if the 608.45 line returns to 50% or more. QUBE may turn its view toward repair on Mon 12/21 if the 12/18 high-yield cell is under 365. QQQ's dividend, about $0.75 to $0.80, is estimated for the same day.
+
+**KREW (16:34 ET): its "yields up, KRE down" view has ended, and v17 has no direction.** No KREW reading supports a KRE trade either way. A close at or under $60 by 12/31 is 45%, about 56% with Monday's dividend, and still suspended (Huntington). The KRE card stays DEAD.
