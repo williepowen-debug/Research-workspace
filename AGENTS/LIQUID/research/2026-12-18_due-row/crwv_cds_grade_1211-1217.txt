@@ -1,0 +1,42 @@
+file 2026-12-14: 2391 SEC credit rows
+file 2026-12-15: 2369 SEC credit rows
+file 2026-12-16: 3862 SEC credit rows
+file 2026-12-17: 2203 SEC credit rows
+4 files read as one set; 31 live CoreWeave prints (cancels/corrections applied across all files; grouped by EXECUTION date)
+2025-10-16 executed: 1 live CoreWeave prints  PROVISIONAL (last file read 2026-12-17; cancels have arrived 3 business days after the trade in these files; no date is labelled final)  (trade date outside the files requested; reported late)
+  2025-10-16T19:37Z id 6892160543000000101 mat 2028-12-20 — no upfront/coupon, skipped ['CAPPED']
+2026-12-11 executed: 1 live CoreWeave prints  PROVISIONAL (last file read 2026-12-17; cancels have arrived 3 business days after the trade in these files; no date is labelled final)  (trade date outside the files requested; reported late)
+  2026-12-11T14:13Z id 6888271208000000201 mat 2031-06-20   2,000,000 cpn 500 upfront  18.61pt ->  1163bp (dirty  1215) NONSTD  [first file 2026-12-14; latest version file 2026-12-14]
+2026-12-14 executed: 7 live CoreWeave prints  PROVISIONAL (last file read 2026-12-17; cancels have arrived 3 business days after the trade in these files; no date is labelled final)
+  2026-12-14T14:56Z id 6888980465000000101 mat 2030-12-20   1,000,000 cpn 500 upfront  17.01pt ->  1146bp (dirty  1202)  CORR [first file 2026-12-14; latest version file 2026-12-14]
+  2026-12-14T15:17Z id 6889023419000000101 mat 2028-12-20  5,000,000+ cpn 500 upfront   6.44pt ->   880bp (dirty   955) CAPPED CORR [first file 2026-12-14; latest version file 2026-12-14]
+  2026-12-14T16:51Z id 6889360090000000101 mat 2028-12-20  5,000,000+ cpn 500 upfront   6.82pt ->   904bp (dirty   980) CAPPED  [first file 2026-12-14; latest version file 2026-12-14]
+  2026-12-14T16:54Z id 6889407586000000101 mat 2028-12-20  5,000,000+ cpn 500 upfront   6.32pt ->   872bp (dirty   947) CAPPED  [first file 2026-12-14; latest version file 2026-12-14]
+  2026-12-14T17:35Z id 6892114989000000101 mat 2030-12-20   1,000,000 cpn 500 upfront  16.82pt ->  1137bp (dirty  1193) NONSTD  [first file 2026-12-14; latest version file 2026-12-14]
+  2026-12-14T17:35Z id 6892114968000000201 mat 2030-12-20   1,000,000 cpn 500 upfront  17.07pt ->  1149bp (dirty  1205) NONSTD  [first file 2026-12-14; latest version file 2026-12-14]
+  2026-12-14T21:23Z id 6893248206000000101 mat 2031-12-20   3,000,000 cpn 500 upfront  21.44pt ->  1242bp (dirty  1297)   [first file 2026-12-14; latest version file 2026-12-14]
+2026-12-15 executed: 7 live CoreWeave prints  PROVISIONAL (last file read 2026-12-17; cancels have arrived 3 business days after the trade in these files; no date is labelled final)
+  2026-12-15T16:55Z id 6914895547000000101 mat 2029-12-20  5,000,000+ cpn 500 upfront  13.56pt ->  1116bp (dirty  1180) CAPPED  [first file 2026-12-15; latest version file 2026-12-15]
+  2026-12-15T17:01Z id 6915006477000000201 mat 2029-12-20  5,000,000+ cpn 500 upfront  13.81pt ->  1129bp (dirty  1193) CAPPED  [first file 2026-12-15; latest version file 2026-12-15]
+  2026-12-15T17:06Z id 6915349406000000101 mat 2031-12-20   3,000,000 cpn 500 upfront  21.06pt ->  1224bp (dirty  1280)   [first file 2026-12-15; latest version file 2026-12-15]
+  2026-12-15T17:06Z id 6920580210000000101 mat 2031-12-20   3,000,000 cpn 500 upfront  21.06pt ->  1224bp (dirty  1280)   [first file 2026-12-15; latest version file 2026-12-15]
+  2026-12-15T17:06Z id 6920610199000000101 mat 2031-12-20   3,000,000 cpn 500 upfront  21.06pt ->  1224bp (dirty  1280)   [first file 2026-12-15; latest version file 2026-12-15]
+  2026-12-15T19:14Z id 6918956964000000101 mat 2031-12-20  5,000,000+ cpn 500 upfront  21.81pt ->  1259bp (dirty  1316) CAPPED  [first file 2026-12-15; latest version file 2026-12-15]
+  2026-12-15T21:31Z id 6920416240000000101 mat 2031-06-20  5,000,000+ cpn 500 upfront  20.18pt ->  1236bp (dirty  1294) CAPPED,NONSTD  [first file 2026-12-15; latest version file 2026-12-15]
+2026-12-16 executed: 10 live CoreWeave prints  PROVISIONAL (last file read 2026-12-17; cancels have arrived 3 business days after the trade in these files; no date is labelled final)
+  2026-12-16T14:50Z id 6940423230000000501 mat 2031-12-20   1,000,000 cpn 500 upfront   5.56pt ->   657bp (dirty   693) PKG  [first file 2026-12-16; latest version file 2026-12-16]
+  2026-12-16T15:30Z id 6940544186000000201 mat 2031-12-20   2,000,000 cpn 500 upfront  21.29pt ->  1235bp (dirty  1292)   [first file 2026-12-16; latest version file 2026-12-16]
+  2026-12-16T15:30Z id 6942715360000000101 mat 2031-12-20   2,000,000 cpn 500 upfront  21.29pt ->  1235bp (dirty  1292)   [first file 2026-12-16; latest version file 2026-12-16]
+  2026-12-16T15:30Z id 6942749324000000101 mat 2031-12-20   2,000,000 cpn 500 upfront  21.29pt ->  1235bp (dirty  1292)   [first file 2026-12-16; latest version file 2026-12-16]
+  2026-12-16T16:59Z id 6941417872000000101 mat 2027-12-20   2,000,000 cpn 500 upfront   1.54pt ->   663bp (dirty   794)   [first file 2026-12-16; latest version file 2026-12-16]
+  2026-12-16T17:22Z id 6942419462000000201 mat 2031-06-20   3,000,000 cpn 500 upfront  20.04pt ->  1230bp (dirty  1288) NONSTD  [first file 2026-12-16; latest version file 2026-12-16]
+  2026-12-16T19:04Z id 6944686633000001101 mat 2031-12-20   1,000,000 cpn 500 upfront   5.60pt ->   658bp (dirty   694) PKG  [first file 2026-12-16; latest version file 2026-12-16]
+  2026-12-16T19:06Z id 6944659876000000201 mat 2027-06-20   2,000,000 cpn 500 upfront   0.21pt ->   542bp (dirty   788)   [first file 2026-12-16; latest version file 2026-12-16]
+  2026-12-16T20:50Z id 6945350451000000201 mat 2031-12-20   2,000,000 cpn 500 upfront  20.17pt ->  1185bp (dirty  1239)   [first file 2026-12-16; latest version file 2026-12-16]
+  2026-12-16T21:41Z id 6945796475000000101 mat 2031-12-20  5,000,000+ cpn 500 upfront  20.67pt ->  1207bp (dirty  1262) CAPPED  [first file 2026-12-16; latest version file 2026-12-16]
+2026-12-17 executed: 5 live CoreWeave prints  PROVISIONAL (last file read 2026-12-17; cancels have arrived 3 business days after the trade in these files; no date is labelled final)
+  2026-12-17T14:36Z id 6963968305000000101 mat 2031-12-20   2,000,000 cpn 500 upfront  19.03pt ->  1135bp (dirty  1188)   [first file 2026-12-17; latest version file 2026-12-17]
+  2026-12-17T15:33Z id 6964508901000000201 mat 2031-12-20  5,000,000+ cpn 500 upfront  18.28pt ->  1104bp (dirty  1156) CAPPED  [first file 2026-12-17; latest version file 2026-12-17]
+  2026-12-17T16:10Z id 6964799769000000301 mat 2031-12-20  5,000,000+ cpn 500 upfront  18.53pt ->  1114bp (dirty  1166) CAPPED  [first file 2026-12-17; latest version file 2026-12-17]
+  2026-12-17T18:43Z id 6968138049000000101 mat 2031-12-20   2,000,000 cpn 500 upfront  18.53pt ->  1114bp (dirty  1166)   [first file 2026-12-17; latest version file 2026-12-17]
+  2026-12-17T20:38Z id 6969123378000000101 mat 2031-12-20   4,000,000 cpn 500 upfront  18.78pt ->  1125bp (dirty  1177)   [first file 2026-12-17; latest version file 2026-12-17]

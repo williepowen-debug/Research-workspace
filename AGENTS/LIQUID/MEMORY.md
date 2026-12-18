@@ -2,7 +2,13 @@
 
 ## Session Notes
 
-### CURRENT SESSION — 2026-12-16 13:46 ET, start 13:30 ET, PROME prome-20e wake on D:L1534 (Tier 1, C6), desktop, Claude Code / Opus 5.5
+### CURRENT SESSION — 2026-12-18 16:09 ET, PROME prome-f62 wake on DOCKET lines 1711 and 1715 (Tier 1, C6), desktop, Claude Code / Opus 5.5
+- **Context:** four boot files read with the bounded reader to eof (root 4 pages, AGENTS 1, USER 3, charter 4). No pull (other desks' work in the tree). Inbox 3 + 18 → 0 + 0 (three cards arrived mid-session). COR-20261216-14 APPLIED, COR-20261217-10 NO-OP.
+- **Delivered:** junk test NOT MET on 12/16 (389) and 12/17 (371), mind-changer MET; 076 NOT MET on W2 as-of 12/09 and W1 as-of 12/14 and 12/16; 069 L1 fired a third cell, then not; 079 NOT ARMED (+10, +9). Oracle swaps 353 [12/17], no 10-Q alarm. STRC $95.08. CSC index exit sized (HY −8 to −19, CCC −60 to −230 on the 1/04 cell); old Brightspeed figures withdrawn. WQ-934 part proposed, nothing encoded. KB-LIQ-187 to -189. Packets: REGINALD, TERRY, WALTER (correction route). → `research/2026-12-18_due-row/NOTE.md`.
+- **Corrections:** the window from W3's 12/03 had a third late cell (W2 as-of 12/16) that my 12/16 list missed. CCC is about 7.1% of HY, not 11%.
+- **Lesson:** check an index weight or a tier share against a fund that tracks that index before publishing a size built on it. Pass every positional argument to my own scripts: `crwv_cds_grade.py` took a date as its cache folder.
+
+### EARLIER SESSION — 2026-12-16 13:46 ET, start 13:30 ET, PROME prome-20e wake on D:L1534 (Tier 1, C6), desktop, Claude Code / Opus 5.5
 - **Context:** four boot files read with the bounded reader to eof (root 4 pages, AGENTS 1, USER 3, charter 4). No pull needed (fetch: ahead, not behind). Inbox 4 + 4 → 0 + 0. COR-20261215-36 and -37 receipted NO-OP.
 - **Delivered:** LIQ-12 resolves NO: the four Standing Repo operations of 12/15 and 12/16 took $0.001B in all (YES needed $10.0B); registered 40%, Brier 0.160. 079 NOT ARMED (+12 [12/15]); 069 12/15 cell L1 FIRED second cell; 076 NOT MET; REKILL 0 of 2 (391). Junk widening fits its usual link to stocks, CCC lags unexplained (KB-LIQ-185; script saved). Oracle 5Y 364 to 376 [12/15], before its 10-Q. Brightspeed interim order ENTERED. → `research/2026-12-16_due-row/NOTE.md`.
 - **Corrections:** 076 window called closed too early on 12/14 (legs are dated by observation; W2 as-of 12/09 and W1 as-of 12/15 were unpublished). PFF is not a bank proxy. LIQ-08's NO branch is dead.
@@ -56,7 +62,7 @@
 
 ### NEXT SESSION
 
-**STATUS §3 is the list.** One wake recommended Fri 12/18 about 16:00 ET: 076 by hand (W2 as-of 12/09; W1 as-of 12/15 from publicreporting.cftc.gov, 15:30 ET) on windows ending 12/14 to 12/16; 069 cells 12/16 and 12/17; DTCC 12/16 and 12/17 files (Oracle after its 10-Q). Then 12/29 for 079 and LIQ-10. Repoint `cftc_tff_rates.py` to publicreporting.cftc.gov (new episode, own read). WQ-864 watch: two lines only. PREDICTIONS.tsv rotation likely now that LIQ-12 is graded (LIQ-04 Kernel-pinned). Prior block: git history of this file.
+**STATUS §3 is the list.** One wake recommended Tue 12/29 after 08:00 ET: 079 and LIQ-10 (12/28 SOFR), 076 by hand (W2 as-of 12/16, W1 prints of the week of 12/21 from publicreporting.cftc.gov), 069 cells 12/18 to 12/28. Then Tue 1/05/2027: first new-basket junk cell, `index_exit.py` on SPHY before and after, LIQ-11. WQ-934: encode only after Will's word on the reconciled wording. Repoint `cftc_tff_rates.py` (new episode, own read). ice.com was a site stop on 12/18. Prior block: git history of this file.
 
 ### EARLIER SESSION — 2026-12-09 11:19 ET (start 11:13 ET), PROME prome-e4 wake on D:L1527 (Tier 1, C6), desktop, Claude Code / Opus 5.5
 

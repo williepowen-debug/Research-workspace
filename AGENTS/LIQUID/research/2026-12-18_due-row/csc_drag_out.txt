@@ -1,0 +1,7 @@
+7 guaranteed lines: weight 12/17 0.304%; contribution to HY 12/15 13.0 bp -> 12/17 13.6 bp (uncapped)
+cap none: CSC spread 5398 | HY exit -19.1 bp | CCC exit -228 bp
+cap 10000: CSC spread 5017 | HY exit -17.7 bp | CCC exit -206 bp
+cap 5000: CSC spread 4102 | HY exit -14.2 bp | CCC exit -155 bp
+cap 3500: CSC spread 3081 | HY exit -10.3 bp | CCC exit -97 bp
+cap 2500: CSC spread 2380 | HY exit -7.6 bp | CCC exit -58 bp
+Brightspeed px 64.63 spread 1941, would-be weight 0.102% (SPHY holds 0.80% of CSC 11.75s): HY -1.6 bp, CCC -9 bp

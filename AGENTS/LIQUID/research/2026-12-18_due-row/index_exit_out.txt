@@ -1,0 +1,22 @@
+CSC HOLDINGS LLC COMPANY GUAR 144A 01/29 11.75   US126307BN62 w 0.0668% px 45.86 ytm 59.9 spread 5517
+CSC HOLDINGS LLC COMPANY GUAR 144A 02/29 6.5     US126307AZ02 w 0.0550% px 44.50 ytm 52.9 spread 4819
+CSC HOLDINGS LLC COMPANY GUAR 144A 11/31 4.5     US126307BH94 w 0.0481% px 44.84 ytm 24.3 spread 1960
+CSC HOLDINGS LLC COMPANY GUAR 144A 05/28 11.25   US126307BM89 w 0.0350% px 50.49 ytm 72.9 spread 6819
+CSC HOLDINGS LLC COMPANY GUAR 144A 12/30 4.125   US126307BB25 w 0.0347% px 45.12 ytm 27.9 spread 2313
+CSC HOLDINGS LLC COMPANY GUAR 144A 02/28 5.375   US126307AS68 w 0.0343% px 51.65 ytm 76.8 spread 7210
+CSC HOLDINGS LLC COMPANY GUAR 144A 02/31 3.375   US126307BF39 w 0.0305% px 45.08 ytm 25.5 spread 2080
+CSC HOLDINGS LLC SR UNSECURED 144A 12/30 4.625   US126307BD80 w 0.0280% px 17.53 ytm 64.0 spread 5922
+CSC HOLDINGS LLC SR UNSECURED 144A 01/30 5.75    US126307BA42 w 0.0257% px 17.31 ytm 84.7 spread 7993
+CSC HOLDINGS LLC SR UNSECURED 144A 04/28 7.5     US126307AY37 w 0.0139% px 18.53 ytm 208.8 spread 20403
+CSC HOLDINGS LLC SR UNSECURED 144A 11/31 5       US126307BK24 w 0.0066% px 18.67 ytm 52.5 spread 4770
+CSC weight in HY 0.379%  weighted spread 5398 bp | contribution 20.4 bp
+HY exit effect as modelled: -19.1 bp
+  if ICE carries these bonds at 1500 bp: -4.3
+  if ICE carries these bonds at 2500 bp: -8.1
+  if ICE carries these bonds at 3500 bp: -11.9
+fitted shares B 0.353 CCC 0.071, max resid 0.64 bp
+SPHY share also in XCCC (Bloomberg CCC, partial): 6.96%
+CCC share of HY 7%: CSC is 5.4% of CCC, CCC exit effect -231 bp (at 2,500: -66)
+CCC share of HY 9%: CSC is 4.2% of CCC, CCC exit effect -178 bp (at 2,500: -50)
+CCC share of HY 11%: CSC is 3.4% of CCC, CCC exit effect -144 bp (at 2,500: -41)
+CCC share of HY 13%: CSC is 2.9% of CCC, CCC exit effect -121 bp (at 2,500: -34)
