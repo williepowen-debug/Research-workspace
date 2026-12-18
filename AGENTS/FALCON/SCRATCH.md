@@ -16,7 +16,7 @@ B 1 / C 14 / D 85 HELD; convergence 43/50; census of losses 8. FAL-08..12 OPEN t
 
 ## NEXT SESSION (dated, future-verifiable)
 1. **Tue 12/22** weekly review; GATE-FALCON-001 grade with TankerMap 12/16 to 12/21; **EXIT_PROTOCOL rewrite (owed)**; facility sweep from 12/17, with the 11/29 Jizan power plant strike; CAS-032 count check; views to 12/22 and 12/23 (KB-727, KB-740).
-2. **12/25** views on the Fujairah transfer area (KB-740). **12/29** Hormuz quote goes stale: one look, then CANNOT-FIRE again if nothing newer.
+2. **12/25** views on the Fujairah transfer area (KB-740) and four Saudi-site views (KB-741). **12/29** Hormuz quote goes stale: one look, then CANNOT-FIRE again if nothing newer.
 3. **12/30** combination review (new themes: gulf-of-oman-transfer-area, bab-selective-passage, iraq-militia-disarmament). **12/31** FAL-08..12 resolve; charter pass. **1/1/2027** PGSA Israeli-port ban starts.
 
 ## OPEN THREADS / WATCHES
