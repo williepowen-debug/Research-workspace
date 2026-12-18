@@ -1,0 +1,19 @@
+                  NAV  Shares Outstanding  Total Net Assets
+Date                                                       
+2026-12-08  65.575959          53552585.0      3.511762e+09
+2026-12-09  65.065957          58952585.0      3.835806e+09
+2026-12-10  63.691756          56102585.0      3.573272e+09
+2026-12-11  62.580792          50552585.0      3.163621e+09
+2026-12-14  61.487129          46002585.0      2.828567e+09
+2026-12-15  60.204368          51102585.0      3.076599e+09
+2026-12-16  60.531033          65302585.0      3.952833e+09
+2026-12-17  61.256569          74652585.0      4.572961e+09
+
+count 2026-12-17: 74,652,585; NAV 61.256569; TNA/(NAV x shares)-1 = -2.92e-09
+one-day +9,350,000 (+14.3%), about $573M at NAV
+expectation 74.0M to 75.4M: INSIDE; under 70M (timing reading wrong): False
+exit test (count < 52.07M AND NAV < 62.58): count leg False, NAV leg True; refill line 54.75M passed by +19.90M
+against 12/14 low +28.65M (+62.3%), 12/09 +15.70M, 12/03 +16.15M; 21 sessions: shares +26.4%, NAV -13.6%
+last count this high: 2025-02-21
+KBE 2026-12-17: 20,602,118 (+400,000, +2.0%)
+three-count change +62.3%, rank 4 of 3765 since 2012

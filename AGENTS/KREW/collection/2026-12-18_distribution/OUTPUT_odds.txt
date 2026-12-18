@@ -1,0 +1,7 @@
+close 61.19 on 2026-12-18, 8 sessions
+ A  published, 60.00: 45.4% (42.6% volatility-matched, 1768 of 3755)
+ C0 dividends added back, 60.00: 44.8% (42.1% volatility-matched, 1768 of 3755)
+ dividend 0.36: ex-date close at or under 60.00 needs a fall of -0.83 before the dividend (-1.36%); B 54.4% (53.2% volatility-matched, 1768 of 3755); C 53.9% (52.5% volatility-matched, 1768 of 3755)
+ dividend 0.41: ex-date close at or under 60.00 needs a fall of -0.78 before the dividend (-1.27%); B 56.0% (54.9% volatility-matched, 1768 of 3755); C 55.5% (54.3% volatility-matched, 1768 of 3755)
+ dividend 0.43: ex-date close at or under 60.00 needs a fall of -0.76 before the dividend (-1.24%); B 56.6% (55.7% volatility-matched, 1768 of 3755); C 56.2% (55.1% volatility-matched, 1768 of 3755)
+ next session alone, D 0.41: close <= 60.00 16.5%; close <= 60.00 even with the dividend added back 8.5%

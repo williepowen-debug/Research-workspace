@@ -1,0 +1,20 @@
+2012 to 2021      any rise              n=1094  KRE up 73%  KRE beat SPY 63%  mean KRE +0.78%  mean KRE-SPY +0.42
+2012 to 2021      rise of 5 bp or more  n= 346  KRE up 79%  KRE beat SPY 73%  mean KRE +1.21%  mean KRE-SPY +0.76
+2022 to now       any rise              n= 604  KRE up 46%  KRE beat SPY 50%  mean KRE +0.01%  mean KRE-SPY +0.04
+2022 to now       rise of 5 bp or more  n= 288  KRE up 42%  KRE beat SPY 48%  mean KRE -0.11%  mean KRE-SPY -0.01
+2026              any rise              n= 118  KRE up 40%  KRE beat SPY 43%  mean KRE -0.23%  mean KRE-SPY -0.12
+2026              rise of 5 bp or more  n=  42  KRE up 38%  KRE beat SPY 43%  mean KRE -0.34%  mean KRE-SPY -0.04
+since 2026-09-01  any rise              n=  36  KRE up 36%  KRE beat SPY 25%  mean KRE -0.39%  mean KRE-SPY -0.49
+since 2026-09-01  rise of 5 bp or more  n=  14  KRE up 50%  KRE beat SPY 21%  mean KRE -0.12%  mean KRE-SPY -0.44
+
+Days since the view was written (12/02) with the 10-year up:
+             kre   spy   dy   rel
+2026-12-02 -0.64 -0.03  1.0 -0.61
+2026-12-03 -2.09  0.04  1.0 -2.13
+2026-12-10 -2.15 -2.93  1.0  0.78
+2026-12-16  0.50  1.10  6.0 -0.60
+2026-12-17  1.30  3.29  9.0 -1.98
+
+Since 2022, any 11 sessions in a row (sessions elapsed, 12/03 to the last row) held 2 or more days with both the 10-year and KRE up: 73% of 1226 windows (overlapping); mean count 2.4
+
+Since 2022, any 20 sessions in a row (the whole span, 12/03 to 12/31) held 2 or more days with both the 10-year and KRE up: 97% of 1217 windows (overlapping); mean count 4.4

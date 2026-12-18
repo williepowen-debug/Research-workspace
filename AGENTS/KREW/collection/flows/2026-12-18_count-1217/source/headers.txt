@@ -1,0 +1,13 @@
+HTTP/2 200 
+last-modified: Fri, 18 Dec 2026 05:57:29 GMT
+navhist-us-en-kre.xlsx http 200 bytes 250630
+HTTP/2 200 
+last-modified: Fri, 18 Dec 2026 05:59:05 GMT
+navhist-us-en-kbe.xlsx http 200 bytes 253425
+HTTP/2 200 
+last-modified: Fri, 18 Dec 2026 13:42:37 GMT
+holdings-daily-us-en-kre.xlsx http 200 bytes 29935
+6b9b9d27fa82c24f3b6c4822d850a31ebf0b1fa08e56ad4c32f4c127d770d5c0  AGENTS/KREW/collection/flows/2026-12-18_count-1217/source/holdings-daily-kre.xlsx
+68b4a378871dc41fc7f172c67fa504670ff236fcca6901858aa380bc02b44668  AGENTS/KREW/collection/flows/2026-12-18_count-1217/source/kbe_navhist.xlsx
+4229fafa232cd245216fec5809e4a0d6935656319bae14a8ce7ed5ec44c3eced  AGENTS/KREW/collection/flows/2026-12-18_count-1217/source/kre_navhist.xlsx
+Fri Dec 18 16:01:40 EST 2026

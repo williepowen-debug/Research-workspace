@@ -1,0 +1,16 @@
+last three sessions:
+             KRE   KBE  KBWB   IWM   SPY
+Date                                    
+2026-12-16  0.50  0.66  1.14  0.77  1.10
+2026-12-17  1.30  1.44  2.67  2.47  3.29
+2026-12-18 -0.23  0.18  0.98  0.71  1.16
+KRE minus KBWB, 1 session(s): -1.21 points, rank 84 of 3763 from the worst (2.2% worse)
+KRE minus KBWB, 3 session(s): -3.22 points, rank 11 of 3761 from the worst (0.3% worse)
+KRE minus SPY, 1 session(s): -1.39 points, rank 385 of 3763 from the worst (10.2% worse)
+KRE minus SPY, 3 session(s): -3.98 points, rank 128 of 3761 from the worst (3.4% worse)
+KRE minus IWM, 1 session(s): -0.94 points, rank 533 of 3763 from the worst (14.1% worse)
+KRE minus IWM, 3 session(s): -2.37 points, rank 267 of 3761 from the worst (7.1% worse)
+three-session lags as bad or worse: {'2020-03-24': -4.04, '2023-04-18': -3.84, '2023-05-04': -3.52, '2024-01-31': -4.01, '2024-02-01': -6.4, '2024-02-02': -5.25, '2025-07-25': -3.6, '2025-10-16': -3.96, '2025-10-17': -4.11, '2026-06-17': -3.79, '2026-12-18': -3.22}
+KBWB up 0.9% or more: 950 days; KRE down on 13 of them
+quarterly third Fridays before today: 58; KRE minus KBWB mean -0.06, KRE behind on 29; all days mean -0.01, behind on 52%
+Decembers: {'2012-12-21': np.float64(0.37), '2013-12-20': np.float64(0.85), '2014-12-19': np.float64(-0.64), '2015-12-18': np.float64(1.06), '2016-12-16': np.float64(-0.14), '2017-12-15': np.float64(0.89), '2018-12-21': np.float64(0.27), '2019-12-20': np.float64(0.18), '2020-12-18': np.float64(-0.4), '2021-12-17': np.float64(0.39), '2022-12-16': np.float64(-0.03), '2023-12-15': np.float64(-0.79), '2024-12-20': np.float64(-0.25), '2025-12-19': np.float64(-1.49)}

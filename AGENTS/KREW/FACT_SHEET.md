@@ -50,7 +50,7 @@
 ## Current view and what would change it
 - **Current view and odds: not kept here.** They live in `INSTRUMENT_VIEW.md` and `THESIS.md` (no figures restated here, they go stale). The 12/02 range and odds that stood here: `git log -p -- AGENTS/KREW/FACT_SHEET.md`.
 - **12/03, intraday, not settled:** $66.50 at 09:38 ET (−2.85%), under that support, on a day the 10-year yield fell. SPY was −0.54% and KBWB −1.82%. That is the opposite of the rates-first pattern, and its cause is UNKNOWN. The view is graded again at the close.
-- **What would change it:** KRE rising on yield-up days more than once; the share count falling again together with price and KBWB; the KRE–KBWB correlation back under 0.75.
+- **What would change it:** kept in `THESIS.md` § 3, not here. The condition "KRE rising on yield-up days more than once" that stood here was MET on 12/18 (FRED) and is retired (RC-11).
 - **The other desks:** REGINALD reads banks as contained, with its KRE-under-$60 trigger un-fired (12/02). HENRY's $65 / $62 / $60 bands are not fired (12/02).
 
 ## Limits of the data

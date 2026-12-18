@@ -1,33 +1,33 @@
 # KRE — instrument view for TERRY
 
-**View dated 2026-12-17 16:34 ET (`date`), after the 12/17 close; odds THESIS v16, ⚠️ SUSPENDED.** Prior view: `git log -p -- AGENTS/KREW/INSTRUMENT_VIEW.md`. Reasoning: `STATUS.md` § Current judgment.
+**View dated 2026-12-18 16:32 ET (`date`), after the 12/18 close; THESIS v17, odds ⚠️ SUSPENDED.** It replaces the v16 view, which **ended as written** today: FRED confirmed a second day on which KRE rose with the 10-year yield. Prior view: `git log -p -- AGENTS/KREW/INSTRUMENT_VIEW.md`.
 
-**Page line (UNSCORED, dated 2026-12-17):** KRE closed $61.33 on 12/17 (+1.30%), a second up day, but far behind the S&P 500 fund (+3.29%) and big banks (+2.67%). Base-rate odds through 12/31 (THESIS v16): a close at or under $60 45% (was 65%), back at or above $68.32 3%. Suspended: REGINALD's Huntington event of 12/15 still stands and these odds do not cover it.
+**Page line (UNSCORED, dated 2026-12-18):** KRE closed $61.19 on 12/18 (−0.23%) on a day the S&P 500 fund rose 1.15% and big banks 0.98%. Base-rate odds through 12/31 (THESIS v17): a close at or under $60 45% (about 56% once Monday's dividend is allowed for), back at or above $68.32 2%. Suspended: REGINALD's Huntington event of 12/15 still stands and these odds do not cover it.
 
-**What the evidence implies for KRE:** no directional edge beyond the base rate. The odds fell because price moved away from $60, not because of new evidence. KRE rose with the market and lagged it; REGINALD finds that lag normal for KRE's usual sensitivities. ⚠️ **The odds are suspended by KREW's own rule** (an event named by REGINALD; no size test); REGINALD calls it weak and Huntington-only.
+**What the evidence implies for KRE: no direction.** The view is KRE's ordinary range around the last price. "Yields up, KRE down" is withdrawn as a daily rule. KRE keeps lagging: 3.2 points behind big banks in three sessions, among the 11 worst such stretches since 2012. That is a description, not a signal.
 
-**Horizon:** through Thu 2026-12-31 (9 sessions from the 12/17 close).
+**Horizon:** through Thu 2026-12-31 (8 sessions from the 12/18 close).
 
-**Odds basis:** `THESIS.md` § 2; `collection/odds/RESULT_2026-12-17.txt`: 44.1% (volatility-matched 41.2%) and 3.0% (1.1%). No test moves either. Not calibrated. **The 45% leaves out the 12/21 dividend; with about $0.41 off it is about 54%.** REGINALD's read, dividend included, is about 55%, from the same KRE history: not independent confirmation.
+**Odds basis:** `THESIS.md` § 2; `collection/odds/RESULT_2026-12-18.txt`: 45.4% (volatility-matched 42.6%) and 2.4% (0.8%). No test moves either. Not calibrated. REGINALD's read, dividend included, is about 60%, from the same KRE history: not independent confirmation.
 
-**Levels that matter (descriptive; none is a gate or a trigger):**
+**Levels (descriptive; none is a gate or a trigger):**
 
 | Level | What | Date and basis | Frozen or tracked |
 |---|---|---|---|
-| $61.33 | last close | 12/17 regular-session close, Yahoo | tracked |
-| $61.76 / $60.87 | 12/17 session high / low | Yahoo daily bar | frozen |
-| $60.00 | `REG-T-01` and HENRY's band: UNDER $60; KREW's KRW-02: AT OR UNDER | $1.33 away; none reached | REGINALD's, HENRY's |
+| $61.19 | last close | 12/18 regular session, Yahoo | tracked |
+| $62.00 / $61.16 | 12/18 session high / low | Yahoo daily bar | frozen |
+| $60.00 | `REG-T-01` and HENRY's band: UNDER $60; KREW's KRW-02: AT OR UNDER | $1.19 away; none reached | REGINALD's, HENRY's |
 | $60.24 | the lowest close of the fall | 12/15 close, Yahoo | frozen |
-| $66.20 / $69.41 / $70.80 | 20 / 50 / 200-day average | 12/17 close, KREW's routine | tracked |
-| $60.60 to $62.06 | one-day range for 12/18 (20-day volatility) | written 12/17 16:30 ET; this band held 2 of 7 closes | descriptive |
-| 65.30M | shares outstanding | State Street, 12/16 count, the newest | tracked |
+| $65.80 / $69.24 / $70.78 | 20 / 50 / 200-day average | 12/18 close, KREW's routine | tracked |
+| $60.47 to $61.91 | one-day range for 12/21 (20-day volatility), dividend not allowed for | written 12/18 16:30 ET; this band held 3 of 8 closes | descriptive |
+| 74.65M | shares outstanding | State Street, 12/17 count | tracked |
 
 Dealer positioning: none (HENRY's). Implied volatility: not read (VIOLET's).
 
-**What would invalidate the view:** KRE rising on yield-up days more than once: **one case confirmed (12/16, FRED), a second waiting on FRED (12/17: KRE up, 10-year +9 bp on Treasury's table). Expect it confirmed Fri 12/18; this view then ends as written. Do not rely on "yields up, KRE down" now.** An event named by REGINALD or LIQUID while banks keep falling: MET by the letter 12/15 (Huntington; weak). Shares falling with price and KBWB without refilling: no (refilled at the 12/16 count). KRE–KBWB correlation under 0.75: no (0.894).
+**Ex-dividend Mon 12/21** (about $0.41, not declared). Closes are unadjusted. If the close plus the dividend is above $60.00, a close at or under $60 is the dividend alone and changes nothing here.
 
-**Ex-dividend Mon 12/21** (amount not declared). Closes are unadjusted, so the dividend alone could carry a close under $60. A possible second ex-date: 12/31.
+**What would change the view:** a test that passes KREW's standard and points one way; REGINALD or LIQUID naming trouble while banks keep falling (Huntington, 12/15: met by the letter, weak); shares falling with price and KBWB without refilling (no: +9.35M); KRE–KBWB correlation under 0.75 (no: 0.902).
 
-**What remains unknown:** why banks fell; who created 14.2M shares on 12/15's orders; the 12/18 rebalance names.
+**What remains unknown:** why banks fell from 11/27; why KRE lags big banks now; who created 28.65M shares in three counts.
 
-**Boundary:** `REG-T-01`, T1 and T3 use KRE but are REGINALD's bank-transmission tests; this page moves none of them.
+**Boundary:** `REG-T-01`, T1 and T3 use KRE but are REGINALD's tests; this page moves none of them.
