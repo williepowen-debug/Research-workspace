@@ -1,0 +1,42 @@
+[
+ {
+  "file": "shfe_weekly_1218.html",
+  "url": "https://www.shfe.cn/data/tradedata/future/stockdata/weeklystock_20261218/EN/all.html",
+  "client": "research-bot/1.0",
+  "requested": "2026-12-18T17:05:08-05:00",
+  "status": 200,
+  "bytes": 312949
+ },
+ {
+  "file": "mysteel_smelters.html",
+  "url": "https://www.mysteel.net/analysis/5153249-daily-chinese-copper-smelters-call-for-output-cuts-and-capacity-controls",
+  "client": "research-bot/1.0",
+  "requested": "2026-12-18T17:05:08-05:00",
+  "status": 200,
+  "bytes": 1094768
+ },
+ {
+  "file": "scrapmonster_smelters.html",
+  "url": "https://www.scrapmonster.com/news/copper/chinese-copper-smelters-eye-10-output-cuts-2026-12-15/100716",
+  "client": "research-bot/1.0",
+  "requested": "2026-12-18T17:05:08-05:00",
+  "status": 200,
+  "bytes": 102841
+ },
+ {
+  "file": "deepdive_smelters.html",
+  "url": "https://thedeepdive.ca/chinas-top-copper-smelters-renew-pledge-to-cut-output-by-10/",
+  "client": "research-bot/1.0",
+  "requested": "2026-12-18T17:05:08-05:00",
+  "status": 200,
+  "bytes": 307586
+ },
+ {
+  "file": "mining_com_copper.html",
+  "url": "https://www.mining.com/commodity/copper/",
+  "client": "browser-style",
+  "requested": "2026-12-18T17:05:08-05:00",
+  "status": 200,
+  "bytes": 137942
+ }
+]

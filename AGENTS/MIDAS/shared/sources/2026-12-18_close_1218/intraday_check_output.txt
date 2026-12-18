@@ -1,0 +1,16 @@
+read 2026-12-18T17:04:26-05:00
+HGH27.CMX 2026-12-14 settle window [5.3105, 5.307, 5.31] | last before 17:00 5.2995 | daily bar now 5.3085
+HGH27.CMX 2026-12-15 settle window [5.3145, 5.3165, 5.322] | last before 17:00 5.3125 | daily bar now 5.3155
+HGH27.CMX 2026-12-16 settle window [5.2955, 5.2915, 5.293] | last before 17:00 5.337 | daily bar now 5.293
+HGH27.CMX 2026-12-17 settle window [5.485, 5.479, 5.482] | last before 17:00 5.487 | daily bar now 5.481
+HGH27.CMX 2026-12-18 settle window [5.4515, 5.447, 5.4535] | last before 17:00 5.4685 | daily bar now 5.4685
+GCG27.CMX 2026-12-14 settle window [3690.6, 3689.3, 3688.8] | last before 17:00 3686.5 | daily bar now 3689.6
+GCG27.CMX 2026-12-15 settle window [3739.8, 3737.6, 3737.4] | last before 17:00 3724.9 | daily bar now 3738.1
+GCG27.CMX 2026-12-16 settle window [3638.7, 3638.7, 3639.8] | last before 17:00 3676.5 | daily bar now 3638.8
+GCG27.CMX 2026-12-17 settle window [3736.4, 3732.5, 3728.3] | last before 17:00 3714.2 | daily bar now 3734.6
+GCG27.CMX 2026-12-18 settle window [3677.4, 3677.7, 3678.4] | last before 17:00 3675.8 | daily bar now 3675.8
+SIH27.CMX 2026-12-14 settle window [42.135, 42.115, 42.095] | last before 17:00 42.03 | daily bar now 42.119
+SIH27.CMX 2026-12-15 settle window [43.355, 43.355, 43.33] | last before 17:00 42.955 | daily bar now 43.334
+SIH27.CMX 2026-12-16 settle window [41.765, 41.765, 41.775] | last before 17:00 42.55 | daily bar now 41.768
+SIH27.CMX 2026-12-17 settle window [43.735, 43.725, 43.775] | last before 17:00 43.61 | daily bar now 43.722
+SIH27.CMX 2026-12-18 settle window [43.135, 43.14, 43.145] | last before 17:00 43.135 | daily bar now 43.135

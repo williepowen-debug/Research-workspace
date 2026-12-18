@@ -104,3 +104,7 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-16T14:29:48-05:00	SIG-W-20261215-031	acted	INBOX_WALTER	Row 1 RBA gold sale read at the RBA speech (PRIMARY); logged combo:official-gold-bid (KB-MIDAS-347). Other rows are other desks. No score moved.
 2026-12-16T14:29:48-05:00	SIG-W-20261216-007	noted	INBOX_WALTER	Row 8: Korea buying, Kazakhstan and Australia selling, logged combo:official-gold-bid (KB-MIDAS-347). The 11:36 ET gold quote is intraday and is not a close. No score moved.
 2026-12-16T14:29:48-05:00	SIG-W-20261216-013	noted	INBOX_WALTER	Row 4 BofA survey, gold undervalued net 33%: logged combo:gold-holder-retreat (KB-MIDAS-351). No score moved.
+2026-12-18T17:09:07-05:00	SIG-W-20261217-005	noted	INBOX_WALTER	Midday 12/17 copper $5.483 was intraday; the 12/17 close graded ORANGE, I1 2 (KB-MIDAS-357). No score moved.
+2026-12-18T17:09:07-05:00	SIG-W-20261217-013	noted	INBOX_WALTER	Row 12 Northam process, title only: logged combo:pgm-supply-loss (KB-MIDAS-363). No score moved.
+2026-12-18T17:09:07-05:00	SIG-W-20261218-001	info-only	INBOX_WALTER	BOJ 1.50%: no effect on any metals rule; context in KB-MIDAS-364. No score moved.
+2026-12-18T17:09:07-05:00	SIG-W-20261218-009	noted	INBOX_WALTER	Row 18 Mimosa half-stake $220M, title only, not confirmed by two searches: logged combo:pgm-supply-loss (KB-MIDAS-363). No score moved.

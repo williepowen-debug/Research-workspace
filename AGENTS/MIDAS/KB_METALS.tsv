@@ -353,3 +353,12 @@ KB-MIDAS-352	copper	First copper close under WQ-918 B: red, score 3.
 KB-MIDAS-353	gold	Dollar line of the October gold letter fired.
 KB-MIDAS-354	gold	12/16 gold class, interim rail, no haven bid.
 KB-MIDAS-355	gold,silver,platinum,palladium	Off-schedule CFTC positioning file dated 12/14, not consumed.
+KB-MIDAS-356	gold	12/18 rail not met by $0.41; hold on.
+KB-MIDAS-357	copper	12/17 orange (2), 12/18 red (3).
+KB-MIDAS-358	gold,silver,copper	12/16 day changes corrected; vendor bar is last trade, then settlement window.
+KB-MIDAS-359	gold,silver,platinum,palladium	CFTC twice weekly; 12/14 and 12/16 positioning; MIDAS-23 date gone.
+KB-MIDAS-360	gold	Trust 1,024.96 t; 12/16 and 12/17 day classes.
+KB-MIDAS-361	gold,silver,platinum,palladium,copper	12/18 fund bands, ratio and contract-map review.
+KB-MIDAS-362	copper	Copper stock location at the SHFE primary; smelter cut proposal.
+KB-MIDAS-363	platinum,palladium	Northam sale process and Mimosa stake, titles only.
+KB-MIDAS-364	gold,copper	BOJ hike, wire drivers for gold and copper.
