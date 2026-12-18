@@ -1,9 +1,16 @@
 # OSPREY STATUS
-**Last Updated:** 2026-12-17 (Thu) 13:08 ET (from `date`): osprey-wake-8fb, PROME prome-8fb (D:L1614, D:L914). **Marks unchanged: 5 / 4 / ⚪1. C1 leg A graded NOT MET: Ryazan struck overnight 12/16–17; earliest is now 12/31.**
-**Evidence:** KB-OSPREY-398…404 · `STRIKES.tsv` +3 rows (Nikolskoye, Perm, Ryazan; only Ryazan counted) · feed 12/17 22/22 dispositioned · mark stays 12/06 BOUNDED · inbox 4 + WALTER 8 → 0 (board_log).
+**Last Updated:** 2026-12-18 (Fri) 15:50 ET (from `date`): osprey-1218, PROME prome-f62 (D:L1037). **Marks unchanged: 5 / 4 / ⚪1. OSP-11 FAILED (25%). GATE-OSPREY-001 owner-graded: no new leg fired; next review Mon 2027-01-18.**
+**Evidence:** KB-OSPREY-405…408 · `STRIKES.tsv` +1 row (Samsun pair 12/12, excluded) · feed 12/18 14/14 dispositioned · mark 12/06 → 12/13 BOUNDED · inbox empty, WALTER lane empty.
 **History:** the whole STATUS as of 12/13, every earlier ACTIVE block and pointer included → `archive/STATUS_ROTATED_2026-12-17.md` (verbatim, crc in its banner).
 
-## ACTIVE — 12/17 DUE-ROW WAKE (no mark, band, gate, level or letter moved)
+## ACTIVE — 12/18 DUE-ROW WAKE (no mark, band, gate, level or letter moved)
+1. **OSP-11 FAILED at 25%, Brier 0.0625 (KB-405).** No Bloomberg 4-week print below 3.50 for periods ending 11/8 to 12/13. Read at a page, M bpd: 3.9 · 3.92 · 3.8 · 3.96 · 3.83. **Correction:** 12/17 said all six were read; the first (3.63 to 11/8) was a headline relay only. Five of six read, the rule needs four; the grade is the same either way.
+2. **GATE-OSPREY-001 (KB-406), observation date 12/18: LIVE.** (a) mooring damage NOT FIRED (none reported; no assessment read) · (b) FIRED 7/24, stays fired · (c) Tengiz force majeure NOT FIRED (search-not-found). No Channel-2 upgrade, no BRENT route. CPC exports fell 26% in November to 1.25 M bpd on storms (Reuters 12/15): not a leg.
+3. **Palaemon 7–13 Dec read (KB-407): no tanker struck; the C3 kill stands.**
+4. **12/18 (KB-408):** tanker ORIS SOFI hit off Romania is EXCLUDED from C3 (bound for Ukraine, blamed on Russia). Crimean Bridge rail arch hit; no oil asset. No strike on a Russian oil site found for 12/18; news coverage only.
+5. **Ryazan and Perm: not re-read today; due ~12/22 (D:L1731).** Nothing new on either was found in passing.
+
+## 12/17 DUE-ROW WAKE (no mark, band, gate, level or letter moved)
 1. **Nikolskoye 12/14 rowed first (KB-398):** pump-station class, inland, C2 companion watch. It resets nothing and is not refinery class, so leg A's date was unaffected by it.
 2. **C1 leg A (D:L914): NOT MET (KB-400).** Anchor `RU-20261203-TANECO` → **`RU-20261217-RYAZAN`**; 0/14, earliest **2026-12-31**. General Staff names units AVT-1 and AVT-4; the governor confirms a fire at "an industrial facility" and names no plant. ⚠️ **Identity is the weak point:** a railway substation was hit the same night and no independent source places the hit inside the refinery. Counted on the TANECO 12/03 and Ryazan 11/05 precedents; **counting favours this desk** (14/14 → 0/14). If it falls, leg A reads MET at 12/17. **C1 stays 5 either way: leg B NOT MET** (S&P above 60% offline at end-November, line under 40% on two prints).
 3. **Perm refinery 12/14: rowed, NOT counted (KB-399).** One chain (General Staff, 12/17); the governor reported only minor damage to homes.
@@ -15,9 +22,9 @@
 ## THREE-CHANNEL DASHBOARD
 | Channel | Score | Mark state | Current evidence / upgrade test | Clock / downgrade test |
 |---|---:|---|---|---|
-| Refineries/products | **5** | **UPGRADED 9/29 on Will's word (WQ-276)**. Caveats: (a) first basis was end-Aug data, (b) the Moscow read weakens the ban mechanism, (c) the 9/28 data decree. | Newest counted rows: Slavyansk ECO 11/26, Novoshakhtinsk 11/28, TANECO 12/03, **Ryazan 12/17**. NOT counted: Nizhnekamsk 11/15 and 11/29 (identity), Tyumen 12/07 (attempt), Perm 12/14 (one chain), Ust-Luga Novatek (condensate, one chain; KB-243). ⛔ **CAPACITY, NOT BARRELS.** Earlier rows → `STRIKES.tsv`. | Kill 0/30 from Ryazan 12/17. **5→4 (§1b): leg A 0/14, earliest 12/31; leg B readable, NOT MET** (S&P >60%, KB-360). L914 NOT MET 12/17 (KB-400), 11/27 (KB-314); L814 11/2 (KB-244). |
-| Crude-export terminals | **4 — STEPPED DOWN 11/25** (WQ-835 A, KB-369); was 5 RE-ARMED 10/18 | **LIVE**. 4→3 needs Bloomberg 4-wk ≥ 4.1 on two prints + 14 days with no in-geography row (rows question for 4→3 unruled). | **`RU-20261211-UST-LUGA-PORT`**, governor-confirmed port fire; section per General Staff only = Novatek. **C2 ANCHOR, RULED WQ-894 A (KB-392).** Prior: Ust-Luga 11/11 (WQ-669 A), St Petersburg PNT 10/18, Novorossiysk 9/9. Bloomberg 4-wk: 3.63 to 11/8 · 3.9 · 3.92 · 3.8 · 3.96 to 12/06 · **3.83 to 12/13**. L666 Azov 10/10 closed unresolved, void-on-backfill (KB-219). | **6/30 from Ust-Luga 12/11 (at 12/17); earliest stand-down 2027-01-10**, after a fresh mechanism-level sweep (HAW-15). Counted = a strike occurred; export impairment not measured. Temryuk 12/04 NOT ESTABLISHED, void-on-backfill (KB-378). 4→3's 14 days: earliest 12/25. |
-| Shadow-fleet tankers | **⚪1 KILLED 11/27** (was 3) | **DORMANT-ARMED**, limb 1 only; limb 2 NOT MEASURED (KB-317) | Letter (9/19): merchant tanker, Ukraine-side, in geography. **AFRAMAX RIO 10/6** is the newest qualifying row. Excluded since: GAS HUSKY 11/17, Sparta II 11/21, AMBAL 11/21, Tuapse ro-ro 12/06, AGORA bulk 12/07. Unresolved: Azov vessels 12/02 (hull type). | **72/21 from RIO 10/6 (at 12/17).** **Re-arms at 3** on the next qualifying tanker strike (§1); clause (d) or a backfilled in-window tanker voids the kill. Maritime 12/07–12/17 is news-only. |
+| Refineries/products | **5** | **UPGRADED 9/29 on Will's word (WQ-276)**. Caveats: (a) first basis was end-Aug data, (b) the Moscow read weakens the ban mechanism, (c) the 9/28 data decree. | Newest counted rows: Slavyansk ECO 11/26, Novoshakhtinsk 11/28, TANECO 12/03, **Ryazan 12/17**. NOT counted: Nizhnekamsk 11/15 and 11/29 (identity), Tyumen 12/07 (attempt), Perm 12/14 (one chain), Ust-Luga Novatek (condensate, one chain; KB-243). ⛔ **CAPACITY, NOT BARRELS.** Earlier rows → `STRIKES.tsv`. | Kill 0/30 from Ryazan 12/17. **5→4 (§1b): leg A 1/14 at 12/18, earliest 12/31; leg B readable, NOT MET** (S&P >60%, KB-360). L914 NOT MET 12/17 (KB-400), 11/27 (KB-314); L814 11/2 (KB-244). |
+| Crude-export terminals | **4 — STEPPED DOWN 11/25** (WQ-835 A, KB-369); was 5 RE-ARMED 10/18 | **LIVE**. 4→3 needs Bloomberg 4-wk ≥ 4.1 on two prints + 14 days with no in-geography row (rows question for 4→3 unruled). | **`RU-20261211-UST-LUGA-PORT`**, governor-confirmed port fire; section per General Staff only = Novatek. **C2 ANCHOR, RULED WQ-894 A (KB-392).** Prior: Ust-Luga 11/11 (WQ-669 A), St Petersburg PNT 10/18, Novorossiysk 9/9. Bloomberg 4-wk: 3.63 to 11/8 · 3.9 · 3.92 · 3.8 · 3.96 to 12/06 · **3.83 to 12/13**. L666 Azov 10/10 closed unresolved, void-on-backfill (KB-219). | **7/30 from Ust-Luga 12/11 (at 12/18); earliest stand-down 2027-01-10**, after a fresh mechanism-level sweep (HAW-15). Counted = a strike occurred; export impairment not measured. Temryuk 12/04 NOT ESTABLISHED, void-on-backfill (KB-378). 4→3's 14 days: earliest 12/25. |
+| Shadow-fleet tankers | **⚪1 KILLED 11/27** (was 3) | **DORMANT-ARMED**, limb 1 only; limb 2 NOT MEASURED (KB-317) | Letter (9/19): merchant tanker, Ukraine-side, in geography. **AFRAMAX RIO 10/6** is the newest qualifying row. Excluded since: GAS HUSKY 11/17, Sparta II 11/21, AMBAL 11/21, Tuapse ro-ro 12/06, AGORA bulk 12/07, Samsun pair 12/12, ORIS SOFI 12/18. Unresolved: Azov vessels 12/02 (hull type). | **73/21 from RIO 10/6 (at 12/18).** **Re-arms at 3** on the next qualifying tanker strike (§1); clause (d) or a backfilled in-window tanker voids the kill. Palaemon read through 12/13; 12/14–12/18 is news-only. |
 
 **⛔ C2 COMPANION WATCH (out of geography, resets nothing):**
 - **`RU-20261214-TAMBOV-NIKOLSKOYE-LPDS`** (second hit on this Druzhba station; flow effect unknown; KB-398).
@@ -43,24 +50,24 @@
 - **Crude export:** Bloomberg 4-wk **3.83 M bpd to 12/13** (KB-402). IEA 12/11: Russian output 8.06 M bpd in November, −760 kb/d m/m (KB-386). Exports up and production down move opposite; carry both. Storage, Urals, prices, cracks **BRENT-owned**. OWED-33 unanswered.
 
 ## Predictions
-**Scoreboard 5 CONFIRMED / 4 FAILED / 5 OPEN. None due 12/17.** Resolved history → `thesis/PREDICTIONS.tsv` and its archive.
-- **OSP-11** (a Bloomberg 4-wk print under 3.50, 25%): grades Fri 12/18. All six window prints are now read; not graded early.
+**Scoreboard 5 CONFIRMED / 5 FAILED / 4 OPEN.** Resolved history → `thesis/PREDICTIONS.tsv` and its archive.
+- **OSP-11 FAILED 12/18** at 25% (KB-405).
 - **OSP-09** (a 14-day refinery gap by 12/31, 30%), grade ≥ 2027-01-04: ⚠️ turns on whether Ryazan 12/17 (and Perm 12/14) count. Not counted ⇒ the 12/03–12/17 run could confirm it. Counted ⇒ only a clean 12/18–12/31 can.
 - **OSP-10** (November runs under 4.5, 90%) and **OSP-13** (November 3.00–3.79, 55%): wait on the named November print. **OSP-14** (December under 3.50, 70%): Reuters' half-month ~3.3 fits it and does not resolve it. No re-mark.
 
 ## OWED REGISTER — every live obligation, dated
-*(READ_CAP rule 18 census, 12/17: every dated row carried or closed by name. CLOSED this rotation and kept verbatim in the archive: OWED-34; the ✅ rows of 11/27, 11/30, 12/09, 12/11 ×2, 12/12 ×2, 12/13; rows 1, 8·32, 33·39. CLOSED 12/17: Ust-Luga +5d re-read (KB-403), C1 leg A 12/17 (KB-400). 0 dropped.)*
+*(CLOSED 12/18: OSP-11 and gate review row (KB-405, KB-406); Palaemon 7–13 Dec (KB-407). READ_CAP rule 18 census, 12/17: every dated row carried or closed by name. CLOSED this rotation and kept verbatim in the archive: OWED-34; the ✅ rows of 11/27, 11/30, 12/09, 12/11 ×2, 12/12 ×2, 12/13; rows 1, 8·32, 33·39. CLOSED 12/17: Ust-Luga +5d re-read (KB-403), C1 leg A 12/17 (KB-400). 0 dropped.)*
 
 **⏱ DATED — WHAT LANDS WHEN:**
 
 | Date | Item | Owner / state |
 |---|---|---|
-| **Fri 12/18** | **OSP-11 grade; GATE-OSPREY-001 owner review** (D:L1037) | Mine; one wake covers both. |
 | **~12/22** | **+5d re-reads: Ryazan 12/17 (which site burned; units; halt) and Perm 12/14 (second chain)** | Mine. Decides the leg A anchor and bears on OSP-09. |
-| **when published** | **Palaemon 7–13 Dec** (not found 12/17): advances the mark; a qualifying tanker re-arms C3 | Mine. |
+| **~12/21–22** | **Palaemon 14–20 Dec**: advances the mark; a qualifying tanker re-arms C3 | Mine. |
 | **12/24–26 · 12/31–1/2 · 1/6–8** | **Truce windows (KB-404):** strikes dated inside a window; a text naming refineries or ports | Mine. |
 | **by 12/27** | **§5 EXIT RULES re-read; combination review** | Mine. |
 | **12/31** | **C1 leg A earliest (14/14 from Ryazan 12/17); leg B must also be met** | Mine to grade; D:L914 date is PROME's. |
+| **Mon 2027-01-18** | **GATE-OSPREY-001 owner review** (KB-406), sooner on any CPC terminal strike or mooring incident | Mine; PROME mirrors. |
 | **2027-01-10** | **C2 kill grade, earliest** (30/30 from 12/11), after a fresh mechanism-level sweep; holiday-truce windows fall inside it (KB-393) | Mine. |
 | **~11/8–11/10** | **+5d re-reads: YANOS 11/3 (halt, units), Ryazan 11/5 (CDU-6, damage)** · Afipsky ~11/11 | Mine. |
 | **after October print** | **OWED-52: re-derive the band** on the October full-month runs print, again on the first November read, then present to Will via PROME. **11/29: no full-month October print found** (Kpler projection ~4.3 only, KB-253); OWED-42 and OWED-50 are reconciled in the same pass, before any band move | Mine; band Will-gated. |
@@ -84,11 +91,11 @@
 | **51** | **MIDSTREAM backfill** | **9/29** | **PASS 2 10/29 PM (KB-239): +5 rows (Kaleykino 2/24, Tikhoretsk ×3, Starolikeevo); Palkino ≠ Yaroslavl-3; Unecha 2026 none found. Remaining: Sept upstream queries (Caspian platforms, CPC pumps, BTS); July refinery cross-check. PASS 1 WORKED 10/29, NOT CLOSED (KB-237):** +21 rows Apr-Aug (1 CONFIRMED, 12 C2, 8 C3; 6 rejected as 2025/non-oil). Remaining: Tikhoretsk 2026, a 2nd Kaleykino, Unecha, July (thin), Palkino vs Yaroslavl-3 identity; the unfinished Sept upstream queries (Caspian platforms, CPC pumps, BTS, Druzhba HU/SK). |
 
 ## Cross-Agent Implications
-12/17 packets: BRENT, TERRY, YURI. Earlier blocks → the `archive/STATUS_ROTATED_*` series. Delivery is on commit; receiver integration UNKNOWN. I do not edit `GATES.tsv`.
+12/18: none sent (no trigger fired). 12/17 packets: BRENT, TERRY, YURI. Earlier blocks → the `archive/STATUS_ROTATED_*` series. Delivery is on commit; receiver integration UNKNOWN. I do not edit `GATES.tsv`.
 
 ## BOTTOM LINE
-**12/17:** no mark moved. The refinery channel was due to pass the strike half of its step-down test today, but Ukraine said it hit the Ryazan refinery overnight; the count restarts and the earliest date is 12/31. The evidence that the refinery itself was hit is thinner than usual, and I re-read it about 12/22; the score stays 5 either way because well over 40% of refining capacity is still reported out. Seaborne crude slipped to 3.83 M bpd, which Bloomberg calls normal fluctuation. Nothing found shows the 12/11 Ust-Luga strike cut exports, and nothing measures it.
+**12/18:** no mark moved. Russian seaborne crude never averaged below 3.5 M bpd in my forecast window (lowest page-read print 3.8), so that 25% call failed. The Kazakh-crude terminal gate at Novorossiysk has no new leg fired. The refinery channel stays 5, with its strike-free count restarted at Ryazan 12/17; that hit's identity is still thin and is re-read about 12/22.
 
-**Forward view:** I expect refinery strikes to continue up to 12/24 and leg A to miss 12/31 (about 75%). Alternative: the truces hold and cover refineries, which gives quiet days to both channels. Would change my mind: a Ukrainian order or agreed text naming refineries, or a strike-free week before 12/24. Unscored; OSP-09 is the registered neighbour.
+**Forward view (unscored):** crude exports hold above 3.5 M bpd through the 1/10 terminal grade, about 90%: shut refineries leave more crude to ship. On my arithmetic (KB-405) the four weeks to 12/20 print under 3.50 only if that week fell below about 2.3 M bpd, against 3.9 the week before. Alternative: a multi-day halt at Novorossiysk or Primorsk from storms or strikes. Would change my mind: one weekly figure under 3.0. Refinery strikes: I still expect leg A to miss 12/31 (about 75%).
 
-**Watch:** OSP-11 + GATE-001 Fri 12/18 · Ryazan and Perm re-reads ~12/22 · truce windows from 12/24 · §5 re-read by 12/27 · C1 leg A 12/31 · C2 kill grade 2027-01-10.
+**Watch:** Ryazan and Perm re-reads ~12/22 · truce windows from 12/24 · §5 re-read by 12/27 · C1 leg A 12/31 · OSP-09 from 1/04 · C2 kill grade 2027-01-10 · GATE-001 2027-01-18.

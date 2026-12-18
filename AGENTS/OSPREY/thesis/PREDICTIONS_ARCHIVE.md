@@ -226,3 +226,24 @@ CONFIRMED = a C3 kill written by HAWK with a grade date in the window, from eith
 ```
 # As of 2026-12-09: 5 CONFIRMED / 4 FAILED / 0 PARTIALLY / 0 VOIDED / 5 OPEN (OSP-12 CONFIRMED stands under WQ-857 RULED A, Will 2026-12-07 23:18 ET, with the wording flaw and the own-act conflict marked on its row; Palaemon residual closed 12/09, KB-OSPREY-377; open OSP-09, -10, -11, -13, -14). Prior stamp: As of 2026-12-07: 5 CONFIRMED / 4 FAILED / 0 PARTIALLY / 0 VOIDED / 5 OPEN (OSP-12 resolved CONFIRMED 12/07 on HAWK's in-window grade, KB-OSPREY-372, with a letter defect logged; open OSP-09, -10, -11, -13, -14). Prior stamp 2026-12-02 -> archive/PREDICTIONS_HEADER_ROTATED_2026-12-02.md (appended 12/07).
 ```
+
+## Header stamp 2026-12-17 (moved 2026-12-18) VERBATIM
+**bytes:** 223 · **crc32:** 2512341010
+
+```
+# As of 2026-12-17: 5 CONFIRMED / 4 FAILED / 0 PARTIALLY / 0 VOIDED / 5 OPEN (OSP-09, -10, -11, -13, -14). No row resolved 12/17; OSP-11 grades on or after 12/18. Prior stamps → thesis/PREDICTIONS_ARCHIVE.md (2026-12-17).
+```
+
+## OSP-11 · `Invalidation` (moved 2026-12-18) VERBATIM
+**bytes:** 662 · **crc32:** 488844538
+
+```
+CONFIRMED = any in-window first-published 4-wk figure below 3.50. FAILED = all in-window figures found are 3.50 or above and at least four of the six are read. NO-VERDICT = fewer than four of the six read and none below 3.50, or a tie at 3.5 on a one-decimal relay. RIDER 2026-12-05 (WQ-836 A, Will 2026-12-05 23:29 ET; KB-OSPREY-370): a print is 'read' per CLAUDE.md §1b, the Bloomberg-prints line (one news page that quotes it with its period, two pages when they disagree). A print with no page found 14 days after it reads UNREADABLE: here it counts as not read, never as below 3.50 nor as 3.50 or above. No window, level, probability or instrument changed.
+```
+
+## OSP-11 · `Notes` (moved 2026-12-18) VERBATIM
+**bytes:** 718 · **crc32:** 1344109874
+
+```
+Registered 2026-11-06 by OSPREY (osprey-1106), commit f4414148c 11:16:28 ET; stamp corrected from a narrative "~11:50 ET" the same day, no letter or probability changed. BASE RATE: of the 4-wk prints held from 8/16 to 11/1 only one is under 3.50 (3.46 to 8/23); lows since are 3.54 and 3.55; the 8/30 and 9/6 prints are missing. The series now sits at 3.65 with a 3.97 weekly in it, so a sub-3.50 print needs several weak weeks. FOR: Kpler expects near-term storm and icing losses; a Novorossiysk hit. AGAINST: refinery outages free crude for export (Bloomberg 11/6). Comparison: none published. No BRENT row covers this print (checked 11/6); BRENT owns the oil read, this desk owns the C2 limb. Consumer: BRENT, HAWK.
+```
