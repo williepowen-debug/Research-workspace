@@ -4,11 +4,11 @@
 
 > Refreshed 2026-11-29 (fix-now session, PROME reader sweep rows V1 and V2). Until today the channel states read as of 10/15 and the five CoreWeave falsifiers had not been graded after the Q3 print, although boot leg 1 had flagged this file stale every boot [L-128]. The 10/15 version and the 10/20 follow-through notes are in git history (`git log -p -- AGENTS/VULCAN/TRADE.md`; last prior commit 8bead407ad).
 
-## Where each channel stands (canonical scores: `STATUS.md`; S1, S2 and S5 rows re-cut 2026-12-16, S3 and S4 rows dated 11/27)
+## Where each channel stands (canonical scores: `STATUS.md`; S1 row re-cut 2026-12-18, S2 and S5 2026-12-16, S3 and S4 rows dated 11/27)
 
 | Ch | Score | Standing rule | State (dated) | Expression |
 |---|:---:|---|---|---|
-| S1 | 3 | capex CUT YoY, or Mag-7 ≥40% AND breadth ≤ −7.5pp | No YoY cut in the Q3 cluster [KB-335]; slot 14: Mag-7 31.2563%, breadth +7.45pp [SPY fund weight, holdings 12/10], below-yellow [KB-578] — **NOT FIRED** | Concentration/vol hedges are **VIOLET's** (Path-B). Nothing from here |
+| S1 | 3 | capex CUT YoY, or Mag-7 ≥40% AND breadth ≤ −7.5pp | No YoY cut in the Q3 cluster [KB-335]; slot 15: Mag-7 31.3452%, breadth +6.46pp [SPY fund weight, holdings 12/17], below-yellow [KB-620] — **NOT FIRED** | Concentration/vol hedges are **VIOLET's** (Path-B). Nothing from here |
 | S2 | 3 | DRAM/NAND contract −25% QoQ | Score 3 since 12/04 on TrendForce's 11/19 NAND forecast cut (4Q26 +8–13%, 1Q27 0 to −5%) [KB-536]; DRAM 4Q26 still +10–15% [TrendForce 12/01, KB-602]; no contract fall of 25% — **NOT FIRED**. Micron prints 12/17 | None. The equity leg is a thermometer, not the rule (VULCAN-11) |
 | S3 | 3 | grid refusal/curtailment of FIRM contracted DC capacity | No firm capacity removed [to 11/18]: Nebius sites slipped to 1H27, contracts kept [KB-424]; PJM's 11/16 large-load filings are connection and service rules, not curtailment [KB-492] — **NOT FIRED** | **WATT's** surface by design |
 | S4 | 3 | equipment ban / fab cutoff / Taiwan kinetic | Entity List addition, seven Megaspeed entities, effective 11/23 (yellow label, score stays 3) [KB-476]; TSMC cumulative Jan–Oct +43.3% YoY [6-K 11/10, KB-416]; BIS stay and MOFCOM package both run to 2027-01-10 [KB-381/413] — **NOT FIRED** | Taiwan tail hedge only on a HAWK/ZHAO trigger |

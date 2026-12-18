@@ -74,3 +74,18 @@ The registered 0.18 was conditional on a verdict, so it is not scored. The ledge
 | **Odds** | TrendForce's first published 1Q27 conventional DRAM range has a low end at or below 0%: 0.10; Micron's next guide midpoint is below the quarter just reported: 0.07 |
 
 **Tradeable?** No view on share prices; TERRY has the answer (packet 45a4141262). Micron closed $859.81 (+7.24%) before the report and was $810.10 after hours at 16:52 ET (-5.8%, thin, vendor).
+
+## 6. Added 2026-12-18: the questions section and the 10-Q. Grade unchanged
+
+Two public transcripts, read whole and in agreement, both relays (fool.com, stockanalysis.com); the 10-Q is the SEC filing 0000723125-26-000044, read in part and searched [KB-612, KB-613].
+
+| Subject | Said on 12/17 | Effect on the grade |
+|---|---|---|
+| Data-center buyers | "demand from some Southeast Asia and neoclouds have been impacted", more than offset by "other large data center customers" | closest yet to (D): a class of buyer is named. No order cut, delay or digestion is. Not (D) on my reading; a stricter reader could call it one |
+| Next quarter's prices | "continued overall consolidated positive price", largely offset by costs; NAND bits down | a blended direction, up; NAND's own direction not stated |
+| Margin | "at similar levels" for the rest of fiscal 2027 | replaces 9/30's "higher gross margins beyond fiscal Q1" |
+| Size of the headwinds | "single-digit percentage" of industry bits in 2027 and 2028 | already in the guide |
+| Chinese customers leaving contracts | neither confirmed nor denied; no multi-year agreements with China-based customers | The Information, relayed 12/18, says Alibaba, ByteDance and Tencent are asking Samsung, SK hynix, CXMT and YMTC |
+| Customer deposits (10-Q) | $13.78B received; $26.69B held, nearly all repayable 2028 to 2033 | mostly a loan from customers, not revenue |
+
+**By rule** the questions cannot move the 12/02 test, which reads the release and prepared remarks. **On substance** it stays AMBIGUOUS too. Section 3's table is unchanged: A 3, B 3 (4 on the stricter reading), C 3. The neocloud sentence makes the stricter reading somewhat stronger than it was on 12/17. QUBE told: MIXED stands (e0dd20f3fe).

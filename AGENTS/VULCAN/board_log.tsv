@@ -539,3 +539,7 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-17T16:56:06-05:00	SIG-W-20261216-027	noted	INBOX_WALTER	Rows 1 and 3 logged KB-611; a complaint is not an enacted cap.
 2026-12-17T16:56:06-05:00	SIG-W-20261217-005	acted	INBOX_WALTER	Chip-disable rule judged KB-609 and sent to TERRY (45a4141262): no instrument, S4 NOT FIRED; China-sales view unchanged; US data-center rule ranked above it.
 2026-12-17T16:56:06-05:00	SIG-W-20261217-009	noted	INBOX_WALTER	Row 4 is a title only, logged KB-610; no size adopted.
+2026-12-18T16:01:04-05:00	SIG-W-20261217-011	noted	INBOX_WALTER	Computers correction: no VULCAN conclusion used the wrong figure. KB-611 already carries computers +0.5%; -2.1% is information processing. Receipt COR-20261217-11 NO-OP.
+2026-12-18T16:01:04-05:00	SIG-W-20261217-013	noted	INBOX_WALTER	Row 11 (Morningstar, AI spending growth to slow in 2027) logged KB-617 from a search summary, not scored. Row 6 wire delays: CYPHER's, no AI read.
+2026-12-18T16:01:04-05:00	SIG-W-20261218-006	acted	INBOX_WALTER	SharonAI 8-K read at SEC: KB-616, S5 NOT FIRED (a different lender and structure is not a flex on one deal).
+2026-12-18T16:01:04-05:00	SIG-W-20261218-009	acted	INBOX_WALTER	Row 14 traced to the primary: BIS added 47 entities 12/18, KB-615, S4 yellow label met, score 3 held; packet to ZHAO 9c3866fb20. Row 3 logged KB-617. Row 15: WATT's packet, KB-617.
