@@ -1,6 +1,6 @@
 # Disney price tracker
 
-**Generated:** 2026-12-18 16:15 ET by `price_tracker.py` (do not edit by hand; re-run the script). **Last completed session:** 2026-12-18.
+**Generated:** 2026-12-18 16:42 ET by `price_tracker.py` (do not edit by hand; re-run the script). **Last completed session:** 2026-12-18.
 
 **Source and basis:** Yahoo Finance daily closes via yfinance, adjusted for dividends and splits; one vendor (SECONDARY). Travel = equal-weighted RCL CCL NCLH MAR HLT DAL UAL BKNG EXPE. Old media = equal-weighted CMCSA CHTR FOXA NWSA NXST SIRI AMCX TKO. Raw closes: `closes.csv`. Not a live price: re-check before any fill. **Ex-dividend days:** the vendor can take a day or more to book a dividend; until it does, that day's move for the paying stock is the raw price move, dividend not added back.
 
