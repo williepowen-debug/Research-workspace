@@ -1,0 +1,9 @@
+2026-12-18 7301.33 vs 7,037.04 +264.29 (+3.76%), vs 7,200 +101.33, from peak 7,818.93 -6.62%, 50d 7439.02, 200d 7379.41
+three-session gain 5.92%; event = up 4%+ in 3 sessions from 10%+ below peak
+S&P under 7,037.04 by 12/31: needs -3.62% in 8: all 14% (n=24824), vol-matched 32% (n=2091), event 36% (n=499 days)
+S&P under 7,200 by 12/31: needs -1.39% in 8: all 40% (n=24824), vol-matched 57% (n=2091), event 59% (n=499 days)
+KRE 2026-12-18 61.19
+KRE under 60, no dividend: Mon 12/21 needs -1.94% in 1: all 11% (n=5135), vol-matched 6% (n=1876) | by 12/31 needs -1.94% in 8: all 48% (n=5128), vol-matched 43% (n=1869)
+KRE under 60, dividend 0.41 off: Mon 12/21 needs -1.27% in 1: all 19% (n=5135), vol-matched 14% (n=1876) | by 12/31 needs -1.27% in 8: all 59% (n=5128), vol-matched 56% (n=1869)
+S&P up over 1%: KRE down on 9% (n=722); last five such: [('2026-06-29', 1.18, -0.56), ('2026-07-30', 1.66, -0.37), ('2026-09-21', 1.49, -1.04), ('2026-11-11', 1.31, -0.19), ('2026-12-18', 1.46, -0.23)]
+12/18 bank flag True | AI flag False => together is False whatever HY prints; count 4 of 15 through 12/18

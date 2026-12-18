@@ -1810,3 +1810,49 @@ Record: `research/2026-12-17_fred-cells/`.
 ⚠️ **KRE goes ex-dividend Mon 12/21, confirmed by REGINALD at State Street's 2026 schedule** (amount not announced; past Decembers 0.412 to 0.431). At today's price that alone takes it to about 60.12. **My letter makes no allowance for a dividend: a 16:00 close under 60 that day FIRES, and I report close, dividend and sum beside it.**
 Record: `research/2026-12-16_close/`.
 
+
+## ROT-12/18c — the § FRI 12/18 LEG 1 block, verbatim from STATUS.md (12/18 close)
+
+## FRI 12/18, LEG 1 — OFFICIAL CELLS FOR 12/17: S&P CONFIRMED, HY 371 (−18) (D:L1742; read 15:46 to 15:47 ET 12/18)
+
+| Cell, dated 12/17 | Official [source] | Line | Grade |
+|---|---|---|---|
+| **S&P 500** | **7,196.60 [FRED SP500 = vendor]** | red under 7,037.04; yellow under 7,200 | **CONFIRMED: red not in force (159.56 over); YELLOW (3.40 under 7,200).** PROVISIONAL lifted |
+| **VIX** | **20.38 [FRED VIXCLS = vendor]** | over 23 | Confirmed, not fired |
+| **HY OAS** | **371bp (−18) [FRED]**; BB 222 (−17), B 416 (−21), CCC 1,354 (−16), CCC−BB 1,132; IG 99 (−4) | over 400 orange | **ORANGE NOT FIRED, 29 under.** Yellow stands (51 over 320) |
+| **KRE · RSP** | **61.33 · 212.57 [Nasdaq historical = vendor]** | KRE under 60 red | **Red NOT FIRED, confirmed (1.33 over).** Orange stands |
+| Broadening marker | HY 371 is under 376; RSP +1.73% | both legs | NOT MET on either leg |
+
+**The credit sign: NARROWER, so "HY wider on a day stocks rise" did not fire.** −18bp is among the 8 largest one-day narrowings of 785 since 12/2023, tied for the largest of 2026 (3/31, 4/08). ⚠️ It is also about what a day like that brings: on the 14 days the S&P rose over 2% in that history (12/17 included) HY narrowed every time, median −15.5bp. So it confirms the bounce and is **not independent evidence that credit has healed.** It gave back 20 of the 31bp widened from 12/08 to 12/15, in the tiers that had widened (BB 19 of 27, B 21 of 40).
+**One-driver count: 4 of 14 through 12/17, final** (12/17 rose on all three).
+**Outlook for credit (DISCRETIONARY, unscored):** an HY cell over 400 dated by 12/31 **about 10%** (needs over 29bp in nine cells; history 11 to 12%). ⚠️ A lower cell across the 12/31 rebalance is not healing until LIQUID sizes the Brightspeed and CSC exits.
+**WALTER corrections 20261217-010 and -011: neither changes anything I wrote.** Related, my own: the vendor's daily dollar-yen bar has the same defect (close within 0.08 yen of its own open on all 15 completed bars since 11/27), so the dollar-yen column of my 12/14 and 12/16 one-driver tables is shifted by about a day. No fingerprint used it; the window total is +1.4% on hourly bars, not +1.5%. SAM's ledger already matches the hourly closes.
+Record: `research/2026-12-18_fred-cells/`.
+
+
+## ROT-12/18d — the § THU 12/17 CLOSE block (D:L1720), verbatim from STATUS.md (12/18 close)
+
+## THU 12/17 CLOSE — S&P 7,196.60, BACK OVER RED, NOW YELLOW; KRE 61.33, RED NOT FIRED; RSP UP (D:L1720; read 17:30 to 17:31 ET 12/17)
+
+| Line | 12/17 close [source] | Grade |
+|---|---|---|
+| **S&P 500, red under 7,037.04** | **7,196.60 (+3.19%) [vendor daily bar; confirmed FRED 12/18]** | **RED NOT IN FORCE: 159.56 over (2.27%).** Over 7,100 (orange off); **under 7,200 by 3.40: YELLOW.** −7.96% from 7,818.93. First close over the red line since 12/11. WALTER 20261217-005 graded here |
+| **KRE, red under 60** | **61.33 (+1.30%) [vendor daily bar]; 61.33 [Nasdaq display, "Closed at Dec 17, 2026 4:00 PM ET"]** | **RED NOT FIRED, 1.33 over (2.2%), both routes.** Orange (under 62) stands, 0.67 under. Low 60.87; no minute under 60. Nasdaq historical 61.33, read 12/18 |
+| **RSP** | **212.57 (+1.73%) [vendor = Nasdaq display]** | Rose: the marker cannot fire on the 12/17 cell |
+| VIX | **20.38 [vendor, Cboe stamp 16:15:01 ET = settle]**; VIX9D 19.48, VIX3M 22.01 | **Under 23: yellow clears.** Contango (VIX3M/VIX 1.08) |
+| Treasury par 12/17 | 2Y 4.81 (+10), **10Y 4.99 (+9)**, 20Y 5.41, 30Y 5.38 (+8) [home.treasury.gov CSV, read 17:30 ET] | 2Y red; **10Y orange, 1bp under red (over 5.0)**; 30Y orange |
+| Credit | HYG +0.24%, JNK +0.30% [vendor]; FRED 12/17 read 12/18 | Graded in § FRI 12/18, LEG 1 |
+
+**Read:** a broad up day: S&P +3.19%, SMH +8.3%, QQQ +4.45%, RSP +1.73%, IWM +2.47%; banks lagged again (KRE +1.30%, KBE +1.44%; large banks, KBWB, +2.67%). Stocks rose with yields (10Y +9bp, 2Y +10bp) and oil (Brent February about +3%, vendor intraday): not rate relief, cause not established (BOND relayed the same). Not an all-three-down day: the one-driver count is **4 of 14** through 12/17.
+**Carried from tonight's desk returns (PROME 17:30 brief; relayed, not read by me):** QUBE withdrew its lower lean (no directional edge to 2/25; QQQ 667.39, which matches my bar). CSC Holdings (Optimum) filed Chapter 11 on 12/16 with $16.8B of notes; REGINALD and BOND infer the HY index spread can fall at the 12/31 rebalance without any credit improvement (LIQUID sizing it): **a fall in HY across 12/31 is not healing until LIQUID sizes the exit.** Micron guided revenue 6.9% higher with a flat margin (VULCAN: memory score unchanged). Official 10Y 4.99 and 30Y 5.38: BOND's figures match my Treasury read.
+
+**Forward view (DISCRETIONARY, unscored, to the Fri 12/18 close).** KRE closes under 60 on Friday **about 6%** (was 40 on 12/16, 10 at midday): it needs −2.17% in one session; history 3.4 to 9.3%, vol-matched 5.6%. S&P closes Friday under 7,037 **about 10%** (was 65, 15): it needs −2.22%; history 2.9 to 12.5%, vol-matched 10.0%, 11.6% after a +2.5% day. An HY cell over 400 dated by 12/18 **about 5%** (was 25, 8): it needs 12bp over the 12/17 and 12/18 cells; history 10 to 17%, and junk funds rose today. **Alternative:** Friday's expiry and the Bank of Japan reverse the day; banks lagged the rally twice, so KRE has the least cushion. **Changes my mind:** an S&P close under 7,100, or HY wider on a day stocks rise. Beyond Friday: Mon 12/21 KRE ex-dividend (amount not announced, past Decembers 0.412 to 0.431); my letter has no dividend allowance; from 61.33 the dividend alone gives about 60.9.
+Record: `research/2026-12-17_close/`.
+
+
+## ROT-12/18e — session logs 12/16 and 12/17, verbatim from STATUS.md (12/18 close)
+
+- **Session 12/16 midday (prome-20e, henry-wake-20e, D:L1705, 12:18 ET onward):** S&P red 12/14 confirmed, 12/15 graded, PPI graded, marker graded late, one-driver count corrected (PROME, TERRY told); COR-20261215-35 and -37 receipted NO-OP; inbox 3 → 0 and WALTER lane 18 → 0. Dashboard NOT RUN (bounded session).
+- **Session 12/16 close (prome-20e, henry-close-20e, D:L1709, 17:18 ET onward):** KRE red NOT FIRED, S&P red stands, RSP up; inbox 2 → 0 and WALTER lane 5 → 0; COR-20261216-12 receipted APPLIED (CCC caveat). Dashboard NOT RUN (bounded session).
+- **Session 12/17 midday (prome-8fb, D:L1710):** 12/16 cells graded, two PROVISIONAL labels lifted, one-driver denominator corrected; WALTER lane 6 → 0.
+- **Session 12/17 close (prome-8fb, D:L1720):** S&P back over red (yellow), KRE red NOT FIRED, RSP up; WALTER 005 graded; inbox 2 → 0 (CYPHER answered, HANS noted); TERRY packet. Dashboard NOT RUN (bounded session).

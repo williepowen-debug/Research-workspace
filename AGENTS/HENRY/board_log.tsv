@@ -1255,3 +1255,14 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-18T15:49:28-05:00	SIG-W-20261217-011	noted	INBOX_WALTER	Correction, computers +0.5%: my KB ML-HEN-325 already said 'information processing -2.1%', the right group (NO-OP, COR-20261217-11).
 2026-12-18T15:49:28-05:00	SIG-W-20261217-012	noted	INBOX_WALTER	Optimum (CSC) Chapter 11; LIQUID and BROCK hold the actions. HY 371 [FRED 12/17], -18 the day after filing. 12/31 index-exit caveat already on STATUS. KB ML-HEN-331.
 2026-12-18T15:49:28-05:00	SIG-W-20261217-013	noted	INBOX_WALTER	Rows 1, 2, 14: dealer gamma about -$8bn per 1%, 12/18 expiry size, import prices +0.8%. KB ML-HEN-331; moves nothing.
+2026-12-18T17:32:46-05:00	SIG-W-20261218-001	noted	INBOX_WALTER	BOJ 1.50%, 7-2; SAM grades. No HENRY line. KB ML-HEN-333.
+2026-12-18T17:32:46-05:00	SIG-W-20261218-002	noted	INBOX_WALTER	Carnival; CRUISE graded. Consumer theme. KB ML-HEN-333.
+2026-12-18T17:32:46-05:00	SIG-W-20261218-004	noted	INBOX_WALTER	Houthi claims, unconfirmed; FALCON and BRENT own. Reaches HENRY through oil and yields. KB ML-HEN-333.
+2026-12-18T17:32:46-05:00	SIG-W-20261218-005	noted	INBOX_WALTER	Michigan final 56.4, year-ahead 3.5%; CARL and LABOR own. Read with 011. KB ML-HEN-333.
+2026-12-18T17:32:46-05:00	SIG-W-20261218-009	noted	INBOX_WALTER	Rows 1, 10: KRE put contracts, expiry size. Positioning theme. KB ML-HEN-333.
+2026-12-18T17:32:46-05:00	SIG-W-20261218-010	noted	INBOX_WALTER	H.8 to 12/09, no run; REGINALD grades. Bears on the KRE lag: funding not shown as the cause, data stop 12/09. KB ML-HEN-333.
+2026-12-18T17:32:46-05:00	SIG-W-20261218-011	noted	INBOX_WALTER	Correction of 005, Florida jobs: HENRY carries no Florida figure (NO-OP, COR-20261218-11). KB ML-HEN-333.
+2026-12-18T17:32:46-05:00	SIG-W-20261218-012	acted	INBOX_WALTER	CSC index-exit sizing replaced on STATUS (CREDIT monitor and § FRI 12/18 CLOSE): HY 8 to 19bp, CCC 60 to 230bp, first cell 1/04/2027. COR-20261218-12 APPLIED.
+2026-12-18T17:32:46-05:00	SIG-W-20261218-013	noted	INBOX_WALTER	Closing notes: S&P 7,301.33 and KRE 61.19 match my own reads; its VIX 17.15 is a pre-settle print, settle 17.39. KB ML-HEN-333.
+2026-12-18T17:32:46-05:00	SIG-W-20261218-014	noted	INBOX_WALTER	Cook removal report, no decision or date. A removal would bear on HEN-66; held at 0.42. KB ML-HEN-333.
+2026-12-18T17:32:46-05:00	2026-12-18_from-WATT_pjm-load-review-and-texas-restart	noted	INBOX_TOP	PJM outlook trimmed by vetting, 2028 to 2029 higher than last year; AI power-cost input unchanged. KB ML-HEN-333.

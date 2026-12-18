@@ -110,3 +110,5 @@ receipt_date	correction_id	action	note
 2026-12-16T22:35Z	COR-20261216-12	APPLIED	artifact=AGENTS/HENRY/STATUS.md#CREDIT EARLY-WARNING MONITOR; validation_ref=AGENTS/HENRY/workbook/KB.tsv#ML-HEN-325; 
 2026-12-18T20:49Z	COR-20261217-10	NO-OP	scope=HENRY STATUS, NEXUS_BRIEF, MEMORY, LAST_COMPLETION, KB and the 12/16 and 12/17 memos searched 2026-12-18: no euro direction published. The same vendor-bar defect was found in my dollar-yen column and corrected in KB ML-HEN-331; 
 2026-12-18T20:49Z	COR-20261217-11	NO-OP	scope=HENRY STATUS, STATUS_COLD, NEXUS_BRIEF, KB and board_log searched 2026-12-18: ML-HEN-325 says information processing -2.1 percent, the right group. No computer-output claim; 
+2026-12-18T22:32Z	COR-20261218-11	NO-OP	scope=HENRY STATUS, NEXUS_BRIEF, KB searched 2026-12-18: no Florida jobs figure carried, card 005 was read together with 011; 
+2026-12-18T22:32Z	COR-20261218-12	APPLIED	artifact=AGENTS/HENRY/STATUS.md#CREDIT EARLY-WARNING MONITOR; validation_ref=AGENTS/HENRY/workbook/KB.tsv#ML-HEN-333; 

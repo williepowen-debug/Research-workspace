@@ -77,17 +77,17 @@
 
 ## Session Notes
 
-### CHANGES SINCE — 2026-12-17 Thursday, midday and close (PROME prome-8fb, D:L1710 and D:L1720; desktop, Claude Code, Opus 5.5)
+### CHANGES SINCE — 2026-12-18 Friday, official cells and close (PROME prome-f62, D:L1742 and D:L1721; desktop, Claude Code, Opus 5.5)
 
-- Midday: official 12/16 cells. HY 389, orange NOT FIRED; S&P and VIX confirmed; KRE 60.54 settled, red NOT FIRED.
-- **Close 12/17: S&P 7,196.60 (+3.19%, vendor, PROVISIONAL), back over the red line: YELLOW (3.40 under 7,200).** KRE 61.33 on both routes, red NOT FIRED, orange stands. RSP +1.73%. VIX 20.38 (settle stamp 16:15:01), under 23. 10Y par 4.99, 1bp under 5.0.
-- Odds to Fri: KRE under 60 about 6%, S&P under 7,037 about 10%, HY over 400 about 5% (`research/2026-12-17_close/odds.py`).
-- Own slips: "4 of 12 through 12/16" was 4 of 13 (count 4 of 14 through 12/17); a "broadest" superlative drafted without a series query, removed before commit.
-- CSC Holdings exit may lower HY at the 12/31 rebalance without healing (REGINALD, BOND; LIQUID sizes). CYPHER row 9 gain leg answered: cannot grade, no size.
+- 12/17 official: S&P 7,196.60 and VIX 20.38 confirmed on FRED; HY 371 (−18), narrower on the up day; KRE 61.33, RSP 212.57 settled.
+- **Close 12/18: S&P 7,301.33 (vendor, PROVISIONAL), over 7,200, no S&P band in force.** KRE 61.19 on both routes, red NOT FIRED, orange stands; it FELL on a +1.46% day. RSP +1.16%. VIX 17.39. 10Y par 4.98.
+- Odds to 12/31 (unscored): KRE under 60 about 55%, Monday alone about 15%; S&P under 7,037 about 20%; HY over 400 about 10% (`research/2026-12-18_close/odds.py`).
+- Own error: the vendor's daily dollar-yen bar closes at its own open, so my 12/14 and 12/16 one-driver yen column is shifted about a day. Use hourly bars for FX day changes.
+- CSC index exit first shows on the cell dated 1/04/2027: HY 8 to 19bp, CCC 60 to 230bp lower, not healing (LIQUID).
 
 ### NEXT SESSION
 
-1. **Fri 12/18 about 12:20 ET:** FRED SP500, VIXCLS, HY for 12/17 (lifts the S&P PROVISIONAL; HY over 400 = orange); Nasdaq historical KRE and RSP for 12/17.
-2. **Fri 12/18 close about 17:30 ET:** KRE against 60 on two routes (under on both = WALTER signal that evening, REGINALD and PROME 🔴); S&P against 7,037.04 and 7,200; RSP; 10Y par against 5.0. Expiry and BoJ (SAM).
-3. One-driver count through 12/18 (4 of 14 so far). Mon 12/21 KRE ex-dividend: report close, dividend, sum.
+1. **Mon 12/21 about 12:20 ET:** FRED SP500, VIXCLS, HY for 12/18 (lifts the S&P PROVISIONAL); Nasdaq historical KRE and RSP.
+2. **Mon 12/21 close about 17:30 ET: KRE ex-dividend.** Unadjusted close under 60 on both routes fires (WALTER signal that evening), dividend or not. Report close, dividend, sum; sum of 60.00 or more = dividend-only. Also 10Y over 5.0, VIX under 17.
+3. One-driver count 4 of 15. PCE Wed 12/23. Cook removal report (no date) bears on HEN-66.
 4. READS mode questions (PROME 12/09), six rows, unanswered. Dashboard republish (same URL; not run since 12/09). Nvidia 10-Q Other income line.
