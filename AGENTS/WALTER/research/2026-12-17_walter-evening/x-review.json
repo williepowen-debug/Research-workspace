@@ -1,0 +1,91 @@
+{
+  "schema": 2,
+  "staged_at": 1797558897.654764,
+  "items": [
+    {
+      "id": "2133729458695684296",
+      "disposition": "DISPATCH",
+      "read_state": "partly_read",
+      "follow_up": "BOARD/SIG-W-20261217-012-Optimum-CSC-Holdings-prepackaged-chapter-11-Dec-16-funded-debt-25.3B-to-7.4B-lenders-95.55pct-of-equity-second-telecom-filing-in-a-week-LIQUID-watch-L825-BROCK.md",
+      "ask_user": null
+    },
+    {
+      "id": "2133359020853600556",
+      "disposition": "FOLD",
+      "read_state": "fully_read",
+      "follow_up": "BOARD/SIG-W-20261217-013-Small-items-Dec-17-evening-Will-bookmarks-dealer-gamma-most-negative-since-2010-Florida-listings-below-purchase-price-Osceola-16.8pct-CMBS-coupons-Barr-AI-agents-Stellantis-suppliers-UWMC-under-1-dollar.md#row-4",
+      "ask_user": null
+    },
+    {
+      "id": "2133636197192810696",
+      "disposition": "FOLD",
+      "read_state": "partly_read",
+      "follow_up": "BOARD/SIG-W-20261217-013-Small-items-Dec-17-evening-Will-bookmarks-dealer-gamma-most-negative-since-2010-Florida-listings-below-purchase-price-Osceola-16.8pct-CMBS-coupons-Barr-AI-agents-Stellantis-suppliers-UWMC-under-1-dollar.md#row-10-advisory-page-not-opened",
+      "ask_user": null
+    },
+    {
+      "id": "2133578473612698047",
+      "disposition": "FOLD",
+      "read_state": "fully_read",
+      "follow_up": "BOARD/SIG-W-20261217-013-Small-items-Dec-17-evening-Will-bookmarks-dealer-gamma-most-negative-since-2010-Florida-listings-below-purchase-price-Osceola-16.8pct-CMBS-coupons-Barr-AI-agents-Stellantis-suppliers-UWMC-under-1-dollar.md#row-3",
+      "ask_user": null
+    },
+    {
+      "id": "2133699873971015892",
+      "disposition": "NO-ACTION",
+      "read_state": "partly_read",
+      "follow_up": null,
+      "ask_user": null
+    },
+    {
+      "id": "2133649731712909693",
+      "disposition": "FOLD",
+      "read_state": "fully_read",
+      "follow_up": "BOARD/SIG-W-20261217-012-Optimum-CSC-Holdings-prepackaged-chapter-11-Dec-16-funded-debt-25.3B-to-7.4B-lenders-95.55pct-of-equity-second-telecom-filing-in-a-week-LIQUID-watch-L825-BROCK.md#two-in-a-week-line",
+      "ask_user": null
+    },
+    {
+      "id": "2133587000410136681",
+      "disposition": "FOLD",
+      "read_state": "partly_read",
+      "follow_up": "BOARD/SIG-W-20261217-013-Small-items-Dec-17-evening-Will-bookmarks-dealer-gamma-most-negative-since-2010-Florida-listings-below-purchase-price-Osceola-16.8pct-CMBS-coupons-Barr-AI-agents-Stellantis-suppliers-UWMC-under-1-dollar.md#row-8-linked-article-not-found",
+      "ask_user": null
+    },
+    {
+      "id": "2133370345310544274",
+      "disposition": "FOLD",
+      "read_state": "fully_read",
+      "follow_up": "BOARD/SIG-W-20261217-013-Small-items-Dec-17-evening-Will-bookmarks-dealer-gamma-most-negative-since-2010-Florida-listings-below-purchase-price-Osceola-16.8pct-CMBS-coupons-Barr-AI-agents-Stellantis-suppliers-UWMC-under-1-dollar.md#row-9",
+      "ask_user": null
+    },
+    {
+      "id": "2133553068193050683",
+      "disposition": "FOLD",
+      "read_state": "fully_read",
+      "follow_up": "BOARD/SIG-W-20261217-013-Small-items-Dec-17-evening-Will-bookmarks-dealer-gamma-most-negative-since-2010-Florida-listings-below-purchase-price-Osceola-16.8pct-CMBS-coupons-Barr-AI-agents-Stellantis-suppliers-UWMC-under-1-dollar.md#row-1",
+      "ask_user": null
+    },
+    {
+      "id": "2133597589136380187",
+      "disposition": "DUP",
+      "read_state": "fully_read",
+      "follow_up": "BOARD/SIG-W-20261217-012-Optimum-CSC-Holdings-prepackaged-chapter-11-Dec-16-funded-debt-25.3B-to-7.4B-lenders-95.55pct-of-equity-second-telecom-filing-in-a-week-LIQUID-watch-L825-BROCK.md",
+      "ask_user": null
+    },
+    {
+      "id": "2133523220494163995",
+      "disposition": "FOLD",
+      "read_state": "fully_read",
+      "follow_up": "BOARD/SIG-W-20261217-013-Small-items-Dec-17-evening-Will-bookmarks-dealer-gamma-most-negative-since-2010-Florida-listings-below-purchase-price-Osceola-16.8pct-CMBS-coupons-Barr-AI-agents-Stellantis-suppliers-UWMC-under-1-dollar.md#row-2",
+      "ask_user": null
+    },
+    {
+      "id": "2133313809724899631",
+      "disposition": "FOLD",
+      "read_state": "partly_read",
+      "follow_up": "BOARD/SIG-W-20261217-012-Optimum-CSC-Holdings-prepackaged-chapter-11-Dec-16-funded-debt-25.3B-to-7.4B-lenders-95.55pct-of-equity-second-telecom-filing-in-a-week-LIQUID-watch-L825-BROCK.md#Unicus-claim-thread-beyond-first-post-not-read",
+      "ask_user": null
+    }
+  ],
+  "stage_id": "ae326747b1ed4bcc87635047931c242c"
+}

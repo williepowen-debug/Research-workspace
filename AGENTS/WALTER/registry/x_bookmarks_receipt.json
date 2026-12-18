@@ -1,43 +1,69 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-17T03:00:03Z",
-  "items": 8,
+  "checked_at": "2026-12-18T02:00:16Z",
+  "items": 12,
   "scan": {
-    "checked_at": "2026-12-17T02:58:02Z",
-    "head_checked_at": "2026-12-17T02:58:02Z",
+    "checked_at": "2026-12-18T01:54:53Z",
+    "head_checked_at": "2026-12-18T01:54:53Z",
     "head_checked_this_run": true,
     "incomplete": false,
     "attempts": 2
   },
   "review_recorded": true,
   "read_counts": {
-    "partly_read": 4,
-    "fully_read": 4
+    "partly_read": 5,
+    "fully_read": 7
   },
   "dispositions": {
-    "FOLD": 5,
-    "DUP": 3
+    "DISPATCH": 1,
+    "FOLD": 9,
+    "NO-ACTION": 1,
+    "DUP": 1
   },
   "follow_ups": [
     {
-      "id": "2133314190609674412",
-      "ref": "BOARD/SIG-W-20261216-029-Small-items-Dec-16-late-Will-bookmarks-Sherman-Texas-hospital-shut-Dec-8-400-plus-jobs-after-American-Healthcare-Systems-Chapter-11-Oz-hospital-bond-sale-was-Oct-2026-Robinhood-trust-charter-Canada-cash-guide.md"
+      "id": "2133729458695684296",
+      "ref": "BOARD/SIG-W-20261217-012-Optimum-CSC-Holdings-prepackaged-chapter-11-Dec-16-funded-debt-25.3B-to-7.4B-lenders-95.55pct-of-equity-second-telecom-filing-in-a-week-LIQUID-watch-L825-BROCK.md"
     },
     {
-      "id": "2133320339849699721",
-      "ref": "BOARD/SIG-W-20261216-029-Small-items-Dec-16-late-Will-bookmarks-Sherman-Texas-hospital-shut-Dec-8-400-plus-jobs-after-American-Healthcare-Systems-Chapter-11-Oz-hospital-bond-sale-was-Oct-2026-Robinhood-trust-charter-Canada-cash-guide.md"
+      "id": "2133359020853600556",
+      "ref": "BOARD/SIG-W-20261217-013-Small-items-Dec-17-evening-Will-bookmarks-dealer-gamma-most-negative-since-2010-Florida-listings-below-purchase-price-Osceola-16.8pct-CMBS-coupons-Barr-AI-agents-Stellantis-suppliers-UWMC-under-1-dollar.md#row-4"
     },
     {
-      "id": "2133353229010583692",
-      "ref": "BOARD/SIG-W-20261216-029-Small-items-Dec-16-late-Will-bookmarks-Sherman-Texas-hospital-shut-Dec-8-400-plus-jobs-after-American-Healthcare-Systems-Chapter-11-Oz-hospital-bond-sale-was-Oct-2026-Robinhood-trust-charter-Canada-cash-guide.md"
+      "id": "2133636197192810696",
+      "ref": "BOARD/SIG-W-20261217-013-Small-items-Dec-17-evening-Will-bookmarks-dealer-gamma-most-negative-since-2010-Florida-listings-below-purchase-price-Osceola-16.8pct-CMBS-coupons-Barr-AI-agents-Stellantis-suppliers-UWMC-under-1-dollar.md#row-10-advisory-page-not-opened"
     },
     {
-      "id": "2133313970329309547",
-      "ref": "BOARD/SIG-W-20261216-029-Small-items-Dec-16-late-Will-bookmarks-Sherman-Texas-hospital-shut-Dec-8-400-plus-jobs-after-American-Healthcare-Systems-Chapter-11-Oz-hospital-bond-sale-was-Oct-2026-Robinhood-trust-charter-Canada-cash-guide.md"
+      "id": "2133578473612698047",
+      "ref": "BOARD/SIG-W-20261217-013-Small-items-Dec-17-evening-Will-bookmarks-dealer-gamma-most-negative-since-2010-Florida-listings-below-purchase-price-Osceola-16.8pct-CMBS-coupons-Barr-AI-agents-Stellantis-suppliers-UWMC-under-1-dollar.md#row-3"
     },
     {
-      "id": "2133297368913055828",
-      "ref": "BOARD/SIG-W-20261216-029-Small-items-Dec-16-late-Will-bookmarks-Sherman-Texas-hospital-shut-Dec-8-400-plus-jobs-after-American-Healthcare-Systems-Chapter-11-Oz-hospital-bond-sale-was-Oct-2026-Robinhood-trust-charter-Canada-cash-guide.md"
+      "id": "2133649731712909693",
+      "ref": "BOARD/SIG-W-20261217-012-Optimum-CSC-Holdings-prepackaged-chapter-11-Dec-16-funded-debt-25.3B-to-7.4B-lenders-95.55pct-of-equity-second-telecom-filing-in-a-week-LIQUID-watch-L825-BROCK.md#two-in-a-week-line"
+    },
+    {
+      "id": "2133587000410136681",
+      "ref": "BOARD/SIG-W-20261217-013-Small-items-Dec-17-evening-Will-bookmarks-dealer-gamma-most-negative-since-2010-Florida-listings-below-purchase-price-Osceola-16.8pct-CMBS-coupons-Barr-AI-agents-Stellantis-suppliers-UWMC-under-1-dollar.md#row-8-linked-article-not-found"
+    },
+    {
+      "id": "2133370345310544274",
+      "ref": "BOARD/SIG-W-20261217-013-Small-items-Dec-17-evening-Will-bookmarks-dealer-gamma-most-negative-since-2010-Florida-listings-below-purchase-price-Osceola-16.8pct-CMBS-coupons-Barr-AI-agents-Stellantis-suppliers-UWMC-under-1-dollar.md#row-9"
+    },
+    {
+      "id": "2133553068193050683",
+      "ref": "BOARD/SIG-W-20261217-013-Small-items-Dec-17-evening-Will-bookmarks-dealer-gamma-most-negative-since-2010-Florida-listings-below-purchase-price-Osceola-16.8pct-CMBS-coupons-Barr-AI-agents-Stellantis-suppliers-UWMC-under-1-dollar.md#row-1"
+    },
+    {
+      "id": "2133597589136380187",
+      "ref": "BOARD/SIG-W-20261217-012-Optimum-CSC-Holdings-prepackaged-chapter-11-Dec-16-funded-debt-25.3B-to-7.4B-lenders-95.55pct-of-equity-second-telecom-filing-in-a-week-LIQUID-watch-L825-BROCK.md"
+    },
+    {
+      "id": "2133523220494163995",
+      "ref": "BOARD/SIG-W-20261217-013-Small-items-Dec-17-evening-Will-bookmarks-dealer-gamma-most-negative-since-2010-Florida-listings-below-purchase-price-Osceola-16.8pct-CMBS-coupons-Barr-AI-agents-Stellantis-suppliers-UWMC-under-1-dollar.md#row-2"
+    },
+    {
+      "id": "2133313809724899631",
+      "ref": "BOARD/SIG-W-20261217-012-Optimum-CSC-Holdings-prepackaged-chapter-11-Dec-16-funded-debt-25.3B-to-7.4B-lenders-95.55pct-of-equity-second-telecom-filing-in-a-week-LIQUID-watch-L825-BROCK.md#Unicus-claim-thread-beyond-first-post-not-read"
     }
   ],
   "requests": []

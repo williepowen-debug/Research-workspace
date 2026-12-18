@@ -20,6 +20,8 @@ word_count: 118
 dispatch_note: "IMMEDIATE: registered line HANS-T-04 met (charter 6c). Widely expected; not FLASH."
 event_window: "open"
 ---
+> ⚠️ **CORRECTED 2026-12-17 → `SIG-W-20261217-010`:** the euro ROSE about 0.4% on the day (hourly bars 1.0670 to 1.0717 at 17:00Z); '-0.4%' and 'the euro fell' are wrong, from a defective vendor daily bar. Everything else, including HANS-T-04 MET, holds.
+
 # The ECB raised its deposit rate a quarter point to 2.75% on Thu 12/17, which meets the registered line HANS-T-04 (2.75 or higher)
 
 # ECB hike meets HANS-T-04

@@ -20,6 +20,8 @@ word_count: 303
 dispatch_note: "PRIORITY leg 2: registered rule VX-ISH-02. Will's bookmark. source: x-bookmark."
 event_window: "open"
 ---
+> ⚠️ **CORRECTED 2026-12-17 → `SIG-W-20261217-011`:** the title's 'computers and related equipment down 2.1%' is wrong: -2.1% is the information-processing market group; computers and peripherals rose 0.5% (Fed G.17 tables, read by ISHM). The headline holds.
+
 # US factory output fell 0.2% in November and business-equipment output fell 1.1%, with computers and related equipment down 2.1%; total industrial production -0.1% against +0.1% expected
 
 # Industrial production, November 2026 (Federal Reserve G.17, released Wed 12/16 09:15 ET; found by WALTER after 15:45 ET)
