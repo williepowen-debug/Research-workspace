@@ -7,7 +7,7 @@
 
 1. **Credit did not break from stocks; it healed with them.** The junk spread fell from 391 [12/15] to 389 [12/16] to **371 [12/17]**. My test (391 or wider on an S&P up day) was **not met on either day**.
 2. **Funding is quiet.** The dearest 1% of overnight repo was 10 bp over the Fed's rate on 12/16 and 9 bp on 12/17; my line is 30.
-3. **GATE-LIQ-076 is not met** on either late print, so no write-up is owed. Its volatility leg read met again late on 12/18, which leaves it at 1 of 3.
+3. **GATE-LIQ-076 has one leg met and owes no write-up.** Its state on the letter is INDETERMINATE: the CFTC changed its schedule and half of the futures leg cannot be graded as written (section 2, corrected after first delivery).
 4. **The CSC Holdings exit will flatter the junk spread in January.** About 8 to 19 bp off HY and 60 to 230 bp off CCC in the first cell of the new basket, dated 1/04/2027. That drop is arithmetic, not relief.
 5. **Oracle's results changed nothing in its swaps:** 371 to 380 [12/16], then 367 and 353 [12/17].
 6. **Strategy's STRC closed at $95.08** [12/18 16:00 ET, vendor], above the $87.06 line.
@@ -17,19 +17,28 @@
 | Leg | Observation | Reading | Line | Grade |
 |---|---|---|---|---|
 | W2 dealers (official, NY Fed) | as-of 12/09 | G10 **−7,838**, G5L10 **+1,107** ($mm); prior −7,913 and +1,523 | registered letter | **NOT MET** |
-| W1 futures (official, CFTC) | as-of 12/14 | leveraged-fund net **−2,298,262**; cover +61,798 from 12/08 | ≤ −2,950,000, or a one-week cover over 300,000 | **NOT MET** |
-| W1 futures (official, CFTC) | as-of 12/16 | net **−2,226,367**; cover +71,895 from 12/14, +133,693 from 12/08 | same | **NOT MET** |
+| W1 futures (official, CFTC) | as-of 12/14 | leveraged-fund net **−2,298,262**; cover +61,798 from 12/08 | ≤ −2,950,000, or a one-week cover over 300,000 | **level NOT MET; cover UNGRADEABLE** |
+| W1 futures (official, CFTC) | as-of 12/16 | net **−2,226,367**; cover +71,895 from 12/14, +133,693 from 12/08 | same | **level NOT MET; cover UNGRADEABLE** |
 | W3 volatility (VIX official via FRED; MOVE vendor) | 12/16 | MOVE 86.56, VIX 23.77 | MOVE over 85 with VIX under 20 | not met |
 | W3 | 12/17 | MOVE 87.84, VIX 20.38 | same | not met |
 | W3 | 12/18 | 87.04 and 17.54, late session, vendor | same | **reads met; closes pending** |
 
 **One cell of the old window is still open.** W3's last met day was 12/03, and 14 days counted inclusively run to 12/16. The dealer figure as-of 12/16 falls on that last day and publishes about 12/24. It needs a move I put at about 2%. My 12/16 note named only the two prints above and missed this one; every other cell in the window is in and not met.
 
-**There is no "as-of 12/15" print.** From 12/16 the CFTC publishes twice a week: Wednesday carries Monday's positions and Friday carries Wednesday's (BRENT's note of 12/18; secondary sources, the CFTC release itself not opened). Both rows above came from `publicreporting.cftc.gov`, dataset gpe5-46if.
+**There is no "as-of 12/15" print, confirmed at the CFTC.** Its release 9336-26 (12/14/2026, read at `www.cftc.gov`, one request, HTTP 200, 16:10 ET 12/18) says the report is now published twice a week from 12/16: Monday's data on Wednesday and Wednesday's data on Friday, both at 15:30 ET. It covers the financial-futures report my leg uses. Both rows above came from `publicreporting.cftc.gov`, dataset gpe5-46if; my letter names the raw file at `www.cftc.gov`, which I did not match today.
 
-⚠️ **This leaves a hole in my own letter.** W1 counts a "one-week cover". Prints are now 2 to 5 days apart, so "one week" no longer equals "one print". It does not matter today: every way of reading it is under half the line. I graded both the print-to-print and the 12/08 to 12/16 change. The fix is a wording, which I propose and have not encoded: *compare each print with the latest print dated at least seven days earlier.* It changes no level. The 300,000 itself was set on weekly prints.
+⚠️ **Correction, 16:11 ET: W1 cannot be graded in full on my letter as written.** My letter dates W1 "by its as-of Tuesday" and takes the cover against the row exactly seven days earlier. Neither new print is a Tuesday, and no row exists for 12/07 or 12/09 to compare with. So:
 
-**W3 on 12/18:** late in the session it read **MET**: MOVE 87.04 and VIX 17.54 at about 15:48 ET (yfinance, delayed). The closes had not posted when I wrote this, and VIOLET's figure governs. If certified it is the first met day since 12/03. The gate stays at 1 of 3. A second leg on any observation from 12/05 to 12/31 would complete it and owe one write-up, never a position. Prints still to come in that span: dealers as-of 12/16, 12/23 and 12/30, and the CFTC reports after 12/16. I put a completion by 12/31 at about 5%: dealers sit $4.2B inside their line and futures 724,000 contracts inside theirs.
+| Half of W1 | 12/14 | 12/16 |
+|---|---|---|
+| Level, at or past −2,950,000 | not met, 651,738 short | not met, 723,633 short |
+| One-week cover over 300,000 | **UNGRADEABLE** on the letter; +61,798 over six days | **UNGRADEABLE** on the letter; +133,693 over eight days |
+
+**Gate state on the letter: INDETERMINATE, 1 met and 1 ungraded, not "NOT MET" as I first wrote.** No two legs are met, so no write-up is owed, and nothing in the figures looks like a 300,000 cover.
+
+**Question for PROME, not a re-wording:** (a) may W1 use prints dated Monday and Wednesday, and (b) is a "single-week cover" the change over exactly seven days, Monday to Monday or Wednesday to Wednesday? If yes to both, the gap closes by itself: 12/21 compares with 12/14 and 12/23 with 12/16, and only this week's two prints stay ungraded. One caution: two overlapping seven-day changes a week give the 300,000 line about twice as many chances to fire as the weekly record it was set on. My first idea, "the latest print at least seven days earlier", is withdrawn: it would compare eight days with a one-week line. `boot.py` still expects Tuesdays and will show W1 as unknown until this is settled.
+
+**W3 on 12/18:** late in the session it read **MET**: MOVE 87.04 and VIX 17.54 at about 15:48 ET (yfinance, delayed). The closes had not posted when I wrote this, and VIOLET's figure governs. If certified it is the first met day since 12/03. The gate stays at 1 leg met. A second leg on any observation from 12/05 to 12/31 would complete it and owe one write-up, never a position. Prints still to come in that span: dealers as-of 12/16, 12/23 and 12/30, and the CFTC reports after 12/16. I put a completion by 12/31 at about 5%: dealers sit $4.2B inside their line and futures 724,000 contracts inside theirs.
 
 ## 3. GATE-LIQ-069, 079, HY-REKILL, 072
 
