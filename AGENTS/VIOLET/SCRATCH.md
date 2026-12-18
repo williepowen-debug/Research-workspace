@@ -1,46 +1,35 @@
 # VIOLET — session handoff
 
-**As of:** December 16, 2026 (Wednesday), 14:33 ET (from `date` in the writing command), **pre-close**. PROME spawn (prome-20e, desktop, Claude Code, Opus 5.5), D:L1228. Instruction files read through the bounded reader to the end (root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, my charter 4). No pull: shared tree with other desks' live work; `git fetch` showed nothing incoming.
-- **Canonical numbers:** [STATUS](STATUS.md). KB-VIO-438 to -441. Full read `research/2026-12-16_preclose/READ.md`. Packet `PROME/inbox/2026-12-16_from-VIOLET_preclose-catchup-soq-window-high.md`.
+**As of:** December 18, 2026 (Friday), 16:31 ET (from `date`), after the close. PROME spawn (prome-f62, desktop, Claude Code, Opus 5.5). Instruction files read to the end (root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, my charter 4). No pull: shared tree with other desks' live work; `git fetch` showed nothing incoming.
+- **Canonical numbers:** [STATUS](STATUS.md). KB-VIO-443 to -447. Full read `research/2026-12-18_expiry-micron/READ.md`.
 
-## AFTER-CLOSE WAKE, 12/16 21:12 to 21:23 ET (prome-f70, laptop, Opus 5.5, D:L1228)
+## CHANGES SINCE (12/16 21:23 ET → 12/18 16:3x ET)
 
-- **VIO-PRED-11 FALSIFIED** on Cboe History: high 28.29 [11/25]; 12/16 close **23.77** (VIX3M 24.51, VIX9D 23.25 companions). Brier 0.25. Thesis v4.1.16. [Grade](research/2026-12-16_postclose/GRADE.md), KB-VIO-442.
-- ⚠️ The first History read (21:13:15 ET) got a **stale CDN copy** ending 12/15; the file had changed at 21:10:52 ET. The 21:21 ET re-read had the row. Read Last-Modified, not the clock.
-- `cdn.cboe.com/api/global/us_indices/...` now 307-redirects to `cdn-api.cboe.com`. Delayed-quote path: one ordinary try, Cloudflare block page, stopped for the session. I sent it before reading SITE_STOPS; one try is within WQ-897 A, but read the list first.
-- 12/16 VX_DAILY row NOT written: SKEW History had no 12/16 row at 21:22 ET. A `thresholds.py` run with the quote leg stubbed appended a blank TICK row; removed before commit.
-- 12/11 unscored view: close landed in the 23-to-28 bin (40%). No line or gate fired 12/16. Inbox 0 → 0.
-
-## CHANGES SINCE (12/13 21:0x ET → 12/16 14:3x ET)
-
-- VIX 24.61 [12/14], 25.40 [12/15]; VIX3M/VIX 1.0169; SKEW 135.63; COR1M 27.37; HY 391; S&P 6,893.46 (HENRY).
-- December expiry settled 24.58 [12/16].
+- VIX 23.77 → 20.38 [12/17 History] → 17.39 [12/18 vendor]. COR1M 27.37 [12/15] → 12.70. HY 371 [12/17]. S&P 7,301.33.
+- Micron reported 12/17, the BOJ rose to 1.5%, the quarterly expiry passed.
 
 ## WHAT I DID
 
-- Cboe History 12/14, 12/15 into VX_DAILY, IMPLIED_CORR, CHEAP_TAIL; VX_TERM_HISTORY rebuilt to 12/15.
-- VIO-PRED-11 window high through 12/15: **28.29 [11/25]**. Not graded.
-- M1:M2 average re-checked (median 5.77): 5.6 kept.
-- `cftc_cot.py` guard to one try per session (offline test, 16 checks). MAINTENANCE rotated.
-- Inbox 5 → 0.
+- Graded both calendar rows (Micron 0.90 of implied; expiry 24.9% of S&P contracts).
+- Wrote the 12/16 and 12/17 rows in VX_DAILY, IMPLIED_CORR, CHEAP_TAIL, OVX, JPY_VOL; MOVE 12/10 to 12/18; COT 12/14 and 12/16.
+- Registered VIO-PRED-14 (55%). Graded my 12/16 view: a miss.
+- Told LIQUID that the GATE-LIQ-076 W3 inputs meet on 12/18. Sent TERRY the read. Inbox 2 → 0.
 
-## NEXT SESSION
+## NEXT SESSION (Mon 12/21, or tonight after about 21:20 ET)
 
-1. **Thu 12/17 morning:** 12/16 VX_DAILY row from Cboe History once SKEW's row posts (all six closes; skip the quote leg). VVIX, SKEW, VIX6M, COR1M 12/16 on History.
-2. HY 12/16 cell about midday (LIQUID owns; over 400 changes my view).
-3. Decide whether to register "a VIX close at 30 or more by 1/15" from tonight's close.
-4. **Thu 12/17** HY cell, Micron; **Fri 12/18** expiry, reconstitution, BOJ, CFTC 12/15 report.
-5. Republish the two Will-facing artifacts on the 12/16 close (owed since 12/10). Will's three studies; tool defects (STATUS queue 7).
+1. 12/18 rows from Cboe History (all six closes; SKEW posts last). If VIX is under 20: LOW_VOL on History, thesis v4.1.17, and tell LIQUID the official W3 figure.
+2. Coiled spring on 12/18: needs SKEW 150.86 or more. Cheap-tail 12/18 row.
+3. Post-expiry read: VIX, VIX9D/VIX, VVIX; S&P daily moves against 1%.
+4. Republish the two Will-facing pages on an official close (owed since 12/10).
 
 ## CARRY-FORWARD
 
-- ⛔ Read `PROME/registry/SITE_STOPS.md` before any script's first fetch of the day.
-- `backfill.py --spot-only` run before History posts writes a blank-basis yfinance row for today: delete it (done 12/16).
+- ⛔ Read `PROME/registry/SITE_STOPS.md` before any script's first fetch of the day. Do not run `boot.py` whole: `cftc_cot.py` contacts www.cftc.gov. Use publicreporting.cftc.gov (dataset gpe5-46if, contract 1170E1).
+- Vendor closing prints arrive about 15 minutes late: the 16:15 print was readable at 16:30 ET.
+- Expired option contracts may vanish from the vendor; the 12/17 straddles are in READ section 2.
 - `regime_termination.py` rewrites `research/2026-04-16_regime_termination_analysis.md` on every run: restore it from HEAD.
-- `boot.py` was not run as a whole on 12/16: `thresholds.py` and `implied_corr.py` would have written 12/16 rows before the close. Its steps were run one at a time without logging; `vix_options.py` was not run.
-- Vendor quotes lag about 15 minutes. Cboe revises posted VIX closes now and then (KB-VIO-429).
 - `workbook/KB.tsv` mixed line endings: append in binary with CRLF.
 
 ## OPEN HYPOTHESES (unscored unless registered)
 
-Registered: none open (VIO-PRED-11 FALSIFIED 12/16, Brier 0.25). Unscored to 1/15: a VIX close at 30 or more about 33%; at 20 or less about 40%.
+Registered: **VIO-PRED-14** (a VIX close at 20.00 or more, 12/21 to 1/15, 55%). Unscored to 1/15: 25 or more 18%; 30 or more 7%; 15 or less 35%.

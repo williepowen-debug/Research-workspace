@@ -386,3 +386,5 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-16T14:33:23-05:00	SIG-W-20261215-020	acted	INBOX_WALTER	Path-B read done: NOT Path B (HY +31bp over five sessions to 12/15, broad fall, COR1M 27.37); KB-VIO-438, STATUS gate table, NEXUS_BRIEF
 2026-12-16T14:33:23-05:00	SIG-W-20261216-010	noted	INBOX_WALTER	S&P 6,893.46 [12/15] with VIX 25.40: under 11/20 index close, 10.49 VIX points lower; research/2026-12-16_preclose/READ.md
 2026-12-16T14:33:23-05:00	SIG-W-20261216-013	noted	INBOX_WALTER	Rows 1 and 2 logged combo:VIOLET/positioning in KB-VIO-441, secondary, not scored
+2026-12-18T16:07:54-05:00	SIG-W-20261217-005	acted	INBOX_WALTER	Midday VIX 20.65 superseded by the Cboe History close 20.38 [12/17]; used in the Micron and expiry read, research/2026-12-18_expiry-micron/READ.md
+2026-12-18T16:07:54-05:00	SIG-W-20261218-009	acted	INBOX_WALTER	Row 10 (expiry size, share of S&P open interest, dealer gamma estimates) tested against the vendor chain and logged combo:VIOLET/positioning, KB-VIO-445; not scored
