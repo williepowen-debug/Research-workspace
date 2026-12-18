@@ -32,10 +32,10 @@ WHAT IT DOES (and does not):
     only). Any found run is REVIEW; the desk grades it by the letter.
   - Changes no threshold, gate letter, score or prediction. Writes nothing.
 
-Exit: 0 = whole span read, no run · 1 = REVIEW (a price-limb run, or a
+Exit: 0 = every interval from scan start to the last print read, no run · 1 = REVIEW (a price-limb run, or a
 $1,000 print whose neighbour interval is missing or is the latest print) ·
-2 = UNKNOWN (cutoff unreadable, API refused / rate-limited / truncated, or a
-span neither call covered). rc 2 output still prints any run it found.
+2 = UNKNOWN (cutoff unreadable, API refused / rate-limited / truncated, an
+interval sent but unreadable, or a span neither call covered). rc 2 output still prints any run it found.
 
 Usage:
   live:   .venv/bin/python3 AGENTS/WATT/tape_scan.py
@@ -90,9 +90,9 @@ def ept(dt):
 
 def read_cutoff(text, now_utc):
     """Return (cutoff_utc, raw) from exactly one machine-read STATUS line."""
-    hits = CUTOFF_LINE.findall(text)
-    if len(hits) != 1:
-        raise CutoffError(f"found {len(hits)} '**Tape cutoff (machine-read):**' lines "
+    hits, marks = CUTOFF_LINE.findall(text), text.count("Tape cutoff (machine-read):")
+    if len(hits) != 1 or marks != 1:
+        raise CutoffError(f"found {marks} 'Tape cutoff (machine-read):' marker(s), {len(hits)} at line start, "
                           f"in STATUS.md; exactly 1 required")
     raw = hits[0].strip()
     m = re.match(r"(\d{4}-\d{2}-\d{2}T\d{2}:\d{2}) EPT\b", raw)
@@ -109,24 +109,74 @@ def read_cutoff(text, now_utc):
     return cut, m.group(1)
 
 
+def place_rows(naives):
+    """UTC stamp for each listed EPT stamp, or None where the place is not forced.
+    Only the repeated fall-back hour has two candidates. There a stamp is placed
+    only if every strictly time-ordered reading of the whole listing (oldest first
+    or newest first) gives it the same UTC; listing order is never assumed."""
+    cands = [sorted({n.replace(tzinfo=EPT, fold=f).astimezone(UTC) for f in (0, 1)})
+             for n in naives]
+    if all(len(c) == 1 for c in cands):
+        return [c[0] for c in cands]
+    possible = [set() for _ in cands]
+    for step in (1, -1):
+        seq = cands[::step]
+        lo, hi, prev, nxt = [], [], None, None
+        for c in seq:                       # earliest reading that still ascends
+            prev = next((u for u in c if prev is None or u > prev), None)
+            if prev is None:
+                break
+            lo.append(prev)
+        if len(lo) < len(seq):
+            continue                        # not time-ordered in this direction
+        for c in reversed(seq):             # latest reading that still ascends
+            nxt = next(u for u in reversed(c) if nxt is None or u < nxt)
+            hi.append(nxt)
+        for i, pair in enumerate(zip(lo, reversed(hi))):
+            possible[i if step == 1 else len(seq) - 1 - i].update(pair)
+    return [c[0] if len(c) == 1 else (next(iter(q)) if len(q) == 1 else None)
+            for c, q in zip(cands, possible)]
+
+
 def parse_payload(payload):
-    """DM2 payload -> {utc_stamp: price}. Raises on missing items or truncation.
-    UTC is derived from EPT; in the fall-back hour duplicates get fold 0 then 1
-    in input-sorted order (stated limit: prices may swap between the two hours)."""
+    """DM2 payload -> (prices {utc: price}, unreadable {utc: reason}).
+    Raises when the payload as a whole cannot be trusted: no items, a row count
+    missing or above the rows sent, or a row for another pricing node.
+    A stamp is UNREADABLE, never a quiet print, when its price is not a finite
+    number, its copies disagree, or its place in the fall-back hour is not forced."""
     if not isinstance(payload, dict) or payload.get("items") is None:
         raise ValueError("payload has no 'items' list")
     items = payload["items"]
-    total = payload.get("totalRows")
-    if isinstance(total, int) and total > len(items):
+    try:
+        total = int(float(payload.get("totalRows")))
+    except (TypeError, ValueError, OverflowError) as e:
+        raise ValueError(f"totalRows missing or unreadable: {payload.get('totalRows')!r}") from e
+    if total > len(items):
         raise ValueError(f"silent truncation: {len(items)} rows returned of totalRows {total}")
-    seen = {}
-    out = {}
-    for r in sorted(items, key=lambda r: r["datetime_beginning_ept"]):
-        naive = datetime.strptime(r["datetime_beginning_ept"][:16], "%Y-%m-%dT%H:%M")
-        k = seen.get(naive, 0)
-        seen[naive] = k + 1
-        out[naive.replace(tzinfo=EPT, fold=min(k, 1)).astimezone(UTC)] = float(r["total_lmp_rt"])
-    return out
+    foreign = {str(r["pnode_id"]) for r in items if "pnode_id" in r} - {str(PJM_RTO_PNODE_ID)}
+    if foreign:
+        raise ValueError(f"rows for other pricing node(s) {sorted(foreign)} in the payload")
+    naives = [datetime.strptime(r["datetime_beginning_ept"][:16], "%Y-%m-%dT%H:%M") for r in items]
+    out, bad = {}, {}
+    for r, naive, u in zip(items, naives, place_rows(naives)):
+        if u is None:
+            for f in (0, 1):
+                bad[naive.replace(tzinfo=EPT, fold=f).astimezone(UTC)] = \
+                    "repeated fall-back hour, listing order does not place it"
+            continue
+        try:
+            price = float(r["total_lmp_rt"])
+        except (KeyError, TypeError, ValueError):
+            price = math.nan
+        if not math.isfinite(price):
+            bad[u] = f"price {r.get('total_lmp_rt')!r} is not a finite number"
+        elif u in out and out[u] != price:
+            bad[u] = f"two prices for one interval ({out[u]:,.2f} and {price:,.2f})"
+        else:
+            out[u] = price
+    for u in bad:
+        out.pop(u, None)
+    return out, bad
 
 
 def dm2_live_fetcher(key):
@@ -190,12 +240,13 @@ def missing_groups(tape, start, end):
     return groups
 
 
-def material(groups, tape):
-    """A hole is material if it could hold a run (2+ stamps) or touches a $1,000 print."""
+def material(groups, tape, bad=()):
+    """A hole is material if it could hold a run (2+ stamps), touches a $1,000 print,
+    or holds a stamp that was sent but could not be read (R4)."""
     out = []
     for g in groups:
         nbrs = (g[0] - STEP, g[-1] + STEP)
-        if len(g) >= 2 or any(tape.get(n, 0) >= LMP_RED for n in nbrs):
+        if len(g) >= 2 or any(tape.get(n, 0) >= LMP_RED for n in nbrs) or any(t in bad for t in g):
             out.append(g)
     return out
 
@@ -222,14 +273,14 @@ def scan(cutoff_utc, now_utc, fetch_fn, demand_fn):
     end_req = now_utc
     L.append(f"  cutoff {ept(cutoff_utc)} EPT; scan start {ept(start)} EPT "
              f"(60-min lookback); requested to {ept(end_req)} EPT")
-    tape, src, unknown, failures = {}, {}, [], []
+    tape, src, bad, unknown, failures = {}, {}, {}, [], []
 
     # --- call 1: unverified feed ---
     try:
-        rows = parse_payload(fetch_fn(UNVERIFIED, start, end_req))
+        rows, bad = parse_payload(fetch_fn(UNVERIFIED, start, end_req))
         tape.update(rows)
         src.update({t: "unverified" for t in rows})
-        L.append(f"  call 1 {UNVERIFIED}: {len(rows)} rows")
+        L.append(f"  call 1 {UNVERIFIED}: {len(rows)} readable intervals, {len(bad)} unreadable")
     except Exception as e:  # noqa: BLE001 — every failure is UNKNOWN, never clean
         failures.append(f"call 1 {UNVERIFIED}: {e}")
         L.append(f"  call 1 {UNVERIFIED}: FAILED ({e}). Span {ept(start)} to "
@@ -237,13 +288,14 @@ def scan(cutoff_utc, now_utc, fetch_fn, demand_fn):
         return 2, L + verdict(2, [], [], failures,
                               [(start, end_req)])
 
-    latest = max(tape) if tape else None
-    holes = material(missing_groups(tape, start, latest), tape) if latest else []
+    sent = [t for t in (*tape, *bad) if t >= start]
+    latest = max(sent) if sent else None
+    holes = material(missing_groups(tape, start, latest), tape, bad) if latest else []
     # --- call 2: verified feed, only for material holes ---
     if holes:
         a, b = holes[0][0], holes[-1][-1]
         try:
-            vrows = parse_payload(fetch_fn(VERIFIED, a, b))
+            vrows, vbad = parse_payload(fetch_fn(VERIFIED, a, b))
             filled = 0
             for t, v in vrows.items():
                 if t not in tape and a <= t <= b:
@@ -251,27 +303,35 @@ def scan(cutoff_utc, now_utc, fetch_fn, demand_fn):
                     src[t] = "verified"
                     filled += 1
             L.append(f"  call 2 {VERIFIED} for {ept(a)} to {ept(b)} EPT: "
-                     f"{len(vrows)} rows, {filled} missing stamps filled")
+                     f"{len(vrows)} readable intervals, {len(vbad)} unreadable; {filled} holes filled")
         except Exception as e:  # noqa: BLE001
             failures.append(f"call 2 {VERIFIED}: {e}")
             L.append(f"  call 2 {VERIFIED}: FAILED ({e}); holes stay UNKNOWN")
-        latest = max(tape)
     else:
         L.append("  call 2: not needed (no material hole in call 1)")
 
+    bad = {t: why for t, why in bad.items() if t >= start and t not in tape}
+    for t in sorted(bad):
+        L.append(f"  UNREADABLE {ept(t)} EPT: {bad[t]}")
     groups = missing_groups(tape, start, latest) if latest else []
-    for g in material(groups, tape):
+    for g in material(groups, tape, bad):
         unknown.append((g[0], g[-1] + STEP))
     if latest is None:
         unknown.append((start, end_req))
     elif now_utc - latest > TAIL_LIMIT:
         unknown.append((latest + STEP, now_utc))
     singles_missing = sum(1 for g in groups if len(g) == 1) - sum(
-        1 for g in material(groups, tape) if len(g) == 1)
+        1 for g in material(groups, tape, bad) if len(g) == 1)
     n_exp = int((latest - start) / STEP) + 1 if latest else 0
     L.append(f"  covered {ept(min(tape)) if tape else '-'} to {ept(latest) if latest else '-'} EPT: "
              f"{len(tape)} of {n_exp} 5-min stamps; {singles_missing} isolated missing "
              f"stamp(s) that cannot complete a run (counted, not escalated)")
+    if latest:
+        n_unv = sum(1 for v in src.values() if v == "unverified")
+        tail = (f"tape ends {ept(latest)} EPT; the {max(0, int((now_utc - latest) / timedelta(minutes=1)))} "
+                f"min before the scan are NOT read; {n_unv} of {len(tape)} intervals rest on the unverified "
+                f"feed alone (the letter is graded on the verified feed)")
+        L.append(f"  {tail}")
 
     # --- per EPT day ---
     by_day = {}
@@ -368,8 +428,8 @@ def verdict(rc, runs, review_singles, failures, unknown):
     elif rc == 1:
         L.append(f"  TAPE SCAN: REVIEW — {len(runs)} price-limb run(s), {len(review_singles)} edge print(s); desk grades by the P1 letter")
     else:
-        L.append("  TAPE SCAN: 0 price-limb runs in the whole span on the feeds read. This says nothing "
-                 "about postings or EEA declarations (not read).")
+        L.append("  TAPE SCAN: 0 price-limb runs from the scan start to the last print, on the feeds read. This "
+                 "says nothing about the minutes after it, postings or EEA declarations (not read).")
     return L
 
 
@@ -384,6 +444,9 @@ def main(argv=None):
     ap.add_argument("--retention-days", type=float, default=15.0,
                     help="replay: emulate the unverified feed's retention")
     a = ap.parse_args(argv)
+    if not a.replay_unverified and (a.replay_verified or a.replay_demand or a.now):
+        ap.error("--replay-verified, --replay-demand and --now need --replay-unverified; "
+                 "refusing to fall through to a live call")  # exits 2
 
     print("=" * 72)
     print("  WATT TAPE SCAN — PJM-RTO 5-min LMP since the STATUS tape cutoff")
@@ -417,8 +480,8 @@ def main(argv=None):
 
 
 def replay_fetchers(a, now):
-    """Serve saved DM2 payloads as the API would: only rows inside the requested
-    window, and (unverified) only rows inside the emulated retention."""
+    """Serve saved DM2 rows as the API would: raw prices in the saved listing order,
+    only rows inside the requested window, and (unverified) inside the emulated retention."""
     def load(p):
         return json.load(open(p, encoding="utf-8"))
     unv = load(a.replay_unverified)
@@ -430,10 +493,9 @@ def replay_fetchers(a, now):
         src = unv if feed == UNVERIFIED else ver
         if src is None:
             raise ValueError(f"no replay payload for {feed}")
-        rows = parse_payload({"items": src["items"]})
-        items = [{"datetime_beginning_ept": t.astimezone(EPT).strftime("%Y-%m-%dT%H:%M:00"),
-                  "total_lmp_rt": v} for t, v in rows.items()
-                 if s <= t <= e and t <= now and (feed != UNVERIFIED or t >= keep_from)]
+        lo = max(s, keep_from) if feed == UNVERIFIED else s
+        lo, hi = (d.astimezone(EPT).strftime("%Y-%m-%dT%H:%M") for d in (lo, min(e, now)))
+        items = [r for r in src["items"] if lo <= r["datetime_beginning_ept"][:16] <= hi]
         return {"items": items, "totalRows": len(items)}
 
     def demand_fn(hours):
