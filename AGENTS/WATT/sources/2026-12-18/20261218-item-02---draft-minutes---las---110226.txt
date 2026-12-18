@@ -1,0 +1,1154 @@
+Draft Minutes
+
+As of November 5th,  2026 
+
+Load Analysis Subcommittee
+Teleconference / WebEx
+November 2nd, 2026
+9:00 a.m. – 4:00 p.m. EPT
+
+Administration (9:00 - 9:10)
+
+1. Andy Hevey, Secretary, reviewed announcements and the Anti-trust, Code of Conduct, and Media 
+
+Participation Guidelines.
+
+2. Approved draft minutes from the September 29th, 2026 LAS meeting.
+
+Meeting Materials (9:10 - 4:00)
+
+3. Charles River Associates Review of Data Center Forecast Methodology
+
+Margarita Patria and Michael May, Charles River Associates, provided updates on a third-party review 
+of the data center large load adjustment submissions and data center forecast.
+
+Future Meeting Dates and Materials
+
+11/24/2026
+
+9:00-4:00
+
+Teleconference / WebEx
+
+Meeting Attendees
+
+Hevey, Andrew (Secretary)
+
+PJM Interconnection
+
+Manno, Dean (Facilitator)
+
+PJM Interconnection
+
+Apostol, David
+
+Exelon Business Services Company, LLC
+
+Arega, Robel
+
+Arsalan, Qamar
+
+Plus Power LLC
+
+Public Service Electric and Gas Company
+
+Atre, Chinmayee
+
+National Grid USA
+
+Barker, Jason
+
+Belenky, Maria
+
+Benitez, Rick
+
+Benson, Dan
+
+VC Renewables, LLC
+
+PJM Interconnection
+
+American Modular Power Solutions Inc.
+
+Duke Energy Ohio, Inc.
+
+Blacksmith, Gary
+
+Virginia Electric & Power Company
+
+Blaylock, Morganne
+
+Old Dominion Electric Cooperative
+
+Bobbio, Emmanuele
+
+PJM Interconnection
+
+Bocanegra, Joseph
+
+Dominion Energy Generation Marketing, Inc.
+
+Boccanfuso, Justin
+
+Public Service Electric and Gas Company
+
+Bondi, Greg
+
+Constellation Energy Generation, LLC
+
+Materials Due
+ to Secretary
+
+11/17/2026
+
+Materials 
+Published
+
+11/19/2026
+
+None
+
+None
+
+Transmission 
+Owner
+None
+
+Transmission 
+Owner
+None
+
+None
+
+None
+
+None
+
+Transmission 
+Owner
+Transmission 
+Owner
+Electric Distributor
+
+None
+
+Generation Owner
+
+Transmission 
+Owner
+Generation Owner
+
+PJM © 2024
+
+For Public Use
+
+1
+
+Draft Minutes
+
+As of November 5th,  2026 
+
+Boyd, Emily
+
+Bruno, Patrick
+
+Bryant, Patrick
+
+Burbank, Cyntha
+
+Cates, Donovan
+
+Chandra, Mandy
+
+Chang, Sean
+
+Chen, Jingyan
+
+PJM Interconnection
+
+PJM Interconnection
+
+PJM Interconnection
+
+Protect Fauquier
+
+Old Dominion Electric Cooperative
+
+Jupiter Power LLC
+
+Elkhart County Solar Project, LLC
+
+Monongahela Power Company
+
+Child, Maddy
+
+Base Power
+
+Choueiki, Mohamad 
+Hisham
+Christopher, Mahila
+
+PJM Interconnection
+
+Public Utilities Commission of Ohio
+
+Collier, Oliver
+
+Connell, Jason
+
+Coscia, Carl
+
+Cox, Jason
+
+Coyle, Billy
+
+Coyle, Grace
+
+Davis, Elizabeth
+
+Jersey Green Energy, LLC
+
+PJM Interconnection
+
+Toller Energy
+
+EQ Energy Advisors, LLC
+
+Virginia Electric & Power Company
+
+PJM Interconnection
+
+PJM Interconnection
+
+Dhanasekar, Praveen
+
+Virginia Electric & Power Company
+
+DiGIulio, Genevieve
+
+NJBPU
+
+Dorko, Keri
+
+Duane, Ava
+
+Monitoring Analytics
+
+Geronimo Power Marketing, LLC
+
+Dugan, Chuck
+
+East Kentucky Power Cooperative, Inc.
+
+Ellis, Jenna
+
+Endress, Eric
+
+ESAI Power
+
+White Peak Energy LLC
+
+Everngam, Scott
+
+E-Cubed Policy Associates LLC
+
+Fee, George
+
+Appalachian Power Company
+
+Flores, Gilbert
+
+Fogle, Thomas
+
+Electric Power Engineers, LLC
+
+Kentucky Public Service Commission
+
+Foladare, Kenneth
+
+Geenex Solar LLC
+
+Franks, Edmund
+
+Furtaw, Natalie
+
+Gates, Jill
+
+PJM Interconnection
+
+PJM Interconnection
+
+PJM Interconnection
+
+Gelbaugh, Andrew
+
+Talen Energy Marketing, LLC
+
+Ghosh, Abhishek
+
+Calpine Bethlehem, LLC
+
+Ginley, Matthew
+
+Ginsberg, Ilana
+
+Gledhill, Andrew
+
+PJM Interconnection
+
+Maryland Energy Administration
+
+PJM Interconnection
+
+None
+
+None
+
+None
+
+None
+
+Electric Distributor
+
+Other Supplier
+
+Generation Owner
+
+Transmission 
+Owner
+None
+
+None
+
+None
+
+Other Supplier
+
+None
+
+None
+
+None
+
+Transmission 
+Owner
+None
+
+None
+
+Transmission 
+Owner
+None
+
+None
+
+Other Supplier
+
+Transmission 
+Owner
+None
+
+Other Supplier
+
+None
+
+Transmission 
+Owner
+None
+
+None
+
+Other Supplier
+
+None
+
+None
+
+None
+
+Generation Owner
+
+Generation Owner
+
+None
+
+None
+
+None
+
+PJM © 2024
+
+For Public Use
+
+2
+
+Draft Minutes
+
+As of November 5th,  2026 
+
+Greening, Michele
+
+PJM Interconnection
+
+Greiser, Trey
+
+Atlantic City Electric Company
+
+Grochowski, Julian
+
+Talen CG Marketing, LLC
+
+Guerry, Katie
+
+Hallett, Brian
+
+Hartman, Gary
+
+Brookfield Power Piney & Deep Creek LLC
+
+ReliabilityFirst
+
+PPL Electric Utilities Corporation d/b/a PPL Utilities
+
+Hastings, David
+
+Long Island Power Authority
+
+He, Emma
+
+NextEra Energy Marketing, LLC
+
+Heartwell, Matthew
+
+Virginia Electric & Power Company
+
+Heisey, Bradley
+
+Herel, Suzanne
+
+Hevey, Andrew
+
+Hitt, Jason
+
+Alpaca Energy LLC
+
+PJM Interconnection
+
+PJM Interconnection
+
+Duquesne Light Company
+
+Hoatson, Tom
+
+NRG Business Marketing LLC
+
+Hohenshilt, Jennifer
+
+Brandon Shores LLC
+
+Holliday, Randy
+
+AEP Appalachian Transmission Company, Inc.
+
+Hooker, Marquette
+
+Dominion Energy Generation Marketing, Inc.
+
+hopley, george
+
+Horstmann, John
+
+Houston, Danielle
+
+ENGIE Energy Marketing NA, Inc.
+
+AES Energy Storage, LLC
+
+East Kentucky Power Cooperative, Inc.
+
+Hoyt, Matthew
+
+Exeter Associates, Inc.
+
+Hughes, Brennan
+
+West Deptford Energy, LLC
+
+Hull, Gerit
+
+American Municipal Power, Inc.
+
+Hunter, Benjamin
+
+Delaware DNREC State Energy Office
+
+Hurd, Shawn
+
+Hurwich, Mark
+
+Hyzinski, Tom
+
+Jardot, Gina
+
+Allegheny Energy Supply Company, L.L.C.
+
+Elliott Bay Energy Trading, LLC
+
+GT Power Group, LLC
+
+Aspen Gen Funding, LLC
+
+Jesensky, MIchael
+
+Old Dominion Electric Cooperative
+
+Johnston, David
+
+Indiana Utility Regulatory Commission
+
+None
+
+Electric Distributor
+
+Other Supplier
+
+Generation Owner
+
+None
+
+Transmission 
+Owner
+Other Supplier
+
+Other Supplier
+
+Transmission 
+Owner
+Generation Owner
+
+None
+
+None
+
+Transmission 
+Owner
+Generation Owner
+
+Generation Owner
+
+Transmission 
+Owner
+Generation Owner
+
+Other Supplier
+
+Generation Owner
+
+Transmission 
+Owner
+None
+
+Generation Owner
+
+Electric Distributor
+
+None
+
+Generation Owner
+
+Other Supplier
+
+None
+
+Other Supplier
+
+Electric Distributor
+
+None
+
+Jones, James
+
+Kalle, Ibrahima
+
+Khan, Aftab
+
+Khoury, George
+
+Kilgallen, Kevin
+
+Kinser, Glenn
+
+Kogut, George 
+
+Lahvis, Mahala
+
+Northern Virginia Electric Cooperative (NOVEC)
+
+Electric Distributor
+
+Xel Dynamics LLC
+
+PJM Interconnection
+
+PPL Electric Utilities Corporation d/b/a PPL Utilities
+
+Avangrid Power, LLC
+
+TotalEnergies Gas & Power North America, Inc.
+
+New York Power Authority
+
+New Jersey BPU
+
+None
+
+None
+
+Transmission 
+Owner
+Generation Owner
+
+Other Supplier
+
+Other Supplier
+
+None
+
+PJM © 2024
+
+For Public Use
+
+3
+
+Draft Minutes
+
+As of November 5th,  2026 
+
+Lalani, Imran
+
+Calpine Bethlehem, LLC
+
+Lojek, Jacquelyn
+
+Electric Power Engineers, LLC
+
+Lybolt, Chris
+
+Manno, Dean
+
+Rappahannock Electric Cooperative
+
+PJM Interconnection
+
+Mariam, Yohannes
+
+Office of the People's Counsel for the District of Columbia
+
+Martinez, John
+
+Mason, Gary
+
+Massarelli, Eva
+
+Matheson, Eric
+
+American Transmission Systems, Inc.
+
+PSEG Energy Resources & Trade LLC
+
+Dominion Energy Generation Marketing, Inc.
+
+Delaware Public Service Commission
+
+Mays-Rodriguez, Maelene
+
+American Transmission Systems, Inc.
+
+McDaniel, John
+
+Baltimore Gas and Electric Company
+
+McKinley, Clinton
+
+cmckinley@pa.gov
+
+McNicholas, Daniel
+
+RWE Trading Americas Inc.
+
+Mefford, Mark
+
+East Kentucky Power Cooperative, Inc.
+
+Mendez Perez, Victor
+
+Commonwealth Edison Company
+
+Mok, Alan
+
+Duke Energy Kentucky, Inc.
+
+Generation Owner
+
+None
+
+Electric Distributor
+
+None
+
+End-Use 
+Customer
+None
+
+Other Supplier
+
+Generation Owner
+
+None
+
+Transmission 
+Owner
+Transmission 
+Owner
+None
+
+Other Supplier
+
+Transmission 
+Owner
+Transmission 
+Owner
+Transmission 
+Owner
+None
+
+Mooney, Molly
+
+Mroz, David
+
+PJM Interconnection
+
+NJR Clean Energy Ventures Corporation
+
+Generation Owner
+
+Nesseth, Christopher
+
+Virginia Electric & Power Company
+
+Neubrander, Kerry
+
+DC Energy Mid-Atlantic, LLC
+
+Newbill, Brandon
+
+Old Dominion Electric Cooperative
+
+Newton, Jacob
+
+Nimako, Kofi
+
+O'Neil, Madeline
+
+Ondayko, Brock
+
+Old Dominion Electric Cooperative
+
+sPower Development Company, LLC
+
+ESAI Power
+
+AEP Energy Partners, Inc.
+
+Parrot, Sarah
+
+Public Utilities Commission of Ohio
+
+Patria, Margarita
+
+Charles River Associate
+
+Transmission 
+Owner
+Other Supplier
+
+Electric Distributor
+
+Electric Distributor
+
+None
+
+None
+
+Transmission 
+Owner
+None
+
+None
+
+Dominion Energy Generation Marketing, Inc.
+
+Generation Owner
+
+Consumer Advocates of the PJM States, Inc.
+
+None
+
+Poling, Luke
+
+Poulos, Greg
+
+Radl, Justin
+
+Rajan, Abhijit
+
+Rawal, Punit
+
+Reagan, Ryann
+
+Reilly, Alexander
+
+Beech Ridge Energy LLC
+
+Virginia Electric & Power Company
+
+ENGIE Energy Marketing NA, Inc.
+
+PJM Interconnection
+
+Virginia Electric & Power Company
+
+Richards Jr, Cleveland
+
+PPL Electric Utilities Corporation d/b/a PPL Utilities
+
+Robling, Charles
+
+Illinois Municipal Electric Agency
+
+Generation Owner
+
+Transmission 
+Owner
+Other Supplier
+
+None
+
+Transmission 
+Owner
+Transmission 
+Owner
+Electric Distributor
+
+PJM © 2024
+
+For Public Use
+
+4
+
+Draft Minutes
+
+As of November 5th,  2026 
+
+Rohrbach, John
+
+Saluja, Varun
+
+Sasser, Jonathan
+
+Savage, Elizabeth
+
+Searfoorce, Daniel
+
+Selick, Sam
+
+Sharaf, Selma
+
+Short, Chevy
+
+Sloan, Benjamin
+
+Sneddon, Abigail
+
+Sprinkle, Dan
+
+Stadelmeyer, Rebecca
+
+Kentucky Municipal Energy Agency
+
+NGV US TRANSMISSION INC.
+
+Customized Energy Solutions, Ltd.
+
+Google
+
+Pa PUC
+
+Customized Energy Solutions, Ltd.
+
+Synapse Energy Economics
+
+Timmons Group
+
+OPSI
+
+Wolfe Research
+
+Louisville Gas and Electric Company/Kentucky Utilities 
+Company
+Jersey Green Energy, LLC
+
+Stair, Kyle
+
+UGI Utilities, Inc.
+
+Stern, Alexander
+
+Sturgeon, John
+
+Atlantic City Electric Company
+
+Duke Energy Business Services LLC
+
+Su'a, Rachel
+
+Subhani, Basil
+
+Sussler, Philip
+
+Sweeney, Rory
+
+Toth, Kaitlyn
+
+Trease, Rhett
+
+Hyperscale Energy 1, LLC
+
+Rodan Energy Solutions (USA) Inc.
+
+Maryland Office of People's Counsel
+
+Northern Virginia Electric Cooperative (NOVEC)
+
+PJM Interconnection
+
+Duke Energy Kentucky, Inc.
+
+Truong, Tuan
+
+Duke Energy Ohio, Inc.
+
+Turner, Naomi
+
+Exelon Business Services Company, LLC
+
+Van Zant, John
+
+Pennsylvania Public Utility Commission
+
+VERMEIRE, David
+
+Exelon Business Services Company, LLC
+
+Vicente, Johnathan
+
+PJM Interconnection
+
+Watson, Robb
+
+AEP Appalachian Transmission Company, Inc.
+
+Weissfeld, Ari
+
+Virginia Electric & Power Company
+
+Wellisch, Benjamin
+
+Brookfield Renewable Trading and Marketing LP
+
+Whitehead, Jeffrey
+
+Alpha Generation, LLC
+
+Wilches, Rafael
+
+Williams, Fernie
+
+Wilson, James
+
+Worsley, Alex
+
+Wu, Mia
+
+PSEG Energy Resources & Trade LLC
+
+East Kentucky Power Cooperative, Inc.
+
+Wilson Energy Economics
+
+Stack Energy Consulting
+
+PJM Interconnection
+
+Youchak, Paul
+
+New Jersey Board of Public Utilities
+
+Electric Distributor
+
+Other Supplier
+
+None
+
+None
+
+None
+
+None
+
+None
+
+None
+
+None
+
+None
+
+Transmission 
+Owner
+Other Supplier
+
+Transmission 
+Owner
+Electric Distributor
+
+Transmission 
+Owner
+Other Supplier
+
+Other Supplier
+
+End-Use 
+Customer
+Electric Distributor
+
+None
+
+Transmission 
+Owner
+Transmission 
+Owner
+Transmission 
+Owner
+None
+
+Transmission 
+Owner
+None
+
+Transmission 
+Owner
+Transmission 
+Owner
+Other Supplier
+
+Other Supplier
+
+Other Supplier
+
+Transmission 
+Owner
+None
+
+None
+
+None
+
+None
+
+PJM © 2024
+
+For Public Use
+
+5
+
+Draft Minutes
+
+As of November 5th,  2026 
+
+Yovanovich, Laura
+
+Zhao, Wentao
+
+Zhou, Ming
+
+Louisville Gas and Electric Company/Kentucky Utilities 
+Company
+PJM Interconnection
+
+Bazinga, LLC
+
+Zimmerman, Sean
+
+PPL Electric Utilities Corporation d/b/a PPL Utilities
+
+Transmission 
+Owner
+None
+
+Other Supplier
+
+Transmission 
+Owner
+
+Author: Andy Hevey
+
+Antitrust:
+You may not discuss any topics that violate, or that might appear to violate, the antitrust laws including but not limited to agreements between or among 
+competitors regarding prices, bid and offer practices, availability of service, product design, terms of sale, division of markets, allocation of customers or any 
+other activity that might unreasonably restrain competition. If any of these items are discussed the chair will re-direct the conversation. If the conversation still 
+persists, parties will be asked to leave the meeting or the meeting will be adjourned.
+
+Code of Conduct:
+As a mandatory condition of attendance at today's meeting, attendees agree to adhere to the Code of Conduct as detailed in PJM Manual M-34 section 4.5, 
+including, but not limited to, participants' responsibilities and rules regarding the dissemination of meeting discussion and materials. Expectations for participating 
+in PJM activities are further detailed in the PJM Code of Conduct.
+
+Public Meetings/Media Participation: 
+Unless otherwise noted, PJM stakeholder meetings are open to the public and to members of the media. Members of the media are asked to announce their 
+attendance at all PJM stakeholder meetings at the beginning of the meeting or at the point they join a meeting already in progress. Members of the Media are 
+reminded that speakers at PJM meetings cannot be quoted without explicit permission from the speaker. PJM Members are reminded that "detailed 
+transcriptional meeting notes" and white board notes from "brainstorming sessions" shall not be disseminated. Stakeholders are also not allowed to create audio, 
+video or online recordings of PJM meetings. PJM may create audio, video or online recordings of stakeholder meetings for internal and training purposes, and 
+your participation at such meetings indicates your consent to the same.
+
+Participant Identification in Webex:
+When logging into the Webex desktop client, please enter your real first and last name as well as a valid email address. Be sure to select the “call me” option.
+PJM support staff continuously monitors Webex connections during stakeholder meetings. Anonymous users or those using false usernames or emails will be 
+dropped from the teleconference.
+
+Participant Use of Webex Chat:
+The use of the Webex chat feature during meetings shall be primarily reserved for administrative and logistical purposes, such as managing a question or 
+comment queue, noting technical difficulties, and meeting support or management purposes. Utilizing Webex chat for any other commentary should be limited to 
+short phrases.  Detailed commentary or substantive dialog shall be shared orally by entering the speaker queue.  
+
+PJM © 2024
+
+For Public Use
+
+6
+
+Draft Minutes
+
+As of November 5th,  2026 
+
+Provide feedback on the progress of this group: Facilitator Feedback Form
+Visit learn.pjm.com, an easy-to-understand resource about the power industry and PJM’s role.
+
+PJM © 2024
+
+For Public Use
+
+7
+
+

@@ -1,0 +1,1096 @@
+PJM Large Load Adjustments
+2027 Load Forecast
+
+Molly Mooney
+
+Load Analysis Subcommittee
+
+December 18, 2026
+
+www.pjm.com | Public
+
+PJM © 2026
+
+Large Load Adjustment Overview
+
+• PJM annually solicits information from its member Electric 
+
+Distribution Companies (EDC) and/or Load Serving Entities (LSE; 
+e.g. co-ops, munis) for large load shifts (50 MW or greater; either 
+positive or negative and located in their territory) which are known 
+to the EDC and/or LSE but may be unknown to PJM.
+
+• The purpose of the large load adjustment process is to capture 
+sizable loads that are not captured by econometric methods.
+
+• The large load adjustments used in the load forecast are not a sum 
+
+of individual loads.
+
+www.pjm.com | Public
+
+2
+
+PJM © 2026
+
+Jan. 2026
+
+2026 Load 
+Forecast 
+Published
+
+2026 Timeline for Large Load Adjustment Requests
+
+July-Dec. 2026
+
+Schedule for 2027 Load Forecast Adjustment Process
+
+• July – Solicitation of Load Forecast Adjustment with Template
+
+• More detailed template with entries for state review, existing, and planned loads
+• August - Email sent to Load_Analysis_Team@pjm.com to set up a Secure Share account
+• September – EDC/LSE Load Forecast Adjustments Provided to PJM
+• September – Stakeholder Presentations to Load Analysis Subcommittee
+• September-November – Third Party Review by the consultant, Charles River Associates
+• December – PJM Final Load Forecast Adjustments and Presentation at Load Analysis 
+
+Subcommittee
+
+Jan. 2027
+
+2027 Load 
+Forecast 
+Published
+
+JAN.
+
+FEB.
+
+MAR.
+
+APR.
+
+MAY
+
+JUN.
+
+JUL.
+
+AUG.
+
+SEPT.
+
+OCT.
+
+NOV.
+
+DEC.
+
+2026
+
+1 – PJM 
+sends 
+request
+
+1 - EDC/LSE 
+requests 
+Secure Share
+
+4 – EDC/LSE sends request with 
+template to PJM
+29 -  EDC/LSE presentations to 
+LAS
+
+18 – PJM 
+presents 
+load forecast 
+adjustments
+
+2027
+
+JAN.
+
+www.pjm.com | Public
+
+3
+
+PJM © 2026
+
+3rd Party Review Timeline
+
+JULY 13th
+
+August 26th
+
+September-
+November
+
+November 2nd/
+December 18th
+
+Load Analysis 
+Subcommittee
+
+Consultant 
+presents on 
+methodology and 
+assumptions for 
+their analysis
+
+Load Analysis 
+Subcommittee
+
+Consultant presents 
+on methodology and 
+assumptions for 
+their analysis
+
+EDC/LSE 
+Outreach
+
+Consultant engages 
+with submitters in 
+one-on-one 
+confidential sessions
+
+Load Analysis 
+Subcommittee
+Consultant presents 
+forecast
+
+JUN.
+
+JUL.
+
+AUG.
+
+SEP.
+
+OCT.
+
+NOV.
+
+2026
+
+www.pjm.com | Public
+
+4
+
+PJM © 2026
+
+RTO Summary – Categorized by Contract Status
+
+PJM Adj Submission = 
+Existing + Firm + Non-Firm 
+(Preliminary from M19 definition)
+
+• EDC/LSE submissions 
+categorized as Firm if 
+projects has an Electric 
+Service Obligation or 
+Construction Commitment 
+(ESO/CC)
+
+• Projects were labeled as 
+Non-Firm if no ESO/CC
+
+• Only Firm through 2030
+
+• Ramps that were less than 
+three years were extended
+
+www.pjm.com | Public
+
+5
+
+PJM © 2026
+
+RTO Comparison of Forecasts
+
+• PJM Adjusted 
+
+Submission (line is the 
+total Existing+Firm+Non-
+Firm from previous slide)
+
+• CRA – Hybrid Forecast 
+from Charles River 
+Associates shown as 
+blue line
+
+• CRA low and CRA high 
+5 and 95 percentiles 
+from Monte Carlo 
+simulation (lower and 
+upper bounds) 
+
+www.pjm.com | Public
+
+6
+
+PJM © 2026
+
+Ramps and Utilization
+
+• 2026 Load Forecast
+
+– Conversations in first half of 2025 settled on 3-yr ramp and 70% as a reasonable 
+
+starting point for default parameters
+
+• 2027 Load Forecast
+
+– Investigation of data provided in LLA templates
+
+§ Identified projects that have become operational since 2021 (>200 projects)
+
+§ Recorded current demand versus length of time in operation
+
+§ Computed mean utilization versus time
+
+o By year 4, data centers on average are at 50-70% utilization. Selected 70% to be 
+
+relatively conservative.
+
+www.pjm.com | Public
+
+7
+
+PJM © 2026
+
+100.0%
+
+90.0%
+
+80.0%
+
+70.0%
+
+60.0%
+
+50.0%
+
+40.0%
+
+30.0%
+
+20.0%
+
+10.0%
+
+0.0%
+
+ -
+
+Utilization (%) of Data Centers Coming Online Since 2021
+
+ 1.00
+
+ 2.00
+
+ 3.00
+Years of Operation
+
+ 4.00
+
+ 5.00
+
+ 6.00
+
+www.pjm.com | Public
+
+8
+
+PJM © 2026
+
+Manual19 Attachment B Process
+
+If submission qualifies for consideration as load adjustment request, then PJM's final determination of the load forecast 
+adjustment amount in demand terms will be performed
+using the subsequent steps.
+
+◦ Portions of submissions deemed Firm will be included in the preliminary total (subject to any modification due to 
+
+industry characteristics). Firm may also be adjusted downward if PJM or consultant identifies constraints to growth 
+(e.g., supply chain limitations, top-down review, industry trends).
+
+◦ Portions of submissions deemed Non-Firm may be modified based on industry characteristics.
+
+◦ Firm plus Non-Firm will be summed to a preliminary total. This preliminary total will be compared to a sum incorporating 
+
+RERRA feedback (if available) and relative to third-party review/analysis including uncertainty bands. This includes 
+looking at the preliminary total to see if it has appropriately reflected the identified constraints to growth  (e.g., supply 
+chain limitations, top-down review, industry trends).
+
+◦ If preliminary total is within third-party uncertainty bands, then it will be averaged with sum incorporating RERRA 
+
+feedback (unless it falls outside of uncertainty bands) and third-party baseline.
+
+◦ Alternatively, if preliminary total falls outside third-party uncertainty bands, then final will reflect an averaging of third-
+
+party baseline and sum incorporating RERRA feedback (unless outside of uncertainty bands).
+
+◦ Finally, if determined final exceeds preliminary total, the requesting EDC/LSE will have the option to either keep the 
+
+preliminary total or agree to accept the higher determined final. Their selection in this instance will become the basis for 
+the final adjustment.
+
+www.pjm.com | Public
+
+9
+
+PJM © 2026
+
+Other Issue Verification Redline Amendments
+
+Issue 
+Verification
+
+Reconciling EDC/LSE Submission w/ RERRA and 3rd Party
+Scenario 1: Submission within uncertainty bands
+
+EDC/LSE Submissions to PJM
+
+Review of Forecast
+
+Averaging
+
+Preliminary Total
+Non-Firm
+
+W
+M
+
+Firm
+
+*Subject to 
+Industry 
+Characteristics*
+
+Preliminary Total
+RERRA Review
+Third-Party Review
+
+W
+M
+
+W
+M
+
+Final
+
+Year
+Firm + Non-Firm = Preliminary Total
+
+Firm/Non-Firm would be evaluated 
+relative to industry characteristics (e.g. 
+ramp, utilization)
+
+Year
+
+Year
+
+Compare to Third-Party Uncertainty 
+Bands
+
+Final Total Resolves to Average
+
+www.pjm.com | Public
+
+10
+
+PJM © 2026
+
+Other Issue Verification Redline Amendments
+
+Issue 
+Verification
+
+Reconciling EDC/LSE Submission w/ RERRA and 3rd Party
+Scenario 2: Submission exceeds uncertainty bands
+
+EDC/LSE Submissions to PJM
+
+Review of Forecast
+
+Averaging
+
+Preliminary Total
+Non-Firm
+
+Firm
+
+W
+M
+
+Preliminary Total
+
+RERRA Review
+Third-Party Review
+
+*Subject to 
+Industry 
+Characteristics*
+
+W
+M
+
+W
+M
+
+Final
+
+Year
+Firm + Non-Firm = Preliminary Total
+
+Firm/Non-Firm would be evaluated 
+relative to industry characteristics (e.g. 
+ramp, utilization)
+
+Year
+Compare to Third-Party Uncertainty 
+Bands
+
+Preliminary considered too high and is 
+removed
+
+Year
+
+Final Total Resolves to Average
+
+www.pjm.com | Public
+
+11
+
+PJM © 2026
+
+Other Issue Verification Redline Amendments
+
+Issue 
+Verification
+
+Reconciling EDC/LSE Submission w/ RERRA and 3rd Party
+Scenario 3: Submission is below uncertainty bands
+
+EDC/LSE Submissions to PJM
+
+Review of Forecast
+
+Averaging
+
+W
+M
+
+Preliminary Total
+
+Firm
+
+*Subject to 
+Industry 
+Characteristics*
+Year
+Firm + Non-Firm = Preliminary Total
+
+Firm/Non-Firm would be evaluated 
+relative to industry characteristics (e.g. 
+ramp, utilization)
+
+W
+M
+
+Third-Party Review
+Preliminary Total
+
+Year
+
+Compare to Third-Party Uncertainty 
+Bands
+
+Preliminary considered too low
+
+W
+M
+
+Final
+
+Preliminary Total
+
+Year
+
+Final resolves to Third-Party
+
+If Final > Preliminary, then submitter may 
+choose Final or revert to Preliminary 
+
+www.pjm.com | Public
+
+12
+
+PJM © 2026
+
+Results Process Descriptions
+
+• Following slides review each submission from EDC/LSE
+
+• The charts on the left are PJM’s analysis of project submissions. 
+
+Key points:
+
+– Firm are projects with an ESO or CC with permitting.
+
+– Non-Firm are other projects and do not impact forecast until 2031.
+
+– Ramps less than 3 years are extended.
+
+• The charts on right are CRA’s analysis of project submissions.   
+
+Key points:
+
+– Project materialization probability based on contract and permitting status through 2032 
+
+and then top-down through 2047
+
+www.pjm.com | Public
+
+13
+
+PJM © 2026
+
+First Energy – APS results
+
+• PJM large load adjustment of data centers for 2027 Load Forecast:  CRA (blue line) 
+
+• PJM Load Adjustment will not include requested industrial load request due to size, overlap with 
+
+economic measures, or delay.
+
+www.pjm.com | Public
+
+14
+
+PJM © 2026
+
+ATSI
+
+ATSI
+
+W
+
+M
+
+7,000
+
+6,000
+
+5,000
+
+4,000
+
+3,000
+
+2,000
+
+1,000
+
+0
+
+7,000
+
+6,000
+
+5,000
+
+W
+
+M
+
+4,000
+
+3,000
+
+2,000
+
+1,000
+
+0
+
+2027
+
+2028
+
+2029
+
+2030
+
+2031
+
+2032
+
+2033
+
+2034
+
+2035
+
+2036
+
+2037
+
+2038
+
+2039
+
+2040
+
+2041
+
+2042
+
+2043
+
+2044
+
+2045
+
+2046
+
+2047
+
+2027
+
+2028
+
+2029
+
+2030
+
+2031
+
+2032
+
+2033
+
+2034
+
+2035
+
+2036
+
+2037
+
+2038
+
+2039
+
+2040
+
+2041
+
+2042
+
+2043
+
+2044
+
+2045
+
+2046
+
+2047
+
+Existing
+
+Firm
+
+Non-Firm
+
+Demand Request
+
+Prelim
+
+CRA high
+
+CRA low
+
+Prelim
+
+CRA
+
+2026 LF
+
+First Energy – ATSI results
+
+• PJM large load adjustment of data centers for 2027 Load Forecast:  CRA (blue line) 
+
+• PJM Load Adjustment will not include requested industrial load request due to size, overlap with 
+
+economic measures, or delay.
+
+www.pjm.com | Public
+
+15
+
+PJM © 2026
+
+RTO
+
+120,000
+
+100,000
+
+80,000
+
+W
+
+M
+
+60,000
+
+40,000
+
+20,000
+
+0
+
+2027
+
+2028
+
+2029
+
+2030
+
+2031
+
+2032
+
+2033
+
+2034
+
+2035
+
+2036
+
+2037
+
+2038
+
+2039
+
+2040
+
+2041
+
+2042
+
+2043
+
+2044
+
+2045
+
+2046
+
+2047
+
+CRA high
+
+CRA low
+
+Prelim
+
+CRA
+
+2026 LF
+
+First Energy – JCPL results
+
+• PJM large load adjustment of data centers for 2027 Load Forecast:  CRA (blue line) 
+
+www.pjm.com | Public
+
+16
+
+PJM © 2026
+
+First Energy – METED results
+
+• PJM large load adjustment of data centers for 2027 Load Forecast:  CRA (blue line) 
+
+www.pjm.com | Public
+
+17
+
+PJM © 2026
+
+First Energy – PENELEC results
+
+• PJM large load adjustment of data centers for 2027 Load Forecast:  CRA (blue line) 
+
+www.pjm.com | Public
+
+18
+
+PJM © 2026
+
+AEP results
+
+• PJM large load adjustment of data centers for 2027 Load Forecast:  CRA (blue line) 
+
+• PJM Load Adjustment will include portion of requested industrial load request due to lack of overlap with 
+
+economic measures
+
+www.pjm.com | Public
+
+19
+
+PJM © 2026
+
+DAYTON results
+
+• PJM large load adjustment of data centers for 2027 Load Forecast:  CRA (blue line) 
+
+www.pjm.com | Public
+
+20
+
+PJM © 2026
+
+DQE results
+
+• PJM large load adjustment of data centers for 2027 Load Forecast:  CRA (blue line) 
+
+www.pjm.com | Public
+
+21
+
+PJM © 2026
+
+DUKE results
+
+• PJM large load adjustment of data centers for 2027 Load Forecast:  CRA (blue line) 
+
+• PJM Load Adjustment will not include requested industrial load request due to size, overlap with 
+
+economic measures, or delay.
+
+www.pjm.com | Public
+
+22
+
+PJM © 2026
+
+Exelon - COMED results
+
+• PJM large load adjustment of data centers for 2027 Load Forecast:  CRA (blue line) 
+
+www.pjm.com | Public
+
+23
+
+PJM © 2026
+
+Exelon – PECO results
+
+• PJM large load adjustment of data centers for 2027 Load Forecast:  CRA (blue line) 
+
+www.pjm.com | Public
+
+24
+
+PJM © 2026
+
+PL results
+
+• PJM large load adjustment of data centers for 2027 Load Forecast:  CRA (blue line) 
+
+www.pjm.com | Public
+
+25
+
+PJM © 2026
+
+PS results
+
+• PJM large load adjustment of data centers for 2027 Load Forecast:  CRA (blue line) 
+
+• PJM Load Adjustment will include requested port electrification load request due to lack of overlap with 
+
+economic measures
+
+www.pjm.com | Public
+
+26
+
+PJM © 2026
+
+Dominion Energy results
+
+• PJM large load adjustment of data centers for 2027 Load Forecast:  CRA (blue line) 
+
+• PJM Load Adjustment will not include requested voltage optimization load request due to VA SCC 
+
+denying the VO proposed spend.
+
+www.pjm.com | Public
+
+27
+
+PJM © 2026
+
+NOVEC results
+
+• PJM large load adjustment of data centers for 2027 Load Forecast:  CRA (blue line) 
+
+www.pjm.com | Public
+
+28
+
+PJM © 2026
+
+ODEC results
+
+• PJM large load adjustment of data centers for 2027 Load Forecast:  CRA (blue line) 
+
+www.pjm.com | Public
+
+29
+
+PJM © 2026
+
+Rappahannock (REC) results
+
+• PJM large load adjustment of data centers for 2027 Load Forecast:  CRA (blue line) 
+
+www.pjm.com | Public
+
+30
+
+PJM © 2026
+
+2027 Load Forecast – Data Center Comparison
+
+www.pjm.com | Public
+
+31
+
+PJM © 2026
+
+Summary Results
+
+Request
+Data Center, Industrial
+Data Center, Industrial
+Data Center
+Data Center
+Data Center
+Data Center, Industrial
+Data Center
+Data Center
+Data Center, Industrial
+Data Center
+Data Center
+Data Center
+Data Center, Port Electrification
+
+EDC/LSE
+APS
+ATSI
+JCPL
+METED
+PENELEC
+AEP
+DAYTON
+DQE
+DUKE
+COMED
+PECO
+PL
+PS
+DOMINION ENERGY Data Center, Voltage Optimization Data Center
+Data Center
+NOVEC
+Data Center
+ODEC
+Data Center
+REC
+
+Data Center
+Data Center
+Data Center
+
+Included in 2027 Load Forecast 
+Adjustment
+Data Center
+Data Center
+Data Center
+Data Center
+Data Center
+Data Center, Portion Industrial
+Data Center
+None
+Data Center
+Data Center
+Data Center
+Data Center
+Data Center, Port Electrification
+
+www.pjm.com | Public
+
+32
+
+PJM © 2026
+
+Next Steps
+
+• Finalize Load Forecast inputs and modeling (December)
+
+• As required by Manual 19 Attachment B: Large Load Adjustment 
+
+submitters provide document by January 8, 2027
+
+• 2027 Load Forecast posting by January 15, 2027 (including tables, 
+
+supplement)
+
+• LAS meeting to review final 2027 Load Forecast on January 26, 
+
+2027
+
+www.pjm.com | Public
+
+33
+
+PJM © 2026
+
+SME/Presenter: 
+Molly Mooney, 
+
+Molly.Mooney@pjm.com 
+
+PJM Large Load Adjustments
+2027 Load Forecast
+
+Contact
+
+Member Hotline
+
+(610) 666 – 8980
+
+(866) 400 – 8980
+
+custsvc@pjm.com
+
+www.pjm.com | Public
+
+34
+
+PJM © 2026
+
+www.pjm.com | Public
+
+PJM © 2026
+
+

@@ -113,8 +113,13 @@ Durable banded rules live here; the live read lives in STATUS with `[src M/D]` +
 | PJM demand vs 24h peak (EIA-930) | ≥90% | ≥97% | reserve-shortage posting | P1 → HENRY |
 | PJM emergency-procedure posting | localized warning | Pre-Emergency / Voltage Reduction | EEA2+ / Load Shed / §202(c) | P1 → HENRY (🔴) |
 | BRA capacity clear vs cap | ≥50% of cap | ≥90% | at cap AND short of reliability req | P2 → CARL |
-| Spark spread ($/MWh, gas-fired margin) | compresses 25% | 50% | negative (uneconomic) | P4 → BRENT/CARL |
+| Spark spread ($/MWh, gas-fired margin) | compresses 25% | at or below 50% of the same calendar month's median one year earlier, 3 weekdays running (rule below) | negative (uneconomic) | P4 → BRENT/CARL |
 | Interconnection-queue MW (data-center share) | +10% YoY | +25% | queue > 2× peak load | P3 → HENRY |
+
+**P4 compression reference (WQ-922 A, Will 2026-12-15; record `PROME/proposals/2026-12-15_wq922-924-RULED.md`; paper `proposals/2026-12-15_P4_COMPRESSION_REFERENCE.md`):**
+> Daily heat-rate-7 margin at or below 50% of the same calendar month's median one year earlier, three weekdays running, or negative three weekdays running = 3. PJM-RTO verified hourly price, hours 07 to 22 EPT, minus 7 times the NG=F close.
+
+Three ruled conditions: (1) a day counts only with all 16 hourly prices and a gas close; (2) a missing expected observation breaks the streak; (3) the rule applies from the ruling date forward, never backwards, so December 16, 2026 is the first day that can count. How WATT applies it, as in the test Will was shown (not separately ruled): a weekday when the gas exchange is closed for a holiday is not an expected observation, so it neither counts nor breaks the streak; a month whose median a year earlier was zero or negative is not graded for compression. The yellow "compresses 25%" was not ruled on and still has no reference: do not grade it.
 
 *Conjunction triggers (LIQUID): fire on `A AND B` where a single metric knee-jerks (e.g. EEA2 posting AND LMP >$1,000). KILL_MEMO for any cascade trigger (pre-written ladder, decoupled from STATUS rewrites).*
 

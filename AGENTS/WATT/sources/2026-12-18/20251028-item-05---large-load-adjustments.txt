@@ -1,0 +1,255 @@
+                       Large Load Adjustment Discussion
+
+                                           Andrew Gledhill
+
+                                           Load Analysis Subcommittee
+
+                                           October 28, 2025
+
+
+
+
+www.pjm.com | Public                                                    PJM © 2025
+                                                               Large Load Adjustment Process
+                                                   Implementation document posted July 1st
+                                                   Main topics:
+                       Implementation document     • Contractual information – ESO/CC for first 3 years
+                                                   • Capacity to Demand factor
+                                                   • Ramp rates
+
+
+
+                                         Large Load Requests
+                                        Received September 5th
+
+
+                                                        EDC/LSE Load Analysis
+                                                        Subcommittee meeting
+                                                           September 16th
+
+                                                                              Consolidated spreadsheet
+                                                                                posted to showing all
+                                                                                 Capacity/Demand
+                                                                                      Requests
+
+www.pjm.com | Public                                     2                                                PJM © 2025
+                                                          Summary of Large Load Demand Requests
+
+120,000.0
+
+100,000.0
+
+ 80,000.0
+
+ 60,000.0
+
+ 40,000.0
+
+ 20,000.0
+
+       0.0
+         26
+
+               27
+
+                    28
+
+                         29
+
+                              30
+
+                                   31
+
+                                         32
+
+                                               33
+
+                                                     34
+
+                                                          35
+
+                                                                  36
+
+                                                                  37
+
+                                                                  38
+
+                                                                  39
+
+                                                                  40
+
+                                                                  41
+
+                                                                  42
+
+                                                                  43
+
+                                                                  44
+
+                                                                  45
+
+                                                                  46
+       20
+
+             20
+
+                  20
+
+                        20
+
+                             20
+
+                                  20
+
+                                        20
+
+                                              20
+
+                                                   20
+
+                                                        20
+
+                                                              20
+
+                                                               20
+
+                                                               20
+
+                                                               20
+
+                                                               20
+
+                                                               20
+
+                                                               20
+
+                                                               20
+
+                                                               20
+
+                                                               20
+
+                                                               20
+       BGE      PECO     PEPCO     PL    PS    AEP      APS    ATSI   COMED   DAYTON   DEOK   DLCO   DOM
+
+
+https://www.pjm.com/-/media/DotCom/committees-groups/subcommittees/las/2025/20250916/20250916-
+post-meeting---informational-only---large-load-adjustment-requests.xlsx
+
+ www.pjm.com | Public                                                    3                                 PJM © 2025
+                                                      Next Steps
+
+• Continue correspondence with EDCs/LSEs on
+  verification/validation of requests
+       – Load Adjustment Request Implementation
+• Communicate decisions to Load Analysis Subcommittee (11/24)
+• EDC/LSE Documentation on Request (December 2025)
+• 2026 Load Forecast (January 2026)
+
+
+
+
+www.pjm.com | Public                4                       PJM © 2025
+                                  Critical Issue Fast Path – Large Load Additions
+
+• Board Letter (8/8/2025)
+• Issue Charge
+       – KWA #4: Explore potential solutions that include further changes to the Load Forecast
+         process targeting resource adequacy challenges to the extent they are narrowly focused,
+         such as LLA included in the load forecast (Manual 19, Attachment B), state roles in the
+         large load adjustment process, and load bid into the auction, with objective for consensus
+           by EOY 2025.
+
+
+
+
+www.pjm.com | Public                              5                                           PJM © 2025
+                                                                Option Themes
+
+                                            Industry specific
+                         Duplicative           review (3rd
+        State review                                             Certification
+                          requests           party); national
+                                             level forecasts
+
+
+     More significant
+                          Planning           Supplemental
+        financial                                               “Reality Check”
+                        Assessments            Projects
+      commitments
+
+
+                                                Improve
+                                            assumptions on
+                        Firm/Non-firm
+                                               ramp and
+                                               utilization
+www.pjm.com | Public                    6                                   PJM © 2025
+                       Appendix
+
+
+
+
+www.pjm.com | Public              PJM © 2025
+                                                               Load Forecast Proposed Changes
+
+
+                          Description
+State Review              Added step for state commission opportunity to review and provide feedback on large
+                          load adjustments prior to finalizing and issuing the load forecast.
+Duplicative               Add as part of the Large Load Adjustment annual submissions, submitters shall
+requests                  inquire with their subject customers, and indicate to PJM accordingly, whether any
+                          load interconnection requests they've received are duplicative with other such
+                          requests made to interconnect large load either within or outside of the PJM region
+                          such that only a subset of such requests are expected to actually achieve commercial
+                          operation. If so, the submitters are required to provide the amount of MW that are
+                          duplicative that are included in their submission. This will be added to the annual
+                          submission template.
+
+
+
+
+   www.pjm.com | Public                                    8                                         PJM © 2025
+                                                                         Load Forecast Proposed Changes
+                      Description
+Existing              Some Key components:
+requirements          • Large load coming online in 3 years or less with construction commitment or electric service obligation of the
+already in place        load within the electric service provider’s territory will be considered for inclusion in the PJM forecast
+at LAS.               • Large load coming online in more than 3 years but less than 8 years without construction commitments will
+                        be considered for inclusion in the PJM forecast if they have cleared demonstrable project milestones to be
+implementation          considered certain or be de-rated by some amount to reflect its greater uncertainty.
+document              Updates in progress
+                      • Requestors should provide a ramp rate with supporting documentation. Absent an EDC/LSE provided ramp
+                        rate, PJM will use a default 3-year ramp rate.
+                      • Utilization factor: PJM uses default historical factor (typically 70%) unless EDC/LSE provides supporting
+                        data.
+                      • Financial Commitment: Document and quantify the customer's financial responsibility. This may align with
+                        the Rates and Agreement provided or be reflected in the capital project plan of the requesting EDC/LSE
+New                   •   Additional industry specific review of the PJM Load forecast (i.e. cross check with national level forecast and
+requirements              equipment projections) which may include a 3rd party review.
+                      •   To be included in the PJM load forecast, EDC/LSE/TO must ensure customer NDAs include ability to share
+                          all information with PJM related to large loads and such information must be shared.
+
+
+
+
+   www.pjm.com | Public                                              9                                                       PJM © 2025
+                                                        Contact
+
+
+         SME/Presenter:
+         Andrew Gledhill,
+         Andrew.Gledhill@pjm.com
+         load_analysis_team@pjm.com
+                                        Member Hotline
+                                         (610) 666 – 8980
+                                         (866) 400 – 8980
+         Large Load Adjustment
+         Discussion                      custsvc@pjm.com
+
+
+
+www.pjm.com | Public               10                       PJM © 2025
+www.pjm.com | Public   PJM © 2025
+

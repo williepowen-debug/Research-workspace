@@ -1,6 +1,7 @@
 # P4: what "the gas-plant margin has halved" should be measured against
 
-**Status:** PROPOSED by WATT, December 15, 2026. Not in force. Changing a trigger is Will's decision, through PROME.
+**Status:** RULED. Will chose this paper's option B (row option A) on December 15, 2026, with three clarifications (WQ-922, `PROME/proposals/2026-12-15_wq922-924-RULED.md`). In force from December 16, 2026; the live text is in `CLAUDE.md` § THRESHOLDS.
+**Correction, December 18, 2026 (found by CATO, reproduced by WATT):** row A below skipped the latest five weekdays. On the immediately prior 60 weekdays it fires 9 times in 431 graded days (adding November 24 to 28, 2025), not 8 in 426. Row A was the rejected alternative; row B and the ruling are unaffected.
 
 **The problem.** WATT's fourth channel tracks what a gas plant earns: the power price minus fuel (the "spark spread"). The channel moves from 2 to 3 if that margin "compresses 50%" or goes negative for three or more sessions. Nobody ever wrote down 50% of what, so that half of the rule cannot be graded.
 
@@ -9,7 +10,7 @@
 | Rule, three weekdays in a row | Times fired | Reading |
 |---|---|---|
 | Margin negative (already in force) | 0 | Only 3 negative days in all; this half has never fired |
-| A. At or below half the median of the last 60 weekdays | 8 in 426 graded days | Fires on ordinary mild weeks, including December 3 to 8, 2026 |
+| A. At or below half the median of the last 60 weekdays (corrected, see Status) | 9 in 431 graded days | Fires on ordinary mild weeks, including December 3 to 8, 2026 |
 | B. At or below half the same month's median a year earlier | 1 in 239 graded days (January 6 to 8, 2026) | Removes the season; rare |
 
 **Recommendation: B.** Replacement wording for the VX trigger and the charter's threshold row:

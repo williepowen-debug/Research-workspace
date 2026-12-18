@@ -1,0 +1,326 @@
+                                                          Powering Reliability Through Market Design Road Map
+
+
+
+
+This document was composed by PJM for review with stakeholders at the December 16, 2026
+Markets and Reliability Committee meeting. After this document was finalized, PJM received
+additional feedback from OPSI via a letter to the PJM Board and the Trump Administration
+regarding their perspectives on a path forward. PJM plans to present its perspective contained in
+this document as well as the additional feedback received at the December 16, 2026 Markets and
+Reliability Committee meeting.
+
+A workshop session on these topics has been scheduled for December 21, 2026 to allow time for
+further substantive discussion.
+
+Powering Reliability Through Market Design
+PJM is establishing a road map for the long-term evolution of its capacity market to strengthen resource adequacy,
+improve investment incentives, and provide greater flexibility for states and Load Serving Entities (LSEs) to meet
+their resource adequacy obligations. This road map outlines the high-level changes PJM management believes are
+necessary and the critical path schedule these capacity market reforms need to follow in 2027, along with areas for
+future and continued exploration.
+This road map reflects the past year’s work by PJM staff, stakeholders, and state representatives. This effort
+commenced with PJM’s Powering Reliability Through Market Design Paper (PDF) and continued through the
+Powering Reliability Through Market Design Workshops, stakeholder surveys and extensive written feedback
+regarding the future of resource adequacy in the PJM region. PJM received 34 paper submissions from stakeholders
+and states, as well as a principles document for reforms from OPSI.
+After reviewing the substantial feedback and evaluating PJM’s increasing reliability and resource adequacy
+challenges, PJM management has identified a plan toward a comprehensive redesign of the resource adequacy
+construct targeted for implementation beginning with the 2030/2031 Delivery Year. The proposed reforms will be
+designed to work together as a framework that supports long-term resource adequacy while preserving the benefits
+of PJM’s regional market. However, the reforms will each be filed independently from one another. The road map
+below seeks to balance the vast amount of work and stakeholder discussion that has already occurred, including the
+Resource Adequacy Senior Task Force and subsequent Critical Issue Fast Path – Resource Adequacy process, the
+Sub-Annual Capacity Market Senior Task Force and supporting paper by Analysis Group (PDF), the ELCC Senior
+Task Force and review of PJM’s implementation of ELCC by E3 (PDF), with, importantly, the need for action to
+reconfigure and stabilize the way PJM’s markets value the capacity product and enhance the functions they perform.
+The road map focuses on these primary objectives:
+• Transition PJM's Reliability Pricing Model (RPM) centralized market to a prompt, seasonal capacity market
+  including other necessary changes to support this structure.1
+• Expand resource adequacy options and flexibility for states and LSEs within the regional market framework.
+
+
+
+
+1 Examples of other necessary changes include but are not limited to assumptions of costs that are avoidable in the Market
+
+Seller Offer Cap, the definition of a Planned Resource, the determination of the Net Energy and Ancillary Services (Net E&AS)
+revenue offset and the Quadrennial Review process.
+www.pjm.com | For Public Use                                                                                        1|P a g e
+                                                           Powering Reliability Through Market Design Road Map
+
+
+
+• Advance Effective Load Carrying Capability (ELCC) and accreditation reforms.
+• Address investment uncertainty for new generation resources through longer-term commitment mechanisms.
+• Strengthen performance incentives through capacity performance enhancements and energy and ancillary
+  service market reforms.
+• Explore voluntary hedging opportunities for LSEs.
+
+Market Design and Feedback Considerations
+The proposed reforms are focused on establishing a durable resource adequacy framework for the 2030/2031
+Delivery Year and beyond while preserving the opportunity to execute the Reliability Backstop Procurement in 2027,
+subject to FERC approval. These reforms are also designed to remain compatible with any future actions addressing
+Bring Your Own New Capacity (BYONC) proposals or Large Load curtailment reforms. For the reforms under this
+initiative, PJM intends to include all load with firm transmission service, including Large Loads, as part of PJM's
+resource adequacy construct. Finally, the future energy and ancillary service market reforms are intended to extend
+and complement the work already developed through the Reserve Certainty Senior Task Force (RCSTF) and
+approved by stakeholders at the November Members Committee (MC), providing additional enhancements to
+operational and investment incentives within the broader market design framework. The market design and feedback
+considerations are limited to the scope discussed below.
+
+Transition PJM’s Capacity Market to a Prompt Seasonal Design and
+Advance ELCC and Accreditation Reforms
+Under the proposed reforms, PJM would restructure the existing, three-year forward, annual Base Residual Auction
+to a prompt, seasonal, capacity market with two seasons, summer and winter. As part of the seasonal capacity
+market implementation, PJM would include previously designed and discussed ELCC enhancements including
+seasonal capability for thermal resources and weather rotation alignment.2 Additionally, PJM would implement
+seasonal Capacity Emergency Transfer Limits (CETL) and Objectives (CETO) as these items are necessary for a
+locational, seasonal, capacity market and were originally scoped as part of the Issue Charge that led to the creation
+of the ELCC Senior Task Force.
+Transitioning to seasonal resource adequacy requirements and seasonal capacity procurement would improve
+recognition of seasonal capability, enhance accreditation stability by avoiding the instability caused by shifting
+seasonal risk, and strengthen capacity price signals by more closely aligning them with reliability risk. The seasonal
+allocation of capacity costs will also more accurately distribute capacity costs to causal parties. A prompt
+procurement timeline will improve price accuracy by reducing the impact of supply and demand uncertainty on
+capacity prices and better align procurement decisions with expected near-term system conditions.
+Together, these reforms would maintain the centralized PJM auction and establish the foundation for a more durable
+and responsive resource adequacy framework. These enhancements will improve price accuracy and durability,
+
+
+
+
+2 The ELCC Senior Task Force also designed and analyzed a performance weighting construct that may be desirable to
+
+implement as well although likely not explicitly related to the implementation of a prompt, seasonal, capacity structure. Pursuing
+that enhancement would also be included here.
+www.pjm.com | For Public Use                                                                                           2|P a g e
+                                                       Powering Reliability Through Market Design Road Map
+
+
+
+better align resource reliability contribution and compensation, and match cost allocation with risk periods to improve
+incentives to reduce consumption during period of system stress.
+
+Expand Resource Adequacy Options for States and LSEs
+PJM proposes to clarify and enhance pathways for states, LSEs, and other customers to express resource adequacy
+preferences while remaining within the regional market framework.
+Areas for exploration include expanded opportunities for demand response participation, increased flexibility within
+the Fixed Resource Requirement (FRR) construct and enhanced accommodation of state-directed resource
+procurement strategies.
+The purpose of these reforms is to ensure there are no artificial barriers to a state, an LSE, or another entity to supply
+their own capacity needs through means other than purchasing from the capacity market such as bilateral
+contracting, demand response, resource construction, etc. The capacity market is an option for such entities to
+procure capacity and in some cases, may not be the approach that meets their desired objectives.
+
+Address Investment Uncertainty
+Feedback received throughout the stakeholder process consistently identified investment uncertainty as a growing
+challenge for the development of new resources.
+PJM recognizes that the current one-year commitment structure does not provide sufficient revenue certainty to
+support development of new generation resources given the cost, development timelines and regulatory risk facing
+certain technologies.
+To improve the ability to finance new resources and support timely capacity additions, PJM plans to work with
+stakeholders to develop a longer-term commitment framework that would provide qualifying resources with increased
+revenue certainty while maintaining competitive market principles. PJM envisions producing a longer-term resource
+adequacy projection on a periodic basis that will help inform the need for procurements through this process far
+enough in advance so that supply can be built to avoid significant resource adequacy issues. Based on the outcome
+of this projection, it would be determined whether additional procurements are needed.
+The objective of this long-term procurement process administered by PJM is to provide the revenue certainty
+necessary to finance new supply in the event that states or LSEs are unwilling or unable to provide such revenue
+certainty through state programs, bilateral contracts, etc., and resource adequacy is projected to deteriorate to an
+unacceptable level without intervention.
+
+Strengthen Energy and Ancillary Service Scarcity Pricing
+Stakeholder feedback also included proposals that would place greater reliance on energy and ancillary service
+markets to support resource adequacy outcomes. PJM agrees that stronger energy and reserve market signals can
+play an important complementary role alongside capacity market reforms and also reduce reliance on the capacity
+market more generally. Accordingly, PJM intends to work with stakeholders to explore reforms designed to simplify
+and strengthen operational incentives and improve scarcity pricing signals. Specifically, PJM views this scope to
+include, at a minimum, the roles of Capacity Performance and scarcity pricing in incentivizing performance and how
+changes to these constructs impact performance incentives, incentives for flexibility in technologies such as storage,
+revenue certainty, and financial risk to market participants. Additionally, PJM would also like to explore demand-side
+participation as part of this process.
+
+www.pjm.com | For Public Use                                                                                  3|P a g e
+                                                      Powering Reliability Through Market Design Road Map
+
+
+
+To address consumer concerns, PJM would also explore appropriate safeguards, including circuit breakers and
+mechanisms that recognize increased energy and ancillary service revenues when evaluating capacity market needs
+and outcomes.
+
+Forward Load Hedging and Future Exploration
+Stakeholders and OPSI identified forward load hedging and laddered procurement approaches as potential tools for
+improving stability, reducing exposure to auction volatility and associated interventions, and increasing the duration of
+commitments on supply resources.
+PJM recognizes the potential value of these approaches and believes they warrant further discussion. However, PJM
+believes it is prudent to first establish the foundational reforms outlined in this road map, including prompt
+procurement, seasonal markets, accreditation enhancements, and long-term commitment mechanisms. Certainty on
+these structural reforms will lay the groundwork and help inform the design of a voluntary hedging process that could
+be administered by PJM.
+As PJM continues engagement with states and stakeholders regarding the future capacity construct and resource
+adequacy responsibilities, PJM plans to initiate formal stakeholder discussion on forward hedging and laddered
+procurement beginning in 2028 after the aforementioned reforms are established.
+
+Design and Implementation Strategy
+This road map lays out a series of coordinated design proposals and FERC filings throughout 2027 and 2028. The
+phased approach is intended to facilitate acting in a fast and efficient manner and getting proposals filed with FERC
+promptly. This approach also provides transparency into PJM's holistic approach for redesigning its capacity market
+construct and allowing sufficient time for stakeholder engagement, design development, and implementation
+planning.
+The intent of the proposed suite of reforms is to have all major elements of the market design operational for the
+2030/2031 Delivery Year. The timing of the design work is described below.
+
+Phase 1: Prompt Auction and Auction Schedule Reform
+Target FERC Filing: February 2027
+This reform would establish a prompt auction framework for PJM’s existing RPM, transitioning the current three-year
+forward Base Residual Auction (BRA) to a prompt auction conducted shortly before the applicable delivery year. The
+proposal is intended to address only the changes necessary to implement a prompt auction construct and will focus
+on a limited set of reforms required to establish the future auction schedule.
+These reforms would include, but not be limited to, the elimination of Incremental Auctions and revisions to
+established timing requirements for must-offer exceptions, resource deactivations, planned generation resources and
+other related processes. The proposal would not seek to introduce substantive changes to the RPM structure other
+than those absolutely necessary to implement a prompt auction.
+Moving forward with a change to a prompt auction schedule in early 2027 is necessary to effectuate the prompt
+schedule for the next available delivery year in which the Base Residual Auction has not been conducted. This will
+result in scheduling the 2030/2031 BRA, for early to mid-2030. Doing this will also allow the implementation of the
+other reforms planned for 2027 and 2028 to align with the prompt auction reform.
+
+
+www.pjm.com | For Public Use                                                                                  4|P a g e
+                                                          Powering Reliability Through Market Design Road Map
+
+
+
+Phase 2: Seasonal Capacity Market, State Flexibility, and Accreditation
+Reforms
+Target FERC Filing: September 2027
+First, the second reform would establish a seasonal capacity market framework for the PJM region. The objective of
+this initiative is to improve recognition of seasonal resource capability while enhancing capacity market price
+formation and reliability outcomes. Implementing a seasonal construct will require a comprehensive set of market
+design reforms, as well as corresponding changes to supporting components of the broader PJM capacity market
+framework.
+The major tenants of this effort will be seasonal reliability requirements, seasonal capacity periods, accreditation
+methodologies, resource obligations, demand curve design, and capacity pricing structures. The reform package
+would also evaluate and implement any necessary planning and interconnection-related enhancements to support a
+seasonal framework, including updates to CETL, CETO and seasonal Capacity Interconnection Rights (CIRs).
+As part of this initiative, PJM would also seek targeted reforms to other aspects of the capacity market, including the
+Quadrennial Review process, Net Energy and Ancillary Services (Net E&AS) calculations, and mechanisms that
+provide states and Load Serving Entities (LSEs) with greater flexibility to satisfy their resource adequacy obligations
+while maintaining system reliability.
+Second, this reform would advance ELCC and risk modeling reforms that were developed through the ELCC Senior
+Task Force and evaluated by E3 (PDF) in 2025. These reforms are intended to improve accreditation stability,
+enhance transparency, and better align resource accreditation outcomes with underlying system reliability risks and
+seasonal market construct. Given the substantial stakeholder and analytical work already completed, PJM plans to
+leverage this foundation to review this work in support of the seasonal capacity market design.
+The outstanding reforms to accreditation from the ELCC Senior Task Force include modeling seasonal capability on
+resources, aligning weather rotations and performance weighting. These enhancements, at least in-part, are an
+intuitive part of the implementation of the seasonal capacity market and as such are targeted for the same timeframe.
+
+Phase 3: Long-Term Commitment Framework
+Target FERC Filing: November 2027 (subject to a FERC order on Phase 2)3
+The next reform would advance the investment-focused elements of the market design by establishing a framework
+for long-term capacity commitments intended to support the financing, development and construction of new
+generation resources needed to maintain resource adequacy over the long term.
+PJM intends to develop the Seasonal Capacity Market reforms and the Long-Term Commitment Framework in
+parallel through the stakeholder process following the movement to a prompt auction. Advancing these efforts
+concurrently is important to ensure that the interactions, synergies, and integration points between the two market
+constructs are thoroughly evaluated and incorporated into the overall market design.
+
+
+
+
+3 PJM recognizes that the design of this framework may benefit from having certainty on the seasonal auction structure. As such,
+
+PJM envisions waiting to file this enhancement until an order is received from FERC on the seasonal design. PJM does not
+expect this to impact the timing of the design discussion. However, if PJM does not receive an order from FERC in 60 days from
+the date of filing Phase 2, it will delay the filing of this Phase.
+www.pjm.com | For Public Use                                                                                        5|P a g e
+                                                       Powering Reliability Through Market Design Road Map
+
+
+
+While these initiatives will be developed in parallel, PJM anticipates filing the reforms separately to provide additional
+opportunity to refine and vet the long-term commitment framework, recognizing the novel nature of the proposed
+construct.
+
+Phase 4: Capacity Performance, Energy Market Reforms, and Forward
+Hedging
+Target FERC Filing(s): Late 2028
+The final targeted reforms focus on enhancements to the capacity performance framework, improvements to energy
+and ancillary services market pricing and, in likely a parallel initiative, development of a voluntary hedging process
+that could be administered by PJM. These reforms are intended to simplify and strengthen operational performance
+incentives, sharpen market signals that promote resource availability during critical system conditions, better align
+compensation with reliability contributions, and create a risk management option for entities wishing to avoid capacity
+market price volatility.
+As stated previously, PJM believes that the development of enhancements in these areas is critical to the stability
+and efficacy of the market. However, work on these topics will be most beneficial once the core structure has been
+solidified. As such, PJM’s plan begins formal stakeholder discussion on these topics in early 2028 with any filing(s)
+necessary to implement enhancements occurring later that year.
+
+Conclusion
+This road map is intended to provide stakeholders with a clear understanding of the reforms PJM management
+believes are necessary to address the region's long-term resource adequacy challenges. Through a phased design
+strategy, PJM seeks to make meaningful progress toward a more durable market framework while maintaining
+transparency, capitalizing on the significant work and discussion that has already occurred, and allowing time for
+stakeholder collaboration and design development.
+PJM views this proposal not as a departure from the centralized capacity market, but as its evolution. This approach
+preserves the benefits of a regional resource adequacy construct while introducing reforms designed to improve
+investment certainty, strengthen operational performance incentives, better align procurement with reliability needs,
+and provide states and LSEs with greater flexibility and optionality in meeting resource adequacy objectives.
+
+
+
+
+www.pjm.com | For Public Use                                                                                   6|P a g e
+                                                                                                  Powering Reliability Through Market Design Road map
+
+
+Design Work Timeline Summary for 2027
+
+
+              Reform             Filing Timeline                           Purpose of Reform                                          Key Benefits of Reform
+
+
+
+                                                       Establish a prompt auction schedule starting with the               Improve procurement accuracy and address
+  Prompt Auction Schedule        February 2027
+                                                       2030/2031 Delivery Year.                                            load forecast uncertainty.
+
+
+
+                                                       Transition to a seasonal market and reform supporting               Better reflect seasonal capability and improve
+  Seasonal Capacity Markets     September 2027
+                                                       capacity market components.                                         price formation.
+
+
+
+                                                                                                                           Improve risk modeling and capacity
+  ELCC Enhancements             September 2027         Implement previously developed reforms from the ELCCSTF.
+                                                                                                                           accreditation.
+
+
+
+  Long-Term Commitment           November 2027                                                                             Improve investment certainty and resource
+                                                       Address ability to invest and finance new supply.
+  Framework                    (note prior footnote)                                                                       adequacy.
+
+
+                                                                                                                           Stabilize costs for those entities willing to
+                                                       Implement solutions to address exposure to capacity price           enter into long-term term arrangements and
+  Voluntary Hedging Process         Late 2028
+                                                       volatility                                                          increase commitment and revenue certainty
+                                                                                                                           for participating suppliers
+
+                                                                                                                           Improve operational performance incentives
+  Capacity Performance and                             Address performance incentives and real-time operational
+                                    Late 2028                                                                              and attract the operational characteristics the
+  E&AS Market Reforms                                  incentives.
+                                                                                                                           system needs.
+
+
+
+
+www.pjm.com | For Public Use                                                                                   7|P a g e
+

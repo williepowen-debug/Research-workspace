@@ -207,3 +207,6 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-15T16:47:51Z	SIG-W-20261215-003	noted	INBOX_WALTER	Row 20 PJM auction goes ahead: read WITF/Capital-Star 12/14; FERC order text not found. KB-250.
 2026-12-15T16:47:51Z	SIG-W-20261215-009	noted	INBOX_WALTER	Row 17 ERCOT 344 cleared, 18 disqualified: confirmed at the primary. KB-249.
 2026-12-15T22:20:14Z	SIG-W-20261215-022	noted	INBOX_WALTER	WATT's own November 17 finding, info only; missed headline on card 20261117-006 recorded. KB-262, L-63.
+2026-12-18T20:56:20Z	SIG-W-20261216-021	noted	INBOX_WALTER	Fervo $4.8B conditional federal geothermal loan, headline only: Western supply, no PJM channel. KB-285.
+2026-12-18T20:56:20Z	SIG-W-20261216-027	noted	INBOX_WALTER	13 PJM states and DC ask FERC to change PJM governance: no price or capacity rule moves now; complaint not read. KB-281.
+2026-12-18T20:56:20Z	SIG-W-20261217-009	noted	INBOX_WALTER	PJM road map read at the primary: the May 2027 auction would move to 2030, not be cancelled; proposal, FERC filing February 2027. KB-281.

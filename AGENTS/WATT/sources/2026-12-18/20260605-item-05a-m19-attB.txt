@@ -1,0 +1,516 @@
+                           Manual 19 – Attachment B:
+                       Load Forecast Adjustment Guidelines
+                                            Load Analysis Subcommittee
+                                            June 5, 2026
+
+
+
+
+www.pjm.com | Public                                                     PJM © 2026
+                                                                Load Forecast Adjustment Purpose
+
+
+            Collaborate to help identify potential forecast gaps and increase
+            accuracy:
+            § PJM Manual 19 Attachment B
+                       § “known to the EDC and/or LSE but may be unknown to PJM”
+
+            § PJM Operating Agreement
+                       § 11.3.3 Electric Distributors
+                            § Provide to the Office of the Interconnection all System, accounting, customer tracking,
+                              load forecasting (including all load to be served from its System) and other data
+                              necessary or appropriate to implement or administer this Agreement, and the
+                              Reliability Assurance Agreement
+www.pjm.com | Public                                            2                                                       PJM © 2026
+                                                    Summary of Load Forecast Enhancements
+
+
+                        Transparency                                                       RERRA Review
+
+
+    Require customer-level data to facilitate load adjustment             Explicit opportunity for RERRA to give feedback on load
+       verification, validation, and adjustment estimation                                adjustment submissions
+
+
+
+
+              Duplicative Request Inquiry                                                 3rd Party Review
+
+
+                                                                        Tool to help PJM verify and validate adjustment requests and
+Prompt submitters to inquire about potential duplicative requests
+                                                                          illustrate uncertainty through multiple forecast scenarios
+
+
+
+
+ www.pjm.com | Public                                               3                                                      PJM © 2026
+                                                 2026 Timeline with Inclusion of CIFP Initiatives
+
+
+Jan. 2026                July-Dec. 2026                                                                         Jan. 2027
+                         Schedule for 2027 Load Forecast Adjustment Process
+2026 Load                • July – Solicitation of Load Forecast Adjustment with Template                        2027 Load
+Forecast                                                                                                        Forecast
+                         • September – EDC/LSE Load Forecast Adjustments Provided to PJM
+Published                                                                                                       Published
+                         • September – Stakeholder Presentations to Load Analysis Subcommittee
+                         • November/December – PJM Final Load Forecast Adjustments and Presentation at Load
+                           Analysis Subcommittee
+
+
+
+
+       JAN.    FEB.      MAR.     APR.     MAY      JUN.     JUL.       AUG.   SEPT.   OCT.    NOV.     DEC.          JAN.
+
+2026                                                                                                           2027
+
+
+
+  www.pjm.com | Public                                              4                                                 PJM © 2026
+                       Manual 19 – Attachment B
+                          Issue Identification
+
+
+
+
+www.pjm.com | Public                              PJM © 2026
+                                                               Transparency of Customer Data
+
+
+New Redline Edits                                                 Cust omer- Le vel Dat a Re qu est s
+
+•   Inclusion of NDA equivalent agreement
+                                                              • Facility Owner           • Project Configuration
+•   Clarified all relevant information for existing and
+                                                              • Location                 • Project Stage
+    planned large loads
+                                                              • Status of Site Control   • Financial
+•   Specified information in template for large load
+                                                                and Permitting             Responsibilities
+    adjustment requests
+                                                              • Load Type                • Links to TEAC or
+•   Data submitted on customer-level or aggregated
+                                                                                           SRRTEP
+    on a campus-level                                         • Project Demand
+                                                                                           supplemental
+                                                                Characteristics
+•   Delineation between existing and planned                                               projects
+
+                                       Clarified Purpose of NDA Proposal
+                   Facilitate load adjustment verification, validation, and adjustment estimation
+
+www.pjm.com | Public                                      6                                                PJM © 2026
+                                                           Transparency of Customer Data
+
+
+ New Redline Edits                                         C larified Confident ialit y of NDA Da ta
+
+ •   Provide a method for additional follow-up for         • Non-member data shared for load adjustment
+     customer-level data outside the template                request process will be treated under same
+     specifics, to the extent possible                       confidentiality as PJM Member data
+ •   For any missing data, the EDC/LSE should                   • Limits disclosure of site- or customer-
+     clearly document the cause                                   level data
+
+ •   Clarified failure to provide customer-level data           • Requires aggregation or anonymization
+     may result in rejection or discount of                       for external release
+     adjustments
+          •   However, sharing of information should
+              not conflict with state law
+
+
+www.pjm.com | Public                                   7                                             PJM © 2026
+                                 Relevant Electric Retail Regulatory Authority Review
+
+Further Explained Roles in RERRA Review
+•   Mandatory for EDC/LSE to provide RERRA an opportunity to give feedback
+•   Opportunity for RERRA to waive participation in the event they have no feedback or an overlapping regulatory process exists that
+    satisfies their review (non-response from RERRA would count as waiving the opportunity)
+
+
+Added Context Around Final Submission and Use in Adjustment Process
+•   Conduct review and provide feedback in PJM-provided template before load forecast adjustment is submitted in September
+•   If EDC/LSE does not indicate that RERRA waived the opportunity or disclose feedback, may result in rejection or discounting
+
+
+Added Disclosure of Feedback and RERRA Participation at LAS
+•   PJM will disclose whether a RERRA review was conducted at LAS presentations of adjustments (September)
+•   Specific feedback will not be disclosed by PJM, but the RERRA will have the opportunity to offer feedback at LAS
+
+                       EDC/LSE load adjustments and RERRA feedback do not need to match,
+                               though both perspectives must be submitted to PJM
+
+
+www.pjm.com | Public                                             8                                                         PJM © 2026
+                                                                              Duplicative Requests
+
+   Removal of “further justification and explanation language” in clause for
+   submitting data on duplicative large load requests to PJM
+   If the submitter indicates that a load interconnection request may be duplicative but does not provide the
+   number of sites and amount of MWs, or further justification and explanation, then such duplicative
+   request will be removed from the forecast.
+
+
+
+
+   Clarified and described how duplicative loads will be discounted
+   • Proportional to number of sites (or MW) and locations
+   • May be disproportional if significant project milestones have been met in one location but not in
+     another
+
+
+
+
+www.pjm.com | Public                                   9                                                 PJM © 2026
+                               Other Issue Identification Redline Amendments
+
+
+Issue                  Date for notice of intent for large load adjustment request
+Identification         •   August 1 – To ensure adequate time to set up secure document sharing
+
+
+
+                       Clarified definitions for ESO, CC, and Other
+
+
+
+                       Expanded on considerations for inclusion in RPM Auction via Firm and
+                       Non-Firm definitions
+
+
+
+
+www.pjm.com | Public                            10                                            PJM © 2026
+                       Manual 19 Attachment B
+                         Issue Verification
+
+
+
+
+www.pjm.com | Public                            PJM © 2026
+                                                                            Third Party Review
+
+
+   Clarified Purpose of Third-Party Review in Final Load Forecast
+   Tool to help PJM verify and validate adjustment requests and illustrate uncertainty
+   through multiple forecast scenarios
+
+   Specified the Expected General Methodology of Consultant Forecast
+   • Study national and intra PJM trends alongside EDC/LSE data
+   • EDC/LSEs are expected to be available for confidential communication with independent third-party
+
+   Expanded on Expectations for the Presentations to LAS
+   • Independent Third-Party will present methodology, assumptions, and independent forecast
+   • Stakeholders will have the opportunity to provide feedback
+
+
+www.pjm.com | Public                                12                                            PJM © 2026
+                                                                           3rd Party Review Timeline
+
+                          JULY 13th                          SEP/OCT                   OCT 14th
+
+                                                             EDC/LSE
+                        Load Analysis
+                                                             Outreach
+                        Subcommittee                                              Load Analysis
+                        Consultant presents            Consultant engages
+                                                                                  Subcommittee
+                        on methodology and              with submitters in       Consultant presents
+                        assumptions for their               one-on-one                forecast
+                             analysis                  confidential sessions
+
+
+
+
+       JUN.                 JUL.                AUG.             SEP.           OCT.            NOV.
+2026
+
+
+ www.pjm.com | Public                                   13                                             PJM © 2026
+                                                            Other Issue Verification Redline Amendments
+
+  Issue                                              Reconciling EDC/LSE Submission w/ RERRA and 3rd Party
+  Verification                                       Scenario 1: Submission within uncertainty bands
+
+          EDC/LSE Submissions to PJM                                      Review of Forecast                                Averaging
+
+                                         l                                                              al
+                                  ota                                                               Tot
+                              ry T                                                            a r y                                           Final
+                          mina                                                       l imin
+                 P   reli                                                       Pr e
+                                                                                              Rev
+                                                                                                    iew
+                                                                                        R A
+                                 -Firm                                          RER
+                         Non               *Subject to
+                                                                                                         w
+                                            Industry                                             Revie
+
+
+
+
+                                                             MW
+                                                                                               y
+   MW
+
+
+
+
+                                                                                                             MW
+                                                                                    -P   a r t
+                                         Characteristics*                     Third
+                              Firm
+
+
+
+                          Year                                                    Year                                         Year
+        Firm + Non-Firm = Preliminary Total
+                                                                  Compare to Third-Party Uncertainty
+       Firm/Non-Firm would be evaluated                                                                           Final Total Resolves to Average
+                                                                               Bands
+    relative to industry characteristics (e.g.
+                 ramp, utilization)
+
+
+
+
+www.pjm.com | Public                                                                14                                                        PJM © 2026
+                                                           Other Issue Verification Redline Amendments
+
+     Issue                                          Reconciling EDC/LSE Submission w/ RERRA and 3rd Party
+     Verification                                   Scenario 2: Submission exceeds uncertainty bands
+
+       EDC/LSE Submissions to PJM                                        Review of Forecast                             Averaging
+
+                           tal                                                         al
+                      To                                                          y Tot
+                  ary                                                         a r
+             limin                                                   e li min
+         Pre                                                     P r
+                                                                                                   w
+                                                                                               evie
+                                                                                            RAR
+                           irm                                                     RER
+                     Non-F         *Subject to                                                                                              Final
+                                    Industry                                                     eview
+                                                                                          rty R
+MW
+
+
+
+
+                                                          MW
+
+
+
+
+                                                                                                         MW
+                                 Characteristics*                               Thi  rd-Pa
+                         Firm
+
+
+
+                     Year                                                             Year                                 Year
+     Firm + Non-Firm = Preliminary Total                       Compare to Third-Party Uncertainty
+                                                                            Bands
+   Firm/Non-Firm would be evaluated                                                                           Final Total Resolves to Average
+relative to industry characteristics (e.g.                 Preliminary considered too high and is
+             ramp, utilization)                                          removed
+
+
+
+ www.pjm.com | Public                                                                       15                                         PJM © 2026
+                                                    Other Issue Verification Redline Amendments
+
+     Issue                                   Reconciling EDC/LSE Submission w/ RERRA and 3rd Party
+     Verification                            Scenario 3: Submission is below uncertainty bands
+
+       EDC/LSE Submissions to PJM                               Review of Forecast                          Averaging
+
+
+
+
+                                                                                                                      Final
+                                                                                    eview
+                                                                            rty R
+MW
+
+
+
+
+                                                   MW
+
+
+
+
+                                                                                             MW
+                                     Total                             rd-Pa
+                       Preliminary                                  Thi
+            Firm
+               *Subject to                                                                                                 Total
+                                                                                  Total                      Preliminary
+                Industry                                          Preliminary
+             Characteristics*
+                      Year                                                Year                                 Year
+     Firm + Non-Firm = Preliminary Total
+                                                        Compare to Third-Party Uncertainty         Final resolves to Third-Party
+                                                                     Bands
+   Firm/Non-Firm would be evaluated
+relative to industry characteristics (e.g.                                                   If Final > Preliminary, then submitter may
+                                                          Preliminary considered too low        choose Final or revert to Preliminary
+             ramp, utilization)
+
+
+
+ www.pjm.com | Public                                                        16                                               PJM © 2026
+                                     Other Issue Verification Redline Amendments
+
+
+  Issue                Removal of inclusion of “assessment of commercial probability”
+  Verification         language when evaluating the categorization of Firm and Non-Firm
+
+                       Added engagement with EDC/LSEs for collaboration on industry
+                       characteristics, as well as recognition for regional differences in such
+                       •       Assumptions for characteristics to be discussed at LAS
+
+                           Added description of annual accuracy report of previously included
+                           large load adjustment quantities relative to known actuals
+                           •    Published each Spring
+                           •    Presented at LAS
+
+
+
+
+www.pjm.com | Public                                17                                      PJM © 2026
+                                                                                     Next Steps
+
+           MAY 8                  JUNE                 JULY         AUGUST 1         SEPTEMBER 29
+                             Manual 19
+                           Updates Posted
+        Planning
+       Committee                                                  Notice of Intent    Load Analysis
+                            Load Analysis         Template for
+                                                                   Due for EDC        Subcommittee
+     Review Manual 19       Subcommittee         LLA Requests
+                                                                   and LSE LLA
+    Attachment B redline      (June 5)           Distributed to                         • Stakeholder
+                                                                     Request
+     amendments with       • Template for LLA   EDCs and LSEs                            Presentations
+                                                                   Submissions
+        stakeholders            Requests
+                           • Accuracy Report
+
+
+
+    MAY.                   JUN.                 JUL.              AUG.               SEPT.
+2026
+
+
+ www.pjm.com | Public                                  18                                       PJM © 2026
+                                                          Contact
+
+
+
+
+         Andrew Gledhill, Sr Manager
+         Resource Adequacy Planning         Member Hotline
+         andrew.gledhill@pjm.com             (610) 666-8980
+                                             (866) 400-8980
+         Load_Analysis_Team@pjm.com         custsvc@pjm.com
+
+
+
+
+www.pjm.com | Public                   19                     PJM © 2026
+                       Appendix
+
+
+
+
+www.pjm.com | Public              PJM © 2026
+                                            Original Proposed Redlines (Feb. 20)
+
+
+
+
+Issue Identification
+RERRA Review
+• The submission must indicate the date that the submitter provided the load forecast adjustment
+  to the Relevant Electric Retail Regulatory Authority (RERRA), providing an opportunity for
+  RERRA review/feedback before load forecast adjustment is submitted to PJM. The submission
+  must indicate whether a meeting occurred and what feedback, if any, was offered by the
+  RERRA.
+
+
+
+
+www.pjm.com | Public                          21                                         PJM © 2026
+                                              Original Proposed Redlines (Feb. 20)
+
+
+
+Issue Identification
+Firm vs. Non-Firm
+• To be considered for inclusion in forecast period covered by an RPM Auction, the submission
+  or portion of the submission must be considered Firm. Firm will mean having an ESO or CC
+  plus a meaningful/verifiable financial commitment (such as credit/collateral support, financially
+  significant infrastructure investment, or long-term supply commitment with new or existing
+  resources). All submissions or portions of submissions not meeting this definition will be
+  considered Non-Firm. Non-Firm may be considered for forecast periods not covered by an
+  RPM Auction.
+
+
+
+
+www.pjm.com | Public                             22                                          PJM © 2026
+                                            Original Proposed Redlines (Feb. 20)
+
+
+Issue Identification
+Duplicative Requests
+• Submitters shall inquire with their subject customers, and indicate to PJM based on their best
+  knowledge, whether any load interconnection requests that are received (that do not have
+  either an ESO or CC) are duplicative with other such requests made to interconnect large load
+  either within or outside of the PJM region such that only a subset of such requests are
+  expected to achieve commercial operation. If submitters are aware of duplicative load
+  interconnection requests, the submitters are required to provide the number of sites and
+  amount of MW that are duplicative and included in their submission. If the submitter indicates
+  that a load interconnection request may be duplicative but does not provide the number of sites
+  and amount of MWs, or further justification and explanation, then such duplicative request will
+  be removed from the forecast.
+
+
+www.pjm.com | Public                           23                                         PJM © 2026
+                                           Original Proposed Redlines (Feb. 20)
+
+
+
+
+Issue Identification
+Transparency (Non-Disclosure Agreements)
+• Submitters must ensure customer NDAs include ability to share all information with PJM
+  related to large loads and such information must be shared with PJM.
+
+
+
+
+www.pjm.com | Public                          24                                           PJM © 2026
+                                            Original Proposed Redlines (Feb. 20)
+
+
+
+
+Issue Verification
+Independent Third-Party Review
+• PJM may obtain additional review and an independent forecast through an independent third
+  party. This review would weigh EDC/LSE information as well as national and intra PJM trends
+  that would help inform PJM’s final determination. The assumptions and independent forecast
+  resulting from this review would be presented to stakeholders at LAS meetings for opportunity
+  for feedback prior to finalizing for PJM consideration.
+
+
+
+
+www.pjm.com | Public                           25                                         PJM © 2026
+

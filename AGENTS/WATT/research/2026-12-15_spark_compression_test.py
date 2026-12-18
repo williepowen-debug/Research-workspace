@@ -4,7 +4,8 @@
 Daily spark = PJM-RTO verified hourly RT price, mean of hours 07-22 EPT, weekdays with a gas close,
 minus 7.0 x NG=F vendor close of the same date (gas close is vendor, unadjusted for contract rolls).
 Candidates, each 'spark <= 50% of reference on 3 consecutive weekdays':
-  A trailing: median of the 60 weekdays ending 5 weekdays before the day
+  A trailing: median of the 60 weekdays immediately before the day (corrected 2026-12-18 on CATO's
+     finding; the first version skipped the latest 5 and gave 8 episodes in 426 days)
   B seasonal: median of the same calendar month one year earlier
 Run from repo root:  python3 AGENTS/WATT/research/2026-12-15_spark_compression_test.py
 """
@@ -30,7 +31,7 @@ for m, v in sorted(mon.items()):
 
 
 def refA(i):
-    w = [sp[x] for x in days[max(0, i - 65):i - 5]] if i >= 65 else []
+    w = [sp[x] for x in days[i - 60:i]] if i >= 60 else []
     return st.median(w) if w else None
 
 

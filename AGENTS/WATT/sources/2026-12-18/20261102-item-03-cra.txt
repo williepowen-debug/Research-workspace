@@ -1,0 +1,768 @@
+LAS Meeting
+November 2, 2026
+Introductions
+
+    CRA team
+
+
+
+
+           Margarita Patria, PhD          Oliver Stove, PhD               Tayler Amatto
+                Project Director            Technical Director      Project Manager and Bottom-Up
+                                                                           Workstream Lead
+
+
+
+
+                Michael May                Nyah Spearman                     Allen Hu
+         Modeling and Forecasting Lead   Modeling and Forecasting      Modeling and Forecasting
+                                           Support (Top-Down)            Support (Top-Down)
+
+
+
+2
+Agenda
+
+Meeting Agenda
+
+Topic
+
+Methodology Updates
+
+Moratorium Assessment
+
+Results
+
+Scenarios and Sensitivities
+
+Break
+
+Q&A
+
+Next Steps & Close
+
+
+
+
+3
+    Methodology Updates
+
+    PJM data center capacity & peak demand forecast
+     CRA's independent, hourly load forecast for PJM (2027–2047).
+
+     PROJECT SCOPE                                                                                                             METHODOLOGY STEPS
+
+     Independent PJM-wide data center forecast                                 Top-down Demand and Constraint Modeling. Start with unconstrained demand but forecast what can
+     with hourly load profiles and explicit uncertainty                        materialize. National AI and non-AI demand is tested against semiconductor, infrastructure, and supply-
+                                                                        1      chain constraints. The PJM share of national demand is then estimated over time using third-party data on
+     quantification, integrating bottom-up project
+                                                                               data center load share by geography.
+     intelligence with top-down market analysis to
+     support transmission planning, reliability, and                           Bottom-Up: Site-level project pipeline scored on siting favorability and developer readiness. CRA
+     resource adequacy.                                                        reconciles PJM/EDC/LSE and commercial project data, distinguishes project maturity based on contractual
+                                                                        2      stage and permitting status, and evaluates whether any projects are under moratorium. PJM headroom for
+    Horizon                   2027–2047                                        supporting new load at 1-in-10 reliability, along with on-site generation build limits for hybrid or off-grid data
+    Region                    PJM                                              centers, are quantified to identify how much load could realistically come on the system.
+
+    Method                    Bottom-up / Top-down                             Reconciliation: Data center demand is the blended average of top-down and bottom-up forecasts.
+                                                                               The load that is ready to come on the system, adjusted for PJM headroom, is blended with the PJM share
+    Timeline                  May–Oct 2026                              3      of projected national AI adoption to set a demand. Projects are then allocated to meet demand. Top-down
+                                                                               determines scale; bottom-up determines location and timing. We assume that existing projects receive
+    UPDATES FROM PRIOR PRESENTATIONS                                           priority to ramp before new projects are added when the PJM headroom constraint is binding.
+•        Updated power-availability assumptions                                Hourly forecasts translate forecasted data-center capacity into hourly demand profiles by zone and
+•        Incorporated and reviewed the latest                                  power configuration type, incorporating stochastic variation and changes in load factors and operating
+                                                                        4
+         EDC/LSE submissions                                                   patterns over time. BTM generation and other supply-side effects are not netted from the hourly data-
+•        Completed top-down/bottom-up                                          center demand forecast shown here.
+         reconciliation
+•        Finalized hourly profiles and scenarios                               Scenarios capture alternative paths for data-center growth. Scenarios test different assumptions around
+•        Final forecast results presented today                         5      AI adoption, efficiency, power availability, infrastructure, and supply-chain constraints to show how demand
+                                                                               could evolve under different plausible futures.
+CRA is independent and unbiased across utility and data center clients — rigorous screening, neutral data sources, and top-down/bottom-up reconciliation ensure
+transparent, defensible results.
+     4
+Methodology Updates: Power Availability
+
+Updated power-availability assumptions in PJM
+
+Updates apply through 2031; long-term methodology (LTCE with build limits) is unchanged
+
+
+
+       Updated Topic             August LAS Assumption             Updated Forecast                        Rationale
+
+                                                                                            RRI projects were selected through a
+                                RRI projects treated like     All active RRI projects       reliability-focused screen and have
+                                other Transition Cycle
+     Reliability Resource                                     included at full listed       continued to advanced with PJM-provided
+                                projects, with technology-
+       Initiative (RRI)                                       capacity, with no dropout
+                                specific dropout rates                                      CODs, which supports treating all
+                                applied                       applied                       remaining projects as fully committed
+
+                                                                                            Capacity, zone, and COD available for
+                                                              Four EIT projects included,   specific projects; these projects
+Expedited Interconnection       Not included; no project-
+                                                              adding about 2.6 GW ICAP in   demonstrate certified schedule to meet
+       Track (EIT)              level detail was available
+                                                              2029                          COD within 36 months of application
+
+
+                                Treated with other Cycle 1
+                                                              Commercial operation          Active construction and public project
+         Homer City             submissions, with additions
+                                after 2030                    assumed in late 2029          milestones support a COD before 2030
+
+
+
+ 5
+Methodology Updates: EDC/LSE Submissions
+
+CRA reviewed EDC/LSE submissions and adjusted the pipeline for project materialization
+risk using key development criteria
+
+             Project Risk Assessment                                                   Resulting Pipeline Adjustments
+
+                                                                                The adjusted pipeline groups projects into the following
+          Contractual commitments: Status and extent of financial
+                                                                                tiers based on assessed risk:
+          backing
+                                                                                Tier 1 (Early-Stage) – Projects not fully permitted but with
+                                                                                signed LOA and in areas with local moratoriums, or with an in-
+          In-service date (ISD): Near-term versus longer-term                   service date (ISD) beyond 2035
+          project timing
+                                                                                Tier 2 (Advancing) – Construction commitments (ISD: ≤2035) or
+                                                                                ESAs (ISD: 2030-2035). Permits may not be fully issued (in state
+                                                                                or local review)
+          Binding agreements: Signed customer ESAs/LSAs and
+          extent of binding obligations                                         Tier 3 (Deployment-Ready) – Permits issued, high probability of
+                                                                                materialization, signed ESA, imminent ISD
+
+          Permitting: Potential constraints from local restrictions             Tier 4 (Operating) – Existing / already constructed data centers
+          and zoning requirements
+                                                                                Removed - Projects not fully permitted or in review, no firm
+                                                  Increasingly important risk
+                                                                                contract, or in areas with active local moratoriums
+
+
+
+
+6
+ Methodology Updates: Reconciliation
+
+ Top-down market analysis is combined with project-level EDC/LSE data and PJM power
+ constraints to determine an annual demand
+
+                                                                                                         1      Mostly pipeline
+                                     Project                    1-in-10 PJM
+      EDC/LSE
+                                   likelihood                    headroom                              0.9                                                                      Mostly economics
+     Submissions
+                                   screening                       screen
+                                                                                                       0.8
+• Planned data centers are input from EDC/LSE submissions
+                                                                                                       0.7
+• Projects with an ESA/CC and progress on permits are kept                                                                                                                      Bottom-Up Weight
+                                                                                                       0.6
+• Given the assumed 99.999% reliability preference in the
+
+
+
+
+                                                                                              Weight
+  hard-constraint case, bottom-up demand is constrained by                                                                                                                      Top-Down Weight
+                                                                                                       0.5
+  PJM headroom for 1-in-10; load with on-site generation does
+  not contribute to peak                                                                               0.4
+     Output: Annual Bottom-Up Implied Load                                                             0.3
+                                                                                                       0.2
+                                Material and                                                           0.1
+     National AI                                                    PJM
+                                Supply Chain
+      Demand                                                     Allocation                              0
+                                 Constraints
+                                                                                                             2026   2028    2030      2032      2034      2036 2038   2040   2042   2044   2046
+ • National AI demand is estimated using non-AI, AI training,                                                                                               Year
+   and AI inference projections
+ • Demand is adjusted based on supply chain limitations                                                The LAS submission are the best view of demand in PJM. However, they are a snapshot in
+                                                                                                       time today. Long-term dynamics are driven by economic factors (e.g., AI adoption and
+ • The historically observed PJM market share is assumed to be
+                                                                                                       supply chains) that we assume the future pipeline will conform to. Weights are therefore
+   preserved, maintaining 39.9% of U.S. load1
+                                                                                                       biased to the pipeline at forecast start and decay over time to favor economics.
+
+     Output: Annual Top-Down Implied Load
+
+ 7    1 PJM share was determined based on the national fraction of operating data center power that is in PJM, with demand data retrieved from datacenterHawk.
+Agenda
+
+Meeting Agenda
+
+Topic
+
+Methodology Updates
+
+Moratorium Assessment
+
+Results
+
+Scenarios and Sensitivities
+
+Break
+
+Q&A
+
+Next Steps & Close
+
+
+
+
+8
+Bottom Up: State and Local Moratoriums
+
+CRA’s pipeline adjustments reflect growing concerns over state and local moratoriums
+
+    A data center moratorium refers to a temporary hold or pause imposed by a state or local government on data center
+    construction, which often include officials ceasing on issuing permits, zoning approvals and other authorization documents.
+
+    State-Level Moratoriums
+    •   As of June 2026, 13 states had introduced proposals for statewide data center moratoriums. 1
+         – New York is the only state with a statewide moratorium in place on new, large-scale hyperscale data centers (EO No. 62)
+    •   Alaska and West Virginia are the only states with no restrictions on record.
+
+
+    Local Moratoriums2
+    •   Rather than waiting for statewide regulation, local authorities are intervening while they assess the potential impact of proposed developments. In fact, 294
+        local moratoriums and bans were passed between January – July 2026.2
+    •   Four states account for 35% of all local moratoriums, the most within Ohio, following by Michigan, Georgia and North Carolina.
+    •   New Jersey has the highest number of permanent data center bans.
+    •   Virginia, Pennsylvania and Illinois have all seen an increase in the number of local moratoriums as well as broader governor actions:
+          – Governor Spanberger (VA) signed EO 22 in Sept 2026 which introduces a comprehensive data center framework tightening local approval, cost-
+              allocation, environmental and energy requirements, including removal of by-right approval for >25 MW facilities and restrictions on fast-track permitting.
+          – Governor Shapiro (PA) signed EO 2026-05 in Aug 2026 which requires data centers to secure local approvals and make binding commitments to GRID
+              standards before DEP will review permit applications, while also removing projects from fast-track permitting.
+          – Governor Pritzker (IL) directed the IL Department of Commerce and Economic Opportunity to pause all new data center tax agreements and urged
+              lawmakers to pass new data center reforms during the fall veto session.
+
+
+
+
+               1 - https://programs.com/resources/data-center-moratoriums-tracker, Last updated October 25, 2026
+9              2 - https://www.spglobal.com/market-intelligence/en/news-insights/articles/2026/10/data-center-backlash-shapes-midterm-ballots-
+               campaigns-across-us-106324121
+Bottom Up: State and Local Moratoriums
+
+Permitting barriers can delay data center projects or shift demand to other locations,
+affecting when and where demand is realized
+
+
+ Permitting uncertainty and restrictive local development requirements can reduce a location’s attractiveness by extending
+ delivery timelines, increasing costs and raising the risk that a project cannot proceed. Developers may therefore favor alternative
+ sites with adequate power and more predictable approval pathways, shifting where data center demand is realized.
+
+ •   Difficult permitting can redirect investment. Developers may favor locations with adequate power and more predictable approvals, shifting where data center
+     demand is realized.
+ •   Moratoriums and lengthy reviews extend development timelines. Pauses on covered approvals, public hearings and additional review cycles can push
+     back construction and delivery of usable capacity.
+ •   Zoning changes can increase costs and reduce site feasibility. Setbacks, design requirements and restrictions on permitted locations can require redesign,
+     reduce developable acreage or make a site unsuitable.
+ •   Community opposition adds uncertainty and can cause withdrawal. Microsoft abandoned its proposed Caledonia site in WI following community feedback
+     while remaining committed to investing elsewhere in the region.
+ •   Together, these factors raise costs, lengthen timelines and reduce the likelihood that announced projects proceed as planned. Foley’s survey found
+     that 48% of respondents identified regulatory/permitting as the stage where deals most commonly stall or break down due to insufficient stakeholder
+     collaboration.
+
+
+
+
+10
+Bottom Up: State and Local Moratoriums
+
+Most data center projects in the pipeline1 are concentrated in VA, OH, NJ, IL and PA, with
+OH and NJ having the highest number of local moratoriums and bans since 20222
+
+
+                                                                                                                                                      Number of Local
+                                                                                                                                          Number of
+                                                                                                                          State                       Moratoriums and
+                                                                                                                                          Projects
+                                                                                                                                                      Bans since ‘22
+
+                                                                                                                          Virginia           196             5
+
+                                                                                                                          Ohio               80              94
+
+                                                                                                                          New Jersey         43              66
+
+                                                                                                                          Illinois           34              21
+
+                                                                                                                          Pennsylvania       28              6
+
+                                                                                                                          Maryland            6              18
+
+                                                                                                                          Indiana             4              34
+
+                                                                                                                          West Virginia       4              0
+
+                                                                                                                          Kentucky            2              28
+
+
+
+
+        1 - The Pipeline refers to utility planned data centers submissions and third-party hybrid and BTM data centers
+11
+        2 - https://programs.com/resources/data-center-moratoriums-tracker, last updated October 25, 2026
+Agenda
+
+Meeting Agenda
+
+Topic
+
+Methodology Updates
+
+Moratorium Assessment
+
+Results
+
+Scenarios and Sensitivities
+
+Break
+
+Q&A
+
+Next Steps & Close
+
+
+
+
+12
+Final Results
+
+Data center demand forecast: comparison of alternative trajectories
+
+                                                          •   EDC/LSE Submissions (Green): Unadjusted
+                                                              aggregate data center demand from EDC/LSE
+                                                              submissions.
+
+                                                          •   EDC/LSE Requests (Red): Requested power
+                                                              from PJM by each EDC/LSE.
+
+                                                          •   EDC/LSE Probability-Adjusted Submissions
+                                                              (Dark Grey): Aggregated demand adjusted for
+                                                              probability of materialization and delay.
+
+                                                          •   PJM 2026 Load Forecast (Dashed Orange):
+                                                              PJM's published forecast for comparison.
+
+                                                          •   Soft Supply Constraint (Light Blue): CRA's
+                                                              reconciled top-down and bottom-up demand
+                                                              forecast.
+
+                                                          •   Hard Supply Constraint (Dark Blue): CRA's
+                                                              power-constrained base forecast, reflecting
+                                                              planned generation additions, current
+                                                              regulations, behind-the-meter generation
+                                                              offsets, and 1-in-10 reliability.
+
+
+
+13
+Final Results: Soft Supply Constraint - reconciled top-down and bottom-up demand forecast.
+
+PJM data center demand reaches 30 GW by 2030 and 82 GW by 2047, concentrated in
+Dominion and AEP
+
+                      Data Center Forecast: Soft Supply Constraint
+                                                                                             •   Soft Supply Constraint assumes
+                                                                                                 that projects deploy beyond PJM’s
+                                                                                                 ability to support at 1-in-10.
+
+                                                                                             •   Dominion and AEP comprise the
+                                                                                                 largest share of demand given
+                                                                                                 pipeline size and existing deployed
+                                                                                                 data centers.
+
+                                                                                             •   PPL and ComEd represent
+                                                                                                 important secondary markets that
+                                                                                                 grow substantially in the 2030s.
+
+
+
+
+14
+Final Results
+
+Absent faster supply additions, PJM could face a ~11.5 GW shortfall by 2030
+
+
+                               Data Center Forecast: Hard Supply Constraint
+                                                                                       •   Hard Supply Constraint represents
+                                                                                           how deployment would occur if 1-
+                                         Data centers that are curtailable but have
+                                                                                           in-10 reliability were binding,
+                                         backup generation to avoid downtime               identifying the generation gap
+                                                                                           existing across zones.
+
+             Deployment may                                                            •   Supply may not keep pace with
+             still occur, but not
+     Near-term deployment
+                                                                                           projected demand under status
+             at 1-in-10 reliability                                                        quo assumptions.
+     may exceed PJM’s
+     ability to serve at 1-in-10
+                                                                                       •   Additional policy or market action
+                                                                                           could increase the demand served
+                                                                                           at 1-in-10, reducing the gap.
+                                                    Grid-connected data centers
+                                                    supported at 1-in-10 reliability
+                                                                                       •   Curtailable load with on-site
+                                                                                           generation (gold segment) is
+                                                                                           assumed not to contribute to peak.
+                                                                                           Rules for how that curtailment
+                                                                                           would work are still being defined.
+
+
+15
+Agenda
+
+Meeting Agenda
+
+Topic
+
+Methodology Updates
+
+Moratorium Assessment
+
+Results
+
+Scenarios and Sensitivities
+
+Break
+
+Q&A
+
+Final Summary & Close
+
+
+
+
+16
+Scenarios – Impact
+
+Impact of Scenarios
+Using scenarios can illustrate how demand growth and constraints interact under different states of the world, how quickly
+constraints relax, and therefore how much national demand can realistically translate into regional load.
+
+
+
+     State of the World                          Constraint Environment                                        Impact on Forecast
+
+
+ Base                         AI adoption continues, but power, supply chain, and siting
+                                                                                                Demand grows steadily, but constraints cap near-term
+ Baseline power and           constraints slow realization. Going forward, new infrastructure
+                                                                                                load realization and push some growth into later years.
+ adoption assumptions         accelerates beyond current rates.
+
+
+ Abundance
+                              Infrastructure, compute, and power constraints are relaxed        Faster load growth enabled by fewer binding constraints
+ More generation added
+                              faster than base case expectation                                 on realizing demand.
+ than base
+
+                              AI demand remains strong, but power availability and              National demand exists, but regional load realization is
+ Constrained
+                              interconnection remain severely constrained (current rates        significantly limited by deliverability, cost, and timing of
+ Less generation added than
+                              remain), particularly in legacy markets. This forces efficiency   power. Data centers are likely to increasingly shift toward
+ base
+                              gains in AI adoption                                              emerging and tertiary markets.
+
+ Low Adoption                 AI adoption is more measured due to cost, use-case
+                                                                                                Lower overall demand trajectory, with less pressure on
+ U.S. AI adoption is lower    uncertainty, efficiency improvements, or customer adoption
+                                                                                                infrastructure constraints and slower regional siting.
+ than expected                friction.
+
+
+
+
+17
+Scenarios – Outcome Testing
+
+Scenarios test a range of internally consistent outcomes across power supply and AI
+adoption
+
+
+ Scenario                       Supply-Demand Outlook            AI Adoption                AI Efficiency                BTM Generation
+
+
+
+ Abundance
+                                More generation added than
+ More generation added than                                      Same as base               Same as base                 Same availability as base
+                                base
+ base
+
+
+
+
+ Constrained
+                                Less generation added than                                  Incentivized to innovate:
+ Less generation added than                                      Same as base                                            Build limits tighten
+                                base                                                        Increased efficiency gains
+ base
+
+
+
+ Low Adoption
+                                                                 Lower adoption rate than
+ US AI adoption is lower than   Same as base                                                Same as base                 Same availability as base
+                                                                 base case
+ expected
+
+                                  Most significant implication
+
+
+
+
+18
+Scenarios – Results
+
+Additional near-term generation buildout can increase PJM demand. Constrained
+generation additions cause demand to plateau
+
+
+                                                                  • PJM data center demand
+                                                                    under Soft Supply
+                                                                    Constraints varies by
+                                                                    scenario. Uncertainty spans
+                                                                    6.6 GW in 2030 and 29.3 GW
+                                                                    in 2047.
+
+                                                                  • Near-term generation
+                                                                    additions increase the
+                                                                    Abundance demand relative to
+                                                                    the Constrained scenario.
+
+                                                                  • Constrained power represents
+                                                                    the most pessimistic long-term
+                                                                    view of data center load and
+                                                                    implies permanently lost
+                                                                    market share.
+
+
+19
+Final Results
+
+Abundance Case: The abundant power scenario reduces the amount of demand not served
+at 1-in-10 reliability to 3.9 GW in 2028.
+
+
+                                                              •   The abundant power supply
+                                                                  scenario implies generation
+                                                                  additions near-term that
+                                                                  strongly improve the near-
+                                                                  term outlook.
+
+                                                              •   4.7 GW of data centers are
+                                                                  deployed in this scenario
+                                                                  compared to 0.6 GW by
+                                                                  2030.
+
+                                                              •   The abundance and base
+                                                                  scenarios converge to the
+                                                                  same deployment level by
+                                                                  2035 as power ceases to be
+                                                                  a binding constraint.
+
+
+
+
+20
+Final Results
+
+Low Adoption Case: Low adoption maintains similar modeled deployment near-term but
+converges to a 19.4 GW lower demand in 2047
+
+
+
+
+                                                              •   Low adoption sees similar
+                                                                  load growth through 2031
+                                                                  as the base case and
+                                                                  abundance scenario.
+
+                                                              •   Long-term load growth
+                                                                  reaches 62 GW by 2047, a
+                                                                  19.4 GW decrease from the
+                                                                  base case.
+
+
+
+
+21
+Final Results
+
+Constrained Case: Power availability would fundamentally cap data center growth in PJM.
+Restricted growth rates result in a 29.2 GW demand reduction in 2047.
+
+
+                                                                 •   Constrained power also sees
+                                                                     similar load growth through
+                                                                     2031 but diverges as generation
+                                                                     additions observed in the base
+                                                                     case do not materialize.
+
+                                                                 •   Power availability is the single
+                                                                     most important factor to long-
+                                                                     term demand growth in PJM. A
+                                                                     constrained power scenario
+                                                                     decreases long term demand by
+                                                                     36% in 2047, down to 52.2 GW.
+
+
+
+
+22
+Scenarios – Results
+
+Near-term data center growth concentrates in zones with existing projects ramping or BTM
+projects in the pipeline that can circumvent the PJM headroom constraint
+
+                                                                   2030
+
+                       Near-term growth concentrates
+                      in Dominion and AEP, particularly
+                          given the large number of
+                       projects still ramping as of 2026
+
+
+
+
+                                                           Zones with behind-the-meter projects in the
+                                                            pipeline have an advantage, being able to
+                                                             avoid delay from headroom constraints
+
+
+
+
+23
+Scenarios – Results
+
+Realized load varies most in Dominion, AEP, and ComEd, with uncertainty of up to 10.4 GW
+in Dominion by 2047
+
+                                                  2047
+
+                      Uncertainty spans 10.4 GW
+                      in Dominion and 5.7 GW in
+                         both ComEd and AEP
+
+
+
+
+                                                         As many as 9 zones reach >1
+                                                         GW of data center load by 2047,
+                                                         with 4 more exceeding 500 MW
+
+
+
+
+24
+Agenda
+
+Meeting Agenda
+
+Topic
+
+Methodology Updates
+
+Moratorium Assessment
+
+Results
+
+Scenarios and Sensitivities
+
+Break
+
+Q&A
+
+Final Summary & Close
+
+
+
+
+25
+Agenda
+
+Meeting Agenda
+
+Topic
+
+Methodology Updates
+
+Moratorium Assessment
+
+Results
+
+Scenarios and Sensitivities
+
+Break
+
+Q&A
+
+Final Summary & Close
+
+
+
+
+26
+Agenda
+
+Meeting Agenda
+
+Topic
+
+Methodology Updates
+
+Moratorium Assessment
+
+Results
+
+Scenarios and Sensitivities
+
+Break
+
+Q&A
+
+Final Summary & Close
+
+
+
+
+27
+Scenarios – Results
+
+Conclusions / Key Take-away
+
+1. Power constraints in PJM create a significant reduction in data center load that can be powered at 1-in-
+   10 reliability through 2033.
+
+2. The gap between the soft and hard constraint view reaches 11.5 GW in 2030.
+
+3. Load growth concentrates in Dominion and AEP, with significant secondary markets of PPL and ComEd.
+
+4. Low AI adoption reduces data center demand by 19 GW in 2047. Constrained power supply is more
+   restrictive, reducing 2047 demand by 29 GW.
+
+5. Zonal load growth from data centers varies significantly by the forecast end. Dominion, AEP, and ComEd
+   have the largest uncertainty ranges, while nine zones may see data center load above 1 GW.
+
+
+
+
+28
+29
+

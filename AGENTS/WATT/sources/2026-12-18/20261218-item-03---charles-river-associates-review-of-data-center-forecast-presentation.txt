@@ -1,0 +1,1971 @@
+LAS Meeting
+December 18, 2026
+
+Agenda
+
+Meeting agenda
+
+Topic
+
+Introductions and Overview
+
+Bottom-Up Methodology Review 
+
+Top-Down Methodology Review 
+
+Results
+
+Questions 
+
+2
+
+Private and Confidential
+
+Introductions
+
+CRA team
+
+Margarita Patria, PhD
+Project Director
+
+Oliver Stover, PhD
+Technical Director
+
+Tayler Amatto
+Project Manager and Bottom-Up 
+Workstream Lead 
+
+Michael May
+Modeling and Forecasting Lead
+
+Nyah Spearman
+Modeling and Forecasting 
+Support (Top-Down)
+
+Allen Hu
+Modeling and Forecasting 
+Support (Top-Down)
+
+3
+
+Private and Confidential
+
+Overview
+
+CRA combined EDC/LSE submitted projects with a top-down demand projection to estimate 
+latent demand over a 20-year period
+
+• EDC/LSE Requests (Red): 
+
+Requested power from PJM by each 
+EDC/LSE.
+
+•
+
+Latent Demand (Black): 
+Probability-adjusted EDC/LSE 
+submissions blended with top-down 
+demand projections.
+
+• PJM 2026 Load Forecast 
+
+(Orange): PJM's published forecast 
+for comparison.
+
+• Hard Supply Constraint (Dark 
+Blue): CRA's power-constrained 
+base forecast, reflecting planned 
+generation additions, current 
+regulations, behind-the-meter 
+generation offsets, and 1-in-10 
+reliability.
+
+4
+
+Private and Confidential
+
+Agenda
+
+Meeting agenda
+
+Topic
+
+Introductions and Overview
+
+Bottom-Up Methodology Review 
+
+Top-Down Methodology Review 
+
+Results
+
+Questions 
+
+5
+
+Private and Confidential
+
+Bottom-up Methodology Review
+
+Recall that as part of the bottom-up assessment, EDC/LSE pipeline submissions were 
+reviewed and classified according to project maturity
+
+Project Risk Assessment
+
+Resulting Pipeline Adjustments 
+
+Contractual commitments: Status and extent of financial 
+backing
+
+In-service date (ISD): Near-term versus longer-term 
+project timing
+
+Binding agreements: Signed customer ESAs/LSAs and 
+extent of binding obligations
+
+Permitting: Potential constraints from local restrictions 
+and zoning requirements
+
+Increasingly important risk
+
+The adjusted pipeline groups projects into the following 
+tiers based on assessed risk:
+
+Tier 1 (Early-Stage) –  Projects without an ESO, CC, or 
+equivalent utility commitment, or with an in-service date (ISD) 
+beyond 2035
+
+Tier 2 (Advancing) – CC with an ISD 2035 or earlier, or an ESO 
+with ISD 2030-2035, or a utility-specific equivalent
+
+Tier 3 (Deployment-Ready) – ESO, TSA, or reported imminent 
+energization, with an ISD before 2030
+
+Tier 4 (Operating) – Existing / already constructed data centers
+
+Note: ESO = Electric Service Obligation, CC = Construction Commitment, TSA = Transmission Security Agreement, and ISD = In-Service Date.
+
+6
+
+ 
+Bottom-up Methodology Review
+
+Since the last LAS, projects were reviewed to estimate their probability of materializing, 
+while factoring in the impact of moratoriums, bans, and zoning restrictions
+
+WHAT WE LOOKED FOR, AND WHY
+
+CATEGORIES ASSESSED AND PROBABILITY OF MATERIALIZING
+
+Starting point: ESO / TSA (or CC)
+
+Looked for: ESO/TSA or CC as reported in submissions; not verified by us.
+Why: Sets the starting probability: ESO/TSA = greater financial commitment; 
+CCs firm per PJM but less binding.
+
+1
+
+Capital commitment
+
+Looked for: Estimate of capital-at-risk for a developer
+Why: Higher levels of capital commitment reduce the probability that a 
+developer may walk away from a project.
+
+2
+
+Permits
+
+Looked for: Any record of permits: in hand vs. in review.
+Why: Permits in hand are assumed on time; permits in review are delayed 
+unless there is an ESO/TSA and no public pushback.
+
+Post-Approval Permits
+
+Other Permit Status
+
+ESO / TSA
+
+90–100%
+
+70–90%
+
+ESO/TSA + post-approval permits
+
+ESO/TSA + other permit status
+
+CC
+
+50–75%
+
+30–60%
+
+CC + post-approval permits
+
+CC + other permit status
+
+Other
+
+10–40%
+
+0%
+
+Neither ESO/TSA nor CC
+
+Speculative / duplicative
+
+3
+
+Local pushback / moratoriums
+
+Looked for: Bans, zoning, moratoriums and public pushback.
+Why: Submissions don't capture impending restrictions, so we apply them to 
+unpermitted projects (bans removed, moratoriums delay 1 year).
+
+Outlined cells: project-level diligence (building, permits, local pushback) was done only where 
+an ESO/TSA or CC has permits in review, or where there is neither.
+
+Each Monte Carlo run (N=12,000) draws one probability per category; ranges are CRA 
+estimates.
+
+7
+
+Private and Confidential
+
+Bottom-up Methodology Review
+
+The contract and permitting status of planned near-term data center load varies 
+substantially by zone
+
+Post-Removal Planned Projects with an In-Service Date by 2032
+
+Zone
+
+ESO/TSA 
++ post-
+approval 
+permits
+
+ESO/TSA 
++ other 
+permit 
+status
+
+CC + post-
+approval 
+permits
+
+CC + other 
+permit 
+status
+
+Other
+
+Total 
+Planned 
+MW
+
+Dominion Energy (DOM)
+
+NOVEC (DOM)
+
+ODEC (DOM)
+
+Rappahannock (DOM)
+
+AEP
+
+PPL
+
+ComEd
+
+Dayton
+
+ATSI
+
+APS
+
+PSEG
+
+DEOK
+
+26.4%
+
+37.6%
+
+0%
+
+0%
+
+62.4%
+
+7.5%
+
+0.9%
+
+0%
+
+0%
+
+5.9%
+
+23.5%
+
+6.4%
+
+0%
+
+11.7%
+
+0%
+
+0%
+
+33.1%
+
+30.2%
+
+48.2%
+
+45.9%
+
+0%
+
+0%
+
+0%
+
+0%
+
+44.3%
+
+17.1%
+
+0%
+
+65.6%
+
+0%
+
+0%
+
+26.3%
+
+30.4%
+
+58.8%
+
+25.2%
+
+4.5%
+
+0%
+
+32.9%
+
+18.1%
+
+0%
+
+6.8%
+
+5.5%
+
+48.4%
+
+0%
+
+0%
+
+21.6%
+
+3.3%
+
+0%
+
+0%
+
+3.0%
+
+3.2%
+
+41.2%
+
+9.2%
+
+0%
+
+62.3%
+
+0%
+
+54.1%
+
+71.5%
+
+85.3%
+
+28.1%
+
+93.6%
+
+6,287
+
+3,751
+
+1,012
+
+2,499
+
+11,645
+
+16,998
+
+5,614
+
+3,127
+
+5,079
+
+4,271
+
+3,117
+
+2,750
+
+3,675
+
+Other zones
+
+13.1%
+Percentages are based on total planned MW (maximum expected demand) for each row.
+1 Submissions in ComEd with a CC and TSA are treated as an ESO.
+2 All PSEG projects have received approvals, and segmentation happens by the EDC. We treat Very High/Coming into Service PSEG-reported 
+probabilities as an ESO with permits, and High/Medium as a CC with permits.
+
+61.2%
+
+22.9%
+
+2.9%
+
+0%
+
+8
+
+Private and Confidential
+
+Agenda
+
+Meeting agenda
+
+Topic
+
+Introductions and Overview
+
+Bottom-Up Methodology Review 
+
+Top-Down Methodology Review 
+
+Results
+
+Questions 
+
+9
+
+Private and Confidential
+
+Top-Down Methodology Review
+
+Top-Down forecast starts with unconstrained national demand, including non-AI, AI 
+training, and AI inference components, each with its own growth trajectory
+
+CRA Unconstrained National Data Center Forecast (Cumulative GWs of Power Need)
+
+ 300
+
+ 250
+
+y
+t
+i
+c
+a
+p
+a
+C
+W
+G
+
+ 200
+
+ 150
+
+ 100
+
+ 50
+
+ -
+
+Pre-2032
+20% CAGR
+
+Post-2032 
+4% CAGR
+
+60%
+
+50%
+
+40%
+
+30%
+
+20%
+
+10%
+
+0%
+
+2027
+
+2028
+
+2029
+
+2030
+
+2031
+
+2032
+
+2033
+
+2034
+
+2035
+
+2036
+
+2037
+
+2038
+
+2039
+
+2040
+
+2041
+
+2042
+
+2043
+
+2044
+
+2045
+
+2046
+
+2047
+
+Non-AI
+
+AI Training
+
+AI Inference
+
+EPRI High
+
+Share of Training
+
+Aggregate CAGR for 
+Unconstrained Demand
+
+Pre-2032
+
+20%
+
+Post-2032
+
+4%
+
+- Non-AI Demand
+
++2.2 GW/yr
+
+Assumes linear growth for non-AI related demand. 
+
++2.2 GW/yr
+
+Assumes linear growth for non-AI related demand.
+
+- AI Training Demand
+
++10% YoY
+
+Assumes that public training data is available and 
+expanding compute supply fuel a capability race, 
+driving rapid growth in annual AI training compute 
+demand.
+
+-2% YoY
+
+As large models exhaust publicly available data*, a shift 
+to disciplined (smaller) model development and chip 
+processing efficiency drives down total annual compute 
+demand for AI training (see paper)*.
+
+- AI Inference Demand
+
+10
+
+Private and Confidential
+
++75% YoY
+(small base 
+number)
+
+Assumes that AI adoption grows at a similar trajectory 
+as U.S. internet adoption, with a higher growth factor 
+for both work and individual use. Forecasted edge 
+compute is removed from unconstrained forecast.
+
++6% YoY
+(large base 
+number)
+
+Assumes that AI adoption continues the pre-2032 
+trajectory. Reaching 90% adoption for individual use 
+around 2032, and 90% adoption for work-related use by 
+around 2041. Forecasted edge compute is removed.
+
+Notes: CAGR = Compound Annual Growth Rate; Sources: Nvidia, Epoch.AI, DatacenterHawk, Pew Research Center, St. Louis Federal Reserve, Ericsson Market Intelligence, Brookings Institute || See Following Slides for Details
+
+ 
+Top-Down Methodology Review
+
+Non-AI grows at a steady rate due to traditional digital economy needs
+
+CRA Unconstrained National Non-AI Data Center Forecast
+
+W
+G
+e
+v
+i
+t
+
+l
+
+a
+u
+m
+u
+C
+
+ 80
+
+ 70
+
+ 60
+
+ 50
+
+ 40
+
+ 30
+
+ 20
+
+ 10
+
+ -
+
++2.2 GW/yr (6% CAGR)
+
+5
+1
+0
+2
+
+6
+1
+0
+2
+
+7
+1
+0
+2
+
+8
+1
+0
+2
+
+9
+1
+0
+2
+
+0
+2
+0
+2
+
+1
+2
+0
+2
+
+2
+2
+0
+2
+
+3
+2
+0
+2
+
+4
+2
+0
+2
+
+5
+2
+0
+2
+
+6
+2
+0
+2
+
+7
+2
+0
+2
+
+8
+2
+0
+2
+
+9
+2
+0
+2
+
+0
+3
+0
+2
+
+1
+3
+0
+2
+
+2
+3
+0
+2
+
+3
+3
+0
+2
+
+4
+3
+0
+2
+
+5
+3
+0
+2
+
+6
+3
+0
+2
+
+7
+3
+0
+2
+
+8
+3
+0
+2
+
+9
+3
+0
+2
+
+0
+4
+0
+2
+
+1
+4
+0
+2
+
+2
+4
+0
+2
+
+3
+4
+0
+2
+
+4
+4
+0
+2
+
+5
+4
+0
+2
+
+6
+4
+0
+2
+
+7
+4
+0
+2
+
+Colocation Commissioned
+
+Hyperscale Owned
+
+Colocation Available
+
+Hyperscale Leased
+
+DC Historical + Average Growth Forecast (GW)
+
+Assumptions
+
+• Assume “AI Growth” occurs in 2022. All-else-equal, assume that non-AI growth 
+
+stays consistent YoY
+
+• Assumes ‘typical’ PUE for non-AI data centers to be 1.32 per EPRI (link)
+• Elected to use linear model instead of directly applying CAGR growth, as 
+
+inputting CAGR values may distort long-term growth due to a small starting base
+
+11
+
+Private and Confidential
+
+Sources: DatacenterHawk
+
+Approach
+•
+
+Calculate historical GWs growth in Owned, Leased, Available, 
+and Commissioned data centers between 2015 ~ 2021 
+Apply average growth GWs to forecast period to capture stable 
+“non-AI” segment of data center growth 
+
+•
+
+Variable
+
+Value
+
+Source
+
+Historical Window
+
+2015 ~ 2021
+
+YoY Growth
+
+2.2 GW
+
+Investor memos: 2021 cut off 
+based on investment memos 
+of data center providers, 
+mentions “AI” investments 
+first in 2022
+
+Resulting growth rate from 
+applying linear average 
+growth between 2015 ~ 2021 
+in total DC load
+
+ 
+Top-Down Methodology Review
+
+AI training grows, then declines as models gain efficiency 
+
+CRA National Unconstrained AI Training Forecast
+
+As Large Language Models (LLMs) exhaust publicly available data, a shift 
+to disciplined (smaller) model development and chip processing 
+efficiency drives down total annual compute demand for AI training.
+
+-2% CAGR
+
+ 60
+
+ 50
+
+W
+G
+e
+v
+i
+t
+
+l
+
+a
+u
+m
+u
+C
+
+ 40
+
+ 30
+
+ 20
+
+ 10
+
+ -
+
+2027
+
+2028
+
+2029
+
+2030
+
+2031
+
+2032
+
+2033
+
+2034
+
+2035
+
+2036
+
+2037
+
+2038
+
+2039
+
+2040
+
+2041
+
+2042
+
+2043
+
+2044
+
+2045
+
+2046
+
+2047
+
+Assumptions
+
+• Assumes fixed server overhead of 1.82 (link), meaning that for every watt of GPU 
+
+draw, the other components of a rack require an additional equivalent of 84% of the 
+GPU’s power
+
+• Assumes significant models grow at 11% YoY, using median YoY growth since 1990
+• Assumes 1.1 PUE across future periods for AI Training (link)
+• Assumes 10% GPU idle rate when computing tasks (link)
+• Assumes final training is 12% of R&D, consistent with recent estimates (link)
+
+Approach
+•
+
+Estimated total training calculations needed using model quantity 
+and average model training intensity
+Converted model training calculations needed to chips required, 
+with assumptions on GPU processing speed and power draw
+Used GPU power draw, supporting server compute needed, and 
+assumed PUE to arrive at capacity needed for new models
+
+•
+
+•
+
+Variable
+
+Initial Value
+
+Growth Rate
+
+Source
+
+Avg. Model Size
+
+1.04E+25 FLOPs
+
+4.2x/year in recent 
+years, slowing to 7.5% 
+CAGR of growth by 
+2030 to reflect a shift to 
+smaller models
+
+Epoch.ai: notable 
+models; expected 
+date of public data 
+exhaustion is 2028, 
+with ~95% 
+confidence of 
+exhaustion by 2030
+
+Number of New 
+Models
+
+170 Publicly 
+Notable models
+
+1.11x/year to reflect 
+historical growth rates
+
+Epoch.ai: data on 
+notable models
+
+Chip 
+Processing 
+Speed (FLOP/s)
+
+9.89E+14
+
+Chip Power 
+Draw (W)
+
+700 W
+
+1.34x/year growth rate 
+based on average 
+growth of GPUs 
+processing speed*
+
+1.1x/year growth rate 
+based on average 
+growth of GPUs 
+hardware requirement
+
+Epoch.ai: data on 
+machine learning 
+hardware
+
+Epoch.ai: data on 
+machine learning 
+hardware
+
+12
+
+Private and Confidential
+
+Sources: Epoch.ai, The Data Center as a Computer (2026 Edition), Small Models are the Future of Agentic AI | Nvidia,
+
+ 
+W
+G
+e
+v
+i
+t
+
+l
+
+a
+u
+m
+u
+C
+
+180
+
+160
+
+140
+
+120
+
+100
+
+80
+
+60
+
+40
+
+20
+
+0
+
+Top-Down Methodology Review
+
+AI inference grows steady as AI is increasingly adopted
+
+CRA National Unconstrained AI Inference Forecast (No Edge)
+
+6% CAGR
+
+•
+
+•
+
+•
+
+Approach
+•
+
+Estimated adoption rates in the U.S. based on historical internet 
+adoption curve and recent work & individual adoption studies
+Combined adoption rates with usage intensity to arrive at total 
+compute needed to process requests
+Converted model training calculations needed to chips required, 
+with assumptions on GPU processing speed and power draw
+Used GPU power draw, supporting server compute needed, 
+and assumed PUE to arrive at capacity needed for new models
+
+2027
+
+2028
+
+2029
+
+2030
+
+2031
+
+2032
+
+2033
+
+2034
+
+2035
+
+2036
+
+2037
+
+2038
+
+2039
+
+2040
+
+2041
+
+2042
+
+2043
+
+2044
+
+2045
+
+2046
+
+2047
+
+Assumptions
+
+• Assumes edge inference is not a part of the large load forecast
+• Assumes fixed server overhead of 1.82 (link), meaning that for every watt of GPU 
+
+draw, the other components of a rack require 84% of the power of the GPU
+• Assumes parameters size scale at the same rate as training size per Chinchilla 
+Scaling Laws and “Small Models” paper, estimated at 7.5% YoY in future years
+
+• Assumes 1.1 PUE across future periods for AI Inference (link)
+
+13
+
+Private and Confidential
+
+Sources: Epoch.ai, Brookings Institute, St. Louis Federal Reserve, Ericsson Market Intelligence
+
+Variable
+
+2025 Value
+
+Growth Rate
+
+Sources
+
+Adoption Rates
+
+Around 50% for 
+individual use; 40% 
+for work use
+
+Based on adjusted 
+internet adoption 
+growth rates
+
+St. Louis Fed Study, 
+FRED Internet 
+Adoption Data
+
+19 and 29 queries 
+from Brookings 
+survey data for 
+individual and work 
+use
+
+9.89E+14
+
+Usage Intensity
+
+Chip 
+Processing 
+Speed 
+(FLOP/s)
+
+Chip Power 
+Draw (W)
+
+700 W
+
+Proxy based on mobile 
+internet traffic data 
+growth rates
+
+Brookings Institute 
+AI Use Survey, 
+Ericsson Internet 
+Traffic Growth
+
+1.34x/year growth rate 
+based on average 
+growth of GPUs 
+processing speed
+
+1.1x/year growth rate 
+based on average 
+growth of GPUs 
+hardware requirement
+
+Epoch.ai: data on 
+machine learning 
+hardware
+
+Epoch.ai: data on 
+machine learning 
+hardware
+
+ 
+Top-Down Methodology Review
+
+CRA anchored the AI adoption curve to the historical internet adoption shape, while 
+capturing the accelerated rate of growth of AI adoption
+
+Work Related Base Case Adoption Rate Forecast
+
+FRED Historical Internet Adoption & Modeled Forecast
+
+60% Faster Mid Point Arrival*
+
+100%
+
+80%
+
+60%
+
+40%
+
+20%
+
+0%
+
+100%
+90%
+80%
+70%
+60%
+50%
+40%
+30%
+20%
+10%
+0%
+
+1990
+
+1992
+
+1994
+
+1996
+
+1998
+
+2000
+
+2002
+
+2004
+
+2006
+
+2008
+
+2010
+
+2012
+
+2014
+
+2016
+
+2018
+
+2020
+
+2022
+
+2024
+
+1.5x Growth Parameter, 70% Faster Mid Point Arrival*
+
+*: Start Year adjusted to fit curve, assume AI start year = 2022
+
+Source: St. Louis Federal Reserve, CRA Analysis
+
+14
+
+Private and Confidential
+
+2024
+
+2025
+
+2026
+
+2027
+
+2028
+
+2029
+
+2030
+
+2031
+
+2032
+
+2033
+
+2034
+
+2035
+
+2036
+
+2037
+
+2038
+
+2039
+
+2040
+
+2041
+
+2042
+
+2043
+
+2044
+
+2045
+
+2046
+
+2047
+
+Work Related - Model
+
+Work Related - FRED
+
+Individual Use Base Case Related Adoption Rate Forecast
+
+100%
+
+80%
+
+60%
+
+40%
+
+20%
+
+0%
+
+2024
+
+2025
+
+2026
+
+2027
+
+2028
+
+2029
+
+2030
+
+2031
+
+2032
+
+2033
+
+2034
+
+2035
+
+2036
+
+2037
+
+2038
+
+2039
+
+2040
+
+2041
+
+2042
+
+2043
+
+2044
+
+2045
+
+2046
+
+2047
+
+Individual - Model
+
+Individual - FRED
+
+Top-Down Methodology Review
+
+Edge compute growth has been excluded from the inference component of the forecast to 
+capture compute migration to local devices
+
+Adoption - Average Token Consumption per User per Day
+1400
+
+15% of daily token 
+consumption is hosted by local 
+or on-device LLMs after 2029
+
+y
+a
+D
+
+r
+e
+p
+
+s
+n
+e
+k
+o
+T
+
+f
+
+o
+
+s
+n
+o
+
+i
+l
+l
+i
+
+M
+
+1200
+
+1000
+
+800
+
+600
+
+400
+
+200
+
+0
+
+2026
+
+2028
+
+2030
+
+2032
+
+2034
+
+2036
+
+2038
+
+2040
+
+2042
+
+2044
+
+2046
+
+2048
+
+2050
+
+Individual Edge 
+Compute
+
+Individual Total 
+Tokens per User at 
+Data Center
+
+Enterprise Edge 
+Compute
+
+Enterprise Total 
+Tokens per User 
+per Day at Data 
+Center
+
+Cumulative Inference Demand (Edge + Data Center)
+
+W
+G
+e
+v
+i
+t
+a
+u
+m
+u
+C
+
+l
+
+180
+
+160
+
+140
+
+120
+
+100
+
+80
+
+60
+
+40
+
+20
+
+0
+
+2027
+
+2028
+
+2029
+
+2030
+
+2031
+
+2032
+
+2033
+
+2034
+
+2035
+
+2036
+
+2037
+
+2038
+
+2039
+
+2040
+
+2041
+
+2042
+
+2043
+
+2044
+
+2045
+
+2046
+
+2047
+
+This is because edge compute is projected to shift processing from large data 
+centers into distributed, on-device processing within customer hardware.
+
+Approach
+•
+
+From the estimated users that have edge-capable devices, remove the 
+share of estimated daily token usage on the edge from total inference 
+demand 
+
+Variable
+
+2029 Value
+
+Growth Rate
+
+Source
+
+Share of households 
+with personal 
+computers
+
+Share of tokens 
+moving to local and 
+edge compute
+
+Assumptions
+
+90%
+
+N/A
+
+15% of total daily 
+usage by 2029
+
+Assumed constant 
+rate after 2029, 
+linear growth from 
+2025
+
+Census.gov data on 
+Computer and 
+Internet Use
+
+OpenRouter State of 
+AI 2025
+
+• Before 2029, local LLM consumption grows linearly to 15% of total average daily 
+
+consumption
+
+• Assumes that households with edge capable devices will migrate their inference needs onto 
+
+the edge
+
+Estimated Data Center Inference
+
+Estimated Edge Inference
+
+15
+
+Private and Confidential
+
+Source: US Census Bureau: Computer and Internet Use in the United States: 2021, OpenRouter State of AI 2025 Study, 
+Zima Local LLM Deployment Trend Forecast
+
+ 
+ 
+ 
+ 
+ 
+Top-Down Methodology Review
+
+National IT capacity is translated to a PJM share of demand to set our top-down view
+
+01 | Build the inputs
+
+01
+
+02
+
+03
+
+04
+
+Start with national IT 
+capacity
+
+Include facility 
+overhead
+
+Forecast the US non-AI, AI 
+training, and AI inference 
+compute demand
+
+Allow for cooling and other 
+facility demand. Apply 1.10 
+for AI and 1.32 for non-AI, 
+weighted by the IT mix.
+
+Convert capacity to 
+peak load
+
+Apply an 80.9%* utilization 
+assumption (load factor).
+
+Apply PJM’s share
+
+Draw a share from 25% to 
+40% and use that same 
+share throughout each 
+simulation.
+
+* 80.9% peak utilization factor is derived from the max utilization observed across 100 draws of the Lawrence Berkley National Laboratory’s Shape Maker tool.
+
+Multiply the four inputs to get a top-down PJM load path for each simulation.
+
+16
+
+Private and Confidential
+
+DRAFT
+
+Agenda
+
+Meeting agenda
+
+Topic
+
+Introductions and Overview
+
+Bottom-Up Methodology Review 
+
+Top-Down Methodology Review 
+
+Results
+
+Questions 
+
+17
+
+Private and Confidential
+
+Results 
+
+Probability-adjusted demand is blended with macroeconomic demand projections beyond 
+2032, reaching a mean of 83 GW in 2047
+
+• Through 2032: The bottom-up 
+
+forecast weights queued 
+projects by their likelihood of 
+proceeding. Mean load across 
+simulations reaches 50 GW.
+
+• After 2032: We blend the 
+
+bottom-up forecast with a top-
+down projection of demand. The 
+long-term range reflects 
+uncertainty in PJM’s share of 
+national demand.
+
+• By 2047: The blended forecast 
+reaches 83 GW, with a 5th-95th 
+percentile range of 66-100 GW.
+
+18
+
+Private and Confidential
+
+Results
+
+Zonal demand allocation method after 2032
+
+Through 2032: Use probability-weighted load from identified projects. Delay ramps to stay within each zone’s submitted request.
+
+01
+
+Account for identified 
+projects
+
+Start with next year’s target*. Deduct expected load from probability-adjusted 
+projects and the ramped load from prior allocations. Projects coming online after 
+2032 are included at their scheduled ramps**.
+
+02
+
+Allocate additional load 
+across zones
+
+Weight zones with planned projects by their share of current PJM load (identified 
+projects plus prior allocations). Count each zone’s own project growth toward its 
+share. Place and size new load a year ahead to fill the gap after ramp-up.
+
+03
+
+Adjust ramps and carry load 
+forward
+
+If identified-project growth would push total load above the target, defer the same 
+share of each project’s ramp and carry it forward. Prior allocations keep ramping. 
+The model never cuts online load.
+
+* After 2032, target growth shifts linearly from the probability-weighted to the top-down projection
+** Ramps are either based on the utility-provided dates or a 3-year path to 90% of max load, whichever is more conservative
+
+19
+
+Private and Confidential
+
+Results
+
+Six zones account for 84% of PJM data center demand by 2047, with 11 reaching GW-scale
+
+Highest demand zones in 2047
+Mean (5th-95th percentile) in GW
+• AEP: 22.2 (15.9–29.8)
+• DOM-DE: 14.4 (12.3–16.8)
+• PPL: 12.2 (8.4–16.7)
+• DOM-NOVEC: 8.8 (7.1–10.7)
+• ComEd: 8.1 (5.5–10.9)
+• DOM-REC: 4.2 (2.8–5.9)
+
+Other >1 GW zones:
+• ATSI
+• APS
+• Dayton
+• PSEG
+• DOM-ODEC
+
+20
+
+Private and Confidential
+
+Results
+
+Hourly load shapes are derived from the LBNL Shape Maker and applied to each zone
+
+• Lawrence Berkeley National 
+Laboratory’s Shape Maker 
+was used to generate 100 
+synthetic hourly data center 
+load shapes.
+
+• We averaged the 100 
+
+shapes by hour and applied 
+the resulting profile to each 
+zone’s capacity.
+
+• The range starts wide as 
+non-AI loads dominate, 
+narrows around 2030 as AI 
+training grows, then widens 
+as inference grows.
+
+• Workday peaks reflect 
+
+heavier use for work-related 
+tasks.
+
+21
+
+Private and Confidential
+
+Results
+Hourly forecast example: ComEd 
+
+22
+
+Private and Confidential
+
+• We interpolate between 
+annual peak forecast 
+values to set an hourly 
+demand ceiling.
+
+• We apply the LBNL load 
+
+shape to each zone’s data 
+center capacity and scale 
+it so hourly load reaches 
+the ceiling at least once 
+per year.
+
+• Weekday and weekend 
+load patterns remain 
+distinct as zonal load 
+grows.
+
+Agenda
+
+Meeting agenda
+
+Topic
+
+Introductions and Overview
+
+Bottom-Up Methodology Review 
+
+Top-Down Methodology Review 
+
+Results
+
+Questions 
+
+23
+
+Private and Confidential
+
+
