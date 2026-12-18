@@ -83,3 +83,4 @@ receipt_date	correction_id	action	note
 2026-12-16T19:36Z	COR-20261215-26	NO-OP	scope=no Santander loss figure on any REGINALD live surface, grep of STATUS CALENDAR MEMORY ROADMAP NEXUS_BRIEF KB for 10.22 and 9.19 and card 018 on 2026-12-16, card 018 logged INFO_ONLY 12/15; 
 2026-12-16T19:36Z	COR-20261215-34	NO-OP	scope=card 033 was never used here before 034 corrected it, both first read and logged together 2026-12-16, no apartment yield or price figure written to a live surface; 
 2026-12-16T19:36Z	COR-20261215-36	NO-OP	scope=no REGINALD live surface names CVE-2026-105519 as the cause of the government breaches, grep 2026-12-16, KB ML-REG-423 is written on the corrected basis; 
+2026-12-18T21:27Z	COR-20261218-12	APPLIED	artifact=AGENTS/REGINALD/STATUS.md#hy-oas-canary; validation_ref=AGENTS/REGINALD/inbox/processed/2026-12-18_from-LIQUID_optimum-index-exit-sized.md#For REG-T-04; 
