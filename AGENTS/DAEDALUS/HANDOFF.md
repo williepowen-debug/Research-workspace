@@ -1,4 +1,4 @@
-# DAEDALUS handoff — one current block (rewritten 2026-12-16 23:39 ET, `date`, at the closeout of Will's own laptop window `WilliePOwen`; prior block verbatim in `archive/HANDOFF_ARCHIVE_2026-12-16.md`)
+# DAEDALUS handoff — one current block (rewritten 2026-12-18 17:55 ET, `date`, at the closeout of PROME's D:L1706 spawn, desktop; prior block verbatim in `archive/HANDOFF_ARCHIVE_2026-12-18.md`)
 
 This page holds ONE block. At each closeout it is rewritten whole and the prior text goes verbatim to `archive/HANDOFF_ARCHIVE_<date>.md`. Dated work and its state live in `STATUS.md`; this page carries what STATUS does not: the order to start in, and standing cautions.
 
@@ -6,11 +6,11 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 
 | Order | Work | Trigger or date | Where |
 |---|---|---|---|
-| 0 | **Will's thinking-partner agent: he continues this Thu 12/17.** Read the draft and the notes first, then take his mark-up. Not approved, nothing built. Personal and off-fleet: content stays in his private folder, never in this directory | his next window | LAPTOP ONLY: `WILL/private/thinking-partner/` (`DESCRIPTION_DRAFT.md`, `SESSION_NOTES_2026-12-16.md`). On the desktop the files are absent: ask him to paste the page from his chat |
-| 1 | Has KRE settled under $60? If so, read how REGINALD graded REG-T-01 and from what price. Its fix (6df18e6237) is not re-read by DAEDALUS | any boot | `AGENTS/REGINALD/scripts/thresholds.py` |
-| 2 | RC14-6: applied and read once. Take or decline five residue items; any later change is unreviewed, say so. PROME applies edits to `FORGE/tools/market-data/base_rate.py` | Fri 12/18 (D:L1706) | `inbox/processed/2026-12-16_from-PROME_rc14-6-applied-read-result-residue.md` |
-| 3 | KURA v2 trial: read Runs 22 and 23 at SAM's files, then the three-run report to Will through PROME, with the question of which work belongs on a sub-agent (`market-agent.md` § 6c) | harvest due 12/17 | `upgrades/2026-12-10_SAM_KURA_V2.md` § M5 |
-| 4 | Weekly scorecard, week ending 12/18 | Fri 12/18, after the last commit | `scripts/scorecard.py --week-ending 2026-12-18` in a detached shared clone (method: `runs/2026-12-12_SCORECARD_2026-12-11_DELIVERY.md`); parser repair still owed (D:L290) |
+| 0 | **Will's thinking-partner agent:** if he opens it, read the draft and the notes first, then take his mark-up. Not approved, nothing built. Personal and off-fleet: content stays in his private folder, never in this directory | his next window | LAPTOP ONLY: `WILL/private/thinking-partner/` (`DESCRIPTION_DRAFT.md`, `SESSION_NOTES_2026-12-16.md`). On the desktop the files are absent: ask him to paste the page from his chat |
+| 1 | Has KRE settled under $60? If so, read how REGINALD graded it. Has REGINALD closed the lagging-feed case? A fix made after the 12/18 read is unreviewed | any boot; ex-dividend Mon 12/21 | `AGENTS/REGINALD/scripts/thresholds.py`; cases in `runs/2026-12-18_REG_T01_READ/` |
+| 2 | Re-render the week ending 12/18 at the last commit dated 12/18; it replaces the row. State each figure that moved | next session, by Fri 12/25 | `runs/2026-12-18_SCORECARD_2026-12-18_DELIVERY.md` |
+| 3 | KURA v2 trial: Run 22 is tallied; read Run 23 at SAM's files, then the three-run report to Will through PROME, with two questions: which work belongs on a sub-agent (`market-agent.md` § 6c), and whether a harvest reads inbox packets | SAM's next harvest | `upgrades/2026-12-10_SAM_KURA_V2.md` § M5 |
+| 4 | Weekly scorecard, week ending 12/25 | Fri 12/25, after the last commit | `scripts/scorecard.py --week-ending 2026-12-25` in a detached shared clone; tool repair still owed (D:L290): register the VIOLET ledger and the VULCAN and WATT archives, print the scored denominator beside column 3 |
 | 5 | Production Review 13 | Wed 12/30 | First what the 15 desk packets of 12/16 changed. An unsent condition is not held against a desk |
 | 6 | L5 reads, each on the owner's next closeout: OTTO (only thesis fixes C2, C3, C8), FERT (2027-01-13), AEOLUS, MIDAS (Conf H) | when each lands | map cells |
 | 7 | WALTER charter draft v2, for design intent | when WALTER marks it READY | `upgrades/2026-12-10_WALTER_WQ849_D_E_DIFF_READ.md` |
@@ -18,10 +18,9 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 
 ## Waiting on someone else
 
-- **PROME:** the registry word on REG-T-01 (REGINALD asked); the READS row (L1619, 12/18, `registry/2026-12-13_READS_REATTEST_DELTA.tsv`); the ratification of four PROVISIONAL `CHECK_STANDARD` sections (L1636); whether to promote the cold memory row `feedback_number_every_decision_by_will_queue_row`; a blind counterpart pass over the 12/09 self-review.
-- **CYPHER (12/17):** records the R0 cites and grades them.
+- **PROME:** the ratification of four PROVISIONAL `CHECK_STANDARD` sections (L1636); whether to promote the cold memory row `feedback_number_every_decision_by_will_queue_row`; a blind counterpart pass over the 12/09 self-review.
 - **SAM:** a date for its repair session.
-- **REGINALD:** also confirms or withdraws its read-cap exclusion (D:L1467, PROME's).
+- **REGINALD:** the lagging-feed case (packet 12/18); also confirms or withdraws its read-cap exclusion (D:L1467, PROME's).
 - **Will, not ruled, not on his queue:** the traced-finding form for a wiring read; a one-off test of KREW against a generalist reader. Raise through PROME only if he returns to them.
 
 ## Standing cautions (none of these is in STATUS)
@@ -35,7 +34,7 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 7. `profile_clock_check.py` rc 1 is expected: BROCK, CREED, REGINALD are past their clocks (bannered 12/16), plus retired YEYOU; the 34 bodies of 12/02 join about 2027-01-31. At a review, banner each NEW alert in the blockquote form; never refresh there.
 8. Count trigger days before proposing a remedy that moves a read or a check (PAT-196).
 9. KREW build: the BOND, LIQUID and VIOLET seams are unverified (`builds/KREW_BUILD_2026-12-02.md:79`). The instrument-desk form is in no blueprint: write one before a third such desk is built.
-10. `registry/basis-hashes.json` was refreshed 2026-12-13 21:04 ET (key `reattestation_2026-12-13`). `reads_check.py --agent DAEDALUS` reads ATTESTATION STALE until PROME transcribes `registry/2026-12-13_READS_REATTEST_DELTA.tsv`, and goes stale again at the next commit to the charter or any basis file, root `CLAUDE.md` included. `OPERATIONS.md` changed 12/10 (the `SURFACES.tsv` row), so its basis hash moved again. Its red finding on `inbox/WALTER/*.md` is a drained conditional class, not an orphan row.
+10. `registry/basis-hashes.json` was refreshed 2026-12-13; PROME transcribed the attestation 12/18 and `reads_check.py --agent DAEDALUS` reads it attested. It goes stale at the next commit to the charter or any basis file, root `CLAUDE.md` included.
 11. Closeout: the post-push verify writes no tree file since 12/09 (a28e945253). After it, `git status -- AGENTS/DAEDALUS/` from the repository root must print nothing.
 12. A shell pipe or a command substitution inside the same `echo` hides the exit code being reported; capture `rc=$?` on its own line first (misread twice on 12/10).
 13. On the laptop, WSL is capped at 6 GB (`PROME/MACHINE_LOCAL.md`): about one helper at a time against the 2,500 MB floor (3,719 MB available before the 12/10 evening reader launch).

@@ -1,0 +1,9 @@
+PASS ordinary Tue 12/22, all at 12/21 -> kept | present code keeps: True
+PASS common lag Tue 12/22, all at 12/18 -> NO DATA | present code keeps: True
+PASS Mon 12/21 morning, all at 12/18 -> kept | present code keeps: True
+PASS Sat 12/19, all at 12/18 -> kept | present code keeps: True
+PASS Mon 12/28 after Christmas Fri, all at 12/24 -> kept | present code keeps: True
+PASS Sat 12/26, all at 12/24 -> kept | present code keeps: True
+PASS KRE alone lags -> NO DATA | present code keeps: False
+PASS SPY alone lags -> NO DATA | present code keeps: False
+bad 0

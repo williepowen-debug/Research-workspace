@@ -1,0 +1,67 @@
+
+[A1 same-day bar 59.80 at 15:00 Mon 12/21] rc=0
+    ⚠️  REG-T-01 KRE < $60.00: close $61.19 [2026-12-18], +1.98% from the level, WARNING  (live quote $66.00, not a grade)  Acute regional stress
+
+[A2 same-day bar 59.80 at 16:14] rc=0
+    ⚠️  REG-T-01 KRE < $60.00: close $61.19 [2026-12-18], +1.98% from the level, WARNING  (live quote $66.00, not a grade)  Acute regional stress
+
+[A3 same-day bar 59.80 at 20:00] rc=0
+    ⚠️  REG-T-01 KRE < $60.00: close $61.19 [2026-12-18], +1.98% from the level, WARNING  (live quote $66.00, not a grade)  Acute regional stress
+
+[A4 next morning 12/22 07:00, close 59.80] rc=1
+    🔴 REG-T-01 KRE < $60.00: close $59.80 [2026-12-21], -0.33% from the level, BREACHED  (live quote $66.00, not a grade)  Acute regional stress
+
+[B1 12/22 07:00 KRE lacks 12/21, SPY has it] rc=2
+    ⚪ REG-T-01 KRE < $60.00: NO DATA for the latest settled session, grade nothing  (live quote $66.00, not a grade)
+
+[B2 12/22 07:00 SPY lacks 12/21, KRE has it at 59.80] rc=2
+    ⚪ REG-T-01 KRE < $60.00: NO DATA for the latest settled session, grade nothing  (live quote $66.00, not a grade)
+
+[B3 COMMON LAG: 12/22 07:00 every ticker lacks 12/21] rc=0
+    ⚠️  REG-T-01 KRE < $60.00: close $61.19 [2026-12-18], +1.98% from the level, WARNING  (live quote $66.00, not a grade)  Acute regional stress
+
+[B4 COMMON NaN: 12/22 07:00 every 12/21 bar is NaN] rc=0
+    ⚠️  REG-T-01 KRE < $60.00: close $61.19 [2026-12-18], +1.98% from the level, WARNING  (live quote $66.00, not a grade)  Acute regional stress
+
+[B5 feed error on SPY] rc=2
+    SPY: no settled bar (ValueError)
+    ⚪ REG-T-01 KRE < $60.00: NO DATA for the latest settled session, grade nothing  (live quote $66.00, not a grade)
+
+[C settled 60.0] rc=0
+    ⚠️  REG-T-01 KRE < $60.00: close $60.00 [2026-12-21], +0.00% from the level, WARNING  (live quote $66.00, not a grade)  Acute regional stress
+
+[C settled 59.99] rc=1
+    🔴 REG-T-01 KRE < $60.00: close $59.99 [2026-12-21], -0.02% from the level, BREACHED  (live quote $66.00, not a grade)  Acute regional stress
+
+[C settled 59.9900016784668] rc=1
+    🔴 REG-T-01 KRE < $60.00: close $59.99 [2026-12-21], -0.02% from the level, BREACHED  (live quote $66.00, not a grade)  Acute regional stress
+
+[C settled 59.995] rc=1
+    🔴 REG-T-01 KRE < $60.00: close $59.99 [2026-12-21], -0.02% from the level, BREACHED  (live quote $66.00, not a grade)  Acute regional stress
+
+[C settled 59.994998931884766] rc=1
+    🔴 REG-T-01 KRE < $60.00: close $59.99 [2026-12-21], -0.02% from the level, BREACHED  (live quote $66.00, not a grade)  Acute regional stress
+
+[C settled 59.9950001] rc=0
+    ⚠️  REG-T-01 KRE < $60.00: close $60.00 [2026-12-21], +0.00% from the level, WARNING  (live quote $66.00, not a grade)  Acute regional stress
+
+[C settled 59.999996] rc=0
+    ⚠️  REG-T-01 KRE < $60.00: close $60.00 [2026-12-21], +0.00% from the level, WARNING  (live quote $66.00, not a grade)  Acute regional stress
+
+[C settled 59.9949] rc=1
+    🔴 REG-T-01 KRE < $60.00: close $59.99 [2026-12-21], -0.02% from the level, BREACHED  (live quote $66.00, not a grade)  Acute regional stress
+
+[D1 today-like: settled 61.19, live 61.19, WAL fine] rc=1
+    ⚠️  REG-T-01 KRE < $60.00: close $61.19 [2026-12-18], +1.98% from the level, WARNING  (live quote $61.19, not a grade)  Acute regional stress
+
+[D2 settled 59.80 fired, live 59.80] rc=1
+    🔴 REG-T-01 KRE < $60.00: close $59.80 [2026-12-21], -0.33% from the level, BREACHED  (live quote $59.80, not a grade)  Acute regional stress
+
+[D3 settled 66, live 64.90 intraday] rc=1
+    🟢 REG-T-01 KRE < $60.00: close $66.00 [2026-12-21], +10.00% from the level, CLEAR  (live quote $64.90, not a grade)  Acute regional stress
+
+[E quote route down, settled route fine at 59.80] rc=2
+    ======================================================================
+    REGINALD Threshold Monitor — 2026-12-18 17:54
+    ======================================================================
+    ERROR: Could not fetch any prices. Check network.

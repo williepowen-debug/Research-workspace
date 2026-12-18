@@ -1,0 +1,37 @@
+
+======================================================================
+  REGINALD Threshold Monitor — 2026-12-18 17:51
+======================================================================
+
+  REGISTERED TRIGGERS: last settled close, unadjusted (the live quote is NOT a grade)
+  ------------------------------------------------------------
+  ⚠️  REG-T-01 KRE < $60.00: close $61.33 [2026-12-17], +2.22% from the level, WARNING  (live quote $61.19, not a grade)  Acute regional stress
+  🔴 REG-T-02 WAL < $78.00: close $62.31 [2026-12-17], -20.12% from the level, BREACHED  (live quote $62.37, not a grade)  WAL price stress; cause not pre-attributed
+
+  🔴 WATCH LEVELS PASSED (live quotes, not registered triggers)
+  ------------------------------------------------------------
+  🔴 KRE    $   61.19  (threshold $65, -5.9%)  KRE approaching prior low
+  🔴 WAL    $   62.37  (threshold $70, -10.9%)  WAL approaching crisis level
+  🔴 WAL    $   62.37  (threshold $65, -4.0%)  WAL at prior low
+
+  ⚠️  NEAR A WATCH LEVEL (live quotes, within 5%)
+  ------------------------------------------------------------
+  ⚠️  HYG    $   76.04  (threshold $75, +1.4%)  HY credit stress
+
+  CONTEXT
+  ------------------------------------------------------------
+  🟢 SPY      $    727.39  (+1.48%)
+  🟢 IWM      $    266.81  (+0.71%)
+  🔴 ^VIX     $     17.39  (-14.67%)
+  🟢 ^TNX     $      4.98  (+0.16%)
+  🟢 TLT      $     80.34  (+0.11%)
+
+  THESIS TICKERS
+  ------------------------------------------------------------
+  🟢 BZ=F     $     88.23  (+0.59%)
+  🔴 EGBN     $     29.08  (-0.34%)
+  🟢 HYG      $     76.04  (+0.27%)
+  🔴 KRE      $     61.19  (-0.23%)
+  🟢 OZK      $     43.08  (+0.19%)
+  🟢 WAL      $     62.37  (+0.10%)
+

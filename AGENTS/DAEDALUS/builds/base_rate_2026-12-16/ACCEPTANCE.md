@@ -25,3 +25,7 @@ A historical frequency can be printed as if it were sound when (1) the question 
 ## Not in scope, with the reason
 - A holiday calendar before 2024. CATO asked for the limit to be stated, not removed, and the table is `fetch.py`'s.
 - Residue W-A to W-E of the 12/12 episode. Declared there; no new evidence.
+
+## Limit found by the reader (added 2026-12-18 17:54 ET)
+- B3's "closed days excepted" for a null close holds only inside the holiday table, 2024 to 2027. Outside it, a null close on a holiday is read as a missing session and its windows are excluded. A line prints. The direction is safe.
+- B7 said "unedited". The 34-test file was edited on 2026-12-18 to honour `BASE_RATE_DIR`; no test changed.

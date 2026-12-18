@@ -1,6 +1,6 @@
 # FLEET DIRECTORY — what every agent is, does, and is missing
 
-> **GENERATED — DO NOT EDIT.** Rendered from `PROME/ROSTER.md` (existence · domain · status) + `AGENTS/DAEDALUS/FLEET_MAP.tsv` (class · maturity · missing/next) by `AGENTS/DAEDALUS/scripts/render_directory.py`. Edit the **sources**, then regenerate — hand-edits are overwritten. Generated 2026-12-16.
+> **GENERATED — DO NOT EDIT.** Rendered from `PROME/ROSTER.md` (existence · domain · status) + `AGENTS/DAEDALUS/FLEET_MAP.tsv` (class · maturity · missing/next) by `AGENTS/DAEDALUS/scripts/render_directory.py`. Edit the **sources**, then regenerate — hand-edits are overwritten. Generated 2026-12-18.
 
 > ⚑ **THIS IS THE BOOT-READ HOT INDEX (SPAWN PROTOCOL step 2, re-homed 2026-08-23).** `FLEET_MAP.tsv` is the COLD full register — it holds the complete Gaps/Next_upgrade text and is read PER-AGENT on demand (`grep -P '^AGENT\t' FLEET_MAP.tsv`) or whole at a Production Review. Why: FLEET_MAP hit **121% of the harness single-read token cap** and had been truncating at every boot for ~6 days (PAT-111 recurring on its third file). Rotating the accumulated Gaps narrative to `FLEET_MAP_HISTORY.tsv` cut it 65,725 → 43,006 B, which is **not enough** — squeezing it under the budget would have meant deleting live gap content from the rich rows. So the register went cold and this generated view became the read, the same hot/cold split `PATTERNS_HOT.md` uses. ⛔ Never answer a cap breach by raising the budget: the read cap is not ours to move.
 
@@ -27,7 +27,7 @@ WF source: `/home/willi/Research-Intake/scripts/newsweep_config.py` · SHA256 `4
 | BROCK | Market | L4 | H | 2026-12-16 | Private credit / BDC / non-traded credit | L5 needs TRIGGER_LADDER.md brought to the current close or given a FROZ… | 8 |
 | HAWK | Market | L4 | H | 2026-12-16 | Geopolitical synthesis (cross-war reconciliation, oil-decoupling thesis, war-risk/shipping) + dormant book (Taiwan/Venezuela/trade/chokepoints/defense/sanctions) — theaters split out 7/12††† ‡ | L5 needs thesis/FALSIFICATION.md split or rotated under the read cap, o… | 8 |
 | TERRY | Utility | L5 | H | 2026-12-16 | Trade construction / risk scoring ‡‡ | L5 sustain: TERRY performs or re-dates every review on its own Carried… | 7 |
-| REGINALD | Market | L4 | H | 2026-12-16 | Regional banks | First, thresholds.py grades settled rows from a settled close | 6 |
+| REGINALD | Market | L4 | H | 2026-12-16 | Regional banks | First, thresholds.py refuses when the whole feed lacks the latest sessi… | 6 |
 | MARCO | Market | L4 | M | 2026-12-16 | Florida migration / tourism (FL sub; reconcile w/ CORAL) | Conf H after MARCO re-dates the BOTTOM LINE heading, spaces the glued t… | 5 |
 | ORACLE | Utility | L4 | H | 2026-12-16 | Prediction-market diagnostics ‡‡‡ | ORACLE's own steps: refresh or retire the November 26 dashboard tables,… | — |
 | BOND | Market | L4 | H | 2026-12-16 | US bond-market structure / auctions / rates | L5 needs LEDGER_GLOB declared, a Last real data refresh line on the fou… | 7 |
@@ -73,7 +73,7 @@ WF source: `/home/willi/Research-Intake/scripts/newsweep_config.py` · SHA256 `4
 
 | Agent | Class | Lvl | Cf | Scored | What it does | Missing / next | WF |
 |---|---|---|---|---|---|---|---|
-| DAEDALUS | Meta | L4 | M | 2026-12-16 | Fleet architect — design / structure / maturity / lifecycle | L5 needs the December 18 scorecard built on its day, two closeouts in a… | n/a |
+| DAEDALUS | Meta | L4 | M | 2026-12-16 | Fleet architect — design / structure / maturity / lifecycle | The December 18 scorecard leg is met | n/a |
 | RAV | Meta | L2 | M | 2026-12-16 | Deep factual/analytical reviewer + bounded repair (Codex, Will-driven) | L3 on first charter section 5 run report when Will commissions it | — |
 | CATO | — | — | — | — | Will's manual Codex/Astra adviser + independent reviewer | UNGRADED BY RULING (WQ-255, 2026-09-26): manual-only — no launch, no routing, no ladder row | — |
 

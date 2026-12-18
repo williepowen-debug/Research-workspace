@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Offline tests for FORGE/tools/market-data/base_rate.py (WQ-904 A). No network.
 Run from the repository root: .venv/bin/python -m unittest AGENTS/DAEDALUS/builds/base_rate_2026-12-12/test_base_rate.py
+To test another copy, point BASE_RATE_DIR at a directory holding base_rate.py beside fetch.py (added 2026-12-18).
 """
-import io, re, subprocess, sys, types, unittest, contextlib, pathlib
+import io, os, re, subprocess, sys, types, unittest, contextlib, pathlib
 from datetime import date, datetime, timedelta
 from zoneinfo import ZoneInfo
 
 ROOT = pathlib.Path(__file__).resolve().parents[4]
-sys.path.insert(0, str(ROOT / "FORGE/tools/market-data"))
+sys.path.insert(0, os.environ.get("BASE_RATE_DIR", str(ROOT / "FORGE/tools/market-data")))
 import base_rate as br  # noqa: E402
 
 ET = ZoneInfo("America/New_York")

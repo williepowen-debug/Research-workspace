@@ -1,0 +1,9 @@
+60.0 evening grader: NOT FIRED | morning monitor round(): 60.0 -> NOT FIRED
+59.99 evening grader: FIRED | morning monitor round(): 59.99 -> FIRED
+59.9900016784668 evening grader: FIRED | morning monitor round(): 59.99 -> FIRED
+59.995 evening grader: NOT FIRED | morning monitor round(): 59.99 -> FIRED
+59.994998931884766 evening grader: NOT FIRED | morning monitor round(): 59.99 -> FIRED
+59.9950001 evening grader: NOT FIRED | morning monitor round(): 60.0 -> NOT FIRED
+59.999996 evening grader: NOT FIRED | morning monitor round(): 60.0 -> NOT FIRED
+59.9949 evening grader: FIRED | morning monitor round(): 59.99 -> FIRED
+60.005 evening grader: NOT FIRED | morning monitor round(): 60.01 -> NOT FIRED

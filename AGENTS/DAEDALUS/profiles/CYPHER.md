@@ -7,6 +7,8 @@
 **Staleness:** refresh when ANY fires — the boot-card read set stops being exactly `CLAUDE.md`, `STATUS.md`, `workbook/ESCALATION_WATCH.tsv` · a second `Wave_ID` appears in `ESCALATION_WATCH.tsv` or WAVE-2026-10 is closed · the R0 review of 2026-12-17 changes the desk's form · a file is added to or removed from `workbook/` · day clock: 60 days.
 *Machine-evaluable:* `cd "$(git rev-parse --show-toplevel)" && sed -n 13p AGENTS/CYPHER/CLAUDE.md | grep -o 'AGENTS/CYPHER/[A-Za-z_/.]*' ; grep -v '^#' AGENTS/CYPHER/workbook/ESCALATION_WATCH.tsv | cut -f1 | sort -u ; sed -n 12p AGENTS/CYPHER/workbook/EXIT_PROTOCOL.md | cut -c1-40 ; ls AGENTS/CYPHER/workbook`
 
+**Moved again (2026-12-18 17:54 ET):** composite 27/40 raw, 21/40 adjusted since 12/17 (VX-CYP-02 3 to 4); R0 graded CONTINUE 12/17 on thin counts (`AGENTS/CYPHER/research/2026-12-17_r0-and-due-rows/RECORD.md` § 1).
+
 **Moved since the body (2026-12-16 12:10 ET; the body below is at 12/02):** both charter debts in the deviation table are fixed (12/03, `8a1e66d7c7`); WAVE-2026-12 opened 12/15 with rows 1 and 2 FIRED; composite 26/40 raw, 17/40 adjusted; R0 is reviewed 12/17. Omitted from the body: Will's 10/29 bank-vendor cluster watch (STATUS, CATALYSTS:3), whose outage limb was met 12/10.
 
 > A Profile is DAEDALUS's durable understanding of a desk. Section tasks read this, not the raw desk. Never a substitute for reading the actual file when applying a change.
