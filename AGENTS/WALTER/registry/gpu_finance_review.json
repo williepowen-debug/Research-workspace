@@ -2598,6 +2598,150 @@
         "2026-12-17"
       ],
       "closed": "2026-12-17T17:55:59Z"
+    },
+    "gpu:af6e453eda21": {
+      "title": "Anthropic in Early Talks for $17 Billion Nvidia Chip Financing Under $500 Billion Platform - Disruption Banking",
+      "disposition": "DUP",
+      "ref": "SIG-W-20261216-024",
+      "days": [
+        "2026-12-17"
+      ],
+      "closed": "2026-12-18T20:57:50Z"
+    },
+    "gpu:d863dad27761": {
+      "title": "Hyundai GPU Loan: $1.3B for 20,000 GPUs - shattered.io",
+      "disposition": "NOTE",
+      "ref": "SIG-W-20261218-006 last line; articles not opened, terms not found by search",
+      "days": [
+        "2026-12-17"
+      ],
+      "closed": "2026-12-18T20:57:50Z"
+    },
+    "gpu:37e7431bc08d": {
+      "title": "Hyundai signs Korea's first GPU-backed loan: $1.31B for 20,000 chips - Dealroom",
+      "disposition": "NOTE",
+      "ref": "SIG-W-20261218-006 last line; articles not opened, terms not found by search",
+      "days": [
+        "2026-12-17"
+      ],
+      "closed": "2026-12-18T20:57:50Z"
+    },
+    "gpu:025739d1111b": {
+      "title": "Sharon AI Secures Up to $400M in Senior Secured Debt for GPU Deployment - Unite.AI",
+      "disposition": "DISPATCH",
+      "ref": "SIG-W-20261218-006; 8-K 0001493152-26-057289 read",
+      "days": [
+        "2026-12-18"
+      ],
+      "closed": "2026-12-18T20:57:51Z"
+    },
+    "gpu:3006718b96f8": {
+      "title": "Sharon AI Lands Up to US$400 Million in Debt for AI Expansion - Securities.io",
+      "disposition": "DISPATCH",
+      "ref": "SIG-W-20261218-006; 8-K 0001493152-26-057289 read",
+      "days": [
+        "2026-12-18"
+      ],
+      "closed": "2026-12-18T20:57:51Z"
+    },
+    "gpu:77d45739d454": {
+      "title": "\"Repaid or Prepaid Amounts May Not Be Reborrowed\" - Quantisnow",
+      "disposition": "DISPATCH",
+      "ref": "SIG-W-20261218-006; 8-K 0001493152-26-057289 read",
+      "days": [
+        "2026-12-18"
+      ],
+      "closed": "2026-12-18T20:57:52Z"
+    },
+    "gpu:9ac76e32dafc": {
+      "title": "GPU Financial Market Reaches 12 Trillion Won but Still Relies on Large Corporations' Credit - Aju Press",
+      "disposition": "NOTE",
+      "ref": "SIG-W-20261218-006 last line; TITLE ONLY; source not reviewed",
+      "days": [
+        "2026-12-18"
+      ],
+      "closed": "2026-12-18T20:57:52Z"
+    },
+    "gpu:1323b730edb3": {
+      "title": "State Bank Opens Door to GPU Financing in Korea - Seoul Economic Daily",
+      "disposition": "NOTE",
+      "ref": "SIG-W-20261218-006 last line; TITLE ONLY; source not reviewed",
+      "days": [
+        "2026-12-18"
+      ],
+      "closed": "2026-12-18T20:57:52Z"
+    },
+    "gpu:67eb11b23b50": {
+      "title": "CoreWeave: Bears Are In Trouble (NASDAQ:CRWV) - Seeking Alpha",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed",
+      "days": [
+        "2026-12-17"
+      ],
+      "closed": "2026-12-18T20:57:53Z"
+    },
+    "gpu:472b0934351f": {
+      "title": "What a Major Compute Buyer Is Seeing in the Market Right Now | Odd Lots｜Odd Lots (Video) - finance.biggo.com",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed",
+      "days": [
+        "2026-12-17"
+      ],
+      "closed": "2026-12-18T20:57:53Z"
+    },
+    "gpu:f04ff5d32311": {
+      "title": "NVIDIA Sells Chips on Credit and Makes Direct Loans - 조선일보",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed",
+      "days": [
+        "2026-12-17"
+      ],
+      "closed": "2026-12-18T20:57:53Z"
+    },
+    "gpu:af9ba602c3d3": {
+      "title": "Hot Stacks — AI infra in the age of Slopulism - 9fin",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed",
+      "days": [
+        "2026-12-17"
+      ],
+      "closed": "2026-12-18T20:57:54Z"
+    },
+    "gpu:8436649dea62": {
+      "title": "Broadcom: The Hidden 2027 Growth Engine (NASDAQ:AVGO) - Seeking Alpha",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed",
+      "days": [
+        "2026-12-17"
+      ],
+      "closed": "2026-12-18T20:57:54Z"
+    },
+    "gpu:01800a3ddb61": {
+      "title": "You can save up to P400,000 in three years with the VinFast VF MPV 7 - Visor PH",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed",
+      "days": [
+        "2026-12-17"
+      ],
+      "closed": "2026-12-18T20:57:54Z"
+    },
+    "gpu:f3dafbf537cb": {
+      "title": "VinFast is bringing EV ownership closer to Bicol - Visor PH",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed",
+      "days": [
+        "2026-12-18"
+      ],
+      "closed": "2026-12-18T20:57:55Z"
+    },
+    "gpu:9cd6dc74cf10": {
+      "title": "NVIDIA's Jensen Huang Returns With Expanded Circular Financing - 조선일보",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed",
+      "days": [
+        "2026-12-18"
+      ],
+      "closed": "2026-12-18T20:57:55Z"
     }
   }
 }

@@ -1,0 +1,23 @@
+16 watched alert(s) live, 16 new or updated since the last mark
+FL | UPDATE | Flood Warning | Dixie, FL; Taylor, FL | 2026-12-18T10:58 | Update | None | 
+FL | UPDATE | Flood Warning | Seminole, FL | 2026-12-18T10:35 | Update | None | 
+FL | UPDATE | Flood Warning | Brevard, FL | 2026-12-18T10:33 | Update | None | 
+FL | UPDATE | Flood Warning | Lake, FL; Volusia, FL | 2026-12-18T10:29 | Update | None | RECORD
+FL | UPDATE | Flood Warning | Seminole, FL | 2026-12-18T10:23 | Update | None | 
+FL | UPDATE | Flood Warning | Lake, FL; Volusia, FL | 2026-12-18T10:20 | Update | None | 
+FL | UPDATE | Flood Warning | Alachua, FL; Columbia, FL | 2026-12-18T10:08 | Update | None | 
+FL | UPDATE | Flood Warning | Baker, FL; Nassau, FL; Charlton, GA | 2026-12-18T10:08 | Update | None | 
+FL | UPDATE | Flood Warning | Alachua, FL; Columbia, FL | 2026-12-18T10:08 | Update | None | 
+FL | UPDATE | Flood Warning | Columbia, FL; Gilchrist, FL | 2026-12-18T10:08 | Update | None | 
+FL | UPDATE | Flood Warning | Alachua, FL; Union, FL | 2026-12-18T10:08 | Update | None | 
+FL | NEW | Flood Warning | Hillsborough, FL | 2026-12-18T08:47 | Update | 2026-12-18T17:08:00-05:00 | 
+FL | NEW | Flood Warning | DeSoto, FL | 2026-12-18T08:47 | Update | 2026-12-20T16:00:00-05:00 | 
+FL | NEW | Flood Warning | Hernando, FL; Sumter, FL | 2026-12-18T08:45 | Update | 2026-12-22T19:00:00-05:00 | 
+FL | NEW | Flood Warning | DeSoto, FL | 2026-12-18T08:45 | Update | 2026-12-22T13:00:00-05:00 | 
+FL | NEW | Flood Warning | Pasco, FL | 2026-12-18T08:44 | Alert | 2026-12-21T01:00:00-05:00 | 
+5 registered line(s) live
+LINE |  | SNFF1 St. Johns River near Sanford | AEOLUS wake line: NWS impact table as read 2026-11-27 (water encroaches on Sanford Landing Apartments) | line 9.5 ft | obs 8.55 2026-12-18T19:30 | forecast max 8.6 2026-12-18T18:00 | not reached
+LINE |  | ASTF1 St. Johns River at Astor | AEOLUS homes flood: NWS impact table (water surrounds and enters homes on Riverview Drive and Claire Street) | line 4.5 ft | obs 4.25 2026-12-18T19:30 | forecast max 4.3 2026-12-18T18:00 | not reached
+LINE |  | COCF1 St. Johns River near Cocoa | AEOLUS homes flood: NWS impact table (water enters homes, Lake Poinsett, Silver Pines, Shakespeare Park) | line 17.2 ft | obs 16.78 2026-12-18T19:15 | forecast max 16.8 2026-12-18T18:00 | not reached
+LINE |  | SNFF1 St. Johns River near Sanford | CORAL wake line: Sanford Landing Apartments (water encroaches 9.5, enters 10.0; NWS impact table as read 2026-11-25 to 11-27; rows above 9.0 no longer published 2026-12-02 16:55 ET) | line 9.5 ft | obs 8.55 2026-12-18T19:30 | forecast max 8.6 2026-12-18T18:00 | not reached
+LINE |  | ASTF1 St. Johns River at Astor | CORAL wake line: homes flood (most low-lying homes uninhabitable; water enters homes on Riverview Drive and Claire Street; NWS impact table live 2026-12-02 16:55 ET) | line 4.5 ft | obs 4.25 2026-12-18T19:30 | forecast max 4.3 2026-12-18T18:00 | not reached

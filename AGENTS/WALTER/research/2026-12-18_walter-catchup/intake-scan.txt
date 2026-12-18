@@ -1,0 +1,130 @@
+RESEARCH-INTAKE scan — 2026-12-18 20:49Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-18T20:44:06Z (0 missed weekday runs, 0 calendar days)
+  MED  news search COVERAGE ANOMALY: data/2026-12-18/news.json saved 15 Google News items (trailing median 139 over 10 batches) while newsweep reported ok — cause UNKNOWN (failed requests, malformed feeds, or dedup/filtering); treat the batch as degraded and do not read its silence as quiet
+  OK   data/2026-12-17/news.json: 1 of 208 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  OK   data/2026-12-18/news.json@4b7d844a731d: 0 of 201 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  OK   data/2026-12-18/news.json@a5b169f29d94: 1 of 168 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  OK   data/2026-12-18/news.json: 0 of 19 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  MED  data/2026-12-17/news.json was rewritten by the collector after --mark (fingerprint 38036a6b1662 -> 7499c9000a20): re-scanning it whole; read its ordinary headlines too
+  MED  2 version(s) replaced by a later same-day run, read from lane history: data/2026-12-18/news.json@4b7d844a731d, data/2026-12-18/news.json@a5b169f29d94; read their ordinary headlines too
+
+[news batches scanned — 4: 2026-12-17..2026-12-18]  (catch-up from last_marked_batch data/2026-12-17/news.json)
+
+[NEW breaches to ROUTE — 23]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  PRIORITY  ACTION -> VULCAN  [critical 8-K [hyperscaler_ai]]
+      MU 2026-12-17 ['2.02', '9.01']
+  PRIORITY  ACTION ->   [critical 8-K [other — no route_to: consumer judgment]]
+      CCL 2026-12-18 ['2.02', '9.01']
+  ROUTINE   INFO   -> (per-item agents field)  [5 NEW_WATCH]
+      5 NEW_WATCH item(s) — read data/2026-12-17/news.json
+  PRIORITY  ACTION -> BRENT  [WATCH_HIT [BRENT:'U.S. diesel export']]
+      Global seaborne diesel exports recovered in October - U.S. Energy Information Administration (EIA) (.gov)
+  PRIORITY  ACTION -> BRENT  [WATCH_HIT [BRENT:'Russia diesel export']]
+      Global Seaborne Diesel Exports Rebound After Strait of Hormuz and Russian Refinery Disruptions, EIA Data Shows - MLQ.ai
+  PRIORITY  ACTION -> BRENT  [WATCH_HIT [BRENT:'Russia diesel export']]
+      Global Diesel Exports Surge as Middle East and Russia Face Disruptions - Small Business Trends
+  PRIORITY  ACTION -> FLG  [WATCH_HIT [FLG:'rent freeze appeal']]
+      NYC Landlords Appeal Mamdani Rent Freeze Ruling - Hoodline
+  PRIORITY  ACTION -> FLG  [WATCH_HIT [FLG:'rent freeze appeal']]
+      NYC landlords revive fight over rent freeze with court appeal - 6sqft
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Amazon CEO resigns']]
+      Amazon Pay's India CEO resigns - Reuters
+  PRIORITY  ACTION -> HANS  [WATCH_HIT [HANS:'European Central Bank rate hike']]
+      European Central Bank follows Fed with rate hike after surprise UK hold - CNBC
+  PRIORITY  ACTION -> CYPHER  [WATCH_HIT [CYPHER:'Abrigo']]
+      Massachusetts Filing Links Credit Union To Abrigo Data Breach - CU Today
+  PRIORITY  ACTION -> CYPHER  [WATCH_HIT [CYPHER:'Fedwire cyberattack']]
+      AI-driven cyberattacks raise concerns over Fedwire’s resilience - Traders Union
+  ROUTINE   INFO   -> (per-item agents field)  [5 NEW_WATCH]
+      5 NEW_WATCH item(s) — read data/2026-12-18/news.json@4b7d844a731d
+  ROUTINE   INFO   -> BROCK,LIQUID  [DEVELOPMENT [known entity Blue Owl + escalation qualifier]]
+      Blue Owl Digital Infrastructure Trust Sold 3,060,551 Common Shares For $32.5 Million Gross Proceeds On Dec 1 - SEC Filing - TradingView
+  ROUTINE   INFO   -> HENRY,BRENT,SAM  [DEVELOPMENT [known entity Hormuz + escalation qualifier]]
+      Iran hits record eight oil tankers in the Strait of Hormuz as part of 'new phase of management' - New York Post
+  PRIORITY  ACTION -> HOMER  [WATCH_HIT [HOMER:'Lennar Reports']]
+      Lennar Reports Fourth Quarter and Fiscal 2026 Results - Yahoo Finance Singapore
+  PRIORITY  ACTION -> CYPHER  [WATCH_HIT [CYPHER:'Abrigo']]
+      Cybersecurity Incident at Tech Provider Abrigo Alleged to Have Exposed Member Data from SCU - Credit Union Daily
+  PRIORITY  ACTION -> CYPHER  [WATCH_HIT [CYPHER:'Abrigo'; CYPHER:'Sageworks']]
+      Abrigo Sageworks Data Breach: Bank Vendor Platform Hit - openclassactions.com
+  PRIORITY  ACTION -> CYPHER  [WATCH_HIT [CYPHER:'ConnectWise breach']]
+      ConnectWise CEO Manny Rivelo On Agentic AI, Layoffs And Lessons From The Security Breach - CRN
+  ROUTINE   INFO   -> (per-item agents field)  [5 NEW_WATCH]
+      5 NEW_WATCH item(s) — read data/2026-12-18/news.json@a5b169f29d94
+  PRIORITY  ACTION -> SHADE  [WATCH_HIT [SHADE:'Clear Spring Life']]
+      Department of Justice Issues Declination Letter to Delaware Life, Clear Spring Life and Gainbridge Life - Yahoo Finance
+  ROUTINE   INFO   -> LIQUID  [DEVELOPMENT [known entity SOFR + escalation qualifier]]
+      CME Group (CME) Hits Record Eris SOFR Swap Futures Activity As Adoption Builds - Webull
+  PRIORITY  ACTION -> CYPHER  [WATCH_HIT [CYPHER:'Fedwire outage']]
+      A major Fedwire outage could disrupt the banking system, Federal Reserve officials warn - International Business Times
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 16 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:67eb11b23b50  1 row(s), 2026-12-17..2026-12-17
+      CoreWeave: Bears Are In Trouble (NASDAQ:CRWV) - Seeking Alpha
+      https://news.google.com/rss/articles/CBMilAFBVV95cUxNMVNkYzV0T1huNmxPY3M2dzRXTktod0ZrMEdEXzg4SWlEQ1lLSFU5VUEtcXYtRGpjY1MyTzUwYU9rYVI1WmpNV0lpUm9lOWVwZEFjbXR1bWVhVk1iWTFKX2JHX1R2eVBWTkZPZ2tXQmljUkJCcXNfUThDdGxnZWRQZmhaOUE1TTBOWE5nTFRnZG9sVjJz?oc=5
+  gpu:472b0934351f  1 row(s), 2026-12-17..2026-12-17
+      What a Major Compute Buyer Is Seeing in the Market Right Now | Odd Lots｜Odd Lots (Video) - finance.biggo.com
+      https://news.google.com/rss/articles/CBMiX0FVX3lxTE9VQ0F1MU1HSW9pSTVlU3pSN2o0dUw0M3JlTl91NGFDYl9JWXNFOEFZOXU4NEhBdThKNXJMOHZIelkwek5rYjdmZ2hFa2hlSW9PeGJJRDBCbW5NbGlaeTZJ?oc=5
+  gpu:af6e453eda21  1 row(s), 2026-12-17..2026-12-17
+      Anthropic in Early Talks for $17 Billion Nvidia Chip Financing Under $500 Billion Platform - Disruption Banking
+      https://news.google.com/rss/articles/CBMizwFBVV95cUxQa05HUy1Xc0hVU3lKelNjZTE4dC02R2I4S2lwbjFUM3lNUGRJSkdKN291bWphQlZ2YndHQk44NlhfZVhsZF9NTE9mVlFaR1NxdkVCTnlNX1dCVzFodnpvVUY0MjAwaTVDTTJQaUV2TzNhU3Y3YzZETHI4N2F4aFRsbWZJekpGbU9PWXRpTkc2am91UzRJbUFtcThaN20zTDQ0eTkwSXdXSWR0X05uWkw1QzVJWTJLWkFEN3ptX3dPT3FLVFVHaEU1WGw2bFI4aTg?oc=5
+  gpu:d863dad27761  1 row(s), 2026-12-17..2026-12-17
+      Hyundai GPU Loan: $1.3B for 20,000 GPUs - shattered.io
+      https://news.google.com/rss/articles/CBMijAFBVV95cUxOdk1RZno2cUxONVNoTUtoMklQWlhzZ3dBZ3B2cW1qSDFyaFFPUkZ4WndVd2M4SlQ1SGNUVlYzUkRGNTk0RFRzaG9xM0Zwc1lVMkFxN25WNllZUUZGOUs0TE1TbFF1Y3RpeUktTHRITV9pUG9oTkN3c1JjenFxUXk1b05Fa1FOTDlLcUJGTw?oc=5
+  gpu:f04ff5d32311  1 row(s), 2026-12-17..2026-12-17
+      NVIDIA Sells Chips on Credit and Makes Direct Loans - 조선일보
+      https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYTdRY1BEMXI1dTN4UUd5S2RjSGlOWWtmUW1mWGd0Ny1pVkdiU3lkV1hZX1U4UkU2NEdnWDRQUlhGTHEzTUlIbHNKTjF0aGp4dEdiTmFUM0pBR1RuWGNUQ0xiTkNGN1lzcEU3Ukdfcm1maFYwZlJ4bTAtRXh3Y1FhYWo2aWh6b1FO?oc=5
+  gpu:37e7431bc08d  1 row(s), 2026-12-17..2026-12-17
+      Hyundai signs Korea's first GPU-backed loan: $1.31B for 20,000 chips - Dealroom
+      https://news.google.com/rss/articles/CBMiogFBVV95cUxPaHhHZWRweS1CYTBzOWVrRHk5cHctMFJMNzJnY1l2NHkzX01Ba0xQYkVFNllVbS0yeDhsR1U5Q1FPNWs2ZjIxVEMzWjAzNDJINzFDTF93bFVXZzBmWjlPcjJmVDFqS3prZzVHNDctQUlPMUVHWmNtcElPQmE1X3J4YkhqckI1R19EUS1HSlgwM0dKTmJLNmFBZHF6eWxJZzYzdVE?oc=5
+  gpu:af9ba602c3d3  1 row(s), 2026-12-17..2026-12-17
+      Hot Stacks — AI infra in the age of Slopulism - 9fin
+      https://news.google.com/rss/articles/CBMia0FVX3lxTFBTNXJ5TDRpQkVQNzB6Y25ZWDRQc1hUTVh2OHNJS1JaWmNuTmx5MUFRVEJEZWh2QWhWSzlybWlYa0ZkR19VM25DWi1GdHlWeW5BbEJoTHlFR1lVVHE1cVFXZjBNbzl0bHNnZ2Vv?oc=5
+  gpu:8436649dea62  1 row(s), 2026-12-17..2026-12-17
+      Broadcom: The Hidden 2027 Growth Engine (NASDAQ:AVGO) - Seeking Alpha
+      https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQWdKOGpzU3RHUUZYSnBlQkFuVEVUSUhvZFNkUG1nUXNFb0ZyemNPd0FuYkFTNjM2OElYSlJDVnBlVmxNdEtLQWZydzBJanJzb0lRcHk4M1p0U053dVVHNlNyZWZFUXlkZ0taMUJwckpzWFltREg4R29YcGFIa0YxZHdZc2U1ZmxDMkZNWEZIOVpfWFltdFN3ZDRaQlF3bXBUVW1pZkxIOTZFdw?oc=5
+  gpu:01800a3ddb61  1 row(s), 2026-12-17..2026-12-17
+      You can save up to P400,000 in three years with the VinFast VF MPV 7 - Visor PH
+      https://news.google.com/rss/articles/CBMimAFBVV95cUxNOElkU1dabUMxTExNZUVlWU0wdGtFbHpWdmlXclcxR29lWlRVaXFCREZlalhRSFp0c3h3OHZlSFBBeDZaR3pEV1A4NGU3a3g5WHBMcGhNZlB3dFBubkg0cnNNSTBpQnlnanJ6Q29kak9iRWlZdWFlczR1Q0RtcC1SQ2x6RUhqR3dsLTdJODh3Wmx5NV8xTVdQcg?oc=5
+  gpu:9ac76e32dafc  1 row(s), 2026-12-18..2026-12-18
+      GPU Financial Market Reaches 12 Trillion Won but Still Relies on Large Corporations' Credit - Aju Press
+      https://news.google.com/rss/articles/CBMiW0FVX3lxTE5aTUk0al8ybmhnMktMd2tRTndQUHVYYUVnamNfN3EyaW05TzhoSW9vaHlTcE13N0pqNXFZMmJUcnlqT1dCTWtiLTMtVXRYVE9sdy00b2lBdWM3TGM?oc=5
+  gpu:1323b730edb3  1 row(s), 2026-12-18..2026-12-18
+      State Bank Opens Door to GPU Financing in Korea - Seoul Economic Daily
+      https://news.google.com/rss/articles/CBMikwFBVV95cUxQVVhFTHhkN2tLVzJqbEx6X3RWYlFfZmo3aXFDT3k4QVBvZzNJc0tfS3JTRVhjOGlobmhzSXcwTGdvVkczTUsyY1BOUEdoTVNkMzJ1QmtyeUc5T004MDVrMzFMREtGWmVQaWVKYmpvZlpRNDlEbllGS2FpU0hFeDlfLUQtbXNSbUh2UFJNWU9vMERKY00?oc=5
+  gpu:f3dafbf537cb  1 row(s), 2026-12-18..2026-12-18
+      VinFast is bringing EV ownership closer to Bicol - Visor PH
+      https://news.google.com/rss/articles/CBMif0FVX3lxTE1wVllHSWRDMWVkU1k4Tm1Xd1dmZFZJV3pWUV81Sk8teXhqOGN1LS1OWFJ0eS1VR2t2WmsyOW5EOXk2RUNLX2s3SVF3TDRaWGQ2MkNOblpTWlV2ZWdGSzhzY1VRcXdad3pTTG9aTXljT1AxeGhhZm1mQ3RMb0hjZGs?oc=5
+  gpu:025739d1111b  1 row(s), 2026-12-18..2026-12-18
+      Sharon AI Secures Up to $400M in Senior Secured Debt for GPU Deployment - Unite.AI
+      https://news.google.com/rss/articles/CBMilwFBVV95cUxPSHNsYjRoY3dHakFjcDA0YllrVXR5cnhVMGNYem1uc0lLVVQtUmRmTEZpbmRydXJfN0dmQ00ySGlRakR4bHVraVM5QjBMNlZXRzZIM1BmTjczZ3BDZFJHUnJNWDd2UGpsU3ZGZFQ1eHNsblhNTFdWVm9PWkZEVVdic3ZqRmtnUEVjMDBvLUo3aVdyUXZfMWdJ?oc=5
+  gpu:3006718b96f8  1 row(s), 2026-12-18..2026-12-18
+      Sharon AI Lands Up to US$400 Million in Debt for AI Expansion - Securities.io
+      https://news.google.com/rss/articles/CBMikgFBVV95cUxOczVCOVVTQ0ZoZVdaUDZfcjU2czFCWFBJTEJEQXhOOU9tbGVFMTM5c1VMZnVfWkZtUHNEeGZGSmJxX1hfTnRuMWdlRGFwRHV3R0NuNWZvb2Q0eDYwY1RMekdIWEFWdl9jakdDOGNkVFVPb3JRTGI2T2hFTXg3cC1MaXJkQWthdnZLLXoyTlJPelVyUQ?oc=5
+  gpu:77d45739d454  1 row(s), 2026-12-18..2026-12-18
+      "Repaid or Prepaid Amounts May Not Be Reborrowed" - Quantisnow
+      https://news.google.com/rss/articles/CBMisAFBVV95cUxNZF8wSTJDNlFWeGpUVXpFOTBJWGRZVUxRUE16czJHUExxbGliQ2o1NDVQT1JidXFqWG9DYVluNmpIY2pSMWVfSU51c01XLTdQQ3JIQ0pBM25FMlNMOEcycGlnTUl3bmFQeHpYSUMwWS1mZjNtODFfSXVnUVRGLXplcXlGRVZlXzBLbzhtbm8yTUkzQjQ5YlQ4OVg0RGVFT2xtSDNQdUgtOGhUOThPdzhkVA?oc=5
+  gpu:9cd6dc74cf10  1 row(s), 2026-12-18..2026-12-18
+      NVIDIA's Jensen Huang Returns With Expanded Circular Financing - 조선일보
+      https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZ0kzdHVVWTJNMXA5ZGZ6LVdpaXFWS3c5YzZFRnZMM2phNF9YWnVpRFlXdVF3UWVpSFJneG82bUFxYVJ3QTAyeEtCc0NrSzJxNEZXby1DX3ZteFFmblRkVVQzSkhxZ2xGejFlb1dzZlUzdThaSW1TWUhlVXNnNGxNanEwSmIyaFZn?oc=5
+
+[suppressed — still-true, already seen — 4]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=51.5 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.15 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=371.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=371bps [red] >280 X1-trigger reading (strictly abo)
+
+[batch fingerprints — 4]  (bound into the receipt below)
+  data/2026-12-17/news.json  7499c9000a20
+  data/2026-12-18/news.json@4b7d844a731d  4b7d844a731d
+  data/2026-12-18/news.json@a5b169f29d94  a5b169f29d94
+  data/2026-12-18/news.json  1508779ef35b
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-18/news.json --receipt cd14d4fb493c
