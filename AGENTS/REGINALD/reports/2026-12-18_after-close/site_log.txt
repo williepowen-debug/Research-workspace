@@ -1,0 +1,5 @@
+2026-12-18 16:04:21 ET one logged try www.fdic.gov (stopped 12/17)
+200 71942
+2026-12-18 16:04:36 ET fdic.gov answered 200 (FAQ); open again; failure page next. financefeeds.com: verification challenge 16:04, STOP
+200
+planensimple.boardingarea.com: timed out twice in the fetch tool 16:05 (no answer, not a refusal). www.fdic.gov: five more pages read, all 200.

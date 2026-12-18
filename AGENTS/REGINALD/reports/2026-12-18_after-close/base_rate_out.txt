@@ -1,0 +1,10 @@
+pulled 2026-12-18 16:15:07 last 2026-12-18 61.19 n 5156
+needs -1.94% down, 11.65% up, N=8
+all since 2006: starts 5136 (overlapping), any close under line 48%, next session under 11%, any close at the upper line 3%
+since 2023: starts 987 (overlapping), any close under line 51%, next session under 9%, any close at the upper line 3%
+after a 12-session fall of 10% or more: starts 231 (overlapping), any close under line 63%, next session under 27%, any close at the upper line 16%
+same, since 2010: starts 144 (overlapping), any close under line 56%, next session under 26%, any close at the upper line 10%
+down streak 10 2026-12-11
+down streak 11 2026-12-14
+down streak 12 2026-12-15
+last close at or below today: 2026-12-16 60.54

@@ -1,0 +1,85 @@
+Next-morning re-read of the 12/17 closes, run late: 2026-12-18 16:01 ET
+== KRE
+  2026-12-14  61.55   nasdaq    61.55   agree
+  2026-12-15  60.24   nasdaq    60.24   agree
+  2026-12-16  60.54   nasdaq    60.54   agree
+  2026-12-17  61.33   nasdaq    61.33   agree
+  2026-12-18  NOT GRADED — today's bar (61.19) — not settled
+rc 0
+== WAL
+  2026-12-14  61.19   nasdaq    61.19   agree
+  2026-12-15  59.53   nasdaq    59.53   agree
+  2026-12-16  60.75   nasdaq    60.75   agree
+  2026-12-17  62.31   nasdaq    62.31   agree
+  2026-12-18  NOT GRADED — today's bar (62.34) — not settled
+rc 0
+== FLG
+  2026-12-14  9.11   nasdaq     9.11   agree
+  2026-12-15  9.16   nasdaq     9.16   agree
+  2026-12-16  9.14   nasdaq     9.14   agree
+  2026-12-17  9.47   nasdaq     9.47   agree
+  2026-12-18  NOT GRADED — today's bar (9.45) — not settled
+rc 0
+== ZIONP
+  2026-12-14  15.80   nasdaq     15.8   agree
+  2026-12-15  15.70   nasdaq     15.7   agree
+  2026-12-16  15.95   nasdaq    15.95   agree
+  2026-12-17  15.65   nasdaq  15.6501   agree
+  2026-12-18  NOT GRADED — today's bar (15.68) — not settled
+rc 0
+== WAL-PA
+  2026-12-15  23.45   nasdaq      n/a   —
+  2026-12-16  23.43   nasdaq      n/a   —
+  2026-12-17  23.45   nasdaq      n/a   —
+  2026-12-18  NOT GRADED — today's bar (23.60) — not settled
+  ⚠️  second route unavailable (no rows returned) — single-route closes; label them so in any grade
+rc 2
+== OZKAP
+  2026-12-14  14.33   nasdaq    14.33   agree
+  2026-12-15  14.35   nasdaq    14.35   agree
+  2026-12-16  14.23   nasdaq    14.23   agree
+  2026-12-17  14.15   nasdaq    14.15   agree
+  2026-12-18  NOT GRADED — today's bar (14.11) — not settled
+rc 0
+== VLYPO
+  2026-12-14  23.37   nasdaq    23.37   agree
+  2026-12-15  22.72   nasdaq    22.72   agree
+  2026-12-16  22.62   nasdaq  22.6199   agree
+  2026-12-17  22.95   nasdaq    22.95   agree
+  2026-12-18  NOT GRADED — today's bar (23.00) — not settled
+rc 2
+== VLYPP
+  2026-12-14  24.44   nasdaq    24.44   agree
+  2026-12-15  23.59   nasdaq    23.59   agree
+  2026-12-16  23.73   nasdaq    23.73   agree
+  2026-12-17  23.82   nasdaq    23.82   agree
+  2026-12-18  NOT GRADED — today's bar (23.93) — not settled
+rc 0
+== CFG-PE
+  2026-12-15  16.61   nasdaq      n/a   —
+  2026-12-16  16.56   nasdaq      n/a   —
+  2026-12-17  16.68   nasdaq      n/a   —
+  2026-12-18  NOT GRADED — today's bar (16.74) — not settled
+  ⚠️  second route unavailable (no rows returned) — single-route closes; label them so in any grade
+rc 2
+== HBANL
+  2026-12-14  23.99   nasdaq    23.99   agree
+  2026-12-15  23.82   nasdaq    23.82   agree
+  2026-12-16  24.54   nasdaq    24.54   agree
+  2026-12-17  24.47   nasdaq    24.47   agree
+  2026-12-18  NOT GRADED — today's bar (24.58) — not settled
+rc 0
+== HBANM
+  2026-12-14  17.97   nasdaq    17.97   agree
+  2026-12-15  17.72   nasdaq    17.72   agree
+  2026-12-16  17.75   nasdaq    17.75   agree
+  2026-12-17  17.88   nasdaq    17.88   agree
+  2026-12-18  NOT GRADED — today's bar (17.92) — not settled
+rc 0
+== TFC-PR
+  2026-12-15  15.28   nasdaq      n/a   —
+  2026-12-16  15.29   nasdaq      n/a   —
+  2026-12-17  15.51   nasdaq      n/a   —
+  2026-12-18  NOT GRADED — today's bar (15.57) — not settled
+  ⚠️  second route unavailable (no rows returned) — single-route closes; label them so in any grade
+rc 2

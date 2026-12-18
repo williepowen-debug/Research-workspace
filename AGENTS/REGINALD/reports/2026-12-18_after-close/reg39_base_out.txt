@@ -1,0 +1,8 @@
+pulled 2026-12-18 16:22:53 days 785 2023-11-02 2026-12-18
+last five sessions {'2026-12-14': -0.46, '2026-12-15': -0.81, '2026-12-16': 0.42, '2026-12-17': 0.23, '2026-12-18': 0.34}
+last two sessions sum 0.57
+all: starts 775 (overlapping), any of the next 8 windows at or below -2.00%: 43 = 5.5%
+since 2025: starts 485 (overlapping), any of the next 8 windows at or below -2.00%: 16 = 3.3%
+after two sessions summing to -0.5% or lower: starts 135 (overlapping), any of the next 8 windows at or below -2.00%: 19 = 14.1%
+after a three-session window of -0.85% or lower: starts 93 (overlapping), any of the next 8 windows at or below -2.00%: 17 = 18.3%
+same, since 2025: starts 49 (overlapping), any of the next 8 windows at or below -2.00%: 8 = 16.3%

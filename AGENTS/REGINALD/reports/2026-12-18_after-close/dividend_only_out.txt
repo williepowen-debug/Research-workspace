@@ -1,0 +1,5 @@
+pulled 2026-12-18 16:22:51 last 2026-12-18 61.19
+all since 2006: starts 5136, fires 59%, first fire carried by the dividend alone 26% of starts; on 12/21 fires 19%, dividend alone 8%
+since 2023: starts 987, fires 60%, first fire carried by the dividend alone 28% of starts; on 12/21 fires 18%, dividend alone 9%
+after a 12-session fall of 10% or more: starts 231, fires 66%, first fire carried by the dividend alone 11% of starts; on 12/21 fires 34%, dividend alone 7%
+same, since 2010: starts 144, fires 59%, first fire carried by the dividend alone 9% of starts; on 12/21 fires 32%, dividend alone 6%
