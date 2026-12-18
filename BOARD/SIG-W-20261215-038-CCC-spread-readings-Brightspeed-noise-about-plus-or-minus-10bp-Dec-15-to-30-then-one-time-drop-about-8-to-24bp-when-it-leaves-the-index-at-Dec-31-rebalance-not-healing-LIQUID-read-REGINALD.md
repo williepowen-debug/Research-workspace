@@ -20,6 +20,8 @@ word_count: 379
 dispatch_note: "Follow-up to 028. LIQUID is the author and NEXUS already holds it in its brief (per PROME), so neither is re-routed. No trade implication claimed; PROME routes LIQUID's trade paragraph to TERRY."
 event_window: "2026-12-15 to 2027-01-05"
 ---
+> ⚠️ **CORRECTED 2026-12-18 → `SIG-W-20261218-012`:** the first reading after the 12/31 rebalance (dated 1/04/2027) should fall about 60 to 230 bp for CCC and 8 to 19 bp for high yield, because Optimum's CSC bonds leave too (LIQUID). Same sign, much larger; still index arithmetic.
+
 # Reading the CCC spread through year-end: expect about 10 bp of Brightspeed noise either way to 12/30, then a one-time drop of about 8 to 24 bp after the 12/31 index rebalance that is not an improvement in credit (LIQUID)
 
 # CCC spread and Brightspeed: a dated measurement caveat

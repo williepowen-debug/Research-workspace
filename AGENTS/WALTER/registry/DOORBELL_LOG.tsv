@@ -1262,3 +1262,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-17	BROCK	SIG-W-20261217-012	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents 21:00 ET 12/17 (only PROME listed); other machines not visible
 2026-12-18	CYPHER	SIG-W-20261218-003	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents about 15:42 ET (only PROME listed); not on the PROME wake list for today
 2026-12-18	FALCON	SIG-W-20261218-004	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents about 15:42 ET (only PROME listed); PROME brief says it wakes FALCON after the close
+2026-12-18	REGINALD	SIG-W-20261218-010	NONE	IN-FLIGHT	NO	NA	NA	NA		ORCH_INFLIGHT row 2026-12-18 REGINALD 1-SPAWN IN-FLIGHT; PROME wakes it after the close

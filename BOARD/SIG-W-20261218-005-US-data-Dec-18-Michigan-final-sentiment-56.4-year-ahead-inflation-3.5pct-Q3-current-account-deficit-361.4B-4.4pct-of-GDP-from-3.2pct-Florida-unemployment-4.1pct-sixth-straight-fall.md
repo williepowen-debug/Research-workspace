@@ -20,6 +20,8 @@ word_count: 291
 dispatch_note: "ROUTINE: no registered line met. Three releases of one day in one card."
 event_window: "open"
 ---
+> ⚠️ **CORRECTED 2026-12-18 → `SIG-W-20261218-011`:** Florida added 4,600 jobs in November, not 5,200 (that matches private jobs only; LABOR read the BLS release). Everything else holds.
+
 # US data Fri 12/18: Michigan sentiment 56.4 final (51.5 in November); the third-quarter current account deficit jumped 39% to $361.4 billion, 4.4% of GDP; Florida unemployment fell to 4.1%
 
 # US data, Fri 12/18

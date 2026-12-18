@@ -23,6 +23,8 @@ word_count: 172
 dispatch_note: "Owner's replacement of a figure on 038; R1 row in the same commit."
 event_window: "open"
 ---
+> ⚠️ **CORRECTED 2026-12-18 → `SIG-W-20261218-012`:** the first reading after the 12/31 rebalance (dated 1/04/2027) should fall about 60 to 230 bp for CCC and 8 to 19 bp for high yield, because Optimum's CSC bonds leave too (LIQUID). Same sign, much larger; still index arithmetic.
+
 # Correction of 20261215-038: the one-time fall in the CCC spread when Brightspeed leaves the index is now put at about 5 to 9 basis points, or 12 to 21 if the Embarq notes are also members; the card said 8 to 24 (LIQUID)
 
 # Correction of 20261215-038 (LIQUID, 13:48 ET 12/16)
