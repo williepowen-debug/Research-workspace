@@ -15,7 +15,7 @@
 1. **DFA Q3 read** (D:L861): bottom-40 deposits per household $22,732 (+1.65% y/y), top-20 $330,237 (+3.20%), gap −1.55pp, new vintage only. Re-base: bottom-40 −15.2% from 2022Q3 to 2025Q3 (old model −3.4%). KB-704, 705; `research/2026-12-18_dfa-q3/READ.md`.
 2. **FSA September data read, 16 days late** (posted 12/02): 9.8M in default, +0.5M. CRL-13 not graded. KB-708; packet in STUE's inbox for ES-01/04/06.
 3. **Michigan final** 56.4, long-run 3.2% (KB-706). **Florida** 4.1% (KB-707). **Sweet:** court met 12/10, outcome not found; re-dated 2027-01-15.
-4. **Inbox 3 → 0:** LABOR (claims row rewritten, KB-709), OTTO (no CARL figure used those cells), CRUISE (context). BOARD: 2 rows naming CARL logged. COR-20261217-11 NO-OP.
+4. **Inbox 4 → 0:** DEWEY (arrived 15:55: DR-3 premium leg not distinguishable from mid-tier, KB-502 annotated, grade stands), LABOR (claims row rewritten, KB-709), OTTO (no CARL figure used those cells), CRUISE (context). BOARD: 2 rows naming CARL logged. COR-20261217-11 NO-OP.
 
 ## STATUS CHANGES
 | Item | Change |
@@ -47,7 +47,7 @@
 | `sub_agents/STUE/inbox/2026-12-18_from-CARL_FSA-Sep30-data-posted-Dec-2.md` | STUE | ES grades owed |
 
 ## INBOX (0 live)
-Census 3 at drain, 0 at close.
+Census 3 at drain plus 1 arrival, 0 at close.
 
 ## WORKBOOK HEALTH
 | TSV | Rows | Note |
