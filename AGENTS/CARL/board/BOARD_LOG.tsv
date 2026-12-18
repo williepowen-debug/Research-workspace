@@ -1183,3 +1183,5 @@ SIG-W-20261216-023	2026-12-17	GEOPOL_ENERGY	PRIORITY	noted		2026-12-17	source=BO
 SIG-W-20261216-024	2026-12-17	AI_CAPEX	PRIORITY	noted		2026-12-17	source=BOARD_INDEX (info: CARL) AI chip financing; VULCAN owns. No household leg.	
 SIG-W-20261217-005	2026-12-17	MARKET_VOL	PRIORITY	noted	KB-CARL-697	2026-12-17	source=BOARD_INDEX (info: CARL) S&P +2.9% intraday 12/17, not a close. V14 has no price letter; un-fire needs an all-time high. Holds 3.	
 SIG-W-20261217-006	2026-12-17	LABOR	PRIORITY	acted	KB-CARL-703	2026-12-17	source=BOARD_INDEX (info: CARL) Claims 181K w/e 12/12 matches FRED; undercount caveat kept, not counted toward the kill leg until 12/24.	
+SIG-W-20261217-011	2026-12-18	INDUSTRIAL_CYCLE	ROUTINE	noted		2026-12-18	source=BOARD_INDEX (info: CARL) Correction of 20261216-018; CARL never carried the computers figure. COR-20261217-11 NO-OP.	
+SIG-W-20261218-002	2026-12-18	CONSUMER_CREDIT	PRIORITY	noted		2026-12-18	source=BOARD_INDEX (info: CARL) Carnival Q4; CRUISE owns and graded. Selected travellers, about 55% US, no US split: context for the Disney household, no OPEN CARL row.	

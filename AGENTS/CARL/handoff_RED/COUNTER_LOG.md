@@ -316,3 +316,8 @@ Census advance retail CB26-181 (2026-11-17, primary): October control group (tot
 
 ## 2026-11-21: Michigan November final, lower-wealth personal finances improving for a second read (staged, unadjudicated)
 University of Michigan Surveys of Consumers, November final (issuer page, read 2026-11-21): sentiment 51.5 (October 48.0); the director reports current personal finances improved for low-wealth and, less, middle-wealth consumers on falling gas prices, while the largest stockholders reported a decline. Counter to bottom-cohort deterioration in the near term: the K is narrowing from the bottom, on gas relief. Limits: attitudes, not outlays; interviews 10/20 to 11/16, before the 11/19–20 equity legs; no cohort levels on the issuer page. KB-CARL-627.
+
+---
+
+## 2026-12-18: the middle of the income distribution built deposits, 2022 to 2025 (staged, unadjudicated)
+Fed Distributional Financial Accounts, 12/18 vintage with the 2025 survey: deposits per household in the 40–60% income group rose 10.6% from 2022Q3 to 2025Q3 (+17.5% with money funds), against −15.2% for the bottom 40%. CARL's framework assumes a fragile 60%; on cash buffers the break is at 40%. Same week: Michigan December final 56.4 (November 51.5), Florida unemployment 4.1% (4.8% in May). Limits: model-allocated, two survey points, sampling error not computed, groups re-formed each survey; says nothing about debt service or job risk in the middle. KB-CARL-705, 706, 707; `research/2026-12-18_dfa-q3/READ.md`.

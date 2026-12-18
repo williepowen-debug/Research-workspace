@@ -1,29 +1,27 @@
 # CARL SCRATCH
-**Last session:** 2026-12-17, started 12:53 ET, this page written 2026-12-17 12:58 ET (`date`); Claude Code, Opus 5.5 (claude-opus-5-5), spawned by PROME prome-8fb (desktop) on DOCKET L861. Commit by exact path; push by scripts/safe-push.sh; no pull (other desks' dirty files in the tree).
-**Type:** bounded due-row wake: four instruction files to eof, whole inbox drained, DFA check (not posted), SEC client-string fix, small due reads, closeout.
+**Last session:** 2026-12-18, started 15:42 ET, this page written 2026-12-18 15:55 ET (`date`); Claude Code, Opus 5.5 (claude-opus-5-5), spawned by PROME prome-f62 (desktop) on DOCKET L861; interrupted once by a dropped connection about 15:47 and resumed 15:51. Commit by exact path; push by scripts/safe-push.sh; no pull (other desks' dirty files in the tree).
+**Type:** bounded due-row wake: DFA Q3 cohort read, three small due reads, whole inbox drained, closeout.
 
-**PRIORITY-1:** **Fri 12/18, afternoon:** re-read the Fed DFA page (D:L861; baseline and method `research/2026-10-29_WQ537/COHORT_BASELINE.md`; compare within the new vintage only). Same day: Michigan final, state employment (FL), FSA refresh (INFERRED), Sweet v. McMahon (STUE).
+**PRIORITY-1:** **Tue 12/22:** EIA 12/21 gas print (V5 print 3 of 4) and a first look for the Conference Board December release (check again 12/29). **Wed 12/23:** BEA November income and outlays (unscored view: about 60% saving rate at or under 3.9%).
 
 ---
 
-## CHANGES SINCE LAST SESSION (12/16 10:12 → 12/17 12:53 ET)
-- S&P 500 closed 6,974.08 on 12/16 (FRED), fourth close under HENRY's line; up about 2.9% intraday 12/17 (not a close).
-- EIA weekly gas $3.393 (12/14). Claims 181K w/e 12/12. Import prices November out. 30-year mortgage 7.15%.
-- Lennar guided gross margin to about 11% (HOMER graded): peer evidence for CRL-23, read at DHI 2027-01-19.
+## CHANGES SINCE LAST SESSION (12/17 12:53 → 12/18 15:42 ET)
+- S&P 500 closed 7,196.60 on 12/17 (FRED), back above HENRY's 7,037.04 line. HY spread 371bp.
+- The Fed posted the income-group accounts (12/18), re-based on the 2025 survey.
+- Carnival Q4 firm (CRUISE); LABOR sized the claims undercount (Texas, about 5,500 in all).
 
 ## WHAT HAPPENED
-1. **DFA Q3: NOT POSTED** at 12:53 ET (page Last Update 9/18; zip identical to 12/10). Re-dated 12/18 on FRED's release calendar: CARL's "about Thu 12/17" came from one lag; 12 of 13 releases were Fridays. KB-700; `research/2026-12-17_dfa-q3/READ.md`.
-2. **Inbox 0 + 1 → 0 + 0:** SIG-W-20261216-010 acted (V14 was graded 12/16; 3 HOLDS). BOARD: 13 rows logged (three deferred: 005 and 021 to the DHI print 2027-01-19, 013 to December CPI 2027-01-14).
-3. **`abs_monitor.py` FIXED:** the SEC contact now comes from root `scripts/sec_contact.py`; offline test passed, then one live run: SEC answered, 21 new 10-Ds listed.
-4. Import prices (KB-701), V5 count 2 of 4 (KB-702), claims with undercount caveat (KB-703).
+1. **DFA Q3 read** (D:L861): bottom-40 deposits per household $22,732 (+1.65% y/y), top-20 $330,237 (+3.20%), gap −1.55pp, new vintage only. Re-base: bottom-40 −15.2% from 2022Q3 to 2025Q3 (old model −3.4%). KB-704, 705; `research/2026-12-18_dfa-q3/READ.md`.
+2. **FSA September data read, 16 days late** (posted 12/02): 9.8M in default, +0.5M. CRL-13 not graded. KB-708; packet in STUE's inbox for ES-01/04/06.
+3. **Michigan final** 56.4, long-run 3.2% (KB-706). **Florida** 4.1% (KB-707). **Sweet:** court met 12/10, outcome not found; re-dated 2027-01-15.
+4. **Inbox 3 → 0:** LABOR (claims row rewritten, KB-709), OTTO (no CARL figure used those cells), CRUISE (context). BOARD: 2 rows naming CARL logged. COR-20261217-11 NO-OP.
 
 ## STATUS CHANGES
 | Item | Change |
 |---|---|
-| Header, judgment | 12/16 → 12/17 |
-| Gas, diesel, HY, claims, V5, V6, V14 cells | refreshed, scores unchanged |
-| Import prices row | returned, November |
-| Federal funding row | replaced by Claims undercount and Cohort buffers rows |
+| Student loan 30+, HY, three Michigan rows, V7 and V14 cells, claims, cohort buffers, judgment | refreshed; old rows → archive 12/18 |
+| Scope finding | 60% share: new evidence against, for cash buffers |
 | Score | **52/70, v2.6.8, unchanged** |
 
 ---
@@ -31,34 +29,36 @@
 ## NEXT SESSION SHOULD
 
 ### IMMEDIATE (24-72 hours)
-- **12/18** as PRIORITY-1.
+- None before 12/22.
 
 ### UPCOMING (next two weeks)
-- **12/22 or 12/29** Conference Board December (Disney household) and EIA 12/21 gas print (V5 print 3). **12/23** November income and outlays: UNSCORED forward view; CRL-32 already resolved MISSED 11/25 (PROME's L862 still calls it the final grade, flagged). Gallup. **12/24** claims w/e 12/19 (catch-up test). **12/28** docket extension, CRL-34 prune. **12/29** V5 check. **12/30** EART November 10-Ds + CARL SEC check of SDART November (10-Ds filed 12/15, listed in ABS_FILINGS.tsv) + ABS rating actions. **12/31** sub-desk cluster. **~2027-01-08** December NFP. **~2027-01-12** BofA Checkpoint. **~2027-01-14** December CPI (CRL-10). **2027-01-19** DHI (CRL-23).
+- **12/22 and 12/23** as PRIORITY-1; Gallup 12/23. **12/24** claims w/e 12/19 (Texas near 16,723 is LABOR's test). **12/28** docket extension, CRL-34 prune. **12/29** V5 check. **12/30** EART November 10-Ds, CARL SEC check of SDART November, ABS rating actions. **12/31** sub-desk cluster. **2027-01-08** December NFP and Michigan preliminary. **~01-12** BofA Checkpoint. **~01-14** December CPI (CRL-10). **01-15** CRL-28 read and Sweet. **01-19** DHI (CRL-23).
 
 ### BACKLOG
-- Will's agenda (ROADMAP thread 1). March SoFi line (KB-078). Carried: STUE card trims; CRL-28 nit (Will-gated); REVISION_LEDGER regeneration; RED's CRL-29 window ruling; DAEDALUS sweep #8 child refreshes. Retirement sweep (last run 11/26).
+- Will's agenda (ROADMAP thread 1), now with the 60% question (ROADMAP open questions, 12/18). FSA repayment-plan and delinquency files not pulled (STUE). March SoFi line (KB-078). Carried: STUE card trims; CRL-28 nit (Will-gated); REVISION_LEDGER regeneration; RED's CRL-29 window ruling; DAEDALUS sweep #8 child refreshes. Retirement sweep (last run 11/26).
 
 ---
 
 ## OUTBOX
 | File | To | Summary |
 |---|---|---|
-| `PROME/inbox/2026-12-17_from-CARL_dfa-q3-cohort-read.md` | PROME | delivery packet |
+| `PROME/inbox/2026-12-18_from-CARL_dfa-q3-cohort-read-posted.md` | PROME | delivery packet |
+| `AGENTS/TERRY/inbox/2026-12-18_from-CARL_low-income-cash-cushion-rebased.md` | TERRY | tradeability read; CARL sees no implication |
+| `sub_agents/STUE/inbox/2026-12-18_from-CARL_FSA-Sep30-data-posted-Dec-2.md` | STUE | ES grades owed |
 
 ## INBOX (0 live)
-Census 0 + 1 at boot, 0 + 0 at close.
+Census 3 at drain, 0 at close.
 
 ## WORKBOOK HEALTH
 | TSV | Rows | Note |
 |---|---|---|
-| KB.tsv | 700 lines; KB-CARL-700 to 703 added | LIVE |
+| KB.tsv | KB-CARL-704 to 709 added | LIVE |
 | PREDICTIONS.tsv | 12 OPEN | untouched |
-| Docket | CATALYSTS 28 = CALENDAR 28 | import prices pruned; DFA → 12/18; claims → 12/24 |
+| Docket | CATALYSTS 27 = CALENDAR 27 | 4 pruned, 3 added |
 
 ## URGENT
 - CRL-36 stays 70% as registered; do not re-mark without Will's word.
-- Stopped sites (one ordinary logged try per session, WQ-897 A): gasprices.aaa.com, dfs.ny.gov, www.bls.gov, www.dol.gov. CME never.
+- Stopped sites (one ordinary logged try per session, WQ-897 A): gasprices.aaa.com, dfs.ny.gov, www.bls.gov, www.dol.gov, thecollegeinvestor.com (challenge page 12/18). CME never. studentaid.gov: plain client name refused, browser-style name answered 12/18.
 
-## CLOSEOUT RECEIPT (wake of Thu 2026-12-17)
-consistency_check (no --warn-only) rc 0: 0 hard, 6 soft (same six as boot); board_gap --closeout: "BOARD scan run, 3 new since SIG-W-20261217-006, 1118 logged" (no action:[CARL]; whole-INDEX backlog stands); corrections_boot_check rc 0; read_cap_check rc 0 (STATUS 72%); roadmap_index --check clean; claim_check weekday clean on 5 files; CATALYSTS = CALENDAR verified by script; orphan_check: other desks' files not touched; ledger_staleness: 26 sub-agent ledgers behind STATUS (standing). brief_pin_check runs after the brief commit. consumer_check NOT RUN: no threshold or shared figure superseded. Retirement sweep NOT RUN (bounded wake; last 11/26). Sub-agent prediction ledgers NOT scanned (12/31 row). MEMORY, ROADMAP, TEAM, THESIS, CHANGELOG, PREDICTIONS: no change.
+## CLOSEOUT RECEIPT (wake of Fri 2026-12-18)
+consistency_check (no --warn-only) rc 0: 0 hard, 6 soft (same six as boot); board_gap --closeout: "BOARD scan run, 2 new since SIG-W-20261218-002, 1120 logged" (the 2 new do not name CARL as action; whole-INDEX backlog stands); corrections_boot_check rc 0; read_cap_check rc 0 (STATUS rotated to under 70%); roadmap_index --check clean; claim_check weekday clean on 5 files; CATALYSTS = CALENDAR verified by script; consumer_check on the old baseline: only PROME's own row and slate carry it (told in the memo); orphan_check: other desks' files not touched; ledger_staleness: 26 sub-agent ledgers behind STATUS (standing). brief_pin_check runs after the brief commit. Retirement sweep NOT RUN (bounded wake; last 11/26). Sub-agent prediction ledgers NOT scanned (12/31 row). MEMORY, TEAM, THESIS, CHANGELOG, PREDICTIONS: no change.

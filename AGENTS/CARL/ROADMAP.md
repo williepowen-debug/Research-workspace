@@ -48,6 +48,8 @@ Persistent state-of-CARL tracker across sessions. SCRATCH = "what to do next ses
 
 ## OPEN QUESTIONS
 
+- **[NEW 12/18] Should the thesis stop saying 60% of households are fragile?** The Fed's survey re-base (KB-CARL-705) puts the 2022–2025 cash drawdown in the bottom 40% by income; the 40–60% group built deposits. Evidence on liquid buffers only, not debt service or jobs. The share is a framework assumption in `thesis/THESIS.md`; take it up with Will's structural agenda (thread 1). No thesis text changed.
+
 - **[NEW 9/5, STUE OQ#19 — may re-date CRL-13 by a FULL QUARTER]** A secondary asserts SAVE notices ran *"Jul 1 – Aug 15 2026"*; if true the **full-population read lands ~Nov 13 2026**, not the carried **Q1-2027**. ⛔ **Against it:** ED's own Mar-27 release states **no end date**; two **servicer** primaries contradict it (Nelnet → Dec 31 2026; MOHELA → Jul-Oct 2026). **Servicers send the notices ⇒ servicer primaries are the right evidence level.** **Carried framing STANDS. Settle on a servicer primary before Oct 1.** *(First-tranche date confirmed by arithmetic at primary: Jul 1 + 90d = **Tue Sep 29 2026**; docket says 10/1 — cosmetic, not a threshold.)*
 - **[NEW 9/5]** Do the two ES-02 `DID_NOT_APPEAR` nulls rest on the **defective** 5-6 day lag rule or on the **empirical cliff**? A reading rule that can manufacture an 85% collapse can equally manufacture a null. **Asked of STUE 9/5 — re-derive rather than carry if either used the documented lag.**
 - **[NEW 9/5]** Is the ~7× sector-vs-headline revision ratio a **general property of CES** or an artifact of this one month? **n=1.** LABOR holds the revision history; asked in the 9/5 packet. Answer changes whether the finding is a fleet rule or an anecdote.

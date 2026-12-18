@@ -133,3 +133,29 @@ Verbatim rotations out of `STATUS.md`; none is current data.
 | Trade, imports by end use | **October deficit $120.3B (+$15.7B; BEA/Census 12/08) is AI capital goods (+$14.5B, +81% y/y). Consumer-goods imports $61.7B: +3.2% m/m, +1.9% on a 3-month y/y basis (single-month +17.2% is against a tariff-depressed October 2025); autos +4.2% m/m.** No household import boom or bust: the restock reached shelves at tariff-inclusive cost (import prices row). The net-exports drag on Q4 GDP is largely offset by equipment investment (INFERRED), not a household signal. KB-674. | Oct, BEA/Census 12/08 | 🟡 |
 
 | Auto affordability | **Edmunds Q3: 29.1% of financed new-car trade-ins underwater (28.1% YoY). Manheim October 206.8, +2% YoY on a low base, 3.9% below March.** Selected transactors, not defaults. Full row → archive 11/29. KB-548/549, KB-605. | Q3; Oct | 🟠 |
+
+## Rotated 2026-12-18 (CARL wake, DOCKET L861; superseded rows replaced in place): verbatim as they stood at STATUS commit 4607b4741f; none is current data.
+
+**Updated:** 2026-12-17 12:57 ET (`date`) (CARL wake, PROME prome-8fb, DOCKET L861: **the Fed's Q3 income-group deposit file is still not posted**, expected Fri 12/18; inbox 0+1 → 0; gas count for V5 2 of 4; claims and import prices read; `abs_monitor.py` SEC contact string fixed; no score change, **52/70 v2.6.8**). Prior 12/16 10:12 ET (V14 and CRL-10 graded, Disney household read). Prior headers → `status_archive/`. Rows retain their observation dates.
+
+| Student Loan 30+ DQ | **Flow into 30+ 7.95% Q3 (Q2 7.83%), first rise after 16.35% Q4-25; 90+ stock 10.60 → 10.92%. FSA June 30: ~3.5M borrowers 30+; 15.7% of active-repayment dollars 31+ days late.** Collections paused since 1/16 (secondary). Full row → archive 11/17. KB-451, KB-610. | Q3 NY Fed; FSA June 30 | 🔴 flow eased / stock rose |
+
+| HY OAS / CCC | **HY 389bp 12/16 (FRED BAMLH0A0HYM2, read 12/17; 391 on 12/15, 376 on 12/10, 348 on 12/03).** Wider by about 41bp since 12/03. 10-year Treasury 4.93% 12/10 (FRED DGS10; 5.01% 12/08). RED/REGINALD own thresholds. L708: consumer-facing B/CCC names did NOT lead (KB-533). KB-691. | FRED 12/16 | 🟡 |
+
+| UMich 1 Y Inflation Exp | **December preliminary 3.5% (November 3.7%, October 4.7%)**; February 3.4%. Survey, not realized inflation. KB-668. | Prelim, issuer read 12/05 | 🟠 |
+
+| UMich 5-10 Y Inflation Exp | **December preliminary 3.2% (November 3.3%, October 3.5%)**, top of the 2024 range 2.8–3.2%. V12's registered trigger is <3.0%, not met. KB-668. | Prelim, issuer read 12/05 | 🟠 |
+
+| UMich Sentiment | **December preliminary 55.7 (November 51.5); issuer: the rise was "across groups by income, education, wealth"; stock-market worries "emerging but ... relatively limited".** K-shape counterevidence for the month; no stockholder split. Final Fri 12/18. Full row → archive 12/08. KB-668. | Prelim, issuer read 12/05 | 🟠 survey |
+
+| 7 | FL Triple Squeeze | 4 | **4** | FL gas $3.400 (AAA 11/25, tracker; 11/29 state pages timed out): that leg of the three-leg V7 downgrade is met, Citizens rates and HOA legs are not; FL unemployment 4.4% Sept vs US 4.2%; FL #1 state foreclosure rate H1 (ATTOM); Citizens 254,836 (9/30) still falling; Isaias Cat-2 Panhandle landfall 10/9, insured $1–4.5B (AEOLUS). |
+
+| Claims undercount | **Claims w/e 12/12 (181K, out 12/17) do not count toward the full-thesis kill leg until the w/e 12/19 print (12/24) is seen:** state unemployment systems were attacked in at least 17 states and Maryland took no new claims from 12/8 (WALTER SIG-W-20261210-015, relayed). KB-689, KB-703. Federal funding is settled through 2027-03-19 (H.R. 1520, KB-688). |
+
+| Cohort buffers (DFA Q3) | Not posted at 12:53 ET 12/17; expected Fri 12/18 (INFERRED from FRED's release calendar). Baseline Q2-2026, **model-allocated shares, not observed balances**: bottom-40 $25,799 (+1.13% y/y), top-20 $346,261 (+3.04%). A re-base on the 2025 survey is likely: compare within the new vintage only. Grades nothing. KB-700. |
+
+**12/17 midday (CARL wake):** nothing here moves a score. Which households drew down cash in Q3 is still unanswered because the Fed has not posted the split. Pump relief continued ($3.393, second week under $3.50) while import prices ex-fuel rose +0.87% without consumer goods (−0.09%). Claims were low (181K) but may be undercounted.
+
+**12/16 morning (CARL wake):** November household prints were firm: the retail control group rose +0.73% and restaurants +0.81% as gas relief (gas stations −5.3%) moved into other spending; the food pipeline cooled (PPI foods −0.85%), so CRL-10 stays 1%. The S&P 500 closed 12/15 at 6,893.46, −11.84% from its record, the deepest close of this drawdown; V14 holds 3 (no registered letter). **Disney trip-taking household (Will's 12/15 idea):** no credit stress (top zip-income quartile card flow into 90+ 4.40% Q3, down from 4.65%); spending still growing but the higher-income tercile is now the slowest (+4.6% vs +5.9% lower, BofA three-month to November); travel spending is price-carried (airfares +22.8% over two years, hotels +5.8%; BofA says airlines, lodging and leisure moderated October–November). One early, soft sign, no confirmation; detail and citations in `research/2026-12-16_wake-disney-household/REPORT.md` §3. Expected (unscored, about 60%): higher-income card growth stays +3% to +5% through the January Checkpoint; alternative (about 30%): the equity fall shows up as higher-income growth under +3% and lower vacation intentions in the Conference Board 12/22 release. Score 52/70 unchanged.
+
+| ALLY matched vintage (L843) | **Same-age cumulative gross charge-offs: FY2025 1.753% vs FY2023 2.133%; FY2026 0.294% vs 0.344%. Early delinquency the other way: FY2026 30+ 1.94% vs FY2023 1.79%.** CRL-36 instrument context. Full row rotated 11/25 → archive. KB-584/585. | Q3 2026 | 🟢 FY2025 / 🟡 FY2026 |
