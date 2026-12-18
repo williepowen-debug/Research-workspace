@@ -53,13 +53,13 @@ Conditions were written before the edit: `AGENTS/WATT/proposals/2026-12-18_TAPE_
 - **PJM price feed: HTTP 401** at 15:42 ET and on one diagnostic request at 15:47. Same key as December 15, `.env` unchanged, cause not established. Not tried again. Tape from December 15 16:05 EPT is **unknown, not quiet**.
 - **Stops:** GlobeNewswire returned 403 to a browser-style request, so I did not retry; IREN's 3.2 GW is secondary. The PJM posting page timed out on one try, so postings 105624 and 105625 stay unread.
 - **Not read:** the PUCT December 17 meeting record, Exelon's EL27-11, the 13-state complaint.
-- **Inbox:** six of six read, logged and filed. **Boot reads, all to eof:** root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, WATT CLAUDE.md 4.
+- **Inbox:** seven of seven read, logged and filed. **Boot reads, all to eof:** root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, WATT CLAUDE.md 4.
 - **Rows you may want:** PJM forecast January 15; Texas withdrawals January 29; PJM auction filing February 2027.
 
 ## COMPLETION — WATT — 2026-12-18
 STATUS: ⚠️ PARTIAL
 CHANGED: tape_scan.py and tests, CLAUDE.md THRESHOLDS, STATUS, SCRATCH, TRADE, NEXUS_BRIEF, KB 279–285, VX, PREDICTIONS (WATT-17), sources, closeout receipt; packets to TERRY, HENRY, VULCAN, CARL
-RESULT: DOCKET line 1666. PJM's cut is vetting, not falling demand: 37.7 GW in 2030 (about −1 GW), 57.4 GW in 2035 (about −12 GW). P4 rule encoded (WQ-922 A), December level $9.68/MWh. tape_scan.py: 3 of 3 ❌ and 4 of 6 ⚠️ repaired, 2 declined, 70 of 70 checks. WATT-17 HIT. Inbox 6 of 6. Score 14/20 unchanged.
+RESULT: DOCKET line 1666. PJM's cut is vetting, not falling demand: 37.7 GW in 2030 (about −1 GW), 57.4 GW in 2035 (about −12 GW). P4 rule encoded (WQ-922 A), December level $9.68/MWh. tape_scan.py: 3 of 3 ❌ and 4 of 6 ⚠️ repaired, 2 declined, 70 of 70 checks. WATT-17 HIT. Inbox 7 of 7. Score 14/20 unchanged.
 GAPS: PJM refuses the price key (HTTP 401), so tape from December 15 16:05 EPT is UNKNOWN and P4 is ungraded from December 16. tape_scan.py live path unrun and not independently verified.
 WILL_NEEDS: Sign in to the PJM account and check whether it is locked or the key changed; the same key worked December 15.
 FOLLOW-UP: PROME: independent re-read of tape_scan.py; check the P4 text. WATT: auction results December 22 after 16:00 ET.
