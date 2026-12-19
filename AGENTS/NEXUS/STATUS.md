@@ -2,6 +2,8 @@
 
 **CORRECTION AND DUE-ROW PASS 2026-12-16T13:59:24-05:00 (DOCKET L1678, WILL_QUEUE 932): Oracle corrected in four rows (VULCAN's 10-Q read), both CATO points answered (§ Narrative), inbox 6 + 13 drained; record `research/2026-12-16_L1678/RECORD.md`. Delta-annotated, not re-swept; base = the 12/15 weekly pass. No Conf, letter, grade, root count or NEXUS threshold moved. Old lines → `STATUS_COLD.md` §H52.**
 
+**BOOT DELTA 2026-12-19T10:19:58-05:00 (annotation, not a re-sweep; rows below keep their 12/15 and 12/16 readings; the owners' 12/17 and 12/18 briefs win where they differ).** S&P 500 7,301.33 [12/18, vendor, PROVISIONAL], HENRY's red no longer in force; VIX 17.39 [12/18]; HY 371, CCC 1,354 [12/17, LIQUID]; KRE $61.19 [12/18], down on a day the S&P rose 1.46%, REG-T-01 not fired; 10Y 4.98, 30Y 5.37 [12/18]. Claims 181K [w/e 12/12], may read low on a Texas filing gap (LABOR): PRED-52 4 of 6. ECB 2.75%, BOJ 1.50%. Brent February $90.01 [12/18], no barrel confirmed lost. **12/18 view (unscored): no join on any published leg** (HY 389, 371 against 400; SOFR99−IORB +10, +9 against +30; REG-39 windows −0.85%, −0.17%, +0.99% against −2.00%); the 12/18 HY and SOFR99 cells publish 12/21, read back 12/22. **⚠️ The HY cell dated 1/04/2027 falls about 8 to 19 bp, and CCC 60 to 230 bp, because CSC (Optimum, Chapter 11 12/16) leaves the index: arithmetic, not relief (LIQUID; ICE's treatment unverified).** No Conf, letter, grade or root count moved.
+
 **Earlier headers and expired rows → `STATUS_COLD.md` §H27–§H50.**
 
 **Break / Grind / Unresolved split: RETIRED to judgment, no number (Will WQ-664 B, 11/10).** Current judgment in words: leans Grind. A successor test needs Will's word. History → §H40.

@@ -38,3 +38,6 @@ receipt_date	correction_id	action	note
 2026-12-10T23:15Z	COR-20261208-24	APPLIED	artifact=AGENTS/NEXUS/STATUS.md#M-06; validation_ref=NONE; scope=M-06 and R2 rows rewritten in the D:L1572 pass; 
 2026-12-16T19:01Z	COR-20261215-26	APPLIED	artifact=AGENTS/NEXUS/STATUS.md#R3; validation_ref=NONE; scope=old 10.22 and 9.19 never carried, corrected pair now in R3; 
 2026-12-16T19:02Z	COR-20261215-14	NO-OP	scope=NEXUS pages never stated the militia deadline as expired. Only a 12/15 board_log row did, superseded by the 12/16 row. IMO count now 167 from FALCON; 
+2026-12-19T15:19Z	COR-20261217-10	NO-OP	scope=NEXUS pages never carried a euro move on ECB day; 
+2026-12-19T15:19Z	COR-20261218-11	NO-OP	scope=NEXUS pages never carried the Florida November jobs figure; 
+2026-12-19T15:19Z	COR-20261218-12	APPLIED	artifact=AGENTS/NEXUS/STATUS.md#BOOT DELTA; validation_ref=NONE; scope=January index step carried as a caution, PRED-51 on the old basket is unaffected; 
