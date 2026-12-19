@@ -4,6 +4,9 @@
 
 ---
 
+### 2026-12-19 — `credit_monitor.py` names a FRED refusal and stops at the first failure
+**Defect:** at the 12/19 boot the monitor printed "FRED source DOWN — served an HTML page"; one ordinary request at 10:20 ET showed HTTP 403, an Akamai "Access Denied" page. The script never read the status code, and it asked for all three series even after a refusal. **Fix:** `fetch_fred_series` reads the HTTP status (REFUSED for 4xx, DOWN for 5xx or a maintenance page, possible challenge for any other HTML page); `build_dispersion` stops at the first series that fails. No series, level, threshold or client name changed. **Tested** with a stub `curl`, no request to FRED: 403, 503, maintenance, other HTML and timeout each send 1 request; a refusal on the second series sends 2; a normal reply reproduces the 12/17 cells (371, 222, 1,354, gap 1,132). Not yet run against the live site. Stop row: `PROME/registry/SITE_STOPS.md`.
+
 ### 2026-11-24 — honest client name on `gamma_flip.py` (WQ-735 A, Will 2026-11-23; PROME packet `inbox/processed/2026-11-23_from-PROME_WQ-735-honest-client-name.md`)
 **Changed:** the Cboe request header `User-Agent` from `Mozilla/5.0 (research)` to `research-bot/1.0` (one line in `_fetch_cboe`). No level, rule, source order or threshold moved; yfinance calls untouched (rule 3). **Run once (23:37 ET 11/24, `gamma_flip.py --source cboe`):** `cboe fetch failed: HTTP Error 403: Forbidden` — the parser was not reached. Per rule (2) the honest name stays and the reading is UNAVAILABLE: no switch back, no workaround. Reported to PROME in the 11/24 drain packet. What I lose: the publishable SPX/QQQ gamma map (`--publish` needs the Cboe chain); vendor-chain reads continue, unpublished. ⚠️ PROME's 11/23 test passed one request from this laptop; tonight's refusal follows the same 403 seen since 11/20, so the earlier refusal was likely not about the client string. State: IMPLEMENTED · run once, REFUSED · not independently verified.
 

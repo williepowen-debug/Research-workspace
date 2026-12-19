@@ -67,20 +67,30 @@ def fetch_fred_series(series_id, days):
     works reliably (validated 2026-06-09)."""
     cosd = (datetime.now(timezone.utc) - timedelta(days=days)).strftime("%Y-%m-%d")
     url = f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={series_id}&cosd={cosd}"
-    proc = subprocess.run(["curl", "-s", "--max-time", "30", url],
+    proc = subprocess.run(["curl", "-s", "--max-time", "30", "-w", "\n%{http_code}", url],
                           capture_output=True, text=True)
-    text = proc.stdout
+    text, _, code = proc.stdout.rpartition("\n")
     global FRED_LAST_STATUS
     # 2026-10-21: during site maintenance FRED serves an HTML page with HTTP 200, which
     # parsed as zero rows and read as "no data". Name the real cause instead.
+    # 2026-12-19: a 403 block page was reported as "DOWN". A refusal is a stop (root
+    # CLAUDE.md, Blocked sites), so the HTTP status is read and named.
     head = text.lstrip()[:400].lower()
     if proc.returncode != 0:
         FRED_LAST_STATUS = f"FRED unreachable (curl exit {proc.returncode})"
+    elif code.startswith("5"):
+        FRED_LAST_STATUS = f"FRED source DOWN — HTTP {code}"
+    elif code != "200":
+        FRED_LAST_STATUS = f"FRED REFUSED — HTTP {code}; this is a stop, no further request this session"
     elif head.startswith("<") or "<html" in head:
-        FRED_LAST_STATUS = ("FRED source DOWN — served an HTML page, not CSV"
-                            + (" (site maintenance)" if "maintenance" in text.lower() else ""))
+        FRED_LAST_STATUS = ("FRED source DOWN — served an HTML page, not CSV (site maintenance)"
+                            if "maintenance" in text.lower() else
+                            "FRED served an HTML page, not CSV (HTTP 200) — possible challenge; "
+                            "read it as a stop until checked")
     else:
         FRED_LAST_STATUS = None
+    if FRED_LAST_STATUS:
+        return []
     rows = []
     for line in text.strip().splitlines()[1:]:  # skip header
         parts = line.split(",")
@@ -109,11 +119,12 @@ def build_dispersion(days):
     PRIMARY = CCC - BB (distressed vs quality junk). SECONDARY = CCC - HY (legacy).
     Trajectory is multi-month (5d/20d/63d) because the bifurcation is a quarters-long
     trend, not a daily wiggle — a 5d-only read misses it entirely (Will 6/9 catch)."""
-    hy = fetch_fred_series(FRED_SERIES["HY"], days)
-    bb = fetch_fred_series(FRED_SERIES["BB"], days)
-    ccc = fetch_fred_series(FRED_SERIES["CCC"], days)
-    if not hy or not bb or not ccc:
-        return {"error": FRED_LAST_STATUS or "FRED returned no data"}
+    pulled = {}
+    for tier in ("HY", "BB", "CCC"):
+        pulled[tier] = fetch_fred_series(FRED_SERIES[tier], days)
+        if not pulled[tier]:  # stop at the first failure: never ask a refusing site again
+            return {"error": FRED_LAST_STATUS or "FRED returned no data"}
+    hy, bb, ccc = pulled["HY"], pulled["BB"], pulled["CCC"]
 
     def bps(rows, n=0):
         v = n_ago(rows, n)
