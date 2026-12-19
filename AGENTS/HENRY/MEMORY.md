@@ -89,5 +89,5 @@
 
 1. **Mon 12/21 about 12:20 ET:** FRED SP500, VIXCLS, HY for 12/18 (lifts the S&P PROVISIONAL); Nasdaq historical KRE and RSP.
 2. **Mon 12/21 close about 17:30 ET: KRE ex-dividend.** Unadjusted close under 60 on both routes fires (WALTER signal that evening), dividend or not. Report close, dividend, sum; sum of 60.00 or more = dividend-only. Also 10Y over 5.0, VIX under 17.
-3. One-driver count 4 of 15. PCE Wed 12/23. Cook removal report (no date) bears on HEN-66.
+3. One-driver count 4 of 15. PCE Wed 12/23. Cook removal report (no date) bears on HEN-66 (DISCRETIONARY 0.75 since 12/19, was 0.42; do not write "held" when the venues have moved 10 points: re-argue it).
 4. READS mode questions (PROME 12/09), six rows, unanswered. Dashboard republish (same URL; not run since 12/09). Nvidia 10-Q Other income line.
