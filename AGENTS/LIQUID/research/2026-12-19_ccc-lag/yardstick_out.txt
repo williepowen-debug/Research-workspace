@@ -1,0 +1,23 @@
+equity total return %: {'12-02->12-15': {'SPY': -6.81, 'RSP': -5.55, 'IWM': -6.98}, '12-03->12-17': {'SPY': -2.71, 'RSP': -3.35, 'IWM': -3.87}, '12-15->12-17': {'SPY': 4.44, 'RSP': 2.47, 'IWM': 3.25}}
+
+-- spreads, bp (negative gap = widened less than fitted)
+CCC   on SPY: R2 0.39 bp | 12-02->12-15 act +24.00 fit +84.49 gap -60.49 (as extreme same side 2%) | 12-03->12-17 act +4.00 fit +49.08 gap -45.08 (as extreme same side 7%) | 12-15->12-17 act -16.00 fit -34.87 gap +18.87 (as extreme same side 8%)
+CCC   on RSP: R2 0.36 bp | 12-02->12-15 act +24.00 fit +80.78 gap -56.78 (as extreme same side 2%) | 12-03->12-17 act +4.00 fit +58.27 gap -54.27 (as extreme same side 4%) | 12-15->12-17 act -16.00 fit -24.43 gap +8.43 (as extreme same side 22%)
+CCC   on IWM: R2 0.37 bp | 12-02->12-15 act +24.00 fit +71.30 gap -47.30 (as extreme same side 6%) | 12-03->12-17 act +4.00 fit +48.59 gap -44.59 (as extreme same side 8%) | 12-15->12-17 act -16.00 fit -22.84 gap +6.84 (as extreme same side 26%)
+B     on SPY: R2 0.53 bp | 12-02->12-15 act +56.00 fit +59.26 gap -3.26 (as extreme same side 42%) | 12-03->12-17 act +35.00 fit +30.35 gap +4.65 (as extreme same side 32%) | 12-15->12-17 act -21.00 fit -29.01 gap +8.01 (as extreme same side 12%)
+B     on RSP: R2 0.49 bp | 12-02->12-15 act +56.00 fit +57.33 gap -1.33 (as extreme same side 49%) | 12-03->12-17 act +35.00 fit +37.78 gap -2.78 (as extreme same side 45%) | 12-15->12-17 act -21.00 fit -21.21 gap +0.21 (as extreme same side 47%)
+B     on IWM: R2 0.51 bp | 12-02->12-15 act +56.00 fit +50.35 gap +5.65 (as extreme same side 34%) | 12-03->12-17 act +35.00 fit +30.97 gap +4.03 (as extreme same side 39%) | 12-15->12-17 act -21.00 fit -19.72 gap -1.28 (as extreme same side 46%)
+BB    on SPY: R2 0.54 bp | 12-02->12-15 act +37.00 fit +44.30 gap -7.30 (as extreme same side 24%) | 12-03->12-17 act +18.00 fit +22.01 gap -4.01 (as extreme same side 38%) | 12-15->12-17 act -19.00 fit -22.51 gap +3.51 (as extreme same side 23%)
+BB    on RSP: R2 0.52 bp | 12-02->12-15 act +37.00 fit +43.93 gap -6.93 (as extreme same side 22%) | 12-03->12-17 act +18.00 fit +28.12 gap -10.12 (as extreme same side 14%) | 12-15->12-17 act -19.00 fit -17.16 gap -1.84 (as extreme same side 37%)
+BB    on IWM: R2 0.53 bp | 12-02->12-15 act +37.00 fit +38.58 gap -1.58 (as extreme same side 45%) | 12-03->12-17 act +18.00 fit +22.88 gap -4.88 (as extreme same side 31%) | 12-15->12-17 act -19.00 fit -16.06 gap -2.94 (as extreme same side 30%)
+
+-- traded funds, total return % (positive gap = fell less than fitted)
+XCCC  on SPY: R2 0.58 % | 12-02->12-15 act -0.33 fit -2.12 gap +1.79 (as extreme same side 3%) | 12-03->12-17 act +0.07 fit -0.94 gap +1.01 (as extreme same side 11%) | 12-15->12-17 act +0.29 fit +1.16 gap -0.87 (as extreme same side 2%)
+XCCC  on RSP: R2 0.55 % | 12-02->12-15 act -0.33 fit -2.02 gap +1.69 (as extreme same side 3%) | 12-03->12-17 act +0.07 fit -1.34 gap +1.41 (as extreme same side 5%) | 12-15->12-17 act +0.29 fit +0.73 gap -0.44 (as extreme same side 12%)
+XCCC  on IWM: R2 0.49 % | 12-02->12-15 act -0.33 fit -1.48 gap +1.15 (as extreme same side 8%) | 12-03->12-17 act +0.07 fit -0.89 gap +0.96 (as extreme same side 13%) | 12-15->12-17 act +0.29 fit +0.56 gap -0.27 (as extreme same side 21%)
+XB    on SPY: R2 0.61 % | 12-02->12-15 act -0.67 fit -0.96 gap +0.29 (as extreme same side 23%) | 12-03->12-17 act -0.43 fit -0.26 gap -0.16 (as extreme same side 32%) | 12-15->12-17 act +0.28 fit +0.70 gap -0.41 (as extreme same side 4%)
+XB    on RSP: R2 0.56 % | 12-02->12-15 act -0.67 fit -0.93 gap +0.25 (as extreme same side 26%) | 12-03->12-17 act -0.43 fit -0.54 gap +0.12 (as extreme same side 40%) | 12-15->12-17 act +0.28 fit +0.41 gap -0.13 (as extreme same side 29%)
+XB    on IWM: R2 0.53 % | 12-02->12-15 act -0.67 fit -0.64 gap -0.03 (as extreme same side 44%) | 12-03->12-17 act -0.43 fit -0.31 gap -0.11 (as extreme same side 37%) | 12-15->12-17 act +0.28 fit +0.31 gap -0.03 (as extreme same side 44%)
+XBB   on SPY: R2 0.56 % | 12-02->12-15 act -0.32 fit -0.58 gap +0.26 (as extreme same side 24%) | 12-03->12-17 act -0.16 fit -0.12 gap -0.04 (as extreme same side 43%) | 12-15->12-17 act +0.24 fit +0.46 gap -0.22 (as extreme same side 12%)
+XBB   on RSP: R2 0.52 % | 12-02->12-15 act -0.32 fit -0.56 gap +0.24 (as extreme same side 24%) | 12-03->12-17 act -0.16 fit -0.36 gap +0.21 (as extreme same side 28%) | 12-15->12-17 act +0.24 fit +0.22 gap +0.01 (as extreme same side 47%)
+XBB   on IWM: R2 0.49 % | 12-02->12-15 act -0.32 fit -0.31 gap -0.01 (as extreme same side 48%) | 12-03->12-17 act -0.16 fit -0.15 gap -0.00 (as extreme same side 49%) | 12-15->12-17 act +0.24 fit +0.14 gap +0.09 (as extreme same side 32%)
