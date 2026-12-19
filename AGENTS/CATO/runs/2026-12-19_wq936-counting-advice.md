@@ -2,7 +2,7 @@
 
 ## Disposition
 
-Advice only, requested by Will on December 19. WQ-936's consecutive-week direction is now carried into draft WQ-945 per PROME. Current recommendation: WQ-945 C, using B's WARN treatment, with the bounded amendments below. Earlier NEON follow-up corrects the pre-commitment account and supersedes open-ended pending treatment. No CATO ruling recorded, owner files changed, packet sent or implementation authorized. Await Will's response; no automatic follow-up.
+**December 19 closeout: advice delivered; no CATO assignment remains.** Will approved WQ-945 B with bounded edits, per PROME's supplied receipt (117bdc8dab); WQ-936 remains closed as direction carried into 945. LABOR installs Thursday December 24, then PROME checks the installed wording and reports the resulting count. Approved, not yet installed at the latest supplied update. CATO did not independently verify that ruling or implementation. No new card unless a substantive unresolved choice appears. Earlier C recommendation is superseded by conditional B approval; no repeat review authorized.
 
 ## Evidence and limits
 
@@ -54,3 +54,7 @@ Additional explicit choice before installation: the outage method is a conservat
 Stopping point: one corrected rule covering these points, with no new tracker or threshold study. WQ-945 remains Will's decision. Conditional January 28 timing is owner-reported under the stated exclusions and release sequence, not an independently confirmed calendar claim.
 
 Delivery checks: the same four readable weekday inputs produced the same nine previously assessed DOCKET advisories and no finding here. Orphan check again identified only the five unrelated edits. No staged paths before the report-only commit; no startup, ledger, memory or authoritative figure changes. Prior conditional-check disposition applies.
+
+## Final approval scope, as reported December 19
+
+B leaves WARN vector 1 under WQ-764 A, with its monthly alarm retained as evidence for return of the national claim, not a new score rule. Delayed revisions postpone grading without skipping observation weeks. Revisions breaking a fired run preserve historical firing but require reassessment of current claim/scores and notice to Will/TERRY. The outage calculation is a conservative screen with exact formulas; the four-week average adjusts only affected weeks. Estimated states means DOL/state-supplied weekly estimates, not LABOR estimating historical shares; estimation alone grants no exemption. No new tracker or broader study. Installation plus PROME's artifact check/resulting count closes the remaining owner action. Unrelated open WQs are not CATO assignments.

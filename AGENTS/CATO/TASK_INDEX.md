@@ -2,6 +2,27 @@
 
 Read only entries relevant to Will's current assignment. This is historical evidence and retained authority, not an automatic task queue. Moved from CONTINUITY.md on October 1, 2026; pre-move record at `c8a8fb86a969688c4b8e9ee25b130770d40be0c2`. Current resume point: [CONTINUITY.md](CONTINUITY.md). Dates and owner states below are last-checked observations, not fresh verification. Moving a record neither closes a finding nor revokes its approval.
 
+## December 19 — decision advice delivered
+
+Will's supplied PROME receipts: WQ-930 A with guardrails and WQ-944 C installed and verified by PROME; WQ-945 B with edits approved, LABOR installs December 24 and PROME checks the artifact and count. No CATO installation audit or further assignment. Reports preserve corrections, earlier advice and verification limits: [930](runs/2026-12-19_wq930-financial-infrastructure.md), [944](runs/2026-12-19_wq944-year-end-advice.md), [936/945](runs/2026-12-19_wq936-counting-advice.md). Closeout as reported: f5399bdabb. WQ-936 stays closed; no new card unless a substantive unresolved implementation choice arises. Other open WQs stay with Will/PROME; no automatic CATO task. Existing forecast hold and bounded approvals survive.
+
+### Prior startup carry — dated December 16–17, not refreshed December 19
+
+**December 17 session closed — orient and await Will.** No CATO assignment remains. TERRY search review delivered; leave WQ-939 closed as reported by PROME/NEON. CATO independently confirmed the original mixed-basis screen defect, but did not rerun the final repair or verify the later closeout commits. No further wording edit, audit or monitoring task. [Findings, final disposition and verification limits](runs/2026-12-17_terry-search-review.md). Will uses NEON for occasional read-only challenges; evaluate replies he brings without automatic launch or implementation authority.
+
+**Earlier owner obligations below are December 16 carry, not refreshed current status.** The supplied December 17 thread reports PROME's process comparison delivered and OTTO's third read completed with manual-source-check limits; details and attribution are in the review above. Consult current owner records only when Will brings the topic back.
+
+**WQ-934 is ruled A with Will’s four refinements. Implementation is pending.** NEON reviewed the original proposal. Start any follow-up with [Will’s ruling and the owner drafts](TASK_INDEX.md#december-16--bank-event-ruling). PROME owns reconciliation, LIQUID’s December 18 confirmation and showing Will the wording before the desks encode it. At this closeout Huntington still counts as an event and KREW’s ordinary KRE odds remain suspended. WQ-921 B dropped both KRE orders. No order revived. Placement and fills remain unverified.
+
+**Other open matters.** Disney WQ-928 remains with Will. TERRY should resolve DIS-5 on dividend timing before reusing its estimates. The December 17 thread supersedes the pending comparison/third-read status; remaining OTTO work stays with OTTO. [December 16 owner updates and earlier approvals](TASK_INDEX.md#december-16--owner-updates-and-earlier-approvals) preserve the trade limits, review evidence and handoffs. These dates do not trigger CATO work.
+
+**NEON launcher current on the laptop, December 16:** shortcuts and repository
+files match; Antigravity 1.5.32, Google sign-in, Gemini 4 Neon High availability
+and new/resume launch preflights verified. Will reports setup complete. Live NEON
+boot remains untested by CATO; use New conversation at next ordinary use. No CATO
+action remains. [Evidence and limits](runs/2026-10-26_2115_agent-launcher.md#december-16--laptop-launcher-and-neon-readiness-verified).
+
+
 ## December 16 — Neon outside reviews
 
 Will wants to keep using Neon in a separate window for occasional read-only challenges and bringing its findings to CATO for a second opinion. Will selects the question. No standing launch, routing or implementation authority. For the Flagstar discussion, distinguish [TERRY considering the name on September 11](../TERRY/archive/STATUS_ARCHIVE_2026-09-14b.md#L31) and [receiving the September 29 warning](../TERRY/inbox/processed/2026-09-29_from-REGINALD_WILL-ASK-card-for-adding-KRE-puts-regional-selloff-sized.md#L49) from a request to price a separate Flagstar idea. The October 12 quotes for shorter expirations remain unknown.

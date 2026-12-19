@@ -2,7 +2,7 @@
 
 ## Disposition
 
-Recommend C, the holiday issuance exception only. Advice, not a ruling or installation. No owner files changed, messages sent, trades proposed or new research task commissioned. Await Will; no automatic follow-up. BOND implements only on Will's ruling, PROME verifies the installed row and count. Nothing requires another decision card unless a substantive ambiguity emerges.
+**December 19 closeout: WQ-944 C ruled, installed and verified by PROME, as reported in Will's supplied closeout (f5399bdabb).** CATO advice delivered; no independent installation rerun and no demonstrated benefit claimed. No CATO action remains. BOND's usual issuance source remains unposted per PROME; the separate CreditFlow $5.57 billion observation below remains for BOND's ordinary reconciliation, not a silently substituted grade. No new tracker, study, trade or automatic CATO review.
 
 ## Scope and evidence
 
