@@ -85,7 +85,7 @@ Labels: PRIMARY = issuer, regulator or filing text read here · SECONDARY = pres
 | Sammons companies | Nothing dated found | UNKNOWN |
 | Network total | About $43B of Walter-linked debt across insurers (Wall Street Journal, relayed); $32.0B of shared private paper, $6.3B at both Delaware Life and EquiTrust (one analyst) | Unverified |
 
-**Base case, next weeks to mid-2027: a slow squeeze, not a run.** New sales stay weak, surrenders outrun inflows, Home Loan Bank room is nearly used, and the rating is decided by whether the owner can fund the swaps. Why: the agencies now share one complaint, and the cure depends on a cash-short owner. **Alternative:** a settlement plus the approved purchase agreement cuts the share fast and the watches lift late in 2027. **What would change my mind:** a share at or below 27% for 12/31; Truist or Fifth Third returning; or, the other way, Delaware supervision, a disclosed collateral call, or a cut to B+.
+**Base case, next weeks to mid-2027: a slow squeeze, not a run.** New sales stay weak, surrenders stay high and close on inflows (Q3: $1,137.9M against $1,557.7M, so inflows still led), Home Loan Bank room is nearly used, and the rating is decided by whether the owner can fund the swaps. Why: the agencies now share one complaint, and the cure depends on a cash-short owner. **Alternative:** a settlement plus the approved purchase agreement cuts the share fast and the watches lift late in 2027. **What would change my mind:** a share at or below 27% for 12/31; Truist or Fifth Third returning; or, the other way, Delaware supervision, a disclosed collateral call, or a cut to B+.
 
 | View | Odds | Status |
 |---|---:|---|
