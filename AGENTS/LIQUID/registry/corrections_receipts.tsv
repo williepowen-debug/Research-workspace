@@ -107,3 +107,4 @@ receipt_date	correction_id	action	note
 2026-12-18T21:06Z	COR-20261217-10	NO-OP	scope=No LIQUID file outside the inbox carried the wrong euro direction on ECB day (grep 2026-12-18 16:05 ET), and the 12/18 note uses the corrected rise; 
 2026-12-19T15:20Z	COR-20261218-12	APPLIED	artifact=AGENTS/LIQUID/workbook/KB.tsv#KB-LIQ-187; validation_ref=NONE; 
 2026-12-19T15:20Z	COR-20261218-11	NO-OP	scope=LIQUID carries no Florida jobs figure, LABOR owns it; 
+2026-12-19T21:34Z	COR-20261219-05	NO-OP	scope=LIQUID carried no insurer rating sales-floor claim, SHADE owns it; 

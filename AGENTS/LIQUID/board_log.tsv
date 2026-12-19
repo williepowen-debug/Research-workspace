@@ -1124,3 +1124,7 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-19T10:20:13-0500	SIG-W-20261218-011	info-only	INBOX_WALTER	Florida November jobs +4,600, not +5,200 (correction COR-20261218-11). LABOR owns. LIQUID carries no Florida jobs figure.
 2026-12-19T10:20:13-0500	SIG-W-20261218-012	acted	INBOX_WALTER	WALTER routing of my own 12/18 correction (COR-20261218-12): HY -8 to -19 bp, CCC -60 to -230 bp on the 1/04/2027 cell. Already applied 12/18: STATUS s1, KB-LIQ-187 supersedes KB-LIQ-183 exit figures, both older notes bannered.
 2026-12-19T10:20:13-0500	SIG-W-20261218-014	noted	INBOX_WALTER	White House report on removing Fed Governor Cook coming soon; no decision, no date. HENRY owns. No funding or credit effect measured here; no market reaction tested.
+2026-12-19T16:34:49-0500	SIG-W-20261219-001	info-only	INBOX_WALTER	AM Best cuts the Group 1001 insurers to B++. SHADE owns. One borrower network, no realized loss or run shown; no LIQUID funding or credit line reads it. Read with its correction -005.
+2026-12-19T16:34:49-0500	SIG-W-20261219-004	noted	INBOX_WALTER	Row 14 only: SpaceX $32B of new debt, title only, deal date and terms not checked. Logged KB-LIQ-189 as an unverified supply item.
+2026-12-19T16:34:49-0500	SIG-W-20261219-005	info-only	INBOX_WALTER	Correction of -001 (COR-20261219-05): A- sales floor not established as general. SHADE owns. LIQUID carried no such claim.
+2026-12-19T16:34:49-0500	SIG-W-20261219-006	info-only	INBOX_WALTER	Fitch cuts EquiTrust to BBB+ (reported). SHADE owns. Not sector-wide, no realized loss shown.
