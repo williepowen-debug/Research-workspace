@@ -2,7 +2,7 @@
 
 ## Disposition
 
-Advice only, requested by Will on December 19. Recommend A's consecutive-week structure, with explicit treatment of uncertain weeks and a separate decision on removing WARN. No ruling recorded, owner files changed, packet sent or implementation authorized. Await Will's response; no automatic follow-up.
+Advice only, requested by Will on December 19. Recommend A's consecutive-week structure, with explicit treatment of uncertain weeks and a separate decision on removing WARN. The NEON follow-up below corrects the pre-commitment account and supersedes open-ended pending treatment. No ruling recorded, owner files changed, packet sent or implementation authorized. Await Will's response; no automatic follow-up.
 
 ## Evidence and limits
 
@@ -25,3 +25,15 @@ Will chooses the rule. LABOR supplies the operational clean-week/revision wordin
 ## Checks
 
 Weekday check covered readable `PROME/DOCKET.tsv`, `PROME/GATES.tsv`, `PROME/WILL_QUEUE.md` and this report. Nine advisories were in DOCKET only (lines 1228, 1448, 1558, 1666, 1733, 1752); inspected context concerns December 2026 or January 2027 rather than the checker's inferred year. No report finding. Orphan advisory identified only the unrelated DAEDALUS, ORACLE and reviews edits noted above; no CATO-authored external path. No startup file, ledger, memory or authoritative figure changed. Consumer, ledger, memory and read-cap checks therefore not triggered. Continuity's await-Will disposition remains applicable; this report preserves the advice without adding an automatic task.
+
+## December 19 — NEON response and correction
+
+Will supplied NEON's deeper review. CATO directly read the December 17 pre-print caveat section 3: band grading was committed, but eligibility for Kill B explicitly was not decided. My earlier reply failed to distinguish these. Will would not overturn a pre-commitment by excluding that week. Historical Git reconstruction, cross-desk exposure, the WQ-833 account and economic facts in NEON's response remain attributed to NEON; no independent rerun here. A targeted search for WQ-833 in the current queue returned no matching row and establishes nothing about its historical ruling.
+
+Accept the need for a bounded clean-week disposition; withdraw open-ended pending as the recommended operational treatment. NEON overstates one consequence: an old unresolved week cannot prevent a later run of five clean consecutive weeks. Persistent quality exclusions can nonetheless make the test unusable. Specify treatment of an excluded week (a break in a consecutive-calendar-week run, not a gap silently skipped). Revisions can resolve an observation; they do not inherently recover unfiled claims.
+
+Distinguish a trailing-week revision check from waiting for the fifth week's revision: the latter adds a release before confirmation and changes earliest firing dates. Also distinguish revisions invalidating the original five-week run from genuinely new deterioration after a valid trigger. The latter does not make the original grade false or necessarily revive every former thesis component. LABOR should name the affected claims/vectors and their existing return conditions before proposing a new re-arm mechanism.
+
+WARN T-07's monthly affected-worker count is not equivalent to the old active-notice count. Reusing it avoids new collection, but is a new rule requiring justification and Will's approval. Not firing a high-layoff alarm does not by itself establish an all-clear. Prefer resolving Kill B's exact consequence before selecting a substitute. Retain A for persistence; ask for one short operational rule covering scope, clean weeks, revision timing and later contrary evidence. This is advice, not an owner assignment or approval.
+
+Follow-up checks: same four weekday inputs readable; same nine previously examined DOCKET advisories, none in this report. Orphan advisory again showed only the five unrelated paths; staged index empty before exact-file commit. No new conditional checks triggered.
