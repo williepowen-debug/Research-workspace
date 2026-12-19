@@ -90,3 +90,10 @@ WTI settles above $115 by 12/31 (Kalshi max, context)	market	KXWTIMAX-26DEC31-T1
 # ★ RE-PINNED 2026-09-24 19:1xZ — WQ-190 leg ② (Will 2026-09-07, 'Kalshi KXIRANCRUDE as a NON-DIFFERENCED context column'), ruled but never encoded until now; carried into v5 under WQ-260. The 9/04 'no successor' line above is OVERTAKEN: the series re-listed monthly (KXIRANCRUDE-26SEP10 = August production, finalized: >1.8 YES, >2.0 YES, >2.2 NO => August in (2.0, 2.2] mbpd). Pinned: SEPTEMBER production (KXIRANCRUDE-26OCT13, closes 2026-10-13), >2.0 rung. ⚠️ THIN: at pin, bid 0.47 / ask 0.56, OI 0.00, last none => the logged yes_prob is the BOOK MID, not a trade. CONTEXT ONLY — never differenced against either spread leg (different axis: barrels, not price). Roll monthly with the series.
 # RETIRED 2026-10-15: KXIRANCRUDE-26OCT13 finalized 10/13 — RESULT NO, expiration_value 1.957M bpd (OPEC MOMR secondary sources, Sept 2026; settled 2026-10-13T13:33Z; OI 226, thin; verified at the API 10/15 12:4xZ). August was in (2.0, 2.2]. Series KXIRANCRUDE has 0 OPEN events (public /events?series_ticker, 10/15). Spread-tool context column prints 'none logged' until a successor lists. Re-check monthly.
 # Iran crude production Sep >2.0mbpd [v5 context col]	market	KXIRANCRUDE-26OCT13-T2.0	T2	BRENT,FALCON,HAWK
+# ROLLED 2026-12-19 — December U3 (prints 2027-01-08; November printed 4.0). Entry 12/19 21:35Z: >3.9 70 (OI 1.2K) · >4.0 43 (OI 212, book 36/45, thin) · >4.1 4 (OI 4.8K).
+December U3 unemployment >3.9%	market	KXU3-26DEC-T3.9	T1	LABOR,HENRY
+December U3 unemployment >4.0%	market	KXU3-26DEC-T4.0	T1	LABOR,HENRY
+December U3 unemployment >4.1%	market	KXU3-26DEC-T4.1	T1	LABOR,HENRY
+# NEW PIN 2026-12-19 (WQ-305 quarterly re-check, KB-ORC-241/242) — SOFR on the last business day of 2026 above 4.25%, the top of the target range. Small market (OI 5.1K contracts).
+SOFR above 4.25% at year-end 2026	market	KXCREDITC-27JAN05-T4.25	T2	LIQUID
+# WQ-305 re-check 2026-12-19: still zero open events on KXCREDEFMAX, KXCREDEF, KXCCCHGOFF, KXFEDFACILITY, KXMORTGAGEDEF, KXCREDITCDEF. Next 2027-03-15.

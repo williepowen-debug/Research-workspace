@@ -32,10 +32,10 @@ check("A2 opposite-sign pair prints", len(v07) == 2 and any("+30.0pp" in l and "
 out = run([("2026-12-01T14:00Z","y",0.50),("2026-12-01T18:00Z","y",0.78),("2026-12-01T20:00Z","y",0.75),("2026-12-02T08:00Z","y",0.56),("2026-12-02T20:00Z","y",0.80)], dt.date(2026,12,1))
 neg = [l for l in out if l.startswith("VX-ORC-07") and l.split()[4].startswith("-")]
 check("same-sign collapse", len(neg) == 1 and "-22.0pp" in neg[0])
-# A3: 2027 date -> CANNOT-EVALUATE, no read line; slug matches VX-ORC-06 read band
+# A3: 2028 date (no calendar; 2027 was added 2026-12-19) -> CANNOT-EVALUATE, no read line; slug matches VX-ORC-06 read band
 s6 = "ai-industry-downturn-by-december-31-2026-857"
-out = run([("2027-01-04T15:15Z", s6, 0.45), ("2026-12-01T15:15Z", s6, 0.45)], dt.date(2026,11,30))
-check("A3 calendar", any(l.startswith("CANNOT-EVALUATE  2027-01-04") for l in out) and not any("2027-01-04 read" in l for l in out) and any("2026-12-01 read 45.00" in l for l in out))
+out = run([("2028-01-04T15:15Z", s6, 0.45), ("2026-12-01T15:15Z", s6, 0.45)], dt.date(2026,11,30))
+check("A3 calendar", any(l.startswith("CANNOT-EVALUATE  2028-01-04") for l in out) and not any("2028-01-04 read" in l for l in out) and any("2026-12-01 read 45.00" in l for l in out))
 # T2 (reader): Fri 40 -> Mon 65, no weekend rows -> UNKNOWN span, no touch
 out = run([("2026-12-04T15:15Z","x",0.40),("2026-12-07T15:15Z","x",0.65)], dt.date(2026,12,4))
 check("T2 weekend gap UNKNOWN", any(l.startswith("UNKNOWN  VX-ORC-07  12-04T15:15Z -> 12-07T15:15Z  1 pin") and "+25.0pp" in l for l in out) and not any(l.startswith("VX-ORC-07") for l in out))
@@ -82,10 +82,25 @@ check("nan volume inside a market pair: tagged volume blank", any(l.startswith("
 out = run([("2026-12-01T15:15Z","x",0.55),("2026-12-01T20:00Z","x","nan"),("2026-12-02T15:15Z","x",0.30)], dt.date(2026,12,1))
 check("nan yes_prob row skipped; real pair still prints", any(l.startswith("VX-ORC-07") and "-25.0pp" in l for l in out) and not any("nan" in l.lower() for l in out))
 # Residue (DAEDALUS): CANNOT-EVALUATE is not counted as a touch in the summary
-run([("2027-01-04T15:15Z", s6, 0.10)], dt.date(2026,12,1))
+run([("2028-01-04T15:15Z", s6, 0.10)], dt.date(2026,12,1))
 buf = io.StringIO()
 with contextlib.redirect_stdout(buf):
     rc.bands_main(["--since", "2026-12-01"])
 txt = buf.getvalue()
 check("residue: CANNOT not a touch", "BAND-SCAN 0 touches" in txt and "1 CANNOT-EVALUATE" in txt and "NOT clean" in txt)
+# Float residue (2026-12-19): the bands are strict, so an exact 10.0 move is no touch and 10.1 is one.
+pair = lambda a, b: [l for l in run([("2026-12-01T15:15Z","z",a),("2026-12-02T15:15Z","z",b)], dt.date(2026,12,1)) if l.startswith("VX-ORC-07")]
+check("exact 10.0 is not a touch, 10.1 is", pair(0.56, 0.46) == [] and len(pair(0.561, 0.46)) == 1)
+# A RETIRED row keeps its last Updated forever, so it must not hold the scan window open (2026-12-19).
+rc.VX = os.path.join(TMP, "vx.tsv")
+with open(rc.VX, "w") as f:
+    f.write("ID\tCurrent\tUpdated\nVX-ORC-12\tRETIRED 2026-12-09 - x\t2026-12-09T19:14Z\nVX-ORC-07\tlive\t2026-12-19T21:40Z\n")
+check("retired row does not set the window", rc.last_graded_date() == dt.date(2026,12,19))
+# 2027 calendar (2026-12-19): an ordinary day is read; New Year's Day and an observed holiday are not.
+out = run([(f"{d}T15:15Z", s6, 0.45) for d in ("2027-01-01", "2027-01-04", "2027-06-18", "2027-07-05", "2027-12-24")], dt.date(2026,12,1))
+check("2027 calendar", [l.split()[1] for l in out if l.startswith("VX-ORC-06")] == ["2027-01-04"] and not any("CANNOT" in l for l in out))
+# CATO RC14-5: every receipt of a day prints (12/14 had OK on one box and FAIL on the other).
+R = lambda st, h: {"status": st, "host": h}
+check("all attempts print", rc.attempts_text([R("OK","A"), R("FAIL","B")]) == "routine OK on A · FAIL on B")
+check("one attempt, none", rc.attempts_text([R("OK","A")]) == "routine OK on A" and rc.attempts_text(None) == "live session (no routine row)")
 print("ALL PASS" if ok else "FAIL"); sys.exit(0 if ok else 1)

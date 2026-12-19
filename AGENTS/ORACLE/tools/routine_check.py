@@ -26,6 +26,14 @@ def et_date(stamp):
     return t.astimezone(ET).date()
 
 
+def attempts_text(rows):
+    """Every routine receipt of the day, in file order. READ / NOT READ beside it says whether data exist, so a
+    FAIL next to READ is a failed attempt on a day that was read (12/14: two boxes and a live session)."""
+    if not rows:
+        return "live session (no routine row)"
+    return "routine " + " · ".join(f"{r['status']} on {r['host']}" for r in rows)
+
+
 def main():
     if not os.path.exists(ODDS):
         print("ROUTINE-CHECK CANNOT-EVALUATE: no ODDS_LOG"); return 2
@@ -38,20 +46,19 @@ def main():
     if os.path.exists(RUNS):
         with open(RUNS, newline="") as fh:
             for r in csv.DictReader(fh, delimiter="\t"):
-                runs[dt.date.fromisoformat(r["et_date"])] = r
+                runs.setdefault(dt.date.fromisoformat(r["et_date"]), []).append(r)
     today = dt.datetime.now(ET).date()
     day, missed = INSTALLED, []
     print(f"ORACLE routine ran-check — today {today} ET, this box {socket.gethostname()}")
     while day <= today:
         if day.weekday() < 5:
-            r = runs.get(day)
-            src = f"routine {r['status']} on {r['host']}" if r else "live session (no routine row)"
+            src = attempts_text(runs.get(day))
             if day in read_days:
                 print(f"  {day} {day:%a}  READ      {src}")
             elif day == today:
                 print(f"  {day} {day:%a}  PENDING   no read yet today")
             else:
-                print(f"  {day} {day:%a}  NOT READ  routine did not run and no session pulled")
+                print(f"  {day} {day:%a}  NOT READ  {src if day in runs else 'routine did not run and no session pulled'}")
                 missed.append(day)
         day += dt.timedelta(days=1)
     if missed:
@@ -90,6 +97,9 @@ VX = os.path.join(WB, "VX.tsv")
 LIQ_MIN = 5000.0
 NYSE_CLOSED = {dt.date(2026, m, d) for m, d in
                [(1, 1), (1, 19), (2, 16), (4, 3), (5, 25), (6, 19), (7, 3), (9, 7), (11, 26), (12, 25)]}
+# 2027: weekend holidays move to the Friday before (6/19 -> 6/18, 12/25 -> 12/24) or the Monday after (7/4 -> 7/5).
+NYSE_CLOSED |= {dt.date(2027, m, d) for m, d in
+                [(1, 1), (1, 18), (2, 15), (3, 26), (5, 31), (6, 18), (7, 5), (9, 6), (11, 25), (12, 24)]}
 NYSE_YEARS = {d.year for d in NYSE_CLOSED}
 PERIMETER = ("scope: ODDS_LOG.tsv rows only; CLOB pairs and any other evidence are OUTSIDE this scan, "
              "and VX-ORC-07 Watch (>5) is not scanned, so read the VX-ORC-07 row itself before calling a state clean")
@@ -130,7 +140,7 @@ def last_graded_date():
     dates = []
     with open(VX, newline="") as fh:
         for r in csv.DictReader(fh, delimiter="\t"):
-            if r["ID"] in GRADED_ROWS:
+            if r["ID"] in GRADED_ROWS and not r["Current"].startswith("RETIRED"):  # a retired row is never bumped again
                 dates.append(updated_et_date(r["Updated"]))
     return min(dates) if dates else None
 
@@ -220,7 +230,7 @@ def band_scan(since):
             for j in range(i + 1, len(L)):
                 if L[j][0] - L[i][0] > dt.timedelta(hours=48):
                     break
-                mv = L[j][1] - L[i][1]
+                mv = round(L[j][1] - L[i][1], 6)  # 56.0 -> 46.0 is exactly 10.0, not > 10 (float residue, 2026-12-19)
                 if abs(mv) > 10.0 and L[j][0] >= start:
                     cands.append((abs(mv), L[i], L[j], mv))
         kept = []
@@ -248,7 +258,7 @@ def bands_main(argv):
     if since is None:
         print("BAND-SCAN CANNOT-EVALUATE: no --since and no VX.tsv Updated dates"); return
     lines = band_scan(since)
-    print(f"\nORACLE band-touch scan (read-only) — since {since} ET (oldest Updated on "
+    print(f"\nORACLE band-touch scan (read-only) — since {since} ET (oldest Updated on the live rows of "
           f"{', '.join(GRADED_ROWS)}, read as ET dates{'; --since given' if '--since' in argv else ''})")
     for _, _, line in lines:
         print("  " + line)

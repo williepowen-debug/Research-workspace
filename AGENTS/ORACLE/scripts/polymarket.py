@@ -16,11 +16,13 @@ Design notes:
   - `pull --log` appends a timestamped row per market to workbook/ODDS_LOG.tsv (the
     machine-readable time series). KB.tsv stays the 13-col knowledge base for claims.
 """
-import sys, os, json, argparse, datetime, re
+import sys, os, json, argparse, datetime, re, time
 import requests
 
 GAMMA = "https://gamma-api.polymarket.com"
-CLOB = "https://clob.polymarket.com"
+DATA_API = "https://data-api.polymarket.com"
+HISTORY_WINDOW_DAYS = 14   # the API refuses a span over 15 days
+HISTORY_DAYS = 98          # 7 windows; covers the 90-day delta
 HERE = os.path.dirname(os.path.abspath(__file__))
 ORACLE_DIR = os.path.dirname(HERE)                      # AGENTS/ORACLE
 WATCHLIST = os.path.join(ORACLE_DIR, "watchlist.tsv")
@@ -235,31 +237,59 @@ def cmd_event(args):
         print(f"   {_pct(m['yes'])}  Δ7d {_delta(m['d7'])}  {q:60} vol {_money(m['volume']):>7} liq {_money(m['liquidity']):>7}  slug={m['slug']}")
 
 
-def clob_history(token, fidelity=1440):
-    """Daily YES-price series for a CLOB token. Returns [(date, prob), ...] oldest-first."""
+def _history_window(token, start, end, tries=4):
+    """One prices-history window. A 4xx other than 429 raises at once (410 = retired, 400 = bad span)."""
+    for i in range(tries):
+        r = requests.get(DATA_API + "/v2/prices-history",
+                         params={"tokenId": token, "start": start, "end": end, "fidelity": 60}, timeout=25)
+        if (r.status_code == 429 or r.status_code >= 500) and i < tries - 1:
+            time.sleep(2 * (i + 1))
+            continue
+        r.raise_for_status()
+        return r.json()["data"]
+
+
+def clob_history(token, now=None, fetch=_history_window, pause=0.15):
+    """Daily YES-price series, oldest-first: [(UTC date, price), ...] over HISTORY_DAYS. The price is the day's
+    FIRST (00:00Z), the convention of every older HISTORY.tsv row (9 of 9 checked 2026-12-19); only the final
+    date carries the latest price, so the last row is "now" and the next run replaces it.
+
+    The old CLOB host's interval=max call is retired (410 since 2026-12-11); its replacement refuses a
+    span over 15 days, so this walks 14-day windows. An empty window is allowed (market not listed yet,
+    or no trades); an empty series, or any HTTP error, raises instead of returning a short answer."""
     if not token:
         return []
-    # prices-history lives on the CLOB host, not Gamma — call directly
-    last = d = None
-    for _ in range(3):
-        try:
-            r = requests.get(CLOB + "/prices-history",
-                             params={"market": token, "interval": "max", "fidelity": fidelity}, timeout=25)
-            r.raise_for_status()
-            d = r.json()
-            break
-        except Exception as e:  # noqa: BLE001
-            last = e; d = None
-    if d is None:
-        raise last
-    out = []
-    for p in d.get("history", []):
-        try:
-            day = datetime.datetime.utcfromtimestamp(p["t"]).strftime("%Y-%m-%d")
-            out.append((day, float(p["p"])))
-        except (KeyError, TypeError, ValueError):
-            continue
-    return out
+    now = int(now or time.time())
+    span = HISTORY_WINDOW_DAYS * 86400
+    first, latest = {}, (0, None)               # first: UTC date -> (timestamp, price)
+    start = now - HISTORY_DAYS * 86400
+    while start < now:
+        end = min(start + span, now)
+        for p in fetch(token, start, end):
+            ts, price = int(p["timestamp"]), float(p["price"])
+            day = datetime.datetime.fromtimestamp(ts, datetime.timezone.utc).strftime("%Y-%m-%d")
+            if day not in first or ts < first[day][0]:
+                first[day] = (ts, price)
+            latest = max(latest, (ts, price))
+        start = end
+        time.sleep(pause)
+    if not first:
+        raise ValueError(f"prices-history returned no points in {HISTORY_DAYS} days")
+    days = sorted(first)
+    return [(d, first[d][1]) for d in days[:-1]] + [(days[-1], latest[1])]
+
+
+def merge_history(old, new, replace_slugs):
+    """Rows are (slug, label, date, prob-as-text). New rows win on (slug, date); older dates are KEPT, because a
+    fetch now covers only HISTORY_DAYS. Slugs in replace_slugs (event pins, whose leg can change) are replaced
+    whole, so two legs are never spliced into one series."""
+    fresh = {r[0] for r in new}
+    rows = {(r[0], r[2]): r for r in old if not (r[0] in replace_slugs and r[0] in fresh)}
+    rows.update({(r[0], r[2]): r for r in new})
+    order = {}
+    for r in list(old) + list(new):
+        order.setdefault(r[0], len(order))
+    return sorted(rows.values(), key=lambda r: (order[r[0]], r[2]))
 
 
 def _spark(series, width=24):
@@ -303,11 +333,11 @@ def _traj_stats(series):
 
 
 def cmd_history(args):
-    """Backfill + render full daily trajectory for every watchlist market (CLOB prices-history)."""
+    """Backfill + render full daily trajectory for every watchlist market (data-api prices-history)."""
     wl = _read_watchlist()
     if not wl:
         print(f"watchlist empty/missing: {WATCHLIST}"); return
-    rows, allseries = [], []
+    rows, allseries, failed = [], [], 0
     for w in wl:
         try:
             if w["type"] == "event":
@@ -317,20 +347,19 @@ def cmd_history(args):
             else:
                 m = market_by_slug(w["slug"])
             if not m or not m.get("yes_token"):
-                print(f"  ! {w['label']}: no token"); continue
+                failed += 1; print(f"  ! {w['label']}: no token"); continue
             series = clob_history(m["yes_token"])
-            if not series:
-                print(f"  ! {w['label']}: no history"); continue
             s = _traj_stats(series)
             rows.append((w["label"], w["tier"], s, series))
             for day, p in series:
-                allseries.append((w["slug"], w["label"], day, p))
+                allseries.append((w["slug"], w["label"], day, str(p)))
         except Exception as e:  # noqa: BLE001
+            failed += 1
             print(f"  ! {w['label']}: {e}")
 
     def pp(x):
         return "  — " if x is None else f"{x*100:4.0f}"
-    print(f"\nORACLE trajectory — CLOB daily history  (now | Δ30d | Δ90d | since-create | range | spark)\n" + "-" * 110)
+    print(f"\nORACLE trajectory — daily history, last {HISTORY_DAYS} days  (now | Δ30d | Δ90d | since first day shown | range | spark)\n" + "-" * 110)
     for label, tier, s, series in sorted(rows, key=lambda r: r[1]):
         d30 = None if s["d30"] is None else (s["now"] - s["d30"]) * 100
         d90 = None if s["d90"] is None else (s["now"] - s["d90"]) * 100
@@ -342,12 +371,18 @@ def cmd_history(args):
               f"since {dcr:+4.0f}({s['created_day'][2:]})  "
               f"[{pp(s['lo'])}-{pp(s['hi'])}] {_spark(series)}{flag}")
     if args.write:
-        os.makedirs(os.path.dirname(HISTORY), exist_ok=True)
+        old = []
+        if os.path.exists(HISTORY):
+            with open(HISTORY) as fh:
+                old = [tuple(l.rstrip("\n").split("\t")) for l in fh if l.strip()][1:]
+        merged = merge_history(old, allseries, {w["slug"] for w in wl if w["type"] == "event"})
         with open(HISTORY, "w") as fh:
             fh.write("slug\tlabel\tdate\tyes_prob\n")
-            for slug, label, day, p in allseries:
-                fh.write(f"{slug}\t{label}\t{day}\t{p}\n")
-        print(f"\nwrote {len(allseries)} daily rows ({len(rows)} markets) → {HISTORY}")
+            fh.writelines("\t".join(r) + "\n" for r in merged)
+        print(f"\nmerged {len(allseries)} fetched daily rows ({len(rows)} markets) into {len(old)} → {len(merged)} rows → {HISTORY}")
+    if failed:
+        print(f"⚠ {failed} of {len(wl)} pins have NO history in this run (lines marked ! above)")
+        sys.exit(1)
 
 
 def _read_watchlist():
