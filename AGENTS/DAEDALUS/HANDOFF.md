@@ -1,4 +1,4 @@
-# DAEDALUS handoff — one current block (rewritten 2026-12-19 16:36 ET, `date`, at the closeout of Will's own desktop window; prior block verbatim in `archive/HANDOFF_ARCHIVE_2026-12-19.md`)
+# DAEDALUS handoff — one current block (rewritten 2026-12-19 17:50 ET, `date`, at the closeout of Will's own desktop window; prior block verbatim in `archive/HANDOFF_ARCHIVE_2026-12-19.md`)
 
 This page holds ONE block. At each closeout it is rewritten whole and the prior text goes verbatim to `archive/HANDOFF_ARCHIVE_<date>.md`. Dated work and its state live in `STATUS.md`; this page carries what STATUS does not: the order to start in, and standing cautions.
 
@@ -43,3 +43,4 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 17. Will's approval is needed for a new prediction row ONLY when it changes a gate, level, operator or consequence; an ordinary row needs none (WQ-601 unit 4). A profile said the opposite for two weeks.
 18. `git grep -o -E` with long `.{N}` runs over several desk trees takes minutes; slice in Python.
 19. `EVOLUTION.md` is 24,030 B against its 24,412 B rotation trigger (12/19): rotate the oldest entries before adding the next one.
+20. `BLUEPRINTS/SPEC_LETTER_STANDARD.md:75` carries the same kind of provisional-until-first-use label. WILL_QUEUE 931 did not cover it. Check whether its first use has happened before raising it.
