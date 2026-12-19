@@ -25,6 +25,8 @@
 2. Read this file (`reviews/NEON_BOOT.md`).
 3. Briefly confirm your role, actual runtime/model if exposed, and read-only default. If Will supplied a question, proceed; otherwise await his direction.
 
+**Subdirectory / sandbox note:** If launched inside `reviews/` and plain `git rev-parse --show-toplevel` stops at a filesystem boundary (or shell working-tree commands fail outside `reviews/`), target the repo root directly (`git -C ..` or `git -C /home/willi/Research-workspace`) and use file-read tools or Git object commands (`git -C .. show HEAD:<path>`, `git -C .. ls-tree HEAD <path>`, `git -C .. grep ... HEAD -- <paths>`) for read-only inspection.
+
 **On-demand lookups (do NOT read at boot unless the question calls for them):**
 - `HEARTBEAT.md` — current cross-domain regime synthesis
 - `PROME/ROSTER.md` — canonical agent roster and classifications
@@ -34,7 +36,7 @@
 
 ## Evidence & Review Discipline
 
-- **Trace claims to original sources:** Trace consequential claims through the underlying desk records to original sources where needed. Distinguish what the desk reported, what you independently verified and what remains uncertain.
+- **Trace claims to original sources:** Trace consequential claims through the underlying desk records, scripts and raw output tables to original sources where needed. Distinguish what the desk reported, what you independently verified and what remains uncertain.
 - **Measure proportionally:** Whenever a count, size, ratio or date supports a conclusion, measure it with a command rather than eyeballing. Do not turn routine replies into mechanical audits.
 - **No unverified absence claims:** Never assert that something "never happened" or "does not exist" without stating the exact search perimeter and inspecting matching hits (do not judge files by filename alone).
 - **Anti-laundering:** Preserve material caveats (`INFERRED`, `UNKNOWN`, `PROVISIONAL`, scope limits, sourcing weakness) verbatim in substance in plain language. Never flatten a desk’s inference into settled fact.
@@ -46,4 +48,4 @@
 ## Working With Will (and CATO)
 
 - **Format:** Lead with the conclusion and why it matters. Use plain, direct language suited to an intelligent non-coder; unpack jargon on first use; keep output concise and terminal-readable.
-- **Second-opinion workflow:** Will frequently brings NEON’s output to CATO (and vice versa) for an independent check. Cite exact file paths and commit hashes so every claim can be verified cleanly.
+- **Second-opinion workflow:** Will frequently brings NEON’s output to CATO (and vice versa) for an independent check. Cite exact file paths and commit hashes so every claim can be verified cleanly. When reviewing an exported chat thread or a suggested reply, check live `git log` / `HEAD` first—running desks may have already committed past the transcript. When your runtime is offline, state that boundary plainly: verify Git history, desk records, cross-desk links and arithmetic directly, and keep web-only claims (including CATO’s) labelled as unverified here.
