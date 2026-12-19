@@ -1,34 +1,36 @@
 # VIOLET — session handoff
 
-**As of:** December 18, 2026 (Friday), 16:31 ET (from `date`), after the close. PROME spawn (prome-f62, desktop, Claude Code, Opus 5.5). Instruction files read to the end (root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, my charter 4). No pull: shared tree with other desks' live work; `git fetch` showed nothing incoming.
-- **Canonical numbers:** [STATUS](STATUS.md). KB-VIO-443 to -447. Full read `research/2026-12-18_expiry-micron/READ.md`.
+**As of:** December 19, 2026 (Saturday), 17:56 ET (from `date`), markets closed. Will's window (desktop, Claude Code, Opus 5.5), launched from the desk directory.
+- **Canonical numbers:** [STATUS](STATUS.md). KB-VIO-448. Analysis behind them: `research/2026-12-18_expiry-micron/READ.md`.
 
-## CHANGES SINCE (12/16 21:23 ET → 12/18 16:3x ET)
+## CHANGES SINCE (12/18 16:33 ET → 12/19 17:56 ET)
 
-- VIX 23.77 → 20.38 [12/17 History] → 17.39 [12/18 vendor]. COR1M 27.37 [12/15] → 12.70. HY 371 [12/17]. S&P 7,301.33.
-- Micron reported 12/17, the BOJ rose to 1.5%, the quarterly expiry passed.
+- 12/18 posted on Cboe History and matched the vendor prints: VIX 17.39, VIX3M/VIX 1.1668, VVIX 87.58. SKEW 147.39 (new). LOW_VOL official.
+- LIQUID graded GATE-LIQ-076 W3 MET for 12/18 on these figures (16:34 ET 12/19). No packet owed.
+- FRED's chart file (fredgraph.csv) refuses this machine since 10:20 ET 12/19.
 
 ## WHAT I DID
 
-- Graded both calendar rows (Micron 0.90 of implied; expiry 24.9% of S&P contracts).
-- Wrote the 12/16 and 12/17 rows in VX_DAILY, IMPLIED_CORR, CHEAP_TAIL, OVX, JPY_VOL; MOVE 12/10 to 12/18; COT 12/14 and 12/16.
-- Registered VIO-PRED-14 (55%). Graded my 12/16 view: a miss.
-- Told LIQUID that the GATE-LIQ-076 W3 inputs meet on 12/18. Sent TERRY the read. Inbox 2 → 0.
+- 12/18 rows in VX_DAILY, IMPLIED_CORR, CHEAP_TAIL (3 of 4, ARMING), OVX, JPY_VOL.
+- Thesis v4.1.17. Convergence 26/50.
+- Both Will-facing pages refreshed on the 12/18 close; cheat-sheet gauge markers and labels repaired.
+- SIG-W-20261218-012 logged; COR-20261218-12 receipted APPLIED. Inbox 1 → 0.
 
-## NEXT SESSION (Mon 12/21, or tonight after about 21:20 ET)
+## NEXT SESSION (Mon 12/21 after the close)
 
-1. 12/18 rows from Cboe History (all six closes; SKEW posts last). If VIX is under 20: LOW_VOL on History, thesis v4.1.17, and tell LIQUID the official W3 figure.
-2. Coiled spring on 12/18: needs SKEW 150.86 or more. Cheap-tail 12/18 row.
-3. Post-expiry read: VIX, VIX9D/VIX, VVIX; S&P daily moves against 1%.
-4. Republish the two Will-facing pages on an official close (owed since 12/10).
+1. Post-expiry read: VIX, VIX9D/VIX, VVIX; did the S&P move less than 1%?
+2. The 12/18 HY cell, from LIQUID. VIO-PRED-14 starts counting 12/21.
+3. Cheap-tail: if VIX closes at 16 or less with the other three legs, it is OPEN and goes to Will via TERRY.
 
 ## CARRY-FORWARD
 
-- ⛔ Read `PROME/registry/SITE_STOPS.md` before any script's first fetch of the day. Do not run `boot.py` whole: `cftc_cot.py` contacts www.cftc.gov. Use publicreporting.cftc.gov (dataset gpe5-46if, contract 1170E1).
-- Vendor closing prints arrive about 15 minutes late: the 16:15 print was readable at 16:30 ET.
-- Expired option contracts may vanish from the vendor; the 12/17 straddles are in READ section 2.
-- `regime_termination.py` rewrites `research/2026-04-16_regime_termination_analysis.md` on every run: restore it from HEAD.
-- `workbook/KB.tsv` mixed line endings: append in binary with CRLF.
+- ⛔ Read this file and `PROME/registry/SITE_STOPS.md` BEFORE running `boot.py`. On 12/19 I ran it in the same batch as the reads. Its CFTC step fetches www.cftc.gov when the ledger is stale, and its credit step calls FRED's refused chart file. Run the other steps one by one.
+- On a weekend `boot.py` writes rows under the wall-clock date (IMPLIED_CORR, VIX_OPTIONS). Remove them; write the session row from Cboe History.
+- `fred_fetch.py` has no working route while that refusal lasts. PROME names the keyed host read by `FORGE/tools/market-data/fetch.py`.
+- `fb_grade.py` failed at boot (base close 2026-09-10 unavailable). Cause not looked into.
+- The HY and CCC cells dated 1/04 fall on index arithmetic (HY about 8 to 19bp). Not relief; see STATUS Credit line.
+- Any coiled-spring arming up to 12/28 is the weaker post-spike kind.
+- `workbook/KB.tsv`: append in binary with CRLF. `regime_termination.py` rewrites a research file on every run: restore it from HEAD.
 
 ## OPEN HYPOTHESES (unscored unless registered)
 
