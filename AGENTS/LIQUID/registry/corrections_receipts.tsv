@@ -105,3 +105,5 @@ receipt_date	correction_id	action	note
 2026-12-16T18:35Z	COR-20261215-37	NO-OP	scope=LIQUID cites only November Cass shipments (+6.9% y/y) in the 12/15 Brightspeed note, which the correction leaves standing; 
 2026-12-18T21:06Z	COR-20261216-14	APPLIED	artifact=AGENTS/LIQUID/board_log.tsv#SIG-W-20261216-014; validation_ref=NONE; 
 2026-12-18T21:06Z	COR-20261217-10	NO-OP	scope=No LIQUID file outside the inbox carried the wrong euro direction on ECB day (grep 2026-12-18 16:05 ET), and the 12/18 note uses the corrected rise; 
+2026-12-19T15:20Z	COR-20261218-12	APPLIED	artifact=AGENTS/LIQUID/workbook/KB.tsv#KB-LIQ-187; validation_ref=NONE; 
+2026-12-19T15:20Z	COR-20261218-11	NO-OP	scope=LIQUID carries no Florida jobs figure, LABOR owns it; 
