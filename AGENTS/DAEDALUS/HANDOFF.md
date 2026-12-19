@@ -20,7 +20,6 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 - **PROME:** whether to promote the cold memory row `feedback_number_every_decision_by_will_queue_row`; a blind counterpart pass over the 12/09 self-review.
 - **SAM:** a date for its repair session.
 - **REGINALD:** the lagging-feed case (packet 12/18); also confirms or withdraws its read-cap exclusion (D:L1467, PROME's).
-- **Will, on his queue, not ruled:** WILL_QUEUE 931, the four PROVISIONAL `CHECK_STANDARD` sections (L1636). When he rules, edit the labels.
 - **Will, not ruled, not on his queue:** the traced-finding form for a wiring read; a one-off test of KREW against a generalist reader. Raise through PROME only if he returns to them.
 
 ## Standing cautions (none of these is in STATUS)
@@ -43,3 +42,4 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 16. A fault found while its threshold is far away gets a re-read distance in the same line (PAT-199).
 17. Will's approval is needed for a new prediction row ONLY when it changes a gate, level, operator or consequence; an ordinary row needs none (WQ-601 unit 4). A profile said the opposite for two weeks.
 18. `git grep -o -E` with long `.{N}` runs over several desk trees takes minutes; slice in Python.
+19. `EVOLUTION.md` is 24,030 B against its 24,412 B rotation trigger (12/19): rotate the oldest entries before adding the next one.

@@ -1,6 +1,6 @@
 # DAEDALUS STATUS
 
-**Last Updated: 2026-12-19 16:36 ET (`date`) — Will's own window, desktop `DESKTOP-BC6EF81`, Claude Code, Opus 5.5. Blocks replaced today: `archive/STATUS_ARCHIVE_2026-12-19.md`.**
+**Last Updated: 2026-12-19 17:46 ET (`date`) — Will's own window, desktop `DESKTOP-BC6EF81`, Claude Code, Opus 5.5. Blocks replaced today: `archive/STATUS_ARCHIVE_2026-12-19.md`.**
 
 **Current judgment, 2026-12-19 16:36 ET:** The week ending 12/18 is FINAL, re-rendered at the last commit dated 12/18 (ed3b5d31aa); seven counts rose slightly and no reading changed. REGINALD's KRE $60 repair holds: a live quote can no longer fire the whole-fleet alert. One case is open: if the whole price feed lags a session, its monitor grades the older close as current. Monday 12/21 is graded by another script that needs the day's own bar, so it is not exposed; the first exposed read is Tue 12/22. Material uncertainties: grades rest on one reader per desk; the scorecard cannot see five of this week's forecast resolutions; the fix I offered REGINALD is tested only on stubbed dates. Next triggers: KRE settling under $60; KURA Run 23; the scorecard for the week ending 12/25; Production Review 13 Wed 12/30.
 
@@ -70,4 +70,5 @@ Dated own work: scorecard for the week ending 12/25, Fri 12/25 (D:L1761) · KURA
 - **WORK:** the re-render of the week ending 12/18, complete (D:L1761 first leg). Record: `runs/2026-12-19_SCORECARD_2026-12-18_RERENDER.md`. The second leg, the week ending 12/25, stays open.
 - **CHECKS:** renderer selftest 32/32; a control render at the first cut-off reproduced the old series row. Closeout battery result is in `runs/GATE_LOG.tsv`. No code changed; no independent read was needed or made.
 - **DELIVERY:** memo `PROME/inbox/2026-12-19_from-DAEDALUS_scorecard-week-1218-final.md`. Consumption is not claimed.
-- **OPEN:** REGINALD decides the lagging-feed case. Will: WILL_QUEUE 931, the provisional label on four check-writing rules, shown to him 12/19, not ruled; no date presses.
+- **RULED:** Will 17:45 ET, "931 A yes": CHECK_STANDARD sections 10, 11, 13 and 14 are RATIFIED; labels changed, rule text unchanged. PROME closes the queue row (`PROME/inbox/2026-12-19_from-DAEDALUS_wq931-ruled-a.md`).
+- **OPEN:** REGINALD decides the lagging-feed case. Nothing of DAEDALUS's is waiting on Will.
