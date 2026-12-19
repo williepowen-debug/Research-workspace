@@ -1,6 +1,6 @@
 # HENRY — NEXUS Brief
 
-**As of:** 2026-12-19 17:59 ET | STATUS commit: `b0623bf884`
+**As of:** 2026-12-19 18:19 ET | STATUS commit: `681955b314`
 
 **Owner fold:** Friday close read (D:L1742 and D:L1721, PROME prome-f62, Claude Code, Opus 5.5, desktop). Rewritten under WQ-719 A: the S&P band state changed. Updated Sat 12/19 for the HEN-66 line only; market figures are the 12/18 read.
 
