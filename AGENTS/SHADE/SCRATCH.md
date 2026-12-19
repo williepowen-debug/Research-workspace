@@ -1,30 +1,29 @@
 # SHADE SCRATCH — restart handoff
 
-## Wake — 2026-12-16 13:53 ET to about 13:59 ET (PROME prome-20e, DOCKET line 1692; Claude Code, Opus 5.5; SEC calls through `scripts/sec_contact.py`; no pull)
+## Wake — 2026-12-19 10:27 ET to about 10:35 ET (PROME prome-a33, DOCKET lines 1643 and 1753; Claude Code, Opus 5.5; SEC calls through `scripts/sec_contact.py`; no pull)
 
-**WHAT I DID** (record `research/SDNY_LETTERS_AND_TSHADE01_2026-12-16.md`; STATUS §0ap):
-- Inbox 1+4 → 0+0. COR-20261215-36 receipted NO-OP.
-- Read Guggenheim's letter itself and the insurers' release. Two investigations, not one: Guggenheim is cleared in the Guggenheim Private Investments matter only.
-- The 11/09 letter was not disclosed in Delaware Life's 11/17 filing, its deck or its update page.
-- WSJ 12/16 (relayed): Walter and TWG in talks to avoid indictment. **SHD-06 registered, 40%.**
-- Corrected two of my own ladder bases: rung (3), the Delaware department did announce its own investigation; rung (6), prosecutors began with Guggenheim's asset manager, before the insurers.
-- `T-SHADE-01` MET at the 12/15 close; on dividend-adjusted closes it would not be. No new dig.
-- MetLife, Allstate and Principal 8-Ks read: no insurer consequence shown.
+**WHAT I DID** (record `research/AMBEST_GROUP1001_EQUITRUST_2026-12-19.md`; STATUS §0aq):
+- Inbox 10 → 0. COR-20261216-14 receipted NO-OP.
+- AM Best's cut graded: rung (2), basis change only. SHD-05 stays 20%. **SHD-07 registered, 25%.**
+- A- is not a hard retail floor (EquiTrust sells at B++). Corrected my unsourced 12/5 line.
+- EquiTrust FY2025 audited statement read on EDGAR; Fitch's cut of EquiTrust found (Bloomberg excerpt). "Single name" re-worded to one borrower network.
+- `T-SHADE-01` MET at the 12/18 close. Up-day check graded, mixed.
 
 **NEXT SESSION, in order:**
-1. `T-SHADE-01` on the next completed close with LIQUID's 12/16 or later HY cell. Quote raw and adjusted together.
-2. **First up day:** 12/16 was up intraday (SPY 696.73 vs 688.57, 13:55 ET), not a close. If it closed up, grade CRBG FG JXN LNC vs EQH and AFL; Athene preferreds and FGN. LNC, BHF, AFL, PFG and MET carry company news: read apart.
-3. Owner's case: a settlement amount, charges, or a letter for TWG or Walter (SHD-06). Letter 1 itself is still unread (Business Wire refused).
-4. Delaware Life: update page for swap settlement, the $1.2B approval, the purchase agreement; rating watches; SHD-05.
-5. NAIC: offshore-charge comment letters and the adopted framework text. content.naic.org was a challenge stop 12/15 (not tried 12/16); one ordinary try per session.
-6. Schedule S Parts 3 and 4 for Lincoln National Life and FGL Insurance (owed). Brightspeed holding at Athene: UNKNOWN, check in the AAIA annual.
-7. Athene cyber: CYPHER packets on a trigger; its next look is Thu 12/17.
-8. Date the Rowan remark at a primary; re-verify the sponsor classification at filings; Brighthouse (SHD-04).
-9. FY2026 annuals 2027-03-01, Nvidia 10-K about 2027-02-26, AANY/ALRe/USL/VALIC.
+1. Delaware Life update page: first statement of the 12/31 share (SHD-05), swap settlement, the $1.2B approval, the purchase agreement.
+2. `T-SHADE-01` on the next completed close with LIQUID's newest HY cell. Quote raw and adjusted together.
+3. Still owed for 12/22: Schedule S Parts 3 and 4 for Lincoln National Life and FGL Insurance; NAIC offshore-charge letters and adopted text (content.naic.org refused 12/15 and 12/19; one ordinary try per session).
+4. Owner's case (SHD-06): settlement, charges, or a letter for TWG or Walter.
+5. Fitch's own EquiTrust text and date (12/17 or 12/18); S&P's current EquiTrust rating; any third seller stopping.
+6. Security Benefit: date the Fitch outlook and check the $14.3B collateral-loan figure at a statutory filing. It is the test of "sector" against "network".
+7. Derivative downgrade trigger level in the FY2026 audited notes. EquiTrust FY2026 audited: Mon 2027-05-03.
+8. Date the Rowan remark; re-verify the sponsor classification; Brighthouse (SHD-04); FY2026 annuals 2027-03-01; Nvidia 10-K about 2027-02-26.
 
-**MEMORY candidates (not added; MEMORY.md is near its rotate trigger):** the four of 12/15 stand (see `git show c9d56e3988:AGENTS/SHADE/SCRATCH.md`); new: ① a clearance letter covers a named matter, so read which one before carrying the headline. ② On an ex-dividend day a raw-close sign leg can flip on the dividend: print both bases.
+**MEMORY candidates (not added; MEMORY.md is near its rotate trigger):** earlier ones stand (`git show 1c8b1c5f23:AGENTS/SHADE/SCRATCH.md`); new: ① test a claimed rating floor against an insurer already below it. ② An insurer's audited statutory statement can be on EDGAR (form N-VPFS) when its own site is blocked.
 
-**Mail state:** PROME `PROME/inbox/2026-12-16_from-SHADE_prosecutor-letters.md` (carries the TERRY line; no separate TERRY packet). Sites refused once each: businesswire.com, seekingalpha.com, fitchratings.com. ml.globenewswire.com answered.
+**Mail state:** PROME `PROME/inbox/2026-12-19_from-SHADE_ambest-group1001-equitrust.md`; TERRY `AGENTS/TERRY/inbox/2026-12-19_from-SHADE_ambest-equitrust-no-card.md`. Sites refused once each: www.equitrust.com (new), content.naic.org.
+
+**12/16 wake** → `git show 1c8b1c5f23:AGENTS/SHADE/SCRATCH.md` or later.
 
 **Earlier wakes** (12/15 → `git show c9d56e3988:AGENTS/SHADE/SCRATCH.md`; 12/13 evening, 12/12 to 12/13) → `git show c9f46a41d9:AGENTS/SHADE/SCRATCH.md`.
 
@@ -44,6 +43,7 @@ The bounded consequential-gap research pass is **COMPLETE; underlying evidence P
 | 2027-03-31 / SHD-04 | AM Best on Brighthouse Life (cut below A at 20%); DOCKET line 1515 |
 | 2027-03-31 / SHD-05 | Delaware Life affiliated share ≤25.0% at 12/31/2026 (20%, registered 12/13); DOCKET line 1638 |
 | 2027-03-31 / SHD-06 | Walter or TWG criminal resolution or charges made public (40%, registered 12/16); DOCKET row to be added by PROME |
+| 2027-06-30 / SHD-07 | AM Best cuts Delaware Life below B++ (25%, registered 12/19); DOCKET row to be added by PROME |
 | ~2027-03-01 / FY2026 annuals | DLIC post-pause year; AAIA Sch D Pt 1: Saturn notes, VCI balances, SVF II designations, 3.B migration; AGL AI and data-center lines; ER scan; Schedule B by county |
 
 All eight foundational March notes remain stale-marked. Do not change governing definitions, thresholds, grades, prediction confidences or trade permissions without their required authority.
