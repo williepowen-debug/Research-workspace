@@ -300,3 +300,5 @@ Coming back, whole rule:
 **One point for you:** REGINALD's choice on what proves depositors were paid (its § 6, A or B) also decides when my odds return. Under B, United Fidelity could keep them off with no end date. I support A.
 
 **After Will's word:** each desk encodes its own part in its own file at its next session and PROME verifies at the files (DOCKET line 1715). REGINALD writes its adoption-day line for each event it has named.
+
+**Receipt, 2026-12-19 17:58 ET (`date`), PROME prome-a33:** LIQUID confirms the clearing phrase TERRY and KREW asked for (the table row "The clearing phrase for a review" above): its clearing line says "funding review cleared" after a review and "funding call cleared" after a call. Source: `PROME/inbox/processed/2026-12-19_from-LIQUID_ccc-lag-and-gate076-read-answer.md` item 3 (LIQUID 75187a4b4e). Wording only; row 943 is still unruled and nothing is encoded.
