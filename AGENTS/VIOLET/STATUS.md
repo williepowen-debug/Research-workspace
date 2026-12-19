@@ -1,8 +1,9 @@
 # VIOLET STATUS
 
 **As of:** December 18, 2026 (Friday), 16:31 ET (from `date`), after the close. PROME spawn (prome-f62, desktop, Claude Code, Opus 5.5): the Micron row (12/17) and the quarterly expiry row (12/18). Prior text: [12/16 STATUS](research/2026-12-18_expiry-micron/STATUS_superseded_2026-12-16.md).
-- **Close basis:** 12/16 and 12/17 are Cboe History, all six closes. **12/18 is the vendor's closing print (Yahoo, stamped 16:15:01 ET), PROVISIONAL** until Cboe's files post (about 21:20 ET). VX settles 12/18 from the CFE file.
-- **Credit:** HY **371 [12/17]**, CCC 13.54 [12/17] (FRED, read 16:04 ET 12/18) [LIQUID owns].
+- **Boot update 2026-12-19 10:24 ET (Sat):** the 12/18 closes are now **CONFIRMED on Cboe History** (read 10:21 ET 12/19; VIX file stamped 21:11 ET 12/18). VIX, VIX9D, VIX3M, VIX6M, VVIX, OVX and COR1M equal the vendor prints below; SKEW posted at **147.39**. Where this page says 12/18 "vendor" or "PROVISIONAL" for those, read confirmed. **LOW_VOL is official for 12/18.** MOVE stays yfinance only.
+- **Close basis:** 12/16, 12/17 and 12/18 are Cboe History, all six closes. VX settles 12/18 from the CFE file.
+- **Credit:** HY **371 [12/17]**, CCC 13.54 [12/17] (FRED, read 16:04 ET 12/18) [LIQUID owns]. **Index step ahead:** the first HY reading on the January basket (dated 1/04, published about 1/05) should fall about 8 to 19bp and CCC about 60 to 230bp because Optimum and others leave the index (LIQUID via SIG-W-20261218-012; the CCC range is wide because ICE's pricing of a defaulted bond is unverified). That is arithmetic, not relief: leave it out of the credit score, the credit-flat row and the HY 389 mind-changer from 1/04. No letter changed.
 - **Sources:** Cboe History, the CFE settlement file, FRED and publicreporting.cftc.gov answered 12/18. No site refused. Not contacted: www.cftc.gov (challenged BRENT today), Cboe's quote service, investing.com. MOVE is **yfinance only, UNCORROBORATED**.
 - **Last real data refresh:** 2026-12-18 (Cboe History through 12/17; vendor prints and CFE settles 12/18; CFTC report 12/16; FRED through 12/17). Thesis **v4.1.16** (12/16; a bump to LOW_VOL waits for the 12/18 History row). Last KB-VIO-447.
 
@@ -27,7 +28,7 @@
 | VIX9D / VIX3M / VIX6M | **14.29 / 20.29 / 22.32** [12/18 vendor]; 19.48 / 22.01 / 23.34 [12/17] | 9D/VIX **0.8217** (Christmas week lowers it), 3M/VIX **1.1668**. |
 | VX futures | F7 **19.6035**, G7 **20.4094**, H7 20.8978 [12/18 settle] | [CONF CFE]. G7 over F7 **+4.11%**. F7 expires 1/20. |
 | VVIX | **87.58** [12/18 vendor]; 92.99 [12/17] | 120 not met. |
-| SKEW | **141.01** [12/17]; 139.52 [12/16] | [CONF History]. RED owns FT-10. |
+| SKEW | **147.39** [12/18]; 141.01 [12/17] | [CONF History]. RED owns FT-10. |
 | MOVE | **87.04** [12/18], 87.84 [12/17], yfinance only | UNCORROBORATED. BOND owns rates. |
 | OVX / OVX:VIX | 37.86 / 2.18 [12/18 vendor]; 40.30 / **1.98** CALM [12/17] | The ratio rose because VIX fell. |
 | JPY RV10 / USD/JPY | RV10 **3.86%** on hourly closes [12/18], CALM; USD/JPY 161.81 | SAM owns substance. The BOJ rose to 1.5%; no carry stress. |
@@ -52,9 +53,9 @@
 | Credit-vol WATCH (KB-VIO-328) | **CLOSED 11/17, not reopened** | |
 | Path-A VIX<20 filter | No gate (WQ-611 A) | |
 | OVX/VIX canary · JPY canary | **CALM / CALM** | Context only. |
-| Cheap-tail alert | **DORMANT** (1/4 [12/16], 2/4 [12/17]); 12/18 graded when SKEW posts | Needs VIX 16 or less. OPEN (4/4) is Will's decision via TERRY. |
-| DIET / STRICT coiled spring | **NOT MET** 12/16, 12/17; 12/18 needs SKEW 150.86 or more | KB-VIO-418. |
-| GATE-LIQ-076 leg W3 | **Inputs meet 12/18: MOVE 87.04, VIX 17.39** (both vendor). Not met 12/16, 12/17 | LIQUID grades; packet sent 12/18. |
+| Cheap-tail alert | **ARMING 3/4** [12/18]; was 2/4 [12/17] | Only VIX 16 or less is missing (17.39). OPEN (4/4) is Will's decision via TERRY. |
+| DIET / STRICT coiled spring | **NOT MET** 12/16, 12/17, 12/18 (SKEW 147.39, under 150.86) | KB-VIO-418. |
+| GATE-LIQ-076 leg W3 | **Inputs meet 12/18: MOVE 87.04 (yfinance only, UNCORROBORATED), VIX 17.39 (Cboe official).** Not met 12/16, 12/17 | LIQUID grades; packet sent 12/18. |
 | **VIO-PRED-14** | **PENDING**: a VIX close at 20.00 or more, 12/21 to 1/15; 55% | [letter](research/2026-12-18_expiry-micron/LETTERS.md). |
 | BIN-A / BIN-B | **STUCK / BLOCK ACTIVE** | CCC 13.54% [12/17]. |
 

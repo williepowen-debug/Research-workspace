@@ -388,3 +388,4 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-16T14:33:23-05:00	SIG-W-20261216-013	noted	INBOX_WALTER	Rows 1 and 2 logged combo:VIOLET/positioning in KB-VIO-441, secondary, not scored
 2026-12-18T16:07:54-05:00	SIG-W-20261217-005	acted	INBOX_WALTER	Midday VIX 20.65 superseded by the Cboe History close 20.38 [12/17]; used in the Micron and expiry read, research/2026-12-18_expiry-micron/READ.md
 2026-12-18T16:07:54-05:00	SIG-W-20261218-009	acted	INBOX_WALTER	Row 10 (expiry size, share of S&P open interest, dealer gamma estimates) tested against the vendor chain and logged combo:VIOLET/positioning, KB-VIO-445; not scored
+2026-12-19T10:24:08-05:00	SIG-W-20261218-012	acted	INBOX_WALTER	HY and CCC index step dated 1/04 (HY about 8 to 19bp, CCC about 60 to 230bp lower) is arithmetic; caveat added to STATUS Credit line for the credit score, credit-flat row and HY 389 mind-changer; no letter changed
