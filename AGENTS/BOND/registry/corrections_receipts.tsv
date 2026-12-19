@@ -23,3 +23,6 @@ receipt_date	correction_id	action	note
 2026-11-29T06:27Z	COR-20261127-05	NO-OP	scope=France Q3 recession verdict of card 20261127-007 item 5 is a HANS subject and no BOND row cites card 20261127-007, the S and P outlook item is logged sub-threshold at KB-BND-607 from the correction card itself; 
 2026-11-29T18:51Z	COR-20261129-01	APPLIED	artifact=AGENTS/BOND/workbook/KB.tsv#KB-BND-607; validation_ref=NONE; 
 2026-12-17T17:58Z	COR-20261216-12	APPLIED	artifact=AGENTS/BOND/STATUS.md#Current judgment; validation_ref=NONE; 
+2026-12-19T15:22Z	COR-20261217-10	NO-OP	scope=No BOND surface carries a euro direction for ECB day (grep of STATUS, NEXUS_BRIEF, TRADE, thesis, docket, workbook 2026-12-19); 
+2026-12-19T15:22Z	COR-20261218-11	NO-OP	scope=BOND carries no Florida jobs figure, LABOR owns it; 
+2026-12-19T15:22Z	COR-20261218-12	APPLIED	artifact=AGENTS/BOND/workbook/KB.tsv#KB-BND-703; artifact=AGENTS/BOND/STATUS.md#Current judgment; validation_ref=NONE; 

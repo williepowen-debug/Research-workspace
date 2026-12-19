@@ -4,6 +4,14 @@
 
 Midday SCRATCH (12/17) is in git: `git log -p -- AGENTS/BOND/SCRATCH.md`.
 
+## ADDENDUM 2026-12-19 Saturday, boot on Will's launch text (written 10:23 ET; wins over the 12/17 text below where they differ)
+
+- State: composite 18/35, counter 4, FLAT, token unchanged. Par 12/18 2Y/10Y/30Y 4.81/4.98/5.37; real 10Y 2.84; HY 371 [12/17]; OPEN predictions 2 (BND-35, 37).
+- Done: 2Y, 5Y and 7Y bars frozen (KB-BND-702), so the 12/23 freeze step below is finished; three docket gaps closed; eight WALTER cards drained; three correction receipts; KB-BND-700 to 704.
+- Pending: HY issuance week to 12/18 (CAM not posted 10:21 ET 12/19) · PROME's answer on the two VX-BND-02 rule gaps (packet 12/19), needed before the first January cells (about 1/4 to 1/5).
+- Not done, owed at closeout: NEXUS_BRIEF re-pin (HY and curve figures moved), VX-BND-02 and 07 reading cells, 16 KB rows past Stale_By, the runner, the push.
+- Site stop (PROME, 12/19): fred.stlouisfed.org/graph/fredgraph.csv. Today's reads used the keyed API host, unaffected; `monitors/fr2004_join.py:224` uses the refused path: not run, no try made.
+
 ## WHAT I DID (2026-12-17 evening, written 16:41 ET)
 
 - Boot: root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, this charter 7, all to eof; STATUS, SCRATCH, MEMORY, CLOSEOUT, PROTOCOL, PREDICTIONS scan; docket_check rc 0 (through 12/23); boot_recompute (FR2004 vintage drift, fixed); corrections check OK. `git pull` refused on other desks' modified files; origin and HEAD were equal after a fetch.

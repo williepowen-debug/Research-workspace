@@ -213,3 +213,11 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-17T12:57:25-05:00	SIG-W-20261217-002	noted	INBOX_WALTER	Bank of England hold, euro core final 2.4; HANS grades. KB-BND-694
 2026-12-17T12:57:25-05:00	SIG-W-20261217-005	noted	INBOX_WALTER	S&P 500 +2.9% at midday with the 10Y up about 8bp. KB-BND-689
 2026-12-17T12:57:25-05:00	SIG-W-20261217-006	noted	INBOX_WALTER	Claims, permits, Philadelphia Fed; mortgage rate read at the issuer. KB-BND-691
+2026-12-19T10:22:59-05:00	SIG-W-20261217-010	noted	INBOX_WALTER	Euro direction correction; no BOND surface carried it. COR receipt NO-OP
+2026-12-19T10:22:59-05:00	SIG-W-20261217-012	noted	INBOX_WALTER	Optimum Chapter 11; index exit already KB-BND-698, re-sized KB-BND-703
+2026-12-19T10:22:59-05:00	SIG-W-20261218-001	noted	INBOX_WALTER	BOJ 1.50%, SAM grades. KB-BND-704
+2026-12-19T10:22:59-05:00	SIG-W-20261218-005	noted	INBOX_WALTER	Q3 current account gap; names no Treasury buyer. KB-BND-704
+2026-12-19T10:22:59-05:00	SIG-W-20261218-009	noted	INBOX_WALTER	12/16 cash-management buyback, out of F2 scope. KB-BND-704
+2026-12-19T10:22:59-05:00	SIG-W-20261218-011	noted	INBOX_WALTER	Florida jobs correction; LABOR's. COR receipt NO-OP
+2026-12-19T10:22:59-05:00	SIG-W-20261218-012	noted	INBOX_WALTER	January index exit re-sized by LIQUID. KB-BND-703, STATUS corrected, COR receipt APPLIED
+2026-12-19T10:22:59-05:00	SIG-W-20261218-014	noted	INBOX_WALTER	Governor Cook removal report; HENRY's. KB-BND-704

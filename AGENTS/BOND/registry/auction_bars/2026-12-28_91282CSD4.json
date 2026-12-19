@@ -1,0 +1,14 @@
+{
+  "cusip": "91282CSD4",
+  "auction_date": "2026-12-28",
+  "term": "5-Year",
+  "tips": false,
+  "frozen_on": "2026-12-19",
+  "source": "AGENTS/BOND/analysis/2026-12-19_boot/grade_prefreeze_91282CSD4.txt (pre-print run 2026-12-19 10:21 ET, .venv python; new issue in TA_WS upcoming, size TBA; no same-tenor auction before 2026-12-28, so trailing-12 cannot change); docket/CATALYSTS.tsv",
+  "n": 12,
+  "ind_min": 54.28,
+  "dlr_max": 15.77,
+  "btc_min": 2.21,
+  "p15": 57.52,
+  "p15_reopen": null
+}
