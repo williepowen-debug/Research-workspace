@@ -1,3 +1,19 @@
+## 2026-12-19T00:31:26Z TIER 2 FULL CLOSEOUT — WALTER DESKTOP, Opus 5.5, PROME-launched window [9636e1], Will's word ('lets close out WALTER', 19:28 ET Fri 12/18)
+
+Boot Fri 12/18 about 15:42 ET, PARTIAL (AGENTS/WALTER/research/2026-12-18_walter-catchup/BOOT-RECEIPT.md). No full-deferred breadcrumbs outstanding.
+- **Cards 20261218-001 to -014** (14; list in STATUS BOTTOM LINE and route_log). Corrections 011 (WALTER's Florida jobs figure, caught by LABOR) and 012 (LIQUID's revised index-exit estimate); R1 rows COR-20261218-11 and -12.
+- **Will's asks:** is the bookmark reader working (yes, 0 new at 16:46 ET); the refused sites, and one more try (three opened, two blocked; SITE-RETRY.md); what next (after-close check, card 014); this closeout before a switch to the laptop.
+- **Closeout lanes:** inbox 0 (three packets processed in session); DEWEY 0; dropzone 0; Research-Intake level, last collection 20:44Z; flood 0 new; Gmail not re-read (trial ended).
+- **Own errors:** LAST_COMPLETION § GAPS.
+
+## Rotated from STATUS 2026-12-19T00:31:26Z, BOTTOM LINE paragraph VERBATIM
+
+**December 16 Wednesday night, Tier 2 full closeout (LAPTOP, Will's own window [69de6b], Opus 5.5; 2026-12-17T04:44:42Z):** boot PARTIAL (research/2026-12-16_walter-laptop/BOOT-RECEIPT.md). Cards 20261216-028 to -031 (4: PRIORITY 2, ROUTINE 2; 0 cluster_mediating; 0 kills; no corrections). **028 PRIORITY: the tanker hit east of Khafji is Mulberry; one unnamed US official says Iran hit it**; a security firm reports three more tankers hit off Fujairah (FALCON, unread). **030 PRIORITY: Iran's Guards Navy claims four tankers on fire in Hormuz on 12/16 and a 'new phase of management'; Reuters could not verify it; Brent February 88.09 late evening** (FALCON, BRENT, unread). 029 small items from Will's bookmarks (Sherman, Texas hospital closed; the 'hospital collapse' claim not supported). 031 Florida rivers ease except High Springs, newly warned (CORAL, unread). Will's Brightspeed screenshot matched to Oaktree Specialty's 10-K; BROCK already had it. Nothing from WALTER needs a decision from Will.
+
+## Rotated from STATUS 2026-12-19T00:31:26Z, DATED MARKET OBSERVATIONS row VERBATIM
+
+| December 16 Wednesday, about 23:30 ET, EVENING FUTURES (vendor, about 10 minutes late; flood gauges 03:15 to 03:30Z 12/17) | Vendor, not official, thin trading: **Brent February BZG27 88.09** (reported 12/16 settlement 86.18), WTI January CLF27 79.94, gold 3,699.10, S&P futures 7,073.25, USDJPY 162.15. US cash closes unchanged from the row below; VIX 23.77 also on Cboe History (VIOLET). No registered line crossed. KRE 60.54 against REG-T-01 under 60 stays the near-trigger watch. Flood: Sanford 8.66 ft (line 9.5), Astor 4.31 (4.5), Cocoa 16.89 (17.2): all under. |
+
 ## 2026-12-18T02:07:16Z TIER 2 FULL CLOSEOUT — WALTER DESKTOP, Opus 5.5, Will's own window [c21e1b], Will's word ('Okay lets close out WALTER here', 21:03 ET Thu 12/17)
 
 Boot Thu 12/17 midday, PARTIAL (AGENTS/WALTER/research/2026-12-17_walter-midday/BOOT-RECEIPT.md). No full-deferred breadcrumbs outstanding.
