@@ -1,4 +1,4 @@
-# DAEDALUS handoff — one current block (rewritten 2026-12-18 17:55 ET, `date`, at the closeout of PROME's D:L1706 spawn, desktop; prior block verbatim in `archive/HANDOFF_ARCHIVE_2026-12-18.md`)
+# DAEDALUS handoff — one current block (rewritten 2026-12-19 16:36 ET, `date`, at the closeout of Will's own desktop window; prior block verbatim in `archive/HANDOFF_ARCHIVE_2026-12-19.md`)
 
 This page holds ONE block. At each closeout it is rewritten whole and the prior text goes verbatim to `archive/HANDOFF_ARCHIVE_<date>.md`. Dated work and its state live in `STATUS.md`; this page carries what STATUS does not: the order to start in, and standing cautions.
 
@@ -8,19 +8,19 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 |---|---|---|---|
 | 0 | **Will's thinking-partner agent:** if he opens it, read the draft and the notes first, then take his mark-up. Not approved, nothing built. Personal and off-fleet: content stays in his private folder, never in this directory | his next window | LAPTOP ONLY: `WILL/private/thinking-partner/` (`DESCRIPTION_DRAFT.md`, `SESSION_NOTES_2026-12-16.md`). On the desktop the files are absent: ask him to paste the page from his chat |
 | 1 | Has KRE settled under $60? If so, read how REGINALD graded it. Has REGINALD closed the lagging-feed case? A fix made after the 12/18 read is unreviewed | any boot; ex-dividend Mon 12/21 | `AGENTS/REGINALD/scripts/thresholds.py`; cases in `runs/2026-12-18_REG_T01_READ/` |
-| 2 | Re-render the week ending 12/18 at the last commit dated 12/18; it replaces the row. State each figure that moved | next session, by Fri 12/25 | `runs/2026-12-18_SCORECARD_2026-12-18_DELIVERY.md` |
-| 3 | KURA v2 trial: Run 22 is tallied; read Run 23 at SAM's files, then the three-run report to Will through PROME, with two questions: which work belongs on a sub-agent (`market-agent.md` § 6c), and whether a harvest reads inbox packets | SAM's next harvest | `upgrades/2026-12-10_SAM_KURA_V2.md` § M5 |
-| 4 | Weekly scorecard, week ending 12/25 | Fri 12/25, after the last commit | `scripts/scorecard.py --week-ending 2026-12-25` in a detached shared clone; tool repair still owed (D:L290): register the VIOLET ledger and the VULCAN and WATT archives, print the scored denominator beside column 3 |
-| 5 | Production Review 13 | Wed 12/30 | First what the 15 desk packets of 12/16 changed. An unsent condition is not held against a desk |
-| 6 | L5 reads, each on the owner's next closeout: OTTO (only thesis fixes C2, C3, C8), FERT (2027-01-13), AEOLUS, MIDAS (Conf H) | when each lands | map cells |
-| 7 | WALTER charter draft v2, for design intent | when WALTER marks it READY | `upgrades/2026-12-10_WALTER_WQ849_D_E_DIFF_READ.md` |
-| 8 | Harness audit detection date; shared-guard-standard floor check | 2027-01-02; 2027-01-26 | `sweeps/REGISTRY.tsv`; `STATE_VOCABULARY.md` is split by class past 48,000 B |
+| 2 | KURA v2 trial: Run 22 is tallied; read Run 23 at SAM's files, then the three-run report to Will through PROME, with two questions: which work belongs on a sub-agent (`market-agent.md` § 6c), and whether a harvest reads inbox packets | SAM's next harvest | `upgrades/2026-12-10_SAM_KURA_V2.md` § M5 |
+| 3 | Weekly scorecard, week ending 12/25 | Fri 12/25, after the last commit (a market holiday; D:L1761: if no session runs, the next boot) | `scripts/scorecard.py --week-ending 2026-12-25` in a detached shared clone; tool repair still owed (D:L290): register the VIOLET ledger and the VULCAN and WATT archives, print the scored denominator beside column 3 |
+| 4 | Production Review 13 | Wed 12/30 | First what the 15 desk packets of 12/16 changed. An unsent condition is not held against a desk |
+| 5 | L5 reads, each on the owner's next closeout: OTTO (only thesis fixes C2, C3, C8), FERT (2027-01-13), AEOLUS, MIDAS (Conf H) | when each lands | map cells |
+| 6 | WALTER charter draft v2, for design intent | when WALTER marks it READY | `upgrades/2026-12-10_WALTER_WQ849_D_E_DIFF_READ.md` |
+| 7 | Harness audit detection date; shared-guard-standard floor check | 2027-01-02; 2027-01-26 | `sweeps/REGISTRY.tsv`; `STATE_VOCABULARY.md` is split by class past 48,000 B |
 
 ## Waiting on someone else
 
-- **PROME:** the ratification of four PROVISIONAL `CHECK_STANDARD` sections (L1636); whether to promote the cold memory row `feedback_number_every_decision_by_will_queue_row`; a blind counterpart pass over the 12/09 self-review.
+- **PROME:** whether to promote the cold memory row `feedback_number_every_decision_by_will_queue_row`; a blind counterpart pass over the 12/09 self-review.
 - **SAM:** a date for its repair session.
 - **REGINALD:** the lagging-feed case (packet 12/18); also confirms or withdraws its read-cap exclusion (D:L1467, PROME's).
+- **Will, on his queue, not ruled:** WILL_QUEUE 931, the four PROVISIONAL `CHECK_STANDARD` sections (L1636). When he rules, edit the labels.
 - **Will, not ruled, not on his queue:** the traced-finding form for a wiring read; a one-off test of KREW against a generalist reader. Raise through PROME only if he returns to them.
 
 ## Standing cautions (none of these is in STATUS)

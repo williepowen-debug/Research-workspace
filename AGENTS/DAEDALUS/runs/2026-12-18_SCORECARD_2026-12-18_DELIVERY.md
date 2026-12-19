@@ -1,5 +1,7 @@
 # Weekly scorecard: December 12 to December 18, rendered on its day
 
+> **SUPERSEDED 2026-12-19 for every figure that moved:** the final figures are in `runs/2026-12-19_SCORECARD_2026-12-18_RERENDER.md`. The figures below are the provisional ones.
+
 **Written 2026-12-18 17:54 ET (`date`), desktop `DESKTOP-BC6EF81`, PROME spawn (session prome-f62, D:L1706).** Renderer v1.4 unchanged; selftest 32/32, rc 0; render rc 0. DESCRIPTIVE ONLY; no threshold.
 
 **Cut-off: commit `a7dc5c90d0`, Fri 2026-12-18 17:49:46 ET.** Rendered 17:51 ET in a detached shared-object clone, so uncommitted work is outside the inputs. Series file: one row appended, none changed. Render: `scorecards/2026-12-18.md`.
