@@ -1,6 +1,6 @@
 # HAWK STATUS
 
-**Updated:** December 19, 2026 (Sat; written 16:24 EST from `date`; session start 16:19 EST). HAWK woken by PROME prome-a33 on Will's ruling WQ-930. Claude Code, Opus 5.5 (`claude-opus-5-5`); session id UNKNOWN. **One mark moved: Gulf financial infrastructure (FININFRA-01) YELLOW to ORANGE, on Will's word. No other mark, band, score, gate or letter moved.** Prior: December 16.
+**Updated:** December 19, 2026 (Sat; written 16:24 EST from `date`; session start 16:19 EST). HAWK woken by PROME prome-a33 on Will's ruling WQ-930. Claude Code, Opus 5.5 (`claude-opus-5-5`); session id UNKNOWN. **Inbox drained after the install.** **One mark moved: Gulf financial infrastructure (FININFRA-01) YELLOW to ORANGE, on Will's word. No other mark, band, score, gate or letter moved.** Prior: December 16.
 
 ## December 19 (Sat, ruling install): Gulf financial infrastructure goes to ORANGE on Will's ruling (KB-647, -648)
 
@@ -15,20 +15,22 @@
 | **Step-down** | 90 days (policy convention) from 11/19 is 2027-02-17; first ordinary review after it is the 45-day backstop due 2027-03-16 (same review if 11/24 is later substantiated) |
 | **Gaps** | No PIF statement on damage or operations; interruption not established either way; district offices closed or remote since October; repair status unknown |
 
-## December 16 (Wed midday, due-row wake): Basra tankers hit, no loading stop found; Riyadh's financial district was hit in November and I had not tested it (KB-639..646)
+## December 19 (Sat afternoon, inbox drain): oil still moves, but moving it costs more (KB-649..655)
 
-| Item | Read 12/16 | Letter touched |
+| Item | Read 12/19 | Letter touched |
 |---|---|---|
-| **IRAQ-01** (backstop) | **YELLOW HELD.** Two days of tanker hits off Basra (FALCON: three ships confirmed hit 12/16, one more 12/15). **No loading halt, lost volume or force majeure found to 11:55 ET, and no source says loading continues normally.** Exports were rising: Basrah loadings 3.2 mb/d in November, +0.383 on October (Kpler via Reuters 12/08). GREEN: no force-majeure lift found. ORANGE ('cuts deepening'): no cut found | None (KB-639) |
-| **Has the Jurf al-Sakhar standoff reached oil?** | **A pipeline, in one limited sense:** since 11/20 Energy Police hold checkpoints on 5 km of the 441 km line feeding Baghdad's Dora refinery (domestic, alleged theft; no damage or stoppage stated). **A field: none found. The Basra terminals: no established link;** Iraq suggests one, no attacker is named. 72-hour clock ends about Fri 12/18; no clash found | None (KB-640) |
-| **FININFRA-01** (backstop) | **[Superseded 12/19: ruled, ORANGE, and Civil Defence did NOT name the building; see the December 19 block.]** **ORANGE boundary ENGAGED, NOT GRADED; YELLOW carried.** Saudi Civil Defence: the 11/19 attack damaged several floors of the Public Investment Fund Tower in Riyadh's financial district; 11/24 a tower there was hit, 11 injured. No bank, exchange or fund service found interrupted. The letter does not say whether a hit on a financial institution's headquarters counts by itself. **My miss: filed 11/20 and 12/09 as FALCON's, never read against this row for 27 days** | Question to Will via PROME (KB-641) |
-| **SULPHUR-01** (backstop) | RED carry held; delivered-Kolwezi price UNMEASURED; no DRC miner force majeure found | None (KB-642) |
-| **EURMIL** (native check) | ORANGE held: no 2026 Article 4 request, no mobilisation, no manned or cross-border engagement found. Romanian F-16 shot down an unmanned balloon 12/15 | None (KB-643) |
-| **Ghawar (BRENT)** | Night 18 SPLIT: whole field 550.4 MW, 9.3x, NOT ELEVATED for the first time in 18 nights; Uthmaniyah 26.0x, ELEVATED. Episode OPEN in both boxes; night 19 countable about 21:35 ET tonight | None (KB-644) |
-| **Coverage gap** | **A Basra stop would break my 'no measured net crude loss' reading, yet no registered falsifier at either desk names Iraq;** only IRAQ-01's ORANGE could move. I will report a stated multi-day stop as a break whether or not a letter fires. Nothing added or changed | Gap stated (KB-645) |
-| **Corrections** | KB-637 corrected: the 12/14 LNG reports are probably one ship, and 'expired unmet' was too firm. Gulf of Aden ship was boarded, not only approached | None (KB-640, -646) |
+| **Basra** | **Loading reported normal** by a SOMO official (Iraq Oil Report, page undated; FALCON, BRENT). No new hit in Iraqi waters found 12/17 or 12/18. This replaces my 12/16 line that nobody says loading is normal | IRAQ-01 YELLOW held (KB-649) |
+| **Militia clock** | Kataib Hezbollah's brigades left Jurf al-Sakhar from 12/17 with no fight found; completeness unverified | None (KB-649) |
+| **Ships** | At least eight tankers hit in 24 hours to 12/17 (Reuters, unnamed sources), now at the Fujairah anchorage too; LILAC sunk off Djibouti 12/16, unclaimed, losses 8. No loading halt found anywhere | FALCON's marks unchanged (KB-650) |
+| **Cost and price** | **Hormuz war-risk cover about 7% of hull value, up from about 5%:** the first Gulf quote either desk has adopted since about 10/6. Brent February 83.17 to 90.01 from 12/15 to 12/18 | K1 observable on one leg, not graded (KB-650) |
+| **EU sanctions** | 22nd package ADOPTED 12/17; economic sanctions now run to the end of December 2029, not six months at a time | Catalyst closed (KB-651) |
+| **Holiday truces** | Russian order confirmed at primary (YURI); Black Sea added on a condition (Kremlin 12/17); energy sites not named; not in force | None (KB-652) |
+| **US-China** | Beijing says it is working toward an extension; no date, no text. January 9 to 10 clocks stand | TRADE01 ORANGE held (KB-653) |
+| **Ghawar (BRENT)** | Night 21 NOT ELEVATED in both boxes under clear sky; one more low night ends the episode. Low heat also fits a shut-in | None (KB-654) |
 
-**FORWARD VIEW to 12/31 (unscored):** IRAQ-01 to ORANGE about 7%, to GREEN about 2%; the standoff stated to have stopped or damaged a field, the Dora line or a Basra terminal about 10%. **Why low:** the hits are on ships in a transfer area, not on the crude terminals, and July's reported stop was brief. **Alternative:** the militia order turns into a clash and owners stop calling at Basra. FALCON's odds to 12/22 carried once: brief stop 25%, a day or more 8%, clash 30%. **Mind-changers:** a SOMO or ministry loading statement, a hit at a crude terminal, an attribution to an Iraqi militia. The 12/15 views (Saudi loss to 1/14; truce to 12/26) stand.
+**FORWARD VIEW to 12/31 (unscored; the 12/16 numbers stay on file as made):** IRAQ-01 to ORANGE about 4% (was 7%), to GREEN about 2%; the militia dispute stated to have stopped or damaged a field, the Dora line or a Basra terminal about 3% (was 10%). **Why lower:** the group left without a fight and loading is reported normal. **What I expect instead:** more ships hit at anchorages, dearer cover, oil still moving. FALCON's odds carried once: another tanker hit around Fujairah by 12/25 about 75%, a halt there about 10%. **Alternative:** a large owner or insurer stops calling, which turns cost into lost barrels. **Mind-changers:** a stated halt, a laden hull lost, or a week without hits. The 12/15 views (Saudi loss to 1/14; truce to 12/26) stand.
+
+**December 16 block** (Basra tankers hit; Riyadh financial district never tested; KB-639..646; its forward view is restated above) rotated verbatim to `archive/STATUS_ROTATED_2026-12-19.md` § Block 1 (3470 B, crc32 4207199709).
 
 **December 15 header and block** (falsifier (5) NOT MET; holiday ceasefires; KB-630..638) rotated verbatim to `archive/STATUS_ROTATED_2026-12-16.md` § Block 1 (4649 B, crc32 599872292).
 
@@ -50,7 +52,7 @@
 
 ---
 
-**Standing sections** (decisions table, current read, trade line, dormant book, deferred), last reviewed 12/16 (dormant book, trade line and Gulf rows updated; decisions table gains FININFRA-01):
+**Standing sections** (decisions table, current read, trade line, dormant book, deferred), last reviewed 12/19 (decisions table gains FININFRA-01; current read, war-risk and trade line updated):
 
 ## Decisions and thresholds (top)
 
@@ -69,32 +71,32 @@
 | YUR-004 / WQ-622 | YUR-004 consumer read null (KB-487). WQ-622 combo logging live; logging is not scoring. |
 
 
-## Reconciliation, December 16 — current read (KB-630..646)
+## Reconciliation, December 19 — current read (KB-630..655)
 
 Owner-dated pointers; the November 29 and December 1 table rotated verbatim to `archive/STATUS_ROTATED_2026-12-15.md` § Block 3 (3528 B, crc32 2685645944).
 
-| Item | Read 12/16 | Owner / limit |
+| Item | Read 12/19 | Owner / limit |
 |---|---|---|
-| Russia | 5 / **4** / ⚪1 (C3 KILLED 11/27). C1 leg A earliest 12/17; C2 clock from Ust-Luga 12/11, earliest stand-down 2027-01-10; exports 3.96 M bpd (4-wk to 12/06), IEA output −760 kb/d in November, refining-led | OSPREY 12/12, 12/13 |
-| Gulf production | Rung NOT FIRED; FAL-08 NOT FIRED; B 1 / C 14 / D 85. Ghawar 17 elevated nights to 12/14, night 18 split; cause and crude effect UNKNOWN | FALCON 12/16; BRENT 12/16 |
-| Gulf route and loading | Hormuz about a third of pre-war (UKMTO basis, 12/02); hormuz.now 7-day 14.0 a day, a floor (12/14); census 7 losses, IMO 167 / 27 as at 16 Dec; Fujairah anchorage hit five times 12/04 to 12/06 | FALCON, BRENT |
-| **Iraq loading** | Basrah loadings 3.2 mb/d in November; tankers hit off Basra 12/15 and 12/16; loading status since then NOT STATED by anyone | Hulls FALCON; volumes BRENT; IRAQ-01 HAWK |
-| Saudi Red Sea | Jazan port and refinery hit 11/25 to 11/26 (confirmed); East-West pipeline, Jeddah and Riyadh gas claims of 12/12 and the 12/15 Riyadh refinery claim unconfirmed; no stated Yanbu loading loss | FALCON |
+| Russia | 5 / **4** / ⚪1 (C3 KILLED 11/27). C1 newest row Ryazan 12/17, leg A earliest 12/31; C2 from Ust-Luga 12/11, earliest stand-down 2027-01-10; exports 3.83 M bpd (4-wk to 12/13); refinery runs about 3.3 M bpd in early December | OSPREY 12/18 |
+| Gulf production | Rung NOT FIRED; FAL-08 NOT FIRED; B 1 / C 14 / D 85. Ghawar 18 elevated nights in 20 observed, night 21 low; cause and crude effect UNKNOWN. Jizan power plant struck 12/16 (power, not crude) | FALCON 12/18; BRENT 12/19 |
+| Gulf route and loading | Middle East oil shipments about 23 mb/d in early December, near pre-war (Kpler via FALCON); ship counts through Hormuz are lower and on other bases, never mixed with it. Census 8 losses, IMO 171 / 27 as at 17 Dec; eight tankers hit in a day to 12/17 | FALCON, BRENT |
+| **Iraq loading** | Basrah loadings 3.2 mb/d in November; tankers hit 12/15 and 12/16; loading reported normal since (one official, undated page) | Hulls FALCON; volumes BRENT; IRAQ-01 HAWK |
+| Saudi Red Sea | Jazan port and refinery hit 11/25 to 11/26 (confirmed); Houthi claims of 12/12, 12/15 and 12/18 on pipeline, refinery and gas sites unconfirmed; LILAC sunk at the southern exit 12/16, attacker not established; no stated Yanbu loading loss | FALCON |
 | Saudi supply | November UP on OPEC's independent output estimate and on supply to market; DOWN on Saudi's own production figure, EIA and Bloomberg | BRENT (KB-630) |
 | Odds | Read ORACLE's brief; none carried here | ORACLE |
-| NATO edge | No Article 4 request found (12/15 search level); Russian 12/11 Kaliningrad drone threat, no system named | HAWK; EURMIL ORANGE held |
+| NATO edge | No Article 4 request found (12/15 search level); Russian embassy in The Hague 12/16 reserves retaliatory measures, no act found (YURI) | HAWK; EURMIL ORANGE held |
 
-**Double-count check:** current text in `domain/energy-strikes/CROSS_WAR_SUMMARY.md` (12/16 pass).
+**Double-count check:** current text in `domain/energy-strikes/CROSS_WAR_SUMMARY.md` (12/19 pass).
 
-**Combined oil-risk read:** no measured net crude loss in either war. Russia's loss is refining capacity; the Gulf's is route and loading, and since 11/28 a processing upset at Ghawar with no stated crude effect. From 12/15 the attacks reach Iraq's loading area, with no stated loss. **Premium share of price: none visible in Dated (BRENT, 11/18); insurer willingness UNMEASURED.**
+**Combined oil-risk read:** no measured net crude loss in either war. Russia's loss is refining capacity; the Gulf's is route, waiting areas and cost. **The price now carries a risk premium: BRENT reads the 12/16 to 12/18 rise as tanker hits with no barrel lost.** Insurer willingness is measured on one leg only (Hormuz, about 7%): cover is dearer but still sold.
 
-**War-risk aggregate (12/16 pass):** no owner-adopted quote newer than about 10/6 (Gulf) or 10/9 (Black Sea); Gulf legs FROZEN-CANNOT-FIRE at FALCON since 12/10, Black Sea STALE (68 / 71 days); matched ratio UNKNOWN. A rising incident count is not a premium; liner return to Suez is willingness, not a quote.
+**War-risk aggregate (12/19 pass):** Hormuz about 7%, FRESH to 12/29 (FALCON). Southern Red Sea and Yanbu 86 days old, Bab 149, Black Sea 71 / 74: all STALE or CANNOT-FIRE. Matched ratio UNKNOWN: never divide the fresh leg by a stale one.
 
 **What would falsify the decoupling read next:** (1) a Saudi ministry, Aramco or SPA statement of capacity offline at a production or processing site (FALCON's D 85→92 rung, FAL-08); Ghawar heat is a cue to look, not a fire. (2) A stated Yanbu loading stop, or Ras Tanura's halt confirmed and lasting while Hormuz runs at about a third of pre-war. (3) Dated Brent re-opening a premium over the front future (BRENT's). (4) A dated Gulf hull quote stepping up with no price response (K1). (5) December agency prints showing Saudi November supply falling back: **GRADED 12/15, NOT MET** (KB-630): OPEC's independent output estimate and Saudi's supply-to-market figure both rose, no cause on record. The condition is spent: it named the November prints only. No successor is registered; December's figures (about 14 January) are read under (1), a stated loss. **Iraq is not on this list (KB-645): a stated multi-day Basra stop would break the reading in plain words, and I would say so.**
 
-## Trade-assessment line (WQ-696, HAWK's own words, 12/16)
+## Trade-assessment line (WQ-696, HAWK's own words, 12/19)
 
-**What the evidence implies:** no supply loss today, and one new way to get one quickly: about 3.2 mb/d of Iraqi crude loads off Basra, where ships were hit on two straight days. A stated stop would push crude up; a short one reverses in days. **Horizon:** the militia clock about Fri 12/18, then 12/22. **What would invalidate it:** a SOMO or ministry statement that loading is normal, or a quiet week after the clock. **Unknown:** whether loading slowed, who is attacking, insurer willingness (unmeasurable). **Tradeable today: NO as a supply loss; only as a conditional on a stated loading stop.** Brent February was 85.62, +2.95%, vendor quote about 11:55 ET and roughly 10 minutes late; I did not establish why. The energy STAND DOWN stands. The Saudi tail is weaker: the first of the two quiet Ghawar nights that would end it printed for the whole field, not for Uthmaniyah. HAWK holds no instrument or level. The 12/15 line rotated verbatim to `archive/STATUS_ROTATED_2026-12-16.md` § Block 2 (1097 B, crc32 254444260).
+**The 12/16 conditional (a stated Basra stop) is weaker by its own terms:** a SOMO official says loading is normal, and the militia clock passed without a fight. **What the evidence implies:** a higher cost of moving Gulf oil, already partly in the price (Brent February up about 8% in three sessions), and no lost barrels. **Horizon:** to about 12/29, when the Hormuz quote goes stale. **What would invalidate it:** upward, a stated loading halt or a laden tanker lost; downward, a week without hits or a Hormuz quote back near 5%. **Unknown:** who is attacking, what regular customers actually pay, how much of the rise is the tanker attacks. **Tradeable today on my evidence: NO;** the energy STAND DOWN stands, and the price read is BRENT's. HAWK holds no instrument or level. The 12/16 line rotated verbatim to `archive/STATUS_ROTATED_2026-12-19.md` § Block 2 (1089 B, crc32 2027578689).
 
 ## Dormant book
 
@@ -113,7 +115,9 @@ Marks (re-swept 12/08: VEN, TWN, CODIF; FININFRA moved 12/19, WQ-930): VEN GREEN
 
 ## BOTTOM LINE
 
-**December 16:** there is still no measured net crude loss in either war, but the threat reached a new place this week: tankers were hit on two straight days where Iraq loads, and nobody has said whether loading slowed. The militia standoff south of Baghdad has touched only a guarded stretch of a domestic refinery line, not a field or the Basra terminals; its 72-hour clock ends about Friday. My own miss came out of the sweep: Riyadh's financial district was hit twice in November and I never tested that against my Gulf-finance row; Will ruled the definition on 12/19 and the mark is ORANGE. The single most important watch: any statement on Basra loading from Iraq's oil marketer or ministry.
+**December 19:** there is still no measured net crude loss in either war, and the Basra scare eased: loading is reported normal and the militia standoff ended without a fight. The pressure moved instead. Eight tankers were hit in a day, attacks reached the Fujairah anchorage, war-risk cover for Hormuz rose to about 7%, and Brent gained about 8% in three sessions. So the war is raising the cost of moving oil, not yet the amount. Separately, Will's ruling moved Gulf financial infrastructure to ORANGE: a damaged headquarters, with no interruption established. The single most important watch: whether a large owner, insurer or loading port stops, because that is where cost becomes lost barrels.
+
+**December 16 bottom line** rotated verbatim to `archive/STATUS_ROTATED_2026-12-19.md` § Block 3 (699 B, crc32 51566110).
 
 **December 15 bottom line** rotated verbatim to `archive/STATUS_ROTATED_2026-12-16.md` § Block 4 (866 B, crc32 714793882).
 

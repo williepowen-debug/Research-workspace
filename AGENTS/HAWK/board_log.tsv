@@ -766,3 +766,19 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-16T16:57:17+00:00	SIG-W-20261215-032	acted	INBOX_WALTER	Iraq militia order and PURE POINT: KB-HAWK-639, -640.
 2026-12-16T16:57:17+00:00	SIG-W-20261215-036	info-only	INBOX_WALTER	CVE swap: CYPHER; HAWK carried no CVE figure; FININFRA-01 not touched.
 2026-12-16T16:57:17+00:00	SIG-W-20261216-003	acted	INBOX_WALTER	Basra and Khafji ship hits: IRAQ-01 read, KB-HAWK-639, -640, -645; FALCON owns the count.
+2026-12-19T21:29:00+00:00	SIG-W-20261216-009	noted	INBOX_WALTER	KB-HAWK-655; claimed order to strike US warships, no attack found; FALCON grades. combo:us-iran-strike-window
+2026-12-19T21:29:00+00:00	SIG-W-20261216-011	acted	INBOX_WALTER	KB-HAWK-653; Chinese readout only, no instrument; TRADE01 ORANGE held
+2026-12-19T21:29:00+00:00	SIG-W-20261216-013	info-only	INBOX_WALTER	Row 8 only: IMO count and SUMER; FALCON has since placed SUMER (KB-FALCON-730)
+2026-12-19T21:29:00+00:00	SIG-W-20261216-016	noted	INBOX_WALTER	KB-HAWK-655; no bank victim named; FININFRA-01 not touched; CYPHER owns
+2026-12-19T21:29:00+00:00	SIG-W-20261216-020	acted	INBOX_WALTER	LILAC sunk: KB-HAWK-650 and both aggregates; embassy alerts logged KB-HAWK-655
+2026-12-19T21:29:00+00:00	SIG-W-20261216-028	acted	INBOX_WALTER	Fujairah and Mulberry: KB-HAWK-650; FALCON rows VI-0146, VI-0149 to 0151
+2026-12-19T21:29:00+00:00	SIG-W-20261216-030	noted	INBOX_WALTER	KB-HAWK-655; Guards claim only, no row
+2026-12-19T21:29:00+00:00	SIG-W-20261217-003	acted	INBOX_WALTER	Eight tankers: KB-HAWK-650; FALCON owns the count
+2026-12-19T21:29:00+00:00	SIG-W-20261217-004	acted	INBOX_WALTER	KB-HAWK-649; IRAQ-01 note, CATALYSTS 12/18 row DONE
+2026-12-19T21:29:00+00:00	SIG-W-20261217-009	acted	INBOX_WALTER	Row 7: KB-HAWK-653, TRADE-01 note. combo:HAWK/us-china
+2026-12-19T21:29:00+00:00	SIG-W-20261217-013	info-only	INBOX_WALTER	Row 6: bank wire delays and Schwab; not a physical hit; CYPHER owns
+2026-12-19T21:29:00+00:00	SIG-W-20261218-003	noted	INBOX_WALTER	KB-HAWK-655; state-linked cyber on banks, no breach stated; FININFRA-01 not touched
+2026-12-19T21:29:00+00:00	SIG-W-20261218-004	noted	INBOX_WALTER	KB-HAWK-655 and aggregate; Houthi claims unconfirmed, no barrel lost
+2026-12-19T21:29:00+00:00	SIG-W-20261218-007	acted	INBOX_WALTER	Basra loading normal: KB-HAWK-649; carrier note KB-HAWK-655
+2026-12-19T21:29:00+00:00	SIG-W-20261218-013	noted	INBOX_WALTER	Entity list 47 firms: KB-HAWK-653; Navig8 is FALCON VI-0152
+2026-12-19T21:29:00+00:00	SIG-W-20261219-002	noted	INBOX_WALTER	KB-HAWK-655; two-tanker mine claim unnamed; Sanaa gas trucks are not ships
