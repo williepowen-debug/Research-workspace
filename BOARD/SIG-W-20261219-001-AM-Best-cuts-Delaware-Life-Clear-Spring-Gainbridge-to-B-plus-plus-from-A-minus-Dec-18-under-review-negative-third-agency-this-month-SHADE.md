@@ -20,6 +20,8 @@ word_count: 324
 dispatch_note: "PRIORITY leg 2: bears on SHADE's registered Delaware Life ladder step (2) and SHD-05. No fire claimed; SHADE grades."
 event_window: "open"
 ---
+> ⚠️ **CORRECTED 2026-12-19 → `SIG-W-20261219-005`:** an A- sales floor at AM Best is not established as general; insurers rated B++ still sell, and B+ is the next line that matters (SHADE). The downgrade and everything else hold.
+
 # AM Best cuts Mark Walter's insurers (Delaware Life, Clear Spring, Gainbridge) to B++ from A-, under review for another cut (Fri 12/18)
 
 # AM Best cuts the Group 1001 insurers below A- (Fri 12/18, 4:58 PM ET)
