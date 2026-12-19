@@ -1,6 +1,19 @@
 # HAWK STATUS
 
-**Updated:** December 16, 2026 (Wed; written 11:58 EST from `date`; session start 11:50 EST). HAWK due-row wake on PROME prome-20e's launch (D:L1642). Claude Code, Opus 5.5 (`claude-opus-5-5`); session id UNKNOWN. **All four due sweeps done; no mark, band, score, gate or letter moved. One definition question raised for Will (FININFRA-01).** Prior: December 15.
+**Updated:** December 19, 2026 (Sat; written 16:24 EST from `date`; session start 16:19 EST). HAWK woken by PROME prome-a33 on Will's ruling WQ-930. Claude Code, Opus 5.5 (`claude-opus-5-5`); session id UNKNOWN. **One mark moved: Gulf financial infrastructure (FININFRA-01) YELLOW to ORANGE, on Will's word. No other mark, band, score, gate or letter moved.** Prior: December 16.
+
+## December 19 (Sat, ruling install): Gulf financial infrastructure goes to ORANGE on Will's ruling (KB-647, -648)
+
+| Item | Read 12/19 |
+|---|---|
+| **Mark** | **FININFRA-01 🟠 ORANGE: physical exposure, no operational interruption established.** Not a banking outage, and not a claim that all services ran normally |
+| **Dates** | Event 2026-11-19 · discovered 2026-12-16 (27 days late, HAWK's miss) · mark changed 2026-12-19, not backdated |
+| **Official** | Civil Defence via SPA (read): a Houthi attack on a tower in Riyadh's financial district, material damage to several floors and neighbouring buildings, no injuries. **The text names no building** |
+| **Press** | Reuters (three people familiar; and that SPA's photograph shows it) and Bloomberg (an eyewitness): the Public Investment Fund Tower, the sovereign wealth fund's headquarters |
+| **Correction** | My 12/16 wording 'Civil Defence named the building' was WRONG: the name was The National's |
+| **11/24** | Attack and 11 injuries official; PIF Tower on three AFP witnesses; **new damage not separately established, so it does not restart the clock** |
+| **Step-down** | 90 days (policy convention) from 11/19 is 2027-02-17; first ordinary review after it is the 45-day backstop due 2027-03-16 (same review if 11/24 is later substantiated) |
+| **Gaps** | No PIF statement on damage or operations; interruption not established either way; district offices closed or remote since October; repair status unknown |
 
 ## December 16 (Wed midday, due-row wake): Basra tankers hit, no loading stop found; Riyadh's financial district was hit in November and I had not tested it (KB-639..646)
 
@@ -8,7 +21,7 @@
 |---|---|---|
 | **IRAQ-01** (backstop) | **YELLOW HELD.** Two days of tanker hits off Basra (FALCON: three ships confirmed hit 12/16, one more 12/15). **No loading halt, lost volume or force majeure found to 11:55 ET, and no source says loading continues normally.** Exports were rising: Basrah loadings 3.2 mb/d in November, +0.383 on October (Kpler via Reuters 12/08). GREEN: no force-majeure lift found. ORANGE ('cuts deepening'): no cut found | None (KB-639) |
 | **Has the Jurf al-Sakhar standoff reached oil?** | **A pipeline, in one limited sense:** since 11/20 Energy Police hold checkpoints on 5 km of the 441 km line feeding Baghdad's Dora refinery (domestic, alleged theft; no damage or stoppage stated). **A field: none found. The Basra terminals: no established link;** Iraq suggests one, no attacker is named. 72-hour clock ends about Fri 12/18; no clash found | None (KB-640) |
-| **FININFRA-01** (backstop) | **ORANGE boundary ENGAGED, NOT GRADED; YELLOW carried.** Saudi Civil Defence: the 11/19 attack damaged several floors of the Public Investment Fund Tower in Riyadh's financial district; 11/24 a tower there was hit, 11 injured. No bank, exchange or fund service found interrupted. The letter does not say whether a hit on a financial institution's headquarters counts by itself. **My miss: filed 11/20 and 12/09 as FALCON's, never read against this row for 27 days** | Question to Will via PROME (KB-641) |
+| **FININFRA-01** (backstop) | **[Superseded 12/19: ruled, ORANGE, and Civil Defence did NOT name the building; see the December 19 block.]** **ORANGE boundary ENGAGED, NOT GRADED; YELLOW carried.** Saudi Civil Defence: the 11/19 attack damaged several floors of the Public Investment Fund Tower in Riyadh's financial district; 11/24 a tower there was hit, 11 injured. No bank, exchange or fund service found interrupted. The letter does not say whether a hit on a financial institution's headquarters counts by itself. **My miss: filed 11/20 and 12/09 as FALCON's, never read against this row for 27 days** | Question to Will via PROME (KB-641) |
 | **SULPHUR-01** (backstop) | RED carry held; delivered-Kolwezi price UNMEASURED; no DRC miner force majeure found | None (KB-642) |
 | **EURMIL** (native check) | ORANGE held: no 2026 Article 4 request, no mobilisation, no manned or cross-border engagement found. Romanian F-16 shot down an unmanned balloon 12/15 | None (KB-643) |
 | **Ghawar (BRENT)** | Night 18 SPLIT: whole field 550.4 MW, 9.3x, NOT ELEVATED for the first time in 18 nights; Uthmaniyah 26.0x, ELEVATED. Episode OPEN in both boxes; night 19 countable about 21:35 ET tonight | None (KB-644) |
@@ -47,7 +60,7 @@
 | **FLOW-21 falsifier terms (WQ-772, RULED 11/29 23:30 ET)** | **ENCODED 11/30 23:32 ET** (04:32Z 12/01) in FLOW-HAWK-21 Notes after the row's falsifier sentence (`68e9d14e1d`): A1, the ratio of realized TCE per day to the same-quarter segment-matched index mean ("toward" = ratio rises); B2, MET when more than half of the counted segment-matched names move toward by more than 0.02; blended reporters excluded. Q3 NOT MET stands, not re-graded (Dorian dissenting, KB-569). PROME verifies at the file 12/02 (D:L1330). Q4 prints Jan–Feb 2027 graded on these terms. **12/05: WILL_QUEUE 837 (registered 12/04) asks Will the same question; it duplicates this ruling and encode. Flagged to PROME to close; HAWK does not decide it.** |
 | **HAW-22** (65% UNCALIBRATED) | OPEN, not due; final search 12/15–12/21, resolves 12/22. **undisclosed damage can produce a misleading CONFIRM — a CONFIRM on this letter is a claim about what was DISCLOSED, never about capacity**. |
 | **HAW-23..26** | CIT S301 55%, Majlis floor vote 20%, PRC-named Taiwan exercise 14%, Article 4 request 10%; all resolve 12/31. **None met at the 11/29 lane search (KB-563):** no CIT opinion after the 9/30 argument; no Majlis open-session vote; November PLA activity reported unannounced; no 2026 Article 4 request. Dated searches 12/31 late ET. |
-| **FININFRA-01 definition (NEW 12/16, for Will via PROME)** | Does a confirmed physical hit on a financial institution's headquarters count as 'physical attack on financial infrastructure' when no service is interrupted? **A (HAWK recommends): yes, mark goes YELLOW to ORANGE from 11/19.** B: no, an interrupted function is needed, YELLOW stands. Nothing else depends on the mark (KB-641). |
+| **FININFRA-01 definition (WQ-930, RULED 12/19 16:18 ET)** | **A with guardrails, ENCODED 12/19** on VX and FALSIFICATION section 4: attack-caused damage to a major financial institution's headquarters counts without a service interruption; two-part proof; 90-day step-down as a policy convention. WQ-320 cloud rule and RED unchanged. Record `PROME/proposals/2026-12-19_wq930-RULED.md` (KB-648). |
 | **Forward physical-loss window** | **WQ-698 WITHDRAWN by Will, 11/16 18:26 ET, verbatim "WQ-698 ok go with your rec"**: no physical-loss log, no successor forecast, no desk assigned a barrels-lost read. HAW-22 runs to 12/22 on its own letter. A confidence basis or a reachable barrels-lost source later is a new question for Will through PROME, not a reopening. |
 | HAW-20 | CONFIRMED at 65%, LATE SEARCH, Brier 0.1225 (KB-485); stands as graded (PROME 11/6). |
 | **HAW-03 (outside audit, 11/16)** | Kept FAILED in the Brier book, not withdrawn or VOIDED; dated note at `thesis/PREDICTIONS_ARCHIVE.md#hawk-03` says it was registered 46 days after the event it denied, a research failure scored at forecast prices. Frozen letter not edited (KB-542). |
@@ -85,8 +98,8 @@ Owner-dated pointers; the November 29 and December 1 table rotated verbatim to `
 
 ## Dormant book
 
-Marks unchanged (re-swept 12/08: VEN, TWN, CODIF): VEN GREEN; TWN/TWNMIL/IRAQ/FININFRA YELLOW; TRADE01/TRADE02/CODIF/EURMIL ORANGE; SULPHUR RED (historical carry); CEASEFIRE SUPERSEDED.
-- **Swept 12/16, search level:** IRAQ YELLOW (KB-639); FININFRA YELLOW carried, ORANGE boundary engaged, ungraded (KB-641); SULPHUR RED carry, unmeasured (KB-642); EURMIL ORANGE (KB-643; Article 5 UNMEASURED, equipment stocks owed). The 11/18 line rotated to `archive/STATUS_ROTATED_2026-12-16.md` § Block 3 (371 B, crc32 638246279).
+Marks (re-swept 12/08: VEN, TWN, CODIF; FININFRA moved 12/19, WQ-930): VEN GREEN; TWN/TWNMIL/IRAQ YELLOW; TRADE01/TRADE02/CODIF/EURMIL/FININFRA ORANGE; SULPHUR RED (historical carry); CEASEFIRE SUPERSEDED.
+- **Swept 12/16, search level:** IRAQ YELLOW (KB-639); FININFRA carried YELLOW that day, ORANGE since 12/19 (KB-648); SULPHUR RED carry, unmeasured (KB-642); EURMIL ORANGE (KB-643; Article 5 UNMEASURED, equipment stocks owed). The 11/18 line rotated to `archive/STATUS_ROTATED_2026-12-16.md` § Block 3 (371 B, crc32 638246279).
 - **TWNMIL:** YELLOW held; unannounced three-command activity continues, no naming, no closure zone found (KB-536).
 - **TRADE01:** ORANGE held; **46号 clause 2 suspension extended to 2027-01-27 by MOFCOM No. 59 (11/24), no uncovered day (KB-554)**; the earlier "ends 11/27" is superseded; January 9–11, 2027 cluster separate (KB-523, KB-535).
 - **Backstops:** **VEN, TWN, CODIF fully re-swept 12/08 (KB-597..599), all held; next 45-day backstop 2027-01-22.** TWNMIL search-level 12/05 (YELLOW held). **IRAQ, FININFRA, SULPHUR and EURMIL swept 12/16; next backstop 2027-01-30, EURMIL native check 12/30.**
@@ -100,7 +113,7 @@ Marks unchanged (re-swept 12/08: VEN, TWN, CODIF): VEN GREEN; TWN/TWNMIL/IRAQ/FI
 
 ## BOTTOM LINE
 
-**December 16:** there is still no measured net crude loss in either war, but the threat reached a new place this week: tankers were hit on two straight days where Iraq loads, and nobody has said whether loading slowed. The militia standoff south of Baghdad has touched only a guarded stretch of a domestic refinery line, not a field or the Basra terminals; its 72-hour clock ends about Friday. My own miss came out of the sweep: Riyadh's financial district was hit twice in November and I never tested that against my Gulf-finance row, so Will has a definition to rule. The single most important watch: any statement on Basra loading from Iraq's oil marketer or ministry.
+**December 16:** there is still no measured net crude loss in either war, but the threat reached a new place this week: tankers were hit on two straight days where Iraq loads, and nobody has said whether loading slowed. The militia standoff south of Baghdad has touched only a guarded stretch of a domestic refinery line, not a field or the Basra terminals; its 72-hour clock ends about Friday. My own miss came out of the sweep: Riyadh's financial district was hit twice in November and I never tested that against my Gulf-finance row; Will ruled the definition on 12/19 and the mark is ORANGE. The single most important watch: any statement on Basra loading from Iraq's oil marketer or ministry.
 
 **December 15 bottom line** rotated verbatim to `archive/STATUS_ROTATED_2026-12-16.md` § Block 4 (866 B, crc32 714793882).
 
