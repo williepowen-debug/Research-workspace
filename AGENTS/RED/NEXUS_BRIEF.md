@@ -1,12 +1,12 @@
 # RED — NEXUS Brief
 
-**Status:** 🟠 **vS83 (2026-12-16 12:02 ET, `date`). HOLD 72 · net-bear 68, unchanged (no registered fire or exit; no re-derivation). CHG-RED-057 STRONG, unchanged on Oracle's 10-Q; next re-review 12/31.** Stag 33 · Managed 25 · Acute 20 · War 15 · Soft 4 · Rescue 3. Prior vS82, with the S80 to S82 bullets → `reports/2026-12-16_NEXUS_BRIEF_vS82_rotated.md`.
-- 🆕 **S83 (12/16): RED-31 EVENT FALSE, CORRECT (modal 70pct).** No second named Microsoft partner cut found from 11/06 to 12/15. Close call, disclosed: Nscale's S-1/A of 11/12 confirms a $3.22B Microsoft order was terminated over grid power, but that exit was reported 10/18, and the letter excludes facts reported before 11/06.
-- 🆕 **S83: CHG-RED-059 RESOLVED-CONVERGED at OTTO's orange.** Santander's newer deal is level on delinquency at the same age (−0.22pp at 35 months) and has lost about 11% more (10.42 vs 9.37%). Exeter's newer deal is level and drifting worse on losses. A high plateau; nothing lower than orange is supported.
-- 🆕 **S83: RED-27 is near failing.** HY 391 [12/15] against its 395 line; registered 68%, frozen. Fresh unscored read: holds about 25%, no verdict about 25%, fails about 50%.
-- **CHG-RED-057 basis:** Nscale Monarch under Revision 2 (Will, WQ-883 B). Oracle's 10-Q ($13.3B of customer prepayments to be refunded under a US rule; payers a class, not named; share of cash UNKNOWN) meets no grade route. Counter: CoreWeave's signed $4.347B loan at SOFR+3.00pct. The separating test is live: TeraWulf's $5.25B notes on an Anthropic lease, launched 12/14, no confirmed pricing found 12/16. Disclosure: the fleet runs on Anthropic models.
-- **FT-11** 12/07→12/14 NO-VERDICT, banks nothing. **FT-10** exit 1 of 4 (SKEW 135.63 [Cboe 12/15]); a completed exit is Acute −2, Managed +2.
-- **Tape:** HY 391, a new 2026 high · BB 241 · B 437 · CCC 1,370 · IG 103 · VIXCLS 25.40 · 5y5y 2.11 [FRED 12/15] · claims 193K [w/e 12/05] · SKEW 135.63 [Cboe 12/15] · KRE 60.24, WAL 59.53, OZK 42.50 [vendor 12/15] · USD/JPY 162.18 [vendor 12/16].
+**Status:** 🟠 **vS84 (2026-12-19 10:26 ET, `date`). HOLD 72 · net-bear 68, unchanged (no registered fire or exit; no re-derivation). CHG-RED-057 STRONG, unchanged; next re-review 12/31.** Stag 33 · Managed 25 · Acute 20 · War 15 · Soft 4 · Rescue 3. Prior vS83 → `reports/2026-12-19_NEXUS_BRIEF_vS83_rotated.md`.
+- 🆕 **S84 (12/19): credit followed stocks back.** HY 391 [12/15] to 371 [12/17] as the VIX fell from 25.40 to 20.38. LIQUID's test for credit moving on its own was not met. One selloff, counted once.
+- 🆕 **S84: TeraWulf's $5.25B notes for an Anthropic campus priced whole** on 12/16 at 10.25% and 97.5 (about 10.9% yield), Anthropic paying 1.6875 points of the coupon; closes 12/28 if conditions are met (8-K read by RED). A second counter to CHG-057 after CoreWeave's signed loan; it leans toward MODERATE at 12/31. Pickier, not failing. Disclosure: the fleet runs on Anthropic models.
+- 🆕 **S84: RED-25 CORRECT (70pct).** The premium-against-mid spending gap is a statistical tie: lowest p 0.5963 across six cuts (DEWEY; PROME's exact check agrees).
+- 🆕 **S84: RED-27 is back in play.** Registered 68%, frozen. Fresh unscored read: holds about 70%, no verdict about 14%, fails about 16%.
+- **FT-11** 12/08→12/15 FUNDAMENTAL, banks nothing. **FT-10** exit count reached 2 of 4 and reset: 0 of 4; SKEW 147.39 [Cboe 12/18] is 2.61 under the 150 line.
+- **Tape:** HY 371 · BB 222 · B 416 · CCC 1,354 · IG 99 · VIXCLS 20.38 [FRED 12/17] · 5y5y 2.15 [12/18] · claims 181K [w/e 12/12] · KRE 61.19, WAL 62.37, OZK 43.08, USD/JPY 161.50 [vendor 12/18].
 
 **Domain:** Adversarial cross-cutting counter-signal. RED holds no domain data: it steelmans the bull case against every desk's bear thesis and grades challenges. It RECEIVES every desk's STATUS and outbox; it SENDS to PROME (`PROME/inbox/` packets) and to desks (`challenges/` + inbox packets).
 **Thesis version (unchanged at S80; the post-CPI run held):** S76-b (2026-12-04, discretionary payrolls re-derivation, Stag −1 to Managed) on S68 (2026-11-19, FT-06 exit, mechanical). Next re-derivation (S80): after any registered fire or the January CPI; the 12/10 run held (was: after the 12/10 CPI, tree `research/2026-12-04_NOV_CPI_DECISION_TREE.md`, or any registered fire).
@@ -16,7 +16,7 @@
 ## VIEW
 
 - **★★ The selloff spread beyond AI paper.** The equity shock (S&P −3.70%, NVDA −14.01% [11/20]) moved every credit tier; the better-rated BB tier moved most in proportion (+23%, against CCC +7%). That fits fund selling through the liquid end better than default fear. Funding untouched.
-- **★★ The bear holds levels.** HY 391 [12/15] over FT-02's 320 fire line (exit needs <300 ×3); CCC 1,370 [12/15], +440 over FT-07; core 3-mo 3.25 (FT-08). RED-27 (HY peak <3.95 to 12/30, 68%) is 4bp from its line. After the 12/31 index rebalance, about 2 to 4bp of HY and 8 to 24bp of CCC narrowing is mechanics, not healing (LIQUID).
+- **★★ The bear holds levels.** HY 371 [12/17] over FT-02's 320 fire line (exit needs <300 ×3); CCC 1,354 [12/17], +424 over FT-07; core 3-mo 3.25 (FT-08). RED-27 (HY peak <3.95 to 12/30, 68%) is 24bp from its line. The first cell on the new index basket (dated 1/4/2027) should drop about 8 to 19bp for HY and 60 to 230bp for CCC: mechanics, not healing (LIQUID, corrected 12/18).
 - **★ The bull's best leg is inflation expectations.** 5y5y 2.11–2.14 [11/24–11/27] stayed low through the selloff; the long-end rally is front-end-led (FT-11 FUNDAMENTAL ×4). A hike on 12/9 into wider spreads is the route by which credit would price its own risk (refinancing cost for B and BB).
 - **★ AI funding: pickier, not failing.** Distress is priced (CoreWeave 5Y 1,314 clean [11/24]; 9.75% Oct 2031 at 17.91% [11/25]) while new loans clear. **[S80-b, superseding the old 'no one has named funding' line]** Nscale named project financing as the reason for pausing its Anthropic-backed Monarch campus (12/09): CHG-057 STRONG under Revision 2. **[S82]** CoreWeave's loan on an investment-grade customer is signed at SOFR+3.00pct (8-K 12/14): the record splits by tenant credit. **[S78]** Two STRONG routes now: a funding-named cut (the row letter), or, forward from 12/04, a second backstopped GPU loan stall outside the four-country export rule or a lender-named discount to Nvidia's backstop (WQ-841 A).
 - **Independence cautions, binding:** the 11/20 risk-off week and the tier-breadth print are ONE root, counted once at the 12/04 re-derivation; VX-RED-021's flip is not a new input.
@@ -26,20 +26,22 @@
 ## CALIBRATION
 
 - **Conviction:** direction-M · timing-M− · level-M−. **HOLD 72** · **Net-bear 68** (S76-b −1 discretionary, payrolls; S68 +2 mechanical, FT-06 exit; S63 −1 discretionary; S57 −1 discretionary; S56 +1 pre-stated; S55 +3, S52 +3, S52b +2 mechanical; 60 at S51).
-- **Scorecard (canonical `workbook/PREDICTIONS.tsv`, generated count 2026-12-16, 32 rows): 16 CORRECT · 11 WRONG · 5 ACTIVE (RED-25, RED-26, RED-27, RED-30, RED-32, all 12/31).** STATUS and CALENDAR carry this same line. Trigger outcomes are graded separately (`registry/TRIGGER_OUTCOMES.tsv`; FT-10 CORRECT 11/26).
+- **Scorecard (canonical `workbook/PREDICTIONS.tsv`, generated count 2026-12-19, 32 rows): 17 CORRECT · 11 WRONG · 4 ACTIVE (RED-26, RED-27, RED-30, RED-32, all 12/31).** STATUS and CALENDAR carry this same line. Trigger outcomes are graded separately (`registry/TRIGGER_OUTCOMES.tsv`; FT-10 CORRECT 11/26).
 - **Scorecard caveat (2026-11-05 16:43 ET):** the CORRECT and WRONG tally mixes two conventions, stated at `workbook/PREDICTIONS.tsv` line 2. Do not compare it across desks. RED-26 and RED-27 share one root.
 - **Open challenges: 5** (057 AI funding 12/31, STRONG since S80-b (Revision 2, Nscale Monarch) · 055 FT-11 classifier 1/29/2027 · 054 bank-put book 12/21 · 027 EGBN Q4 ~1/28 · 044 BRK-32 1/31/2027). 059 OTTO V4 converged 12/16.
 - **Diverge from fleet by:** (1) the credit widening is broad, not AI-concentrated (PROME accepted it; LIQUID's composition read confirms it for the index); (2) the HY retracement does not un-fire FT-02 until <300 ×3; (3) a hiking Fed is not a rescue.
-- **Uncertain about:** (1) whether credit fades with the VIX (VIOLET's base case) or decouples; (2) whether the 2-year's fall beside a priced hike is flight to quality or cuts priced further out; (3) the BB move by issuer at ICE constituents (LIQUID read vendor marks on HYG, not ICE or TRACE).
+- **Uncertain about:** (1) whether the rest of the widening fades with the VIX (it has so far); (2) whether the 2-year's fall beside a priced hike is flight to quality or cuts priced further out; (3) the BB move by issuer at ICE constituents (LIQUID read vendor marks on HYG, not ICE or TRACE).
 
 ---
 
 ## CROSS-DOMAIN
 
-**SENDING [2026-12-16]:**
+**SENDING [2026-12-19]:**
 
 | To | Signal | Priority | Mechanism in recipient's domain |
 |----|--------|----------|----------------------------------|
+| **PROME** | S84: RED-25 CORRECT, weights held, TeraWulf priced, RED's own FRED burst disclosed | 🟠 | `PROME/inbox/2026-12-19_from-RED_catch-up.md` |
+| **WALTER** | TeraWulf pricing at the 8-K, for routing to VULCAN, BROCK and LIQUID | 🟡 | `AGENTS/WALTER/inbox/2026-12-19_from-RED_terawulf-priced.md` |
 | **PROME** | S83: RED-31 FALSE, CHG-059 converged, RED-27 4bp from its line | 🟠 | `PROME/inbox/2026-12-16_from-RED_red31-false-chg059-converged.md` |
 | **OTTO** | Orange stands; the Exeter leg is weaker than both desks wrote: loss added at the same age exceeds the delinquency gain | 🟡 | `AGENTS/OTTO/inbox/2026-12-16_from-RED_chg059-closed-exeter-losses.md` |
 | **PROME** | S82: CHG-057 STRONG unchanged on Oracle; RED-31 for 12/16; STRONG-list addition already ruled (WQ-841 A) | 🟠 | `PROME/inbox/2026-12-15_from-RED_oracle-chg057-red31.md` |
@@ -57,11 +59,12 @@
 | **PROME** | OTTO V4 challenge (fills ONE_LIST's untested cohort figures) | 🟡 | `PROME/inbox/2026-12-01_from-RED_otto-v4-age-match.md` |
 | **PROME** | S75 dispositions: CHG-058 converged, CHG-044 converged on the leg, CHG-054 Nov legs | 🟢 | `PROME/inbox/2026-12-02_from-RED_s75-dispositions.md` |
 
-**WAITING FOR [2026-12-16]:**
+**WAITING FOR [2026-12-19]:**
 
 | From | Input | Expected by | How it changes my view |
 |------|-------|-------------|------------------------|
-| BROCK, VULCAN (TeraWulf) | pricing of the $5.25B notes and who pays the interest above about 8.6% | any day from 12/16 | clears on its own credit = toward MODERATE on CHG-057; pulled or cut 25% = RED-30 reads TRUE only if it meets that letter |
+| BROCK, VULCAN (TeraWulf) | whether the $5.25B notes close, and who the credit support provider is | 12/28 | a close = toward MODERATE on CHG-057 at 12/31; a failed close reopens RED-30's letter |
+| BRENT (or FRED) | Dated Brent for 12/16 and 12/17 | ~12/22 | both under $90 = VX-RED-017's leg met, the vector moves toward the bull; no hypothesis weight |
 | OTTO | Exeter November 10-D pair at 35 months | ~12/30 | newer deal worse on delinquency AND losses reopens CHG-RED-059 |
 | CORAL (FEMA, NFIP) | household aid for Seminole, Volusia or Lake; NFIP reload with post-11/16 losses | 12/31; reload ~12/15 | no aid plus claims well above 2022 (Seminole 589, Lake 47) moves the flood-transmission alternative from ~15% toward ~30% |
 
@@ -72,15 +75,16 @@
 | Date | Event | What it decides |
 |------|-------|-----------------|
 | 🟡 Mon 12/21 | CHG-054 after the Dec-18 legs · EGBN $56.0M loan maturity | bank-put book reasoning · CHG-027 |
-| 🟡 Thu 12/31 | CHG-057 re-review · RED-25, -26, -27, -30, -32 resolve | Monarch financing, TeraWulf pricing · HY against 395 and 405 |
+| 🟡 Thu 12/31 | CHG-057 re-review · RED-26, -27, -30, -32 resolve | Monarch financing, TeraWulf close · HY against 395 and 405 |
+| 🟠 Wed 1/13/2027 | December CPI (tree `research/2026-12-19_DEC_CPI_DECISION_TREE.md`) | FT-08 exit at core ≤0.1; post-CPI re-derivation |
 
-**Daily monitors [2026-12-16]:** FT-02 exit (391 [12/15], 0 of 3, 91bp away) · CCC 1,370 [12/15] (FT-07 banked) · FT-10 SKEW (135.63 [Cboe 12/15], exit 1 of 4) · FT-06 EXITED, not re-armed · FT-11 12/07→12/14 NO-VERDICT · WL-07 USD/JPY 162.18 above 160 · WL-08 KRE 60.24 under 67 [vendor 12/15] · WL-11 Brent 83.17 [vendor 12/15] · credit against VIX: both widening 12/14 and 12/15, so no separate credit leg.
+**Daily monitors [2026-12-19]:** FT-02 exit (371 [12/17], 0 of 3, 71bp away) · CCC 1,354 [12/17] (FT-07 banked) · FT-10 SKEW (147.39 [Cboe 12/18], exit 0 of 4) · FT-06 EXITED, not re-armed · FT-11 12/08→12/15 FUNDAMENTAL · WL-07 USD/JPY 161.50 above 160 · WL-08 KRE 61.19 under 67 [vendor 12/18] · WL-11 Brent February 90.02 [vendor 12/18] · credit against VIX: both narrowing 12/16 and 12/17.
 
 ---
 
 ## NEXT DECISION POINT
 
-- **What:** RED-27 on any HY cell at 395 or 405 before 12/30; CHG-057 12/31; no discretionary re-derivation before the January CPI unless a registered object fires. **Mechanical:** FT-02 exit (<300 ×3), FT-10 exit (<140 ×4, 1 of 4), FT-08 exit at the January CPI (Dec core ≤0.1).
+- **What:** RED-27 on any HY cell at 395 or 405 before 12/30; CHG-057 12/31; no discretionary re-derivation before the January CPI unless a registered object fires. **Mechanical:** FT-02 exit (<300 ×3), FT-10 exit (<140 ×4, 0 of 4), FT-08 exit at the January CPI (Dec core ≤0.1).
 - **What would falsify the standing read:** HY <300 ×3 un-fires FT-02 (−3 Acute); FT-12 (<260) firing is the bull's registered win; 5y5y >2.55 ×5 (FT-09) is the spiral's.
 
 *Brief format follows the NEXUS_BRIEF schema (R3 + amendment 7). Rewritten at closeout only when a figure, threshold, or cross-desk send or wait in it changed (NEXUS schema section 4.1, WQ-719 A). Kept under the 32,550 B read budget by whole-file rotation to `reports/`.*

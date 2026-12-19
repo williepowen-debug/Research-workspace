@@ -1,0 +1,27 @@
+# FROZEN - rows rotated VERBATIM from board_log.tsv by scripts/board_log_append.py --rotate; read-only history. boot.py section 5 reads this file.
+timestamp_read	signal_id	disposition	source	notes
+2026-12-04T10:24:23-05:00	SIG-W-20261203-024	acted	BOARD	S76: guarantee 118.0B on file since 11/17; RED missed it (ML-RED-348)
+2026-12-04T10:24:23-05:00	SIG-W-20261203-012	noted	BOARD	S76: item 1 titles AI DC loans at discounts; KB-RED-109 member
+2026-12-04T10:24:23-05:00	SIG-W-20261201-013	noted	BOARD	S76: item 1 Alphabet-linked bond cut 3B to 2B; KB-RED-109 member, under RED-30 size
+2026-12-04T10:24:23-05:00	SIG-W-20261123-012	noted	BOARD	S76: SpaceX GPU notes about 44B priced; RED-30 named path did not fail
+2026-12-04T10:24:23-05:00	2026-12-01_from-OTTO_chg-red-059-v4-age-match-reply	acted	INBOX_GENERAL	S76: converged; CHG-059 row noted, re-review 12/16 unchanged
+2026-12-04T10:24:23-05:00	2026-12-02_from-BOND_F2-2026-12-02-10-20Y-off-the-run-read	noted	INBOX_GENERAL	S76: F2 OFF-THE-RUN; CHG-055 noted for 12/15; no FT-11 window
+2026-12-04T10:24:23-05:00	2026-12-02_from-DAEDALUS_staleness-sweep-8	deferred	INBOX_GENERAL	S76: 3 asks deferred to 12/15 with reasons in the PROME memo
+2026-12-04T19:20:17-05:00	SIG-W-20261204-012	acted	BOARD	S77: NT 10-Q re-read at EDGAR by RED; CHG-057 MODERATE unchanged, route to STRONG not met; RED-32 registered
+2026-12-04T19:20:17-05:00	SIG-W-20261204-011	info-only	BOARD	S77: superseded by the filed NT 10-Q (-012)
+2026-12-04T19:20:17-05:00	SIG-W-20261204-007	acted	BOARD	S77 late log: UMich consumed at the S76-b re-derivation (expectations leg); logged now
+2026-12-04T19:20:17-05:00	SIG-W-20261204-008	noted	BOARD	S77: BCRED Q4 55pct third prorated quarter (BROCK fire); private-credit wrapper, no RED weight; issuer counter (requests down 13pct) travels
+2026-12-04T19:20:17-05:00	2026-12-04_from-PROME_nvidia-nt10q-early-wake-L1443	acted	INBOX_GENERAL	S77: wake D:L1450 worked; grade and tree research/2026-12-04_S77_NVDA_NT10Q_GRADE_AND_10Q_TREE.md
+2026-12-05T22:05:32-05:00	2026-12-04_from-PROME_RULING-wq841-A	acted	INBOX_GENERAL	S78: Will's words verified at WILL_QUEUE row 841; STRONG-list addition encoded in CHG-RED-057 with RED's observable reading; NOT MET at 12/05
+2026-12-05T22:05:32-05:00	2026-12-04_from-ISHM_november-class8-preliminary-j2	noted	INBOX_GENERAL	S78: Class 8 Nov record orders (ACT 57,100 prelim); pre-buy reading travels; KB-RED-121 combo:real-economy-demand, no weight
+2026-12-05T22:05:32-05:00	SIG-W-20261205-003	noted	BOARD	S78: Nvidia row 4 matches RED's own EDGAR read 22:01 ET (no 10-Q, no 8-K); TrendForce 2027 AI server cut logged to KB-RED-109
+2026-12-05T22:05:32-05:00	SIG-W-20261205-005	noted	BOARD	S78: correction of June FL bank card; no RED surface carries the 9 to 11 bps range; COR-20261205-05 receipted NO-OP
+2026-12-05T22:05:32-05:00	SIG-W-20261205-002	noted	BOARD	S78: Cliffwater Q3 requests about 16pct (press); CHG-RED-044 coverage question stays with BROCK's 1/31/2027 disposition
+2026-12-05T22:05:32-05:00	SIG-W-20261205-006	info-only	BOARD	S78: Gulf follow-up (Fujairah hits unclaimed, IRGC five tankers burned); War hypothesis input for FALCON to grade, no RED weight
+2026-12-08T09:16:59-05:00	SIG-W-20261207-013	acted	BOARD	S79: SpaceX-Apollo GPU lease signed 12/01, up to 51.3B (8-K read by WALTER); the SpaceX leg of RED-30 closed, not failed; KB-RED-109 member
+2026-12-08T09:16:59-05:00	SIG-W-20261207-006	acted	BOARD	S79: CoreWeave 3.0B equity at 60 with 95 warrants, 4.3B loan not entered per prospectus; equity is outside RED-30, CHG-057 not met; KB-RED-109 member
+2026-12-08T09:16:59-05:00	SIG-W-20261207-018	acted	BOARD	S79: Oracle Jupiter slices shopped (claim) read against WQ-841 A, not met (closed loan, not Nvidia-backed); FL pension AI sale and CRWV S+300 claim logged to KB-RED-109
+2026-12-08T09:16:59-05:00	SIG-W-20261207-001	noted	BOARD	S79: Nvidia -7pct open 12/07 on FARA report; 10-Q due 12/09 17:30 ET stays the CHG-057 interim read; KB-RED-109 member
+2026-12-08T09:16:59-05:00	SIG-W-20261207-005	noted	BOARD	S79: correction, one classified House hearing Thu 12/10; COR-20261207-05 receipted NO-OP
+2026-12-08T09:16:59-05:00	SIG-W-20261207-017	noted	BOARD	S79: Nvidia-Mellanox 2020 China agreement report; outside RED-32's letter (guarantee and financing only); noted for the 10-Q read
+2026-12-08T09:16:59-05:00	SIG-W-20261207-012	info-only	BOARD	S79: Tesla and SpaceX end merger talks; no RED surface

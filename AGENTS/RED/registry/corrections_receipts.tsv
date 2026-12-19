@@ -161,3 +161,9 @@ receipt_date	correction_id	action	note
 2026-12-16T17:01Z	COR-20261215-26	APPLIED	artifact=AGENTS/RED/workbook/CHALLENGES.tsv#CHG-RED-059; validation_ref=NONE; 
 2026-12-16T17:01Z	COR-20261215-37	APPLIED	artifact=AGENTS/RED/workbook/KB.tsv#KB-RED-121; validation_ref=NONE; 
 2026-12-16T17:01Z	COR-20261215-14	NO-OP	scope=RED carries no claim on the militia deadline or the second LNG ship or the IMO count; 
+2026-12-19T15:26Z	COR-20261216-12	APPLIED	artifact=AGENTS/RED/workbook/KB.tsv#KB-RED-043; validation_ref=NONE; 
+2026-12-19T15:26Z	COR-20261218-12	APPLIED	artifact=AGENTS/RED/workbook/KB.tsv#KB-RED-043; validation_ref=NONE; 
+2026-12-19T15:26Z	COR-20261216-14	APPLIED	artifact=AGENTS/RED/board_log.tsv#SIG-W-20261216-014; validation_ref=NONE; 
+2026-12-19T15:26Z	COR-20261217-10	NO-OP	scope=RED carries no claim on the euro move of 12/17; 
+2026-12-19T15:26Z	COR-20261217-11	NO-OP	scope=RED carries the production headline only and not the computers line; 
+2026-12-19T15:26Z	COR-20261218-11	NO-OP	scope=RED carries no Florida November jobs figure; 

@@ -5,6 +5,13 @@ Reverse-chronological log of **structural** changes to RED's docs, folders, sche
 ---
 
 
+## S84 — 2026-12-19 10:25 ET (from `date`; desktop, Will-launched catch-up)
+
+- **Trigger:** DAEDALUS Production Review 12 packet (12/16); log size; CPI tree owed.
+- **What changed:** (1) `registry/FALSIFICATION_TRIGGERS.tsv` RED-FT-10 column 7: the withdrawn mirror-defect rate replaced by a pointer to KB-RED-093; no threshold, sustain or series changed; SCAN regenerated. (2) New `research/2026-12-19_DEC_CPI_DECISION_TREE.md`, with the VX-RED-002 branch. (3) `board_log.tsv` rotated. (4) VX.tsv header pin moved from 2026-11-06 to 2026-11-26 (VX-RED-021).
+- **Files:** as named, plus the S84 STATUS fold and the rotated brief in `reports/`.
+- **Boot-impact:** none.
+
 ## S83 — 2026-12-16 12:03 ET (from `date`; desktop, PROME prome-20e due-row wake)
 
 - **Trigger:** CHG-RED-059 re-review; log size.

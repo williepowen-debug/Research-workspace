@@ -4,6 +4,15 @@
 
 ---
 
+## S84 — 2026-12-19 10:25 ET (from `date`; desktop, Will-launched, catch-up) — **NO HYPOTHESIS WEIGHT MOVED. HOLD 72 · net-bear 68. One prediction resolved; three trigger-state cells updated.**
+
+- **The selloff:** Old view (S83): "HY at a 2026 high of 391, inside the 12/10 stock selloff, not a separate credit signal." New view: "confirmed on the way back: HY 371 [12/17] as stocks rose and the VIX fell; LIQUID's own-credit test not met on 12/16 or 12/17. One root, counted once."
+- **RED-25:** ACTIVE → CORRECT (70pct), lowest p 0.5963 against 0.30.
+- **FT-10:** exit count 1 of 4 → 2 of 4 → reset, 0 of 4 [12/18]. **FT-11:** 12/08→12/15 added as FUNDAMENTAL. **FT-02:** exit 0 of 3; the January index-exit drop corrected from 2 to 4bp to 8 to 19bp. None moves a weight.
+- **RED-27 (registered 68pct, frozen):** Old unscored read (12/16): "holds about 25%." New: "holds about 70%, no verdict about 14%, fails about 16%." Resampled daily moves over eight readings left give 58 to 85% for holding, by window length.
+- **CHG-RED-057:** STRONG unchanged; leans toward MODERATE at 12/31 on two counters (CoreWeave signed, TeraWulf priced whole with tenant support).
+- **VX-RED-017:** Old view: "Brent leg not met." New view: "met on the vendor contract, unresolved on Dated Brent; basis and both outcomes pre-stated before the last two cells publish."
+
 ## S83 — 2026-12-16 12:01 ET (from `date`; desktop, PROME prome-20e due-row wake, D:L1065 / L1443) — **NO HYPOTHESIS WEIGHT MOVED. HOLD 72 · net-bear 68. One prediction and one challenge resolved; two trigger-state cells updated.**
 
 - **RED-31:** Old view (S82): "reads FALSE so far; the near miss is the Nscale Texas option." New view: "EVENT FALSE, CORRECT (modal 70pct). The nearer miss was Nscale's S-1/A of 11/12 ($3.22B Microsoft order terminated, grid power), excluded because the exit was reported 10/18. S82 missed it (ML-RED-360)."
