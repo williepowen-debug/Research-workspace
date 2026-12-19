@@ -100,3 +100,14 @@ VIX closed 17.39 (vendor, provisional), 0.59 of what the S&P 500 just did. **VIO
 They are outputs of a judgment rule, not a calibrated forecast. QUBE sees no case for a long either. Reopens if the 608.45 line returns to 50% or more. QUBE may turn its view toward repair on Mon 12/21 if the 12/18 high-yield cell is under 365. QQQ's dividend, about $0.75 to $0.80, is estimated for the same day.
 
 **KREW (16:34 ET): its "yields up, KRE down" view has ended, and v17 has no direction.** No KREW reading supports a KRE trade either way. A close at or under $60 by 12/31 is 45%, about 56% with Monday's dividend, and still suspended (Huntington). The KRE card stays DEAD.
+
+## 11. Addendum, 2026-12-19 10:19 EST: HENRY's packet (12/18, 17:33 ET), the thirteenth. NO CARD
+Read at the Saturday 12/19 boot; it arrived after this desk closed. HENRY states no new investment implication, and no price was pulled for this entry.
+
+| HENRY, 12/18 close (odds unscored) | Figure |
+|---|---|
+| KRE closes under $60 at least once by 12/31 | about 55%, of which about 11 to 13 points exist only because of Monday's dividend |
+| The same, on Monday 12/21 alone | about 15% |
+| S&P 500 closes under 7,037.04 by 12/31 | about 20% |
+
+**What it adds here:** a KRE close just under $60 is not a bank break unless the close plus the dividend (about $0.41, undeclared) is also under $60. REGINALD's registered line still reads the unadjusted close and is REGINALD's to grade. Three desks now sit close together on similar but not identical events: REGINALD about 60% (under $60), KREW about 56% (at or under $60, suspended), HENRY about 55% (under $60). The KRE card stays DEAD. **Reopens on:** KRE under $60 with the dividend added back, or a wider high-yield spread on a day stocks rise.
