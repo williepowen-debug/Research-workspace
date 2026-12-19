@@ -1,42 +1,34 @@
-# BOND SCRATCH — 2026-12-17 THURSDAY EVENING, PROME due-row wake (prome-8fb), D:L1612
+# BOND SCRATCH — 2026-12-19 SATURDAY CLOSEOUT, session launched by Will
 
-> STATE AT WRITING: Composite **18/35** (unchanged). Clean-nominal counter **4**; auction health 3; HY function VX-BND-02 **4** (HY 389 [12/16]); credit-equity VX-BND-07 2; dealers VX-BND-04 2 (FR2004 long end $155.158B [as-of 12/09], a first build); VX-BND-17 1. Treasury par 12/17 2Y/10Y/30Y 4.81/4.99/5.38; real 10Y 2.86. OPEN predictions 2 (BND-35, 37). Position **FLAT**. THESIS v1.2.13, token unchanged.
+> STATE AT WRITING (2026-12-19 17:58 ET): Composite **18/35** (unchanged). Clean-nominal counter **4**; auction health 3; HY function VX-BND-02 **4** (HY 371 [12/17]); credit-equity VX-BND-07 2; dealers VX-BND-04 2 (FR2004 long end $155.158B [as-of 12/09], a first build); VX-BND-17 1; VX-BND-19 3. Treasury par 12/18 2Y/10Y/30Y 4.81/4.98/5.37; real 10Y 2.84. OPEN predictions 2 (BND-35, 37). Position **FLAT**. THESIS v1.2.13, token unchanged.
 
-Midday SCRATCH (12/17) is in git: `git log -p -- AGENTS/BOND/SCRATCH.md`.
+Prior SCRATCH (12/17 evening and the 12/19 boot addendum): `git log -p -- AGENTS/BOND/SCRATCH.md`.
 
-## ADDENDUM 2026-12-19 Saturday, boot on Will's launch text (written 10:23 ET; wins over the 12/17 text below where they differ)
+## WHAT I DID
 
-- State: composite 18/35, counter 4, FLAT, token unchanged. Par 12/18 2Y/10Y/30Y 4.81/4.98/5.37; real 10Y 2.84; HY 371 [12/17]; OPEN predictions 2 (BND-35, 37).
-- Done: 2Y, 5Y and 7Y bars frozen (KB-BND-702), so the 12/23 freeze step below is finished; three docket gaps closed; eight WALTER cards drained; three correction receipts; KB-BND-700 to 704.
-- Pending: HY issuance week to 12/18 (CAM not posted 15:56 ET 12/19): read it at the normal read and send PROME the count. It can no longer lift VX-BND-02 to 5 about 12/28; the next week that counts ends 1/8.
-- WQ-944 RULED C (Will 15:55 ET 12/19), encoded 12/19 in `workbook/VX.tsv` VX-BND-02, STATUS, the credit monitor and the docket; KB-BND-705. From 1/4 to 1/29 print LIQUID's range beside every HY close; never call an index move credit relief. PROME verifies at the file.
-- Not done, owed at closeout: NEXUS_BRIEF re-pin (HY and curve figures moved), VX-BND-07 reading cell, 16 KB rows past Stale_By, the runner, the push.
-- Site stop (PROME, 12/19): fred.stlouisfed.org/graph/fredgraph.csv. Today's reads used the keyed API host, unaffected; `monitors/fr2004_join.py:224` uses the refused path: not run, no try made.
-
-## WHAT I DID (2026-12-17 evening, written 16:41 ET)
-
-- Boot: root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, this charter 7, all to eof; STATUS, SCRATCH, MEMORY, CLOSEOUT, PROTOCOL, PREDICTIONS scan; docket_check rc 0 (through 12/23); boot_recompute (FR2004 vintage drift, fixed); corrections check OK. `git pull` refused on other desks' modified files; origin and HEAD were equal after a fetch.
-- BND-36 NO-VERDICT at $155.158B (KB-BND-695). VX-BND-04 held 2, first build.
-- Custody $2,551.187B [12/16], +$28.767B (KB-BND-696).
-- 12/17 official closes 10Y 4.99, 30Y 5.38 (KB-BND-697). CSC Holdings index exit noted, LIQUID's to size (KB-BND-698). HANS and CYPHER packets read (KB-BND-699).
-- Tool: `monitors/kb_lint.py` accepts Status NO-VERDICT (letters already carried that branch; the enum had no token). Selftest passes. IMPLEMENTED and TESTED, not independently verified.
+- Boot on Will's launch text (10:19 ET): bars frozen for 12/28 and 12/29 (KB-BND-702); eight WALTER cards drained; three correction receipts; KB-BND-700 to 704.
+- **WQ-944 RULED C (Will 15:55 ET), encoded** in `workbook/VX.tsv` VX-BND-02, STATUS, the credit monitor and the docket (KB-BND-705, `0fe2babcf2`). PROME verifies at the file. From 1/4 to 1/29 print LIQUID's range beside every HY close; never call an index move credit relief.
+- Closeout: 16 KB rows past review dispositioned; Bund read to 12/18 (KB-BND-706); Fed calendar re-recorded and January auctions docketed (KB-BND-707); VX-BND-07 and 19 cells refreshed; NEXUS_BRIEF re-pinned.
 
 ## NEXT (dated)
 
-- Fri 12/18: HY weekly count (CAM); ICE 12/17 cell (my view: 370 to 380, still above 350); BoJ (SAM's).
-- Tue 12/22: 13:00 ET 20Y-R on frozen bars; 10–20Y buyback 13:40. Wed 12/23: 5Y TIPS-R. Freeze 2Y, 5Y, 7Y bars once announced (about 12/23; sales 12/28 and 12/29).
-- **Thu 12/24 about 16:15 ET: FR2004 as-of 12/16. Above $155.158B = second build = VX-BND-04 2 to 3, composite 19.** Same day: PMMS, H.4.1. VX-BND-13 steps down to 2 about 12/24 if no below-MIN registered print.
-- 12/27: re-record the FOMC calendar. 12/31: BND-35, PMMS for BND-37; index rebalance (two defaults leave).
+- HY issuance for the week to 12/18: CAM not posted at 17:53 ET 12/19. Read at the next ordinary session; send PROME the count. Next week that counts ends 1/8.
+- **Tue 12/22: 13:00 ET 20Y-R $13B on frozen bars (I′ 57.11); 13:40 ET 10–20Y buyback, F2 read to RED the same day.** Wed 12/23: 5Y TIPS-R.
+- **Thu 12/24 about 16:15 ET (may slip): FR2004 as-of 12/16. Above $155.158B = second build = VX-BND-04 2 to 3, composite 19.** Same day: PMMS, H.4.1. VX-BND-13 steps down to 2 about 12/24 if no below-MIN registered print.
+- 12/28: 2Y and 5Y. 12/29: 7Y. 12/31: BND-35, BND-37; index rebalance. 1/7: January bars.
 
 ## OPEN THREADS
 
-- rates_context.py takes FRED's DGS10 for the mortgage spread; on a Thursday before FRED posts, it can be one close behind Treasury's file. Not changed.
-- WQ (offered, not opened): consecutive refunding I′ fires and the auction-health score; a step-down for VX-BND-08.
+- **VX-BND-19 (with Will, raised in chat 12/19):** its red text is three legs joined by OR; the France leg (OAT-Bund above 110) is met on HANS's 134.8bp, and nothing says what score red means for this row. Held 3. Outside the composite.
+- `monitors/closeout_run.py` v7 DONE on BOND's docket row: its last condition, a clean full run with a superseded figure declared, was met 12/17 13:05 ET (transcript of that day). v7's name check has no independent read; the review budget is spent. PROME's DOCKET line 1321 is PROME's to close.
+- `monitors/fr2004_join.py:224` calls fred.stlouisfed.org/graph/fredgraph.csv, a stopped path (PROME 12/19): not run, no try made. BOND's keyed API reads work.
+- boot_recompute flags DEALER_CAPACITY.md:64 "as-of 7/29" every boot: a historical comparison, not drift. Left as is.
+- rates_context.py takes FRED's DGS10 for the mortgage spread; on a Thursday before FRED posts it can be one close behind. Not changed.
 - KB-BND-619 non-month-end repo-draw leg; true CDX and the pulled-deal census (GAP). Cause of the 12/16 and 12/17 yield rise: not established.
 
 ## CLOSEOUT (standard tier)
 
-C1 STATUS (midday text rotated) · C2 KB-BND-695 to 699, three rows flipped, VX 04; FLOW no-op (no channel confirmed) · C3 BND-36 resolved · C4 THESIS dealer lines only, no version or token change · C5 CATALYSTS: two rows fired, 12/24 row added · C6 TRADE no-op (no gate or position change) · C7 this file · C8 RECEIPT; board_log no-op (no WALTER card) · C9 no promotion · C10 one charter clause (NO-VERDICT in the enum) · C11 NEXUS_BRIEF rewritten, last · C12 runner.
+C1 STATUS · C2 KB (two rows, 16 dispositions), VX 07 and 19; FLOW no-op (no channel confirmed) · C3 no-op (nothing due before 12/31) · C4 no-op (no thesis, gate or token change) · C5 docket: January row · C6 TRADE: credit line, prediction count · C7 this file · C8 RECEIPT; board_log rows written at boot · C9 no promotion · C11 NEXUS_BRIEF, last · C12 runner.
 
 ## POSITION
 
@@ -44,4 +36,4 @@ FLAT on this thesis. BOND executes nothing; no expiry reminders.
 
 ## MAIL
 
-Inbox 2 → 0 (HANS, CYPHER). Packets out: PROME memo; TERRY (NO CARD); SAM (custody).
+General inbox empty; WALTER lane empty. Packets out: PROME (VX-BND-02 rule gaps, ruled the same day).

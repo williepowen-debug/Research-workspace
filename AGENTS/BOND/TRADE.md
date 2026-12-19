@@ -1,11 +1,11 @@
 # BOND — Trade Recommendations
 
-**Last Updated:** 2026-12-10 13:3x ET — auctions line brought to the 12/10 30Y-R (clean); no gate, position, posture or token change · prior 2026-12-09 19:0x ET — 'The view' and 'Next Review' brought from 11/5 to 12/09 (official 12/09 close, the 12/09 hike, December refunding 3Y and 10Y-R clean, HY 360 [12/08], ten of ten buybacks off-the-run), predictions line to OPEN 3; no gate, position, posture or token change · prior 2026-12-02 15:0x ET — WQ-814 A written into the credit-equity row · earlier 12/2 — credit-equity row corrected (it read 'Inactive watch 1/5' since the 10/29 move to 2); no gate, position or token change · prior 2026-11-05 — November QRA graded (F1/F3 NOT FIRED), auction health 4→3, WQ-592 decline confirmed at Treasury's statement; no new card, threshold or trade proposal.
+**Last Updated:** 2026-12-19 17:58 ET — credit line and open-predictions count brought current; no gate, position, posture or token change · prior 2026-12-10 13:3x ET — auctions line brought to the 12/10 30Y-R (clean); no gate, position, posture or token change · prior 2026-12-09 19:0x ET — 'The view' and 'Next Review' brought from 11/5 to 12/09 (official 12/09 close, the 12/09 hike, December refunding 3Y and 10Y-R clean, HY 360 [12/08], ten of ten buybacks off-the-run), predictions line to OPEN 3; no gate, position, posture or token change · prior 2026-12-02 15:0x ET — WQ-814 A written into the credit-equity row · earlier 12/2 — credit-equity row corrected (it read 'Inactive watch 1/5' since the 10/29 move to 2); no gate, position or token change · prior 2026-11-05 — November QRA graded (F1/F3 NOT FIRED), auction health 4→3, WQ-592 decline confirmed at Treasury's statement; no new card, threshold or trade proposal.
 **Regime:** 🟠 ELEVATED — `thesis/THESIS.md` **v1.2.13** (November QRA graded, auction health 3) (C-36 TWO-PART, ruled 9/1: policy-path channel alive · term premium drove the July delta) · STATUS carries the same. *(This line read "🟡 WATCH escalating · v1.2.3" until 9/29 — a stale header, not a disagreement.)*
 <!-- bond-state: thesis=v1.2.13; regime=C-36-TWO-PART@2026-09-01; gate_a=MET@2026-09-10; rearm=MET@2026-09-23; add=DECLINED@WQ-280; kill=MET-REC@2026-10-01; posture=FLAT@2026-10-30 -->
 
 **Position reconciliation November 2:** WQ-357 RESOLVED (Will 10/29); FORGE 10/30 reconcile shows **TBT ×10 SOLD 10/30** (Will had rebought 5→10 first), no live TBT line. TLT82P closed 10/12. **BOND's duration-short sleeve is FLAT.** WQ280 NO-ADD stands. WQ339 authorized drafting only; WQ360 old put card LAPSED UNAPPROVED October14. USER October20 permits NOT-FIRED ideas through TERRY/Will, not automatic entries; no expiry reminders.
-**Registered predictions:** OPEN 3 (corrected 2026-12-09; this line read OPEN 4 after BND-34 resolved TRUE, recorded 11/25): BND-35 to BND-37, registered 11/5 under WQ-596, resolve 12/17–12/31, in the ledger. Earlier: BND-32 RESOLVED FALSE 10/29 (2s30s steepened +10bp on the 10/28 FOMC vs a 65% non-steepening call); ledger thesis/PREDICTIONS.tsv.
+**Registered predictions:** OPEN 2 (BND-35 and BND-37, resolve by 12/31; BND-36 resolved NO-VERDICT 12/17), registered 11/5 under WQ-596, in the ledger. Earlier: BND-32 RESOLVED FALSE 10/29 (2s30s steepened +10bp on the 10/28 FOMC vs a 65% non-steepening call); ledger thesis/PREDICTIONS.tsv.
 
 ---
 
@@ -17,7 +17,7 @@
 
 **Auctions and official demand:** December refunding 3Y (12/07), 10Y-R (12/08) and 30Y-R (12/10: indirect 70.78 vs I′ 63.89, dealers 8.13%, cover 2.57) REGISTERED CLEAN, counter 4 (KB-BND-652, 655, 670); no add gate moved (OLD test not met). Ten of ten stepped-up buybacks OFF-THE-RUN through 12/08; on 12/08 Treasury accepted $0.910B of the $6B cap (KB-BND-661). F1 and F3 NOT FIRED at the 11/4 QRA; next read 2/3/2027.
 
-**Credit:** HY 360 [12/08], three closes above 350, VX-BND-02 4 (WQ-761 A); CCC 1359, IG 95. Issuance $6.4B in the week to 12/4, no pulled deal named (KB-BND-668). X1 CLOSED/DONT-SIZE stays with its owners.
+**Credit:** HY has held above 350 since 12/04, so VX-BND-02 is 4 (WQ-761 A); the primary market is open and no pulled deal is named (census GAP). Live levels → `STATUS.md`. The first January HY reading falls on index arithmetic alone; that is not credit relief (WQ-944 C). X1 CLOSED/DONT-SIZE stays with its owners.
 
 **Holdings:** none on this thesis. FORGE 10/30 reconcile: TBT ×10 sold 10/30, no live TBT line; TLT82P closed 10/12. BOND executes nothing.
 
