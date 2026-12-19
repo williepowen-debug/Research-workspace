@@ -14,7 +14,7 @@ reusing will_brief.py's parsers so the fleet keeps ONE queue-parser family
 (gate + brief already agree via queue_parser_selftest; this page IMPORTS the
 brief's parser rather than becoming a third copy).
 
-Prior-art line (CHECK_STANDARD draft norm, honored voluntarily): symptom
+Prior-art line (CHECK_STANDARD section 13, ratified 2026-12-19, WQ-931 A): symptom
 "Will needs a living cheat-sheet page" searched against MEMORY/INDEX_COLD/
 PATTERNS — no existing mechanism; DONOR = will_brief.py (page-generator
 pattern, 3rd instance after fleet_dashboard/will_brief).
