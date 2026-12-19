@@ -2,7 +2,13 @@
 
 ## Session Notes
 
-### CURRENT SESSION — 2026-12-18 16:09 ET, PROME prome-f62 wake on DOCKET lines 1711 and 1715 (Tier 1, C6), desktop, Claude Code / Opus 5.5
+### CURRENT SESSION — 2026-12-19 (Sat) 10:19 ET to 17:55 ET, Will's own window, desktop, Claude Code / Opus 5.5
+- **Context:** launched from `AGENTS/LIQUID/`; WQ-822 A applied (root CLAUDE.md and charter in context), AGENTS.md and both USER.md read. No pull needed. WALTER lane 8 → 0; COR-20261218-11, -12 and COR-20261219-05 receipted.
+- **Delivered:** WQ-942 A (Will 17:45 ET, "942 A") encoded at the letter, `boot.py` and `cftc_tff_rates.py`: both weekly CFTC reports, each against the report exactly seven days earlier; independent read 0 wrong. 076 W3 graded MET for 12/18. CCC lag study (Will "Yes start"): real resilience in the selloff, cause UNKNOWN; index marks or mix flattered CCC, mostly gone; no catch-up pattern (KB-LIQ-190, `research/2026-12-19_ccc-lag/NOTE.md`). SpaceX $32B is the 11/19 deal. TERRY's HYG dividend point confirmed ($0.421) and its 934 wording accepted.
+- **Corrections:** I told Will my futures script points at a blocked site; www.cftc.gov answered both boots on 12/19.
+- **Lesson:** check which index moved and which way the gap runs before naming causes: CCC "lagged" by widening LESS, so troubled names could not be the main answer. A traded fund against the index's total return separates stale marks from real resilience.
+
+### EARLIER SESSION — 2026-12-18 16:09 ET, PROME prome-f62 wake on DOCKET lines 1711 and 1715 (Tier 1, C6), desktop, Claude Code / Opus 5.5
 - **Context:** four boot files read with the bounded reader to eof (root 4 pages, AGENTS 1, USER 3, charter 4). No pull (other desks' work in the tree). Inbox 3 + 18 → 0 + 0 (three cards arrived mid-session). COR-20261216-14 APPLIED, COR-20261217-10 NO-OP.
 - **Delivered:** junk test NOT MET on 12/16 (389) and 12/17 (371), mind-changer MET; 076 NOT MET on W2 as-of 12/09 and W1 as-of 12/14 and 12/16; 069 L1 fired a third cell, then not; 079 NOT ARMED (+10, +9). Oracle swaps 353 [12/17], no 10-Q alarm. STRC $95.08. CSC index exit sized (HY −8 to −19, CCC −60 to −230 on the 1/04 cell); old Brightspeed figures withdrawn. WQ-934 part proposed, nothing encoded. KB-LIQ-187 to -189. Packets: REGINALD, TERRY, WALTER (correction route). → `research/2026-12-18_due-row/NOTE.md`.
 - **Corrections:** the window from W3's 12/03 had a third late cell (W2 as-of 12/16) that my 12/16 list missed. CCC is about 7.1% of HY, not 11%.
@@ -63,7 +69,7 @@
 
 ### NEXT SESSION
 
-**STATUS §3 is the list.** One wake recommended Tue 12/29 after 08:00 ET: 079 and LIQ-10 (12/28 SOFR), 076 by hand (W2 as-of 12/16, W1 prints of the week of 12/21 from publicreporting.cftc.gov), 069 cells 12/18 to 12/28. Then Tue 1/05/2027: first new-basket junk cell, `index_exit.py` on SPHY before and after, LIQ-11. WQ-934: encode only after Will's word on the reconciled wording. Repoint `cftc_tff_rates.py` (new episode, own read). ice.com was a site stop on 12/18. Prior block: git history of this file.
+**STATUS §3 is the list.** Tue 12/29 after 08:00 ET: 079 and LIQ-10 (12/28 SOFR); 076 (W2 as-of 12/16; W1 as-of 12/21 and 12/23 by `boot.py`, cross-check at publicreporting.cftc.gov; no W1 NOT MET is possible before 12/30); 069 cells 12/18 to 12/28. ORACLE's packet of 12/19 (Kalshi 40 in 100 on SOFR above 4.25% on 12/31, tiny market) is read and waits in the inbox as year-end context. Then Tue 1/05/2027: first new-basket junk cell, `index_exit.py` on SPHY before and after, LIQ-11. WQ-934/943: encode only after Will's word, with "funding review cleared" beside "funding call cleared". Save XCCC prices at each credit read: they are what the CCC question lacks.
 
 ### EARLIER SESSION — 2026-12-09 11:19 ET (start 11:13 ET), PROME prome-e4 wake on D:L1527 (Tier 1, C6), desktop, Claude Code / Opus 5.5
 
@@ -98,25 +104,8 @@
 - **Lesson:** my own 12/03 STATUS carried foreign official reverse repo at $333.3B (+$13.6B); FRED WREPOFOR reads $333.96B (+$14.3B). A figure typed at a release read needs the series pull beside it, as the custody and deposit lines had.
 - **Open:** the 12/04 DTCC file and 12/03 and 12/04 ICE cells at the 12/07 wake.
 
-### EARLIER SESSION — 2026-12-03, PROME prome-58 wake about 10:27 ET (D:L1373, position-facing), closed on PROME's closeout ask about 17:07 ET (desktop, Claude Code / Opus 5.5)
-
-- **Context:** CoreWeave leg (b) for TERRY's card first; then the loan pricing, the inbox (8, then 12 more), the freeze test (L1257), H.4.1, the rated-CCC line (L1387), BOND's facility question and the payrolls view. Two PROME restart checkpoints survived.
-- **Delivered:** leg (b) NOT MET (latest 5Y 1,184 clean, f6ebbd2953). Loan REPORTED SOFR+300 at 98.75, NOT CONFIRMED (one translated relay; inside both void legs; 647e175cb0); the watch STOOD DOWN 17:05 ET on Will's word via WALTER and PROME. H.4.1 [12/02]: primary credit $9.125B. SAM got the Fed lines for a Tokyo operation (custody fell $68B and $70B over 3 weeks after the 2026 operations). VULCAN got its spread legs; QUBE its duration match. Rated-CCC line restored, NEVER-ROTATE (054783f08d). BIZD marker set to below = stress (BROCK). Closing memo db6bd100c9.
-- **Lesson:** search summaries gave the loan's 300 and 98.75 before any page did. The first two pages read had neither figure; one translated relay had both. Grade the page, not the summary, and say how many pages carry each leg.
-- **Open:** the DTCC 12/03 and 12/04 files at the 12/04 wake (12/03 close UNGRADED); the 069, 076 and 079 reviews; the freeze week close 12/04.
-
-### EARLIER SESSION — 2026-12-02, Will's own window from 10:01 ET, closed 2026-12-02T15:00 ET on Will's word (desktop, Claude Code / Opus 5.5); before it, liquid-2026-12-02-2f739602 00:2x ET (PROME prome-f5 wake, D:L1302; laptop)
-
-- **Context:** 00:2x ET (overnight, PROME wake): CoreWeave 12/01 full file read (neither reopen path met; TERRY told); GATE-LIQ-069 and 076 reviewed; `gate069_legs.py --since` repaired (75b776bf56). Will's window: facility and SOFR reads, WALTER cards, a full file sweep of LIQUID at Will's request, then WILL_QUEUE 817 (Will 14:30 ET, verbatim "give me drafted responses to each agent with our decisions.  I agree with the recs"). Peer traffic (PROME prome-99, WALTER walter-b7) came by cross-session message.
-- **Delivered:** facility 12/02 08:15 ET Treasury leg $2.500B = calendar on my written line (KB-LIQ-169); 13:30 ET op $4M, day $2.604B. GATE-LIQ-076 W3 MET 12/01 (owner grade, STATUS §2). Test C CLOSED UNGRADED, OVERTAKEN (DOCKET L19), now in both calendar twins. gate069 `--since` read 3 ACCEPT WITH RESIDUE. Month-turn base rate (KB-LIQ-144): the 12/01 HY move is not a rebalance artifact (BOND told). Sweep: `audits/2026-12-02_file-sweep/REPORT.md` (about 88 findings, 3 HIGH). WQ-817 in order: (1) `boot.py` W3 reads completed sessions only (43edc4143d; read 0 blocking); (2) script batch, sweep items 9 and 11 to 20 (fada8e60c2; read 0 blocking, 12 of 13 rows same, 1 authorized); five post-read fixes UNREVIEWED (fcd13f69e2); (3) facility last two operations and EFFR99 reference rows (8d5e43e8e8). Decision 2: thesis numeric conviction retired. BIZD $12.50 marker direction asked of BROCK (ea641e7879). STATUS rotated 28,330 to 22,554 B (28 blocks, crc32 verified, `archive/status_snapshots/STATUS_rotated_2026-12-02.md`).
-- **Lesson:** a falsification copy run from outside `scripts/` failed its own import and printed nothing; a silent run is not a failed check. Load the modified source text with `exec(compile(src, <real path>, 'exec'))` into a module whose `__file__` is the real path, so its imports resolve, and require a ✗ line.
-- **After the 15:00 closeout:**
-  - **16:18 ET:** PROME and WALTER asked for CoreWeave leg (b) of TERRY's card (D:L1373). The 12/02 DTCC file returned 404 (it posts about 20:15 ET), so both were told "not yet posted".
-  - **17:31 ET:** WALTER lane 029 to 040 drained (5c976ad92c). KB-LIQ-169 got the '$101B in 4 days' check: $101.43B, below 9/2008 ($240.0B), so "surpasses the GFC" is false. KB-LIQ-171 logs Dragosch's excess-liquidity charts; the indicator's definition is not given, so it is logged and not adopted.
-  - **19:3x ET:** closed out again on Will's 19:29 ET word, relayed by PROME.
-- **Open:** the 12/02 DTCC file and leg (b) are not read; they are the FIRST item of the next session (STATUS §3, row 1). Then the NEXT SESSION list.
-
 *Session blocks 11/18 to 11/30 rotated verbatim to `archive/MEMORY_rotated_2026-12-09.md` (9 blocks, crc32 826a405b, 0262de99, 9eaf6ff1, f7133e34, 6a73c8ab, 2b11a1d6, c50c78c9, 53b0b369, c2e5a1bf).*
 
 *Session blocks 11/09 to 11/17 rotated verbatim to `archive/MEMORY_rotated_2026-12-03.md` (crc32 18ff517d).* *The 11/29 block rotated verbatim to `archive/MEMORY_rotated_2026-12-04.md` (crc32 1dc962ac).*
 *The 12/01 block rotated verbatim to `archive/MEMORY_rotated_2026-12-16.md` (crc32 14f5b290).*
+*The 12/02 and 12/03 blocks rotated verbatim to `archive/MEMORY_rotated_2026-12-19.md` (crc32 92cc4aa1, 77ab3feb).*

@@ -1,0 +1,21 @@
+# MEMORY blocks rotated verbatim 2026-12-19 (crc32 92cc4aa1, 77ab3feb)
+
+### EARLIER SESSION — 2026-12-02, Will's own window from 10:01 ET, closed 2026-12-02T15:00 ET on Will's word (desktop, Claude Code / Opus 5.5); before it, liquid-2026-12-02-2f739602 00:2x ET (PROME prome-f5 wake, D:L1302; laptop)
+
+- **Context:** 00:2x ET (overnight, PROME wake): CoreWeave 12/01 full file read (neither reopen path met; TERRY told); GATE-LIQ-069 and 076 reviewed; `gate069_legs.py --since` repaired (75b776bf56). Will's window: facility and SOFR reads, WALTER cards, a full file sweep of LIQUID at Will's request, then WILL_QUEUE 817 (Will 14:30 ET, verbatim "give me drafted responses to each agent with our decisions.  I agree with the recs"). Peer traffic (PROME prome-99, WALTER walter-b7) came by cross-session message.
+- **Delivered:** facility 12/02 08:15 ET Treasury leg $2.500B = calendar on my written line (KB-LIQ-169); 13:30 ET op $4M, day $2.604B. GATE-LIQ-076 W3 MET 12/01 (owner grade, STATUS §2). Test C CLOSED UNGRADED, OVERTAKEN (DOCKET L19), now in both calendar twins. gate069 `--since` read 3 ACCEPT WITH RESIDUE. Month-turn base rate (KB-LIQ-144): the 12/01 HY move is not a rebalance artifact (BOND told). Sweep: `audits/2026-12-02_file-sweep/REPORT.md` (about 88 findings, 3 HIGH). WQ-817 in order: (1) `boot.py` W3 reads completed sessions only (43edc4143d; read 0 blocking); (2) script batch, sweep items 9 and 11 to 20 (fada8e60c2; read 0 blocking, 12 of 13 rows same, 1 authorized); five post-read fixes UNREVIEWED (fcd13f69e2); (3) facility last two operations and EFFR99 reference rows (8d5e43e8e8). Decision 2: thesis numeric conviction retired. BIZD $12.50 marker direction asked of BROCK (ea641e7879). STATUS rotated 28,330 to 22,554 B (28 blocks, crc32 verified, `archive/status_snapshots/STATUS_rotated_2026-12-02.md`).
+- **Lesson:** a falsification copy run from outside `scripts/` failed its own import and printed nothing; a silent run is not a failed check. Load the modified source text with `exec(compile(src, <real path>, 'exec'))` into a module whose `__file__` is the real path, so its imports resolve, and require a ✗ line.
+- **After the 15:00 closeout:**
+  - **16:18 ET:** PROME and WALTER asked for CoreWeave leg (b) of TERRY's card (D:L1373). The 12/02 DTCC file returned 404 (it posts about 20:15 ET), so both were told "not yet posted".
+  - **17:31 ET:** WALTER lane 029 to 040 drained (5c976ad92c). KB-LIQ-169 got the '$101B in 4 days' check: $101.43B, below 9/2008 ($240.0B), so "surpasses the GFC" is false. KB-LIQ-171 logs Dragosch's excess-liquidity charts; the indicator's definition is not given, so it is logged and not adopted.
+  - **19:3x ET:** closed out again on Will's 19:29 ET word, relayed by PROME.
+- **Open:** the 12/02 DTCC file and leg (b) are not read; they are the FIRST item of the next session (STATUS §3, row 1). Then the NEXT SESSION list.
+
+
+### EARLIER SESSION — 2026-12-03, PROME prome-58 wake about 10:27 ET (D:L1373, position-facing), closed on PROME's closeout ask about 17:07 ET (desktop, Claude Code / Opus 5.5)
+
+- **Context:** CoreWeave leg (b) for TERRY's card first; then the loan pricing, the inbox (8, then 12 more), the freeze test (L1257), H.4.1, the rated-CCC line (L1387), BOND's facility question and the payrolls view. Two PROME restart checkpoints survived.
+- **Delivered:** leg (b) NOT MET (latest 5Y 1,184 clean, f6ebbd2953). Loan REPORTED SOFR+300 at 98.75, NOT CONFIRMED (one translated relay; inside both void legs; 647e175cb0); the watch STOOD DOWN 17:05 ET on Will's word via WALTER and PROME. H.4.1 [12/02]: primary credit $9.125B. SAM got the Fed lines for a Tokyo operation (custody fell $68B and $70B over 3 weeks after the 2026 operations). VULCAN got its spread legs; QUBE its duration match. Rated-CCC line restored, NEVER-ROTATE (054783f08d). BIZD marker set to below = stress (BROCK). Closing memo db6bd100c9.
+- **Lesson:** search summaries gave the loan's 300 and 98.75 before any page did. The first two pages read had neither figure; one translated relay had both. Grade the page, not the summary, and say how many pages carry each leg.
+- **Open:** the DTCC 12/03 and 12/04 files at the 12/04 wake (12/03 close UNGRADED); the 069, 076 and 079 reviews; the freeze week close 12/04.
+
