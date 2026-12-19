@@ -4,7 +4,11 @@
 Activity detail lives in commit messages, daytrading/JOURNAL.md, and `memory/auto/`.
 Keep this load-bearing: append a Durable Finding only when it survives the episode.
 
-## Current pickup — 2026-12-18 16:21 EST
+## Current pickup — 2026-12-19 17:52 EST
+
+Claude Code, Opus 5.5, Will's own window (desktop), 10:18 ET boot; closed on his word. **Done:** HENRY's 12/18 packet filed, NO CARD; Guggenheim funds GOF and GUG read, PASS both sides, `LOOK-GOF-PAYOUTCUT-DEC19` listed, CAL-0031 locked at 0.40; SHADE's insurer packet NO CARD. Commits a683d2c4f9 and cbfe60b39a. PROME filed the memo (D:L1764, L1765). FRED graph-download site is stopped; no try made. Coverage cutoff is this stamp; inbox 0, WILL drop zone 0. **Next:** STATUS CURRENT STATE (D:L1754, Mon 12/21 after the close). **Not done:** `RISK_RULES_CONSTRUCTION.md` rule 23 not seen to its end (output cut), read the file whole before any card; PB-0012's three news-based exits not read by hand; no new retirement assessment (last one 12/18). **Lesson (not yet durable):** split an event study by period before quoting its average: the payout-cut rebound looked like +8.0% over six months (69 cuts) and was -0.8% from 2021 on (19 cuts).
+
+## Prior pickup — 2026-12-18 16:21 EST
 
 Claude Code, Opus 5.5, PROME prome-f62 after-close leg (D:L1741). **Done:** QQQ card VOID and DEAD; CAL-0007 and CAL-0016 graded; PB-0014 and PB-0004 closed, P&L blank; both combination reviews; 934 answer; 12 packets, no card; retirement check done (17 files moved). **Next:** STATUS CURRENT STATE. **Lessons (not yet durable):** an exit or an "on at least one session" claim has to be checked against every close since the last look, not the latest price: PB-0004 sat open four months past its kill and CAL-0007 four weeks past its answer. A fund's price fall near a month-end or in the second half of December is checked against its dividend date and a fund from another issuer first.
 
