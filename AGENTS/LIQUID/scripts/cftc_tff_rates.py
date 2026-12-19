@@ -16,8 +16,9 @@ BASIS (declare it when citing):
   - Source: CFTC TFF futures-only. Weekly file  https://www.cftc.gov/dea/newcot/FinFutWk.txt
             History (YTD)         https://www.cftc.gov/files/dea/history/fut_fin_txt_2026.zip
   - RAW FILES, NOT Socrata -- Socrata lags (auto-memory finding_cftc_cot_raw_file_beats_socrata_lag).
-  - As-of date is a TUESDAY; the file publishes Friday ~15:30 ET. An as-of date is
-    NOT the release date -- never label a Friday number with the Friday.
+  - As-of date is a TUESDAY (out Friday) through 2026-12-08. From 2026-12-14 there are two reports a week: MONDAY
+    (out Wednesday) and WEDNESDAY (out Friday), ~15:30 ET (CFTC release 9336-26). An as-of date is NOT the release
+    date. The weekly change is against the report EXACTLY seven days earlier (WQ-942 A, Will 2026-12-19).
   - Net = Leveraged Fund Long - Leveraged Fund Short. SPREADING is reported separately
     and is EXCLUDED from net by construction; a spread-heavy book can move net without
     changing gross risk, so read Spread alongside Net, never net alone.
@@ -132,7 +133,7 @@ def main():
     print("=" * 100)
     print("  LIQUID — CFTC TFF rates-complex, LEVERAGED FUND positioning")
     print("  Source: CFTC raw files (NOT Socrata).  " + s1 + " | " + s2)
-    print("  As-of dates are TUESDAYS; files publish Fri ~15:30 ET. Net EXCLUDES spreading.")
+    print("  As-of: Tuesday to 12/08/2026, then MONDAY and WEDNESDAY. 7-day change only. Net EXCLUDES spreading.")
     print("=" * 100)
 
     # ---- F1 EXCHANGE-COLLISION CHECK (KB-LIQ-116) — run BEFORE any number is printed ----
@@ -160,16 +161,16 @@ def main():
         sel = [d for d in dates if d >= a.since] if a.since else dates[-a.last:]
         print("\n  " + c + "   (" + str(len(dates)) + " as-of dates in file; showing " + str(len(sel)) + ")")
         print("    {:<12} {:>12} {:>12} {:>12} {:>12} {:>11} {:>12}".format(
-            "as-of", "LevF Long", "LevF Short", "LevF NET", "w/w ΔNET", "LevF Spread", "Open Int"))
-        prev = None
+            "as-of", "LevF Long", "LevF Short", "LevF NET", "7-day ΔNET", "LevF Spread", "Open Int"))
+        net_of = {d: int(rows[(c, d)][I_LF_L]) - int(rows[(c, d)][I_LF_S]) for d in dates}
         for d in sel:
             r = rows[(c, d)]
             L, S, SP = int(r[I_LF_L]), int(r[I_LF_S]), int(r[I_LF_SP])
             net = L - S
-            dn = "" if prev is None else "{:+,}".format(net - prev)
+            prior = net_of.get((dt.date.fromisoformat(d) - dt.timedelta(days=7)).isoformat())
+            dn = "n/a" if prior is None else "{:+,}".format(net - prior)
             print("    {:<12} {:>12,} {:>12,} {:>12,} {:>12} {:>11,} {:>12,}".format(
                 d, L, S, net, dn, SP, int(r[I_OI])))
-            prev = net
     print("\n" + "=" * 100)
 
 

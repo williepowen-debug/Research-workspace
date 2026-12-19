@@ -865,6 +865,15 @@ def build_prices():
 # conjunction resets or latches is undefined in the letter (DAEDALUS #4) — this prints the window.
 G076_CME = "SOFR-3M - CHICAGO MERCANTILE EXCHANGE"   # FULL name: KB-LIQ-116 venue collision (FMX)
 G076_LEVEL, G076_COVER, G076_WINDOW = -2_950_000, 300_000, 14
+G076_TWICE_WEEKLY = "2026-12-14"   # first Monday as-of date; CFTC release 9336-26
+
+
+def w1_required(x):
+    """PURE. (is x a W1 as-of date the CFTC calendar requires?, publication lag in days). WQ-942 A (Will, 12/19):
+    BOTH weekly reports are used. Before 12/14/2026 = Tuesday, out Friday; from it = Monday (out Wed), Wednesday (out Fri)."""
+    from datetime import date as _d
+    wd = _d.fromisoformat(x).weekday()
+    return (wd in (0, 2), 2) if x >= G076_TWICE_WEEKLY else (wd == 1, 3)
 
 
 def grade_076(w1, w3, w2=None):
@@ -881,15 +890,16 @@ def grade_076(w1, w3, w2=None):
     wk = lambda a, b: (D(b) - D(a)).days == 7
     w1d = {d: n for d, n in w1}
     w1_hits, w1_unk = [], []
-    for i, (d, net) in enumerate(w1):
+    for d, net in w1:
         why = []
         if net <= G076_LEVEL:
             why.append(f"net {net:,} <= {G076_LEVEL:,}")
-        if i > 0 and wk(w1[i - 1][0], d):
-            if net - w1[i - 1][1] > G076_COVER:
-                why.append(f"cover {net - w1[i - 1][1]:+,} > {G076_COVER:,}")
+        prior = w1d.get((D(d) - _td(days=7)).isoformat())     # WQ-942 A: the report EXACTLY seven days earlier
+        if prior is not None:
+            if net - prior > G076_COVER:
+                why.append(f"cover {net - prior:+,} > {G076_COVER:,}")
         elif not why:
-            w1_unk.append(d)            # cover UNGRADEABLE: the prior week's row is not exactly 7 days back
+            w1_unk.append(d)            # cover UNGRADEABLE: no report exactly 7 days back
         if why:
             w1_hits.append((d, "; ".join(why)))
     w3_edge = [d for d, mv, vx in w3 if abs(mv - 85) <= 1.0 or abs(vx - 20) <= 1.0]
@@ -913,7 +923,7 @@ def grade_076(w1, w3, w2=None):
     start = (D(anchor) - _td(days=G076_WINDOW - 1)).isoformat()
     # calendar-REQUIRED observation dates inside the window (published by the anchor date)
     days = [(D(start) + _td(days=k)).isoformat() for k in range(G076_WINDOW)]
-    req_w1 = [x for x in days if D(x).weekday() == 1 and (D(x) + _td(days=3)).isoformat() <= anchor]   # Tue, pub Fri
+    req_w1 = [x for x in days if w1_required(x)[0] and (D(x) + _td(days=w1_required(x)[1])).isoformat() <= anchor]
     req_w2 = [x for x in days if D(x).weekday() == 2 and (D(x) + _td(days=8)).isoformat() <= anchor]   # Wed, pub +8d
     try:
         from gate069_legs import is_session
@@ -1023,11 +1033,12 @@ def build_gate076():
     g = grade_076(w1, w3, w2)
     if w1:
         d, net = w1[-1]
-        ww = f", w/w {net - w1[-2][1]:+,}" if len(w1) > 1 else ""
+        prior = dict(w1).get((date.fromisoformat(d) - timedelta(days=7)).isoformat())   # WQ-942 A
+        ww = f", 7-day {net - prior:+,}" if prior is not None else ", 7-day change UNGRADED (no report 7 days back)"
         hit = [h for h in g["w1_hits"] if h[0] == d]
         add("DOMESTIC", "076 W1 SOFR-3M LevF", f"{net:,}{ww}", "🔴" if hit else "🟢",
             (f"MET — {hit[0][1]}" if hit else f"not met (level {G076_LEVEL:,} · cover >{G076_COVER:,})")
-            + " · CME pinned; as-of TUESDAY, publishes Fri ~15:30 ET", d)
+            + " · CME pinned; as-of MONDAY (out Wed) and WEDNESDAY (out Fri) ~15:30 ET, each against 7 days earlier (WQ-942 A)", d)
     if w3:
         d, mv, vx = w3[-1]
         edge = d in g["w3_edge"]
@@ -1397,6 +1408,23 @@ def selftest():
     g076("a missing W3 session in the window → W3 UNKNOWN", grade_076(W1, W3Q[:3] + W3Q[4:], W2)["legs"]["W3"], "UNKNOWN")
     g076("a required W1 Tuesday absent (9/22 not in rows) → W1 UNKNOWN",
          grade_076(W1[:2], W3Q, W2)["legs"]["W1"], "UNKNOWN")
+    # WQ-942 A (Will 2026-12-19): both weekly reports, each against the report exactly seven days earlier
+    N = [("2026-12-01", -2_452_730), ("2026-12-08", -2_360_060), ("2026-12-14", -2_298_262), ("2026-12-16", -2_226_367)]   # real rows
+    r = grade_076(N, [("2026-12-18", 70.0, 17.39)])
+    g076("942: real 12/14 and 12/16 covers stay UNGRADED; Tue 12/15 is not required",
+         (r["w1_hits"], r["unknown"]["W1"]), ([], ["2026-12-14", "2026-12-16"]))
+    r = grade_076(N + [("2026-12-21", -1_998_261), ("2026-12-23", -1_926_367)], [("2026-12-28", 70.0, 17.0)])
+    g076("942: Mon against Mon +300,001 is met; Wed against Wed exactly +300,000 is not",
+         [d for d, _ in r["w1_hits"]], ["2026-12-21"])
+    r = grade_076(N + [("2026-12-21", -2_300_000), ("2026-12-23", -1_950_000)], [])
+    g076("942: +350,000 in the two days Mon to Wed is never a cover", r["w1_hits"], [])
+    r = grade_076(N[2:3] + [("2026-12-21", -2_290_000), ("2026-12-23", -2_280_000)], [("2026-12-28", 70.0, 17.0)])
+    g076("942: an absent Wednesday report leaves both it and the next one ungraded",
+         r["unknown"]["W1"], ["2026-12-16", "2026-12-23"])
+    r = grade_076(N[2:] + [("2026-12-21", -2_290_000)], [("2026-12-24", 70.0, 17.0)])
+    g076("942: Wed 12/23 is not required before its Friday publication", "2026-12-23" in r["unknown"]["W1"], False)
+    g076("942: the level is graded on each report", [d for d, _ in grade_076([("2026-12-14", -2_950_000), ("2026-12-16", -2_950_001)], [])["w1_hits"]],
+         ["2026-12-14", "2026-12-16"])
     g076("W3 witness at MOVE 85.9 is EDGE, not a hit", (grade_076([], [("2026-09-23", 85.9, 15.0)])["w3_hits"],
          grade_076([], [("2026-09-23", 85.9, 15.0)])["w3_edge"]), ([], ["2026-09-23"]))
     # WQ-817 item 1 (2026-12-02): W3 reads completed sessions only (acceptance A1, A2, A4, A5)
