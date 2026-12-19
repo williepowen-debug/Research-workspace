@@ -2,6 +2,7 @@ release	period	scheduled	source_row	outcome	evidence
 Window	-	2026-12-18T21:15Z to 2026-12-19T15:20Z	cutoff from LAST_COMPLETION	-	step 7i, 12/19 boot
 US agency releases	-	none scheduled after H.8 on Fri 12/18	HENRY ECON_CALENDAR; PROME DOCKET	NONE DUE	weekend; next PCE and GDP Wed 12/23 13:30Z
 Cboe official closes, VIX and SKEW	2026-12-18	2026-12-19T02:20Z	DOCKET 1756	OWNER DUTY: VIOLET Mon 12/21; vendor VIX 17.39	DOCKET 1756
-Ghawar flaring, night 21	night of 2026-12-18	check-by 2026-12-19T12:00Z	DOCKET 1446 family	UNKNOWN: no BRENT record found yet	git log, AGENTS/BRENT
+Ghawar flaring, night 21	night of 2026-12-18	check-by 2026-12-19T12:00Z	DOCKET 1446 family	OWNER COMPLETED: not elevated, counted late 12/19	AGENTS/BRENT/STATUS.md 10:26 ET
 Santa Fe at High Springs warning	-	starts 2026-12-20 afternoon (was Sat)	LAST_COMPLETION	READ: start time now Sunday; minor	api.weather.gov 2026-12-19T13:23Z
 AM Best, Group 1001	-	2026-12-18T21:58Z, unscheduled	Research-Intake	CARDED SIG-W-20261219-001	release text
+Closeout window	-	2026-12-19T15:20Z to 2026-12-19T23:00:39Z	Saturday	NONE DUE: no scheduled US release	clock and the 12/19 boot read of DOCKET and ECON_CALENDAR
