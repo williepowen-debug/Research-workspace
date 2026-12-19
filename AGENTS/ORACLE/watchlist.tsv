@@ -109,6 +109,8 @@ US imports Russian diesel by 3/31/27 (context)	market	us-imports-russian-diesel-
 Russia-Ukraine ceasefire holding 10 days, by Dec 31	market	russia-x-ukraine-ceasefire-by-december-31-2026	T2	OSPREY,HAWK,BRENT
 Russia-Ukraine ceasefire holding 10 days, by Mar 31 2027	market	russia-x-ukraine-ceasefire-by-march-31-2027	T2	OSPREY,HAWK,BRENT
 China invade Taiwan before 2027	market	will-china-invade-taiwan-before-2027	T1	HAWK,PROME
+# NEW PIN 2026-12-19 (HAWK said yes 16:58 ET; KB-ORC-247): successor of the pin above, which ends 12/31. Different deadline: never difference the two.
+China invade Taiwan by Dec 31 2027	market	will-china-invade-taiwan-by-december-31-2027	T1	HAWK,PROME
 # China / Japan macro
 China annual GDP growth 2026	event	china-annual-gdp-growth-2026	T1	ZHAO
 # RETIRED 2026-07-22 (sweep) — "china-x-philippines-military-clash-before-2027" went "not found" (delisted). No clean replacement surfaced (search returned Bangsamoro-election + travel-tracker noise). COVERAGE GAP: China-Philippines/SCS clash tail now unpinned (ZHAO/HAWK); re-pin if a SCS/Philippines-clash market relists.

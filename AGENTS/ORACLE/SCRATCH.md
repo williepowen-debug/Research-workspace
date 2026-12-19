@@ -1,6 +1,6 @@
 # ORACLE — SCRATCH (canonical session handoff)
 
-**Last updated:** 2026-12-19 16:46 ET (`date` at writing) · **Box:** desktop · live session with Will (Claude Code, Opus 5.5). Prior: 12/16 11:57 ET.
+**Last updated:** 2026-12-19 17:51 ET (`date` at writing) · **Box:** desktop · live session with Will (Claude Code, Opus 5.5). Prior: 12/16 11:57 ET.
 
 ## CHANGES SINCE 12/16
 
@@ -12,14 +12,16 @@
 ## WHAT I DID (12/19)
 
 - Owed list cleared: KB-ORC-239 to 249; VX rows 01 to 05, 07, 09; STATUS rewritten whole; pins rolled; history build; routine-check fixes; 2027 holidays; coverage sweep; Kalshi quarterly check; three theme reviews; the Cook card answered and filed.
+- PROME filed the memo and registered D:L1769 (17:00 ET).
 - Packets: HAWK, BRENT, OSPREY, FALCON, LIQUID, HENRY, RED; memo `PROME/inbox/2026-12-19_from-ORACLE_owed-work-done-and-december-110-question.md`. Hashes: `git log --since=2026-12-19 -- AGENTS/ORACLE`.
 - Not done: `TRADE.md` refresh (a 11/26 snapshot, bannered as such).
 
 ## NEXT SESSION (dated, priority-flagged)
 
-- **🟠 Mon 12/21 10:15 ET routine:** first logged read of the 12 new pins; grade it at the next session and read the PIN RESOLVED block.
-- **🟡 About 12/25:** January WTI ladder: compare its terms with November's, then PROME/Will on the series (KB-ORC-246).
-- **🟡 Mon 12/28:** coverage sweep. HAWK's answer on three nominated pins (KB-ORC-247).
+- **🟠 Mon 12/21 10:15 ET routine:** first logged read of the 13 new pins; grade it at the next session and read the PIN RESOLVED block.
+- **🟡 From about 12/25 (D:L1769):** read the January WTI $110 terms if listed. Same new basis as December: send PROME ONE question for Will on restarting the series (KB-ORC-246). Until then it stays ended.
+- **🟡 FALCON's answer** on pinning the Iranian-regime 2027 legs (asked 12/19); HAWK answered: Taiwan 2027 pinned, Russia vs EU country declined.
+- **🟡 Mon 12/28:** coverage sweep, with the January WTI terms read (D:L1769).
 - **🟠 Thu 12/31 to 1/04:** about 20 pins end; pin successors at the first January session; F-1 Brier row for the bank relist; SOFR for 12/31 prints about 1/04 (LIQUID); theme reviews.
 - **🟡 Fri 1/08, Wed 1/13, Wed 1/27:** December jobs, December CPI, January FOMC.
 - **🟡 Mid-February:** shutdown by 3/20/27 (24.5 on 12/19, KB-ORC-249). **2027-03-15:** Kalshi credit check (WQ-305).
