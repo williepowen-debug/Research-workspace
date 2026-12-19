@@ -782,3 +782,5 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-19T21:29:00+00:00	SIG-W-20261218-007	acted	INBOX_WALTER	Basra loading normal: KB-HAWK-649; carrier note KB-HAWK-655
 2026-12-19T21:29:00+00:00	SIG-W-20261218-013	noted	INBOX_WALTER	Entity list 47 firms: KB-HAWK-653; Navig8 is FALCON VI-0152
 2026-12-19T21:29:00+00:00	SIG-W-20261219-002	noted	INBOX_WALTER	KB-HAWK-655; two-tanker mine claim unnamed; Sanaa gas trucks are not ships
+2026-12-19T21:58:00+00:00	2026-12-19_from-PROME_wq930-two-clarifications	acted	INBOX_DIRECT	Both clarifications encoded on FININFRA-01; 12/09 re-graded QUALIFIES; KB-HAWK-656, -657
+2026-12-19T21:58:00+00:00	2026-12-19_from-ORACLE_iran-strike-odds-and-ukraine-contracts	acted	INBOX_DIRECT	Read whole; KB-HAWK-658; reply sent: yes to the Taiwan pin, Iran regime market to FALCON

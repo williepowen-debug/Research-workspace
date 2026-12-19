@@ -1,8 +1,8 @@
 # HAWK STATUS
 
-**Updated:** December 19, 2026 (Sat; written 16:24 EST from `date`; session start 16:19 EST). HAWK woken by PROME prome-a33 on Will's ruling WQ-930. Claude Code, Opus 5.5 (`claude-opus-5-5`); session id UNKNOWN. **Inbox drained after the install.** **One mark moved: Gulf financial infrastructure (FININFRA-01) YELLOW to ORANGE, on Will's word. No other mark, band, score, gate or letter moved.** Prior: December 16.
+**Updated:** December 19, 2026 (Sat; second session, written 16:57 EST from `date`; the first ran 16:19 to 16:30 EST). HAWK woken by PROME prome-a33 on Will's two clarifications of WQ-930 (location; remote work). Claude Code, Opus 5.5 (`claude-opus-5-5`); session id UNKNOWN. **Inbox drained after the install.** **One mark moved: Gulf financial infrastructure (FININFRA-01) YELLOW to ORANGE, on Will's word. No other mark, band, score, gate or letter moved.** Prior: December 16.
 
-## December 19 (Sat, ruling install): Gulf financial infrastructure goes to ORANGE on Will's ruling (KB-647, -648)
+## December 19 (Sat, ruling install, clarified the same day): Gulf financial infrastructure goes to ORANGE on Will's ruling (KB-647, -648, -656, -657)
 
 | Item | Read 12/19 |
 |---|---|
@@ -12,8 +12,10 @@
 | **Press** | Reuters (three people familiar; and that SPA's photograph shows it) and Bloomberg (an eyewitness): the Public Investment Fund Tower, the sovereign wealth fund's headquarters |
 | **Correction** | My 12/16 wording 'Civil Defence named the building' was WRONG: the name was The National's |
 | **11/24** | Attack and 11 injuries official; PIF Tower on three AFP witnesses; **new damage not separately established, so it does not restart the clock** |
-| **Step-down** | 90 days (policy convention) from 11/19 is 2027-02-17; first ordinary review after it is the 45-day backstop due 2027-03-16 (same review if 11/24 is later substantiated) |
-| **Gaps** | No PIF statement on damage or operations; interruption not established either way; district offices closed or remote since October; repair status unknown |
+| **12/09, re-made** | **Kingdom Tower QUALIFIES (KB-656).** Kingdom Holding is an investment company listed under Financial Services (assets SAR 74.9 billion at end-2025) with its headquarters in the tower it owns. Official: material damage, 13 injured, tower not named. Owner and press name it. My judgement on 'major financial institution': it is an investor, not a bank. Citi's regional headquarters is on the 12th floor (Citi's site); a supporting fact only |
+| **Will's clarifications** | Location is not a test. Only disruption caused by a qualifying attack can hold the mark: neither precautionary remote work nor silence about operations establishes it (KB-657) |
+| **Step-down** | 90 days (policy convention) now run from 12/09, the latest qualifying attack: day 90 is 2027-03-09 (was 2027-02-17); first ordinary review after it is still the 45-day backstop due 2027-03-16 |
+| **Gaps** | No PIF, Kingdom Holding or Citi statement on operations found; interruption not established either way; repair status unknown. One stock-commentary page (Simply Wall St, 12/11) says Citi confirmed an incident and began continuity measures: not adopted, it misdates the attack and cites no statement. October's remote-work orders predate both attacks: precautionary |
 
 ## December 19 (Sat afternoon, inbox drain): oil still moves, but moving it costs more (KB-649..655)
 
@@ -62,7 +64,7 @@
 | **FLOW-21 falsifier terms (WQ-772, RULED 11/29 23:30 ET)** | **ENCODED 11/30 23:32 ET** (04:32Z 12/01) in FLOW-HAWK-21 Notes after the row's falsifier sentence (`68e9d14e1d`): A1, the ratio of realized TCE per day to the same-quarter segment-matched index mean ("toward" = ratio rises); B2, MET when more than half of the counted segment-matched names move toward by more than 0.02; blended reporters excluded. Q3 NOT MET stands, not re-graded (Dorian dissenting, KB-569). PROME verifies at the file 12/02 (D:L1330). Q4 prints Jan–Feb 2027 graded on these terms. **12/05: WILL_QUEUE 837 (registered 12/04) asks Will the same question; it duplicates this ruling and encode. Flagged to PROME to close; HAWK does not decide it.** |
 | **HAW-22** (65% UNCALIBRATED) | OPEN, not due; final search 12/15–12/21, resolves 12/22. **undisclosed damage can produce a misleading CONFIRM — a CONFIRM on this letter is a claim about what was DISCLOSED, never about capacity**. |
 | **HAW-23..26** | CIT S301 55%, Majlis floor vote 20%, PRC-named Taiwan exercise 14%, Article 4 request 10%; all resolve 12/31. **None met at the 11/29 lane search (KB-563):** no CIT opinion after the 9/30 argument; no Majlis open-session vote; November PLA activity reported unannounced; no 2026 Article 4 request. Dated searches 12/31 late ET. |
-| **FININFRA-01 definition (WQ-930, RULED 12/19 16:18 ET)** | **A with guardrails, ENCODED 12/19** on VX and FALSIFICATION section 4: attack-caused damage to a major financial institution's headquarters counts without a service interruption; two-part proof; 90-day step-down as a policy convention. WQ-320 cloud rule and RED unchanged. Record `PROME/proposals/2026-12-19_wq930-RULED.md` (KB-648). |
+| **FININFRA-01 definition (WQ-930, RULED 12/19 16:18 ET)** | **A with guardrails, ENCODED 12/19** on VX and FALSIFICATION section 4: attack-caused damage to a major financial institution's headquarters counts without a service interruption; two-part proof; 90-day step-down as a policy convention. **Clarified by Will 16:53 ET and ENCODED:** location is not a test; precautionary remote work or silence is not attack-caused disruption. WQ-320 cloud rule and RED unchanged. Record `PROME/proposals/2026-12-19_wq930-RULED.md` and its addendum (KB-648, -657). |
 | **Forward physical-loss window** | **WQ-698 WITHDRAWN by Will, 11/16 18:26 ET, verbatim "WQ-698 ok go with your rec"**: no physical-loss log, no successor forecast, no desk assigned a barrels-lost read. HAW-22 runs to 12/22 on its own letter. A confidence basis or a reachable barrels-lost source later is a new question for Will through PROME, not a reopening. |
 | HAW-20 | CONFIRMED at 65%, LATE SEARCH, Brier 0.1225 (KB-485); stands as graded (PROME 11/6). |
 | **HAW-03 (outside audit, 11/16)** | Kept FAILED in the Brier book, not withdrawn or VOIDED; dated note at `thesis/PREDICTIONS_ARCHIVE.md#hawk-03` says it was registered 46 days after the event it denied, a research failure scored at forecast prices. Frozen letter not edited (KB-542). |
@@ -115,7 +117,7 @@ Marks (re-swept 12/08: VEN, TWN, CODIF; FININFRA moved 12/19, WQ-930): VEN GREEN
 
 ## BOTTOM LINE
 
-**December 19:** there is still no measured net crude loss in either war, and the Basra scare eased: loading is reported normal and the militia standoff ended without a fight. The pressure moved instead. Eight tankers were hit in a day, attacks reached the Fujairah anchorage, war-risk cover for Hormuz rose to about 7%, and Brent gained about 8% in three sessions. So the war is raising the cost of moving oil, not yet the amount. Separately, Will's ruling moved Gulf financial infrastructure to ORANGE: a damaged headquarters, with no interruption established. The single most important watch: whether a large owner, insurer or loading port stops, because that is where cost becomes lost barrels.
+**December 19:** there is still no measured net crude loss in either war, and the Basra scare eased: loading is reported normal and the militia standoff ended without a fight. The pressure moved instead. Eight tankers were hit in a day, attacks reached the Fujairah anchorage, war-risk cover for Hormuz rose to about 7%, and Brent gained about 8% in three sessions. So the war is raising the cost of moving oil, not yet the amount. Separately, Will's ruling moved Gulf financial infrastructure to ORANGE: two damaged headquarters (November 19 and December 9), with no interruption established. The single most important watch: whether a large owner, insurer or loading port stops, because that is where cost becomes lost barrels.
 
 **December 16 bottom line** rotated verbatim to `archive/STATUS_ROTATED_2026-12-19.md` § Block 3 (699 B, crc32 51566110).
 
