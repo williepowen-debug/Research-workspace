@@ -41,6 +41,8 @@
 
 - [2026-12-16] **A two-leg marker needs its own line in NEXT, and a proxy grade needs a re-grade when the real cell posts.** On 12/14 I held both legs of the broadening marker for 12/11 (HY 380, RSP down) and did not grade it: the marker lived in prose, not in the list I worked from. The same evening I used HYG as a stand-in for the 12/14 HY cell; FRED printed +5bp where HYG read flat, and the one-driver count went from 3 to 4 of 11. Third time a junk fund and the index spread disagreed for a day (12/04, 12/07 note, 12/14).
 
+- [2026-12-19] **"Held" is a claim that needs its argument re-made when the world moves.** I set HEN-66 at 0.42 by a pre-written conditional on 12/10, then wrote "held" to 12/18 while the venues went from about 72 to 82 and the reason behind it (no hike on a negative payroll print) had already broken on 12/09. A conditional says where to start, not where to stay: if a deep market moves 10 points against a mark, or a listed reason breaks, re-argue the mark that day. Also check the base rate's reference class: 31 of 51 mixed every-meeting and every-other-meeting cycles; mid-cycle after a hold it is 1 of 14.
+
 ## Findings
 
 - [2026-04-17] When oil shocks reverse on unilateral headlines, regional-bank beta (KRE, APO) gives back most of the AM rally by close — conviction bid is small vs beta bid.
@@ -77,17 +79,17 @@
 
 ## Session Notes
 
-### CHANGES SINCE — 2026-12-18 Friday, official cells and close (PROME prome-f62, D:L1742 and D:L1721; desktop, Claude Code, Opus 5.5)
+### CHANGES SINCE / LAST SESSION: Sat 2026-12-19, live with Will (desktop, Claude Code, Opus 5.5); markets closed, levels are the 12/18 close
 
-- 12/17 official: S&P 7,196.60 and VIX 20.38 confirmed on FRED; HY 371 (−18), narrower on the up day; KRE 61.33, RSP 212.57 settled.
-- **Close 12/18: S&P 7,301.33 (vendor, PROVISIONAL), over 7,200, no S&P band in force.** KRE 61.19 on both routes, red NOT FIRED, orange stands; it FELL on a +1.46% day. RSP +1.16%. VIX 17.39. 10Y par 4.98.
-- Odds to 12/31 (unscored): KRE under 60 about 55%, Monday alone about 15%; S&P under 7,037 about 20%; HY over 400 about 10% (`research/2026-12-18_close/odds.py`).
-- Own error: the vendor's daily dollar-yen bar closes at its own open, so my 12/14 and 12/16 one-driver yen column is shifted about a day. Use hourly bars for FX day changes.
-- CSC index exit first shows on the cell dated 1/04/2027: HY 8 to 19bp, CCC 60 to 230bp lower, not healing (LIQUID).
+- **HEN-66 January hike: DISCRETIONARY 0.42 → 0.75, scored 0.40 unchanged** (`research/2026-12-19_hen66-remark/READ.md`; KB ML-HEN-334). Packets to ORACLE, RED, TERRY.
+- **fred.stlouisfed.org refused this box** (HTTP 403, Akamai, 10:20 ET); logged in PROME `registry/SITE_STOPS.md`. The keyed host api.stlouisfed.org is separate; PROME's 10:20 pull through `fetch.py` returned 12/17 cells, fresh or cached not established.
+- `credit_monitor.py` now names a refusal and stops at the first failed series; stub-tested, NOT yet run live.
+- Still true from 12/18: S&P 7,301.33 PROVISIONAL, no band; KRE 61.19 orange, red NOT FIRED; odds to 12/31 in STATUS § FRI 12/18 CLOSE.
 
 ### NEXT SESSION
 
-1. **Mon 12/21 about 12:20 ET:** FRED SP500, VIXCLS, HY for 12/18 (lifts the S&P PROVISIONAL); Nasdaq historical KRE and RSP.
+1. **Mon 12/21 about 12:20 ET (D:L1759):** one ordinary try at FRED's public page; if refused, stop and use the keyed host (`fetch.py`). S&P, VIX, HY for 12/18; Nasdaq historical KRE and RSP.
 2. **Mon 12/21 close about 17:30 ET: KRE ex-dividend.** Unadjusted close under 60 on both routes fires (WALTER signal that evening), dividend or not. Report close, dividend, sum; sum of 60.00 or more = dividend-only. Also 10Y over 5.0, VIX under 17.
-3. One-driver count 4 of 15. PCE Wed 12/23. Cook removal report (no date) bears on HEN-66 (DISCRETIONARY 0.75 since 12/19, was 0.42; do not write "held" when the venues have moved 10 points: re-argue it).
-4. READS mode questions (PROME 12/09), six rows, unanswered. Dashboard republish (same URL; not run since 12/09). Nvidia 10-Q Other income line.
+3. One-driver count 4 of 15. PCE Wed 12/23. HEN-61 grades 12/31. HY and CCC cell dated 1/04/2027: take out the CSC index exit first (HY 8 to 19bp, CCC 60 to 230bp lower, not healing).
+4. **HEN-66:** payrolls Fri 1/08, core CPI Wed 1/13, branches in STATUS top block; a Cook removal (no date) also bears on it.
+5. Offered to Will, not asked for: why regional banks lag. READS mode questions (PROME 12/09), six rows, unanswered. Dashboard republish (same URL; not run since 12/09). Nvidia 10-Q Other income line.
