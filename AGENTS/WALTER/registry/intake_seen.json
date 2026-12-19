@@ -5,16 +5,12 @@
     "fred:BAMLH0A0HYM2:red": "2026-10-22T19:20:42Z",
     "edgar:MU_2026_12_17_2_02_9_01_": "2026-12-18T20:59:29Z",
     "edgar:CCL_2026_12_18_2_02_9_01_": "2026-12-18T20:59:29Z",
-    "news:NEW_ALERT:data/2026-12-19/news.json": "2026-12-19T15:24:09Z",
     "news:NEW_WATCH:data/2026-12-19/news.json": "2026-12-19T15:24:09Z",
-    "news:DEVELOPMENT:196ab202fb15": "2026-12-19T15:24:09Z",
-    "news:WATCH_HIT:589900b2d565": "2026-12-19T15:24:09Z",
-    "news:WATCH_HIT:691f127ba73e": "2026-12-19T15:24:09Z",
-    "news:WATCH_HIT:8dab78dfcbda": "2026-12-19T15:24:09Z",
-    "news:WATCH_HIT:6be6715ef54c": "2026-12-19T15:24:09Z"
+    "news:WATCH_HIT:2cf41885d2a9": "2026-12-19T22:58:29Z",
+    "news:WATCH_HIT:4342accd0aa6": "2026-12-19T22:58:29Z"
   },
-  "updated": "2026-12-19T15:24:09Z",
+  "updated": "2026-12-19T22:58:29Z",
   "last_marked_batch": "data/2026-12-19/news.json",
-  "last_marked_sha": "69fb30e5978d",
-  "last_marked_commit": "bf5bc3af2ac789f2b4369ddc1a6d88ad8230fac7"
+  "last_marked_sha": "b9221cea1f17",
+  "last_marked_commit": "fbc64c7281296752d8f63343630c9ca055e3bd1d"
 }

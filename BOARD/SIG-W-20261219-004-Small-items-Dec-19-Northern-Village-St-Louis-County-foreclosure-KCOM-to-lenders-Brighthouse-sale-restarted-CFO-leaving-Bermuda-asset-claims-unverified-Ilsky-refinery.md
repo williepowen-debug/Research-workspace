@@ -21,6 +21,8 @@ dispatch_note: "WQ-622 A small-items fold; Will bookmarks plus intake titles. On
 event_window: "open"
 case: ["Northern Village Apartments, St. Louis County MO"]
 ---
+> ⚠️ **CORRECTED 2026-12-19 → `SIG-W-20261219-009`:** row 14, SpaceX's $32B is the November Saturn Funding deal, a repeat of 20261123-012, not new debt (LIQUID). Every other row holds.
+
 # Small items Sat 12/19: foreclosure starts at Northern Village Apartments near St. Louis, Macquarie hands KCOM to its lenders, Brighthouse restarts its sale and loses its CFO, and others
 
 # Small items, Sat 12/19

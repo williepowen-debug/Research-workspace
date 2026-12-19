@@ -1265,3 +1265,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-18	REGINALD	SIG-W-20261218-010	NONE	IN-FLIGHT	NO	NA	NA	NA		ORCH_INFLIGHT row 2026-12-18 REGINALD 1-SPAWN IN-FLIGHT; PROME wakes it after the close
 2026-12-19	SHADE	SIG-W-20261219-001	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents about 10:18 ET (only PROME and daedalus-43 listed); other machines not visible; named to PROME in the 12/19 boot packet
 2026-12-19	CORAL	SIG-W-20261219-003	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents about 10:18 ET; no time-sensitive referent, waits for its inbox
+2026-12-19	HAWK	SIG-W-20261219-007	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents about 17:57 ET (PROME, BOND, HENRY, VIOLET listed); closed out 16:58 ET by its commits; named to PROME in the closeout packet

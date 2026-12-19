@@ -595,3 +595,5 @@ BOND-SIG-008-ANSWERED	2026-09-14T18:51:40Z	WALTER	consumed	BOND answered SIG-W-2
 2026-12-18	2026-12-18_from-LABOR_florida-5200-is-private-jobs.md	WALTER	consumed in live session (WALTER 9636e1, 2026-12-18T21:17:48Z): read whole; routed as SIG-W-20261218-011, COR-20261218-11
 2026-12-18	2026-12-18_from-LIQUID_ROUTE-index-exit-correction.md	WALTER	consumed in live session (WALTER 9636e1, 2026-12-18T21:17:48Z): read whole; routed as SIG-W-20261218-012, COR-20261218-12
 2026-12-18	2026-12-18_from-DEWEY_red25-permutation-test.md	WALTER	consumed in live session (WALTER 9636e1, 2026-12-18T21:18:00Z): read whole; not a WALTER REQ; RED and CARL stubs delivered by DEWEY (8b198c7811), CARL filed KB-502; no card, RED grades RED-25
+2026-12-19	2026-12-19_from-LIQUID_spacex-32b-is-november.md	WALTER	consumed in live session (WALTER 41051d, 2026-12-19T22:58:25Z): read whole; routed as SIG-W-20261219-009, COR-20261219-09
+2026-12-19	2026-12-19_from-RED_terawulf-priced.md	WALTER	consumed in live session (WALTER 41051d, 2026-12-19T22:58:25Z): read whole; routed as SIG-W-20261219-008 row 1 to BROCK, VULCAN, LIQUID
