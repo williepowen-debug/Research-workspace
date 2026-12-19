@@ -271,3 +271,4 @@
 - reference_claude_text_watermark_live_since_aug_2026 — Claude text is watermarked since 8/2026; byte scans miss it
 - reference_in_process_desk_agents_survive_clear — an Agent-tool desk survives /clear, resumes by message (11/24)
 - finding_parallel_desks_share_one_scratchpad_so_fixed_temp_names_collide — wave briefs name a unique msg file per desk (12/5)
+- feedback_will_reads_decisions_in_the_app_type_rows_decision — choice questions are typed DECISION and carded (Will 12/19)
