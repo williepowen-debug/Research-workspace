@@ -1,0 +1,5 @@
+pulled_utc	product	period	url_redacted	http	bytes	sha256	rows
+2026-12-19T15:23:15Z	VIIRS_NOAA20_NRT	2026-12-16+3d	https://firms.modaps.eosdis.nasa.gov/api/area/csv/<MAP_KEY>/VIIRS_NOAA20_NRT/47.8,23.4,49.95,26.2/3/2026-12-16	200	12898	e84e1bfcea4a3fabda3e707491cb1e995f4ef70f4f6c61c2e31854ab64e2be69	152
+2026-12-19T15:23:15Z	VIIRS_NOAA21_NRT	2026-12-16+3d	https://firms.modaps.eosdis.nasa.gov/api/area/csv/<MAP_KEY>/VIIRS_NOAA21_NRT/47.8,23.4,49.95,26.2/3/2026-12-16	200	19070	f53b408e26beeb0c2182fe17e920dfa6b49320881751c7c88e069e3db4d42cc2	226
+2026-12-19T15:23:16Z	VIIRS_SNPP_NRT	2026-12-16+3d	https://firms.modaps.eosdis.nasa.gov/api/area/csv/<MAP_KEY>/VIIRS_SNPP_NRT/47.8,23.4,49.95,26.2/3/2026-12-16	200	122	2b11a44667d05367ecf77651b95fd3d34c545c7ec154856094b91245e41ae697	-1
+2026-12-19T15:23:17Z	MODIS_NRT	2026-12-16+3d	https://firms.modaps.eosdis.nasa.gov/api/area/csv/<MAP_KEY>/MODIS_NRT/47.8,23.4,49.95,26.2/3/2026-12-16	200	1233	d315c7f7d0472b6080fa3ebf1edef91f96cb06117630aee32f4c338eed559d92	12

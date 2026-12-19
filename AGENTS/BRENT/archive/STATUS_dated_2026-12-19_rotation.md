@@ -1,0 +1,18 @@
+# BRENT STATUS — rotation 2026-12-19
+
+**PAYLOAD RULE:** each set between its markers is a contiguous span moved VERBATIM on 2026-12-19 10:26 EST (BRENT, PROME wake prome-a33). Bytes = UTF-8 of the payload without the marker newlines; crc32 of the same bytes.
+
+## NOW heading — 261 B, crc32 958ea410
+<!-- PAYLOAD START -->
+## ▶ NOW — read this first · updated 2026-12-18 15:59 EST (PROME wake prome-f62: Ghawar night 20 counted late = NO READING, COT #19 and #20, 12/18 settle window, LILAC, Basra, mail). Prior headings → [archive](archive/STATUS_dated_2026-12-18_rotation.md)
+<!-- PAYLOAD END -->
+
+## Live item row — 2564 B, crc32 d6c9a5be
+<!-- PAYLOAD START -->
+| **Live item** | **(1) Ghawar flaring (NASA FIRMS, since 23:13Z 11/28): night 20 (UTC 12/17), counted LATE on 12/18, is NO READING in both boxes.** The satellites passed (21:20Z, 22:16Z, 23:01Z) and recorded no heat anywhere in the fetch area under heavy modeled cloud: unknown, not zero. Last night's "NOT POSTED" label was probably wrong (the test could not tell the two apart). **Episode OPEN: 18 elevated nights in 19 observed**; last reading night 19 (UTC 12/16), whole field 1,356.5 MW, 22.9x, Uthmaniyah 943.2 MW, 65.7x. **The end test now needs nights 21 AND 22 (UTC 12/18, 12/19) both non-elevated and observed: night 21 countable about 21:30 ET Fri 12/18, check-by Sat 12/19 07:00 ET, sky forecast clear, so a low reading would count; night 22 check-by Sun 12/20 07:00 ET, the earliest end.** Cause and crude effect UNKNOWN; no operator volume or force majeure found. **New 12/18, CLAIM ONLY:** The Houthis claimed on 12/18 to have hit an unnamed Eastern Province gas facility (one outlet names the Hawiyah gas plant, which lies in the Ghawar area), refineries at Riyadh and Jizan, and two power stations; the Saudi-led coalition confirms only a Jazan electricity station; no damage or lost output reported. So a hot night 21 could be a new strike, not the old episode → [night-20 note](research/2026-12-18_ghawar-night20-late/NOTE.md). **(1b) LILAC** (sunk 33 NM NE of Djibouti 12/16, cargo discharged at Djibouti): **BG-02 NOT MET**; no claim and no official attribution found 12/18. **(2) Basra: an unnamed SOMO official says the terminal was not damaged and "loading is proceeding normally"** [Iraq Oil Report, dated 12/18], the first word on loading since the 12/15–16 drone hits; no ministry statement. Baghdad's 72-hour order to three Kataib Hezbollah brigades runs out 12/18; no statement ties it to Basra loading (FALCON's). **BG-02 NOT MET.** **(3) US reserve (SPR) 263.108M, −3.964M, week 12/11: the lowest weekly level EIA has published (series from 8/20/1982), ninth straight draw** [EIA]. Saudi November crude stays unreconciled (EIA 8.5; OPEC relayed 9.30 production, 9.53 supplied; Bloomberg 9.22); December is the first real test of a Ghawar loss. Aramco's CEO said 11/30 it could reach 12 mb/d within 10 days (company claim). Houthi 12/15 refinery claim still NOT CONFIRMED. No card open (WQ-848 B). → [night 19, LILAC](research/2026-12-16_ghawar-night19/NOTE.md); [night 18, EIA, tankers](research/2026-12-16_ghawar-night18/NOTE.md); [MOMR](research/2026-12-14_pre-open/NOTE.md); [CEO](research/2026-12-15_boot/NOTE.md) §2. |
+<!-- PAYLOAD END -->
+
+## Last-refresh line — 356 B, crc32 0621c733
+<!-- PAYLOAD START -->
+**Last real market/source refresh:** December 18, 15:43–15:54 EST: yfinance one-minute bars (BZG27, BZH27, BZJ27, CLG27, CLF27), CFTC public API, FIRMS (night 20, wide box), Open-Meteo; CNBC, The National, Iraq Oil Report pages. December 16, 11:36–11:43 EST: EIA, Aramco page. Earlier entries → [archive](archive/STATUS_dated_2026-12-18_rotation.md).
+<!-- PAYLOAD END -->

@@ -32,3 +32,4 @@ Each line points to the archive file that holds a rotated STATUS block, with byt
 **Rotated 2026-12-16 11:43 EST:** NOW heading, Live item and Last-refresh line, 3 verbatim sets (2068 B) → [archive](STATUS_dated_2026-12-16_rotation.md), crc32 per set in its headers.
 **Rotated 2026-12-16 14:47 EST:** NOW heading, Reference Brent row, Live item row and Last-refresh line, 4 verbatim sets (3527 B) → [archive](STATUS_dated_2026-12-16b_rotation.md), crc32 per set in its headers.
 **Rotated 2026-12-18 15:59 EST:** NOW heading, Reference Brent row, Live item row, COT-FUEL-35B row and Last-refresh line, 5 verbatim sets (7272 B) → [archive](STATUS_dated_2026-12-18_rotation.md), crc32 per set in its headers.
+**Rotated 2026-12-19 10:26 EST:** NOW heading, Live item row and Last-refresh line, 3 verbatim sets (3181 B) → [archive](STATUS_dated_2026-12-19_rotation.md), crc32 per set in its headers.
