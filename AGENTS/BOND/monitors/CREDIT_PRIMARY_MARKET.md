@@ -107,6 +107,8 @@ Current basis/report: `../analysis/2026-10-20_catchup/REPORT.md`. Prior sections
 | IG OAS weekly move | stable | +10bps/wk | +20bps/wk | IG repricing / broad funding stress |
 | Pulled deals | isolated | multiple lower-quality | blue-chip or clustered HY pulls | Primary market dysfunction |
 
+> **HY weekly issuance row, the 2-week count (WQ-944 C, Will 2026-12-19, `PROME/proposals/2026-12-19_wq944-RULED.md`):** skip the weeks containing Christmas Day and New Year's Day (this year the weeks ended 12/25 and 1/1). A skipped week neither counts toward the two nor breaks a run across it. Full letter: `workbook/VX.tsv` VX-BND-02.
+
 > ⚠️ **Pulled-deals row — how it may be graded (Will ruling 19:28 ET 9/28, `analysis/2026-09-28_WILL-RULING_pulled-deals-EDGAR-swap-spreads.md`):** this row is the GOVERNING DEFINITION for matrix row 4's "pulled-deal cluster", and it has **no count and no window**. Verified in-scope withdrawals CAN support it; incomplete coverage prevents a zero-withdrawal conclusion (no hits = GAP, never zero, never "market open"). **No automated grading** until Will rules on the prospective definition in the ruling record; hand-grade with a written rationale meanwhile.
 
 ## SUPERSEDED Current Read (7/28) — **ACCESS intact, but "credit is inert" is RETIRED**
