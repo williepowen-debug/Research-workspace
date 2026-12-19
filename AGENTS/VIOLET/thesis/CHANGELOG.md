@@ -6,6 +6,14 @@ Trigger to log here: any closeout that updates `thesis/VIX_THESIS.md`.
 
 ---
 
+## December 19, 2026 — v4.1.17: LOW_VOL on History
+
+**Basis:** Cboe History 12/18 read 10:21 ET 12/19 (VIX 17.39, VIX9D 14.29, VIX3M 20.29, VIX6M 22.32, VVIX 87.58, SKEW 147.39, COR1M 12.70), equal to the vendor close on every cell that had one; `backfill.py` 2,928 cells agreed, 0 corrected, row SETTLE. KB-VIO-448. No ruling needed: a regime classification change; no line, gate, threshold or size moved.
+**Old view → new view (regime):** RISING_VOL on History 12/04 to 12/17 (10 closes, high 26.23 [12/10]), LOW_VOL PROVISIONAL on the 12/18 vendor close → **LOW_VOL on History**. VIX fell 31.5% in three sessions, rank 16 of 9,338 since 1990. Correlation (COR1M 27.37 → 12.70) and credit (HY 391 → 371 [12/17]) reversed with it, so the second-leg signs of 12/15 are gone.
+**What did not calm:** SKEW rose from 135.63 [12/15] to 147.39, so tail cover got dearer relative to ordinary cover as VIX fell. The coiled spring is still not met (it needed SKEW 150.86 on 12/18), and any arming up to 12/28 is the weaker post-spike kind (v4.1.13, within 25 sessions of the 11/20 close at 35.89).
+**Calibration note:** on 12/16 this desk gave a close under 20 by 12/18 about 7%. It happened. Unscored, one case.
+**Unchanged:** the L1 table, Path A (a WATCH with no gate), the DIET/STRICT conditioning note of v4.1.13.
+
 ## December 16, 2026 — v4.1.16: VIO-PRED-11 FALSIFIED; the 11/20 close was the episode high to the December expiry
 
 **Basis:** Cboe `VIX_History.csv` 12/16 row (Last-Modified 21:10:52 ET 12/16), read 21:21 ET 12/16 after a 21:13 ET read got a stale CDN copy; VIX3M 24.51 and VIX9D 23.25 companions present. KB-VIO-442, `research/2026-12-16_postclose/GRADE.md`, D:L1228. No ruling needed: a prediction resolution; no line, gate, threshold or size moved.

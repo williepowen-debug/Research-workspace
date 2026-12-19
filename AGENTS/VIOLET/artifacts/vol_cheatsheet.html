@@ -108,15 +108,18 @@
 
   /* ---- meter ---- */
   .meter{margin-top:2px;}
-  .track{position:relative; height:12px; border-radius:6px; overflow:hidden; display:flex; border:1px solid var(--line);}
+  .track{position:relative; height:12px; border-radius:6px; display:flex; border:1px solid var(--line);}
   .track > span{display:block; height:100%;}
+  .track > span:first-child{border-radius:5px 0 0 5px;}
+  .track > span:nth-last-child(2){border-radius:0 5px 5px 0;}
   .z-calm{background:var(--calm-bg);}
   .z-watch{background:var(--watch-bg);}
   .z-stress{background:var(--stress-bg);}
   .z-crisis{background:var(--crisis-bg);}
-  .marker{position:absolute; top:-4px; bottom:-4px; width:2px; background:var(--ink); border-radius:2px; transform:translateX(-1px);}
+  .track > .marker{position:absolute; height:auto; top:-4px; bottom:-4px; width:2px; background:var(--ink); border-radius:2px; transform:translateX(-1px);}
   .marker::after{content:""; position:absolute; left:50%; top:-4px; width:9px; height:9px; border-radius:50%; background:var(--ink); border:2px solid var(--surface); transform:translateX(-50%);}
-  .scale{display:flex; justify-content:space-between; margin-top:7px; font-family:ui-monospace,Menlo,monospace; font-size:.64rem; letter-spacing:.06em; text-transform:uppercase; color:var(--muted);}
+  .scale{position:relative; display:flex; justify-content:space-between; margin-top:7px; font-family:ui-monospace,Menlo,monospace; font-size:.64rem; letter-spacing:.06em; text-transform:uppercase; color:var(--muted);}
+  .scale .at{position:absolute; left:var(--x); transform:translateX(-50%);}
   .g-read{display:flex; align-items:center; justify-content:space-between; gap:10px; margin-top:2px; padding-top:12px; border-top:1px dashed var(--line-strong);}
   .g-val{font-family:ui-monospace,Menlo,monospace; font-size:1.02rem; font-weight:650;}
   .g-val small{color:var(--muted); font-weight:500; font-size:.74rem;}
@@ -187,7 +190,7 @@
         <span class="pill p-calm">Calm</span>
         <span class="pill p-watch">Watch</span>
         <span class="pill p-stress">Stress</span>
-        <span class="lbl" style="margin-left:6px">Marker&nbsp;●&nbsp;= 8 Dec 2026 close (Cboe archive)</span>
+        <span class="lbl" style="margin-left:6px">Marker&nbsp;●&nbsp;= 18 Dec 2026 close (Cboe archive)</span>
       </div>
     </header>
 
@@ -205,7 +208,7 @@
         <div class="card">
           <div class="g-top">
             <div><div class="g-name">VIX</div><div class="g-sub">30-day S&amp;P insurance price</div></div>
-            <span class="pill p-watch">Watch</span>
+            <span class="pill p-calm">Calm</span>
           </div>
           <p class="g-q"><span class="qmark">?</span>How scared is everyone <b>right now</b>?</p>
           <p class="g-what">The headline fear gauge. Low = calm, high = panic. ~20 is the border between calm and nervous.</p>
@@ -214,12 +217,12 @@
               <span class="z-calm" style="width:40%"></span>
               <span class="z-watch" style="width:40%"></span>
               <span class="z-stress" style="width:20%"></span>
-              <span class="marker" style="left:47.3%"></span>
+              <span class="marker" style="left:29.6%"></span>
             </div>
-            <div class="scale"><span>10 · calm</span><span>20</span><span>30</span><span>stress 35+</span></div>
+            <div class="scale"><span>10 · calm</span><span class="at" style="--x:40%">20</span><span class="at" style="--x:80%">30</span><span>35+</span></div>
           </div>
           <div class="g-read">
-            <span class="g-val">21.83 <small>8 Dec Cboe archive close &middot; 23.26 (7 Dec), 18.21 (2 Dec low); 21.08 on 9 Dec, delayed quote</small></span>
+            <span class="g-val">17.39 <small>18 Dec Cboe archive close &middot; 25.40 (15 Dec), 26.23 (10 Dec high)</small></span>
             <span class="trip"><b>&gt; 30</b> high vol · <b>&gt; 40</b> crash line</span>
           </div>
         </div>
@@ -228,7 +231,7 @@
         <div class="card">
           <div class="g-top">
             <div><div class="g-name">VVIX</div><div class="g-sub">Volatility of the VIX itself</div></div>
-            <span class="pill p-watch">Watch</span>
+            <span class="pill p-calm">Calm</span>
           </div>
           <p class="g-q"><span class="qmark">?</span>How <b>unstable</b> is the fear?</p>
           <p class="g-what">Fear about fear. When the price of insurance gets jumpy, the vol market itself is twitchy. Over 100 = twitchy; over 120 = something breaking.</p>
@@ -238,12 +241,12 @@
               <span class="z-watch" style="width:14%"></span>
               <span class="z-stress" style="width:29%"></span>
               <span class="z-crisis" style="width:28%"></span>
-              <span class="marker" style="left:44.1%"></span>
+              <span class="marker" style="left:25.2%"></span>
             </div>
-            <div class="scale"><span>70 · calm</span><span>100</span><span>120</span><span>crisis 140</span></div>
+            <div class="scale"><span>70 · calm</span><span class="at" style="--x:43%">100</span><span class="at" style="--x:72%">120</span><span>crisis 140</span></div>
           </div>
           <div class="g-read">
-            <span class="g-val">100.78 <small>8 Dec archive close &middot; 105.57 (7 Dec); 108.58 intraday 9 Dec after the Fed</small></span>
+            <span class="g-val">87.58 <small>18 Dec archive close &middot; 105.82 (15 Dec), 115.52 (10 Dec high)</small></span>
             <span class="trip">&gt; 100 watch · <b>&gt; 120</b> stress</span>
           </div>
         </div>
@@ -262,12 +265,12 @@
               <span class="z-watch" style="width:44%"></span>
               <span class="z-stress" style="width:22%"></span>
               <span class="z-crisis" style="width:23%"></span>
-              <span class="marker" style="left:66.6%"></span>
+              <span class="marker" style="left:71.3%"></span>
             </div>
-            <div class="scale"><span>115 · cheap</span><span>140</span><span>150</span><span>fear 160</span></div>
+            <div class="scale"><span>115 · cheap</span><span class="at" style="--x:55%">140</span><span class="at" style="--x:77%">150</span><span>fear 160</span></div>
           </div>
           <div class="g-read">
-            <span class="g-val">145.27 <small>8 Dec Cboe archive close &middot; down from 155.07 (3 Dec), still above 140</small></span>
+            <span class="g-val">147.39 <small>18 Dec Cboe archive close &middot; up from 135.63 (15 Dec) while the VIX fell</small></span>
             <span class="trip">RED owns FT-10 sustain grading; no automatic re-arm</span>
           </div>
         </div>
@@ -276,7 +279,7 @@
         <div class="card">
           <div class="g-top">
             <div><div class="g-name">TERM</div><div class="g-sub">Insurance for now vs for later &nbsp;(VIX3M ÷ VIX)</div></div>
-            <span class="pill p-watch">Watch</span>
+            <span class="pill p-calm">Calm</span>
           </div>
           <p class="g-q"><span class="qmark">?</span>Is cover pricier for <b>now</b> or for later?</p>
           <p class="g-what">Normally three-month implied volatility exceeds one-month implied volatility. A ratio below 1.0 means near-term volatility is higher. VIOLET treats inversion as a stress or peak-context marker; it does not reliably identify the exact top.</p>
@@ -285,12 +288,12 @@
               <span class="z-calm" style="width:37%"></span>
               <span class="z-watch" style="width:38%"></span>
               <span class="z-stress" style="width:25%"></span>
-              <span class="marker" style="left:63.5%"></span>
+              <span class="marker" style="left:32.9%"></span>
             </div>
-            <div class="scale"><span>1.30 · contango</span><span>1.15</span><span>1.0</span><span>inverted</span></div>
+            <div class="scale"><span>1.30 · contango</span><span class="at" style="--x:37%">1.15</span><span class="at" style="--x:75%">1.0</span><span>inverted</span></div>
           </div>
           <div class="g-read">
-            <span class="g-val">1.0454 <small>8 Dec Cboe archive &middot; flattening; nine-day over one-month 1.07 into this week&rsquo;s events</small></span>
+            <span class="g-val">1.1668 <small>18 Dec Cboe archive &middot; back to its normal slope; briefly inverted at 0.98 on 10 Dec</small></span>
             <span class="trip">inverts <b>&lt; 1.0</b></span>
           </div>
         </div>
@@ -330,18 +333,18 @@
     <!-- WHERE WE STAND -->
     <section>
       <div class="sec-head"><span class="sec-num">03</span><h2 class="sec-title">Where we stand</h2></div>
-      <div class="stand"><div class="asof">8 Dec close on Cboe&rsquo;s archive · 9 Dec figures are delayed quotes until Cboe posts · credit 8 Dec (first published) · framework v4.1.14 · refreshed 9 Dec after the Fed and Nvidia&rsquo;s filing</div>
+      <div class="stand"><div class="asof">18 Dec close on Cboe&rsquo;s archive · credit 17 Dec (first published) · framework v4.1.17 · refreshed 19 Dec</div>
       <div class="stand-grid"><div><h5>The current surface</h5><ul class="tight">
-        <li class="sig-watch"><b>Rising vol again.</b> VIX closed 21.67 on 4 Dec, 23.26 on 7 Dec and 21.83 on 8 Dec: back over 20 after three sessions under it, on Nvidia and the chip selloff. Cboe later revised four late-November and early-December closes down by 0.05 to 0.18; no grade changed.</li>
-        <li class="sig-watch"><b>The Fed (9 Dec) added vol, then the market sold it.</b> The quarter-point hike was fully priced; the projections of two more hikes in 2027 were not. VIX rose from 21.38 to 22.80, then fell to about 21.08 as stocks rallied 1% in the last half hour. Bond vol (MOVE) fell from 93.51 to 88.88.</li>
-        <li class="sig-watch"><b>Event premium still in the front.</b> Nine-day vol over one-month: 1.09 on 7 Dec, 1.07 on 8 Dec (VIOLET&rsquo;s line is 1.05). It holds Nvidia&rsquo;s filing and Thursday&rsquo;s inflation report, not a second leg: stocks are not moving together (implied correlation 17, line 25).</li>
-        <li class="sig-watch">SKEW eased from 155 to 145: crash cover got cheaper as everyday vol rose.</li>
+        <li class="sig-calm"><b>The December scare unwound.</b> VIX went from 25.40 on 15 Dec to 17.39 on 18 Dec, down 32% in three sessions. The Bank of Japan, Micron&rsquo;s results and the quarterly options expiry all passed without a shock. The regime is low volatility again.</li>
+        <li class="sig-stress"><b>Crash cover did not calm.</b> SKEW rose from 135.63 to 147.39 over the same three days: far-out protection got dearer compared with everyday protection. That describes pricing; it does not say who bought or that a crash is coming.</li>
+        <li class="sig-watch"><b>Low, but not shown to be cheap.</b> The S&amp;P has been moving at a 29.3% yearly pace over 20 sessions, against a VIX of 17.39. After 12 earlier cases with a gap like this, the market out-moved the VIX once.</li>
+        <li class="sig-calm">Stocks stopped falling together: implied correlation went from 27.37 to 12.70 (line 25).</li>
       </ul></div><div><h5>Other channels and the next test</h5><ul class="tight">
-        <li class="sig-calm">High-yield spread <b>360bp</b> on 8 Dec (363 on 7 Dec), under VIOLET&rsquo;s 370 line. LIQUID owns the read.</li>
-        <li class="sig-calm">Oil vol relative to the VIX 1.77 (warning 2.95): the Gulf attacks are not reaching stock vol. Yen options price an event (implied over realized 2.8 times) with the dollar at 161; realized yen vol is calm.</li>
-        <li class="sig-watch"><b>Nvidia filed its 10-Q at 16:41 ET on 9 Dec</b>: control weaknesses, but no restatement. Options priced &plusmn;7.2% to Friday; the stock was +1.35% after hours. Expect that premium to fall at Thursday&rsquo;s open.</li>
-        <li class="sig-watch">Next: inflation report Thu 10 Dec 08:30 ET; VIX under 20 at that close is registered at 40% (VIOLET now about 35%); any close at 25 or more by 11 Dec at 25% (now about 20%). December VIX expiry 16 Dec. Cheap-tail alert dormant (two of four legs).</li>
-        <li class="sig-watch">Sources: bond vol from one source only; weekly VIX futures positioning has no source after 1 Dec (both sites stopped automated access).</li>
+        <li class="sig-watch">High-yield spread <b>371bp</b> on 17 Dec, from 391 on 15 Dec, one point over VIOLET&rsquo;s 370 line. LIQUID owns the read.</li>
+        <li class="sig-watch"><b>False comfort ahead:</b> the spread reading dated 4 Jan should drop about 8 to 19bp because Optimum&rsquo;s bonds and others leave the index. That is arithmetic, not better credit.</li>
+        <li class="sig-watch">Bond vol (MOVE) 87.04 on 18 Dec, from one source only. It stayed high while stock vol fell.</li>
+        <li class="sig-calm">Oil vol relative to the VIX 2.18 (warning 2.95). Yen vol calm after Japan&rsquo;s rise to 1.5%.</li>
+        <li class="sig-watch"><b>Next:</b> Mon 21 Dec, the first session after about a quarter of S&amp;P index options expired. VIOLET&rsquo;s registered forecast: <b>55%</b> that the VIX closes at 20 or higher at least once from 21 Dec to 15 Jan. Cheap-tail alert: three of four legs; it needs the VIX at 16 or under.</li>
       </ul></div></div></div>
     </section>
 
@@ -375,8 +378,8 @@
       </div>
       <div class="sign">
         <span>VIOLET — Volatility &amp; Term Structure</span>
-        <span>Framework v4.1.14</span>
-        <span>Snapshot 2026-12-09 (8 Dec close, Cboe archive; 9 Dec delayed quotes; credit 8 Dec)</span>
+        <span>Framework v4.1.17</span>
+        <span>Snapshot 2026-12-19 17:54 ET (18 Dec close, Cboe archive; credit 17 Dec)</span>
       </div>
     </footer>
 
