@@ -2742,6 +2742,42 @@
         "2026-12-18"
       ],
       "closed": "2026-12-18T20:57:55Z"
+    },
+    "gpu:5516ce9132ea": {
+      "title": "Connect | New York // Major Panel: From real estate to GPUs - rethinking data center finance - Data Center Dynamics",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: conference panel",
+      "days": [
+        "2026-12-19"
+      ],
+      "closed": "2026-12-19T15:24:08Z"
+    },
+    "gpu:d69218fa1ae2": {
+      "title": "How Is Goldman Sachs Group (GS) Using GPU Backed Loans To Fund AI Growth? - Yahoo Finance",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: stock commentary on Goldman GPU-backed loans",
+      "days": [
+        "2026-12-19"
+      ],
+      "closed": "2026-12-19T15:24:09Z"
+    },
+    "gpu:9a16f1410d89": {
+      "title": "Brookfield backs Sharon AI with $400M GPU-secured debt facility - Dealroom",
+      "disposition": "DUP",
+      "ref": "SIG-W-20261218-006",
+      "days": [
+        "2026-12-19"
+      ],
+      "closed": "2026-12-19T15:24:09Z"
+    },
+    "gpu:a601ebf55d97": {
+      "title": "Broadcom's $50 Billion Backstop: Custom AI Chip Orders Are Locked In, but the Risk Is Shifting Onto - AD HOC NEWS",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: Broadcom backstop commentary",
+      "days": [
+        "2026-12-19"
+      ],
+      "closed": "2026-12-19T15:24:09Z"
     }
   }
 }

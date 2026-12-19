@@ -1,0 +1,25 @@
+
+ Ticker     Name                        Price     Change              As-of        Volume
+ ---------------------------------------------------------------------------------------
+ KRE        Regional Banks ETF         $61.19     -0.23%  2026-12-18 ⚠stale    20,999,200
+ WAL        Western Alliance           $62.37     +0.10%  2026-12-18 ⚠stale     2,743,700
+ ZION       ZION                       $55.60     +0.72%  2026-12-18 ⚠stale     3,337,100
+ QQQ        QQQ                       $677.90     +1.57%  2026-12-18 ⚠stale    64,045,000
+ HYG        HY Bond ETF                $76.04     -0.29%  2026-12-18 ⚠stale    60,021,900
+ ^VIX       VIX                        $17.39    -14.67%  2026-12-18 ⚠stale             0
+ ^GSPC      ^GSPC                    7,301.33     +1.46%  2026-12-18 ⚠stale 8,882,850,000
+ BZG27.NYM  BZG27.NYM                  $90.02     +0.40%  2026-12-18 ⚠stale        22,781
+            └─ contract: UNKNOWN (name-cut-inferred-from-width-at-31:'Brent Crude Oil Last Day Financ')
+ CLG27.NYM  CLG27.NYM                  $80.69     -0.27%  2026-12-18 ⚠stale       213,009
+            └─ contract: Feb 2027 (CLG27)
+ EURUSD=X   EURUSD=X                    $1.07     -0.60%         2026-12-19             0
+ USDJPY=X   USDJPY=X                  $161.50     +0.00%  2026-12-18 ⚠stale             0
+ TTFF27.NYM TTFF27.NYM                 $71.69     +2.72%  2026-12-18 ⚠stale           569
+            └─ contract: UNKNOWN (name-cut-inferred-from-width-at-31:'Dutch TTF Natural Gas Calendar ')
+ ^TNX       10Y Treasury Yield          $4.98     +0.16%  2026-12-18 ⚠stale             0
+ ^TYX       ^TYX                        $5.37     +0.15%  2026-12-18 ⚠stale             0
+ GC=F       GC=F                     3,677.90     -1.52%  2026-12-18 ⚠stale       114,616
+            └─ contract: Feb 2027 (GCG27)
+ VNQ        VNQ                        $95.96     +0.05%  2026-12-18 ⚠stale     4,491,100
+ SPY        SPY                       $727.39     +1.15%  2026-12-18 ⚠stale   101,620,700
+ ⚠ vendor futures quotes run about 10 minutes behind (median, measured 2026-11-05, L925)

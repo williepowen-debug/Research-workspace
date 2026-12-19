@@ -1,0 +1,57 @@
+RESEARCH-INTAKE scan — 2026-12-19 15:18Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-19T10:09:07Z (0 missed weekday runs, 0 calendar days)
+  MED  feed newsweep status=degraded
+  OK   news search items saved: 94 (trailing median 123 over 10 batches)
+  OK   data/2026-12-19/news.json: 1 of 114 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+
+[news batches scanned — 1: 2026-12-19..2026-12-19]  (catch-up from last_marked_batch data/2026-12-18/news.json)
+
+[NEW breaches to ROUTE — 7]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  PRIORITY  ACTION -> (per-item agents field)  [1 NEW_ALERT]
+      1 NEW_ALERT item(s) — read data/2026-12-19/news.json
+  ROUTINE   INFO   -> (per-item agents field)  [2 NEW_WATCH]
+      2 NEW_WATCH item(s) — read data/2026-12-19/news.json
+  ROUTINE   INFO   -> CRUISE  [DEVELOPMENT [known entity Royal Caribbean + escalation qualifier]]
+      Royal Caribbean Soars 7% as Carnival CEO Sees Bookings Stretch to “Unprecedented Levels” - TIKR.com
+  PRIORITY  ACTION -> SHADE  [WATCH_HIT [SHADE:'Group 1001 Insurance']]
+      AM Best Downgrades Credit Ratings of Group 1001 Insurance Holdings, LLC’s Subsidiaries; Places Under Review with Negative Implications - FinancialContent
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 37 days before collection]]
+      Nvidia names Colette Kress interim CEO after Jensen Huang exit - Bizwomen - The Business Journals
+  PRIORITY  ACTION -> VULCAN  [WATCH_HIT [VULCAN:'adds Entity List']]
+      Commerce Department adds 47 new names to Entity List, including Megaspeed Indonesia - Seeking Alpha
+  PRIORITY  ACTION -> VULCAN  [WATCH_HIT [VULCAN:'adds Entity List']]
+      Commerce Adds 47 Companies to Entity List One Day After Lutnick Testimony - Briefs Finance
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 4 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:5516ce9132ea  1 row(s), 2026-12-19..2026-12-19
+      Connect | New York // Major Panel: From real estate to GPUs - rethinking data center finance - Data Center Dynamics
+      https://news.google.com/rss/articles/CBMiswFBVV95cUxOdWtpNHhCdkZaa0t5SlVpbXI5RUhfeHdmRl94c1N2MUk5UXRCUmJPS2QwcGFnbkQ4TlF0OU0xV0l2cFJCZU9ZdjlzR0Fyb2pxb0pmemYtMDBFOFpTSm1VYXV4RkNaMGJ2c2RScmNLQ2J3R0NXVkE0M0FIc3lLNTNxOXltUWNxN3c3LTRzTk5UamNGVnBsY2p0cWt0SWJQbHhGdTYwOUNTbGNhUGozYjFVMkFQVQ?oc=5
+  gpu:d69218fa1ae2  1 row(s), 2026-12-19..2026-12-19
+      How Is Goldman Sachs Group (GS) Using GPU Backed Loans To Fund AI Growth? - Yahoo Finance
+      https://news.google.com/rss/articles/CBMilwFBVV95cUxPdlBEUmJQUFRDV3Z1SEF4aDdDTGJ3bWRIbTZMTjhWUVdDOGVTQXNuUDkyM1E5NlZZaktHN3FwbGJybUZ1dXNSNVB5VDZZcnFrOWd4aF9NcERGSFptSURyVGJtUmhONHBCT3BEeTdFbVU4dnNaN0dxdGFDWUdxaW1va255N2VzMDNoLWZLeldQQWdibGsyd3lr?oc=5
+  gpu:9a16f1410d89  1 row(s), 2026-12-19..2026-12-19
+      Brookfield backs Sharon AI with $400M GPU-secured debt facility - Dealroom
+      https://news.google.com/rss/articles/CBMinAFBVV95cUxNTFpUbW84MEU3ZS1tWjBWODJNemQxaXV1MEFGazVSdGlqd0VVSFlzeXRaWGlXallaUHFKc2w1bnY2ZTBjSTVMRTRvdUQwSDluWm00QUZMeXY3N2R2RnlMQTdYRlN6ZkpmVW5ERmhucFNHelpUVTFHeE5yVHZZNHlFb0JoUDFJODJuNGs0TktHQUhVbkNNTVlvT0g5elQ?oc=5
+  gpu:a601ebf55d97  1 row(s), 2026-12-19..2026-12-19
+      Broadcom's $50 Billion Backstop: Custom AI Chip Orders Are Locked In, but the Risk Is Shifting Onto - AD HOC NEWS
+      https://news.google.com/rss/articles/CBMi_AFBVV95cUxNMkhfaVNFWWpxMHRzM2ZBVHFPWExKa1dyNTNjYUlSNGxlQVJHS1pGaVBTeWstOUdKTlFfaW9fVDJ0NmltQXpmM2lhVHFXZ3ZGME1zZ2NxR0JSS2xCd3I4WWRpNlhjV041MWhrVFZCbGZwOHRfNXZDbWxJaDhDOWg5aEp0R0xwd09kMll3a3ZPUy1scW1VRkprUlowSlh4d2RqdTdMMXpEVWVvY0tCRXFUVWJwWTcwV2ZsSnJoYkw2UG45RTJaLXlPNTdPZ3FUQ0t5amdSbnZ1U0tMZGVnY2dVUHUzZ3RZQVE2aFFhdDd3Z2dtcUhBTHhZNWpvQUI?oc=5
+
+[suppressed — still-true, already seen — 6]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=51.5 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.15 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=371.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=371bps [red] >280 X1-trigger reading (strictly abo)
+  edgar:MU_2026_12_17_2_02_9_01_  (MU 2026-12-17 ['2.02', '9.01'])
+  edgar:CCL_2026_12_18_2_02_9_01_  (CCL 2026-12-18 ['2.02', '9.01'])
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-19/news.json  69fb30e5978d
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-19/news.json --receipt 670c7d6e7ee9

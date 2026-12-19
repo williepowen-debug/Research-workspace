@@ -1,0 +1,28 @@
+{
+ "schema": 2,
+ "staged_at": 1797693540.79837,
+ "items": [
+  {
+   "id": "2134222650386129010",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2134037999671529714",
+   "disposition": "NOTE",
+   "read_state": "partly_read",
+   "follow_up": "AGENTS/WALTER/research/2026-12-19_walter-boot/BOOT-RECEIPT.md",
+   "ask_user": null
+  },
+  {
+   "id": "2134046487143383168",
+   "disposition": "DISPATCH",
+   "read_state": "partly_read",
+   "follow_up": "AGENTS/WALTER/research/2026-12-19_walter-boot/BOOT-RECEIPT.md",
+   "ask_user": null
+  }
+ ],
+ "stage_id": "3c7a2eae923846dcb67347a92c41b15c"
+}

@@ -1,3 +1,7 @@
+## 2026-12-19T15:25:42Z LIGHT (boot dispatch), full deferred: WALTER DESKTOP, Opus 5.5, Will's own window
+
+Boot PARTIAL (AGENTS/WALTER/research/2026-12-19_walter-boot/BOOT-RECEIPT.md). Cards 20261219-001 to -004 (PRIORITY 1 on leg 2, ROUTINE 3). BM-20261219-01 and -02 closed. Doorbell rows SHADE and CORAL, none sent.
+
 ## 2026-12-19T00:31:26Z TIER 2 FULL CLOSEOUT — WALTER DESKTOP, Opus 5.5, PROME-launched window [9636e1], Will's word ('lets close out WALTER', 19:28 ET Fri 12/18)
 
 Boot Fri 12/18 about 15:42 ET, PARTIAL (AGENTS/WALTER/research/2026-12-18_walter-catchup/BOOT-RECEIPT.md). No full-deferred breadcrumbs outstanding.

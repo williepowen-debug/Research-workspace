@@ -4,6 +4,8 @@
 
 ## RESUME (do these first)
 
+**UPDATE 2026-12-19T15:25:42Z, 12/19 boot on the DESKTOP (not a closeout; the laptop steps below apply only there):** boot PARTIAL, research/2026-12-19_walter-boot/BOOT-RECEIPT.md. Cards 20261219-001 to -004; next number **-005**. Research-Intake marked through the 10:09Z collection of 12/19; bookmarks marked to 15:19Z; flood marked. **Done from the list below:** LILAC claim searched (none found); Cook searched (nothing new found); bank closures searched again (none found, FDIC page still closed). **New carries:** (1) SHADE's answer on 20261219-001 (AM Best cut to B++; SHD-05; any seller that stops at B++). (2) A name or a UKMTO notice for the two tankers the Guards claimed on 12/19; send FALCON. (3) Santa Fe at High Springs now starts Sunday afternoon, not Saturday. (4) fred.stlouisfed.org is a stop since 10:20 ET 12/19 (HENRY); use the keyed route in fetch.py.
+
 **Laptop first steps:** `git pull --rebase` after the dirty-tree check; run `hostname`. **X bookmarks on the laptop need their own login (WILL_QUEUE 929); without it, expect an approval page in Will's browser.** The Research-Intake clone on the laptop needs its own pull.
 
 **Sweep state at closeout:** last card **20261218-014**; next number is the new date's 001. Research-Intake read and marked through the 20:44Z collection of 12/18 (BM-20261218-03 to -06, 596 titles); no newer collection at 00:29Z 12/19. **The collector saved 15 search items against a usual 139: its silence is not quiet.** X bookmarks read and marked to 21:46:35Z 12/18 (0 new then). Inbox 0, DEWEY 0, dropzone 0. Flood: 0 new at 00:29Z.
@@ -23,7 +25,7 @@
 8. **Combo:none subjects for PROME, carried:** Uzbekistan gasoline ban, Arkansas hiring freeze (20261214-004); Kenya's ABC Bank receivership, India coal mine collapse (20261215-003); Westpac credit stress (20261215-031). None new today. Retirement review next due after about 1/8.
 9. **Sites:** www.eia.gov, babypips.com, timesofisrael.com and www.fdic.gov refused this session; stocktitan.net, longbridge.com and business-standard.com answer under the browser-style name. All in PROME/registry/SITE_STOPS.md.
 
-Calendar coverage cutoff: 2026-12-18T21:15:00Z (step 7i at the 12/18 boot, H.8 added; not re-run at this closeout).
+Calendar coverage cutoff: 2026-12-19T15:20:00Z (step 7i at the 12/19 boot, research/2026-12-19_walter-boot/CALENDAR-RECONCILIATION.tsv).
 Gmail coverage cutoff: 2026-12-18T21:00:00Z (label:WALTER after:2026/12/05 returned 0 threads; message IDs: none). **The trial is over: do not read the label again until Will says so.**
 
 ## STATUS
