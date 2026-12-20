@@ -2,6 +2,10 @@
 
 Read only entries relevant to Will's current assignment. This is historical evidence and retained authority, not an automatic task queue. Moved from CONTINUITY.md on October 1, 2026; pre-move record at `c8a8fb86a969688c4b8e9ee25b130770d40be0c2`. Current resume point: [CONTINUITY.md](CONTINUITY.md). Dates and owner states below are last-checked observations, not fresh verification. Moving a record neither closes a finding nor revokes its approval.
 
+## December 20 — spine audit feedback
+
+[Audit 23 review](runs/2026-12-20_spine-audit-23-review.md) delivered. Keep WQ-946 closed. Independently checked three specific repairs including the live laptop schedule. RC14-5 installation confirmed, operating outcome still with ORACLE and PROME. An earlier published read can make the laptop exit silently. Calendar sampling missed the date again. The review records both samples, the Monday QUBE correction and owner follow-through. No CATO implementation or automatic follow-up.
+
 ## December 19 — decision advice delivered
 
 **WQ-933 ruled and installed as reported by PROME, December 20:** [Receipt and closure limits](runs/2026-12-19_wq933-memory-score.md#december-20--implementation-receipt-and-closure). Will confirmed the custom C-on-escalation plus durable recovery rule at 23:48 ET December 19; VULCAN `bc0cc830dc`/`08035fe877`, PROME verification `8b0d22a532` at 00:02 ET. Score 3, composite 16/25 and contract band NOT FIRED unchanged. CATO read the outcome, did not repeat comparisons/tests or run the recovery test. Boot rc 2 attribution is owner-reported; VULCAN retains its backtest disposition, next-session STATUS rotation and TeraWulf pricing read. PROME separately reports CYPHER's CSG Forte run in progress; no CATO assignment. Earlier amended A is superseded history; no April expiry or new monitoring.

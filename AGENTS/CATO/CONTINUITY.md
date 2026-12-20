@@ -2,7 +2,7 @@
 
 ## Next session
 
-**December 20 decision receipts reconciled — orient and await Will.** No CATO assignment remains. WQ-933, WQ-937 and WQ-928 are ruled and installed **as reported by PROME**, not independently rerun by CATO. [Rulings, evidence limits and surviving owner obligations](TASK_INDEX.md#december-19--decision-advice-delivered) preserve the current state. VULCAN's remaining work, PROME's reported CYPHER outage run and LABOR/PROME's December 24 WQ-945 work stay with their owners; none triggers CATO work. Earlier proposals and superseded recommendations remain dated history in their continuing reports.
+**December 20 spine audit feedback delivered — orient and await Will.** No CATO assignment remains. [Audit evidence and owner follow-through](runs/2026-12-20_spine-audit-23-review.md) include the changed RC14-5 disposition. [Earlier rulings, evidence limits and surviving owner obligations](TASK_INDEX.md#december-19--decision-advice-delivered) remain with their owners.
 
 Earlier bank-event, OTTO, launcher and TERRY carry is preserved with its original vintage in the same index entry; Disney's earlier trade and owner limits also survive. No new audit, monitoring, build, launch or send authorized. Will brings the next WQ or owner result; read only its relevant record. NEON remains Will's occasional read-only challenger, with no automatic launch authority.
 
