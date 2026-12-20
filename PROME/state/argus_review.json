@@ -1,9 +1,9 @@
 {
   "schema": 3,
-  "verdict": "FROZEN",
+  "verdict": "REVIEWED",
   "baseline": "498b22ce6e6062e9e42ac457bc6a199f7830d203",
-  "head": "dc9afe9cfcd1182289317a4dad187803cab03849",
-  "recorded_at": "2026-12-20T18:04:05.686119+00:00",
+  "head": "3cfde53353ca12a8d6361e478e865a4f3f7f2228",
+  "recorded_at": "2026-12-20T20:35:47.709080+00:00",
   "contract": {
     "policy": {
       "language": "argus-path-v1",
@@ -192,20 +192,211 @@
       ]
     },
     "baseline": "498b22ce6e6062e9e42ac457bc6a199f7830d203",
-    "anchor": "dc9afe9cfcd1182289317a4dad187803cab03849",
+    "anchor": "3cfde53353ca12a8d6361e478e865a4f3f7f2228",
     "delivered": {
-      "PROME/DOCKET.tsv": {
-        "sha256": "9519c573228153e01359b84c1f312307bee7afe614fc41496e284b7be022b0e1",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): 17095a21a PROME: boot of prome-66f (desktop, Sun 12/20); WAL and FALCON woken an",
+      ".claude/skills/closeout/SKILL.md": {
+        "sha256": "e142ca8eb3e534188c198d9b18f6d36af6f9be449412aa6beb0074a676751b1d",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): dfefcc1ef PROME: recurring spine-audit findings cleared at the source (DOCKET li",
         "versions": {
-          "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3": "9519c573228153e01359b84c1f312307bee7afe614fc41496e284b7be022b0e1"
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "e142ca8eb3e534188c198d9b18f6d36af6f9be449412aa6beb0074a676751b1d"
+        }
+      },
+      ".claude/skills/spineaudit/SKILL.md": {
+        "sha256": "c3928cc3a57024ffdb35ba5aaa607fe383daced77c243a94a1dac0db094d92cf",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): e819bfbcb PROME: spine audit sampler and date guard repaired (DOCKET line 1777); dfefcc1ef PROME: recurring spine-audit findings cleared at the source (DOCKET li",
+        "versions": {
+          "e819bfbcb5a156721327623c5db95f0b3d2850a3": "9d93ff78bb63665b56f85c12088fd85fe3562f55fff40ce4076794305ee15950",
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "c3928cc3a57024ffdb35ba5aaa607fe383daced77c243a94a1dac0db094d92cf"
+        }
+      },
+      "AGENTS/CATO/inbox/2026-12-20_from-PROME_decisions-reading-upgrade-review-PASS.md": {
+        "sha256": "20dbd6428b74567c8c22993ca539c01696e21934075c4275f0bbe140ca9737da",
+        "provenance": "auto (WQ-583 AC6, PROME commit subject): 5a2f44d39 PROME -> CATO: Decisions reading upgrade passed independent review; in",
+        "versions": {
+          "5a2f44d39915c9930afa9da0025fb1cc8673c209": "20dbd6428b74567c8c22993ca539c01696e21934075c4275f0bbe140ca9737da"
+        }
+      },
+      "AGENTS/ORACLE/inbox/2026-12-20_from-PROME_correction-silent-laptop-exit-is-expected.md": {
+        "sha256": "8fe79f8b9b895c444c2458c8974efe5efdbd91ded52c0e1f1a26f10135156ed5",
+        "provenance": "auto (WQ-583 AC6, PROME commit subject): 3e1f4ddde PROME -> ORACLE: correction, a silent laptop slot after a desktop read",
+        "versions": {
+          "3e1f4ddde08e890f6b3436d72738bb50a65b9b1f": "8fe79f8b9b895c444c2458c8974efe5efdbd91ded52c0e1f1a26f10135156ed5"
+        }
+      },
+      "AGENTS/ORACLE/inbox/2026-12-20_from-PROME_laptop-cron-moved-to-minute-45.md": {
+        "sha256": "6e2ab679006999e71fc5e6b1b1101fc728e9da60291120bb4a745f54b6a81f84",
+        "provenance": "auto (WQ-583 AC6, PROME commit subject): 7952de1b5 PROME -> ORACLE: laptop cron moved to minute 45 (WQ-859 A change 2)",
+        "versions": {
+          "7952de1b528af8cd1008e648791eeb00aca2dc15": "6e2ab679006999e71fc5e6b1b1101fc728e9da60291120bb4a745f54b6a81f84"
+        }
+      },
+      "PROME/.claude/skills/closeout/SKILL.md": {
+        "sha256": "e142ca8eb3e534188c198d9b18f6d36af6f9be449412aa6beb0074a676751b1d",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): dfefcc1ef PROME: recurring spine-audit findings cleared at the source (DOCKET li",
+        "versions": {
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "e142ca8eb3e534188c198d9b18f6d36af6f9be449412aa6beb0074a676751b1d"
+        }
+      },
+      "PROME/.claude/skills/spineaudit/SKILL.md": {
+        "sha256": "c3928cc3a57024ffdb35ba5aaa607fe383daced77c243a94a1dac0db094d92cf",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): e819bfbcb PROME: spine audit sampler and date guard repaired (DOCKET line 1777); dfefcc1ef PROME: recurring spine-audit findings cleared at the source (DOCKET li",
+        "versions": {
+          "e819bfbcb5a156721327623c5db95f0b3d2850a3": "9d93ff78bb63665b56f85c12088fd85fe3562f55fff40ce4076794305ee15950",
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "c3928cc3a57024ffdb35ba5aaa607fe383daced77c243a94a1dac0db094d92cf"
+        }
+      },
+      "PROME/ACTIVE_DECISIONS.md": {
+        "sha256": "439bf319529f7bc2685a742ed7f7a52f7d660735fd69b037eb60962fd696a24c",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): c9f9c4c4a PROME: spine audit 23 run on Will's word (946 A); 3 blocking fixed, st; 41440b42a PROME: follow-up to spine audit 23 (Will 14:08 ET 12/20): Group A done; dfefcc1ef PROME: recurring spine-audit findings cleared at the source (DOCKET li",
+        "versions": {
+          "c9f9c4c4ad3597b73c1c072e6019921a35a47f70": "4cda6bf46b1b9732e34faa76bea42855da08e2af4f26960ca6ec61b396fe4487",
+          "41440b42a96bb1fb9d7ba799828a6ef72f417ea0": "fbef6ef84800c4f7e13b39b19927328bad1486781a7803c0763e9c6ecfa4d892",
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "439bf319529f7bc2685a742ed7f7a52f7d660735fd69b037eb60962fd696a24c"
+        }
+      },
+      "PROME/AUTONOMY.md": {
+        "sha256": "a18a1881cc7b18b370c6cd404423347efb68b418e0272ff3c3a4b0cd920ed91a",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): dfefcc1ef PROME: recurring spine-audit findings cleared at the source (DOCKET li",
+        "versions": {
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "a18a1881cc7b18b370c6cd404423347efb68b418e0272ff3c3a4b0cd920ed91a"
+        }
+      },
+      "PROME/BOOT.md": {
+        "sha256": "df4bbbf00c27df4eed44251d2e6ad9d9e6cb0e57cdb49524ef074173d0f21598",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): dfefcc1ef PROME: recurring spine-audit findings cleared at the source (DOCKET li",
+        "versions": {
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "df4bbbf00c27df4eed44251d2e6ad9d9e6cb0e57cdb49524ef074173d0f21598"
+        }
+      },
+      "PROME/BOOT_MODULES.md": {
+        "sha256": "72886bf0c52d1d1f483578d8481501e6e43bcefce9fe9c5dce2515caa1a57554",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): dfefcc1ef PROME: recurring spine-audit findings cleared at the source (DOCKET li",
+        "versions": {
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "72886bf0c52d1d1f483578d8481501e6e43bcefce9fe9c5dce2515caa1a57554"
+        }
+      },
+      "PROME/CLOSEOUT.md": {
+        "sha256": "3373a45c194722c24738c31e8af21679ca4c3d5d28f71a40002b02b40adca9a0",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): dfefcc1ef PROME: recurring spine-audit findings cleared at the source (DOCKET li",
+        "versions": {
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "3373a45c194722c24738c31e8af21679ca4c3d5d28f71a40002b02b40adca9a0"
+        }
+      },
+      "PROME/CLOSEOUT_PROCEDURES.md": {
+        "sha256": "8c7e4270d15cec5d105df3671ce5a9017bb975879fa05acc9ad0ccc89ba38ca7",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): dfefcc1ef PROME: recurring spine-audit findings cleared at the source (DOCKET li",
+        "versions": {
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "8c7e4270d15cec5d105df3671ce5a9017bb975879fa05acc9ad0ccc89ba38ca7"
+        }
+      },
+      "PROME/COMPLETION_SPEC.md": {
+        "sha256": "8b3d4dfbefeb10038ba0ead5555cba58a59c7c15cab09e49cbed775a102e14f0",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): dfefcc1ef PROME: recurring spine-audit findings cleared at the source (DOCKET li",
+        "versions": {
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "8b3d4dfbefeb10038ba0ead5555cba58a59c7c15cab09e49cbed775a102e14f0"
+        }
+      },
+      "PROME/DOCKET.tsv": {
+        "sha256": "c407e4be70a308b9f62fb19fed44393944e7b48cad4988f27c797b29556d7498",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 17095a21a PROME: boot of prome-66f (desktop, Sun 12/20); WAL and FALCON woken an; 3d413814b PROME: boot of prome-d78 (laptop, Sun 12/20); Disney row 1686 re-check; c9f9c4c4a PROME: spine audit 23 run on Will's word (946 A); 3 blocking fixed, st; 41440b42a PROME: follow-up to spine audit 23 (Will 14:08 ET 12/20): Group A done; +7 more PROME commits; pending at freeze",
+        "versions": {
+          "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3": "9519c573228153e01359b84c1f312307bee7afe614fc41496e284b7be022b0e1",
+          "3d413814b72bd9f598c415a55203232e1905e5cd": "7a3d77e634d00481b0324bf265b1d9f4c187637b39c33f616ae06dbbbf597e69",
+          "c9f9c4c4ad3597b73c1c072e6019921a35a47f70": "91ba67e7491c299298087c7a4b2d35f905f993301460b8b51c3220c638161b79",
+          "41440b42a96bb1fb9d7ba799828a6ef72f417ea0": "2c242716ac2c51d40c1ab1499b86b548a616e0c15a8ab81124aa9d44b45b2ed1",
+          "056e876ead5ddd66b9d62269c5eb0cfcc360a4b1": "64a275743a3b2f1bc08b3adbb6fd5302b2dfcd3fc200527a27df5778eafdf45d",
+          "e819bfbcb5a156721327623c5db95f0b3d2850a3": "bc3bda0b09f48bf83433533940241624f545d8169771a033687ea61f5adfe7fd",
+          "5ce2e84b19384fa5ce2a5277178d56413fe5cd87": "b26ea5bbc31142e43321abe2f33c2793082b36d76be0f21b29b6d63c2fa5f91b",
+          "2426dd788816636e9b88429c25e1f739635e0bdc": "11185ac8cd950ad63543d67d4673710ff0d66a80d063345c4b2297fda3dddd73",
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "653105e1ca4c9ecd4c199c093d34ba089e5ed2fd5887ff25e89a180af839ff12",
+          "44152a30570c7916cdb1b3cfdbbe6b2481baf70a": "24b06f7e3a302d2bb80ddca8734dee02d3898b68820b7f5a5d70657b324d3367",
+          "f9cb6db6da977869ec558dcd30a70b65ab0cf859": "61a34897e828968e52aff6aafe40a9661386110324e88ebaefd06493e705686b"
+        }
+      },
+      "PROME/GIT_COORDINATION.md": {
+        "sha256": "70e4949b39eb62e7aa5a93ce8188981ee3e6a83b2d32475ba2fccfdfa9c428ee",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): c9f9c4c4a PROME: spine audit 23 run on Will's word (946 A); 3 blocking fixed, st; dfefcc1ef PROME: recurring spine-audit findings cleared at the source (DOCKET li",
+        "versions": {
+          "c9f9c4c4ad3597b73c1c072e6019921a35a47f70": "ce36b1a0347088d631820d266eb6bcb13be4a736656dafb00d2c2e55dcdadfc2",
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "70e4949b39eb62e7aa5a93ce8188981ee3e6a83b2d32475ba2fccfdfa9c428ee"
+        }
+      },
+      "PROME/MACHINE_LOCAL.md": {
+        "sha256": "b6d302fd8dc137e9966001befc39e9df7bb23ffd8ade874fbc2017a7817a7db7",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): c9f9c4c4a PROME: spine audit 23 run on Will's word (946 A); 3 blocking fixed, st; dfefcc1ef PROME: recurring spine-audit findings cleared at the source (DOCKET li",
+        "versions": {
+          "c9f9c4c4ad3597b73c1c072e6019921a35a47f70": "3e8d574bdfe7a00f9a37e4f49d20bb1603ac945f845f70967e99fedf427c864e",
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "b6d302fd8dc137e9966001befc39e9df7bb23ffd8ade874fbc2017a7817a7db7"
         }
       },
       "PROME/SCRATCH.md": {
-        "sha256": "46a389cca87c5b56185ef57c0590874f6c9cbb6b5d8d40a1c4917090ea847296",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): 17095a21a PROME: boot of prome-66f (desktop, Sun 12/20); WAL and FALCON woken an; pending at freeze",
+        "sha256": "6f593974b32e97927c1a8628d96b668e4439c33023b7eb2a5a60b3c75138993d",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 17095a21a PROME: boot of prome-66f (desktop, Sun 12/20); WAL and FALCON woken an; 47c1c5659 PROME: intra-day closeout Sun 12/20 before a machine switch; day's not; 3d413814b PROME: boot of prome-d78 (laptop, Sun 12/20); Disney row 1686 re-check; c9f9c4c4a PROME: spine audit 23 run on Will's word (946 A); 3 blocking fixed, st; +4 more PROME commits; pending at freeze",
         "versions": {
-          "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3": "16b226f7b2ef0cb7136c2e4699ba8de556d8a0c7544842bc7118c354fbdbdbe5"
+          "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3": "16b226f7b2ef0cb7136c2e4699ba8de556d8a0c7544842bc7118c354fbdbdbe5",
+          "47c1c5659539dcb1b220c504ce7772787f4f4e72": "46a389cca87c5b56185ef57c0590874f6c9cbb6b5d8d40a1c4917090ea847296",
+          "3d413814b72bd9f598c415a55203232e1905e5cd": "da8a6c266ab0317ba1a2fffa59d7796f5e4bb101bc57e1aea1c376e028096c0b",
+          "c9f9c4c4ad3597b73c1c072e6019921a35a47f70": "0e8240acb77c1314f476879a0a5630dadfddb5a27bda7993aca02c02cec0e747",
+          "ac59d61602036e1c3c03b7f55cc80bd4fea9a4dd": "19e6a31cc5186edf4f8a7969a25af156593cac38bd8a4862df74e10debc84661",
+          "41440b42a96bb1fb9d7ba799828a6ef72f417ea0": "5a14db546f04431502accd4a91e287a08be0a219d2c85b16a63464c399bf0439",
+          "056e876ead5ddd66b9d62269c5eb0cfcc360a4b1": "5f55ad37c778ca9c6476743a4fc13196ae5d783a0becdee41ec61863cb406d88",
+          "5ce2e84b19384fa5ce2a5277178d56413fe5cd87": "5a14db546f04431502accd4a91e287a08be0a219d2c85b16a63464c399bf0439"
+        }
+      },
+      "PROME/STATUS.md": {
+        "sha256": "b9518ca060a362ce562d0afb692f04fd651a116b31fbbb9d71dd8c5906b718f9",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): c9f9c4c4a PROME: spine audit 23 run on Will's word (946 A); 3 blocking fixed, st; dfefcc1ef PROME: recurring spine-audit findings cleared at the source (DOCKET li",
+        "versions": {
+          "c9f9c4c4ad3597b73c1c072e6019921a35a47f70": "30602ad86223ad7e927cb2aeff0a50da78a2982598fc517644bba5f1649d18ae",
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "b9518ca060a362ce562d0afb692f04fd651a116b31fbbb9d71dd8c5906b718f9"
+        }
+      },
+      "PROME/SYSTEM.md": {
+        "sha256": "0c95909982f186e487301d71e825de88a037b8a0c8553afff110deea3d0a643b",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): dfefcc1ef PROME: recurring spine-audit findings cleared at the source (DOCKET li",
+        "versions": {
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "0c95909982f186e487301d71e825de88a037b8a0c8553afff110deea3d0a643b"
+        }
+      },
+      "PROME/WILL_QUEUE.md": {
+        "sha256": "2d645cc9e52a80905ef707c5f8846261133b3c20ba9f17c375bd3553c728f8e1",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): c9f9c4c4a PROME: spine audit 23 run on Will's word (946 A); 3 blocking fixed, st; ac59d6160 PROME: WQ-929 closed on Will's word in WALTER's window (class C2), no ; 41440b42a PROME: follow-up to spine audit 23 (Will 14:08 ET 12/20): Group A done; 056e876ea PROME: spine audit follow-up Group C assessed; WILL_QUEUE 949 register; +4 more PROME commits; pending at freeze",
+        "versions": {
+          "c9f9c4c4ad3597b73c1c072e6019921a35a47f70": "a30583e151cf10821bc51ff49aaed6873065e91a402dead33db9ba70675114ba",
+          "ac59d61602036e1c3c03b7f55cc80bd4fea9a4dd": "f4d08d96ec5440725c8f2bb879f27f75b0a43030f61e4575d4c0d5b6cf502838",
+          "41440b42a96bb1fb9d7ba799828a6ef72f417ea0": "332dfa5b4b8d927b1cb532c425c5d3a6394faa70679ca3736f9055d1b697de89",
+          "056e876ead5ddd66b9d62269c5eb0cfcc360a4b1": "7ce98905d6cd0be3cc57f3a6b07a8ae43b98f1c6328d5f3f523f85770832b778",
+          "e05eef65bb972678321440112a5fe68acd9a66e5": "b95719d9ae47d1c9bab3d2f1db0ff76eae8e85bb14b21a373e09afc792351b06",
+          "5ce2e84b19384fa5ce2a5277178d56413fe5cd87": "a0b94b9e89a1e619734b5e54c9bd8cb6aa88e86c8f6792d7c10affe56f653d22",
+          "2426dd788816636e9b88429c25e1f739635e0bdc": "b4a549a655568e0ac4ea40caa0ebed813da5172dda105baab3d2d53cf1446f98",
+          "44152a30570c7916cdb1b3cfdbbe6b2481baf70a": "5a42b42d1ad99ee005c721f4c33d7b91d63fbf23fd6d3385ca77a8859ae3f592"
+        }
+      },
+      "PROME/archive/SCRATCH_ROTATED_2026-12-20.md": {
+        "sha256": "75107a28bd2d86ebe03ac385b9c57661e495afe941154cc973efd0e6b9406d3b",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): pending at freeze",
+        "versions": {}
+      },
+      "PROME/archive/STATUS_SPINE_AUDIT_PRIORS_2026-12-20.md": {
+        "sha256": "e96078fd0c93642d37db8fa092472e4f9209ac18b6636ef8283d05c91828be32",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): c9f9c4c4a PROME: spine audit 23 run on Will's word (946 A); 3 blocking fixed, st",
+        "versions": {
+          "c9f9c4c4ad3597b73c1c072e6019921a35a47f70": "e96078fd0c93642d37db8fa092472e4f9209ac18b6636ef8283d05c91828be32"
+        }
+      },
+      "PROME/decisions/app-acceptance.json": {
+        "sha256": "cbd63fe0fd5e5532ebf3d6a489cf6292dd1bfe925bd67874526686044dd07529",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 44152a305 PROME: accept the reviewed Decisions reading upgrade; row 938 narrowed",
+        "versions": {
+          "44152a30570c7916cdb1b3cfdbbe6b2481baf70a": "cbd63fe0fd5e5532ebf3d6a489cf6292dd1bfe925bd67874526686044dd07529"
+        }
+      },
+      "PROME/inbox/2026-12-20_from-CATO_decisions-reading-installed.md": {
+        "sha256": null,
+        "provenance": "auto (WQ-583 AC6, PROME commit subject): 44152a305 PROME: accept the reviewed Decisions reading upgrade; row 938 narrowed; 1 non-PROME commit(s)",
+        "versions": {
+          "6eb14abb2a35e0645149e1400e9084a953ebdc4f": "62694b639fa948f4aff418f03425490f1257d6c33ddd134b55f41bbbfb6de053",
+          "44152a30570c7916cdb1b3cfdbbe6b2481baf70a": null
         }
       },
       "PROME/inbox/2026-12-20_from-FALCON_jeddah-ras-isa-card.md": {
@@ -214,6 +405,14 @@
         "versions": {
           "e9144bb60579591b7bb2bf8f625f56a7f64b3e99": "4886b625e117fdfb2c727648804cd0051ba30306ed6881787de257ddf16cff2c",
           "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3": null
+        }
+      },
+      "PROME/inbox/2026-12-20_from-WALTER_wq907-ruled-gmail-trial-restarted.md": {
+        "sha256": null,
+        "provenance": "auto (WQ-583 AC6, PROME commit subject): 41440b42a PROME: follow-up to spine audit 23 (Will 14:08 ET 12/20): Group A done; 1 non-PROME commit(s)",
+        "versions": {
+          "c665d0960e52a57693bf8189ec00b06a54a87574": "081edced21b077a5d69c0e48831386a98ebf7cc7020c1a1b60aa63d0d1c2e993",
+          "41440b42a96bb1fb9d7ba799828a6ef72f417ea0": null
         }
       },
       "PROME/inbox/2026-12-20_from-WAL_inbox-drain.md": {
@@ -225,11 +424,25 @@
           "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3": null
         }
       },
+      "PROME/inbox/processed/2026-12-20_from-CATO_decisions-reading-installed.md": {
+        "sha256": "62694b639fa948f4aff418f03425490f1257d6c33ddd134b55f41bbbfb6de053",
+        "provenance": "auto (WQ-583 AC6, PROME commit subject): 44152a305 PROME: accept the reviewed Decisions reading upgrade; row 938 narrowed",
+        "versions": {
+          "44152a30570c7916cdb1b3cfdbbe6b2481baf70a": "62694b639fa948f4aff418f03425490f1257d6c33ddd134b55f41bbbfb6de053"
+        }
+      },
       "PROME/inbox/processed/2026-12-20_from-FALCON_jeddah-ras-isa-card.md": {
         "sha256": "4886b625e117fdfb2c727648804cd0051ba30306ed6881787de257ddf16cff2c",
         "provenance": "auto (WQ-583 AC6, PROME commit subject): 17095a21a PROME: boot of prome-66f (desktop, Sun 12/20); WAL and FALCON woken an",
         "versions": {
           "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3": "4886b625e117fdfb2c727648804cd0051ba30306ed6881787de257ddf16cff2c"
+        }
+      },
+      "PROME/inbox/processed/2026-12-20_from-WALTER_wq907-ruled-gmail-trial-restarted.md": {
+        "sha256": "081edced21b077a5d69c0e48831386a98ebf7cc7020c1a1b60aa63d0d1c2e993",
+        "provenance": "auto (WQ-583 AC6, PROME commit subject): 41440b42a PROME: follow-up to spine audit 23 (Will 14:08 ET 12/20): Group A done",
+        "versions": {
+          "41440b42a96bb1fb9d7ba799828a6ef72f417ea0": "081edced21b077a5d69c0e48831386a98ebf7cc7020c1a1b60aa63d0d1c2e993"
         }
       },
       "PROME/inbox/processed/2026-12-20_from-WAL_inbox-drain.md": {
@@ -239,54 +452,202 @@
           "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3": "6d9a0e3b65611940d9b766a24ace58c08c9c10723c815d967224a1d12ce34932"
         }
       },
-      "PROME/registry/SITE_STOPS.md": {
-        "sha256": "efaeb7254c9b72da74b15e4d974579576101267655fa819ab005c3c9548b10ea",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): 17095a21a PROME: boot of prome-66f (desktop, Sun 12/20); WAL and FALCON woken an",
+      "PROME/proposals/wq938-app-options.md": {
+        "sha256": "4a1727cd549804ef9d97f75d9be7848c544c9c69e0a6a1dbe012c5fb4902a119",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 44152a305 PROME: accept the reviewed Decisions reading upgrade; row 938 narrowed",
         "versions": {
-          "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3": "efaeb7254c9b72da74b15e4d974579576101267655fa819ab005c3c9548b10ea"
+          "44152a30570c7916cdb1b3cfdbbe6b2481baf70a": "4a1727cd549804ef9d97f75d9be7848c544c9c69e0a6a1dbe012c5fb4902a119"
+        }
+      },
+      "PROME/proposals/wq949-app-options.md": {
+        "sha256": "b8783467ba3a159d73abfddbfa28b6a77045902314647fde4bd33ab97cb8f9f6",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 056e876ea PROME: spine audit follow-up Group C assessed; WILL_QUEUE 949 register; e05eef65b PROME: WILL_QUEUE 949 gains option A1 (prove it first); recommendation",
+        "versions": {
+          "056e876ead5ddd66b9d62269c5eb0cfcc360a4b1": "0dbce530a16d4c5095c351dc9087a77d0ac345834e24d34537e54975dd87293b",
+          "e05eef65bb972678321440112a5fe68acd9a66e5": "b8783467ba3a159d73abfddbfa28b6a77045902314647fde4bd33ab97cb8f9f6"
+        }
+      },
+      "PROME/registry/SITE_STOPS.md": {
+        "sha256": "591bf537c857f224afbd1610a94889e26fc9e73fe268ac51c4ece365843e250c",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 17095a21a PROME: boot of prome-66f (desktop, Sun 12/20); WAL and FALCON woken an; d1a31ae8e PROME: site stop logged, www.euronews.com (from WALTER, 12/20)",
+        "versions": {
+          "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3": "efaeb7254c9b72da74b15e4d974579576101267655fa819ab005c3c9548b10ea",
+          "d1a31ae8ee2227d02168b89732f756b4faf31bcd": "591bf537c857f224afbd1610a94889e26fc9e73fe268ac51c4ece365843e250c"
+        }
+      },
+      "PROME/registry/WQ_LEDGER.crc": {
+        "sha256": "116ef358b04704d6c8381d955ca0749512ee3cd68cd37a3072c466d35fd50d3e",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 8e2d5b802 PROME: queue ledger crc after the 946 ruling event; ac59d6160 PROME: WQ-929 closed on Will's word in WALTER's window (class C2), no ; 41440b42a PROME: follow-up to spine audit 23 (Will 14:08 ET 12/20): Group A done; 056e876ea PROME: spine audit follow-up Group C assessed; WILL_QUEUE 949 register; +4 more PROME commits; pending at freeze",
+        "versions": {
+          "8e2d5b8020b26ad028cdd2bab77840a5db87e802": "b8764f4b823e3e3fb08e33fc592f4b835da670804047fc0f2515f019a4fd4efc",
+          "ac59d61602036e1c3c03b7f55cc80bd4fea9a4dd": "66e9558d504eb783e5b6be04083d77cd4bd9197401aa77d7059b4cee6ac034f3",
+          "41440b42a96bb1fb9d7ba799828a6ef72f417ea0": "2a9507e254e1acdbce45ce46800e869acc69b0ba40405441749a715d85186ed3",
+          "056e876ead5ddd66b9d62269c5eb0cfcc360a4b1": "5ff9ff1bd03e7603db8c8b9785ff25f91b6230cc721caf4beedc71367704b385",
+          "e05eef65bb972678321440112a5fe68acd9a66e5": "9ff1d0e150107701ce4a2133d844b86187274ed9268bd928b84572059f81db60",
+          "5ce2e84b19384fa5ce2a5277178d56413fe5cd87": "f5ba81b5b98933c9c4ce56450af83464aa31ce0ac92eea6272e7435d4d5d264a",
+          "2426dd788816636e9b88429c25e1f739635e0bdc": "42a84fb43f2c9005ef8e56fdc2a754b60e6d5fea6bc096027627df98ccf10bd0",
+          "44152a30570c7916cdb1b3cfdbbe6b2481baf70a": "83344a6a7782f8756106198ff91909f35522bbdf7feae7ded819fd6d86b9f5e6"
+        }
+      },
+      "PROME/registry/WQ_LEDGER.tsv": {
+        "sha256": "ea843c2e0545fd79ba20e81d1143d8e958a29159f70dbe74735a91fcc4770ad8",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): c9f9c4c4a PROME: spine audit 23 run on Will's word (946 A); 3 blocking fixed, st; ac59d6160 PROME: WQ-929 closed on Will's word in WALTER's window (class C2), no ; 41440b42a PROME: follow-up to spine audit 23 (Will 14:08 ET 12/20): Group A done; 056e876ea PROME: spine audit follow-up Group C assessed; WILL_QUEUE 949 register; +4 more PROME commits; pending at freeze",
+        "versions": {
+          "c9f9c4c4ad3597b73c1c072e6019921a35a47f70": "790b99af55920af3130e5eecae02f02f31f3ebcd4a74d3dc310718ffe02298f5",
+          "ac59d61602036e1c3c03b7f55cc80bd4fea9a4dd": "10d89e785a769a6aaa8d93c2e4f6003f3da0944999fc122b7e2ea271e6bd22f5",
+          "41440b42a96bb1fb9d7ba799828a6ef72f417ea0": "eaebc92cc74a16272e7092fe0df9184628905c136daaed9ca18a63e5bcc76d81",
+          "056e876ead5ddd66b9d62269c5eb0cfcc360a4b1": "802d10e614c738cf1adbd930adf2e73ac06790ab63b880b884029a5390e8550a",
+          "e05eef65bb972678321440112a5fe68acd9a66e5": "851b113d2f6111e5bca8ef17cc90448cdf3737013a4dbb65ce594fc9355c3d00",
+          "5ce2e84b19384fa5ce2a5277178d56413fe5cd87": "fa48249d10607c6fb16b19b9ac9e91a095a2719cd06e86f9b2736e42169ca2ff",
+          "2426dd788816636e9b88429c25e1f739635e0bdc": "9f4e6655cd339447fdca3e0b1060435be39980eebf837b1dbd6f6b44fc941703",
+          "44152a30570c7916cdb1b3cfdbbe6b2481baf70a": "c175d655a13225194195259f627f3bb6a2dd09a9d43c4288f48746485399c125"
+        }
+      },
+      "PROME/reports/2026-12-20_decisions-reading-upgrade-independent-review.md": {
+        "sha256": "b0b6297c31becb287e8006aee9d20f611005dca1a1d59ccdf428089c427e3ed7",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 5a2f44d39 PROME -> CATO: Decisions reading upgrade passed independent review; in",
+        "versions": {
+          "5a2f44d39915c9930afa9da0025fb1cc8673c209": "b0b6297c31becb287e8006aee9d20f611005dca1a1d59ccdf428089c427e3ed7"
+        }
+      },
+      "PROME/reports/2026-12-20_spine-audit-23-followup/ASSIGNMENT.md": {
+        "sha256": "38342067686e525cd404d5ca36e06d2cad602fe2dcc3edaec711fce2d07271a9",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 41440b42a PROME: follow-up to spine audit 23 (Will 14:08 ET 12/20): Group A done",
+        "versions": {
+          "41440b42a96bb1fb9d7ba799828a6ef72f417ea0": "38342067686e525cd404d5ca36e06d2cad602fe2dcc3edaec711fce2d07271a9"
+        }
+      },
+      "PROME/reports/2026-12-20_spine-audit-23-followup/B3_PLAN.md": {
+        "sha256": "4dbae554f2abc68ff97376a3a6944ec6fbc52b20802b78b07079b98e67be8e10",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): dfefcc1ef PROME: recurring spine-audit findings cleared at the source (DOCKET li",
+        "versions": {
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "4dbae554f2abc68ff97376a3a6944ec6fbc52b20802b78b07079b98e67be8e10"
+        }
+      },
+      "PROME/reports/2026-12-20_spine-audit-23-followup/GROUP_C.md": {
+        "sha256": "736e1949b609785e44634aa55f56fa7ccb810577b0600d7204861b2d212a2b5c",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 056e876ea PROME: spine audit follow-up Group C assessed; WILL_QUEUE 949 register; pending at freeze",
+        "versions": {
+          "056e876ead5ddd66b9d62269c5eb0cfcc360a4b1": "0a7cdfc117dd85d20a748d3ddbe573527195d5009a817f30b2282cc3c8c30ccd"
+        }
+      },
+      "PROME/reports/2026-12-20_spine-audit-23.md": {
+        "sha256": "1fea0f650e0e74e9517b4d102bd8a574a14bd752b1cd8c5558c531f6ab70fb32",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): c9f9c4c4a PROME: spine audit 23 run on Will's word (946 A); 3 blocking fixed, st",
+        "versions": {
+          "c9f9c4c4ad3597b73c1c072e6019921a35a47f70": "1fea0f650e0e74e9517b4d102bd8a574a14bd752b1cd8c5558c531f6ab70fb32"
+        }
+      },
+      "PROME/reports/SPINE_ACCEPTED_RESIDUE.md": {
+        "sha256": "9fd3fd7257751fc31a884883e3b81b1f0fe856d1cbc49e305dc022a42add7202",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): dfefcc1ef PROME: recurring spine-audit findings cleared at the source (DOCKET li",
+        "versions": {
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "9fd3fd7257751fc31a884883e3b81b1f0fe856d1cbc49e305dc022a42add7202"
         }
       },
       "PROME/state/CALENDAR.md": {
-        "sha256": "2f27edfdb2960911643041b91f195a3928ba0e9e5b439e74c635a0a7e65b00d1",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): 17095a21a PROME: boot of prome-66f (desktop, Sun 12/20); WAL and FALCON woken an; pending at freeze",
+        "sha256": "58fe127e9f2a16cb3b1c4e371363ca36359d6c45a59511e667d49d04652b56de",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 17095a21a PROME: boot of prome-66f (desktop, Sun 12/20); WAL and FALCON woken an; 47c1c5659 PROME: intra-day closeout Sun 12/20 before a machine switch; day's not; ada834957 PROME: calendar view regenerated after the row 1686 note; c9f9c4c4a PROME: spine audit 23 run on Will's word (946 A); 3 blocking fixed, st; +6 more PROME commits; pending at freeze",
         "versions": {
-          "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3": "070f14d404b645373cf91851fa5448739e72ce491331627a7eeeccf1a8c68bee"
+          "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3": "070f14d404b645373cf91851fa5448739e72ce491331627a7eeeccf1a8c68bee",
+          "47c1c5659539dcb1b220c504ce7772787f4f4e72": "2f27edfdb2960911643041b91f195a3928ba0e9e5b439e74c635a0a7e65b00d1",
+          "ada8349575c1151c873a3379216ce1739ebb7bec": "ce897cb6345b7a0fe3c41e447f6893baed5f4d9a00e629279a7c6499c9e97605",
+          "c9f9c4c4ad3597b73c1c072e6019921a35a47f70": "303cc17b314d9e61fde0cec7129096122c07f289952973eebfbccfe03a497021",
+          "41440b42a96bb1fb9d7ba799828a6ef72f417ea0": "4234e9fce68dc67dcad4817f14e7d5c835328b0287188f7546c9db6c661d4b58",
+          "056e876ead5ddd66b9d62269c5eb0cfcc360a4b1": "a385848a483bf9d6cda99dcb91b1625cf13a3b1b4b475c2deeb17f9e9dfda0e8",
+          "e819bfbcb5a156721327623c5db95f0b3d2850a3": "28dca3fe51ade7365aa7c83a084e5f3da5f30e9ee7cea90eea7595ee8669d4dc",
+          "5ce2e84b19384fa5ce2a5277178d56413fe5cd87": "6330b2b0f191859172625ecd2db0e77ee5982ef0cae0e6a1ed7d0e634b70e750",
+          "2426dd788816636e9b88429c25e1f739635e0bdc": "bea3210c19e4b86af7c15761d1cca5c46bbcf8095f411bc542a14606716d4790",
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "d706b112316d487968c6e21c8117162b818a8f6fd3de9c2354b3b282849799bd"
         }
       },
       "PROME/state/ORCH_INFLIGHT.md": {
-        "sha256": "a335b83ea9873030464b1802b6760010e8985ac71a2e24207eb46534d5cca4d1",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): 17095a21a PROME: boot of prome-66f (desktop, Sun 12/20); WAL and FALCON woken an; dc9afe9cf PROME: FALCON's closeout receipt logged (prome-66f)",
+        "sha256": "780b31347a1baf8bc3902d0905cbc653f845c2cf11841861ce9fee0fb820e192",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 17095a21a PROME: boot of prome-66f (desktop, Sun 12/20); WAL and FALCON woken an; dc9afe9cf PROME: FALCON's closeout receipt logged (prome-66f); c9f9c4c4a PROME: spine audit 23 run on Will's word (946 A); 3 blocking fixed, st; e819bfbcb PROME: spine audit sampler and date guard repaired (DOCKET line 1777); +3 more PROME commits; pending at freeze",
         "versions": {
           "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3": "fde409d0f806671af503fc49b8081927272243dcedc1c33c4e5d831dae2cfa60",
-          "dc9afe9cfcd1182289317a4dad187803cab03849": "a335b83ea9873030464b1802b6760010e8985ac71a2e24207eb46534d5cca4d1"
+          "dc9afe9cfcd1182289317a4dad187803cab03849": "a335b83ea9873030464b1802b6760010e8985ac71a2e24207eb46534d5cca4d1",
+          "c9f9c4c4ad3597b73c1c072e6019921a35a47f70": "be3b275e04a5b0692acf11d973af0d6501c068dfdf1a00e1c2ef0836a0b4964c",
+          "e819bfbcb5a156721327623c5db95f0b3d2850a3": "6900548b094db515e5cf2ac7c157c2a24f5db2385ee2723657227298df872eef",
+          "2426dd788816636e9b88429c25e1f739635e0bdc": "7d17e194b16907d0be8c56701609f774de76bf037d265902d281ed8fc77be3ba",
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "df17dbce4a798ac1bfee57ea383356c5ceb4f8e68dcef85b84cb02a822f6dfee",
+          "5a2f44d39915c9930afa9da0025fb1cc8673c209": "12db9d406a22438ce6b52f17e124c8b44e36ccb3aa272432e6f69d7ef5c7243d"
         }
       },
       "PROME/state/ORCH_LOG.tsv": {
-        "sha256": "9f4d683e424dcaabbb20010e7b1065430997fcf1cc042fb4c0820b17a66bf0b6",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): 17095a21a PROME: boot of prome-66f (desktop, Sun 12/20); WAL and FALCON woken an; dc9afe9cf PROME: FALCON's closeout receipt logged (prome-66f)",
+        "sha256": "31568a2763d3f40349c89bd697d29400ab9625ccbdd51490af9d1666c2482b07",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 17095a21a PROME: boot of prome-66f (desktop, Sun 12/20); WAL and FALCON woken an; dc9afe9cf PROME: FALCON's closeout receipt logged (prome-66f); c9f9c4c4a PROME: spine audit 23 run on Will's word (946 A); 3 blocking fixed, st; e819bfbcb PROME: spine audit sampler and date guard repaired (DOCKET line 1777); +3 more PROME commits; pending at freeze",
         "versions": {
           "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3": "762410dcaebfb7f9b90b95c8d03e2ee7e19768680df0cfee24ff451abe062996",
-          "dc9afe9cfcd1182289317a4dad187803cab03849": "9f4d683e424dcaabbb20010e7b1065430997fcf1cc042fb4c0820b17a66bf0b6"
+          "dc9afe9cfcd1182289317a4dad187803cab03849": "9f4d683e424dcaabbb20010e7b1065430997fcf1cc042fb4c0820b17a66bf0b6",
+          "c9f9c4c4ad3597b73c1c072e6019921a35a47f70": "a8ff8f66a2fa7f2bd801d8aa4803b3be8699de625914b1aec9a9826d7e536472",
+          "e819bfbcb5a156721327623c5db95f0b3d2850a3": "b72d69f3e9185b5b0d7f62451bf269b692884221f23a8affa878c11b4288981d",
+          "2426dd788816636e9b88429c25e1f739635e0bdc": "500ffd8d1bef06d9a5610e8e67c02bde83fd39ef041849e6426d04f950e5a7bd",
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "a1b54ff636085ed1485c0307f001e68101d8e357c6c6b0bb1bb3d7d273797a7d",
+          "5a2f44d39915c9930afa9da0025fb1cc8673c209": "207ec5f61dc19d63653885bcbf8255f90ab555c637dec49adaca1fffe14f0f0a"
         }
       },
       "PROME/state/board_consumed.tsv": {
-        "sha256": "eb082a944ae076bd80f7c0956d5fd7d506009716d22c4f70a39c60379cfed74d",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): 17095a21a PROME: boot of prome-66f (desktop, Sun 12/20); WAL and FALCON woken an",
+        "sha256": "47b8991c72167fe983440bee0219e50aa353061a3d989e103082d38d2f0f6fea",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 17095a21a PROME: boot of prome-66f (desktop, Sun 12/20); WAL and FALCON woken an; 3d413814b PROME: boot of prome-d78 (laptop, Sun 12/20); Disney row 1686 re-check",
         "versions": {
-          "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3": "eb082a944ae076bd80f7c0956d5fd7d506009716d22c4f70a39c60379cfed74d"
+          "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3": "eb082a944ae076bd80f7c0956d5fd7d506009716d22c4f70a39c60379cfed74d",
+          "3d413814b72bd9f598c415a55203232e1905e5cd": "47b8991c72167fe983440bee0219e50aa353061a3d989e103082d38d2f0f6fea"
         }
       },
       "PROME/state/board_cursor.txt": {
-        "sha256": "49c33ddf2c3d50e10a09ab6605594da14ad16bd787817708e4bed72fb91a96fa",
-        "provenance": "auto (WQ-583 AC6, OWNED lane): 17095a21a PROME: boot of prome-66f (desktop, Sun 12/20); WAL and FALCON woken an",
+        "sha256": "add2e412fd1a7106248f488b97395674b6eebf571e23cae3eb0db5c2b95f9819",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): 17095a21a PROME: boot of prome-66f (desktop, Sun 12/20); WAL and FALCON woken an; 3d413814b PROME: boot of prome-d78 (laptop, Sun 12/20); Disney row 1686 re-check",
         "versions": {
-          "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3": "49c33ddf2c3d50e10a09ab6605594da14ad16bd787817708e4bed72fb91a96fa"
+          "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3": "49c33ddf2c3d50e10a09ab6605594da14ad16bd787817708e4bed72fb91a96fa",
+          "3d413814b72bd9f598c415a55203232e1905e5cd": "add2e412fd1a7106248f488b97395674b6eebf571e23cae3eb0db5c2b95f9819"
+        }
+      },
+      "PROME/tools/spine_audit.workflow.js": {
+        "sha256": "607a1ca58e3a16287b4af86d678629bd6598c0fda5fd1bf353b308b0519d9a5c",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): e819bfbcb PROME: spine audit sampler and date guard repaired (DOCKET line 1777); dfefcc1ef PROME: recurring spine-audit findings cleared at the source (DOCKET li",
+        "versions": {
+          "e819bfbcb5a156721327623c5db95f0b3d2850a3": "4c42bf1efe337c8823d4fa14eb8cbd54a4c725e66b84c5ec20c716bc6df59bf2",
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "607a1ca58e3a16287b4af86d678629bd6598c0fda5fd1bf353b308b0519d9a5c"
+        }
+      },
+      "PROME/tools/spine_sample.py": {
+        "sha256": "7a81a1f8ca9c31c8cf9d7553764841b0b3265da03e59ae49398231d80f9b4384",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): e819bfbcb PROME: spine audit sampler and date guard repaired (DOCKET line 1777); dfefcc1ef PROME: recurring spine-audit findings cleared at the source (DOCKET li",
+        "versions": {
+          "e819bfbcb5a156721327623c5db95f0b3d2850a3": "63fdb72a41b1c83c7f9cee817d20c82407e8ed649831ed4d54d06d4314ea9fad",
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "7a81a1f8ca9c31c8cf9d7553764841b0b3265da03e59ae49398231d80f9b4384"
+        }
+      },
+      "PROME/tools/tests/ACCEPTANCE_spine_sample_2026-12-20.md": {
+        "sha256": "d6627e650caf7f555b19de2eb45676fcf91a090c47a7eb82b5584549db95b420",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): e819bfbcb PROME: spine audit sampler and date guard repaired (DOCKET line 1777); dfefcc1ef PROME: recurring spine-audit findings cleared at the source (DOCKET li",
+        "versions": {
+          "e819bfbcb5a156721327623c5db95f0b3d2850a3": "b71793552c64fabe7a66e93da4ff448a6ae67f5ee1994a83d0b8b53dac6c1c08",
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "d6627e650caf7f555b19de2eb45676fcf91a090c47a7eb82b5584549db95b420"
+        }
+      },
+      "PROME/tools/tests/spine_workflow_harness.mjs": {
+        "sha256": "6780179fa0027732c5f24f0e29968c0bd16703f297f11715512518398ea96586",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): e819bfbcb PROME: spine audit sampler and date guard repaired (DOCKET line 1777)",
+        "versions": {
+          "e819bfbcb5a156721327623c5db95f0b3d2850a3": "6780179fa0027732c5f24f0e29968c0bd16703f297f11715512518398ea96586"
+        }
+      },
+      "PROME/tools/tests/test_spine_sample.py": {
+        "sha256": "24e8cb0ad62c336ebd36bc1cbd0d2fda1d2c58c5c95e57f8f0796bc91133adf5",
+        "provenance": "auto (WQ-583 AC6, OWNED lane): e819bfbcb PROME: spine audit sampler and date guard repaired (DOCKET line 1777); dfefcc1ef PROME: recurring spine-audit findings cleared at the source (DOCKET li",
+        "versions": {
+          "e819bfbcb5a156721327623c5db95f0b3d2850a3": "f2f78d9052cdebccbe1c5ba880016bcc721b9b66f2ffad3849a2fa19815010a7",
+          "dfefcc1ef86506a5af51412bee20e198cfe1686e": "24e8cb0ad62c336ebd36bc1cbd0d2fda1d2c58c5c95e57f8f0796bc91133adf5"
         }
       },
       "memory/2026-12-20.md": {
-        "sha256": "53559be0eff54dfa734054fc28229ff16094be9b32a9dfcd9e2cf8a7efdf5d81",
-        "provenance": "Authored in this session by PROME prome-66f: the session account for Sun 12/20 (desktop), written at the intra-day closeout before a machine switch",
-        "versions": {}
+        "sha256": "e553f37ccf0f6e58cb035fbc80d5693b442e5626a644ef82836fa6c15c70791c",
+        "provenance": "PROME daily note; the prome-d78 session account appended at this closeout, and the prome-66f account committed by PROME this morning",
+        "versions": {
+          "47c1c5659539dcb1b220c504ce7772787f4f4e72": "53559be0eff54dfa734054fc28229ff16094be9b32a9dfcd9e2cf8a7efdf5d81"
+        }
       }
     },
     "evidence": [],
@@ -366,9 +727,26 @@
     },
     "reused": {}
   },
-  "contract_sha256": "acac13da9a99972114d31fb70bb03ab8b25ce93e867bb18b9b43c37989bf1f45",
+  "contract_sha256": "b4d4029e184ae8caf64a2f7b1855905cba8b72ee099d09306512d0040fcec81e",
   "observed": {},
   "inventory": {
+    ".claude/skills/closeout/SKILL.md": {
+      "commits": [
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e"
+      ],
+      "pending": [],
+      "working_sha256": "e142ca8eb3e534188c198d9b18f6d36af6f9be449412aa6beb0074a676751b1d",
+      "commit_sha256": "e142ca8eb3e534188c198d9b18f6d36af6f9be449412aa6beb0074a676751b1d"
+    },
+    ".claude/skills/spineaudit/SKILL.md": {
+      "commits": [
+        "e819bfbcb5a156721327623c5db95f0b3d2850a3",
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e"
+      ],
+      "pending": [],
+      "working_sha256": "c3928cc3a57024ffdb35ba5aaa607fe383daced77c243a94a1dac0db094d92cf",
+      "commit_sha256": "c3928cc3a57024ffdb35ba5aaa607fe383daced77c243a94a1dac0db094d92cf"
+    },
     "AGENTS/AEOLUS/inbox/WALTER/SIG-W-20261220-008.md": {
       "commits": [
         "9b71cecc17b360179ea31171d352600bee9b463d"
@@ -376,6 +754,22 @@
       "pending": [],
       "working_sha256": "a3a1be04acf3d6103a5419e84453fc96c04412a40fe804602ec0d6ccd045fa99",
       "commit_sha256": "a3a1be04acf3d6103a5419e84453fc96c04412a40fe804602ec0d6ccd045fa99"
+    },
+    "AGENTS/AEOLUS/inbox/WALTER/SIG-W-20261220-012.md": {
+      "commits": [
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+      ],
+      "pending": [],
+      "working_sha256": "5d7dafe72b48851d4ae9babe2df043c6ca4d5ddfed4cbd8b1441578fbc4912da",
+      "commit_sha256": "5d7dafe72b48851d4ae9babe2df043c6ca4d5ddfed4cbd8b1441578fbc4912da"
+    },
+    "AGENTS/BOND/inbox/WALTER/SIG-W-20261220-010.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "e3bbd11b2530f5d0b5d9fe58400c193f0cbe0b72a200dd8dbe73230363a08254",
+      "commit_sha256": "e3bbd11b2530f5d0b5d9fe58400c193f0cbe0b72a200dd8dbe73230363a08254"
     },
     "AGENTS/BRENT/inbox/2026-12-20_from-FALCON_yanbu-no-halt-found.md": {
       "commits": [
@@ -401,6 +795,164 @@
       "working_sha256": "30e57d9b019b2b2cfa0a642c6c697a5e5ff73af5efdff729618ad20cd8777290",
       "commit_sha256": "30e57d9b019b2b2cfa0a642c6c697a5e5ff73af5efdff729618ad20cd8777290"
     },
+    "AGENTS/BRENT/inbox/WALTER/SIG-W-20261220-010.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "d815d74125bf38189c7551d6325f8b949404c6f28965f01520baccf804024218",
+      "commit_sha256": "d815d74125bf38189c7551d6325f8b949404c6f28965f01520baccf804024218"
+    },
+    "AGENTS/BROCK/inbox/WALTER/SIG-W-20261220-009.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6",
+      "commit_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6"
+    },
+    "AGENTS/BROCK/inbox/WALTER/SIG-W-20261220-010.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "5dc092b10d7a14100c37e6e60fda07972f763954b5ea0b239b032d6154df5e9b",
+      "commit_sha256": "5dc092b10d7a14100c37e6e60fda07972f763954b5ea0b239b032d6154df5e9b"
+    },
+    "AGENTS/BROCK/inbox/WALTER/SIG-W-20261220-011.md": {
+      "commits": [
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+      ],
+      "pending": [],
+      "working_sha256": "783b7c3daecd382fb1a974b4ecf6f5c781074b952d82b0cb4b5b84f2267736c7",
+      "commit_sha256": "783b7c3daecd382fb1a974b4ecf6f5c781074b952d82b0cb4b5b84f2267736c7"
+    },
+    "AGENTS/CATO/CONTINUITY.md": {
+      "commits": [
+        "9be0b24fcca736a112204d55c2a0f55c4bb901a1",
+        "b24f2ad87dcb6d71ac9c8b5bb5ce9a098e18a117",
+        "6eb14abb2a35e0645149e1400e9084a953ebdc4f"
+      ],
+      "pending": [],
+      "working_sha256": "1c19c81254d288fbd8a43d1907c15883d17649fb855a93102791d7744765b47e",
+      "commit_sha256": "1c19c81254d288fbd8a43d1907c15883d17649fb855a93102791d7744765b47e"
+    },
+    "AGENTS/CATO/TASK_INDEX.md": {
+      "commits": [
+        "9be0b24fcca736a112204d55c2a0f55c4bb901a1"
+      ],
+      "pending": [],
+      "working_sha256": "6d2d8f9f05069c230a2d4099a9381f860af981a126e30eba41a7ed3ed575f51a",
+      "commit_sha256": "6d2d8f9f05069c230a2d4099a9381f860af981a126e30eba41a7ed3ed575f51a"
+    },
+    "AGENTS/CATO/inbox/2026-12-20_from-PROME_decisions-reading-upgrade-review-PASS.md": {
+      "commits": [
+        "5a2f44d39915c9930afa9da0025fb1cc8673c209"
+      ],
+      "pending": [],
+      "working_sha256": "20dbd6428b74567c8c22993ca539c01696e21934075c4275f0bbe140ca9737da",
+      "commit_sha256": "20dbd6428b74567c8c22993ca539c01696e21934075c4275f0bbe140ca9737da"
+    },
+    "AGENTS/CATO/prototypes/decisions/mvp/app.py": {
+      "commits": [
+        "6890ce8a3a6bec67c285b5b9fb7bf69b2fd71116"
+      ],
+      "pending": [],
+      "working_sha256": "041e8f6eeb7f9fb9686d7f25f593b2b0d7e54b4be97c84a277939a3b1677b53c",
+      "commit_sha256": "041e8f6eeb7f9fb9686d7f25f593b2b0d7e54b4be97c84a277939a3b1677b53c"
+    },
+    "AGENTS/CATO/prototypes/decisions/mvp/desk.html": {
+      "commits": [
+        "6890ce8a3a6bec67c285b5b9fb7bf69b2fd71116"
+      ],
+      "pending": [],
+      "working_sha256": "a5c0b540507112a216b007ef5ce13a27a30005dd6718dd846e355efa1ac88297",
+      "commit_sha256": "a5c0b540507112a216b007ef5ce13a27a30005dd6718dd846e355efa1ac88297"
+    },
+    "AGENTS/CATO/prototypes/decisions/mvp/test_reading.py": {
+      "commits": [
+        "6890ce8a3a6bec67c285b5b9fb7bf69b2fd71116"
+      ],
+      "pending": [],
+      "working_sha256": "2b88d3afa9309dac503a78bf5dc4575b0a8dc4c4cf4247ca6615207e3a07ddab",
+      "commit_sha256": "2b88d3afa9309dac503a78bf5dc4575b0a8dc4c4cf4247ca6615207e3a07ddab"
+    },
+    "AGENTS/CATO/prototypes/decisions/mvp/test_reading_browser.py": {
+      "commits": [
+        "6890ce8a3a6bec67c285b5b9fb7bf69b2fd71116"
+      ],
+      "pending": [],
+      "working_sha256": "50a42e80a827f13a4fe33b2e4af5dd57bffbe8bb650dde25059917886ca3eb92",
+      "commit_sha256": "50a42e80a827f13a4fe33b2e4af5dd57bffbe8bb650dde25059917886ca3eb92"
+    },
+    "AGENTS/CATO/prototypes/decisions/releases/2026-12-20-reading/README.md": {
+      "commits": [
+        "b24f2ad87dcb6d71ac9c8b5bb5ce9a098e18a117"
+      ],
+      "pending": [],
+      "working_sha256": "7e1431c80519614512477eab1a5444f2c3948701afedf64f3025b68771a4a817",
+      "commit_sha256": "7e1431c80519614512477eab1a5444f2c3948701afedf64f3025b68771a4a817"
+    },
+    "AGENTS/CATO/prototypes/decisions/releases/2026-12-20-reading/build-hashes.json": {
+      "commits": [
+        "b24f2ad87dcb6d71ac9c8b5bb5ce9a098e18a117"
+      ],
+      "pending": [],
+      "working_sha256": "a11c56d418c280ea9a7b246c194aae75a83d09e054fb1022500e3d989e764698",
+      "commit_sha256": "a11c56d418c280ea9a7b246c194aae75a83d09e054fb1022500e3d989e764698"
+    },
+    "AGENTS/CATO/prototypes/decisions/releases/2026-12-20-reading/candidate.patch": {
+      "commits": [
+        "b24f2ad87dcb6d71ac9c8b5bb5ce9a098e18a117"
+      ],
+      "pending": [],
+      "working_sha256": "b277d5343e6e5960e5fb086af2135a3ac89a520ac77439b03d17c60717ac7f58",
+      "commit_sha256": "b277d5343e6e5960e5fb086af2135a3ac89a520ac77439b03d17c60717ac7f58"
+    },
+    "AGENTS/CATO/prototypes/decisions/releases/2026-12-20-reading/historical-card.png": {
+      "commits": [
+        "b24f2ad87dcb6d71ac9c8b5bb5ce9a098e18a117"
+      ],
+      "pending": [],
+      "working_sha256": "c4147a3237430d2cfb29fdb4767657fdadcae9addf916a2f070e7c9c49fc8b0e",
+      "commit_sha256": "c4147a3237430d2cfb29fdb4767657fdadcae9addf916a2f070e7c9c49fc8b0e"
+    },
+    "AGENTS/CATO/prototypes/decisions/releases/2026-12-20-reading/manifest.json": {
+      "commits": [
+        "b24f2ad87dcb6d71ac9c8b5bb5ce9a098e18a117"
+      ],
+      "pending": [],
+      "working_sha256": "8822cd672733dbfc11948d8422d742a4e7f0eee84c89550ce34c4a53ee513c21",
+      "commit_sha256": "8822cd672733dbfc11948d8422d742a4e7f0eee84c89550ce34c4a53ee513c21"
+    },
+    "AGENTS/CATO/prototypes/decisions/releases/2026-12-20-reading/overview.png": {
+      "commits": [
+        "b24f2ad87dcb6d71ac9c8b5bb5ce9a098e18a117"
+      ],
+      "pending": [],
+      "working_sha256": "48387c5a8ad553e84f8a351dfb806b1cdcb67b712afbf53ce9f6c43fef458c70",
+      "commit_sha256": "48387c5a8ad553e84f8a351dfb806b1cdcb67b712afbf53ce9f6c43fef458c70"
+    },
+    "AGENTS/CATO/runs/2026-10-30_1059_wq-decision-workflow.md": {
+      "commits": [
+        "6ca8b10692f0466c5f99f4be8ad161a87b5d28c5",
+        "b24f2ad87dcb6d71ac9c8b5bb5ce9a098e18a117",
+        "6eb14abb2a35e0645149e1400e9084a953ebdc4f"
+      ],
+      "pending": [],
+      "working_sha256": "da0ce1f982137a5857f7854f876b863c2efdfbbc8f9ef978cc954ffe60336d79",
+      "commit_sha256": "da0ce1f982137a5857f7854f876b863c2efdfbbc8f9ef978cc954ffe60336d79"
+    },
+    "AGENTS/CATO/runs/2026-12-20_spine-audit-23-review.md": {
+      "commits": [
+        "9be0b24fcca736a112204d55c2a0f55c4bb901a1",
+        "68454399dd54c2ab564f97612c84bac07975f16c",
+        "6eb14abb2a35e0645149e1400e9084a953ebdc4f"
+      ],
+      "pending": [],
+      "working_sha256": "7928af1adc88c3d2144f33cb7761a7330f68755031bfa99a774d2c6e6887083a",
+      "commit_sha256": "7928af1adc88c3d2144f33cb7761a7330f68755031bfa99a774d2c6e6887083a"
+    },
     "AGENTS/CORAL/inbox/WALTER/SIG-W-20261220-008.md": {
       "commits": [
         "9b71cecc17b360179ea31171d352600bee9b463d"
@@ -408,6 +960,38 @@
       "pending": [],
       "working_sha256": "a3a1be04acf3d6103a5419e84453fc96c04412a40fe804602ec0d6ccd045fa99",
       "commit_sha256": "a3a1be04acf3d6103a5419e84453fc96c04412a40fe804602ec0d6ccd045fa99"
+    },
+    "AGENTS/CORAL/inbox/WALTER/SIG-W-20261220-009.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6",
+      "commit_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6"
+    },
+    "AGENTS/CORAL/inbox/WALTER/SIG-W-20261220-010.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "44ed481dd9ce60ec977f0961946ed01a3482613ac7ebcb2f91257a3053db9282",
+      "commit_sha256": "44ed481dd9ce60ec977f0961946ed01a3482613ac7ebcb2f91257a3053db9282"
+    },
+    "AGENTS/CORAL/inbox/WALTER/SIG-W-20261220-011.md": {
+      "commits": [
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+      ],
+      "pending": [],
+      "working_sha256": "6b8a5e13101376d430e2d5cf9d047ebf6a0f85cfb620be3b445f2bad8eb307d6",
+      "commit_sha256": "6b8a5e13101376d430e2d5cf9d047ebf6a0f85cfb620be3b445f2bad8eb307d6"
+    },
+    "AGENTS/CORAL/inbox/WALTER/SIG-W-20261220-012.md": {
+      "commits": [
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+      ],
+      "pending": [],
+      "working_sha256": "5d7dafe72b48851d4ae9babe2df043c6ca4d5ddfed4cbd8b1441578fbc4912da",
+      "commit_sha256": "5d7dafe72b48851d4ae9babe2df043c6ca4d5ddfed4cbd8b1441578fbc4912da"
     },
     "AGENTS/CREED/inbox/WALTER/SIG-W-20261220-008.md": {
       "commits": [
@@ -417,6 +1001,30 @@
       "working_sha256": "fb61b033cb3cfad7e770d8afc14d7c7c7c99959fb5b7dd2ce1f08dce14f4deb4",
       "commit_sha256": "fb61b033cb3cfad7e770d8afc14d7c7c7c99959fb5b7dd2ce1f08dce14f4deb4"
     },
+    "AGENTS/CREED/inbox/WALTER/SIG-W-20261220-009.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6",
+      "commit_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6"
+    },
+    "AGENTS/CREED/inbox/WALTER/SIG-W-20261220-010.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "35d1a3fdca696eb919dd0a48fcb28a2275f0dda2d4556691fcf4426ba1405d1e",
+      "commit_sha256": "35d1a3fdca696eb919dd0a48fcb28a2275f0dda2d4556691fcf4426ba1405d1e"
+    },
+    "AGENTS/CREED/inbox/WALTER/SIG-W-20261220-011.md": {
+      "commits": [
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+      ],
+      "pending": [],
+      "working_sha256": "6683751b9308889f1cc8696cb651f60dd7d1afb6ff9ff698940c08be44e74528",
+      "commit_sha256": "6683751b9308889f1cc8696cb651f60dd7d1afb6ff9ff698940c08be44e74528"
+    },
     "AGENTS/CYPHER/inbox/WALTER/SIG-W-20261220-007.md": {
       "commits": [
         "9b71cecc17b360179ea31171d352600bee9b463d"
@@ -424,6 +1032,14 @@
       "pending": [],
       "working_sha256": "de5c47e5e89df7690c82412be3d1299c8eb508cb86df700d24d2696c5a3dcdd0",
       "commit_sha256": "de5c47e5e89df7690c82412be3d1299c8eb508cb86df700d24d2696c5a3dcdd0"
+    },
+    "AGENTS/CYPHER/inbox/WALTER/SIG-W-20261220-009.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6",
+      "commit_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6"
     },
     "AGENTS/FALCON/NEXUS_BRIEF.md": {
       "commits": [
@@ -579,6 +1195,14 @@
       "working_sha256": null,
       "commit_sha256": null
     },
+    "AGENTS/FALCON/inbox/WALTER/SIG-W-20261220-009.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6",
+      "commit_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6"
+    },
     "AGENTS/FALCON/inbox/WALTER/processed/SIG-W-20261218-013.md": {
       "commits": [
         "40f9877d2aac3397a563cbec076dc4edcdb81a34"
@@ -699,6 +1323,38 @@
       "working_sha256": "1144c00d78417ffc6fb31a46b9bf41369ec728e0c491a7f31ad6211ea9c1aee1",
       "commit_sha256": "1144c00d78417ffc6fb31a46b9bf41369ec728e0c491a7f31ad6211ea9c1aee1"
     },
+    "AGENTS/FLG/inbox/WALTER/SIG-W-20261220-009.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6",
+      "commit_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6"
+    },
+    "AGENTS/FLG/inbox/WALTER/SIG-W-20261220-010.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "7dd7906b9b5d920f0541cdfb08de0881088309386bfd3d146484aeebf9f0ea58",
+      "commit_sha256": "7dd7906b9b5d920f0541cdfb08de0881088309386bfd3d146484aeebf9f0ea58"
+    },
+    "AGENTS/GIBBS/inbox/WALTER/SIG-W-20261220-009.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6",
+      "commit_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6"
+    },
+    "AGENTS/GIBBS/inbox/WALTER/SIG-W-20261220-011.md": {
+      "commits": [
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+      ],
+      "pending": [],
+      "working_sha256": "f49891f5be059e42906ed74e601e2b0a010cb67cdb106c1d163b80e0e0a39e35",
+      "commit_sha256": "f49891f5be059e42906ed74e601e2b0a010cb67cdb106c1d163b80e0e0a39e35"
+    },
     "AGENTS/HANS/inbox/WALTER/SIG-W-20261220-008.md": {
       "commits": [
         "9b71cecc17b360179ea31171d352600bee9b463d"
@@ -706,6 +1362,14 @@
       "pending": [],
       "working_sha256": "fb61b033cb3cfad7e770d8afc14d7c7c7c99959fb5b7dd2ce1f08dce14f4deb4",
       "commit_sha256": "fb61b033cb3cfad7e770d8afc14d7c7c7c99959fb5b7dd2ce1f08dce14f4deb4"
+    },
+    "AGENTS/HANS/inbox/WALTER/SIG-W-20261220-009.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6",
+      "commit_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6"
     },
     "AGENTS/HAWK/inbox/WALTER/SIG-W-20261220-006.md": {
       "commits": [
@@ -723,6 +1387,62 @@
       "working_sha256": "eed3724d32a1be60f7f8ddd2a547bf460d585c41f2f6f3b02b20c957e75f5c2f",
       "commit_sha256": "eed3724d32a1be60f7f8ddd2a547bf460d585c41f2f6f3b02b20c957e75f5c2f"
     },
+    "AGENTS/HOMER/inbox/WALTER/SIG-W-20261220-009.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6",
+      "commit_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6"
+    },
+    "AGENTS/HOMER/inbox/WALTER/SIG-W-20261220-010.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "ef8322d81cf874b6eb4a6e705bd0a1f083c729f2534ca27af1d3c7dd1f04b7bb",
+      "commit_sha256": "ef8322d81cf874b6eb4a6e705bd0a1f083c729f2534ca27af1d3c7dd1f04b7bb"
+    },
+    "AGENTS/HOMER/inbox/WALTER/SIG-W-20261220-011.md": {
+      "commits": [
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+      ],
+      "pending": [],
+      "working_sha256": "9d53eb28e231c3ecffe74eb3dc76f462746508f2ca6df715b408004dc3b4ac2c",
+      "commit_sha256": "9d53eb28e231c3ecffe74eb3dc76f462746508f2ca6df715b408004dc3b4ac2c"
+    },
+    "AGENTS/HOMER/inbox/WALTER/SIG-W-20261220-012.md": {
+      "commits": [
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+      ],
+      "pending": [],
+      "working_sha256": "5d7dafe72b48851d4ae9babe2df043c6ca4d5ddfed4cbd8b1441578fbc4912da",
+      "commit_sha256": "5d7dafe72b48851d4ae9babe2df043c6ca4d5ddfed4cbd8b1441578fbc4912da"
+    },
+    "AGENTS/KREW/inbox/WALTER/SIG-W-20261220-009.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6",
+      "commit_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6"
+    },
+    "AGENTS/LABOR/inbox/WALTER/SIG-W-20261220-009.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6",
+      "commit_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6"
+    },
+    "AGENTS/LABOR/inbox/WALTER/SIG-W-20261220-012.md": {
+      "commits": [
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+      ],
+      "pending": [],
+      "working_sha256": "5d7dafe72b48851d4ae9babe2df043c6ca4d5ddfed4cbd8b1441578fbc4912da",
+      "commit_sha256": "5d7dafe72b48851d4ae9babe2df043c6ca4d5ddfed4cbd8b1441578fbc4912da"
+    },
     "AGENTS/LIQUID/inbox/WALTER/SIG-W-20261220-007.md": {
       "commits": [
         "9b71cecc17b360179ea31171d352600bee9b463d"
@@ -730,6 +1450,38 @@
       "pending": [],
       "working_sha256": "7ac836c31247e654e2d966a566c13f344d675420acc3822e61e1d97037b26ab6",
       "commit_sha256": "7ac836c31247e654e2d966a566c13f344d675420acc3822e61e1d97037b26ab6"
+    },
+    "AGENTS/LIQUID/inbox/WALTER/SIG-W-20261220-009.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6",
+      "commit_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6"
+    },
+    "AGENTS/LIQUID/inbox/WALTER/SIG-W-20261220-010.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "e3bbd11b2530f5d0b5d9fe58400c193f0cbe0b72a200dd8dbe73230363a08254",
+      "commit_sha256": "e3bbd11b2530f5d0b5d9fe58400c193f0cbe0b72a200dd8dbe73230363a08254"
+    },
+    "AGENTS/LIQUID/inbox/WALTER/SIG-W-20261220-011.md": {
+      "commits": [
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+      ],
+      "pending": [],
+      "working_sha256": "138eeb87b2cd3a6f1a57b0d4e79d4a5cd11108774b5fda4dc3d8e50c4f8e7674",
+      "commit_sha256": "138eeb87b2cd3a6f1a57b0d4e79d4a5cd11108774b5fda4dc3d8e50c4f8e7674"
+    },
+    "AGENTS/MARCO/inbox/WALTER/SIG-W-20261220-012.md": {
+      "commits": [
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+      ],
+      "pending": [],
+      "working_sha256": "5d7dafe72b48851d4ae9babe2df043c6ca4d5ddfed4cbd8b1441578fbc4912da",
+      "commit_sha256": "5d7dafe72b48851d4ae9babe2df043c6ca4d5ddfed4cbd8b1441578fbc4912da"
     },
     "AGENTS/ORACLE/inbox/2026-12-20_from-FALCON_regime-pin-before-2028.md": {
       "commits": [
@@ -739,6 +1491,30 @@
       "working_sha256": "19d35721bb00b5c1944129d6be7d60168d320aed2b94a7edaaa7d5120917f910",
       "commit_sha256": "19d35721bb00b5c1944129d6be7d60168d320aed2b94a7edaaa7d5120917f910"
     },
+    "AGENTS/ORACLE/inbox/2026-12-20_from-PROME_correction-silent-laptop-exit-is-expected.md": {
+      "commits": [
+        "3e1f4ddde08e890f6b3436d72738bb50a65b9b1f"
+      ],
+      "pending": [],
+      "working_sha256": "8fe79f8b9b895c444c2458c8974efe5efdbd91ded52c0e1f1a26f10135156ed5",
+      "commit_sha256": "8fe79f8b9b895c444c2458c8974efe5efdbd91ded52c0e1f1a26f10135156ed5"
+    },
+    "AGENTS/ORACLE/inbox/2026-12-20_from-PROME_laptop-cron-moved-to-minute-45.md": {
+      "commits": [
+        "7952de1b528af8cd1008e648791eeb00aca2dc15"
+      ],
+      "pending": [],
+      "working_sha256": "6e2ab679006999e71fc5e6b1b1101fc728e9da60291120bb4a745f54b6a81f84",
+      "commit_sha256": "6e2ab679006999e71fc5e6b1b1101fc728e9da60291120bb4a745f54b6a81f84"
+    },
+    "AGENTS/ORACLE/inbox/WALTER/SIG-W-20261220-009.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6",
+      "commit_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6"
+    },
     "AGENTS/OSPREY/inbox/WALTER/SIG-W-20261220-008.md": {
       "commits": [
         "9b71cecc17b360179ea31171d352600bee9b463d"
@@ -747,6 +1523,30 @@
       "working_sha256": "680bb57e7a2a34c3a46657bcf5e1bb07fa79f110f6e10d44660f8da99d1bc23d",
       "commit_sha256": "680bb57e7a2a34c3a46657bcf5e1bb07fa79f110f6e10d44660f8da99d1bc23d"
     },
+    "AGENTS/OTTO/inbox/WALTER/SIG-W-20261220-009.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6",
+      "commit_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6"
+    },
+    "AGENTS/OZK/inbox/WALTER/SIG-W-20261220-010.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "262db3334216e6b7ca746ef56661eed88008926da039aed0faf4123f8c14bb79",
+      "commit_sha256": "262db3334216e6b7ca746ef56661eed88008926da039aed0faf4123f8c14bb79"
+    },
+    "AGENTS/OZK/inbox/WALTER/SIG-W-20261220-011.md": {
+      "commits": [
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+      ],
+      "pending": [],
+      "working_sha256": "47d2c9f3945e277ef48c92c120dd091a56d0615011fbea917bcdb71f3d472153",
+      "commit_sha256": "47d2c9f3945e277ef48c92c120dd091a56d0615011fbea917bcdb71f3d472153"
+    },
     "AGENTS/REGINALD/inbox/WALTER/SIG-W-20261220-007.md": {
       "commits": [
         "9b71cecc17b360179ea31171d352600bee9b463d"
@@ -754,6 +1554,54 @@
       "pending": [],
       "working_sha256": "7ac836c31247e654e2d966a566c13f344d675420acc3822e61e1d97037b26ab6",
       "commit_sha256": "7ac836c31247e654e2d966a566c13f344d675420acc3822e61e1d97037b26ab6"
+    },
+    "AGENTS/REGINALD/inbox/WALTER/SIG-W-20261220-009.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6",
+      "commit_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6"
+    },
+    "AGENTS/REGINALD/inbox/WALTER/SIG-W-20261220-010.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "538d38868fb3fcba31f56db5044713d7bfcfd8cd1dbf3a097a5501b180e2060f",
+      "commit_sha256": "538d38868fb3fcba31f56db5044713d7bfcfd8cd1dbf3a097a5501b180e2060f"
+    },
+    "AGENTS/REGINALD/inbox/WALTER/SIG-W-20261220-011.md": {
+      "commits": [
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+      ],
+      "pending": [],
+      "working_sha256": "110c2e8f00f47f7141db21e0a0b4377923cd31fa0bb89b44a95fb839a943de55",
+      "commit_sha256": "110c2e8f00f47f7141db21e0a0b4377923cd31fa0bb89b44a95fb839a943de55"
+    },
+    "AGENTS/SAM/inbox/WALTER/SIG-W-20261220-009.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6",
+      "commit_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6"
+    },
+    "AGENTS/SAM/inbox/WALTER/SIG-W-20261220-010.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "698094b92374bf81d7eb55cc49991ccbe01b8add5222b812273c780a64ac9ac5",
+      "commit_sha256": "698094b92374bf81d7eb55cc49991ccbe01b8add5222b812273c780a64ac9ac5"
+    },
+    "AGENTS/SAM/inbox/WALTER/SIG-W-20261220-011.md": {
+      "commits": [
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+      ],
+      "pending": [],
+      "working_sha256": "7669d5a71f87e7ad1bbbc103ef57516a0f0e4e54e4dd67f01673233d92f65679",
+      "commit_sha256": "7669d5a71f87e7ad1bbbc103ef57516a0f0e4e54e4dd67f01673233d92f65679"
     },
     "AGENTS/TERRY/inbox/2026-12-20_from-FALCON_jeddah-no-investment-implication.md": {
       "commits": [
@@ -778,6 +1626,30 @@
       "pending": [],
       "working_sha256": "d587be48dd8cbaf16a131d3a3c29389db7a56543219cd83ae20cc0117996df1f",
       "commit_sha256": "d587be48dd8cbaf16a131d3a3c29389db7a56543219cd83ae20cc0117996df1f"
+    },
+    "AGENTS/VULCAN/inbox/WALTER/SIG-W-20261220-009.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6",
+      "commit_sha256": "e91fb6b298bd61e541b3f9461156e680d888b358a556fde82c1926c228f4d9a6"
+    },
+    "AGENTS/VULCAN/inbox/WALTER/SIG-W-20261220-010.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "5dc092b10d7a14100c37e6e60fda07972f763954b5ea0b239b032d6154df5e9b",
+      "commit_sha256": "5dc092b10d7a14100c37e6e60fda07972f763954b5ea0b239b032d6154df5e9b"
+    },
+    "AGENTS/VULCAN/inbox/WALTER/SIG-W-20261220-011.md": {
+      "commits": [
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+      ],
+      "pending": [],
+      "working_sha256": "6b8a5e13101376d430e2d5cf9d047ebf6a0f85cfb620be3b445f2bad8eb307d6",
+      "commit_sha256": "6b8a5e13101376d430e2d5cf9d047ebf6a0f85cfb620be3b445f2bad8eb307d6"
     },
     "AGENTS/WAL/CHANGELOG.md": {
       "commits": [
@@ -955,6 +1827,14 @@
       "working_sha256": null,
       "commit_sha256": null
     },
+    "AGENTS/WAL/inbox/WALTER/SIG-W-20261220-011.md": {
+      "commits": [
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+      ],
+      "pending": [],
+      "working_sha256": "03f928433b22ec6869abebc4f939c97a531ab6ab196d3ab49e8c9c889a99720e",
+      "commit_sha256": "03f928433b22ec6869abebc4f939c97a531ab6ab196d3ab49e8c9c889a99720e"
+    },
     "AGENTS/WAL/inbox/WALTER/processed/SIG-W-20261213-005.md": {
       "commits": [
         "708c168ff22c755347333d42cbbd3332d79375dd"
@@ -1051,79 +1931,98 @@
       "working_sha256": "3790db31d2e989bbd206c62360638b6c96e3b9787337b1523af2e6fcdb43bdc1",
       "commit_sha256": "3790db31d2e989bbd206c62360638b6c96e3b9787337b1523af2e6fcdb43bdc1"
     },
-    "AGENTS/WALTER/LAST_COMPLETION.md": {
-      "commits": [],
-      "pending": [
-        " M"
+    "AGENTS/WALTER/CLAUDE.md": {
+      "commits": [
+        "c665d0960e52a57693bf8189ec00b06a54a87574",
+        "2510f29531d57030855e8dbfc65728b988654293"
       ],
-      "working_sha256": "0038b9cc7d26d378deafcc6bdacd4f1c5ce54a6d1448b61e78873bc106169dae",
-      "commit_sha256": "a4f81df0d367eaad17095da97c533f380a64e8205281f071bc08b34ba71072c5"
+      "pending": [],
+      "working_sha256": "5302680d4cb89c1b85cc55206b80bf22e712c11df63c65c38bed4a71e88c0b19",
+      "commit_sha256": "5302680d4cb89c1b85cc55206b80bf22e712c11df63c65c38bed4a71e88c0b19"
+    },
+    "AGENTS/WALTER/LAST_COMPLETION.md": {
+      "commits": [
+        "7594e869375ca8c40ebf2a9c118a724452873d5e"
+      ],
+      "pending": [],
+      "working_sha256": "2db9b06e5e2a382eb08ba8d36c67704739acc5d19d6148682db33e77613df6b8",
+      "commit_sha256": "2db9b06e5e2a382eb08ba8d36c67704739acc5d19d6148682db33e77613df6b8"
     },
     "AGENTS/WALTER/MEMORY.md": {
-      "commits": [],
-      "pending": [
-        " M"
+      "commits": [
+        "7594e869375ca8c40ebf2a9c118a724452873d5e"
       ],
+      "pending": [],
       "working_sha256": "240a35189b3453d2c1c35c498ff3defb1993ecaf74a128c466a0555bc3e7a86a",
-      "commit_sha256": "884b72acf88316989244398e4be881c31db7ce84b6d95ccd6dc5948d2f3ac0ab"
+      "commit_sha256": "240a35189b3453d2c1c35c498ff3defb1993ecaf74a128c466a0555bc3e7a86a"
     },
     "AGENTS/WALTER/REGISTRY.tsv": {
-      "commits": [],
-      "pending": [
-        " M"
+      "commits": [
+        "7594e869375ca8c40ebf2a9c118a724452873d5e",
+        "383f10281e2c15f76806b99f14750a5dba70c772"
       ],
-      "working_sha256": "d871840986ed634cf8512ad35931c3c48fd5282e7e5d15e10210b2ba9b3a3e08",
-      "commit_sha256": "355b31f4d9b373812aacd956a743a5520b829343b91929c6fd395f12ecbff7bf"
+      "pending": [],
+      "working_sha256": "f66b356d4481af3eefa93dbc25b99bc730d997a1403c86af94a058532406e0d6",
+      "commit_sha256": "f66b356d4481af3eefa93dbc25b99bc730d997a1403c86af94a058532406e0d6"
     },
     "AGENTS/WALTER/SESSION_LOG.md": {
-      "commits": [],
-      "pending": [
-        " M"
+      "commits": [
+        "7594e869375ca8c40ebf2a9c118a724452873d5e"
       ],
+      "pending": [],
       "working_sha256": "758535c410bb7c626a7f317373212b0bf8f38c24b4bb243a465298b32a369fbc",
-      "commit_sha256": "7f730b54c9ee67e9839a5d57200fd3fa7e42be4a2dc333832e50a31e82e460fe"
+      "commit_sha256": "758535c410bb7c626a7f317373212b0bf8f38c24b4bb243a465298b32a369fbc"
     },
     "AGENTS/WALTER/STATUS.md": {
-      "commits": [],
-      "pending": [
-        " M"
+      "commits": [
+        "7594e869375ca8c40ebf2a9c118a724452873d5e"
       ],
+      "pending": [],
       "working_sha256": "a863da5719641064bbc8e6d172575e99c8bb5386a40ee50318802ef6354d81a3",
-      "commit_sha256": "c080da284089c775e2090c604294b7a19238a93d967645683f60637dd871ab41"
+      "commit_sha256": "a863da5719641064bbc8e6d172575e99c8bb5386a40ee50318802ef6354d81a3"
     },
     "AGENTS/WALTER/inbox/2026-12-20_from-FALCON_card-006-answers.md": {
       "commits": [
-        "ccdbbe3b23939a6abbd3ac0eded2ccefa05f1b8e"
+        "ccdbbe3b23939a6abbd3ac0eded2ccefa05f1b8e",
+        "7594e869375ca8c40ebf2a9c118a724452873d5e"
       ],
-      "pending": [
-        " D"
-      ],
+      "pending": [],
       "working_sha256": null,
-      "commit_sha256": "1c257f2e439557a83dcd4aa39949ba4f42a755aec4f3e4d986fd8574d0e1efab"
+      "commit_sha256": null
     },
     "AGENTS/WALTER/inbox/processed/.consumed.tsv": {
-      "commits": [],
-      "pending": [
-        " M"
+      "commits": [
+        "7594e869375ca8c40ebf2a9c118a724452873d5e"
       ],
+      "pending": [],
       "working_sha256": "2294b6413851253f7066b39005997e5ddd6cccf33dffc45001baf58a1a7f8d7c",
-      "commit_sha256": "5c129ecab868b072066301d9e6748cc0b80db4816a49f2dbd595655f0356f54a"
+      "commit_sha256": "2294b6413851253f7066b39005997e5ddd6cccf33dffc45001baf58a1a7f8d7c"
     },
     "AGENTS/WALTER/inbox/processed/2026-12-20_from-FALCON_card-006-answers.md": {
-      "commits": [],
-      "pending": [
-        "R "
+      "commits": [
+        "7594e869375ca8c40ebf2a9c118a724452873d5e"
       ],
+      "pending": [],
       "working_sha256": "1c257f2e439557a83dcd4aa39949ba4f42a755aec4f3e4d986fd8574d0e1efab",
-      "commit_sha256": null
+      "commit_sha256": "1c257f2e439557a83dcd4aa39949ba4f42a755aec4f3e4d986fd8574d0e1efab"
     },
     "AGENTS/WALTER/registry/BATCH_MANIFEST.tsv": {
       "commits": [
-        "9b71cecc17b360179ea31171d352600bee9b463d"
+        "9b71cecc17b360179ea31171d352600bee9b463d",
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751",
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
       ],
       "pending": [],
-      "working_sha256": "7dae02c547e4d902109b1c209c85fcba2995d55c6512b164222455043a2413ef",
-      "commit_sha256": "7dae02c547e4d902109b1c209c85fcba2995d55c6512b164222455043a2413ef"
+      "working_sha256": "51d94acfb991009a4266668bd2da8037ac6dbddb46c9ae66a8b6e6156e748b21",
+      "commit_sha256": "51d94acfb991009a4266668bd2da8037ac6dbddb46c9ae66a8b6e6156e748b21"
+    },
+    "AGENTS/WALTER/registry/CORRECTIONS.tsv": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "e028bac2e5566b2a9be24a6769013dfced802a9b12941d884ca76d9b546a7e47",
+      "commit_sha256": "e028bac2e5566b2a9be24a6769013dfced802a9b12941d884ca76d9b546a7e47"
     },
     "AGENTS/WALTER/registry/DOORBELL_LOG.tsv": {
       "commits": [
@@ -1133,15 +2032,23 @@
       "working_sha256": "e06b74d909c1fbca4e9a1aa79f5a73539b929902b77c353e68b3e939c1ab06d3",
       "commit_sha256": "e06b74d909c1fbca4e9a1aa79f5a73539b929902b77c353e68b3e939c1ab06d3"
     },
+    "AGENTS/WALTER/registry/boot_basis_hashes.json": {
+      "commits": [
+        "c665d0960e52a57693bf8189ec00b06a54a87574",
+        "2510f29531d57030855e8dbfc65728b988654293"
+      ],
+      "pending": [],
+      "working_sha256": "6278df9c45cccfd702c1b8142f1cbb8d8618c28831cad366ec895b5f2ec8e947",
+      "commit_sha256": "6278df9c45cccfd702c1b8142f1cbb8d8618c28831cad366ec895b5f2ec8e947"
+    },
     "AGENTS/WALTER/registry/flood_alerts_seen.json": {
       "commits": [
-        "9b71cecc17b360179ea31171d352600bee9b463d"
+        "9b71cecc17b360179ea31171d352600bee9b463d",
+        "7594e869375ca8c40ebf2a9c118a724452873d5e"
       ],
-      "pending": [
-        " M"
-      ],
+      "pending": [],
       "working_sha256": "6653dd1f146a133791afafd920a30a81a00a6d40aa765a31c5bd2edc649f0ae0",
-      "commit_sha256": "dde7ac5d4772063ae61e24f7fd9e541a38450bd69ac0ec9897ca41dfa75e8bc2"
+      "commit_sha256": "6653dd1f146a133791afafd920a30a81a00a6d40aa765a31c5bd2edc649f0ae0"
     },
     "AGENTS/WALTER/registry/gpu_finance_review.json": {
       "commits": [
@@ -1160,30 +2067,40 @@
       "commit_sha256": "94ea0d7981ac4f600b540ebbf3bd411c6ac18e8468fc9cbacb0938b9df14addb"
     },
     "AGENTS/WALTER/registry/x_bookmarks_pending.json": {
-      "commits": [],
-      "pending": [
-        " M"
+      "commits": [
+        "7594e869375ca8c40ebf2a9c118a724452873d5e",
+        "7845abe7ec60b7ddf43a291278732974817bc58a"
       ],
-      "working_sha256": "fa48b0cc8eccd35965ead41bd613dcd05e5efc5aac80cf00c382184aed08bb0c",
-      "commit_sha256": "d20e7787bd65652417f8a58ff4937b2b660b52b3761d03d00192d781305ab2a1"
+      "pending": [],
+      "working_sha256": "8c7721d9527be8f9495070d4e8b8aa9d22207b015918ea9e85112a5f966702ce",
+      "commit_sha256": "8c7721d9527be8f9495070d4e8b8aa9d22207b015918ea9e85112a5f966702ce"
     },
     "AGENTS/WALTER/registry/x_bookmarks_receipt.json": {
-      "commits": [],
-      "pending": [
-        " M"
+      "commits": [
+        "7594e869375ca8c40ebf2a9c118a724452873d5e",
+        "7845abe7ec60b7ddf43a291278732974817bc58a"
       ],
-      "working_sha256": "05795445a1bc86b7411fe2f9cc43973a293d451a2fc5c8df36de88071b98d3fb",
-      "commit_sha256": "b2244a9e752b6276f9793be36ae5ccd3e2077ec8d8573f4f517f08f8b63026c1"
+      "pending": [],
+      "working_sha256": "1bbe27d7152a5835fbbba759fd2aae02f3221103f51a949c33e27966be15029a",
+      "commit_sha256": "1bbe27d7152a5835fbbba759fd2aae02f3221103f51a949c33e27966be15029a"
+    },
+    "AGENTS/WALTER/research/2026-12-04_walter-c7/GMAIL-FEED-PLAN.md": {
+      "commits": [
+        "c665d0960e52a57693bf8189ec00b06a54a87574",
+        "2510f29531d57030855e8dbfc65728b988654293"
+      ],
+      "pending": [],
+      "working_sha256": "e39393d68484b15e380ab586d0bb8209eeb36a1b1a74d24715bd0a9a21741be3",
+      "commit_sha256": "e39393d68484b15e380ab586d0bb8209eeb36a1b1a74d24715bd0a9a21741be3"
     },
     "AGENTS/WALTER/research/2026-12-20_walter-boot/BOOT-RECEIPT.md": {
       "commits": [
-        "df6f1a821b7a3e5a4fbf0dd0249c6f190ee914bd"
+        "df6f1a821b7a3e5a4fbf0dd0249c6f190ee914bd",
+        "7594e869375ca8c40ebf2a9c118a724452873d5e"
       ],
-      "pending": [
-        " M"
-      ],
+      "pending": [],
       "working_sha256": "7f0e4c7ad44aab5026fd52a70cec0837b182681e74502dd51c5b30df01b30e33",
-      "commit_sha256": "fa7af2cdb31bb36a68f61dd7abb612c05179b1d5cd53571d7e6684e2d2004fb0"
+      "commit_sha256": "7f0e4c7ad44aab5026fd52a70cec0837b182681e74502dd51c5b30df01b30e33"
     },
     "AGENTS/WALTER/research/2026-12-20_walter-boot/CALENDAR-RECONCILIATION.tsv": {
       "commits": [
@@ -1202,12 +2119,12 @@
       "commit_sha256": "33f3d90e5d5940cdf528e29a6f708a00cfaba388260272c9b9d746ccdd05f7b9"
     },
     "AGENTS/WALTER/research/2026-12-20_walter-boot/LC-ROTATED.md": {
-      "commits": [],
-      "pending": [
-        "??"
+      "commits": [
+        "7594e869375ca8c40ebf2a9c118a724452873d5e"
       ],
+      "pending": [],
       "working_sha256": "a4f81df0d367eaad17095da97c533f380a64e8205281f071bc08b34ba71072c5",
-      "commit_sha256": null
+      "commit_sha256": "a4f81df0d367eaad17095da97c533f380a64e8205281f071bc08b34ba71072c5"
     },
     "AGENTS/WALTER/research/2026-12-20_walter-boot/cards.json": {
       "commits": [
@@ -1216,6 +2133,14 @@
       "pending": [],
       "working_sha256": "501c30ea9f502283c19cc74b78ef544cbf18a9123a0cf54c489d7db7b3af4cb6",
       "commit_sha256": "501c30ea9f502283c19cc74b78ef544cbf18a9123a0cf54c489d7db7b3af4cb6"
+    },
+    "AGENTS/WALTER/research/2026-12-20_walter-boot/closeout/checks.json": {
+      "commits": [
+        "7594e869375ca8c40ebf2a9c118a724452873d5e"
+      ],
+      "pending": [],
+      "working_sha256": "8e486315a4c79d543cf2689b2db265958e4674e55b7febd47eff0bd14d98bdc2",
+      "commit_sha256": "8e486315a4c79d543cf2689b2db265958e4674e55b7febd47eff0bd14d98bdc2"
     },
     "AGENTS/WALTER/research/2026-12-20_walter-boot/dispatch.out": {
       "commits": [
@@ -1241,31 +2166,103 @@
       "working_sha256": "d66ffe2a80eff71cb2ed39a2cfbc442d4f17ba0d16b82518dc113a6d458869b3",
       "commit_sha256": "d66ffe2a80eff71cb2ed39a2cfbc442d4f17ba0d16b82518dc113a6d458869b3"
     },
+    "AGENTS/WALTER/research/2026-12-20_walter-laptop-midday/BOOT-RECEIPT.md": {
+      "commits": [
+        "383f10281e2c15f76806b99f14750a5dba70c772",
+        "7845abe7ec60b7ddf43a291278732974817bc58a",
+        "0ec6f83b1132f1f611a4797941b3eaeab97c25fc",
+        "85e479f61f91b10240999257c0c53136d0108a44",
+        "23065926a3b1b33ef66c5a2e93cdaa47f9a38344",
+        "b8f89a8d279a6dfe215ac693d8687881c7669836"
+      ],
+      "pending": [],
+      "working_sha256": "a74891b8ec7741b1f177a95a2a0f51d9d98696ce4d694591fdb83401cd0aae89",
+      "commit_sha256": "a74891b8ec7741b1f177a95a2a0f51d9d98696ce4d694591fdb83401cd0aae89"
+    },
+    "AGENTS/WALTER/research/2026-12-20_walter-laptop-midday/CALENDAR-RECONCILIATION.tsv": {
+      "commits": [
+        "383f10281e2c15f76806b99f14750a5dba70c772"
+      ],
+      "pending": [],
+      "working_sha256": "b7ca9ada2e3b66e3233cbe1b33e3fb9f79b3fd9eaa0f4224d08aaef2ccce3d8c",
+      "commit_sha256": "b7ca9ada2e3b66e3233cbe1b33e3fb9f79b3fd9eaa0f4224d08aaef2ccce3d8c"
+    },
+    "AGENTS/WALTER/research/2026-12-20_walter-laptop-midday/DISPATCHED.json": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "edd57102fde886fde4e97a79ddce47377d207f107614287f9736865a0be175f2",
+      "commit_sha256": "edd57102fde886fde4e97a79ddce47377d207f107614287f9736865a0be175f2"
+    },
+    "AGENTS/WALTER/research/2026-12-20_walter-laptop-midday/DISPATCHED2.json": {
+      "commits": [
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+      ],
+      "pending": [],
+      "working_sha256": "5c7f792613da43da3170af3f6eb2557dd90eba54398f0f8c6f64c41fc68a0161",
+      "commit_sha256": "5c7f792613da43da3170af3f6eb2557dd90eba54398f0f8c6f64c41fc68a0161"
+    },
+    "AGENTS/WALTER/research/2026-12-20_walter-laptop-midday/cards.json": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "ff32e6fead8d7611858ac37558317f72504c605770f530228f3083f5df993b8c",
+      "commit_sha256": "ff32e6fead8d7611858ac37558317f72504c605770f530228f3083f5df993b8c"
+    },
+    "AGENTS/WALTER/research/2026-12-20_walter-laptop-midday/cards2.json": {
+      "commits": [
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+      ],
+      "pending": [],
+      "working_sha256": "d9a47de1baf16f4376ddb92937115ed7e8765072f5c9851f8886d3031ffee7fa",
+      "commit_sha256": "d9a47de1baf16f4376ddb92937115ed7e8765072f5c9851f8886d3031ffee7fa"
+    },
     "AGENTS/WALTER/routed/delivery_log.tsv": {
       "commits": [
-        "9b71cecc17b360179ea31171d352600bee9b463d"
+        "9b71cecc17b360179ea31171d352600bee9b463d",
+        "7594e869375ca8c40ebf2a9c118a724452873d5e",
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751",
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
       ],
-      "pending": [
-        " M"
-      ],
-      "working_sha256": "f22ee53782098c304da122ab517a4e4b9c2a6618f4fb47776e75141717841077",
-      "commit_sha256": "12507465ce0f08429c946fa12a27cbba394b0d02c467cbc960f023e6b6718d16"
+      "pending": [],
+      "working_sha256": "eb7ef51d9b9d1a5f43da87a870bb315cff99ad35641d0c6890b58efcd35e77b7",
+      "commit_sha256": "eb7ef51d9b9d1a5f43da87a870bb315cff99ad35641d0c6890b58efcd35e77b7"
     },
     "AGENTS/WALTER/routed/route_log.tsv": {
       "commits": [
-        "9b71cecc17b360179ea31171d352600bee9b463d"
+        "9b71cecc17b360179ea31171d352600bee9b463d",
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751",
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
       ],
       "pending": [],
-      "working_sha256": "6e19bac3f06051623285104655fe8bf768746f5e9b30514a6ffdb1b9db478838",
-      "commit_sha256": "6e19bac3f06051623285104655fe8bf768746f5e9b30514a6ffdb1b9db478838"
+      "working_sha256": "459ddf10bbb629aaaddd38aa313c99892925553e4d7e3d962e6d6419d3d38553",
+      "commit_sha256": "459ddf10bbb629aaaddd38aa313c99892925553e4d7e3d962e6d6419d3d38553"
     },
     "AGENTS/WALTER/tools/x_authorize_short.py": {
-      "commits": [],
-      "pending": [
-        "??"
+      "commits": [
+        "7594e869375ca8c40ebf2a9c118a724452873d5e"
       ],
+      "pending": [],
       "working_sha256": "5d26a405afe954e06525b38324a8ac877687199c163dab37598ccb89a6d7e3c2",
-      "commit_sha256": null
+      "commit_sha256": "5d26a405afe954e06525b38324a8ac877687199c163dab37598ccb89a6d7e3c2"
+    },
+    "AGENTS/WATT/inbox/WALTER/SIG-W-20261220-011.md": {
+      "commits": [
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+      ],
+      "pending": [],
+      "working_sha256": "6b8a5e13101376d430e2d5cf9d047ebf6a0f85cfb620be3b445f2bad8eb307d6",
+      "commit_sha256": "6b8a5e13101376d430e2d5cf9d047ebf6a0f85cfb620be3b445f2bad8eb307d6"
+    },
+    "AGENTS/WATT/inbox/WALTER/SIG-W-20261220-012.md": {
+      "commits": [
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+      ],
+      "pending": [],
+      "working_sha256": "5d7dafe72b48851d4ae9babe2df043c6ca4d5ddfed4cbd8b1441578fbc4912da",
+      "commit_sha256": "5d7dafe72b48851d4ae9babe2df043c6ca4d5ddfed4cbd8b1441578fbc4912da"
     },
     "AGENTS/ZHAO/inbox/WALTER/SIG-W-20261220-008.md": {
       "commits": [
@@ -1277,11 +2274,21 @@
     },
     "BOARD/INDEX.md": {
       "commits": [
-        "9b71cecc17b360179ea31171d352600bee9b463d"
+        "9b71cecc17b360179ea31171d352600bee9b463d",
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751",
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
       ],
       "pending": [],
-      "working_sha256": "96cbfc973a610beb8a7c09e14bee9f0150a4033bfdc949bb78c9a6f5b4d4fbd9",
-      "commit_sha256": "96cbfc973a610beb8a7c09e14bee9f0150a4033bfdc949bb78c9a6f5b4d4fbd9"
+      "working_sha256": "ce0cb853d4a6b7db4d9f1b3050b459fe0effc28ae884c0c067817f43eb7bcdb1",
+      "commit_sha256": "ce0cb853d4a6b7db4d9f1b3050b459fe0effc28ae884c0c067817f43eb7bcdb1"
+    },
+    "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md": {
+      "commits": [
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "d3fe1b3ad4521c17f4a3c9609ecd31e875b0748463f807e0fc32ffda258fd2e3",
+      "commit_sha256": "d3fe1b3ad4521c17f4a3c9609ecd31e875b0748463f807e0fc32ffda258fd2e3"
     },
     "BOARD/SIG-W-20261220-006-Houthi-drone-attack-on-Khazeen-LPG-facility-Jeddah-Dec-20-stated-by-coalition-no-damage-given-Houthis-have-not-claimed-crew-account-says-LPG-ship-Meer-Gas-destroyed-and-two-tankers-hit-at-Ras-Isa.md": {
       "commits": [
@@ -1307,23 +2314,234 @@
       "working_sha256": "015ede2fa07224d2a6337a55b7fe6c2fe74ab2dfd9e49cb29738d08335861505",
       "commit_sha256": "015ede2fa07224d2a6337a55b7fe6c2fe74ab2dfd9e49cb29738d08335861505"
     },
-    "PROME/DOCKET.tsv": {
+    "BOARD/SIG-W-20261220-009-CORRECTION-of-20261214-006-row-9-Destiny-USA-mall-bonds-CONFIRMED-wiped-out-KBRA-430M-principal-loss-all-classes-including-senior-cut-to-D-Dec-15-CREED.md": {
       "commits": [
-        "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3"
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
       ],
       "pending": [],
-      "working_sha256": "9519c573228153e01359b84c1f312307bee7afe614fc41496e284b7be022b0e1",
-      "commit_sha256": "9519c573228153e01359b84c1f312307bee7afe614fc41496e284b7be022b0e1"
+      "working_sha256": "d3ce111057a57c8ba4c5f3e1bac01c6ecfb0ebfd1a632a612be3a59fd01c549a",
+      "commit_sha256": "d3ce111057a57c8ba4c5f3e1bac01c6ecfb0ebfd1a632a612be3a59fd01c549a"
     },
-    "PROME/SCRATCH.md": {
+    "BOARD/SIG-W-20261220-010-Small-items-Will-email-newsletters-Dec-14-to-20-year-end-funding-and-Treasury-clearing-date-Dec-31-apartment-loan-coverage-lab-buildings-Denver-Seattle-offices-data-center-bonds-rig-count-612.md": {
       "commits": [
-        "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3"
+        "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+      ],
+      "pending": [],
+      "working_sha256": "6b16f8c07bc10d831bced49d587bd6762039ff042a8dc1a9ee40c01230e5edb9",
+      "commit_sha256": "6b16f8c07bc10d831bced49d587bd6762039ff042a8dc1a9ee40c01230e5edb9"
+    },
+    "BOARD/SIG-W-20261220-011-Small-items-Will-email-Dec-6-to-13-catch-up-OZK-next-to-fail-headline-and-52-week-low-property-prices-down-2nd-quarter-507-local-data-center-bans-Fannie-cuts-Q4-originations-Fed-thresholds.md": {
+      "commits": [
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+      ],
+      "pending": [],
+      "working_sha256": "e30344b0f40736e3bd68812ca005cd5da15ae6b0b3ce8f66bc3e81c38abe554c",
+      "commit_sha256": "e30344b0f40736e3bd68812ca005cd5da15ae6b0b3ce8f66bc3e81c38abe554c"
+    },
+    "BOARD/SIG-W-20261220-012-Small-items-Florida-from-Will-email-Dec-5-to-20-population-growth-slowing-plus-78530-Broward-airline-jobs-minus-50pct-after-Spirit-Brightline-plan-filed-Amendment-3-bills-school-closures-ACA-plus-14pct.md": {
+      "commits": [
+        "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+      ],
+      "pending": [],
+      "working_sha256": "5c09adf1a9a8c8601a46f1a3d2601171e27cb48c74d122db839f51fde53f189c",
+      "commit_sha256": "5c09adf1a9a8c8601a46f1a3d2601171e27cb48c74d122db839f51fde53f189c"
+    },
+    "PROME/.claude/skills/closeout/SKILL.md": {
+      "commits": [
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e"
+      ],
+      "pending": [],
+      "working_sha256": "e142ca8eb3e534188c198d9b18f6d36af6f9be449412aa6beb0074a676751b1d",
+      "commit_sha256": "e142ca8eb3e534188c198d9b18f6d36af6f9be449412aa6beb0074a676751b1d"
+    },
+    "PROME/.claude/skills/spineaudit/SKILL.md": {
+      "commits": [
+        "e819bfbcb5a156721327623c5db95f0b3d2850a3",
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e"
+      ],
+      "pending": [],
+      "working_sha256": "c3928cc3a57024ffdb35ba5aaa607fe383daced77c243a94a1dac0db094d92cf",
+      "commit_sha256": "c3928cc3a57024ffdb35ba5aaa607fe383daced77c243a94a1dac0db094d92cf"
+    },
+    "PROME/ACTIVE_DECISIONS.md": {
+      "commits": [
+        "c9f9c4c4ad3597b73c1c072e6019921a35a47f70",
+        "41440b42a96bb1fb9d7ba799828a6ef72f417ea0",
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e"
+      ],
+      "pending": [],
+      "working_sha256": "439bf319529f7bc2685a742ed7f7a52f7d660735fd69b037eb60962fd696a24c",
+      "commit_sha256": "439bf319529f7bc2685a742ed7f7a52f7d660735fd69b037eb60962fd696a24c"
+    },
+    "PROME/AUTONOMY.md": {
+      "commits": [
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e"
+      ],
+      "pending": [],
+      "working_sha256": "a18a1881cc7b18b370c6cd404423347efb68b418e0272ff3c3a4b0cd920ed91a",
+      "commit_sha256": "a18a1881cc7b18b370c6cd404423347efb68b418e0272ff3c3a4b0cd920ed91a"
+    },
+    "PROME/BOOT.md": {
+      "commits": [
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e"
+      ],
+      "pending": [],
+      "working_sha256": "df4bbbf00c27df4eed44251d2e6ad9d9e6cb0e57cdb49524ef074173d0f21598",
+      "commit_sha256": "df4bbbf00c27df4eed44251d2e6ad9d9e6cb0e57cdb49524ef074173d0f21598"
+    },
+    "PROME/BOOT_MODULES.md": {
+      "commits": [
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e"
+      ],
+      "pending": [],
+      "working_sha256": "72886bf0c52d1d1f483578d8481501e6e43bcefce9fe9c5dce2515caa1a57554",
+      "commit_sha256": "72886bf0c52d1d1f483578d8481501e6e43bcefce9fe9c5dce2515caa1a57554"
+    },
+    "PROME/CLOSEOUT.md": {
+      "commits": [
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e"
+      ],
+      "pending": [],
+      "working_sha256": "3373a45c194722c24738c31e8af21679ca4c3d5d28f71a40002b02b40adca9a0",
+      "commit_sha256": "3373a45c194722c24738c31e8af21679ca4c3d5d28f71a40002b02b40adca9a0"
+    },
+    "PROME/CLOSEOUT_PROCEDURES.md": {
+      "commits": [
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e"
+      ],
+      "pending": [],
+      "working_sha256": "8c7e4270d15cec5d105df3671ce5a9017bb975879fa05acc9ad0ccc89ba38ca7",
+      "commit_sha256": "8c7e4270d15cec5d105df3671ce5a9017bb975879fa05acc9ad0ccc89ba38ca7"
+    },
+    "PROME/COMPLETION_SPEC.md": {
+      "commits": [
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e"
+      ],
+      "pending": [],
+      "working_sha256": "8b3d4dfbefeb10038ba0ead5555cba58a59c7c15cab09e49cbed775a102e14f0",
+      "commit_sha256": "8b3d4dfbefeb10038ba0ead5555cba58a59c7c15cab09e49cbed775a102e14f0"
+    },
+    "PROME/DOCKET.tsv": {
+      "commits": [
+        "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3",
+        "3d413814b72bd9f598c415a55203232e1905e5cd",
+        "c9f9c4c4ad3597b73c1c072e6019921a35a47f70",
+        "41440b42a96bb1fb9d7ba799828a6ef72f417ea0",
+        "056e876ead5ddd66b9d62269c5eb0cfcc360a4b1",
+        "e819bfbcb5a156721327623c5db95f0b3d2850a3",
+        "5ce2e84b19384fa5ce2a5277178d56413fe5cd87",
+        "2426dd788816636e9b88429c25e1f739635e0bdc",
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e",
+        "44152a30570c7916cdb1b3cfdbbe6b2481baf70a",
+        "f9cb6db6da977869ec558dcd30a70b65ab0cf859"
       ],
       "pending": [
         " M"
       ],
-      "working_sha256": "46a389cca87c5b56185ef57c0590874f6c9cbb6b5d8d40a1c4917090ea847296",
-      "commit_sha256": "16b226f7b2ef0cb7136c2e4699ba8de556d8a0c7544842bc7118c354fbdbdbe5"
+      "working_sha256": "c407e4be70a308b9f62fb19fed44393944e7b48cad4988f27c797b29556d7498",
+      "commit_sha256": "61a34897e828968e52aff6aafe40a9661386110324e88ebaefd06493e705686b"
+    },
+    "PROME/GIT_COORDINATION.md": {
+      "commits": [
+        "c9f9c4c4ad3597b73c1c072e6019921a35a47f70",
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e"
+      ],
+      "pending": [],
+      "working_sha256": "70e4949b39eb62e7aa5a93ce8188981ee3e6a83b2d32475ba2fccfdfa9c428ee",
+      "commit_sha256": "70e4949b39eb62e7aa5a93ce8188981ee3e6a83b2d32475ba2fccfdfa9c428ee"
+    },
+    "PROME/MACHINE_LOCAL.md": {
+      "commits": [
+        "c9f9c4c4ad3597b73c1c072e6019921a35a47f70",
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e"
+      ],
+      "pending": [],
+      "working_sha256": "b6d302fd8dc137e9966001befc39e9df7bb23ffd8ade874fbc2017a7817a7db7",
+      "commit_sha256": "b6d302fd8dc137e9966001befc39e9df7bb23ffd8ade874fbc2017a7817a7db7"
+    },
+    "PROME/SCRATCH.md": {
+      "commits": [
+        "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3",
+        "47c1c5659539dcb1b220c504ce7772787f4f4e72",
+        "3d413814b72bd9f598c415a55203232e1905e5cd",
+        "c9f9c4c4ad3597b73c1c072e6019921a35a47f70",
+        "ac59d61602036e1c3c03b7f55cc80bd4fea9a4dd",
+        "41440b42a96bb1fb9d7ba799828a6ef72f417ea0",
+        "056e876ead5ddd66b9d62269c5eb0cfcc360a4b1",
+        "5ce2e84b19384fa5ce2a5277178d56413fe5cd87"
+      ],
+      "pending": [
+        " M"
+      ],
+      "working_sha256": "6f593974b32e97927c1a8628d96b668e4439c33023b7eb2a5a60b3c75138993d",
+      "commit_sha256": "5a14db546f04431502accd4a91e287a08be0a219d2c85b16a63464c399bf0439"
+    },
+    "PROME/STATUS.md": {
+      "commits": [
+        "c9f9c4c4ad3597b73c1c072e6019921a35a47f70",
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e"
+      ],
+      "pending": [],
+      "working_sha256": "b9518ca060a362ce562d0afb692f04fd651a116b31fbbb9d71dd8c5906b718f9",
+      "commit_sha256": "b9518ca060a362ce562d0afb692f04fd651a116b31fbbb9d71dd8c5906b718f9"
+    },
+    "PROME/SYSTEM.md": {
+      "commits": [
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e"
+      ],
+      "pending": [],
+      "working_sha256": "0c95909982f186e487301d71e825de88a037b8a0c8553afff110deea3d0a643b",
+      "commit_sha256": "0c95909982f186e487301d71e825de88a037b8a0c8553afff110deea3d0a643b"
+    },
+    "PROME/WILL_QUEUE.md": {
+      "commits": [
+        "c9f9c4c4ad3597b73c1c072e6019921a35a47f70",
+        "ac59d61602036e1c3c03b7f55cc80bd4fea9a4dd",
+        "41440b42a96bb1fb9d7ba799828a6ef72f417ea0",
+        "056e876ead5ddd66b9d62269c5eb0cfcc360a4b1",
+        "e05eef65bb972678321440112a5fe68acd9a66e5",
+        "5ce2e84b19384fa5ce2a5277178d56413fe5cd87",
+        "2426dd788816636e9b88429c25e1f739635e0bdc",
+        "44152a30570c7916cdb1b3cfdbbe6b2481baf70a"
+      ],
+      "pending": [
+        " M"
+      ],
+      "working_sha256": "2d645cc9e52a80905ef707c5f8846261133b3c20ba9f17c375bd3553c728f8e1",
+      "commit_sha256": "5a42b42d1ad99ee005c721f4c33d7b91d63fbf23fd6d3385ca77a8859ae3f592"
+    },
+    "PROME/archive/SCRATCH_ROTATED_2026-12-20.md": {
+      "commits": [],
+      "pending": [
+        "??"
+      ],
+      "working_sha256": "75107a28bd2d86ebe03ac385b9c57661e495afe941154cc973efd0e6b9406d3b",
+      "commit_sha256": null
+    },
+    "PROME/archive/STATUS_SPINE_AUDIT_PRIORS_2026-12-20.md": {
+      "commits": [
+        "c9f9c4c4ad3597b73c1c072e6019921a35a47f70"
+      ],
+      "pending": [],
+      "working_sha256": "e96078fd0c93642d37db8fa092472e4f9209ac18b6636ef8283d05c91828be32",
+      "commit_sha256": "e96078fd0c93642d37db8fa092472e4f9209ac18b6636ef8283d05c91828be32"
+    },
+    "PROME/decisions/app-acceptance.json": {
+      "commits": [
+        "44152a30570c7916cdb1b3cfdbbe6b2481baf70a"
+      ],
+      "pending": [],
+      "working_sha256": "cbd63fe0fd5e5532ebf3d6a489cf6292dd1bfe925bd67874526686044dd07529",
+      "commit_sha256": "cbd63fe0fd5e5532ebf3d6a489cf6292dd1bfe925bd67874526686044dd07529"
+    },
+    "PROME/inbox/2026-12-20_from-CATO_decisions-reading-installed.md": {
+      "commits": [
+        "6eb14abb2a35e0645149e1400e9084a953ebdc4f",
+        "44152a30570c7916cdb1b3cfdbbe6b2481baf70a"
+      ],
+      "pending": [],
+      "working_sha256": null,
+      "commit_sha256": null
     },
     "PROME/inbox/2026-12-20_from-CYPHER_csg-forte-outage.md": {
       "commits": [
@@ -1342,6 +2560,15 @@
       "working_sha256": null,
       "commit_sha256": null
     },
+    "PROME/inbox/2026-12-20_from-WALTER_wq907-ruled-gmail-trial-restarted.md": {
+      "commits": [
+        "c665d0960e52a57693bf8189ec00b06a54a87574",
+        "41440b42a96bb1fb9d7ba799828a6ef72f417ea0"
+      ],
+      "pending": [],
+      "working_sha256": null,
+      "commit_sha256": null
+    },
     "PROME/inbox/2026-12-20_from-WAL_inbox-drain.md": {
       "commits": [
         "02ad447882a333e6e2ca9fac321c59aa0b94a7c9",
@@ -1351,6 +2578,14 @@
       "pending": [],
       "working_sha256": null,
       "commit_sha256": null
+    },
+    "PROME/inbox/processed/2026-12-20_from-CATO_decisions-reading-installed.md": {
+      "commits": [
+        "44152a30570c7916cdb1b3cfdbbe6b2481baf70a"
+      ],
+      "pending": [],
+      "working_sha256": "62694b639fa948f4aff418f03425490f1257d6c33ddd134b55f41bbbfb6de053",
+      "commit_sha256": "62694b639fa948f4aff418f03425490f1257d6c33ddd134b55f41bbbfb6de053"
     },
     "PROME/inbox/processed/2026-12-20_from-CYPHER_csg-forte-outage.md": {
       "commits": [
@@ -1368,6 +2603,14 @@
       "working_sha256": "4886b625e117fdfb2c727648804cd0051ba30306ed6881787de257ddf16cff2c",
       "commit_sha256": "4886b625e117fdfb2c727648804cd0051ba30306ed6881787de257ddf16cff2c"
     },
+    "PROME/inbox/processed/2026-12-20_from-WALTER_wq907-ruled-gmail-trial-restarted.md": {
+      "commits": [
+        "41440b42a96bb1fb9d7ba799828a6ef72f417ea0"
+      ],
+      "pending": [],
+      "working_sha256": "081edced21b077a5d69c0e48831386a98ebf7cc7020c1a1b60aa63d0d1c2e993",
+      "commit_sha256": "081edced21b077a5d69c0e48831386a98ebf7cc7020c1a1b60aa63d0d1c2e993"
+    },
     "PROME/inbox/processed/2026-12-20_from-WAL_inbox-drain.md": {
       "commits": [
         "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3"
@@ -1376,65 +2619,238 @@
       "working_sha256": "6d9a0e3b65611940d9b766a24ace58c08c9c10723c815d967224a1d12ce34932",
       "commit_sha256": "6d9a0e3b65611940d9b766a24ace58c08c9c10723c815d967224a1d12ce34932"
     },
-    "PROME/registry/SITE_STOPS.md": {
+    "PROME/proposals/wq938-app-options.md": {
       "commits": [
-        "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3"
+        "44152a30570c7916cdb1b3cfdbbe6b2481baf70a"
       ],
       "pending": [],
-      "working_sha256": "efaeb7254c9b72da74b15e4d974579576101267655fa819ab005c3c9548b10ea",
-      "commit_sha256": "efaeb7254c9b72da74b15e4d974579576101267655fa819ab005c3c9548b10ea"
+      "working_sha256": "4a1727cd549804ef9d97f75d9be7848c544c9c69e0a6a1dbe012c5fb4902a119",
+      "commit_sha256": "4a1727cd549804ef9d97f75d9be7848c544c9c69e0a6a1dbe012c5fb4902a119"
     },
-    "PROME/state/CALENDAR.md": {
+    "PROME/proposals/wq949-app-options.md": {
       "commits": [
-        "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3"
+        "056e876ead5ddd66b9d62269c5eb0cfcc360a4b1",
+        "e05eef65bb972678321440112a5fe68acd9a66e5"
+      ],
+      "pending": [],
+      "working_sha256": "b8783467ba3a159d73abfddbfa28b6a77045902314647fde4bd33ab97cb8f9f6",
+      "commit_sha256": "b8783467ba3a159d73abfddbfa28b6a77045902314647fde4bd33ab97cb8f9f6"
+    },
+    "PROME/registry/SITE_STOPS.md": {
+      "commits": [
+        "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3",
+        "d1a31ae8ee2227d02168b89732f756b4faf31bcd"
+      ],
+      "pending": [],
+      "working_sha256": "591bf537c857f224afbd1610a94889e26fc9e73fe268ac51c4ece365843e250c",
+      "commit_sha256": "591bf537c857f224afbd1610a94889e26fc9e73fe268ac51c4ece365843e250c"
+    },
+    "PROME/registry/WQ_LEDGER.crc": {
+      "commits": [
+        "8e2d5b8020b26ad028cdd2bab77840a5db87e802",
+        "ac59d61602036e1c3c03b7f55cc80bd4fea9a4dd",
+        "41440b42a96bb1fb9d7ba799828a6ef72f417ea0",
+        "056e876ead5ddd66b9d62269c5eb0cfcc360a4b1",
+        "e05eef65bb972678321440112a5fe68acd9a66e5",
+        "5ce2e84b19384fa5ce2a5277178d56413fe5cd87",
+        "2426dd788816636e9b88429c25e1f739635e0bdc",
+        "44152a30570c7916cdb1b3cfdbbe6b2481baf70a"
       ],
       "pending": [
         " M"
       ],
-      "working_sha256": "2f27edfdb2960911643041b91f195a3928ba0e9e5b439e74c635a0a7e65b00d1",
-      "commit_sha256": "070f14d404b645373cf91851fa5448739e72ce491331627a7eeeccf1a8c68bee"
+      "working_sha256": "116ef358b04704d6c8381d955ca0749512ee3cd68cd37a3072c466d35fd50d3e",
+      "commit_sha256": "83344a6a7782f8756106198ff91909f35522bbdf7feae7ded819fd6d86b9f5e6"
+    },
+    "PROME/registry/WQ_LEDGER.tsv": {
+      "commits": [
+        "c9f9c4c4ad3597b73c1c072e6019921a35a47f70",
+        "ac59d61602036e1c3c03b7f55cc80bd4fea9a4dd",
+        "41440b42a96bb1fb9d7ba799828a6ef72f417ea0",
+        "056e876ead5ddd66b9d62269c5eb0cfcc360a4b1",
+        "e05eef65bb972678321440112a5fe68acd9a66e5",
+        "5ce2e84b19384fa5ce2a5277178d56413fe5cd87",
+        "2426dd788816636e9b88429c25e1f739635e0bdc",
+        "44152a30570c7916cdb1b3cfdbbe6b2481baf70a"
+      ],
+      "pending": [
+        " M"
+      ],
+      "working_sha256": "ea843c2e0545fd79ba20e81d1143d8e958a29159f70dbe74735a91fcc4770ad8",
+      "commit_sha256": "c175d655a13225194195259f627f3bb6a2dd09a9d43c4288f48746485399c125"
+    },
+    "PROME/reports/2026-12-20_decisions-reading-upgrade-independent-review.md": {
+      "commits": [
+        "5a2f44d39915c9930afa9da0025fb1cc8673c209"
+      ],
+      "pending": [],
+      "working_sha256": "b0b6297c31becb287e8006aee9d20f611005dca1a1d59ccdf428089c427e3ed7",
+      "commit_sha256": "b0b6297c31becb287e8006aee9d20f611005dca1a1d59ccdf428089c427e3ed7"
+    },
+    "PROME/reports/2026-12-20_spine-audit-23-followup/ASSIGNMENT.md": {
+      "commits": [
+        "41440b42a96bb1fb9d7ba799828a6ef72f417ea0"
+      ],
+      "pending": [],
+      "working_sha256": "38342067686e525cd404d5ca36e06d2cad602fe2dcc3edaec711fce2d07271a9",
+      "commit_sha256": "38342067686e525cd404d5ca36e06d2cad602fe2dcc3edaec711fce2d07271a9"
+    },
+    "PROME/reports/2026-12-20_spine-audit-23-followup/B3_PLAN.md": {
+      "commits": [
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e"
+      ],
+      "pending": [],
+      "working_sha256": "4dbae554f2abc68ff97376a3a6944ec6fbc52b20802b78b07079b98e67be8e10",
+      "commit_sha256": "4dbae554f2abc68ff97376a3a6944ec6fbc52b20802b78b07079b98e67be8e10"
+    },
+    "PROME/reports/2026-12-20_spine-audit-23-followup/GROUP_C.md": {
+      "commits": [
+        "056e876ead5ddd66b9d62269c5eb0cfcc360a4b1"
+      ],
+      "pending": [
+        " M"
+      ],
+      "working_sha256": "736e1949b609785e44634aa55f56fa7ccb810577b0600d7204861b2d212a2b5c",
+      "commit_sha256": "0a7cdfc117dd85d20a748d3ddbe573527195d5009a817f30b2282cc3c8c30ccd"
+    },
+    "PROME/reports/2026-12-20_spine-audit-23.md": {
+      "commits": [
+        "c9f9c4c4ad3597b73c1c072e6019921a35a47f70"
+      ],
+      "pending": [],
+      "working_sha256": "1fea0f650e0e74e9517b4d102bd8a574a14bd752b1cd8c5558c531f6ab70fb32",
+      "commit_sha256": "1fea0f650e0e74e9517b4d102bd8a574a14bd752b1cd8c5558c531f6ab70fb32"
+    },
+    "PROME/reports/SPINE_ACCEPTED_RESIDUE.md": {
+      "commits": [
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e"
+      ],
+      "pending": [],
+      "working_sha256": "9fd3fd7257751fc31a884883e3b81b1f0fe856d1cbc49e305dc022a42add7202",
+      "commit_sha256": "9fd3fd7257751fc31a884883e3b81b1f0fe856d1cbc49e305dc022a42add7202"
+    },
+    "PROME/state/CALENDAR.md": {
+      "commits": [
+        "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3",
+        "47c1c5659539dcb1b220c504ce7772787f4f4e72",
+        "ada8349575c1151c873a3379216ce1739ebb7bec",
+        "c9f9c4c4ad3597b73c1c072e6019921a35a47f70",
+        "41440b42a96bb1fb9d7ba799828a6ef72f417ea0",
+        "056e876ead5ddd66b9d62269c5eb0cfcc360a4b1",
+        "e819bfbcb5a156721327623c5db95f0b3d2850a3",
+        "5ce2e84b19384fa5ce2a5277178d56413fe5cd87",
+        "2426dd788816636e9b88429c25e1f739635e0bdc",
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e"
+      ],
+      "pending": [
+        " M"
+      ],
+      "working_sha256": "58fe127e9f2a16cb3b1c4e371363ca36359d6c45a59511e667d49d04652b56de",
+      "commit_sha256": "d706b112316d487968c6e21c8117162b818a8f6fd3de9c2354b3b282849799bd"
     },
     "PROME/state/ORCH_INFLIGHT.md": {
       "commits": [
         "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3",
-        "dc9afe9cfcd1182289317a4dad187803cab03849"
+        "dc9afe9cfcd1182289317a4dad187803cab03849",
+        "c9f9c4c4ad3597b73c1c072e6019921a35a47f70",
+        "e819bfbcb5a156721327623c5db95f0b3d2850a3",
+        "2426dd788816636e9b88429c25e1f739635e0bdc",
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e",
+        "5a2f44d39915c9930afa9da0025fb1cc8673c209"
       ],
-      "pending": [],
-      "working_sha256": "a335b83ea9873030464b1802b6760010e8985ac71a2e24207eb46534d5cca4d1",
-      "commit_sha256": "a335b83ea9873030464b1802b6760010e8985ac71a2e24207eb46534d5cca4d1"
+      "pending": [
+        " M"
+      ],
+      "working_sha256": "780b31347a1baf8bc3902d0905cbc653f845c2cf11841861ce9fee0fb820e192",
+      "commit_sha256": "12db9d406a22438ce6b52f17e124c8b44e36ccb3aa272432e6f69d7ef5c7243d"
     },
     "PROME/state/ORCH_LOG.tsv": {
       "commits": [
         "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3",
-        "dc9afe9cfcd1182289317a4dad187803cab03849"
+        "dc9afe9cfcd1182289317a4dad187803cab03849",
+        "c9f9c4c4ad3597b73c1c072e6019921a35a47f70",
+        "e819bfbcb5a156721327623c5db95f0b3d2850a3",
+        "2426dd788816636e9b88429c25e1f739635e0bdc",
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e",
+        "5a2f44d39915c9930afa9da0025fb1cc8673c209"
       ],
-      "pending": [],
-      "working_sha256": "9f4d683e424dcaabbb20010e7b1065430997fcf1cc042fb4c0820b17a66bf0b6",
-      "commit_sha256": "9f4d683e424dcaabbb20010e7b1065430997fcf1cc042fb4c0820b17a66bf0b6"
+      "pending": [
+        " M"
+      ],
+      "working_sha256": "31568a2763d3f40349c89bd697d29400ab9625ccbdd51490af9d1666c2482b07",
+      "commit_sha256": "207ec5f61dc19d63653885bcbf8255f90ab555c637dec49adaca1fffe14f0f0a"
     },
     "PROME/state/board_consumed.tsv": {
       "commits": [
-        "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3"
+        "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3",
+        "3d413814b72bd9f598c415a55203232e1905e5cd"
       ],
       "pending": [],
-      "working_sha256": "eb082a944ae076bd80f7c0956d5fd7d506009716d22c4f70a39c60379cfed74d",
-      "commit_sha256": "eb082a944ae076bd80f7c0956d5fd7d506009716d22c4f70a39c60379cfed74d"
+      "working_sha256": "47b8991c72167fe983440bee0219e50aa353061a3d989e103082d38d2f0f6fea",
+      "commit_sha256": "47b8991c72167fe983440bee0219e50aa353061a3d989e103082d38d2f0f6fea"
     },
     "PROME/state/board_cursor.txt": {
       "commits": [
-        "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3"
+        "17095a21a92b7ca9a4a92b9e5a953e8d364c01f3",
+        "3d413814b72bd9f598c415a55203232e1905e5cd"
       ],
       "pending": [],
-      "working_sha256": "49c33ddf2c3d50e10a09ab6605594da14ad16bd787817708e4bed72fb91a96fa",
-      "commit_sha256": "49c33ddf2c3d50e10a09ab6605594da14ad16bd787817708e4bed72fb91a96fa"
+      "working_sha256": "add2e412fd1a7106248f488b97395674b6eebf571e23cae3eb0db5c2b95f9819",
+      "commit_sha256": "add2e412fd1a7106248f488b97395674b6eebf571e23cae3eb0db5c2b95f9819"
+    },
+    "PROME/tools/spine_audit.workflow.js": {
+      "commits": [
+        "e819bfbcb5a156721327623c5db95f0b3d2850a3",
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e"
+      ],
+      "pending": [],
+      "working_sha256": "607a1ca58e3a16287b4af86d678629bd6598c0fda5fd1bf353b308b0519d9a5c",
+      "commit_sha256": "607a1ca58e3a16287b4af86d678629bd6598c0fda5fd1bf353b308b0519d9a5c"
+    },
+    "PROME/tools/spine_sample.py": {
+      "commits": [
+        "e819bfbcb5a156721327623c5db95f0b3d2850a3",
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e"
+      ],
+      "pending": [],
+      "working_sha256": "7a81a1f8ca9c31c8cf9d7553764841b0b3265da03e59ae49398231d80f9b4384",
+      "commit_sha256": "7a81a1f8ca9c31c8cf9d7553764841b0b3265da03e59ae49398231d80f9b4384"
+    },
+    "PROME/tools/tests/ACCEPTANCE_spine_sample_2026-12-20.md": {
+      "commits": [
+        "e819bfbcb5a156721327623c5db95f0b3d2850a3",
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e"
+      ],
+      "pending": [],
+      "working_sha256": "d6627e650caf7f555b19de2eb45676fcf91a090c47a7eb82b5584549db95b420",
+      "commit_sha256": "d6627e650caf7f555b19de2eb45676fcf91a090c47a7eb82b5584549db95b420"
+    },
+    "PROME/tools/tests/spine_workflow_harness.mjs": {
+      "commits": [
+        "e819bfbcb5a156721327623c5db95f0b3d2850a3"
+      ],
+      "pending": [],
+      "working_sha256": "6780179fa0027732c5f24f0e29968c0bd16703f297f11715512518398ea96586",
+      "commit_sha256": "6780179fa0027732c5f24f0e29968c0bd16703f297f11715512518398ea96586"
+    },
+    "PROME/tools/tests/test_spine_sample.py": {
+      "commits": [
+        "e819bfbcb5a156721327623c5db95f0b3d2850a3",
+        "dfefcc1ef86506a5af51412bee20e198cfe1686e"
+      ],
+      "pending": [],
+      "working_sha256": "24e8cb0ad62c336ebd36bc1cbd0d2fda1d2c58c5c95e57f8f0796bc91133adf5",
+      "commit_sha256": "24e8cb0ad62c336ebd36bc1cbd0d2fda1d2c58c5c95e57f8f0796bc91133adf5"
     },
     "memory/2026-12-20.md": {
-      "commits": [],
-      "pending": [
-        "??"
+      "commits": [
+        "47c1c5659539dcb1b220c504ce7772787f4f4e72"
       ],
-      "working_sha256": "53559be0eff54dfa734054fc28229ff16094be9b32a9dfcd9e2cf8a7efdf5d81",
-      "commit_sha256": null
+      "pending": [
+        " M"
+      ],
+      "working_sha256": "e553f37ccf0f6e58cb035fbc80d5693b442e5626a644ef82836fa6c15c70791c",
+      "commit_sha256": "53559be0eff54dfa734054fc28229ff16094be9b32a9dfcd9e2cf8a7efdf5d81"
     },
     "reviews/NEON_BOOT.md": {
       "commits": [
@@ -1449,6 +2865,12 @@
     "AGENTS/AEOLUS/inbox/WALTER/SIG-W-20261220-008.md": [
       "9b71cecc17b360179ea31171d352600bee9b463d"
     ],
+    "AGENTS/AEOLUS/inbox/WALTER/SIG-W-20261220-012.md": [
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+    ],
+    "AGENTS/BOND/inbox/WALTER/SIG-W-20261220-010.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
     "AGENTS/BRENT/inbox/2026-12-20_from-FALCON_yanbu-no-halt-found.md": [
       "0ca51dd777efc8ae5426b4ccef8eb94f8e8643f3"
     ],
@@ -1458,14 +2880,98 @@
     "AGENTS/BRENT/inbox/WALTER/SIG-W-20261220-008.md": [
       "9b71cecc17b360179ea31171d352600bee9b463d"
     ],
+    "AGENTS/BRENT/inbox/WALTER/SIG-W-20261220-010.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/BROCK/inbox/WALTER/SIG-W-20261220-009.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/BROCK/inbox/WALTER/SIG-W-20261220-010.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/BROCK/inbox/WALTER/SIG-W-20261220-011.md": [
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+    ],
+    "AGENTS/CATO/CONTINUITY.md": [
+      "9be0b24fcca736a112204d55c2a0f55c4bb901a1",
+      "b24f2ad87dcb6d71ac9c8b5bb5ce9a098e18a117",
+      "6eb14abb2a35e0645149e1400e9084a953ebdc4f"
+    ],
+    "AGENTS/CATO/TASK_INDEX.md": [
+      "9be0b24fcca736a112204d55c2a0f55c4bb901a1"
+    ],
+    "AGENTS/CATO/prototypes/decisions/mvp/app.py": [
+      "6890ce8a3a6bec67c285b5b9fb7bf69b2fd71116"
+    ],
+    "AGENTS/CATO/prototypes/decisions/mvp/desk.html": [
+      "6890ce8a3a6bec67c285b5b9fb7bf69b2fd71116"
+    ],
+    "AGENTS/CATO/prototypes/decisions/mvp/test_reading.py": [
+      "6890ce8a3a6bec67c285b5b9fb7bf69b2fd71116"
+    ],
+    "AGENTS/CATO/prototypes/decisions/mvp/test_reading_browser.py": [
+      "6890ce8a3a6bec67c285b5b9fb7bf69b2fd71116"
+    ],
+    "AGENTS/CATO/prototypes/decisions/releases/2026-12-20-reading/README.md": [
+      "b24f2ad87dcb6d71ac9c8b5bb5ce9a098e18a117"
+    ],
+    "AGENTS/CATO/prototypes/decisions/releases/2026-12-20-reading/build-hashes.json": [
+      "b24f2ad87dcb6d71ac9c8b5bb5ce9a098e18a117"
+    ],
+    "AGENTS/CATO/prototypes/decisions/releases/2026-12-20-reading/candidate.patch": [
+      "b24f2ad87dcb6d71ac9c8b5bb5ce9a098e18a117"
+    ],
+    "AGENTS/CATO/prototypes/decisions/releases/2026-12-20-reading/historical-card.png": [
+      "b24f2ad87dcb6d71ac9c8b5bb5ce9a098e18a117"
+    ],
+    "AGENTS/CATO/prototypes/decisions/releases/2026-12-20-reading/manifest.json": [
+      "b24f2ad87dcb6d71ac9c8b5bb5ce9a098e18a117"
+    ],
+    "AGENTS/CATO/prototypes/decisions/releases/2026-12-20-reading/overview.png": [
+      "b24f2ad87dcb6d71ac9c8b5bb5ce9a098e18a117"
+    ],
+    "AGENTS/CATO/runs/2026-10-30_1059_wq-decision-workflow.md": [
+      "6ca8b10692f0466c5f99f4be8ad161a87b5d28c5",
+      "b24f2ad87dcb6d71ac9c8b5bb5ce9a098e18a117",
+      "6eb14abb2a35e0645149e1400e9084a953ebdc4f"
+    ],
+    "AGENTS/CATO/runs/2026-12-20_spine-audit-23-review.md": [
+      "9be0b24fcca736a112204d55c2a0f55c4bb901a1",
+      "68454399dd54c2ab564f97612c84bac07975f16c",
+      "6eb14abb2a35e0645149e1400e9084a953ebdc4f"
+    ],
     "AGENTS/CORAL/inbox/WALTER/SIG-W-20261220-008.md": [
       "9b71cecc17b360179ea31171d352600bee9b463d"
+    ],
+    "AGENTS/CORAL/inbox/WALTER/SIG-W-20261220-009.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/CORAL/inbox/WALTER/SIG-W-20261220-010.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/CORAL/inbox/WALTER/SIG-W-20261220-011.md": [
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+    ],
+    "AGENTS/CORAL/inbox/WALTER/SIG-W-20261220-012.md": [
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
     ],
     "AGENTS/CREED/inbox/WALTER/SIG-W-20261220-008.md": [
       "9b71cecc17b360179ea31171d352600bee9b463d"
     ],
+    "AGENTS/CREED/inbox/WALTER/SIG-W-20261220-009.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/CREED/inbox/WALTER/SIG-W-20261220-010.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/CREED/inbox/WALTER/SIG-W-20261220-011.md": [
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+    ],
     "AGENTS/CYPHER/inbox/WALTER/SIG-W-20261220-007.md": [
       "9b71cecc17b360179ea31171d352600bee9b463d"
+    ],
+    "AGENTS/CYPHER/inbox/WALTER/SIG-W-20261220-009.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
     ],
     "AGENTS/FALCON/NEXUS_BRIEF.md": [
       "f65565687d0b9adb0f0ab196b557b7c684cfd2b1"
@@ -1523,6 +3029,9 @@
       "9b71cecc17b360179ea31171d352600bee9b463d",
       "40f9877d2aac3397a563cbec076dc4edcdb81a34"
     ],
+    "AGENTS/FALCON/inbox/WALTER/SIG-W-20261220-009.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
     "AGENTS/FALCON/inbox/WALTER/processed/SIG-W-20261218-013.md": [
       "40f9877d2aac3397a563cbec076dc4edcdb81a34"
     ],
@@ -1565,8 +3074,23 @@
     "AGENTS/FALCON/workbook/VX.tsv": [
       "40f9877d2aac3397a563cbec076dc4edcdb81a34"
     ],
+    "AGENTS/FLG/inbox/WALTER/SIG-W-20261220-009.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/FLG/inbox/WALTER/SIG-W-20261220-010.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/GIBBS/inbox/WALTER/SIG-W-20261220-009.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/GIBBS/inbox/WALTER/SIG-W-20261220-011.md": [
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+    ],
     "AGENTS/HANS/inbox/WALTER/SIG-W-20261220-008.md": [
       "9b71cecc17b360179ea31171d352600bee9b463d"
+    ],
+    "AGENTS/HANS/inbox/WALTER/SIG-W-20261220-009.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
     ],
     "AGENTS/HAWK/inbox/WALTER/SIG-W-20261220-006.md": [
       "9b71cecc17b360179ea31171d352600bee9b463d"
@@ -1574,17 +3098,80 @@
     "AGENTS/HAWK/inbox/WALTER/SIG-W-20261220-008.md": [
       "9b71cecc17b360179ea31171d352600bee9b463d"
     ],
+    "AGENTS/HOMER/inbox/WALTER/SIG-W-20261220-009.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/HOMER/inbox/WALTER/SIG-W-20261220-010.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/HOMER/inbox/WALTER/SIG-W-20261220-011.md": [
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+    ],
+    "AGENTS/HOMER/inbox/WALTER/SIG-W-20261220-012.md": [
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+    ],
+    "AGENTS/KREW/inbox/WALTER/SIG-W-20261220-009.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/LABOR/inbox/WALTER/SIG-W-20261220-009.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/LABOR/inbox/WALTER/SIG-W-20261220-012.md": [
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+    ],
     "AGENTS/LIQUID/inbox/WALTER/SIG-W-20261220-007.md": [
       "9b71cecc17b360179ea31171d352600bee9b463d"
+    ],
+    "AGENTS/LIQUID/inbox/WALTER/SIG-W-20261220-009.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/LIQUID/inbox/WALTER/SIG-W-20261220-010.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/LIQUID/inbox/WALTER/SIG-W-20261220-011.md": [
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+    ],
+    "AGENTS/MARCO/inbox/WALTER/SIG-W-20261220-012.md": [
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
     ],
     "AGENTS/ORACLE/inbox/2026-12-20_from-FALCON_regime-pin-before-2028.md": [
       "3973622c1230552546ba420822ff1dbae1e3b32f"
     ],
+    "AGENTS/ORACLE/inbox/WALTER/SIG-W-20261220-009.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
     "AGENTS/OSPREY/inbox/WALTER/SIG-W-20261220-008.md": [
       "9b71cecc17b360179ea31171d352600bee9b463d"
     ],
+    "AGENTS/OTTO/inbox/WALTER/SIG-W-20261220-009.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/OZK/inbox/WALTER/SIG-W-20261220-010.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/OZK/inbox/WALTER/SIG-W-20261220-011.md": [
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+    ],
     "AGENTS/REGINALD/inbox/WALTER/SIG-W-20261220-007.md": [
       "9b71cecc17b360179ea31171d352600bee9b463d"
+    ],
+    "AGENTS/REGINALD/inbox/WALTER/SIG-W-20261220-009.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/REGINALD/inbox/WALTER/SIG-W-20261220-010.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/REGINALD/inbox/WALTER/SIG-W-20261220-011.md": [
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+    ],
+    "AGENTS/SAM/inbox/WALTER/SIG-W-20261220-009.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/SAM/inbox/WALTER/SIG-W-20261220-010.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/SAM/inbox/WALTER/SIG-W-20261220-011.md": [
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
     ],
     "AGENTS/TERRY/inbox/2026-12-20_from-FALCON_jeddah-no-investment-implication.md": [
       "a9cc2780d7224efcbb57fdd30ab31987398a6c72"
@@ -1594,6 +3181,15 @@
     ],
     "AGENTS/VULCAN/inbox/WALTER/SIG-W-20261220-008.md": [
       "9b71cecc17b360179ea31171d352600bee9b463d"
+    ],
+    "AGENTS/VULCAN/inbox/WALTER/SIG-W-20261220-009.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/VULCAN/inbox/WALTER/SIG-W-20261220-010.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/VULCAN/inbox/WALTER/SIG-W-20261220-011.md": [
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
     ],
     "AGENTS/WAL/CHANGELOG.md": [
       "708c168ff22c755347333d42cbbd3332d79375dd"
@@ -1661,6 +3257,9 @@
     "AGENTS/WAL/inbox/WALTER/SIG-W-20261218-010.md": [
       "708c168ff22c755347333d42cbbd3332d79375dd"
     ],
+    "AGENTS/WAL/inbox/WALTER/SIG-W-20261220-011.md": [
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+    ],
     "AGENTS/WAL/inbox/WALTER/processed/SIG-W-20261213-005.md": [
       "708c168ff22c755347333d42cbbd3332d79375dd"
     ],
@@ -1697,11 +3296,54 @@
     "AGENTS/WAL/workbook/RETIRED_CLAIMS.tsv": [
       "708c168ff22c755347333d42cbbd3332d79375dd"
     ],
+    "AGENTS/WALTER/CLAUDE.md": [
+      "c665d0960e52a57693bf8189ec00b06a54a87574",
+      "2510f29531d57030855e8dbfc65728b988654293"
+    ],
+    "AGENTS/WALTER/LAST_COMPLETION.md": [
+      "7594e869375ca8c40ebf2a9c118a724452873d5e"
+    ],
+    "AGENTS/WALTER/MEMORY.md": [
+      "7594e869375ca8c40ebf2a9c118a724452873d5e"
+    ],
+    "AGENTS/WALTER/REGISTRY.tsv": [
+      "7594e869375ca8c40ebf2a9c118a724452873d5e",
+      "383f10281e2c15f76806b99f14750a5dba70c772"
+    ],
+    "AGENTS/WALTER/SESSION_LOG.md": [
+      "7594e869375ca8c40ebf2a9c118a724452873d5e"
+    ],
+    "AGENTS/WALTER/STATUS.md": [
+      "7594e869375ca8c40ebf2a9c118a724452873d5e"
+    ],
+    "AGENTS/WALTER/inbox/2026-12-20_from-FALCON_card-006-answers.md": [
+      "ccdbbe3b23939a6abbd3ac0eded2ccefa05f1b8e",
+      "7594e869375ca8c40ebf2a9c118a724452873d5e"
+    ],
+    "AGENTS/WALTER/inbox/processed/.consumed.tsv": [
+      "7594e869375ca8c40ebf2a9c118a724452873d5e"
+    ],
+    "AGENTS/WALTER/inbox/processed/2026-12-20_from-FALCON_card-006-answers.md": [
+      "7594e869375ca8c40ebf2a9c118a724452873d5e"
+    ],
     "AGENTS/WALTER/registry/BATCH_MANIFEST.tsv": [
-      "9b71cecc17b360179ea31171d352600bee9b463d"
+      "9b71cecc17b360179ea31171d352600bee9b463d",
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751",
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+    ],
+    "AGENTS/WALTER/registry/CORRECTIONS.tsv": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
     ],
     "AGENTS/WALTER/registry/DOORBELL_LOG.tsv": [
       "9b71cecc17b360179ea31171d352600bee9b463d"
+    ],
+    "AGENTS/WALTER/registry/boot_basis_hashes.json": [
+      "c665d0960e52a57693bf8189ec00b06a54a87574",
+      "2510f29531d57030855e8dbfc65728b988654293"
+    ],
+    "AGENTS/WALTER/registry/flood_alerts_seen.json": [
+      "9b71cecc17b360179ea31171d352600bee9b463d",
+      "7594e869375ca8c40ebf2a9c118a724452873d5e"
     ],
     "AGENTS/WALTER/registry/gpu_finance_review.json": [
       "9b71cecc17b360179ea31171d352600bee9b463d"
@@ -1709,14 +3351,36 @@
     "AGENTS/WALTER/registry/intake_seen.json": [
       "9b71cecc17b360179ea31171d352600bee9b463d"
     ],
+    "AGENTS/WALTER/registry/x_bookmarks_pending.json": [
+      "7594e869375ca8c40ebf2a9c118a724452873d5e",
+      "7845abe7ec60b7ddf43a291278732974817bc58a"
+    ],
+    "AGENTS/WALTER/registry/x_bookmarks_receipt.json": [
+      "7594e869375ca8c40ebf2a9c118a724452873d5e",
+      "7845abe7ec60b7ddf43a291278732974817bc58a"
+    ],
+    "AGENTS/WALTER/research/2026-12-04_walter-c7/GMAIL-FEED-PLAN.md": [
+      "c665d0960e52a57693bf8189ec00b06a54a87574",
+      "2510f29531d57030855e8dbfc65728b988654293"
+    ],
+    "AGENTS/WALTER/research/2026-12-20_walter-boot/BOOT-RECEIPT.md": [
+      "df6f1a821b7a3e5a4fbf0dd0249c6f190ee914bd",
+      "7594e869375ca8c40ebf2a9c118a724452873d5e"
+    ],
     "AGENTS/WALTER/research/2026-12-20_walter-boot/CALENDAR-RECONCILIATION.tsv": [
       "9b71cecc17b360179ea31171d352600bee9b463d"
     ],
     "AGENTS/WALTER/research/2026-12-20_walter-boot/DISPATCHED.json": [
       "9b71cecc17b360179ea31171d352600bee9b463d"
     ],
+    "AGENTS/WALTER/research/2026-12-20_walter-boot/LC-ROTATED.md": [
+      "7594e869375ca8c40ebf2a9c118a724452873d5e"
+    ],
     "AGENTS/WALTER/research/2026-12-20_walter-boot/cards.json": [
       "9b71cecc17b360179ea31171d352600bee9b463d"
+    ],
+    "AGENTS/WALTER/research/2026-12-20_walter-boot/closeout/checks.json": [
+      "7594e869375ca8c40ebf2a9c118a724452873d5e"
     ],
     "AGENTS/WALTER/research/2026-12-20_walter-boot/dispatch.out": [
       "9b71cecc17b360179ea31171d352600bee9b463d"
@@ -1727,14 +3391,59 @@
     "AGENTS/WALTER/research/2026-12-20_walter-boot/mkcards.py": [
       "9b71cecc17b360179ea31171d352600bee9b463d"
     ],
+    "AGENTS/WALTER/research/2026-12-20_walter-laptop-midday/BOOT-RECEIPT.md": [
+      "383f10281e2c15f76806b99f14750a5dba70c772",
+      "7845abe7ec60b7ddf43a291278732974817bc58a",
+      "0ec6f83b1132f1f611a4797941b3eaeab97c25fc",
+      "85e479f61f91b10240999257c0c53136d0108a44",
+      "23065926a3b1b33ef66c5a2e93cdaa47f9a38344",
+      "b8f89a8d279a6dfe215ac693d8687881c7669836"
+    ],
+    "AGENTS/WALTER/research/2026-12-20_walter-laptop-midday/CALENDAR-RECONCILIATION.tsv": [
+      "383f10281e2c15f76806b99f14750a5dba70c772"
+    ],
+    "AGENTS/WALTER/research/2026-12-20_walter-laptop-midday/DISPATCHED.json": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/WALTER/research/2026-12-20_walter-laptop-midday/DISPATCHED2.json": [
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+    ],
+    "AGENTS/WALTER/research/2026-12-20_walter-laptop-midday/cards.json": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "AGENTS/WALTER/research/2026-12-20_walter-laptop-midday/cards2.json": [
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+    ],
+    "AGENTS/WALTER/routed/delivery_log.tsv": [
+      "9b71cecc17b360179ea31171d352600bee9b463d",
+      "7594e869375ca8c40ebf2a9c118a724452873d5e",
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751",
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+    ],
     "AGENTS/WALTER/routed/route_log.tsv": [
-      "9b71cecc17b360179ea31171d352600bee9b463d"
+      "9b71cecc17b360179ea31171d352600bee9b463d",
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751",
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+    ],
+    "AGENTS/WALTER/tools/x_authorize_short.py": [
+      "7594e869375ca8c40ebf2a9c118a724452873d5e"
+    ],
+    "AGENTS/WATT/inbox/WALTER/SIG-W-20261220-011.md": [
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+    ],
+    "AGENTS/WATT/inbox/WALTER/SIG-W-20261220-012.md": [
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
     ],
     "AGENTS/ZHAO/inbox/WALTER/SIG-W-20261220-008.md": [
       "9b71cecc17b360179ea31171d352600bee9b463d"
     ],
     "BOARD/INDEX.md": [
-      "9b71cecc17b360179ea31171d352600bee9b463d"
+      "9b71cecc17b360179ea31171d352600bee9b463d",
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751",
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+    ],
+    "BOARD/SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA-delinquency.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
     ],
     "BOARD/SIG-W-20261220-006-Houthi-drone-attack-on-Khazeen-LPG-facility-Jeddah-Dec-20-stated-by-coalition-no-damage-given-Houthis-have-not-claimed-crew-account-says-LPG-ship-Meer-Gas-destroyed-and-two-tankers-hit-at-Ras-Isa.md": [
       "9b71cecc17b360179ea31171d352600bee9b463d"
@@ -1744,6 +3453,18 @@
     ],
     "BOARD/SIG-W-20261220-008-Small-items-Dec-20-midday-Ilsky-refinery-struck-two-nights-running-China-diesel-exports-Huawei-AI-chips-HBM-limit-Bernstein-memory-peak-2027-UK-property-tax-sovereign-funds-Israel-protests-Florida-flood-unchanged.md": [
       "9b71cecc17b360179ea31171d352600bee9b463d"
+    ],
+    "BOARD/SIG-W-20261220-009-CORRECTION-of-20261214-006-row-9-Destiny-USA-mall-bonds-CONFIRMED-wiped-out-KBRA-430M-principal-loss-all-classes-including-senior-cut-to-D-Dec-15-CREED.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "BOARD/SIG-W-20261220-010-Small-items-Will-email-newsletters-Dec-14-to-20-year-end-funding-and-Treasury-clearing-date-Dec-31-apartment-loan-coverage-lab-buildings-Denver-Seattle-offices-data-center-bonds-rig-count-612.md": [
+      "cb6ac3488852e32aca5a38151df5cc5d553fc751"
+    ],
+    "BOARD/SIG-W-20261220-011-Small-items-Will-email-Dec-6-to-13-catch-up-OZK-next-to-fail-headline-and-52-week-low-property-prices-down-2nd-quarter-507-local-data-center-bans-Fannie-cuts-Q4-originations-Fed-thresholds.md": [
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
+    ],
+    "BOARD/SIG-W-20261220-012-Small-items-Florida-from-Will-email-Dec-5-to-20-population-growth-slowing-plus-78530-Broward-airline-jobs-minus-50pct-after-Spirit-Brightline-plan-filed-Amendment-3-bills-school-closures-ACA-plus-14pct.md": [
+      "3cfde53353ca12a8d6361e478e865a4f3f7f2228"
     ],
     "reviews/NEON_BOOT.md": [
       "eb9fe65822167f776367b28530e9943d3e282fac"
@@ -1934,213 +3655,124 @@
       ]
     ]
   },
-  "foreign_at_freeze": {
-    "AGENTS/WALTER/LAST_COMPLETION.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [],
-        "pending": [
-          " M"
-        ],
-        "working_sha256": "0038b9cc7d26d378deafcc6bdacd4f1c5ce54a6d1448b61e78873bc106169dae",
-        "commit_sha256": "a4f81df0d367eaad17095da97c533f380a64e8205281f071bc08b34ba71072c5"
-      }
-    },
-    "AGENTS/WALTER/MEMORY.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [],
-        "pending": [
-          " M"
-        ],
-        "working_sha256": "240a35189b3453d2c1c35c498ff3defb1993ecaf74a128c466a0555bc3e7a86a",
-        "commit_sha256": "884b72acf88316989244398e4be881c31db7ce84b6d95ccd6dc5948d2f3ac0ab"
-      }
-    },
-    "AGENTS/WALTER/REGISTRY.tsv": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [],
-        "pending": [
-          " M"
-        ],
-        "working_sha256": "d871840986ed634cf8512ad35931c3c48fd5282e7e5d15e10210b2ba9b3a3e08",
-        "commit_sha256": "355b31f4d9b373812aacd956a743a5520b829343b91929c6fd395f12ecbff7bf"
-      }
-    },
-    "AGENTS/WALTER/SESSION_LOG.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [],
-        "pending": [
-          " M"
-        ],
-        "working_sha256": "758535c410bb7c626a7f317373212b0bf8f38c24b4bb243a465298b32a369fbc",
-        "commit_sha256": "7f730b54c9ee67e9839a5d57200fd3fa7e42be4a2dc333832e50a31e82e460fe"
-      }
-    },
-    "AGENTS/WALTER/STATUS.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [],
-        "pending": [
-          " M"
-        ],
-        "working_sha256": "a863da5719641064bbc8e6d172575e99c8bb5386a40ee50318802ef6354d81a3",
-        "commit_sha256": "c080da284089c775e2090c604294b7a19238a93d967645683f60637dd871ab41"
-      }
-    },
-    "AGENTS/WALTER/inbox/2026-12-20_from-FALCON_card-006-answers.md": {
-      "lane": "SHARED",
-      "snapshot": {
-        "commits": [
-          "ccdbbe3b23939a6abbd3ac0eded2ccefa05f1b8e"
-        ],
-        "pending": [
-          " D"
-        ],
-        "working_sha256": null,
-        "commit_sha256": "1c257f2e439557a83dcd4aa39949ba4f42a755aec4f3e4d986fd8574d0e1efab"
-      }
-    },
-    "AGENTS/WALTER/inbox/processed/.consumed.tsv": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [],
-        "pending": [
-          " M"
-        ],
-        "working_sha256": "2294b6413851253f7066b39005997e5ddd6cccf33dffc45001baf58a1a7f8d7c",
-        "commit_sha256": "5c129ecab868b072066301d9e6748cc0b80db4816a49f2dbd595655f0356f54a"
-      }
-    },
-    "AGENTS/WALTER/inbox/processed/2026-12-20_from-FALCON_card-006-answers.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [],
-        "pending": [
-          "R "
-        ],
-        "working_sha256": "1c257f2e439557a83dcd4aa39949ba4f42a755aec4f3e4d986fd8574d0e1efab",
-        "commit_sha256": null
-      }
-    },
-    "AGENTS/WALTER/registry/flood_alerts_seen.json": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [
-          "9b71cecc17b360179ea31171d352600bee9b463d"
-        ],
-        "pending": [
-          " M"
-        ],
-        "working_sha256": "6653dd1f146a133791afafd920a30a81a00a6d40aa765a31c5bd2edc649f0ae0",
-        "commit_sha256": "dde7ac5d4772063ae61e24f7fd9e541a38450bd69ac0ec9897ca41dfa75e8bc2"
-      }
-    },
-    "AGENTS/WALTER/registry/x_bookmarks_pending.json": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [],
-        "pending": [
-          " M"
-        ],
-        "working_sha256": "fa48b0cc8eccd35965ead41bd613dcd05e5efc5aac80cf00c382184aed08bb0c",
-        "commit_sha256": "d20e7787bd65652417f8a58ff4937b2b660b52b3761d03d00192d781305ab2a1"
-      }
-    },
-    "AGENTS/WALTER/registry/x_bookmarks_receipt.json": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [],
-        "pending": [
-          " M"
-        ],
-        "working_sha256": "05795445a1bc86b7411fe2f9cc43973a293d451a2fc5c8df36de88071b98d3fb",
-        "commit_sha256": "b2244a9e752b6276f9793be36ae5ccd3e2077ec8d8573f4f517f08f8b63026c1"
-      }
-    },
-    "AGENTS/WALTER/research/2026-12-20_walter-boot/BOOT-RECEIPT.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [
-          "df6f1a821b7a3e5a4fbf0dd0249c6f190ee914bd"
-        ],
-        "pending": [
-          " M"
-        ],
-        "working_sha256": "7f0e4c7ad44aab5026fd52a70cec0837b182681e74502dd51c5b30df01b30e33",
-        "commit_sha256": "fa7af2cdb31bb36a68f61dd7abb612c05179b1d5cd53571d7e6684e2d2004fb0"
-      }
-    },
-    "AGENTS/WALTER/research/2026-12-20_walter-boot/LC-ROTATED.md": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [],
-        "pending": [
-          "??"
-        ],
-        "working_sha256": "a4f81df0d367eaad17095da97c533f380a64e8205281f071bc08b34ba71072c5",
-        "commit_sha256": null
-      }
-    },
-    "AGENTS/WALTER/routed/delivery_log.tsv": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [
-          "9b71cecc17b360179ea31171d352600bee9b463d"
-        ],
-        "pending": [
-          " M"
-        ],
-        "working_sha256": "f22ee53782098c304da122ab517a4e4b9c2a6618f4fb47776e75141717841077",
-        "commit_sha256": "12507465ce0f08429c946fa12a27cbba394b0d02c467cbc960f023e6b6718d16"
-      }
-    },
-    "AGENTS/WALTER/tools/x_authorize_short.py": {
-      "lane": "EXCLUDED",
-      "snapshot": {
-        "commits": [],
-        "pending": [
-          "??"
-        ],
-        "working_sha256": "5d26a405afe954e06525b38324a8ac877687199c163dab37598ccb89a6d7e3c2",
-        "commit_sha256": null
-      }
-    }
-  },
+  "foreign_at_freeze": {},
   "paths": {
-    "PROME/DOCKET.tsv": "9519c573228153e01359b84c1f312307bee7afe614fc41496e284b7be022b0e1",
-    "PROME/SCRATCH.md": "46a389cca87c5b56185ef57c0590874f6c9cbb6b5d8d40a1c4917090ea847296",
+    ".claude/skills/closeout/SKILL.md": "e142ca8eb3e534188c198d9b18f6d36af6f9be449412aa6beb0074a676751b1d",
+    ".claude/skills/spineaudit/SKILL.md": "c3928cc3a57024ffdb35ba5aaa607fe383daced77c243a94a1dac0db094d92cf",
+    "AGENTS/CATO/inbox/2026-12-20_from-PROME_decisions-reading-upgrade-review-PASS.md": "20dbd6428b74567c8c22993ca539c01696e21934075c4275f0bbe140ca9737da",
+    "AGENTS/ORACLE/inbox/2026-12-20_from-PROME_correction-silent-laptop-exit-is-expected.md": "8fe79f8b9b895c444c2458c8974efe5efdbd91ded52c0e1f1a26f10135156ed5",
+    "AGENTS/ORACLE/inbox/2026-12-20_from-PROME_laptop-cron-moved-to-minute-45.md": "6e2ab679006999e71fc5e6b1b1101fc728e9da60291120bb4a745f54b6a81f84",
+    "PROME/.claude/skills/closeout/SKILL.md": "e142ca8eb3e534188c198d9b18f6d36af6f9be449412aa6beb0074a676751b1d",
+    "PROME/.claude/skills/spineaudit/SKILL.md": "c3928cc3a57024ffdb35ba5aaa607fe383daced77c243a94a1dac0db094d92cf",
+    "PROME/ACTIVE_DECISIONS.md": "439bf319529f7bc2685a742ed7f7a52f7d660735fd69b037eb60962fd696a24c",
+    "PROME/AUTONOMY.md": "a18a1881cc7b18b370c6cd404423347efb68b418e0272ff3c3a4b0cd920ed91a",
+    "PROME/BOOT.md": "df4bbbf00c27df4eed44251d2e6ad9d9e6cb0e57cdb49524ef074173d0f21598",
+    "PROME/BOOT_MODULES.md": "72886bf0c52d1d1f483578d8481501e6e43bcefce9fe9c5dce2515caa1a57554",
+    "PROME/CLOSEOUT.md": "3373a45c194722c24738c31e8af21679ca4c3d5d28f71a40002b02b40adca9a0",
+    "PROME/CLOSEOUT_PROCEDURES.md": "8c7e4270d15cec5d105df3671ce5a9017bb975879fa05acc9ad0ccc89ba38ca7",
+    "PROME/COMPLETION_SPEC.md": "8b3d4dfbefeb10038ba0ead5555cba58a59c7c15cab09e49cbed775a102e14f0",
+    "PROME/DOCKET.tsv": "c407e4be70a308b9f62fb19fed44393944e7b48cad4988f27c797b29556d7498",
+    "PROME/GIT_COORDINATION.md": "70e4949b39eb62e7aa5a93ce8188981ee3e6a83b2d32475ba2fccfdfa9c428ee",
+    "PROME/MACHINE_LOCAL.md": "b6d302fd8dc137e9966001befc39e9df7bb23ffd8ade874fbc2017a7817a7db7",
+    "PROME/SCRATCH.md": "6f593974b32e97927c1a8628d96b668e4439c33023b7eb2a5a60b3c75138993d",
+    "PROME/STATUS.md": "b9518ca060a362ce562d0afb692f04fd651a116b31fbbb9d71dd8c5906b718f9",
+    "PROME/SYSTEM.md": "0c95909982f186e487301d71e825de88a037b8a0c8553afff110deea3d0a643b",
+    "PROME/WILL_QUEUE.md": "2d645cc9e52a80905ef707c5f8846261133b3c20ba9f17c375bd3553c728f8e1",
+    "PROME/archive/SCRATCH_ROTATED_2026-12-20.md": "75107a28bd2d86ebe03ac385b9c57661e495afe941154cc973efd0e6b9406d3b",
+    "PROME/archive/STATUS_SPINE_AUDIT_PRIORS_2026-12-20.md": "e96078fd0c93642d37db8fa092472e4f9209ac18b6636ef8283d05c91828be32",
+    "PROME/decisions/app-acceptance.json": "cbd63fe0fd5e5532ebf3d6a489cf6292dd1bfe925bd67874526686044dd07529",
+    "PROME/inbox/2026-12-20_from-CATO_decisions-reading-installed.md": null,
     "PROME/inbox/2026-12-20_from-FALCON_jeddah-ras-isa-card.md": null,
+    "PROME/inbox/2026-12-20_from-WALTER_wq907-ruled-gmail-trial-restarted.md": null,
     "PROME/inbox/2026-12-20_from-WAL_inbox-drain.md": null,
+    "PROME/inbox/processed/2026-12-20_from-CATO_decisions-reading-installed.md": "62694b639fa948f4aff418f03425490f1257d6c33ddd134b55f41bbbfb6de053",
     "PROME/inbox/processed/2026-12-20_from-FALCON_jeddah-ras-isa-card.md": "4886b625e117fdfb2c727648804cd0051ba30306ed6881787de257ddf16cff2c",
+    "PROME/inbox/processed/2026-12-20_from-WALTER_wq907-ruled-gmail-trial-restarted.md": "081edced21b077a5d69c0e48831386a98ebf7cc7020c1a1b60aa63d0d1c2e993",
     "PROME/inbox/processed/2026-12-20_from-WAL_inbox-drain.md": "6d9a0e3b65611940d9b766a24ace58c08c9c10723c815d967224a1d12ce34932",
-    "PROME/registry/SITE_STOPS.md": "efaeb7254c9b72da74b15e4d974579576101267655fa819ab005c3c9548b10ea",
-    "PROME/state/CALENDAR.md": "2f27edfdb2960911643041b91f195a3928ba0e9e5b439e74c635a0a7e65b00d1",
-    "PROME/state/ORCH_INFLIGHT.md": "a335b83ea9873030464b1802b6760010e8985ac71a2e24207eb46534d5cca4d1",
-    "PROME/state/ORCH_LOG.tsv": "9f4d683e424dcaabbb20010e7b1065430997fcf1cc042fb4c0820b17a66bf0b6",
-    "PROME/state/board_consumed.tsv": "eb082a944ae076bd80f7c0956d5fd7d506009716d22c4f70a39c60379cfed74d",
-    "PROME/state/board_cursor.txt": "49c33ddf2c3d50e10a09ab6605594da14ad16bd787817708e4bed72fb91a96fa",
-    "memory/2026-12-20.md": "53559be0eff54dfa734054fc28229ff16094be9b32a9dfcd9e2cf8a7efdf5d81"
+    "PROME/proposals/wq938-app-options.md": "4a1727cd549804ef9d97f75d9be7848c544c9c69e0a6a1dbe012c5fb4902a119",
+    "PROME/proposals/wq949-app-options.md": "b8783467ba3a159d73abfddbfa28b6a77045902314647fde4bd33ab97cb8f9f6",
+    "PROME/registry/SITE_STOPS.md": "591bf537c857f224afbd1610a94889e26fc9e73fe268ac51c4ece365843e250c",
+    "PROME/registry/WQ_LEDGER.crc": "116ef358b04704d6c8381d955ca0749512ee3cd68cd37a3072c466d35fd50d3e",
+    "PROME/registry/WQ_LEDGER.tsv": "ea843c2e0545fd79ba20e81d1143d8e958a29159f70dbe74735a91fcc4770ad8",
+    "PROME/reports/2026-12-20_decisions-reading-upgrade-independent-review.md": "b0b6297c31becb287e8006aee9d20f611005dca1a1d59ccdf428089c427e3ed7",
+    "PROME/reports/2026-12-20_spine-audit-23-followup/ASSIGNMENT.md": "38342067686e525cd404d5ca36e06d2cad602fe2dcc3edaec711fce2d07271a9",
+    "PROME/reports/2026-12-20_spine-audit-23-followup/B3_PLAN.md": "4dbae554f2abc68ff97376a3a6944ec6fbc52b20802b78b07079b98e67be8e10",
+    "PROME/reports/2026-12-20_spine-audit-23-followup/GROUP_C.md": "736e1949b609785e44634aa55f56fa7ccb810577b0600d7204861b2d212a2b5c",
+    "PROME/reports/2026-12-20_spine-audit-23.md": "1fea0f650e0e74e9517b4d102bd8a574a14bd752b1cd8c5558c531f6ab70fb32",
+    "PROME/reports/SPINE_ACCEPTED_RESIDUE.md": "9fd3fd7257751fc31a884883e3b81b1f0fe856d1cbc49e305dc022a42add7202",
+    "PROME/state/CALENDAR.md": "58fe127e9f2a16cb3b1c4e371363ca36359d6c45a59511e667d49d04652b56de",
+    "PROME/state/ORCH_INFLIGHT.md": "780b31347a1baf8bc3902d0905cbc653f845c2cf11841861ce9fee0fb820e192",
+    "PROME/state/ORCH_LOG.tsv": "31568a2763d3f40349c89bd697d29400ab9625ccbdd51490af9d1666c2482b07",
+    "PROME/state/board_consumed.tsv": "47b8991c72167fe983440bee0219e50aa353061a3d989e103082d38d2f0f6fea",
+    "PROME/state/board_cursor.txt": "add2e412fd1a7106248f488b97395674b6eebf571e23cae3eb0db5c2b95f9819",
+    "PROME/tools/spine_audit.workflow.js": "607a1ca58e3a16287b4af86d678629bd6598c0fda5fd1bf353b308b0519d9a5c",
+    "PROME/tools/spine_sample.py": "7a81a1f8ca9c31c8cf9d7553764841b0b3265da03e59ae49398231d80f9b4384",
+    "PROME/tools/tests/ACCEPTANCE_spine_sample_2026-12-20.md": "d6627e650caf7f555b19de2eb45676fcf91a090c47a7eb82b5584549db95b420",
+    "PROME/tools/tests/spine_workflow_harness.mjs": "6780179fa0027732c5f24f0e29968c0bd16703f297f11715512518398ea96586",
+    "PROME/tools/tests/test_spine_sample.py": "24e8cb0ad62c336ebd36bc1cbd0d2fda1d2c58c5c95e57f8f0796bc91133adf5",
+    "memory/2026-12-20.md": "e553f37ccf0f6e58cb035fbc80d5693b442e5626a644ef82836fa6c15c70791c"
   },
   "candidate": {
-    "sha": "434131705c3527ce751e26553f14688dd18b0968",
+    "sha": "b7cc30b13c10dd4faf2f429550b6426c68086c58",
     "ref": "refs/prome/argus-candidate",
     "paths": {
-      "PROME/DOCKET.tsv": "9519c573228153e01359b84c1f312307bee7afe614fc41496e284b7be022b0e1",
-      "PROME/SCRATCH.md": "46a389cca87c5b56185ef57c0590874f6c9cbb6b5d8d40a1c4917090ea847296",
+      ".claude/skills/closeout/SKILL.md": "e142ca8eb3e534188c198d9b18f6d36af6f9be449412aa6beb0074a676751b1d",
+      ".claude/skills/spineaudit/SKILL.md": "c3928cc3a57024ffdb35ba5aaa607fe383daced77c243a94a1dac0db094d92cf",
+      "AGENTS/CATO/inbox/2026-12-20_from-PROME_decisions-reading-upgrade-review-PASS.md": "20dbd6428b74567c8c22993ca539c01696e21934075c4275f0bbe140ca9737da",
+      "AGENTS/ORACLE/inbox/2026-12-20_from-PROME_correction-silent-laptop-exit-is-expected.md": "8fe79f8b9b895c444c2458c8974efe5efdbd91ded52c0e1f1a26f10135156ed5",
+      "AGENTS/ORACLE/inbox/2026-12-20_from-PROME_laptop-cron-moved-to-minute-45.md": "6e2ab679006999e71fc5e6b1b1101fc728e9da60291120bb4a745f54b6a81f84",
+      "PROME/.claude/skills/closeout/SKILL.md": "e142ca8eb3e534188c198d9b18f6d36af6f9be449412aa6beb0074a676751b1d",
+      "PROME/.claude/skills/spineaudit/SKILL.md": "c3928cc3a57024ffdb35ba5aaa607fe383daced77c243a94a1dac0db094d92cf",
+      "PROME/ACTIVE_DECISIONS.md": "439bf319529f7bc2685a742ed7f7a52f7d660735fd69b037eb60962fd696a24c",
+      "PROME/AUTONOMY.md": "a18a1881cc7b18b370c6cd404423347efb68b418e0272ff3c3a4b0cd920ed91a",
+      "PROME/BOOT.md": "df4bbbf00c27df4eed44251d2e6ad9d9e6cb0e57cdb49524ef074173d0f21598",
+      "PROME/BOOT_MODULES.md": "72886bf0c52d1d1f483578d8481501e6e43bcefce9fe9c5dce2515caa1a57554",
+      "PROME/CLOSEOUT.md": "3373a45c194722c24738c31e8af21679ca4c3d5d28f71a40002b02b40adca9a0",
+      "PROME/CLOSEOUT_PROCEDURES.md": "8c7e4270d15cec5d105df3671ce5a9017bb975879fa05acc9ad0ccc89ba38ca7",
+      "PROME/COMPLETION_SPEC.md": "8b3d4dfbefeb10038ba0ead5555cba58a59c7c15cab09e49cbed775a102e14f0",
+      "PROME/DOCKET.tsv": "c407e4be70a308b9f62fb19fed44393944e7b48cad4988f27c797b29556d7498",
+      "PROME/GIT_COORDINATION.md": "70e4949b39eb62e7aa5a93ce8188981ee3e6a83b2d32475ba2fccfdfa9c428ee",
+      "PROME/MACHINE_LOCAL.md": "b6d302fd8dc137e9966001befc39e9df7bb23ffd8ade874fbc2017a7817a7db7",
+      "PROME/SCRATCH.md": "6f593974b32e97927c1a8628d96b668e4439c33023b7eb2a5a60b3c75138993d",
+      "PROME/STATUS.md": "b9518ca060a362ce562d0afb692f04fd651a116b31fbbb9d71dd8c5906b718f9",
+      "PROME/SYSTEM.md": "0c95909982f186e487301d71e825de88a037b8a0c8553afff110deea3d0a643b",
+      "PROME/WILL_QUEUE.md": "2d645cc9e52a80905ef707c5f8846261133b3c20ba9f17c375bd3553c728f8e1",
+      "PROME/archive/SCRATCH_ROTATED_2026-12-20.md": "75107a28bd2d86ebe03ac385b9c57661e495afe941154cc973efd0e6b9406d3b",
+      "PROME/archive/STATUS_SPINE_AUDIT_PRIORS_2026-12-20.md": "e96078fd0c93642d37db8fa092472e4f9209ac18b6636ef8283d05c91828be32",
+      "PROME/decisions/app-acceptance.json": "cbd63fe0fd5e5532ebf3d6a489cf6292dd1bfe925bd67874526686044dd07529",
+      "PROME/inbox/2026-12-20_from-CATO_decisions-reading-installed.md": null,
       "PROME/inbox/2026-12-20_from-FALCON_jeddah-ras-isa-card.md": null,
+      "PROME/inbox/2026-12-20_from-WALTER_wq907-ruled-gmail-trial-restarted.md": null,
       "PROME/inbox/2026-12-20_from-WAL_inbox-drain.md": null,
+      "PROME/inbox/processed/2026-12-20_from-CATO_decisions-reading-installed.md": "62694b639fa948f4aff418f03425490f1257d6c33ddd134b55f41bbbfb6de053",
       "PROME/inbox/processed/2026-12-20_from-FALCON_jeddah-ras-isa-card.md": "4886b625e117fdfb2c727648804cd0051ba30306ed6881787de257ddf16cff2c",
+      "PROME/inbox/processed/2026-12-20_from-WALTER_wq907-ruled-gmail-trial-restarted.md": "081edced21b077a5d69c0e48831386a98ebf7cc7020c1a1b60aa63d0d1c2e993",
       "PROME/inbox/processed/2026-12-20_from-WAL_inbox-drain.md": "6d9a0e3b65611940d9b766a24ace58c08c9c10723c815d967224a1d12ce34932",
-      "PROME/registry/SITE_STOPS.md": "efaeb7254c9b72da74b15e4d974579576101267655fa819ab005c3c9548b10ea",
-      "PROME/state/CALENDAR.md": "2f27edfdb2960911643041b91f195a3928ba0e9e5b439e74c635a0a7e65b00d1",
-      "PROME/state/ORCH_INFLIGHT.md": "a335b83ea9873030464b1802b6760010e8985ac71a2e24207eb46534d5cca4d1",
-      "PROME/state/ORCH_LOG.tsv": "9f4d683e424dcaabbb20010e7b1065430997fcf1cc042fb4c0820b17a66bf0b6",
-      "PROME/state/board_consumed.tsv": "eb082a944ae076bd80f7c0956d5fd7d506009716d22c4f70a39c60379cfed74d",
-      "PROME/state/board_cursor.txt": "49c33ddf2c3d50e10a09ab6605594da14ad16bd787817708e4bed72fb91a96fa",
-      "memory/2026-12-20.md": "53559be0eff54dfa734054fc28229ff16094be9b32a9dfcd9e2cf8a7efdf5d81"
+      "PROME/proposals/wq938-app-options.md": "4a1727cd549804ef9d97f75d9be7848c544c9c69e0a6a1dbe012c5fb4902a119",
+      "PROME/proposals/wq949-app-options.md": "b8783467ba3a159d73abfddbfa28b6a77045902314647fde4bd33ab97cb8f9f6",
+      "PROME/registry/SITE_STOPS.md": "591bf537c857f224afbd1610a94889e26fc9e73fe268ac51c4ece365843e250c",
+      "PROME/registry/WQ_LEDGER.crc": "116ef358b04704d6c8381d955ca0749512ee3cd68cd37a3072c466d35fd50d3e",
+      "PROME/registry/WQ_LEDGER.tsv": "ea843c2e0545fd79ba20e81d1143d8e958a29159f70dbe74735a91fcc4770ad8",
+      "PROME/reports/2026-12-20_decisions-reading-upgrade-independent-review.md": "b0b6297c31becb287e8006aee9d20f611005dca1a1d59ccdf428089c427e3ed7",
+      "PROME/reports/2026-12-20_spine-audit-23-followup/ASSIGNMENT.md": "38342067686e525cd404d5ca36e06d2cad602fe2dcc3edaec711fce2d07271a9",
+      "PROME/reports/2026-12-20_spine-audit-23-followup/B3_PLAN.md": "4dbae554f2abc68ff97376a3a6944ec6fbc52b20802b78b07079b98e67be8e10",
+      "PROME/reports/2026-12-20_spine-audit-23-followup/GROUP_C.md": "736e1949b609785e44634aa55f56fa7ccb810577b0600d7204861b2d212a2b5c",
+      "PROME/reports/2026-12-20_spine-audit-23.md": "1fea0f650e0e74e9517b4d102bd8a574a14bd752b1cd8c5558c531f6ab70fb32",
+      "PROME/reports/SPINE_ACCEPTED_RESIDUE.md": "9fd3fd7257751fc31a884883e3b81b1f0fe856d1cbc49e305dc022a42add7202",
+      "PROME/state/CALENDAR.md": "58fe127e9f2a16cb3b1c4e371363ca36359d6c45a59511e667d49d04652b56de",
+      "PROME/state/ORCH_INFLIGHT.md": "780b31347a1baf8bc3902d0905cbc653f845c2cf11841861ce9fee0fb820e192",
+      "PROME/state/ORCH_LOG.tsv": "31568a2763d3f40349c89bd697d29400ab9625ccbdd51490af9d1666c2482b07",
+      "PROME/state/board_consumed.tsv": "47b8991c72167fe983440bee0219e50aa353061a3d989e103082d38d2f0f6fea",
+      "PROME/state/board_cursor.txt": "add2e412fd1a7106248f488b97395674b6eebf571e23cae3eb0db5c2b95f9819",
+      "PROME/tools/spine_audit.workflow.js": "607a1ca58e3a16287b4af86d678629bd6598c0fda5fd1bf353b308b0519d9a5c",
+      "PROME/tools/spine_sample.py": "7a81a1f8ca9c31c8cf9d7553764841b0b3265da03e59ae49398231d80f9b4384",
+      "PROME/tools/tests/ACCEPTANCE_spine_sample_2026-12-20.md": "d6627e650caf7f555b19de2eb45676fcf91a090c47a7eb82b5584549db95b420",
+      "PROME/tools/tests/spine_workflow_harness.mjs": "6780179fa0027732c5f24f0e29968c0bd16703f297f11715512518398ea96586",
+      "PROME/tools/tests/test_spine_sample.py": "24e8cb0ad62c336ebd36bc1cbd0d2fda1d2c58c5c95e57f8f0796bc91133adf5",
+      "memory/2026-12-20.md": "e553f37ccf0f6e58cb035fbc80d5693b442e5626a644ef82836fa6c15c70791c"
     }
-  }
+  },
+  "reviewed_note": "ARGUS 12/20 end of day: 4 wrong, 9 flags on candidate bf7dc55a1 (41 of 54 paths read); all 4 fixed; re-check of the changed portion on 5a90f4ce5: 4 fixes hold, 1 stale residue line in the daily note corrected after it (unreviewed wording)",
+  "reviewed_at": "2026-12-20T20:35:57+00:00",
+  "reviewed_contract_sha256": "b4d4029e184ae8caf64a2f7b1855905cba8b72ee099d09306512d0040fcec81e"
 }
