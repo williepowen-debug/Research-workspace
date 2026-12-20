@@ -1,10 +1,10 @@
 > # ⛔ 2026-12-20T00:00:55-05:00 — READ THIS BLOCK FIRST. RE-CLOSE of the WQ-933 session after midnight (one late WALTER card). The 12/19 block below is the session record and its ▶ START HERE stands.
 
-- **Late card SIG-W-20261220-005 (rows 4 and 6):** logged noted in board_log (CoreWeave asked Nvidia for more financing, NYT search extract, S5 combination only; Micron $25B US packaging, title only, not WQ-933 company-condition evidence). **The card file is left in `inbox/WALTER/` untracked:** WALTER has not committed it yet, and moving it would break WALTER's pending commit. Next session: `git mv` it to `inbox/WALTER/processed/` once WALTER has committed it (already logged, no re-judgment).
+- **Late card SIG-W-20261220-005 (rows 4 and 6):** logged noted in board_log (CoreWeave asked Nvidia for more financing, NYT search extract, S5 combination only; Micron $25B US packaging, title only, not WQ-933 company-condition evidence). The file was held in `inbox/WALTER/` until WALTER committed it (e47f20627f), then moved to `inbox/WALTER/processed/` (moving it earlier would have broken WALTER's pending commit). Inbox 0 + 0.
 - Pushed earlier: bc0cc830dc, 08035fe877, d76803bd0d (CONFIRMED on origin/master).
-RECONCILE 64d433977b9654a02fd9f3a97e60e7c1bf356466d5ed75968a598e1cd2a7f566 STATUS UNCHANGED: the late card moves no score, band or live read; the WQ-933 encode in STATUS (bc0cc830dc) stands.
-RECONCILE 64d433977b9654a02fd9f3a97e60e7c1bf356466d5ed75968a598e1cd2a7f566 THESIS UNCHANGED: no stage, resolver or verdict touched by the late card; the S2 line 40 ruling pointer stands.
-RECONCILE 64d433977b9654a02fd9f3a97e60e7c1bf356466d5ed75968a598e1cd2a7f566 EXIT UNCHANGED: no kill leg or rule touched; the 12/19 disposition stands.
+RECONCILE 6beef0f3f4645441d5bb6a0cc1844b3f3d269d99f367ae1d4bd9586410dad7b6 STATUS UNCHANGED: the late card moves no score, band or live read; the WQ-933 encode in STATUS (bc0cc830dc) stands.
+RECONCILE 6beef0f3f4645441d5bb6a0cc1844b3f3d269d99f367ae1d4bd9586410dad7b6 THESIS UNCHANGED: no stage, resolver or verdict touched by the late card; the S2 line 40 ruling pointer stands.
+RECONCILE 6beef0f3f4645441d5bb6a0cc1844b3f3d269d99f367ae1d4bd9586410dad7b6 EXIT UNCHANGED: no kill leg or rule touched; the 12/19 disposition stands.
 
 > # ⛔ 2026-12-19T23:57:50-05:00 — prior block (was the read-first block). CLOSED OUT (Standard; pushed d76803bd0d, CONFIRMED on origin/master). Saturday night WQ-933 encode: PROME prome-4c9 spawn vulcan-wq933-4c9 (laptop), in-session spawn from PROME/, Claude Code, Opus 5.5 (claude-opus-5-5); session id UNKNOWN. Boot files read with the bounded reader to eof: root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, charter 6.
 
