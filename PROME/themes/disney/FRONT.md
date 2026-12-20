@@ -64,7 +64,8 @@ The mechanism is supported and nothing has cracked; how Disney could become vuln
 ## Decisions with Will
 
 - **WQ-926: RULED A, 2026-12-16 10:30 ET.** Three readings added to the watch: Vacation Club notices of sale (monthly, PROME), a convention-week flag (weekly, MARCO), distributors' video-customer counts (quarterly, PROME). Baseline for the first: loans 451 against 470, unpaid dues 467 against 388, twelve months to November 2026 against a year earlier [VF dvc_foreclosure_monthly_series.csv · P, our count; arithmetic PROME's].
-- **WQ-927: RULED B, 2026-12-16 10:30 ET.** The shelve-or-escalate test is set in two halves, parks and ESPN, that close independently (thesis §6). Open: the ESPN half's shelve condition is not yet written; PROME's draft is in `/home/willi/Research-workspace/PROME/proposals/2026-12-16_wq926-wq927-RULED.md`.
+- **WQ-927: RULED B, 2026-12-16 10:30 ET.** The shelve-or-escalate test is set in two halves, parks and ESPN, that close independently (thesis §6). The ESPN half's shelve condition was completed by row 928, next line.
+- **WQ-928: RULED A's full-year approach, amended, 2026-12-19 (recorded 2026-12-19 21:22 ET).** The ESPN watch runs to Disney's fiscal 2027 full-year results release, with one closing review then; it is shelved if no qualifying distribution event remains unresolved and public evidence shows no material weakening in affiliate terms or comparable Sports profitability or outlook; shelving ends the quarterly Charter and Comcast reads and dedicated ESPN tracking, and no prediction changes. The rule is thesis §6; his words are in `/home/willi/Research-workspace/PROME/proposals/2026-12-19_wq928-RULED.md`. ⚠️ Corrected the same day: a strong Sports Q1 is NOT expected; Disney guides a Q1 decline on playoff timing (`CORRECTIONS.md` row E1).
 
 ## Registered predictions (`PREDICTIONS.md`, odds locked 2026-12-16)
 

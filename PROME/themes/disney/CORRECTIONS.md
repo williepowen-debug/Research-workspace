@@ -64,3 +64,9 @@ Audit delivered 2026-12-16 about 10:09 ET: 121 figures traced; 81 match, 30 righ
 | Loan notices of sale (the complete series; what the watch would read) | 470 | 451 | −4.0% | −4.0% to +13.6% |
 | Dues default notices (a subset) | 642 | 912 | +42.1% | +22.3% to +99.4% |
 | Dues notices of sale (complete; what the watch would read) | 388 | 467 | +20.4% | +3.9% to +20.4%, up in every window |
+
+## E. Corrections from Will's ruling on row 928 (2026-12-19)
+
+| # | Where | What was written | What is right | Source |
+|---|---|---|---|---|
+| E1 | `reports/2026-12-15_marvel-and-espn/REPORT.md` section B10 and its closing table; thesis §8a, the "When" row | "A strong Sports Q1 in February is likely and says little about the trend"; the February quarter "has an easy comparison" | Disney guides fiscal Q1 2027 Sports operating income to DECLINE on a reported basis, on the timing of College Football Playoff games, despite lapping the YouTube TV blackout; strong growth is guided for Q2. Found by CATO (finding DIS-6, CATO eeaa84d953); ordered corrected by Will 2026-12-19 | Disney's release of 2026-11-17, PRIMARY, `reports/2026-12-19_wq928-espn-shelve-rule/raw_fy26q4_release_ex991.txt` lines 173 and 174; the report's banner; `PROME/proposals/2026-12-19_wq928-RULED.md` |

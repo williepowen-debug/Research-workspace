@@ -64,4 +64,6 @@
 
 ## Grades and re-marks
 
-None yet.
+No grade or re-mark yet.
+
+- **Context note, DIS-P3, 2026-12-19 21:22 ET (`date`), PROME session prome-4c9 (context 4c98e5ee, laptop); not a re-mark, and no letter, event, odds, baseline, window or grading date is changed (Will, row 928).** The "What it tests" cell says a strong Sports figure in the report of about February 2027 would say little. That is a statement about what a strong figure would mean, not a forecast of one. Disney's release of 2026-11-17 guides that quarter's Sports operating income to decline on a reported basis, on the timing of College Football Playoff games (PRIMARY, `reports/2026-12-19_wq928-espn-shelve-rule/raw_fy26q4_release_ex991.txt` lines 173 and 174).
