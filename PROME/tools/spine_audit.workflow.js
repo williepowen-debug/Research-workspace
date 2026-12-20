@@ -7,13 +7,20 @@
 // enumerated canon anchors. Companion to the deterministic canon-change mirror
 // sweep (PROME/SYSTEM.md → Canonical → Mirrors map, CLOSEOUT Chunk-3 trigger).
 //
-// RUN:  Workflow({ scriptPath: "PROME/tools/spine_audit.workflow.js",
-//                  args: { today: "YYYY-MM-DD" } })   // pass today's date in
+// RUN (two steps, both required; DOCKET line 1777, 2026-12-20):
+//   1. python3 PROME/tools/spine_sample.py --today YYYY-MM-DD      (from the repo root; prints JSON)
+//   2. Workflow({ scriptPath: "<repo>/PROME/tools/spine_audit.workflow.js",
+//                 args: { today: "YYYY-MM-DD", sample: <that JSON object> } })
+//   The script THROWS before any reader launches when `today` is missing, malformed or
+//   not a real calendar date, or when `sample` is missing or is not this run's sample.
+//   It no longer falls back to an "UNSTAMPED" run: at least four of audits 16 to 23 ran
+//   that way on week zero (CATO SA23-1).
 // CADENCE: when the PROME/STATUS.md header "Last spine audit" stamp is >7d
 // (checked at boot step 8 / closeout Chunk 3). Update the stamp after each run.
 // OUTPUT: consolidated per-file verdicts; PROME applies fixes same-session
 // (pathspec commits; shared docs Will-gated) and re-stamps STATUS.
-// COST: ~10 agents (9 paired + 1 anchor), roughly 1/4 of the 7/1 verify round.
+// COST: 10 agents: 9 readers of two files each + 1 calendar (anchor) reader. Nine readers,
+// not nine pairs of readers: each file is read by ONE reader.
 //
 // FIX-ROUND GUIDANCE (added 8/16, audit-#9 process review, Will-approved): prefer
 // DELETE-AND-POINT over annotate-and-accrete. Dated correction parentheticals are
@@ -26,15 +33,12 @@
 // is self-sealing — the audit would enforce it. The 8th reader samples ~8 future-dated
 // PENDING rows (1+ days out; was 8+ while the boot fire-time scan covered the first 7 days —
 // that scan retired 2026-10-31, WQ-578 G3, so the sample starts tomorrow, W2) and verifies
-// them at their SOURCE ARTIFACTS. Sampling is deterministic off a WEEK COUNTER
-// (Math.random is unavailable in Workflow scripts by design), so successive weeks
-// walk different slices of the tail.
-//   SEED RE-BASED same day (DAEDALUS 8/16 review, finding 1 — verified vs live
-//   N=66): day-of-month seeding degenerates. Weekly runs advance day-of-month +7
-//   EXCEPT at 31-day month boundaries (30->6 is -24 ≡ 0 mod STEP=8: two
-//   consecutive runs resample the same slice), and any N in 56..63 gives STEP=7
-//   where +7 ≡ 0 — every run samples ONE slice permanently. A days-since-epoch
-//   week counter advances exactly +1 per weekly run regardless of month or STEP.
+// them at their SOURCE ARTIFACTS. THE SAMPLE IS COMPUTED BY CODE, NOT BY THE READER
+// (2026-12-20, DOCKET line 1777): PROME/tools/spine_sample.py owns eligibility and
+// selection (k = min(8, N); position_j = (week + floor(j*N/k)) mod N); the reader is
+// handed the selected DOCKET lines. The retired rule (STEP = floor(N/8), first eight
+// matches) could never reach the last rows of the list: 6 of 230 on 2026-12-20 (CATO
+// SA23-4). History of the seed (day-of-month, then week counter): `git log -p` on this file.
 //
 // READING RULE (DAEDALUS 8/16 review, finding 3 — named residual, by design): the
 // anchor leg tests DIVERGENCE, not truth. A row and its artifact sharing a wrong
@@ -46,17 +50,41 @@
 export const meta = {
   name: 'spine-audit',
   description: 'Weekly reconciliation of PROME boot-read/protocol docs against canon anchors',
-  phases: [{ title: 'Audit', detail: '9 paired readers x 2 spine files + 1 DOCKET anchor sampler vs canon anchors' }],
+  phases: [{ title: 'Audit', detail: '9 readers x 2 spine files each + 1 DOCKET calendar-sample reader vs canon anchors' }],
 }
 
-// args must be a JSON OBJECT ({ today: "YYYY-MM-DD", repo?: "/abs/path" }). The
-// 7/28 run passed it as a JSON-encoded STRING and readers ran UNSTAMPED — so
-// self-defend: parse a string arg, then validate the date shape either way.
+// args must be a JSON OBJECT ({ today: "YYYY-MM-DD", sample: {...}, repo?: "/abs/path" }).
+// A JSON-encoded STRING is parsed (the 7/28 run passed one). Anything else STOPS the run
+// here, before phase() and before any agent() call.
 let ARGS = args
 if (typeof ARGS === 'string') { try { ARGS = JSON.parse(ARGS) } catch (e) { ARGS = null } }
-const TODAY = (ARGS && typeof ARGS.today === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(ARGS.today))
-  ? ARGS.today
-  : 'UNSTAMPED — ask PROME to pass args as a JSON object { today: "YYYY-MM-DD" }'
+function realDate(iso) {
+  if (typeof iso !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(iso)) return false
+  const y = parseInt(iso.slice(0, 4), 10), m = parseInt(iso.slice(5, 7), 10), d = parseInt(iso.slice(8, 10), 10)
+  if (m < 1 || m > 12 || d < 1) return false
+  const leap = (y % 4 === 0 && y % 100 !== 0) || y % 400 === 0
+  return d <= [31, leap ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31][m - 1]
+}
+function checkArgs(a) {
+  const how = ' Run `python3 PROME/tools/spine_sample.py --today YYYY-MM-DD` from the repo root and pass args { today, sample }.'
+  if (!a || typeof a !== 'object') return 'SPINE AUDIT STOPPED: no args object was passed.' + how
+  if (!realDate(a.today)) return 'SPINE AUDIT STOPPED: args.today is missing, malformed or not a real calendar date (got ' + JSON.stringify(a.today) + ').' + how
+  const sm = a.sample
+  if (!sm || typeof sm !== 'object' || !Array.isArray(sm.rows) || !Array.isArray(sm.positions) || typeof sm.eligible_count !== 'number')
+    return 'SPINE AUDIT STOPPED: args.sample is missing or is not the output of spine_sample.py.' + how
+  if (sm.today !== a.today) return 'SPINE AUDIT STOPPED: args.sample was computed for ' + JSON.stringify(sm.today) + ', not for today ' + a.today + '.' + how
+  const want = Math.min(8, sm.eligible_count)
+  if (sm.rows.length !== want || sm.positions.length !== want)
+    return 'SPINE AUDIT STOPPED: args.sample holds ' + sm.rows.length + ' row(s) for ' + sm.eligible_count + ' eligible; expected ' + want + '.' + how
+  const lines = sm.rows.map(r => r && r.line)
+  if (lines.some(l => !Number.isInteger(l) || l < 1) || new Set(lines).size !== lines.length)
+    return 'SPINE AUDIT STOPPED: args.sample has a missing, invalid or repeated DOCKET line number.' + how
+  return null
+}
+const ARGS_ERROR = checkArgs(ARGS)
+if (ARGS_ERROR) throw new Error(ARGS_ERROR)
+const TODAY = ARGS.today
+const SAMPLE = ARGS.sample
 // S4 fix (8/9): repo path from args with fallback — was hardcoded only.
 const REPO = (ARGS && typeof ARGS.repo === 'string' && ARGS.repo.startsWith('/'))
   ? ARGS.repo
@@ -111,7 +139,19 @@ const SCHEMA = {
         properties: {
           file: { type: 'string' },
           verdict: { type: 'string', enum: ['CLEAN', 'FLAG'] },
-          sample: { type: 'string' }, // anchor reader only: N/STEP/R + sampled-row manifest, so the sample is auditable
+          // calendar reader only: one entry per DOCKET line it was handed (coverage is compared below)
+          checked: {
+            type: 'array',
+            items: {
+              type: 'object',
+              properties: {
+                line: { type: 'integer' },
+                result: { type: 'string', enum: ['SUPPORTED', 'CONTRADICTED', 'COULD_NOT_CHECK', 'ROW_CHANGED'] },
+                basis: { type: 'string' },
+              },
+              required: ['line', 'result', 'basis'],
+            },
+          },
           issues: {
             type: 'array',
             items: {
@@ -149,35 +189,22 @@ For EACH of your two files:
 Severity: 'blocking' = a directive/date/band a boot reader would act on wrongly; 'minor' = wording drift, dated phrasing, cosmetic. Verdict CLEAN only if zero blocking issues. Be precise with locations (section name + approximate line). Do not pad — an empty issues list on a genuinely clean file is the correct output. Your final action: return the structured output.`
 }
 
-// Anchor leg: deterministic WEEK-COUNTER seed — civil days since 1970-01-01
-// computed by pure arithmetic from the TODAY string (no Date APIs; argless
-// new Date()/Date.now()/Math.random are unavailable in Workflow scripts), /7.
-// Advances exactly +1 per weekly run, immune to month boundaries and to STEP=7
-// (the two degeneracies of the retired day-of-month seed — see header).
-function weekSeed(iso) {
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(iso)) return 0
-  let y = parseInt(iso.slice(0, 4), 10)
-  const m = parseInt(iso.slice(5, 7), 10), d = parseInt(iso.slice(8, 10), 10)
-  y -= m <= 2 ? 1 : 0
-  const era = Math.floor(y / 400), yoe = y - era * 400
-  const doy = Math.floor((153 * (m + (m > 2 ? -3 : 9)) + 2) / 5) + d - 1
-  const doe = yoe * 365 + Math.floor(yoe / 4) - Math.floor(yoe / 100) + doy
-  return Math.floor((era * 146097 + doe - 719468) / 7)
-}
-const WEEK_SEED = weekSeed(TODAY)
-
+// Anchor leg: the reader is handed the rows spine_sample.py selected (see header).
 function anchorPrompt() {
+  const list = SAMPLE.rows.map(r => `- DOCKET line ${r.line} · date cell "${r.date}" · owner "${r.owner}" · begins: ${JSON.stringify(String(r.description_head).slice(0, 90))}`).join('\n')
   return `You are a READ-ONLY canon-anchor auditor in a multi-agent research repo. Do NOT edit, write, commit, or run any state-changing command. Today is ${TODAY}.
 
-CONTEXT: the weekly spine audit checks PROME's boot-read docs AGAINST ${REPO}/PROME/DOCKET.tsv as canon — so an error INSIDE DOCKET is self-sealing (views get "corrected" toward it). You audit a sample of the future-dated PENDING rows against the rows' own source artifacts.
+CONTEXT: the weekly spine audit checks PROME's boot-read docs AGAINST ${REPO}/PROME/DOCKET.tsv as canon — so an error INSIDE DOCKET is self-sealing (views get "corrected" toward it). You audit a sample of the future-dated PENDING rows against the rows' own source artifacts. The sample was chosen by a script; do NOT choose rows yourself and do NOT redo the selection.
 
-1. Read ${REPO}/PROME/DOCKET.tsv entirely. Data rows are TAB-separated: date, description, owner, status, source, notes. Ignore comment/short legacy lines.
-2. ELIGIBLE rows: status field begins "PENDING" AND the row's date (the FIRST date, for "A..B" ranges) is 1 or more days after today (tomorrow onward).
-3. DETERMINISTIC SAMPLE — do this arithmetic carefully and record it: number the eligible rows 1..N in file order. STEP = max(1, floor(N/8)). R = ${WEEK_SEED} mod STEP. Select rows whose (index mod STEP) == R; keep at most the FIRST 8 selected.
-4. For EACH sampled row, read the file(s) named in its source field (and notes-field pointers where the source is thin) and check: (a) the pointer EXISTS; (b) the artifact SUPPORTS the row's date — a row self-declared "~approximate" or "~TARGET/SLIPPABLE" passes unless the artifact names a DIFFERENT date; (c) the OWNER matches the artifact; (d) STATE — the artifact does not show the catalyst already resolved/graded/retired/superseded while the row still says PENDING.
-5. NOT findings: an artifact that is merely stale or not recently updated (you are testing CONTRADICTION, not freshness) · market levels · the inherent uncertainty of declared-slippable dates.
+YOUR ${SAMPLE.rows.length} ROW(S), by physical line number in ${REPO}/PROME/DOCKET.tsv (rows are TAB-separated: date, description, owner, status, source, notes). Read each with a line-addressed read, e.g. sed -n '<line>p':
+${list}
 
-Return ONE files[] entry with file "PROME/DOCKET.tsv (anchor sample)". Verdict CLEAN only if zero blocking issues. Severity "blocking" = a date/state/owner a boot reader would act on wrongly when the row comes due; "minor" = pointer or wording drift. In the entry's "sample" property record N, STEP, R, and each sampled row's date + first ~40 chars of description, so the sample itself is auditable. Do not pad — an all-CLEAN sample is a valid and useful result. Your final action: return the structured output.`
+For EACH row above:
+1. Read the whole row at that line. If the row at that line no longer begins with the date and text shown above, the file changed after the sample was drawn: report result ROW_CHANGED for that line and go on.
+2. Read the file(s) named in its source field (and notes-field pointers where the source is thin) and check: (a) the pointer EXISTS; (b) the artifact SUPPORTS the row's date — a row self-declared "~approximate" or "~TARGET/SLIPPABLE" passes unless the artifact names a DIFFERENT date; (c) the OWNER matches the artifact; (d) STATE — the artifact does not show the catalyst already resolved/graded/retired/superseded while the row still says PENDING; (e) the row's own description does not direct work that its status or notes show is finished or void.
+3. NOT findings: an artifact that is merely stale or not recently updated (you are testing CONTRADICTION, not freshness) · market levels · the inherent uncertainty of declared-slippable dates.
+
+Return ONE files[] entry with file "PROME/DOCKET.tsv (anchor sample)". In its "checked" property return EXACTLY ONE entry per row above, with its line number, a result (SUPPORTED · CONTRADICTED · COULD_NOT_CHECK · ROW_CHANGED) and a one-line basis naming the artifact you read. A row you could not check is COULD_NOT_CHECK, never omitted and never SUPPORTED. Put each contradiction in "issues" as well. Verdict CLEAN only if zero blocking issues. Severity "blocking" = a date/state/owner a boot reader would act on wrongly when the row comes due; "minor" = pointer or wording drift. Do not pad — an all-SUPPORTED sample is a valid and useful result. Your final action: return the structured output.`
 }
 
 // READER MODEL (2026-11-13): readers never inherit the session model. Will's standing rule
@@ -188,10 +215,40 @@ phase('Audit')
 const results = await parallel([
   ...GROUPS.map(pair => () =>
     agent(prompt(pair), { label: 'spine:' + pair.map(p => p.split('/').pop()).join('+'), schema: SCHEMA, model: READER_MODEL })),
-  () => agent(anchorPrompt(), { label: 'anchor:DOCKET-tail', schema: SCHEMA, model: READER_MODEL }),
+  // An empty population launches no calendar reader; the result says so.
+  ...(SAMPLE.rows.length ? [() => agent(anchorPrompt(), { label: 'anchor:DOCKET-sample', schema: SCHEMA, model: READER_MODEL })] : []),
 ])
 
-const files = results.filter(Boolean).flatMap(r => r.files)
+const asList = v => (Array.isArray(v) ? v : [])
+const files = results.filter(Boolean).flatMap(r => asList(r.files)).filter(f => f && Array.isArray(f.issues))
 const blocking = files.flatMap(f => f.issues.filter(i => i.severity === 'blocking').map(i => ({ file: f.file, ...i })))
-log(`${files.length} files audited; ${files.filter(f => f.verdict === 'FLAG').length} flagged; ${blocking.length} blocking`)
-return { files, blocking_count: blocking.length }
+
+// Calendar coverage: what was selected against what the reader returned (AC7). A selected
+// line with no returned entry, or returned COULD_NOT_CHECK or ROW_CHANGED, is NOT covered.
+const selected = SAMPLE.rows.map(r => r.line)
+const anchorResult = SAMPLE.rows.length ? results[GROUPS.length] : null
+// Tolerate a malformed reader return: only well-formed entries count (independent read M3, M4).
+const returned = asList(anchorResult && anchorResult.files).flatMap(f => asList(f && f.checked)).filter(c => c && typeof c === 'object')
+const returnedLines = returned.map(c => c.line)
+const COVERED = ['SUPPORTED', 'CONTRADICTED']
+const anchor = {
+  today: TODAY,
+  week: SAMPLE.week,
+  eligible_count: SAMPLE.eligible_count,
+  k: SAMPLE.rows.length,
+  arithmetic: SAMPLE.arithmetic,
+  positions: SAMPLE.positions,
+  docket_crc32: SAMPLE.docket_crc32,
+  selected_rows: SAMPLE.rows,
+  excluded_pending_rows: SAMPLE.excluded_pending_rows,
+  empty_population: SAMPLE.rows.length === 0,
+  reader_returned: !!anchorResult,
+  checked: returned,
+  missing_lines: selected.filter(l => !returnedLines.includes(l)),
+  not_covered_lines: returned.filter(c => !COVERED.includes(c.result)).map(c => c.line),
+  unrequested_lines: returnedLines.filter(l => !selected.includes(l)),
+  coverage_note: SAMPLE.coverage_note,
+}
+const readersMissing = GROUPS.filter((pair, i) => !results[i] || asList(results[i].files).length < pair.length).map(pair => pair.join(' + '))
+log(`${files.length} files audited; ${files.filter(f => f.verdict === 'FLAG').length} flagged; ${blocking.length} blocking; calendar sample ${anchor.k} of ${anchor.eligible_count} eligible, ${anchor.missing_lines.length} missing, ${anchor.not_covered_lines.length} not covered; ${readersMissing.length} reader(s) returned nothing`)
+return { files, blocking_count: blocking.length, anchor, readers_without_result: readersMissing }
