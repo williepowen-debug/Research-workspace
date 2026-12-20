@@ -530,3 +530,10 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-18T16:00:58-05:00	SIG-W-20261217-009	info-only	WALTER	Row 6 logged, combo:iran-economy. KB-738.
 2026-12-18T16:00:58-05:00	SIG-W-20261218-004	acted	WALTER	Claims logged; heat check at Hawiyah and the Riyadh refinery: nothing unusual to 12/16, 12/17-12/18 unreadable; GI-20261216-JIZANPP and GI-20261218-MADAYA added. KB-736.
 2026-12-18T16:00:58-05:00	SIG-W-20261218-007	acted	WALTER	NAVIG8 PRESTIGE JKB = VI-0152. LILAC denial unverified. KB-731, KB-732, KB-738.
+2026-12-20T11:13:08-05:00	SIG-W-20261218-013	noted	WALTER	NAVIG8 PRESTIGE JKB already VI-0152, counted once. KB-748.
+2026-12-20T11:13:08-05:00	SIG-W-20261219-002	noted	WALTER	Two-tanker mine claim CLAIM ONLY; FAL-12 not engaged. KB-748.
+2026-12-20T11:13:08-05:00	SIG-W-20261219-007	info-only	WALTER	Romania: HAWK and OSPREY. KB-748.
+2026-12-20T11:13:08-05:00	SIG-W-20261219-008	noted	WALTER	Babylon tanker sanctions lifted. KB-748.
+2026-12-20T11:13:08-05:00	SIG-W-20261220-004	acted	WALTER	Threat fires no leg; no port hit found; Jeddah and Yanbu read. KB-743, KB-745, KB-747.
+2026-12-20T11:13:08-05:00	SIG-W-20261220-006	acted	WALTER	Q1 yes, both break the quiet test (KB-744). Q2 yes as candidates VI-0154..0156, census stays 8 (KB-743).
+2026-12-20T11:13:08-05:00	SIG-W-20261220-008	info-only	WALTER	Israel protests, combo:israel-politics; HAWK. KB-748.
