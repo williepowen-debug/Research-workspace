@@ -1273,3 +1273,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-20	OZK	SIG-W-20261220-013	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents 15:52 ET 12/20 (only PROME listed; cloud and other machines not visible); OZK last authored 12/12; waits for its inbox
 2026-12-20	OZK	SIG-W-20261220-016	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents 15:52 ET 12/20 (only PROME listed); OZK last authored 12/12; OZK wake registered DOCKET 1784 for 12/21; waits for its inbox
 2026-12-20	FALCON	SIG-W-20261220-018	NONE	L1-UNKNOWN	NO	NA	NA	NA		FALCON closed out about 11:15 ET 12/20 (PROME logged its receipt, dc9afe9cfc); not visible live; next Iran full sweep 12/21; waits for its inbox
+2026-12-20	FALCON	SIG-W-20261220-019	NONE	L1-UNKNOWN	NO	NA	NA	NA		FALCON closed out about 11:15 ET 12/20 (PROME logged its receipt, dc9afe9cfc); not visible live; IMMEDIATE correction relayed to PROME; waits for its inbox
