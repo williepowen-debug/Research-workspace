@@ -1277,3 +1277,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-20	FALCON	SIG-W-20261220-020	NONE	IN-FLIGHT	NO	NA	NA	NA		ORCH_INFLIGHT 2026-12-20 FALCON 1-SPAWN open; FALCON committed its 12/20 closeout d89508d7d1; not visible in ListAgents 22:06Z; IN-FLIGHT never doorbells
 2026-12-20	BRENT	SIG-W-20261220-020	NONE	L1-UNKNOWN	NO	NA	NA	NA		not visible in ListAgents 22:06Z (cloud and other machines not visible); last STATUS 12/19 21:33 ET; UNKNOWN not DARK
 2026-12-20	FALCON	SIG-W-20261220-022	NONE	IN-FLIGHT	NO	NA	NA	NA		ORCH_INFLIGHT 2026-12-20 FALCON 1-SPAWN open; not visible in ListAgents 22:06Z; IN-FLIGHT never doorbells
+2026-12-20	FALCON	SIG-W-20261220-024	NONE	IN-FLIGHT	NO	NA	NA	NA		ORCH_INFLIGHT 2026-12-20 FALCON 1-SPAWN open; not visible in ListAgents 22:55Z (only PROME 808a67); IN-FLIGHT never doorbells
