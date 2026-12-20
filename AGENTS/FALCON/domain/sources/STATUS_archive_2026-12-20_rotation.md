@@ -67,3 +67,12 @@ GATE-FALCON-001 grade (TankerMap 12/16 to 12/21 unread)
 ---
 
 **December 18:** More tankers were hit in one day than at any time in the war, and in more places: off Iraq, off Khafji, at the Fujairah anchorage. Reuters' security sources blame Iran; no government has done so on the record. What the attacks have not done, on anything I could read, is stop the oil. Iraq's marketer says loading is normal, insurers still sell cover, and shipments are reported near pre-war levels. So the effect so far is cost and risk, not missing barrels, and my marks hold. The thing to watch is whether an anchorage closes or a large owner stops sending ships. In Iraq the militia stand-off ended quietly, which lowers one risk but says nothing about who sent the drones at Basra. Off Djibouti the attacker is still unknown.
+
+
+---
+
+# Text displaced 2026-12-20 16:53 EST (LILAC correction session)
+
+Verbatim header of 12/20 11:13 EST. History, not current; its "ship losses 8" is CORRECTED to 7 (KB-750).
+
+**Updated:** 2026-12-20 11:13 EST (`date`; card SIG-W-20261220-006, PROME session prome-66f; Claude Code, Opus 5.5, desktop): **nothing moves. B 1 / C 14 / D 85, convergence 43/50, ship losses 8.** The Saudi side says a Houthi drone attacked a cooking-gas company in Jeddah on 12/20, a day after its own coalition hit the Houthi port of Ras Isa and acted on three ships there. No Saudi Red Sea port is confirmed hit, Yanbu shows no loading change, and tanker traffic at Bab did not fall to 12/19. Prior header (12/18): [archive](domain/sources/STATUS_archive_2026-12-20_rotation.md).

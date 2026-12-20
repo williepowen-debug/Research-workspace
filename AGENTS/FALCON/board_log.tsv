@@ -537,3 +537,6 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-20T11:13:08-05:00	SIG-W-20261220-004	acted	WALTER	Threat fires no leg; no port hit found; Jeddah and Yanbu read. KB-743, KB-745, KB-747.
 2026-12-20T11:13:08-05:00	SIG-W-20261220-006	acted	WALTER	Q1 yes, both break the quiet test (KB-744). Q2 yes as candidates VI-0154..0156, census stays 8 (KB-743).
 2026-12-20T11:13:08-05:00	SIG-W-20261220-008	info-only	WALTER	Israel protests, combo:israel-politics; HAWK. KB-748.
+2026-12-20T16:53:43-05:00	SIG-W-20261220-019	acted	WALTER	LILAC NOT SUNK: total_loss NO, census 8 to 7; override KB-722 STANDS (keyed on the attack); EXIT section 5 trigger WITHDRAWN; 253-26 = probably VI-0143, 254-26 = probably VI-0153. KB-750..752. COR-20261220-19 APPLIED.
+2026-12-20T16:53:43-05:00	SIG-W-20261220-018	acted	WALTER	UKMTO 255-26 rowed VI-0157; about 11 to 18 NM from the Basra Oil Terminal, not at a terminal; no rung moves; attribution read unchanged. KB-753.
+2026-12-20T16:53:43-05:00	SIG-W-20261220-009	info-only	WALTER	Destiny USA mall bonds correction: CREED's domain. COR-20261220-09 NO-OP. KB-755.
