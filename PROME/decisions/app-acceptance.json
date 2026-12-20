@@ -2,11 +2,11 @@
   "schema_version": "decisions-app-acceptance/1",
   "queue_responses": true,
   "matching_chat_confirmation": true,
-  "acceptance_basis": "WQ-639 A / WQ-673 C11: Will directed PROME to install the already independently reviewed repair-1 candidate on 2026-11-11. Independent closure PASS; all candidate and runtime hashes verified, 13 focused tests passed at owner installation. Chat-required fallback only; no live notification proof or hook.",
+  "acceptance_basis": "Will, PROME chat 2026-12-20 14:48 ET: keep the Decisions app; PROME to review CATO's reading upgrade independently and coordinate installation and acceptance if it passes, preserving reply safeguards, matching chat confirmation, saved responses and all 27 dependency checks. Independent review PASS (record above); CATO installed the exact reviewed files at 6890ce8a3a; PROME verified the four installed files against the release manifest and all 27 build hashes against the release's build-hashes.json before this acceptance. Chat-required fallback only; app-only off. Prior basis (WQ-639 repair-1, 2026-11-11) is in git history of this file.",
   "independent_review": {
-    "path": "PROME/reports/2026-11-11_wq639-independent-recheck.md",
-    "commit": "87c94c7f77733ba64eddcc77c643ca62a291e0d0",
-    "scope": "WQ-639 repair-1 IR-639-1 closure PASS, exact bytes. Original independent review in AGENTS/CATO/prototypes/decisions/releases/2026-11-11-wq639/independent-review/report.md remains the evidence for unchanged /3 binding, UI and history, with its named limitations."
+    "path": "PROME/reports/2026-12-20_decisions-reading-upgrade-independent-review.md",
+    "commit": "5a2f44d39915c9930afa9da0025fb1cc8673c209",
+    "scope": "Reading and copy upgrade, candidate AGENTS/CATO/prototypes/decisions/releases/2026-12-20-reading/ (patch sha256 b277d5343e6e5960e5fb086af2135a3ac89a520ac77439b03d17c60717ac7f58), installed by CATO at 6890ce8a3a6bec67c285b5b9fb7bf69b2fd71116. PASS, nothing blocking: all manifest hashes matched, 52 named tests, 14 browser checks and 242 other tests passed, reviewer's own counterexamples held; reply safeguards, matching chat confirmation, saved responses and the 27 dependency checks untouched by the diff. Not tested: replies enabled under a published acceptance, the real local state, the real clipboard."
   },
   "operator_approval": {
     "by": "Will",
@@ -17,33 +17,33 @@
     "further_independent_review_waived": true
   },
   "build_hashes": {
-    "author_card.py": "90a4aa5c1c33d4539b653a482631f4a1e37de2138f2b6021ff0822ddebce9385",
-    "app.py": "0158069165fe0e9dac23419e2ee4942402bf0a10f09c7fd7f03672b03b2bd8af",
-    "desk.html": "2ab2a7cee10f497806db5153cac9103db82c645d19ac226c37460c23b0597f4c",
-    "queue_store.py": "2739032d36f49d232886d3098a754d90b8de0c8b421c4f4eaa6a3a4fc9125f16",
-    "delivery.py": "0a51089baa5c162385a1e122d9aba2a95522de7368f62425f4c7afa9c284102d",
-    "pilot_files.py": "09f17926a62cb557cbb5dbac41cd1e30b1cbf9bc8eaa74ba67143a1be6c5c4d2",
-    "store.py": "ae4da776146b9ffaed1ef42dd543034f0cfd89c485ebe8de5792abc23ce5f702",
-    "server.py": "9fe0efa78552a221d153ed575f9a818407067f3c3a8013af3234ebef52ac1496",
-    "owner_receipt.py": "5c1444893735a5a5fa19f0136a9963bdb122148ad1cb271fd02d80ef88c96fe7",
-    "options.py": "09383f1fc05fecf16f242a9819b09bdd31b6e7f1ac9a7301ff38ed788cc46509",
-    "history.py": "53de00a1a9cc65a7876535305062215a11b619c6f25ecf4c9cec1342823d9ebf",
-    "briefs.py": "701b6b7d554106d99b173d1e110ee997205069646b2fdb82d3b78543f569fb88",
-    "authorization.py": "904b774adc1390f350150ab2f2f16e6f37600e1dd35998de9da99601357d5645",
-    "notifications.py": "907cbae198854df6c6cdc102e812821a5b222ac161a63c6690086d5223014b52",
-    "notification_hook.py": "ef895e59ffdc764ddea2f9becd1a45b71c4fe10de7945e2fa082f56724efb4d1",
-    "PROME/tools/willq_view.py": "84c07d43d74a90df123b97dc508ee8c484bb19c431cf002ca85397ac71987f62",
-    "AGENTS/CATO/prototypes/decisions/comparison/render.py": "45f55b5d828877090a4ea44f805826ca48be16392878b3f859f1ee46c4b6b229",
-    "scripts/safe-push.sh": "6a1add8851c8ddfd288a71fa78c2fd648f4b74b7c0387512d6e19f8ec89dcb14",
-    "scripts/install-git-hooks.sh": "2ce133fe85d42a414d974c8683a171c61e10edad37b6df03af1dcf2515841cd1",
-    "scripts/claim_check.py": "c77bbcc45ea2affcaeb4c2a709b48d0401b252bb9cd96b579edc669f5ea3ff8b",
-    "scripts/orphan_check.sh": "e9cd6a58b014df9260e657cfb2888b248d0f89d4453b73f0cd8fe503fd2626bc",
     "AGENTS/CATO/decisions/.gitignore": "8fea49ee73987cc6cffd9a61c4503191d0192d628a127118f7c940ca0e5129ff",
+    "AGENTS/CATO/prototypes/decisions/comparison/render.py": "45f55b5d828877090a4ea44f805826ca48be16392878b3f859f1ee46c4b6b229",
     "AGENTS/CATO/prototypes/decisions/mvp/.gitignore": "846685ed73e5dc3656136665b69926430ef42810bc63c15eabdccb546ac6c838",
+    "PROME/tools/willq_view.py": "84c07d43d74a90df123b97dc508ee8c484bb19c431cf002ca85397ac71987f62",
+    "app.py": "041e8f6eeb7f9fb9686d7f25f593b2b0d7e54b4be97c84a277939a3b1677b53c",
+    "author_card.py": "90a4aa5c1c33d4539b653a482631f4a1e37de2138f2b6021ff0822ddebce9385",
+    "authorization.py": "904b774adc1390f350150ab2f2f16e6f37600e1dd35998de9da99601357d5645",
+    "briefs.py": "701b6b7d554106d99b173d1e110ee997205069646b2fdb82d3b78543f569fb88",
+    "delivery.py": "0a51089baa5c162385a1e122d9aba2a95522de7368f62425f4c7afa9c284102d",
+    "desk.html": "a5c0b540507112a216b007ef5ce13a27a30005dd6718dd846e355efa1ac88297",
+    "history.py": "53de00a1a9cc65a7876535305062215a11b619c6f25ecf4c9cec1342823d9ebf",
+    "notification_hook.py": "ef895e59ffdc764ddea2f9becd1a45b71c4fe10de7945e2fa082f56724efb4d1",
+    "notifications.py": "907cbae198854df6c6cdc102e812821a5b222ac161a63c6690086d5223014b52",
+    "options.py": "09383f1fc05fecf16f242a9819b09bdd31b6e7f1ac9a7301ff38ed788cc46509",
+    "owner_receipt.py": "5c1444893735a5a5fa19f0136a9963bdb122148ad1cb271fd02d80ef88c96fe7",
+    "pilot_files.py": "09f17926a62cb557cbb5dbac41cd1e30b1cbf9bc8eaa74ba67143a1be6c5c4d2",
+    "queue_store.py": "2739032d36f49d232886d3098a754d90b8de0c8b421c4f4eaa6a3a4fc9125f16",
+    "scripts/account_guard.py": "f8186a8f0facf5fe0b9e63bde2416812dafa09344600b6f79dad914c032e8d39",
+    "scripts/claim_check.py": "c77bbcc45ea2affcaeb4c2a709b48d0401b252bb9cd96b579edc669f5ea3ff8b",
     "scripts/githooks/commit-msg": "287ffeb0e9154fc6a1988a61ae59f4563bb5c630d30bdc20029c36a8d694da25",
     "scripts/githooks/pre-commit": "65bd65a30ef79b34ab49a6b044a32ae0c1b1946948a8128c9cb114b14f28b79c",
     "scripts/githooks/pre-push": "84fb1307ba206bc50c9d1b611d2e04ce7e1f7c5a17c954a6525d657f959b5e30",
-    "scripts/account_guard.py": "f8186a8f0facf5fe0b9e63bde2416812dafa09344600b6f79dad914c032e8d39"
+    "scripts/install-git-hooks.sh": "2ce133fe85d42a414d974c8683a171c61e10edad37b6df03af1dcf2515841cd1",
+    "scripts/orphan_check.sh": "e9cd6a58b014df9260e657cfb2888b248d0f89d4453b73f0cd8fe503fd2626bc",
+    "scripts/safe-push.sh": "6a1add8851c8ddfd288a71fa78c2fd648f4b74b7c0387512d6e19f8ec89dcb14",
+    "server.py": "9fe0efa78552a221d153ed575f9a818407067f3c3a8013af3234ebef52ac1496",
+    "store.py": "ae4da776146b9ffaed1ef42dd543034f0cfd89c485ebe8de5792abc23ce5f702"
   },
   "operator_updates": [
     {
@@ -73,6 +73,13 @@
       "quote": "is my decisions app updated?  If not can you do that now?",
       "scope": "Re-pin two build hashes only (PROME/tools/willq_view.py, changed 2026-11-14, a66ac23090; scripts/githooks/pre-commit, changed 2026-11-20, 8a12808e4f). Replies had read unavailable since the first change. No application file changed. Matching chat confirmation retained; app_only_enabled stays false. Author-tested by PROME (the non-browser suites pass on the current files); no independent read of this re-pin.",
       "record": "PROME/WILL_QUEUE.md and memory/2026-12-10.md (PROME session prome-82, 2026-12-10 12:27 ET)"
+    },
+    {
+      "by": "Will",
+      "date": "2026-12-20",
+      "quote": "I have decided to keep the Decisions app and its ongoing upkeep.",
+      "scope": "Review, install and accept CATO's reading and copy upgrade; preserve reply safeguards, matching chat confirmation, saved responses and all 27 dependency checks; verify on both machines when available.",
+      "record": "PROME/WILL_QUEUE.md row 938 and PROME/DOCKET.tsv line 1782 (PROME session prome-d78, 2026-12-20 15:19 ET)"
     }
   ],
   "prior_independent_reviews": [
@@ -85,6 +92,11 @@
       "path": "PROME/inbox/2026-11-06_from-CATO_WQ641-review-accepted.md",
       "commit": "328f20f3c615ff2971f78ee8049218be29b256be",
       "scope": "WQ-641 changed controls; fallback only. Original WQ-638 review and surviving limits retained in release evidence."
+    },
+    {
+      "path": "PROME/reports/2026-11-11_wq639-independent-recheck.md",
+      "commit": "87c94c7f77733ba64eddcc77c643ca62a291e0d0",
+      "scope": "WQ-639 repair-1 IR-639-1 closure PASS, exact bytes. Original independent review in AGENTS/CATO/prototypes/decisions/releases/2026-11-11-wq639/independent-review/report.md remains the evidence for unchanged /3 binding, UI and history, with its named limitations."
     }
   ],
   "confirmation_policy": "explicit-reversible-internal/1",
