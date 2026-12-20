@@ -1,3 +1,15 @@
+## 2026-12-20T18:03:38Z TIER 2 FULL CLOSEOUT — WALTER DESKTOP, Opus 5.5, Will's own window [387fb6], Will's word ('lets close here WALTER I want to switch to laptop', 13:00 ET Sun 12/20)
+
+Boot Sun 12/20 about 10:59 ET, PARTIAL (AGENTS/WALTER/research/2026-12-20_walter-boot/BOOT-RECEIPT.md).
+- **Cards 20261220-006 to -008** (3; list in STATUS BOTTOM LINE and route_log). No corrections.
+- **Will's asks:** boot; whether the bookmark reader works (login restored 12:25:56 ET, scan 17:25:57Z returned 0 new); this closeout.
+- **X login tries:** 11:07 ET expired; 12:15 ET approved but the token request was refused (HTTP 400, reason not recorded); 12:16 ET expired; 12:25 ET refused (invalid_request); 12:25 ET by short link, approved. Likely cause, not proven: the long link was altered when copied from the terminal. Tool kept: tools/x_authorize_short.py.
+- **Closeout lanes:** inbox 1 (FALCON, read and processed); DEWEY, dropzone 0; intake re-pulled 18:01Z, nothing after the 10:15Z collection already marked; flood 5 updates, continuations, none reaching a line, marked; Gmail not read (trial over); Gulf and CSG Forte news re-searched about 18:01Z, nothing beyond cards 003 and 006.
+
+## Rotated from STATUS 2026-12-20T18:03:38Z, BOTTOM LINE paragraph VERBATIM
+
+**December 19 Saturday, morning boot and evening Tier 2 full closeout (DESKTOP, Will's own window [41051d], Opus 5.5; 2026-12-19T23:00:39Z):** boot PARTIAL (research/2026-12-19_walter-boot/BOOT-RECEIPT.md). Cards 20261219-001 to -009 (9: PRIORITY 2, ROUTINE 7; 0 cluster_mediating; 0 kills; **2 corrections of WALTER's own cards**). **001 PRIORITY: AM Best cut Delaware Life and its sister insurers to B++** (SHADE, graded). 002 Guards claim two unnamed tankers mined in Hormuz (FALCON). 003 Florida rivers (CORAL). 004 and 008 small items. **005 corrects 001: an A- sales floor is not established; B+ is the next line** (SHADE). 006 Fitch cut EquiTrust to BBB+ (BROCK, LIQUID, REGINALD). **007 PRIORITY: Romania's president blames Russia for strikes on three ships in its waters, an F-16 shot down a drone; Article 4 status unresolved** (HAWK, unread). **009 corrects 004 row 14: SpaceX's $32B is the November deal** (LIQUID). No threshold fired; markets closed.
+
 ## 2026-12-20T05:13:01Z TIER 2 FULL CLOSEOUT — WALTER LAPTOP, Opus 5.5, Will's own window [c83583], Will's word ('Okay lets close out here', 00:11 ET Sun 12/20)
 
 Boot Sat 12/19 about 19:38 ET, PARTIAL (AGENTS/WALTER/research/2026-12-19_walter-laptop/BOOT-RECEIPT.md).

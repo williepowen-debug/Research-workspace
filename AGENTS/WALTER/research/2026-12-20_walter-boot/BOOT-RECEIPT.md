@@ -31,3 +31,5 @@
 **Re-checked, no change found:** CSG Forte (own page read 16:00Z, latest update Sat 12/19 18:30 ET, no restoration date); Fed Governor Cook; Romania and Article 4.
 
 **Coverage cutoffs for the next closeout:** calendar 2026-12-20T16:05:35Z; Gmail unchanged. **Iran full sweep due about Mon 12/21.**
+
+**Addendum 2026-12-20T18:03:38Z:** step 7h completed at 12:25 ET after Will's login: scan rc 0, 0 new bookmarks, nothing to mark. Commits 9b71cecc17 and df6f1a821b are now on origin/master. The verdict stays PARTIAL (step 7k).

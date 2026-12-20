@@ -1,11 +1,13 @@
 # WALTER STATUS
-**Updated:** 2026-12-20T05:13:01Z — WALTER (LAPTOP, host WilliePOwen; Will's own window [c83583]; Claude Code, Opus 5.5 claude-opus-5-5) **Tier 2 FULL closeout** on Will's word ('Okay lets close out here', 00:11 ET Sun 12/20). Prior: Tier 2 full 2026-12-19T23:00:39Z (desktop). Duties: LAST_COMPLETION.md § RESUME.
+**Updated:** 2026-12-20T18:03:38Z — WALTER (DESKTOP, host DESKTOP-BC6EF81; Will's own window [387fb6]; Claude Code, Opus 5.5 claude-opus-5-5) **Tier 2 FULL closeout** on Will's word ('lets close here WALTER I want to switch to laptop', 13:00 ET Sun 12/20). Prior: Tier 2 full 2026-12-20T05:13:01Z (laptop). Duties: LAST_COMPLETION.md § RESUME.
 
 ## BOTTOM LINE
 
+**December 20 Sunday, late-morning boot to early afternoon, Tier 2 full closeout (DESKTOP, Will's own window [387fb6], Opus 5.5; 2026-12-20T18:03:38Z):** boot PARTIAL (research/2026-12-20_walter-boot/BOOT-RECEIPT.md). Cards 20261220-006 to -008 (3: PRIORITY 2, ROUTINE 1; 0 cluster_mediating; 0 kills; 0 corrections). **006 PRIORITY: the Saudi-led coalition says a Houthi drone attacked the Khazeen cooking-gas facility in Jeddah on 12/20, no damage stated, no claim** (FALCON graded it: no mark moves, ship losses stay 8). **007 PRIORITY: National Australia Bank's 12/9 online outage was a denial-of-service attack, confirmed by the bank** (CYPHER, unfiled). 008 small items. X login restored on the desktop 12:25 ET after two refused tries; no new bookmarks. No threshold fired; markets closed.
+
 **December 19 Saturday night into December 20, boot, bookmarks, news sweep and Tier 2 full closeout (LAPTOP, Will's own window [c83583], Opus 5.5; 2026-12-20T05:13:01Z):** boot PARTIAL (research/2026-12-19_walter-laptop/BOOT-RECEIPT.md). Cards 20261220-001 to -005 (5: IMMEDIATE 1, PRIORITY 1, ROUTINE 3; 0 cluster_mediating; 0 kills; 0 corrections). 001 Trump says he would like to fire Fed Governor Cook, no decision (HENRY). 002 Will's seven bookmarks. **003 IMMEDIATE: CSG Forte, a US payment processor, down under a cyberattack since 12/17, no restoration date** (CYPHER, taken up the same night: no bank named hit). **004 PRIORITY: the Houthis threatened all Saudi Red Sea ports after coalition action at Ras Isa; no port attack found** (FALCON, unread). 005 small items (Los Bronces copper mine halted 10 days). No threshold fired; markets closed.
 
-**December 19 Saturday, morning boot and evening Tier 2 full closeout (DESKTOP, Will's own window [41051d], Opus 5.5; 2026-12-19T23:00:39Z):** boot PARTIAL (research/2026-12-19_walter-boot/BOOT-RECEIPT.md). Cards 20261219-001 to -009 (9: PRIORITY 2, ROUTINE 7; 0 cluster_mediating; 0 kills; **2 corrections of WALTER's own cards**). **001 PRIORITY: AM Best cut Delaware Life and its sister insurers to B++** (SHADE, graded). 002 Guards claim two unnamed tankers mined in Hormuz (FALCON). 003 Florida rivers (CORAL). 004 and 008 small items. **005 corrects 001: an A- sales floor is not established; B+ is the next line** (SHADE). 006 Fitch cut EquiTrust to BBB+ (BROCK, LIQUID, REGINALD). **007 PRIORITY: Romania's president blames Russia for strikes on three ships in its waters, an F-16 shot down a drone; Article 4 status unresolved** (HAWK, unread). **009 corrects 004 row 14: SpaceX's $32B is the November deal** (LIQUID). No threshold fired; markets closed.
+December 19 Saturday day full-closeout paragraph rotated verbatim to SESSION_LOG.md at 2026-12-20T18:03:38Z.
 
 December 18 Friday full-closeout paragraph rotated verbatim to SESSION_LOG.md at 2026-12-20T05:13:01Z.
 
@@ -19,6 +21,7 @@ BALANCED baseline. Resume list: top of LAST_COMPLETION.md.
 
 | Object | Observation and limit |
 |---|---|
+| December 20 Sunday, 13:01 ET (flood gauges 16:30 to 17:15Z) | Markets closed: oil re-pulled, still the 12/18 marks (Brent February BZG27 90.02, WTI February CLG27 80.69). The full registry scan ran at the boot (16:05Z): no new fire. Flood: Sanford 8.41 ft (line 9.5), Astor 4.16 (4.5), Cocoa 16.65 (17.2): all under. |
 | December 20 Sunday, after midnight ET (flood gauges 04:30Z; Cocoa 04:15Z) | Markets closed: no price re-pulled, the 12/18 marks below stand. Flood: Sanford 8.43 ft (line 9.5), Astor 4.19 (4.5), Cocoa 16.71 (17.2): all under. |
 | December 18 Friday close and evening (vendor yfinance; closes 16:16 ET, after-hours marks 16:55 to 19:25 ET; KRE and S&P as graded by HENRY, QQQ by TERRY and QUBE; flood gauges 23:15 to 23:30Z) | Vendor, not official: **S&P 7,301.33 (+1.46%; HENRY: all S&P bands clear, provisional until FRED Mon)**, VIX 17.39 (HENRY, VIOLET), **QQQ 677.90 (approved put card VOID)**, **KRE 61.19 (-0.23%; REG-T-01 under 60 not fired, 1.9% away; goes ex-dividend Mon 12/21)**, WAL 62.37, ZION 55.60, HYG 76.04, CCL 31.25, 10-year 4.98. Evening marks: Brent February BZG27 90.48 (BRENT owns the settle; 90.01 read earlier), WTI February CLG27 81.05, gold 3,675.10, USDJPY 161.78. FRED: HY OAS 371, CCC 1,354 [12/17]. H.8 [w/e 12/9]: small-bank deposits 5,723.8, borrowings 286.3, re-based. Cushing 24.234M [w/e 12/11]. EURUSD not re-pulled at the closeout (1.067 at the boot scan; HANS-T-11 1.05 about 1.6% away). The full registry scan last ran at the boot: no new fire. Flood: Sanford 8.54 ft (line 9.5), Astor 4.24 (4.5), Cocoa 16.79 (17.2): all under and lower than 12/17. |
 December 16 Wednesday 23:30 ET row rotated verbatim to SESSION_LOG.md at 2026-12-19T00:31:26Z; no historical claim rewritten.
@@ -44,7 +47,7 @@ Signal/news routing and receiving-layer readiness. Domain agents own evidence, g
 
 ## NETWORK AWARENESS
 
-Closeout 2026-12-20T05:13:01Z: REGISTRY step 13 refreshed 6 rows (PROME, BRENT, HANS, VULCAN, CYPHER, WALTER), the desks with STATUS or coordination changes since 2026-12-19T23:00:39Z; HENRY's row already matched. Status colours kept. Live peer sessions (ListAgents, about 00:12 ET 12/20): PROME [ca08f6] only; CYPHER is working under PROME by its own STATUS (00:11 ET). Cloud and other machines not visible, so every other desk is UNKNOWN, not DARK. Unfiled ACTION handoffs by desk: LAST_COMPLETION.md § RESUME item 1.
+Closeout 2026-12-20T18:03:38Z: REGISTRY step 13 refreshed 4 rows (PROME, FALCON, WAL, WALTER), the desks with STATUS or coordination changes since 2026-12-20T05:13:01Z; CYPHER's row already matched. Status colours kept. Live peer sessions (ListAgents, about 13:01 ET 12/20): PROME [818f5d] only. Cloud and other machines not visible, so every other desk is UNKNOWN, not DARK. Unfiled ACTION handoffs by desk: LAST_COMPLETION.md § RESUME item 1.
 
 ## Active LIAISON channels
 

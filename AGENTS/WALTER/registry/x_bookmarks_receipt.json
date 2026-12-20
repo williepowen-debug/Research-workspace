@@ -1,13 +1,13 @@
 {
   "kind": "fetched",
-  "checked_at": "2026-12-20T04:54:10Z",
+  "checked_at": "2026-12-20T17:25:57Z",
   "items": 0,
   "scan": {
-    "checked_at": "2026-12-20T04:54:10Z",
-    "head_checked_at": "2026-12-20T04:54:10Z",
+    "checked_at": "2026-12-20T17:25:57Z",
+    "head_checked_at": "2026-12-20T17:25:57Z",
     "head_checked_this_run": true,
     "incomplete": false,
-    "attempts": 2
+    "attempts": 1
   },
   "review_recorded": false
 }
