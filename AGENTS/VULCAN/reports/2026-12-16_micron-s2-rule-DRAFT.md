@@ -1,3 +1,5 @@
+> **SUPERSEDED 2026-12-19T23:55:57-05:00 (`date`) by Will's WQ-933 RULED custom ruling, 2026-12-19 23:48 ET** (record `PROME/proposals/2026-12-19_wq933-RULED.md`): C on escalation plus a durable 3 → 2 recovery rule. Neither Option A nor plain C below was adopted; Option A's route to 4, its +2% Micron revenue requirement, its PC/phone veto, its 2027-04-30 expiry and its 0.05 recovery odds are NOT in force. The rule in force lives in `STATUS.md`, triad row "S2 — SCORE RULES". The text below is the pre-result record, unchanged.
+
 # DRAFT, NOT INSTALLED: what Micron's results may do to the memory score (S2)
 
 **Written:** 2026-12-16T13:59:26-05:00 (`date`), VULCAN, before Micron's print. DOCKET line 1673, WILL_QUEUE 932. **Status: DRAFT. Nothing here is in force until Will rules.** No score, band, letter or forecast moved.

@@ -61,3 +61,4 @@ receipt_date	correction_id	action	note
 2026-12-16T01:23Z	COR-20261215-35	APPLIED	artifact=AGENTS/VULCAN/workbook/KB_GENERAL.tsv#KB-VULCAN-600; validation_ref=AGENTS/VULCAN/LESSONS.md#L-155; 
 2026-12-16T14:58Z	COR-20261215-36	NO-OP	scope=Wrong CVE number in card 20261215-007 is in no VULCAN record. Card 007 was logged info-only with no CVE named. No AI-capex or supply or financing read. CYPHER owns.; 
 2026-12-18T20:57Z	COR-20261217-11	NO-OP	scope=No VULCAN conclusion used the wrong figure. KB-VULCAN-611 (12/17) already carries computers +0.5% and says the -2.1% is information processing, taken from the ISHM packet. Card 20261216-018 was logged with the correction on 12/17; 
+2026-12-20T04:52Z	COR-20261219-09	NO-OP	scope=no VULCAN record cites SpaceX 32B or Saturn Funding as new debt (card 004 row 14 was not routed to VULCAN), grep of STATUS NEXUS_BRIEF KB_GENERAL and CRWV KB on 2026-12-19; 
