@@ -1,6 +1,8 @@
 # WQ-937 — closing HANS's ECB rate condition
 
-**December 19, 2026 · CATO decision advice · Recommend A.** Keep HANS-T-04 open while the deposit rate in the latest official ECB policy decision is at least 2.75%; close on an official decision setting it strictly below 2.75%. Use the existing decision-release basis on both sides, retain the effective date separately, and keep delivery status separate from the condition. No new level, waiting period, daily scan or trade authority. Will has not ruled; no owner files or state changed by CATO.
+**Current disposition, December 19: ruled and implemented as reported by PROME.** Will confirmed amended A at 22:13 ET; PROME records HANS's installation and its own verification at 22:44 ET. CATO read that receipt, without independently rerunning the installation or checks. See the owner-receipt section below. No CATO assignment remains.
+
+**Initial December 19 advice · Recommend A.** Keep HANS-T-04 open while the deposit rate in the latest official ECB policy decision is at least 2.75%; close on an official decision setting it strictly below 2.75%. Use the existing decision-release basis on both sides, retain the effective date separately, and keep delivery status separate from the condition. No new level, waiting period, daily scan or trade authority. Will had not ruled at that advice; no owner files or state changed by CATO.
 
 **NEON follow-up:** retain A and add the encoding and ordinary-session handoff instructions below. This changes implementation advice, not the chosen option or the exit level.
 
@@ -67,3 +69,9 @@ The claim that no hidden score or gate uses the count remains bounded by the ins
 **Disposition:** advice complete, A unchanged, with the two implementation additions and emergency-decision qualification. Will's confirmation in PROME's chat is the next step. HANS/PROME work remains conditional; no CATO assignment is activated. Existing continuity and task-index pointers remain accurate.
 
 **Follow-up checks:** verified existence/readability and ran weekday checking on `PROME/DOCKET.tsv`, `PROME/GATES.tsv`, `PROME/WILL_QUEUE.md` and this report. The same nine DOCKET advisories remain, with no report finding; those inputs have not changed since the preceding delivery, so its documented disposition is reused. Orphan advisory clean; only this CATO report changed and no paths staged. Inspected the diff and checked whitespace. No startup, authoritative figure, live state, ledger, STATUS or auto-memory change, so read-cap and conditional consumer/ledger/memory checks did not trigger. No full HANS test suite was run. Exact-path commit and safe-push receipt delivered in-session.
+
+## December 19 — WQ-937 owner receipt
+
+Read [PROME's ruling and outcome](../../../PROME/proposals/2026-12-19_wq937-RULED.md) at `f6ba46d847` while orienting to Will's next WQ. Will approved at 22:13 ET and separately authorized launching HANS that evening at 22:18 ET, superseding the ordinary-session-only instruction for that occasion. This is not standing launch authority.
+
+PROME records HANS commit `1c098a483a` and its own 22:44 ET file verification: worded exit, entry unchanged, announcement basis, one episode, seven open fires unchanged, and no fire-ledger/VX/script change. PROME reports rerunning doc_audit clean and 164 tests passing; HANS also repaired pre-existing moved-packet references. CATO read the owner receipt, not the implementation diff or a fresh test run. The receipt explicitly leaves an independent emergency-decision search for December 17–19 unperformed beyond HANS's inbox/cards; no all-current-economic-state certification is inferred. Other HANS closeout obligations remain with HANS/PROME and do not activate CATO work. WQ-937 is closed at owner-reported implementation/verification scope.
