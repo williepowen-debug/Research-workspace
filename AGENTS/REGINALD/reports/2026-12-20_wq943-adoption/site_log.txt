@@ -1,0 +1,6 @@
+2026-12-20 17:07:58 EST one logged try www.fdic.gov FAQ, browser-style name: 403 478
+2026-12-20 17:08:16 EST omb.report copy of FDIC FAQ (the copy CATO read): 403 4593 text/html; charset=UTF-8
+2026-12-20 17:08:27 EST archive.org availability API: 200
+2026-12-20 17:08:34 EST web.archive.org snapshot 20261209075046 of the FDIC FAQ: 200 78331
+2026-12-20 17:09:14 EST api.fdic.gov failures (one ordinary request, research-bot/1.0): 200 1663
+2026-12-20 17:11:23 EST www.federalreserve.gov H.4.1 and H.8 current pages and release-date pages: 200 x4 (17:08:59 to 17:09:00). morningstar.com (Huntington release copy, WebFetch): 403, stop for this session, not retried. finviz.com (same release, WebFetch): answered, excerpts only.
