@@ -94,3 +94,5 @@ Will, in WALTER's window, prompt clock 13:56 ET 2026-12-20, verbatim: "ok yes ap
 | credit_securities@fanniemae.com, fixedincome_marketing@fanniemae.com | Fannie Mae notices | none received in the 60 days to 12/20 |
 
 Not on the list: the 'CMBS/CRE CLO newsletter' of the first plan was one Trepp webinar invitation (11/05), not a newsletter. National Mortgage News also sends event adverts from leaders@oe.arizent.com: left out.
+
+**Update 2026-12-20 15:21 ET: labels and archiving now work.** Will widened the Gmail connector (about 15:10 ET); a test label succeeded. Will asked WALTER to move these emails under the label ("Can you more the emails under the folders/labels", 14:16 ET), then, on WALTER's recommendation (label and archive the last 14 days from all seven senders; Will to add a Gmail filter for the rest), said verbatim "go" (15:21 ET). Each later session labels WALTER and archives what it reads from the listed senders. The connection can now change any mail; the sender list remains WALTER's rule, not a lock.
