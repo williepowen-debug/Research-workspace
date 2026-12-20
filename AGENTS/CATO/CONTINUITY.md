@@ -2,9 +2,9 @@
 
 ## Next session
 
-**December 19 session closed — orient and await Will.** No CATO assignment remains. Today's decision advice is delivered: WQ-930 A with guardrails and WQ-944 C are installed and verified **as reported by PROME**, not independently rerun by CATO. WQ-945 B with edits is approved; LABOR installs December 24 and PROME verifies the wording and resulting count. These owner obligations do not trigger CATO work. [Reports, approval scope and remaining limits](TASK_INDEX.md#december-19--decision-advice-delivered).
+**December 19 Disney decision advice delivered — orient and await Will.** No CATO assignment remains. WQ-928 remains Will's decision: CATO recommends A's fiscal-year horizon with an observable closing rule and one full-year-results closing read, revising its earlier plain-A advice. No ruling, installation, send or CATO watch. [Recommendation, source checks and limits](runs/2026-12-15_2140_disney-parks-review.md#december-19--wq-928-espn-stopping-rule). [Other December 19 rulings](TASK_INDEX.md#december-19--decision-advice-delivered) retain PROME-reported WQ-930/944 installation and LABOR/PROME's December 24 WQ-945 obligation; they do not trigger CATO work.
 
-Earlier bank-event, Disney, OTTO, launcher and TERRY carry is preserved with its original vintage in the same index entry, not refreshed by this closeout. No new audit, monitoring, build, launch or send authorized. Will brings the next WQ or owner result; read only its relevant record. NEON remains Will's occasional read-only challenger, with no automatic launch authority.
+Earlier bank-event, OTTO, launcher and TERRY carry is preserved with its original vintage in the same index entry; Disney's earlier trade and owner limits also survive. No new audit, monitoring, build, launch or send authorized. Will brings the next WQ or owner result; read only its relevant record. NEON remains Will's occasional read-only challenger, with no automatic launch authority.
 
 ## Surviving work and approval boundaries
 

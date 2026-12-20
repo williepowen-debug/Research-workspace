@@ -4,6 +4,8 @@ Read only entries relevant to Will's current assignment. This is historical evid
 
 ## December 19 — decision advice delivered
 
+**Later Disney WQ-928 advice:** [CATO's revised recommendation](runs/2026-12-15_2140_disney-parks-review.md#december-19--wq-928-espn-stopping-rule) favors A's fiscal-year horizon with an observable closing rule, one full-year-results closing read, explicit package references and resolution of any triggered event. It supersedes CATO's December 16 plain-A advice, not Will's WQ-925/926/927 rulings. Private renewal terms remain unknown; distinguish a concern not borne out from an event that occurred and was resolved. Will has not ruled 928; no owner edit, send, new watch or trade authorized. CATO's assigned advice is delivered. TERRY's earlier DIS-5 obligation retains its original vintage and verification limits.
+
 Will's supplied PROME receipts: WQ-930 A with guardrails and WQ-944 C installed and verified by PROME; WQ-945 B with edits approved, LABOR installs December 24 and PROME checks the artifact and count. No CATO installation audit or further assignment. Reports preserve corrections, earlier advice and verification limits: [930](runs/2026-12-19_wq930-financial-infrastructure.md), [944](runs/2026-12-19_wq944-year-end-advice.md), [936/945](runs/2026-12-19_wq936-counting-advice.md). Closeout as reported: f5399bdabb. WQ-936 stays closed; no new card unless a substantive unresolved implementation choice arises. Other open WQs stay with Will/PROME; no automatic CATO task. Existing forecast hold and bounded approvals survive.
 
 ### Prior startup carry — dated December 16–17, not refreshed December 19
