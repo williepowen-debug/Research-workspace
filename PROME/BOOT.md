@@ -38,7 +38,7 @@ Read it ONLY when Will says “pick up PROME” (the bounded continuation of an 
 0. **Check repo state (and take the clock):**
    At the opening report, read and execute `PROME/BOOT_MODULES.md` § Runtime disclosure in full. It retains the capability evidence, coverage and unavailable-control requirements; it is mandatory on every boot.
    Use the prompt hook's `NOW: <day> <date> <time> ET` as clock (`PROME/.claude/settings.json`), never narrative. Without it, run `date` before any timestamp.
-   The SessionStart banner (`scripts/session_banner.sh`, local settings wiring) reports fetch, ahead/behind, dirty tree and env_doctor. No banner ⇒ flag to Will and run these checks manually; otherwise confirm them. Subdirectory hooks need local wiring.
+   The SessionStart banner (`scripts/session_banner.sh`, wired in the committed `PROME/.claude/settings.json`) reports fetch, ahead/behind, dirty tree and env_doctor. No banner ⇒ flag to Will and run these checks manually; otherwise confirm them. Subdirectory hooks need local wiring.
    ```bash
    git status --short
    git diff --cached --name-only

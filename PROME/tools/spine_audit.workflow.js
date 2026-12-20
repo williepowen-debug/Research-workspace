@@ -8,9 +8,10 @@
 // sweep (PROME/SYSTEM.md → Canonical → Mirrors map, CLOSEOUT Chunk-3 trigger).
 //
 // RUN (two steps, both required; DOCKET line 1777, 2026-12-20):
-//   1. python3 PROME/tools/spine_sample.py --today YYYY-MM-DD      (from the repo root; prints JSON)
+//   1. python3 PROME/tools/spine_sample.py --today YYYY-MM-DD --run N   (from the repo root; prints JSON;
+//      N = this audit's ordinal, the STATUS stamp's last run number plus one)
 //   2. Workflow({ scriptPath: "<repo>/PROME/tools/spine_audit.workflow.js",
-//                 args: { today: "YYYY-MM-DD", sample: <that JSON object> } })
+//                 args: { today: "YYYY-MM-DD", run: N, sample: <that JSON object> } })
 //   The script THROWS before any reader launches when `today` is missing, malformed or
 //   not a real calendar date, or when `sample` is missing or is not this run's sample.
 //   It no longer falls back to an "UNSTAMPED" run: at least four of audits 16 to 23 ran
@@ -19,8 +20,8 @@
 // (checked at boot step 8 / closeout Chunk 3). Update the stamp after each run.
 // OUTPUT: consolidated per-file verdicts; PROME applies fixes same-session
 // (pathspec commits; shared docs Will-gated) and re-stamps STATUS.
-// COST: 10 agents: 9 readers of two files each + 1 calendar (anchor) reader. Nine readers,
-// not nine pairs of readers: each file is read by ONE reader.
+// COST: 10 agents: 9 readers (eight of two files, one of one file; 17 files) + 1 calendar
+// (anchor) reader. Nine readers, not nine pairs of readers: each file is read by ONE reader.
 //
 // FIX-ROUND GUIDANCE (added 8/16, audit-#9 process review, Will-approved): prefer
 // DELETE-AND-POINT over annotate-and-accrete. Dated correction parentheticals are
@@ -35,7 +36,8 @@
 // that scan retired 2026-10-31, WQ-578 G3, so the sample starts tomorrow, W2) and verifies
 // them at their SOURCE ARTIFACTS. THE SAMPLE IS COMPUTED BY CODE, NOT BY THE READER
 // (2026-12-20, DOCKET line 1777): PROME/tools/spine_sample.py owns eligibility and
-// selection (k = min(8, N); position_j = (week + floor(j*N/k)) mod N); the reader is
+// selection (k = min(8, N); position_j = (run + floor(j*N/k)) mod N, run = the audit's
+// ordinal, so coverage does not depend on how many weeks pass between audits); the reader is
 // handed the selected DOCKET lines. The retired rule (STEP = floor(N/8), first eight
 // matches) could never reach the last rows of the list: 6 of 230 on 2026-12-20 (CATO
 // SA23-4). History of the seed (day-of-month, then week counter): `git log -p` on this file.
@@ -50,7 +52,7 @@
 export const meta = {
   name: 'spine-audit',
   description: 'Weekly reconciliation of PROME boot-read/protocol docs against canon anchors',
-  phases: [{ title: 'Audit', detail: '9 readers x 2 spine files each + 1 DOCKET calendar-sample reader vs canon anchors' }],
+  phases: [{ title: 'Audit', detail: '9 readers over 17 spine files (each file read once) + 1 DOCKET calendar-sample reader vs canon anchors' }],
 }
 
 // args must be a JSON OBJECT ({ today: "YYYY-MM-DD", sample: {...}, repo?: "/abs/path" }).
@@ -66,13 +68,15 @@ function realDate(iso) {
   return d <= [31, leap ? 29 : 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31][m - 1]
 }
 function checkArgs(a) {
-  const how = ' Run `python3 PROME/tools/spine_sample.py --today YYYY-MM-DD` from the repo root and pass args { today, sample }.'
+  const how = ' Run `python3 PROME/tools/spine_sample.py --today YYYY-MM-DD --run N` from the repo root and pass args { today, run, sample }.'
   if (!a || typeof a !== 'object') return 'SPINE AUDIT STOPPED: no args object was passed.' + how
   if (!realDate(a.today)) return 'SPINE AUDIT STOPPED: args.today is missing, malformed or not a real calendar date (got ' + JSON.stringify(a.today) + ').' + how
+  if (!Number.isInteger(a.run) || a.run < 1) return 'SPINE AUDIT STOPPED: args.run (this audit\'s ordinal, a whole number of 1 or more) is missing or invalid (got ' + JSON.stringify(a.run) + ').' + how
   const sm = a.sample
   if (!sm || typeof sm !== 'object' || !Array.isArray(sm.rows) || !Array.isArray(sm.positions) || typeof sm.eligible_count !== 'number')
     return 'SPINE AUDIT STOPPED: args.sample is missing or is not the output of spine_sample.py.' + how
   if (sm.today !== a.today) return 'SPINE AUDIT STOPPED: args.sample was computed for ' + JSON.stringify(sm.today) + ', not for today ' + a.today + '.' + how
+  if (sm.run !== a.run) return 'SPINE AUDIT STOPPED: args.sample was drawn for run ' + JSON.stringify(sm.run) + ', not for run ' + a.run + '.' + how
   const want = Math.min(8, sm.eligible_count)
   if (sm.rows.length !== want || sm.positions.length !== want)
     return 'SPINE AUDIT STOPPED: args.sample holds ' + sm.rows.length + ' row(s) for ' + sm.eligible_count + ' eligible; expected ' + want + '.' + how
@@ -91,7 +95,7 @@ const REPO = (ARGS && typeof ARGS.repo === 'string' && ARGS.repo.startsWith('/')
   : '/home/willi/Research-workspace'
 
 // The spine set: every doc PROME boot-reads or operates the session from,
-// paired 2-per-reader. Keep in sync with PROME/BOOT.md's boot sequence.
+// two per reader (one reader has a single file). Keep in sync with PROME/BOOT.md's boot sequence.
 const GROUPS = [
   ['CLAUDE.md', 'PROME/CLAUDE.md'],
   ['PROME/BOOT.md', 'PROME/CLOSEOUT.md'],
@@ -101,7 +105,9 @@ const GROUPS = [
   // S4 coverage fix (DAEDALUS 7/28 audit, shipped 8/9): the four omitted
   // protocol/spine docs join as two pairs — brought the set to 7/14 AT THAT TIME
   // (current count is stated once, below the skill-runner block).
-  ['PROME/HANDOFF.md', 'PROME/AUTONOMY.md'],
+  // PROME/HANDOFF.md left the set 2026-12-20 (WILL_QUEUE 949): a retired stub (WQ-658 A),
+  // unchanged since 2026-11-09. AUTONOMY keeps its reader, so the reader count is unchanged.
+  ['PROME/AUTONOMY.md'],
   ['PROME/MACHINE_LOCAL.md', 'PROME/COMPLETION_SPEC.md'],
   // Skill-runner coverage (8/29, Will-approved): the `.claude/skills/` runners
   // execute the manuals already in this set, but were in NO audit — so the
@@ -116,7 +122,7 @@ const GROUPS = [
   ['PROME/.claude/skills/boot/SKILL.md', 'PROME/.claude/skills/closeout/SKILL.md'],
   // Companion coverage (spine audit 19 residue, D:L1084, 2026-11-11): the rotations
   // moved live closeout and boot procedure into these two files and no reader
-  // owned them. 9 readers / 18 files (+ 1 DOCKET anchor sampler).
+  // owned them. 9 readers / 17 files since 2026-12-20 (+ 1 DOCKET calendar reader).
   ['PROME/CLOSEOUT_PROCEDURES.md', 'PROME/BOOT_MODULES.md'],
 ]
 
@@ -175,11 +181,13 @@ const SCHEMA = {
 function prompt(pair) {
   return `You are a READ-ONLY spine auditor in a multi-agent research repo. Do NOT edit, write, commit, or run any state-changing command. Today is ${TODAY}.
 
-Repo root: ${REPO}. Your two files: ${pair.map(f => REPO + '/' + f).join(' and ')}
+Repo root: ${REPO}. Your ${pair.length === 1 ? 'file' : pair.length + ' files'}: ${pair.map(f => REPO + '/' + f).join(' and ')}
+
+ACCEPTED RESIDUE: first read ${REPO}/PROME/reports/SPINE_ACCEPTED_RESIDUE.md. It lists minor items PROME has already looked at and accepted or deferred, with reasons. Do NOT report an item listed there again, unless you judge it has become blocking; then report it and say it was on the list.
 
 ${CANON}
 
-For EACH of your two files:
+For EACH of your files:
 1. Read it ENTIRELY — including the spine below any fresh header (append-on-top docs rot in the body while the header stays current).
 2. Check every load-bearing DIRECTIVE and CLAIM against the canon anchors above: push/git rules, machine-model phrasing, catalyst dates (vs DOCKET.tsv), roster names, trigger-band definitions, ownership claims.
 3. Check internal consistency: does the header contradict a row/section below? Do two sections state different rules?
@@ -233,7 +241,7 @@ const returnedLines = returned.map(c => c.line)
 const COVERED = ['SUPPORTED', 'CONTRADICTED']
 const anchor = {
   today: TODAY,
-  week: SAMPLE.week,
+  run: SAMPLE.run,
   eligible_count: SAMPLE.eligible_count,
   k: SAMPLE.rows.length,
   arithmetic: SAMPLE.arithmetic,

@@ -77,9 +77,20 @@ class Positions(unittest.TestCase):
         self.assertTrue(tail <= new_seen)
         self.assertEqual(len(ss.positions(n, 2972)), 8)
 
-    def test_week_number_matches_the_recorded_dec20_week(self):
-        self.assertEqual(ss.week_number(ss.parse_today("2026-12-20")), 2972)
-        self.assertEqual(ss.week_number(ss.parse_today("2026-12-27")), 2973)
+    def test_run_seed_does_not_depend_on_the_gap_between_audits(self):
+        # Runs 24, 25, 26... reach every position within ceil(N/k) runs whatever their dates:
+        # the seed is the run's ordinal, so an every-other-week cadence loses nothing.
+        for n in (16, 64, 230, 240):
+            seen = set()
+            for run in range(24, 24 + math.ceil(n / 8)):
+                seen.update(ss.positions(n, run))
+            self.assertEqual(seen, set(range(n)), n)
+
+    def test_bad_run_numbers_raise(self):
+        for bad in [None, 0, -1, 2.5, "24", True]:
+            with self.assertRaises(ValueError, msg=repr(bad)):
+                ss.parse_run(bad)
+        self.assertEqual(ss.parse_run(24), 24)
 
 
 class Dates(unittest.TestCase):
@@ -89,7 +100,7 @@ class Dates(unittest.TestCase):
                 ss.parse_today(bad)
 
     def test_cli_exits_2_on_a_bad_date_and_prints_no_sample(self):
-        r = subprocess.run(["python3", str(TOOL), "--today", "2026-02-30", "--docket", str(TOOL)],
+        r = subprocess.run(["python3", str(TOOL), "--today", "2026-02-30", "--run", "24", "--docket", str(TOOL)],
                            capture_output=True, text=True)
         self.assertEqual(r.returncode, 2)
         self.assertEqual(r.stdout, "")
@@ -97,7 +108,7 @@ class Dates(unittest.TestCase):
 
 class Eligibility(unittest.TestCase):
     def build(self, lines, today="2026-12-20"):
-        return ss.build(today, ("\n".join(lines) + "\n").encode("utf-8"), "fixture")
+        return ss.build(today, ("\n".join(lines) + "\n").encode("utf-8"), "fixture", 24)
 
     def test_only_future_pending_six_column_rows_are_eligible(self):
         lines = [
@@ -127,7 +138,7 @@ class Eligibility(unittest.TestCase):
     def test_sample_records_the_evidence(self):
         lines = [row(f"2027-01-{d:02d}", f"row {d}", "PENDING") for d in range(1, 21)]
         out = self.build(lines)
-        self.assertEqual((out["today"], out["week"], out["eligible_count"], out["k"]), ("2026-12-20", 2972, 20, 8))
+        self.assertEqual((out["today"], out["run"], out["eligible_count"], out["k"]), ("2026-12-20", 24, 20, 8))
         self.assertEqual([r["position"] for r in out["rows"]], out["positions"])
         self.assertEqual([r["line"] for r in out["rows"]], [p + 1 for p in out["positions"]])
         self.assertIn("docket_crc32", out)
@@ -140,7 +151,7 @@ class WorkflowGuard(unittest.TestCase):
 
     def sample(self, n=20, today="2026-12-20"):
         lines = [row(f"2027-01-{(d % 28) + 1:02d}", f"row {d}", "PENDING") for d in range(n)]
-        return ss.build(today, ("\n".join(lines) + "\n").encode("utf-8"), "fixture")
+        return ss.build(today, ("\n".join(lines) + "\n").encode("utf-8"), "fixture", 24)
 
     def run_wf(self, args, anchor_return="all"):
         r = subprocess.run(["node", str(HARNESS), str(WORKFLOW)],
@@ -163,22 +174,25 @@ class WorkflowGuard(unittest.TestCase):
         self.assert_stopped({}, "args.today")
         self.assert_stopped({"sample": good}, "args.today")
         for bad in ["", "UNSTAMPED", "12/20/2026", "2026-02-30", "2026-13-01", "2026-00-10", "2027-02-29", 20261220, None]:
-            self.assert_stopped({"today": bad, "sample": good}, "args.today")
+            self.assert_stopped({"today": bad, "run": 24, "sample": good}, "args.today")
         self.assert_stopped("not json at all", "no args")
 
     def test_sample_that_is_not_this_runs_stops(self):
         good = self.sample()
-        self.assert_stopped({"today": "2026-12-20"}, "args.sample")
-        self.assert_stopped({"today": "2026-12-27", "sample": good}, "computed for")
+        self.assert_stopped({"today": "2026-12-20", "run": 24}, "args.sample")
+        self.assert_stopped({"today": "2026-12-27", "run": 24, "sample": good}, "computed for")
+        self.assert_stopped({"today": "2026-12-20", "run": 25, "sample": good}, "drawn for run")
+        for bad in [None, 0, "24", 2.5]:
+            self.assert_stopped({"today": "2026-12-20", "run": bad, "sample": good}, "args.run")
         short = dict(good, rows=good["rows"][:7])
-        self.assert_stopped({"today": "2026-12-20", "sample": short}, "expected 8")
+        self.assert_stopped({"today": "2026-12-20", "run": 24, "sample": short}, "expected 8")
         dup = dict(good, rows=[good["rows"][0]] * 8)
-        self.assert_stopped({"today": "2026-12-20", "sample": dup}, "repeated")
-        self.assert_stopped({"today": "2026-12-20", "sample": "a string"}, "args.sample")
+        self.assert_stopped({"today": "2026-12-20", "run": 24, "sample": dup}, "repeated")
+        self.assert_stopped({"today": "2026-12-20", "run": 24, "sample": "a string"}, "args.sample")
 
     def test_valid_run_launches_ten_and_hands_the_reader_the_selected_lines(self):
         good = self.sample()
-        out = self.run_wf({"today": "2026-12-20", "sample": good})
+        out = self.run_wf({"today": "2026-12-20", "run": 24, "sample": good})
         self.assertFalse(out["threw"], out.get("message"))
         self.assertEqual(out["agent_calls"], 10)
         self.assertEqual(out["models"], ["opus"])
@@ -186,50 +200,50 @@ class WorkflowGuard(unittest.TestCase):
             self.assertIn(f"DOCKET line {r['line']} ", out["anchor_prompt"])
         self.assertNotIn("STEP", out["anchor_prompt"])
         a = out["result"]["anchor"]
-        self.assertEqual((a["today"], a["week"], a["eligible_count"], a["k"]), ("2026-12-20", 2972, 20, 8))
+        self.assertEqual((a["today"], a["run"], a["eligible_count"], a["k"]), ("2026-12-20", 24, 20, 8))
         self.assertEqual([r["line"] for r in a["selected_rows"]], [r["line"] for r in good["rows"]])
         self.assertEqual((a["missing_lines"], a["not_covered_lines"], a["unrequested_lines"]), ([], [], []))
 
     def test_json_string_args_are_still_accepted(self):
-        out = self.run_wf(json.dumps({"today": "2026-12-20", "sample": self.sample()}))
+        out = self.run_wf(json.dumps({"today": "2026-12-20", "run": 24, "sample": self.sample()}))
         self.assertFalse(out["threw"], out.get("message"))
         self.assertEqual(out["agent_calls"], 10)
 
     def test_a_leap_day_is_a_real_date(self):
         s = self.sample(today="2028-02-29")
-        out = self.run_wf({"today": "2028-02-29", "sample": s})
+        out = self.run_wf({"today": "2028-02-29", "run": 24, "sample": s})
         self.assertFalse(out["threw"], out.get("message"))
 
     def test_incomplete_reader_coverage_is_disclosed(self):
         good = self.sample()
         first = good["rows"][0]["line"]
-        a = self.run_wf({"today": "2026-12-20", "sample": good}, "drop-one")["result"]["anchor"]
+        a = self.run_wf({"today": "2026-12-20", "run": 24, "sample": good}, "drop-one")["result"]["anchor"]
         self.assertEqual(a["missing_lines"], [first])
-        a = self.run_wf({"today": "2026-12-20", "sample": good}, "could-not-check-one")["result"]["anchor"]
+        a = self.run_wf({"today": "2026-12-20", "run": 24, "sample": good}, "could-not-check-one")["result"]["anchor"]
         self.assertEqual((a["missing_lines"], a["not_covered_lines"]), ([], [first]))
-        a = self.run_wf({"today": "2026-12-20", "sample": good}, "none")["result"]["anchor"]
+        a = self.run_wf({"today": "2026-12-20", "run": 24, "sample": good}, "none")["result"]["anchor"]
         self.assertFalse(a["reader_returned"])
         self.assertEqual(len(a["missing_lines"]), 8)
 
     def test_malformed_reader_returns_do_not_crash_and_are_not_counted_covered(self):
         good = self.sample()
         lines = [r['line'] for r in good['rows']]
-        out = self.run_wf({'today': '2026-12-20', 'sample': good}, 'bad-entries')
+        out = self.run_wf({'today': '2026-12-20', 'run': 24, 'sample': good}, 'bad-entries')
         self.assertFalse(out['threw'], out.get('message'))
         a = out['result']['anchor']
         self.assertEqual(a['missing_lines'], [lines[0]])
         self.assertEqual(a['not_covered_lines'], [lines[1], lines[2]])
-        out = self.run_wf({'today': '2026-12-20', 'sample': good}, 'empty-object')
+        out = self.run_wf({'today': '2026-12-20', 'run': 24, 'sample': good}, 'empty-object')
         self.assertFalse(out['threw'], out.get('message'))
         self.assertEqual(len(out['result']['anchor']['missing_lines']), 8)
 
     def test_small_and_empty_populations(self):
         three = self.sample(n=3)
-        out = self.run_wf({"today": "2026-12-20", "sample": three})
+        out = self.run_wf({"today": "2026-12-20", "run": 24, "sample": three})
         self.assertEqual(out["agent_calls"], 10)
         self.assertEqual(out["result"]["anchor"]["k"], 3)
         empty = self.sample(n=0)
-        out = self.run_wf({"today": "2026-12-20", "sample": empty})
+        out = self.run_wf({"today": "2026-12-20", "run": 24, "sample": empty})
         self.assertFalse(out["threw"], out.get("message"))
         self.assertEqual(out["agent_calls"], 9, "no calendar reader is launched for an empty population")
         self.assertTrue(out["result"]["anchor"]["empty_population"])

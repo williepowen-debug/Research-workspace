@@ -2,7 +2,7 @@
 
 **Written before any edit** by PROME session prome-d78 (context d78c254a, laptop), Sun 2026-12-20, on Will's assignment of 14:08 ET (Group B2; `PROME/reports/2026-12-20_spine-audit-23-followup/ASSIGNMENT.md`). Defects established by CATO (`AGENTS/CATO/runs/2026-12-20_spine-audit-23-review.md`, SA23-1 and SA23-4) and not re-investigated here.
 
-reads: 1
+reads: 2
 
 ## The two defects, in their own terms
 
@@ -52,3 +52,7 @@ reads: 1
 - **M6.** A wrong `--docket` path that exists and is empty reads as an empty population.
 - **M7.** `PROME/CLOSEOUT_PROCEDURES.md` line 23 names the workflow file directly and `PROME/BOOT_MODULES.md` line 21 describes "9 paired readers"; a run from either now stops with instructions instead of misleading. Wording goes with DOCKET line 1778. The runner says "rc 2 = a bad date"; rc 2 is also a DOCKET that was not found.
 - **M9.** The runner does not tell the report to carry the excluded PENDING rows.
+
+## Later the same day: the seed moved from the calendar week to the audit's run number
+
+M2's unfixable half (coverage depended on cadence) is closed by seeding on `--run N`. AC4 now reads: every position within ceil(N / k) consecutive RUNS on a fixed list. A second independent Opus read (the recurring-findings batch reader; record `PROME/reports/2026-12-20_spine-audit-23-followup/B3_PLAN.md`) checked it with 9,600 cases of its own and marked nothing wrong in the code. New residue from that read: a run number used twice, or a relabeled sample, is not caught. 20 tests.
