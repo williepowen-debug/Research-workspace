@@ -1,15 +1,15 @@
 {
   "ids": [],
-  "staged_at": 1797787557.5335402,
+  "staged_at": 1797791077.074412,
   "stage_schema": 2,
-  "stage_id": "3346d74d975f4ef08508e8605dfba6c7",
+  "stage_id": "faa1d80628f443228cf7d5eacf4c7ad0",
   "review_required": true,
   "scan": {
-    "checked_at": "2026-12-20T17:25:57Z",
-    "head_checked_at": "2026-12-20T17:25:57Z",
+    "checked_at": "2026-12-20T18:24:37Z",
+    "head_checked_at": "2026-12-20T18:24:37Z",
     "head_checked_this_run": true,
     "incomplete": false,
     "attempts": 1
   },
-  "checkpoint_hash": "41165d279e657c47f4690f37dc846c4b4c18f7c771d2727300c0b6e4d2ab1e25"
+  "checkpoint_hash": "1c4754213920401f64cee1ba1059d626f93821fae6560e2de968eca5604d4bc0"
 }

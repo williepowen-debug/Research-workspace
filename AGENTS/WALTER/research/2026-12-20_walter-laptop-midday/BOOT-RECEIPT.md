@@ -32,3 +32,5 @@
 **Cards: none.** Own slip: the first Sanaa search of the board errored on its pattern and returned no hit; caught by reading card 004 before anything was written.
 
 **Coverage cutoffs for the next closeout:** calendar 2026-12-20T18:21:01Z; Gmail unchanged. **Iran full sweep due about Mon 12/21.**
+
+**Addendum 2026-12-20T18:24:41Z:** step 7h completed on the laptop about 13:24 ET after Will approved the login through the short link (first try): scan rc 0, head check 2026-12-20T18:24:37Z, 0 new bookmarks, nothing to mark. The verdict stays PARTIAL (step 7k, WILL_QUEUE 907).
