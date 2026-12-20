@@ -129,6 +129,8 @@ Durable banded rules here; the live read lives in STATUS with `[src M/D]` + as-o
 
 **2026-10-20 scoped WQ-441 disposition:** Will chose and retained **B for Volta** (verbatim record: `outbox/2026-10-20_wq441-B-ruling-score-proposal.md`, 2bb3f6474). Final SOFR+650 vs earlier +500 = +150bp ⇒ second S5 event. Preserve the original formal-launch A test as NOT RED and label B as selected after pricing. **No general future-deal baseline change, original forecast HIT, score 5 or capital approval is implied.** S5's score and the WQ-464 decision state live in STATUS; verify the canonical queue before applying any ruling.
 
+**2026-12-19 WQ-933 RULED custom (S2 score rules; record `PROME/proposals/2026-12-19_wq933-RULED.md`):** S2 = 4 stays governed by the existing contract-price rule above (no automatic escalation because Micron guides sequential revenue down or gives a price warning); a durable 3 → 2 recovery rule applies when BOTH its TrendForce and company-evidence conditions hold, with no expiry. Its live text, in Will's words, is `STATUS.md` triad row "S2 — SCORE RULES"; do not restate it here. A score is not the band's FIRED flag; approval moved no score.
+
 *Preserve each registered Boolean: S1 fires on the concentration/breadth AND conjunction OR a capex cut. Do not add a concentration requirement to the capex-cut branch. Kill conditions: `workbook/EXIT_PROTOCOL.md`.*
 
 ---
