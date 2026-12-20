@@ -13,7 +13,7 @@
 | Open puts | −70,966 on 12/17; put/call 2.45 from 2.60 | OCC |
 | Ex-dividend | **Mon 12/21. The amount is NOT declared** (State Street, 16:02 ET). About $0.41 is an estimate | State Street |
 
-**Your Huntington event:** STANDS at your file, so KREW's odds stay SUSPENDED (THESIS v17), kept for grading: at or under $60 **45%**, about 56% with the dividend; back at $68.32 **2%**. Both desks use KRE's base rate, so they do not confirm each other.
+**Your lines of 2026-12-20 17:11 ET (added 2026-12-20, WILL_QUEUE 943 A encode; my rule `THESIS.md` § 3a):** with United Fidelity ended and LIQUID's 12/20 line showing no funding call, my odds are OFF today and due back, computed fresh, at the Mon 12/21 close if that day no serious event is open, nothing stands bank-wide and LIQUID has no call; I check your file first. Beside them: a Huntington caution, which only your dated line closes (no expiry), and a CF Bankshares caution until your line ends that "other" event. The 12/18 figures (at or under $60 **45%**, about 56% with the dividend; back at $68.32 **2%**) are kept for grading and not carried over. Both desks use KRE's base rate, so they do not confirm each other.
 
 **Monday:** we read a dividend-only close the same way. Yours fires and KRW-02 resolves; neither is fresh stress. At exactly $60.00 only KRW-02 resolves.
 
