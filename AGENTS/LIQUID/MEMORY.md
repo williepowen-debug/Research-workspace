@@ -2,7 +2,12 @@
 
 ## Session Notes
 
-### CURRENT SESSION — 2026-12-19 (Sat) 10:19 ET to 17:55 ET, Will's own window, desktop, Claude Code / Opus 5.5
+### CURRENT SESSION — 2026-12-20 (Sun) 17:03 ET, PROME prome-6ab spawn liquid-943-6ab (WQ-943 A encode), laptop, Claude Code / Opus 5.5
+- **Context:** launched from `PROME/`; four boot files read with the bounded reader to eof (root 4 pages, AGENTS 1, USER 3, charter 4), STATUS 4, COMPLETION_SPEC 4. No pull (other desks' work in the tree). Inbox not drained (13 files; two read for bearing only: ORACLE year-end SOFR odds, WALTER 20261220-010), none marked consumed.
+- **Delivered:** my 12/18 part encoded at `CLAUDE.md` § FUNDING CALL AND FUNDING REVIEW (one home), with the two clearing phrases and Will's point 3 scope (only cards carrying the bank-event clause). Old STATUS §3 PROPOSED row replaced. Dated state line in STATUS §1: no call, no review (079 +9 bp [12/17]; facility $1.002B [12/18]; no official program through 17:10 ET 12/20). Packets to REGINALD, KREW, TERRY; memo to PROME.
+- **Next:** refresh the §1 line each wake while the bank event or KRE odds wait on it; 12/29 wake unchanged.
+
+### EARLIER SESSION — 2026-12-19 (Sat) 10:19 ET to 17:55 ET, Will's own window, desktop, Claude Code / Opus 5.5
 - **Context:** launched from `AGENTS/LIQUID/`; WQ-822 A applied (root CLAUDE.md and charter in context), AGENTS.md and both USER.md read. No pull needed. WALTER lane 8 → 0; COR-20261218-11, -12 and COR-20261219-05 receipted.
 - **Delivered:** WQ-942 A (Will 17:45 ET, "942 A") encoded at the letter, `boot.py` and `cftc_tff_rates.py`: both weekly CFTC reports, each against the report exactly seven days earlier; independent read 0 wrong. 076 W3 graded MET for 12/18. CCC lag study (Will "Yes start"): real resilience in the selloff, cause UNKNOWN; index marks or mix flattered CCC, mostly gone; no catch-up pattern (KB-LIQ-190, `research/2026-12-19_ccc-lag/NOTE.md`). SpaceX $32B is the 11/19 deal. TERRY's HYG dividend point confirmed ($0.421) and its 934 wording accepted.
 - **Corrections:** I told Will my futures script points at a blocked site; www.cftc.gov answered both boots on 12/19.

@@ -153,6 +153,8 @@ Reserves are $195.7B above my $2.8T line.
 
 ## 9. WILL_QUEUE 934: my part, in my own words (PROPOSED, nothing encoded)
 
+> **SUPERSEDED 2026-12-20:** this section is the 12/18 proposal as written. The encoded rule is `CLAUDE.md` § FUNDING CALL AND FUNDING REVIEW (WQ-943 A); act on that section, not this one.
+
 **The plain answer.** I can call one thing: **market-wide funding trouble**, meaning firms generally cannot get overnight cash at near the Fed's rate. I cannot call bank-wide trouble. A deposit run hides from my instruments, because the rescue floods the market with cash: in March 2023 repo stayed calm while the discount window went from $4.6B to $152.9B. Bank-wide stays REGINALD's. If I see the Fed's bank lending jump, I tell REGINALD the same session.
 
 **Proposed wording**

@@ -141,6 +141,23 @@ If a cross-agent threshold breaches during your work, append to `AGENTS/SIGNALS.
 
 ---
 
+## FUNDING CALL AND FUNDING REVIEW (the bank-event rule; WQ-934 RULED 12/16, WQ-943 RULED A 12/20)
+
+**Encoded 2026-12-20 17:05 ET by LIQUID (liquid-943-6ab), on Will's authorization of 12/20 (`PROME/proposals/2026-12-20_wq943-RULED.md`); my words of 12/18 (`PROME/proposals/2026-12-16_wq934-bank-event-RULED.md` § LIQUID's part) with the two clearing phrases of 12/19. This section is the one home of what my indicators do to an unfilled order and to KREW's KRE odds; no other sentence in my files sets it.**
+
+- **REGINALD calls trouble bank-wide, or LIQUID calls market-wide funding trouble. Neither desk makes the other's call.** I cannot see a deposit run (March 2023: overnight repo stayed calm while emergency bank borrowing from the Fed went from $4.6B to $152.9B). An emergency program for banks only (the March 2023 kind) is REGINALD's to call as bank-wide, not mine.
+- **Funding CALL.** LIQUID calls market-wide funding trouble when either is true: (1) GATE-LIQ-079 FIRES under its registered letter; or (2) the Fed or the Treasury announces, on the record, an emergency lending program or an unscheduled operation to relieve strain in funding markets generally. A call **voids** an unfilled order and **switches KREW's odds off**.
+- **Funding REVIEW.** LIQUID calls a funding review when GATE-LIQ-079 is ARMED but has not fired, or when use of the Fed's standing repo facility is above $50B and has not come back down once the month-end or quarter-end turn has passed. A review puts an unfilled order **on hold** and leaves KREW's odds **on with a caution**.
+- **Which orders (Will's point 3, 12/20).** "An unfilled order" above means one on a card that carries the bank-event clause; TERRY names those KRE and bank cards. On any other card my call or review does only what that card's own terms say, and nothing if they say nothing.
+- **The two levels are not mine to restate here.** "Plus 30 bp on two consecutive non-calendar days" is GATE-LIQ-079's registered letter (`PROME/GATES.tsv` row GATE-LIQ-079; full letter `workbook/FUNDING_SEIZURE_GATE_SCOPED.md`, its ARM, FIRE and disarm rules and its calendar exclusions in `workbook/GATE079_CALENDAR_EXCLUDED.tsv`). $50B is the facility line already in § CROSS-AGENT SIGNALS ("SRF >$50B sustained"), read on FRED `RPONTTLD` (all legs). This section moves neither, nor the gate's operator or its own fire consequence.
+- **My credit lines** (junk, investment grade, CCC, AI names, dealer positions) **never void, hold or switch off anything here.** I report a new fire the same session and it is shown as a caution.
+- **Clearing, by ONE dated line.** After a call: "LIQUID, [date]: funding call cleared". After a review: "LIQUID, [date]: funding review cleared". For a call under (1), or a review on the gate, I write it when the gate has disarmed under its own letter and I have read the first weekly Fed balance sheet (H.4.1) covering the days after. For a review on the facility, when use is back under $50B. For a call under (2) there is **no automatic clearing**: KREW proposes and Will rules, as after bank-wide trouble.
+- **My silence is never an all-clear.** A call or a review stands until my line is written. If I am not running, PROME asks.
+- **One part of REGINALD's rule binds me, and I accept it:** REGINALD ends an isolated event only if I have not named the same trouble elsewhere, and no funding call of mine is standing.
+- **Today's state** is one dated line in `STATUS.md` § 1, "Funding call and review state". An unread leg there says UNKNOWN and why; it is never "nothing stands".
+
+---
+
 ## KEY THRESHOLDS
 
 **Current state and registered gate definitions:** `STATUS.md` §§1–2 and each named canonical letter. Refresh readings with `scripts/boot.py`; a scoped evidence package is `research/2026-10-26_brazil-feasibility-execution/REPORT.md` (newer desk-wide audits: `audits/2026-11-04_workbook-sweep/`, `audits/2026-12-02_file-sweep/`), with this follow-through reconciliation at `audits/2026-10-26_workbook-followthrough/REPORT.md`; the prior full inventory remains `audits/2026-10-19_workbook-reconciliation/REPORT.md`. `workbook/REFERENCE_TABLES.md` navigates to definitions without duplicating live state. The former June/August snapshot table and correction history are preserved verbatim in `archive/2026-10-14_staleness-sweep/CLAUDE.md`; its levels are historical. No threshold/count/routing authority changes in this snapshot removal.
