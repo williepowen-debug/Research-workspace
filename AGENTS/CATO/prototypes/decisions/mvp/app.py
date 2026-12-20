@@ -57,6 +57,35 @@ def accepted(repo):
         return False, "Replies are unavailable: " + str(error)
 
 
+
+def past_save(repo, wq, card):
+    """Display-only, fail open to Follow-through on incomplete evidence."""
+    if (card["group"] != "Follow-through" or card["receipt"] or card["conflict"]
+            or len(card["events"]) != 1 or card.get("delivery") != "saved"
+            or not card["delivery_block"] or card["can_respond"] or card["can_deliver"]):
+        return False
+    try:
+        published = repo.git("rev-parse", "origin/master").strip()
+        if any(wq in open_rows(repo.read(QUEUE, ref)) for ref in ("HEAD", published)):
+            return False
+        lines = repo.read("PROME/registry/WQ_LEDGER.tsv", published).splitlines()
+        header = lines[0].split("\t")
+        if header[0] != "wq":
+            return False
+        status = header.index("status_after")
+        for line in reversed(lines[1:]):
+            if line.startswith(wq + "\t"):
+                cells = line.split("\t")
+                return len(cells) == len(header) and cells[status] == "RULED"
+    except (ValueError, OSError, subprocess.CalledProcessError, IndexError, KeyError):
+        pass
+    return False
+
+
+def check_errors(state):
+    return list(dict.fromkeys(state["errors"] + state["source_errors"]))
+
+
 class Desk:
     html_path = HERE / "desk.html"
 
@@ -127,6 +156,16 @@ class Desk:
                             card["delivery_block"] = "Delivery is incomplete. Save a new response version before sending; earlier words are preserved."
                     for e in card["events"]:
                         card.setdefault("event_delivery", {})[e["id"]] = delivery.delivery_state(self.repo, e)
+                    if wq in rows and rows[wq]["kind"] == "DECISION":
+                        if card["errors"] and card["group"] != "History":
+                            source_errors.extend("WQ-" + wq + ": " + msg for msg in card["errors"])
+                        elif not card["unit"]["proposal"]["choices"]:
+                            warning = "No options card. Read the full wording before writing a response."
+                            card["options_notice"] = warning
+                            source_errors.append("WQ-" + wq + ": " + warning)
+                    if not errors and wq not in rows and past_save(self.repo, wq, card):
+                        card["group"] = "History"
+                        card["past_save"] = True
                     cards.append(card)
                 except (ValueError, TypeError, KeyError, AttributeError, OSError, subprocess.CalledProcessError) as error:
                     source_errors.append("WQ-" + wq + ": " + str(error))
@@ -246,9 +285,10 @@ def main(argv=None):
         desk = Desk(Repo(reader.ROOT), args.state, enable_responses=not args.preview)
         initial = desk.display()
         if args.check:
-            print(json.dumps({"cards": len(initial["cards"]), "errors": initial["errors"],
+            errors = check_errors(initial)
+            print(json.dumps({"cards": len(initial["cards"]), "errors": errors,
                               "acceptance": initial["limit"], "host": __import__('socket').gethostname()}, indent=2))
-            return 1 if initial["errors"] else 0
+            return 1 if errors else 0
         server = make_server(desk, args.port)
         url = f"http://127.0.0.1:{server.server_port}/"
         print("Decisions: " + url, flush=True)
