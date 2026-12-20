@@ -8,7 +8,7 @@
 
 | March profile said | Since (source) | Read |
 |---|---|---|
-| Zero insider buying | Still **zero open-market purchases** (code P) 3/1 → 10/28 across every Form 4 (KB-128, KB-259) | Holds, now 8 months, at prices $73–83 |
+| Zero insider buying | Still **zero open-market purchases** (code P) 3/1 → 10/28 across every Form 4 (KB-128, KB-259) | Held through 12/08. **ENDED 12/14/2026:** Gibbons bought 4,000 at about $61.78 (Form 4 acc 0001628280-26-079299; KB-312) |
 | Discretionary sellers: Ardrey (ex-CAO), Mucha 641 shares in February | Two non-10b5-1 sales 6/8–6/9: **Gibbons 40,000 at $81.16–82.64 (307,093 → 267,093, −13%)** and **Mucha 5,946 at $81.00 (9,431 → 3,485, −63%)**; Curley Form 144 6/15 for 10,696 shares after leaving. None since (KB-130/131/132/259) | The only discretionary signal of the year. Timing cuts both ways: after the $99M disclosure (5/11), six weeks before a benign Q2 (KB-133) |
 | Curley resignation (B3 fired in May) | 8-K: resigned 5/8 "to pursue another employment opportunity as Chief Executive Officer within the financial services industry" | Stated reason is a promotion elsewhere. The B3 fire rested on timing; the filing gives no credit link |
 | CFO swap = "preparation hire" | Idnani CFO since 1/2/2026; three prints since (Q1 carried the $152.5M fraud charge-off; Q2 and Q3 credit benign; Q3 NCO guide held) | Neither reading proven; no further change |
@@ -20,6 +20,8 @@
 | ❌ "William S. Boyd 12.74M shares, 11.54%" | **Not in the 2026 proxy.** No Boyd above 5%; Marianne Boyd Johnson (director, Chair of Boyd Gaming) 1,649,910 = 1.52% | RETIRED 10/28: unsupported, March source unrecorded (`workbook/RETIRED_CLAIMS.tsv`) |
 | Insiders ex-Boyd ~3–5% | All directors and executive officers (24 people): 3,001,742 = **2.76%** | Thin, as March said |
 
+**Update 12/20:** the "no open-market buying" leg below ended 12/14 (Gibbons, 4,000 shares, KB-312). The six-month profit rule penalised a purchase by Gibbons or Mucha until about 12/09 after their June sales, so their silence said little (WAL inference). V4 is 2/5 since 12/08 (STATUS owns it) and was held on 12/20.
+
 **V4 judgment (10/28, for the re-score):** most of what built the March "sophisticated repositioning" reading has weakened. The Curley reason is benign, the auditor and audit chair are unchanged, Q2/Q3 credit was benign, and the MI3 motive is gone. What remains: no open-market buying for eight months, the June sales by the ex-CFO and the chief accounting officer (the two insiders closest to the accounts, neither under a 10b5-1 plan), the CEO/chair combination, and the loss of the Audit Committee's ex-CRO. No new red flag since June. Direction: against the March reading, so a candidate for a lower V4 at the re-score, decided there.
 
 ## C-suite (titles per the 10/19 Form 4s; holdings direct, after the 10/15 settlement)
@@ -28,7 +30,7 @@
 |---|---|---|---|
 | Kenneth Vecchione | Chairman (from 6/10), President & CEO; CEO since 2021 | RSU cash settlements only | 463,178 |
 | Vishal Idnani | CFO since 1/2/2026 (ex-JPMorgan FIG) | RSU only | 11,468 |
-| Dale Gibbons | Vice Chair & CBO, Deposits (CFO 2003–2025) | **Sold 40,000 on 6/9**; otherwise RSU | 267,093 |
+| Dale Gibbons | Vice Chair & CBO, Deposits (CFO 2003–2025) | **Sold 40,000 on 6/9; bought 4,000 on 12/14** (KB-312); otherwise RSU | 271,093 (12/15) |
 | Emily Nachlas | Chief Risk Officer since 9/2019 | RSU only. Named in the FHLB San Francisco director-election tally (FHLB SF 8-K 10/1); outcome not checked | 16,575 |
 | Lynne Herndon | Chief Credit Officer (spoke to the six credits on the Q2/Q3 calls) | RSU only | 1,880 |
 | Jessica Jarvi | Chief Legal Officer & Secretary; at WAL since 2007 | RSU only | 13,707 |
@@ -82,7 +84,7 @@ Re-ratified for FY2026 (above); auditor since 1994 (FY25 10-K). Re-verified 10/2
 
 ## Open questions (10/28)
 
-1. ~~Q3 10-Q Item 5(c): any 10b5-1 plan adoptions or terminations in Q3? (Q2: none, KB-162.)~~ **Answered 12/08: none** (Q3 10-Q Item 5, KB-306). Insider open-market purchases still zero 3/1 → 12/08 morning.
+1. ~~Q3 10-Q Item 5(c): any 10b5-1 plan adoptions or terminations in Q3? (Q2: none, KB-162.)~~ **Answered 12/08: none** (Q3 10-Q Item 5, KB-306). Insider open-market purchases were zero 3/1 → 12/08; the first was Gibbons, 4,000 shares on 12/14 (KB-312).
 2. Post-6/10 committee rosters: who took Kuras's Audit seat; who sits on Technology & Cybersecurity.
 3. The FHLB San Francisco director election: was Nachlas elected?
 4. The six 13G / 13G-A filings since May vs the April table: has any 5% holder moved materially?

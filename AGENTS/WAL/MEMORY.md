@@ -1,4 +1,27 @@
-## Session Notes — current handoff, December 12 2026 night to December 13 00:04 ET (banking-signals read, launched by PROME prome-e5b on Will's word, laptop; closed out on PROME's ask)
+## Session Notes — current handoff, December 20 2026 (Sunday inbox drain, launched by PROME prome-66f, desktop; stamped 2026-12-20 11:08 ET)
+
+**⚠️ Open question:** the $99M secured-office credit is still NO-VERDICT, carried to the Q4 call. Whether WAL is buying its own stock now (the $400M authorization, KB-310) is unseen until the Q4 release.
+
+**LAST SESSION (12/20 from 11:03 ET, Claude Code, Opus 5.5, spawned from PROME's directory, so all four instruction files were read in full):**
+- Inbox 8 → 0 (DEWEY ×2, REGINALD, DAEDALUS, WALTER ×4; receipts in `board_log.tsv`).
+- **Gibbons bought 4,000 shares 12/14** (KB-312, read at EDGAR with the ten other filings 12/15 to 12/17): the "zero open-market buying" line is corrected on STATUS, LEADERSHIP, THESIS, WEAKNESSES, NEXUS and rowed in RETIRED_CLAIMS. V4 held at 2/5.
+- **Stupin hearing continued to Thu 1/14/2027** (KB-255); **Plaza status hearing Tue 1/19/2027**, 12/16 read graded NO-VERDICT H6 (KB-309).
+- **Makhijani trial date 1/12/2027 probably overtaken** (Docs 106 and 107, 11/20; new date unread; KB-203). PROME told; its DOCKET row carries the old date.
+- Week to 12/18: low close $59.53 (12/15), then $62.37; relative strength not established as WAL-specific (KB-313). Tracker snapshot written.
+- Charter: retired `GATE-TERRY-ROLL70-EXIT` no longer named as the live guard (DAEDALUS). Combination-watch line was already there (step 7c).
+- 9 expired KB rows judged. Packets: TERRY (NOT-FIRED update), REGINALD channel entry, PROME memo.
+
+**NEXT SESSION:**
+1. **Plaza** DEWEY read Mon 12/28 for the order lodged after 12/07; then the 1/19 hearing by Fri 1/22/2027 (H1–H11 sheet, KB-309).
+2. **Stupin §523** outcome from Fri 1/15/2027 (KB-255; PROME DOCKET row, DEWEY reads).
+3. **FINRA mid-December settlement**: `boot.py` flags it; write the tracker. A short-interest fall would be a rival explanation for the week to 12/18.
+4. **Q4 print date announcement:** re-pin WAL-03/06. Q4 print/call = next weight question ($99M kill leg b, V4 with the Gibbons purchase, first read of Q4 buyback execution).
+5. **Makhijani:** re-read docket feed 73522967 in January for the new trial date (`../DEWEY/scripts/recap_pull.py feed`, anonymous, works).
+6. **Carried:** drift-baseline review date still passed and its history-identity hits not re-signed; hotel franchise finance (WAL-04); LEADERSHIP questions 2–4; the 9/24 to 9/28 research cluster eligible for retirement (see 12/12 note 5).
+
+**Will-only dependencies → STATUS § OPERATOR DEPENDENCIES** (none re-asked).
+
+## Prior session notes — December 12 2026 night to December 13 00:04 ET (banking-signals read, launched by PROME prome-e5b on Will's word, laptop; closed out on PROME's ask)
 
 **⚠️ Open question:** the $99M secured-office credit is still NO-VERDICT, carried to the Q4 call. New since 12/09: a $400M buyback authorization (KB-310) with WAL closing just under 9/30 tangible book ($61.65, 12/11; KB-311). The Stupin §523 hearing (12/09) outcome is still NOT read.
 
@@ -17,22 +40,4 @@
 
 **Will-only dependencies → STATUS § OPERATOR DEPENDENCIES** (none re-asked).
 
-## Prior session notes — December 9 2026 evening (Will-launched boot, laptop)
-
-**⚠️ Open question:** the $99M secured-office credit is still NO-VERDICT, carried to the Q4 call; it holds Bear-medium at 12% after the 12/08 review cut two bear scores. Today's Stupin §523 hearing and FOMC outcomes were NOT read this session.
-
-**LAST SESSION (12/09 from 19:47 ET, Claude Code, Opus 5.5, Will's own WAL window launched from AGENTS/WAL, laptop `WilliePOwen`; no pull, no push: foreign dirty paths DAEDALUS/CYPHER/WALTER, and 2 unpushed PROME/ORACLE commits ahead of origin):**
-- Boot: root CLAUDE.md and charter taken as read under WQ-822 A (Claude Code, desk dir, both in context); AGENTS.md, USER.md, the AGENTS shim read explicitly. Checks: ledger staleness rc 1 (MI3_SERIES, PREDICTIONS behind STATUS, expected); KB expiry rc 0; drift: INDEX/KB_INDEX counts stale since 12/08 → fixed (308 rows / 21 groups, new THESIS group), history-review date passed (not reviewed), WALTER lane 2 → 0; predictions due rc 0; corrections rc 0; boot.py rc 1 (graded 10-Q line; FINRA flag → tracker written). No WAL filing since 12/08.
-- WALTER 2 → 0: SIG-W-20261208-009 noted (Plaza already consumed); SIG-W-20261208-014 acted: Chicago Atlantic BDC $100M revolver, WATC agent/WAB lender, maturity 3/31/28 → 3/31/29 (8-K acc 0001213900-26-127033, filed 12/07) → KB-308, new combo:ndfi-fund-finance.
-- Price $64.25 [12/09 close], 16.12% under EV, KRE −0.73%. FINRA 11/30 short 4,938,329 (−5.55%), 4.59%.
-
-**NEXT SESSION:**
-1. **Stupin §523 hearing (12/9 11:00 AM PT, KB-255):** outcome; CourtListener refuses anonymous reads, so DEWEY's route or a press read. V2 only.
-2. **FOMC 12/9 decision** against KB-289 (0/25/50bp vs the guide's assumed +25bp; effect mostly Q1 2027).
-3. **Plaza Continental** DEWEY re-check Thu 12/10 (D:L517): H1–H11 sheet (KB-297, KB-303).
-4. **Q4 print date announcement:** re-pin WAL-03/06. Q4 print/call = next weight question ($99M kill leg b; WAL-03 to WAL-07).
-5. **Carried:** federal funding lapse from 12/12 (no WAL carrier depends; re-check FFIEC CDR if it runs to late January); the 3 drift identities + history-review date; hotel franchise finance (WAL-04); Makhijani dates (KB-203); LEADERSHIP questions 2–4.
-
-**Will-only dependencies → STATUS § OPERATOR DEPENDENCIES** (none re-asked).
-
-**Older handoffs:** `archive/MEMORY_rotation_2026-12-12.md` (12/08); `archive/MEMORY_rotation_2026-12-09.md` (12/05 night); `archive/MEMORY_rotation_2026-12-08.md` (11/29 night and day); `archive/MEMORY_rotation_2026-12-05.md` (11/27 and 11/26); `archive/MEMORY_rotation_2026-11-27.md` (11/16); `archive/MEMORY_rotation_2026-11-26.md` (11/11) and `archive/MEMORY_rotation_2026-11-16.md` (11/04 and earlier).
+**Older handoffs:** `archive/MEMORY_rotation_2026-12-20.md` (12/09); `archive/MEMORY_rotation_2026-12-12.md` (12/08); `archive/MEMORY_rotation_2026-12-09.md` (12/05 night); `archive/MEMORY_rotation_2026-12-08.md` (11/29 night and day); `archive/MEMORY_rotation_2026-12-05.md` (11/27 and 11/26); `archive/MEMORY_rotation_2026-11-27.md` (11/16); `archive/MEMORY_rotation_2026-11-26.md` (11/11) and `archive/MEMORY_rotation_2026-11-16.md` (11/04 and earlier).

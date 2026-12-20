@@ -42,5 +42,5 @@
 | Q3 classified-mix slide (slide 13 at Q3) + call: 0 new office migrations (DP2) + benign appraisal (8-K / Q3 call / Q3 10-Q) | Bear-medium kill → single digits / retire path. **10/22: DP2 MET (0 migrations); appraisal PENDING-10-Q** |
 | ~~MI3 <25% at FFIEC run~~ ✅ **FIRED 2026-08-07** | **Bear-fast kill — EXECUTED.** Weight 10% → 2% at v2.4 (not 0%: the trigger stays reachable via a single up-step). **Re-tests each quarter the Call Report lands; next ~Oct–Nov, and the FFIEC JWT expires 11/5 INSIDE that window.** |
 | (funded + unfunded ACL) ÷ total nonaccrual >100% (pinned 9/24; full-NPL reported alongside) | Reserve-adequacy leg closes. **10/22: MET at the print, 118.43%; 10-Q confirmation owed** |
-| Insider buying (esp. CFO Idnani) | Insiders see floor. 10/19 Form 4s: routine vestings only, no open-market buys (KB-252) |
+| Insider buying (esp. CFO Idnani) | Insiders see floor. 10/19 Form 4s: routine vestings only, no open-market buys (KB-252). **12/14: Gibbons bought 4,000 at about $61.78 (KB-312); not Idnani** |
 | Office classified <$250M or CRE-NOO C/O normalizing | Grind residual fading. Q3: $272.75M provisional |

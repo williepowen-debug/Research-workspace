@@ -129,7 +129,7 @@ Which document owns which content, and what each must NOT contain → `CHARTER_R
 
 | Condition | Target | Priority |
 |-----------|--------|----------|
-| ~~WAL close <$78 (threshold)~~ **TERMINAL:** `GATE-REG-T02` fired 9/1 ($77.26) and is RESOLVED — a later close under $78 is a suppressed re-entry, **never re-signal it.** The live guard is `GATE-TERRY-ROLL70-EXIT` (≥$81.90 ×3), graded and routed by REGINALD, not this desk | — | — |
+| ~~WAL close <$78 (threshold)~~ **TERMINAL:** `GATE-REG-T02` fired 9/1 ($77.26) and is RESOLVED — a later close under $78 is a suppressed re-entry, **never re-signal it.** `GATE-TERRY-ROLL70-EXIT` is **RETIRED 2026-11-05** (WQ-610 A; state → `PROME/GATES.tsv`), so it guards nothing. REGINALD's registry trigger `REG-T-02` is a separate object, graded and routed by REGINALD, not this desk | — | — |
 | WAL-01 or WAL-02 resolves (either direction) | REGINALD, PROME | 🔴 |
 | $99M appraisal → charge-down | REGINALD, PROME | 🔴 |
 | New office migration (pass-grade-walk N=2) | REGINALD | 🔴 |
