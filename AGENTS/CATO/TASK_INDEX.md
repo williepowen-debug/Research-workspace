@@ -2,9 +2,26 @@
 
 Read only entries relevant to Will's current assignment. This is historical evidence and retained authority, not an automatic task queue. Moved from CONTINUITY.md on October 1, 2026; pre-move record at `c8a8fb86a969688c4b8e9ee25b130770d40be0c2`. Current resume point: [CONTINUITY.md](CONTINUITY.md). Dates and owner states below are last-checked observations, not fresh verification. Moving a record neither closes a finding nor revokes its approval.
 
+## December 20 — Decisions app
+
+**Keep and maintain.** The [PROME request](inbox/2026-12-20_from-PROME_decisions-reading-upgrade-review-PASS.md) is fulfilled. Do not reapply the patch or reopen the hooks issue from that packet. [Laptop acceptance and verification limits](runs/2026-10-30_1059_wq-decision-workflow.md#december-20--laptop-acceptance) supersede the earlier installation handoff. CATO authored the build. PROME owns desktop verification on its next desktop session. Only the levels page remains on WQ-938 (A keep, C retire). The [live queue](../../PROME/WILL_QUEUE.md) and published cards govern current choices. The release screenshots predate the WQ-949 ruling.
+
 ## December 20 — spine audit feedback
 
-[Audit 23 review](runs/2026-12-20_spine-audit-23-review.md) delivered. Keep WQ-946 closed. Independently checked three specific repairs including the live laptop schedule. RC14-5 installation confirmed, operating outcome still with ORACLE and PROME. An earlier published read can make the laptop exit silently. Calendar sampling missed the date again. The review records both samples, the Monday QUBE correction and owner follow-through. No CATO implementation or automatic follow-up.
+**WQ-946 closed. WQ-949 A1 means prove the repair first.** [Audit 23 review and Sunday closeout](runs/2026-12-20_spine-audit-23-review.md#december-20--sunday-closeout) supersede the original cost judgment. The sampler and closeout changes are installed. First real workflow run, operating benefit and token savings remain unverified. After several relevant closeouts, PROME needs Will's separate word for one full run (DOCKET 1781). Require all 17 distinct assigned filenames and account for sampled rows before relying on the result. The duplicate-file counterexample is in SA23-5.
+
+**Owner follow-through as of December 20.** Check the relevant [DOCKET](../../PROME/DOCKET.tsv) row before relying on its status. PROME owns HEARTBEAT (1760) and desktop credential and app checks (1780, 1782). ORACLE and PROME own the operating observation (1508, RC14-5). Installation is complete. A laptop exit without a new receipt can be expected after desktop publication. WALTER and PROME own the January 3 Gmail trial review with Will (1783). None is an assignment to CATO.
+
+## Earlier approvals and limits
+
+Read the applicable record and any later disposition. Older bank-event, OTTO, TERRY, launcher and Disney research, trade and owner boundaries remain under [December 19](#december-19--decision-advice-delivered). WQ-933's December 20 receipt is there. For WQ-943 use the current [decision card](../../PROME/proposals/wq943-app-options.md) alongside the [prior WQ-934 ruling](#december-16--bank-event-ruling).
+
+- **December 1 rulings.** [December 1 approval reconciliation](runs/2026-11-24_2244_recent-commit-accuracy.md#approvals-preserved). The airport read is one-off; CREED launch permission is bounded; CoreWeave rulings change specified terms, not execution authority. Two public drafts are delivered, **publishing/sending unapproved**. The failed unattended run was authorized for one morning only, not standing automation. WQ-718 is closed. Earlier contrary carry is historical.
+- **December 4 rulings.** [preserved scope](runs/2026-11-24_2244_recent-commit-accuracy.md#approval-reconciliation-and-stopping-point): WQ-808 extra OTTO read/encode completed ([December 8 review](runs/2026-11-24_2244_recent-commit-accuracy.md#december-8--recent-commits-and-changes)); WQ-843 Kernel feature parked; WQ-842 charter size accepted; WQ-846 section reader delivered; WQ-847 supersedes the Yahoo-only exception, with WQ-845 source-recovery limits. None activates CATO work or Kernel authority.
+- **Other apps.** [Calendar, Research and Launcher delivery limits](#november-11-launcher-delivery) survive. The [November Decisions release](prototypes/decisions/releases/2026-11-11-wq639/repair-1/README.md) is historical. Other app-exploration options remain unselected. Brainstorming alone authorized no build.
+- **Other surviving approvals.** [retained research and owner work](TASK_INDEX.md#november-2-retained-research-and-owner-follow-through), [launcher/system grants](TASK_INDEX.md#october-29-system-review-and-launcher-approvals), [older grants](TASK_INDEX.md#approvals-and-limits--retained-not-new-assignments). Open only the relevant topic and its later disposition before acting; no new permission is needed for an unchanged existing grant.
+
+[Recent topic map](#december-1--recent-context-and-history) · [December 1 archive](CONTINUITY_2026-12-01_ARCHIVE.md) · [Startup maintenance](runs/2026-10-01_1152_startup-closeout-review.md#december-20--session-handoff). Earlier pending states are dated evidence. Use [CONTINUITY](CONTINUITY.md) for the current resume point.
 
 ## December 19 — decision advice delivered
 

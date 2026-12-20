@@ -32,7 +32,7 @@ Model availability still depends on the installed client/account. Verification e
 - [Decisions usage](prototypes/decisions/mvp/README.md) — desktop shortcut or Agent Launcher → Decisions; matching chat confirmation remains required.
 - [Agent Launcher usage](../../scripts/AGENT_LAUNCHER.md) — models, tasks, saved groups and Research.
 
-[Latest desktop and launcher evidence](TASK_INDEX.md#november-2-launcher-and-desktop-apps) distinguishes installed/tested behavior from ordinary-use observations. These links are navigation, not additional startup reads.
+For a follow-up, start with the [Decisions acceptance record](runs/2026-10-30_1059_wq-decision-workflow.md#december-20--laptop-acceptance) or [launcher delivery evidence](TASK_INDEX.md#november-11-launcher-delivery). The [November desktop snapshot](TASK_INDEX.md#november-2-launcher-and-desktop-apps) is historical. These links are for use on demand.
 
 ## Files
 
