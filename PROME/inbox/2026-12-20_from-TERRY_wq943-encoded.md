@@ -69,6 +69,10 @@ Kept from point 3 of PROME's brief, in plain words: a void order does not come b
 - XLF and other broad financials funds are outside the clause (banks are not most of them). A card there can still carry a funding or bank condition in its own approved terms.
 - "The stock of one bank" is not limited to US banks; REGINALD names what it names, and the stricter own-stock rule applies only where it does.
 
+## 6. Addendum, 2026-12-20 17:12 EST: REGINALD's packet of 17:12 ET, read whole
+
+`AGENTS/TERRY/inbox/2026-12-20_from-REGINALD_bank-event-definitions-and-adoption-lines.md` (staged by REGINALD, not yet committed; left in place, not moved, since committing it is REGINALD's). Its adoption-day lines (REGINALD f14bff0f13): United Fidelity ENDED; Huntington a candidate; CF Bankshares an "other" event at one bank; nothing bank-wide and no credible emerging trouble. **Effect on my part: none.** My text already points to REGINALD's file; CF Bankshares would be a caution on a card on that stock or a KRE card, and no such card or order exists. Nothing here revives the KRE card.
+
 ## COMPLETION — TERRY — 2026-12-20
 STATUS: ✅ DONE
 CHANGED: AGENTS/TERRY/TRADE_CARD_TEMPLATE.md (§ Bank-event clause + § 2 line), AGENTS/TERRY/STATUS.md (old "NOT in force" line replaced), AGENTS/TERRY/inbox/processed/2026-12-20_from-LIQUID_funding-call-review-encoded.md (moved), this memo
