@@ -48,7 +48,7 @@ The low close was $59.53 on 12/15, 0.957× 9/30 tangible book of $62.22. After b
 - **Charter, for your check (class C4):** `AGENTS/WAL/CLAUDE.md` line 132 only. "The live guard is `GATE-TERRY-ROLL70-EXIT`" now says it is RETIRED 2026-11-05, and that REGINALD's `REG-T-02` is a separate object he grades. No authority, route or threshold moved. The combination-watch line was already there (step 7c), so nothing was added.
 - **`STATUS.md`:** header, § CURRENT, PRICE, JUDGMENT, the V2 and V4 rows, the EXIT RULES stamp (states unchanged), NEXT CARRIERS, two dependency lines. Older text moved verbatim to `archive/STATUS_rotation_2026-12-20.md`.
 - **`workbook/KB.tsv`:** new KB-312 and KB-313; corrected 255, 309, 203; notes on 130, 299, 306; superseded 191, 304, 305, 311; review dates extended with reasons on 202, 254, 289, 303.
-- **Insider or hearing line corrected:** `THESIS.md` lines 18 and 468, `LEADERSHIP.md`, `WEAKNESSES.md`, `FRAUD/STUPIN_CRE.md`, `NEXUS_BRIEF.md`, `CHANGELOG.md`, `workbook/RETIRED_CLAIMS.tsv`. Mirrors: `INDEX.md`, `MEMORY.md`, `workbook/KB_INDEX.md`, `workbook/MARKET_TRACKER.tsv`, `board_log.tsv`, `REGINALD_CHANNEL.md`.
+- **Insider or hearing line corrected:** `THESIS.md` lines 17 and 468, `LEADERSHIP.md`, `WEAKNESSES.md`, `FRAUD/STUPIN_CRE.md`, `NEXUS_BRIEF.md`, `CHANGELOG.md`, `workbook/RETIRED_CLAIMS.tsv`. Mirrors: `INDEX.md`, `MEMORY.md`, `workbook/KB_INDEX.md`, `workbook/MARKET_TRACKER.tsv`, `board_log.tsv`, `REGINALD_CHANNEL.md`.
 
 ## Boot and process
 - **Pages read, all to `eof: true`:** root `CLAUDE.md` 4, `AGENTS.md` 1, `USER.md` 3, `AGENTS/WAL/CLAUDE.md` 4.
