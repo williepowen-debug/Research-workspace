@@ -2,7 +2,7 @@
 
 ## Next session
 
-**December 20 closeout complete. Orient and await Will.** No open CATO assignment. If Will wants a priority, check [the live queue](../../PROME/WILL_QUEUE.md) first. At closeout PROME favored WQ-943, the remaining bank-event wording and proof of depositor payment after [WQ-934](TASK_INDEX.md#december-16--bank-event-ruling). Advice only until directed.
+**December 20 WQ-943 advice delivered; orient and await Will.** [Review of NEON's advice and the owner wording](runs/2026-12-20_1636_wq943-review.md): recommend A with explicit instructions on the FDIC assurance, lesser trouble at multiple banks and card applicability. Advice only; no ruling or owner encoding. The 27% figure is reproduced scenario arithmetic, not a forecast or benefit test. No open CATO implementation assignment; WQ-943 remains Will's decision.
 
 ## Where to resume if asked
 
