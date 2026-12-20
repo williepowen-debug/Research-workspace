@@ -1,3 +1,15 @@
+## 2026-12-20T21:54:56Z TIER 2 FULL CLOSEOUT — WALTER LAPTOP, Opus 5.5, Will's own window [f895c5], Will's word ('okay lets close out WALTER here', 16:53 ET Sun 12/20)
+
+Boot Sun 12/20 about 13:17 ET, PARTIAL (AGENTS/WALTER/research/2026-12-20_walter-laptop-midday/BOOT-RECEIPT.md).
+- **Cards 20261220-009 to -019** (11; list in STATUS BOTTOM LINE and route_log). Corrections COR-20261220-09, -13, -14, -19.
+- **Will's asks, in order:** boot; X login (restored 13:24 ET); WQ-907 walk-through and restart ('ok yes approved' 13:56 ET); move mail under labels (14:16; read-only until Will widened the connector about 15:10); label and archive 14 days ('go' 15:21); look for signals (cards 011, 012); investigate (013, 014); route (pushed c5d0a71316); trash processed mail (16:07); read 12/4 to 12/6 (015); read older mail first (16:20), scope chosen by question: back to 11/01 (016, 017); UKMTO (16:33): added and kept (018, 019, IMMEDIATE, pushed 3800958c55); this closeout.
+- **Gmail counts:** 1,047 listed-sender threads trashed this session (301 + 78 + 668), each checked against Gmail's TRASH count; 35 UKMTO threads labelled WALTER and archived, unread. Batch manifests BM-20261220-04 to -08 closed.
+- **Own errors:** the Gmail pile size (told Will about 200, then found 10,000+ before reading; asked); two of WALTER's own card rows (011 rows 1 and 7) corrected within the hour; the LILAC 'sunk' (WALTER's 12/16 card) corrected from UKMTO's own update.
+
+## Rotated from STATUS 2026-12-20T21:54:56Z, BOTTOM LINE paragraph VERBATIM
+
+**December 19 Saturday night into December 20, boot, bookmarks, news sweep and Tier 2 full closeout (LAPTOP, Will's own window [c83583], Opus 5.5; 2026-12-20T05:13:01Z):** boot PARTIAL (research/2026-12-19_walter-laptop/BOOT-RECEIPT.md). Cards 20261220-001 to -005 (5: IMMEDIATE 1, PRIORITY 1, ROUTINE 3; 0 cluster_mediating; 0 kills; 0 corrections). 001 Trump says he would like to fire Fed Governor Cook, no decision (HENRY). 002 Will's seven bookmarks. **003 IMMEDIATE: CSG Forte, a US payment processor, down under a cyberattack since 12/17, no restoration date** (CYPHER, taken up the same night: no bank named hit). **004 PRIORITY: the Houthis threatened all Saudi Red Sea ports after coalition action at Ras Isa; no port attack found** (FALCON, unread). 005 small items (Los Bronces copper mine halted 10 days). No threshold fired; markets closed.
+
 ## 2026-12-20T18:03:38Z TIER 2 FULL CLOSEOUT — WALTER DESKTOP, Opus 5.5, Will's own window [387fb6], Will's word ('lets close here WALTER I want to switch to laptop', 13:00 ET Sun 12/20)
 
 Boot Sun 12/20 about 10:59 ET, PARTIAL (AGENTS/WALTER/research/2026-12-20_walter-boot/BOOT-RECEIPT.md).
