@@ -2,7 +2,7 @@
 
 ## Next session
 
-**December 20 Decisions candidate prepared — orient and await Will.** Will confirmed keeping Decisions. Levels remains undecided. [Candidate and owner activation](runs/2026-10-30_1059_wq-decision-workflow.md#december-20--reading-upgrade) await independent review and PROME acceptance. Live app unchanged. No automatic install or send. [Audit evidence and owner follow-through](runs/2026-12-20_spine-audit-23-review.md) include the changed RC14-5 disposition. [Earlier rulings, evidence limits and surviving owner obligations](TASK_INDEX.md#december-19--decision-advice-delivered) remain with their owners.
+**December 20 Decisions installed at 6890ce8a3a — orient and await Will.** Reviewed build matches. Laptop hook path restored with Will's permission. PROME owns [acceptance and operating checks](runs/2026-10-30_1059_wq-decision-workflow.md#december-20--exact-build-installed) under DOCKET 1782, including reconciling WQ-938 choices. Decisions stays. Levels remains open. No automatic send or audit. [Audit evidence and owner follow-through](runs/2026-12-20_spine-audit-23-review.md) include the changed RC14-5 disposition. [Earlier rulings, evidence limits and surviving owner obligations](TASK_INDEX.md#december-19--decision-advice-delivered) remain with their owners.
 
 Earlier bank-event, OTTO, launcher and TERRY carry is preserved with its original vintage in the same index entry; Disney's earlier trade and owner limits also survive. No new audit, monitoring, build, launch or send authorized. Will brings the next WQ or owner result; read only its relevant record. NEON remains Will's occasional read-only challenger, with no automatic launch authority.
 
