@@ -2,6 +2,10 @@
 
 **Tier 2 FULL closeout of Sat 2026-12-19 (stamp 2026-12-19T23:00:39Z by `date`), DESKTOP (host DESKTOP-BC6EF81), Claude Code Opus 5.5 (claude-opus-5-5), Will's own window [41051d], on Will's word at 17:55 ET: 'WALTER lets close out here and push to github'. The next machine is not stated. The record it replaces (2026-12-19T00:31:26Z, with its 12/19 boot update) is kept verbatim in research/2026-12-19_walter-boot/LC-ROTATED.md; its carries are restated below where still open.**
 
+## BOOT UPDATE 2026-12-20T00:41:00Z (LAPTOP, host WilliePOwen, Will's window [c83583])
+
+Boot PARTIAL: research/2026-12-19_walter-laptop/BOOT-RECEIPT.md. The desktop closeout below still governs, with these changes: last card is **20261220-001** (ROUTINE, HENRY: Trump says he would 'like to' fire Fed Governor Cook; no decision), next number 20261220-002. X bookmarks need a login on this laptop (WILL_QUEUE 929). No formal Romanian Article 4 request, LILAC claim or 12/18 bank closure found, one search each. New site stops: romaniajournal.ro, headtopics.com (sent to PROME). No threshold fired. Committed locally, not pushed. Calendar covered to 2026-12-20T00:41:00Z.
+
 ## RESUME (do these first)
 
 **If the next session is on the laptop:** `git pull --rebase` after the dirty-tree check; run `hostname`. X bookmarks there need their own login (WILL_QUEUE 929). The Research-Intake clone there needs its own pull.

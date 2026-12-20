@@ -1,0 +1,41 @@
+ create mode 100644 data/2026-12-19/fred.json
+ create mode 100644 data/2026-12-19/news.json
+ create mode 100644 data/2026-12-19/treasury_auctions.json
+RESEARCH-INTAKE scan — 2026-12-20 00:38Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-19T19:08:46Z (0 missed weekday runs, 0 calendar days)
+  MED  feed newsweep status=degraded
+  OK   news search items saved: 80 (trailing median 123 over 10 batches)
+  OK   data/2026-12-19/news.json: 3 of 89 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+
+[news batches scanned — 1: 2026-12-19..2026-12-19]  (catch-up from last_marked_batch data/2026-12-19/news.json)
+
+[NEW breaches to ROUTE — 0]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  (none — gate quiet)
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 0 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  (none open)
+
+[suppressed — still-true, already seen — 9]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=51.5 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.15 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=371.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=371bps [red] >280 X1-trigger reading (strictly abo)
+  edgar:MU_2026_12_17_2_02_9_01_  (MU 2026-12-17 ['2.02', '9.01'])
+  edgar:CCL_2026_12_18_2_02_9_01_  (CCL 2026-12-18 ['2.02', '9.01'])
+  news:NEW_WATCH:data/2026-12-19/news.json  (2 NEW_WATCH item(s) — read data/2026-12-19/news.json)
+  news:WATCH_HIT:2cf41885d2a9  (Megaspeed International Indonesia Added to U.S. Entity List - Briefs F)
+  news:WATCH_HIT:4342accd0aa6  (Lennar reports fiscal 2026 results as housing affordability and order )
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-19/news.json  b9221cea1f17
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-19/news.json --receipt 9f865b035155
+scan rc=0
+cad rc=0
