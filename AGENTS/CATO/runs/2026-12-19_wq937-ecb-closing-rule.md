@@ -1,0 +1,52 @@
+# WQ-937 — closing HANS's ECB rate condition
+
+**December 19, 2026 · CATO decision advice · Recommend A.** Keep HANS-T-04 open while the deposit rate in the latest official ECB policy decision is at least 2.75%; close on an official decision setting it strictly below 2.75%. Use the existing decision-release basis on both sides, retain the effective date separately, and keep delivery status separate from the condition. No new level, waiting period, daily scan or trade authority. Will has not ruled; no owner files or state changed by CATO.
+
+## Scope and evidence
+
+Initial HEAD `a6caee725aaccb2a295a1268227c030cc94a2ba3`; shared HEAD later `95b07f4afef6272647f39b9fbe962d540ff4839f` while WALTER, BRENT and PROME worked. Read the card, HANS's December 17 memo section 6, relevant owner instructions, canonical registry row, fire ledger and counting convention, boot display/integrity code, WALTER's direct scanning instructions and LIQUID's recipient artifact and recorded response. The earlier December 10 HANS assignment remains closed; this is a distinct decision. No operational boot, desk launch, code test, owner edit or send.
+
+- [Canonical registry](../../HANS/registry/THRESHOLDS.tsv): HANS-T-04, band `>=2.75`, sustain 1, EVENT cadence, value basis the ECB monetary-policy decision release. It explicitly says the December 17 decision fires that day, rather than on its December 23 effective date. Scheduled decisions and emergency meetings are in its existing observation perimeter.
+- [Fire ledger](../../HANS/registry/HANS_T_FIRED_LOG.tsv): HANS-F-009 is OPEN, dated December 17, and separately records dispatch to LIQUID and PROME. The ledger has seven OPEN rows across seven distinct thresholds, nine historical rows, and the registry has 17 thresholds. This verifies the count mechanically; it does not reverify the economic evidence for the other six open conditions.
+- [ECB December 17 decision](https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html), independently opened: deposit rate raised to 2.75%, effective December 23. The [ECB calendar](https://www.ecb.europa.eu/press/calendars/mgcgc/html/index.en.html), opened December 19, lists February 4, 2027 as the next scheduled policy-decision day. That schedule does not exclude an emergency decision earlier.
+- [HANS's packet in LIQUID's recipient tree](../../LIQUID/inbox/processed/2026-12-17_from-HANS_T04-ecb-2.75-fired.md) calls this an expected level event and asks LIQUID to answer only if its tiers change. `AGENTS/LIQUID/board_log.tsv:1112` records on December 18 that no LIQUID tier, gate or figure changed. This is an owner response read by CATO, not an independent rerun of LIQUID's funding analysis or a portfolio audit.
+
+## Assessment
+
+A fits the registered level condition. B would turn its closure into a delivery receipt even though the rate still meets the band. The existing ledger already stores dispatch separately; there is no missing delivery field to solve. C preserves the known lack of an exit without adding useful information.
+
+The claim that A stays open until the ECB cuts needs one qualification: the cut must take the decided rate **below** 2.75%. A cut from 3.00% to 2.75% would leave it open. Equality belongs to the fired side. A subsequent increase from below the line back to at least 2.75% can begin a new episode under the same threshold; a further hike while already above the line does not create an additional tier or another open episode.
+
+| Hypothetical official decision | Result under A |
+|---|---|
+| Hold at 2.75% | Remains open |
+| Raise from 2.75% to 3.00% | Same open condition; no new level authorized |
+| Cut from 3.00% to 2.75% | Remains open |
+| Set rate below 2.75% | Close on the decision announcement; show its effective date separately |
+| Later cross from below 2.75% to at least 2.75% | New dated episode under the existing entry rule |
+
+These are policy examples, not a new test suite. Do not change effective-rate time series or funding-gap calculations merely because the threshold grades the announcement. Historical firing and the original forecast grade survive closure. An unchanged or unavailable observation does not establish an exit; the official decision supplies it.
+
+## The count and its consumers
+
+The bounded trace found these direct uses:
+
+- `AGENTS/HANS/scripts/boot.py:249` displays OPEN ledger rows and uses open threshold IDs in its integrity comparison. Its live numeric breach perimeter does not itself grade this event-only ECB row.
+- `AGENTS/WALTER/design/THRESHOLD_SCAN.md:21` requires reading HANS's registry and fire ledger without mirroring it. The same procedure distinguishes persistence inside a fired state from a fresh fire. No aggregate-count action rule was found in these inspected passages.
+- HANS's STATUS, completion/memo and WQ-937 surfaces report the seven-of-seventeen inventory. LIQUID's direct read records no tier or gate change from this event.
+
+Literal-reference searches covered code and selected current records under `scripts`, `AGENTS`, `PROME` and `FORGE`, followed by the direct reads above. Historical/numeric date matches were navigation noise and are not evidence. Dynamic consumers, off-repository use, every manual reader and every trade dependency were not exhaustively traced. Do not upgrade this to proof that nothing else consumes the count; the card's broader dependency uncertainty survives at that scope.
+
+The inventory counts registered conditions, not fresh shocks or a calibrated risk score. HANS's own counting convention separates whether a band fired from how much evidentiary weight it deserves. Keeping an expected rate condition open for months is coherent. It should not generate repeated alerts or additional research solely because it persists; ordinary reporting of material new policy decisions continues. This review does not establish that 2.75% is an economically optimal or universally restrictive rate.
+
+## Suggested ruling and stopping point
+
+> WQ-937: Approve A. HANS-T-04 remains open while the ECB deposit rate in the latest official policy decision is at least 2.75%, and closes when an official decision sets it below 2.75%. Use the existing announcement basis for entry and exit, including emergency decisions, with effective dates recorded separately. Delivery does not close the condition. Preserve the historical fire and delivery record; keep one open episode while the condition persists, and use the existing entry rule for a later crossing after closure. No additional level, repeat firing on holds or further above-threshold hikes, new monitoring task or trade authority. HANS records the rule in its existing registry/workflow; PROME verifies the wording and corresponding open-state/count treatment.
+
+Will's confirmation in PROME's chat remains required. If adopted, HANS owns implementation and ordinary future grading; PROME owns the decision record and verification. No CATO send or owner session commissioned. Advice is complete; await Will. A full fleet dependency audit or a study of new thresholds is not needed to choose among these options.
+
+## Delivery checks
+
+Verified all 12 distinct inputs exist and are readable. Read-cap passed for `AGENTS/CATO/AGENTS.md`, `AGENTS/CATO/CHARTER.md`, `AGENTS/CATO/CONTINUITY.md`, `CLAUDE.md`, `USER.md`, `AGENTS.md`; continuity 4,161 bytes. Weekday checked `PROME/DOCKET.tsv`, `PROME/GATES.tsv`, `PROME/WILL_QUEUE.md`, `AGENTS/CATO/CONTINUITY.md`, `AGENTS/CATO/TASK_INDEX.md`, this report and `AGENTS/CATO/runs/2026-12-15_2140_disney-parks-review.md`. Same nine DOCKET advisories, none in CATO inputs; all six affected rows are byte-identical to the prior assessed `935c80afd3`, so that year-inference disposition is reused. Missing optional CATO STATUS/CALENDAR/CATALYSTS files were omitted, not treated as checked.
+
+The specifically inspected HANS/WQ-937 records, WALTER procedure and LIQUID evidence were unchanged from initial HEAD through `d9e9537836`; unrelated shared commits were preserved. Orphan advisory clean at delivery check, staged paths empty, four intended CATO files inspected and whitespace clean. No authoritative threshold, live owner state, ledger or auto-memory changed; consumer/ledger/memory conditional checks did not trigger. The continuing Disney record is reconciled only to the owner-reported WQ-928 ruling/installation, with its review limits retained. Exact-path commit and safe-push receipt delivered in-session.
