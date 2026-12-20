@@ -2,7 +2,7 @@
 
 ## Next session
 
-**December 20 WQ-943 advice delivered; orient and await Will.** [Review of NEON's advice and the owner wording](runs/2026-12-20_1636_wq943-review.md): recommend A with explicit instructions on the FDIC assurance, lesser trouble at multiple banks and card applicability. Advice only; no ruling or owner encoding. The 27% figure is reproduced scenario arithmetic, not a forecast or benefit test. No open CATO implementation assignment; WQ-943 remains Will's decision.
+**December 20 WQ-950 advice delivered; orient and await Will.** [Continuing bank-event review](runs/2026-12-20_1636_wq943-review.md#december-20-follow-up--wq-950-and-the-united-fidelity-source-caveat): WQ-943 ruled and encoded; recommend WQ-950 A, consistently applied to REGINALD's end conditions, with every open serious event cleared before KREW resumes. United Fidelity need not reopen solely for the FDIC website refusal; source limits remain explicit. WQ-950 awaits Will. No open CATO implementation assignment or owner message authorized.
 
 ## Where to resume if asked
 
