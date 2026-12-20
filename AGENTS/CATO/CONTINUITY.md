@@ -2,7 +2,7 @@
 
 ## Next session
 
-**December 20 WQ-950 advice updated after NEON; orient and await Will.** [Continuing bank-event review](runs/2026-12-20_1636_wq943-review.md#december-20--response-to-neons-wq-950-challenge): recommend A with the unknown-cause safeguard explicit in the ruling and consistent end conditions. NEON's failure-date counts reproduce but do not measure intervention frequency. DOCKET 1668 already requires a fresh LIQUID line before Monday publication; execution remains pending. WQ-943 is ruled/encoded; United Fidelity's end stands with source limits. WQ-950 awaits Will. No CATO implementation or owner message authorized.
+**Orient and await Will. No open CATO assignment.** [December 20 bank-event disposition](runs/2026-12-20_1636_wq943-review.md#december-20--wq-950-ruling-and-delivery-receipt-reconciled): WQ-950 A ruled; PROME reports implementation verified. Monday's conditional restart and other existing owner actions remain at their assigned homes. This receipt reconciliation is not a new CATO acceptance audit.
 
 ## Where to resume if asked
 
