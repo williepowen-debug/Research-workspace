@@ -35,7 +35,7 @@
 
 ## Open with Will
 <!-- WILLQ-VIEW BEGIN -->
-- **Pending Will (GENERATED from `PROME/WILL_QUEUE.md` § OPEN by `PROME/tools/willq_view.py` · as-of 2026-12-20 · 9 open, 0 blocked — dated first, blocked last; never hand-edit inside the markers):** WQ-948 (none; nothing …) · WQ-947 (none; nothing …) · WQ-943 (—) · WQ-941 (none; each day…) · WQ-940 (none; nothing …) · WQ-938 (none; nothing …) · WQ-935 (none; nothing …) · WQ-858 (—) · WQ-728 (—)
+- **Pending Will (GENERATED from `PROME/WILL_QUEUE.md` § OPEN by `PROME/tools/willq_view.py` · as-of 2026-12-20 · 8 open, 0 blocked — dated first, blocked last; never hand-edit inside the markers):** WQ-948 (none; nothing …) · WQ-947 (none; nothing …) · WQ-941 (none; each day…) · WQ-940 (none; nothing …) · WQ-938 (none; nothing …) · WQ-935 (none; nothing …) · WQ-858 (—) · WQ-728 (—)
 <!-- WILLQ-VIEW END -->
 - Parked (his hands): rows 941 (the PJM key, refused again since 12/18), 858 (a Tricolor docket export for OTTO) and 728 (laptop memory cap). Row 907 (the Gmail trial) RULED 12/20 in WALTER's window: restarted to 1/03, reading a fixed sender list; widened 15:21 ET 12/20 to label and archive those senders' threads (WALTER 2510f29531); its end-of-trial review is D:L1783. Row 929 (a second X login app) CLOSED 12/20 on his word in WALTER's window: no second app, he approves a login after a switch. Row 695 (the PJM key) DONE BY WILL 12/15; the key is refused again since 12/18, row 941 (OPEN, his hands); the next password expiry is DOCKET line 1665. Row 687 CLOSED 12/03. Told Will, his to do, no prompt owed: delete the two token text files from his Windows Desktop and wipe the thumb drive. The line as it stood: `archive/SCRATCH_ROTATED_2026-12-15b.md` § Block 6.
 
