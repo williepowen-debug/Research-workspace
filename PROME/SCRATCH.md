@@ -35,7 +35,7 @@
 
 ## Open with Will
 <!-- WILLQ-VIEW BEGIN -->
-- **Pending Will (GENERATED from `PROME/WILL_QUEUE.md` § OPEN by `PROME/tools/willq_view.py` · as-of 2026-12-19 · 13 open, 0 blocked — dated first, blocked last; never hand-edit inside the markers):** WQ-948 (none; nothing …) · WQ-947 (none; nothing …) · WQ-946 (none; nothing …) · WQ-943 (—) · WQ-941 (none; each day…) · WQ-940 (none; nothing …) · WQ-938 (none; nothing …) · WQ-935 (none; nothing …) · WQ-933 (none; governs …) · WQ-929 (—) · WQ-907 (—) · WQ-858 (—) · WQ-728 (—)
+- **Pending Will (GENERATED from `PROME/WILL_QUEUE.md` § OPEN by `PROME/tools/willq_view.py` · as-of 2026-12-19 · 12 open, 0 blocked — dated first, blocked last; never hand-edit inside the markers):** WQ-948 (none; nothing …) · WQ-947 (none; nothing …) · WQ-946 (none; nothing …) · WQ-943 (—) · WQ-941 (none; each day…) · WQ-940 (none; nothing …) · WQ-938 (none; nothing …) · WQ-935 (none; nothing …) · WQ-929 (—) · WQ-907 (—) · WQ-858 (—) · WQ-728 (—)
 <!-- WILLQ-VIEW END -->
 - Parked (his hands): rows 907 (the Gmail newsletter set-up for WALTER's trial, ends Fri 12/18), 858 (a Tricolor docket export for OTTO), 728 (laptop memory cap) and 929 (a second X login app for WALTER, registered at the 12/16 boot and shown to Will in the boot report). Row 695 (the PJM key) DONE BY WILL 12/15; the next password expiry is DOCKET line 1665. Row 687 CLOSED 12/03. Told Will, his to do, no prompt owed: delete the two token text files from his Windows Desktop and wipe the thumb drive. The line as it stood: `archive/SCRATCH_ROTATED_2026-12-15b.md` § Block 6.
 
