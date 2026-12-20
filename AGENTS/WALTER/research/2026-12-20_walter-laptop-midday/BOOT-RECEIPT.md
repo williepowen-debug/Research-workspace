@@ -34,3 +34,5 @@
 **Coverage cutoffs for the next closeout:** calendar 2026-12-20T18:21:01Z; Gmail unchanged. **Iran full sweep due about Mon 12/21.**
 
 **Addendum 2026-12-20T18:24:41Z:** step 7h completed on the laptop about 13:24 ET after Will approved the login through the short link (first try): scan rc 0, head check 2026-12-20T18:24:37Z, 0 new bookmarks, nothing to mark. The verdict stays PARTIAL (step 7k, WILL_QUEUE 907).
+
+**Will on WILL_QUEUE 929, in this window, prompt clock 13:42 ET 12/20, verbatim:** "Im okay with doing the login/authorize.  Its fine." WALTER reads this as declining the second X app: he approves a login when a machine switch needs one. Recorded 2026-12-20T18:43:09Z. The queue row is PROME's to close.
