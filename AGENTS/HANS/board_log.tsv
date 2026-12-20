@@ -296,3 +296,9 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-17T17:59Z	SIG-W-20261216-017	noted	INBOX_WALTER	Stellantis supplier payments -> KB-HANS-278, combo:european-credit-funding; T-14 NOT-MET
 2026-12-17T17:59Z	SIG-W-20261217-001	acted	INBOX_WALTER	T-04 FIRED (HANS-F-009), HNS-13 HIT at ECB mp261217 primary. Card says the euro fell on the day: vendor daily-bar defect, hourly bars show +0.4 percent; WALTER packeted
 2026-12-17T17:59Z	SIG-W-20261217-002	acted	INBOX_WALTER	T-16 exit clock 1 of 2, T-15 leg (b) NOT-MET, BoE 5-4 hold -> KB-HANS-271, -272; all read at primary
+2026-12-20T03:25Z	SIG-W-20261217-010	noted	INBOX_WALTER	CORRECTION of 001, euro direction: HANS found it 12/17; STATUS 12/17 already carries the rise (+0.4 percent, hourly bars). COR-20261217-10 receipted NO-OP. T-04 unaffected
+2026-12-20T03:25Z	SIG-W-20261217-013	noted	INBOX_WALTER	Row 7 Stellantis suppliers' sales shares (OTTO, 10-Ks) -> KB-HANS-281, combo:european-credit-funding; T-14 NOT-MET
+2026-12-20T03:25Z	SIG-W-20261218-001	noted	INBOX_WALTER	BoJ to 1.50 percent 7-2: SAM's ground (SAM-43). No HANS row moves; info only
+2026-12-20T03:25Z	SIG-W-20261219-004	noted	INBOX_WALTER	Row 2 KCOM to lenders -> KB-HANS-282, combo:european-credit-funding; T-14 NOT-MET
+2026-12-20T03:25Z	SIG-W-20261219-009	noted	INBOX_WALTER	CORRECTION of 004 row 14 (SpaceX debt is a repeat): not a HANS row; COR-20261219-09 receipted NO-OP
+2026-12-20T03:25Z	SIG-W-20261220-002	noted	INBOX_WALTER	Row 2 Serbia plant blasts, GRU attribution PRELIMINARY -> KB-HANS-283, combo:europe-operational-disruption; attribution is HAWK's

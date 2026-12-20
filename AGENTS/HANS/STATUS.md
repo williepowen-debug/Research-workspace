@@ -1,6 +1,6 @@
 # HANS STATUS.md
-**Updated:** 2026-12-17 13:01 ET (Thu, by `date`) — **hans-1217 (due-row wake, PROME prome-8fb, D:L1375 and D:L1044): the ECB raised to 2.75%: `T-04` FIRED (`HANS-F-009`), `HNS-13` HIT. The Bank of England held 4.00% on 5–4. Euro-area core final 2.4: `T-16` exit clock 1 of 2. Motor fuel −5.8% m/m: `T-15` (b) NOT-MET. Inbox 19 of 19 drained; `HNS-16` re-marked 10% → 2%.** Earlier: 12/13 hans-1213, 12/10 hans-1210. Older sessions: `SESSION_LOG.md`. *Prior STATUS verbatim → `git log -- AGENTS/HANS/STATUS.md`.*
-**Boot 12/17:** rc1 (attention, no BLOCKING) · R1 corrections: COR-20261215-14 receipted NO-OP, then rc0 · `git pull` not run (other desks' uncommitted work in the tree) · Claude Code, Opus 5.5 (`claude-opus-5-5`) · I own **`EUROPE_MACRO`** (BOND = time-critical backup). **UK leg: MINE.**
+**Updated:** 2026-12-19 22:26 ET (Sat, by `date`) — **hans-wq937-4c9 (PROME prome-4c9, Will's launch word 22:18 ET): WQ-937 A ENCODED — `T-04` now has its exit in the band (closes on an official ECB decision setting the deposit rate below 2.75%); `HANS-F-009` stays OPEN, open fires still 7 of 17. Inbox 7 of 7 drained (`KB-281`–`283`). Nothing graded.** Before that: 2026-12-17 13:01 ET — **hans-1217 (due-row wake, PROME prome-8fb, D:L1375 and D:L1044): the ECB raised to 2.75%: `T-04` FIRED (`HANS-F-009`), `HNS-13` HIT. The Bank of England held 4.00% on 5–4. Euro-area core final 2.4: `T-16` exit clock 1 of 2. Motor fuel −5.8% m/m: `T-15` (b) NOT-MET. Inbox 19 of 19 drained; `HNS-16` re-marked 10% → 2%.** Earlier: 12/13 hans-1213, 12/10 hans-1210. Older sessions: `SESSION_LOG.md`. *Prior STATUS verbatim → `git log -- AGENTS/HANS/STATUS.md`.*
+**Boot 12/19:** rc1 (attention, no BLOCKING; ECB AAA 10Y pull FAILED, AGSI 5-yr norm not computed, 4 of 5 years) · R1 corrections: COR-20261217-10 and COR-20261219-09 receipted NO-OP, then rc0 · Claude Code, Opus 5.5 (`claude-opus-5-5`) · I own **`EUROPE_MACRO`** (BOND = time-critical backup). **UK leg: MINE.**
 
 ---
 
@@ -70,7 +70,7 @@ Leg (a) NOT-MET through 12/17. Leg (b) NOT-MET for November: CP0722 −5.8% m/m.
 | EUR/USD · DXY · GBP/USD | **1.0717 · 106.18 · 1.277** [Yahoo 12/17 intraday; DXY flagged unverified] | <1.05 watch · DXY `VX-2.03` RED | Yahoo ✓ |
 | US–German 10Y · Fed–ECB | **178.9bp** [12/17 intraday] · **162.5bp** effective, 137.5 from 12/23 | 150 Yellow (compression) | Yahoo · TE · FRED · ECB ✓ |
 
-**Open fires: 7 of 17 thresholds — `T-02` · `T-04` (new) · `T-05` · `T-07` (L1+L2) · `T-08` · `T-10` · `T-16`.** ⚠️ `T-04` has no exit letter (raised to PROME 12/17). ⚠️ boot's integrity check keys on the threshold, not the tier: an L3 re-fire would NOT print BLOCKING while the L2 row is open. 🔴 **`T-12` (EUR/USD 3M basis) UNINSTRUMENTED — cannot fire, excluded from any clean-board count.** A clean scan of the 6 daily-scannable rows does not clear the 17.
+**Open fires: 7 of 17 thresholds — `T-02` · `T-04` (new) · `T-05` · `T-07` (L1+L2) · `T-08` · `T-10` · `T-16`.** `T-04` exit encoded 12/19 (WQ-937 A, rule in `registry/THRESHOLDS.tsv` band): open while the latest official ECB decision's deposit rate is at least 2.75%, closes on a decision setting it below 2.75%; announcement dates, effective dates kept apart; holds and hikes are one episode, no repeat fire. The count is an inventory of open conditions, not a stress score. ⚠️ boot's integrity check keys on the threshold, not the tier: an L3 re-fire would NOT print BLOCKING while the L2 row is open. 🔴 **`T-12` (EUR/USD 3M basis) UNINSTRUMENTED — cannot fire, excluded from any clean-board count.** A clean scan of the 6 daily-scannable rows does not clear the 17.
 
 ---
 
@@ -108,7 +108,7 @@ Leg (a) NOT-MET through 12/17. Leg (b) NOT-MET for November: CP0722 −5.8% m/m.
 
 ---
 
-## 📬 INBOX / CROSS-AGENT FLAGS — **inbox CLEAR 12/17, 19 of 19** (YURI Akzo Nobel → `KB-279`; ZHAO October TIC → `VX-1.01`–`1.05`; WALTER 17 cards logged in `board_log.tsv`). 🔴 **The LIVE flag table is `DISPATCH_LOG.md`, not this line.**
+## 📬 INBOX / CROSS-AGENT FLAGS — **inbox CLEAR 12/19, 7 of 7** (PROME's WQ-937 ruling → encoded; WALTER 6 cards logged in `board_log.tsv`: Stellantis suppliers `KB-281`, KCOM to lenders `KB-282`, Serbia blasts `KB-283`; BoJ hike is SAM's; two corrections NO-OP). 12/17: 19 of 19. 🔴 **The LIVE flag table is `DISPATCH_LOG.md`, not this line.**
 **Combination themes (WQ-622; charter line = `CLAUDE.md` Inbox step 3a), `combo:` in KB Notes:** `european-credit-funding` · `uk-cost-squeeze` · `europe-operational-disruption` · `europe-gas-politics` · `france-growth-fiscal` · `russia-custody-eu-holders` · `spain-election` · `eu-china` · `german-industry` · `europe-politics-defence` (new 12/10) · `uk-growth` (new 12/13) · `ecb-dec-17` (WALTER's tag, 12/13).
 
 ## NEXT SESSION — WHAT IS OWED
@@ -118,7 +118,6 @@ Leg (a) NOT-MET through 12/17. Leg (b) NOT-MET for November: CP0722 −5.8% m/m.
 
 | # | Owed | Due |
 |---|---|---|
-| 57 | **`T-04` exit rule:** waits on a ruling (PROME packet 12/17); no exit is invented here | open |
 | 58 | **January set:** PMI finals, EA flash 1/6 and final, UK CPI: read the release dates, then grade `T-01`/`T-02`/`T-03`, `T-16`, `T-17` | Jan 2027 |
 | 59 | **France:** confirm final adoption (aimed 12/18) and any loi spéciale | 12/21 |
 | 55 | **Storage re-mark trigger:** EU 7-day average draw under 0.30 through gas day 12/19, or back over 0.55 → re-mark `HNS-12`/`HNS-15` with a dated mark (`KB-264`) | 12/21 |
@@ -129,9 +128,9 @@ Leg (a) NOT-MET through 12/17. Leg (b) NOT-MET for November: CP0722 −5.8% m/m.
 | 5 | 🟡 **UK 10Y basis:** gate ≥5 verified-close pairs; 3 held (`KB-124`) | accrues |
 | 14 | **Split `VX-HANS-11.03`** into German annual outlay + a real EU issuance series | 🟠 |
 | 23 | `ML.tsv` legacy key collision — `C12` guards new ones; not renumbered → `ML-HANS-473` | 🟠 |
-| 22 | Empty-key discriminator is vendor-quirk-dependent — re-verify | **2026-12-19** |
+| 22 | Empty-key discriminator is vendor-quirk-dependent — re-verify. 12/19: key live at boot (data returned); the rejected-key test itself NOT run (bounded WQ-937 session) — overdue, carried to the next ordinary session | **2026-12-19 (overdue)** |
 
-Closed 12/17: **#48** (T-16, T-15 (b), HNS-13, T-04, BoE graded) · **#53** (censure failed 12/14; counts not read) · **#54** (Belgium read) · **#56** (ZEW, flash PMIs, UK CPI recorded). Closed 12/10: #50, #29, #52.
+Closed 12/19: **#57** (`T-04` exit encoded, WQ-937 A). Closed 12/17: **#48** (T-16, T-15 (b), HNS-13, T-04, BoE graded) · **#53** (censure failed 12/14; counts not read) · **#54** (Belgium read) · **#56** (ZEW, flash PMIs, UK CPI recorded). Closed 12/10: #50, #29, #52.
 
 ## TWO-SENTENCE SUMMARY
 

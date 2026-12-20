@@ -20,6 +20,15 @@ This is the twin of the 2026-09-05 `DISPATCH_LOG.md` split: **a whole CATEGORY m
 
 ---
 
+## 🆕 SESSION 2026-12-19 (hans-wq937-4c9) — WQ-937 A encode on Will's launch word (PROME prome-4c9, 22:18 ET)
+
+- **What:** Will ruled WQ-937 A with clarifications (record `PROME/proposals/2026-12-19_wq937-RULED.md`). `HANS-T-04` band now `>=2.75 || EXIT (...)` with the exit in words, "below 2.75%", and no less-than symbol anywhere in the cell: CATO found that `doc_audit.py` `_band_dir` returns no direction when a band holds both `>` and `<`, which would have dropped T-04 from C11 (the exact row C11 was built for). Checked after the edit: `_band_dir` on the new cell = UP, `<` count 0.
+- **Kept unchanged on purpose:** `HANS-F-009` OPEN; `HANS_T_FIRED_LOG.tsv` byte-identical to HEAD; open rows 7 before and 7 after; `VX-HANS-4.01` bands 2.75 / 3.25 / 3.75; `fetch_eu.py` policy gap still on effective dates. Superseded band and state cells moved verbatim to `THRESHOLDS_HISTORY.tsv` with crc32.
+- **Pre-existing failure, fixed separately:** before the edit `doc_audit` had 6 C7 dead paths (the six 12/17 packets in `DISPATCH_LOG.md`, all since moved by recipients to `processed/`), which also failed 4 `test_hans.py` tests that assert a clean desk. Re-pointed path cells only, as on 12/10 (37343bec9a).
+- **Inbox:** WALTER 6 cards logged; `KB-281` Stellantis suppliers, `KB-282` KCOM to lenders, `KB-283` Serbia blasts (preliminary GRU attribution); BoJ is SAM's. Corrections 20261217-10 and 20261219-09 receipted NO-OP.
+
+---
+
 ## 🆕 SESSION 2026-12-10 (hans-1210) — Will's catch-up; CATO review; "go" 12/10
 
 - **Boot:** rc1; R1 rc1 → five NO-OP receipts → rc0 (the CLI refused `;` in `--scope` again; commas passed). `git pull --rebase` refused by other desks' dirty files; nothing stashed, 0 behind origin.

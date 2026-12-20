@@ -160,7 +160,7 @@ If a cross-agent threshold breaches during your work, append to `AGENTS/SIGNALS.
 | German Composite PMI | <48 → HENRY | The honest breadth check; read the services leg beside it |
 | **EA core HICP** | **≥2.5 watch / ≥3.0 orange / ≥3.5 red**, sustain 2 | Second-round effects appearing ⇒ the energy-only read is falsified |
 | **UK core CPI** | **≥3.0 watch / ≥3.5 orange / ≥4.0 red**, sustain 2 | The BoE's look-through justification dies ⇒ reaches the gilt long end |
-| ECB Deposit Rate | hike to **≥2.75%** | *(The old "emergency CUT" trigger is RETIRED — wrong sign. The ECB is hiking.)* |
+| ECB Deposit Rate | hike to **≥2.75%**; exit: an official decision setting it below 2.75% | Announcement-date basis both ways; holds and hikes are one open episode, no repeat fire (WQ-937 A, 2026-12-19; full rule in the registry band). *(The old "emergency CUT" trigger is RETIRED — wrong sign.)* |
 | **German 10Y Bund (LEVEL)** | **>3.00 watch · >3.75 orange · >4.50 red** | Term-premium channel → BOND, TERRY |
 | **UK 10Y / 30Y gilt (LEVEL)** | **>5.50 / >6.00 orange** | LDI-adjacent; the widest DM core long end I track |
 | EU Gas (TTF) | **Ladder: L1 €60 · L2 €66 · L3 €100 · L4 €200** | *(The old flat >€50 line is RETIRED as a trigger.)* |
