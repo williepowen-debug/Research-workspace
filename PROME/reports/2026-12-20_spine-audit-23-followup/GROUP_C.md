@@ -71,4 +71,4 @@ So 14 of 16 are failures of procedures PROME already has, found late by the audi
 
 ## What needs your approval
 
-Only row 949: the scope change (A or A2), or keeping the audit as it is (B). Nothing is implemented until you rule. The repairs in Group B2 and B3 go ahead regardless; they are inside existing authority.
+Superseded 2026-12-20 14:39 ET: the row's recommendation moved to A1 (prove it first; no standing word, so not A2), and Will ruled A1 at 14:40 ET (WILL_QUEUE 949, RECENTLY DONE; DOCKET line 1781). Points 2 and 3 above are the 14:20 ET recommendation, not the ruling. The repairs in Group B2 and B3 go ahead regardless; they are inside existing authority.
