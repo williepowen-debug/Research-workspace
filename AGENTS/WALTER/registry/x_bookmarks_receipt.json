@@ -1,33 +1,13 @@
 {
-  "kind": "marked",
-  "checked_at": "2026-12-20T02:29:47Z",
-  "items": 7,
+  "kind": "fetched",
+  "checked_at": "2026-12-20T04:54:10Z",
+  "items": 0,
   "scan": {
-    "checked_at": "2026-12-20T02:27:57Z",
-    "head_checked_at": "2026-12-20T02:27:57Z",
+    "checked_at": "2026-12-20T04:54:10Z",
+    "head_checked_at": "2026-12-20T04:54:10Z",
     "head_checked_this_run": true,
     "incomplete": false,
     "attempts": 2
   },
-  "review_recorded": true,
-  "read_counts": {
-    "partly_read": 3,
-    "fully_read": 4
-  },
-  "dispositions": {
-    "NO-ACTION": 2,
-    "FOLD": 4,
-    "DUP": 1
-  },
-  "follow_ups": [
-    {
-      "id": "2134287667667845157",
-      "ref": "BOARD/SIG-W-20261220-002-Small-items-Will-bookmarks-Dec-19-SEC-rescinds-best-price-rule-611-US-officials-tie-Serbia-plant-blasts-to-Russia-GRU-preliminary-Florida-leads-Subchapter-V-Terminal-Warehouse-NYC-foreclosure-HENRY-HAWK-CORAL-CREED.md"
-    },
-    {
-      "id": "2134325406085808140",
-      "ref": "BOARD/SIG-W-20261220-002-Small-items-Will-bookmarks-Dec-19-SEC-rescinds-best-price-rule-611-US-officials-tie-Serbia-plant-blasts-to-Russia-GRU-preliminary-Florida-leads-Subchapter-V-Terminal-Warehouse-NYC-foreclosure-HENRY-HAWK-CORAL-CREED.md"
-    }
-  ],
-  "requests": []
+  "review_recorded": false
 }

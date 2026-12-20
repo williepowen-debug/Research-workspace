@@ -2787,6 +2787,24 @@
         "2026-12-19"
       ],
       "closed": "2026-12-19T22:58:29Z"
+    },
+    "gpu:31848704eccf": {
+      "title": "CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. The company, which is now teetering atop a mountain of debt, is at the center of the conversation about how and whether the A.I. bubble will burst. - Facebook",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed. CoreWeave founders profile; debt known, see SIG-W-20261220-005 row 4",
+      "days": [
+        "2026-12-20"
+      ],
+      "closed": "2026-12-20T05:00:18Z"
+    },
+    "gpu:551b2e159d5c": {
+      "title": "Empty Voting - Bloomberg.com",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed. Bloomberg opinion 'Empty Voting', not a GPU finance item by title",
+      "days": [
+        "2026-12-20"
+      ],
+      "closed": "2026-12-20T05:00:19Z"
     }
   }
 }
