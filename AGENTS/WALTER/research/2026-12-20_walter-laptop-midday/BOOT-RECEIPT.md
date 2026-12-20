@@ -36,3 +36,7 @@
 **Addendum 2026-12-20T18:24:41Z:** step 7h completed on the laptop about 13:24 ET after Will approved the login through the short link (first try): scan rc 0, head check 2026-12-20T18:24:37Z, 0 new bookmarks, nothing to mark. The verdict stays PARTIAL (step 7k, WILL_QUEUE 907).
 
 **Will on WILL_QUEUE 929, in this window, prompt clock 13:42 ET 12/20, verbatim:** "Im okay with doing the login/authorize.  Its fine." WALTER reads this as declining the second X app: he approves a login when a machine switch needs one. Recorded 2026-12-20T18:43:09Z. The queue row is PROME's to close.
+
+**Step 7k restarted (WQ-907, Will 13:56 ET 12/20).** First read of the approved senders. `Gmail coverage cutoff: 2026-12-20T18:56:00Z` (about; the sender searches ran at 13:56 ET). Emails read: 14 newsletters in full or as printed, 19 Google Alerts (168 headlines, helper), 25 Sun Sentinel titles. Cards: 2 (SIG-W-20261220-009, -010). Next number 20261220-011. Text not otherwise readable: Trepp's and Lighthouse's full text, and the Baker Hughes figures (its site refuses us).
+Newsletter message IDs: Trepp 1a28926c49352475, 1a28405da3c99402, 1a27ed96b82c5271, 1a279b7e30237854, 1a2748f59bc5ff51; National Mortgage News 1a288d4d9a25b433, 1a283ad4d51bec55, 1a27e84e25dbc943, 1a27960bdf52bf1b, 1a2743c2d87bf555; Lighthouse 1a28e78e4196cda0, 1a277b32289314f7; Baker Hughes 1a28a50a7ba4cefe; ICE 1a27f5f09672b003.
+The WILL_QUEUE 907 gap in the verdict table is closed; the other gaps stand, so the boot stays PARTIAL.
