@@ -3,7 +3,7 @@ signal_id: "SIG-W-20261220-025"
 date: "2026-12-20"
 timestamp: "2026-12-20T22:57:13Z"
 dispatched: "2026-12-20T22:57:13Z"
-source: "Rule 9 helpers 1 to 3, 22:54Z to 23:15Z 2026-12-20: American Banker, Banking Dive, 401(k) Specialist, status.mercury.com, nodejs.org, Octus, Medical Daily, Insurance Business, Commercial Observer, interconnected.blog [P]; search summaries [S] as marked; research/2026-12-20_walter-evening-boot/FOLLOWUP-HELPER-1/2/3.md and FOLLOWUPS-C.md"
+source: "Rule 9 helpers 1 to 3, 22:54Z to about 22:57Z 2026-12-20: American Banker, Banking Dive, 401(k) Specialist, status.mercury.com, nodejs.org, Octus, Medical Daily, Insurance Business, Commercial Observer, interconnected.blog [P]; search summaries [S] as marked; research/2026-12-20_walter-evening-boot/FOLLOWUP-HELPER-1/2/3.md and FOLLOWUPS-C.md"
 origin: ["WALTER carried follow-ups (LAST_COMPLETION item 4)"]
 action: []
 info: ["CYPHER", "REGINALD", "LIQUID", "SHADE", "HENRY", "VULCAN", "BROCK", "CREED", "CORAL", "WATT", "RED", "PROME"]
@@ -24,7 +24,7 @@ event_window: "open"
 
 # Carried card follow-ups re-checked, Sun 12/20 evening: Velera's attacker planted a login-capture script aimed at Juniper Payments' bank portals; Brightspeed's DIP got interim approval over second-out objections; Mizner Park's $271.5M Blackstone figure is the buyer's new loan
 
-WALTER owed about 20 follow-ups on earlier cards (LAST_COMPLETION item 4). Three Rule 9 helpers re-checked them 22:54Z to 23:15Z 12/20; records in research/2026-12-20_walter-evening-boot/FOLLOWUP-HELPER-1/2/3.md. Rows marked [P] rest on a page read; rows marked [S] are **reported, page not read**. Only items with something new are listed; the rest are at the end.
+WALTER owed about 20 follow-ups on earlier cards (LAST_COMPLETION item 4). Three Rule 9 helpers re-checked them 22:54Z to about 22:57Z 12/20; records in research/2026-12-20_walter-evening-boot/FOLLOWUP-HELPER-1/2/3.md. Rows marked [P] rest on a page read; rows marked [S] are **reported, page not read**. Only items with something new are listed; the rest are at the end.
 
 | # | Item, earlier card | What is new | Owner |
 |---|---|---|---|

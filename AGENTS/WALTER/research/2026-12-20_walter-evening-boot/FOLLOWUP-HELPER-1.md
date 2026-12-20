@@ -14,3 +14,5 @@ Run: Sun 2026-12-20, `date -u` 22:54Z at start; written about 23:10Z. P = page f
 Caveats: items 2 and 3 partly rest on search summaries; the HBAN 12/13 statement text was not read. No EDGAR check (stopped). No grades.
 
 Sites refused: none refused. Not fetched because on the stop list: morningstar.com (PR Newswire mirror), financefeeds.com, axios.com, sec.gov, bleepingcomputer.com (appeared in search or card only).
+
+WALTER note 2026-12-20T22:58Z: the "written about 23:10Z" above was the helper's estimate, not a clock read; WALTER's `date -u` at 22:57:25Z shows the run had ended by then.
