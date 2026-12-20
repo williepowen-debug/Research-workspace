@@ -1,0 +1,34 @@
+# WALTER boot receipt, Sun 2026-12-20 (Will's own window, LAPTOP), written 2026-12-20T18:21:01Z
+
+**Runtime:** Claude Code, Opus 5.5 (claude-opus-5-5), host WilliePOwen, session [f895c5], launched from AGENTS/WALTER about 13:17 ET. Root and desk CLAUDE.md already in context and taken as read (WQ-822 A); AGENTS.md, USER.md, COMPLETION_SPEC and the playbook's runtime section read. No local AGENTS.md exists.
+
+**Verdict: PARTIAL.**
+
+| Gap | Label | Data date |
+|---|---|---|
+| Step 7h X bookmarks: token refresh failed on the laptop (rc 1), nothing marked, not retried | WAITING ON WILL (WILL_QUEUE 929) | last scan 12/20 17:25Z, desktop, none new |
+| Step 7k Gmail label: the trial ended 12/18 | WAITING ON WILL (WILL_QUEUE 907) | 12/18 21:00Z |
+| Saudi, UKMTO and US Central Command primaries | NOT READ | 12/20 |
+| News collector degraded: 32 search items against a median of 123 | NOT READ | 12/20 10:15Z |
+| Cloud and other machines not visible | NOT READ (desk liveness UNKNOWN) | 2026-12-20T18:21:01Z |
+
+| Step | Result |
+|---|---|
+| 0, 0.5 | level with origin, tree clean; doctor 0 HIGH, 2 MED, both carried (INDEX headings not in the taxonomy; 31 handoffs unfiled over 2 days, 3 of them ACTION: CREED 2, FLG 1) |
+| 1 to 6b | read; basis MATCH (26 paths); reads under budget; RED scan view hash matches canon; rows: RED 12, REGINALD 8, CREED 11, HANS 17 |
+| 6c | **no new fire; markets closed.** Pulled 18:19Z to 18:21Z. Closes 12/18: S&P 7,301.33, VIX 17.39, KRE 61.19, HYG 76.04, Brent Feb BZG27 90.02, WTI Feb CLG27 80.69; 10-year 4.98%. HY OAS 371 bp, CCC 1,354 bp, VIXCLS 20.38, SOFR 4.17 less IORB 4.15 = 2 bp [12/17]; T5YIFR 2.15 [12/18]; claims 181K [w/e 12/12]; Cushing 24.234M [w/e 12/11], floor 20M. Near: KRE against REG-T-01 under 60 (1.9%; ex-dividend Mon 12/21); EURUSD about 1.07 against HANS-T-11 1.05 |
+| 7d, 7g, 7f, outbox REQ | all 0 |
+| 7i | CALENDAR-RECONCILIATION.tsv: nothing due |
+| 7e | clone pulled to d1070fe (10:15Z collection, under 12 hours old, no new run started); that batch was already read and marked this morning; 0 NEW breaches, cruise 0, GPU 0; nothing to mark |
+| 7j | 15 alerts live, 0 new; 5 registered lines, none reached (Sanford 8.41 of 9.5, Astor 4.18 of 4.5, Cocoa 16.65 of 17.2 ft); nothing to mark |
+| 8 | no desk STATUS changed since the 18:03Z closeout; PROME row refreshed (laptop session) |
+| 9, 9a | LIAISON channels dormant; no correction owed |
+| 9b | PROME [808a67] visible, busy; every other desk UNKNOWN. FALCON's inbox is now empty |
+
+**Re-checked, nothing new to card:** CSG Forte (own page read 18:20Z: latest update still Sat 12/19 18:30 ET, so no Sunday update was posted although the page promises two a day); Saudi Red Sea ports (no port hit found; the Sanaa toll of 10 is already on 20261220-004); Ras Isa ships (no new flag or owner); Romania (no Article 4 request found); Fed Governor Cook (no decision found); NAB and Australian Home Affairs (nothing newer found). Searches only, except CSG; not found is not proof of absence.
+
+**Site stop for PROME to log:** www.euronews.com, HTTP 406 to the browser-style name, one request, 18:20Z; not retried. The stop list was checked first (no row).
+
+**Cards: none.** Own slip: the first Sanaa search of the board errored on its pattern and returned no hit; caught by reading card 004 before anything was written.
+
+**Coverage cutoffs for the next closeout:** calendar 2026-12-20T18:21:01Z; Gmail unchanged. **Iran full sweep due about Mon 12/21.**
