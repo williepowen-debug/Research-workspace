@@ -75,3 +75,22 @@ Source: PROME's packet `inbox/processed/2026-12-05_from-PROME_fannie-mae-notific
 Why HOMER: fanniemae.com refuses this machine's programs (`PROME/reports/2026-12-04_refusal-list/REPORT.md` row 4, read by WALTER: 403 on 11/23, 11/24 and 12/03). That row names leg C2 of HOMER's thesis kill rule as resting on Fannie Mae's multifamily serious delinquency rate (0.65% for October), read from the Monthly Summary PDF that Will saves by hand once a month; WILL_QUEUE 845 was ruled A (PROME's defaults) on 2026-12-04 21:05 ET, and the default on that row is to keep the monthly routine (row 78 of `PROME/WILL_QUEUE.md`, read by WALTER; HOMER's own gate text not read). The email is expected to announce the Monthly Summary, not to carry it: Will's monthly PDF save stays the route for the figure. Unknown: which interest areas Will ticked, so whether the area that carries the Monthly Summary notice is among them; nobody has seen one of these emails. Check the first one before telling HOMER it has an alert.
 
 Note added 2026-12-05 21:11 ET (`date`): PROME's daily note (memory/2026-12-05.md, commit fade6018e8, read by WALTER) records Will at 19:17 ET, verbatim: "I think I checked all the avvailable data". So the Monthly Summary area is probably included; his hedge stands, and the first email is still the check.
+
+## Addendum 4, 2026-12-20 (second trial, WILL_QUEUE 907): read by sender, no label
+
+Will, in WALTER's window, prompt clock 13:56 ET 2026-12-20, verbatim: "ok yes approved". What he was shown: WALTER searches his mailbox once by newsletter name for the exact addresses; then each session, for two weeks to Sun 1/3, searches only those senders, labels what it finds WALTER and reads it; no send, archive, delete or mark; the connection can technically reach the whole mailbox, so the list is a rule and not a lock.
+
+**Labels do not work.** 14 label calls on 12/20 were refused ("Insufficient scope": the login can read, not modify). Nothing in the mailbox changed. WALTER reads by sender and skips the label.
+
+| Sender address | What it is | How it reads |
+|---|---|---|
+| therundown@trepp.com | The CRE Rundown (Trepp), weekdays | full text |
+| lighthousemacro@substack.com | Lighthouse Macro | full text or a short note |
+| nationalmortgagenews@news.nationalmortgagenews.com | National Mortgage News daily briefing | plain text is empty; web format needed |
+| googlealerts-noreply@google.com | Will's Google Alerts, about 10 a day | headlines and snippets only |
+| breakingnews@nws.sun-sentinel.com | Sun Sentinel alerts, about 10 a day, mostly local news and sports | headline and one line |
+| no-reply@notification.gcs-web.com, subject 'Baker Hughes Rig Count' only (the address is a shared mailing service) | weekly North America rig count, Fridays 13:00 ET | the figures are in the email |
+| communications-mortgagetech@e.ice.com | ICE Mortgage Monitor notice | link only, no figures |
+| credit_securities@fanniemae.com, fixedincome_marketing@fanniemae.com | Fannie Mae notices | none received in the 60 days to 12/20 |
+
+Not on the list: the 'CMBS/CRE CLO newsletter' of the first plan was one Trepp webinar invitation (11/05), not a newsletter. National Mortgage News also sends event adverts from leaders@oe.arizent.com: left out.
