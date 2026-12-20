@@ -21,6 +21,8 @@ dispatch_note: "WQ-622 A small-items fold; Gmail trial catch-up for mail before 
 event_window: "open"
 case: ["Hub 1415, Naperville IL", "655 Montgomery St, San Francisco CA", "31 St. James Ave, Boston MA"]
 ---
+> ⚠️ **CORRECTED 2026-12-20 → `SIG-W-20261220-013`:** row 1, OZK's 12/16 low was $42.07 (Yahoo bar), not $42.97. Every other row holds.
+> ⚠️ **CORRECTED 2026-12-20 → `SIG-W-20261220-014`:** row 7, Loudoun County deferred its own votes on data-center applications; filing continues. The 47-state breakdown is unconfirmed. Every other row holds.
 # Small items from Will's email, 12/06 to 12/18 catch-up: an 'OZK next to fail?' headline; property prices down a second quarter; 507 local bans on data centers; Fannie Mae cuts its loan forecast; the Fed reviews bank size lines
 
 # Small items: Will's email catch-up, 12/06 to 12/18
