@@ -2814,6 +2814,15 @@
         "2026-12-20"
       ],
       "closed": "2026-12-20T16:04:41Z"
+    },
+    "gpu:53c7ebcf81dd": {
+      "title": "NBIS Restated Thesis - Howl.link",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed; folded on SIG-W-20261220-021 row 13",
+      "days": [
+        "2026-12-20"
+      ],
+      "closed": "2026-12-20T22:06:57Z"
     }
   }
 }
