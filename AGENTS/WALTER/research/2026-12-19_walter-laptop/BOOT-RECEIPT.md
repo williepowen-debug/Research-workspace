@@ -6,7 +6,7 @@
 
 | Gap | Label | Data date |
 |---|---|---|
-| X bookmarks: token refresh failed on the laptop, nothing marked | WAITING ON WILL (WILL_QUEUE 929) | read to 12/19 15:19Z |
+| X bookmarks: token refresh failed on the laptop at boot. CLOSED after boot: Will approved the login about 21:27 ET 12/19, 7 items read and marked (BM-20261220-01, card 20261220-002) | CLOSED | read to 2026-12-20T02:27:57Z |
 | CREED and HANS threshold files and fired logs, and REGISTRY.tsv: cells read in part (long cells cut), not whole | DEFERRED BY CHOICE | no commit to the four owner registries since the 12/19 morning boot unless the line below says otherwise |
 | UKMTO and US Central Command pages closed to us: Gulf claims cannot be checked at source | NOT READ | 12/19 |
 | Friday bank closures: one more search found none; the FDIC list page refuses us | NOT READ | 12/18 |

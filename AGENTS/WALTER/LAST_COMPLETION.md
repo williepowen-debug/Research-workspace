@@ -4,11 +4,11 @@
 
 ## BOOT UPDATE 2026-12-20T00:41:00Z (LAPTOP, host WilliePOwen, Will's window [c83583])
 
-Boot PARTIAL: research/2026-12-19_walter-laptop/BOOT-RECEIPT.md. The desktop closeout below still governs, with these changes: last card is **20261220-001** (ROUTINE, HENRY: Trump says he would 'like to' fire Fed Governor Cook; no decision), next number 20261220-002. X bookmarks need a login on this laptop (WILL_QUEUE 929). No formal Romanian Article 4 request, LILAC claim or 12/18 bank closure found, one search each. New site stops: romaniajournal.ro, headtopics.com (sent to PROME). No threshold fired. Committed locally, not pushed. Calendar covered to 2026-12-20T00:41:00Z.
+Boot PARTIAL: research/2026-12-19_walter-laptop/BOOT-RECEIPT.md. The desktop closeout below still governs, with these changes: last card is **20261220-002** (small items from Will's bookmarks; -001 is Trump on Fed Governor Cook, no decision), next number 20261220-003. X bookmarks: Will approved the login on this laptop at about 21:27 ET 12/19; read and marked through the head check of 2026-12-20T02:27:57Z (7 items, BM-20261220-01), stamp 2026-12-20T02:30:04Z. The desktop will probably need its own approval at the next switch (WILL_QUEUE 929 stays open). No formal Romanian Article 4 request, LILAC claim or 12/18 bank closure found, one search each. New site stops: romaniajournal.ro, headtopics.com, apnews.com (sent to PROME). No threshold fired. The boot commits are on origin; the bookmark commit is local until the next push. Calendar covered to 2026-12-20T00:41:00Z.
 
 ## RESUME (do these first)
 
-**If the next session is on the laptop:** `git pull --rebase` after the dirty-tree check; run `hostname`. X bookmarks there need their own login (WILL_QUEUE 929). The Research-Intake clone there needs its own pull.
+**If the next session is on the laptop:** `git pull --rebase` after the dirty-tree check; run `hostname`. X bookmarks there were logged in on 12/19 (see the boot update); a desktop login since then may break it. The Research-Intake clone there needs its own pull.
 
 **Sweep state at closeout:** last card **20261219-009**; next number is the new date's 001. Research-Intake read and marked through the 19:08Z collection of 12/19 (BM-20261219-02 and -03: 114 and 89 titles). **The collector is degraded (80 search items against a median of 123): its silence is not quiet.** X bookmarks read and marked to 15:19Z 12/19, not re-scanned since. Inbox 0, DEWEY 0, dropzone 0, GPU and cruise queues 0. Flood read at 22:55Z: no line reached.
 

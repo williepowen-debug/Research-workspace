@@ -1,31 +1,32 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-19T15:25:42Z",
-  "items": 3,
+  "checked_at": "2026-12-20T02:29:47Z",
+  "items": 7,
   "scan": {
-    "checked_at": "2026-12-19T15:19:00Z",
-    "head_checked_at": "2026-12-19T15:18:59Z",
+    "checked_at": "2026-12-20T02:27:57Z",
+    "head_checked_at": "2026-12-20T02:27:57Z",
     "head_checked_this_run": true,
     "incomplete": false,
-    "attempts": 3
+    "attempts": 2
   },
   "review_recorded": true,
   "read_counts": {
-    "fully_read": 1,
-    "partly_read": 2
+    "partly_read": 3,
+    "fully_read": 4
   },
   "dispositions": {
-    "DISPATCH": 2,
-    "NOTE": 1
+    "NO-ACTION": 2,
+    "FOLD": 4,
+    "DUP": 1
   },
   "follow_ups": [
     {
-      "id": "2134037999671529714",
-      "ref": "AGENTS/WALTER/research/2026-12-19_walter-boot/BOOT-RECEIPT.md"
+      "id": "2134287667667845157",
+      "ref": "BOARD/SIG-W-20261220-002-Small-items-Will-bookmarks-Dec-19-SEC-rescinds-best-price-rule-611-US-officials-tie-Serbia-plant-blasts-to-Russia-GRU-preliminary-Florida-leads-Subchapter-V-Terminal-Warehouse-NYC-foreclosure-HENRY-HAWK-CORAL-CREED.md"
     },
     {
-      "id": "2134046487143383168",
-      "ref": "AGENTS/WALTER/research/2026-12-19_walter-boot/BOOT-RECEIPT.md"
+      "id": "2134325406085808140",
+      "ref": "BOARD/SIG-W-20261220-002-Small-items-Will-bookmarks-Dec-19-SEC-rescinds-best-price-rule-611-US-officials-tie-Serbia-plant-blasts-to-Russia-GRU-preliminary-Florida-leads-Subchapter-V-Terminal-Warehouse-NYC-foreclosure-HENRY-HAWK-CORAL-CREED.md"
     }
   ],
   "requests": []
