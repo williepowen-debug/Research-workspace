@@ -2,7 +2,7 @@
 
 ## Next session
 
-**December 20 WQ-950 advice delivered; orient and await Will.** [Continuing bank-event review](runs/2026-12-20_1636_wq943-review.md#december-20-follow-up--wq-950-and-the-united-fidelity-source-caveat): WQ-943 ruled and encoded; recommend WQ-950 A, consistently applied to REGINALD's end conditions, with every open serious event cleared before KREW resumes. United Fidelity need not reopen solely for the FDIC website refusal; source limits remain explicit. WQ-950 awaits Will. No open CATO implementation assignment or owner message authorized.
+**December 20 WQ-950 advice updated after NEON; orient and await Will.** [Continuing bank-event review](runs/2026-12-20_1636_wq943-review.md#december-20--response-to-neons-wq-950-challenge): recommend A with the unknown-cause safeguard explicit in the ruling and consistent end conditions. NEON's failure-date counts reproduce but do not measure intervention frequency. DOCKET 1668 already requires a fresh LIQUID line before Monday publication; execution remains pending. WQ-943 is ruled/encoded; United Fidelity's end stands with source limits. WQ-950 awaits Will. No CATO implementation or owner message authorized.
 
 ## Where to resume if asked
 
