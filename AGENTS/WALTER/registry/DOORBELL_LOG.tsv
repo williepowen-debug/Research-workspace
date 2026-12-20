@@ -1268,3 +1268,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-19	HAWK	SIG-W-20261219-007	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents about 17:57 ET (PROME, BOND, HENRY, VIOLET listed); closed out 16:58 ET by its commits; named to PROME in the closeout packet
 2026-12-20	CYPHER	SIG-W-20261220-003	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents about 00:00 ET 12/20 (only PROME listed; cloud and other machines not visible); named to PROME by message because the card is IMMEDIATE
 2026-12-20	FALCON	SIG-W-20261220-004	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents about 00:00 ET 12/20; next dated FALCON review 12/22, waits for its inbox
+2026-12-20	FALCON	SIG-W-20261220-006	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents about 11:05 ET 12/20 (only PROME listed; cloud and other machines not visible); next dated FALCON review 12/22, waits for its inbox
+2026-12-20	CYPHER	SIG-W-20261220-007	NONE	L1-UNKNOWN	NO	NA	NA	NA		Not visible in ListAgents about 11:05 ET 12/20; CYPHER next dated session 12/22, waits for its inbox

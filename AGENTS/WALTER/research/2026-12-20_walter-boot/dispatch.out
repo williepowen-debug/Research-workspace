@@ -1,0 +1,29 @@
+SIG-W-20261220-006 2026-12-20T16:04:38Z BOARD/SIG-W-20261220-006-Houthi-drone-attack-on-Khazeen-LPG-facility-Jeddah-Dec-20-stated-by-coalition-no-damage-given-Houthis-have-not-claimed-crew-account-says-LPG-ship-Meer-Gas-destroyed-and-two-tankers-hit-at-Ras-Isa.md handoffs: 3
+SIG-W-20261220-007 2026-12-20T16:04:38Z BOARD/SIG-W-20261220-007-National-Australia-Bank-online-banking-outage-Dec-9-confirmed-by-the-bank-as-a-denial-of-service-attack-not-in-our-records-until-now-Home-Affairs-department-hit-Dec-20-CYPHER-row-8.md handoffs: 3
+SIG-W-20261220-008 2026-12-20T16:04:38Z BOARD/SIG-W-20261220-008-Small-items-Dec-20-midday-Ilsky-refinery-struck-two-nights-running-China-diesel-exports-Huawei-AI-chips-HBM-limit-Bernstein-memory-peak-2027-UK-property-tax-sovereign-funds-Israel-protests-Florida-flood-unchanged.md handoffs: 10
+DOORBELL PROMPT: 2 ACTION recipient(s) have no AGENTS/WALTER/registry/DOORBELL_LOG.tsv row. Check each by step 9b; write a row unless the desk is shown LIVE (L1-UNKNOWN and IN-FLIGHT get rows; BOARD_CONSUMPTION_SPEC §3.5.7). Template (date desk sig_id referent gate doorbelled disposition yield drained consumed_at notes):
+  2026-12-20	FALCON	SIG-W-20261220-006	NONE	<L1-UNKNOWN|IN-FLIGHT|gate legs>	NO	NA	NA	NA		<basis>
+  2026-12-20	CYPHER	SIG-W-20261220-007	NONE	<L1-UNKNOWN|IN-FLIGHT|gate legs>	NO	NA	NA	NA		<basis>
+Next: python3 AGENTS/WALTER/tools/gen_board_index.py --write BOARD/INDEX.md --cutover
+Commit paths (new files, git add then commit by path):
+  BOARD/SIG-W-20261220-006-Houthi-drone-attack-on-Khazeen-LPG-facility-Jeddah-Dec-20-stated-by-coalition-no-damage-given-Houthis-have-not-claimed-crew-account-says-LPG-ship-Meer-Gas-destroyed-and-two-tankers-hit-at-Ras-Isa.md
+  AGENTS/FALCON/inbox/WALTER/SIG-W-20261220-006.md
+  AGENTS/BRENT/inbox/WALTER/SIG-W-20261220-006.md
+  AGENTS/HAWK/inbox/WALTER/SIG-W-20261220-006.md
+  BOARD/SIG-W-20261220-007-National-Australia-Bank-online-banking-outage-Dec-9-confirmed-by-the-bank-as-a-denial-of-service-attack-not-in-our-records-until-now-Home-Affairs-department-hit-Dec-20-CYPHER-row-8.md
+  AGENTS/CYPHER/inbox/WALTER/SIG-W-20261220-007.md
+  AGENTS/LIQUID/inbox/WALTER/SIG-W-20261220-007.md
+  AGENTS/REGINALD/inbox/WALTER/SIG-W-20261220-007.md
+  BOARD/SIG-W-20261220-008-Small-items-Dec-20-midday-Ilsky-refinery-struck-two-nights-running-China-diesel-exports-Huawei-AI-chips-HBM-limit-Bernstein-memory-peak-2027-UK-property-tax-sovereign-funds-Israel-protests-Florida-flood-unchanged.md
+  AGENTS/OSPREY/inbox/WALTER/SIG-W-20261220-008.md
+  AGENTS/BRENT/inbox/WALTER/SIG-W-20261220-008.md
+  AGENTS/ZHAO/inbox/WALTER/SIG-W-20261220-008.md
+  AGENTS/VULCAN/inbox/WALTER/SIG-W-20261220-008.md
+  AGENTS/HANS/inbox/WALTER/SIG-W-20261220-008.md
+  AGENTS/CREED/inbox/WALTER/SIG-W-20261220-008.md
+  AGENTS/FALCON/inbox/WALTER/SIG-W-20261220-008.md
+  AGENTS/HAWK/inbox/WALTER/SIG-W-20261220-008.md
+  AGENTS/CORAL/inbox/WALTER/SIG-W-20261220-008.md
+  AGENTS/AEOLUS/inbox/WALTER/SIG-W-20261220-008.md
+Commit paths (modified): AGENTS/WALTER/routed/route_log.tsv AGENTS/WALTER/routed/delivery_log.tsv BOARD/INDEX.md
+Also commit by path any DOORBELL_LOG.tsv row, correction banner or registry/CORRECTIONS.tsv row this batch needs.

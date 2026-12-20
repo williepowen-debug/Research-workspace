@@ -2805,6 +2805,15 @@
         "2026-12-20"
       ],
       "closed": "2026-12-20T05:00:19Z"
+    },
+    "gpu:138bf91f2887": {
+      "title": "Empty Voting - Bloomberg",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed (Empty Voting, Bloomberg 12/17)",
+      "days": [
+        "2026-12-20"
+      ],
+      "closed": "2026-12-20T16:04:41Z"
     }
   }
 }
