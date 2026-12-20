@@ -21,6 +21,7 @@ dispatch_note: "Small-items (WQ-622 A), Will's bookmarks; ROUTINE, no PRIORITY l
 event_window: "open"
 case: ["Destiny USA, Syracuse NY"]
 ---
+> ⚠️ **CORRECTED 2026-12-20 → `SIG-W-20261220-009`:** row 9, the Destiny USA bond loss is CONFIRMED: $430.0M of principal, every principal class written to zero, the senior class included (KBRA 12/15). Every other row holds.
 # Small items, Will's X bookmarks Mon 12/14 (41): KRE and KBE fell 10 straight sessions to 12/11 (KRE -11.1%), down again today; KBRA lower middle-market 'default or near' 6.6% claim unverified (Q3 5.8%); BCRED cap third quarter (repeat); SoftBank CDS 585 bp dated 12/5; Stellantis idles nine North American plants from Jan 4; Destiny USA CMBS case entry; FHA serious delinquency 6.51% (Sep)
 
 # Small items: Will's X bookmarks, Mon 12/14 afternoon (41 bookmarks, posted 12/12 to 12/14)
