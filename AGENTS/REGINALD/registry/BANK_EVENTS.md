@@ -1,6 +1,6 @@
 # Bank events: what REGINALD names, what is emerging, when an event ends
 
-**Owner:** REGINALD. **Rulings:** WILL_QUEUE 934 A with refinements (Will 2026-12-16 15:50 ET, record `PROME/proposals/2026-12-16_wq934-bank-event-RULED.md`) and WILL_QUEUE 943 A with amendments (Will 2026-12-20 16:59 ET, record `PROME/proposals/2026-12-20_wq943-RULED.md`). **Encoded** 2026-12-20 (commit time in git) by REGINALD session reginald-943-6ab from the reconciled wording of 12/16 and 12/18, changed only where WQ-943 points 1, 2 and 5 change it. PROME checks this text against the ruling before TERRY and KREW encode their parts.
+**Owner:** REGINALD. **Rulings:** WILL_QUEUE 934 A with refinements (Will 2026-12-16 15:50 ET, record `PROME/proposals/2026-12-16_wq934-bank-event-RULED.md`) and WILL_QUEUE 943 A with amendments (Will 2026-12-20 16:59 ET, record `PROME/proposals/2026-12-20_wq943-RULED.md`). **Encoded** 2026-12-20 (commit time in git) by REGINALD session reginald-943-6ab from the reconciled wording of 12/16 and 12/18, changed only where WQ-943 points 1, 2 and 5 change it. PROME checks this text against the ruling before TERRY and KREW encode their parts. **Amended** 2026-12-20 (commit time in git) under WILL_QUEUE 950 A with clarifications (Will 2026-12-20 17:54 ET, record `PROME/proposals/2026-12-20_wq950-RULED.md`): what "the same serious trouble" means, overlapping serious events, and the matching sentences of the end rule.
 
 **This file is the one home of these definitions.** What a named event does to an unfilled order (void, caution, temporary review, and which cards carry the clause) is TERRY's, in TERRY's own file. What it does to the KRE odds (off, caution, coming back) is KREW's, in KREW's own file. Funding calls, funding reviews and their clearing lines are LIQUID's, in LIQUID's own file. None of those is restated here. Changing a definition below is a change of rule and goes to Will.
 
@@ -31,9 +31,13 @@ A serious event counts at any bank of any size.
 REGINALD calls trouble bank-wide, or LIQUID calls market-wide funding trouble. Neither desk makes the other's call.
 
 REGINALD calls trouble **bank-wide** when:
-- the same serious trouble is on the record at two or more banks; or
+- the same serious trouble is on the record at two or more banks: the same kind of serious trouble from a shared cause or channel, with documented evidence of the connection. Overlapping dates or a matching label alone are not enough; or
 - an official statement or report shows serious trouble or financial stress across banks (an emergency lending program for banks only, of the March 2023 kind, is one); or
 - REGINALD finds documented evidence of financial stress across banks. When it makes this call it states the evidence it rests on.
+
+The second and third routes cover a common shock, or depositor or funding stress passed from one bank to others, even when the banks show different symptoms. Every serious event still counts by itself at any bank of any size, linked or not.
+
+**Overlapping serious events: separate or linked** (WQ-950 point 2; the end rule below points here). When two or more serious events are open at the same time, REGINALD treats them as separate only on evidence, and states that evidence in a dated line: what is documented about each bank's own circumstances, and what it checked for a link under the three routes above. "No documented connection yet" is never written as "confirmed unrelated"; the line says which it is. A completed regulatory post-mortem, or proof against every conceivable link, is not required. If the available evidence cannot support separate treatment, and that uncertainty matters to restarting KREW's odds, REGINALD says so in a dated line that states what is unresolved: the restart then goes to Will, and the odds stay off until he rules.
 
 **The same "other" trouble at two or more banks is not bank-wide by itself** (WQ-943 point 2). It stays an "other" event at each bank, and it gets a caution. A hold on an unfilled order starts only under credible emerging trouble (next section), never automatically because a lesser incident is shared. It becomes bank-wide only under one of the three routes above.
 
@@ -53,13 +57,13 @@ It ends when the fact goes on the record (it is then named), when the bank or it
 - **for a failure:** depositors can use their money at the new bank, **or** the FDIC has said on the record, about that failure and covering all depositors, that they were paid or, without qualification, that none lost money on deposits. A statement limited to insured deposits does not meet it.
 - **otherwise:** access is restored, the emergency money is repaid or replaced by ordinary funding, the rescue has closed, the capital is restored or the payment is made.
 
-*Second, it stayed at one bank:* the Fed's two weekly reports (H.4.1 and H.8) covering the days after the event are out, REGINALD has read them and sees no spread, REGINALD has not named the same trouble elsewhere or called it bank-wide, and LIQUID has not named the same trouble elsewhere and has no funding call standing. REGINALD reads LIQUID's latest dated line before writing; LIQUID's silence is not an all-clear.
+*Second, it stayed at one bank:* the Fed's two weekly reports (H.4.1 and H.8) covering the days after the event are out, REGINALD has read them and sees no spread, REGINALD has not named the same trouble elsewhere or called it bank-wide, and LIQUID has not named the same trouble elsewhere and has no funding call standing. REGINALD reads LIQUID's latest dated line before writing; LIQUID's silence is not an all-clear. Here, as in LIQUID's matching sentence, "the same trouble elsewhere" means serious trouble at another bank linked to this one by a documented shared cause or channel (Bank-wide, first route). A serious event at another bank that REGINALD treats as separate, with its evidence stated under "Overlapping serious events", does not stop this event's own end line; that event needs its own end line, and KREW's rule requires every end or clearing line before the odds return (KREW's file).
 
 **How an end line resting on an FDIC statement is written** (WQ-943 point 1): it quotes the statement, names the copy read (where it was read and when), and says whether it covers all depositors or only insured ones. It says what the statement does not establish: it is not confirmation that every holder, brokered deposits included, has received cash, and it gives no payment date. A payment date REGINALD infers from other records is labelled an inference and is never recorded as a confirmed payment date.
 
 **Evidence against:** evidence of depositor losses, or of a continuing material loss of deposit access, is assessed under the serious kinds above before any end line is written, whatever a statement says. If it shows such trouble, that trouble is named and the event stays open.
 
-If the fact proves wrong, the event is withdrawn in a dated line and nothing waits. If a second bank has the same serious trouble, REGINALD calls it bank-wide, or LIQUID calls market-wide funding trouble, this end rule does not apply.
+If the fact proves wrong, the event is withdrawn in a dated line and nothing waits. If a second bank has the same serious trouble (linked, as above), REGINALD calls it bank-wide, or LIQUID calls market-wide funding trouble, this end rule does not apply. If the evidence cannot support treating an overlapping serious event as separate, the restart goes to Will ("Overlapping serious events" above).
 
 ## Huntington's caution
 
@@ -79,6 +83,7 @@ It has no expiry date. Silence, elapsed time or a recovery in Huntington's price
 4. **Bank-wide trouble, or a LIQUID call made because the Fed or the Treasury announced an emergency program:** this end rule does not apply. KREW proposes and Will rules.
 5. **Huntington's caution** can last as long as the bank says nothing.
 6. **The Fed's weekly reports** are aggregates for the dates they cover; "no spread" is REGINALD's reading of them and can miss trouble at a single bank.
+7. **Overlapping serious events whose separate treatment the evidence cannot support:** the restart goes to Will and KREW's odds stay off until he rules ("Overlapping serious events" under Bank-wide).
 
 ## Adoption day (one time)
 

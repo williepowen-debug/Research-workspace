@@ -11,3 +11,7 @@
 ## BLOCK T234: United Fidelity row (crc32 `7bfa06cc`)
 
 | **United Fidelity (failed 11/27): brokered deposits** | **NOT CONFIRMED paid; very probably paid Wed 12/02 (inferred).** No FDIC page says so and the amount is blacked out. The Treasury's daily statement shows FDIC payments of $1,104M [11/30] and $796M [12/02]; the gap to explain is about $870M. FDIC bid summary (12/07): seven named bidders, nine losing bids, no split of the $2,565M discount. First loss seen elsewhere: CF Bankshares, $5M of its subordinated debt. No end line; the event stays open | KB ML-REG-433; `reports/2026-12-18_after-close/UNITED_FIDELITY.md` |
+
+## BLOCK T235: header line (crc32 `c1505180`)
+
+**Last Updated:** 2026-12-20 17:11 ET, Sun 12/20 (PROME prome-6ab, WQ-943 A, laptop): bank-event wording encoded (`registry/BANK_EVENTS.md`) and the adoption-day lines written: United Fidelity ENDED, Huntington a CANDIDATE, CF Bankshares OTHER at one bank; nothing bank-wide. No price graded, no score, trigger, threshold or registered odds moved. Prior line → `archive/STATUS_rotation_2026-12-20.md` BLOCK T232, crc32 `5933fc0d`.
