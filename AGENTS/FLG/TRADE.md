@@ -1,6 +1,6 @@
 # FLG — TRADE SURFACE
 
-> **LIVE — re-arm table updated 2026-11-07 at the Q3 10-Q; position section FROZEN 2026-11-29 (fix-now brief; the position record is `FORGE/STATUS.md`). Position state: FLG Mar-19-2027 $10 put ×1 IN THE MIRROR (Fidelity capture 2026-10-30 intraday) · re-arm readings A and B FIRED 10/23 (below).**
+> **LIVE — re-arm table updated 2026-11-07 at the Q3 10-Q; position section FROZEN 2026-11-29 (fix-now brief; the position record is `FORGE/STATUS.md`). Position state: FLG Mar-19-2027 $10 put ×1 IN THE MIRROR (Fidelity capture 2026-10-30 intraday) · re-arm readings A and B FIRED 10/23 and C FIRED 11/07 (below; line corrected 2026-12-21 on DAEDALUS PR12, which found it named A and B only).**
 > This is a live surface, not a frozen one: it carries a current-state claim and must be re-stated whenever the position state changes or a session reads it against the mirror. Position truth is **off-repo** (Will / broker direct); `FORGE/STATUS.md` is the fleet's structured mirror. **Never cite a price from this file** (root rule #4); pull live via `FORGE/tools/market-data/fetch.py price FLG`.
 
 ## Current position

@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="UTF-8"?><edgarSubmission xmlns="http://www.sec.gov/edgar/schedule13D" xmlns:com="http://www.sec.gov/edgar/common">
+  <schemaVersion>X0202</schemaVersion>
+<headerData>
+    <submissionType>SCHEDULE 13D/A</submissionType>
+    <filerInfo>
+      <filer>
+        <filerCredentials>
+          <!-- Field: Pseudo-Tag; ID: Name; Data: Liberty 77 Capital L.P. -->
+          <cik>0001905374</cik>
+          <ccc>XXXXXXXX</ccc>
+        </filerCredentials>
+      </filer>
+      <liveTestFlag>LIVE</liveTestFlag>
+
+
+
+    </filerInfo>
+  </headerData>
+  <formData>
+    <coverPageHeader>
+      <amendmentNo>6</amendmentNo>
+      <securitiesClassTitle>Common Stock, par value $0.01 per share</securitiesClassTitle>
+      <dateOfEvent>12/15/2026</dateOfEvent>
+      <previouslyFiledFlag>false</previouslyFiledFlag>
+      <issuerInfo>
+        <issuerCIK>0000910073</issuerCIK>
+        <issuerCusips>
+          <issuerCusipNumber>649445400</issuerCusipNumber>
+        </issuerCusips>
+        <issuerName>FLAGSTAR BANK, NATIONAL ASSOCIATION</issuerName>
+        <address>
+          <com:street1>102 Duffy Avenue</com:street1>
+          <com:city>Hicksville</com:city>
+          <com:stateOrCountry>NY</com:stateOrCountry>
+          <com:zipCode>11801</com:zipCode>
+        </address>
+      </issuerInfo>
+      <authorizedPersons>
+        <notificationInfo>
+          <personName>William Barratt</personName>
+          <personPhoneNum>202-984-7070</personPhoneNum>
+          <personAddress>
+            <com:street1>Liberty 77 Capital L.P.</com:street1>
+            <com:street2>2099 Pennsylvania Ave NW</com:street2>
+            <com:city>Washington</com:city>
+            <com:stateOrCountry>DC</com:stateOrCountry>
+            <com:zipCode>20006</com:zipCode>
+          </personAddress>
+        </notificationInfo>
+      </authorizedPersons>
+    </coverPageHeader>
+    <reportingPersons>
+      <reportingPersonInfo>
+        <reportingPersonCIK>0001905374</reportingPersonCIK>
+        <reportingPersonNoCIK>N</reportingPersonNoCIK>
+        <reportingPersonName>Liberty 77 Capital L.P.</reportingPersonName>
+        <fundType>OO</fundType>
+        <legalProceedings>N</legalProceedings>
+        <citizenshipOrOrganization>DE</citizenshipOrOrganization>
+        <soleVotingPower>105920846.00</soleVotingPower>
+        <sharedVotingPower>0.00</sharedVotingPower>
+        <soleDispositivePower>105920846.00</soleDispositivePower>
+        <sharedDispositivePower>0.00</sharedDispositivePower>
+        <aggregateAmountOwned>105920846.00</aggregateAmountOwned>
+        <isAggregateExcludeShares>N</isAggregateExcludeShares>
+        <percentOfClass>24.9</percentOfClass>
+        <typeOfReportingPerson>IA</typeOfReportingPerson>
+        <typeOfReportingPerson>PN</typeOfReportingPerson>
+      </reportingPersonInfo>
+      <reportingPersonInfo>
+        <reportingPersonNoCIK>Y</reportingPersonNoCIK>
+        <reportingPersonName>Liberty Strategic Capital (CEN) Holdings, LLC</reportingPersonName>
+        <fundType>OO</fundType>
+        <legalProceedings>N</legalProceedings>
+        <citizenshipOrOrganization>DE</citizenshipOrOrganization>
+        <soleVotingPower>105920846.00</soleVotingPower>
+        <sharedVotingPower>0.00</sharedVotingPower>
+        <soleDispositivePower>105920846.00</soleDispositivePower>
+        <sharedDispositivePower>0.00</sharedDispositivePower>
+        <aggregateAmountOwned>105920846.00</aggregateAmountOwned>
+        <isAggregateExcludeShares>N</isAggregateExcludeShares>
+        <percentOfClass>24.9</percentOfClass>
+        <typeOfReportingPerson>OO</typeOfReportingPerson>
+      </reportingPersonInfo>
+      <reportingPersonInfo>
+        <reportingPersonNoCIK>Y</reportingPersonNoCIK>
+        <reportingPersonName>Liberty 77 Capital Partners L.P.</reportingPersonName>
+        <fundType>OO</fundType>
+        <legalProceedings>N</legalProceedings>
+        <citizenshipOrOrganization>DE</citizenshipOrOrganization>
+        <soleVotingPower>105920846.00</soleVotingPower>
+        <sharedVotingPower>0.00</sharedVotingPower>
+        <soleDispositivePower>105920846.00</soleDispositivePower>
+        <sharedDispositivePower>0.00</sharedDispositivePower>
+        <aggregateAmountOwned>105920846.00</aggregateAmountOwned>
+        <isAggregateExcludeShares>N</isAggregateExcludeShares>
+        <percentOfClass>24.9</percentOfClass>
+        <typeOfReportingPerson>PN</typeOfReportingPerson>
+      </reportingPersonInfo>
+      <reportingPersonInfo>
+        <reportingPersonNoCIK>Y</reportingPersonNoCIK>
+        <reportingPersonName>Liberty Capital L.L.C.</reportingPersonName>
+        <fundType>OO</fundType>
+        <legalProceedings>N</legalProceedings>
+        <citizenshipOrOrganization>DE</citizenshipOrOrganization>
+        <soleVotingPower>105920846.00</soleVotingPower>
+        <sharedVotingPower>0.00</sharedVotingPower>
+        <soleDispositivePower>105920846.00</soleDispositivePower>
+        <sharedDispositivePower>0.00</sharedDispositivePower>
+        <aggregateAmountOwned>105920846.00</aggregateAmountOwned>
+        <isAggregateExcludeShares>N</isAggregateExcludeShares>
+        <percentOfClass>24.9</percentOfClass>
+        <typeOfReportingPerson>OO</typeOfReportingPerson>
+      </reportingPersonInfo>
+      <reportingPersonInfo>
+        <reportingPersonNoCIK>Y</reportingPersonNoCIK>
+        <reportingPersonName>STM Partners LLC</reportingPersonName>
+        <fundType>OO</fundType>
+        <legalProceedings>N</legalProceedings>
+        <citizenshipOrOrganization>DE</citizenshipOrOrganization>
+        <soleVotingPower>105920846.00</soleVotingPower>
+        <sharedVotingPower>0.00</sharedVotingPower>
+        <soleDispositivePower>105920846.00</soleDispositivePower>
+        <sharedDispositivePower>0.00</sharedDispositivePower>
+        <aggregateAmountOwned>105920846.00</aggregateAmountOwned>
+        <isAggregateExcludeShares>N</isAggregateExcludeShares>
+        <percentOfClass>24.9</percentOfClass>
+        <typeOfReportingPerson>OO</typeOfReportingPerson>
+      </reportingPersonInfo>
+      <reportingPersonInfo>
+        <reportingPersonNoCIK>Y</reportingPersonNoCIK>
+        <reportingPersonName>Steven T. Mnuchin</reportingPersonName>
+        <fundType>OO</fundType>
+        <legalProceedings>N</legalProceedings>
+        <citizenshipOrOrganization>X1</citizenshipOrOrganization>
+        <soleVotingPower>105920846.00</soleVotingPower>
+        <sharedVotingPower>0.00</sharedVotingPower>
+        <soleDispositivePower>105920846.00</soleDispositivePower>
+        <sharedDispositivePower>0.00</sharedDispositivePower>
+        <aggregateAmountOwned>105920846.00</aggregateAmountOwned>
+        <isAggregateExcludeShares>N</isAggregateExcludeShares>
+        <percentOfClass>24.9</percentOfClass>
+        <typeOfReportingPerson>IN</typeOfReportingPerson>
+      </reportingPersonInfo>
+    </reportingPersons>
+    <items1To7>
+      <item1>
+        <securityTitle>Common Stock, par value $0.01 per share</securityTitle>
+        <issuerName>FLAGSTAR BANK, NATIONAL ASSOCIATION</issuerName>
+        <issuerPrincipalAddress>
+          <com:street1>102 Duffy Avenue</com:street1>
+          <com:city>Hicksville</com:city>
+          <com:stateOrCountry>NY</com:stateOrCountry>
+          <com:zipCode>11801</com:zipCode>
+        </issuerPrincipalAddress>
+        <commentText>This Amendment No. 6 amends and supplements the Schedule 13D, originally filed on March 14, 2024, as amended through the date hereof (as so amended, the "Schedule 13D") and is being filed with the Securities and Exchange Commission (the "SEC") by the "Reporting Persons" identified herein relating to the Common Stock, par value U.S. $0.01 per share (the "Common Stock"), of Flagstar Bank, National Association, a national bank (the "Issuer"). References to the "Issuer" in the original Schedule 13D and prior amendments are to Flagstar Financial, Inc. (the "Predecessor"), which was formerly known as New York Community Bancorp, Inc. As a result of the merger between the Issuer and the Predecessor, effective October 17, 2025, the Issuer is the successor issuer to the Predecessor with respect to the Common Stock under Rule 12g-3(a).</commentText>
+      </item1>
+      <item2>
+        <filingPersonName>This Schedule 13D is being filed by each of:
+
+(i) Liberty 77 Capital L.P. (the "Liberty Manager"), a Delaware limited partnership which is the investment manager of the Liberty Funds (defined in Item 5(d) below) and manager of the Liberty Purchaser;
+
+(ii) Liberty Strategic Capital (CEN) Holdings, LLC (the "Liberty Purchaser"), a Delaware limited liability company;
+
+(iii) Liberty 77 Capital Partners L.P. (the "Liberty Manager GP"), a Delaware limited partnership and the general partner of the Liberty Manager;
+
+(iv) Liberty Capital L.L.C., a Delaware limited liability company and the general partner of the Liberty Manager GP;
+
+(v) STM Partners LLC, a Delaware limited liability company which indirectly controls the Liberty Manager and the Liberty Purchaser;
+
+(vi) Steven T. Mnuchin ("Secretary Mnuchin"), an individual and citizen of the United States and president of STM Partners LLC,
+
+each person or entity listed in clauses (i) - (vi), a "Reporting Person" and, collectively, the "Reporting Persons."
+
+The Reporting Persons are making this single, joint filing, pursuant to a joint filing agreement in accordance with Rule 13d-1(k) of the Securities Exchange Act of 1934, as amended (the "Exchange Act"), which is filed as Exhibit 1 hereto.</filingPersonName>
+        <principalBusinessAddress>The address of the principal place of business and principal office of the Reporting Persons is c/o Liberty 77 Capital L.P., 2099 Pennsylvania Avenue NW, Washington, D.C. 20006.</principalBusinessAddress>
+        <principalJob>See Item 2(a).</principalJob>
+        <hasBeenConvicted>None of the Reporting Persons has, during the last five years, been convicted in a criminal proceeding (excluding traffic violations or similar misdemeanors).</hasBeenConvicted>
+        <convictionDescription>None of the Reporting Persons has, during the last five years, been a party to a civil proceeding of a judicial or administrative body of competent jurisdiction and as a result of such proceeding were or are subject to a judgment, decree or final order enjoining future violations of, or prohibiting or mandating activities subject to, federal or state securities laws or finding any violation with respect to such laws.</convictionDescription>
+        <citizenship>See Item 2(a).</citizenship>
+      </item2>
+      <item3>
+        <fundsSource>Item 3 is hereby amended to add the following: Between December 11, 2026 and December 15, 2026, the Liberty Purchaser acquired 5,450,000 shares of Common Stock in open market purchases for an aggregate purchase price of approximately $50.1 million, which was funded using capital available for investment from the Liberty Funds.</fundsSource>
+      </item3>
+      <item5>
+        <percentageOfClassSecurities>See the cover page for each Reporting Person, which are incorporated by reference herein.
+
+As of the date of this Schedule 13D, the Reporting Persons are deemed to beneficially own 105,920,846 shares of Common Stock (representing approximately 24.9% of the Common Stock), comprised of 80,449,994 shares of Common Stock that are held directly by the Liberty Purchaser, 25,447,271 shares of Common Stock which may be issued to the Liberty Purchaser upon exercise of the New Warrants it holds, 13,642 shares of Common Stock held directly by Steven T. Mnuchin, and 9,939 service-based restricted stock units issued to Steven T. Mnuchin, and which amounts may all be deemed to be indirectly beneficially owned by the other Reporting Persons. Only the 25,447,271 shares of Common Stock issuable upon exercise of the New Warrants without being subject to limitation are included in the ownership reported herein. References to percentage ownership of the Common Stock in this Schedule 13D are based on 398,226,177 shares of Common Stock outstanding, based on the information reported by the Issuer in its Quarterly Report on Form 10-Q filed with the SEC on November 6, 2026, and assume that unvested restricted stock units are not included in the Issuer's reported shares outstanding. The Reporting Persons may be deemed to constitute a "person" or "group" within the meaning of Section 13(d)(3) of the Exchange Act. Each Reporting Person disclaims beneficial ownership of the securities reported herein except to the extent of its or his pecuniary interest therein, and the filing of this Schedule 13D shall not be construed as an admission of such beneficial ownership or that the Reporting Persons constitute a person or group.</percentageOfClassSecurities>
+        <numberOfShares>Each of the Reporting Persons has the sole power to vote or direct the vote and the sole power to dispose or to direct the disposition of the Common Shares indicated on such Reporting Person's cover page included herein.</numberOfShares>
+        <transactionDesc>Please see Annex A, which is filed as Exhibit 6 hereto.</transactionDesc>
+        <listOfShareholders>Liberty 77 Fund L.P. and Liberty 77 Fund International L.P. (the "Liberty Funds") are the members of the Liberty Purchaser and, as such, have the right to receive dividends from, or the proceeds from the sale of, the securities that are reported in this Schedule 13D. Liberty 77 Capital GenPar L.P. is the general partner of each of the Liberty Funds. Liberty 77 Capital UGP L.L.C. is the general partner of Liberty 77 Capital GenPar L.P. STM Partners LLC is the managing member of Liberty 77 Capital UGP L.L.C.</listOfShareholders>
+        <date5PercentOwnership>Not applicable.</date5PercentOwnership>
+      </item5>
+      <item7>
+        <filedExhibits>Exhibit 6: Annex A</filedExhibits>
+      </item7>
+    </items1To7>
+    <signatureInfo>
+      <signaturePerson>
+        <signatureReportingPerson>Liberty 77 Capital L.P.</signatureReportingPerson>
+        <signatureDetails>
+          <signature>/s/ Jesse M. Burwell</signature>
+          <title>Jesse M. Burwell, Chief Financial Officer</title>
+          <date>12/17/2026</date>
+        </signatureDetails>
+      </signaturePerson>
+      <signaturePerson>
+        <signatureReportingPerson>Liberty Strategic Capital (CEN) Holdings, LLC</signatureReportingPerson>
+        <signatureDetails>
+          <signature>/s/ Jesse M. Burwell</signature>
+          <title>Jesse M. Burwell, Chief Financial Officer</title>
+          <date>12/17/2026</date>
+        </signatureDetails>
+      </signaturePerson>
+      <signaturePerson>
+        <signatureReportingPerson>Liberty 77 Capital Partners L.P.</signatureReportingPerson>
+        <signatureDetails>
+          <signature>/s/ Jesse M. Burwell</signature>
+          <title>Jesse M. Burwell, Chief Financial Officer</title>
+          <date>12/17/2026</date>
+        </signatureDetails>
+      </signaturePerson>
+      <signaturePerson>
+        <signatureReportingPerson>Liberty Capital L.L.C.</signatureReportingPerson>
+        <signatureDetails>
+          <signature>/s/ Jesse M. Burwell</signature>
+          <title>Jesse M. Burwell, Chief Financial Officer</title>
+          <date>12/17/2026</date>
+        </signatureDetails>
+      </signaturePerson>
+      <signaturePerson>
+        <signatureReportingPerson>STM Partners LLC</signatureReportingPerson>
+        <signatureDetails>
+          <signature>/s/ Jesse M. Burwell</signature>
+          <title>Jesse M. Burwell as attorney-in-fact for Steven T. Mnuchin</title>
+          <date>12/17/2026</date>
+        </signatureDetails>
+      </signaturePerson>
+      <signaturePerson>
+        <signatureReportingPerson>Steven T. Mnuchin</signatureReportingPerson>
+        <signatureDetails>
+          <signature>/s/ Jesse M. Burwell</signature>
+          <title>Jesse M. Burwell as attorney-in-fact for Steven T. Mnuchin</title>
+          <date>12/17/2026</date>
+        </signatureDetails>
+      </signaturePerson>
+    </signatureInfo>
+  </formData>
+
+</edgarSubmission>

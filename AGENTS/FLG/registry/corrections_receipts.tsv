@@ -3,3 +3,6 @@ receipt_date	correction_id	action	note
 2026-10-01T15:10Z	COR-20260925-13	NO-OP	ALL-row broadcast; FLG carries no HY-280 / X1 arbiter figure on any surface (grep 2026-10-01)
 2026-11-07T16:09Z	COR-20261105-38	NO-OP	scope=Preferred Bank base rates and 10-Q date and inferred label, FLG carries none of these figures on any surface, grep 2026-11-07; 
 2026-11-29T19:17Z	COR-20261129-02	APPLIED	artifact=AGENTS/FLG/STATUS.md#SESSION-2026-11-25-rotation-pointer; artifact=AGENTS/FLG/archive/STATUS_ARCHIVE_2026-11-29.md#correction-note; validation_ref=AGENTS/FLG/workbook/KB.tsv#KB-FLG-126; FLG carried 'about 90%' (STATUS 11/25 FDIC QBP row); KB-126 already read 89.7%. Corrected at the rotation pointer and archive header; FLG never carried the 784M charge-off figure.
+2026-12-21T14:38Z	COR-20261215-34	NO-OP	scope=No FLG surface cites SIG-W-20261215-033 (grep of AGENTS/FLG outside inbox, 2026-12-21). Both cards consumed together this session, no FLG figure moved; 
+2026-12-21T14:38Z	COR-20261219-09	NO-OP	scope=SpaceX debt row 14 is LIQUID's lane. No FLG surface cites SIG-W-20261219-004 row 14 (grep 2026-12-21); 
+2026-12-21T14:38Z	COR-20261220-09	NO-OP	scope=Destiny USA mall CMBS is CREED's lane. No FLG surface cites SIG-W-20261214-006 row 9 (grep 2026-12-21); 
