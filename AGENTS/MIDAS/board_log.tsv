@@ -108,3 +108,4 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-18T17:09:07-05:00	SIG-W-20261217-013	noted	INBOX_WALTER	Row 12 Northam process, title only: logged combo:pgm-supply-loss (KB-MIDAS-363). No score moved.
 2026-12-18T17:09:07-05:00	SIG-W-20261218-001	info-only	INBOX_WALTER	BOJ 1.50%: no effect on any metals rule; context in KB-MIDAS-364. No score moved.
 2026-12-18T17:09:07-05:00	SIG-W-20261218-009	noted	INBOX_WALTER	Row 18 Mimosa half-stake $220M, title only, not confirmed by two searches: logged combo:pgm-supply-loss (KB-MIDAS-363). No score moved.
+2026-12-21T09:28:56-05:00	SIG-W-20261220-005	noted	INBOX_WALTER	Row 1 Los Bronces 10-day halt (about 4,500 t, relay): logged combo:copper-disruption (KB-MIDAS-367). Rows 2-7 and repeats outside MIDAS. No score moved.

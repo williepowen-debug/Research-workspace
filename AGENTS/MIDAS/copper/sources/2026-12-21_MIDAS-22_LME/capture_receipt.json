@@ -1,0 +1,48 @@
+{
+ "url": "https://www.westmetall.com/en/markdaten.php?action=table&field=LME_Cu_cash",
+ "client": "research-bot/1.0",
+ "bytes": 34396,
+ "sha256": "7086b99901942dc2542ef2f6eaf0506f3ef213a2b45b8614ceea39a04fd6f95c",
+ "rows_parsed": 246,
+ "last_rows": [
+  [
+   "09. December 2026",
+   336525
+  ],
+  [
+   "10. December 2026",
+   331075
+  ],
+  [
+   "11. December 2026",
+   332850
+  ],
+  [
+   "14. December 2026",
+   334325
+  ],
+  [
+   "15. December 2026",
+   338250
+  ],
+  [
+   "16. December 2026",
+   341700
+  ],
+  [
+   "17. December 2026",
+   340950
+  ],
+  [
+   "18. December 2026",
+   345150
+  ]
+ ],
+ "row_18_December_2026": [
+  345150
+ ],
+ "retrieved": "2026-12-21T09:27:28-05:00 (file write time, stat; capture.py crashed in its summary step after saving, so its own stamp was not written)",
+ "http_status": "2xx (urllib raises on a non-2xx status; the exact code was not recorded)",
+ "first_retrieval_dated_12_21": "the boot watch (metals_watch.py, same URL and client) read 345,150 t for 18. December 2026 at about 09:27 ET, just before this capture; same figure",
+ "column_header": "date | LME Copper Cash-Settlement | LME Copper 3-month | LME Copper stock (stock is the 4th cell)"
+}
