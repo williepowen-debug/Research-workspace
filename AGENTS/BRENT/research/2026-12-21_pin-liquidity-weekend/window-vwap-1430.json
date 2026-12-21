@@ -1,0 +1,33 @@
+{
+ "pulled_at": "2026-12-21T14:32:52.279311-05:00",
+ "window_bars_ET": [
+  "14:28",
+  "14:29"
+ ],
+ "rows": {
+  "BZG27.NYM": {
+   "last_bar": "2026-12-21 14:22",
+   "last_close": 90.34,
+   "bars": [],
+   "vwap": null,
+   "mean_close": null,
+   "volume": 0
+  },
+  "CLG27.NYM": {
+   "last_bar": "2026-12-21 14:22",
+   "last_close": 81.44,
+   "bars": [],
+   "vwap": null,
+   "mean_close": null,
+   "volume": 0
+  },
+  "BZJ27.NYM": {
+   "last_bar": "2026-12-21 14:18",
+   "last_close": 86.44,
+   "bars": [],
+   "vwap": null,
+   "mean_close": null,
+   "volume": 0
+  }
+ }
+}
