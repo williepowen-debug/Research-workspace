@@ -1,5 +1,7 @@
 # Cohort test: how far below appraisal do banks mark troubled collateral? (Will-approved 2026-10-22 12:08 ET)
 
+> ⚠️ **Correction appended 2026-12-21 09:43 ET (REGINALD; nothing above is rewritten):** the $169.3M Boston life-science credit behind OZK's Q3 failed sale ($37.3M charge-off, $132.0M foreclosed) is, on OZK's read of the Somerville assessor record (transfer 9/29/2026 to a BOTO Strategic Properties entity, Bk 86190 Pg 46; deed itself not read), **808 Windsor St (Boynton Yards), Somerville, not 10 Prospect St**. Every dollar figure here is unchanged; only the property name is likely wrong. 10 Prospect St is a separate OZK loan (1/29/2026 UCC-1), status UNKNOWN. Sources: `../OZK/` KB-OZK-290 (supersedes KB-OZK-195); OZK packet to CREED 2026-12-21; WALTER SIG-W-20261220-016; my KB ML-REG-440.
+
 **Question:** Q3 prints show problem loans up at 6/6 names while reserve coverage fell at 5/5, and banks cite collateral ("well-secured"). Are those collateral marks stale or optimistic? This test builds the Q1 → Q2 2026 baseline from the 10-Q Level 3 nonrecurring fair-value disclosures, so Q3 grades on arrival. No Q3 10-Q from the cohort is on EDGAR at 12:10 ET 10/22.
 
 **Method:**

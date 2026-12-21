@@ -1,0 +1,6 @@
+time_et	host	request	result	disposition
+2026-12-21 09:36:58	www.federalreserve.gov	FR-2026-0031-01-C145 (first request, headers captured)	200 application/pdf	served; 30 further comment-number requests (21 OP-1881, 9 OP-1880) and 2 docket pages, each 404 or 200, none refused
+2026-12-21 09:38:40	api.regulations.gov	comments list OCC-2026-0793 (ordinary request, WQ-897 A)	200 application/json	site answers: usable again; 3 further record calls 200
+2026-12-21 09:39:01	downloads.regulations.gov	OCC-2026-0793-0090 attachment_1.pdf (ordinary request, WQ-897 A)	403 CloudFront error	STOP for this session; not retried; no other client name
+2026-12-21 09:39:32	www.federalreserve.gov, www.occ.gov	RSS feeds, speeches, testimony, release memo	200	served
+-	www.fdic.gov	not tried	-	on PROME instruction (stop list)

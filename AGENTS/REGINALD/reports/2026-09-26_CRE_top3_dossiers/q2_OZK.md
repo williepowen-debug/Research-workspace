@@ -1,5 +1,7 @@
 # OZK: testing the OREO and collateral-dependent marks (as of 6/30/2026)
 
+> ⚠️ **Correction appended 2026-12-21 09:43 ET (REGINALD; nothing above is rewritten):** the $169.3M Boston life-science credit behind OZK's Q3 failed sale ($37.3M charge-off, $132.0M foreclosed) is, on OZK's read of the Somerville assessor record (transfer 9/29/2026 to a BOTO Strategic Properties entity, Bk 86190 Pg 46; deed itself not read), **808 Windsor St (Boynton Yards), Somerville, not 10 Prospect St**. Every dollar figure here is unchanged; only the property name is likely wrong. 10 Prospect St is a separate OZK loan (1/29/2026 UCC-1), status UNKNOWN. Sources: `../OZK/` KB-OZK-290 (supersedes KB-OZK-195); OZK packet to CREED 2026-12-21; WALTER SIG-W-20261220-016; my KB ML-REG-440.
+
 > **2026-10-12 vintage fence:** RaDD funded balance and pass-rating inference below are Q2/September evidence, not a fresh rating/post-extension balance. Executed extension/new capital and current exposure → `AGENTS/OZK/research/threads/2026-10-12_RADD_BRIDGE_OUTCOME.md` (FDIC 8-K FLNG 12019). Redraw permitted; as-stabilized appraisal is not liquidation value; recognition UNKNOWN. Existing Q3 resolver tests recognition/rating/budget. No Q2 evidence or numerical scenario rewritten.
 
 **Registrant = Bank OZK** (cert 110 / RSSD 107244); Call Report = company. REGINALD read-only, 2026-09-26.
