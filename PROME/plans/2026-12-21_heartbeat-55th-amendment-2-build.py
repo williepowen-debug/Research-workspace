@@ -438,6 +438,52 @@ e("D17", "DEM", "Kill-on-sight, demoted verbatim (STILL BINDS)",
   "", "Demoted for space; unchanged; binding from cold §KOS.21-A2; the calendar line still dates the first ceasefire window 12/24.")
 E = [(i, c, w, o, (n.replace("sixteen entries", "seventeen entries") if i == "KK" else n), y) for (i, c, w, o, n, y) in E]
 
+# ---------- pass 5: fixes from the plan read (ledger: reads/PLAN_READ_LEDGER.md) ----------
+OV5 = {
+ # read row 13: the chain names 17:20 too
+ "H2": "**Amendment chain:** 1 (12/19 10:38 ET, prome-a33; its list: cold §55.A2); in-place edits of 12/19 21:34 ET and 12/20 16:46, 16:57, 17:18 and 17:20 ET, all folded at 2. **2 (" + stamp + ", `date`, PROME prome-4f8, context 4f85684d, desktop; MIDDAY Mon 12/21: no 12/21 close is here, every 12/21 price is intraday and labelled):** the official 12/18 cells; HENRY's January-hike re-mark; the 12/21 desk returns where they supersede a line; rows 942, 945, 950; open decisions; Kill-on-sight changes (cold §KOS.21-A2); a rotation (cold §55.A2); DOCKET line 1760.",
+ # read row 18
+ "C3": "**Since the close:** Ghawar's episode ENDED on night 22 [12/19, BRENT]: no barrel measured lost, repair or shut-in not established. **Mon 12/21 (midday; no 12/21 close here):** Friday's official cells equal the vendor reads (HENRY); the day's desk returns are folded below where they change a line. None moves a score, a gate or a card.",
+ # read rows 4, 5
+ "E2": " The LILAC is unclaimed and has NOT sunk [UKMTO's update of 12/17, by WALTER's relay: on fire, 4 crew missing]; the attack stands. FALCON's re-grade [12/20]: confirmed total losses 7, not 8; its exit-rewrite trigger WITHDRAWN; the GATE-FALCON-001 review override STANDS (keyed on the attack); no mark moves. BG-02 NOT MET. **Weekend [BRENT 12/21]:** five more ship hits (Iraq's approaches, Hormuz, one off Sohar, the first outside the Strait in this run), ships unnamed, attribution not established, and a Saudi-confirmed hit on a Jazan berth (one worker killed, \"without affecting operations\"): no sinking, no measured export loss. A pumping pause at Basra rests on ONE unnamed source, no official statement found. No registered line moves (BRENT); FALCON grades its gate 12/22.",
+ # read row 8
+ "F2": "HENRY's own view 0.75, discretionary [re-marked from 0.42 at 17:58 ET 12/19; HEN-66 scored at 0.40, unchanged]; Trump says he would like to remove Governor Cook; a White House report is still to come, no decision or date [WALTER's card 20261220-001].",
+ # read rows 6, 7
+ "K1": "A partial steel-frame collapse at Nscale's Monarch data-center site is reported by the FT only. Nscale's filing keys no termination right to financing, but a financing delay that delays delivery reaches Anthropic's late-delivery termination right; the financing window is undisclosed (VULCAN, RED 12/21). VULCAN-195 registered 0.35 (frozen); VULCAN's unscored view about 0.28. RED: last read 12/21.",
+ # read rows 9, 20
+ "L2": "REGINALD ended United Fidelity's event on 12/20 on the FDIC's statement that no one lost money on deposits, read in an Internet Archive copy of 12/09 (the FDIC's site refused its one request at 17:07 ET 12/20; last read there 12/18): an assurance to all depositors, not proof that brokered holders have cash; 12/02 as the payment date is REGINALD's inference. CF Bankshares is a linked lesser creditor or investment loss, currently insufficient to establish a second serious bank event or bank-wide stress. Bank-wide is read under row 950 [RULED 12/20]; its limits are in Kill-on-sight below.",
+ "L4": "Florida condo supply 8.2 months [November, MARCO]. Census Vintage 2026 [MARCO 12/21]: Florida's net domestic migration +63,565 (from +29,444), net international +19,914 (from +179,586); MAR-31 MISS. OZK took 808 Windsor on 9/29 (the Q3 foreclosure it reported in October): CONFIRMED 12/21 at the assessor's record (deed unread; an assessed value is not a market value); the separate Aperture claim UNVERIFIED. CYPHER 27/40 [12/17]; AEOLUS 13/30 [12/21]; GIBBS: last read 12/14.",
+ # read row 3
+ "M3": "CREED [12/21, SEC loan tapes]: 81.2% of 2026 apartment conduit loans written at negative leverage; underwritten coverage at origination median 1.30x, none under 1.00x; CREED puts the risk in value and refinancing; 30/45. FERT: last read 12/16.",
+ # read row 10
+ "T1": "GATE-LIQ-076 INDETERMINATE, 1 leg met, no write-up owed [LIQUID 12/19; row 942 RULED A: both twice-weekly CFTC reports are graded, the cover test against the report seven days earlier].",
+ "T2": "TERRY: no card from the twelve packets of 12/18 or from its 12/21 answers; Oracle stays WAIT.",
+ "T4": "gold's next test",
+ # read row 1
+ "T5": "- **Open decisions (midday 12/21; live list: `PROME/WILL_QUEUE.md` § OPEN):** one decision OPEN with Will: 951 (RED's calm-market VIX trigger RED-FT-06: retire or replace, by 12/31); hands: 941 (PJM key), 728, 858. Every decision row the 12/20 list showed open is ruled, row 950 too; hands 907 and 929 are closed (the old list: cold §55.A2).",
+ # read row 14
+ "KG": "the same lesser trouble at two or more banks as bank-wide (row 943 RULED 12/20; REGINALD, KREW, TERRY 12/20), two serious events as bank-wide merely because their dates or labels match (a shared cause or channel needs documented evidence; REGINALD's official-report and documented-stress routes stand), \"no documented connection yet\" as \"confirmed unrelated\", or KREW's odds as back while any serious event stays open (row 950 RULED 12/20)",
+ # read row 15
+ "KH": "high yield's fall to 365 bp [12/18] as credit leading or confirming a recovery by itself (it moved with stocks; HENRY, LIQUID 12/18), or QUBE's repair test as completed by the 365 print (QUBE: complete at 364 or lower)",
+ "J2": "Its repair test is 2 of 3 by its last grade: QUBE's third leg is complete at high yield of 364 bp or lower, and the 12/18 cell printed 365 [HENRY's read]; the grade is QUBE's, at its 12/21 close routine.",
+ "O1": "| Equity rally → credit | HY 365 [12/18], narrower with stocks | QUBE's grade of the 12/18 cell at its 12/21 close routine (complete at 364 or lower); then the 12/21 cell (Tue 12/22) |",
+}
+# read row 2: Carnival is not rotated (R13 dropped); read row 16: the HANS line is not added (F4 dropped);
+# read row 12: L3's old text, with its review note, goes to cold verbatim (class ROT)
+E = [(i, ("ROT" if i == "L3" else c), w, o, OV5.get(i, n), y) for (i, c, w, o, n, y) in E if i not in ("R13", "F4")]
+# T4 old must carry its separator so no orphan "; ;" is left
+E = [((i, c, w, "MIDAS-22 (LME copper stocks) 12/21; gold's next test", n, y) if i == "T4" else (i, c, w, o, n, y)) for (i, c, w, o, n, y) in E]
+e("B1", "WORD", "Banner", "(§KOS through §KOS.21 except named retirements)", "(§KOS through §KOS.21-A2 except named retirements)",
+  "Plan-read row 11: the banner names the section where the demoted guards now bind.")
+e("R25", "ROT", "Missing links, one row",
+  "| Tankers → oil supply | Insurance cost up; no barrel shown lost | An anchorage closed, a laden tanker lost, a stated halt (FALCON) |\n", "",
+  "Channel 1 and the Central judgment's 'What would change the read' carry it. Moved verbatim.")
+e("R26", "ROT", "8. Housing, Lennar",
+  "Lennar's fall in orders is mostly the market, its thin margin mainly its own (HOMER 12/17); KB Home on 12/22 is the next test.",
+  "HOMER: last read 12/17 (Lennar: cold §55.A2); KB Home 12/22 is the next test.",
+  "Unchanged since the base; moved verbatim.")
+e("R27", "ROT", "6. AI capex, older detail", " VULCAN-189 TRUE.", "", "A grade recorded at the base; moved verbatim.")
+
 # ---------- apply ----------
 txt = src
 for i, cls, where, old, new, why in E:
@@ -452,7 +498,7 @@ out.mkdir(parents=True, exist_ok=True)
 rot = [x for x in E if x[1] == "ROT"]
 kos = [x for x in E if x[1] == "KOS"]
 c = []
-c.append("\n## §55.A2 — text ROTATED OUT of the fifty-fifth base's hot page VERBATIM at amendment 2, 2026-12-21 (historical: superseded figures, per-night detail, corrections of the fifty-fourth base's page and dated lists; nothing here is a current level; the hot page's replacement text governs)\n")
+c.append("\n## §55.A2 — text ROTATED OUT of the fifty-fifth base's hot page VERBATIM at amendment 2, 2026-12-21 (moved for space: some items are still current and unsuperseded, others are superseded figures, per-night detail, dated lists or corrections of the fifty-fourth base's page; where the hot page states a newer value, the hot page governs)\n")
 c.append("Each block is the exact text removed, with the place it sat. Moved by PROME session prome-4f8 at amendment 2 (DOCKET line 1760); the build script and its edit list are `PROME/plans/2026-12-21_heartbeat-55th-amendment-2-PLAN.md`.\n")
 for k, (i, cls, where, old, new, why) in enumerate(rot, 1):
     c.append(f"**[{k}] {where}.** Why moved: {why}\n")

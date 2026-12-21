@@ -1441,3 +1441,207 @@ The fifty-fourth base's own tail sentences, kept verbatim as record: "Retirement
 **NEW at this cut (6), not from the old list:** [N1] high yield's fall to 371 bp as credit leading or confirming a recovery by itself (it moved with stocks; HENRY, LIQUID 12/18); [N2] United Fidelity's brokered deposits as confirmed paid (REGINALD infers it, 12/18); [N3] GATE-LIQ-076 as met or as NOT MET (INDETERMINATE, LIQUID 12/18); [N4] the Houthis' 12/18 strikes on Riyadh, Jizan or a gas plant as confirmed, or a hot Ghawar night 21 as proof of one (BRENT, FALCON); [N5] PJM's lower load figures as falling demand, or its missing prices as a quiet grid (WATT 12/18); [N6] VIX 17.39 as official before Cboe posts it (VIOLET 12/18).
 
 **Counts (script audit, `build.py`):** old list 31 = kept hot 9 + demoted 6 + retired 0 + reworded 16. Kept hot, positions [5, 6, 7, 9, 10, 14, 15, 16, 27]. Demoted, positions [11, 21, 24, 26, 29, 30]. Reworded, positions [0, 1, 2, 3, 4, 8, 12, 13, 17, 18, 19, 20, 22, 23, 25, 28]. New hot list = 9 kept + 16 reworded + 6 new = 31 entries. Each demoted entry is present verbatim above and absent from the candidate; each kept, reworded and new entry is present in the candidate.
+
+## §55.A2 — text ROTATED OUT of the fifty-fifth base's hot page VERBATIM at amendment 2, 2026-12-21 (moved for space: some items are still current and unsuperseded, others are superseded figures, per-night detail, dated lists or corrections of the fifty-fourth base's page; where the hot page states a newer value, the hot page governs)
+
+Each block is the exact text removed, with the place it sat. Moved by PROME session prome-4f8 at amendment 2 (DOCKET line 1760); the build script and its edit list are `PROME/plans/2026-12-21_heartbeat-55th-amendment-2-PLAN.md`.
+
+**[1] Base line, amendment chain.** Why moved: DOCKET 1760 item (c): the chain names every dated in-place edit since amendment 1. Amendment 1's own list moves to cold verbatim.
+
+> **Amendment chain: 1, folded into the text (2026-12-19 10:38 ET, `date`, PROME session prome-a33, context a33b25e4, desktop; markets closed, every level is still Friday's):** Cboe's official 12/18 VIX (VIOLET), Ghawar night 21 (BRENT), AM Best's cut of the Group 1001 insurers (SHADE), row 944 (BOND), FRED's chart page, and two sourced clauses restored (DOCKET line 1760). The Kill-on-sight cell is untouched.
+
+**[2] Central judgment, 'Since the close'.** Why moved: DOCKET 1760 completion condition (2): the Ghawar conclusion agrees with the episode ENDED on night 22. The 12/21 returns are named once, with their owners.
+
+> **Since the close [12/19]:** Ghawar's heat fell (night 21 low, the first after 18 elevated in 20 observed) and AM Best took the Group 1001 insurers below A-; neither moves a score, a gate or a card.
+
+**[3] Central judgment, bold line.** Why moved: A correction of the fifty-fourth base's page; the Kill-on-sight entry on the card still stands hot. Moved verbatim.
+
+> Correction: the last page showed the QQQ bounce-put card as live; it is VOID before a fill and DEAD from the 12/18 close.
+
+**[4] 1. Energy, the LILAC and the weekend.** Why moved: DOCKET 1760 sixth item: the two unreviewed in-place passes of 12/20 are condensed (checked against FALCON's memo: losses 8 to 7, trigger WITHDRAWN, override STANDS, no mark moves) and BRENT's 12/21 weekend table is added. The old passage moves to cold verbatim.
+
+> The LILAC is still unclaimed; BG-02 NOT MET. **Correction [12/20]:** the LILAC has NOT sunk: UKMTO's update of 12/17 says it "has not sunk", is on fire, 4 crew missing (WALTER's card 20261220-019, from the email read whole; JMIC 12/20 the same). The attack stands. FALCON re-graded it 12/20: confirmed total losses 8 to 7; its exit-rewrite trigger WITHDRAWN; the GATE-FALCON-001 review override STANDS (keyed on the attack, not the sinking); no mark moves. New [12/20, UKMTO 255-26, third-party report]: a tanker reports a projectile strike 22.5 NM south of Al Faw, Iraq, no casualties; ship, hour and attribution unknown (card 018); about 11 to 18 NM from the Basra Oil Terminal by FALCON's arithmetic, not at a terminal; no rung moves [added and updated 2026-12-20 16:57 ET, PROME prome-6ab, from FALCON's 12/20 memo; unreviewed until amendment 2].
+
+**[5] 1. Energy, Ghawar.** Why moved: The per-night megawatt detail moves to cold verbatim; the conclusion stays.
+
+> Ghawar night 21 [UTC 12/18, counted late 12/19]: NOT ELEVATED in both boxes (whole field 83.5 MW, 1.4x normal; Uthmaniyah 30.8 MW, 2.1x; clear sky); night 20 was NO READING. Night 22 [UTC 12/19, counted 21:30 ET 12/19]: NOT ELEVATED in both boxes (whole field 50.0 MW, 0.8x normal; Uthmaniyah 17.7 MW, 1.2x; clear sky). The episode has ENDED by BRENT's rule: 11/28 to 12/16, 18 elevated nights in 21 read, last elevated 12/16 [updated 2026-12-19 21:34 ET, PROME prome-4c9, from BRENT's night-22 memo].
+
+**[6] 2. Rates, LABOR's correction.** Why moved: A correction carried one base; no grade changed. Moved verbatim.
+
+> **LABOR's correction:** the Texas outage reached continuing claims a week earlier than it wrote; no grade changes.
+
+**[7] 3. Credit, correction.** Why moved: A correction of the fifty-fourth base's page. Moved verbatim.
+
+> **Correction:** this replaces the last page's CCC drop of 5 to 9 (or 12 to 21) bp, which LIQUID withdrew.
+
+**[8] 7. Banks, KREW's odds and the order sentence.** Why moved: Residue item (2) and Will's row 950 point 4. The update stamp moves into the amendment chain.
+
+> KREW's odds are OFF until the Mon 12/21 settled close and return then only if KREW's checks at REGINALD's and LIQUID's files hold that day. No order exists and the KRE card stays DEAD [updated 2026-12-20 17:18 ET, PROME prome-6ab; one independent read: 1 blocking fixed 17:20 ET, unreviewed since; 4 minor declared on DOCKET line 1760].
+
+**[9] 8. Metals, correction.** Why moved: A correction of the fifty-fourth base's page. Moved verbatim.
+
+> **Correction:** on 12/16 copper fell 0.4% to $5.293 and gold fell 2.7% to $3,638.80; the last page had +0.4% at $5.34 and −1.60% at $3,678.40 (vendor bars since replaced).
+
+**[10] Thresholds, Credit, GATE-LIQ-076.** Why moved: DOCKET 1760 completion condition (3): row 942 reads as RULED A and encoded (PROME/GATES.tsv, GATE-LIQ-076 state cell, 12/19 17:47 ET).
+
+> **GATE-LIQ-076 INDETERMINATE on its letter. Correction: the last page, and LIQUID's first memo of 12/18, said NOT MET, 1 of 3;** the CFTC now reports twice a week and the letter names a Tuesday report (row 942).
+
+**[11] Thresholds, Open decisions.** Why moved: DOCKET 1760 completion condition (4) and item (8): the list re-read against PROME/WILL_QUEUE.md § OPEN and its Last-reconciled line at 12/21 11:55 ET. The old line moves to cold verbatim.
+
+> - **Open decisions (brought current 12/20 00:13 ET 2026, after the day's rulings; the live list is `PROME/WILL_QUEUE.md` § OPEN):** OPEN with Will, decisions: 943 (adopt the bank-event wording; what proves a failed bank's depositors were paid, A or B), 940 (who owns uranium), 938, 935, 946 (start the overdue spine audit), 947 (follow-up to his 12/16 TERRY question), 948 (the 12/11 backup branch); hands: 941 (PJM key), 907, 858, 728, 929. Ruled since the last base: 934 A with four refinements (12/16), 939 A with two clarifications (12/17), and on Sat 12/19: 936 (a direction, carried to 945, not a completed ruling), 945 B with bounded edits, 944, 930 with two clarifications, 931 and 942 (recorded), 928 A with amendments (ESPN watch to Disney's fiscal 2027 full-year release), 937 A with clarifications (HANS's ECB line closes below 2.75%), 933 custom (VULCAN's memory score: escalation unchanged, a durable 3 to 2 recovery rule; no score moved).
+
+**[12] Skip.** Why moved: Residue item (7): a refusal is written with its date. The pending list and the desk lists are brought to midday 12/21. The old paragraph moves to cold verbatim.
+
+> Unposted or pending at this cut: the 12/18 FRED cells (Mon 12/21; FRED's chart-download page refused this box at 10:20 ET 12/19, cause not established, and its keyed service answers), the 12/18 DTCC file, KRE's dividend amount, Japan's finance-ministry remarks of 12/18, India's urea result (not re-read since 12/16). PROVISIONAL, relayed or single-sourced: every 12/18 close from a vendor, the CoreWeave and Oracle 5-years, Brent's settlement and proxy, the Basra loading statement, the Hormuz insurance quote, the LILAC, the index-exit sizes (a model), Micron's call (transcripts), MOVE. Desks with no return since 12/16 or earlier: ZHAO, NEXUS, BROCK, YURI, FERT (12/16; HAWK and ORACLE returned 12/19); GIBBS (12/14); CREED (12/13).
+
+**[13] 3. Credit, insurers.** Why moved: Unchanged since amendment 1; the conclusion stays, the detail moves verbatim.
+
+> **Insurers [12/19, SHADE]:** AM Best cut the Group 1001 insurers (Delaware Life, Clear Spring, Gainbridge) to B++ from A- on 12/18, under review negative, the third agency this month. Ladder rung (2) was already met; no score moves (20/30). An A- floor for annuity sales is NOT established (EquiTrust sells at B++); B+ is the next line. Fitch cut EquiTrust too (an excerpt only): one borrower network, two insurer groups, no loss shown at either. SHADE expects a slow squeeze to mid-2027, not a run (unscored); SHD-07, a cut below B++ by 6/30/2027, 25%.
+
+**[14] 7. Banks, KREW's old view.** Why moved: Unchanged since the base; the Kill-on-sight clause on KREW's old view stays hot.
+
+> **KREW's old view ENDED as written; the new one has no direction. Its own error:** the ending test would have been met in 97% of past periods, so it says nothing about KRE.
+
+**[15] 7. Banks, where the bank-event rule lives.** Why moved: A list of file homes; moved verbatim.
+
+> [12/20: Will ruled row 943, A with amendments; the rule lives in REGINALD's `registry/BANK_EVENTS.md`, LIQUID's charter, TERRY's card template and KREW's `THESIS.md` § 3a]
+
+**[16] 1. Energy, older detail.** Why moved: Unchanged since the base; moved verbatim.
+
+> Hawiyah: no unusual heat at four clear passes, which does not settle the claim.
+
+**[17] 6. AI capex, older detail.** Why moved: Unchanged since the base; moved verbatim.
+
+> Strain sits with small GPU clouds: Ornn's H100 rent index fell 14% in a week to $2.52 (noisy).
+
+**[18] 5. Equity-vol, older detail.** Why moved: A 12/18 event; moved verbatim.
+
+> The quarterly expiry passed without a shock.
+
+**[19] Stress dashboard, the 12/18 pull's table.** Why moved: A three-day-old orientation table whose other cells repeat the channels. Moved verbatim.
+
+> Source: PROME's one dashboard pull, 16:43 ET 12/18 (`PROME/plans/2026-12-18_heartbeat-55th-dashboard-pull.txt`), beside the owner reads; a settled or graded owner figure governs. Orientation only; never cited forward.
+
+| Measure | Latest observation | Basis / limit |
+|---|---|---|
+| HY / CCC OAS | 371 / 1,354 bp [Dec 17] | FRED (LIQUID, HENRY) |
+| Brent | Feb BZG27 90.0094 [Dec 18] | Settle-window proxy, vendor, not a settlement (BRENT); reported settlement $90.01 or $90.02 (relays); the pull's $90.40 is a vendor last |
+| 2Y / 10Y / 30Y | 4.81 / 4.98 / 5.37 [Dec 18] | Treasury par, official (HENRY) |
+| SOFR / SOFR−IORB | 4.17 / +2 bp [Dec 17] | FRED (REGINALD; the pull) |
+| VIX / MOVE | 17.39 / 87.04 [Dec 18] | VIX: Cboe official (VIOLET 12/19). MOVE: one vendor, uncorroborated |
+| KRE | $61.19 [Dec 18] | Vendor bar and Nasdaq (REGINALD, KREW) |
+| QQQ / S&P 500 | $677.90 / 7,301.33 [Dec 18] | One vendor (QUBE); vendor, PROVISIONAL until FRED Mon (HENRY) |
+| USD/JPY | 161.496 [Dec 17] | SAM, completed close; the pull's 161.80 [Dec 18] is not graded |
+| Initial claims | 181,000 [w/e Dec 12] | DOL (LABOR) |
+
+**[20] 1. Energy, older detail.** Why moved: Unchanged since the base; the conclusion stays, the detail moves verbatim.
+
+> At least eight tankers were hit in a day around 12/16 (Reuters, unnamed sources). The cost shows in insurance: about 7% of hull value to cross Hormuz, from 5% (one broker, FALCON).
+
+**[21] 1. Energy, older detail.** Why moved: Unchanged since 12/19; restated in the Missing-links row.
+
+> Low heat fits a repair and also a shut-in, and no barrel was ever measured lost; OPEC's report about 1/14 is the first test of output.
+
+**[22] 1. Energy, older detail.** Why moved: The Kill-on-sight entry on the 12/18 claims stays hot.
+
+> The Houthis' 12/18 claims on Saudi refineries and a gas site are unconfirmed.
+
+**[23] 3. Credit, older detail.** Why moved: The gate's state is in Thresholds.
+
+> GATE-LIQ-069 leg 1 fired on the 12/16 cell and not on 12/17.
+
+**[24] 6. AI capex, older detail.** Why moved: A 12/18 price; moved verbatim.
+
+> The stock fell 6.2% on 12/18 [vendor] against ±6.9% priced.
+
+**[25] 8. Metals, older detail.** Why moved: A 12/18 vendor level; moved verbatim.
+
+> Dollar index 106.44 [vendor].
+
+**[26] 2. Rates, CARL.** Why moved: Unchanged since the base; the score stays.
+
+> The poorest 40% hold $22,732 a household in deposits [Q3, the Fed's model], less than CARL carried; score 52/70.
+
+**[27] Missing links, one row.** Why moved: Channel 3's January trap carries it; the row's test date is two weeks out. Moved verbatim.
+
+> | Lower spreads → healing | CSC Holdings' index exit, sized by a model (LIQUID) | The 1/04 cell, read by LIQUID on 1/05 |
+
+**[28] Book state, reconcile detail.** Why moved: Root CLAUDE.md: the reconcile vintage lives in FORGE/STATUS.md's own header. The caveat that Robinhood is outside the total stays.
+
+> (the Fidelity rows are ANVIL's reconcile of Will's 12/02 intraday captures, commit 0772611286; the Robinhood section was reconciled to his 12/10 card, commit c3cf663f88, and is not in the book total; no newer Fidelity export)
+
+**[29] 7. Banks, older detail.** Why moved: A 12/18 price fact; moved verbatim.
+
+> Large banks rose 0.98%: a regional gap, cause not established.
+
+**[30] 6. AI capex, older detail.** Why moved: The Entity List count moves verbatim; the open rules and VULCAN's odds stay.
+
+> The US put 47 firms on the Entity List, 43 chip-related; the promised data-center and chip-location rules are not out (VULCAN by 1/15: 55% and 40%, unscored).
+
+**[31] 8. Housing, older detail.** Why moved: Unchanged since the base; moved verbatim.
+
+> Mortgages 7.15% [12/17]; pending home sales −18.8% on the year [November].
+
+**[32] Thresholds, MIDAS-23.** Why moved: A standing note on a row MIDAS left as is; moved verbatim.
+
+> ; MIDAS-23 names a report date the new CFTC schedule does not produce (MIDAS: leave it)
+
+**[33] Central judgment, older detail.** Why moved: Channel 4 carries the decision; moved verbatim.
+
+> The Bank of Japan raised to 1.5% without a shock.
+
+**[34] 1. Energy, older detail.** Why moved: Unchanged since the base; OSPREY's clocks stay in Thresholds. Moved verbatim.
+
+> Russia's seaborne crude exports held up (OSP-11 FAILED, OSPREY).
+
+**[35] Thresholds, calendar tail.** Why moved: Channel 3's January trap carries both dates; the calendar pointer follows. Moved verbatim.
+
+> Thu 12/31: index rebalance; year-end grades. Mon 1/04: the first cell on the new index.
+
+**[36] Missing links, one row.** Why moved: Channel 1 and the Central judgment's 'What would change the read' carry it. Moved verbatim.
+
+> | Tankers → oil supply | Insurance cost up; no barrel shown lost | An anchorage closed, a laden tanker lost, a stated halt (FALCON) |
+
+**[37] 8. Housing, Lennar.** Why moved: Unchanged since the base; moved verbatim.
+
+> Lennar's fall in orders is mostly the market, its thin margin mainly its own (HOMER 12/17); KB Home on 12/22 is the next test.
+
+**[38] 6. AI capex, older detail.** Why moved: A grade recorded at the base; moved verbatim.
+
+> VULCAN-189 TRUE.
+
+
+## §KOS.21-A2 — kill-on-sight at amendment 2 to the fifty-fifth base, 2026-12-21: entries DEMOTED from the hot cell VERBATIM (EVERY ENTRY STILL BINDS: moved for space, never retired), then retirements and rewordings
+
+**DEMOTED VERBATIM (17), each still binding:**
+
+- any earlier print as the latest CoreWeave 5-year (latest 1,104 to 1,135 clean [12/17], DTCC, PROVISIONAL, LIQUID 12/18), or any other swap level as a 5-year
+- the QQQ bounce-put card as live, ordered or filled, or its approval as covering a later idea (VOID and DEAD 12/18, TERRY), or the Fed card as approved or live (VOID, row 885)
+- any KRE order as placed, filled or live, or the KRE card as reinstated (void from 16:15 ET 12/15; both orders dropped, row 921 B), or the CoreWeave card as approved (PASS, row 901 C)
+- GATE-LIQ-069 leg 1 as a credit or funding event, or as caused by AI borrowers (LIQUID 12/15), or QUBE's stack as fired
+- the 181,000 claims print as clean (Texas filings ran short, not attributed, LABOR), or Santander's "turn" as fired (missed by 0.02 point, OTTO)
+- QUBE's lower lean as standing (WITHDRAWN 12/17), or its 25% and 80% as evidence apart from price (QUBE 12/18)
+- Micron's report as naming a data-center order cut (none is named; some neocloud demand was "impacted", VULCAN 12/18)
+- a lower high-yield or CCC spread from the 1/04 cell as healing (CSC Holdings' index exit, LIQUID's model), or its range as a measurement
+- copper's red as new selling or as a fresh alarm (the comparison line moves each day; a close at or under $5.288 would be new selling, MIDAS 12/18)
+- any cause of the 12/16 to 12/18 rises in Brent or in stocks, of KRE's lag, or of the 12/17 fall in bonds, as established
+- small-bank deposits as steady through the whole December fall, or the H.8 as an all-clear (it ends 12/09 and misses 12/10 to 12/15; one bank would not show in it, REGINALD 12/18)
+- "Tokyo intervened" or "a rate check happened", the yen's jump of 12/17 included (cause not established, SAM 12/18)
+- any of BRENT's settle-window figures (latest 90.0094) as an exchange settlement, or the $85 lapse as "the thesis is broken" or as undone by a price back above it (no registered revert)
+- Cable One as in default, or its noteholders' receipt as confirmed (BROCK 12/16)
+- GATE-LIQ-076 as met or as NOT MET (INDETERMINATE, LIQUID 12/18)
+- PJM's lower load figures as falling demand, or its missing prices as a quiet grid (WATT 12/18)
+- the holiday ceasefires as in force before 12/24, or as naming energy sites, ports or ships (Russia's order covers all strikes on Ukraine but names none, YURI 12/16)
+
+**RETIRED BY EVENT, REWORDED, or NEW CLAUSE:** the new text stands in the hot cell. Every entry of the fifty-fifth base's hot list not named in this section stands unchanged in the hot cell.
+
+- [KA] Kill-on-sight, Ghawar. Old: "the Ghawar heat as lost crude, "the Ghawar episode ended" before nights 21 AND 22 both read low, night 20 as a low night (NO READING, cloud), or an end as a repair (BRENT 12/18)". New: "the Ghawar heat as lost crude, night 20 as a low night (NO READING, cloud), or the episode's end on night 22 as a repair (repair or shut-in not established, BRENT 12/19)". Why: REWORDED. The clause 'before nights 21 AND 22 both read low' is spent: both read NOT ELEVATED and BRENT ended the episode 12/19 (DOCKET line 1446 RESOLVED). The other three clauses keep their force.
+- [KB] Kill-on-sight, January hike. Old: "January hike odds without naming the venue and read time (Kalshi 79, Polymarket 77.5, 10:15 ET 12/16, ORACLE)". New: "January hike odds without naming the venue and read time (Kalshi 79, Polymarket 77.5, 10:15 ET 12/16, ORACLE), or HENRY's 42% as its current view (0.75, discretionary, since 12/19)". Why: REWORDED, wider. This page printed 42% for two days after HENRY re-marked it.
+- [KC] Kill-on-sight, Huntington. Old: "or the Huntington-only event as proof that data was taken or funding failed (REGINALD calls its evidence weak)". New: "or Huntington as an event (a candidate with a caution, REGINALD 12/20), or as proof that data was taken or funding failed (REGINALD calls its evidence weak)". Why: REWORDED, wider. The old text presumed an event (DOCKET 1760, the 12/20 17:20 ET note).
+- [KE] Kill-on-sight, the LILAC. Old: "the LILAC sinking as a Houthi attack, or GATE-FALCON-001 as fired (only its review override is TRIGGERED, FALCON 12/16)". New: "the LILAC as sunk (UKMTO's update of 12/17: not sunk, on fire; FALCON 12/20), the attack on it as claimed or as a Houthi attack (unclaimed), or GATE-FALCON-001 as fired (only its review override is TRIGGERED, FALCON 12/16)". Why: REWORDED, wider. The old text presumed a sinking (DOCKET 1760 sixth item (a)).
+- [KF] Kill-on-sight, S&P official. Old: ", or the S&P's 7,301.33 as official before FRED Mon 12/21;". New: ";". Why: RETIRED BY EVENT: FRED posted 7,301.33 for 12/18 (HENRY's read 12:19 ET 12/21). The first clause of the entry (the rally as an all-clear) stays hot.
+- [KG] Kill-on-sight, bank-wide. Old: "or the same lesser trouble at two or more banks as bank-wide (row 943 RULED 12/20; REGINALD, KREW, TERRY 12/20)". New: "the same lesser trouble at two or more banks as bank-wide (row 943 RULED 12/20; REGINALD, KREW, TERRY 12/20), two serious events as bank-wide merely because their dates or labels match (a shared cause or channel needs documented evidence; REGINALD's official-report and documented-stress routes stand), "no documented connection yet" as "confirmed unrelated", or KREW's odds as back while any serious event stays open (row 950 RULED 12/20)". Why: REWORDED, wider: Will's row 950 ruling, points 1, 2 and 3 (DOCKET 1760 item (6)).
+- [KH] Kill-on-sight, high yield. Old: "high yield's fall to 371 bp as credit leading or confirming a recovery by itself (it moved with stocks; HENRY, LIQUID 12/18)". New: "high yield's fall to 365 bp [12/18] as credit leading or confirming a recovery by itself (it moved with stocks; HENRY, LIQUID 12/18), or QUBE's repair test as completed by the 365 print (QUBE: complete at 364 or lower)". Why: REWORDED (figure) with one NEW clause: the cell printed exactly at QUBE's line.
+- [KI] Kill-on-sight, United Fidelity. Old: "(REGINALD ended the event 12/20 on the FDIC's no-loss statement; payment, and 12/02 as its date, stay REGINALD's inference)". New: "(REGINALD ended the event 12/20 on the FDIC's no-loss statement, read in an archive copy; payment to brokered holders is not established, and 12/02 as its date is REGINALD's inference)". Why: REWORDED: residue item (1): only the date is REGINALD's inference; payment to brokered holders is not established at all.
+- [KJ] Kill-on-sight, the 12/18 strikes. Old: "the Houthis' 12/18 strikes on Riyadh, Jizan or a gas plant as confirmed, or a hot Ghawar night 21 as proof of one (BRENT, FALCON)". New: "the Houthis' claimed 12/18 strikes on Riyadh, Jizan or a gas plant as confirmed (BRENT, FALCON; the Jazan berth hit of 12/20 or 12/21 is a separate, ministry-confirmed event)". Why: REWORDED. The clause on a hot night 21 is spent (night 21 read NOT ELEVATED). The Jazan note keeps this entry from contradicting channel 1.
+- [KK] Kill-on-sight, VIX official. Old: "; VIX 17.39 as official before Cboe posts it (VIOLET 12/18). Retirements and rewordings at this cut are named in cold §KOS.21-H.". New: ". Retirements and rewordings at this cut are named in cold §KOS.21-H; amendment 2's changes, and seventeen entries it demoted verbatim that STILL BIND, in cold §KOS.21-A2.". Why: RETIRED BY EVENT: Cboe's history file carries 17.39 for 12/18 (VIOLET 12/19; FRED VIXCLS the same, HENRY 12/21).
