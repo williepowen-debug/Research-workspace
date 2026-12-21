@@ -2,7 +2,7 @@
 
 ## Next session
 
-**Orient and await Will. No open CATO assignment.** [Levels-page latest advice](runs/2026-12-20_2256_levels-page-review.md#neon-follow-up--stop-semantic-parsing-retain-the-limitations): stop a fourth parser code/read cycle by default; recommend bare dated ON/OFF declarations and explicit acceptance of known limitations, not a claim they are fixed. Will has not granted that acceptance or an extra read here. PROME reports local repair/tests; hosted version unchanged, Monday publication/inspection pending (1757). Desks owe status lines. WQ-935 is ruled C, January follow-up PROME's. [Bank-event disposition](runs/2026-12-20_1636_wq943-review.md#december-20--wq-950-ruling-and-delivery-receipt-reconciled): Monday's conditional restart and existing owner actions remain at their assigned homes.
+**Orient and await Will. No open CATO assignment.** [December 21 closeout](runs/2026-12-20_2256_levels-page-review.md#december-21--accepted-limitation-and-session-closeout): Will accepted the restricted odds declaration and known limitations; no fourth parser edit/read cycle. PROME reports documentation corrected and local repair tested. Desks' inputs and PROME's publication/hosted inspection remain pending under 1757; no hosted success claimed. If Will asks for follow-up, start with that receipt, not another parser audit. [Handoff and bank-event dispositions](TASK_INDEX.md#december-20--handoff-and-bank-event-advice) preserve the other owner follow-ups.
 
 ## Where to resume if asked
 

@@ -4,6 +4,8 @@
 
 ## Recommendation and stopping point
 
+**Final disposition, reconciled at December 21 closeout:** WQ-935 C ruled by Will at 22:03 ET December 20, recorded in `PROME/proposals/2026-12-20_wq935-RULED.md`. No new handoff clause or TERRY duty. PROME owns the improved routing and one January 15 review (DOCKET 1786); WQ-947 remains separate. Read the ruling header and relevant words; this is disposition reconciliation, not an implementation/benefit audit. CATO's advice is complete; the reasoning and changed recommendations below remain historical evidence.
+
 **Updated after NEON's challenge, December 20:** prefer C now: use existing routing to preserve and join relevant earlier developments, then make the one January review useful before requiring another clause. WQ-947 is a relevant but separately unruled investigation; use its findings only if Will authorizes it and they exist, without making WQ-935 wait for it. My original lean was A as a short trial; it remains a reasonable explicit habit-building choice, with the wording and usefulness test below. The evidence has not established a missing-clause failure. Do not adopt B. Joining existing information cannot by itself prompt a desk to articulate an early development it has not written down; concrete examples of that remaining failure could justify returning to A.
 
 Suggested replacement clause, after “over what horizon”:
