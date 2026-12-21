@@ -39,3 +39,51 @@
 ## § 4 inputs (crc32 `d13af275`)
 
 REGINALD's read and `REG-T-01` (KRE under $60, NOT FIRED at the 12/18 close, $1.19 away; REGINALD's to grade; REGINALD's 12/18 read: KRE under $60 by 12/31 about 60%, unscored, dividend allowed for, of which about 15 points are paths where the dividend alone carries the first close; KREW's plain rate and REGINALD's come from the same KRE history, so the two are not independent confirmation); HENRY's KRE bands (under $65 FIRED at the 12/10 close, under $62 FIRED at the 12/14 close, under $60 not fired through the 12/17 close: `AGENTS/HENRY/STATUS.md` 12/18 15:49 ET); LIQUID 2026-12-20 (its STATUS § 1, commit 9c56844465): "no funding call stands and no funding review stands". REGINALD's bank-event lines of 2026-12-20 17:11 ET: § 3. TERRY holds construction. Will holds KRE puts: these odds are an input, never a position recommendation.
+
+# Closeout rotation 2026-12-21 (read-cap rule 5; verbatim, krew-1668-4f8)
+
+## § 5 rows RC-01 to RC-10 (crc32 `13f79de5`)
+
+| RC-01 | A published "$66–67 support, a breach of $67 targets about $55" (Seeking Alpha 11/27) | 2026-12-03 17:54 ET | unconfirmed by its own finder, DEWEY: a fuller summary shows no levels (OBS-KRW-059) |
+| RC-02 | On payroll days with a big yield rise, KRE beat SPY by a median +1.13 points (16 days) | 2026-12-03 17:08 ET | the +1.13 is the 2022–23 half (6 of 7); since 2024 4 of 9, median −0.32 (REGINALD's recount, OBS-KRW-057) |
+| RC-03 | $68.32 is "now overhead" as resistance | 2026-12-03 | untested; Q15 found the line behaves like any level at that distance |
+| RC-04 | Under $60 by 12/31 about 12% | 2026-12-03, v2 | set by judgment; § 2's rule gives 10% |
+| RC-05 | Back at $68.32 by 12/31 about 60% | 2026-12-03, v2 | set by judgment below both anchors; § 2's rule gives 65% |
+| RC-08 | Under $60 by 12/31 about 10% (Q21 as a drawdown effect) | 20:42 ET 12/03, v3 | Q27: against volatility-matched days Q21's excess is +7.6 points pooled, z 2.91, under the bar of 3: not shown to be more than volatility |
+| RC-09 | "Credit widening on top of a weak stretch is the live candidate" (Q25, Q26 direction) | 17:39 ET 12/04, v3 rule event | Q28 on one fixed definition (50d1b4aa42): z +0.84, NO EDGE; no conditional rung-2 rule enters § 3 |
+| RC-10 | Under $60 by 12/31 16% at v8 (Q32's ×1.22 applied at $65.15) | 2026-12-10 16:33 ET, v9 | Q32's outcome (a 10.5% fall) was 2.6 points from the line's 7.90% distance, outside § 2's ±2-point match, and v8's own basis cell said "inside": by the rule the v8 line was 13% (anchor 12.8%). Found by KREW at the v9 re-anchor; the KRW-02 history keeps 16% as written with the correction beside it |
+| RC-06 | "The 12/03 fall sorted by beta only" | 19:58 ET 12/03 | overstated: beta explains about 8% of the cross-section; the flags detected no extra effect, which is not exclusion (CATO KR-A3) |
+| RC-07 | Q24: "two of six STRESS episodes lower after 19 sessions"; MILD median +1.37% | 19:58 ET 12/03 | three of six were lower; and entry preceded the signal's publication: corrected timing gives 3 of 6 lower, MILD median +0.25% (CATO KR-A2) |
+
+## § 6 rows: v17 rule events of 12/20 (crc32 `7fe50e3e`)
+
+| v17, rule event (odds unchanged) | 2026-12-20 | YES / 45% / 2%, OFF | WILL_QUEUE 943 A (Will 12/20 16:59 ET) on top of 934 A: § 3a encoded (when the odds go off, the cautions beside them, how they come back); the old "a bank-specific event suspends the odds" rule replaced. REGINALD's adoption-day lines (12/20 17:11 ET) end United Fidelity, keep Huntington a candidate, name CF Bankshares "other"; the odds are due back, computed fresh, at the Mon 12/21 close if § 3a's conditions hold |
+| v17, rule event (odds unchanged) | 2026-12-20 18:01 ET | YES / 45% / 2%, OFF | WILL_QUEUE 950 A (Will 12/20 17:54 ET): § 3a now requires every end or clearing line even when REGINALD treats overlapping events as separate; a REGINALD line that it cannot support separate treatment sends the restart to Will; the publish check needs a LIQUID line dated that day. CF Bankshares described as a linked lesser loss; United Fidelity's limits kept beside its end |
+
+## § 1 what KREW weighs most (crc32 `f02519c1`)
+
+**What KREW weighs most, and why:** KRE's own long record first (many cases, the right instrument); a question defined before its outcome next, at half its effect, because a desk that runs 26 questions in two days will find some by chance; a longer proxy history at a quarter; everything else (positioning, other desks' reads, published views) informs the regime and the unknowns but does not move a number until a test says it should.
+
+## § 1 tested, no edge (crc32 `faa7a880`)
+
+**Tested, no edge (weight 0):** credit widening on top of a weak stretch (Q28, 12/04, one definition over banks 1926–85 and KRE 2018–26: 63.6% against 56.7% with credit calm, z +0.84, 44 against 187 episodes; descriptive only: deeper 10.5% falls more often after widening, KRE 4 of 12 against 5 of 49); a bounce after weak stretches (Q25: KRE moves more both ways); the record volume as a signal (Q23); the broken line as resistance (Q15); follow-through after the break (Q10, Q8).
+
+## § 1 too few to say (crc32 `d4d3dce1`)
+
+**Too few to say, inconclusive, or not detected (weight 0, watched):** the 12-month trend and both slow readings down together, beyond volatility (Q32, 12/04: z +2.09 and +2.49, under the bar; a year-end close under $64.81 would put both down, so no § 3 watch entered); Q21's 100-year drawdown effect beyond volatility (Q27: +7.6 points pooled, z 2.91, just under the bar; it may still be real); funding stress as an early warning (Q24: 6 episodes since 2018); a crypto or fintech repricing inside KRE (Q22: not detected, not excluded).
+
+## § 1 dividend paragraph (v18) (crc32 `90336523`)
+
+**The dividend is now off.** KRE went ex-dividend on 12/21 by $0.471904 (State Street, declared; KREW's estimate was about $0.41), so the 12/21 close and the anchor from it need no dividend step. KRW-02 was not resolved on 12/21 ($0.70 above $60.00; no dividend-only cross). Not allowed for: the possible 12/31 excise distribution on State Street's schedule (none for KRE in any December 2006 to 2025). ⚠️ The 21-session volatility used for the volatility match counts the 12/21 dividend drop as a price move (unadjusted closes, the script's method); one 0.77% day moves it little. Record: `collection/2026-12-21_distribution/README.md`.
+
+## § 3 four pointer bullets (crc32 `8ebf7f87`)
+
+- *Yield-up leg bullet (retired; RC-11 keeps the claim): verbatim in `archive/THESIS_rotation_2026-12-20.md`, crc32 `19f41887`.*
+- *12/17 share count bullet: verbatim in `archive/THESIS_rotation_2026-12-20.md`, crc32 `a98a24e9`.*
+- *Earlier counts bullet: verbatim in `archive/THESIS_rotation_2026-12-20.md`, crc32 `c453472c`.*
+- *5-session invalidator bullet: verbatim in `archive/THESIS_rotation_2026-12-20.md`, crc32 `966bac6c`.*
+
+## § 1 and § 2 pointer lines (limit on the v4 to v7 adjustment; first-application disclosure) (crc32 `e04983f5`)
+
+*Limit on the under-$60 adjustment (applies to the v4 to v7 marks only): verbatim in `archive/THESIS_rotation_2026-12-20.md`, crc32 `f37f30fd`.*
+*Disclosure for the first application: verbatim in `archive/THESIS_rotation_2026-12-20.md`, crc32 `2a3cc721`.*

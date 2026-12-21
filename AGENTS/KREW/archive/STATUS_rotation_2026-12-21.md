@@ -55,3 +55,29 @@ Mon 12/21: ex-dividend, the declared amount, the 12/18 share count, the close ro
 - **WORK:** THESIS § 3a encoded; old suspend rule replaced in § 2 rung 4, § 3 and the watch list; § 3 regime rewritten as case (a); view, brief, OBS-KRW-185 (the 27% label). No routine run, no price pulled, no odds published.
 - **CHECKS:** REGINALD's 12/20 17:11 ET lines and LIQUID's 12/20 line read at their files. KRW-02, -03 OPEN, resolve 12/31.
 - **DELIVERY:** `PROME/inbox/2026-12-20_from-KREW_wq943-encoded.md`.
+
+# Closeout rotation 2026-12-21 (read-cap rule 5; verbatim, krew-1668-4f8)
+
+## where price sits, 12/03 (crc32 `566ed44d`)
+
+**Where price sits (12/03 close 67.02, settled, Yahoo):** under the support zone CM-KRW-002 (68.32 to 68.54), which broke on 12/03 (CM-KRW-011) and is now overhead; below it, HENRY's $65 band, then the 2026 low close CM-KRW-005 (62.62). The 12/03 averages are 20-day 70.68, 50-day 70.80, 200-day 71.09. Further overhead: the 11/27 bounce high and spring highs zone CM-KRW-003 (70.35 to 70.71), then all three moving averages bunched at 70.9 to 71.1, then the line of lower highs CM-KRW-004 (about 72.9). The 2026 top is the double top CM-KRW-001 (77.92 to 77.93); the 2026 low close is CM-KRW-005 (62.62). HENRY's bands (65, 62, 60) and REGINALD's `REG-T-01` (60) are drawn on the chart under their names. All markings were drawn tonight on past prices: hindsight until price meets them again.
+
+## relationships as of 12/01 (crc32 `47c3cd7f`)
+
+**Relationships (as of 12/01, one vendor unless named):** moving with bank stocks again (KRE–KBWB 21-session correlation 0.906, percentile 33); ahead of KBWB over 63 sessions (+5.61%, percentile 93), slightly behind over 21 (−0.59%); with small caps about as usual relative to IWM (63-session ratio +0.35%) but loosely tied to SPY (63-session correlation 0.463, percentile 16). Rates: 63-session beta to the 10-year −0.046% per bp (percentile 12: KRE falls when yields rise, unusually so; TERRY measured −0.130 at the 4th percentile on 10/22); curve +0.22 pp (FRED). **Participation is very weak: 12 of 167 banks above their 50-day average (7%), 66 above their 200-day (40%)** (unadjusted closes, 12/01 membership; the 10/09 cross-check gives 2 of 166, matching REGINALD's count). Shares +1.80% vs NAV −4.38% over 21 sessions (divergent); short interest 112.7% of shares (percentile 94 since 2017); put/call open interest 3.64.
+
+## what SET 6 changed (12/03) (crc32 `f97b6d64`)
+
+**What SET 6 changed (Will's word 15:58 ET; `collection/studies/2026-12-03_SET6/`):** "banks rise when yields rise" was a 2006–2021 feature. In 1990–2005, regional banks had about zero 10Y beta, and the S&P 500's own yield beta follows the same eras. Neither the yield level nor the distance above its 5-year average explains the flip (Q16 NO EDGE). Since 2022, KRE falls with real yields and rises with breakevens (Q19, NO EDGE by 0.004 on one leg). 90% of holdings lose on 10Y rises net of SPY; the largest still gain (Q20, SEEN; list to REGINALD). On payroll days the sign of a yield jump is not reliable now: 6 of 7 beat SPY in 2022–23, 4 of 9 since 2024 (Q18; my 16:07 ET reading to Will of +1.13 over 16 days overstated it, corrected 17:08 ET after REGINALD's recount).
+
+## RESUME bullet: 12/14 C9 commission (crc32 `ade81fdf`)
+
+- **Mon 12/14 evening, C9 commission (krew-95f-b, 2026-12-14 17:11 EST; UNSCORED, nothing moved):** breadth of the 11/27 to 12/14 fall is **BROAD** by the frame committed first (OBS-KRW-150 / -152): 167 of 167 members down, median -11.93%, top-10 contributors 13.8% of the fall; KBWB -10.39%, SPY -4.24%. 'Longest since launch' **TRUE** on Yahoo (11 vs 8) and State Street NAV (10 to 12/11 vs 8), not even in the GFC TRUE (OBS-KRW-151 / -153); the 4 prior Yahoo 8-runs were all up the next session and all lower 10 and 20 sessions later, the 2 NAV-only runs bounced: **TOO FEW TO SAY**. Study `collection/studies/2026-12-14_breadth-streak/`; packets to PROME and TERRY. Region, market-cap and loan-book cuts NOT AVAILABLE (no field in the holdings record).
+
+## RESUME bullet: WQ-943 encoded (crc32 `a95b460a`)
+
+- **WILL_QUEUE 943 A (12/20): ENCODED** in `THESIS.md` § 3a, which replaces THESIS § 3's old rule ("a bank-specific event named by REGINALD suspends the odds"). Off: a serious event REGINALD names (any bank, any size), REGINALD's bank-wide call, or a LIQUID funding call. On with a caution: credible emerging trouble, any "other" event (also the same "other" trouble at two or more banks), a LIQUID funding review, and Huntington until REGINALD's dated line closes or names it. Back at the first KRE close after the last dated line needed, fresh. The 27% is only "KREW's illustration of a fixed fourteen-calendar-day shutdown" (§ 3a, OBS-KRW-185). Memo `PROME/inbox/2026-12-20_from-KREW_wq943-encoded.md`.
+
+## RESUME bullet: 12/08 expected moves (crc32 `fd347729`)
+
+- **12/08 19:39 ET, Will: expected moves for KRE, "yes we should. And we should track/grade our results so we can learn over time."** Charter § Expected moves; rules `collection/expected_move/README.md` committed 1f5514b8d1 (19:41:51 ET) before any band, built on QUBE's (weekly expiries only, so sessions come from the script's NYSE calendar and the straddle is scaled by √(N_target/N_expiry); no KRE volatility index, so 3 sources). First bands 19:41 ET for the 12/09 close from $65.63: RV20 ±0.96% (65.00–66.26), RV252 ±1.27% (64.79–66.47); STRADDLE UNAVAILABLE (evening quotes wide, put last trade 15:43). **Every close from now:** after `routine.py --append`, run `.venv/bin/python -I AGENTS/KREW/collection/expected_move/expected_move.py --grade` then `--write` (16:00–20:00 ET; earlier in the evening the straddle has a better chance). Scorecard: `collection/expected_move/SCORECARD.md`. Nothing is read before 20 DAY / 12 WEEK grades.
