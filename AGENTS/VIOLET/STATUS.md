@@ -89,14 +89,16 @@ Position truth is off-repo (Will and the broker), with the separately dated FORG
 
 ## RESEARCH QUEUE AND OPERATING LIMITS
 
-1. **Next session (Tue 12/22, or Wed 12/23 with the BEA read):** the 12/21 rows from Cboe History (VX_DAILY, IMPLIED_CORR, CHEAP_TAIL, OVX, JPY_VOL; SKEW first read); certify or correct the vendor figures in KB-VIO-449; the 12/18 HY cell from LIQUID. **Wed 12/23 08:30 ET BEA** (PCE prices, Q3 GDP). The post-expiry week test (S&P moves under 1%) runs through 12/24.
+1. **Next session, Wed 12/23 after the close (PROME wake registered 12/21):** the 12/21 rows from Cboe History (VX_DAILY, IMPLIED_CORR, CHEAP_TAIL, OVX, JPY_VOL; SKEW first read); certify or correct the vendor figures in KB-VIO-449; the 12/18 HY cell from LIQUID. **Wed 12/23 08:30 ET BEA** (PCE prices, Q3 GDP). The post-expiry week test (S&P moves under 1%) runs through 12/24.
 2. **VIO-PRED-14** to 1/15, graded on History.
 3. **Expiry base rates** now exist (`expiry_base.py`). Proposing a written rule from them needs more than n = 8 for December at this VIX level.
 4. **Sources:** a second MOVE source (KB-VIO-432); `fred_fetch.py` needs another route while FRED's chart file refuses (PROME names the keyed host read through `FORGE/tools/market-data/fetch.py`). Read `PROME/registry/SITE_STOPS.md` before any first fetch.
 5. **Will's three studies from 12/03, carried:** MOVE vs VIX catch-up; VIX round trip with the S&P 5%+ under its high; index vs single-name implied vol.
-6. **OPEN tool defects** (12/21: the Cboe quote-service calls in `thresholds.py` and `implied_corr.py` are both switched off in the code, read not run; the live `boot.py` hazards are its FRED chart-file step and `cftc_cot.py`'s www.cftc.gov path, so run steps one by one until fixed; fix scheduled for the next session with room): `jpy_vol.py` reads the vendor's daily yen bar, whose close runs about a day off (HENRY 12/18); CALM either way. `cftc_cot.py` still points at www.cftc.gov; the public service worked. `implied_corr.py` and `vix_options.py` stamp the wall-clock date. `backfill.py` writes a blank-basis yfinance row for today when run intraday.
+6. **OPEN tool defects** (12/21: the Cboe quote-service calls in `thresholds.py` and `implied_corr.py` are both switched off in the code, read not run; the live `boot.py` hazards are its FRED chart-file step and `cftc_cot.py`'s www.cftc.gov path, so run steps one by one until fixed; fixes dated **Wed 12/23** (PROME's registered wake): FRED chart-file step in `boot.py`, www.cftc.gov path in `cftc_cot.py`, yen bar in `jpy_vol.py`): `jpy_vol.py` reads the vendor's daily yen bar, whose close runs about a day off (HENRY 12/18); CALM either way. `cftc_cot.py` still points at www.cftc.gov; the public service worked. `implied_corr.py` and `vix_options.py` stamp the wall-clock date. `backfill.py` writes a blank-basis yfinance row for today when run intraday.
 7. **Will-facing artifacts:** both pages refreshed 12/19 on the 12/18 official close.
 8. **C2:** validator cannot check ledgers other than KB (known limitation).
+
+**Closeout 12/21, 16:37 ET (`date`):** the closeout guard's write-back-ordering red is correct and intended. After the memo (df58b79e59), the only STATUS and SCRATCH change was dating the three tool fixes Wed 12/23, on PROME's closeout ask. No figure changed. PROME had already filed the memo under `processed/`, so it was not reopened.
 
 **Done 12/21:** post-expiry read on vendor closes (READ.md, KB-VIO-449); index open interest -13.7% net across the expiry; 12/21 catalyst row fired, BEA 12/23 row added (BEA schedule, read 12/21).
 

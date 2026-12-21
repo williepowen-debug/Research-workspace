@@ -16,12 +16,12 @@
 - **No ledger rows written for 12/21:** they wait for Cboe History, as on 12/18.
 - Sites: Yahoo; CFE settlement CSV, federalreserve.gov and bea.gov one request each, all 200. Not contacted: Cboe quote service, FRED, www.cftc.gov, investing.com, CME.
 
-## NEXT SESSION (Tue 12/22, or Wed 12/23 after the close with the BEA read)
+## NEXT SESSION (Wed 12/23 after the close, DOCKET wake registered by PROME 12/21)
 
 1. 12/21 (and 12/22 if posted) rows from Cboe History in VX_DAILY, IMPLIED_CORR, CHEAP_TAIL, OVX, JPY_VOL; SKEW 12/21 first read. Correct KB-VIO-449 if any cell differs. Check each file's own last row (KB-VIO-390).
 2. BEA 12/23: VIX9D/VIX before, close after. HENRY owns the substance.
 3. Post-expiry week test through 12/24: S&P moves under 1% each day? A week over 1% counts against expiry-amplified moves.
-4. Tool fixes (mine to schedule): `boot.py` FRED chart-file step and `cftc_cot.py` www.cftc.gov path; `jpy_vol.py` vendor daily bar about a day off.
+4. **Wed 12/23, after the data work:** tool fixes: (a) `boot.py` FRED chart-file step; (b) `cftc_cot.py` www.cftc.gov path; (c) `jpy_vol.py` vendor daily bar about a day off.
 
 ## CARRY-FORWARD
 
