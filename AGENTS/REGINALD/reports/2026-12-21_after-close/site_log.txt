@@ -1,0 +1,14 @@
+Site log, REGINALD 12/21 after-close session (written 2026-12-21 16:22 ET; times below from `date` in each request's command)
+16:16:22 www.ssga.com holdings-daily-us-en-kre.xlsx: 301 (redirect, not followed); 16:16:30 same URL followed: 200 (file dated 18-Dec-2026)
+16:16:22 www.ssga.com KRE fund page: 301 (not followed); 16:16:38 followed: 200
+16:16:49 www.ssga.com etf-dividend-distributions page: 200
+16:16:54 www.ssga.com spdr-etf-historical-distributions.xlsx: 200 (sha256 b1d13279834db87ba8967129f388c6f81f21ae330fd98ca7dd5616f30154cd1c)
+16:17:01 api.nasdaq.com KRE and WAL quote info: one request each (later pull only), answered
+16:17:31 www.sec.gov EDGAR current 8-K feed (6 pages) and 3 filings, SEC contact header: answered
+16:18:09 api.fdic.gov failures: answered
+16:18:17 www.mass.gov breach notice 30398 (Huntington): HTTP 403, ONE ordinary request (browser-style name), not retried: a stop for this session
+16:18:20 archive.org availability API (mass.gov notice): answered, capture 2025-09-01
+16:18:50 FRED keyed host via FORGE/tools/market-data/fetch.py (BAMLH0A0HYM2, BAMLH0A3HYC, SOFR, IORB, WLCFLPCL): answered
+16:19:16 www.fdic.gov United Fidelity questions page: HTTP 403 Access Denied (Akamai), ONE ordinary request (browser-style name), not retried: a stop for this session
+16:19:25 archive.org availability API (two FDIC United Fidelity pages): answered; newest capture 12/09
+Yahoo (yfinance) daily bars: answered throughout.

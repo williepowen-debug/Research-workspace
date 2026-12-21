@@ -1,0 +1,75 @@
+2026-12-21 16:17:31 ET
+2026-12-21T16:16 8-K - STIFEL FINANCIAL CORP (0000720672) (Filer) ['7.01', '9.01'] https://www.sec.gov/Archives/edgar/data/720672/000119312526505293/0001193125-26-505293-index.htm
+2026-12-21T16:15 8-K - ServisFirst Bancshares, Inc. (0001430723) (Filer) ['8.01', '9.01'] https://www.sec.gov/Archives/edgar/data/1430723/000117184326008195/0001171843-26-008195-index.htm
+2026-12-21T16:05 8-K - Stark Novus Financial Inc. (0001759546) (Filer) ['5.03', '9.01'] https://www.sec.gov/Archives/edgar/data/1759546/000149315226057658/0001493152-26-057658-index.htm
+2026-12-21T15:58 8-K - NORTHRIM BANCORP INC (0001163370) (Filer) ['7.01', '8.01', '9.01'] https://www.sec.gov/Archives/edgar/data/1163370/000116337026000038/0001163370-26-000038-index.htm
+2026-12-21T13:55 8-K/A - Federal Home Loan Bank of Cincinnati (0001326771) (Filer) ['5.02'] https://www.sec.gov/Archives/edgar/data/1326771/000132677126000205/0001326771-26-000205-index.htm
+2026-12-21T10:00 8-K - CAPITAL CITY BANK GROUP INC (0000726601) (Filer) ['5.02'] https://www.sec.gov/Archives/edgar/data/726601/000207187626000278/0002071876-26-000278-index.htm
+2026-12-21T08:48 8-K - Creative Media &amp; Community Trust Corp (0000908311) (Filer) ['1.01', '3.02', '9.01'] https://www.sec.gov/Archives/edgar/data/908311/000090831126000120/0000908311-26-000120-index.htm
+2026-12-21T08:30 8-K - COLONY BANKCORP INC (0000711669) (Filer) ['8.01', '9.01'] https://www.sec.gov/Archives/edgar/data/711669/000110465926139405/0001104659-26-139405-index.htm
+2026-12-21T08:10 8-K - Oportun Financial Corp (0001538716) (Filer) ['1.01', '2.03', '7.01', '9.01'] https://www.sec.gov/Archives/edgar/data/1538716/000153871626000139/0001538716-26-000139-index.htm
+2026-12-21T08:08 8-K - Voya Financial, Inc. (0001535929) (Filer) ['8.01'] https://www.sec.gov/Archives/edgar/data/1535929/000153592926000202/0001535929-26-000202-index.htm
+2026-12-21T08:06 8-K - CAPITAL ONE FINANCIAL CORP (0000927628) (Filer) ['8.01', '9.01'] https://www.sec.gov/Archives/edgar/data/927628/000119312526504393/0001193125-26-504393-index.htm
+2026-12-21T07:30 8-K - Corebridge Financial, Inc. (0001889539) (Filer) ['8.01', '9.01'] https://www.sec.gov/Archives/edgar/data/1889539/000114036126048932/0001140361-26-048932-index.htm
+2026-12-18T17:50 8-K - BANCROFT FUND LTD (0000009521) (Filer) ['8.01'] https://www.sec.gov/Archives/edgar/data/9521/000182912626013622/0001829126-26-013622-index.htm
+2026-12-18T17:00 8-K - Opportunity Bancorp, Inc. (0001478454) (Filer) ['5.02', '7.01', '9.01'] https://www.sec.gov/Archives/edgar/data/1478454/000117184326008174/0001171843-26-008174-index.htm
+2026-12-18T16:42 8-K - CB Financial Services, Inc. (0001605301) (Filer) ['5.02', '9.01'] https://www.sec.gov/Archives/edgar/data/1605301/000160530126000047/0001605301-26-000047-index.htm
+2026-12-18T16:27 8-K/A - GENWORTH FINANCIAL INC (0001276520) (Filer) ['5.02'] https://www.sec.gov/Archives/edgar/data/1276520/000127652026000056/0001276520-26-000056-index.htm
+2026-12-18T16:18 8-K - MID PENN BANCORP INC (0000879635) (Filer) ['5.02', '9.01'] https://www.sec.gov/Archives/edgar/data/879635/000087963526000073/0000879635-26-000073-index.htm
+2026-12-18T16:15 8-K - NBT BANCORP INC (0000790359) (Filer) ['5.02', '9.01'] https://www.sec.gov/Archives/edgar/data/790359/000114036126048856/0001140361-26-048856-index.htm
+2026-12-18T16:09 8-K - WINTRUST FINANCIAL CORP (0001015328) (Filer) ['5.02'] https://www.sec.gov/Archives/edgar/data/1015328/000101532826000038/0001015328-26-000038-index.htm
+2026-12-18T16:08 8-K - WINTRUST FINANCIAL CORP (0001015328) (Filer) ['1.01', '2.03', '9.01'] https://www.sec.gov/Archives/edgar/data/1015328/000101532826000037/0001015328-26-000037-index.htm
+2026-12-18T16:05 8-K - BX Liquidation, Inc. (0001720893) (Filer) ['1.03', '3.03', '5.01', '5.02', '5.03', '8.01'] https://www.sec.gov/Archives/edgar/data/1720893/000110465926139112/0001104659-26-139112-index.htm
+2026-12-18T16:01 8-K - Bank First Corp (0001746109) (Filer) ['5.02'] https://www.sec.gov/Archives/edgar/data/1746109/000110465926139106/0001104659-26-139106-index.htm
+2026-12-18T16:01 8-K/A - HomeTrust Bancshares, Inc. (0001538263) (Filer) ['5.04', '9.01'] https://www.sec.gov/Archives/edgar/data/1538263/000153826326000131/0001538263-26-000131-index.htm
+2026-12-18T15:32 8-K - Capitol Federal Financial, Inc. (0001490906) (Filer) ['7.01', '9.01'] https://www.sec.gov/Archives/edgar/data/1490906/000149090626000051/0001490906-26-000051-index.htm
+2026-12-18T14:10 8-K - Federal Home Loan Bank of Topeka (0001325878) (Filer) ['7.01', '9.01'] https://www.sec.gov/Archives/edgar/data/1325878/000132587826000259/0001325878-26-000259-index.htm
+2026-12-18T13:55 8-K - CATERPILLAR FINANCIAL SERVICES CORP (0000764764) (Filer) ['8.01', '9.01'] https://www.sec.gov/Archives/edgar/data/764764/000110465926139046/0001104659-26-139046-index.htm
+2026-12-18T13:54 8-K - SOUTHERN MISSOURI BANCORP, INC. (0000916907) (Filer) ['5.02', '9.01'] https://www.sec.gov/Archives/edgar/data/916907/000110465926139045/0001104659-26-139045-index.htm
+2026-12-18T13:47 8-K - PROVIDENT FINANCIAL SERVICES INC (0001178970) (Filer) ['8.01', '9.01'] https://www.sec.gov/Archives/edgar/data/1178970/000162828026080313/0001628280-26-080313-index.htm
+2026-12-18T13:45 8-K - CF BANKSHARES INC. (0001070680) (Filer) ['2.06'] https://www.sec.gov/Archives/edgar/data/1070680/000119312526502986/0001193125-26-502986-index.htm
+2026-12-18T11:11 8-K - ENB Financial Corp (0001437479) (Filer) ['5.02', '9.01'] https://www.sec.gov/Archives/edgar/data/1437479/000117494726001057/0001174947-26-001057-index.htm
+2026-12-18T10:53 8-K - SB FINANCIAL GROUP, INC. (0000767405) (Filer) ['8.01', '9.01'] https://www.sec.gov/Archives/edgar/data/767405/000121390026130746/0001213900-26-130746-index.htm
+2026-12-18T09:12 8-K/A - SOUTHSIDE BANCSHARES INC (0000705432) (Filer) ['5.04', '9.01'] https://www.sec.gov/Archives/edgar/data/705432/000070543226000127/0000705432-26-000127-index.htm
+2026-12-18T09:01 8-K - PLUMAS BANCORP (0001168455) (Filer) ['5.02', '9.01'] https://www.sec.gov/Archives/edgar/data/1168455/000143774926040241/0001437749-26-040241-index.htm
+2026-12-18T08:41 8-K/A - OptimumBank Holdings, Inc. (0001288855) (Filer) ['9.01'] https://www.sec.gov/Archives/edgar/data/1288855/000149315226057298/0001493152-26-057298-index.htm
+2026-12-17T20:40 8-K - CoastalSouth Bancshares, Inc. (0001297107) (Filer) ['5.04', '9.01'] https://www.sec.gov/Archives/edgar/data/1297107/000119312526501791/0001193125-26-501791-index.htm
+2026-12-17T20:04 8-K - Velocity Financial, Inc. (0001692376) (Filer) ['2.01', '7.01', '8.01', '9.01'] https://www.sec.gov/Archives/edgar/data/1692376/000119312526501761/0001193125-26-501761-index.htm
+2026-12-17T17:48 8-K - PROVIDENT FINANCIAL SERVICES INC (0001178970) (Filer) ['5.04', '9.01'] https://www.sec.gov/Archives/edgar/data/1178970/000162828026080138/0001628280-26-080138-index.htm
+2026-12-17T17:18 8-K - BYLINE BANCORP, INC. (0001702750) (Filer) ['7.01', '8.01', '9.01'] https://www.sec.gov/Archives/edgar/data/1702750/000119312526501547/0001193125-26-501547-index.htm
+2026-12-17T17:14 8-K - OptimumBank Holdings, Inc. (0001288855) (Filer) ['1.01', '7.01', '9.01'] https://www.sec.gov/Archives/edgar/data/1288855/000149315226057241/0001493152-26-057241-index.htm
+2026-12-17T17:07 8-K - FIRST MID BANCSHARES, INC. (0000700565) (Filer) ['8.01'] https://www.sec.gov/Archives/edgar/data/700565/000117184326008147/0001171843-26-008147-index.htm
+2026-12-17T17:00 8-K - Primis Financial Corp. (0001325670) (Filer) ['8.01', '9.01'] https://www.sec.gov/Archives/edgar/data/1325670/000110465926138529/0001104659-26-138529-index.htm
+2026-12-17T16:56 8-K - RED RIVER BANCSHARES INC (0001071236) (Filer) ['8.01', '9.01'] https://www.sec.gov/Archives/edgar/data/1071236/000107123626000075/0001071236-26-000075-index.htm
+2026-12-17T16:55 8-K - Pineapple Financial Inc. (0001938109) (Filer) ['8.01', '9.01'] https://www.sec.gov/Archives/edgar/data/1938109/000149315226057227/0001493152-26-057227-index.htm
+2026-12-17T16:34 8-K - WESTAMERICA BANCORPORATION (0000311094) (Filer) ['8.01', '9.01'] https://www.sec.gov/Archives/edgar/data/311094/000117184326008141/0001171843-26-008141-index.htm
+2026-12-17T16:24 8-K - FIRST COMMONWEALTH FINANCIAL CORP /PA/ (0000712537) (Filer) ['7.01', '9.01'] https://www.sec.gov/Archives/edgar/data/712537/000071253726000048/0000712537-26-000048-index.htm
+2026-12-17T16:20 8-K - Third Coast Bancshares, Inc. (0001781730) (Filer) ['8.01', '9.01'] https://www.sec.gov/Archives/edgar/data/1781730/000119312526501365/0001193125-26-501365-index.htm
+2026-12-17T16:17 8-K - EQUITY BANCSHARES INC (0001227500) (Filer) ['8.01'] https://www.sec.gov/Archives/edgar/data/1227500/000119312526501359/0001193125-26-501359-index.htm
+2026-12-17T16:16 8-K - SR Bancorp, Inc. (0001951276) (Filer) ['8.01', '9.01'] https://www.sec.gov/Archives/edgar/data/1951276/000094337426000521/0000943374-26-000521-index.htm
+2026-12-17T16:15 8-K - MERCER INTERNATIONAL INC. (0001333274) (Filer) ['1.03', '8.01', '9.01'] https://www.sec.gov/Archives/edgar/data/1333274/000119312526501356/0001193125-26-501356-index.htm
+2026-12-17T16:15 8-K - First Bancorp, Inc /ME/ (0000765207) (Filer) ['8.01'] https://www.sec.gov/Archives/edgar/data/765207/000076520726000121/0000765207-26-000121-index.htm
+2026-12-17T16:09 8-K - OLD NATIONAL BANCORP /IN/ (0000707179) (Filer) ['8.01', '9.01'] https://www.sec.gov/Archives/edgar/data/707179/000162828026080053/0001628280-26-080053-index.htm
+2026-12-17T16:09 8-K - Axos Financial, Inc. (0001299709) (Filer) ['8.01', '9.01'] https://www.sec.gov/Archives/edgar/data/1299709/000129970926000094/0001299709-26-000094-index.htm
+2026-12-17T16:05 8-K - Bancorp, Inc. (0001295401) (Filer) ['5.02'] https://www.sec.gov/Archives/edgar/data/1295401/000203985226000143/0002039852-26-000143-index.htm
+2026-12-17T16:04 8-K/A - Fidelity National Financial, Inc. (0001331875) (Filer) ['5.04', '9.01'] https://www.sec.gov/Archives/edgar/data/1331875/000133187526000163/0001331875-26-000163-index.htm
+2026-12-17T16:04 8-K - TFS Financial CORP (0001381668) (Filer) ['5.02'] https://www.sec.gov/Archives/edgar/data/1381668/000138166826000054/0001381668-26-000054-index.htm
+2026-12-17T16:01 8-K - ConnectOne Bancorp, Inc. (0000712771) (Filer) ['5.02', '9.01'] https://www.sec.gov/Archives/edgar/data/712771/000143774926040158/0001437749-26-040158-index.htm
+2026-12-17T15:50 8-K - Federal Home Loan Bank of New York (0001329842) (Filer) ['2.03', '9.01'] https://www.sec.gov/Archives/edgar/data/1329842/000165495426010636/0001654954-26-010636-index.htm
+2026-12-17T15:46 8-K - BCB BANCORP INC (0001228454) (Filer) ['5.02', '9.01'] https://www.sec.gov/Archives/edgar/data/1228454/000119312526501217/0001193125-26-501217-index.htm
+2026-12-17T15:00 8-K - PLUMAS BANCORP (0001168455) (Filer) ['8.01', '9.01'] https://www.sec.gov/Archives/edgar/data/1168455/000143774926040148/0001437749-26-040148-index.htm
+2026-12-17T15:00 8-K - Federal Home Loan Bank of Atlanta (0001331465) (Filer) ['2.03'] https://www.sec.gov/Archives/edgar/data/1331465/000133146526000231/0001331465-26-000231-index.htm
+2026-12-17T14:45 8-K - Federal Home Loan Bank of Boston (0001331463) (Filer) ['2.03'] https://www.sec.gov/Archives/edgar/data/1331463/000133146326000246/0001331463-26-000246-index.htm
+2026-12-17T14:35 8-K - COMMUNITY BANCORP /VT (0000718413) (Filer) ['8.01', '9.01'] https://www.sec.gov/Archives/edgar/data/718413/000165495426010632/0001654954-26-010632-index.htm
+2026-12-17T13:27 8-K - Federal Home Loan Bank of San Francisco (0001316944) (Filer) ['2.03'] https://www.sec.gov/Archives/edgar/data/1316944/000131694426000207/0001316944-26-000207-index.htm
+2026-12-17T13:03 8-K - Federal Home Loan Bank of Des Moines (0001325814) (Filer) ['2.03', '9.01'] https://www.sec.gov/Archives/edgar/data/1325814/000132581426000199/0001325814-26-000199-index.htm
+2026-12-17T12:18 8-K - Federal Home Loan Bank of Chicago (0001331451) (Filer) ['2.03'] https://www.sec.gov/Archives/edgar/data/1331451/000133145126000241/0001331451-26-000241-index.htm
+2026-12-17T11:17 8-K - Federal Home Loan Bank of Cincinnati (0001326771) (Filer) ['2.03'] https://www.sec.gov/Archives/edgar/data/1326771/000132677126000203/0001326771-26-000203-index.htm
+2026-12-17T10:49 8-K - Federal Home Loan Bank of Topeka (0001325878) (Filer) ['2.03'] https://www.sec.gov/Archives/edgar/data/1325878/000132587826000257/0001325878-26-000257-index.htm
+2026-12-17T10:13 8-K - Federal Home Loan Bank of Chicago (0001331451) (Filer) ['5.02', '8.01', '9.01'] https://www.sec.gov/Archives/edgar/data/1331451/000133145126000239/0001331451-26-000239-index.htm
+2026-12-17T10:13 8-K - Federal Home Loan Bank of Pittsburgh (0001330399) (Filer) ['2.03', '9.01'] https://www.sec.gov/Archives/edgar/data/1330399/000133039926000185/0001330399-26-000185-index.htm
+2026-12-17T09:57 8-K - Federal Home Loan Bank of Dallas (0001331757) (Filer) ['2.03'] https://www.sec.gov/Archives/edgar/data/1331757/000133175726000225/0001331757-26-000225-index.htm
+2026-12-17T09:22 8-K - Federal Home Loan Bank of Indianapolis (0001331754) (Filer) ['2.03'] https://www.sec.gov/Archives/edgar/data/1331754/000133175426000253/0001331754-26-000253-index.htm
+2026-12-17T08:53 8-K - Pathfinder Bancorp, Inc. (0001609065) (Filer) ['5.02'] https://www.sec.gov/Archives/edgar/data/1609065/000119312526500431/0001193125-26-500431-index.htm
+2026-12-17T08:32 8-K - Optimum Communications, Inc. (0001702780) (Filer) ['1.01', '1.03', '2.04', '5.02', '7.01', '8.01', '9.01'] https://www.sec.gov/Archives/edgar/data/1702780/000121390026130300/0001213900-26-130300-index.htm
+entries 600 oldest 2026-12-17T08:03
