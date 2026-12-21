@@ -20,3 +20,5 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-13T21:03:03-05:00	2026-12-12_from-PROME_board-log-gap-sig-20261210-012	acted	INBOX_GENERAL	S81: gap closed by the 20261210-012 row; 18 other info-cc cards since S80-b also logged tonight
 2026-12-13T21:03:03-05:00	SIG-W-20261210-005	acted	BOARD	S81: correction; superseded by 017; COR-20261210-05 receipted NO-OP
 2026-12-13T21:03:03-05:00	SIG-W-20261210-017	acted	BOARD	S81: correction; KB-RED-123 'no termination right tied to financing' narrowed to the S-1/A's words; COR-20261210-17 receipted APPLIED
+2026-12-13T21:03:03-05:00	SIG-W-20261210-007	noted	BOARD	S81: PNC CEO pay-on-delivery remark, CLAIM, paraphrase only; logged to combo:ai-funding (KB-RED-124); moves nothing
+2026-12-13T21:03:03-05:00	SIG-W-20261210-008	info-only	BOARD	S81: VIX safety net 12/10; FRED VIXCLS 26.23 [12/10] confirms; input-ledger root 12/10 risk-off
