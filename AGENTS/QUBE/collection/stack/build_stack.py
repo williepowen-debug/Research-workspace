@@ -33,9 +33,15 @@ vix.to_csv(src / "yahoo_VIX_VIX3M.csv")
 vd = vix.index[-1]; term = vix["^VIX3M"].iloc[-1] / vix["^VIX"].iloc[-1]
 posv = ("DOWN" if A.gamma == "NEGATIVE" and term < 1.00 else "UP" if A.gamma == "POSITIVE" and term >= 1.10 else "NEUTRAL")
 def fred(sid):
-    t = subprocess.run(["curl", "-s", "-f", "-m", "60", f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}"], capture_output=True, text=True, check=True).stdout
-    (src / f"fred_{sid}.csv").write_text(t)
-    d = pd.read_csv(io.StringIO(t)); d.columns = ["date", "v"]; d["v"] = pd.to_numeric(d.v, errors="coerce")
+    # 2026-12-21: FRED's chart host (fred.stlouisfed.org/graph/fredgraph.csv) is a fleet STOP since 12/19
+    # (PROME/registry/SITE_STOPS.md); read the keyed data host instead, as routine.py does. One request, no retry.
+    import urllib.request, urllib.parse
+    root = HERE.parents[3]
+    key = next(l.split("=", 1)[1].strip() for l in open(root / "FORGE/tools/market-data/.env") if l.startswith("FRED_API_KEY="))
+    u = "https://api.stlouisfed.org/fred/series/observations?" + urllib.parse.urlencode({"series_id": sid, "api_key": key, "file_type": "json", "observation_start": "2025-01-01"})
+    obs = json.loads(urllib.request.urlopen(u, timeout=60).read())["observations"]
+    d = pd.DataFrame([(o["date"], o["value"]) for o in obs], columns=["date", "v"]); d["v"] = pd.to_numeric(d.v, errors="coerce")
+    d.to_csv(src / f"fred_{sid}.csv", index=False, header=["observation_date", sid])  # no key in the saved file
     return d.dropna().set_index("date").v
 hy = fred("BAMLH0A0HYM2") * 100; ten = fred("DGS10")
 hych = hy.iloc[-1] - hy.iloc[-11]

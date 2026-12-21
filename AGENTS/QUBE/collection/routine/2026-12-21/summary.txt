@@ -1,0 +1,27 @@
+routine run 2026-12-21T16:30:14 ET box; as-of 2026-12-21
+
+marking-test numbers match the header (met 0.5%, break 1.0%, hold 5 sessions)
+
+MARKINGS (8 OPEN in workbook/CHART_MARKS.tsv; test = header line 3; tested against closes after each Date_Drawn, to 2026-12-21):
+  CM-QUB-001 high    NOT MET: 13 sessions tested; last close 677.99, 10.8% from 759.66, approached from below
+  CM-QUB-002 low     NOT MET: 13 sessions tested; last close 677.99, 11.4% from 608.45, approached from above
+  CM-QUB-003 zone    NOT MET: 13 sessions tested; last close 677.99, 4.0% from 706.52, approached from below
+  CM-QUB-006 zone    NOT MET: 13 sessions tested; last close 677.99, 12.9% from 600.41, approached from above
+  CM-QUB-007 gap     NOT FILLED: 13 sessions tested; highest high 681.60, lowest low 626.34 vs gap 698.63-711.62
+  CM-QUB-008 gap     NOT FILLED: 13 sessions tested; highest high 681.60, lowest low 626.34 vs gap 718.07-720.3
+  CM-QUB-012 average MET: first MET 2026-12-18 (close 677.90); 1 of 5 sessions elapsed
+  CM-QUB-013 average NOT MET: 13 sessions tested; last close 677.99, 1.4% from 687.53, approached from below
+  => 1 of 8 OPEN markings MET, HELD, BROKE or FILLED: 8 markings tested against 13 close(s) after 2026-12-02. Outcome rows (HELD, BROKE, FILLED) are written by hand in workbook/CHART_MARKS.tsv as NEW rows citing the ID.
+
+RELATIONSHIPS:
+  QQQ/SPY 20-session +5.08% (98th pctile) as of 2026-12-21
+  QQQ/SPY 63-session -4.10% (9th pctile) as of 2026-12-21
+  NDXE/NDX 20-session -1.45% (21st pctile) as of 2026-12-21
+  NDXE/NDX 63-session +4.59% (95th pctile) as of 2026-12-21
+  SMH/QQQ 20-session +4.52% (87th pctile) as of 2026-12-21
+  SMH/QQQ 63-session -15.44% (1st pctile) as of 2026-12-21
+  rate beta +0.139%/bp (corr +0.39) as of 2026-12-18; 10Y 4.98 on 2026-12-18
+  participation rows SKIPPED: --refresh-members not given; the newest saved member closes are a dated snapshot (last row 2026-12-02) that does not reach 2026-12-21. Pass --refresh-members to pull 101 members sequentially.
+  VXN 22.70 (2026-12-21); FRED VXNCLS 23.53 (2026-12-18)
+
+CHARTS: qqq_daily_1y.png, qqq_weekly_5y.png in AGENTS/QUBE/collection/routine/2026-12-21

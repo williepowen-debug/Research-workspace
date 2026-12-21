@@ -1,0 +1,31 @@
+spot 677.99 (12/21 regular-session close, Yahoo daily bar, read 16:15 ET; settled by the routine's 16:30 rule only after 16:30)
+b52e469cda
+277503f0f99aa30f70feedee4a144acd0f6047fbb87673c10a05dae14ced39c7  AGENTS/HENRY/scripts/gamma_flip.py
+chain: Yahoo (yfinance), pulled after the 12/21 close; open interest = OCC's prior-session figure (12/18 trading), not verified per contract; Cboe not contacted. QUBE's read, not HENRY's; free-tier proxy, flip and sign only. QQQ went ex-dividend 12/21 ($1.18121, Invesco)
+===== QQQ GAMMA FLIP  (asof 2026-12-21, <= 14d, 1,725 contracts, src=yfinance) =====
+  ⛔ NOT THE CANONICAL CHAIN (cboe delayed-quote endpoint DISABLED (blocked since 2026-11-20; no request sent)): sign, flip and walls here are unreliable, publish nothing.
+  QQQ spot        677.99   (--spot override; feed price 677.99)
+  Net GEX @ spot  +2.1 $B/1%   -> POSITIVE (dealers dampen)
+  Zero-gamma FLIP ~665
+                  spot is +13 pts ABOVE (pos-gamma) the flip
+  Call wall       680  (clean #1, +24% over #2)
+  Put wall       675  (clean #1, +21% over #2)
+  (FREE-TIER proxy: absolute $B assumes long-call/short-put dealer gamma; the FLIP + sign are the robust reads)
+
+===== QQQ GAMMA FLIP  (asof 2026-12-21, <= 35d, 2,417 contracts, src=yfinance) =====
+  ⛔ NOT THE CANONICAL CHAIN (cboe delayed-quote endpoint DISABLED (blocked since 2026-11-20; no request sent)): sign, flip and walls here are unreliable, publish nothing.
+  QQQ spot        677.99   (--spot override; feed price 677.99)
+  Net GEX @ spot  +2.5 $B/1%   -> POSITIVE (dealers dampen)
+  Zero-gamma FLIP ~667
+                  spot is +11 pts ABOVE (pos-gamma) the flip
+  Call wall       680  (clean #1, +35% over #2)
+  Put wall       680  (clean #1, +20% over #2)  <- QQQ BELOW put wall (intensified downside feedback)
+  ⚠️⚠️ PUT WALL == CALL WALL — structurally impossible as stated; treat the put side as UNRESOLVED at this horizon (see LESSONS 7/23).
+  (FREE-TIER proxy: absolute $B assumes long-call/short-put dealer gamma; the FLIP + sign are the robust reads)
+
+===== CROSS-HORIZON CHECK (audit E2) =====
+  Flip band       665-667  (14d ~665 · 35d ~667)
+  Regime          14d POSITIVE · 35d POSITIVE
+  Call  wall      ✓ PUBLISH: 680 at both horizons (clean at both)
+  Put   wall      ⛔ WITHHOLD: put wall == call wall at 35d — put side UNRESOLVED
+  PUBLISHED.tsv NOT written (pass --publish to record this read)
