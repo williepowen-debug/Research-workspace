@@ -2,11 +2,13 @@
 
 **Tier 2 FULL closeout of Sun 2026-12-20 evening (stamp 2026-12-21T01:05:14Z by `date`; 20:05 ET), LAPTOP, Claude Code Opus 5.5 (claude-opus-5-5), Will's own window [f895c5], booted about 16:59 ET. Will's asks this session: boot; 'you may push now'; the collector question; the owed-items sweep ('okay please start working through these in order'); his housekeeping ruling (19:39 ET in PROME's window, PROME packet c02079f5ff); 'Please run the full closeout now and complete item 4' (pasted 19:59 ET). Clears the light-closeout deferrals of 22:58:30Z and 00:45:31Z. The record this replaces is kept verbatim in research/2026-12-20_walter-full-closeout/LC-ROTATED.md.**
 
+**Tier 1 light addendum, 2026-12-21T03:16:36Z by `date` (22:1x ET), on Will's 'okay lets close out here WALTER':** nothing new was carded after the full closeout. Since it: the post-publication receipt saved (d839dfa400); PROME transcribed the two READS rows (9b4a369018) and WALTER filed its variance packet, Gmail read kept in the attestation note, confirmed (94d706288c); `reads_check --agent WALTER` rc 0 (re-run by WALTER at this addendum); flood read, then marked in a separate command. Everything else below stands as written at 01:05:14Z.
+
 ## RESUME (do these first)
 
 **Machine:** `git pull --rebase` after the dirty-tree check; run `hostname`. Never stash, commit or resolve another desk's tree. X login works on the LAPTOP; for a new login run `.venv/bin/python3 AGENTS/WALTER/tools/x_authorize_short.py` and give Will http://localhost:8724/x.
 
-**Sweep state at closeout:** last card **20261220-026**; the next number is 20261220-027 on 12/20 (Eastern date), otherwise the new date's 001. Research-Intake read through the 12/20 19:21Z collection (clone 4b0d7cf; collector degraded, 60 items against a median of 123; Will declined a re-run). X bookmarks marked at the evening boot (6). Inbox (both PROME packets filed), DEWEY, dropzone 0. Flood read and marked at this closeout: 0 new, no line reached (Sanford 8.39 of 9.5, Astor 4.16 of 4.5, Cocoa 16.67 of 17.2 ft).
+**Sweep state at closeout:** last card **20261220-026**; the next number is 20261220-027 on 12/20 (Eastern date), otherwise the new date's 001. Research-Intake read through the 12/20 19:21Z collection (clone 4b0d7cf; collector degraded, 60 items against a median of 123; Will declined a re-run). X bookmarks marked at the evening boot (6). Inbox (both PROME packets filed), DEWEY, dropzone 0. Flood read at the light addendum (2026-12-21T03:16:36Z), then marked in a separate command: 6 updated Florida warnings (Steinhatchee; Peace River at Arcadia; Myakka; St. Johns at Astor; Cypress Creek; Horse Creek), all existing warnings, no RECORD, EMERGENCY or MULTIFAMILY flag, no new warning, no card; no line reached (Sanford 8.37 of 9.5, Astor 4.15 of 4.5, Cocoa 16.67 of 17.2 ft, 02:15 to 02:30Z). Steinhatchee 21.4 ft and Peace at Arcadia 12.2 ft are above the crests NWS lists for comparison (20.8 ft 2024; 12.1 ft 1958) but NWS does not call either a record.
 
 **Gmail trial (WQ-907, step 7k, runs to Sun 2027-01-03):** listed senders are read, labelled WALTER, archived, and once dispositioned trashed; **UKMTO (watchkeepers@ukmto.org) KEPT (labelled, archived, never trashed)**. Sender list: research/2026-12-04_walter-c7/GMAIL-FEED-PLAN.md § Addendum 4 and its updates.
 
@@ -80,12 +82,12 @@ Tier 2 FULL closeout, laptop, 2026-12-21T01:05:14Z. Publication: b6193352af (rul
 
 **Gmail trial counts (step 7k, this session):** emails read 3 (1 Sun Sentinel alert; 2 UKMTO already read earlier, re-listed); cards or folds 0 from mail; new versus repeat: 1 new (no action); text not otherwise readable: none. None read after 22:50Z.
 
-**Procedure:** Tier 2 full; closeout_run full (research/2026-12-20_walter-full-closeout/closeout/checks.json), outcomes read below. Step 13 REGISTRY: 2 rows (KREW, REGINALD); FALCON, LIQUID, TERRY matched. 12(a) counts above; 0 cluster_mediating. 12(b) NETWORK AWARENESS regenerated from that REGISTRY; ListAgents: PROME [808a67] only; every other desk UNKNOWN, not DARK. 12(c) filter BALANCED, no flag change. 12(d) SESSION_LOG Tier 2 entry. 12(e) BOTTOM LINE re-cut, one heading. 12(f) read-cap rc 0. 14 MEMORY 23,986 B (trigger 24,412 B), 85 lines. Retirement review not due (after about 1/8). Combo:none subjects (carry 8) named to PROME at this closeout. Flood read and marked before this commit (see own error 5). **closeout_run full outcomes, each read:** receipt, read-cap, archives, basis, local-memory-lines PASS; orphans clean; weekdays REVIEW (the same PROME DOCKET year-guess flags, none on WALTER's files); ledger-nudge REVIEW (kill_log: no kills this session; REGISTRY: refreshed in this commit); doctor REVIEW (one MED, recipient consumption backlog, 31 over 2 days across CREED, FLG, BROCK, GIBBS, ZHAO; not WALTER's to clear); **reads UNKNOWN:** the 12/14 READS attestation is stale after today's four 7k charter edits; re-attestation memo PROME/inbox/2026-12-20_from-WALTER_reads-reattestation-gmail-7k-and-closeout.md (two READ rows to transcribe); UNKNOWN until PROME transcribes. gen_board_index.py --check PASS; tests 65 OK.
+**Procedure:** Tier 2 full; closeout_run full (research/2026-12-20_walter-full-closeout/closeout/checks.json), outcomes read below. Step 13 REGISTRY: 2 rows (KREW, REGINALD); FALCON, LIQUID, TERRY matched. 12(a) counts above; 0 cluster_mediating. 12(b) NETWORK AWARENESS regenerated from that REGISTRY; ListAgents: PROME [808a67] only; every other desk UNKNOWN, not DARK. 12(c) filter BALANCED, no flag change. 12(d) SESSION_LOG Tier 2 entry. 12(e) BOTTOM LINE re-cut, one heading. 12(f) read-cap rc 0. 14 MEMORY 23,986 B (trigger 24,412 B), 85 lines. Retirement review not due (after about 1/8). Combo:none subjects (carry 8) named to PROME at this closeout. Flood read and marked before this commit (see own error 5). **closeout_run full outcomes, each read:** receipt, read-cap, archives, basis, local-memory-lines PASS; orphans clean; weekdays REVIEW (the same PROME DOCKET year-guess flags, none on WALTER's files); ledger-nudge REVIEW (kill_log: no kills this session; REGISTRY: refreshed in this commit); doctor REVIEW (one MED, recipient consumption backlog, 31 over 2 days across CREED, FLG, BROCK, GIBBS, ZHAO; not WALTER's to clear); **reads UNKNOWN:** the 12/14 READS attestation is stale after today's four 7k charter edits; re-attestation memo PROME/inbox/2026-12-20_from-WALTER_reads-reattestation-gmail-7k-and-closeout.md (two READ rows to transcribe); UNKNOWN until PROME transcribes. **Resolved after this closeout:** PROME transcribed (9b4a369018); reads_check --agent WALTER rc 0, verified by WALTER after pulling; variance confirmed (94d706288c). gen_board_index.py --check PASS; tests 65 OK.
 
 <!-- CLOSEOUT_RECEIPT_JSON
 {
  "schema": 1,
- "as_of": "2026-12-21T01:05:14Z",
+ "as_of": "2026-12-21T03:16:36Z",
  "next_review": "2026-12-21",
  "publication": [
   {
@@ -97,6 +99,11 @@ Tier 2 FULL closeout, laptop, 2026-12-21T01:05:14Z. Publication: b6193352af (rul
    "commit": "c4f1809290",
    "state": "published",
    "note": "card 026, correction of 024's gaps note"
+  },
+  {
+   "commit": "94d706288c",
+   "state": "published",
+   "note": "PROME reads-transcribed packet filed; variance confirmed"
   }
  ],
  "delivery": {
@@ -132,7 +139,7 @@ Tier 2 FULL closeout, laptop, 2026-12-21T01:05:14Z. Publication: b6193352af (rul
  "procedure": {
   "tier": "full",
   "boot": "laptop, Will's own window, PARTIAL, Opus 5.5",
-  "session": "evening: 7 cards (020 to 026), Iran full sweep, owed-items sweep, Will's housekeeping ruling items 1 to 4, PROME's two FYI findings fixed"
+  "session": "light addendum after the 01:05:14Z full closeout; evening: 7 cards (020 to 026), Iran full sweep, owed-items sweep, Will's housekeeping ruling items 1 to 4, PROME's two FYI findings fixed"
  }
 }
 END_CLOSEOUT_RECEIPT -->
