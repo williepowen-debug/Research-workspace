@@ -53,3 +53,4 @@ S85 commits path-scoped under `AGENTS/RED/` plus packets to PROME, ORACLE, HENRY
 - Florida 1/29 row already reads "FL assessment-default / snowbird window"; the "property-tax" slip was only in my chat reply. 1/13 stays the next scheduled weight review unless a registered trigger fires or exits first.
 - RED-27 watch: HY 365 [12/18] (FRED, read 12/21); window high still 391 [12/15].
 - Inbox: no SAM reply yet (routine ls at 11:4x); no chase.
+- CLOSEOUT 2026-12-21 11:43 ET (Will: close out here): auto-memory finding_record_of_an_action_is_not_the_action extended (n=23, the edit-script write-back miss). Nothing else changed since S85-e. Owed next boot: inbox (SAM reply on CH-012, PROME on the SAM-rail question), RED-27 daily, Brent 12/16-17 grade when FRED posts.
