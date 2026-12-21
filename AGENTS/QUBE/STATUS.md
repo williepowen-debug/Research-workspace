@@ -96,7 +96,7 @@ Closed asks through 12/11 moved verbatim to `archive/STATUS_history.md` (2026-12
 ## Next trigger
 
 **Written 2026-12-21 16:34 EST:**
-- **Tue 12/22:** FRED's 12/21 high-yield cell (364 or lower completes the repair test; re-cut the view toward repair that day; 378 or higher puts credit back DOWN in the stack); 4A grade 2 (DOCKET line 1421); after the close DAY bands EM-QUB-0091..0094, routine, positioning, options, stack, THESIS. Re-pull the member list before the next `--refresh-members` run (DAEDALUS item 3).
+- **Tue 12/22 (carried 2026-12-21, PROME closeout ask; DOCKET line 1667 re-dated to 12/22):** FRED's 12/21 high-yield cell (364 or lower completes the repair test; re-cut the view toward repair that day; 378 or higher puts credit back DOWN in the stack); a second vendor for the 12/21 close 677.99 if one answers (Nasdaq gave no reply 12/21; stooq stays STOPPED, no try); 4A grade 2 (DOCKET line 1421); `collection/stack/build_stack.py` keyed-host repair is AUTHOR-TESTED ONLY until someone other than QUBE checks it; after the close DAY bands EM-QUB-0091..0094, routine, positioning, options, stack, THESIS. Re-pull the member list before the next `--refresh-members` run (DAEDALUS item 3).
 - **Thu 12/24 (half day):** WEEK bands EM-QUB-0083..0086. **Mon 12/28:** CM-QUB-026 outcome (50-day average).
 - QUB-03 2026-12-31; QUB-06 2027-01-12; QUB-01 2027-01-15; QUB-05 2027-02-25. Proof test: DOCKET line 1389, 2027-01-04.
 - Carried: Q2 blocked; Direxion stopped (12/08); offers to Will unanswered (plain-English base-case page, research report page, the Zarattini VWAP test, his bounce view as a scored call); whiteboard https://claude.ai/artifact/XJbBfxUmFe6UA46T9vET9n not moved past 12/07.
