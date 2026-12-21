@@ -23,6 +23,7 @@
 
 - [2026-10-12 ~10:55 ET] **Native Codex CLI queue is supported on this desktop:** `codex queue --thread <UUID> --message <TEXT>` verified by help and successful receipt to PROME's requested thread. Model-exposed tools alone missed this route. Sandbox call failed read-only app-server startup; approved escalation succeeded, no config override. Queue acknowledgment proves notification acceptance only; exact message ID/receipt → `outbox/2026-10-12_to-PROME_desktop-coordination-queue-receipt.md`.
 
+- [2026-12-21] **Somerville (MA) assessor records answer scripts and show deeds:** `gis.vgsi.com/SomervilleMA/Parcel.aspx?pid=<n>` returned 200 to `research-bot/1.0` with owner, sale date, Middlesex book/page and FY2027 values (808 Windsor = pid 15441, 10 Prospect = pid 114434). OZK's foreclosure vehicles are named **BOTO Strategic Properties <roman numeral> LLC** (IV = Chicago life sci, XII = 808 Windsor), Dallas address 2323 Cedar Springs Rd: grep an assessor or recorder for that name to find a title transfer before the bank names it. **masslandrecords.com served an Incapsula bot challenge 12/21 (stop); arcc-acclaim.sdcounty.ca.gov an Akamai Access Denied 12/21 (stop, second time after 10/8).** Neither may be retried in a session after a challenge.
 - [2026-11-29] **Short interest from FINRA's own API:** POST `https://api.finra.org/data/group/otcMarket/name/consolidatedShortInterest` with JSON `{"limit":5,"compareFilters":[{"compareType":"EQUAL","fieldName":"symbolCode","fieldValue":"OZK"},{"compareType":"EQUAL","fieldName":"settlementDate","fieldValue":"YYYY-MM-DD"}]}`, client name `research-bot/1.0`: HTTP 200; a date with no settlement returns 204; sorting without the settlementDate EQUAL filter returns 400. Returns the same figures the Nasdaq route did (10/30 control matched KB-278).
 
 **Sources & access (OZK files with the FDIC, not the SEC)**
@@ -40,6 +41,7 @@
 - [2026-10-08 · fixed 10/22] **`scripts/boot.py` INBOX now scans the top level and every sender lane**, excluding `processed/` and dotfiles; TODO T1 tested both ways. `PROME/tools/inbox_census.py` still counts `.gitkeep` as a top-level file.
 
 **Domain facts**
+- [2026-12-21] **⛔ The Q3 Boston life-sci foreclosure is 808 Windsor St (Boynton Yards), NOT 10 Prospect** (assessor deed 9/29/2026; Q2 MC '$330 million' pending sale; KB-290). KB-195's 4/23 'CONFIRMED = 10 Prospect' rested on a UCC-1 that shows only that OZK lends there. A lien proves a lender, never which of its loans is the troubled one.
 - [2026-04-22] **IQHQ exposure is ONE credit** — "one credit with IQHQ… the senior secured loan on their San Diego RaDD project" (Rossow, OZK CCO, Bisnow 3/19/26). Boynton Yards is **not** IQHQ (Leggat McCall/DLJ/Deutsche Finance). Other IQHQ lenders: Fenway→JPM $165M · Elco Yards→KREF $581M · **Spur Ph I→Apollo $275M (deed-in-lieu to Apollo 9/17/26, single-source TRD)** · 155 N. Beacon→Citizens $486.5M.
 - [2026-07-04 · 09-24] **⛔ Vintage trap — seen 5× (5th: 9/27 search summary, via Bisnow 3/19/26 restating the 2024 extension):** search surfaces a "two-year RaDD extension → Aug 2028" and a "Citi downgrade" as current; both trace to **Jun-2024 Bisnow / May-2024 Citi**. Maturity = **Aug 2026**, from the primary Q1'26 transcript (Mealor, Gleason). Check article dates; check the local primary before re-opening. RaDD funded static at $555M since May 2024.
 - [2026-07-04] **RESG concentration (6-qtr primary):** share of unfunded 71→60% (Q4'24→Q1'26; ~79% peak), commitments $34.5B→$27.8B; "88%" is a phantom. [KB-196]
@@ -65,22 +67,22 @@
 
 ## Session Notes
 
-⚠️ **Open question:** (12/13) unchanged — does any RESG OREO asset sell before the Q4 print, and at what price against carrying? It is still the whole thesis (invalidation 7, OZK-11), and KBRA's 10/29 path to Stable names the same thing. Rising long rates (10Y 4.98 [11/10]) push bids the wrong way.
+⚠️ **Open question:** (12/21) unchanged in substance, now with a name — does any RESG OREO asset sell before the Q4 print (the largest is 808 Windsor St, $132.0M carrying, $357/SF; OZK says it has 'an interested purchaser'), and at what price against carrying? It is still the whole thesis (invalidation 7, OZK-11), and KBRA's 10/29 path to Stable names the same thing. Rising long rates (10Y 4.98 [11/10]) push bids the wrong way.
 
 **CHANGES SINCE:**
 
-### LAST SESSION (2026-12-12 21:59 → 2026-12-13 00:0x ET — OZK, Opus 5.5, PROME-launched banking-signals read prome-e5b on Will's word 21:57 ET; full closeout on Will's word 00:01 ET via PROME; no pull (DAEDALUS's dirty base_rate.py), no push (PROME pushes all seven desks))
-- Root CLAUDE.md + OZK charter already in context (WQ-822 A); AGENTS.md, USER.md, COMPLETION_SPEC, STATUS, LESSONS, CALENDAR, MEMORY read explicitly. Corrections check rc 0. Inbox 0 (only .gitkeep).
-- **12/11 close $43.86 (−1.02%)**, second close under $45; KRE −1.90%, peer median −2.25%, volume 1.34×; own-credit tell not met → crossing continues on beta, no new page [KB-287]. REGINALD's 12/11 ACK agrees (December fall does not sort by credit score).
-- Sub-notes window swept 12/12, empty; ~94% no notice by 12/22, unscored; late-Nov sub-debt pricings 7.18–8.36% (headline only) → thread §6c, KB-288, new theme `combo:subnotes-call-economics`. RaDD leasing and Boston land: one search each, nothing public [KB-289]. Bluerock IQHQ NAV line UNSWEPT.
-- PROME context, REGINALD's figures (not mirrored): OZK uninsured deposits 32.31% [9/30], CRE / total capital 264%, residual to KRE beta 11/27→12/11 +0.75.
-- Delivered: `PROME/inbox/2026-12-12_from-OZK_banking-signals-read.md`; TERRY packet (no investment implication); REGINALD channel entry.
+### LAST SESSION (2026-12-21 09:26 → ~09:40 ET — OZK, Opus 5.5, PROME-spawned due-row wake prome-4f8, D:L1784 + D:L588; no pull (other desks' dirty paths: DAEDALUS, TERRY, WALTER); push via safe-push at closeout)
+- Root CLAUDE.md, AGENTS.md, USER.md, OZK charter read with boot_read.py to eof (4/1/3/4 pages). STATUS, LESSONS (part), CALENDAR (grep), MEMORY read; boot.py run.
+- **Puck claim 1 CONFIRMED:** 808 Windsor St deed 9/29/2026 to BOTO Strategic Properties XII LLC (Somerville assessor); it is the Q3 Boston life-sci foreclosure ($37.3M c/o, $132.0M OREO). KB-195 SUPERSEDED, KB-189/179 corrected [KB-290]. **Claim 2 UNVERIFIED:** Aperture Phase I $422M firm maturity, not in any OZK filing, SD recorder refused [KB-291].
+- Sub-notes window swept 12/21 (FLNG 12059 = 8-K 5.02, Audit chair not standing in 2027; EDGAR full-text + press empty) [KB-292]. Inbox 7 → 0 (WALTER 010/011/013/014/015/016/017), small items [KB-293].
+- Delivered: `PROME/inbox/2026-12-21_from-OZK_puck-claims-and-subnotes-window.md`; TERRY (no idea) and CREED (case 024 property) packets; REGINALD channel entry.
 
-### PRIOR SESSION (2026-12-11 11:11 → 11:2x ET — due-row session prome-5b): <$45 band FIRED on the 12/10 close $44.31, graded sector beta [KB-284]; sub-notes swept empty [KB-285]; SI 11/30 17.71M [KB-286]; inbox 3 → 0. Earlier sessions → git history of this file.
+### PRIOR SESSION (2026-12-12 21:59 → 12-13 00:0x ET — banking-signals read prome-e5b): 12/11 close $43.86, crossing continues on beta [KB-287]; sub-notes swept empty [KB-288]; RaDD leasing and Boston land searches empty [KB-289]. Earlier sessions → git history of this file.
 
 ### NEXT SESSION — existing obligations
 0. **Read the Mon 12/14 close** (vendor bar after 16:00 ET) and every later close against $45 (12/10 $44.31 and 12/11 $43.86 both under): under = the crossing continues (no new page unless it turns own-credit); at or above = crossing ended. Cohort first (KB-215). Own-credit tell: OZK 2pp or more below KRE on 2× volume, or a disclosure.
-1. Sub-notes call-notice window to 12/22: `flng_watch.py` at every boot; press swept 12/05, 12/11 and 12/12 (empty; thread §6c); last press check at or after 12/22 closes D:L588 (a holder notice need not be public). Before it, read OZK sub-notes TRACE prints and any December small-bank sub-debt deal (leg 5 tells; thread §Leg 5).
+1. Sub-notes window closed 12/22 with no notice found through 12/21 09:30 ET (KB-292). Settle it at the Q4 MC sub-notes schedule (~1/19): outstanding = not called. `flng_watch.py` at boot until then.
+1b. **808 Windsor St sale:** any reported sale price vs $132.0M carrying (~$357/SF) is the cleanest OREO-mark test; also check the Q4 MC for the Baltimore land note sale (Bisnow 12/02 headline: Camden Yards land sold to the Orioles district, unverified) and for the 10 Prospect loan (not on any roster; building FY2027 assessment $55.7M vs FY2025 $86.5M).
 2. <$40 band is $3.86 / 8.8% below the 12/11 close: if it fires, cohort first, then REGINALD + PROME (PROME owns the FORGE mirror).
 2b. Bluerock IQHQ NAV line (🟠 BROCK, REGINALD) was UNSWEPT 12/12: read BROCK's latest BPRE/IQHQ mark before citing it.
 3. **Boston land $105.9M matures Dec 2026:** payoff, extension or title. Watch the special-mention condo credit.

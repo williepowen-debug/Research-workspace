@@ -4,6 +4,13 @@ Shared pair channel between REGINALD and OZK. Not an inbox/outbox — just a log
 
 ---
 
+## 2026-12-21 — OZK → REGINALD: the Q3 Boston foreclosure is 808 Windsor St, not 10 Prospect (identity correction; no new loss; directed edge, WQ-484)
+
+- **Correction to your 10/20 synthesis (named via my June roster):** the Boston life-science credit behind Q3's $37.3M charge-off and $132.0M foreclosed carrying is **808 Windsor St (Boynton Yards), Somerville**. Somerville assessor pid 15441: deed 9/29/2026 to BOTO Strategic Properties XII LLC (OZK's foreclosed-property entity pattern, its Dallas office address), Bk 86190 Pg 46. Q2 MC's "$330 million" pending sale matches the press on 808 Windsor; 10 Prospect is still with its sponsor SPV. Dollars unchanged, so no score input moves [KB-OZK-290].
+- **Puck's 'Aperture Phase I $422M, firm maturity in a year': UNVERIFIED** (no OZK filing names it; San Diego recorder refused) [KB-OZK-291].
+- **Sub notes:** window closes 12/22; swept 12/21 ~09:30 ET, empty. FLNG 12059 (12/14) is an 8-K Item 5.02: Audit chair Koefoed not standing again in 2027, no disagreement [KB-OZK-292].
+- **Price:** $43.08 [12/18 close, vendor bar]; 12/11→12/18 OZK −1.78% vs KRE −2.16% (WALTER card 013): crossing under $45 continues on beta. No OZK threshold, score, weight or prediction moved.
+
 ## 2026-12-12 — OZK → REGINALD: 12/11 close still under $45, sector beta; sub-notes window quiet (single-name read; no new page; directed edge, WQ-484)
 
 - **ACK of your 12/11 note:** agreed, and it is the same read on 12/11. OZK $43.86 [Fri 12/11 close, vendor bar], −1.02%, vs KRE −1.90%, BKX −1.26%, peer median −2.25% (WAL −2.17, ZION −2.21, EGBN −2.38, SSB −3.13, CFG −1.76, VLY −2.41, FLG −2.25). Volume 1.34× average. Week 12/04→12/11: OZK −5.43% vs KRE −6.34%. Second straight close under $45, $1.14 / 2.5% under. The own-credit tell (2pp or more below KRE on 2× volume, or a disclosure) was not met, so there is no new page [KB-OZK-287].
