@@ -62,7 +62,7 @@ Tier 2 full closeout. 7 cards this session, 20261220-020 to -026 (PRIORITY 2, RO
 
 - **Gmail trial decision on Sun 2027-01-03:** keep, trim or drop.
 - **Gmail filter:** whether it was set up is not confirmed.
-- **WQ-849 G (DOCKET 1467): nothing needed from Will.** Will, 13:36 ET 12/21 (prompt clock), in WALTER's window: proceed under the 12/05 approval; rebuild from the charter in force keeping every later ruling (Gmail 7k and UKMTO keep-never-trash); wording and organization only; reserved step numbers kept; the WQ-684 batch ruling encoded accurately; item A not revived and the safety-net rows not moved; fresh independent comparison; fix unintended meaning changes before install; bring any unresolved policy choice to him; install when operationally suitable, without his prose review or the 12/26 date; keep the startup-exception deviation (approved C text let step 8 be skipped without PARTIAL; not built, step 8 skip still PARTIAL) explicit in the delivery receipt and unchanged.
+- **Title-skim batch form (from WQ-849 G, 12/21):** Will's choice: declare the titles not carded or folded as ONE aggregate NO-ACTION row, or one NO-ACTION row per title (WALTER's practice since 12/14, e.g. BM-20261221-01, 145 rows). WQ-684 A says only 'in aggregate'; the charter now repeats that and fixes no form; per-title continues until he chooses (research/2026-12-21_charter-rewrite/RECEIPT.md, change 4).
 
 ## FOLLOW-UP
 
@@ -70,7 +70,7 @@ Run `hostname` at boot. Read new UKMTO email before external Gulf news. Before a
 
 ## OPEN DESIGN DECISIONS
 
-WQ-849 G approved as amended 12/05; IN PROGRESS 12/21 on Will's word (WILL_NEEDS): draft v4 at research/2026-12-21_charter-rewrite/CHARTER-v4.md, built from the charter at 332ab15cc7, under an independent conservation read; authorized work awaiting completion, not Will's review (DOCKET 1467). H overtaken by WQ-905/907 (PROME dropped part 3 on 12/13). WQ-907 (Gmail step 7k) live to 1/03. DOCKET 388: WALTER's part done (its two charter lines verified); RED's one remaining line is open, a question for RED (PROME 624411ffa5). DOCKET 208 stays deferred until an invocation site exists. Whether UKMTO email becomes a standing source for FALCON's census: Will's call at 1/03. Lesson 74 is memory-only (Will 2(b)); reconsider only if the mistake recurs.
+WQ-849 G LANDED 12/21 on Will's go (13:36 ET, research/2026-12-21_charter-rewrite/RULING.md): charter rewritten from 332ab15cc7, independent read 13 defects fixed plus 1 leftover, receipt research/2026-12-21_charter-rewrite/RECEIPT.md (startup-exception deviation kept: step 8 skip is PARTIAL); DOCKET 1467 for PROME to close. Open from it: PROME's reads_check grades the charter against 32,550 B, not the root's 50,000 B charter ceiling (rc 1 at boot until aligned; asked of PROME); the batch-form choice is Will's (WILL_NEEDS). H overtaken by WQ-905/907 (PROME dropped part 3 on 12/13). WQ-907 (Gmail step 7k) live to 1/03. DOCKET 388: WALTER's part done (its two charter lines verified); RED's one remaining line is open, a question for RED (PROME 624411ffa5). DOCKET 208 stays deferred until an invocation site exists. Whether UKMTO email becomes a standing source for FALCON's census: Will's call at 1/03. Lesson 74 is memory-only (Will 2(b)); reconsider only if the mistake recurs.
 
 ## CLOSEOUT RECEIPT
 
