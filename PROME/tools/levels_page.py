@@ -11,16 +11,27 @@ The page is a DRAWING of records the desks already keep; this script adds no lev
               PROME/DOCKET.tsv (PENDING rows dated today or later whose first owner is KREW or QUBE alone)
   view     <- the line beginning "**Page line (UNSCORED, dated YYYY-MM-DD):**" in each desk's INSTRUMENT_VIEW.md
               (a note may follow the date inside the parentheses, such as a time; the page prints the date only)
+  odds     <- the line beginning "**Odds state (dated YYYY-MM-DD):**" in the same file, whose first word is ON or OFF
+              (the desk's own state for its scored calls; no line, or one that cannot be read, is UNAVAILABLE: the
+              page never assumes ON, infers nothing from other prose, and never restarts or recomputes odds)
+  note     <- the line beginning "**Ex-dividend" in the same file, copied whole and shown beside each level and call
+              whose price is a dollar amount the note itself names
   prices   <- Yahoo daily bars, unadjusted closes (the basis the ledgers name), settled sessions only
   relative <- KRE against KBWB and SMH against QQQ, on dividend-adjusted closes (a ratio of unadjusted closes
               jumps on ex-dividend dates); context only, no desk level depends on it
 What the script computes itself, each from a desk's own written rule and labelled on the page: a level's distance
 from the last close; which markings sit within 0.5% of each other (one area); how many dated turns a marking rests
 on and which are provisional (fewer than 10 sessions since the turn: the ledgers' selection rule).
+The nearest level above and below is picked by position alone, from every recorded level, whatever its state: no
+desk defines an "active" subset, so the script does not invent one. Each pick carries the owner's latest state.
+Dates: the files hold market dates from 14 days back and PENDING desk grades from 60 days back, so the page (which
+knows today's New York date) can show a passed market date as recent history and a passed grade as overdue.
 
-Run from the repository root:  .venv/bin/python -I PROME/tools/levels_page.py [--offline] [--allow-evening] [--selftest]
+Run from the repository root:  .venv/bin/python -I PROME/tools/levels_page.py [--offline] [--allow-evening] [--out DIR] [--selftest]
   --offline  use the desks' saved price files instead of a fresh pull (they may end a session or two earlier;
              the relative line is then left out)
+  --out DIR  write the files to DIR instead of PROME/state/levels_page/ (for checking a build without touching the
+             files that mirror what is published)
 Writes CSV files to PROME/state/levels_page/ and prints one line per file. It publishes nothing. To republish,
 PROME uploads the seven CSV files to the artifact as assets and points each dataset at its new file address
 (the page itself, PROME/state/levels_page/index.html, changes only when the drawing changes). Prices are as of the last settled close in the file, never live
@@ -178,6 +189,30 @@ def position(lo, hi, last_close):
     return "below price", (hi / last_close - 1) * 100
 
 
+def pct_text(p):
+    """A signed percentage to one decimal; a second decimal when one decimal would print zero for a distance that is not zero."""
+    s = f"{p:+.1f}"
+    if p != 0 and float(s) == 0:
+        s = f"{p:+.2f}"
+        if float(s) == 0:
+            s = "+<0.01" if p > 0 else "-<0.01"
+    return s
+
+
+def dist_abs(lo, hi, last_close):
+    """The distance in dollars and cents from the last close to the nearer edge of the level; empty when the close is inside."""
+    if lo <= last_close <= hi:
+        return ""
+    return f"{(lo if last_close < lo else hi) - last_close:+.2f}"
+
+
+def state_note(l):
+    """The owner's latest state as the tiles and the summary print it. Another desk's line is graded only by its owner."""
+    if l["owner_kind"] == "other":
+        return f"graded only by {l['owner']}"
+    return l["status"] or "no state written"
+
+
 def other_lines(ticker, last_close):
     """Other desks' lines on this fund, read from a table the owner keeps. Returns (rows, sentence)."""
     if ticker != "KRE":
@@ -187,7 +222,7 @@ def other_lines(ticker, last_close):
         v = float(val); pos, dist = position(v, v, last_close)
         rows.append({"id": rid, "ticker": ticker, "owner": owner, "owner_kind": "other", "kind": f"{owner}'s line",
                      "lo": f"{v:.2f}", "hi": f"{v:.2f}", "level": f"{v:.2f}", "position": pos,
-                     "dist_pct": f"{dist:+.1f}" if pos != "inside" else "0.0",
+                     "dist_pct": pct_text(dist) if pos != "inside" else "0.0", "dist_abs": dist_abs(v, v, last_close),
                      "why": f"{owner} watches for a close {OPS.get(op, op)} {v:g} ({basis}){tail}",
                      "status": f"{owner}'s line: whether it has fired is graded only in {owner}'s own records",
                      "touches": "—", "drawn": as_of, "anchors": "", "desk_note": f"{date_label} {as_of}", "updates": "",
@@ -263,7 +298,7 @@ def build_levels(ticker, px):
         out[r["ID"]] = {
             "id": r["ID"], "ticker": ticker, "owner": desk, "owner_kind": "own", "kind": label, "lo": f"{lo:.2f}", "hi": f"{hi:.2f}",
             "level": f"{lo:.2f}" if lo == hi else f"{lo:.2f} to {hi:.2f}",
-            "position": pos, "dist_pct": f"{dist:+.1f}" if pos != "inside" else "0.0",
+            "position": pos, "dist_pct": pct_text(dist) if pos != "inside" else "0.0", "dist_abs": dist_abs(lo, hi, last_close),
             "why": (r.get("Why_It_Matters") or "").strip(), "status": base_state(r.get("Status"), drawn),
             "touches": rests_on(kind, pts, px.index), "drawn": drawn, "anchors": anchors.strip(), "desk_note": note.strip(),
             "updates": "", "area": "", "area_n": "", "fold": "far" if note.strip().lower() == "weekly chart" else "",
@@ -322,29 +357,133 @@ def page_line(desk, text=None):
     return f"{desk} has not written a one-line view for this page yet; its view is in its own file."
 
 
-def build_calls(today):
+def view_text(desk, text=None):
+    if text is not None:
+        return text
+    p = ROOT / f"AGENTS/{desk}/INSTRUMENT_VIEW.md"
+    return p.read_text(encoding="utf-8") if p.exists() else ""
+
+
+def page_line_date(desk, text=None):
+    """The date in the desk's page-line label, or '' when the line is absent or its label cannot be read."""
+    m = re.search(r"^\*\*Page line \(UNSCORED, dated (\d{4}-\d{2}-\d{2})(?: [^)\n]*)?\):\*\*", view_text(desk, text), re.M)
+    return m[1] if m else ""
+
+
+ODDS_LABEL = "Odds state (dated YYYY-MM-DD): ON or OFF"
+
+
+def odds_state(desk, text=None, today=None):
+    """(state, dated, note) from the desk's own odds-state line in its INSTRUMENT_VIEW.md.
+
+    state is ON, OFF or UNAVAILABLE. ON or OFF is returned only for ONE line of exactly the written form; anything
+    else is UNAVAILABLE, and the note says why. ON is never a default and nothing is inferred from other prose
+    (Will, 2026-12-20: "Missing or unreadable status means status unavailable, never an assumed ACTIVE state").
+    The script copies the desk's state; it restarts and recomputes nothing.
+
+    The form: the line starts `**Odds state (dated YYYY-MM-DD):**` (a clock time, and nothing else, may follow the
+    date inside the parentheses), then the one word ON or OFF in capitals, then either the end of the line or a full
+    stop, colon, semicolon or spaced dash and the desk's reason. Refused as unreadable: a second odds-state line
+    anywhere in the file, in ANY form (quoted, in a list, a table, a heading or a comment, in other capitals or
+    spacing: the script cannot tell which one is current, so it counts loosely and reads strictly); a line inside a
+    code fence or an HTML comment; a date that is not a real date or is after today; a word joined to anything else
+    ("ON hold", "ON/OFF", "ON-hold", "ON, suspended"); and a reason that itself holds the bare word ON or OFF
+    ("ON. But OFF since the 19th").
+    Not caught, and not catchable here: a reason that takes the word back in other words ("ON. Suspended."). Those are
+    the desk's own words; the page prints the reason beside the state. An old date is not refused either: the page
+    prints "Status updated <date>" beside "Prices through <date>" so the age is in view.
+    """
+    text = view_text(desk, text)
+    today = today or dt.datetime.now(ET).date()
+    # Counted loosely: any line that starts an odds-state label, or holds "odds state (dated" in any capitals, spacing or markup.
+    # (zero-width characters are dropped first; \W spans spaces of every kind, hyphens, brackets and markup)
+    loose = re.compile(r"^[ \t>]*\*\*odds state|odds\W*state\W*dated", re.I)
+    lines = [ln for ln in re.split(r"\r\n|\r|\n", text) if loose.search(re.sub(r"[\u200b-\u200f\u2060\ufeff]", "", ln))]
+    unread = lambda why: ("UNAVAILABLE", "", f"{desk} has an odds-state line in its own file, but it could not be read here: {why} "
+                                              f"(expected \"{ODDS_LABEL}\", then a full stop and the reason). The state is not assumed.")
+    if not lines:
+        return "UNAVAILABLE", "", f"{desk} has not written an odds-state line for this page. The state is not assumed; its view is in its own file."
+    if len(lines) > 1:
+        return unread(f"the file holds {len(lines)} such lines and the script does not choose between them")
+    m = re.fullmatch(r"\*\*Odds state \(dated ([0-9]{4}-[0-9]{2}-[0-9]{2})(?: [0-9]{1,2}:[0-9]{2}(?: ET)?)?\):\*\*[ \t]*(\*\*)?(ON|OFF)(?(2)\*\*)(?:[ \t]*|[.:;][ \t]*(\S.*)?|[ \t]+[—–][ \t]+(\S.*))", lines[0].rstrip(" \t"))
+    if not m:
+        return unread("its label, date or word is not in the written form")
+    at = text.index(lines[0])
+    if any(s.start() < at < s.end() for s in re.finditer(r"<!--.*?(?:-->|\Z)|^[ \t]*(```|~~~).*?(?:^[ \t]*\1|\Z)", text, re.S | re.M)):
+        return unread("it sits inside a code block or a comment")
+    try:
+        dated = dt.date.fromisoformat(m[1])
+    except ValueError:
+        return unread(f"{m[1]} is not a date")
+    if dated > today:
+        return unread(f"its date, {m[1]}, is after the day these files were built")
+    rest = re.sub(r"[*`]", "", m[4] or m[5] or "").strip()
+    if re.search(r"(?<![A-Za-z])(ON|OFF)(?![A-Za-z])", rest):
+        return unread("the reason after the word holds ON or OFF again, so the line says two things")
+    return m[3], m[1], f"{desk}'s own line, dated {m[1]}" + (f": {rest}" if rest else ".")
+
+
+def exdiv_note(desk, text=None):
+    """(note, amounts): the desk's own ex-dividend line, whole, and the dollar amounts it names. ('', set()) when there is none."""
+    text = view_text(desk, text)
+    m = re.search(r"^\*\*Ex-dividend[^\n]*$", text, re.M)
+    if not m:
+        return "", set()
+    line = re.sub(r"[*`]", "", m[0]).strip()
+    dated = page_line_date(desk, text)
+    amounts = {round(float(a), 2) for a in re.findall(rf"\$({NUM})", line)}
+    return f"{desk}'s note, from its view dated {dated or 'date not read'}: {line}", amounts
+
+
+def call_mark(confidence):
+    """(mark, mark_date): the leading percentage of a Confidence cell and the first date written after it.
+
+    The cell's first figure is the desk's current mark; what follows in brackets is its history. A cell that does not
+    begin with a percentage gives no mark: the page then says so and takes nothing from the history."""
+    c = (confidence or "").strip()
+    m = re.match(r"(\d+(?:\.\d+)?%)", c)
+    if not m:
+        return "", ""
+    d = re.search(r"\[(\d{4}-\d{2}-\d{2})", c)
+    return m[1], d[1] if d else ""
+
+
+def build_calls(today, notes=None):
     rows = []
     for t, c in DESKS.items():
+        note, amounts = (notes or {}).get(t, ("", set()))
         for r in read_tsv(ROOT / f"AGENTS/{c['desk']}/workbook/PREDICTIONS.tsv"):
             if not (r.get("ID") or "").strip():
                 continue
             text = (r.get("Prediction") or "").strip()
             m = re.search(r"(AT OR ABOVE|AT OR BELOW|ABOVE|BELOW)\s+\$?(\d+(?:\.\d+)?)", text)
+            mark, mark_date = call_mark(r.get("Confidence", ""))
             rows.append({"id": r["ID"], "ticker": t, "desk": c["desk"], "registered": r.get("Date", ""),
                          "resolve_by": iso_head(r.get("Resolve_By", "")), "confidence": r.get("Confidence", ""),
                          "level": m[2] if m else "", "side": m[1].lower() if m else "",
-                         "status": (r.get("Status") or "").strip(), "call": text.split(". Series:")[0][:240]})
+                         "status": (r.get("Status") or "").strip(), "call": text.split(". Series:")[0][:240],
+                         "mark": mark, "mark_date": mark_date,
+                         "caveat": note if m and round(float(m[2]), 2) in amounts else ""})
     return rows
 
 
+MARKET_BACK = 14  # days of passed market dates kept in the file: the page lists them as recent history
+GRADE_BACK = 60   # days back a PENDING desk grade is kept: the page shows it as overdue until its owner closes the row
+
+
+def file_date(path):
+    """The date of the last commit that changed a file, or 'date unknown'."""
+    return subprocess.run(["git", "-C", str(ROOT), "log", "-1", "--format=%cs", "--", str(path)], capture_output=True, text=True).stdout.strip() or "date unknown"
+
+
 def build_events(today):
-    rows, horizon, left_off, said = [], today + dt.timedelta(days=75), [], {}
+    rows, horizon, left_off, said, cal_dates = [], today + dt.timedelta(days=75), [], {}, {}
     for n, line in enumerate(open(ROOT / "PROME/DOCKET.tsv", encoding="utf-8").read().split("\n"), start=1):
         c = line.split("\t")
         if len(c) < 4 or not re.fullmatch(r"\d{4}-\d{2}-\d{2}", c[0]) or not c[3].lstrip().startswith("PENDING"):
             continue
         d = dt.date.fromisoformat(c[0])
-        if not (today <= d <= horizon):
+        if not (today - dt.timedelta(days=GRADE_BACK) <= d <= horizon):  # a PENDING row dated before today is still owed
             continue
         desk_first = any(c[2].strip().startswith(k["desk"]) for k in DESKS.values())
         if desk_first and re.search(r"/\s*PROME\b", c[2]):  # a desk row PROME co-owns ("QUBE/PROME", "KREW and QUBE (owners) / PROME (...)")
@@ -364,18 +503,21 @@ def build_events(today):
         p = ROOT / f"AGENTS/{k['desk']}/workbook/CALENDAR.tsv"
         if not p.exists():
             said[t] = f"{k['desk']} keeps no calendar file yet, so no market dates are shown for {t}."
+            cal_dates[t] = ""
             continue
+        cal_dates[t] = file_date(p)
         n = 0
         for i, r in enumerate(read_tsv(p), start=1):
             ds = (r.get("Date") or "").strip()
-            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", ds) or not (today <= dt.date.fromisoformat(ds) <= horizon):
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", ds) or not (today - dt.timedelta(days=MARKET_BACK) <= dt.date.fromisoformat(ds) <= horizon):
                 continue
+            n += dt.date.fromisoformat(ds) >= today
             rows.append({"key": f"CAL-{t}-{i}", "date": ds, "ticker": t, "desk": k["desk"], "what": (r.get("Event") or "").strip(), "docket_line": "",
                          "kind": "market date", "effect": (r.get("Measured_Effect") or "").strip() or "not tested",
-                         "source": f"{k['desk']}: {(r.get('Source') or '').strip()}"}); n += 1
+                         "source": f"{k['desk']}: {(r.get('Source') or '').strip()}"})
         said[t] = "" if n else f"{k['desk']}'s calendar file has no date in the next 75 days."
     print(f"  events: {len(rows)} shown; left off as PROME co-owned (process work or a scored call's own date): {', '.join(left_off) or 'none'}")
-    return sorted(rows, key=lambda r: (r["date"], r["ticker"], r["kind"] != "market date")), said
+    return sorted(rows, key=lambda r: (r["date"], r["ticker"], r["kind"] != "market date")), said, cal_dates
 
 
 def selftest():
@@ -429,10 +571,71 @@ def selftest():
              and base_state("", "2026-12-07") == "" and base_state(None, "") == ""
              and track_line([lv(fwd), lv(base_state("OPEN (hindsight: drawn 2026-12-02)", "2026-12-02"))])
              == "Track record: 0 of 2 markings graded by the desk; 1 drawn on past prices and not yet tested; 1 open.")
+    # 2026-12-20 repair (ACCEPTANCE_levels_page_render_repair_2026-12-20.md): odds state, short mark, distance, ex-dividend note
+    day = dt.date(2026, 12, 21)
+    od = lambda line: odds_state("DESK", f"# title\n\n**Page line (UNSCORED, dated 2026-12-18):** a view.\n\n{line}\n", day)
+    na = lambda line: od(line)[0] == "UNAVAILABLE" and od(line)[1] == "" and "could not be read" in od(line)[2]
+    L = "**Odds state (dated 2026-12-20):** "
+    ok_od = (od(L + "OFF. One serious event is open; rule in `THESIS.md` § 3a.")
+             == ("OFF", "2026-12-20", "DESK's own line, dated 2026-12-20: One serious event is open; rule in THESIS.md § 3a.")
+             and od("**Odds state (dated 2026-12-21 16:40 ET):** ON") == ("ON", "2026-12-21", "DESK's own line, dated 2026-12-21.")
+             and od("**Odds state (dated 2026-12-21):** **OFF** — waiting on a funding line")[:2] == ("OFF", "2026-12-21")
+             and od(L + "ON.")[:2] == ("ON", "2026-12-20") and od(L + "ON: rule v1, nothing suspends it")[0] == "ON" and od(L + "OFF; see THESIS § 3a")[0] == "OFF"
+             and od("")[0] == "UNAVAILABLE" and "has not written" in od("")[2] and "could not be read" not in od("")[2]
+             and odds_state("DESK", "", day)[0] == "UNAVAILABLE"
+             and all(na(bad_line) for bad_line in (
+                 "**Odds state:** OFF", "**Odds state (dated 12/20/2026):** OFF", L + "ACTIVE", L + "OFFLINE", L.rstrip(), L + "maybe ON", L + "on",
+                 "**Odds state (dated 2026-12-20)** OFF",
+                 # the independent reader's counterexamples, 2026-12-20: a word joined to something else, or said twice, is not a state
+                 L + "ON hold", L + "ON/OFF", L + "ON, suspended pending review", L + "ON not", L + "ON-hold", L + "ON — but OFF since the 19th",
+                 L + "ON. But OFF since the 19th", L + "OFF. Back ON at Monday's close", L + "**ON hold**", L + "**ON", L + "ON OFF",
+                 # a date that is not a date, or is after the build day
+                 "**Odds state (dated 2026-99-99):** ON", "**Odds state (dated 2031-12-20):** ON", "**Odds state (dated 2026-12-22):** OFF",
+                 # two lines: the script does not choose, whichever comes first, quoted, indented or fenced
+                 "**Odds state (dated 2026-12-01):** ON\n\n" + L + "OFF", L + "OFF\n\n**Odds state (dated 2026-12-01):** ON",
+                 "```\n**Odds state (dated 2026-12-01):** ON\n```\n\n" + L + "OFF", "> **Odds state (dated 2026-12-01):** ON\n\n" + L + "OFF",
+                 "  " + L + "ON",
+                 # the second reader's counterexamples, 2026-12-20: a second line in a form the first count did not see, either order
+                 "**Odds state (dated 2026-12-01):** ON\n\n- " + L + "OFF", L + "ON\n\n- **Odds state (dated 2026-12-21):** OFF",
+                 L + "ON\n\n| **Odds state (dated 2026-12-21):** OFF |", L + "ON\n\n## **Odds state (dated 2026-12-21):** OFF",
+                 L + "ON\n\n**Odds State (dated 2026-12-21):** OFF", L + "ON\n\n**ODDS STATE (dated 2026-12-21):** OFF",
+                 L + "ON\n\n**Odds  state (dated 2026-12-21):** OFF", L + "ON\n\n**Odds\u00a0state (dated 2026-12-21):** OFF",
+                 L + "ON\n\n*Odds state (dated 2026-12-21):* OFF", L + "ON\n\n<!-- **Odds state (dated 2026-12-21):** OFF -->",
+                 L + "ON\n\nWas: Odds state (dated 2026-12-19): OFF", L + "ON\n\nOdds-state, dated 2026-12-21: OFF",
+                 L + "ON\n\n**O\u200bdds state (dated 2026-12-21):** OFF", L + "ON\n\n**odds state:** OFF", L + "ON\n\n**Odds state history:** see archive",
+                 L + "ON\r\n\r\n- **Odds state (dated 2026-12-21):** OFF\r", L + "ON\rOdds state (dated 2026-12-21): OFF",
+                 # a lone line that is an example or commented out, and a note in the date that takes the state back
+                 "<!--\n" + L + "ON\n-->", "```\n" + L + "ON\n```", "~~~\n" + L + "ON\n~~~", "```\n" + L + "ON",
+                 "**Odds state (dated 2026-12-20 superseded):** ON", "**Odds state (dated 2026-12-20 NOT IN FORCE; ignore):** ON",
+                 "**Odds state (dated 2026-12-20 was OFF):** ON", "**Odds state (dated 2026-12-2٠):** ON"))
+             and od(L + "ON\r\n")[0] == "ON" and od("**Odds state (dated 2026-12-21 9:05):** OFF")[0] == "OFF"
+             # prose that names the odds state without the dated label is not a second line and not a state
+             and od("**View dated 2026-12-18. Odds state rewritten 2026-12-20: OFF today.**\n\n" + L + "ON. Fixture.")[0] == "ON"
+             # prose that says OFF elsewhere is not a state line: nothing is inferred from it
+             and od("**View dated 2026-12-18. Odds state rewritten 2026-12-20: OFF today.**")[0] == "UNAVAILABLE"
+             and "has not written" in od("The odds are OFF today.")[2])
+    ok_cm = (call_mark("80% [2026-12-18 16:31 ET re-mark, THESIS v10] (was 70% [2026-12-17 16:33 ET re-mark])") == ("80%", "2026-12-18")
+             and call_mark("2% [2026-12-18 16:32 ET re-mark, THESIS v17]") == ("2%", "2026-12-18") and call_mark("12.5%") == ("12.5%", "")
+             and call_mark("about half (was 45% [2026-12-10])") == ("", "") and call_mark("") == ("", "") and call_mark(None) == ("", "")
+             and call_mark("x" * 5000) == ("", ""))
+    ok_di = (pct_text(0.0339) == "+0.03" and pct_text(-0.0339) == "-0.03" and pct_text(1.26) == "+1.3" and pct_text(-1.9) == "-1.9"
+             and pct_text(0.049) == "+0.05" and pct_text(0.05) == "+0.1" and pct_text(0.0) == "+0.0" and pct_text(0.0001) == "+<0.01" and pct_text(-0.0001) == "-<0.01"
+             and dist_abs(678.13, 678.13, 677.90) == "+0.23" and dist_abs(661.73, 670.01, 677.90) == "-7.89" and dist_abs(600.0, 700.0, 677.90) == ""
+             and state_note({"owner_kind": "other", "owner": "REGINALD", "status": "x"}) == "graded only by REGINALD"
+             and state_note({"owner_kind": "own", "owner": "QUBE", "status": "Filled (2026-12-09)"}) == "Filled (2026-12-09)"
+             and state_note({"owner_kind": "own", "owner": "QUBE", "status": ""}) == "no state written")
+    view = ("**Page line (UNSCORED, dated 2026-12-18):** a view.\n\n**Ex-dividend Mon 12/21** (about $0.41, not declared). Closes are unadjusted. "
+            "If the close plus the dividend is above $60.00, a close at or under $60 is the dividend alone and changes nothing here.\n")
+    xn, xa = exdiv_note("DESK", view)
+    ok_xd = (xa == {0.41, 60.0} and xn.startswith("DESK's note, from its view dated 2026-12-18: Ex-dividend Mon 12/21 (about $0.41, not declared). Closes are unadjusted.")
+             and xn.endswith("a close at or under $60 is the dividend alone and changes nothing here.")
+             and exdiv_note("DESK", "**Page line (UNSCORED, dated 2026-12-18):** a view.\n") == ("", set())
+             and exdiv_note("DESK", "The fund goes ex-dividend at $60 soon.\n") == ("", set()) and page_line_date("DESK", view) == "2026-12-18" and page_line_date("DESK", "") == "")
     print(f"selftest: evening guard {len(cases) - len(bad)}/{len(cases)}; track line {'ok' if ok_tl else 'FAIL: ' + tl}; owner rule {'ok' if ok_own else 'FAIL'}; "
           f"states {'ok' if ok_st else 'FAIL'}; areas {'ok' if ok_ar else 'FAIL'}; rests-on {'ok' if ok_ro else 'FAIL'}; page line {'ok' if ok_pl else 'FAIL'}; "
-          f"number parse {'ok' if ok_np else 'FAIL'}; open state {'ok' if ok_bs else 'FAIL'}")
-    sys.exit(0 if not bad and ok_tl and ok_own and ok_st and ok_ar and ok_ro and ok_pl and ok_np and ok_bs else 1)
+          f"number parse {'ok' if ok_np else 'FAIL'}; open state {'ok' if ok_bs else 'FAIL'}; odds state {'ok' if ok_od else 'FAIL'}; call mark {'ok' if ok_cm else 'FAIL'}; "
+          f"distance {'ok' if ok_di else 'FAIL'}; ex-dividend note {'ok' if ok_xd else 'FAIL'}")
+    sys.exit(0 if not bad and ok_tl and ok_own and ok_st and ok_ar and ok_ro and ok_pl and ok_np and ok_bs and ok_od and ok_cm and ok_di and ok_xd else 1)
 
 
 def write(name, rows, cols):
@@ -444,42 +647,56 @@ def write(name, rows, cols):
 
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument("--offline", action="store_true"); ap.add_argument("--allow-evening", action="store_true")
-    ap.add_argument("--selftest", action="store_true"); a = ap.parse_args()
+    ap.add_argument("--selftest", action="store_true"); ap.add_argument("--out"); a = ap.parse_args()
     if a.selftest:
         return selftest()
+    if a.out:
+        global OUT
+        OUT = pathlib.Path(a.out).resolve()
     now = dt.datetime.now(ET); cut = settled_cut(now); today = now.date()
     msg = evening_refusal(now, a.offline, a.allow_evening)
     if msg:
         print(msg); sys.exit(2)
-    events, cal_said = build_events(today)
-    summary = []
+    events, cal_said, cal_dates = build_events(today)
+    summary, notes = [], {}
     LCOLS = ["id", "ticker", "owner", "owner_kind", "kind", "level", "lo", "hi", "position", "dist_pct", "why", "updates", "status", "touches",
-             "area", "area_n", "fold", "drawn", "anchors", "desk_note", "line_x1", "line_y1"]
+             "area", "area_n", "fold", "drawn", "anchors", "desk_note", "line_x1", "line_y1", "dist_abs", "state_note", "caveat"]
     for t in DESKS:
         px, src = load_prices(t, a.offline, cut)
         rel_note = add_relative(t, px, a.offline)
         levels, last_close, last_date, others_note, areas = build_levels(t, px)
+        desk = DESKS[t]["desk"]
+        notes[t] = exdiv_note(desk)
+        for l in levels:  # the desk's ex-dividend note stands beside each single-price level the note itself names
+            l["state_note"] = state_note(l)
+            l["caveat"] = notes[t][0] if l["lo"] == l["hi"] and round(float(l["lo"]), 2) in notes[t][1] else ""
+        o_state, o_dated, o_note = odds_state(desk)
         prev = float(px["Close"].iloc[-2])
         above = [l for l in levels if l["position"] == "above price"]; below = [l for l in levels if l["position"] == "below price"]
         inside = [l for l in levels if l["position"] == "inside"]
         na, nb = (above[-1] if above else None), (below[0] if below else None)
         name = lambda l: l["id"] if l["owner_kind"] == "own" else f"{l['kind']}, {l['id']}"
+        far = lambda l: f"{l['level']} ({name(l)}, {l['dist_abs']}, {l['dist_pct']}%; {l['state_note']})"
         summary.append({"ticker": t, "desk": DESKS[t]["desk"], "last_date": last_date.date().isoformat(), "last_close": f"{last_close:.2f}",
                         "chg_pct": f"{(last_close / prev - 1) * 100:+.2f}", "levels": str(len(levels)),
-                        "inside": "; ".join(f"{l['level']} ({name(l)})" for l in inside) or "none",
-                        "next_above": f"{na['level']} ({name(na)}, {na['dist_pct']}%)" if na else "none",
-                        "next_below": f"{nb['level']} ({name(nb)}, {nb['dist_pct']}%)" if nb else "none",
+                        "inside": "; ".join(f"{l['level']} ({name(l)}; {l['state_note']})" for l in inside) or "none",
+                        "next_above": far(na) if na else "none",
+                        "next_below": far(nb) if nb else "none",
                         "track": track_line(levels), "areas": areas, "view": page_line(DESKS[t]["desk"]), "others": others_note,
                         "cal": cal_said.get(t, ""), "rel_name": DESKS[t]["rel_name"], "rel_note": rel_note,
-                        "price_source": src, "built": now.strftime("%Y-%m-%d %H:%M ET")})
+                        "price_source": src, "built": now.strftime("%Y-%m-%d %H:%M ET"),
+                        "view_dated": page_line_date(desk), "odds_state": o_state, "odds_dated": o_dated, "odds_note": o_note,
+                        "exdiv_note": notes[t][0], "cal_updated": cal_dates.get(t, "")})
         prows = [{"date": d.date().isoformat(), "close": f"{r.Close:.2f}",
                   "sma20": "" if pd.isna(r.sma20) else f"{r.sma20:.2f}", "sma50": "" if pd.isna(r.sma50) else f"{r.sma50:.2f}",
                   "sma200": "" if pd.isna(r.sma200) else f"{r.sma200:.2f}", "rel": "" if pd.isna(r.rel) else f"{r.rel:.5f}"} for d, r in px.iterrows()]
         write(f"prices_{t.lower()}.csv", prows, ["date", "close", "sma20", "sma50", "sma200", "rel"])
         write(f"levels_{t.lower()}.csv", levels, LCOLS)
-        print(f"  {t}: closes through {last_date.date()} ({src}); last close {last_close:.2f}; {areas}; {sum(1 for l in levels if l['owner_kind'] == 'other')} other-desk lines")
+        print(f"  {t}: closes through {last_date.date()} ({src}); last close {last_close:.2f}; {areas}; {sum(1 for l in levels if l['owner_kind'] == 'other')} other-desk lines; "
+              f"odds state {o_state}{' dated ' + o_dated if o_dated else ''}; ex-dividend note on {sum(1 for l in levels if l['caveat'])} level(s)")
     write("summary.csv", summary, list(summary[0].keys()))
-    write("calls.csv", build_calls(today), ["id", "ticker", "desk", "registered", "resolve_by", "confidence", "level", "side", "status", "call"])
+    write("calls.csv", build_calls(today, notes), ["id", "ticker", "desk", "registered", "resolve_by", "confidence", "level", "side", "status", "call",
+                                                   "mark", "mark_date", "caveat"])
     write("events.csv", events, ["key", "date", "ticker", "desk", "what", "docket_line", "kind", "effect", "source"])
 
 if __name__ == "__main__":

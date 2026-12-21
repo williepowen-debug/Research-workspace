@@ -1,7 +1,7 @@
 # ACCEPTANCE — levels page: chart collapse, status vintage, tiles, dates, precision, lighter default view
 
 **Written 2026-12-20 23:09 ET (`date`), BEFORE any edit, by PROME session prome-6ab (context 6ab332a3, laptop).** Will's instruction, PROME's chat, prompt clock 23:05 ET Sun 2026-12-20, pasted text, whole and unedited below. Findings: `AGENTS/CATO/runs/2026-12-20_2256_levels-page-review.md` (CATO 4faaf51f86, e0bb188ef0; LP-1 to LP-6), read whole. Base: `PROME/state/levels_page/index.html` equals the published page document byte for byte (store document `files/index.html`, version 5; sha256 of both begins 52800c5aedd1; compared 12/20).
-**reads: 0**
+**reads: 3** (the ceiling; all three on the result: one on the whole repair, two bounded to `odds_state` after its fixes. No further read without Will's named word.)
 
 ## Will's words, whole
 
@@ -94,3 +94,42 @@
 - Actual browser font metrics on Will's devices. The local check uses headless Chrome on this laptop with stand-in style tokens; the hosted page is inspected separately after publication, and reported UNVERIFIED if it cannot be.
 - The tooltip and the window buttons are exercised by script in the local check, not by a hand on a touch screen.
 - No level, threshold, odds figure or restart condition is changed, added or computed by this repair.
+
+## Status, 2026-12-20 23:39 ET (`date`), PROME prome-6ab
+
+**Nothing is published.** The hosted page is still the 12/18 document (store document `files/index.html`, version 5), whose QQQ chart is collapsed. `PROME/state/levels_page/index.html` in the repository is now the REPAIRED page and so no longer mirrors the hosted one; the base to compare the hosted document against at publication is `git show cde6eaeae6:PROME/state/levels_page/index.html`. The CSV files in `PROME/state/levels_page/` are still the 12/18 build as published. Publication is DOCKET line 1757 (Mon 12/21 rebuild).
+
+| State | What |
+|---|---|
+| **IMPLEMENTED** | All six points, in `PROME/tools/levels_page.py` and `PROME/state/levels_page/index.html`. One wording difference from condition 4: the disclosure on a call's odds is labelled "history", not "more" (same component, `details.lv-more`). Two desk packets ask KREW and QUBE for the one line the page reads (`AGENTS/KREW/inbox/2026-12-20_from-PROME_levels-page-odds-state-line-and-concise-page-line.md`, `AGENTS/QUBE/inbox/2026-12-20_from-PROME_levels-page-odds-state-line.md`). |
+| **TESTED** (author's own) | `--selftest` rc 0. `PROME/tools/tests/levels_page_rig.py` (headless Chrome, the page drawn from a scratch build of the 12/18 closes): 912 of 912, at widths 1163, 640, 360 and 320 and windows 126, 252 and 505, both funds, both panels, with ON, OFF and UNAVAILABLE states, the 5,000-character fixture, the filled-gap and overdue-grade fixtures and the New York date boundary. The same rig run on the page as it stood at cde6eaeae6 fails 531 of 912, with the QQQ price path drawn at x = -4661 on a 574 px chart: the rig reproduces the defect it guards. PROME looked at four screenshots (desktop and 360 px, QQQ ON with KRE OFF; as built; the long fixture): both charts and both lower panels draw, labels are short, "ODDS OFF" stands in a red box, tiles carry the state line, the ex-dividend note stands in the KRE below-tile and on both $60 rows and KRW-02. |
+| **INDEPENDENTLY VERIFIED** (reader 1, Sonnet, own counterexamples and nine page mutations) | Conditions 1 to 3 at widths 320 and up; 4, 5, 7 to 14, 16, 17, 19, 21 to 23; no HTML injection path (hostile `mark`, `call`, `caveat`, notes: nothing inserted as HTML); the one-writer rule by reading every write and by a mutation the watcher caught; New York date across both daylight-saving changes and the year end; old CSV columns unchanged in name, order and value, new ones appended. |
+| **STILL UNRESOLVED** | See the next two blocks. |
+
+### STILL UNRESOLVED: `odds_state` can read ON from a file that states its odds state twice
+
+Condition 6 is met for a file with ONE odds-state line (missing, mislabelled, undated, mis-dated, joined or doubled words all give UNAVAILABLE). It is NOT closed for a file that holds the strict line AND a second, contradicting statement in a form the loose count does not see. Three reads each found forms; the first two sets were fixed (first-match-wins, joined words; then list items, tables, headings, capitals, spacing, comments, fences, a free-text date note). **The third read's findings are NOT fixed**, because the review budget is spent and the two-correction stop bars a further edit of `levels_page.py` without a read. Executed by reader 3, each returns ON when the strict ON line is followed by:
+
+- `Odds state as of 2026-12-21: OFF`, `Current odds state: OFF`, or a table row `| Odds state | OFF | 2026-12-21 |` (no word "dated");
+- `**Odds_state (dated 2026-12-21):** OFF` (underscore);
+- `**Odds&nbsp;state (dated …):** OFF` (HTML entity), `**Odds <b>state</b> (dated …):** OFF` (HTML tags);
+- a label with look-alike letters (Cyrillic О), or the label split across two lines;
+- also ⚠️: a lone strict line inside `<pre>` or `<details>`, or inside a three-backtick fence nested in a four-backtick fence; a clock of 99:99; a reason that takes the word back without the capital word ("ON. Suspended.", "ON. Off since the 19th"), which no reader of free text catches.
+
+Every one needs the desk to write, in its own file, a second statement of its odds state that contradicts its own strict line. The desks are told to keep one line and replace it each day.
+
+**Disposition (the function is not withdrawn; its ON result is not taken on its own word):** at each rebuild, before publishing, PROME reads every line of `AGENTS/KREW/INSTRUMENT_VIEW.md` and `AGENTS/QUBE/INSTRUMENT_VIEW.md` that mentions odds (`grep -n -i 'odds'`) and publishes a fund as "Odds on" only if no other line states or implies a different state. If one does, the page is not published for that rebuild and the desk is asked to correct its file. Recorded on DOCKET line 1757. The last version of `odds_state` that a reader saw is the committed one; no later fix exists.
+
+### Declared residue (⚠️ from the three reads, not fixed)
+
+1. **Old dates are accepted.** A line dated years ago reads as its state. The page prints "Status updated <date>" beside "Prices through <date>"; no age limit is applied (the age that matters is the desk's to set).
+2. **Narrower than 320 px.** Below a nominal width of about 300 px the plot is under the 160 px the contract names (135 px at 280; 60 px, under half the chart, at 200), and at 200 px the lower panel's name label passes the edge. Conditions 1 and 2 were written and tested at 320 px and up.
+3. **Two rig gaps.** The rig does not fail when the dollar distance is removed from a tile, or when a desk grade dated today is treated as overdue. The page is right on both (reader 1's probes: the tile prints "+0.23 · +0.03%"; a grade dated today prints "(today) … desk grade owed"); the rig would not notice a regression.
+4. **`dist_pct` can hold "+<0.01" or "-<0.01"**, which is not a number. Nothing reads the column as a number today.
+5. **Calls note wording.** "Otherwise it stays here, kept for grading, and is not a current forecast" claims slightly more than an UNAVAILABLE state supports; each row's own note ("Kept for grading; odds status unavailable") is exact.
+6. **"Next dates" shows the snapshot date only when nothing is ahead.** Otherwise the build date is in the dates block near the foot and in the footer.
+7. **The "not drawn" count under a chart** leaves out an OPEN call with no numeric level or no grading date; the table still marks it kept for grading.
+8. **The ex-dividend note** is attributed to the date in the desk's page-line label and has its `*` and backtick marks stripped; otherwise whole.
+9. **Not exercised anywhere:** the real host (its `check`, `runs` and `page` documents, empty-cell handling, its own one-writer check), loading and failed-load states, real fonts, touch. The stand-in host always answers "ok". These are checked at publication or stay UNVERIFIED.
+10. Conditions 15 (same-day half), 18 (page half) and 20 (owner and record id per row) are tested by no instrument; 15 and 18 were seen right by a reader's probe, 20 is read from the code and a row count.
+

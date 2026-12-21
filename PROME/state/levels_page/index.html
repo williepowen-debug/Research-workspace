@@ -101,6 +101,18 @@
 .lv-eff{color:var(--color-fg-muted);margin-top:2px}
 .lv-table .lv-td-cell{min-width:26ch}
 .lv-svg .lv-lab-near{fill:var(--color-fg);font-weight:var(--cds-font-weight-medium)}
+.lv-status{display:flex;flex-wrap:wrap;align-items:center;gap:6px 16px;font-size:var(--cds-font-size-caption);color:var(--color-fg-muted);margin:0}
+.lv-st-v{color:var(--color-fg);font-weight:var(--cds-font-weight-medium);font-variant-numeric:tabular-nums}
+.lv-odds{display:inline-block;border:1px solid var(--color-fg-muted);border-radius:var(--cds-radius);padding:2px 10px;font-weight:var(--cds-font-weight-medium);color:var(--color-fg)}
+.lv-odds-off{border:2px solid var(--color-bad);color:var(--color-bad);font-size:var(--cds-font-size-body);letter-spacing:.03em}
+.lv-odds-na{border:2px solid var(--color-warn);color:var(--color-warn)}
+.lv-tstate{font-size:var(--cds-font-size-caption);color:var(--color-fg)}
+.lv-cav{margin-top:6px;padding-left:8px;border-left:3px solid var(--color-warn);color:var(--color-fg-muted);font-size:var(--cds-font-size-caption)}
+.lv-table .lv-row-hist .lv-td{color:var(--color-fg-muted)}
+.lv-table .lv-row-hist .lv-td-level{font-weight:400}
+.lv-kept{margin-top:4px;color:var(--color-fg-muted)}
+.lv-over{color:var(--color-warn);font-weight:var(--cds-font-weight-medium)}
+.lv-table .lv-td-odds{min-width:18ch}
 </style>
 
 <div class="lv-wrap">
@@ -115,13 +127,14 @@
     <h2 class="lv-h2" id="h-qqq">QQQ<span class="lv-sub">Nasdaq-100 fund · levels kept by the QUBE desk</span></h2>
     <div class="lv-tiles" id="now-qqq">
       <div class="lv-tile"><div class="lv-tl">Last settled close</div><div class="lv-tv"><b class="lv-big dash-skeleton" data-draw="close-qqq" data-source="summary" data-field="last_close" data-where="ticker=QQQ">—</b></div><div class="lv-ts"><span class="dash-skeleton" data-draw="date-qqq" data-source="summary" data-field="last_date" data-where="ticker=QQQ">—</span> · <span class="lv-num dash-skeleton" data-draw="chg-qqq" data-source="summary" data-field="chg_pct" data-where="ticker=QQQ">—</span>% on the day</div></div>
-      <div class="lv-tile"><div class="lv-tl">Zone or gap it sits inside</div><div class="lv-tilebody dash-skeleton" data-draw="in-qqq" data-source="levels_qqq">—</div></div>
-      <div class="lv-tile"><div class="lv-tl">Next level above</div><div class="lv-tilebody dash-skeleton" data-draw="up-qqq" data-source="levels_qqq">—</div></div>
-      <div class="lv-tile"><div class="lv-tl">Next level below</div><div class="lv-tilebody dash-skeleton" data-draw="dn-qqq" data-source="levels_qqq">—</div></div>
+      <div class="lv-tile"><div class="lv-tl">Recorded zone or gap the close sits inside</div><div class="lv-tilebody dash-skeleton" data-draw="in-qqq" data-source="levels_qqq">—</div></div>
+      <div class="lv-tile"><div class="lv-tl">Nearest recorded level above</div><div class="lv-tilebody dash-skeleton" data-draw="up-qqq" data-source="levels_qqq">—</div></div>
+      <div class="lv-tile"><div class="lv-tl">Nearest recorded level below</div><div class="lv-tilebody dash-skeleton" data-draw="dn-qqq" data-source="levels_qqq">—</div></div>
     </div>
-    <p class="lv-track" id="track-qqq"><span class="dash-skeleton" data-draw="track-qqq" data-source="summary" data-field="track" data-where="ticker=QQQ">—</span> <span data-draw="areas-qqq" data-source="summary" data-field="areas" data-where="ticker=QQQ"></span></p>
+    <p class="lv-status" id="status-qqq"><span class="lv-st-item">Prices through <span class="lv-st-v dash-skeleton" data-draw="thru-qqq" data-source="summary" data-field="last_date" data-where="ticker=QQQ">—</span></span><span class="lv-st-item">Status updated <span class="lv-st-v dash-skeleton" data-draw="stdate-qqq" data-source="summary" data-field="odds_dated" data-where="ticker=QQQ">—</span></span><span class="lv-odds dash-skeleton" data-draw="odds-qqq" data-source="summary" data-field="odds_state" data-where="ticker=QQQ">—</span></p>
+    <p class="lv-note lv-opt" id="oddsnote-qqq" data-draw="oddsnote-qqq" data-source="summary" data-field="odds_note" data-where="ticker=QQQ"></p>
     <p class="lv-view dash-skeleton" id="view-qqq" data-draw="view-qqq" data-source="summary" data-field="view" data-where="ticker=QQQ">—</p>
-    <p class="lv-note lv-opt" id="others-qqq" data-draw="others-qqq" data-source="summary" data-field="others" data-where="ticker=QQQ"></p>
+    <p class="lv-next" id="next-qqq"><b>Next dates:</b> <span class="lv-nextv dash-skeleton" data-draw="next-qqq" data-source="events summary">—</span> Today and the next two weeks are in the dates table near the foot of the page.</p>
     <div class="lv-controls" role="group" aria-label="Chart window for QQQ">
       <button type="button" class="lv-btn" data-for="qqq" data-range="126" aria-pressed="false">6 months</button>
       <button type="button" class="lv-btn" data-for="qqq" data-range="252" aria-pressed="true">1 year</button>
@@ -137,9 +150,13 @@
       <li class="lv-li"><span class="lv-sw lv-sw-rel"></span>Against the comparison fund (lower panel)</li>
     </ul>
     <div class="lv-chart dash-skeleton" id="chart-qqq" data-draw="chart-qqq" data-source="prices_qqq levels_qqq calls summary"></div>
-    <p class="lv-next" id="next-qqq"><b>Next dates:</b> <span class="lv-nextv dash-skeleton" data-draw="next-qqq" data-source="events">—</span> The next two weeks are in the dates table near the foot of the page.</p>
+    <details class="lv-details" id="more-qqq">
+      <summary>How much track record these markings have, and whose lines are drawn</summary>
+      <p class="lv-track" id="track-qqq"><span class="dash-skeleton" data-draw="track-qqq" data-source="summary" data-field="track" data-where="ticker=QQQ">—</span> <span data-draw="areas-qqq" data-source="summary" data-field="areas" data-where="ticker=QQQ"></span></p>
+      <p class="lv-note lv-opt" id="others-qqq" data-draw="others-qqq" data-source="summary" data-field="others" data-where="ticker=QQQ"></p>
+    </details>
     <h3 class="lv-h3" id="h-table-qqq">Every QQQ level, highest first</h3>
-    <p class="lv-note" id="statenote-qqq">Read down from the highest level; the marked row is the last settled close. A blank State means not yet tested: the desk drew the level on past prices and price has not met it since.</p>
+    <p class="lv-note" id="statenote-qqq">Read down from the highest level; the marked row is the last settled close. A blank State means not yet tested: the desk drew the level on past prices and price has not met it since. Rows in grey are filled or retired records, kept for the record.</p>
     <div class="lv-tablewrap">
       <table class="lv-table" id="table-qqq" data-source="levels_qqq" data-row-key="id">
         <thead><tr>
@@ -177,13 +194,14 @@
     <h2 class="lv-h2" id="h-kre">KRE<span class="lv-sub">Regional-bank fund · levels kept by the KREW desk</span></h2>
     <div class="lv-tiles" id="now-kre">
       <div class="lv-tile"><div class="lv-tl">Last settled close</div><div class="lv-tv"><b class="lv-big dash-skeleton" data-draw="close-kre" data-source="summary" data-field="last_close" data-where="ticker=KRE">—</b></div><div class="lv-ts"><span class="dash-skeleton" data-draw="date-kre" data-source="summary" data-field="last_date" data-where="ticker=KRE">—</span> · <span class="lv-num dash-skeleton" data-draw="chg-kre" data-source="summary" data-field="chg_pct" data-where="ticker=KRE">—</span>% on the day</div></div>
-      <div class="lv-tile"><div class="lv-tl">Zone or gap it sits inside</div><div class="lv-tilebody dash-skeleton" data-draw="in-kre" data-source="levels_kre">—</div></div>
-      <div class="lv-tile"><div class="lv-tl">Next level above</div><div class="lv-tilebody dash-skeleton" data-draw="up-kre" data-source="levels_kre">—</div></div>
-      <div class="lv-tile"><div class="lv-tl">Next level below</div><div class="lv-tilebody dash-skeleton" data-draw="dn-kre" data-source="levels_kre">—</div></div>
+      <div class="lv-tile"><div class="lv-tl">Recorded zone or gap the close sits inside</div><div class="lv-tilebody dash-skeleton" data-draw="in-kre" data-source="levels_kre">—</div></div>
+      <div class="lv-tile"><div class="lv-tl">Nearest recorded level above</div><div class="lv-tilebody dash-skeleton" data-draw="up-kre" data-source="levels_kre">—</div></div>
+      <div class="lv-tile"><div class="lv-tl">Nearest recorded level below</div><div class="lv-tilebody dash-skeleton" data-draw="dn-kre" data-source="levels_kre">—</div></div>
     </div>
-    <p class="lv-track" id="track-kre"><span class="dash-skeleton" data-draw="track-kre" data-source="summary" data-field="track" data-where="ticker=KRE">—</span> <span data-draw="areas-kre" data-source="summary" data-field="areas" data-where="ticker=KRE"></span></p>
+    <p class="lv-status" id="status-kre"><span class="lv-st-item">Prices through <span class="lv-st-v dash-skeleton" data-draw="thru-kre" data-source="summary" data-field="last_date" data-where="ticker=KRE">—</span></span><span class="lv-st-item">Status updated <span class="lv-st-v dash-skeleton" data-draw="stdate-kre" data-source="summary" data-field="odds_dated" data-where="ticker=KRE">—</span></span><span class="lv-odds dash-skeleton" data-draw="odds-kre" data-source="summary" data-field="odds_state" data-where="ticker=KRE">—</span></p>
+    <p class="lv-note lv-opt" id="oddsnote-kre" data-draw="oddsnote-kre" data-source="summary" data-field="odds_note" data-where="ticker=KRE"></p>
     <p class="lv-view dash-skeleton" id="view-kre" data-draw="view-kre" data-source="summary" data-field="view" data-where="ticker=KRE">—</p>
-    <p class="lv-note lv-opt" id="others-kre" data-draw="others-kre" data-source="summary" data-field="others" data-where="ticker=KRE"></p>
+    <p class="lv-next" id="next-kre"><b>Next dates:</b> <span class="lv-nextv dash-skeleton" data-draw="next-kre" data-source="events summary">—</span> Today and the next two weeks are in the dates table near the foot of the page.</p>
     <div class="lv-controls" role="group" aria-label="Chart window for KRE">
       <button type="button" class="lv-btn" data-for="kre" data-range="126" aria-pressed="false">6 months</button>
       <button type="button" class="lv-btn" data-for="kre" data-range="252" aria-pressed="true">1 year</button>
@@ -199,9 +217,13 @@
       <li class="lv-li"><span class="lv-sw lv-sw-rel"></span>Against the comparison fund (lower panel)</li>
     </ul>
     <div class="lv-chart dash-skeleton" id="chart-kre" data-draw="chart-kre" data-source="prices_kre levels_kre calls summary"></div>
-    <p class="lv-next" id="next-kre"><b>Next dates:</b> <span class="lv-nextv dash-skeleton" data-draw="next-kre" data-source="events">—</span> The next two weeks are in the dates table near the foot of the page.</p>
+    <details class="lv-details" id="more-kre">
+      <summary>How much track record these markings have, and whose lines are drawn</summary>
+      <p class="lv-track" id="track-kre"><span class="dash-skeleton" data-draw="track-kre" data-source="summary" data-field="track" data-where="ticker=KRE">—</span> <span data-draw="areas-kre" data-source="summary" data-field="areas" data-where="ticker=KRE"></span></p>
+      <p class="lv-note lv-opt" id="others-kre" data-draw="others-kre" data-source="summary" data-field="others" data-where="ticker=KRE"></p>
+    </details>
     <h3 class="lv-h3" id="h-table-kre">Every KRE level, highest first</h3>
-    <p class="lv-note" id="statenote-kre">Read down from the highest level; the marked row is the last settled close. A blank State means not yet tested: the desk drew the level on past prices and price has not met it since.</p>
+    <p class="lv-note" id="statenote-kre">Read down from the highest level; the marked row is the last settled close. A blank State means not yet tested: the desk drew the level on past prices and price has not met it since. Rows in grey are filled or retired records, kept for the record.</p>
     <div class="lv-tablewrap">
       <table class="lv-table" id="table-kre" data-source="levels_kre" data-row-key="id">
         <thead><tr>
@@ -238,20 +260,22 @@
   <section class="lv-card" id="sec-ahead">
     <h2 class="lv-h2" id="h-ahead">Scored calls and dates ahead</h2>
     <h3 class="lv-h3" id="h-calls">Scored calls the desks have registered</h3>
+    <p class="lv-note" id="callsnote">Each call shows the desk's current mark; every earlier mark is behind "history". A call is drawn on its chart only while its desk's odds state is on. Otherwise it stays here, kept for grading, and is not a current forecast.</p>
     <div class="lv-tablewrap">
       <table class="lv-table" id="table-calls" data-source="calls" data-row-key="id">
         <thead><tr>
           <th class="lv-th" data-field="id">Call</th>
           <th class="lv-th" data-field="ticker">Fund</th>
           <th class="lv-th" data-field="call">What was called</th>
-          <th class="lv-th" data-field="confidence">Odds given</th>
+          <th class="lv-th">Odds, current mark</th>
           <th class="lv-th" data-field="resolve_by">Graded on</th>
           <th class="lv-th" data-field="status">Status</th>
         </tr></thead>
         <tbody data-draw="rows-calls"></tbody>
       </table>
     </div>
-    <h3 class="lv-h3" id="h-events">Dates ahead: the next two weeks</h3>
+    <h3 class="lv-h3" id="h-events">Dates ahead: today and the next two weeks</h3>
+    <p class="lv-note" id="datesnote">Today in New York is <span class="lv-st-v" data-draw="today" data-source="summary">—</span>. These dates are a snapshot, read from the desks' calendars when the files were last built (<span data-draw="built-dates" data-source="summary" data-field="built" data-row="0">—</span>); the page does not refresh them by itself. <span data-draw="calfiles" data-source="summary"></span></p>
     <p class="lv-note lv-opt" id="cal-qqq" data-draw="cal-qqq" data-source="summary" data-field="cal" data-where="ticker=QQQ"></p>
     <p class="lv-note lv-opt" id="cal-kre" data-draw="cal-kre" data-source="summary" data-field="cal" data-where="ticker=KRE"></p>
     <div class="lv-tablewrap">
@@ -264,8 +288,23 @@
         <tbody data-draw="rows-ahead" data-source="events"></tbody>
       </table>
     </div>
+    <details class="lv-details" id="past-events">
+      <summary>Recent history: market dates before today in this snapshot</summary>
+      <p class="lv-p">These are dated before today's New York date. The page does not know whether an event that runs over several days has ended.</p>
+      <div class="lv-tablewrap">
+        <table class="lv-table" id="table-past">
+          <thead><tr>
+            <th class="lv-th">Date</th>
+            <th class="lv-th">Fund</th>
+            <th class="lv-th">What</th>
+            <th class="lv-th">What the desk has measured the date to do</th>
+          </tr></thead>
+          <tbody data-draw="rows-past" data-source="events"></tbody>
+        </table>
+      </div>
+    </details>
     <details class="lv-details" id="all-events">
-      <summary>Every date ahead, one row for each fund, with where each desk keeps it</summary>
+      <summary>Every date in this snapshot, one row for each fund, with where each desk keeps it</summary>
     <div class="lv-tablewrap">
       <table class="lv-table" id="table-events" data-source="events" data-row-key="key">
         <thead><tr>
@@ -287,9 +326,11 @@
     <p class="lv-p"><b>Zone:</b> a band between two or more past turning points that sit close together. <b>Gap:</b> a price range no trade has touched: one session's high sat below the next session's low (or the reverse), and no later session's range has covered it. Gaps and their fills are measured on intraday highs and lows; the line on the chart shows closes, so a close can sit inside a gap that is still open. <b>High or low:</b> a single past closing extreme. <b>Average:</b> the mean close over the last 20, 50 or 200 sessions, recomputed to the last close shown. <b>Trend line:</b> a straight line through two past highs, read at the last close.</p>
     <p class="lv-p"><b>Not yet tested (drawn on past prices):</b> the desk marked the level with hindsight and price has not met it since, so it has no track record yet; in the level tables a blank State means this. <b>Met, under test:</b> a close has landed inside the zone, or within 0.5% of the level. <b>Tested: held</b> is written on the fifth session after that if no close has gone more than 1% beyond the level; <b>Tested: broke</b> on the first close that does. <b>Filled:</b> one session's range has covered the whole gap. Each state is a row the desk writes in its own ledger by the test in that ledger's header; the page copies it and grades nothing. Where the desk has corrected or added to a row, that later text is shown first and the original after it.</p>
     <p class="lv-p"><b>Rests on:</b> how many dated turning points the marking was drawn from. A turn is <b>provisional</b> while fewer than 10 sessions have passed since it, which is the desks' own rule for when a turning point counts. <b>Same place:</b> markings within 0.5% of each other are grouped in the table and share one label on the chart; they are still separate rows in the ledger.</p>
-    <p class="lv-p"><b>Another desk's line:</b> a price another desk watches on the same fund, read from a table that desk keeps and drawn under its name with its date. It is not one of this desk's markings. The page never says whether such a line has fired; only its owner grades that. These lines are counted in "nearest level above" and "nearest level below".</p>
+    <p class="lv-p"><b>Another desk's line:</b> a price another desk watches on the same fund, read from a table that desk keeps and drawn under its name with its date. It is not one of this desk's markings. The page never says whether such a line has fired; only its owner grades that. These lines are counted in "nearest recorded level above" and "nearest recorded level below".</p>
+    <p class="lv-p"><b>Nearest recorded level:</b> picked by position alone from every level on record, whatever its state, with the owner's latest state printed beside it. A broken level can still matter (former support can act as resistance), and a filled gap is shown as filled, not as open. No desk defines a list of "active" levels, so the page does not make one.</p>
+    <p class="lv-p"><b>Prices through</b> is the last settled close in the price file. <b>Status updated</b> is the date on the desk's own odds-state line, which can be newer or older than the prices. <b>Odds off</b> means the desk has suspended its odds: its scored calls stay in the table for grading and are not drawn on the chart. <b>Odds status unavailable</b> means the desk's file has no state line the page can read; the page then assumes nothing and draws no call. Only the desk turns its odds back on, by its own rule. The page copies the line and computes nothing.</p>
     <p class="lv-p"><b>Lower panel:</b> the fund against a comparison fund (KRE against the large-bank fund KBWB; the chip fund SMH against QQQ), with dividends included, set to 100 at the left edge of the window. Falling means the first-named fund is lagging. It is context and not a signal: KREW's own test (its Q12 study, 2026-12-03, 79 past episodes) found that a day of KRE trailing the large banks said nothing about whether the gap closed over the next month.</p>
-    <p class="lv-p"><b>Market dates</b> come from a calendar each desk keeps; the next three are named under each chart and the next two weeks are in the dates table. Each carries a tag and then the desk's own figure with its sample: "No measurable effect" means the desk tested the date and found nothing its sample supports, "Not tested" means no study exists, and "Measured" is followed by what the desk found. "Desk grade owed" marks a grade a desk owes on that date. The one-line <b>desk view</b> under each heading is the desk's own, dated, and unscored: no record of being right or wrong stands behind it yet.</p>
+    <p class="lv-p"><b>Market dates</b> come from a calendar each desk keeps; the next three are named under each chart and the next two weeks are in the dates table. Each carries a tag and then the desk's own figure with its sample: "No measurable effect" means the desk tested the date and found nothing its sample supports, "Not tested" means no study exists, and "Measured" is followed by what the desk found. "Desk grade owed" marks a grade a desk owes on that date. A market date before today's New York date moves to recent history; a desk grade before today stays listed as overdue, because only its owner closes it, and the page knows only that it was pending when the files were built. The one-line <b>desk view</b> under each heading is the desk's own, dated, and unscored: no record of being right or wrong stands behind it yet.</p>
     <p class="lv-p">Levels come from each desk's chart ledger (workbook/CHART_MARKS.tsv), scored calls from its predictions ledger, and dated work from the coordinator's calendar. Other desks' KRE lines come from REGINALD's and HENRY's own tables, market dates from each desk's calendar file, and the desk view from its instrument view. One script, PROME/tools/levels_page.py, rebuilds the files after each settled close on days the coordinator is in session; the page changes only when that script is run and its files are uploaded again.</p>
   </details>
 
@@ -336,6 +377,31 @@
     });
   }
 
+  function odds(name, T) {  // the desk's own odds state; anything but a readable ON or OFF is "unavailable", never assumed on
+    dash.draw(name, (el) => {
+      const d = dash.data('summary');
+      if (d.status === 'loading') return;
+      el.classList.remove('dash-skeleton', 'lv-odds-off', 'lv-odds-na');
+      const r = d.status === 'ok' ? d.data.find((x) => x.ticker === T) : null;
+      const s = r ? r.odds_state : null;
+      if (s === 'OFF') { el.classList.add('lv-odds-off'); el.textContent = 'ODDS OFF'; }
+      else if (s === 'ON') el.textContent = 'Odds on';
+      else { el.classList.add('lv-odds-na'); el.textContent = 'Odds status unavailable'; }
+    });
+  }
+
+  function statusDate(name, T) {
+    dash.draw(name, (el) => {
+      const d = dash.data('summary');
+      if (d.status === 'loading') return;
+      el.classList.remove('dash-skeleton');
+      const r = d.status === 'ok' ? d.data.find((x) => x.ticker === T) : null;
+      el.textContent = r && r.odds_dated ? day(r.odds_dated) : 'not available';
+    });
+  }
+
+  const stateOf = (r) => r.state_note || (r.owner_kind === 'other' ? 'graded only by ' + r.owner : (r.status || 'no state written'));
+
   const leadOf = (txt) => {
     if (txt.length <= 150) return txt;
     const m = txt.slice(0, 200).match(/^(.{50,}?[.;]) /);
@@ -380,7 +446,7 @@
           td.colSpan = cols.length; tr.appendChild(td); out.push(tr);
         }
         cur = area;
-        const tr = el$('tr', (r.position === 'inside' ? 'lv-row-inside ' : '') + (area ? 'lv-row-grouped' : ''));
+        const tr = el$('tr', (r.position === 'inside' ? 'lv-row-inside ' : '') + (area ? 'lv-row-grouped ' : '') + (/^(Filled|Retired)/.test(r.status || '') ? 'lv-row-hist' : ''));
         tr.setAttribute('data-key', r.id);
         cols.forEach((c) => {
           const td = el$('td', 'lv-td lv-td-' + c);
@@ -391,6 +457,7 @@
           } else if (c === 'dist_pct') td.textContent = r.position === 'inside' ? 'inside' : r.dist_pct + '%';
           else if (c === 'status' && !full) td.textContent = /^Not yet tested/.test(r.status || '') ? '' : (r.owner_kind === 'other' ? 'Graded only by ' + r.owner : (r.status || ''));
           else td.textContent = r[c] == null ? '' : r[c];
+          if (c === 'why' && r.caveat) td.appendChild(el$('div', 'lv-cav', r.caveat));  // the owner's note stands beside the price it names
           tr.appendChild(td);
         });
         out.push(tr);
@@ -412,7 +479,9 @@
       rows.forEach((r) => {
         const v = el$('div', 'lv-tv', r.level);
         v.setAttribute('data-source', 'levels_' + t); v.setAttribute('data-field', 'level'); v.setAttribute('data-where', 'id=' + r.id);
-        kids.push(v, el$('div', 'lv-ts', (r.position === 'inside' ? '' : r.dist_pct + '% · ') + r.kind + ' · ' + r.id));
+        kids.push(v, el$('div', 'lv-ts', (r.position === 'inside' ? '' : (r.dist_abs ? r.dist_abs + ' · ' : '') + r.dist_pct + '% · ') + r.kind + ' · ' + r.id));
+        kids.push(el$('div', 'lv-tstate', 'State: ' + stateOf(r)));
+        if (r.caveat) kids.push(el$('div', 'lv-cav', r.caveat));
       });
       el.replaceChildren(...kids);
     });
@@ -426,40 +495,125 @@
   };
   const sortedEvents = (d) => d.data.filter((r) => parse(r.date)).slice().sort((x, y) => d3.ascending(x.date, y.date));
 
-  function nextDates(name, T) {
+  // Today is the New York calendar date in the reader's browser. window.lvToday is a test hook and is never set on the page.
+  const isoDay = d3.utcFormat('%Y-%m-%d');
+  const todayNY = () => {
+    if (window.lvToday) return window.lvToday;
+    try {
+      const p = {};
+      new Intl.DateTimeFormat('en-US', {timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit'}).formatToParts(new Date()).forEach((x) => { p[x.type] = x.value; });
+      if (p.year && p.month && p.day) return p.year + '-' + p.month + '-' + p.day;
+    } catch (e) { /* fall through to the reader's own clock */ }
+    const n = new Date();
+    return n.getFullYear() + '-' + String(n.getMonth() + 1).padStart(2, '0') + '-' + String(n.getDate()).padStart(2, '0');
+  };
+  const builtOf = () => { const r = rowsOf('summary')[0]; return r && r.built ? r.built : 'date not read'; };
+  const noneAhead = (who) => 'No date today or later in this snapshot (built ' + builtOf() + '). That is the limit of the snapshot, not a statement that ' + who + ' empty.';
+
+  function nextDates(name, T) {  // overdue desk grades first, then the next three dates from today on
     dash.draw(name, (el) => {
-      const d = dash.data('events');
-      if (d.status === 'loading') return;
+      const d = dash.data('events'), s = dash.data('summary');
+      if (d.status === 'loading' || s.status === 'loading') return;
       el.classList.remove('dash-skeleton');
-      const rows = d.status === 'ok' ? sortedEvents(d).filter((r) => r.ticker === T).slice(0, 3) : [];
-      el.textContent = rows.length ? rows.map((r) => fWd(parse(r.date)) + ': ' + shortWhat(r.what || '') + (r.kind === 'desk grade' ? ' (desk grade owed)' : '')).join(' · ') + '.'
-        : (d.status === 'error' ? 'The dates file did not load.' : 'None registered.');
+      if (d.status !== 'ok') { el.textContent = d.status === 'error' ? 'The dates file did not load.' : '—'; return; }
+      const today = todayNY(), S = rowsOf('summary').find((r) => r.ticker === T);
+      const rows = sortedEvents(d).filter((r) => r.ticker === T);
+      const over = rows.filter((r) => r.kind === 'desk grade' && r.date < today);
+      const up = rows.filter((r) => r.date >= today).slice(0, 3);
+      const kids = [];
+      over.forEach((r) => {
+        kids.push(el$('span', 'lv-over', 'Overdue desk grade'), ', owed ' + fWd(parse(r.date)) + ' and still pending when this snapshot was built: ' + shortWhat(r.what || '') + '. ');
+      });
+      if (up.length) kids.push(up.map((r) => fWd(parse(r.date)) + (r.date === today ? ' (today)' : '') + ': ' + shortWhat(r.what || '') + (r.kind === 'desk grade' ? ' (desk grade owed)' : '')).join(' · ') + '.');
+      else kids.push(noneAhead((S && S.desk ? S.desk : 'the desk') + '\'s calendar is'));
+      el.replaceChildren(...kids);
     });
   }
 
-  function aheadTable(name) {  // one row per date, the two funds side by side, the next 14 days from the first date listed
+  function aheadTable(name) {  // overdue desk grades first, then one row per date from today (New York) through 14 days on
     dash.draw(name, (tb) => {
-      const d = dash.data('events');
-      if (d.status === 'loading') return;
-      const one = (text) => { const tr = el$('tr'); const td = el$('td', 'lv-td', text); td.colSpan = 3; tr.appendChild(td); tb.replaceChildren(tr); };
-      if (d.status !== 'ok') return one(d.status === 'error' ? 'This list did not load.' : '—');
+      const d = dash.data('events'), s = dash.data('summary');
+      if (d.status === 'loading' || s.status === 'loading') return;
+      const line = (text) => { const tr = el$('tr'); const td = el$('td', 'lv-td', text); td.colSpan = 3; tr.appendChild(td); return tr; };
+      if (d.status !== 'ok') { tb.replaceChildren(line(d.status === 'error' ? 'This list did not load.' : '—')); return; }
+      const today = todayNY(), end = isoDay(new Date(+parse(today) + 14 * DAY));
       const rows = sortedEvents(d);
-      if (!rows.length) return one('Nothing registered.');
-      const end = +parse(rows[0].date) + 14 * DAY;
+      const over = rows.filter((r) => r.kind === 'desk grade' && r.date < today);
+      const win = rows.filter((r) => r.date >= today && r.date <= end), later = rows.filter((r) => r.date > end);
       const mark = (n, r, field) => { n.setAttribute('data-source', 'events'); n.setAttribute('data-field', field); n.setAttribute('data-where', 'key=' + String(r.key).replace(/[%&=]/g, (ch) => encodeURIComponent(ch))); return n; };
       const item = (r) => {
         const box = el$('div', 'lv-item'), e = r.effect || '';
         box.appendChild(mark(el$('div', 'lv-what', r.what || ''), r, 'what'));
         const line = el$('div', 'lv-eff');
-        if (r.kind === 'desk grade') line.appendChild(el$('span', 'lv-tag', 'Desk grade owed'));
+        if (r.kind === 'desk grade') line.appendChild(el$('span', 'lv-tag', r.date < today ? 'Desk grade owed since ' + fShort(parse(r.date)) + ', overdue: pending when this snapshot was built' : 'Desk grade owed'));
         else if (/^none measured/i.test(e)) { const m = e.match(/^none measured[:;,] */i); line.appendChild(el$('span', 'lv-tag', 'No measurable effect')); line.appendChild(mark(el$('span', null, m ? e.slice(m[0].length) : e), r, 'effect')); }
         else if (!e || /^not tested/i.test(e)) { line.appendChild(el$('span', 'lv-tag', 'Not tested')); if (e && !/^not tested$/i.test(e.trim())) line.appendChild(mark(el$('span', null, e), r, 'effect')); }
         else { line.appendChild(el$('span', 'lv-tag lv-tag-yes', 'Measured')); line.appendChild(mark(el$('span', null, e), r, 'effect')); }
         box.appendChild(line); return box;
       };
-      tb.replaceChildren(...Array.from(d3.group(rows.filter((r) => +parse(r.date) <= end), (r) => r.date), (pair) => {
-        const tr = el$('tr'); tr.appendChild(el$('td', 'lv-td lv-td-date', fWd(parse(pair[0]))));
-        ['QQQ', 'KRE'].forEach((T) => { const td = el$('td', 'lv-td lv-td-cell'); pair[1].filter((r) => r.ticker === T).forEach((r) => td.appendChild(item(r))); tr.appendChild(td); });
+      const row = (label, cls, list) => {
+        const tr = el$('tr'); tr.appendChild(el$('td', 'lv-td lv-td-date' + (cls ? ' ' + cls : ''), label));
+        ['QQQ', 'KRE'].forEach((T) => { const td = el$('td', 'lv-td lv-td-cell'); list.filter((r) => r.ticker === T).forEach((r) => td.appendChild(item(r))); tr.appendChild(td); });
+        return tr;
+      };
+      const out = [];
+      if (over.length) out.push(row('Overdue', 'lv-over', over));
+      Array.from(d3.group(win, (r) => r.date), (pair) => out.push(row(fWd(parse(pair[0])) + (pair[0] === today ? ' (today)' : ''), '', pair[1])));
+      if (!win.length) out.push(line(later.length ? 'Nothing is dated from today through ' + fWd(parse(end)) + ' in this snapshot; the next date in it is ' + fWd(parse(later[0].date)) + '.' : noneAhead('the desks\' calendars are')));
+      tb.replaceChildren(...out);
+    });
+  }
+
+  function pastTable(name) {  // market dates before today, latest first; worded as dated before today, never as finished
+    dash.draw(name, (tb) => {
+      const d = dash.data('events');
+      if (d.status === 'loading') return;
+      const line = (text) => { const tr = el$('tr'); const td = el$('td', 'lv-td', text); td.colSpan = 4; tr.appendChild(td); return tr; };
+      if (d.status !== 'ok') { tb.replaceChildren(line(d.status === 'error' ? 'This list did not load.' : '—')); return; }
+      const today = todayNY();
+      const rows = sortedEvents(d).filter((r) => r.kind !== 'desk grade' && r.date < today).reverse();
+      if (!rows.length) { tb.replaceChildren(line('No market date before today in this snapshot.')); return; }
+      tb.replaceChildren(...rows.map((r) => {
+        const tr = el$('tr');
+        [fWd(parse(r.date)), r.ticker, r.what || '', r.effect || ''].forEach((v, i) => tr.appendChild(el$('td', 'lv-td' + (i === 0 ? ' lv-td-date' : ''), v)));
+        return tr;
+      }));
+    });
+  }
+
+  function callsTable(name) {  // the current mark leads; the whole Confidence cell, as the desk wrote it, is one click away
+    dash.draw(name, (tb) => {
+      const d = dash.data('calls'), s = dash.data('summary');
+      if (d.status === 'loading' || s.status === 'loading') return;
+      const line = (text) => { const tr = el$('tr'); const td = el$('td', 'lv-td', text); td.colSpan = 6; tr.appendChild(td); return tr; };
+      if (d.status !== 'ok') { tb.replaceChildren(line(d.status === 'error' ? 'This list did not load.' : '—')); return; }
+      if (!d.data.length) { tb.replaceChildren(line('Nothing registered.')); return; }
+      const state = {}; rowsOf('summary').forEach((r) => { state[r.ticker] = r.odds_state; });
+      tb.replaceChildren(...d.data.map((r) => {
+        const tr = el$('tr'); tr.setAttribute('data-key', r.id);
+        tr.appendChild(el$('td', 'lv-td lv-td-id', r.id));
+        tr.appendChild(el$('td', 'lv-td lv-td-ticker', r.ticker));
+        const what = el$('td', 'lv-td lv-td-call', r.call || '');
+        if (r.caveat) what.appendChild(el$('div', 'lv-cav', r.caveat));
+        tr.appendChild(what);
+        const od = el$('td', 'lv-td lv-td-odds'), conf = r.confidence == null ? '' : String(r.confidence);
+        const lead = [];
+        if (r.mark) {
+          const m = el$('span', 'lv-num', r.mark);
+          m.setAttribute('data-source', 'calls'); m.setAttribute('data-field', 'mark'); m.setAttribute('data-where', 'id=' + String(r.id).replace(/[%&=]/g, (ch) => encodeURIComponent(ch)));
+          lead.push(m, r.mark_date ? ', marked ' + fShort(parse(r.mark_date)) : '');
+        } else lead.push('The current mark could not be read');
+        if (!conf || conf === r.mark) od.append(...lead);
+        else {
+          const det = el$('details', 'lv-more'), sm = el$('summary', 'lv-lead');
+          sm.append(...lead); sm.appendChild(el$('span', 'lv-morehint', 'history'));
+          det.append(sm, el$('div', 'lv-full', conf)); od.appendChild(det);
+        }
+        tr.appendChild(od);
+        tr.appendChild(el$('td', 'lv-td lv-td-resolve_by', day(r.resolve_by)));
+        const st = el$('td', 'lv-td lv-td-status', r.status || '');
+        if (r.status === 'OPEN' && state[r.ticker] !== 'ON') st.appendChild(el$('div', 'lv-kept', state[r.ticker] === 'OFF' ? 'Kept for grading; odds off, not a current forecast' : 'Kept for grading; odds status unavailable'));
+        tr.appendChild(st);
         return tr;
       }));
     });
@@ -503,8 +657,10 @@
       .filter((r) => r.d && isFinite(r.c));
     const vis = px.slice(-(window.lvRange[t] || 252));
     const last = vis[vis.length - 1];
-    const calls = rowsOf('calls').filter((r) => r.ticker === T && r.status === 'OPEN' && isFinite(num(r.level)))
-      .map((r) => ({id: r.id, d: parse(r.resolve_by), v: num(r.level), side: r.side, conf: r.confidence})).filter((c) => c.d);
+    const openCalls = rowsOf('calls').filter((r) => r.ticker === T && r.status === 'OPEN' && isFinite(num(r.level)))
+      .map((r) => ({id: r.id, d: parse(r.resolve_by), v: num(r.level), side: r.side, mark: r.mark || ''})).filter((c) => c.d);
+    const oddsOn = S.odds_state === 'ON';  // a call is drawn as a forecast only while its desk says its odds are on
+    const calls = oddsOn ? openCalls : [];
     const fut = d3.max(calls.map((c) => c.d).filter((d) => d > last.d));
     const xEnd = new Date(Math.min(+last.d + 62 * DAY, Math.max(+last.d + 6 * DAY, fut ? +fut + 4 * DAY : 0)));
 
@@ -524,6 +680,8 @@
     const tip = el$('div', 'lv-tip'); tip.hidden = true;
     const kids = [svg.node(), tip];
     if (off > 0) kids.push(el$('p', 'lv-note', off + (off === 1 ? ' level is' : ' levels are') + ' too far from this window to draw; ' + (off === 1 ? 'it is' : 'they are') + ' in the table below.'));
+    if (!oddsOn && openCalls.length) kids.push(el$('p', 'lv-note lv-held', openCalls.length + (openCalls.length === 1 ? ' scored call is' : ' scored calls are') + ' not drawn here: '
+      + (S.odds_state === 'OFF' ? (S.desk || 'the desk') + '\'s odds are off' : 'the odds status is unavailable') + '. ' + (openCalls.length === 1 ? 'It is' : 'They are') + ' kept for grading in the table of scored calls.'));
     el.replaceChildren(...kids);
 
     const measure = (txt, cls) => {
@@ -565,14 +723,29 @@
       const glo = d3.min(grp, (m) => m.lo), ghi = d3.max(grp, (m) => m.hi);
       labels.push({l: {lo: glo, hi: ghi, kind: 'area'}, text: glo.toFixed(2) + '–' + ghi.toFixed(2) + (W < 520 ? '' : ' · ' + grp.length + ' markings') + dist(grp), near: !!dist(grp)});
     });
-    calls.forEach((c) => { if (c.d <= xEnd) labels.push({l: {lo: c.v, hi: c.v, kind: 'call'}, text: c.id + ': ' + ({'at or above': '≥', 'at or below': '≤', 'above': '>', 'below': '<'}[c.side] || c.side) + ' ' + c.v + ' by ' + d3.utcFormat('%-m/%-d')(c.d) + ', ' + c.conf}); });
-    const mr = Math.ceil(d3.max(labels, (d) => measure(d.text, 'lv-lab' + (d.near ? ' lv-lab-near' : ''))) || 0) + 16;
+    // a call's label is short: its id, the threshold, the grading date and the desk's current mark. The history stays in the table.
+    calls.forEach((c) => { if (c.d <= xEnd) labels.push({l: {lo: c.v, hi: c.v, kind: 'call'}, text: c.id + ' ' + ({'at or above': '≥', 'at or below': '≤', 'above': '>', 'below': '<'}[c.side] || c.side) + ' ' + c.v + ' by ' + d3.utcFormat('%-m/%-d')(c.d) + (c.mark ? ' · ' + c.mark : '')}); });
     const mt = 12, mb = 26;
     const y = d3.scaleLinear().domain([lo - pad, hi + pad]).range([H - mb, mt]);
     const yTicks = y.ticks(6);
     const ml = Math.ceil(Math.max(d3.max(yTicks, (v) => measure(d3.format(',')(v), 'lv-lab')) || 24, measure('100', 'lv-lab'))) + 10;  // the lower panel's scale runs near 100
+    // The label column is bounded: the plot keeps the larger of 160 px and 55% of the width, whatever the labels ask for.
+    const labCls = (d) => 'lv-lab' + (d.near ? ' lv-lab-near' : '');
+    labels.forEach((d) => { if (d.text.length > 60) d.text = d.text.slice(0, 59) + '…'; });
+    const need = Math.ceil(d3.max(labels, (d) => measure(d.text, labCls(d))) || 0) + 16;
+    const plotMin = Math.max(160, Math.round(W * 0.55));
+    let mr = Math.max(48, Math.min(need, W - ml - plotMin));
+    if (W - ml - mr < 60) mr = Math.max(0, W - ml - 60);
+    const room = Math.max(0, mr - 14);
+    labels.forEach((d) => {  // a label that does not fit is cut; its full text is in the table and the tooltip
+      if (measure(d.text, labCls(d)) <= room) return;
+      let s = d.text;
+      while (s.length > 1 && measure(s + '…', labCls(d)) > room) s = s.slice(0, -1);
+      d.text = room > 0 ? s + '…' : '';
+    });
     const x = d3.scaleUtc().domain([vis[0].d, xEnd]).range([ml, W - mr]);
-    const pw = Math.max(40, W - mr - ml);
+    const pw = Math.max(1, W - mr - ml);
+    svg.attr('data-plot', ml + ',' + (W - mr));
 
     svg.append('g').selectAll('line').data(yTicks).join('line').attr('class', 'lv-grid')
       .attr('x1', ml).attr('x2', W - mr).attr('y1', (v) => y(v)).attr('y2', (v) => y(v));
@@ -660,7 +833,7 @@
         cross.attr('x1', x(r.d)).attr('x2', x(r.d)).style('display', null);
       } else {
         cross.style('display', 'none');
-        calls.filter((c) => Math.abs(x(c.d) - mx) < 10).forEach((c) => lines.push(fDay(c.d) + ' · ' + c.id + ' is graded: close ' + c.side + ' ' + c.v + ' (' + c.conf + ')'));
+        calls.filter((c) => Math.abs(x(c.d) - mx) < 10).forEach((c) => lines.push(fDay(c.d) + ' · ' + c.id + ' is graded: close ' + c.side + ' ' + c.v + (c.mark ? ' (' + c.mark + ')' : '')));
         if (!lines.length) lines.push(fDay(dt) + ' · after the last close');
       }
       shown.filter((l) => !isAvg(l) && l.kind !== 'trend line' && my >= y(l.hi) - 4 && my <= y(l.lo) + 4).slice(0, 3)
@@ -683,6 +856,10 @@
     stat('close-' + t, T, 'last_close');
     stat('date-' + t, T, 'last_date', day);
     stat('chg-' + t, T, 'chg_pct');
+    stat('thru-' + t, T, 'last_date', day);
+    statusDate('stdate-' + t, T);
+    odds('odds-' + t, T);
+    note('oddsnote-' + t, T, 'odds_note');
     tile('in-' + t, t, (rows) => rows.filter((r) => r.position === 'inside'));
     tile('up-' + t, t, (rows) => rows.filter((r) => r.position === 'above price').slice(-1));
     tile('dn-' + t, t, (rows) => rows.filter((r) => r.position === 'below price').slice(0, 1));
@@ -697,8 +874,17 @@
     levelTable('rowsall-' + t, t, allCols, true);
   });
   stat('built', null, 'built');
-  table('rows-calls', 'calls', ['id', 'ticker', 'call', 'confidence', 'resolve_by', 'status'], 'id', null, {resolve_by: day});
+  stat('built-dates', null, 'built');
+  callsTable('rows-calls');
   aheadTable('rows-ahead');
+  pastTable('rows-past');
+  dash.draw('today', (el) => { el.textContent = d3.utcFormat('%a %b %-d, %Y')(parse(todayNY())); });
+  dash.draw('calfiles', (el) => {
+    const d = dash.data('summary');
+    if (d.status === 'loading') return;
+    const rows = d.status === 'ok' ? d.data : [];
+    el.textContent = rows.length ? rows.map((r) => r.desk + '\'s calendar file last changed ' + (r.cal_updated || 'on a date this build did not read')).join('; ') + '.' : '';
+  });
   table('rows-events', 'events', ['date', 'ticker', 'what', 'effect', 'kind', 'source'], 'key', null, {date: day});
 
   document.querySelectorAll('.lv-btn').forEach((b) => {
