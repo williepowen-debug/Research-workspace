@@ -38,6 +38,9 @@ REGISTRY = os.path.join(ROOT, "PROME", "registry", "READS.tsv")
 sys.path.insert(0, os.path.join(ROOT, "scripts"))
 try:
     from read_cap_check import BUDGET_BYTES, CAP_BYTES, ROTATE_AT   # single owner of the constants
+    # The desk-charter ceiling and the definition of "a desk charter" have the same single owner
+    # (root CLAUDE.md § Data Hygiene, Read-cap byte budget; WQ-701 A2). Imported, never retyped.
+    from read_cap_check import CHARTER_CEILING_BYTES, CHARTER_TAG, is_desk_charter
 except Exception as exc:                                      # pragma: no cover - import guard
     sys.stderr.write(f"CANNOT-EVALUATE: could not import constants from scripts/read_cap_check.py: {exc}\n")
     sys.exit(2)
@@ -195,6 +198,37 @@ def resolve(path):
         return None
     full = os.path.normpath(os.path.join(ROOT, path))
     return full if full.startswith(ROOT + os.sep) else None
+
+
+def limit_for(path):
+    """(limit_bytes, is_charter) for ONE repo-relative file path.
+
+    Root CLAUDE.md § Data Hygiene: for a desk's `AGENTS/<NAME>/CLAUDE.md` the ceiling is 50,000 B
+    "in place of 32,550 B". Until 2026-12-21 this tool graded such a row at the budget, so it and
+    `scripts/read_cap_check.py` disagreed about the same file and nine desks carried a false
+    FINDING (AEOLUS, CORAL, FALCON, HOMER, OSPREY, OTTO, VULCAN, WALTER, ZHAO; DOCKET line 1798). `is_desk_charter` decides what a desk charter
+    is; root CLAUDE.md, PROME/CLAUDE.md and a sub-agent's charter are not one and keep the budget.
+    A path that does not resolve inside the repo gets the budget, never the larger number.
+    """
+    full = resolve(path)
+    if full is not None and is_desk_charter(full):
+        return CHARTER_CEILING_BYTES, True
+    return BUDGET_BYTES, False
+
+
+def grade_bearing(size, limit, charter):
+    """(mark, tail, is_finding) for one cap-bearing FILE of `size` bytes graded at `limit`.
+
+    Pure, so the selftest can walk the boundaries with synthetic sizes. No rotation tier under the
+    charter ceiling: the ruling names a ceiling and no band (read_cap_check.grade_charter).
+    """
+    if size >= CAP_BYTES:
+        return "🔴", "  OVER THE PHYSICAL CAP", True
+    if size >= limit:
+        return "⚠️ ", ("  AT OR OVER THE CHARTER CEILING" if charter else "  OVER BUDGET"), True
+    if not charter and size / limit >= ROTATE_AT:
+        return "🟠", f"  ROTATE-TIER (≥{ROTATE_AT:.0%} of budget, READ_CAP.md rule 5)", False
+    return "✅", "", False
 
 
 def classify(path):
@@ -358,9 +392,12 @@ def report_class_row(row, kind, payload, findings):
     sizes = [(os.path.getsize(m), os.path.relpath(m, ROOT)) for m in payload]
     biggest, big_path = max(sizes)
     total = sum(sz for sz, _ in sizes)
-    over = [ (sz, pth) for sz, pth in sizes if sz >= BUDGET_BYTES ]
+    # Each match is held to ITS OWN limit: a desk charter matched by a class row gets the ceiling.
+    over = [ (sz, pth) for sz, pth in sizes if sz >= limit_for(pth)[0] ]
+    big_limit, big_charter = limit_for(big_path)
     mark = "⚠️ " if (over and bearing) else ("·" if not bearing else "✅")
-    print(f"  {mark} {row['path']:<52} {len(sizes):>4} files  largest {biggest:,} B ({biggest/BUDGET_BYTES:.0%}) "
+    print(f"  {mark} {row['path']:<52} {len(sizes):>4} files  largest {biggest:,} B ({biggest/big_limit:.0%}"
+          f"{' of the charter ceiling' if big_charter else ''}) "
           f"= {big_path}  total {total:,} B  ({row['mode']}, {row['source_boot_step']})")
     if over and bearing:
         for sz, pth in sorted(over, reverse=True):
@@ -409,7 +446,7 @@ def report_agent(rows, agent, errors):
     # adjudicate whether contents entered a session's context — so the tool cannot rule, but it must
     # never let the claim pass silently. Every over-budget row excused BY DECLARATION is named, with
     # whoever signed the excuse.
-    laundering_risk = [r for r in declared_only if (size_of(r["path"]) or 0) >= BUDGET_BYTES]
+    laundering_risk = [r for r in declared_only if (size_of(r["path"]) or 0) >= limit_for(r["path"])[0]]
     if laundering_risk:
         print(f"  ⚠️  MODE IS A SELF-ASSERTED CLAIM — {len(laundering_risk)} over-budget read(s) are excluded from the "
               f"verdict BY DECLARATION, not by measurement. Verify each against its boot step before quoting rc:")
@@ -417,6 +454,7 @@ def report_agent(rows, agent, errors):
             print(f"       · {row['path']} ({size_of(row['path']):,} B) declared `{row['mode']}` at {row['source_boot_step']} by {row['declared_by']}")
 
     findings, missing = [], []
+    charters_graded = 0
     for row in sorted(bearing, key=lambda r: -(size_of(r["path"]) or 0)):
         kind, payload = classify(row["path"])
         if kind == "missing":
@@ -426,20 +464,20 @@ def report_agent(rows, agent, errors):
             report_class_row(row, kind, payload, findings)
             continue
         size = payload
-        pct = size / BUDGET_BYTES
+        limit, charter = limit_for(row["path"])
+        pct = size / limit
         # A flat ✅ up to 100% is itself a clean-report failure: it renders 98%-of-budget and
         # 13%-of-budget identically. READ_CAP.md rule 5 puts the rotation tier at ≥75%.
-        if size >= CAP_BYTES:
-            mark, tail = "🔴", "  OVER THE PHYSICAL CAP"
-        elif size >= BUDGET_BYTES:
-            mark, tail = "⚠️ ", "  OVER BUDGET"
-        elif pct >= ROTATE_AT:
-            mark, tail = "🟠", f"  ROTATE-TIER (≥{ROTATE_AT:.0%} of budget, READ_CAP.md rule 5)"
-        else:
-            mark, tail = "✅", ""
-        print(f"  {mark} {row['path']:<52} {size:>9,} B  {pct:>5.0%} of budget   ({row['mode']}, {row['source_boot_step']}){tail}")
-        if size >= BUDGET_BYTES:
+        # A desk charter is graded at its own ceiling and SAYS SO on the line, so its ✅ is never
+        # read as "under the budget".
+        mark, tail, is_finding = grade_bearing(size, limit, charter)
+        of_what = "of ceiling" if charter else "of budget "
+        print(f"  {mark} {row['path']:<52} {size:>9,} B  {pct:>5.0%} {of_what}  ({row['mode']}, {row['source_boot_step']}){tail}"
+              f"{f'  [{CHARTER_TAG}; {limit - size:,} B under it]' if charter and size < limit else f'  [{CHARTER_TAG}]' if charter else ''}")
+        if is_finding:
             findings.append((row, size))
+        if charter:
+            charters_graded += 1
     for row in declared_only:
         kind, payload = classify(row["path"])
         if kind == "missing":
@@ -456,20 +494,22 @@ def report_agent(rows, agent, errors):
         #   summary/grep → READ_CAP.md "what binds" table: a ledger read by a script or by grep is a
         #             cold/on-demand surface. "A large one is discovery, never a defect" — the split
         #             is WORKING, and demanding a split here would be the instrument over-claiming.
-        if size < BUDGET_BYTES:
+        limit, charter = limit_for(row["path"])
+        of_what = "the charter ceiling" if charter else "budget"
+        if size < limit:
             note = ""
         elif row["mode"] == "scoped":
             # Rule 8 governs a step DOWNGRADED from a whole read — there the file is still over
             # budget for anyone who needs it whole. It does NOT govern an index over an archive that
             # was never read whole (BOARD/INDEX.md). The tool cannot tell those apart, so it asks the
             # question and hands it to the owner rather than asserting a debt it cannot establish.
-            note = (f"  ❓ {size/BUDGET_BYTES:.0%} of budget — not a breach (scoped). RULE-8 QUESTION FOR THE OWNER: "
+            note = (f"  ❓ {size/limit:.0%} of {of_what} — not a breach (scoped). RULE-8 QUESTION FOR THE OWNER: "
                     f"if this step was downgraded from a whole read, a split or dated re-trigger is still owed; "
                     f"if the surface is a cold index by design, nothing is owed.")
         else:
             # "nothing owed" full stop would collapse the two defect axes the registry header
             # forbids collapsing — and it did, on the one row whose notes say a rewrite IS owed.
-            note = (f"  ℹ️  {size/BUDGET_BYTES:.0%} of budget — cold/on-demand class, NOT a cap breach and nothing owed "
+            note = (f"  ℹ️  {size/limit:.0%} of {of_what} — cold/on-demand class, NOT a cap breach and nothing owed "
                     f"ON CAP GROUNDS (READ_CAP.md 'what binds'). ⚠️ Protocol accuracy is a SEPARATE axis this tool "
                     f"cannot grade — read the row's notes before concluding nothing is owed.")
         print(f"  ·  {row['path']:<52} {size:>9,} B   {row['mode']:<12} ({row['source_boot_step']}){note}")
@@ -482,7 +522,9 @@ def report_agent(rows, agent, errors):
     if findings or missing:
         rc = 1
         for row, size in findings:
-            over = "OVER THE PHYSICAL CAP" if size >= CAP_BYTES else "over budget"
+            over = ("OVER THE PHYSICAL CAP" if size >= CAP_BYTES else
+                    f"at or over the {CHARTER_CEILING_BYTES:,} B desk-charter ceiling" if limit_for(row["path"])[1]
+                    else "over budget")
             print(f"  🔴 FINDING: {row['path']} is {size:,} B — {over} on a `{row['mode']}` read declared by {row['declared_by']}")
         for row in missing:
             print(f"  🔴 FINDING: {row['path']} is declared by {row['declared_by']} and does not exist")
@@ -500,7 +542,9 @@ def report_agent(rows, agent, errors):
               f"but {agent} {why} — this is a partial perimeter, never a clean bill.")
         return max(rc, 1) if rc else 2
     if rc == 0:
-        print(f"✅ READS-CAP 0 [{agent}]: all {len(bearing)} cap-bearing read(s) under budget, in a manifest "
+        charter_note = (f" ({charters_graded} of them a desk charter, graded at the {CHARTER_CEILING_BYTES:,} B "
+                        f"charter ceiling in place of the budget)" if charters_graded else "")
+        print(f"✅ READS-CAP 0 [{agent}]: all {len(bearing)} cap-bearing read(s) under budget{charter_note}, in a manifest "
               f"{agent} itself attested complete on {att['declared_on']}. "
               f"This grades the DECLARATION, not the desk — a wrong declaration yields a wrong verdict.")
     return rc
@@ -542,6 +586,11 @@ SELFTEST_HEADER = "\t".join(COLUMNS)
 def selftest():
     """Falsification set — every case is one the checker must NOT get wrong.
     A guard's own v1 fails on first run; this is where that gets found."""
+    # The fixture attestation date must not be overtaken by a later commit to the live BASIS files the
+    # fixtures name (PROME/CLAUDE.md, PROME/BOOT.md): pinned to 2026-08-31, eight clean-path cases had
+    # decayed to rc=2 by 2026-12-21 (21 of 29). A far date keeps them clean; the two staleness cases
+    # below swap in an old date explicitly, so staleness is still tested.
+    FIXTURE_DATE = "2099-12-31"
     big = "PROME/GATES.tsv"          # 52,308 B at build time — over budget AND over cap
     small = "USER.md"                # 4,126 B
     cases = []
@@ -553,7 +602,7 @@ def selftest():
     # every row "X", which is precisely the loophole the cold reader exploited, so the fixtures were
     # encoding the bug they were meant to catch.
     def r(kind, rd, p, m, s, by=None):
-        return f"{kind}\t{rd}\t{p}\t{m}\t{s}\t{by or rd}\t2026-08-31\tselftest"
+        return f"{kind}\t{rd}\t{p}\t{m}\t{s}\t{by or rd}\t{FIXTURE_DATE}\tselftest"
 
     # 1. an UNATTESTED desk with zero breaches must never score 0
     cases.append(("unattested desk with no breaches is UNKNOWN, not clean",
@@ -655,7 +704,7 @@ def selftest():
     cases.append(("an attestation older than the protocol it enumerated is STALE",
                   sheet(r("ATTESTATION", "T", "PROME/BOOT.md", ATTEST_MODE, "T:0"),
                         r("BASIS", "T", "PROME/CLAUDE.md", BASIS_MODE, "T:0"),
-                        r("READ", "T", small, "whole", "T:1")).replace("\t2026-08-31\tselftest\nBASIS",
+                        r("READ", "T", small, "whole", "T:1")).replace(f"\t{FIXTURE_DATE}\tselftest\nBASIS",
                                                                        "\t2019-01-01\tselftest\nBASIS"),
                   "T", lambda rc: rc == 2))
     # 20. a row_kind typo used to make the row VANISH from the perimeter while rc was right for
@@ -689,7 +738,7 @@ def selftest():
                        r("BASIS", "T", "PROME/CLAUDE.md", BASIS_MODE, "T:0"),
                         r("BASIS", "T", "PROME/tools/reads_check.py", BASIS_MODE, "T:0"),
                         r("READ", "T", small, "whole", "T:1")).replace(
-                            "\t2026-08-31\tselftest\nBASIS", "\t2020-01-01\tselftest\nBASIS"),
+                            f"\t{FIXTURE_DATE}\tselftest\nBASIS", "\t2020-01-01\tselftest\nBASIS"),
                   "T", lambda rc: rc == 2))
     # 25. an attestation with NO declared basis cannot age at all, so it is never clean
     cases.append(("an attestation with no BASIS rows is stale by construction",
@@ -723,18 +772,88 @@ def selftest():
                         r("READ", "T", "RESEARCH-INTAKE/phone_inbox/signal_*.md", "whole", "T:7e")),
                   "T", lambda rc: rc == 0, "EXTERNAL"))
 
+    # ---- 2026-12-21, DOCKET line 1798: a desk charter is graded at the charter ceiling ----
+    # Pure cases on synthetic sizes (fixture rule: no assertion on a live file's size).
+    pure = []
+    wc = "AGENTS/WALTER/CLAUDE.md"
+    pure.append(("desk charter path gets the ceiling", limit_for(wc) == (CHARTER_CEILING_BYTES, True)))
+    pure.append(("a desk charter named by a non-normal path still gets the ceiling",
+                 limit_for("AGENTS/WALTER/../WALTER/CLAUDE.md") == (CHARTER_CEILING_BYTES, True)))
+    for not_charter in ("CLAUDE.md", "PROME/CLAUDE.md", "AGENTS/WALTER/sub/CLAUDE.md", "AGENTS/WALTER/STATUS.md",
+                        "AGENTS/CLAUDE.md", "AGENTS/WALTER/CLAUDE.md.bak", "FOO/AGENTS/WALTER/CLAUDE.md",
+                        "/etc/AGENTS/WALTER/CLAUDE.md", "../AGENTS/WALTER/CLAUDE.md"):
+        pure.append((f"not a desk charter, keeps the budget: {not_charter}",
+                     limit_for(not_charter) == (BUDGET_BYTES, False)))
+    between = (BUDGET_BYTES + CHARTER_CEILING_BYTES) // 2          # over budget AND under the ceiling
+    assert BUDGET_BYTES < between < CHARTER_CEILING_BYTES < CAP_BYTES
+    pure.append(("charter over the budget and under the ceiling is NOT a finding",
+                 grade_bearing(between, CHARTER_CEILING_BYTES, True)[2] is False))
+    pure.append(("the same size on a non-charter IS a finding",
+                 grade_bearing(between, BUDGET_BYTES, False)[2] is True))
+    pure.append(("charter one byte under the ceiling is not a finding",
+                 grade_bearing(CHARTER_CEILING_BYTES - 1, CHARTER_CEILING_BYTES, True)[2] is False))
+    pure.append(("charter AT the ceiling is a finding",
+                 grade_bearing(CHARTER_CEILING_BYTES, CHARTER_CEILING_BYTES, True)[1:] ==
+                 ("  AT OR OVER THE CHARTER CEILING", True)))
+    pure.append(("charter one byte under the cap is a ceiling finding, not a cap finding",
+                 grade_bearing(CAP_BYTES - 1, CHARTER_CEILING_BYTES, True)[1:] ==
+                 ("  AT OR OVER THE CHARTER CEILING", True)))
+    pure.append(("charter at the cap is OVER THE PHYSICAL CAP",
+                 grade_bearing(CAP_BYTES, CHARTER_CEILING_BYTES, True)[:2] == ("🔴", "  OVER THE PHYSICAL CAP")))
+    pure.append(("no rotation tier under the charter ceiling",
+                 grade_bearing(int(CHARTER_CEILING_BYTES * 0.9), CHARTER_CEILING_BYTES, True)[0] == "✅"))
+    pure.append(("the rotation tier still fires for a non-charter",
+                 grade_bearing(int(BUDGET_BYTES * 0.9), BUDGET_BYTES, False)[0] == "🟠"))
+    pure.append(("non-charter one byte under the budget is not a finding",
+                 grade_bearing(BUDGET_BYTES - 1, BUDGET_BYTES, False)[2] is False))
+    pure.append(("non-charter at the budget is a finding",
+                 grade_bearing(BUDGET_BYTES, BUDGET_BYTES, False)[1:] == ("  OVER BUDGET", True)))
+
+    # End-to-end cases through report_agent (independent reader's F1, 2026-12-21): the pure cases above
+    # cannot see the WIRING, so putting the budget back at any one `limit_for` call site still passed
+    # every case. Sizes are FAKED for the run (6th element), never read from the live file.
+    # 7th element: strings the output must NOT contain.
+    att = (r("ATTESTATION", "T", "PROME/BOOT.md", ATTEST_MODE, "T:0"),
+           r("BASIS", "T", "PROME/CLAUDE.md", BASIS_MODE, "T:0"))
+    fake_charter = {os.path.realpath(os.path.join(ROOT, wc)): between}
+    cases.append(("wiring: a desk charter read whole, over the budget and under the ceiling, is clean and says so",
+                  sheet(*att, r("READ", "T", wc, "whole", "T:1")), "T", lambda rc: rc == 0,
+                  "of ceiling", fake_charter))
+    cases.append(("wiring: the same size on a non-charter read whole is a finding",
+                  sheet(*att, r("READ", "T", small, "whole", "T:1")), "T", lambda rc: rc == 1,
+                  None, {os.path.realpath(os.path.join(ROOT, small)): between}))
+    cases.append(("wiring: a class row whose one match is that charter is clean",
+                  sheet(*att, r("READ", "T", "AGENTS/WALTER/CLAUDE.m?", "whole", "T:1")), "T", lambda rc: rc == 0,
+                  "of the charter ceiling", fake_charter))
+    cases.append(("wiring: that charter declared scoped is not named as an excused over-limit read",
+                  sheet(*att, r("READ", "T", wc, "scoped", "T:1")), "T", lambda rc: rc == 0,
+                  None, fake_charter, ("SELF-ASSERTED", "RULE-8 QUESTION")))
+
     import io, contextlib
     passed = failed = 0
+    for name, ok in pure:
+        print(f"  {'✅' if ok else '❌'} {name}")
+        passed, failed = passed + ok, failed + (not ok)
     for case in cases:
         name, text, agent, expect = case[0], case[1], case[2], case[3]
         rows, errors = parse(text, "selftest")
         buf = io.StringIO()
-        with contextlib.redirect_stdout(buf):
-            rc = report_agent(rows, agent, errors)
+        fake = case[5] if len(case) > 5 else None
+        real_getsize = os.path.getsize
+        if fake:
+            os.path.getsize = lambda q, _f=fake, _g=real_getsize: (
+                _f[os.path.realpath(q)] if os.path.realpath(q) in _f else _g(q))
+        try:
+            with contextlib.redirect_stdout(buf):
+                rc = report_agent(rows, agent, errors)
+        finally:
+            os.path.getsize = real_getsize
         ok = expect(rc)
         # Some cases assert on OUTPUT, not just the exit code: an rc alone cannot show whether a
         # claim was named or silently dropped.
-        if ok and len(case) > 4:
+        if ok and len(case) > 6:
+            ok = not any(bad in buf.getvalue() for bad in case[6])
+        if ok and len(case) > 4 and case[4]:
             probe = case[4]
             ok = ("all 0 cap-bearing read(s)" in buf.getvalue()) if "0 cap-bearing" in probe \
                 else (probe in buf.getvalue())
