@@ -76,3 +76,7 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-16T01:21:37Z	SIG-W-20261215-003	noted	INBOX_WALTER	CRUISE line row 14 (Royal Caribbean Icon 8 and 9): issuer release read, conditional on financing, no price (KB-CRU-292 combo:cruise-capacity)
 2026-12-16T01:21:37Z	SIG-W-20261215-016	noted	INBOX_WALTER	CRUISE line row 1 (airport passenger counts -1.46%, 91-day average): logged as an unverified claim (KB-CRU-293 combo:travel-demand); HENRY co-owns
 2026-12-18T20:51:29Z	SIG-W-20261218-002	acted	INBOX_WALTER	Carnival Q4 print: figures match CRUISE own read of the 8-K (KB-CRU-300..306); its fuel-assumption point sized at about $404M, $0.30 a share (KB-CRU-308, ESTIMATE)
+2026-12-21T14:31:04Z	SIG-W-20261219-004	noted	INBOX_WALTER	CRUISE line row 10 (Carnival Cruise Line president Duffy to retire; RCL 'up 7%' title vs own +5.90% close): KB-CRU-310 combo:cruise-bookings
+2026-12-21T14:31:04Z	SIG-W-20261219-008	noted	INBOX_WALTER	CRUISE line row 9 (RCL dining no-show fee 50 dollars, title only): KB-CRU-311 combo:cruise-onboard-pricing
+2026-12-21T14:31:04Z	SIG-W-20261219-009	info-only	INBOX_WALTER	Correction of 004 row 14 (SpaceX debt is the November deal): not a CRUISE row; COR-20261219-09 receipted NO-OP
+2026-12-21T14:31:04Z	SIG-W-20261220-021	noted	INBOX_WALTER	CRUISE line row 8 (RCL private island cancels visits, 24-hour port block, title only): one search finds only the Labadee suspension, block unverified; not Gulf, VX-CRU-04 untouched (KB-CRU-312)

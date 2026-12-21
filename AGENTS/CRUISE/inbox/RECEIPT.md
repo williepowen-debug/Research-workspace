@@ -1,20 +1,24 @@
-# Inbox Processing Receipt — 2026-12-18 21:10 UTC
+# Inbox Processing Receipt — 2026-12-21 14:31 UTC
 ## Agent: CRUISE
 
 ### Signals Processed
 | # | Signal File | Action | KB Entries Created | VX/FLOW Changes |
 |---|-------------|--------|-------------------|-----------------|
-| 1 | WALTER/SIG-W-20261218-002.md (Carnival fiscal Q4) | INTEGRATE (8-K already read at source; its fuel point sized) | KB-CRU-308 (own read: KB-CRU-300 to 307) | VX-CRU-01 → GREEN, from the close, not from the card |
+| 1 | WALTER/SIG-W-20261219-004.md (row 10) | LOG (noted) | KB-CRU-310 | none |
+| 2 | WALTER/SIG-W-20261219-008.md (row 9) | LOG (noted) | KB-CRU-311 | none |
+| 3 | WALTER/SIG-W-20261219-009.md | info-only; COR-20261219-09 NO-OP | none | none |
+| 4 | WALTER/SIG-W-20261220-021.md (row 8) | LOG (noted) | KB-CRU-312 | none (not Gulf; VX-CRU-04 untouched) |
+
+Top-level inbox: no packets (PROTOCOL.md and this receipt only).
 
 ### STATUS.md Changes
-- CCL $28.31 (12/15) → $31.23 (12/18 close); VX-CRU-01 YELLOW(2) → GREEN(1); desk 9/20 → 8/20. CRU-12 and CRU-14 CONFIRMED.
+- Header and a December 21 section: Disney offer read UNAVAILABLE (list not posted at 09:29 ET); desk score unchanged 8/20.
 
 ### Outbox Signals Written
-- to-TERRY: Carnival Q4 print, what it implies (direct packet)
-- to-CARL: cruise demand firm and onboard-led (direct packet)
+- (none)
 
 ### Files Modified
-KB.tsv, VX.tsv, PREDICTIONS.tsv, STATUS.md, CADENCE.md, TRADE.md, board_log.tsv
+KB.tsv, board_log.tsv, registry/corrections_receipts.tsv, STATUS.md
 
 ### Skipped / Issues
-- (none)
+- Disney offer list for 12/21 returned HTTP 404 at 09:29:45 EST (not posted); one request only, per DOCKET L1682.

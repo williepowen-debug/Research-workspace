@@ -1,6 +1,16 @@
 # CRUISE — STATUS
 
-*Last updated: **2026-12-18 16:10 ET** — Carnival Q4 wake (DOCKET L1608): print confirmed at the issuer and EDGAR, CRU-12 and CRU-14 CONFIRMED, `VX-CRU-01` YELLOW(2) → GREEN(1) on the print-day close, **desk 9/20 → 8/20**; WALTER 1 → 0. Prior headers → `domain/sources/STATUS_archive_2026-12-18.md`.*
+*Last updated: **2026-12-21 09:31 ET** — Disney offer read (DOCKET L1682): the week's list was NOT POSTED at 09:29 ET (site 404, one request), so the three Disney signs carry their 12/15 values with no new reading; WALTER 4 → 0 (KB-CRU-309..312), COR-20261219-09 NO-OP. Desk score unchanged 8/20. Prior: 2026-12-18 16:10 ET Carnival Q4 wake, header kept below.*
+
+## December 21 — Disney offer read UNAVAILABLE (DOCKET L1682)
+
+| Sign (earliest first) | 12/15 reading | 12/21 | Direction |
+|---|---|---|---|
+| (1) Discounts into April–September 2027 | 85 Florida sailings with the park-ticket bundle (mild warning) | no list | no new reading |
+| (2) Florida January–May sailings with an offer, four ships | 60 vs 71 a year ago | no list | no new reading |
+| (3) Florida-resident median rates | at or above last year on 3 of 4 ships | no list | no new reading |
+
+One ordinary request at 09:29:45 EST returned the blog's own 404 page (not a challenge or refusal, so not a stop). The newest post is 12/14, already in the baseline. Offers are not empty cabins; the sign is untested as a predictor. A re-read needs a new wake (PROME's call); no standing weekly read is ordered. KB-CRU-309.
 
 ## December 18 — Carnival fiscal Q4 print (desk 9/20 → 8/20, a price outcome)
 
@@ -17,7 +27,7 @@
 
 *December 13 section and header history before it → `domain/sources/STATUS_archive_2026-12-16.md`. Still live from it: the 12/08 Norwegian fare and deposit terms are a confound on CRU-13 and the `VX-CRU-05` deposit leg (KB-CRU-288); the only open odds are CRU-13 40% (CRU-12 and CRU-14 graded 12/18).*
 
-*December 15 section, its header history and the 12/16 BOTTOM LINE → `domain/sources/STATUS_archive_2026-12-18.md`. Still live from it: the Mon 12/21 Disney offer read (DOCKET L1682).*
+*December 15 section, its header history and the 12/16 BOTTOM LINE → `domain/sources/STATUS_archive_2026-12-18.md`. Its Mon 12/21 Disney offer read was attempted 12/21, list not posted (KB-CRU-309).*
 
 *December 5 Saturday catch-up section, the Signal Dashboard rows Tape 10/14 and Hurricane Isaias, and the October 'Not re-read' gaps line → `domain/sources/STATUS_archive_2026-12-13.md`.*
 
@@ -95,7 +105,7 @@
 
 ## Cadence
 
-**ACTIVE / EVENT-DRIVEN** (Will-ruled 8/21). Live wake set: **`CADENCE.md`**. **Nearest future:** ① ~~NCLH 8-K window~~ closed Mon 11/23 with no 8-K (checked 11/25, KB-CRU-265; certification folded into L1074) · ② ~~CCL Q4 print~~ done 12/18 (KB-CRU-300..306); next the Disney offer read Mon 12/21 (L1682), then Carnival's FY26 10-K, filing date not announced (North America ticket price) · ③ ~~PortMiami FY2026 total~~ done 11/29 (KB-CRU-272) · ④ NCLH Q4 print and 10-K by 3/15 (L1074; also certifies L715). L715 graded 11/17; CRU-11 graded 11/14. RCL Q3 graded 10/28.
+**ACTIVE / EVENT-DRIVEN** (Will-ruled 8/21). Live wake set: **`CADENCE.md`**. **Nearest future:** ① ~~NCLH 8-K window~~ closed Mon 11/23 with no 8-K (checked 11/25, KB-CRU-265; certification folded into L1074) · ② ~~CCL Q4 print~~ done 12/18 (KB-CRU-300..306); Disney offer read Mon 12/21 (L1682) attempted 09:29 ET, list not posted (KB-CRU-309); then Carnival's FY26 10-K, filing date not announced (North America ticket price) · ③ ~~PortMiami FY2026 total~~ done 11/29 (KB-CRU-272) · ④ NCLH Q4 print and 10-K by 3/15 (L1074; also certifies L715). L715 graded 11/17; CRU-11 graded 11/14. RCL Q3 graded 10/28.
 
 ---
 
@@ -113,4 +123,4 @@
 
 ## BOTTOM LINE
 
-All three big operators raised their 2026 guidance this year, so this desk's split-operator demand thesis is dead on its own rule, and the fuel thesis died in September. What remains is a narrower Norwegian read on ticket price per day, deposit quality and 5.5x leverage. Will holds Norwegian at WATCH 2 with no trade card. The desk's estimate is that this row returns to RED(4) at the Q4 print, but only if net debt rises at least $343M: on the company's guide alone leverage reads about 5.82x, still ORANGE, and the desk's base case of +$817M gives 6.14x (corrected 12/13; the earlier line said the guide alone took it past 6.0x). Norwegian's liquidity leg is clean through 2027 on its 10-Q (about $1.4B at 9/30), and the 11/17 revolver test reads NOT SPRUNG, provisional until the 10-K due by 3/15. From 12/08 Norwegian changed its fares, deposits and final-payment dates for new bookings, so its 12/31 advance ticket sales (CRU-13) and the deposit leg can move for a terms reason, not only demand; the direction is unknown and only about three weeks of bookings are affected. Carnival reported fiscal Q4 on 12/18: it beat its own guide ($0.24 against $0.20), customer deposits rose 5.59%, and its first 2027 guide calls for net yield up about 2.8%, so both open Carnival forecasts passed. The soft spots are a first quarter guided slightly down, growth that leans on onboard spending more than ticket price, and no regional ticket figure until the 10-K. Carnival closed at $31.23 (+6.44%), which moves its stock band to GREEN and the desk to 8/20; Norwegian rose +6.96% on Carnival's news, not its own. Nothing in the print speaks to Norwegian's leverage. The next tests are the Disney offer read on Monday 12/21 and Norwegian's Q4 print by 3/15, which grades CRU-13. On Will's Disney short idea, Carnival's print does not help the short.
+All three big operators raised their 2026 guidance this year, so this desk's split-operator demand thesis is dead on its own rule, and the fuel thesis died in September. What remains is a narrower Norwegian read on ticket price per day, deposit quality and 5.5x leverage. Will holds Norwegian at WATCH 2 with no trade card. The desk's estimate is that this row returns to RED(4) at the Q4 print, but only if net debt rises at least $343M: on the company's guide alone leverage reads about 5.82x, still ORANGE, and the desk's base case of +$817M gives 6.14x (corrected 12/13; the earlier line said the guide alone took it past 6.0x). Norwegian's liquidity leg is clean through 2027 on its 10-Q (about $1.4B at 9/30), and the 11/17 revolver test reads NOT SPRUNG, provisional until the 10-K due by 3/15. From 12/08 Norwegian changed its fares, deposits and final-payment dates for new bookings, so its 12/31 advance ticket sales (CRU-13) and the deposit leg can move for a terms reason, not only demand; the direction is unknown and only about three weeks of bookings are affected. Carnival reported fiscal Q4 on 12/18: it beat its own guide ($0.24 against $0.20), customer deposits rose 5.59%, and its first 2027 guide calls for net yield up about 2.8%, so both open Carnival forecasts passed. The soft spots are a first quarter guided slightly down, growth that leans on onboard spending more than ticket price, and no regional ticket figure until the 10-K. Carnival closed at $31.23 (+6.44%), which moves its stock band to GREEN and the desk to 8/20; Norwegian rose +6.96% on Carnival's news, not its own. Nothing in the print speaks to Norwegian's leverage. The Disney offer list for 12/21 was not posted when read at 09:29 ET, so the Disney signs stand at their 12/15 values (forward Florida discounting lighter than a year ago). The next test is Norwegian's Q4 print by 3/15, which grades CRU-13. On Will's Disney short idea, Carnival's print does not help the short.
