@@ -120,7 +120,9 @@ A bare refusal of the plain client name gets ONE logged try under the browser-st
 
 Claude Code's WebFetch tool sends a plain client name (`Claude-User (claude-code/...)`, established 12/08 at a header-echo page). A refusal met only through WebFetch is a plain-name refusal.
 
-## NOT A STOP, OR NOT YET CLASSED
+## NOT A STOP, OR NOT YET CLASSED; AND LATER REPORTS IN ORDER OF ARRIVAL
+
+**Read the row, not this heading (added 2026-12-20 20:17 ET, `date`, by PROME session prome-6ab on WALTER's observation in `PROME/inbox/processed/2026-12-20_from-WALTER_reads-reattestation-gmail-7k-and-closeout.md`).** Many reports logged since this list was compiled were appended to the end of this table in order of arrival, whatever their class, so this section holds stopped sites as well. Each row's own words give the class of each host it names: a host the row calls "Stopped", "a stop" or "still stopped" is STOPPED under the rule at the top of this file (for example cnbc.com and www.euronews.com); a host the row gives a rate limit, a timeout or a server error, or calls "not classed", is not a stop (for example imo.org, a server error). A brief that hands this list to a helper passes each host with its row's class, never all of them as stopped.
 
 | Site | State |
 |---|---|
