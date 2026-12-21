@@ -1,0 +1,5 @@
+# STATUS rotations 2026-12-21 (verbatim, from the committed STATUS)
+
+## §1 credit line, the 12/17 readings and grades (rotated 2026-12-21 15:02 ET, crc32 b15f3286)
+
+*[Read 15:4x ET 12/18]:* December 17: HY **371** (−18), BB **222** (−17), B **416** (−21), CCC **1,354** (−16), IG **99** (−4), BBB 125 bp; HY − IG 272.** December 16: HY 389, BB 239, B 437, CCC 1,370, IG 103. The 2026 highs stay HY 391 and IG 103. **Test graded: HY 391 or wider on an S&P up day NOT MET (12/16 missed by 2 bp with the S&P +1.17%; 12/17 not close). My 12/16 mind-changer (HY under 376 with the S&P above 7,037) was MET on 12/17: I drop the view that junk was starting to lag by itself.** HY, BB, B and IG move as stocks would have them; CCC held up in the selloff for real: its traded fund lost 0.33% against 2.12% implied [12/02 to 12/15], cause UNKNOWN; index marks or mix flattered it by up to 1.2 points, mostly gone by 12/17; its weak rebound is ordinary against the average stock. Past gaps like this did not reverse (KB-LIQ-190, `research/2026-12-19_ccc-lag/NOTE.md`). 
