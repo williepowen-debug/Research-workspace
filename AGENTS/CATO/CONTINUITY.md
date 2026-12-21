@@ -2,7 +2,7 @@
 
 ## Next session
 
-**Orient and await Will. No open CATO assignment.** [Latest advice correction: WALTER housekeeping](runs/2026-12-20_1919_walter-housekeeping-review.md): existing override authority makes a taxonomy proposal unnecessary; owner repairs remain recommendations, not CATO implementation. [Bank-event disposition](runs/2026-12-20_1636_wq943-review.md#december-20--wq-950-ruling-and-delivery-receipt-reconciled): WQ-950 A ruled; Monday's conditional restart and existing owner actions remain at their assigned homes.
+**Orient and await Will. No open CATO assignment.** [WQ-935 advice](runs/2026-12-20_2025_wq935-anticipation-review.md): lean A as a short trial with relevant-event wording and a usefulness-based January review; B's sole example does not establish a dropped event and predates WQ-896. Nothing encoded or sent to owners. [Bank-event disposition](runs/2026-12-20_1636_wq943-review.md#december-20--wq-950-ruling-and-delivery-receipt-reconciled): Monday's conditional restart and existing owner actions remain at their assigned homes.
 
 ## Where to resume if asked
 
