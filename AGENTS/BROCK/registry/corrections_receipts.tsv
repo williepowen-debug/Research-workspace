@@ -68,3 +68,11 @@ receipt_date	correction_id	action	note
 2026-12-11T16:16Z	COR-20261210-17	APPLIED	artifact=AGENTS/BROCK/workbook/KB.tsv#KB-BRK-611; validation_ref=NONE; 
 2026-12-11T16:16Z	COR-20261210-05	NO-OP	scope=BROCK never carried card 016's financing-termination line as fact. KB-BRK-602 and the 12/09 Nscale note already said a financing-condition right was NOT FOUND in the S-1/A. The 005 overstatement is superseded by -017, receipted APPLIED at KB-BRK-611; 
 2026-12-16T01:30Z	COR-20261215-26	NO-OP	scope=BROCK carries no Santander cumulative-loss figure in KB, STATUS or packets, so the 018 numbers never entered BROCK's record; 
+2026-12-21T14:38Z	COR-20261216-12	APPLIED	artifact=AGENTS/BROCK/STATUS.md#HY >320 row; validation_ref=NONE; 
+2026-12-21T14:38Z	COR-20261218-12	APPLIED	artifact=AGENTS/BROCK/STATUS.md#HY >320 row; validation_ref=AGENTS/BROCK/board_log.tsv#SIG-W-20261218-012; 
+2026-12-21T14:38Z	COR-20261216-14	NO-OP	scope=corrected card row not held in any BROCK record (STATUS, KB, VX, CATALYSTS checked 12/21), owner desk carries it; 
+2026-12-21T14:38Z	COR-20261219-05	NO-OP	scope=corrected card row not held in any BROCK record (STATUS, KB, VX, CATALYSTS checked 12/21), owner desk carries it; 
+2026-12-21T14:38Z	COR-20261219-09	NO-OP	scope=corrected card row not held in any BROCK record (STATUS, KB, VX, CATALYSTS checked 12/21), owner desk carries it; 
+2026-12-21T14:38Z	COR-20261220-09	NO-OP	scope=corrected card row not held in any BROCK record (STATUS, KB, VX, CATALYSTS checked 12/21), owner desk carries it; 
+2026-12-21T14:38Z	COR-20261220-13	NO-OP	scope=corrected card row not held in any BROCK record (STATUS, KB, VX, CATALYSTS checked 12/21), owner desk carries it; 
+2026-12-21T14:38Z	COR-20261220-14	NO-OP	scope=corrected card row not held in any BROCK record (STATUS, KB, VX, CATALYSTS checked 12/21), owner desk carries it; 

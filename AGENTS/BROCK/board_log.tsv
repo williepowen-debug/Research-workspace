@@ -639,3 +639,38 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-16T11:41:01-05:00	SIG-W-20261215-038	noted	INBOX_WALTER	CCC caveat (Brightspeed noise to 12/30, one-time 8-24 bp drop after the rebalance) carried beside my CCC/BB watch on STATUS; LIQUID's estimate, REGINALD's action -> KB-BRK-643
 2026-12-16T11:41:01-05:00	SIG-W-20261216-001	info-only	INBOX_WALTER	Delaware Life and Guggenheim declinations: SHADE's ladder; no Apollo, Athene or BDC link stated; Athene/insurance vector not met, no rescore
 2026-12-16T11:44:12-05:00	SIG-W-20261216-007	acted	INBOX_WALTER	row 4 BlackRock Private Credit Fund checked at EDGAR: 3.89% tendered, under the 5% cap; June offer was prorated at 95.2% -> KB-BRK-644. HY 391 / BB 241 already in KB-BRK-643
+2026-12-21T09:38:01-05:00	SIG-W-20261216-012	acted	INBOX_WALTER	CCC drop 5-9bp superseded the same week by 20261218-012; STATUS HY row now carries LIQUID 12/18 figures (COR-20261216-12 receipt)
+2026-12-21T09:38:01-05:00	SIG-W-20261216-013	noted	INBOX_WALTER	row 3 BofA survey (42% AI bonds likeliest credit-event source) -> KB-BRK-651 #7
+2026-12-21T09:38:01-05:00	SIG-W-20261216-014	info-only	INBOX_WALTER	Guggenheim cleared only in the GPI matter; I held no Guggenheim-cleared claim (KB-BRK-217 is 8/28); SHADE owns
+2026-12-21T09:38:01-05:00	SIG-W-20261216-015	info-only	INBOX_WALTER	EquiTrust and Guggenheim CEFs: SHADE answered 12/19, TERRY PASS 12/19 (D:L1753 notes); no BROCK row
+2026-12-21T09:38:01-05:00	SIG-W-20261216-017	noted	INBOX_WALTER	Stellantis supplier payment delays -> KB-BRK-651 #11; no BDC exposure checked (OTTO owns supplier-volume)
+2026-12-21T09:38:01-05:00	SIG-W-20261216-019	noted	INBOX_WALTER	#13 covenant-breach 45% CLAIM -> KB-BRK-651 #8; #2 $1T bank AI exposure is a CLAIM with no Fed document, not logged as a figure
+2026-12-21T09:38:01-05:00	SIG-W-20261216-021	info-only	INBOX_WALTER	Caesarstone Ch 11 combo:none; lawsuit-driven; no BDC holder searched
+2026-12-21T09:38:01-05:00	SIG-W-20261216-024	noted	INBOX_WALTER	Nvidia/Anthropic ~$17B chip financing talks, 25% residual backstop -> KB-BRK-651 #3; VULCAN grades
+2026-12-21T09:38:01-05:00	SIG-W-20261216-029	info-only	INBOX_WALTER	Sherman hospital closure: SHADE/CREED; my AHS Schedule D row carried to 1/20/2027 in CATALYSTS
+2026-12-21T09:38:01-05:00	SIG-W-20261217-009	noted	INBOX_WALTER	BlackRock Asia PC fund no deals (title) -> KB-BRK-651 #9
+2026-12-21T09:38:01-05:00	SIG-W-20261217-012	acted	INBOX_WALTER	D:L1753: Unicus claim CONFIRMED in substance (legal name Connect Holding II; OSCF 10-K 0.87% NA) and Optimum BDC holders ADS 0.52% NA, MFIC immaterial -> KB-BRK-649; JPM unsub loan read at primary, par repayment, make-whole treatment unstated -> KB-BRK-648
+2026-12-21T09:38:01-05:00	SIG-W-20261217-013	info-only	INBOX_WALTER	row 7 Stellantis supplier shares: OTTO owns
+2026-12-21T09:38:01-05:00	SIG-W-20261218-006	noted	INBOX_WALTER	Sharon AI 12.67% vs 9.95% GPU loan, Brookfield -> KB-BRK-651 #2
+2026-12-21T09:38:01-05:00	SIG-W-20261218-009	noted	INBOX_WALTER	#2 software debt wall $270B -> KB-BRK-651 #6; #20 titles only
+2026-12-21T09:38:01-05:00	SIG-W-20261218-010	noted	INBOX_WALTER	H.8 to 12/9: loans to nonbank lenders $2,150.8B +6.0 -> KB-BRK-651 #10
+2026-12-21T09:38:01-05:00	SIG-W-20261218-012	acted	INBOX_WALTER	January index drop HY 8-19bp, CCC 60-230bp, arithmetic -> STATUS HY row (COR-20261218-12 receipt)
+2026-12-21T09:38:01-05:00	SIG-W-20261219-001	info-only	INBOX_WALTER	AM Best B++ on Group 1001 insurers: SHADE; not Athene, Athene/insurance vector not met
+2026-12-21T09:38:01-05:00	SIG-W-20261219-004	noted	INBOX_WALTER	#2 KCOM to lenders -> KB-BRK-651 #12; #5 Bermuda asset figures unverified, SHADE
+2026-12-21T09:38:01-05:00	SIG-W-20261219-005	info-only	INBOX_WALTER	A- floor correction: SHADE; no BROCK record held
+2026-12-21T09:38:01-05:00	SIG-W-20261219-006	info-only	INBOX_WALTER	Fitch EquiTrust BBB+: SHADE
+2026-12-21T09:38:01-05:00	SIG-W-20261219-008	acted	INBOX_WALTER	TeraWulf priced 10.25% at 97.5, Anthropic pays 1.6875 pts -> KB-BRK-651 #1; closes the pricing half of SCRATCH item 5 (KB-BRK-638)
+2026-12-21T09:38:01-05:00	SIG-W-20261219-009	info-only	INBOX_WALTER	SpaceX correction: no BROCK record held
+2026-12-21T09:38:01-05:00	SIG-W-20261220-002	info-only	INBOX_WALTER	#4 Terminal Warehouse: CREED; BXMT piece is a mortgage REIT, not a BDC
+2026-12-21T09:38:01-05:00	SIG-W-20261220-005	info-only	INBOX_WALTER	#4 CoreWeave sought more Nvidia financing (NYT search extract, page not read): VULCAN; title-grade, not logged
+2026-12-21T09:38:01-05:00	SIG-W-20261220-009	info-only	INBOX_WALTER	Destiny USA: CREED
+2026-12-21T09:38:01-05:00	SIG-W-20261220-010	noted	INBOX_WALTER	#10 data-center CMBS 177bp from 123 -> KB-BRK-651 #14
+2026-12-21T09:38:01-05:00	SIG-W-20261220-011	info-only	INBOX_WALTER	#5 CRE distress money: CREED
+2026-12-21T09:38:01-05:00	SIG-W-20261220-013	info-only	INBOX_WALTER	OZK: OZK desk owns
+2026-12-21T09:38:01-05:00	SIG-W-20261220-014	info-only	INBOX_WALTER	data-center ban count: WATT/VULCAN
+2026-12-21T09:38:01-05:00	SIG-W-20261220-021	noted	INBOX_WALTER	#1 OpenAI lender demands, #10 WSJ SaaSpocalypse titles -> KB-BRK-651 #5, #6; #13 NBIS title only
+2026-12-21T09:38:01-05:00	SIG-W-20261220-025	acted	INBOX_WALTER	#6 Brightspeed interim DIP 12/16 $600M, second-out objection, objections due 1/4 -> STATUS Brightspeed row, KB-BRK-651 #13
+2026-12-21T09:38:01-05:00	SIG-W-20261221-003	noted	INBOX_WALTER	Nscale Monarch collapse (FT via Reuters, unverified) -> KB-BRK-651 #4; VULCAN owns VULCAN-195
+2026-12-21T09:38:01-05:00	2026-12-16_from-DAEDALUS_trigger-ladder-behind-status	acted	INBOX_DIRECT	PR12 ask: row 8 graded on the 12/04 letter, gate leg met a third quarter, PARTIAL (no backstop refusal on record); HY, APO readings brought to 12/17-12/18 in trade/TRIGGER_LADDER.md
+2026-12-21T09:38:01-05:00	2026-12-16_from-ORACLE_ai-downturn-contract-settled-rule-corrected	acted	INBOX_DIRECT	KB-BRK-615 corrected in place: three of six conditions, Nvidia line $121.685, SOXX $131.19; resolved YES 12/16; equity read stands
+2026-12-21T09:38:08-05:00	SIG-W-20261221-004	noted	INBOX_WALTER	#11 Bumble $300M private credit for its take-private (titles) -> KB-BRK-651 #15 combo:sponsor-lbo
