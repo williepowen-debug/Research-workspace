@@ -54,7 +54,9 @@ const sum = (T) => DATA.summary.find((r) => r.ticker === T);
 ['QQQ', 'KRE'].forEach((T) => { const v = Q.get('odds_' + T.toLowerCase()); if (v) { const r = sum(T); r.odds_state = v; r.odds_dated = v === 'UNAVAILABLE' ? null : '2026-12-20'; r.odds_note = v === 'UNAVAILABLE' ? T + ' desk has not written an odds-state line for this page.' : 'Desk line, dated 2026-12-20: fixture.'; } });
 if (Q.get('fixture') === 'long') DATA.calls.forEach((r) => { if (r.id === 'QUB-03') r.confidence = '3% [2026-12-18] ' + '(was 6% [2026-12-17 16:33 ET re-mark]) '.repeat(130); if (r.id === 'QUB-01') r.mark = 'M'.repeat(5000); });
 if (Q.get('fixture') === 'nomark') DATA.calls.forEach((r) => { if (r.id === 'QUB-01') { r.mark = null; r.mark_date = null; r.confidence = 'about half (was 45% [2026-12-10])'; } });
-if (Q.get('fixture') === 'filled') { DATA.levels_qqq = DATA.levels_qqq.filter((r) => r.id !== 'CM-QUB-004'); DATA.levels_qqq.forEach((r) => { if (r.id === 'CM-QUB-017') { r.position = 'inside'; r.dist_pct = '0.0'; r.dist_abs = null; } }); }
+if (Q.get('fixture') === 'filled') {  // every level between the close and the nearest filled gap below it is removed, so the fixture does not depend on the day's prices; with no such gap nothing is removed and check E fails
+  const below = DATA.levels_qqq.filter((r) => r.position === 'below price'); const k = below.findIndex((r) => r.id !== 'CM-QUB-017' && /^Filled \(/.test(r.status || '')); const drop = new Set(k > 0 ? below.slice(0, k).filter((r) => r.id !== 'CM-QUB-017').map((r) => r.id) : []);
+  DATA.levels_qqq = DATA.levels_qqq.filter((r) => !drop.has(r.id)); DATA.levels_qqq.forEach((r) => { if (r.id === 'CM-QUB-017') { r.position = 'inside'; r.dist_pct = '0.0'; r.dist_abs = null; } }); }
 if (Q.get('fixture') === 'noevents') DATA.events = [];
 if (Q.get('fixture') === 'overdue') DATA.events.push({key: 'L9999-KRE', date: '2026-12-11', ticker: 'KRE', desk: 'KREW', what: 'Fixture grade owed', docket_line: '9999', kind: 'desk grade', effect: null, source: 'fixture'});
 if (Q.get('fixture') === 'olddata') { DATA.summary.forEach((r) => { ['odds_state', 'odds_dated', 'odds_note', 'view_dated', 'exdiv_note', 'cal_updated'].forEach((k) => delete r[k]); }); ['levels_qqq', 'levels_kre'].forEach((s) => DATA[s].forEach((r) => { delete r.dist_abs; delete r.state_note; delete r.caveat; })); DATA.calls.forEach((r) => { delete r.mark; delete r.mark_date; delete r.caveat; }); }
@@ -318,7 +320,7 @@ def main():
     f = get("fixture=filled")
     tiles = f["page"]["qqq"]["tiles"]
     T.ok("Filled (" in tiles[1] and "open" not in tiles[1].lower().replace("recorded zone or gap the close sits inside", ""), "E: a filled gap around the close reads as filled", tiles[1])
-    T.ok("Filled (" in tiles[3] and "open" not in tiles[3].lower(), "E: a filled gap that is nearest below stays selected and reads as filled", tiles[3])
+    T.ok("State: Filled (" in tiles[3] and "open" not in tiles[3].lower(), "E: a filled gap that is nearest below stays selected and reads as filled", tiles[3])
     brk = [t for t in base["page"]["qqq"]["tiles"] + base["page"]["kre"]["tiles"] if "Tested: broke" in t]
     T.ok(True if not any("broke" in (r.get("state_note") or "") for s in ("levels_qqq", "levels_kre") for r in data[s] if r["id"] in " ".join(x["next_above"] + x["next_below"] for x in base["summary"])) else bool(brk), "E: a broken level that is nearest stays selected with its state", brk[:1])
 
