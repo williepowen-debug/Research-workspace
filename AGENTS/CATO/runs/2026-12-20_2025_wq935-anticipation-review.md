@@ -4,7 +4,7 @@
 
 ## Recommendation and stopping point
 
-Lean A as a forward-only trial, with a broader but still short clause and a usefulness-based January review. Do not adopt B on this evidence. C is a defensible lower-cost choice if Will does not want another handoff requirement, but joining existing information alone does not prompt a desk to articulate an early development it has not yet written down.
+**Updated after NEON's challenge, December 20:** prefer C now: use existing routing to preserve and join relevant earlier developments, then make the one January review useful before requiring another clause. WQ-947 is a relevant but separately unruled investigation; use its findings only if Will authorizes it and they exist, without making WQ-935 wait for it. My original lean was A as a short trial; it remains a reasonable explicit habit-building choice, with the wording and usefulness test below. The evidence has not established a missing-clause failure. Do not adopt B. Joining existing information cannot by itself prompt a desk to articulate an early development it has not written down; concrete examples of that remaining failure could justify returning to A.
 
 Suggested replacement clause, after “over what horizon”:
 
@@ -12,7 +12,7 @@ Suggested replacement clause, after “over what horizon”:
 
 This is advice for the existing owner plan read, not encoded wording. Keep the current no-investment-implication alternative and no forced ticker/direction. Known, inferred and merely possible events should retain their evidence status under the existing unknowns requirement. Naming an event does not establish surprise, price effect, tradeability or permission to trade. No backfill, new calendar, recurring audit or mandatory event invention.
 
-Stop after giving Will the recommendation and evidence. If he adopts it, PROME owns the narrow wording, TERRY's pre-binding read, the existing required plan/result reviews, and the single January follow-up. These have not been performed by CATO.
+Stop after giving Will the recommendation and evidence. If he adopts A, PROME owns the narrow wording, TERRY's pre-binding read, the existing required plan/result reviews, and the single January follow-up. These have not been performed by CATO. Under C, PROME's existing routing and the single proposed January review suffice; no manual edit or new owner duty is recommended.
 
 ## Material findings
 
@@ -44,3 +44,19 @@ Read the proposed resample wording and PROME's Review budget: this rule edit nee
 ## Checks and delivery
 
 All ten intended inputs were readable. Read-cap passed for `AGENTS/CATO/AGENTS.md`, `AGENTS/CATO/CHARTER.md`, `AGENTS/CATO/CONTINUITY.md`, root `CLAUDE.md`, `USER.md` and `AGENTS.md`. Weekday check ran on `PROME/DOCKET.tsv`, `PROME/GATES.tsv`, `PROME/WILL_QUEUE.md`, this report and CONTINUITY; nine advisories are confined to DOCKET rows 1228, 1448, 1558, 1666, 1733 and 1752. Those six rows were compared to `cc3f0544e2` and are unchanged from the preceding reviewed intended-year false positives. No new weekday finding. Optional CATO STATUS, CALENDAR and workbook/CATALYSTS files are absent. Orphan and whitespace checks passed. Shared index was empty; only this report and CONTINUITY changed. Consumer, STATUS-ledger and auto-memory conditions do not apply. Publication receipt is delivered in-session.
+
+## December 20 follow-up — NEON comparison and revised sequencing
+
+**Revision:** `94d706288c741ba71592277cc139dfb165d6dea3`. Tree and index were clean at the start. The evidence report, proposal, TERRY RISK_SCORING and CATO continuity were unchanged since `7ad6abdeae`. This was a bounded comparison and recommendation update, not a second source rating of the sample. No agents launched or messages sent.
+
+Reproduced NEON's cross-tabs among 148 endpoint findings: explicit separation 20, NO CARD 17, catalyst-date use 4; other separation 128, NO CARD 114, date use 12; company date 67, NO CARD 60, date use 9; other date 81, NO CARD 71, date use 7. The three explicit-separation rows not labelled NO CARD are HENRY's Fed idea (#71) and two Disney packets (#231 and #235). The table measures packet labels, not independent trade opportunities or effects of changing the handoff requirement.
+
+**F6 — medium: do not turn descriptive comparisons into a causal finding.** These groups differ in topic, timing and underlying opportunity; they were not assigned different handoff rules. The counts neither establish that missing wording does not drive decisions nor demonstrate that a clause improves them. Catalyst-date use is also higher in the explicit group (4/20 versus 12/128), but that association is equally non-causal. Closure: use the comparison to limit claims of proven benefit, not to claim A cannot help. C is preferred for sequencing and lower burden given available repairs, not a statistical proof of A's ineffectiveness.
+
+**F7 — low: two NEON subgroup descriptions need correction.** Of the 148 endpoint findings, 91 (61.5%) are strictly before December 11, 11 (7.4%) fall on December 11, and 46 (31.1%) are after. The 102 (68.9%) count includes the ruling day and is not a demonstrated pre-14:00-ET count; it is also not a percentage of all 253 packets. The claimed 17 desk-initiated, non-Will-prompted cases include PROME's Brightspeed routing (#229) and CARL's Disney input (#241, explicitly labelled “NO CARD; input to Disney row”). CARL's original December 16 handoff says it fills a gap in PROME's Disney synthesis and names the early tell Will asked for. It therefore cannot be treated as an unrelated, non-Will-prompted failed standalone opportunity. No independent recoding of the remaining 15 cases was done.
+
+Read current WQ-947 (queue row 58): an unstarted, separately unruled choice about investigating TERRY's passes, allowed reasons and odds needed to flip them. Its own caveat distinguishes rule adherence from profitability. It is useful adjacent evidence if authorized, not automatic authority to launch an investigation or a dependency that blocks C. No new obligation or combined audit is proposed.
+
+Recommended January question under C: using complete post-reform handoffs, grouped by distinct idea and evidence available at the time, did preserved/joined early developments improve an assessment, and are there concrete remaining omissions at the originating desk? Look for useful timing, a WAIT condition, structure, a justified PASS or reduced clarification, not conversion or profit alone. Consider the refined A only if remaining cases support it, or if Will explicitly wants the thinking habit regardless of demonstrated routing failure. Generic speculation must remain labelled, and a calendar date alone is not a pricing mechanism. NEON's “well over 200 every two weeks” extrapolation is not established by the incomplete sample; retain F5's bounded workload statement.
+
+Follow-up delivery checks: same ten inputs readable and six startup files below cap. The weekday check returned the same nine DOCKET advisories, with their six rows verified unchanged from `7ad6abdeae`; no new weekday finding. Orphan advisory and whitespace check passed; index empty and only this report and CONTINUITY modified. No manual, TERRY rule, or operational owner file changed. Publication receipt delivered in-session.
