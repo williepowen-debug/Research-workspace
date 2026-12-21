@@ -144,3 +144,7 @@ Miami-Dade Sep 2026: −1.82% YoY (2-yr −5.85%) after Aug −5.69% ⇒ charter
 ## 2026-12-17 — session 56 (PROME prome-8fb due-row wake, D:L1521)
 - **Florida Realtors November GRADED:** condo/TH 8.2 months, SF 4.6 ⇒ `VX-FL-02` CRITICAL, unchanged (`KB-FLI-20`, CORAL's figures). Second monthly condo rise; still below a year ago (9.4).
 - **California farm disruption thread CLOSED as NOT ESTABLISHED:** nothing dated after 10/21 at the third check (`KB-WFD-37`). Not evidence of recovery.
+
+## 2026-12-21 — session 57 (PROME prome-4f8 due-row wake, D:L1683)
+- **Census Vintage 2026 (file 12/17, read 12/21): Florida net domestic migration July 2025–July 2026 +63,565** (2025 revised +29,444, 2024 +56,916); international +19,914 (2025 +179,586); total +78,530 to 23,663,798. ⇒ `MAR-31` (below zero, 35%) **MISS**, Brier 0.1225; `ES-MARCO-06` **DID_NOT_APPEAR** (`KB-MARCO-MIG-11`). Florida's slowing is the international leg; domestic inflow more than doubled on the revised base.
+- **Disney weekly watch read 1** (reports only): Orlando hotels week to 12/12 demand +1.4%, ADR +1.9%; Magic Kingdom crowd median 14% vs 12% a year earlier; Disneyland 17% vs 26% (`KB-MARCO-IVF-55`; record `domain/sources/TOURISM/2026-12-21_disney-watch-read-1.md`).

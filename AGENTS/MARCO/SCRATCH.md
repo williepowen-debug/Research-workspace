@@ -1,28 +1,27 @@
-# MARCO SCRATCH — session 56 (PROME prome-8fb due-row wake D:L1521; Thu 12/17)
-**Last Updated:** 2026-12-17 12:58 ET. Claude Code, Opus 5.5 (session id not exposed), desktop. Spawned by PROME from `PROME/`. Read explicitly to eof: root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, MARCO CLAUDE.md 6. Delivery memo: `PROME/inbox/2026-12-17_from-MARCO_fl-realtors-november-grade.md`.
+# MARCO SCRATCH — session 57 (PROME prome-4f8 due-row wake D:L1683; Mon 12/21)
+**Last Updated:** 2026-12-21 09:37 ET (`date`). Claude Code, Opus 5.5 (session id not exposed), desktop. Spawned by PROME from `PROME/`. Read explicitly to eof: root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, MARCO CLAUDE.md 6. Delivery memo: `PROME/inbox/2026-12-21_from-MARCO_disney-watch-read-1-and-census-v2026.md`.
 
-## CHANGES SINCE (s55 → now)
-- Florida Realtors November posted 12/16 about 12:26 ET; CORAL read it 12/17 and sent one set of figures.
-- DAEDALUS 12/16: `TRADE.md` trigger 1 carried a leg already met. Correct.
+## CHANGES SINCE (s56 → now)
+- Census Vintage 2026 state file posted 12/17 08:31 (Florida +78,530); BLS state November out 12/18; five WALTER cards and one CORAL packet arrived.
 
 ## WHAT I DID
 | Item | Result |
 |---|---|
-| `VX-FL-02` November | condo 8.2 CRITICAL, SF 4.6 ELEVATED ⇒ row CRITICAL, unchanged (`KB-FLI-20`) |
-| California farms | third check, nothing after 10/21 ⇒ closed NOT ESTABLISHED (`KB-WFD-37`) |
-| Lennar enforcement line | read at the SEC exhibit, logged `combo:enforcement-to-building-cost` (`KB-WFD-38`) |
-| `TRADE.md` | all three trigger rows re-read and given a dated state; none fired |
+| Disney watch read 1 (D:L1683) | delivered; record `domain/sources/TOURISM/2026-12-21_disney-watch-read-1.md` (`KB-IVF-55`). Hotels wk to 12/12 demand +1.4%, ADR +1.9%; MK 14% vs 12%; Disneyland 17% vs 26%; WDW new prepaid nonrefundable rate; Disneyland public winter saving 20% vs 25% |
+| Census V2026 | FL domestic +63,565 (2025 rev +29,444) ⇒ `MAR-31` MISS, `ES-MARCO-06` DID_NOT_APPEAR (`KB-MIG-11`); packet to CORAL; THESIS figure line corrected, conviction NOT re-made |
+| Correction COR-20261218-11 | NO-OP receipt |
+| Charter KEY THRESHOLDS row | current cell now points to STATUS (was "22,517 (93% collapse)") — C4 class, for PROME to verify |
 
 ## NEXT SESSION
-- **Mon 12/21: Disney watch read 1** (D:L1683), convention flag both years, **plus BLS state November** (`VX-2.06`; out Fri 12/18 10:00 ET; Oct gap +2.05pp, 0.05pp over the 2.0 line).
-- 12/24 and 12/30 H-2A · ~12/28 NTTO · ~12/29 MIA own November and LVCVA · late Dec Census V2026 (`MAR-31`) · ~1/4 Banxico · ~1/12 BTS airport cells.
-- ~1/20 (date TBD) Florida Realtors December: CORAL pulls, MARCO adopts. Unscored view: condo about 8.2 (7.9 to 8.5), SF about 4.6.
+- **Channel 3 conviction re-read on V2026** (THESIS v3.3 → v3.4 or a written no-change), and the charter IDENTITY line "FL 93% collapse". Same pass: `VX-MARCO-SBMD-01` (Sun Belt delta, BREACHED on V2025) and `sub_agents/MIGRATION/STATUS.md` still carry the V2025 figure (consumer_check 12/21: 16 own candidates, none re-graded).
+- **BLS state November `VX-2.06`** (out 12/18; Oct gap +2.05pp vs the 2.0 line) — not graded 12/21.
+- **Mon 12/28: Disney watch read 2** (PROME registers the row). Christmas week; (c) week ending 12/19 printed "pacing ahead".
+- 12/24 and 12/30 H-2A · ~12/28 NTTO · ~12/29 MIA own November and LVCVA · ~1/4 Banxico · ~1/12 BTS airport cells · ~1/20 Florida Realtors December (CORAL pulls).
 
 ## OPEN THREADS
-- MIA September 1,794,892: DWU says enplaned, our 10/28 read said deplaned. Total unaffected.
-- ASH 2025 Orlando attendance not found. FLDOE Survey 2 row passed 12/15 and stays (fldoe.org stopped). FLHSMV/FLDOE proxy legs overdue.
-- `VX-MARCO-2.04`, `TX-03`, `NV-01` are the oldest live rows (10/25).
-- From s54: MAR-32 base rate not computed; Orange tax Aug–Sep 2026 unknown; WQ-678 Changelist B unjudged.
+- Disney spec gaps 1–5 (read-1 record § Spec gaps) sent to PROME; changes are Will's.
+- MIA September enplaned/deplaned label; ASH 2025 Orlando attendance now press-sourced (>30,000); FLDOE Survey 2 and FLHSMV/FLDOE proxy legs overdue.
+- `VX-MARCO-2.04`, `TX-03`, `NV-01` oldest live rows (10/25). MAR-32 base rate not computed.
 
 ## MAIL
-Inbox 3 + 1 WALTER → 0. Sent: PROME memo. No packet to CORAL (no figure differs) or TERRY (no investment implication; reason in the memo).
+Inbox 1 CORAL + 5 WALTER → 0 (board_log rows 12/21). Sent: PROME memo; CORAL packet (Census V2026 one figure set). No TERRY packet (PROME routes; tradeability line in the memo).

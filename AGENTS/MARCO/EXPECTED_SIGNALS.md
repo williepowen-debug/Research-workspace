@@ -10,7 +10,7 @@
 
 | ES-ID | Signal | Expected By | Status | Current read (2026-10-25) |
 |-------|--------|-------------|--------|---------------------------|
-| ES-MARCO-06 | FL domestic migration turns negative | Dec 2026 | WATCHING — proxies MIXED, none clean | Current evidence10/25: annual V2025 domestic+22,517 unchanged; next Census vintage~Dec. September new voters66,650/+65.7%YoY but+0.2%versusSep2022; Jan–Sep cycle−18.3%. Election-cycle/registration-law/2022peak confounders prevent direction inference. FLHSMV H1+3.0% inflow says nothing about outflow. OCPS−3.97%/≤2,032 upper bound and statewide FLDOE−2.33% adopted CORAL are confounded by vouchers/demographics. Domestic net-negative does not alone establish total-population decline. Existing ES06 letter unchanged. MIGRATION_PROXIES.tsv / KB-MIG-09 / KB-FLM-39. |
+| ES-MARCO-06 | FL domestic migration turns negative | Dec 2026 | **DID_NOT_APPEAR 2026-12-21** — Census V2026 (file 12/17): Florida net domestic July 2025–July 2026 **+63,565** (2025 revised +29,444); international +19,914 (−88.9%) is what slowed growth (`KB-MARCO-MIG-11`) | Superseded evidence follows: Current evidence10/25: annual V2025 domestic+22,517 unchanged; next Census vintage~Dec. September new voters66,650/+65.7%YoY but+0.2%versusSep2022; Jan–Sep cycle−18.3%. Election-cycle/registration-law/2022peak confounders prevent direction inference. FLHSMV H1+3.0% inflow says nothing about outflow. OCPS−3.97%/≤2,032 upper bound and statewide FLDOE−2.33% adopted CORAL are confounded by vouchers/demographics. Domestic net-negative does not alone establish total-population decline. Existing ES06 letter unchanged. MIGRATION_PROXIES.tsv / KB-MIG-09 / KB-FLM-39. |
 
 ---
 

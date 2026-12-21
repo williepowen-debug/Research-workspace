@@ -224,7 +224,7 @@ After close: move `thread.md` content to `sub_agents/[NAME]/threads/archive/YYYY
 
 | Metric | Current | Threshold | Implication |
 |--------|---------|-----------|-------------|
-| FL Net Domestic Migration | 22,517 (93% collapse; 2025 annual, no new print til late '26) | Negative | Population decline confirmed |
+| FL Net Domestic Migration | → STATUS (Census V2026 first print, read 12/21; cite, don't copy) | Negative | Population decline confirmed |
 | Canadian Visitors | → STATUS (`VX-1.01`, 2-yr stack vs 2024; YoY is base-effect noise) | Sustained stack <-25% | Structural, not cyclical |
 | FL Condo Inventory | → STATUS (CORAL-canonical; cite, don't copy) | >9mo | Distress territory |
 | FL Citizens Exposure | → STATUS / CORAL (FL insurance owner; cite CORAL's dated figure) | ~~>$750B~~ **INVALIDATED (MAR-17)** | Crisis PAST-PEAK — exposure collapsed + personal rates **cut eff. 7/1/26** (HO −8.8%, wind-only −5.5%); **CORAL owns FL insurance — cite CORAL's figures, don't re-derive** *(PIF corrected from a stale "~385K" 2026-07-31)* |

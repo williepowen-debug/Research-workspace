@@ -4,6 +4,10 @@ Version-transition log. Newest first. Each entry: old view → new view, trigger
 
 ---
 
+## 2026-12-21 (session 57) — no version change (yet)
+
+**Census V2026 read:** Florida net domestic migration +63,565 (July 2025–July 2026), 2025 revised +29,444 ⇒ `MAR-31` (below zero, 35%) MISS, `ES-MARCO-06` DID_NOT_APPEAR. International +19,914 (−88.9%). The Channel 3 figure line in THESIS.md is corrected to V2026; the conviction call on Channel 3 (MED-LOW) is deliberately NOT re-made in this session (a bounded Disney-watch wake) and is the first item of the next MARCO session. Direction of the evidence, stated now so it is not lost: it weakens the internal-migration stress reading for Florida (domestic inflow rose) and moves the Florida population question onto the international leg.
+
 ## v3.2 → v3.3 (2026-12-04, session 48) — MINOR — **Channel 1 quantity: "ongoing outflow" retired; flow ended; stock loss not visible in the CPS level**
 
 **Trigger:** the rule pre-registered in VX SDL-01 on 2026-10-14, before November existed: "Nov YoY again a decline <250K or an increase ⇒ THESIS review of Channel-1 quantity from 'ongoing outflow' to 'completed level shift' (stock loss persists, flow ended)". November printed **+573K YoY** (32,778k vs 32,205k, BLS 12/04 first print; `MAR-29` HIT).
