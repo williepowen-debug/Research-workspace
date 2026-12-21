@@ -2,7 +2,7 @@
 
 ## Next session
 
-**Orient and await Will. No open CATO assignment.** [December 20 bank-event disposition](runs/2026-12-20_1636_wq943-review.md#december-20--wq-950-ruling-and-delivery-receipt-reconciled): WQ-950 A ruled; PROME reports implementation verified. Monday's conditional restart and other existing owner actions remain at their assigned homes. This receipt reconciliation is not a new CATO acceptance audit.
+**Orient and await Will. No open CATO assignment.** [Latest advice correction: WALTER housekeeping](runs/2026-12-20_1919_walter-housekeeping-review.md): existing override authority makes a taxonomy proposal unnecessary; owner repairs remain recommendations, not CATO implementation. [Bank-event disposition](runs/2026-12-20_1636_wq943-review.md#december-20--wq-950-ruling-and-delivery-receipt-reconciled): WQ-950 A ruled; Monday's conditional restart and existing owner actions remain at their assigned homes.
 
 ## Where to resume if asked
 
