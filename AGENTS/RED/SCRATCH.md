@@ -13,7 +13,7 @@
 1. 🟠 **RED-27, every session:** window high 391 [12/15]; read the 12/18 and later HY cells; any cell of 395 or more to 12/30 ends TRUE. Formal grade 12/31 after 12:00 ET.
 2. 🟠 **VX-RED-017:** Dated Brent (FRED DCOILBRENTEU) for 12/16 and 12/17, still unpublished at 12/21 09:2x ET. Both under 90 = leg met; either at 90 or over = not met. Pre-stated in the row.
 3. 🟡 **Mon 12/28:** did TeraWulf's notes close (8-K)? ~12/30 Exeter 10-Ds (CHG-059 reopen markers).
-4. 🟡 **Thu 12/31:** CHG-057 (leans toward MODERATE), RED-26, RED-27, RED-30, RED-32.
+4. 🟡 **Thu 12/31:** CHG-057 (leans toward MODERATE; S85 added the Monarch frame-collapse confound, card 20261221-003, wait for VULCAN's page read), RED-26, RED-27, RED-30, RED-32.
 5. 🟡 First January HY and CCC cells (dated 1/4/2027) drop about 8 to 19bp and 60 to 230bp on index mechanics (LIQUID): not healing.
 6. 🟡 Fri 1/08 payrolls (VX-RED-001 first leg; HENRY's January-hike branches). Wed 1/13 CPI: `research/2026-12-19_DEC_CPI_DECISION_TREE.md`; confirm the date at BLS the week before.
 7. 🟡 FT-10: SKEW 147.39 [12/18], 2.61 under the fire line; exit needs four closes under 140.

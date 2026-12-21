@@ -18,3 +18,4 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-10T09:12:12-05:00	2026-12-09_from-PROME_RULING-wq871-A	acted	INBOX_GENERAL	S80: Will's words verified at WILL_QUEUE row 871; encoded as CHG-057 Revision 1 with pre-revision wording kept
 2026-12-10T09:12:12-05:00	2026-12-09_from-VULCAN_nvidia-10q-grades-for-your-12-10-read	acted	INBOX_GENERAL	S80: VULCAN grades adopted; completeness challenge (policy change not in KB-562) sent; open-to-challenge judgement: concur on letter
 2026-12-10T09:12:12-05:00	SIG-W-20261208-001	skipped	BOARD	S80: info-cc, outside the due rows; title read only
+2026-12-10T09:12:12-05:00	SIG-W-20261208-002	skipped	BOARD	S80: info-cc, outside the due rows; title read only
