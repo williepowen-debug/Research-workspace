@@ -1,0 +1,22 @@
+# FROZEN - rows rotated VERBATIM from board_log.tsv by scripts/board_log_append.py --rotate; read-only history. boot.py section 5 reads this file.
+timestamp_read	signal_id	disposition	source	notes
+2026-12-10T09:12:12-05:00	SIG-W-20261208-003	skipped	BOARD	S80: info-cc, outside the due rows; title read only
+2026-12-10T09:12:12-05:00	SIG-W-20261208-020	skipped	BOARD	S80: info-cc, outside the due rows; title read only
+2026-12-10T09:12:12-05:00	SIG-W-20261208-024	skipped	BOARD	S80: info-cc, outside the due rows; title read only
+2026-12-10T09:12:12-05:00	SIG-W-20261209-001	skipped	BOARD	S80: info-cc, outside the due rows; title read only
+2026-12-10T09:12:12-05:00	SIG-W-20261209-002	skipped	BOARD	S80: info-cc, outside the due rows; title read only
+2026-12-10T09:12:12-05:00	SIG-W-20261209-003	skipped	BOARD	S80: info-cc, outside the due rows; title read only
+2026-12-10T09:12:12-05:00	SIG-W-20261209-004	skipped	BOARD	S80: info-cc, outside the due rows; title read only
+2026-12-10T09:12:12-05:00	SIG-W-20261209-005	skipped	BOARD	S80: info-cc, outside the due rows; title read only
+2026-12-10T09:12:12-05:00	SIG-W-20261209-006	skipped	BOARD	S80: info-cc, outside the due rows; title read only
+2026-12-10T09:12:12-05:00	SIG-W-20261209-009	skipped	BOARD	S80: info-cc, outside the due rows; title read only
+2026-12-10T09:12:12-05:00	SIG-W-20261209-010	skipped	BOARD	S80: info-cc, outside the due rows; title read only
+2026-12-10T09:12:12-05:00	SIG-W-20261209-012	skipped	BOARD	S80: info-cc, outside the due rows; title read only
+2026-12-10T11:17:29-05:00	2026-12-10_from-PROME_RULING-wq883-B	acted	INBOX_GENERAL	S80-b: Will's words verified at WILL_QUEUE row 883; encoded as CHG-057 Revision 2 with pre-revision reading (c) kept; Nscale graded STRONG, label (ii)
+2026-12-10T11:17:29-05:00	2026-12-10_from-VULCAN_nscale-primaries-and-a-second-neocloud	acted	INBOX_GENERAL	S80-b: Nscale statement re-read by RED at Lootpress's page and S-1/A at EDGAR; Lambda logged to KB-RED-109 (VULCAN's read, not re-read); S5 question moot under Will's B
+2026-12-10T11:17:29-05:00	2026-12-10_from-ORACLE_shutdown-divergence-hawk-vs-venues	noted	INBOX_GENERAL	S80-b: superseded by HAWK's 10:25 ET revision (35 to about 20; gap 6.5-8, under the 20-pt line); RED notes Kalshi's 10 AM Sat rule differs from HAWK's event; no challenge
+2026-12-13T21:03:03-05:00	SIG-W-20261210-012	acted	INBOX_WALTER	S81: Nscale sale talk, bridge, Nvidia backstop, IPO to 2027 (FT relayed, unread); same borrower as the Revision 2 grade, NOT a second event; CHG-057 stays STRONG; KB-RED-123 note; filed to WALTER/processed
+2026-12-13T21:03:03-05:00	2026-12-10_from-VULCAN_nscale-sale-talk-and-huang-ownership	noted	INBOX_GENERAL	S81: agree same borrower, not a new event; termination right after the financing period NOT REFUTED (corrects KB-RED-123 wording); Huang ownership plan relayed (Punchbowl), regional scope UNKNOWN
+2026-12-13T21:03:03-05:00	2026-12-12_from-PROME_board-log-gap-sig-20261210-012	acted	INBOX_GENERAL	S81: gap closed by the 20261210-012 row; 18 other info-cc cards since S80-b also logged tonight
+2026-12-13T21:03:03-05:00	SIG-W-20261210-005	acted	BOARD	S81: correction; superseded by 017; COR-20261210-05 receipted NO-OP
+2026-12-13T21:03:03-05:00	SIG-W-20261210-017	acted	BOARD	S81: correction; KB-RED-123 'no termination right tied to financing' narrowed to the S-1/A's words; COR-20261210-17 receipted APPLIED
