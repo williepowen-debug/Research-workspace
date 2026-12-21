@@ -1,6 +1,6 @@
 # BRENT STATUS
 
-## ▶ NOW — read this first · updated 2026-12-21 10:09 EST (PROME wake prome-4f8, desktop, D:L1794: pin readable, LILAC correction, weekend Gulf items, mail; intraday prices 12/21, window reads owed). Prior headings → [archive](archive/STATUS_dated_2026-12-19_rotation.md)
+## ▶ NOW — read this first · updated 2026-12-21 14:53 EST (fresh BRENT session brent-1794b-4f8: 12/21 14:28–14:30 ET window read late on pull 2, lines 9–11 graded, Reference Brent cell only; rest of the box as of 10:09 EST, PROME wake prome-4f8: pin readable, LILAC correction, weekend Gulf items, mail). Prior headings → [archive](archive/STATUS_dated_2026-12-19_rotation.md)
 
 | | |
 |---|---|

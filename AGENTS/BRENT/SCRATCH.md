@@ -1,4 +1,4 @@
-# BRENT SCRATCH — 2026-12-21 morning (PROME wake prome-4f8, desktop, D:L1794; 10:02 EST on; written 2026-12-21 10:10 EST; CLOSED OUT)
+# BRENT SCRATCH — 2026-12-21 (morning PROME wake prome-4f8, 10:02 EST on, stopped at a restart checkpoint 13:30 EST; afternoon fresh session brent-1794b-4f8, written 2026-12-21 14:53 EST; CLOSED OUT)
 
 Full text of the prior handoff → [archive](archive/SCRATCH_2026-12-21_before.md).
 
@@ -14,6 +14,8 @@ Full text of the prior handoff → [archive](archive/SCRATCH_2026-12-21_before.m
 - Mail 15 to 0 (2 FALCON, 13 WALTER), board_log rows, `git mv`. Correction receipts COR-20261220-19 APPLIED, -26 NO-OP.
 - Answered WALTER 20261220-020's ACTION: no operator, SOMO or ministry word on the 12/20 Basra pause, its length or restart (SEARCH-NOT-FOUND).
 - `boot.py` 10:06 EST rc 2: three pre-existing FINDINGS (pending USO expiry rows, ledger staleness, STANDING STATE re-stamp); none fixed. `git pull` not run: the shared tree carries HANS's uncommitted and staged work.
+
+- **Afternoon session (brent-1794b-4f8, 14:53 EST):** 12/21 window, two pulls (14:32:52 EST came back before the vendor published the window; 14:51:32 EST, on PROME's YES, read it): BZG27 90.5963, WTI−Brent −8.95, Feb−Apr +3.84. TRACKER stamp and cells 9–11, STATUS Reference Brent cell, NOTE §2 addendum, NEXUS 12/21 row; memo `PROME/inbox/2026-12-21_from-BRENT_1430-window-addendum.md`. Mail: no new arrivals since the morning (0 top-level, 0 WALTER).
 
 ## NEXT SESSION (the ONE ordered list; NEXUS and STATUS point here)
 1. **Mon 12/21 window: DONE (14:52 EST).** Pull 1 (14:32:52 EST) came back before the vendor published the window; pull 2 (14:51:32 EST, PROME's YES, two total) read it: BZG27 90.5963 (line 9 stays FIRED), WTI−Brent −8.95 (not reached), Feb−Apr +3.84 (valid; F-a stays CROSSED). **Lesson for every window pull: pull at 14:42 ET or later** (vendor about 10 minutes behind). Then daily windows 12/22–12/29 on BZG27.
