@@ -1,5 +1,7 @@
 # American Healthcare Systems Chapter 11 (Bankr. N.D. Tex. 26-80091): who lent, and is it a private-credit loss?
 **Date:** 2026-12-09 (written 10:00 EST by `date`) | **Mode:** Thesis | **Confidence:** High on the filing, top-30 list, secured lender's identity and the merchant-cash-advance funders (court documents read); Medium on loan amounts, DIP terms and causes (an AI-written docket summary of documents not in the free archive)
+> **CORRECTED 2026-12-21 (DEWEY, `output/2026-12-21_ahs-schedule-d-moved-and-interim-dip-order.md`):** (1) the interim DIP loan WAS approved 12/08 (Dkt 72); "UNKNOWN" below is superseded. (2) KeyBank's principal per the court order is not less than $40,803,909.95; the "about $41.32M" below is the AI-written summary figure. (3) Schedule D is due 1/8/2027 (Dkt 68), not "12/21, or 1/20 if extended". The body below is kept as written on 12/09.
+
 **Commission:** REQ-DEWEY-20261209-002 (WALTER, Will-approved 12/08 22:29 ET). DOCKET row D:L1552. Status: **FIRST PASS, PARTIAL** (deliver_by 12/15; the schedules that list every secured creditor are not due until 12/21, and the debtors asked to move them to 2027-01-20).
 
 ## Key Finding
