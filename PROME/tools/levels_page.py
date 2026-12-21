@@ -381,17 +381,18 @@ def odds_state(desk, text=None, today=None):
     (Will, 2026-12-20: "Missing or unreadable status means status unavailable, never an assumed ACTIVE state").
     The script copies the desk's state; it restarts and recomputes nothing.
 
-    The form: the line starts `**Odds state (dated YYYY-MM-DD):**` (a clock time, and nothing else, may follow the
-    date inside the parentheses), then the one word ON or OFF in capitals, then either the end of the line or a full
-    stop, colon, semicolon or spaced dash and the desk's reason. Refused as unreadable: a second odds-state line
-    anywhere in the file, in ANY form (quoted, in a list, a table, a heading or a comment, in other capitals or
-    spacing: the script cannot tell which one is current, so it counts loosely and reads strictly); a line inside a
-    code fence or an HTML comment; a date that is not a real date or is after today; a word joined to anything else
-    ("ON hold", "ON/OFF", "ON-hold", "ON, suspended"); and a reason that itself holds the bare word ON or OFF
-    ("ON. But OFF since the 19th").
-    Not caught, and not catchable here: a reason that takes the word back in other words ("ON. Suspended."). Those are
-    the desk's own words; the page prints the reason beside the state. An old date is not refused either: the page
-    prints "Status updated <date>" beside "Prices through <date>" so the age is in view.
+    The convention the desks are given (Will, 2026-12-21): exactly one current line, a bare date and a bare word,
+        **Odds state (dated 2026-12-21):** ON
+    replaced and re-dated each day, with explanations kept in the Page line or the owner record, not on this line.
+
+    What this function does is FORMAT VALIDATION of that line. It also refuses some malformed or doubled input (a
+    second line that starts the label or holds "odds state ... dated", a line inside a code fence or an HTML comment,
+    a date that is not a date or is after today, a word joined to another, a reason that repeats ON or OFF).
+    It is NOT a contradiction detector and makes no promise beyond the convention. Known inputs that read ON although
+    a person would not take the file that way are listed, as accepted limitations, in
+    PROME/tools/tests/ACCEPTANCE_levels_page_render_repair_2026-12-20.md. That the declared state is true and
+    consistent with the rest of the desk's file is the owner's responsibility; a conflict PROME meets while
+    reconciling inputs at a rebuild goes back to the owner and is never resolved to ON here.
     """
     text = view_text(desk, text)
     today = today or dt.datetime.now(ET).date()

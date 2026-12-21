@@ -1,7 +1,7 @@
 # ACCEPTANCE — levels page: chart collapse, status vintage, tiles, dates, precision, lighter default view
 
 **Written 2026-12-20 23:09 ET (`date`), BEFORE any edit, by PROME session prome-6ab (context 6ab332a3, laptop).** Will's instruction, PROME's chat, prompt clock 23:05 ET Sun 2026-12-20, pasted text, whole and unedited below. Findings: `AGENTS/CATO/runs/2026-12-20_2256_levels-page-review.md` (CATO 4faaf51f86, e0bb188ef0; LP-1 to LP-6), read whole. Base: `PROME/state/levels_page/index.html` equals the published page document byte for byte (store document `files/index.html`, version 5; sha256 of both begins 52800c5aedd1; compared 12/20).
-**reads: 3** (the ceiling; all three on the result: one on the whole repair, two bounded to `odds_state` after its fixes. No further read without Will's named word.)
+**reads: 3** (the ceiling; all three on the result: one on the whole repair, two bounded to `odds_state` after its fixes. Will stopped any fourth edit-and-review cycle on the odds reader, 00:01 ET 12/21; his words are below.)
 
 ## Will's words, whole
 
@@ -104,25 +104,60 @@
 | **IMPLEMENTED** | All six points, in `PROME/tools/levels_page.py` and `PROME/state/levels_page/index.html`. One wording difference from condition 4: the disclosure on a call's odds is labelled "history", not "more" (same component, `details.lv-more`). Two desk packets ask KREW and QUBE for the one line the page reads (`AGENTS/KREW/inbox/2026-12-20_from-PROME_levels-page-odds-state-line-and-concise-page-line.md`, `AGENTS/QUBE/inbox/2026-12-20_from-PROME_levels-page-odds-state-line.md`). |
 | **TESTED** (author's own) | `--selftest` rc 0. `PROME/tools/tests/levels_page_rig.py` (headless Chrome, the page drawn from a scratch build of the 12/18 closes): 912 of 912, at widths 1163, 640, 360 and 320 and windows 126, 252 and 505, both funds, both panels, with ON, OFF and UNAVAILABLE states, the 5,000-character fixture, the filled-gap and overdue-grade fixtures and the New York date boundary. The same rig run on the page as it stood at cde6eaeae6 fails 531 of 912, with the QQQ price path drawn at x = -4661 on a 574 px chart: the rig reproduces the defect it guards. PROME looked at four screenshots (desktop and 360 px, QQQ ON with KRE OFF; as built; the long fixture): both charts and both lower panels draw, labels are short, "ODDS OFF" stands in a red box, tiles carry the state line, the ex-dividend note stands in the KRE below-tile and on both $60 rows and KRW-02. |
 | **INDEPENDENTLY VERIFIED** (reader 1, Sonnet, own counterexamples and nine page mutations) | Conditions 1 to 3 at widths 320 and up; 4, 5, 7 to 14, 16, 17, 19, 21 to 23; no HTML injection path (hostile `mark`, `call`, `caveat`, notes: nothing inserted as HTML); the one-writer rule by reading every write and by a mutation the watcher caught; New York date across both daylight-saving changes and the year end; old CSV columns unchanged in name, order and value, new ones appended. |
-| **STILL UNRESOLVED** | See the next two blocks. |
+| **STILL UNRESOLVED** | The `odds_state` counterexamples below: not fixed, and accepted by Will as limitations under the one-line convention (00:01 ET 12/21). Then the declared residue. |
 
-### STILL UNRESOLVED: `odds_state` can read ON from a file that states its odds state twice
+### `odds_state`: accepted limitations, not fixed (corrected 2026-12-21 00:03 ET (`date`) on Will's word)
 
-Condition 6 is met for a file with ONE odds-state line (missing, mislabelled, undated, mis-dated, joined or doubled words all give UNAVAILABLE). It is NOT closed for a file that holds the strict line AND a second, contradicting statement in a form the loose count does not see. Three reads each found forms; the first two sets were fixed (first-match-wins, joined words; then list items, tables, headings, capitals, spacing, comments, fences, a free-text date note). **The third read's findings are NOT fixed**, because the review budget is spent and the two-correction stop bars a further edit of `levels_page.py` without a read. Executed by reader 3, each returns ON when the strict ON line is followed by:
+**Correction.** This block first said that every remaining failure needs the desk to state its odds twice. That was wrong and is withdrawn: reader 3's own single-line cases disprove it. The record now separates the two kinds.
 
-- `Odds state as of 2026-12-21: OFF`, `Current odds state: OFF`, or a table row `| Odds state | OFF | 2026-12-21 |` (no word "dated");
-- `**Odds_state (dated 2026-12-21):** OFF` (underscore);
-- `**Odds&nbsp;state (dated …):** OFF` (HTML entity), `**Odds <b>state</b> (dated …):** OFF` (HTML tags);
-- a label with look-alike letters (Cyrillic О), or the label split across two lines;
-- also ⚠️: a lone strict line inside `<pre>` or `<details>`, or inside a three-backtick fence nested in a four-backtick fence; a clock of 99:99; a reason that takes the word back without the capital word ("ON. Suspended.", "ON. Off since the 19th"), which no reader of free text catches.
+**What the function is.** FORMAT VALIDATION of one desk-owned declaration, by the convention Will set:
 
-Every one needs the desk to write, in its own file, a second statement of its odds state that contradicts its own strict line. The desks are told to keep one line and replace it each day.
+    **Odds state (dated 2026-12-21):** ON
 
-**Disposition (the function is not withdrawn; its ON result is not taken on its own word):** at each rebuild, before publishing, PROME reads every line of `AGENTS/KREW/INSTRUMENT_VIEW.md` and `AGENTS/QUBE/INSTRUMENT_VIEW.md` that mentions odds (`grep -n -i 'odds'`) and publishes a fund as "Odds on" only if no other line states or implies a different state. If one does, the page is not published for that rebuild and the desk is asked to correct its file. Recorded on DOCKET line 1757. The last version of `odds_state` that a reader saw is the committed one; no later fix exists.
+(or OFF): exactly one current line, a bare date, a bare word, replaced and re-dated each day; explanations in the Page line or the linked owner record, not on that line. A missing or malformed declaration gives UNAVAILABLE and the page draws no forecast for that fund. Condition 6 is met in that sense and no wider one.
+
+**What it is not.** It is not a detector of contradictions in prose and it does not promise to catch every input it could misread. That the declared state is true and consistent with the rest of the desk's file is the owner's responsibility.
+
+**Counterexamples kept on record, each executed by reader 3, each reading ON. Not fixed; no further parser change is authorized for this repair.**
+
+*A. One line only (no second declaration is needed):*
+- the strict line inside `<pre>` or `<details>`, or inside a three-backtick fence nested in a four-backtick fence (an example, read as live);
+- a clock of 99:99 after the date;
+- a reason that takes the word back without the capital word: "ON. Suspended.", "ON. Off since the 19th", "ON. not really";
+- (reader 2) a line dated long ago, read as its state with no age limit.
+
+*B. The strict ON line plus a second, contradicting statement the loose count does not see:*
+- `Odds state as of 2026-12-21: OFF`, `Current odds state: OFF`, a table row `| Odds state | OFF | 2026-12-21 |` (no word "dated");
+- `**Odds_state (dated 2026-12-21):** OFF` (underscore); `**Odds&nbsp;state (dated …):** OFF` (HTML entity); `**Odds <b>state</b> (dated …):** OFF` (HTML tags);
+- a label with look-alike letters (Cyrillic О), or the label split across two lines.
+
+Under the bare-date, bare-word convention the clock and reason cases in A cannot arise from a line written as asked; the others need text the convention tells the desks not to write. None of that makes them fixed.
+
+**At a rebuild (replaces the "read every odds line" step this block first set; no standing manual review is added):** PROME reads each desk's current status and view while checking the inputs, as the rebuild already does. A statement that is historical and explicitly dated is not by itself a current contradiction. A genuine current conflict with the declaration goes back to the owner; ambiguity is never resolved to ON. A missing, malformed or unresolved status stays unavailable, with the forecast overlays suppressed.
+
+### Will's words, 00:01 ET 2026-12-21, whole
+
+> PROME — Stop the fourth odds-reader edit/review cycle. Keep today's December 21 rebuild and publication plan under DOCKET 1757, followed by inspection of the actual hosted page.
+>
+> I accept the documented reader limitations for the restricted input convention below. This does not mean the counterexamples are fixed or that the reader can detect arbitrary contradictions in prose.
+>
+> 1. Use one simple desk-owned declaration. Clarify the packets to KREW and QUBE: write exactly one current line in INSTRUMENT_VIEW.md, using a bare date and bare state token:
+>
+>    \*\*Odds state (dated 2026-12-21):\*\* ON
+>
+>    Or OFF, whichever the desk's existing rules require. Replace and re-date the declaration; do not accumulate old declarations. Put explanations in the current Page line or linked owner record—not after the machine-readable token. No time annotation is needed.
+> 2. Correct the acceptance record and packet guarantees. Withdraw the statement that every remaining failure requires two declarations: the documented single-line cases disprove it. Retain the counterexamples as accepted limitations. Remove promises that the parser catches contradictions in "any form" or everything it could misread. Distinguish format validation from the owner's responsibility for truthful, consistent status.
+> 3. Do not expand the parser further for this repair. No English-synonym rejection list, broad matching across arbitrary prose, new checker or additional adversarial-read cycle. In particular, do not introduce matching that mistakes KREW's "Odds state rewritten…" header for another declaration.
+> 4. Replace the standalone grep ritual with input reconciliation during the rebuild. Read the relevant current status and view while checking the inputs. Historical, explicitly dated statements are not automatically current contradictions. A genuine current conflict goes back to the owner; never override ambiguity to ON. Missing, malformed or unresolved status remains unavailable, with active forecast overlays suppressed.
+> 5. Complete the existing owner and publication work. Obtain both desks' declarations and KREW's concise summary. KREW's existing restart conditions govern; do not revive Friday's marks as fresh odds. Publish the repaired page with the scheduled settled-close rebuild, then inspect the actual hosted result, including charts, relative panels, status, narrow layout, loading and failed-load behavior. Report anything that cannot be exercised as UNVERIFIED.
+>
+> Do not reopen the rest of the page audit or add a permanent manual-review obligation. Return a concise receipt separating documentation corrections, owner inputs received, publication completed, hosted behavior actually observed and remaining accepted limitations.
+
+**Done on that word, 2026-12-21 00:03 ET:** both packets rewritten to the bare declaration before either desk read them; this block corrected; the function's comment in `PROME/tools/levels_page.py` rewritten to claim format validation only (the code is unchanged: the two versions parse to the same tree once comments are set aside; `--selftest` rc 0); DOCKET line 1757's odds-look step replaced. Not done, and waiting on the 12/21 settled close: the desks' declarations, KREW's shorter page line, publication, and the look at the hosted page.
 
 ### Declared residue (⚠️ from the three reads, not fixed)
 
-1. **Old dates are accepted.** A line dated years ago reads as its state. The page prints "Status updated <date>" beside "Prices through <date>"; no age limit is applied (the age that matters is the desk's to set).
+1. **Old dates are accepted** (also listed in block A above). A line dated years ago reads as its state. The page prints "Status updated <date>" beside "Prices through <date>"; no age limit is applied (the age that matters is the desk's to set).
 2. **Narrower than 320 px.** Below a nominal width of about 300 px the plot is under the 160 px the contract names (135 px at 280; 60 px, under half the chart, at 200), and at 200 px the lower panel's name label passes the edge. Conditions 1 and 2 were written and tested at 320 px and up.
 3. **Two rig gaps.** The rig does not fail when the dollar distance is removed from a tile, or when a desk grade dated today is treated as overdue. The page is right on both (reader 1's probes: the tile prints "+0.23 · +0.03%"; a grade dated today prints "(today) … desk grade owed"); the rig would not notice a regression.
 4. **`dist_pct` can hold "+<0.01" or "-<0.01"**, which is not a number. Nothing reads the column as a number today.
