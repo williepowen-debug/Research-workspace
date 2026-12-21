@@ -41,3 +41,5 @@ receipt_date	correction_id	action	note
 2026-12-19T15:19Z	COR-20261217-10	NO-OP	scope=NEXUS pages never carried a euro move on ECB day; 
 2026-12-19T15:19Z	COR-20261218-11	NO-OP	scope=NEXUS pages never carried the Florida November jobs figure; 
 2026-12-19T15:19Z	COR-20261218-12	APPLIED	artifact=AGENTS/NEXUS/STATUS.md#BOOT DELTA; validation_ref=NONE; scope=January index step carried as a caution, PRED-51 on the old basket is unaffected; 
+2026-12-21T14:27Z	COR-20261220-19	NO-OP	scope=no NEXUS STATUS, PREDICTIONS or CONFIRMED row carried LILAC as sunk or FALCON's eighth loss, and the 2026-12-19 board_log record row for 20261216-020 is corrected by the board_log row for SIG-W-20261220-019; 
+2026-12-21T14:27Z	COR-20261220-26	NO-OP	scope=NEXUS never carried imo.org as a stopped site, no figure on any NEXUS surface changes; 
