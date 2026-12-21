@@ -31,7 +31,7 @@ The window that grades all three is **14:28–14:30 ET** (REGISTRY header ③: o
 
 **R-CURVE-VETO** (11/28 episode base +4.61, daily close): not engaged; no tracker-plus-operator pair exists to test. For reference only, the intraday +4.20 is under the base.
 
-**Addendum, 14:50 EST (fresh session brent-1794b-4f8):** the window pull was made ONCE at 14:32:52 EST and came back with no window bars on any leg (vendor newest bar 14:22 ET, BZJ27 14:18; about 10 minutes behind). No second pull. Grades by letter: line 9 STAYS FIRED; lines 10 and 11 NOT MEASURABLE for 12/21; F-a stays CROSSED. Raw output: `window-vwap-1430.json`. The armed state below is closed by this.
+**Addendum, 14:52 EST (fresh session brent-1794b-4f8):** pull 1 at 14:32:52 EST returned no window bars (vendor newest 14:22 ET; about 10 minutes behind). Pull 2 at 14:51:32 EST, on PROME's YES (two pulls total), read the window on all three legs: BZG27 90.5963 (602 lots), CLG27 81.6448, BZJ27 86.7612 (636 lots) [EST vendor one-minute VWAP, not settles]. Line 9 STAYS FIRED; line 10 −8.95, not reached; line 11 +3.84, a valid read, above +3.50, F-a stays CROSSED (no revert). Raw output: `window-vwap-1430.json`, `window-vwap-1430-pull2.json`. The armed state below is closed by this.
 
 **Armed state (as written at 10:0x ET):** the 14:28–14:30 ET window reads for lines 9, 10 and 11 are owed today; this session closes out before then (spawn standing rule: do not wait hours for a print). PROME re-spawn or the next session reads the window bars, which the vendor keeps for the day.
 

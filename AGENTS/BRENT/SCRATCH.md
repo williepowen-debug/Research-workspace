@@ -16,7 +16,7 @@ Full text of the prior handoff → [archive](archive/SCRATCH_2026-12-21_before.m
 - `boot.py` 10:06 EST rc 2: three pre-existing FINDINGS (pending USO expiry rows, ledger staleness, STANDING STATE re-stamp); none fixed. `git pull` not run: the shared tree carries HANS's uncommitted and staged work.
 
 ## NEXT SESSION (the ONE ordered list; NEXUS and STATUS point here)
-1. **Mon 12/21 window: DONE as NOT OBTAINED (14:50 EST).** One pull at 14:32:52 EST came back before the vendor published the 14:28–14:29 bars (newest 14:22 ET); line 9 stays FIRED by letter, lines 10 and 11 NOT MEASURABLE for 12/21, F-a stays CROSSED. The bars stay at the vendor for days; a late read, labelled late, is optional and only on PROME's word. **Lesson for every window pull: pull at 14:42 ET or later** (vendor about 10 minutes behind; the 12/11 grade pulled at 14:42). Then daily windows 12/22–12/29 on BZG27.
+1. **Mon 12/21 window: DONE (14:52 EST).** Pull 1 (14:32:52 EST) came back before the vendor published the window; pull 2 (14:51:32 EST, PROME's YES, two total) read it: BZG27 90.5963 (line 9 stays FIRED), WTI−Brent −8.95 (not reached), Feb−Apr +3.84 (valid; F-a stays CROSSED). **Lesson for every window pull: pull at 14:42 ET or later** (vendor about 10 minutes behind). Then daily windows 12/22–12/29 on BZG27.
 2. **COT #21 (as-of Mon 12/21): normally Wed 12/23 15:30 ET** (holiday schedule not read), `cot_grade.py --expect 2026-12-21`; a fall of 25,307 or more in shorts from #20 = joint NO-VERDICT.
 3. **WPSR week 12/18, Wed 12/23 10:30 ET:** BRT-34's last print (distillate vs 95,000 kb). Combo rows review 12/23.
 4. **Basra:** any operator, SOMO or ministry word on the 12/20 pause (duration, restart); a stated stop of 24 hours or more is tested against BG-02 first.
