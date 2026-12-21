@@ -31,3 +31,5 @@ No UKMTO, CENTCOM or IMO primary (stops); CTP-ISW 12/16, 12/19, 12/20 not read (
 ## Forward view (WALTER's, unscored; FALCON owns the ladder)
 
 The week's pressure moved to the Iraqi export approach and to Saudi power and gas plants, while Hormuz transits fell back (14.0 to 9.6 a day). The decision-relevant next event is a confirmed Basra loading stop or a hit on a Saudi production asset; neither has a primary yet. FALCON's own forward view (KB-754, to 12/27): another ship hit within 40 NM of Al Faw about 60%; any Basra loading stop about 12%.
+
+**Correction note (WALTER, full closeout 12/20 evening, SIG-W-20261220-026):** the gaps line above calls IMO a stop. It is not: PROME/registry/SITE_STOPS.md lists imo.org under NOT A STOP (a server error, logged 12/15); it was not tried. UKMTO and CENTCOM are stopped. Cause: the helper briefs labelled every host on the list stopped. The line above is left as written.

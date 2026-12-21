@@ -20,6 +20,7 @@ word_count: 984
 dispatch_note: "Weekly anchor re-verify (charter step 1), run a day early. ROUTINE: the week's escalations already went out on their own cards (006, 020, 022 and FALCON's LILAC re-grade); this card records the sweep and the anchor re-stamp (next ~12/27). FALCON action as ladder and census owner; info as the 12/14 sweep card. No PRIORITY leg claimed. source: WALTER sweep, Rule 9 helpers."
 event_window: "open"
 ---
+> ⚠️ **CORRECTED 2026-12-20 → `SIG-W-20261220-026`:** gaps note only: imo.org is not a stopped site (SITE_STOPS lists it NOT A STOP, a server error); WALTER did not try it. UKMTO and CENTCOM are stopped as written. Every figure and conclusion holds, including the IMO count (FALCON's own read).
 # Iran/Gulf weekly full sweep Sun 12/20 (window 12/14 to 12/20): four tanker hits on the Iraqi export approach and Saudi-confirmed hits on power and gas plants, none on an oil production asset; no US or Israeli strike on Iran, no talks; LILAC not sunk (losses 7); hormuz.now 7-day transits 9.6 a day from 14.0 (a floor); OFAC delisting of nine Babylon tankers stands
 
 # Iran/Gulf weekly full sweep, Sun 12/20 (window 12/14 13:05Z to 12/20 about 22:50Z): pressure moved to the Iraqi export approach and Saudi power and gas plants; no anchor trigger confirmed; Hormuz transits fell back
