@@ -45,3 +45,11 @@ S85 commits path-scoped under `AGENTS/RED/` plus packets to PROME, ORACLE, HENRY
 - Summary corrected in chat: RED-27 band; 12/31 moves no weights (the next re-derivation is January CPI or a registered fire or exit); Oracle's 10-Q dropped from the CHG-057 row; VX-RED-001 revision condition; KB-RED-092 added to 12/31; the Florida 1/29 window is on the list.
 - CH-012: method committed first (c9afe86646), then F = 3.826 computed. Post-hike 30Y 3.953 [12/18]. Packet to SAM. Whether RED may write SAM's red/ rail is for PROME; not assumed.
 - RED-30: TeraWulf does not qualify (no investment-grade party); note in the row.
+
+## ADDENDUM S85-e — 2026-12-21 11:40 ET (`date`), Will's three bounded preparation items
+- CH-012: MOF Q&A and method PDF read. The yields are semi-annual compound constant-maturity yields to maturity on a cubic spline, not par yields. Measured: F moves about 1:1 with the 30Y and 40Y inputs and about 0 with 15-25Y; the comparator is the same MOF series. F = 3.826 stands (spline 3.824). Basis section revised by a dated note in the method file. Dismissal condition preserved in full.
+- CHG-057: consolidated tree research/2026-12-21_CHG057_DEC28-31_REVIEW_TREE.md. Formal conditions toward MODERATE are M1 to M3, toward COMPELLING M4 and M5; TeraWulf's close is counter-evidence only; open readings U1 to U5. No trees for RED-26/27/30/32.
+- FT-06: draft RETIRE, no replacement (research/2026-12-21_FT06_RETIRE_OR_REPLACE_RECOMMENDATION.md); overlap with FT-01 23% (3y) and 12 of 18 (last 120); candidates VIX<16 s=20 14.6% and VIX<14 s=5 10.7%, not selective. Will decides 12/31; stays inactive.
+- Florida 1/29 row already reads "FL assessment-default / snowbird window"; the "property-tax" slip was only in my chat reply. 1/13 stays the next scheduled weight review unless a registered trigger fires or exits first.
+- RED-27 watch: HY 365 [12/18] (FRED, read 12/21); window high still 391 [12/15].
+- Inbox: no SAM reply yet (routine ls at 11:4x); no chase.

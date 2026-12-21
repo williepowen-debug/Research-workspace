@@ -53,3 +53,31 @@ The par variants span 0.2bp. Interim point: 30.5Y par node 3.7557 (the 9/25 appr
 **Live context (does not grade):** MOF 30Y **3.953 on 2026/12/18**, the day of the Bank of Japan hike and after it (current-month file, fetched 12/21), and 3.939 on 12/17. That is 12.7bp above F. On today's level the 12/30 grade is NOT CONFIRMED. It is DISMISSED only if SAM has registered, before the grade date, an attribution naming an undiscounted demand shock; otherwise it is NO-VERDICT. CONFIRMED needs the 12/30 close at 3.826 or below.
 
 Script: kept in the session scratchpad, not committed. It reads the CSV path as an argument; the bootstrap is the recursion in Construction step 3.
+
+---
+
+## MOF BASIS CHECK — 2026-12-21 11:38 EST (`date`), S85-e, on Will's 12/21 instruction. A dated revision to the Basis section; no number changes
+
+**Source, read directly:** MOF "Interest Rate (Q & A)", `mof.go.jp/english/policy/jgbs/reference/interest_rate/qa.htm`, and the method PDF it links, "Calculation method of interest rate (Outline)" (`outline-e.pdf`). Both fetched 12/21, HTTP 200.
+
+**What MOF says:**
+- The published rate is "the semiannual compound interest rate on a constant maturity basis calculated on prevailing prices of fixed income JGBs in the secondary market at the market closing time (3pm)".
+- The prices come from JSDA reference statistical prices (yields).
+- The curve is formed by a **cubic spline through the yields to maturity of selected actual JGBs**. Grid points run at 1-year steps from 1 to 40 years. At each grid point MOF selects the on-the-run issue and the nearest-maturity issues on either side; for 21–30Y and 31–40Y these are 30Y and 40Y bonds.
+
+**Conclusion:**
+| Point | My method assumed | MOF | Consequence |
+|---|---|---|---|
+| Compounding | semi-annual | semi-annual | matches |
+| Kind of yield | par yield | **constant-maturity yield to maturity of actual coupon bonds, not a par yield** | a label mismatch. Material only if the 30Y input sits far from a par yield, which is unlikely; see below |
+| Between published tenors | linear | cubic spline (on 1Y grids MOF does not publish beyond 10Y) | measured: spline on the published points gives **3.824** (−0.2bp) |
+
+**Is the yield-to-maturity versus par mismatch material? Measured, not argued.** F barely depends on the intermediate tenors. Lowering every 15–25Y input by 10bp, which is about the size of a coupon effect on old discount bonds, moves F by −0.06bp. F moves about one-for-one with the 30Y and 40Y inputs: −3bp there gives −3.1bp in F. So only the 30Y and 40Y points matter, and there MOF's selected bonds are recent 30Y and 40Y issues. Their coupons are set near prevailing yields at issue, so their yield to maturity sits close to a par yield. The comparison value on 12/30 is the same MOF 30Y series, built the same way. A coupon bias in the 30Y point would appear on both sides of the comparison and largely cancel.
+**Limitation:** that cancellation is reasoning; it is not measured bond by bond (JSDA bond-level prices were not pulled). The size of the coupon effect at the 30Y point is UNKNOWN, believed small.
+
+**Result:** no material mismatch found. **F = 3.826 stands as the governing level,** under the method as committed (c9afe86646). The labels are corrected: the inputs are MOF constant-maturity yields to maturity, used as proxies for par yields. Sensitivities now span 3.824 to 3.828. The near-margin zone on 12/30 is a 30Y close between about 3.82 and 3.83. Inside that zone the grade still uses F, and the spread is shown beside the grade.
+
+**Dismissal condition, preserved in full (unchanged, from the 9/25 rule):**
+- **CONFIRMED** if the MOF 30Y close on 2026-12-30 is at or below F.
+- **DISMISSED only if** that close is above F **AND** SAM registered, **before the grade date**, a driver attribution that **names an undiscounted demand shock**. SAM merely identifying some cause does not qualify. An attribution registered on or after 12/30, or one that names a cause other than a demand shock not already discounted, does not qualify either.
+- **Otherwise NO-VERDICT,** written as such.
