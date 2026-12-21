@@ -1,4 +1,4 @@
-# DAEDALUS handoff — one current block (rewritten 2026-12-19 17:50 ET, `date`, at the closeout of Will's own desktop window; prior block verbatim in `archive/HANDOFF_ARCHIVE_2026-12-19.md`)
+# DAEDALUS handoff — one current block (rewritten 2026-12-21 17:24 ET, script clock, at the closeout of Will's own desktop window; prior block verbatim in `archive/HANDOFF_ARCHIVE_2026-12-21.md`)
 
 This page holds ONE block. At each closeout it is rewritten whole and the prior text goes verbatim to `archive/HANDOFF_ARCHIVE_<date>.md`. Dated work and its state live in `STATUS.md`; this page carries what STATUS does not: the order to start in, and standing cautions.
 
@@ -7,24 +7,28 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 | Order | Work | Trigger or date | Where |
 |---|---|---|---|
 | 0 | **Will's thinking-partner agent:** if he opens it, read the draft and the notes first, then take his mark-up. Not approved, nothing built. Personal and off-fleet: content stays in his private folder, never in this directory | his next window | LAPTOP ONLY: `WILL/private/thinking-partner/` (`DESCRIPTION_DRAFT.md`, `SESSION_NOTES_2026-12-16.md`). On the desktop the files are absent: ask him to paste the page from his chat |
-| 1 | Has KRE settled under $60? If so, read how REGINALD graded it. Has REGINALD closed the lagging-feed case? A fix made after the 12/18 read is unreviewed | any boot; ex-dividend Mon 12/21 | `AGENTS/REGINALD/scripts/thresholds.py`; cases in `runs/2026-12-18_REG_T01_READ/` |
-| 2 | KURA v2 trial: Run 22 is tallied; read Run 23 at SAM's files, then the three-run report to Will through PROME, with two questions: which work belongs on a sub-agent (`market-agent.md` § 6c), and whether a harvest reads inbox packets | SAM's next harvest | `upgrades/2026-12-10_SAM_KURA_V2.md` § M5 |
-| 3 | Weekly scorecard, week ending 12/25 | Fri 12/25, after the last commit (a market holiday; D:L1761: if no session runs, the next boot) | `scripts/scorecard.py --week-ending 2026-12-25` in a detached shared clone; tool repair still owed (D:L290): register the VIOLET ledger and the VULCAN and WATT archives, print the scored denominator beside column 3 |
-| 4 | Production Review 13 | Wed 12/30 | First what the 15 desk packets of 12/16 changed. An unsent condition is not held against a desk |
-| 5 | L5 reads, each on the owner's next closeout: OTTO (only thesis fixes C2, C3, C8), FERT (2027-01-13), AEOLUS, MIDAS (Conf H) | when each lands | map cells |
-| 6 | WALTER charter draft v2, for design intent | when WALTER marks it READY | `upgrades/2026-12-10_WALTER_WQ849_D_E_DIFF_READ.md` |
-| 7 | Harness audit detection date; shared-guard-standard floor check | 2027-01-02; 2027-01-26 | `sweeps/REGISTRY.tsv`; `STATE_VOCABULARY.md` is split by class past 48,000 B |
+| 1 | Sweep 7 replies, P1 first: WATT (its thesis-kill may be ungradeable after the 12/22 auction; must be read before its run after 16:00 ET Tue 12/22, D:L1747; the touch is PROME's call) and SHADE (F-SHADE-01 cannot fire). Then 12 P2/P3 owners. Read each reply at the owner's files, not at its packet | as they land | `runs/2026-12-21_FALSIFICATION_SWEEP_07.md`; packets `AGENTS/<X>/inbox/2026-12-21_from-DAEDALUS_falsification-sweep-7-*` |
+| 2 | Has KRE settled under $60? If so, read how REGINALD graded it. Has REGINALD closed the lagging-feed case? A fix made after the 12/18 read is unreviewed. Ex-dividend was Mon 12/21; first exposed read Tue 12/22 | any boot | `AGENTS/REGINALD/scripts/thresholds.py`; cases in `runs/2026-12-18_REG_T01_READ/` |
+| 3 | `scripts/read_cap_check.py` FILE mode (D:L1801): route a desk charter to the charter ceiling in file mode; narrow `is_desk_charter` so `_archive` and dot directories do not match. Watch the alert print on a charter over 50,000 B and the clean line on WALTER's 33,024 B charter, both modes; then re-run PROME's `reads_check.py` (imports both names, D:L1798) | before Mon 12/28 | `scripts/read_cap_check.py` :83 (ceiling), :894 (`is_desk_charter`), :1038 (agent-mode branch); packet `inbox/processed/2026-12-21_from-PROME_read-cap-file-mode-charter.md` |
+| 4 | KURA v2 trial: Run 22 is tallied; read Run 23 at SAM's files, then the three-run report to Will through PROME, with two questions: which work belongs on a sub-agent (`market-agent.md` § 6c), and whether a harvest reads inbox packets | SAM's next harvest | `upgrades/2026-12-10_SAM_KURA_V2.md` § M5 |
+| 5 | Weekly scorecard, week ending 12/25 | Fri 12/25, after the last commit (a market holiday; D:L1761: if no session runs, the next boot) | `scripts/scorecard.py --week-ending 2026-12-25` in a detached shared clone; tool repair still owed (D:L290): register the VIOLET ledger and the VULCAN and WATT archives, print the scored denominator beside column 3 |
+| 6 | Production Review 13 | Wed 12/30 | First what the 15 desk packets of 12/16 and the 14 of 12/21 changed. Re-adjudicate KREW and QUBE leg by leg with allowed verdicts (sweep 7 self-leg) and write the instrument-desk form. An unsent condition is not held against a desk |
+| 7 | L5 reads, each on the owner's next closeout: OTTO (only thesis fixes C2, C3, C8), FERT (2027-01-13), AEOLUS, MIDAS (Conf H) | when each lands | map cells |
+| 8 | WALTER charter draft v2, for design intent | when WALTER marks it READY | `upgrades/2026-12-10_WALTER_WQ849_D_E_DIFF_READ.md` |
+| 9 | Harness audit detection date; Falsification Sweep 8 and PROME sweep 7; shared-guard-standard floor check | 2027-01-02; 2027-01-11; 2027-01-26 | `sweeps/REGISTRY.tsv`; `STATE_VOCABULARY.md` is split by class past 48,000 B |
+| 10 | Own check repairs, each in its own session, falsified before ship: `scripts/docket_view.py` reads score notation such as 16/25 as a bad date; `falsification_scan.py` defects (a) to (d) | no date | STATUS row 5; sweep 7 record |
 
 ## Waiting on someone else
 
-- **PROME:** whether to promote the cold memory row `feedback_number_every_decision_by_will_queue_row`; a blind counterpart pass over the 12/09 self-review.
+- **The 14 desks of sweep 7:** their replies (none read at 15:36 ET 12/21).
+- **PROME:** WILL_QUEUE 952 (WQ-172 reading, needed by 12/28; D:L1799 waits on it) and 953 (the "desks don't stay dark" grant into PROME's charter) are with Will; sweep 6 S3, S7, T1 to T5 on D:L1800; S5 rides the HEARTBEAT refresh (D:L1760). Also: whether to promote the cold memory row `feedback_number_every_decision_by_will_queue_row`; a blind counterpart pass over the 12/09 self-review.
 - **SAM:** a date for its repair session.
 - **REGINALD:** the lagging-feed case (packet 12/18); also confirms or withdraws its read-cap exclusion (D:L1467, PROME's).
 - **Will, not ruled, not on his queue:** the traced-finding form for a wiring read; a one-off test of KREW against a generalist reader. Raise through PROME only if he returns to them.
 
 ## Standing cautions (none of these is in STATUS)
 
-1. Take every time stamp from `date` in the command that writes the file (PAT-188; recurred 12/09 and 12/10).
+1. Take every time stamp from the clock in the command that writes the file (PAT-188; recurred 12/09 and 12/10, and found again by sweep 7 on 12/21 at ef9a2f124f). Fix-form adopted 12/21: when a Python script writes the file, it calls `datetime.now()` at write time.
 2. Run `hostname` before writing a machine label (`WilliePOwen` is the laptop).
 3. Before any re-cut of map rows is committed, run `runs/2026-12-02_PR11/open_list_compare.py <commit>`.
 4. Do not run the repository-wide test suite while any desk is live (`test_hans.py` writes HANS's live files). The two DAEDALUS-local suites are safe.
@@ -37,10 +41,11 @@ This page holds ONE block. At each closeout it is rewritten whole and the prior 
 11. Closeout: the post-push verify writes no tree file since 12/09 (a28e945253). After it, `git status -- AGENTS/DAEDALUS/` from the repository root must print nothing.
 12. A shell pipe or a command substitution inside the same `echo` hides the exit code being reported; capture `rc=$?` on its own line first (misread twice on 12/10).
 13. On the laptop, WSL is capped at 6 GB (`PROME/MACHINE_LOCAL.md`): about one helper at a time against the 2,500 MB floor (3,719 MB available before the 12/10 evening reader launch).
-15. A packet's priority is written `P1`, `P2` or `P3`; a colored circle is severity only (STATE_VOCABULARY Class 9; 13 of 102 own packets since 12/01 used a circle, floor check 12/12). `git log --since=<bare date>` cuts at the current clock time: write `--since='<date> 00:00'`.
 14. A session can end with no closeout (12/11 did). At boot, compare the STATUS header's last stamp with `git log -- AGENTS/DAEDALUS/`: when commits are later than the header, this page and the BOTTOM LINE are a session behind and the STATUS rows are the record.
+15. A packet's priority is written `P1`, `P2` or `P3`; a colored circle is severity only (STATE_VOCABULARY Class 9; 13 of 102 own packets since 12/01 used a circle, floor check 12/12). `git log --since=<bare date>` cuts at the current clock time: write `--since='<date> 00:00'`.
 16. A fault found while its threshold is far away gets a re-read distance in the same line (PAT-199).
 17. Will's approval is needed for a new prediction row ONLY when it changes a gate, level, operator or consequence; an ordinary row needs none (WQ-601 unit 4). A profile said the opposite for two weeks.
 18. `git grep -o -E` with long `.{N}` runs over several desk trees takes minutes; slice in Python.
 19. `EVOLUTION.md` is 24,030 B against its 24,412 B rotation trigger (12/19): rotate the oldest entries before adding the next one.
 20. `BLUEPRINTS/SPEC_LETTER_STANDARD.md:75` carries the same kind of provisional-until-first-use label. WILL_QUEUE 931 did not cover it. Check whether its first use has happened before raising it.
+21. Another desk's `safe-push.sh` carries your local commits up with its own (one shared branch). Before writing "not pushed", fetch and run `git merge-base --is-ancestor <sha> origin/master` (12/21: all four day commits were on origin before my closeout).
