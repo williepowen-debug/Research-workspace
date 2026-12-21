@@ -43,6 +43,8 @@ Two pulls (02:36Z 12/17), four non-overlapping FIRMS NRT calls each; acquisition
 
 ## 5. BG-02 on the LILAC: NOT MET
 
+> **Correction 2026-12-21 (BRENT, PROME wake prome-4f8):** LILAC did NOT sink. UKMTO 250-26 Update 001 (17 Dec): "has not sunk", "remains on fire", 4 crew missing; JMIC 124 (20 Dec) the same; FALCON census 8 to 7. Where this section says "sunk", read "struck, afloat". The verdict below (BG-02 NOT MET, unladen hull) is unchanged. → [12/21 note](../2026-12-21_pin-liquidity-weekend/NOTE.md) §4
+
 | Letter ([SPECS_GATES § BG-02](../../setups/SPECS_GATES.md)) | LILAC, 12/16 | Met? |
 |---|---|---|
 | Head clause: "a confirmed destroyed-capacity event" | A 7,500 dwt oil/chemical tanker sunk 33 NM NE of Djibouti, 13:37Z | No capacity named lost |

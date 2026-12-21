@@ -68,3 +68,5 @@ receipt_date	correction_id	action	note
 2026-12-15T16:50Z	COR-20261215-14	APPLIED	artifact=AGENTS/BRENT/docket/CATALYSTS.tsv#combo:gulf-access-cost; validation_ref=AGENTS/BRENT/board_log.tsv#SIG-W-20261215-014; 
 2026-12-16T16:42Z	COR-20261215-29	APPLIED	artifact=AGENTS/BRENT/docket/CATALYSTS.tsv#combo:gulf-access-cost; validation_ref=AGENTS/BRENT/board_log.tsv#SIG-W-20261215-029; 
 2026-12-18T20:59Z	COR-20261217-10	NO-OP	scope=BRENT used no euro figure from card 001; 
+2026-12-21T15:09Z	COR-20261220-19	APPLIED	artifact=AGENTS/BRENT/STATUS.md#NOW-1b-LILAC; validation_ref=AGENTS/BRENT/research/2026-12-21_pin-liquidity-weekend/NOTE.md#4; 
+2026-12-21T15:09Z	COR-20261220-26	NO-OP	scope=imo.org stop status: no BRENT live file cites imo.org as stopped, no figure changes; 
