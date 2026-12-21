@@ -1,6 +1,6 @@
 # WQ-904 PROPOSAL: what the owning desk says about the price of something TERRY writes a card on
 
-**Written:** 2026-12-11 18:38 ET (`date`) by PROME session prome-5b (context 5e0aca56, desktop), for DOCKET line 1620. **State:** PROPOSAL, not ruled. Nothing is built or edited before Will's word.
+**Written:** 2026-12-11 18:38 ET (`date`) by PROME session prome-5b (context 5e0aca56, desktop), for DOCKET line 1620. **State: RULED A AS AMENDED by Will 2026-12-12 (record `PROME/proposals/2026-12-12_wq894-895-899-901-902-903-904-RULED.md`, which governs where it differs from this page); status line added 2026-12-21 14:08 ET (`date`) by PROME prome-4f8 (resumed context 08f03a5a), on DAEDALUS's spine sweep 6, finding S6.** The body below is kept as written on 12/11, when it read "PROPOSAL, not ruled. Nothing is built or edited before Will's word."
 
 ## The question
 Will asked on 12/11 (12:29 ET) why no desk had called the direction of regional banks. The record: no desk registered a forecast on KRE's price between REGINALD's REG-08 (2026-02-23) and KREW's KRW-01 (2026-12-03); the September view was Will's own (`PROME/reports/2026-12-11_bank-lines-lead-time/REPORT.md`). TERRY then asked what its cards can build on when no cause is known (`PROME/inbox/processed/2026-12-11_from-TERRY_entry-proposal-v2.md` § 5).
