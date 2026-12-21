@@ -17,7 +17,7 @@ Written 2026-12-21T14:35:04Z by `date`. Runtime: Claude Code, Opus 5.5 (claude-o
 | 7d, 7g, 7f, REQ | 0 each |
 | 7i | CALENDAR-RECONCILIATION.tsv in this folder |
 | 7e | lane e9ac385, collection 2026-12-21T11:58Z (under 12 h, no run started); 145 titles read (BM-20261221-01, -03); GPU reviews 4 closed; marked with the printed receipt |
-| 7h | **WAITING ON WILL:** token refresh failed, nothing marked; needs x_authorize_short.py and Will's browser |
+| 7h | First run: token refresh failed, nothing marked. Will re-authorized about 09:40 ET; re-run 2026-12-21T14:41:58Z: 4 bookmarks, all read (charts opened), card SIG-W-20261221-006 (BM-20261221-04), marked by review file x-review.json |
 | 7k | 14 emails read (3 UKMTO kept; 11 listed-sender threads labelled, archived, trashed); BM-20261221-02; Gmail coverage cutoff 2026-12-21T14:25:00Z |
 | 7j | 4 updates of existing warnings (Florida, Georgia, California); no record, emergency, multifamily or new Florida warning; no line reached; read, then marked separately |
 | 8, 9, 9a | no owner header newer than its row; LIAISON closed or dormant; corrections rc 0 |
@@ -25,7 +25,7 @@ Written 2026-12-21T14:35:04Z by `date`. Runtime: Claude Code, Opus 5.5 (claude-o
 | resumption refresh | 09:33 ET: VIX 17.36 (high 17.85, low 17.27; vendor bars through 09:18 ET), S&P 500 7,352.66 (7,342.51 to 7,366.67), KRE 60.90: no crossing |
 
 **Gaps:**
-- 7h X bookmarks: WAITING ON WILL (data date: last marked 12/20 evening).
+- 7h X bookmarks: closed at 2026-12-21T14:43:37Z after Will re-authorized (was WAITING ON WILL).
 - Guards file: maritime blocks read whole; the non-maritime blocks visited by heading only: DEFERRED BY CHOICE.
 - HANS sovereign yields (Bund, gilt, BTP, OAT) not re-pulled; HANS's 12/17 values stand: DEFERRED BY CHOICE.
 - UKMTO and CENTCOM web primaries: stopped sites, not opened (UKMTO read through its emails).

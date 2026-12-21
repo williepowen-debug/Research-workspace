@@ -1,47 +1,39 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-20T22:09:40Z",
-  "items": 6,
+  "checked_at": "2026-12-21T14:43:27Z",
+  "items": 4,
   "scan": {
-    "checked_at": "2026-12-20T22:07:33Z",
-    "head_checked_at": "2026-12-20T22:07:32Z",
+    "checked_at": "2026-12-21T14:41:57Z",
+    "head_checked_at": "2026-12-21T14:41:57Z",
     "head_checked_this_run": true,
     "incomplete": false,
     "attempts": 2
   },
   "review_recorded": true,
   "read_counts": {
-    "fully_read": 6
+    "fully_read": 3,
+    "partly_read": 1
   },
   "dispositions": {
-    "DUP": 2,
-    "FOLD": 3,
-    "DISPATCH": 1
+    "DISPATCH": 1,
+    "FOLD": 3
   },
   "follow_ups": [
     {
-      "id": "2134710673917555176",
-      "ref": "BOARD/SIG-W-20261220-023-Small-items-Will-bookmarks-Dec-20-Blackstone-Mortgage-Trust-selling-San-Francisco-686-key-Hyatt-about-235M-below-250M-loan-PJM-may-curtail-data-centers-next-summer-single-B-spread-claim.md"
+      "id": "2134818578218267028",
+      "ref": "BOARD/SIG-W-20261221-006-Bookmarks-Dec-21-Brighthouse-30-59-day-residential-mortgage-delinquencies-3M-to-95M-and-Apollo-90-plus-826M-to-2060M-per-a-posters-chart-CENTCOM-blockade-count-repeat-Camping-World-labor-share-claim-SHADE.md"
     },
     {
-      "id": "2134317845265973441",
-      "ref": "BOARD/SIG-W-20261220-023-Small-items-Will-bookmarks-Dec-20-Blackstone-Mortgage-Trust-selling-San-Francisco-686-key-Hyatt-about-235M-below-250M-loan-PJM-may-curtail-data-centers-next-summer-single-B-spread-claim.md"
+      "id": "2134792456239755657",
+      "ref": "BOARD/SIG-W-20261221-006-Bookmarks-Dec-21-Brighthouse-30-59-day-residential-mortgage-delinquencies-3M-to-95M-and-Apollo-90-plus-826M-to-2060M-per-a-posters-chart-CENTCOM-blockade-count-repeat-Camping-World-labor-share-claim-SHADE.md"
     },
     {
-      "id": "2134725773546193025",
-      "ref": "BOARD/SIG-W-20261220-023-Small-items-Will-bookmarks-Dec-20-Blackstone-Mortgage-Trust-selling-San-Francisco-686-key-Hyatt-about-235M-below-250M-loan-PJM-may-curtail-data-centers-next-summer-single-B-spread-claim.md"
+      "id": "2119367931469713720",
+      "ref": "BOARD/SIG-W-20261221-006-Bookmarks-Dec-21-Brighthouse-30-59-day-residential-mortgage-delinquencies-3M-to-95M-and-Apollo-90-plus-826M-to-2060M-per-a-posters-chart-CENTCOM-blockade-count-repeat-Camping-World-labor-share-claim-SHADE.md"
     },
     {
-      "id": "2134332431297650772",
-      "ref": "BOARD/SIG-W-20261220-023-Small-items-Will-bookmarks-Dec-20-Blackstone-Mortgage-Trust-selling-San-Francisco-686-key-Hyatt-about-235M-below-250M-loan-PJM-may-curtail-data-centers-next-summer-single-B-spread-claim.md"
-    },
-    {
-      "id": "2134662733186715662",
-      "ref": "BOARD/SIG-W-20261220-023-Small-items-Will-bookmarks-Dec-20-Blackstone-Mortgage-Trust-selling-San-Francisco-686-key-Hyatt-about-235M-below-250M-loan-PJM-may-curtail-data-centers-next-summer-single-B-spread-claim.md"
-    },
-    {
-      "id": "2134713546080731617",
-      "ref": "BOARD/SIG-W-20261220-022-Houthis-claim-Dec-20-attack-on-East-West-pipeline-pumping-station-No-5-near-Riyadh-plus-Jeddah-and-Jizan-ports-and-GASCO-no-Saudi-confirmation-found-claim-only-FALCON.md"
+      "id": "2134665377204392116",
+      "ref": "BOARD/SIG-W-20261221-006-Bookmarks-Dec-21-Brighthouse-30-59-day-residential-mortgage-delinquencies-3M-to-95M-and-Apollo-90-plus-826M-to-2060M-per-a-posters-chart-CENTCOM-blockade-count-repeat-Camping-World-labor-share-claim-SHADE.md"
     }
   ],
   "requests": []

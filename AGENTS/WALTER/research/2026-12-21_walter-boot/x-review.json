@@ -1,0 +1,35 @@
+{
+ "schema": 2,
+ "staged_at": 1797864118.1645772,
+ "items": [
+  {
+   "id": "2134818578218267028",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261221-006-Bookmarks-Dec-21-Brighthouse-30-59-day-residential-mortgage-delinquencies-3M-to-95M-and-Apollo-90-plus-826M-to-2060M-per-a-posters-chart-CENTCOM-blockade-count-repeat-Camping-World-labor-share-claim-SHADE.md",
+   "ask_user": null
+  },
+  {
+   "id": "2134792456239755657",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261221-006-Bookmarks-Dec-21-Brighthouse-30-59-day-residential-mortgage-delinquencies-3M-to-95M-and-Apollo-90-plus-826M-to-2060M-per-a-posters-chart-CENTCOM-blockade-count-repeat-Camping-World-labor-share-claim-SHADE.md",
+   "ask_user": null
+  },
+  {
+   "id": "2119367931469713720",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261221-006-Bookmarks-Dec-21-Brighthouse-30-59-day-residential-mortgage-delinquencies-3M-to-95M-and-Apollo-90-plus-826M-to-2060M-per-a-posters-chart-CENTCOM-blockade-count-repeat-Camping-World-labor-share-claim-SHADE.md",
+   "ask_user": null
+  },
+  {
+   "id": "2134665377204392116",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261221-006-Bookmarks-Dec-21-Brighthouse-30-59-day-residential-mortgage-delinquencies-3M-to-95M-and-Apollo-90-plus-826M-to-2060M-per-a-posters-chart-CENTCOM-blockade-count-repeat-Camping-World-labor-share-claim-SHADE.md",
+   "ask_user": null
+  }
+ ],
+ "stage_id": "48fd60de6eac4b58a9927016c979d585"
+}

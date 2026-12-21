@@ -1281,3 +1281,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-21	FALCON	SIG-W-20261221-001	NONE	IN-FLIGHT	NO	NA	NA	NA		ORCH_INFLIGHT 2026-12-20 FALCON 1-SPAWN open; not in ListAgents or PROME live list 14:30Z; IN-FLIGHT never doorbells; FALCON weekly review due Tue 12/22 (DOCKET)
 2026-12-21	FALCON	SIG-W-20261221-002	NONE	IN-FLIGHT	NO	NA	NA	NA		same basis as 001, 14:30Z
 2026-12-21	VULCAN	SIG-W-20261221-003	NONE	IN-FLIGHT	NO	NA	NA	NA		ORCH_INFLIGHT 2026-12-17 VULCAN subagent 1 open; not in ListAgents or PROME live list 14:30Z; IN-FLIGHT never doorbells
+2026-12-21	SHADE	SIG-W-20261221-006	NONE	L1-UNKNOWN	NO	NA	NA	NA		not in ListAgents or PROME live list 14:43Z; last SHADE touch 12/19 delivered, no open touch; ROUTINE ask rides the next wake

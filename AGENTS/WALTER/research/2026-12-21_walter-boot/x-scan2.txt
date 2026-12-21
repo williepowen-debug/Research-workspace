@@ -1,0 +1,29 @@
+X-BOOKMARK scan — Will's new bookmarks
+================================================================
+
+Fetched 4 new bookmark ID(s) in this scan segment; see the review/coverage receipt below.
+
+[media] 2 image(s) saved under /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache (gitignored; open them to read charts)
+
+[NEW bookmarks to ROUTE — 4]  source: x-bookmark  (Will-originated — do not kill on Novelty without reading the body)
+
+  1. 2134818578218267028  @rdd147  2026-12-21T01:09:46.000Z  [DIG: media]
+     │ Bright House 30 day single family residential mortgage delinquencies jump 3,000% in 9 months; Apollo 90 day single family severe delinquency jumps 150% 👀 $APO $BHF https://t.co/Q38f4l5yH4
+     🖼  photo: https://pbs.twimg.com/media/HaBmLuQbEAArqau.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-21/2134818578218267028_1.jpg
+
+  2. 2134792456239755657  @zerohedge  2026-12-20T23:25:58.000Z
+     │ *US: DISABLED 7 VESSELS ATTEMPTING TO VIOLATE BLOCKADE ON IRAN
+
+  3. 2119367931469713720  @rdd147  2026-11-08T09:54:25.000Z  [DIG: media]
+     │ If you’re wondering how the real economy and credit market is doing, I encourage you to look at the collapse of the recreational RV industry, a leading indicator of near term recessions. Here is a summary of 10Q of Camping World, one of the largest recreational dealers in the world. Not everything is about debt maturity dates. Bad things are about to hit the manufacturers based on retailer earnings.  Revenue declined 12.4% YOY New RV unit sales declined 25.4% Used RV unit sales declined 8.1% Gross profit declined 16.0% Adjusted EBITDA declined 62.4%  Camping World warns that failure to refinance its senior secured credit facilities could leave it without enough liquidity to repay debt or finance new and used RV inventory.  Refinancing uncertainty:  Management acknowledges that refinancing may not be available on acceptable terms. New financing could carry higher interest rates, additional fees, and more restrictive covenants.  $1.28 billion term loan maturity:  Approximately $1.28 billion in senior secured term debt matures in June 2028, creating a substantial refinancing requirement.  Potential acceleration of $1.25 billion in inventory financing:  The floor-plan facility normally matures in February 2030 but could mature in March 2028 if the term loan is not appropriately refinanced, repaid, extended, or defeased.  Borrowing capacity already restricted: Although approximately $60.1 million was otherwise available under the senior secured revolving facility, leverage-covenan…
+     🖼  photo: https://pbs.twimg.com/media/HWmB5orbgAAHVnv.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-21/2119367931469713720_1.jpg
+
+  4. 2134665377204392116  @unusual_whales  2026-12-20T15:01:00.000Z
+     │ The combined income of all US workers has fallen below 50% of GDP for the first time since 1929, per Common Dreams.
+
+
+Bookmark receipt — 2026-12-21T14:41:58Z
+Fetched 4 item(s); review is not yet recorded.
+Returned traversal complete through its recorded head check; this is not owner consumption or a remote snapshot guarantee.
+Latest head check: 2026-12-21T14:41:57Z
+After routing: create --review-template <new-file.json>, fill read states/dispositions, then --mark --review <file.json>.
