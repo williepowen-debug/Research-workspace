@@ -1,3 +1,7 @@
+## 2026-12-21T00:45:31Z light-closeout — full deferred — WALTER LAPTOP, Opus 5.5, Will's own window [f895c5]
+
+Will's housekeeping ruling (typed in PROME's window 19:39 ET 12/20, packet c02079f5ff, read whole, filed to inbox/processed/ and declared): item 1, five override rows in registry/CLUSTER_RECATEGORIZATIONS.tsv (1211-012 PC_STRESS; 1215-015, -024 CLIMATE_MACRO; 1211-010, 1212-003 HYDROCARBON_INFRA), INDEX regenerated, stray sections gone, doctor clusters = 13; item 2, tools/dispatch_card.py refuses a non-taxonomy cluster and a missing, unreadable or empty taxonomy before any write (64 tests OK, mixed batch leaves nothing written, live check wrote nothing); item 3, lesson 74 memory-only. Record: research/2026-12-20_walter-evening-boot/RULING-ITEMS-1-3.md. Owed at the next full closeout: ruling item 4 and the deferred narratives (LAST_COMPLETION carry 11). Second light breadcrumb since the 21:54:56Z Tier 2.
+
 ## 2026-12-20T22:58:30Z light-closeout — full deferred — WALTER LAPTOP, Opus 5.5, Will's own window [f895c5]
 
 Evening boot about 16:59 ET (PARTIAL, research/2026-12-20_walter-evening-boot/BOOT-RECEIPT.md); cards 20261220-020 to -025; Will's push word for 020 to 023; owed-items sweep (OWED-SWEEP.md) worked in order on Will's word: Iran full sweep (card 024, anchor re-stamped), wake coverage and DOCKET 388 to PROME (ad85ec0b1c), 22 follow-ups re-checked (card 025). One own error (card 025 helper time stamp later than the wall clock) fixed before publication. Full lead, network, registry and MEMORY narratives deferred.

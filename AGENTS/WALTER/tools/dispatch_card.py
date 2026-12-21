@@ -29,6 +29,12 @@ Refusals (nothing is written for ANY card in the batch if one card is refused):
   * a correction card without corrects (SIG-W ids, not its own) or without kill_strings (a non-empty list; use
     ["NONE — <why>"] when there is no literal), or a correction field also given in extra_fm
   * a recipient with no AGENTS/<NAME>/ directory, a duplicate recipient, or an existing card/handoff path
+  * a cluster that is not a name in design/CLUSTER_TAXONOMY.md's numbered table, read under --root at every
+    run with gen_board_index.py's own parse (Will 2026-12-20 19:39 ET, ruling packet
+    inbox/processed/2026-12-20_from-PROME_RULING-housekeeping-corrections.md item 2: five cards had been filed
+    under PRIVATE_CREDIT, CLIMATE_PHYSICAL and GEOPOL_ENERGY, none a cluster). An unreadable taxonomy, or one
+    whose table yields no name, refuses every card: the check fails closed. A later INDEX move goes through
+    registry/CLUSTER_RECATEGORIZATIONS.tsv, never through this tool.
   * a BOARD filename over 240 bytes (2026-11-18: a 300-byte slug raised ENAMETOOLONG at the first write;
     a long slug on a later card in a batch would have left earlier cards written)
   * a weekday written beside a date that is not that date's weekday, in title, body, route_summary, source
@@ -81,6 +87,24 @@ ROOT = Path(__file__).resolve().parents[3]
 PULL_INFO_ONLY = {"CARL", "RED"}
 BOARD_ONLY = {"TERRY"}
 ROSTER_REL = "PROME/ROSTER.md"
+TAXONOMY_REL = "AGENTS/WALTER/design/CLUSTER_TAXONOMY.md"
+
+
+def taxonomy_clusters(root):
+    """The canonical cluster names, parsed by gen_board_index.taxonomy_clusters (one interpretation, shared
+    with the index and the re-categorization ledger) from the taxonomy under root. Raises ValueError when the
+    file is unreadable or its numbered table yields no name, so the caller refuses (fail closed)."""
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("gen_board_index", Path(__file__).resolve().parent / "gen_board_index.py")
+    mod = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(mod)
+    path = root / TAXONOMY_REL
+    if not path.is_file():
+        raise ValueError(f"{TAXONOMY_REL} not found")
+    names = mod.taxonomy_clusters(str(path))
+    if not names:
+        raise ValueError(f"{TAXONOMY_REL} is unreadable or its numbered table yields no cluster name")
+    return names
 
 
 def roster_never_route(root):
@@ -315,12 +339,24 @@ def small_items_slices(card, root, board_rel):
     return [], out
 
 
-def plan(card, root, runtime):
-    """(errors, plan dict). No file is touched."""
+def plan(card, root, runtime, clusters=None):
+    """(errors, plan dict). No file is touched. clusters: the taxonomy names (main reads them once a batch);
+    None reads them here."""
     errs = [f"missing key {k}" for k in REQUIRED if k not in card]
     if errs:
         return errs, None
     sid, body = card["id"], card["body"]
+    if clusters is None:
+        try:
+            clusters = taxonomy_clusters(root)
+        except ValueError as e:
+            errs.append(f"taxonomy check failed closed, every card refused: {e}")
+            clusters = set()
+    if not clusters:
+        if not any(e.startswith("taxonomy check failed closed") for e in errs):
+            errs.append("taxonomy check failed closed, every card refused: no cluster names were supplied")
+    elif card["cluster"] not in clusters:
+        errs.append(f"cluster {card['cluster']!r} is not a {TAXONOMY_REL} cluster (one of: {', '.join(sorted(clusters))})")
     if not re.fullmatch(r"SIG-W-\d{8}-\d{3}", sid):
         errs.append(f"id {sid!r} is not SIG-W-YYYYMMDD-NNN")
     if not body_lines(body):
@@ -442,11 +478,15 @@ def main(argv=None):
     if isinstance(cards, dict):
         cards = [cards]
     plans, errors = [], []
+    try:
+        clusters = taxonomy_clusters(root)
+    except ValueError:
+        clusters = None  # plan() re-reads, fails again and refuses each card with the reason
     ids = [c.get("id") for c in cards]
     for d in sorted({i for i in ids if ids.count(i) > 1}):
         errors.append(f"{d}: id repeated in this batch")
     for c in cards:
-        e, p = plan(c, root, a.runtime)
+        e, p = plan(c, root, a.runtime, clusters)
         errors += [f"{c.get('id', '?')}: {x}" for x in e]
         plans.append(p)
     if errors:

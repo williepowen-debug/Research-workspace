@@ -1,5 +1,5 @@
 # WALTER STATUS
-**Updated:** 2026-12-20T22:58:30Z — WALTER (LAPTOP; Will's own window [f895c5]; Claude Code, Opus 5.5 claude-opus-5-5) **Tier 1 LIGHT closeout** (full deferred) after the evening boot and the owed-items sweep Will asked for ('okay please start working through these in order'). Prior: Tier 2 full 2026-12-20T21:54:56Z (laptop). Duties: LAST_COMPLETION.md § RESUME.
+**Updated:** 2026-12-21T00:45:31Z — WALTER (LAPTOP; Will's own window [f895c5]; Claude Code, Opus 5.5 claude-opus-5-5) **second Tier 1 LIGHT closeout** (full deferred): Will's housekeeping ruling (19:39 ET 12/20) items 1 to 3 done (five INDEX overrides, dispatcher cluster check, lesson 74 memory-only; research/2026-12-20_walter-evening-boot/RULING-ITEMS-1-3.md); item 4 owed at the next full closeout. Prior: Tier 1 light 2026-12-20T22:58:30Z after the evening boot and owed-items sweep; Tier 2 full 2026-12-20T21:54:56Z (laptop). Duties: LAST_COMPLETION.md § RESUME.
 
 ## BOTTOM LINE
 

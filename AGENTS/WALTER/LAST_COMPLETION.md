@@ -1,5 +1,7 @@
 # WALTER — LAST COMPLETION
 
+**Addendum, second Tier 1 LIGHT closeout 2026-12-21T00:45:31Z (by `date`, 19:45 ET 12/20): Will's housekeeping ruling (19:39 ET, PROME packet c02079f5ff, filed to inbox/processed/) items 1 to 3 done, record research/2026-12-20_walter-evening-boot/RULING-ITEMS-1-3.md; item 4 and the deferred narratives are owed at the next full closeout (item 11). Everything else below is the 22:58:30Z record, unchanged.**
+
 **Tier 1 LIGHT closeout of Sun 2026-12-20, late evening (stamp 2026-12-20T22:58:30Z by `date`), LAPTOP, Claude Code Opus 5.5 (claude-opus-5-5), Will's own window [f895c5], booted about 16:59 ET after the 21:54:56Z Tier 2 closeout. Will's asks this session: boot; 'you may push now'; the collector-degraded question; 'Does WALTER have any owed tasks?'; 'okay please start working through these in order'. The record it replaces (the 21:54:56Z Tier 2) is kept verbatim in research/2026-12-20_walter-evening-boot/LC-ROTATED.md; its carries are restated below where still open. Full closeout deferred (light-closeout breadcrumb in SESSION_LOG).**
 
 ## RESUME (do these first)
@@ -25,11 +27,11 @@ Calendar coverage cutoff: 2026-12-20T22:10:09Z (step 7i at the evening boot, res
 4. **Card follow-ups:** the 22 carried items were re-checked 12/20 (card 025, FOLLOWUPS-C.md, FOLLOWUP-HELPER-1/2/3.md). Still open: S&P on Brighthouse and the Bermuda figures (unverified); American Healthcare Systems schedules (extension motion); Dr. Oz's filing date (a claim for SHADE); the 507 data-center count (not at its source); the JPMorgan note's date; Mercury's domestic-wire restore date; Culp and sibling dockets; Mizner Park's recorded mortgage; EIA October distillate exports (not yet published).
 5. **Mark Walter matter (SHADE owns):** open facts as in SHADE's 12/19 record.
 6. **CYPHER's standing ask (WAVE-2026-12):** any named bank, insurer, payment firm or supplier victim of the Microsoft web-server flaw, to CYPHER at once.
-7. **Doctor MED carried:** INDEX headings CLIMATE_PHYSICAL, GEOPOL_ENERGY and PRIVATE_CREDIT not in CLUSTER_TAXONOMY (a mapping change needs Will under Rule 8; cards 019, 022 and 024 used GEOPOL_ENERGY as a domain). FFIEC token expires 1/31 (DOCKET 1580).
+7. **FFIEC token expires 1/31 (DOCKET 1580).** (The INDEX heading MED is closed: Will's ruling item 1, five override rows, INDEX regenerated 12/21 00:45Z; cards 019, 022 and 024 use GEOPOL_ENERGY only as a domain, which is allowed. The dispatcher now refuses a non-taxonomy cluster, ruling item 2.)
 8. **Combo:none subjects for PROME, carried:** Uzbekistan gasoline ban, Arkansas hiring freeze (20261214-004); Kenya's ABC Bank receivership, India coal mine collapse (20261215-003); Westpac (20261215-031); Northern Village foreclosure and KCOM (20261219-004); PFAS in sludge fertilizer (20261220-002). None new tonight.
 9. **Sites:** no new stop this session. One-try refusals by helpers tonight (not stops under the rule unless repeated): seatrade-maritime.com, splash247.com and archyde.com 403; CTP-ISW 12/16, 12/19, 12/20 pages 404 (not a block). Carried stops in PROME/registry/SITE_STOPS.md unchanged. ir.ozk.com and virginiamercury.com: one logged try still open (PROME 12/20).
 10. **Gmail trial decision, Sun 2027-01-03 (Will):** keep, trim or drop. WALTER's read so far: Trepp and UKMTO clearly worth it; Sun Sentinel mostly local noise; Will's Google Alert terms mostly noise; Lighthouse mostly paywalled previews. Whether Will set up the Gmail filter is not confirmed.
-11. **MEMORY #74 (open another desk's current letter before restating its gate):** its owning CHECKLIST line was never written. Adding a checklist rule is a spec change; put to Will 12/20 evening (fewer rules, Will 10/31), answer pending.
+11. **Owed at the next FULL closeout (Will's ruling 19:39 ET 12/20, item 4 and last paragraph):** (a) IMO: describe it as a server fault (PROME/registry/SITE_STOPS.md line 153, NOT A STOP), not a blocked site, in the active records (GAPS line here and wherever else it is restated), and check the helper logic that produced the wrong description; (b) DOCKET 388: describe as WALTER's part done, RED's one line still open; (c) remove the closed WQ-929 from WILL_NEEDS; (d) keep the earlier UNKNOWN check result as it was and link any later verified receipt beside it; (e) complete the deferred STATUS, REGISTRY and MEMORY narrative updates. Keep the WQ-849 G charter date and the Gmail-filter confirmation as separate lines.
 
 ## STATUS
 
@@ -54,8 +56,6 @@ Tier 1 light closeout. 6 cards this session, 20261220-020 to -025 (PRIORITY 2, R
 
 ## WILL_NEEDS
 
-- **Taxonomy headings (CLIMATE_PHYSICAL, GEOPOL_ENERGY, PRIVATE_CREDIT):** a mapping proposal needs Will (Rule 8).
-- **MEMORY #74 checklist line:** add it or drop it (item 11).
 - **Gmail trial decision on Sun 2027-01-03**, and whether the Gmail filter was set up.
 - **WQ-849 G (DOCKET 1467):** a new date to go through the charter rewrite.
 - **A second X login app for the laptop (WILL_QUEUE 929, optional).**
@@ -66,7 +66,7 @@ Run `hostname` at boot. Read new UKMTO email before external Gulf news. Before a
 
 ## OPEN DESIGN DECISIONS
 
-WQ-849 G approved as amended 12/05, not yet built (DOCKET 1467); H held. WQ-907 (Gmail step 7k) live to 1/03. Cluster-heading drift. MEMORY #74 checklist line. DOCKET 388 re-scoped by PROME to RED's one remaining line (624411ffa5); nothing owed by WALTER. DOCKET 208 stays deferred until an invocation site exists. Whether UKMTO email becomes a standing source for FALCON's census: Will's call at 1/03.
+WQ-849 G approved as amended 12/05, not yet built (DOCKET 1467); H held. WQ-907 (Gmail step 7k) live to 1/03. DOCKET 388 re-scoped by PROME to RED's one remaining line (624411ffa5); nothing owed by WALTER. DOCKET 208 stays deferred until an invocation site exists. Whether UKMTO email becomes a standing source for FALCON's census: Will's call at 1/03.
 
 ## CLOSEOUT RECEIPT
 
@@ -83,10 +83,12 @@ Tier 1 LIGHT closeout, laptop, 2026-12-20T22:58:30Z. Publication: b765b9da8d (ca
 
 **Procedure:** Tier 1 light; closeout_run light (research/2026-12-20_walter-evening-boot/closeout/checks.json): receipt PASS after the publication fix, read-cap PASS, archives PASS, orphans clean, weekdays REVIEW read: the PROME DOCKET flags are not WALTER's, and this file's 'Mon 1/04' is 2027-01-04, a Monday (the checker assumed 2026). Flood read and marked before this commit. Full lead, network, registry and MEMORY narratives deferred to the next full closeout. Retirement review not due (after about 1/8).
 
+**Addendum 2026-12-21T00:45:31Z (second light closeout):** no card, no delivery row; 195 of 195 for 12/20 unchanged. Changed: registry/CLUSTER_RECATEGORIZATIONS.tsv (5 rows), BOARD/INDEX.md (regenerated), tools/dispatch_card.py and tools/test_dispatch_card.py (64 tests OK), MEMORY.md line 70, this file, STATUS stamp, SESSION_LOG breadcrumb, the ruling packet moved to inbox/processed/ and declared. Full closeout still deferred: this is the second light-closeout breadcrumb since the 21:54:56Z Tier 2.
+
 <!-- CLOSEOUT_RECEIPT_JSON
 {
  "schema": 1,
- "as_of": "2026-12-20T22:58:30Z",
+ "as_of": "2026-12-21T00:45:31Z",
  "next_review": "2026-12-21",
  "publication": [
   {
@@ -122,6 +124,10 @@ Tier 1 LIGHT closeout, laptop, 2026-12-20T22:58:30Z. Publication: b765b9da8d (ca
     "sha256": "d584d5df881c2654d5d2746aff997b2962cee6e98000867af830e1f0a76104f1"
    },
    {
+    "path": "AGENTS/WALTER/research/2026-12-20_walter-evening-boot/RULING-ITEMS-1-3.md",
+    "sha256": "9bdecd40d5959db04124db6b8d5ab15081a692b20056f86cf46a1d60609e2134"
+   },
+   {
     "path": "AGENTS/WALTER/research/2026-12-20_walter-evening-boot/LC-ROTATED.md",
     "sha256": "10b04fd50d1660e31513a5fe70587e8298a821090401f39ae5d581983edafb2b"
    }
@@ -130,7 +136,7 @@ Tier 1 LIGHT closeout, laptop, 2026-12-20T22:58:30Z. Publication: b765b9da8d (ca
  "procedure": {
   "tier": "light",
   "boot": "laptop, Will's own window, PARTIAL, Opus 5.5",
-  "session": "6 cards, Iran full sweep, owed-items sweep worked in order on Will's word"
+  "session": "6 cards, Iran full sweep, owed-items sweep worked in order on Will's word; addendum 00:45Z: Will's housekeeping ruling items 1 to 3 (five override rows, dispatcher cluster check, lesson 74 memory-only)"
  }
 }
 END_CLOSEOUT_RECEIPT -->

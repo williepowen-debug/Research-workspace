@@ -28,6 +28,15 @@ ATHENA (reading / knowledge). *(VIOLET removed to ACTIVE)*
 **RAV** — reviewer.
 """
 
+TAXONOMY = """# taxonomy fixture (same numbered-table form as design/CLUSTER_TAXONOMY.md)
+| # | Cluster | Theme |
+|---|---|---|
+| 5 | **PC_STRESS** | private credit |
+| 7 | **MISC** | singletons |
+| 12 | **CLIMATE_MACRO** | climate |
+PRIVATE_CREDIT and **GEOPOL_ENERGY** named in prose are not rows.
+"""
+
 
 def card(n=1, **kw):
     c = dict(id=f"SIG-W-20991231-{n:03d}", slug=f"fixture card {n} $2.6B loan", title=f"Fixture {n}: loan of $2.6B",
@@ -49,6 +58,8 @@ class Base(unittest.TestCase):
         (self.root / "BOARD").mkdir()
         (self.root / "PROME" / "inbox").mkdir(parents=True)
         (self.root / "PROME" / "ROSTER.md").write_text(ROSTER)
+        (self.root / "AGENTS" / "WALTER" / "design").mkdir(parents=True)
+        (self.root / d.TAXONOMY_REL).write_text(TAXONOMY)
         for f in ("route_log.tsv", "delivery_log.tsv"):
             (self.root / "AGENTS" / "WALTER" / "routed" / f).write_text("header\n")
 
@@ -371,7 +382,8 @@ class SmallItems(Base):
         rc, out = self.run_cards([card(2), small(info=["GIBBS", "HENRY"])])
         self.assertEqual(rc, 2, out)
         self.assertIn("names owner VIOLET, who is not on the action or info line", out)
-        self.assertEqual(self.files(), ["AGENTS/WALTER/routed/delivery_log.tsv", "AGENTS/WALTER/routed/route_log.tsv",
+        self.assertEqual(self.files(), ["AGENTS/WALTER/design/CLUSTER_TAXONOMY.md",
+                                        "AGENTS/WALTER/routed/delivery_log.tsv", "AGENTS/WALTER/routed/route_log.tsv",
                                         "PROME/ROSTER.md"])
 
     def test_E8_unowned_row_and_missing_table_refuse(self):
@@ -388,7 +400,8 @@ class SmallItems(Base):
         rc, out = self.run_cards([small(body=SMALL_BODY.replace("\n", "\r\n"))])
         self.assertEqual(rc, 2, out)
         self.assertIn("carriage return", out)
-        self.assertEqual(self.files(), ["AGENTS/WALTER/routed/delivery_log.tsv", "AGENTS/WALTER/routed/route_log.tsv",
+        self.assertEqual(self.files(), ["AGENTS/WALTER/design/CLUSTER_TAXONOMY.md",
+                                        "AGENTS/WALTER/routed/delivery_log.tsv", "AGENTS/WALTER/routed/route_log.tsv",
                                         "PROME/ROSTER.md"])
 
     def test_E11_blank_line_inside_owner_table_refused(self):
@@ -494,6 +507,74 @@ class SearchSummaryLabel(Base):
         rc, out = self.run_cards([card(1), card(2, body="Oracle CDS 405 [S]")])
         self.assertEqual(rc, 2, out)
         self.assertEqual(self.files(), before)
+
+
+
+class ClusterName(Base):
+    """Will 2026-12-20 19:39 ET, ruling item 2: unknown cluster names and an unreadable or empty taxonomy are
+    refused before any write, and one bad card leaves the whole batch unwritten."""
+
+    def test_C1_valid_clusters_pass_and_write(self):
+        rc, out = self.run_cards([card(1, cluster="PC_STRESS"), card(2, cluster="CLIMATE_MACRO")])
+        self.assertEqual(rc, 0, out)
+        self.assertEqual(len(list((self.root / "BOARD").glob("SIG-W-*.md"))), 2)
+
+    def test_C2_unknown_names_refused(self):
+        for bad in ("PRIVATE_CREDIT", "CLIMATE_PHYSICAL", "GEOPOL_ENERGY", "pc_stress", "MARKET_VOL", ""):
+            rc, out = self.run_cards([card(cluster=bad)], "--check")
+            self.assertEqual(rc, 2, bad)
+            self.assertIn("is not a AGENTS/WALTER/design/CLUSTER_TAXONOMY.md cluster", out, bad)
+
+    def test_C3_mixed_batch_leaves_everything_unwritten(self):
+        before = self.files()
+        rc, out = self.run_cards([card(1, cluster="PC_STRESS"), card(2, cluster="GEOPOL_ENERGY"),
+                                  card(3, cluster="MISC")])
+        self.assertEqual(rc, 2, out)
+        self.assertIn("REFUSED, nothing written", out)
+        self.assertIn("SIG-W-20991231-002: cluster 'GEOPOL_ENERGY'", out)
+        self.assertNotIn("SIG-W-20991231-001: cluster", out)
+        self.assertEqual(self.files(), before)
+        self.assertEqual(self.rows("route_log.tsv"), [])
+        self.assertEqual(self.rows("delivery_log.tsv"), [])
+
+    def test_C4_missing_taxonomy_refuses_every_card(self):
+        (self.root / d.TAXONOMY_REL).unlink()
+        before = self.files()
+        rc, out = self.run_cards([card(1), card(2)])
+        self.assertEqual(rc, 2, out)
+        self.assertEqual(out.count("taxonomy check failed closed"), 2)
+        self.assertEqual(self.files(), before)
+
+    def test_C5_empty_or_unparsed_taxonomy_refuses_every_card(self):
+        for text in ("", "# no table\n| a | b |\n", "| 1 | MISC | not bold |\n"):
+            (self.root / d.TAXONOMY_REL).write_text(text)
+            before = self.files()
+            rc, out = self.run_cards([card(1), card(2)], "--check")
+            self.assertEqual(rc, 2, repr(text))
+            self.assertIn("yields no cluster name", out)
+            self.assertEqual(self.files(), before)
+
+    def test_C6_unreadable_taxonomy_refuses(self):
+        tax = self.root / d.TAXONOMY_REL
+        tax.unlink()
+        tax.mkdir()  # a directory at the path: not a readable file
+        rc, out = self.run_cards([card()], "--check")
+        self.assertEqual(rc, 2, out)
+        self.assertIn("taxonomy check failed closed", out)
+
+    def test_C7_plan_called_directly_with_empty_set_fails_closed(self):
+        errs, _ = d.plan(card(), self.root, "test", set())
+        self.assertTrue(any("taxonomy check failed closed" in e for e in errs))
+
+    def test_C8_root_override_is_respected(self):
+        # the fixture lacks AI_INFRA_CAPEX, which the live taxonomy has: the fixture root must decide
+        rc, out = self.run_cards([card(cluster="AI_INFRA_CAPEX")], "--check")
+        self.assertEqual(rc, 2, out)
+
+    def test_C9_live_taxonomy_has_the_five_correction_targets(self):
+        live = d.taxonomy_clusters(d.ROOT)
+        self.assertTrue({"PC_STRESS", "CLIMATE_MACRO", "HYDROCARBON_INFRA"} <= live)
+        self.assertFalse({"PRIVATE_CREDIT", "CLIMATE_PHYSICAL", "GEOPOL_ENERGY"} & live)
 
 
 import unittest.mock  # noqa: E402
