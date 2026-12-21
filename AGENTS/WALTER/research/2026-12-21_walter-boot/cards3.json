@@ -1,0 +1,22 @@
+[
+ {
+  "id": "SIG-W-20261221-005",
+  "slug": "Small-items-Dec-21-watch-hits-left-off-004-TrendForce-Q2-DRAM-up-to-63-pct-HDD-lead-times-52-weeks-TSMC-3D-memory-foundry-Ain-Sokhna-port-expansion",
+  "title": "Small items, Dec 21 (four intake watch hits left off card 004, titles only): TrendForce says Q2 DRAM prices could rise up to 63%; HDD lead times hit 52 weeks as 2028 supply falls short (TrendForce); TSMC reportedly explores a 3D memory foundry role; Egypt's Ain Sokhna port expansion",
+  "body": "# Small items, Dec 21: four watch hits that belong beside card 004\n\nThe Research-Intake scan of the 2026-12-21T11:58Z collection classed these four titles NEW_WATCH (a watched theme). WALTER first recorded them NO-ACTION; a watch hit is routed at ROUTINE or INFO, so they are folded here. **Titles only, pages not read.**\n\n| # | Item | Read how | Owner |\n|---|---|---|---|\n| 1 | **TrendForce: Q2 DRAM prices could surge up to 63%, NAND even more** (title 12/21). Beside card 004 row 9 (Micron sells out 2027 HBM; Omdia 2027 DRAM forecast +40.9%) | title only | combo:VULCAN/memory-cycle VULCAN |\n| 2 | **TrendForce Weekly Radar 015: HDD lead times hit 52 weeks as 2028 supply falls short** (title 12/21) | title only | combo:VULCAN/memory-cycle VULCAN |\n| 3 | **TSMC reportedly explores a 3D memory foundry role through capacitorless designs** (TrendForce title 12/21) | title only | combo:VULCAN/memory-cycle VULCAN |\n| 4 | **Ain Sokhna port expansion: Egypt's trade and logistics plans** (title 12/21); Red Sea side of Suez, on the Gulf of Suez | title only | combo:FALCON/red-sea-shipping FALCON, OSPREY |\n\n**No ask.**",
+  "source": "Research-Intake collection 2026-12-21T11:58Z (data/2026-12-21/news.json rows 53, 54, 102, 104; intake_scan class NEW_WATCH); titles only",
+  "origin": ["Research-Intake"],
+  "action": [],
+  "info": ["VULCAN", "FALCON", "OSPREY"],
+  "precedence": "ROUTINE",
+  "signal_type": "context",
+  "confidence": 0.4,
+  "confidence_language": "headlines only",
+  "entities": ["TrendForce", "TSMC", "Ain Sokhna"],
+  "cluster": "MISC",
+  "domain": "MULTI",
+  "dispatch_note": "Own slip corrected: BM-20261221-01 items 53, 54, 102, 104 first recorded NO-ACTION; re-dispositioned by BM-20261221-03 to this card.",
+  "route_origin": "Research-Intake 11:58Z collection",
+  "route_summary": "4 intake watch hits folded (Q2 DRAM up to 63%, HDD lead times 52 weeks, TSMC 3D memory, Ain Sokhna)"
+ }
+]

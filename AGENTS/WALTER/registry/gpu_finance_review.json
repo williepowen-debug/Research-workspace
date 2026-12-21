@@ -2823,6 +2823,42 @@
         "2026-12-20"
       ],
       "closed": "2026-12-20T22:06:57Z"
+    },
+    "gpu:41c73262f15e": {
+      "title": "Asus Chair Shih defends Nvidia's Huang amid export compliance scrutiny - Taiwan News",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: Asus chair defends Huang, export-compliance scrutiny context on SIG-W-20261221-004 row 4",
+      "days": [
+        "2026-12-21"
+      ],
+      "closed": "2026-12-21T14:32:34Z"
+    },
+    "gpu:65067351145d": {
+      "title": "Sharon AI Secures $400 Million GPU-Backed Debt Facility From Brookfield - Pulse 2.0",
+      "disposition": "DUP",
+      "ref": "Sharon AI 400M Brookfield GPU-backed facility already on SIG-W-20261219-008",
+      "days": [
+        "2026-12-21"
+      ],
+      "closed": "2026-12-21T14:32:35Z"
+    },
+    "gpu:fbea00da86e5": {
+      "title": "OpenAI Faces Three-Year Chip Loan Terms as 2026 Burn Hits $45B - AI Weekly",
+      "disposition": "DUP",
+      "ref": "OpenAI chip loan terms already on SIG-W-20261220-021",
+      "days": [
+        "2026-12-21"
+      ],
+      "closed": "2026-12-21T14:32:35Z"
+    },
+    "gpu:91898ecf4918": {
+      "title": "Broadcom: The Dependable, Disciplined, No Drama AI Company Lands SpaceX - Seeking Alpha",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: Seeking Alpha 12/17 Broadcom opinion, no financing fact in title",
+      "days": [
+        "2026-12-21"
+      ],
+      "closed": "2026-12-21T14:32:35Z"
     }
   }
 }

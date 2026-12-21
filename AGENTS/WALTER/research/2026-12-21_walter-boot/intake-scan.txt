@@ -1,0 +1,53 @@
+RESEARCH-INTAKE scan — 2026-12-21 14:24Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-21T11:58:33Z (0 missed weekday runs, 0 calendar days)
+  MED  feed newsweep status=degraded
+  OK   news search items saved: 117 (trailing median 80 over 10 batches)
+  OK   data/2026-12-21/news.json: 2 of 145 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+
+[news batches scanned — 1: 2026-12-21..2026-12-21]  (catch-up from last_marked_batch data/2026-12-20/news.json)
+
+[NEW breaches to ROUTE — 5]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  PRIORITY  ACTION -> (per-item agents field)  [1 NEW_ALERT]
+      1 NEW_ALERT item(s) — read data/2026-12-21/news.json
+  ROUTINE   INFO   -> (per-item agents field)  [4 NEW_WATCH]
+      4 NEW_WATCH item(s) — read data/2026-12-21/news.json
+  ROUTINE   INFO   -> HENRY,BRENT  [DEVELOPMENT [known entity OPEC + escalation qualifier]]
+      Iran war leaves OPEC weaker as output falls to record low in 2026 - Marine Link
+  PRIORITY  ACTION -> VULCAN  [WATCH_HIT [VULCAN:'adds Entity List']]
+      US blacklists three Nvidia-backed Japanese AI firms for chip smuggling, adds them to Entity List — move comes amid scrutiny of Nvidia, Commerce Sec. Lutnick for
+  PRIORITY  ACTION -> HOMER  [WATCH_HIT [HOMER:'Lennar Reports']]
+      Lennar Reports Fourth Quarter and Fiscal 2026 Results - Yahoo Finance
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 4 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:41c73262f15e  1 row(s), 2026-12-21..2026-12-21
+      Asus Chair Shih defends Nvidia's Huang amid export compliance scrutiny - Taiwan News
+      https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xVGFpdDJKNEpxVXBQNHBJaU84Rkp1aDZLUm1PLVI3ZUhCZVd3bmMtSzlpbGlURWYtYkh0MHZ3N2ZXbFJOVjV2UlFmVnJrczY3NllDU2xISTY?oc=5
+  gpu:65067351145d  1 row(s), 2026-12-21..2026-12-21
+      Sharon AI Secures $400 Million GPU-Backed Debt Facility From Brookfield - Pulse 2.0
+      https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDZNZzRVeXBibFdyV0JRbzZLZkVEM2p0RU93WDhsNTdJSzFic21BLTF1TlBIai0wVDFwMmdjLVVoNi05eTdPaXljenJXNnMyOEpmbHg5ZmI5Z21sQmF2YWdZU0dVMnAxZ19DejM0WDIwNFozWkVMcWF5c3RJUUpReTBkZUJ1S3IzZDBIZnhxQzJVTXJt?oc=5
+  gpu:fbea00da86e5  1 row(s), 2026-12-21..2026-12-21
+      OpenAI Faces Three-Year Chip Loan Terms as 2026 Burn Hits $45B - AI Weekly
+      https://news.google.com/rss/articles/CBMikgFBVV95cUxQUXlvRHBneUI3ZUlfOXpmRTdCcHVhUHBlQXNHYUcwQUNLSlhhQ3lLeTdLYjBMaHkzWnctVEpfcm9yNTMtVlVPalVMMlJvUV9LQldGU19UblZ0SklWa1hFdzZZclpsNzdiaE1PU2h5V3JWWDFrNVppWng0c1hCMlZuektRZ3BLcjdOeWNhXzVWNXFmZw?oc=5
+  gpu:91898ecf4918  1 row(s), 2026-12-21..2026-12-21
+      Broadcom: The Dependable, Disciplined, No Drama AI Company Lands SpaceX - Seeking Alpha
+      https://news.google.com/rss/articles/CBMirgFBVV95cUxObXN4bmZEQk5YMm9JV2FHYUNzejQxckpiUHVrSmtwa1FoN053aXY2VlE4bk9HZnBNZGJ0NGFQQjVmeHZ2OEwyRURJUnplcEVHS2FEdTdjOTNsVWM5SlhXTVpBT3UyS2Y2RjRzbnhucHR2YS1wMXJ2SVFHZllhcUI3V3VGUnotVldaWUZGSWZWMnBPNWRUdmxwcUNvWkEzckx5Wm1hYnB4cUJSWmZoUUE?oc=5
+
+[suppressed — still-true, already seen — 6]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=51.5 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.15 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=371.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=371bps [red] >280 X1-trigger reading (strictly abo)
+  edgar:MU_2026_12_17_2_02_9_01_  (MU 2026-12-17 ['2.02', '9.01'])
+  edgar:CCL_2026_12_18_2_02_9_01_  (CCL 2026-12-18 ['2.02', '9.01'])
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-21/news.json  d4602077c55c
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-21/news.json --receipt 2a95a9051b40
