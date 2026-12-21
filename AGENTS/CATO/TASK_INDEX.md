@@ -2,6 +2,10 @@
 
 Read only entries relevant to Will's current assignment. This is historical evidence and retained authority, not an automatic task queue. Moved from CONTINUITY.md on October 1, 2026; pre-move record at `c8a8fb86a969688c4b8e9ee25b130770d40be0c2`. Current resume point: [CONTINUITY.md](CONTINUITY.md). Dates and owner states below are last-checked observations, not fresh verification. Moving a record neither closes a finding nor revokes its approval.
 
+## December 21 — RED scheduled work
+
+[Bounded review](runs/2026-12-21_red-scheduled-work.md): correct RED-27 no-verdict band and distinguish year-end prediction grading from weight changes. CH-012 exact-baseline prerequisite needs receipt lookup before any new assignment. Earlier repair list superseded by NEON evidence; RED cleanup accepted as owner-reported. RED owns follow-through; no CATO execution or send authorized.
+
 ## December 20 — Decisions app
 
 **Keep and maintain.** The [PROME request](inbox/2026-12-20_from-PROME_decisions-reading-upgrade-review-PASS.md) is fulfilled. Do not reapply the patch or reopen the hooks issue from that packet. [Laptop acceptance and verification limits](runs/2026-10-30_1059_wq-decision-workflow.md#december-20--laptop-acceptance) supersede the earlier installation handoff. CATO authored the app build. PROME owns desktop verification on its next desktop session. **WQ-938 is answered A:** both products stay. [Levels-page closeout](runs/2026-12-20_2256_levels-page-review.md#december-21--accepted-limitation-and-session-closeout): PROME reports local repair; Will accepted the limited odds-input convention and known residue at 00:01 ET December 21. No fourth parser edit/read cycle. Desks owe inputs; PROME owns publication and hosted inspection (1757), still unverified at that receipt. The [live queue](../../PROME/WILL_QUEUE.md) and published cards govern current choices. The release screenshots predate the WQ-949 ruling.
