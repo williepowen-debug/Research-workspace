@@ -21,7 +21,7 @@
 "FORGE/tools/market-data/fetch.py": "fce4cd1215edfcd5cc5d035b61e20ff1d6bdf34365d066f5f6699e27e3baed4a",
 "PROME/COMPLETION_SPEC.md": "8b3d4dfbefeb10038ba0ead5555cba58a59c7c15cab09e49cbed775a102e14f0",
 "PROME/ORCHESTRATION_PLAYBOOK.md": "7bae92bc446ad05094ac1668f129a9c63fe5b94c88b69a8edd6d25b0ac1340b0",
-"PROME/tools/reads_check.py": "6fa5e0b5f5e99ea63f43133cdce7d939198866fe682139dca62dbca0ef4fc115",
+"PROME/tools/reads_check.py": "3ec9b634e63069b3171099a0da358515bb8335c7a2646ca42844121d1d478330",
 "USER.md": "f5b9b615031273be1401eb1d3b89bf6c0fbf9fc6626eb4ab03c798d73205e80c",
 "scripts/corrections_boot_check.py": "a749691422abaa51afdf4c57f3f715910211e81e6312aa824c633e8782cf6d04",
 "scripts/read_cap_check.py": "5f47888cc854cdcca2540cc888d3509d5f4ca320706ab677fcd9c201951c11e3"

@@ -44,7 +44,7 @@ One Opus reader with no part in the draft (`CONSERVATION-READ-v4.md`):
 
 ## Remaining limitations
 
-1. **PROME's reads check does not apply the root's 50,000 B desk-charter ceiling** (root CLAUDE.md § Data Hygiene; `scripts/read_cap_check.py` has `CHARTER_CEILING_BYTES = 50_000` and passes). Until PROME aligns `reads_check.py` or the READS row for this charter, the check reports a finding at every WALTER boot. Asked of PROME in the install packet. Meeting 32,550 B instead would mean compressing the rewritten text, which the root forbids.
+1. **PROME's reads check does not apply the root's 50,000 B desk-charter ceiling** (root CLAUDE.md § Data Hygiene; `scripts/read_cap_check.py` has `CHARTER_CEILING_BYTES = 50_000` and passes). Until PROME aligns `reads_check.py` or the READS row for this charter, the check reports a finding at every WALTER boot. Asked of PROME in the install packet. Meeting 32,550 B instead would mean compressing the rewritten text, which the root forbids. **RESOLVED after install:** PROME fixed reads_check at ca483309cc (a desk charter graded at the 50,000 B ceiling; DOCKET 1798); `reads_check.py --agent WALTER` rc 0; WALTER re-hashed the changed BASIS file (BOOT BASIS MATCH 26).
 2. **The batch-declaration form** (change 4) is Will's open choice.
 3. **No boot has yet run on the new text.** The reader compared meaning; execution is proved at the next WALTER boot.
 4. **The doctor's 8 MED findings** are REGISTRY rows older than their desks' latest commits (step 8 and 13 refresh, deferred today); they predate the install and are unrelated to it.
