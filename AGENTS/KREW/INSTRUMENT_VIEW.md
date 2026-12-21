@@ -1,33 +1,39 @@
 # KRE — instrument view for TERRY
 
-**View dated 2026-12-18 16:32 ET (`date`), after the 12/18 close; THESIS v17. Odds state rewritten 2026-12-20 (WILL_QUEUE 943 A encode; rule `THESIS.md` § 3a): ⚠️ OFF today, due back at the Mon 12/21 close.** It replaces the v16 view, which **ended as written** today: FRED confirmed a second day on which KRE rose with the 10-year yield. Prior view: `git log -p -- AGENTS/KREW/INSTRUMENT_VIEW.md`.
+**View dated 2026-12-21 16:35 ET (`date`), after the 12/21 settled close; THESIS v18.** Prior view: `git log -p -- AGENTS/KREW/INSTRUMENT_VIEW.md`.
 
-**Page line (UNSCORED, dated 2026-12-18):** KRE closed $61.19 on 12/18 (−0.23%) on a day the S&P 500 fund rose 1.15% and big banks 0.98%. Base-rate odds through 12/31 (THESIS v17): a close at or under $60 45% (about 56% once Monday's dividend is allowed for), back at or above $68.32 2%. ⚠️ **OFF today, figures kept for grading.** REGINALD ended United Fidelity 2026-12-20 17:11 ET (on the FDIC's all-depositor statement: not proof of cash received; 12/02 an inferred payment date) and nothing else switches them off (LIQUID 12/20: no funding call). They come back computed fresh from the Mon 12/21 settled close (already ex-dividend), if that day no serious event is open, nothing stands bank-wide and a LIQUID line dated 12/21, its announcement check included, shows no call; without that line publication waits. Beside them then: a Huntington caution (a candidate, not an event; only REGINALD's dated line closes it, no expiry) and a CF Bankshares caution (an "other" event at one bank: a linked lesser creditor loss, its $5M of United Fidelity debt, currently insufficient to establish a second serious event or bank-wide stress); and a note that United Fidelity was open inside this horizon. Detail: `THESIS.md` § 3.
+**Odds state (dated 2026-12-21):** ON
 
-**What the evidence implies for KRE: no direction.** The view is KRE's ordinary range around the last price. "Yields up, KRE down" is withdrawn as a daily rule. KRE keeps lagging: 3.2 points behind big banks in three sessions, among the 11 worst such stretches since 2012. That is a description, not a signal.
+**Page line (UNSCORED, dated 2026-12-21):** KRE closed $60.70 on 12/21, its ex-dividend day ($0.471904), about flat with the dividend added back; no close at or under $60, so no dividend-only cross. Odds back on, computed fresh: a close at or under $60 by 12/31 55%, back at $68.32 2%, with the Huntington, CF Bankshares and LIQUID cautions beside them. Rule and caveats: `THESIS.md` § 3 and § 3a.
 
-**Horizon:** through Thu 2026-12-31 (8 sessions from the 12/18 close).
+**What the evidence implies for KRE: no direction.** KRE's ordinary range around $60.70 through year-end. It keeps lagging big banks and the market; a description, not a signal.
 
-**Odds basis:** `THESIS.md` § 2; `collection/odds/RESULT_2026-12-18.txt`: 45.4% (volatility-matched 42.6%) and 2.4% (0.8%). No test moves either. Not calibrated. REGINALD's read, dividend included, is about 60%, from the same KRE history: not independent confirmation.
+**Horizon:** through Thu 2026-12-31 (7 sessions from the 12/21 close).
+
+**Odds** (`THESIS.md` § 2; `collection/odds/RESULT_2026-12-21.txt`; not calibrated): at or under $60.00 **55%** (anchor 55.9%, volatility-matched 54.5%); at or above $68.32 **2%** (1.5%, 0.6%). No test moves either. REGINALD's read (about 55%) comes from the same KRE history: not independent confirmation.
+- ⚠️ **Huntington (HBAN):** a candidate, not an event (REGINALD, 12/20 17:11 ET; unchanged 12/21 16:21 ET). Its 12/13 statement: social engineering, "no impacts to customer accounts"; silent on data taken; the attackers' 1 TB claim unconfirmed. Only REGINALD's dated line removes this. These odds come from KRE's ordinary history and do not include this.
+- ⚠️ **CF Bankshares (CFBK):** an "other" event at one bank (REGINALD, 12/20): its $5M of United Fidelity subordinated debt expected impaired in Q4; insufficient to establish a second serious event or bank-wide stress. These odds come from KRE's ordinary history and do not include this.
+- ⚠️ **LIQUID's 12/21 line** (no funding call or review) read page titles only and covers nothing after about 14:57 ET.
+- **Note to 12/31:** United Fidelity (failed 11/27) was an open serious event inside this horizon, ended 12/20 on the FDIC's all-depositor statement, which is not proof of cash received.
 
 **Levels (descriptive; none is a gate or a trigger):**
 
 | Level | What | Date and basis | Frozen or tracked |
 |---|---|---|---|
-| $61.19 | last close | 12/18 regular session, Yahoo | tracked |
-| $62.00 / $61.16 | 12/18 session high / low | Yahoo daily bar | frozen |
-| $60.00 | `REG-T-01` and HENRY's band: UNDER $60; KREW's KRW-02: AT OR UNDER | $1.19 away; none reached | REGINALD's, HENRY's |
-| $60.24 | the lowest close of the fall | 12/15 close, Yahoo | frozen |
-| $65.80 / $69.24 / $70.78 | 20 / 50 / 200-day average | 12/18 close, KREW's routine | tracked |
-| $60.47 to $61.91 | one-day range for 12/21 (20-day volatility), dividend not allowed for | written 12/18 16:30 ET; this band held 3 of 8 closes | descriptive |
-| 74.65M | shares outstanding | State Street, 12/17 count | tracked |
+| $60.70 | last close | 12/21 regular session, Yahoo, unadjusted | tracked |
+| $60.97 / $60.03 | 12/21 session high / low | Yahoo daily bar | frozen |
+| $60.00 | `REG-T-01` and HENRY's band: UNDER $60; KRW-02: AT OR UNDER | $0.70 away; none reached | REGINALD's, HENRY's |
+| $60.24 | lowest close of the fall | 12/15 close, Yahoo | frozen |
+| $65.42 / $69.08 / $70.75 | 20 / 50 / 200-day average | 12/21 close, KREW's routine | tracked |
+| $60.00 to $61.40 | one-day range for 12/22 (20-day volatility) | written 12/21 16:33 ET | descriptive |
+| 75.80M | shares outstanding | State Street, 12/18 count | tracked |
 
 Dealer positioning: none (HENRY's). Implied volatility: not read (VIOLET's).
 
-**Ex-dividend Mon 12/21** (about $0.41, not declared). Closes are unadjusted. If the close plus the dividend is above $60.00, a close at or under $60 is the dividend alone and changes nothing here.
+**Ex-dividend 12/21 ($0.471904, declared):** closes are unadjusted; 12/21 closed $60.70, close plus dividend $61.17, so no dividend-only cross. Every later close is already ex-dividend.
 
-**What would change the view:** a test that passes KREW's standard and points one way; a serious or bank-wide event (REGINALD) or a LIQUID funding call while banks keep falling; shares falling with price and KBWB without refilling (no: +9.35M); KRE–KBWB correlation under 0.75 (no: 0.902).
+**What would change the view:** a test that passes KREW's standard and points one way; a serious or bank-wide event (REGINALD) or a LIQUID funding call; shares falling with price and KBWB without refilling (no: 75.80M); KRE–KBWB correlation under 0.75 (no: 0.897).
 
-**What remains unknown:** why banks fell from 11/27; why KRE lags big banks now; who created 28.65M shares in three counts.
+**What remains unknown:** why banks fell from 11/27; why KRE lags big banks; who created 29.80M shares in four counts.
 
 **Boundary:** `REG-T-01`, T1 and T3 use KRE but are REGINALD's tests; this page moves none of them.

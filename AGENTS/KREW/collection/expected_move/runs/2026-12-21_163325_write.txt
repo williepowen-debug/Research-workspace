@@ -1,0 +1,24 @@
+KREW expected moves, run 2026-12-21T16:33:25-05:00; KRE.csv last bar 2026-12-21 close 60.70; ledger 56 rows
+  nothing to grade
+
+Record (reading rule v2: exact binomial vs 68.3%; DAY floor 20 grades, WEEK 12; continuous grades beside):
+  DAY  STRADDLE 2/3 inside (67%), exact p 1.00, 95% CI 9-99%, detect 55%: 9%, 80%: 1% | mean |sd| 0.88 (0.80), median 0.80 (0.67), beyond 2 sd 0% (4.6%), interval score 3.88 pts | TOO FEW TO SAY (3 of 20)
+  DAY  RV20     4/9 inside (44%), exact p 0.15, 95% CI 14-79%, detect 55%: 17%, 80%: 0% | mean |sd| 1.21 (0.80), median 1.19 (0.67), beyond 2 sd 22% (4.6%), interval score 4.85 pts | TOO FEW TO SAY (9 of 20)
+  DAY  RV252    4/9 inside (44%), exact p 0.15, 95% CI 14-79%, detect 55%: 17%, 80%: 0% | mean |sd| 0.99 (0.80), median 1.02 (0.67), beyond 2 sd 0% (4.6%), interval score 4.43 pts | TOO FEW TO SAY (9 of 20)
+  WEEK RV20     1/1 inside (100%), exact p 1.00, 95% CI 3-100%, detect 55%: 0%, 80%: 0% | mean |sd| 0.91 (0.80), median 0.91 (0.67), beyond 2 sd 0% (4.6%), interval score 4.72 pts | TOO FEW TO SAY (1 of 12)
+  WEEK RV252    1/1 inside (100%), exact p 1.00, 95% CI 3-100%, detect 55%: 0%, 80%: 0% | mean |sd| 0.76 (0.80), median 0.76 (0.67), beyond 2 sd 0% (4.6%), interval score 5.68 pts | TOO FEW TO SAY (1 of 12)
+
+Head to head (README v2: interval-score gap A minus B on common dates; floor DAY 40, WEEK 20; paired t with Holm + Wilcoxon):
+  DAY  STRADDLE vs RV20: 3 common dates, mean gap -1.03 pts | TOO FEW TO SAY (3 of 40); gap NOT READ
+  DAY  STRADDLE vs RV252: 3 common dates, mean gap -0.52 pts | TOO FEW TO SAY (3 of 40); gap NOT READ
+  DAY  RV20 vs RV252: 9 common dates, mean gap +0.42 pts | TOO FEW TO SAY (9 of 40); gap NOT READ
+  WEEK RV20 vs RV252: 1 common dates, mean gap -0.96 pts | TOO FEW TO SAY (1 of 20); gap NOT READ
+  DAY straddle minus RV252 on common dates: 3 scaled (mean gap -0.52), 0 unscaled (mean gap None) | TOO FEW TO SAY (20 each)
+
+Bands from base 2026-12-21 close 60.70; targets: DAY 2026-12-22; listed expiries 2026-12-24, 2026-12-31, 2027-01-08, 2027-01-15, 2027-01-22 ...
+  DAY  STRADDLE -> 2026-12-22 (N=1): ±1.17%  59.99 .. 61.41  [LAST]  | straddle $0.98 (raw ±1.61% over 3 sessions) strike 61 exp 2026-12-24; call last 0.35 at 15:57, put last 0.63 at 15:54 (bid/ask call 0.31/0.47 put 0.45/0.86)
+  DAY  RV20     -> 2026-12-22 (N=1): ±1.16%  60.00 .. 61.40  [REALIZED]  | daily sd 1.157% over 20 log returns to 2026-12-21 x sqrt(1)
+  DAY  RV252    -> 2026-12-22 (N=1): ±1.28%  59.92 .. 61.48  [REALIZED]  | daily sd 1.284% over 252 log returns to 2026-12-21 x sqrt(1)
+
+appended 3 BAND rows (0 already present)
+  scorecard rebuilt: collection/expected_move/SCORECARD.md
