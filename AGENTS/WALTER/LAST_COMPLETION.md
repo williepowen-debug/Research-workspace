@@ -4,24 +4,27 @@
 
 **Tier 1 light addendum, 2026-12-21T03:16:36Z by `date` (22:1x ET), on Will's 'okay lets close out here WALTER':** nothing new was carded after the full closeout. Since it: the post-publication receipt saved (d839dfa400); PROME transcribed the two READS rows (9b4a369018) and WALTER filed its variance packet, Gmail read kept in the attestation note, confirmed (94d706288c); `reads_check --agent WALTER` rc 0 (re-run by WALTER at this addendum); flood read, then marked in a separate command. Everything else below stands as written at 01:05:14Z.
 
+**Tier 1 light closeout, 2026-12-21T14:35:52Z by `date` (09:35 ET), DESKTOP (DESKTOP-BC6EF81), Will's own window [612e4a], Claude Code Opus 5.5, after the Mon 12/21 morning boot (Will: 'You are WALTER ... Follow your startup protocol and recover current work and approvals'):** boot PARTIAL (research/2026-12-21_walter-boot/BOOT-RECEIPT.md). Cards **20261221-001 to -005** (PRIORITY 3, ROUTINE 2), 29cb10b04f, on origin by safe-push, 30 of 30 delivery rows delivered. The 12/20 text below stands except where this paragraph or the RESUME lines say otherwise.
+
 ## RESUME (do these first)
 
 **Machine:** `git pull --rebase` after the dirty-tree check; run `hostname`. Never stash, commit or resolve another desk's tree. X login works on the LAPTOP; for a new login run `.venv/bin/python3 AGENTS/WALTER/tools/x_authorize_short.py` and give Will http://localhost:8724/x.
 
-**Sweep state at closeout:** last card **20261220-026**; the next number is 20261220-027 on 12/20 (Eastern date), otherwise the new date's 001. Research-Intake read through the 12/20 19:21Z collection (clone 4b0d7cf; collector degraded, 60 items against a median of 123; Will declined a re-run). X bookmarks marked at the evening boot (6). Inbox (both PROME packets filed), DEWEY, dropzone 0. Flood read at the light addendum (2026-12-21T03:16:36Z), then marked in a separate command: 6 updated Florida warnings (Steinhatchee; Peace River at Arcadia; Myakka; St. Johns at Astor; Cypress Creek; Horse Creek), all existing warnings, no RECORD, EMERGENCY or MULTIFAMILY flag, no new warning, no card; no line reached (Sanford 8.37 of 9.5, Astor 4.15 of 4.5, Cocoa 16.67 of 17.2 ft, 02:15 to 02:30Z). Steinhatchee 21.4 ft and Peace at Arcadia 12.2 ft are above the crests NWS lists for comparison (20.8 ft 2024; 12.1 ft 1958) but NWS does not call either a record.
+**Sweep state at the 12/21 light closeout:** last card **20261221-005**; the next number is 20261221-006 on 12/21 (Eastern date), otherwise the new date's 001. Research-Intake read and marked through the 12/21 11:58Z collection (clone e9ac385; newsweep feed MED degraded, 117 items). X bookmarks NOT read 12/21 (token refresh failed; needs Will's browser: run `.venv/bin/python3 AGENTS/WALTER/tools/x_authorize_short.py`, give Will http://localhost:8724/x). Flood read, then marked, at the boot (4 updates of existing warnings, no line). **Earlier state (12/20 full closeout):** last card **20261220-026**. Research-Intake read through the 12/20 19:21Z collection (clone 4b0d7cf; collector degraded, 60 items against a median of 123; Will declined a re-run). X bookmarks marked at the evening boot (6). Inbox (both PROME packets filed), DEWEY, dropzone 0. Flood read at the light addendum (2026-12-21T03:16:36Z), then marked in a separate command: 6 updated Florida warnings (Steinhatchee; Peace River at Arcadia; Myakka; St. Johns at Astor; Cypress Creek; Horse Creek), all existing warnings, no RECORD, EMERGENCY or MULTIFAMILY flag, no new warning, no card; no line reached (Sanford 8.37 of 9.5, Astor 4.15 of 4.5, Cocoa 16.67 of 17.2 ft, 02:15 to 02:30Z). Steinhatchee 21.4 ft and Peace at Arcadia 12.2 ft are above the crests NWS lists for comparison (20.8 ft 2024; 12.1 ft 1958) but NWS does not call either a record.
 
 **Gmail trial (WQ-907, step 7k, runs to Sun 2027-01-03):** listed senders are read, labelled WALTER, archived, and once dispositioned trashed; **UKMTO (watchkeepers@ukmto.org) KEPT (labelled, archived, never trashed)**. Sender list: research/2026-12-04_walter-c7/GMAIL-FEED-PLAN.md § Addendum 4 and its updates.
 
-Gmail coverage cutoff: 2026-12-20T22:50:00Z (unchanged: no mail read after it). Message IDs this session: 1a295610f1acd172 (Sun Sentinel sports alert, trashed). Earlier IDs: research/2026-12-20_walter-evening-boot/LC-ROTATED.md.
+Gmail coverage cutoff: 2026-12-21T14:25:00Z. Message IDs 12/21: UKMTO 1a295c6f1ad20a55 (256), 1a296094a86486b9 (257), 1a2986da8fe68017 (258), kept; trashed after disposition: 1a298fb587aec83f, 1a298fb583124082, 1a298fb569eea586, 1a298b87d82f716d, 1a298b110101ed41, 1a298b0901927ebc (Google Alerts), 1a2989d8027c2c49 (Trepp), 1a29895237e2d2d3 (Lighthouse), 1a2984726f8c5f89 (NMN), 1a298bca6deed9ef, 1a297e794b3301ce (Sun Sentinel). Before: 1a295610f1acd172 (12/20 evening). Earlier IDs: research/2026-12-20_walter-evening-boot/LC-ROTATED.md.
 
-Calendar coverage cutoff: 2026-12-20T22:10:09Z (step 7i at the evening boot; not re-run).
+Calendar coverage cutoff: 2026-12-21T14:33:53Z (step 7i at the 12/21 morning boot; research/2026-12-21_walter-boot/CALENDAR-RECONCILIATION.tsv).
 
 **Time-bound:**
-- **First at the next boot:** (a) **UKMTO email:** read any new warnings first (step 7k); a sinking, a mine on a hull or an attack on a US ship goes FLASH to Will and PROME. (b) **Basra (card 020):** a ministry, SOMO or operator word on the 12/20 pumping pause or its restart; a stop of 24 hours or more goes to FALCON and BRENT. (c) **Houthi pipeline claim (card 022):** any Saudi Energy Ministry, Aramco or SPA word. (d) **CSG Forte (20261220-003):** re-read csgi.com/csg-service-update (last 12/20 4:00 PM EST: still restoring, FBI involved, no date); CYPHER owns. (e) **Romania (20261219-007):** a formal Article 4 request or a NATO council meeting goes to HAWK at once (12/20 recheck: reports still conflict). (f) **Cook:** a removal or a dated decision (12/20: no change). (g) **OTTO:** any supplier naming Stellantis late payment (12/20: none named).
+- **First at the next boot:** (a) **UKMTO email:** read any new warnings first (step 7k); a sinking, a mine on a hull or an attack on a US ship goes FLASH to Will and PROME. 12/21: 256 to 258 carded (001); the fire on 256 has no UKMTO update yet; watch for vessel names. **(a2) Jazan (card 002):** any word on the Jazan refinery or loading, and the coalition's promised response. Items (b), (d), (e), (f), (g) were NOT re-checked 12/21 (carried as written); (c) Saudi word now exists for Jazan port only, none found for pumping station No. 5 or GASCO. (b) **Basra (card 020):** a ministry, SOMO or operator word on the 12/20 pumping pause or its restart; a stop of 24 hours or more goes to FALCON and BRENT. (c) **Houthi pipeline claim (card 022):** any Saudi Energy Ministry, Aramco or SPA word. (d) **CSG Forte (20261220-003):** re-read csgi.com/csg-service-update (last 12/20 4:00 PM EST: still restoring, FBI involved, no date); CYPHER owns. (e) **Romania (20261219-007):** a formal Article 4 request or a NATO council meeting goes to HAWK at once (12/20 recheck: reports still conflict). (f) **Cook:** a removal or a dated decision (12/20: no change). (g) **OTTO:** any supplier naming Stellantis late payment (12/20: none named).
 - **Mon 12/21:** **KRE goes ex-dividend and the dividend alone can take it under $60; under 60.00 on both of HENRY's routes FIRES, and WALTER cards it that evening** (KRE closed 61.19 on 12/18); OZK wake (DOCKET 1784, cards 013 and 016); FLG, CREED, BROCK wakes (DOCKET 1753); HAWK wake (DOCKET 1772); FRED 12/18 cells; Nasdaq-100 change; PJM workshop. **Tue 12/22:** FALCON weekly review and GATE-FALCON-001 grade; OTTO Bridgecrest 10-Ds; KB Home after the close; CYPHER wake (DOCKET 1736); PJM results. **Wed 12/23:** third-quarter GDP and November PCE 08:30 ET; MEMORY calendar check; corrections baseline (week from Thu 12/17); BOJ October minutes; Cushing weekly. **Thu 12/24:** Russia-Ukraine truce window. **Sun 12/27:** next Iran full sweep (anchor re-stamped 2026-12-20T22:51:53Z). **Mon 12/28:** TeraWulf notes. **Sun 2027-01-03:** Gmail trial decision. **Mon 1/04 and 1/11:** Brightspeed DIP objections due, then second-day hearing (card 025). **After about 1/08:** retirement review.
-- **Near-trigger watches (12/18 closes):** KRE 61.19 against under 60 (1.9%); EURUSD 1.067 against HANS-T-11 1.05 (1.6%).
+- **Near-trigger watches:** KRE 60.90 at 09:33 ET 12/21 (ex-dividend day, low 60.71) against under 60.00, **graded on the 12/21 close read at or after 16:15 ET; a fire is carded that evening**; EURUSD 1.0710 (12/21 pre-open) against HANS-T-11 1.05 (2.0%).
+- **HANS registry size:** read_cap_check 12/21 flags AGENTS/HANS/registry/THRESHOLDS.tsv at 24,790 B (76%), rotation due; HANS's file, told to PROME (running HANS 12/21).
 
-1. **ACTION handoffs unfiled at closeout:** OZK 20261220-013, -016; CREED 20261215-033, -034; FLG 20261216-025; BROCK 20261217-012; CYPHER 20261220-007; CORAL 20261219-003 (log-only ask); HAWK 20261219-007; CATO 20261019-012 (Will's own); new tonight FALCON 20261220-020, -022, -024 and BRENT 020 (card 026 went INFO only). Every one with an ask has a PROME wake row (packet PROME/inbox/2026-12-20_from-WALTER_owed-sweep-docket-388-and-unfiled-cards.md, ad85ec0b1c, doorbelled to PROME [808a67]). Delivered is not consumed.
+1. **ACTION handoffs unfiled at closeout:** OZK 20261220-013, -016; CREED 20261215-033, -034; FLG 20261216-025; BROCK 20261217-012; CYPHER 20261220-007; CORAL 20261219-003 (log-only ask); HAWK 20261219-007; CATO 20261019-012 (Will's own); new tonight FALCON 20261220-020, -022, -024 and BRENT 020 (card 026 went INFO only). **New 12/21:** FALCON 20261221-001, -002; VULCAN 20261221-003 (doorbell rows IN-FLIGHT, no doorbell). Every one with an ask has a PROME wake row (packet PROME/inbox/2026-12-20_from-WALTER_owed-sweep-docket-388-and-unfiled-cards.md, ad85ec0b1c, doorbelled to PROME [808a67]). Delivered is not consumed.
 2. **OZK (cards 013, 016):** the Q3 $37.3M Boston charge-off and $132M retained property may be 808 Windsor St (Boynton Yards), not 10 Prospect St (CREED case 024). The Sept. 29 deed date and $37M write-down are from a search summary of a Bisnow page behind a login. Aperture Phase I ($422M) still unverified. OZK settles both.
 3. **Iran follow-ups (FALCON owns):** UKMTO 253-26 and 254-26 matches (FALCON: probably VI-0143 and VI-0153); which day the four-tanker mine claim belongs to; Navig8 Prestige JKB; Rezaei's 12/14 order (now read: strike US vessels that approach Iranian vessels, CLAIM via CTP); the 12/15 addendum's 'CENTCOM calls the Kuwait claims false' is unverified (CTP has CENTCOM denying the mine claims).
 4. **Card follow-ups:** the 22 carried items were re-checked 12/20 (card 025, FOLLOWUPS-C.md, FOLLOWUP-HELPER-1/2/3.md). Still open: S&P on Brighthouse and the Bermuda figures (unverified); American Healthcare Systems schedules (extension motion); Dr. Oz's filing date (a claim for SHADE); the 507 data-center count (not at its source); the JPMorgan note's date; Mercury's domestic-wire restore date; Culp and sibling dockets; Mizner Park's recorded mortgage; EIA October distillate exports (not yet published).
@@ -71,6 +74,8 @@ WQ-849 G approved as amended 12/05, not yet built (DOCKET 1467); H held. WQ-907 
 
 ## CLOSEOUT RECEIPT
 
+**Tier 1 light, desktop, 2026-12-21T14:35:52Z.** Publication: 29cb10b04f (cards 20261221-001 to -005, handoffs, logs, INDEX, manifests, anchor stamp) on origin/master by scripts/safe-push.sh ('Pushed. CONFIRMED: HEAD 29cb10b04f is on origin/master (fresh fetch).'); reconcile_delivery_log.py --apply flipped 30 rows: 30 of 30 for 12/21. This closeout commit goes out by safe-push; its receipt line is reported to Will. Delivered is not consumed. **Gmail trial counts (7k, 12/21):** emails read 14 (3 UKMTO, 6 Google Alerts, Trepp, Lighthouse, NMN, 2 Sun Sentinel); cards or folds from mail 3 (card 001 from UKMTO; Trepp and NMN folded on 004); new versus repeat: 14 new; text not otherwise readable: NMN (plain text empty, read in its web format). **Own slip:** four intake NEW_WATCH titles first recorded NO-ACTION; re-dispositioned to card 005 (BM-20261221-03) before commit. The 12/20 full-closeout receipt text follows, kept as written.
+
 Tier 2 FULL closeout, laptop, 2026-12-21T01:05:14Z. Publication: b6193352af (ruling items 1 to 3) and c4f1809290 (card 026 with its banner, INDEX marker and R1 row) are on origin/master, each by scripts/safe-push.sh with its CONFIRMED line; reconcile_delivery_log.py --apply flipped card 026's 7 rows: 202 of 202 for 12/20. Earlier tonight: b765b9da8d, 0fc099b401, bce9c40b78, 0334fd60b4, ad85ec0b1c, 70bba606e4 (all on origin). This closeout commit goes out by scripts/safe-push.sh; its receipt line is reported to Will. Delivered is not consumed.
 
 **WQ-849 trial, day 11 (12/20, third session):**
@@ -87,59 +92,37 @@ Tier 2 FULL closeout, laptop, 2026-12-21T01:05:14Z. Publication: b6193352af (rul
 <!-- CLOSEOUT_RECEIPT_JSON
 {
  "schema": 1,
- "as_of": "2026-12-21T03:16:36Z",
+ "as_of": "2026-12-21T14:35:52Z",
  "next_review": "2026-12-21",
  "publication": [
   {
-   "commit": "b6193352af",
+   "commit": "29cb10b04f",
    "state": "published",
-   "note": "Will's housekeeping ruling items 1 to 3"
-  },
-  {
-   "commit": "c4f1809290",
-   "state": "published",
-   "note": "card 026, correction of 024's gaps note"
-  },
-  {
-   "commit": "94d706288c",
-   "state": "published",
-   "note": "PROME reads-transcribed packet filed; variance confirmed"
+   "note": "12/21 boot routing, cards 20261221-001 to -005"
   }
  ],
  "delivery": {
-  "signal_date": "20261220",
-  "total": 202,
-  "delivered": 202
+  "signal_date": "20261221",
+  "total": 30,
+  "delivered": 30
  },
  "owner_review": {
   "scope": "manual evidence review; no automatic completion",
   "evidence": [
    {
-    "path": "AGENTS/WALTER/research/2026-12-20_walter-full-closeout/ITEM-4-AND-CLOSEOUT.md",
-    "sha256": "82a4d7bc6d492c7b8f87b3214b99ce84b831b40432c9aa93e495a61fe1b41470"
+    "path": "AGENTS/WALTER/research/2026-12-21_walter-boot/BOOT-RECEIPT.md",
+    "sha256": "0a455ecd9b0126b0b1198fce7e842f1d103795a902e0a6f22826409482e9e111"
    },
    {
-    "path": "AGENTS/WALTER/research/2026-12-20_walter-evening-boot/RULING-ITEMS-1-3.md",
-    "sha256": "9bdecd40d5959db04124db6b8d5ab15081a692b20056f86cf46a1d60609e2134"
-   },
-   {
-    "path": "AGENTS/WALTER/research/2026-12-20_walter-evening-boot/closeout/checks.json",
-    "sha256": "5bca1a46f4cb86c57ff04978cac0ba8bfe7e10acbd7a8dbc5dc088f66ca9e1ee"
-   },
-   {
-    "path": "AGENTS/WALTER/research/2026-12-20_walter-evening-boot/closeout2/checks.json",
-    "sha256": "159bc45cc7a24aa1ed1618c9fdf4d3dbe09f5e4cffdf039c744be8490ac585f0"
-   },
-   {
-    "path": "AGENTS/WALTER/research/2026-12-20_walter-full-closeout/LC-ROTATED.md",
-    "sha256": "65cc2f25677abc0ba6910c80f07740cf7eb2ef0cd51a6f76b29d5a69f762cf26"
+    "path": "AGENTS/WALTER/research/2026-12-21_walter-boot/CALENDAR-RECONCILIATION.tsv",
+    "sha256": "5ae1b58dd7d0520a6c0b943e388c7ebbe489f356559bf03875938ecb5169994b"
    }
   ]
  },
  "procedure": {
-  "tier": "full",
-  "boot": "laptop, Will's own window, PARTIAL, Opus 5.5",
-  "session": "light addendum after the 01:05:14Z full closeout; evening: 7 cards (020 to 026), Iran full sweep, owed-items sweep, Will's housekeeping ruling items 1 to 4, PROME's two FYI findings fixed"
+  "tier": "light",
+  "boot": "desktop, Will's own window [612e4a], PARTIAL, Opus 5.5",
+  "session": "Mon 12/21 morning boot: 5 cards (001 to 005), Gmail 7k (14 read), intake 145 titles, flood, resumption refresh 09:33 ET"
  }
 }
 END_CLOSEOUT_RECEIPT -->
