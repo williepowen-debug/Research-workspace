@@ -74,7 +74,7 @@ WQ-849 G approved as amended 12/05, not yet built (DOCKET 1467); H held. WQ-907 
 
 ## CLOSEOUT RECEIPT
 
-**Tier 1 light, desktop, 2026-12-21T14:35:52Z.** Publication: 29cb10b04f (cards 20261221-001 to -005, handoffs, logs, INDEX, manifests, anchor stamp) on origin/master by scripts/safe-push.sh ('Pushed. CONFIRMED: HEAD 29cb10b04f is on origin/master (fresh fetch).'); reconcile_delivery_log.py --apply flipped 30 rows: 30 of 30 for 12/21. This closeout commit goes out by safe-push; its receipt line is reported to Will. Delivered is not consumed. **Gmail trial counts (7k, 12/21):** emails read 14 (3 UKMTO, 6 Google Alerts, Trepp, Lighthouse, NMN, 2 Sun Sentinel); cards or folds from mail 3 (card 001 from UKMTO; Trepp and NMN folded on 004); new versus repeat: 14 new; text not otherwise readable: NMN (plain text empty, read in its web format). **Own slip:** four intake NEW_WATCH titles first recorded NO-ACTION; re-dispositioned to card 005 (BM-20261221-03) before commit. The 12/20 full-closeout receipt text follows, kept as written.
+**Tier 1 light, desktop, 2026-12-21T14:35:52Z.** Publication: 29cb10b04f (cards 20261221-001 to -005, handoffs, logs, INDEX, manifests, anchor stamp) on origin/master by scripts/safe-push.sh ('Pushed. CONFIRMED: HEAD 29cb10b04f is on origin/master (fresh fetch).'); reconcile_delivery_log.py --apply flipped 30 rows: 30 of 30 for 12/21. **Addendum 2026-12-21T14:43:57Z:** Will re-authorized X; card 20261221-006 published in 13c2cbc209 (safe-push CONFIRMED), 7 more rows delivered: 37 of 37 for 12/21. This closeout commit goes out by safe-push; its receipt line is reported to Will. Delivered is not consumed. **Gmail trial counts (7k, 12/21):** emails read 14 (3 UKMTO, 6 Google Alerts, Trepp, Lighthouse, NMN, 2 Sun Sentinel); cards or folds from mail 3 (card 001 from UKMTO; Trepp and NMN folded on 004); new versus repeat: 14 new; text not otherwise readable: NMN (plain text empty, read in its web format). **Own slip:** four intake NEW_WATCH titles first recorded NO-ACTION; re-dispositioned to card 005 (BM-20261221-03) before commit. The 12/20 full-closeout receipt text follows, kept as written.
 
 Tier 2 FULL closeout, laptop, 2026-12-21T01:05:14Z. Publication: b6193352af (ruling items 1 to 3) and c4f1809290 (card 026 with its banner, INDEX marker and R1 row) are on origin/master, each by scripts/safe-push.sh with its CONFIRMED line; reconcile_delivery_log.py --apply flipped card 026's 7 rows: 202 of 202 for 12/20. Earlier tonight: b765b9da8d, 0fc099b401, bce9c40b78, 0334fd60b4, ad85ec0b1c, 70bba606e4 (all on origin). This closeout commit goes out by scripts/safe-push.sh; its receipt line is reported to Will. Delivered is not consumed.
 
@@ -92,26 +92,31 @@ Tier 2 FULL closeout, laptop, 2026-12-21T01:05:14Z. Publication: b6193352af (rul
 <!-- CLOSEOUT_RECEIPT_JSON
 {
  "schema": 1,
- "as_of": "2026-12-21T14:35:52Z",
+ "as_of": "2026-12-21T14:43:57Z",
  "next_review": "2026-12-21",
  "publication": [
   {
    "commit": "29cb10b04f",
    "state": "published",
    "note": "12/21 boot routing, cards 20261221-001 to -005"
+  },
+  {
+   "commit": "13c2cbc209",
+   "state": "published",
+   "note": "card 20261221-006, X bookmarks after Will re-authorized"
   }
  ],
  "delivery": {
   "signal_date": "20261221",
-  "total": 30,
-  "delivered": 30
+  "total": 37,
+  "delivered": 37
  },
  "owner_review": {
   "scope": "manual evidence review; no automatic completion",
   "evidence": [
    {
     "path": "AGENTS/WALTER/research/2026-12-21_walter-boot/BOOT-RECEIPT.md",
-    "sha256": "0a455ecd9b0126b0b1198fce7e842f1d103795a902e0a6f22826409482e9e111"
+    "sha256": "55387008ea885e5ecaa062d0c1e98de7dd924e42ff50a9065dd187cac8fe0107"
    },
    {
     "path": "AGENTS/WALTER/research/2026-12-21_walter-boot/CALENDAR-RECONCILIATION.tsv",
