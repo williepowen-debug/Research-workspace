@@ -1,0 +1,96 @@
+# ACCEPTANCE — levels page: chart collapse, status vintage, tiles, dates, precision, lighter default view
+
+**Written 2026-12-20 23:09 ET (`date`), BEFORE any edit, by PROME session prome-6ab (context 6ab332a3, laptop).** Will's instruction, PROME's chat, prompt clock 23:05 ET Sun 2026-12-20, pasted text, whole and unedited below. Findings: `AGENTS/CATO/runs/2026-12-20_2256_levels-page-review.md` (CATO 4faaf51f86, e0bb188ef0; LP-1 to LP-6), read whole. Base: `PROME/state/levels_page/index.html` equals the published page document byte for byte (store document `files/index.html`, version 5; sha256 of both begins 52800c5aedd1; compared 12/20).
+**reads: 0**
+
+## Will's words, whole
+
+> PROME — Keep the levels page under WQ-938 A and fold these focused repairs into Monday’s existing DOCKET 1757 rebuild. Use the current page and components; no second dashboard or broader redesign.
+>
+> CATO’s consolidated findings are in AGENTS/CATO/runs/2026-12-20_2256_levels-page-review.md, including the NEON follow-up. The supplied PDF shows the rendering problem; the source review identifies its mechanism. Live interactive behavior remains to be verified.
+>
+> Please address the following:
+>
+> 1. Fix the QQQ chart collapse. The chart currently uses complete probability-revision histories as labels and reserves an uncapped right margin for them. Use short labels containing the threshold, date and applicable probability mark. Preserve full revision histories in expandable detail, reusing the existing components. Also bound label space and guarantee a usable plotting width—the shorter text alone is insufficient. Both the price and relative-performance panels must draw correctly.
+> 2. Separate settled-price vintage from current operating status. Show “Prices through…” and “Status updated…” separately. Source the odds state from the owning desk’s current record. Display ODDS OFF prominently when suspended; historical grading marks must remain accessible but must not appear as active forecast diamonds. Missing or unreadable status means status unavailable, never an assumed ACTIVE state. Do not revive or recompute odds yourself: KREW’s existing restart conditions govern. Have KREW keep its page summary concise, linking the detailed rule and caveats.
+> 3. Clarify nearby-level tiles without inventing an analytical rule. Label them “Nearest recorded level above/below” and show the owner’s latest state beside the value. Apply the same clarity to the “inside” tile. Do not automatically exclude every broken level: former support can remain relevant as resistance. Use an “active” subset only if the owner already defines it. A filled gap must not be described as open. Keep the saved summary and rendered selections consistent.
+> 4. Correct upcoming-date presentation. Use the current America/New_York calendar date, retaining today’s entries when their time is unknown. Move past market events into recent history, but retain pending desk grades as overdue until their owner closes them. Keep the calendar’s source/update date visible. An old snapshot with no future entries should say that—not imply the current calendar is empty. Date filtering must not imply fresh data or declare an ongoing event completed.
+> 5. Make the small accuracy improvements. Show cents or sufficient precision instead of rounding a positive nearby distance to “+0.0%.” Put KRE’s existing ex-dividend caveat beside the relevant $60 threshold, preserving the owner’s exact comparison and unadjusted-price basis.
+> 6. Lightly simplify the default view after the functional repairs. Keep the last settled close, nearby recorded levels and their status, current desk view/odds state, and upcoming events prominent. Keep complete histories and filled/broken records available through expandable detail. Preserve ownership, provenance and historical records.
+>
+> Use the existing review requirements. Verify the repaired rendering before publication and inspect the published result afterward, alongside the existing dataset checks. Cover both funds, both chart panels, all three time windows, desktop and narrow widths, long confidence histories, OFF/unavailable status, broken-but-retained levels, filled gaps, weekend/New York date boundaries, overdue grades and stale calendar data.
+>
+> Return a concise receipt stating what changed, what was tested, what was actually seen on the rendered page, and any remaining limitations. If the hosted rendering cannot be inspected, report that as UNVERIFIED; CSV hashes alone are not proof that the display works. No trading rule, threshold, odds-restart condition or broker action is authorized by this repair.
+
+## The defects, in their own terms
+
+1. **Collapse.** `index.html` builds each scored call's chart label from the whole Confidence cell (QUB-03's is 1,043 characters) and sets the right margin to the widest label with no bound. The x-scale then ends at `W - mr`, which goes negative, and both panels share that scale.
+2. **Vintage.** The page has one date per fund (the last close). A desk's operating state (odds suspended or not) has its own date and is nowhere a field; calls are drawn as diamonds whenever their ledger Status is OPEN.
+3. **Tiles.** The three tiles pick by position only and print no state, so a broken zone or a filled gap reads as a live level.
+4. **Dates.** "Next dates" is the first three rows of a snapshot and the table's window starts at the snapshot's first row, so an old snapshot shows passed dates as next.
+5. **Precision.** A distance under 0.05% prints as "+0.0%". KREW's ex-dividend note about the $60 close sits only in the dense text.
+6. **Default view.** Full revision chains and the track-record prose stand in the default reading path.
+
+## The contract chosen
+
+- **Short call label:** `ID`, the comparison sign and threshold, the grading date, and the leading percentage of the Confidence cell (the desk's current mark). A cell with no leading percentage gives no mark and the label says so; the page never picks a figure out of the history. The whole cell stays in `calls.csv` and is shown in the calls table behind the page's existing "more" disclosure.
+- **Bounded label column:** the right margin is at most what leaves the plot the larger of 160 px and 55% of the chart's width; a label that does not fit is cut with an ellipsis (its full text is in the table and the tooltip).
+- **Odds state is the desk's own line**, one per desk, in its `INSTRUMENT_VIEW.md`: `**Odds state (dated YYYY-MM-DD):** ON` or `OFF`, optionally followed by the desk's short reason. The builder copies it into `summary.csv` as ON, OFF or UNAVAILABLE. No line, or a line whose label or value cannot be read, is UNAVAILABLE. Nothing is inferred from other prose, and ON is never a default. The page computes, restarts and re-marks nothing.
+- **Diamonds only when ON.** With OFF or UNAVAILABLE the chart draws no call diamond, line or label and says how many calls are held back and why; the calls table still lists every call with its mark and history, labelled as kept for grading.
+- **Tiles select exactly as before** (position only, every recorded level, other desks' lines included). No "active" subset is used because no owner defines one. Each tile prints the owner's latest state from the ledger; another desk's line prints "graded only by its owner".
+- **Today is the New York calendar date in the reader's browser.** A date equal to today stays in "upcoming" (its time is unknown). A market date before today moves to a recent-history list, worded as "dated before today", never as finished. A desk grade before today stays up front as overdue, worded as pending when the snapshot was built. The snapshot's build date and each desk's calendar-file date are printed beside the dates. A snapshot with nothing dated today or later says so and says it is not a statement about the desk's current calendar.
+- **Distance:** dollars and cents always; the percentage takes a second decimal when one decimal would print zero for a non-zero distance.
+- **Ex-dividend note:** the line beginning `**Ex-dividend` in the desk's `INSTRUMENT_VIEW.md`, copied whole and attributed with the view's date, shown beside every level and call on that fund whose price is a dollar amount the note itself names.
+
+## Acceptance conditions
+
+**Chart (both funds, both panels, windows 126 / 252 / 505, widths 1163, 640, 360 and 320 px)**
+1. The x-scale's right end is greater than its left end and the plot is at least 50% of the chart width at every width tested; the price path's and the relative path's drawn extent lies inside the chart's own width.
+2. No chart label holds more than 60 characters, and no label's right edge passes the chart's right edge.
+3. With today's real ledgers (QUB-03's 1,043-character cell) and with a fixture cell of 5,000 characters, conditions 1 and 2 hold.
+4. The calls table shows the current mark first and the whole Confidence cell, unshortened, behind "more".
+5. A Confidence cell with no leading percentage draws a label with no percentage and a table cell that says the mark could not be read; nothing is taken from the history.
+
+**Status**
+6. `Odds state (dated 2026-12-20): OFF …` gives OFF with that date and the desk's reason; `… ON` gives ON; a missing line, a wrong label, a missing date, or a value other than ON or OFF gives UNAVAILABLE, each with a reason that tells "not written" from "could not be read". `--selftest` carries these.
+7. The page prints "Prices through <date>" and "Status updated <date>" as two separate items for each fund.
+8. OFF: the words "ODDS OFF" stand in the fund's status strip; the chart has zero call diamonds, call lines and call labels; the calls table still lists that fund's calls, each marked as kept for grading. UNAVAILABLE: the strip says the status is unavailable, never ON or active, and the chart likewise draws no diamonds. ON: diamonds are drawn as before, with short labels.
+9. The other fund's calls are unaffected by one fund's state.
+
+**Tiles**
+10. Tile titles read "Nearest recorded level above", "Nearest recorded level below", and for the third "Recorded zone or gap the close sits inside"; each tile prints the selected row's state.
+11. The rows the tiles show are the rows `summary.csv` names in `next_above`, `next_below` and `inside`, and `summary.csv` carries the same state text.
+12. A broken level that is nearest stays selected and prints "Tested: broke (date)"; a filled gap that is selected prints "Filled (date)" and the word "open" does not appear in the tile.
+
+**Dates**
+13. With today set to a date after every row, "Next dates" says there is no upcoming date in this snapshot, names the snapshot's date, and does not say "None registered".
+14. A market date before today is absent from "Next dates" and the two-week table and present in the recent-history list. A row dated today is in "Next dates".
+15. A desk grade dated before today is shown as overdue, with the snapshot date, and is not in recent history.
+16. Today is taken in America/New_York: at 2026-12-21 03:30 UTC (Sunday 22:30 in New York) the page's today is 2026-12-20, and a row dated 12/20 is still upcoming.
+17. The dates block prints the snapshot's build date and each desk's calendar-file date.
+
+**Precision and the note**
+18. QQQ's 678.13 against a 677.90 close prints "+0.23" and "+0.03%", never "+0.0%". A distance of exactly zero inside a zone prints "inside" as before.
+19. With KREW's file as committed, the KRE rows at 60.00 (REG-T-01, HEN-KRE-R) and the call KRW-02 carry KREW's ex-dividend note whole, attributed to KREW with the view's date; a level at another price does not. With no such line in the desk's file, no note is shown and nothing else changes.
+
+**Default view and records**
+20. Every level row of the old page is still on the new page (main table or the "every row" disclosure), with its owner, record id and the desk's later rows; no level is dropped for its state.
+21. `levels_*.csv` keeps each old column with the same value for every row, except `dist_pct` where condition 18 applies; new columns are added at the end. `prices_*.csv` is unchanged by the edit for the same input.
+22. `--selftest` exits 0 with the old cases unchanged and the new ones added.
+23. The one-writer rule holds: every word the data decides is written inside a `data-draw` element; scripts write nothing else.
+
+## Neighbours considered
+
+- **Ordinary:** conditions 20 to 22; the KRE chart, which drew before, still draws with the same levels.
+- **Overlap:** one fund OFF and the other ON on the same page (condition 9); a level that is both nearest and carries the ex-dividend note; markings that share one chart label ("same place") still share it after truncation.
+- **Wrong owner:** REGINALD's and HENRY's lines keep "graded only by its owner" and never take a KREW state; the ex-dividend note on REGINALD's 60.00 line is printed as KREW's note, not as REGINALD's condition.
+- **Missing information:** no odds-state line (condition 6); no leading percentage (5); no ex-dividend line (19); an empty or failed events file keeps its own "did not load" words; a call with no grading date is not drawn, as before.
+- **Concurrent activity:** N/A for the build (one read of each committed file, no write to a desk's file). For publication: the published page document is read again and compared with the base before it is replaced, because a person can edit the page's words by hand.
+
+## Not covered, declared
+
+- Whether a desk's state line is true. The page prints the owner's line and its date; a desk that has not updated its line shows an old date, which is why the date is printed.
+- A desk grade closed by its owner after the snapshot was built still shows as overdue until the next build. The page says "pending when this snapshot was built".
+- Actual browser font metrics on Will's devices. The local check uses headless Chrome on this laptop with stand-in style tokens; the hosted page is inspected separately after publication, and reported UNVERIFIED if it cannot be.
+- The tooltip and the window buttons are exercised by script in the local check, not by a hand on a touch screen.
+- No level, threshold, odds figure or restart condition is changed, added or computed by this repair.
