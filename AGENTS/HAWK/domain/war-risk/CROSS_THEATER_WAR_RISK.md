@@ -1,11 +1,13 @@
 # Cross-theater war-risk aggregate — HAWK
 
+**Owner pass: 2026-12-21 09:30 EST (`date` at the edit), HAWK due-row wake (D:L1772): FALCON brief (12/20 16:55 EST) and OSPREY brief (12/18) read as diffs. No new quote adopted by either owner since 12/19. Ages at 12/21: Hormuz about 7% (12/18) 3 days, FRESH to 12/29; Southern Red Sea and Yanbu 88 days, Bab 151, Black Sea 73 / 76: STALE or CANNOT-FIRE. Matched ratio UNKNOWN. New Black Sea event with no quote after it: three merchant ships hit near Sulina inside Romanian waters 12/18, which Romania's president attributes to Russian drones from Crimea (AP via CBS, updated 12/20 19:31 EST); OSPREY owns the Black Sea quote, none found. LILAC: struck, not sunk (FALCON 12/20). Gulf hulls after the 12/18 Hormuz quote, with no new quote: UKMTO 256 and 257 in the Strait (12/20) and 258 off Sohar, Oman (12/21), none named (WALTER SIG-W-20261221-001).**
+
 **Owner pass: 2026-12-19 16:29 EST (`date` at the edit), HAWK inbox drain: FALCON WARRISK and brief (12/18) and OSPREY brief (12/18) read as diffs. FIRST OWNER-ADOPTED GULF QUOTE SINCE ABOUT 10/06:**
 
 | Leg / owner | Last owner-adopted observation | Age at 12/19 | State |
 |---|---|---|---|
 | **Hormuz / FALCON** | **About 7% of hull value, up from about 5% in recent weeks; war peak 10%** (David Smith, McGill and Partners, Bloomberg via gCaptain 12/18) | 1 day | **FRESH to 12/29** |
-| Southern Red Sea / FALCON | Up to 7% Saudi-linked; 0.2 to 0.3% non-Saudi (9/24) | 86 days | STALE; one search after the LILAC sinking found none |
+| Southern Red Sea / FALCON | Up to 7% Saudi-linked; 0.2 to 0.3% non-Saudi (9/24) | 86 days | STALE; one search after the LILAC strike found none (LILAC did not sink: FALCON's correction of 12/20, UKMTO Update 001) |
 | West Saudi, Yanbu / FALCON | About 3% Saudi-linked (9/24) | 86 days | STALE, registered falsifier CANNOT-FIRE |
 | Bab / FALCON | About 0.5% (7/23) | 149 days | CANNOT-FIRE |
 | Black Sea / OSPREY | BPG 0.6 to 1.0% (10/9); Marelis 0.1 to 0.5% (10/6) | 71 / 74 days | STALE; general transit, not Russian-port tanker calls |

@@ -784,3 +784,19 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-19T21:29:00+00:00	SIG-W-20261219-002	noted	INBOX_WALTER	KB-HAWK-655; two-tanker mine claim unnamed; Sanaa gas trucks are not ships
 2026-12-19T21:58:00+00:00	2026-12-19_from-PROME_wq930-two-clarifications	acted	INBOX_DIRECT	Both clarifications encoded on FININFRA-01; 12/09 re-graded QUALIFIES; KB-HAWK-656, -657
 2026-12-19T21:58:00+00:00	2026-12-19_from-ORACLE_iran-strike-odds-and-ukraine-contracts	acted	INBOX_DIRECT	Read whole; KB-HAWK-658; reply sent: yes to the Taiwan pin, Iran regime market to FALCON
+2026-12-21T14:31:48+00:00	SIG-W-20261219-007	acted	INBOX_WALTER	Graded D:L1772 from primaries: Article 4 UNRESOLVED at primary, not found at search level; KB-HAWK-659, -660; EUR-2026-024
+2026-12-21T14:31:48+00:00	SIG-W-20261220-002	noted	INBOX_WALTER	Row 2 Serbia blasts GRU (preliminary): KB-HAWK-663 combo:HAWK/russia-sabotage
+2026-12-21T14:31:48+00:00	SIG-W-20261220-004	noted	INBOX_WALTER	Houthi threat to Saudi Red Sea ports: KB-HAWK-662; FALCON owns the grade
+2026-12-21T14:31:48+00:00	SIG-W-20261220-005	noted	INBOX_WALTER	Rows 2-3 continuous truce, Serbia help: KB-HAWK-663
+2026-12-21T14:31:48+00:00	SIG-W-20261220-006	noted	INBOX_WALTER	Khazeen LPG Jeddah, Ras Isa crew account: KB-HAWK-662; Ras Isa ships never in a Houthi or Iranian count
+2026-12-21T14:31:48+00:00	SIG-W-20261220-008	noted	INBOX_WALTER	Row 8 Israel protests (FALCON's): KB-HAWK-663
+2026-12-21T14:31:48+00:00	SIG-W-20261220-019	acted	INBOX_WALTER	LILAC not sunk: applied on STATUS and both aggregates; KB-HAWK-661; COR-20261220-19 APPLIED
+2026-12-21T14:31:48+00:00	SIG-W-20261220-020	noted	INBOX_WALTER	SHT2 off Basra, pause from one unnamed source: KB-HAWK-662; IRAQ-01 YELLOW held
+2026-12-21T14:31:48+00:00	SIG-W-20261220-021	noted	INBOX_WALTER	Row 9 Hezbollah crowds in Beirut: KB-HAWK-663; political protest, not the mass-activation send trigger
+2026-12-21T14:31:48+00:00	SIG-W-20261220-022	noted	INBOX_WALTER	East-West pumping station No. 5 claim only: KB-HAWK-662
+2026-12-21T14:31:48+00:00	SIG-W-20261220-024	noted	INBOX_WALTER	Iran full sweep 12/20: KB-HAWK-662; combined read unchanged, no measured crude loss
+2026-12-21T14:31:48+00:00	SIG-W-20261220-026	info-only	INBOX_WALTER	imo.org not a stop: no HAWK line carries the claim; COR-20261220-26 NO-OP
+2026-12-21T14:31:48+00:00	2026-12-19_from-PROME_ghawar-episode-ended-night22	noted	INBOX_DIRECT	Ghawar episode ended night 22: KB-HAWK-662
+2026-12-21T14:31:48+00:00	2026-12-20_from-FALCON_lilac-not-sunk-losses-7	acted	INBOX_DIRECT	All four named lines corrected; KB-HAWK-661
+2026-12-21T14:32:08+00:00	SIG-W-20261221-001	noted	INBOX_WALTER	UKMTO 256-258: KB-HAWK-664; file uncommitted by WALTER at read time, left in place
+2026-12-21T14:32:08+00:00	SIG-W-20261221-002	noted	INBOX_WALTER	Jazan berth hit, one dead, operations unaffected: KB-HAWK-664; file uncommitted by WALTER at read time, left in place
