@@ -4,11 +4,11 @@ Read only entries relevant to Will's current assignment. This is historical evid
 
 ## December 21 — WALTER headline logging
 
-[Investigation](runs/2026-12-21_walter-headline-logging.md): recommend keeping numbered title dispositions; actual ledger is one batch row with 145 items, not 145 rows. One-item aggregation would weaken existing input accounting unless redesigned. No new build, send or policy change authorized; investigation delivered, await Will.
+[Investigation](runs/2026-12-21_walter-headline-logging.md): recommend keeping numbered title dispositions; actual ledger is one batch row with 145 items, not 145 rows. One-item aggregation would weaken existing input accounting unless redesigned. Final keep-current prompt drafted for Will, including handoff correction and clearing WILL_NEEDS; sending/application not verified. No build or CATO send; rewrite stays closed. See report closeout for owner limits.
 
 ## December 21 — RED scheduled work
 
-[Bounded review](runs/2026-12-21_red-scheduled-work.md): correct RED-27 no-verdict band and distinguish year-end prediction grading from weight changes. CH-012 exact-baseline prerequisite needs receipt lookup before any new assignment. Earlier repair list superseded by NEON evidence; RED cleanup accepted as owner-reported. RED owns follow-through; no CATO execution or send authorized.
+[Bounded review](runs/2026-12-21_red-scheduled-work.md): correct RED-27 no-verdict band and distinguish year-end prediction grading from weight changes. Corrections and CH-012 preparation completed per RED/NEON receipts (b852a8b973, 5c12c92283); no repeat assignment. RED owns scheduled grades, SAM reply, future Brent specification and FT-06 decision WQ-951. Report closeout also preserves PROME rulings 948/947/940 A, delivered TERRY review and HEARTBEAT advice/limits. No CATO execution or send authorized.
 
 ## December 20 — Decisions app
 

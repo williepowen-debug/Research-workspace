@@ -2,7 +2,7 @@
 
 ## Next session
 
-**Orient and await Will. No open CATO assignment.** [December 21 closeout](runs/2026-12-20_2256_levels-page-review.md#december-21--accepted-limitation-and-session-closeout): Will accepted the restricted odds declaration and known limitations; no fourth parser edit/read cycle. PROME reports documentation corrected and local repair tested. Desks' inputs and PROME's publication/hosted inspection remain pending under 1757; no hosted success claimed. If Will asks for follow-up, start with that receipt, not another parser audit. [Handoff and bank-event dispositions](TASK_INDEX.md#december-20--handoff-and-bank-event-advice) preserve the other owner follow-ups.
+**Orient and await Will. No open CATO assignment.** December 21 work is delivered: [RED and PROME dispositions](runs/2026-12-21_red-scheduled-work.md#december-21--later-owner-receipts-and-session-closeout), [WALTER logging investigation and final prompt](runs/2026-12-21_walter-headline-logging.md#december-21--final-discussion-and-session-closeout). Start follow-up with those receipts and changed evidence, not a repeated audit. WALTER's keep-current prompt was drafted for Will; its delivery/application is not verified. RED prep is complete at owner/NEON-reported scope; scheduled grades remain with RED. PROME's TERRY review is delivered, no policy change authorized. Levels-page publication/hosted inspection remains unverified here; no fourth parser edit/read cycle. Prior handoff/bank-event and approval limits stay in TASK_INDEX.
 
 ## Where to resume if asked
 
