@@ -1743,3 +1743,10 @@ date	instrument	value	unit	source	pulled_at	notes
 2026-12-15	usda_barge_rate_pct	509.7222	pct_of_1976_tariff	USDA-AMS-deqi-uken	2026-12-17 13:11 ET	St. Louis; = $20.34/ton (benchmark 3.99)
 2026-12-15	usdm_conus_d1d4	32.67	pct	USDM-API-CONUS	2026-12-17 13:11 ET	CONUS; mapDate 2026-12-15
 2026-12-15	usdm_conus_d4	1.59	pct	USDM-API-CONUS	2026-12-17 13:11 ET	CONUS; mapDate 2026-12-15
+2026-12-21	sanford_stage	8.34	ft	NWPS-SNFF1	2026-12-21 09:30 ET	13:30Z provisional; fc (00:35Z 12/21) max 8.4, 8.2 by 12/28; major 8.0
+2026-12-21	deland_stage	6.10	ft	NWPS-DLAF1	2026-12-21 09:30 ET	13:30Z provisional; fc (00:35Z) 6.1 to 5.9
+2026-12-21	astor_stage	4.14	ft	NWPS-ASTF1	2026-12-21 09:30 ET	13:30Z provisional; fc (00:35Z) 4.2 to 4.1
+2026-12-21	cocoa_stage	16.65	ft	NWPS-COCF1	2026-12-21 09:30 ET	13:15Z provisional; fc (00:35Z) 16.7 to 16.5
+2026-12-21	kaub_stage_latest	148	cm	WSV-PEGELONLINE	2026-12-21 09:30 ET	instantaneous 15:15 CET 12/21; 5-day min 148; not a daily mean, not graded
+2026-12-20	mead_elevation	1041.89	ft	USBR-921	2026-12-21 09:30 ET	daily 12/20
+2026-12-20	powell_elevation	3541.93	ft	USBR-919	2026-12-21 09:30 ET	daily 12/20

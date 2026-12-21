@@ -1,0 +1,8 @@
+San Diego: wk1 mean +1.04 athigh +1.05 | wk2 mean +1.17 athigh +1.17 maxhigh +1.22 n1680 | pred 2026-12-24 08:29 7.56 -> 8.73 | flood MLLW {'nws_minor': 7.53, 'nos_minor': 7.59}
+La Jolla: wk1 mean +0.96 athigh +0.97 | wk2 mean +1.10 athigh +1.11 maxhigh +1.18 n1668 | pred 2026-12-24 08:23 7.10 -> 8.21 | flood MLLW {'nws_minor': 7.02, 'nos_minor': 7.18}
+Los Angeles: wk1 mean +0.92 athigh +0.93 | wk2 mean +1.04 athigh +0.99 maxhigh +1.09 n1680 | pred 2026-12-24 08:27 7.30 -> 8.29 | flood MLLW {'nws_minor': 7.0, 'nws_moderate': 8.0, 'nos_minor': 7.35}
+Santa Barbara: wk1 mean +0.93 athigh +1.00 | wk2 mean +1.08 athigh +1.03 maxhigh +1.17 n1680 | pred 2026-12-24 08:46 7.17 -> 8.20 | flood MLLW {'nws_minor': 7.02, 'nws_moderate': 8.02}
+San Francisco: wk1 mean +0.67 athigh +0.81 | wk2 mean +0.87 athigh +0.96 maxhigh +1.27 n1680 | pred 2026-12-24 10:37 7.23 -> 8.19 | flood MLLW {'nws_minor': 7.04, 'nos_minor': 7.71}
+Arena Cove: wk1 mean +0.55 athigh +0.57 | wk2 mean +0.76 athigh +0.76 maxhigh +1.39 n1680 | pred 2026-12-24 10:02 7.62 -> 8.38 | flood MLLW {'nws_minor': 7.88, 'nos_minor': 7.75}
+North Spit: wk1 mean +0.75 athigh +0.69 | wk2 mean +1.00 athigh +0.92 maxhigh +1.57 n1680 | pred 2026-12-24 10:57 8.81 -> 9.72 | flood MLLW {'nws_minor': 8.75, 'nws_moderate': 9.45, 'nos_minor': 8.77}
+Crescent City: wk1 mean -0.05 athigh +0.05 | wk2 mean +0.28 athigh +0.11 maxhigh +0.74 n1680 | pred 2026-12-24 10:45 8.82 -> 8.92 | flood MLLW {'nws_minor': 8.87, 'nos_minor': 8.79}

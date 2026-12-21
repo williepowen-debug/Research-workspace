@@ -1,0 +1,164 @@
+
+000
+FXUS62 KMLB 211150
+AFDMLB
+
+Area Forecast Discussion
+National Weather Service Melbourne FL
+650 AM EST Mon Dec 21 2026
+
+...New AVIATION...
+
+.KEY MESSAGES...
+Issued at 248 AM EST Mon Dec 21 2026 
+ 
+- Mainly sprinkles and light showers forecast today. Rain chances
+  increase incrementally towards the holiday, when a cold front 
+  is forecast to push through Christmas Eve into Christmas Day.
+
+- Temperatures are forecast a few degrees below normal today, 
+  with gradual warming to above normal by Wednesday. Temperatures 
+  will then fall below normal once again late week as a cold front
+  pushes through. 
+  
+- Prolonged river flooding continues along the St. Johns River,
+  with points in east central Florida currently in Moderate to
+  Major Flood Stage.
+
+&&
+
+.DISCUSSION...
+Issued at 248 AM EST Mon Dec 21 2026
+
+Today-Tonight... KMLB radar has shown light returns approaching from 
+the west early this morning, signaling a thick moisture layer above 
+500mb. Up to this point, this moisture aloft has been mostly 
+recognized through overcast skies with no precipitation reaching the 
+surface. Model sounding profiles suggest a layer of drier air 
+between 850-500mb gradually eroding throughout the day. As this 
+happens, sprinkles / light showers will become more likely into
+midday. Confidence in heavier rainfall accumulations remains low,
+and perhaps the best chance to see more organized, surface based 
+shower activity resides along the Treasure Coast. Lightning is not
+expected. Afternoon temperatures remain below normal in the upper
+60s (north) to lower 70s (south). Overnight lows begin to show a 
+warming trend to the south, mostly in the low to mid 60s. However,
+areas north and west of I-4 will continue to remain cooler in the
+mid to upper 50s tonight.
+
+Tuesday-Wednesday... A mid level shortwave extending along the 
+northeast Gulf coast and over north-central Florida early Tuesday 
+gradually lifts northeastward as a deep trough shifts towards the 
+central U.S. A weak surface disturbance follows the energy aloft, 
+eventually pulling a warm front across central Florida. A tightening 
+pressure gradient is expected between retreating high pressure and 
+the weak surface disturbance, becoming further reinforced by the 
+next cold front moving towards the eastern U.S. mid week. Locally, 
+east-southeast winds increase 10-15 mph Tuesday, remaining breezy 
+and shifting out of the south on Wednesday. Advecting moisture will 
+support isolated to scattered rain chances (20-50%) on Tuesday 
+before becoming more widely scattered on Wednesday (40-50%). At the 
+current time, poor lapse rates above 850 mb look to suppress 
+lightning / storm chances Tuesday. Perhaps a more conditional storm 
+threat exists Wednesday with better surface instability and modest 
+mean-layer CAPE. Above seasonal temperatures mostly in the mid 70s 
+on Tuesday further warm to spread the low to mid 80s Wednesday.
+
+Thursday-Sunday... A cold front passes central Florida late day 
+Thursday and into Friday. Breezy and gusty winds continue, 
+gradually veering west then northwest behind the front. High rain 
+chances spread northwest to southeast, beginning early Thursday 
+throughout the I-4 corridor and extending through the Treasure 
+Coast into the afternoon. Some showers may linger early Friday, 
+primarily south of the Cape as the front clears southeast of the 
+area. Modest shear and surface instability will allow for a few 
+embedded storms, but mid level profiles look to generally limit 
+the overall strong storm threat. High pressure and drier air 
+builds behind the front keeping conditions mostly dry through the 
+weekend, and for now, low rain chances remain limited to the 
+Atlantic waters and portions of the coast. Colder air arrives 
+Friday with below normal temperatures climbing a few degrees each 
+day through the weekend. 
+
+&&
+
+.MARINE...
+Issued at 248 AM EST Mon Dec 21 2026
+
+Today-Tuesday... Seas up to 6 ft slowly subside over the Gulf Stream 
+today. Otherwise, high pressure extending over the local Atlantic 
+will maintain generally favorable boating conditions with a light 
+onshore wind. Conditions deteriorate again into Tuesday as the area 
+of high pressure retreats along the eastern U.S. seaboard. Winds 
+shift southeast, increasing 15-20 kts midday and 20-25 kts into 
+the evening. Seas respond building 6-7 ft areawide Tuesday night. 
+Isolated to scattered showers today become more widely scattered 
+tomorrow, but lightning chances remain low. 
+
+Wednesday-Friday... Hazardous boating conditions continue ahead of a 
+cold front passing the waters Thursday into early Friday. Southeast 
+winds veer south Wednesday, mostly remaining 20-25 kts. Southerly 
+flow may briefly subside 15-20 kts nearshore early Thursday before 
+northwest winds 25-30 kts spread all legs of the local Atlantic 
+waters into Thursday night behind the cold front. Winds slowly 
+subside Friday becoming 20-25 kts Friday night. Seas 5-8 ft may 
+build up to 9 ft far offshore north of the Cape Wednesday night into 
+Thursday. Seas then build up to 12 ft in the Gulf Stream on Friday. 
+Moderate rain chances are forecast Wednesday with high coverage 
+expected with the front Thursday. Rain chances gradually clear 
+southward early Friday. 
+
+&&
+
+.AVIATION...
+(12Z TAFs)
+Issued at 646 AM EST Mon Dec 21 2026
+
+VFR are forecast for much of the day. -SHRA coverage increases
+modestly today as moisture increases over the terminals, esp.
+MCO/TIX southward. TEMPOs introduced to highlight period of
+greater confidence for -SHRA (perhaps brief MVFR CIGs).
+Otherwise, light NNE winds turn more E 15-18z. Light rain lingers
+thru at least 03-05z, perhaps thru the end of the TAF along the
+coast TIX/MLB south. 
+
+&&
+
+.HYDROLOGY...
+Issued at 248 AM EST Mon Dec 21 2026
+
+River flood warnings remain in effect for Astor (ASTF1), Cocoa 
+(COCF1), DeLand (DLAF1), Geneva (GENF1), and Sanford (SNFF1) on 
+the St. Johns River, as the forecast points remain in Moderate to 
+Major Flood Stage.
+
+Prolonged flooding impacts along the St. Johns are anticipated 
+and any additional rainfall across the basin will cause slower 
+declines, if not minor rises. River forecasts out seven days are 
+issued twice daily by the NWS Southeast River Forecast Center in 
+collaboration with NWS Melbourne and are available at 
+water.noaa.gov/wfo/MLB.
+
+&&
+
+.PRELIMINARY POINT TEMPS/POPS...
+DAB  69  59  75  68 /  10  10  10  40 
+MCO  68  59  76  67 /  30  30  20  30 
+MLB  71  63  75  69 /  30  40  30  30 
+VRB  73  64  77  69 /  20  40  30  40 
+LEE  67  56  74  64 /  20  20  10  50 
+SFB  68  58  75  66 /  30  20  10  40 
+ORL  68  59  76  67 /  30  30  10  40 
+FPR  73  64  77  69 /  20  20  40  40 
+
+&&
+
+.MLB WATCHES/WARNINGS/ADVISORIES...
+FL...None.
+AM...None.
+&&
+
+$$
+
+DISCUSSION...Law
+AVIATION...Schaper

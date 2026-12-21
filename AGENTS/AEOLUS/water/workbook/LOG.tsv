@@ -264,3 +264,4 @@ date	event	detail	source	pulled_at	routed_to
 2026-12-17	december_24ms	Mead min 1,017.06 (Jul 2027), first month-end below 1,035 = April 2027; leg 2 NOT FIRED; posted 15:34 ET 12/15 (KB-AEO-421/422/428)	USBR	2026-12-17 13:11 ET	WATT;TERRY
 2026-12-17	fl_rivers_and_broward	St. Johns easing, fc peak Sanford 8.8; Broward flash flood warning to 14:00 ET, 4-5 in (KB-AEO-424)	NWPS; NWS	2026-12-17 13:11 ET	CORAL
 2026-12-17	rivers_weekly	Memphis, barge, Rhine, USDM read; Panama slots report (KB-AEO-426/427)	NWPS; USDA; WSV; USDM; press	2026-12-17 13:11 ET	
+2026-12-21	fl_rivers_and_westcoast_tides	St. Johns easing, Sanford 8.34, fc max 8.4, no line met (KB-AEO-429); West Coast residual grew, SoCal record arithmetic and NWS San Diego 'likely record high tides' 12/23-25 (KB-AEO-430); dark-window scan 12/17-12/21: Kaub min 148 cm, Mead 1,041.89, Powell 3,541.93, no trigger fired	NWPS; NWS; CO-OPS; WSV; USBR	2026-12-21 09:30 ET	CORAL

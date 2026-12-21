@@ -8,7 +8,17 @@
 **Maintain first-class tracking on MAJOR RIVER water shortages — especially where they affect SHIPPING / TRADE.** Will confirmed C6 water stays inside AEOLUS (no standalone agent for now) AND named the river→navigation→freight nexus as a priority. Coverage split: **C5 = river NAVIGATION→freight** (Rhine, Mississippi/Ohio; the "affects shipping/trade" leg; current score in STATUS); **C6 = water ALLOCATION** (Colorado reservoirs/shortage-tiers/hydropower). Keep a standing scan on the major navigable trade rivers: **Rhine, Mississippi/Ohio, Yangtze, Danube, Paraná** + Panama chokepoint. An empty river read is a gap to close (the #1 guard applies to this watch).
 *(August trade lines resolved 8/12 → `archive/SCRATCH_ARCHIVE_2026-11-23_august-trade-lines.md`. No live trade instruction stands here; TRADE.md row 1 = not armed.)*
 
-## 🔴 NEXT SESSION — START HERE (2026-12-17 13:12 ET, PROME wake D:L1647, session prome-8fb, Claude Code Opus 5.5)
+## 🔴 NEXT SESSION — START HERE (2026-12-21 09:31 ET, PROME wake D:L1732, session prome-4f8, Claude Code Opus 5.5)
+
+1. **After 12/25:** grade the West Coast king-tide highs on complete-day CO-OPS data vs the standing highs (KB-430: SoCal new high ~80%, SF ~15%, Arena Cove ~5%, unscored). Script: `sources/2026-12-21_wake/westcoast_residual_dec24_rerun.py`; observed-max pull in the same folder.
+2. **12/30:** C3 winter window opens, `scripts/c3_winter_grade.py <cache dir>` each session. **12/31:** AEO-02 and AEO-10 (Mead 6.89 ft clear on 12/20).
+3. **1/1:** Colorado agreement band RED if unsigned; Gatún; reinsurance renewal. Swiss Re preliminary not checked this session.
+4. **~1/15:** January 24-Month Study (`24Month_01_6.pdf`, then the title page). Next CPC seasonal ~1/21.
+5. St. Johns: Sanford 8.34, fc max 8.4 (KB-429). Re-read only on 3+ in of basin rain with the 12/24 front or a forecast above 9.0. Panama: ACP advisory cutting slots to 32 (KB-427).
+6. Charter 49,219 of 50,000 B. STATUS 23,447 B, over its 70% house target: rotate at the next session that adds rows.
+Domains spawned: none (reads done directly; logs in water/).
+
+## (prior) NEXT SESSION — START HERE (2026-12-17 13:12 ET, PROME wake D:L1647, session prome-8fb, Claude Code Opus 5.5)
 
 1. **~12/21:** last West Coast tide read before 12/23–25, with the NWS forecast: `sources/2026-12-15_owed-items/westcoast_residual_dec24.py` (change its two week windows). View in KB-410.
 2. **12/30:** C3 winter window opens, `scripts/c3_winter_grade.py <cache dir>` each session. **12/31:** AEO-02 and AEO-10 (Mead 6.88 ft clear on 12/16).
@@ -38,16 +48,8 @@ Domains spawned: none (reads done directly; logs in water/, regime/, hurricane/,
 6. Still carried: hurricane #13; water #19; CDD re-spec (before 5/1/27).
 Domains spawned this session: none (reads done directly; logs in water/, regime/, seismic/). Kilauea back to YELLOW 12/14: S-5 exited.
 
-## (prior) NEXT SESSION — START HERE (2026-12-13 20:56 ET close, PROME Monday-readiness sweep, session prome-d2f, label aeolus-d2f, Claude Code Opus 5.5)
-
-1. **AEO-18 RESOLVED HIT** (MWD Board Summary Report 12/08, posted 12/11, item 8-7: conditional authority to execute the Lower Basin Agreement 2027-2028; KB-401). Agreement still unexecuted: C6 agreement band ORANGE, RED at 1/1/27 if unexecuted. Watch for an execution announcement, Arizona Legislature (~1/11), *Nevada v. Burgum*.
-2. **St. Johns (#24):** Sanford 8.41 / DeLand 6.03 / Astor 3.88 [00:30Z 12/14]; SERFC (16:33Z 12/13) max 8.5 / 6.2 / 4.2; rain Sun–Tue under way; new N FL warnings Santa Fe, St. Marys (KB-402). PROME reads Monday's runs (DOCKET L1609). Wake lines unchanged: Sanford 9.5 forecast or observed, a warning naming an apartment or condo; change-my-mind: basin rain >~5 in, a Monday Sanford forecast >9.0.
-3. **December 24-Month Study** not posted 20:53 ET 12/13 (~12/15): re-grade C6 leg 2 and AEO-10. CPC JFM outlook 12/17. Swiss Re preliminary ~mid-Dec. West Coast residual by 12/22.
-4. Memphis +15.53 crested above forecast; fc 15.8 12/15 then +1.8 by 12/28 (KB-403); C5 stays 2. Rhine high (Kaub 207 cm 12/13).
-5. Still carried: DAEDALUS exit-leg re-key (needs a brief that allows rule changes); hurricane #13; water #19; CDD re-spec.
-Domains spawned this session: none (reads done directly; logs in water/).
-
 ### ⬇️ ROTATED — history lives in `archive/`
+- `archive/SCRATCH_ARCHIVE_2026-12-21_12-13-block.md` — the 12/13 pickup block, verbatim (rotated 12/21).
 - `archive/SCRATCH_ARCHIVE_2026-12-17_12-11-block.md` — the 12/11 pickup block, verbatim (rotated 12/17).
 - `archive/SCRATCH_ARCHIVE_2026-12-15b_12-10-evening-blocks.md` — the 12/10 17:0x and 16:0x pickup blocks, verbatim (rotated 12/15 evening).
 - `archive/SCRATCH_ARCHIVE_2026-12-15_12-10-noon-and-morning-blocks.md` — the 12/10 12:5x and 09:09 pickup blocks, verbatim (rotated 12/15).

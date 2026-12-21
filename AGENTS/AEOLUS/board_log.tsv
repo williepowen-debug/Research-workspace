@@ -211,3 +211,12 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-17T13:11ET	SIG-W-20261216-027	acted	INBOX_WALTER	Row 4, Panama transit cap headline: one search, gCaptain 12/15; logged KB-AEO-427, ungraded, no ACP advisory found.
 2026-12-17T13:11ET	SIG-W-20261216-031	noted	INBOX_WALTER	FL rivers late evening; superseded by 20261217-008.
 2026-12-17T13:11ET	SIG-W-20261217-008	acted	INBOX_WALTER	Gauges and alerts re-read at source: same Sanford, Astor, Cocoa; Broward warning extended to 14:00 ET, 4-5 in. KB-AEO-424.
+2026-12-21T09:30ET	SIG-W-20261217-013	noted	INBOX_WALTER	Row 15, EIA gas storage -55 Bcf to 3,756 (+6.2% vs 5-yr), BRENT's figure; C3 context only, no band.
+2026-12-21T09:30ET	SIG-W-20261218-008	noted	INBOX_WALTER	FL rivers 12/18; superseded by my own 12/21 read (KB-AEO-429).
+2026-12-21T09:30ET	SIG-W-20261219-003	noted	INBOX_WALTER	FL rivers 12/19; superseded by my own 12/21 read (KB-AEO-429). Myakka and DeSoto items CORAL's.
+2026-12-21T09:30ET	SIG-W-20261219-004	acted	INBOX_WALTER	Row 16: CA king tides read at source 12/21 (KB-AEO-430); Ecuador floods and Fiji drought logged combo:el-nino-impacts, title only (KB-AEO-431).
+2026-12-21T09:30ET	SIG-W-20261219-008	acted	INBOX_WALTER	Row 8, SLO and Santa Barbara coastal flood warning to 10:00 PT 12/21: re-read in the 12/21 alert pull (KB-AEO-430).
+2026-12-21T09:30ET	SIG-W-20261219-009	info-only	INBOX_WALTER	Correction of 004 row 14 (SpaceX debt is a repeat); not in my domain, no AEOLUS record used it. Receipt COR-20261219-09 NO-OP.
+2026-12-21T09:30ET	SIG-W-20261220-002	noted	INBOX_WALTER	Row 5, PFAS in sludge-fertilized farms: combo:none per card, FERT's lead; no C2 band or instrument; not logged to KB.
+2026-12-21T09:30ET	SIG-W-20261220-008	acted	INBOX_WALTER	Row 9, FL warnings unchanged and CA coastal warning: re-read at source 12/21 (KB-AEO-429/430).
+2026-12-21T09:30ET	SIG-W-20261220-012	noted	INBOX_WALTER	Row 5, Broward schools storm damage 18M from 11/18-20 storms: CORAL's figure; nothing to reconcile.
