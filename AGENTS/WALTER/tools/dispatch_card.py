@@ -355,7 +355,7 @@ def plan(card, root, runtime, clusters=None):
     if not clusters:
         if not any(e.startswith("taxonomy check failed closed") for e in errs):
             errs.append("taxonomy check failed closed, every card refused: no cluster names were supplied")
-    elif card["cluster"] not in clusters:
+    elif not isinstance(card["cluster"], str) or card["cluster"] not in clusters:  # a list is refused, not a TypeError (PROME FYI 05eefde7b6)
         errs.append(f"cluster {card['cluster']!r} is not a {TAXONOMY_REL} cluster (one of: {', '.join(sorted(clusters))})")
     if not re.fullmatch(r"SIG-W-\d{8}-\d{3}", sid):
         errs.append(f"id {sid!r} is not SIG-W-YYYYMMDD-NNN")

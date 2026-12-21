@@ -571,6 +571,14 @@ class ClusterName(Base):
         rc, out = self.run_cards([card(cluster="AI_INFRA_CAPEX")], "--check")
         self.assertEqual(rc, 2, out)
 
+    def test_C10_non_string_cluster_is_an_ordinary_refusal(self):
+        before = self.files()
+        for bad in (["PC_STRESS"], None, 5, {"x": 1}):
+            rc, out = self.run_cards([card(1, cluster=bad), card(2)])
+            self.assertEqual(rc, 2, repr(bad))
+            self.assertIn("REFUSED, nothing written", out)
+            self.assertEqual(self.files(), before)
+
     def test_C9_live_taxonomy_has_the_five_correction_targets(self):
         live = d.taxonomy_clusters(d.ROOT)
         self.assertTrue({"PC_STRESS", "CLIMATE_MACRO", "HYDROCARBON_INFRA"} <= live)

@@ -704,3 +704,7 @@ Header pointer chain cut from MEMORY.md in the same rotation (2026-12-19T23:00:3
 ## Rotation 2026-12-20T05:13:01Z — December 18 session note, VERBATIM
 
 December 18 Friday (Opus 5.5, DESKTOP, PROME-launched [9636e1]): (1) **State job figures come from the BLS or state release:** a local page's 'jobs added' was private jobs only (card 005, LABOR caught it). (2) **The web-fetch helper's client name draws bare 403s that the browser-style name may not:** three of five opened on the one logged try (SITE-RETRY.md). (3) **A Friday after-close search found a week-old hole** (the 12/14 Cook hearing, card 014): search the Fed's board and personnel news at boot, not only data releases.
+
+## Rotation 2026-12-21T01:05:14Z — December 19 Saturday (DESKTOP) session note, VERBATIM
+
+December 19 Saturday (Opus 5.5, DESKTOP, Will's own window [41051d]; the 12/16 and 12/17 notes rotated verbatim to MEMORY_PROMOTED.md § Rotation 2026-12-19T23:00:39Z): (1) **A 'so what' line needs a source too:** card 001 stated as fact that buyers require an A-; SHADE found no general floor. Mark an unsourced mechanism as inference or leave it out. (2) **Title-only rows still get the BOARD search (step 10.6):** SpaceX's $32B went out as new and was WALTER's own November card. (3) **A boot is not a closeout: do not push PRIORITY or ROUTINE cards mid-session without Will's word** (BOARD_CONSUMPTION_SPEC § 7); two boot pushes broke it. (4) `git add` by pathspec file fails whole on a path already staged as moved: add only paths that exist, commit the full list.

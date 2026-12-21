@@ -370,6 +370,7 @@ def check(sigs, errors) -> int:
         "SIG-W-20260730-008": "says 7/25 packets are superseded; this row is the corrector",
         "SIG-W-20260815-001": "'OTTO-30 resolved FALSIFIED' is OTTO's prediction, not this row",
         "SIG-W-20260815-006": "notes that -014 is tagged SUPERSEDED at both surfaces; about another row",
+        "SIG-W-20261201-038": "'OTTO-36 FALSIFIED' is OTTO's prediction grade, not this row (read by hand 2026-12-21; no card corrects 038; PROME FYI 18cad44bed)",
     }
     hand_only = [sid for sid, (sec, line) in rows.items()
                  if MARK_RE.search(line.split("| [")[0]) and not marks.get(sid) and sid not in CONTENT_FALSE_POSITIVES]
