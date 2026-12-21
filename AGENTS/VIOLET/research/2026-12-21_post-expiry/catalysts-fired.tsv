@@ -1,0 +1,2 @@
+date	event	type	agent_domain	expected_vol_impact	source	notes
+2026-12-21	Post-expiry volatility read + Nasdaq-100 changes effective at the open	CHECKPOINT	VIOLET/QUBE	MEDIUM	research/2026-12-18_expiry-micron/READ.md section 7; carried from the 12/18 row	ADDED 2026-12-18. Read VIX, VIX9D/VIX, VVIX. The 12/18 rows and LOW_VOL were settled on Cboe History 12/19. Test: do S&P daily moves shrink under 1%?	FIRED 12/21: VIX about 17 (vendor, PROVISIONAL until Cboe History), S&P +0.66%, index open interest -13.7% net across the expiry; READ.md here, KB-VIO-449
