@@ -6,9 +6,9 @@
 
 **Thesis version:** v1.0.6 (`THESIS.md`; 11/25 wording fix only)
 
-**Recent change:** 12/12 banking-desk signals read (closeout 12/13): nothing moved. **Flagstar $9.13 at the 12/11 close, −9.6% on the week vs KRE −6.3%; at a 1-year beta of 0.98 about 3.4 points are Flagstar-only, cause NOT ESTABLISHED** (no filing since 12/02, no analyst action found 12/07–12/11; the buyback program finished in October and the Q4 pause was announced 10/23, old news; open lead: unusual options volume reported 12/12, page refused, size unknown) (KB-144). X post "74.2% of modified home loans 90+ late" ties to the Q3 10-Q but was 87.0% a year earlier; the larger pool is multifamily, $207M of $471M (KB-142). Battery Park City towers: ACRIS shows a UBS Realty Investors vehicle as lender since 2011, no Flagstar in the chain (KB-145). Prior 12/09: rent-freeze headline = the 11/25 ruling, no appeal found (KB-139). Prior 12/05: Flagstar holds 22.3% of all US bank multifamily noncurrent on 3.8% of the loans; United Fidelity is 88.3% of the national rise (KB-135); FLG-04 registered (45%).
+**Recent change:** 12/21 owner wake (DOCKET L1753): **the landlords appealed the 11/25 rent-freeze ruling to the Appellate Division, First Department, on 12/16** (amNY, read at the page; freeze stays in force; no stay request reported; appellate docket number UNKNOWN, the court site refused this box) — an appeal is not a stay, so nothing is re-derived (KB-146). Liberty 77 (Mnuchin) 13D/A No. 6, 12/17: **24.9%** after buying 5.45M shares for ~$50.1M at $9.15–$9.21, 12/11–12/15; no 8-K (KB-147). Prior 12/12: Flagstar −9.6% on the week of 12/07–12/11 vs KRE −6.3%, cause NOT ESTABLISHED (KB-144).
 
-**As of:** 2026-12-13 | STATUS commit: `65b802593f` — event-driven desk; this brief stands until the next print or owner session.
+**As of:** 2026-12-21 | STATUS commit: `679440d052` — event-driven desk; this brief stands until the next print or owner session.
 
 ---
 
@@ -27,7 +27,7 @@
 |------|-------|-------------|----------------|------------------------|
 | EDGAR (issuer) | FY2026 10-K | ~2027-03-01 (FY2025 filed 2/27) | Grades FLG-01; Q4 roll-forward; default full-year row | Q4 cures back under 10% of outflow → Q3 was a lump; second high quarter → repair read opens, cure cause still needed |
 | FFIEC | Q4 Call Report Memo 10, 1763, J457 | ~2027-02-14 | Narrows the private-credit recode question | All rising again argues against recoding |
-| NY Supreme Court / Appellate Division, First Dept, via press or filings only (WQ-477) | Kenilworth v. RGB: notice of appeal or stay motion | 30 days from notice of entry (date unknown); T-12 re-checks ~2026-12-31 | ✅ First instance graded 11/29: freeze UPHELD 11/25 (KB-130) | A stay or reversal → lowers the 2027–28 DSCR stress; no appeal → the 2028-Q2 fuse (T-11) stands |
+| NY Supreme Court / Appellate Division, First Dept, via press or filings only (WQ-477) | Kenilworth v. RGB: stay motion, perfection, decision | Appeal filed 12/16; perfection within ~6 months (~2027-06-16); T-12 re-checks ~2027-01-29 | ✅ Freeze UPHELD 11/25 (KB-130); ✅ appeal filed 12/16, no stay (KB-146) | A stay or reversal → lowers the 2027–28 DSCR stress; no appeal → the 2028-Q2 fuse (T-11) stands |
 | REGINALD | Breadth watch at the 12/31 Call Reports, ex United Fidelity AND ex Flagstar (FLG packet 12/05) | ~2027-02-14 | Whether FLG is an outlier or the cohort's leading edge; 9/30: outlier (0.84% ex both vs 8.4% at Flagstar) | Ex-both rate rising → the stance becomes a sector call, not single-name |
 
 ---
@@ -48,7 +48,7 @@
 - **Conviction:** direction-H · timing-L · level-M
 - **Diverge from market by:** market trades the miss and the 2028 slip; this desk's claim is narrower — the reserve is thin against loans whose only exit is an outside refinance market the freeze is pricing against. No probability-vs-market figure held.
 - **Cross-agent tensions known to me:** None active this cycle.
-- **Uncertain about:** (1) what the $144M Q3 cure was — undisclosed; (2) who finances the buyers of exiting loans — undisclosed, 10-Q silent; (3) the par-basis loss at exit; (4) whether the landlords appeal the 11/25 ruling, and the decision's own text (NYSCEF blocked).
+- **Uncertain about:** (1) what the $144M Q3 cure was — undisclosed; (2) who finances the buyers of exiting loans — undisclosed, 10-Q silent; (3) the par-basis loss at exit; (4) whether the landlords seek a stay pending appeal, the appellate docket number, and the decision's own text (court site blocked).
 - **Failure patterns:** proposing a kill form before base-rating it (K-3, six candidates retired); share-graded vintage test (KB-049) — see `workbook/PREDICTIONS.tsv` header and STATUS § SECOND PASS.
 - **RED counter-frame:** deleveraging + 12.38% CET1 absorb the losses at 1–5% of marks. Response: that holds while the payoff channel works; the kill leg K-3 is **UNSET** (cure-share candidate retired 8/28), so no falsifier is held there — do not infer one.
 
@@ -66,4 +66,4 @@
 
 | Date | Event | Threshold / Signal |
 |------|-------|---------------------|
-| 🟡 ~2026-12-31 [EST] | Rent-freeze appeal window (T-12; freeze upheld 11/25; re-date if no appeal reported) | A stay or reversal = mechanism input reverses |
+| 🟡 ~2027-01-29 [EST] | Rent-freeze appeal (T-12; appealed 12/16, no stay; rides the Q4 release wake) | A stay or reversal = mechanism input reverses |
