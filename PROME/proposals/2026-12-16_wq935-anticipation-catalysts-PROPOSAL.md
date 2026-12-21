@@ -1,6 +1,8 @@
-# WILL_QUEUE 935: naming what could move the price before the problem shows (PROPOSAL, not ruled)
+# WILL_QUEUE 935: naming what could move the price before the problem shows (PROPOSAL as written 12/16; RULED C on 12/20, option A not adopted)
 
-**Written:** 2026-12-16 15:46 ET (`date`) by PROME session prome-20e (context 20e5f701, desktop). **Status:** OPEN with Will. Nothing here is in force until he rules; no file of any desk and no manual was changed for it. Will asked for a recommendation before implementation (his message of 15:29 ET 12/16, prompt clock).
+**RULED C by Will 2026-12-20 (prompt clock 22:03 ET); status line added 2026-12-20 22:08 ET (`date`) by PROME prome-6ab.** No clause was added, option B was not adopted, and nothing below is in force. The body is kept as written on 12/16 as dated evidence; several of its claims are qualified in the ruling record, which governs how this file is cited: `PROME/proposals/2026-12-20_wq935-RULED.md` § Point 5.
+
+**Written:** 2026-12-16 15:46 ET (`date`) by PROME session prome-20e (context 20e5f701, desktop). **Status when written (12/16):** OPEN with Will. Nothing here is in force until he rules; no file of any desk and no manual was changed for it. Will asked for a recommendation before implementation (his message of 15:29 ET 12/16, prompt clock).
 
 ## The question
 
