@@ -38,3 +38,5 @@ receipt_date	correction_id	action	note
 2026-12-17T17:59Z	COR-20261215-14	NO-OP	scope=T-15 leg (a) and Gulf gas context, grep of AGENTS/HANS excl. inbox for the kill strings and Al Kharsaah found no HANS artifact carrying them before 12/17, KB-HANS-280 written on the corrected one-hull reading; 
 2026-12-20T03:25Z	COR-20261217-10	NO-OP	scope=HANS found this defect 12/17 and STATUS 12/17 already carries the euro rise from hourly bars, no HANS figure took the card direction; 
 2026-12-20T03:25Z	COR-20261219-09	NO-OP	scope=corrected row 14 SpaceX is not a HANS row, HANS took only row 2 KCOM from card 004 and it holds; 
+2026-12-21T14:37Z	COR-20261220-09	NO-OP	scope=Destiny USA CMBS (Syracuse NY) is CREED's - no HANS row, figure or KB cites card 20261214-006 row 9; 
+2026-12-21T14:37Z	COR-20261220-26	NO-OP	scope=gaps note only (imo.org not a stop), no figure changes - my T-15 leg (a) read of card 024 rests on its Aramco and SPA check, which the correction leaves standing; 
