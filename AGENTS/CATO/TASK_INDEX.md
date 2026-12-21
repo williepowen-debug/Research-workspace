@@ -4,7 +4,7 @@ Read only entries relevant to Will's current assignment. This is historical evid
 
 ## December 20 — Decisions app
 
-**Keep and maintain.** The [PROME request](inbox/2026-12-20_from-PROME_decisions-reading-upgrade-review-PASS.md) is fulfilled. Do not reapply the patch or reopen the hooks issue from that packet. [Laptop acceptance and verification limits](runs/2026-10-30_1059_wq-decision-workflow.md#december-20--laptop-acceptance) supersede the earlier installation handoff. CATO authored the build. PROME owns desktop verification on its next desktop session. Only the levels page remains on WQ-938 (A keep, C retire). The [live queue](../../PROME/WILL_QUEUE.md) and published cards govern current choices. The release screenshots predate the WQ-949 ruling.
+**Keep and maintain.** The [PROME request](inbox/2026-12-20_from-PROME_decisions-reading-upgrade-review-PASS.md) is fulfilled. Do not reapply the patch or reopen the hooks issue from that packet. [Laptop acceptance and verification limits](runs/2026-10-30_1059_wq-decision-workflow.md#december-20--laptop-acceptance) supersede the earlier installation handoff. CATO authored the build. PROME owns desktop verification on its next desktop session. **WQ-938 is answered A:** the live queue records Will keeping the levels page at 22:45 ET December 20; both products stay. [PDF and source review](runs/2026-12-20_2256_levels-page-review.md) identifies the QQQ label-width defect and stale KRE operating explanation; repairs are recommendations, not implemented by CATO. PROME owns the next rebuild and rendered look (DOCKET 1757). The [live queue](../../PROME/WILL_QUEUE.md) and published cards govern current choices. The release screenshots predate the WQ-949 ruling.
 
 ## December 20 — spine audit feedback
 
