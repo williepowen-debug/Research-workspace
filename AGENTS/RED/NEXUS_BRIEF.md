@@ -1,10 +1,10 @@
 # RED — NEXUS Brief
 
-**Status:** 🟠 **vS84 (2026-12-19 10:26 ET, `date`). HOLD 72 · net-bear 68, unchanged (no registered fire or exit; no re-derivation). CHG-RED-057 STRONG, unchanged; next re-review 12/31.** Stag 33 · Managed 25 · Acute 20 · War 15 · Soft 4 · Rescue 3. Prior vS83 → `reports/2026-12-19_NEXUS_BRIEF_vS83_rotated.md`.
-- 🆕 **S84 (12/19): credit followed stocks back.** HY 391 [12/15] to 371 [12/17] as the VIX fell from 25.40 to 20.38. LIQUID's test for credit moving on its own was not met. One selloff, counted once.
-- 🆕 **S84: TeraWulf's $5.25B notes for an Anthropic campus priced whole** on 12/16 at 10.25% and 97.5 (about 10.9% yield), Anthropic paying 1.6875 points of the coupon; closes 12/28 if conditions are met (8-K read by RED). A second counter to CHG-057 after CoreWeave's signed loan; it leans toward MODERATE at 12/31. Pickier, not failing. Disclosure: the fleet runs on Anthropic models.
-- 🆕 **S84: RED-25 CORRECT (70pct).** The premium-against-mid spending gap is a statistical tie: lowest p 0.5963 across six cuts (DEWEY; PROME's exact check agrees).
-- 🆕 **S84: RED-27 is back in play.** Registered 68%, frozen. Fresh unscored read: holds about 70%, no verdict about 14%, fails about 16%.
+**Status:** 🟠 **vS85 (2026-12-21 09:3x ET, `date`). HOLD 72 · net-bear 68, unchanged (no registered fire or exit; FRED had no cell after 12/17 at boot). CHG-RED-057 STRONG, unchanged; next re-review 12/31.** Stag 33 · Managed 25 · Acute 20 · War 15 · Soft 4 · Rescue 3. Prior vS84 → `reports/2026-12-21_NEXUS_BRIEF_vS84_rotated.md`.
+- 🆕 **S85 (12/21): CHG-RED-054 (Will's bank-put book) RESOLVED.** At the 12/18 expiry WAL 62.37 vs the 65 strike (in the money), KRE 61.19 vs 60 (out). With November, 3 of 4 legs went RED's way. The WAL leg paid on the 12/10 selloff's beta, a route RED's credit-only challenge never analysed (ML-RED-364). Position outcomes not in FORGE.
+- 🆕 **S85: EGBN's $56.0M loan** reached its due date with no 8-K; the outcome rides the Q4 print (~1/28).
+- 🆕 **S85: January hike.** Venues 82, HENRY 75. RED's unscored lean 65–70: both hikes this cycle came at projection meetings (FRED DFEDTARU 9/17, 12/10) and January has none. Sent to ORACLE, HENRY, TERRY. Not RED's weight.
+- **S84 (12/19):** credit followed stocks back (HY 391 [12/15] to 371 [12/17]); TeraWulf's $5.25B priced whole with Anthropic paying 1.6875 points (disclosure: the fleet runs on Anthropic models); RED-25 CORRECT; RED-27 holds about 70% (unscored).
 - **FT-11** 12/08→12/15 FUNDAMENTAL, banks nothing. **FT-10** exit count reached 2 of 4 and reset: 0 of 4; SKEW 147.39 [Cboe 12/18] is 2.61 under the 150 line.
 - **Tape:** HY 371 · BB 222 · B 416 · CCC 1,354 · IG 99 · VIXCLS 20.38 [FRED 12/17] · 5y5y 2.15 [12/18] · claims 181K [w/e 12/12] · KRE 61.19, WAL 62.37, OZK 43.08, USD/JPY 161.50 [vendor 12/18].
 
@@ -28,7 +28,7 @@
 - **Conviction:** direction-M · timing-M− · level-M−. **HOLD 72** · **Net-bear 68** (S76-b −1 discretionary, payrolls; S68 +2 mechanical, FT-06 exit; S63 −1 discretionary; S57 −1 discretionary; S56 +1 pre-stated; S55 +3, S52 +3, S52b +2 mechanical; 60 at S51).
 - **Scorecard (canonical `workbook/PREDICTIONS.tsv`, generated count 2026-12-19, 32 rows): 17 CORRECT · 11 WRONG · 4 ACTIVE (RED-26, RED-27, RED-30, RED-32, all 12/31).** STATUS and CALENDAR carry this same line. Trigger outcomes are graded separately (`registry/TRIGGER_OUTCOMES.tsv`; FT-10 CORRECT 11/26).
 - **Scorecard caveat (2026-11-05 16:43 ET):** the CORRECT and WRONG tally mixes two conventions, stated at `workbook/PREDICTIONS.tsv` line 2. Do not compare it across desks. RED-26 and RED-27 share one root.
-- **Open challenges: 5** (057 AI funding 12/31, STRONG since S80-b (Revision 2, Nscale Monarch) · 055 FT-11 classifier 1/29/2027 · 054 bank-put book 12/21 · 027 EGBN Q4 ~1/28 · 044 BRK-32 1/31/2027). 059 OTTO V4 converged 12/16.
+- **Open challenges: 4** (057 AI funding 12/31, STRONG since S80-b (Revision 2, Nscale Monarch) · 055 FT-11 classifier 1/29/2027 · 027 EGBN Q4 ~1/28 · 044 BRK-32 1/31/2027). 054 bank-put book RESOLVED 12/21; 059 OTTO V4 converged 12/16.
 - **Diverge from fleet by:** (1) the credit widening is broad, not AI-concentrated (PROME accepted it; LIQUID's composition read confirms it for the index); (2) the HY retracement does not un-fire FT-02 until <300 ×3; (3) a hiking Fed is not a rescue.
 - **Uncertain about:** (1) whether the rest of the widening fades with the VIX (it has so far); (2) whether the 2-year's fall beside a priced hike is flight to quality or cuts priced further out; (3) the BB move by issuer at ICE constituents (LIQUID read vendor marks on HYG, not ICE or TRACE).
 
@@ -74,11 +74,11 @@
 
 | Date | Event | What it decides |
 |------|-------|-----------------|
-| 🟡 Mon 12/21 | CHG-054 after the Dec-18 legs · EGBN $56.0M loan maturity | bank-put book reasoning · CHG-027 |
+| 🟡 Mon 12/28 | TeraWulf notes close (8-K) | CHG-057 counter holds or not |
 | 🟡 Thu 12/31 | CHG-057 re-review · RED-26, -27, -30, -32 resolve | Monarch financing, TeraWulf close · HY against 395 and 405 |
 | 🟠 Wed 1/13/2027 | December CPI (tree `research/2026-12-19_DEC_CPI_DECISION_TREE.md`) | FT-08 exit at core ≤0.1; post-CPI re-derivation |
 
-**Daily monitors [2026-12-19]:** FT-02 exit (371 [12/17], 0 of 3, 71bp away) · CCC 1,354 [12/17] (FT-07 banked) · FT-10 SKEW (147.39 [Cboe 12/18], exit 0 of 4) · FT-06 EXITED, not re-armed · FT-11 12/08→12/15 FUNDAMENTAL · WL-07 USD/JPY 161.50 above 160 · WL-08 KRE 61.19 under 67 [vendor 12/18] · WL-11 Brent February 90.02 [vendor 12/18] · credit against VIX: both narrowing 12/16 and 12/17.
+**Daily monitors [2026-12-19; re-pulled 12/21, no new FRED cell]:** FT-02 exit (371 [12/17], 0 of 3, 71bp away) · CCC 1,354 [12/17] (FT-07 banked) · FT-10 SKEW (147.39 [Cboe 12/18], exit 0 of 4) · FT-06 EXITED, not re-armed · FT-11 12/08→12/15 FUNDAMENTAL · WL-07 USD/JPY 161.50 above 160 · WL-08 KRE 61.19 under 67 [vendor 12/18] · WL-11 Brent February 90.02 [vendor 12/18] · credit against VIX: both narrowing 12/16 and 12/17.
 
 ---
 

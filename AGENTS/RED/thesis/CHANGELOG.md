@@ -4,6 +4,13 @@
 
 ---
 
+## S85 — 2026-12-21 09:3x ET (from `date`; desktop, Will-launched, catch-up) — **NO HYPOTHESIS WEIGHT MOVED. HOLD 72 · net-bear 68. One challenge resolved; no trigger state changed.**
+
+- **CHG-RED-054:** ACTIVE MODERATE → RESOLVED. Old view (S75): "both November legs out of the money, the direction RED argued; Dec legs live." New view: "3 of 4 legs RED's direction; WAL Dec-65 finished in the money (62.37 vs 65 [12/18]) on the 12/10 selloff's beta, a route RED's credit-only framing did not analyse (ML-RED-364)."
+- **EGBN $56.0M loan:** due date reached with no 8-K; no grade from silence; rides the Q4 row.
+- **January hike (HENRY's question, not RED's weight):** RED's unscored lean 65–70% against venues 82 and HENRY 75, on the cycle's projection-meeting cadence (FRED DFEDTARU). Moves nothing.
+- **Input ledger:** (xv) corrected (LILAC not sunk, losses 7); (xix) War week and (xx) two unverified AI-funding reports added.
+
 ## S84 — 2026-12-19 10:25 ET (from `date`; desktop, Will-launched, catch-up) — **NO HYPOTHESIS WEIGHT MOVED. HOLD 72 · net-bear 68. One prediction resolved; three trigger-state cells updated.**
 
 - **The selloff:** Old view (S83): "HY at a 2026 high of 391, inside the 12/10 stock selloff, not a separate credit signal." New view: "confirmed on the way back: HY 371 [12/17] as stocks rose and the VIX fell; LIQUID's own-credit test not met on 12/16 or 12/17. One root, counted once."

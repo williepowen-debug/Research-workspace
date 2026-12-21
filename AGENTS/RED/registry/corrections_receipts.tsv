@@ -167,3 +167,10 @@ receipt_date	correction_id	action	note
 2026-12-19T15:26Z	COR-20261217-10	NO-OP	scope=RED carries no claim on the euro move of 12/17; 
 2026-12-19T15:26Z	COR-20261217-11	NO-OP	scope=RED carries the production headline only and not the computers line; 
 2026-12-19T15:26Z	COR-20261218-11	NO-OP	scope=RED carries no Florida November jobs figure; 
+2026-12-21T14:31Z	COR-20261220-19	APPLIED	artifact=AGENTS/RED/STATUS.md#input-ledger-xv; validation_ref=NONE; 
+2026-12-21T14:31Z	COR-20261219-05	NO-OP	scope=no RED surface cites the corrected figure (grep of STATUS, CALENDAR, NEXUS_BRIEF, workbook, docket at S85); 
+2026-12-21T14:31Z	COR-20261219-09	NO-OP	scope=no RED surface cites the corrected figure (grep of STATUS, CALENDAR, NEXUS_BRIEF, workbook, docket at S85); 
+2026-12-21T14:31Z	COR-20261220-09	NO-OP	scope=no RED surface cites the corrected figure (grep of STATUS, CALENDAR, NEXUS_BRIEF, workbook, docket at S85); 
+2026-12-21T14:31Z	COR-20261220-13	NO-OP	scope=no RED surface cites the corrected figure (grep of STATUS, CALENDAR, NEXUS_BRIEF, workbook, docket at S85); 
+2026-12-21T14:31Z	COR-20261220-14	NO-OP	scope=no RED surface cites the corrected figure (grep of STATUS, CALENDAR, NEXUS_BRIEF, workbook, docket at S85); 
+2026-12-21T14:31Z	COR-20261220-26	NO-OP	scope=no RED surface cites the corrected figure (grep of STATUS, CALENDAR, NEXUS_BRIEF, workbook, docket at S85); 

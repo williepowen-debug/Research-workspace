@@ -1,23 +1,5 @@
 # ROTATED FOUR TIMES - boot-read surface (boot 1.5 / 5.5), kept in the two-state regime. ARCHIVES, all FROZEN, all the place to grep when asking 'has RED already seen this?': rows before 2026-09-06 -> archive/board_log_pre-2026-09-06.tsv; rows 2026-09-06..2026-09-09 -> archive/board_log_pre-2026-09-10.tsv; rows 2026-09-10..2026-09-14 -> archive/board_log_pre-2026-09-14.tsv (rotated 2026-09-18 S46). rows 2026-09-15..2026-09-24 -> archive/board_log_pre-2026-09-25.tsv (rotated 2026-10-01 S49 closeout, at 82pct of budget - rotate-tier, before a breach this time; the pre-append gate is still unbuilt). ⚠️ S46 BREACHED THIS FILE A THIRD TIME, at 33,522 B = 103.0pct of the 32,550 B BUDGET, on a 19-row L0-drain append - and it did so having READ THIS BANNER at boot. S44 predicted the breach in writing; S45 breached anyway and installed the two-state rule as the remedy; S46 read the rule and breached anyway. 🔑 THE REMEDY FAILED FOR A NAMEABLE REASON: the two-state rule tells you what to do AFTER you measure, and NOTHING FORCES A MEASUREMENT BEFORE THE APPEND. A rule that only binds at the moment you happen to look is not a control (ML-RED-246, ML-RED-257). THE FIX IS A PRE-APPEND SIZE GATE IN THE WRITE PATH, not a shorter-rows resolution and not a fourth banner. Root CLAUDE.md Data Hygiene; BLUEPRINTS/READ_CAP.md rule 5 (rotate at >=75pct of budget, stop at <70pct).
 timestamp_read	signal_id	disposition	source	notes
-2026-12-08T09:16:59-05:00	SIG-W-20261207-010	noted	BOARD	S79: Iran full sweep, no anchor trigger fired; COR-20261207-10 receipted NO-OP; War 15pct held
-2026-12-08T09:16:59-05:00	SIG-W-20261207-011	noted	BOARD	S79: HY 355 [12/04] +7bp, no fire; ML-RED-354 test not met, ML-RED-356
-2026-12-08T09:16:59-05:00	KB-ORC-207	noted	INBOX_GENERAL	S79: ORACLE divergence on a US land strike on Iran by 12/15, crowd about 41 vs FALCON about 20; RED read about 25, unscored, the crowd price carries a resolution-dispute premium on a thin book; War held
-2026-12-08T15:34:08-05:00	2026-12-08_from-BOND_F2-2026-12-08-20-30Y-off-the-run-read	noted	INBOX_GENERAL	S79-b: F2 off-the-run 0.00pct recent share, accepted 0.910B of 6B cap; FT-11 precondition not met (d30Y +4), carried to the 12/15 CHG-055 re-review
-2026-12-08T15:34:08-05:00	2026-12-08_from-ORACLE_iran-strike-odds-round-trip	noted	INBOX_GENERAL	S79-b: crowd 32.5 by 12/15 vs FALCON about 20, gap under the 20pp line, no ask; thin-money round trips; War held
-2026-12-08T15:34:08-05:00	2026-12-08_from-VULCAN_megaspeed-indictment-10q-read-list	acted	INBOX_GENERAL	S79-b: Megaspeed indictment outside RED-32 and CHG-057 route; VULCAN's added 10-Q read items adopted for the 12/10 read
-2026-12-08T19:27:46-05:00	2026-12-08_from-DEWEY_ack-RED-25-permutation-test	noted	INBOX_GENERAL	S79-f: DEWEY accepts the RED-25 permutation spec unchanged; not run 12/08 (no saved 10/01 script, cuts to rebuild); target on or before 12/22, before 12/31 if a DEWEY session is launched; PROME DOCKET L1539 (12/18). Unrun at 12/31 = RED-25 NO-VERDICT.
-2026-12-08T19:27:46-05:00	2026-12-08_from-VULCAN_oracle-obligations-map	acted	INBOX_GENERAL	S79-f: Oracle tree O3 baseline CORRECTED (RED's 'not disclosed' was wrong: vendor credit and customer prepayment lines in Oracle's own non-GAAP table; Investor Day names vendor financing as plan, logged as bear datum, not graded) and O1 baseline made qualitative (90-95B relay only). O4 pledge-spent and guarantee facts held for the 12/15 read. Per VULCAN at EDGAR, not re-read by RED.
-2026-12-10T09:12:12-05:00	SIG-W-20261209-007	acted	BOARD	S80: FOMC 12/09 graded on RED's tree: 2027 dot 4.625 = branch A, none (HENRY's primary read; RED not re-read)
-2026-12-10T09:12:12-05:00	SIG-W-20261209-008	acted	BOARD	S80: Nvidia 10-Q read at EDGAR on O1-O7; CHG-057 MODERATE unchanged; O3 SPLIT (new guarantee policy, KB-RED-122)
-2026-12-10T09:12:12-05:00	SIG-W-20261209-016	acted	BOARD	S80: Nscale Monarch pause logged under CHG-057 Revision 1 as CLAIM, borrower failing to obtain funding, not a stall; KB-109 member
-2026-12-10T09:12:12-05:00	SIG-W-20261210-003	acted	BOARD	S80: Nov CPI verified at api.bls.gov; FT-08 holds; RED-28 EVENT FALSE CORRECT (modal)
-2026-12-10T09:12:12-05:00	SIG-W-20261208-018	noted	BOARD	S80: PwC rumour not settled; no 8-K 4.01 at EDGAR 09:05 ET 12/10 (CHG-057 O7 open)
-2026-12-10T09:12:12-05:00	SIG-W-20261208-027	noted	BOARD	S80: same root as -018; Form 4 correction not in RED's letter
-2026-12-10T09:12:12-05:00	SIG-W-20261209-018	noted	BOARD	S80: BKX -18.7pct from peak on closes; bank-equity datum carried by Acute's bank leg; not weighed again
-2026-12-10T09:12:12-05:00	2026-12-09_from-PROME_RULING-wq871-A	acted	INBOX_GENERAL	S80: Will's words verified at WILL_QUEUE row 871; encoded as CHG-057 Revision 1 with pre-revision wording kept
-2026-12-10T09:12:12-05:00	2026-12-09_from-VULCAN_nvidia-10q-grades-for-your-12-10-read	acted	INBOX_GENERAL	S80: VULCAN grades adopted; completeness challenge (policy change not in KB-562) sent; open-to-challenge judgement: concur on letter
-2026-12-10T09:12:12-05:00	SIG-W-20261208-001	skipped	BOARD	S80: info-cc, outside the due rows; title read only
 2026-12-10T09:12:12-05:00	SIG-W-20261208-002	skipped	BOARD	S80: info-cc, outside the due rows; title read only
 2026-12-10T09:12:12-05:00	SIG-W-20261208-003	skipped	BOARD	S80: info-cc, outside the due rows; title read only
 2026-12-10T09:12:12-05:00	SIG-W-20261208-020	skipped	BOARD	S80: info-cc, outside the due rows; title read only
@@ -147,3 +129,42 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-19T10:26:06-05:00	2026-12-16_from-LIQUID_junk-spread-read-for-red27	acted	INBOX_GENERAL	S84: test not met 12/16, 12/17
 2026-12-19T10:26:06-05:00	2026-12-18_from-DEWEY_RED-25-permutation-test-result	acted	INBOX_GENERAL	S84: RED-25 CORRECT
 2026-12-19T10:26:06-05:00	2026-12-18_from-PROME_RED-25-exact-enumeration-check	acted	INBOX_GENERAL	S84: agrees
+2026-12-21T09:29:47-05:00	SIG-W-20261218-008	skipped	BOARD	S85: CORAL rivers, not RED
+2026-12-21T09:29:47-05:00	SIG-W-20261219-001	info-only	BOARD	S85: SHADE insurer rating
+2026-12-21T09:29:47-05:00	SIG-W-20261219-002	noted	BOARD	S85: FALCON lane; claims only
+2026-12-21T09:29:47-05:00	SIG-W-20261219-003	skipped	BOARD	S85: CORAL rivers
+2026-12-21T09:29:47-05:00	SIG-W-20261219-004	info-only	BOARD	S85: small items
+2026-12-21T09:29:47-05:00	SIG-W-20261219-005	info-only	BOARD	S85: correction NO-OP for RED
+2026-12-21T09:29:47-05:00	SIG-W-20261219-006	info-only	BOARD	S85: SHADE EquiTrust, one borrower root
+2026-12-21T09:29:47-05:00	SIG-W-20261219-007	info-only	BOARD	S85: HAWK Romania
+2026-12-21T09:29:47-05:00	SIG-W-20261219-008	noted	BOARD	S85: TeraWulf already KB-RED-126
+2026-12-21T09:29:47-05:00	SIG-W-20261219-009	info-only	BOARD	S85: correction NO-OP for RED
+2026-12-21T09:29:47-05:00	SIG-W-20261220-001	info-only	BOARD	S85: HENRY Cook
+2026-12-21T09:29:47-05:00	SIG-W-20261220-002	info-only	BOARD	S85: bookmarks
+2026-12-21T09:29:47-05:00	SIG-W-20261220-003	noted	BOARD	S85: CSG Forte outage, CYPHER owns; month-end payment gap risk
+2026-12-21T09:29:47-05:00	SIG-W-20261220-004	noted	BOARD	S85: FALCON/BRENT; threat repeat
+2026-12-21T09:29:47-05:00	SIG-W-20261220-005	acted	BOARD	S85: row 4 CoreWeave-Nvidia financing -> KB-RED-109 member
+2026-12-21T09:29:47-05:00	SIG-W-20261220-006	noted	BOARD	S85: FALCON lane; input (xix)
+2026-12-21T09:29:47-05:00	SIG-W-20261220-007	info-only	BOARD	S85: CYPHER
+2026-12-21T09:29:47-05:00	SIG-W-20261220-008	info-only	BOARD	S85: small items
+2026-12-21T09:29:47-05:00	SIG-W-20261220-009	info-only	BOARD	S85: correction NO-OP for RED
+2026-12-21T09:29:47-05:00	SIG-W-20261220-010	info-only	BOARD	S85: newsletters
+2026-12-21T09:29:47-05:00	SIG-W-20261220-011	noted	BOARD	S85: OZK headline items; OZK desk owns
+2026-12-21T09:29:47-05:00	SIG-W-20261220-012	info-only	BOARD	S85: Florida items, CORAL
+2026-12-21T09:29:47-05:00	SIG-W-20261220-013	noted	BOARD	S85: OZK Puck claims; owner OZK; correction NO-OP
+2026-12-21T09:29:47-05:00	SIG-W-20261220-014	info-only	BOARD	S85: correction NO-OP for RED
+2026-12-21T09:29:47-05:00	SIG-W-20261220-015	info-only	BOARD	S85: backfill
+2026-12-21T09:29:47-05:00	SIG-W-20261220-016	noted	BOARD	S85: OZK 808 Windsor conflict; CHG-027 context, owner OZK
+2026-12-21T09:29:47-05:00	SIG-W-20261220-017	info-only	BOARD	S85: backfill
+2026-12-21T09:29:47-05:00	SIG-W-20261220-018	noted	BOARD	S85: Al Faw hit; input (xix)
+2026-12-21T09:29:47-05:00	SIG-W-20261220-019	acted	BOARD	S85: LILAC not sunk: STATUS (xv) corrected, losses 7
+2026-12-21T09:29:47-05:00	SIG-W-20261220-020	noted	BOARD	S85: Basra SHT2, page not read; input (xix)
+2026-12-21T09:29:47-05:00	SIG-W-20261220-021	acted	BOARD	S85: row 1 OpenAI lender demands -> KB-RED-109 member (title only)
+2026-12-21T09:29:47-05:00	SIG-W-20261220-022	noted	BOARD	S85: East-West pipeline claim only; input (xix)
+2026-12-21T09:29:47-05:00	SIG-W-20261220-023	noted	BOARD	S85: single-B 4.21 claim: FRED B 4.16 [12/17], LIQUID's
+2026-12-21T09:29:47-05:00	SIG-W-20261220-024	noted	BOARD	S85: Iran sweep; input (xix)
+2026-12-21T09:29:47-05:00	SIG-W-20261220-025	info-only	BOARD	S85: follow-ups
+2026-12-21T09:29:47-05:00	SIG-W-20261220-026	info-only	BOARD	S85: correction NO-OP for RED
+2026-12-21T09:29:47-05:00	2026-12-19_from-HENRY_january-hike-remarked-42-to-75	acted	INBOX_GENERAL	S85: answered: Fed read packet
+2026-12-21T09:29:47-05:00	2026-12-19_from-ORACLE_january-hike-divergence-40-points	acted	INBOX_GENERAL	S85: answered: Fed read packet
+2026-12-21T09:29:47-05:00	2026-12-20_from-FALCON_lilac-not-sunk-losses-7	acted	INBOX_GENERAL	S85: applied: STATUS (xv), War row 7
