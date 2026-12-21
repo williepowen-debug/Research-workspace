@@ -1128,3 +1128,22 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-19T16:34:49-0500	SIG-W-20261219-004	noted	INBOX_WALTER	Row 14 only: SpaceX $32B of new debt, title only, deal date and terms not checked. Logged KB-LIQ-189 as an unverified supply item.
 2026-12-19T16:34:49-0500	SIG-W-20261219-005	info-only	INBOX_WALTER	Correction of -001 (COR-20261219-05): A- sales floor not established as general. SHADE owns. LIQUID carried no such claim.
 2026-12-19T16:34:49-0500	SIG-W-20261219-006	info-only	INBOX_WALTER	Fitch cuts EquiTrust to BBB+ (reported). SHADE owns. Not sector-wide, no realized loss shown.
+2026-12-21T15:00:29-0500	SIG-W-20261219-008	acted	INBOX_WALTER	TeraWulf $5.25B priced 10.25% at 97.5 (row 1), JPM recession-priced (6), Jupiter pipeline (7): logged KB-LIQ-193/194. No gate moves.
+2026-12-21T15:00:29-0500	SIG-W-20261219-009	info-only	INBOX_WALTER	Correction: SpaceX $32B is the November deal, a repeat. LIQUID's own 12/19 search was the basis. Logged KB-LIQ-194.
+2026-12-21T15:00:29-0500	SIG-W-20261220-001	noted	INBOX_WALTER	Trump 'would like to' fire Gov. Cook; no decision or date. Context for Fed independence; no plumbing read. HENRY owns.
+2026-12-21T15:00:29-0500	SIG-W-20261220-003	acted	INBOX_WALTER	CSG Forte processor outage: LIQUID call = no funding-market consequence on the record; triggers named. KB-LIQ-192; reply to CYPHER.
+2026-12-21T15:00:29-0500	SIG-W-20261220-005	acted	INBOX_WALTER	Row 4 CoreWeave sought Nvidia financing (search extract): logged KB-LIQ-193. No 069 leg moves.
+2026-12-21T15:00:29-0500	SIG-W-20261220-007	noted	INBOX_WALTER	NAB DDoS outage 12/09, restored, no payments spread. CYPHER grades. Logged KB-LIQ-192.
+2026-12-21T15:00:29-0500	SIG-W-20261220-009	acted	INBOX_WALTER	Destiny USA CMBS full write-down incl. once-AAA senior, $430.0M (KBRA). CREED owns. Logged KB-LIQ-194; one deal.
+2026-12-21T15:00:29-0500	SIG-W-20261220-010	acted	INBOX_WALTER	Year-end funding rows 1-2: reserves $2.996T [12/16] confirmed at FRED WRESBAL; clearing date 12/31; buybacks. KB-LIQ-191; LIQ-11 at the turn.
+2026-12-21T15:00:29-0500	SIG-W-20261220-011	noted	INBOX_WALTER	Row 12 Icahn Enterprises debt concern (headline). Logged KB-LIQ-194.
+2026-12-21T15:00:29-0500	SIG-W-20261220-013	info-only	INBOX_WALTER	Bank OZK column check; OZK and REGINALD own. No LIQUID read.
+2026-12-21T15:00:29-0500	SIG-W-20261220-014	noted	INBOX_WALTER	Data-center bans checked: enacted local pauses; no hyperscaler project stopped. VULCAN/WATT grade. Logged KB-LIQ-193.
+2026-12-21T15:00:29-0500	SIG-W-20261220-023	acted	INBOX_WALTER	Row 3 single-B 4.21% claim checked at FRED first-published: it is the 12/11 cell; B 409 [12/18]; 'widest' not current. KB-LIQ-194.
+2026-12-21T15:00:29-0500	SIG-W-20261220-024	info-only	INBOX_WALTER	Iran/Gulf weekly sweep; FALCON/BRENT own. No war-risk insurance figure for LIQUID.
+2026-12-21T15:00:29-0500	SIG-W-20261220-025	acted	INBOX_WALTER	Follow-ups: Velera/Juniper script, Principal (KB-LIQ-192); Brightspeed interim DIP 1/11 hearing (KB-LIQ-194); JPM recession read (194).
+2026-12-21T15:00:29-0500	SIG-W-20261220-026	info-only	INBOX_WALTER	Correction of 024 gaps note: imo.org not a stop. No figure changes. Nothing for LIQUID.
+2026-12-21T15:00:29-0500	SIG-W-20261221-006	info-only	INBOX_WALTER	Brighthouse/Apollo mortgage-delinquency chart (SHADE verifies); CENTCOM count repeat; RV, labor share. No LIQUID read.
+2026-12-21T15:00:29-0500	2026-12-19_from-ORACLE_year-end-sofr-odds	acted	INBOX	Kalshi SOFR >4.25% on 12/31 at 40, thin (OI 5,095). Logged KB-LIQ-191; context for LIQ-11. No reply needed.
+2026-12-21T15:00:29-0500	2026-12-20_from-CYPHER_csg-forte-payment-outage	acted	INBOX	My call asked: no funding-market consequence on the record; four named triggers. KB-LIQ-192; reply packet to CYPHER.
+2026-12-21T15:00:29-0500	2026-12-20_from-REGINALD_wq950-same-serious-trouble-encoded	acted	INBOX	Read REGINALD's file at f4ff90ce46 lines 60, 66: my matching sentence is consistent; no edit. Answered in PART 1 memo to PROME.
