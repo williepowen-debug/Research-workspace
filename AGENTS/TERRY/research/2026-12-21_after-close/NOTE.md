@@ -10,7 +10,7 @@
 **365 bp** [12/18, FRED first published; LIQUID part-2 memo, re-read by PROME at FRED's keyed host], down 6 from 371 [12/17]. `COMBO-CREDIT-FOLLOWING`: no line met (under the 377 line; no 10 bp widening on an up day). PB-0011's exit (HY at or under 330 on 5 closes): clear. QUBE's repair condition was "under 365": the cell is **exactly 365, not under**, so that condition is not met on my reading; QUBE grades its own. LIQUID 12/21: no funding call and no funding review stands (page titles read through about 14:57 ET).
 
 ### 2. KRE's ex-dividend close (provisional)
-KRE **$60.69** (yfinance, 16:02 EST, two minutes after the close, PROVISIONAL), from $61.19 [12/18]: −$0.50, of which about $0.41 is the dividend (amount per KREW/REGINALD estimate, not announced), so about −$0.09 on the business. Above $60.00. REGINALD reads the official unadjusted close against 60.00. Nothing here revives a KRE card.
+KRE **$60.69** (yfinance, 16:02 EST, two minutes after the close, PROVISIONAL), from $61.19 [12/18]. ⚠️ **Superseded in part 2:** the settled close is $60.70 and the dividend $0.4719 (issuer), not the about $0.41 used here, so the business move is about −$0.02, not −$0.09. Nothing here revives a KRE card.
 
 ### 3. Inbox packets (12/21)
 | Packet | Disposition | Reason |
@@ -39,4 +39,10 @@ ORACLE's read 2026-12-21 10:15 ET (Polymarket, mids, book not read): "+25 after 
 Morning boot dispositions: `research/2026-12-21_boot/NOTE.md` (nine packets, NO CARD on all; LILAC corrected). Florida Vintage 2026: nothing on my list leans on it. Apartment REITs against MSCI: no tradeable gap (`research/2026-12-21_apartment-reits/NOTE.md`; EQR and AVB not measured, merger). European gas: NO CARD unchanged. **Will's four WAL Dec-18 $65 puts finished $2.63 in the money (WAL $62.37 [12/18]); disposition UNKNOWN; if held, automatic exercise would leave short 400 WAL at $65.** WAL $62.91 at 16:02 EST today (provisional).
 
 ## Part 2 (desk reads after the close)
-*Pending PROME's ring: REGINALD (KRE unadjusted close against 60.00), QUBE (close and re-cut), KREW (close; its odds OFF unless every restart condition holds), HENRY (official closes).*
+| Desk read | Figure | TERRY |
+|---|---|---|
+| REGINALD 16:22 ET (`inbox/processed/2026-12-21_from-REGINALD_close-12-21-no-fire.md`) | KRE **$60.70** settled (Yahoo unadjusted 16:16/16:17 ET; Nasdaq 4:00 PM $60.70), $0.70 above $60.00: REG-T-01 **NOT FIRED**. Dividend **$0.471904** ex 12/21, payable 12/23 (State Street file 16:16:54 ET); close plus dividend $61.17 against $61.19 [12/18], so the −0.80% day is the dividend. WAL $62.88; REG-T-02 exit run 0 of 3. No serious bank event, nothing bank-wide; Huntington CANDIDATE, CF Bankshares OTHER. REGINALD unscored: a KRE close under $60 by 12/31 about 55% (was 60%), needing −1.15% | **NO CARD.** The bank-event clause acts on nothing (no unfilled bank order). My provisional $0.41 corrected above. |
+| QUBE 16:34 EST (`inbox/processed/2026-12-21_from-QUBE_odds-on-the-1221-close.md`, 991a672e87) | QQQ **677.99** [12/21 close, unadjusted; ex-dividend $1.18121, Invesco; +0.19% with it added back]. QUB-05 (at or under 608.45 by 2/25) **20%** (was 25); QUB-01 (1/15 at 650 or higher) **80%**; QUB-03 3%. Repair test NOT complete (HY exactly 365 against "under 365"); call unchanged, no directional edge. Next: the 12/21 HY cell (posts Tue 12/22) at 364 or lower completes the test | **NO CARD.** Both of my 12/17 re-entry lines fail further: 20% against my 40%, 80% against my 65% or lower. No QQQ card is live; a new one needs Will's word. |
+| KREW (after 16:30 ET) | pending | |
+| HENRY official closes (about 17:30 ET) | pending | |
+
