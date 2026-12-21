@@ -1,0 +1,11 @@
+pulled 2026-12-21T09:48:21
+tkr       last lastdate   | px 12m to Oct26  TR 12m | px Jul22->Oct26      TR |  px YTD |  E/EV  EV 12m EV Jul22
+MAA     117.02 2026-12-21 |            -8.6    -4.1 |           -36.9   -24.6 |   -15.8 |  0.70    -6.0    -26.0
+CPT      96.68 2026-12-21 |             1.2     5.4 |           -28.6   -16.1 |   -12.2 |  0.69     0.8    -19.9
+UDR      36.98 2026-12-21 |             5.4     9.7 |           -26.6   -12.4 |     0.8 |  0.69     3.8    -18.5
+ESS     270.35 2026-12-21 |             4.9     9.1 |            -7.8     8.6 |     3.3 |  0.74     3.6     -5.8
+IRT      15.31 2026-12-21 |            -7.6    -3.4 |           -33.7   -21.3 |   -12.4 |  0.61    -4.6    -20.4
+median {'p12': 1.2, 'e12': 0.8, 'pk': -28.6, 'epk': -19.9}
+dates used: {'peak_2022-07': '2022-07-29', '2025-10': '2025-10-31', '2025-12': '2025-12-31', '2026-10': '2026-10-30'}
+E/EV basis: yfinance info marketCap / (marketCap + totalDebt), current, not as of each window; EV change = equity price change x E/EV, debt held constant (approximation)
+MSCI apartments (CREED, MSCI Oct report): -6.3% in the year to Oct 2026; -23.9% from the July 2022 peak
