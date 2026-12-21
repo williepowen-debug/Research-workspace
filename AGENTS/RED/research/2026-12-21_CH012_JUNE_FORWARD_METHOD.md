@@ -32,3 +32,24 @@ CONFIRMED if the MOF 30Y close on 2026-12-30 is ≤ F; DISMISSED only if it is a
 
 ## Where it is written
 Per the rule it goes "here first", that is, into SAM's `red/CHALLENGES.md`. Today's root rules and RED's charter allow writing in another desk's directory only through a self-authored inbox packet. So F is computed and kept in this RED file, and it goes to SAM by packet. Whether RED may write SAM's `red/` rail directly is a question for PROME; it is not assumed.
+
+---
+
+## RESULT — computed 2026-12-21 10:42 EST (`date`), after the method above was committed (c9afe86646)
+
+**Source:** MOF `historical/jgbcme_all.csv` (the `jgbcme_all.csv` path at the folder root returned 404), fetched 12/21, HTTP 200. **Anchor check PASSED:** the 2026/6/26 row reads 30Y 3.759 and 40Y 3.694. Full row: 1Y 1.175 · 2Y 1.409 · 3Y 1.553 · 4Y 1.755 · 5Y 1.915 · 6Y 2.039 · 7Y 2.181 · 8Y 2.344 · 9Y 2.482 · 10Y 2.611 · 15Y 3.176 · 20Y 3.506 · 25Y 3.758 · 30Y 3.759 · 40Y 3.694.
+
+| Figure | Value | Grades? |
+|---|---|---|
+| **F, 30Y par forward starting 0.5Y (governing)** | **3.826** (3.8257) | **yes** |
+| (b) zero-rate interpolation, par forward | 3.828 | no |
+| (c) start at 0.512Y, par forward | 3.827 | no |
+| (a) zero-coupon forward 0.5 to 30.5Y | 4.118 | no: a different kind of yield (a zero rate on an upward-sloping curve), not comparable with MOF's par 30Y |
+
+The par variants span 0.2bp. Interim point: 30.5Y par node 3.7557 (the 9/25 approximation used 3.756). DF at 0.5Y 0.994159.
+
+**MOF's basis notes were not read.** The semi-annual par basis is the method's stated assumption and is not confirmed at the notes.
+
+**Live context (does not grade):** MOF 30Y **3.953 on 2026/12/18**, the day of the Bank of Japan hike and after it (current-month file, fetched 12/21), and 3.939 on 12/17. That is 12.7bp above F. On today's level the 12/30 grade is NOT CONFIRMED. It is DISMISSED only if SAM has registered, before the grade date, an attribution naming an undiscounted demand shock; otherwise it is NO-VERDICT. CONFIRMED needs the 12/30 close at 3.826 or below.
+
+Script: kept in the session scratchpad, not committed. It reads the CSV path as an argument; the bootstrap is the recursion in Construction step 3.
