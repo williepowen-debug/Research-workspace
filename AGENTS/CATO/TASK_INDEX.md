@@ -2,6 +2,10 @@
 
 Read only entries relevant to Will's current assignment. This is historical evidence and retained authority, not an automatic task queue. Moved from CONTINUITY.md on October 1, 2026; pre-move record at `c8a8fb86a969688c4b8e9ee25b130770d40be0c2`. Current resume point: [CONTINUITY.md](CONTINUITY.md). Dates and owner states below are last-checked observations, not fresh verification. Moving a record neither closes a finding nor revokes its approval.
 
+## December 21 — WALTER headline logging
+
+[Investigation](runs/2026-12-21_walter-headline-logging.md): recommend keeping numbered title dispositions; actual ledger is one batch row with 145 items, not 145 rows. One-item aggregation would weaken existing input accounting unless redesigned. No new build, send or policy change authorized; investigation delivered, await Will.
+
 ## December 21 — RED scheduled work
 
 [Bounded review](runs/2026-12-21_red-scheduled-work.md): correct RED-27 no-verdict band and distinguish year-end prediction grading from weight changes. CH-012 exact-baseline prerequisite needs receipt lookup before any new assignment. Earlier repair list superseded by NEON evidence; RED cleanup accepted as owner-reported. RED owns follow-through; no CATO execution or send authorized.
