@@ -11,6 +11,12 @@ Reverse-chronological log of **structural** changes to CREED's docs, folders, sc
 
 ---
 
+## 2026-12-21 — `scripts/absee_negative_leverage.py` added; STATUS rotation (DOCKET L1753, PROME wake)
+
+- New research script `scripts/absee_negative_leverage.py`: underwritten cap rate vs coupon by property type from ABS-EE tapes, reusing `absee_office_screen.py`'s cache and parsers. A research tool, not a check or gate; no test file (one run, output in `research/data/2026-12-21_absee_negative_leverage_*`).
+- STATUS: the 12/08 PRIOR-update line and the 12/08 BOTTOM LINE block moved verbatim to `archive/STATUS_ROTATION_2026-12-21.md` (crc32 in its header).
+- Case ledger: CASE-CREED-024 re-attributed (OZK packet 12/21); its five OZK-management-comment events marked DISPUTED and copied to new CASE-CREED-203; no row deleted.
+
 ## 2026-12-08 — `T-06b` D3 interpretive ruling; STATUS rotation; `PRED-002` resolution terms fixed (on a reviewer's assessment Will relayed into CREED's window)
 - **D3** (THRESHOLDS `T-06b` cell): a vehicle predominantly in real-estate LOANS is outside `T-06b` and is S8b lender-capital evidence; a reading of the WQ-100 text, not an amendment; Will may overrule. ⚠️ The other reading would have made the count 2 (MA Financial).
 - **STATUS rotation:** four settled BOTTOM LINE blocks → `archive/STATUS_ROTATION_2026-12-08.md` (verbatim, crc32), 31.5 KB → 26.3 KB.

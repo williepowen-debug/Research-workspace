@@ -1,0 +1,548 @@
+{
+ "trusts": 37,
+ "excluded_missing": {
+  "SS": 246,
+  "": 61,
+  "LO": 42,
+  "MU": 31,
+  "MF": 92,
+  "RT": 270,
+  "IN": 376,
+  "98": 26,
+  "MIXED": 3,
+  "OF": 24,
+  "MH": 133,
+  "HC": 2
+ },
+ "by_type": [
+  {
+   "median_dscr_ncf": 1.31,
+   "n_dscr": 282,
+   "dscr_under_1_00": 0,
+   "dscr_under_1_25": 66,
+   "median_ltv_piece": 0.66,
+   "label": "MF",
+   "loans_unique": 291,
+   "neg_count": 221,
+   "neg_share_count": 0.759,
+   "neg_share_bal": 0.794,
+   "orig_bal_pieces_musd": 6672.5,
+   "wavg_cap_noi": 5.59,
+   "wavg_coupon": 6.07,
+   "median_cap": 5.83,
+   "median_coupon": 6.33,
+   "neg_share_count_ncf": 0.821
+  },
+  {
+   "median_dscr_ncf": 1.3,
+   "n_dscr": 233,
+   "dscr_under_1_00": 0,
+   "dscr_under_1_25": 61,
+   "median_ltv_piece": 0.661,
+   "label": "MF orig2026",
+   "loans_unique": 240,
+   "neg_count": 195,
+   "neg_share_count": 0.812,
+   "neg_share_bal": 0.82,
+   "orig_bal_pieces_musd": 5589.8,
+   "wavg_cap_noi": 5.56,
+   "wavg_coupon": 6.29,
+   "median_cap": 5.81,
+   "median_coupon": 6.37,
+   "neg_share_count_ncf": 0.875
+  },
+  {
+   "median_dscr_ncf": 1.85,
+   "n_dscr": 94,
+   "dscr_under_1_00": 0,
+   "dscr_under_1_25": 1,
+   "median_ltv_piece": 0.536,
+   "label": "OF",
+   "loans_unique": 95,
+   "neg_count": 17,
+   "neg_share_count": 0.179,
+   "neg_share_bal": 0.218,
+   "orig_bal_pieces_musd": 3606.5,
+   "wavg_cap_noi": 7.67,
+   "wavg_coupon": 6.56,
+   "median_cap": 7.78,
+   "median_coupon": 6.75,
+   "neg_share_count_ncf": 0.274
+  },
+  {
+   "median_dscr_ncf": 1.85,
+   "n_dscr": 77,
+   "dscr_under_1_00": 0,
+   "dscr_under_1_25": 1,
+   "median_ltv_piece": 0.536,
+   "label": "OF orig2026",
+   "loans_unique": 78,
+   "neg_count": 15,
+   "neg_share_count": 0.192,
+   "neg_share_bal": 0.227,
+   "orig_bal_pieces_musd": 3066.1,
+   "wavg_cap_noi": 7.8,
+   "wavg_coupon": 6.65,
+   "median_cap": 7.9,
+   "median_coupon": 6.76,
+   "neg_share_count_ncf": 0.269
+  },
+  {
+   "median_dscr_ncf": 1.61,
+   "n_dscr": 130,
+   "dscr_under_1_00": 0,
+   "dscr_under_1_25": 6,
+   "median_ltv_piece": 0.602,
+   "label": "RT",
+   "loans_unique": 132,
+   "neg_count": 41,
+   "neg_share_count": 0.311,
+   "neg_share_bal": 0.262,
+   "orig_bal_pieces_musd": 3313.5,
+   "wavg_cap_noi": 7.78,
+   "wavg_coupon": 6.46,
+   "median_cap": 7.15,
+   "median_coupon": 6.63,
+   "neg_share_count_ncf": 0.455
+  },
+  {
+   "median_dscr_ncf": 1.58,
+   "n_dscr": 98,
+   "dscr_under_1_00": 0,
+   "dscr_under_1_25": 6,
+   "median_ltv_piece": 0.592,
+   "label": "RT orig2026",
+   "loans_unique": 99,
+   "neg_count": 35,
+   "neg_share_count": 0.354,
+   "neg_share_bal": 0.325,
+   "orig_bal_pieces_musd": 2476.9,
+   "wavg_cap_noi": 7.52,
+   "wavg_coupon": 6.71,
+   "median_cap": 7.01,
+   "median_coupon": 6.78,
+   "neg_share_count_ncf": 0.525
+  },
+  {
+   "median_dscr_ncf": 1.5,
+   "n_dscr": 47,
+   "dscr_under_1_00": 0,
+   "dscr_under_1_25": 2,
+   "median_ltv_piece": 0.587,
+   "label": "IN",
+   "loans_unique": 50,
+   "neg_count": 24,
+   "neg_share_count": 0.48,
+   "neg_share_bal": 0.406,
+   "orig_bal_pieces_musd": 1777.4,
+   "wavg_cap_noi": 5.79,
+   "wavg_coupon": 6.22,
+   "median_cap": 6.52,
+   "median_coupon": 6.64,
+   "neg_share_count_ncf": 0.64
+  },
+  {
+   "median_dscr_ncf": 1.48,
+   "n_dscr": 36,
+   "dscr_under_1_00": 0,
+   "dscr_under_1_25": 1,
+   "median_ltv_piece": 0.574,
+   "label": "IN orig2026",
+   "loans_unique": 39,
+   "neg_count": 18,
+   "neg_share_count": 0.462,
+   "neg_share_bal": 0.368,
+   "orig_bal_pieces_musd": 1473.3,
+   "wavg_cap_noi": 5.78,
+   "wavg_coupon": 6.41,
+   "median_cap": 6.54,
+   "median_coupon": 6.73,
+   "neg_share_count_ncf": 0.667
+  },
+  {
+   "median_dscr_ncf": 1.73,
+   "n_dscr": 77,
+   "dscr_under_1_00": 0,
+   "dscr_under_1_25": 0,
+   "median_ltv_piece": 0.616,
+   "label": "LO",
+   "loans_unique": 81,
+   "neg_count": 1,
+   "neg_share_count": 0.012,
+   "neg_share_bal": 0.012,
+   "orig_bal_pieces_musd": 2320.1,
+   "wavg_cap_noi": 8.95,
+   "wavg_coupon": 6.29,
+   "median_cap": 9.09,
+   "median_coupon": 7.13,
+   "neg_share_count_ncf": 0.173
+  },
+  {
+   "median_dscr_ncf": 1.66,
+   "n_dscr": 59,
+   "dscr_under_1_00": 0,
+   "dscr_under_1_25": 0,
+   "median_ltv_piece": 0.613,
+   "label": "LO orig2026",
+   "loans_unique": 63,
+   "neg_count": 1,
+   "neg_share_count": 0.016,
+   "neg_share_bal": 0.018,
+   "orig_bal_pieces_musd": 1636.8,
+   "wavg_cap_noi": 8.71,
+   "wavg_coupon": 7.03,
+   "median_cap": 9.1,
+   "median_coupon": 7.34,
+   "neg_share_count_ncf": 0.19
+  },
+  {
+   "median_dscr_ncf": 1.38,
+   "n_dscr": 75,
+   "dscr_under_1_00": 0,
+   "dscr_under_1_25": 6,
+   "median_ltv_piece": 0.584,
+   "label": "MU",
+   "loans_unique": 77,
+   "neg_count": 49,
+   "neg_share_count": 0.636,
+   "neg_share_bal": 0.68,
+   "orig_bal_pieces_musd": 2024.5,
+   "wavg_cap_noi": 6.06,
+   "wavg_coupon": 6.32,
+   "median_cap": 6.33,
+   "median_coupon": 6.46,
+   "neg_share_count_ncf": 0.727
+  },
+  {
+   "median_dscr_ncf": 1.37,
+   "n_dscr": 63,
+   "dscr_under_1_00": 0,
+   "dscr_under_1_25": 6,
+   "median_ltv_piece": 0.601,
+   "label": "MU orig2026",
+   "loans_unique": 64,
+   "neg_count": 44,
+   "neg_share_count": 0.688,
+   "neg_share_bal": 0.726,
+   "orig_bal_pieces_musd": 1801.6,
+   "wavg_cap_noi": 6.09,
+   "wavg_coupon": 6.52,
+   "median_cap": 6.43,
+   "median_coupon": 6.53,
+   "neg_share_count_ncf": 0.781
+  },
+  {
+   "median_dscr_ncf": 1.46,
+   "n_dscr": 98,
+   "dscr_under_1_00": 0,
+   "dscr_under_1_25": 1,
+   "median_ltv_piece": 0.587,
+   "label": "SS",
+   "loans_unique": 106,
+   "neg_count": 68,
+   "neg_share_count": 0.642,
+   "neg_share_bal": 0.616,
+   "orig_bal_pieces_musd": 1546.7,
+   "wavg_cap_noi": 5.91,
+   "wavg_coupon": 5.93,
+   "median_cap": 5.93,
+   "median_coupon": 6.25,
+   "neg_share_count_ncf": 0.689
+  },
+  {
+   "median_dscr_ncf": 1.46,
+   "n_dscr": 84,
+   "dscr_under_1_00": 0,
+   "dscr_under_1_25": 1,
+   "median_ltv_piece": 0.594,
+   "label": "SS orig2026",
+   "loans_unique": 87,
+   "neg_count": 59,
+   "neg_share_count": 0.678,
+   "neg_share_bal": 0.641,
+   "orig_bal_pieces_musd": 1170.8,
+   "wavg_cap_noi": 5.91,
+   "wavg_coupon": 6.21,
+   "median_cap": 5.93,
+   "median_coupon": 6.32,
+   "neg_share_count_ncf": 0.724
+  },
+  {
+   "median_dscr_ncf": 1.32,
+   "n_dscr": 59,
+   "dscr_under_1_00": 0,
+   "dscr_under_1_25": 3,
+   "median_ltv_piece": 0.621,
+   "label": "MH",
+   "loans_unique": 69,
+   "neg_count": 58,
+   "neg_share_count": 0.841,
+   "neg_share_bal": 0.881,
+   "orig_bal_pieces_musd": 792.2,
+   "wavg_cap_noi": 5.52,
+   "wavg_coupon": 6.18,
+   "median_cap": 5.58,
+   "median_coupon": 6.53,
+   "neg_share_count_ncf": 0.855
+  },
+  {
+   "median_dscr_ncf": 1.31,
+   "n_dscr": 49,
+   "dscr_under_1_00": 0,
+   "dscr_under_1_25": 3,
+   "median_ltv_piece": 0.621,
+   "label": "MH orig2026",
+   "loans_unique": 55,
+   "neg_count": 50,
+   "neg_share_count": 0.909,
+   "neg_share_bal": 0.914,
+   "orig_bal_pieces_musd": 711.6,
+   "wavg_cap_noi": 5.5,
+   "wavg_coupon": 6.25,
+   "median_cap": 5.54,
+   "median_coupon": 6.53,
+   "neg_share_count_ncf": 0.927
+  },
+  {
+   "median_dscr_ncf": null,
+   "n_dscr": 0,
+   "dscr_under_1_00": 0,
+   "dscr_under_1_25": 0,
+   "median_ltv_piece": 0.479,
+   "label": "MIXED",
+   "loans_unique": 7,
+   "neg_count": 2,
+   "neg_share_count": 0.286,
+   "neg_share_bal": 0.101,
+   "orig_bal_pieces_musd": 282.1,
+   "wavg_cap_noi": 7.2,
+   "wavg_coupon": 5.89,
+   "median_cap": 6.21,
+   "median_coupon": 6.08,
+   "neg_share_count_ncf": 0.286
+  },
+  {
+   "median_dscr_ncf": null,
+   "n_dscr": 0,
+   "dscr_under_1_00": 0,
+   "dscr_under_1_25": 0,
+   "median_ltv_piece": 0.288,
+   "label": "MIXED orig2026",
+   "loans_unique": 3,
+   "neg_count": 2,
+   "neg_share_count": 0.667,
+   "neg_share_bal": 0.363,
+   "orig_bal_pieces_musd": 78.5,
+   "wavg_cap_noi": 8.63,
+   "wavg_coupon": 6.93,
+   "median_cap": 6.21,
+   "median_coupon": 6.67,
+   "neg_share_count_ncf": 0.667
+  },
+  {
+   "median_dscr_ncf": 1.51,
+   "n_dscr": 1001,
+   "dscr_under_1_00": 0,
+   "dscr_under_1_25": 88,
+   "median_ltv_piece": 0.595,
+   "label": "ALL",
+   "loans_unique": 1047,
+   "neg_count": 582,
+   "neg_share_count": 0.556,
+   "neg_share_bal": 0.49,
+   "orig_bal_pieces_musd": 23650.5,
+   "wavg_cap_noi": 7.27,
+   "wavg_coupon": 6.26,
+   "median_cap": 6.22,
+   "median_coupon": 6.45,
+   "neg_share_count_ncf": 0.639
+  }
+ ],
+ "trust_list": [
+  [
+   "BANK 2026-BNK52",
+   "20261118",
+   "2026-12-02"
+  ],
+  [
+   "BANK5 2026-5YR20",
+   "20261118",
+   "2026-11-30"
+  ],
+  [
+   "BANK5 2026-5YR21",
+   "20261118",
+   "2026-11-27"
+  ],
+  [
+   "BANK5 2026-5YR22",
+   "20261118",
+   "2026-12-01"
+  ],
+  [
+   "BANK5 2026-5YR23",
+   "20261118",
+   "2026-12-02"
+  ],
+  [
+   "BANK5 2026-5YR24",
+   "20261118",
+   "2026-12-02"
+  ],
+  [
+   "BBCMS Mortgage Trust 2026-5C40",
+   "20261118",
+   "2026-12-01"
+  ],
+  [
+   "BBCMS Mortgage Trust 2026-5C41",
+   "20261118",
+   "2026-12-01"
+  ],
+  [
+   "BBCMS Mortgage Trust 2026-5C42",
+   "20261118",
+   "2026-12-01"
+  ],
+  [
+   "BBCMS Mortgage Trust 2026-5C43",
+   "20261118",
+   "2026-12-01"
+  ],
+  [
+   "BBCMS Mortgage Trust 2026-M1",
+   "20261118",
+   "2026-12-01"
+  ],
+  [
+   "BMO 2026-5C14 Mortgage Trust",
+   "20261118",
+   "2026-12-03"
+  ],
+  [
+   "BMO 2026-5C15 Mortgage Trust",
+   "20261118",
+   "2026-12-03"
+  ],
+  [
+   "BMO 2026-5C16 Mortgage Trust",
+   "20261118",
+   "2026-12-03"
+  ],
+  [
+   "BMO 2026-C14 Mortgage Trust",
+   "20261118",
+   "2026-12-01"
+  ],
+  [
+   "BMO 2026-C15 Mortgage Trust",
+   "20261118",
+   "2026-12-03"
+  ],
+  [
+   "BMO Commercial Mortgage Securities LLC",
+   "20261211",
+   "2026-12-07"
+  ],
+  [
+   "Banc of America Merrill Lynch Commercial Mortgage Inc.",
+   "20261211",
+   "2026-12-08"
+  ],
+  [
+   "Barclays Commercial Mortgage Securities LLC",
+   "20261211",
+   "2026-12-08"
+  ],
+  [
+   "Benchmark 2026-B42 Mortgage Trust",
+   "20261118",
+   "2026-12-01"
+  ],
+  [
+   "Benchmark 2026-B43 Mortgage Trust",
+   "20261118",
+   "2026-12-01"
+  ],
+  [
+   "Benchmark 2026-V20 Mortgage Trust",
+   "20261118",
+   "2026-12-01"
+  ],
+  [
+   "Benchmark 2026-V21 Mortgage Trust",
+   "20261118",
+   "2026-11-30"
+  ],
+  [
+   "Benchmark 2026-V22 Mortgage Trust",
+   "20261118",
+   "2026-12-01"
+  ],
+  [
+   "Benchmark 2026-V23 Mortgage Trust",
+   "20261118",
+   "2026-12-01"
+  ],
+  [
+   "CITIGROUP COMMERCIAL MORTGAGE SECURITIES INC",
+   "20261211",
+   "2026-12-07"
+  ],
+  [
+   "Citigroup Commercial Mortgage Trust 2026-MFAM1",
+   "20261118",
+   "2026-12-01"
+  ],
+  [
+   "D2-Natixis Multifamily Mortgage Trust 2026-M1",
+   "20261118",
+   "2026-11-25"
+  ],
+  [
+   "JP MORGAN CHASE COMMERCIAL MORTGAGE SECURITIES CORP",
+   "20261211",
+   "2026-11-17"
+  ],
+  [
+   "JPMF1 Multifamily Mortgage Trust 2026-FX1",
+   "20261118",
+   "2026-11-27"
+  ],
+  [
+   "Morgan Stanley Bank of America Merrill Lynch Trust 2026-C36",
+   "20261118",
+   "2026-11-30"
+  ],
+  [
+   "Morgan Stanley Capital I Inc.",
+   "20261211",
+   "2026-12-08"
+  ],
+  [
+   "Nomura Commercial Asset Depositor Co LLC",
+   "20261211",
+   "2026-12-04"
+  ],
+  [
+   "Wells Fargo Commercial Mortgage Trust 2026-5C10",
+   "20261118",
+   "2026-12-01"
+  ],
+  [
+   "Wells Fargo Commercial Mortgage Trust 2026-5C8",
+   "20261118",
+   "2026-12-01"
+  ],
+  [
+   "Wells Fargo Commercial Mortgage Trust 2026-5C9",
+   "20261118",
+   "2026-12-01"
+  ],
+  [
+   "Wells Fargo Commercial Mortgage Trust 2026-C66",
+   "20261118",
+   "2026-12-01"
+  ]
+ ]
+}

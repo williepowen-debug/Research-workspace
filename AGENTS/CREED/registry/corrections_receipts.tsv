@@ -18,3 +18,8 @@ receipt_date	correction_id	action	note
 2026-12-03T21:38Z	COR-20261202-03	NO-OP	scope=BRENT SPR and NGF27 correction of cards 20261202-031 item 13 and 028, CREED logged nothing from either line; 
 2026-12-03T21:38Z	COR-20261202-04	NO-OP	scope=BRENT SPR and NGF27 correction of cards 20261202-031 item 13 and 028, CREED logged nothing from either line; 
 2026-12-03T21:38Z	COR-20261203-03	NO-OP	scope=OZK short-interest basis and rank on card 20261203-018 row 10, CREED cites neither anywhere; 
+2026-12-21T14:42Z	COR-20261215-34	APPLIED	artifact=AGENTS/CREED/workbook/KB.tsv#KB-CREED-174; validation_ref=AGENTS/CREED/research/data/2026-12-21_absee_negative_leverage_summary.json#MF orig2026; MSCI apartment decline read at MSCI's own October report (-6.3% YoY, PRIMARY-READ); negative leverage tested at ABS-EE (KB-173)
+2026-12-21T14:42Z	COR-20261220-09	APPLIED	artifact=AGENTS/CREED/cases/CASES.tsv#CASE-CREED-204; validation_ref=NONE; Destiny USA adopted as a case on WALTER's KBRA relay; remittance report not read
+2026-12-21T14:42Z	COR-20261220-13	APPLIED	artifact=AGENTS/CREED/cases/CASES.tsv#CASE-CREED-203; validation_ref=AGENTS/CREED/cases/CASES.tsv#CASE-CREED-024; Boynton Yards repossession re-attributed from case 024 to new case 203 on OZK's 12/21 assessor read
+2026-12-21T14:42Z	COR-20261219-09	NO-OP	scope=SpaceX debt is LIQUID's lane and no CREED surface cites the row; 
+2026-12-21T14:42Z	COR-20261220-14	NO-OP	scope=data-center local bans are a VULCAN and BROCK lane and no CREED surface cites the 507 count; 
