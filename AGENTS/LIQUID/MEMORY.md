@@ -2,7 +2,12 @@
 
 ## Session Notes
 
-### CURRENT SESSION — 2026-12-20 (Sun) 17:03 ET, PROME prome-6ab spawn liquid-943-6ab (WQ-943 A encode), laptop, Claude Code / Opus 5.5
+### CURRENT SESSION — 2026-12-21 (Mon) 14:55 to 15:03 ET, PROME prome-4f8 spawn liquid-950-4f8 (WQ-950 point 4, DOCKET line 1668), desktop, Claude Code / Opus 5.5
+- **Context:** launched from `PROME/`; four boot files read with the bounded reader to eof (root 4 pages, AGENTS 1, USER 3, charter 5). Tree clean at start; `git pull --rebase` up to date. FRED chart host not contacted (stop); keyed FRED host, New York Fed API and pages, Fed Board feed and Treasury press page each answered 200 to one request.
+- **Delivered:** PART 1 by 14:58 ET: dated line in STATUS §1, no funding call, no funding review (079 +9 bp [12/18]; facility $0.002B [12/21]; no official announcement to ~14:57 ET); my matching sentence confirmed consistent with REGINALD's amended end rule (f4ff90ce46), no edit. PART 2: 12/18 cells graded (HY 365, REKILL 0 of 2; 069 L1/L4 NOT FIRED; no state change); L825 closed; whole inbox drained (19 items; KB-LIQ-191 to 194; reply to CYPHER on CSG Forte). HY exactly 365 on QUBE's 'under 365' line: tie flagged to PROME for QUBE.
+- **Residue:** STATUS still above the 75% read-cap rotation trigger after a partial verbatim rotation (crc32 b15f3286); finish the rotation at the next wake.
+
+### EARLIER SESSION — 2026-12-20 (Sun) 17:03 ET, PROME prome-6ab spawn liquid-943-6ab (WQ-943 A encode), laptop, Claude Code / Opus 5.5
 - **Context:** launched from `PROME/`; four boot files read with the bounded reader to eof (root 4 pages, AGENTS 1, USER 3, charter 4), STATUS 4, COMPLETION_SPEC 4. No pull (other desks' work in the tree). Inbox not drained (13 files; two read for bearing only: ORACLE year-end SOFR odds, WALTER 20261220-010), none marked consumed.
 - **Delivered:** my 12/18 part encoded at `CLAUDE.md` § FUNDING CALL AND FUNDING REVIEW (one home), with the two clearing phrases and Will's point 3 scope (only cards carrying the bank-event clause). Old STATUS §3 PROPOSED row replaced. Dated state line in STATUS §1: no call, no review (079 +9 bp [12/17]; facility $1.002B [12/18]; no official program through 17:10 ET 12/20). Packets to REGINALD, KREW, TERRY; memo to PROME.
 - **Next:** refresh the §1 line each wake while the bank event or KRE odds wait on it; 12/29 wake unchanged.
@@ -74,7 +79,7 @@
 
 ### NEXT SESSION
 
-**STATUS §3 is the list.** Tue 12/29 after 08:00 ET: 079 and LIQ-10 (12/28 SOFR); 076 (W2 as-of 12/16; W1 as-of 12/21 and 12/23 by `boot.py`, cross-check at publicreporting.cftc.gov; no W1 NOT MET is possible before 12/30); 069 cells 12/18 to 12/28. ORACLE's packet of 12/19 (Kalshi 40 in 100 on SOFR above 4.25% on 12/31, tiny market) is read and waits in the inbox as year-end context. Then Tue 1/05/2027: first new-basket junk cell, `index_exit.py` on SPHY before and after, LIQ-11. WQ-934/943: encode only after Will's word, with "funding review cleared" beside "funding call cleared". Save XCCC prices at each credit read: they are what the CCC question lacks.
+**STATUS §3 is the list.** Tue 12/29 after 08:00 ET (DOCKET line 1749): refresh the §1 funding line first (all three legs, official pages named); 079 and LIQ-10 (12/28 SOFR); 076 (W2 as-of 12/16; W1 as-of 12/21 and 12/23 by `boot.py`, cross-check at publicreporting.cftc.gov; no W1 NOT MET is possible before 12/30); 069 cells 12/21 to 12/28. Finish the STATUS rotation to under 70% of the read cap. ORACLE's year-end SOFR odds are logged in KB-LIQ-191. Then Tue 1/05/2027: first new-basket junk cell, `index_exit.py` on SPHY before and after, LIQ-11. WQ-934/943: encode only after Will's word, with "funding review cleared" beside "funding call cleared". Save XCCC prices at each credit read: they are what the CCC question lacks.
 
 ### EARLIER SESSION — 2026-12-09 11:19 ET (start 11:13 ET), PROME prome-e4 wake on D:L1527 (Tier 1, C6), desktop, Claude Code / Opus 5.5
 
