@@ -2,7 +2,7 @@
 
 ## Next session
 
-**Orient and await Will. No open CATO assignment.** [Levels-page review](runs/2026-12-20_2256_levels-page-review.md): supplied PDF plus source confirms an uncapped-label layout defect matching the missing QQQ plot; KRE's operating explanation is superseded. Repair advice delivered, nothing implemented or sent to owners. PROME owns the next rebuild/rendered look (DOCKET 1757). WQ-935 is recorded ruled C; its January follow-up remains PROME's. [Bank-event disposition](runs/2026-12-20_1636_wq943-review.md#december-20--wq-950-ruling-and-delivery-receipt-reconciled): Monday's conditional restart and existing owner actions remain at their assigned homes.
+**Orient and await Will. No open CATO assignment.** [Levels-page receipt](runs/2026-12-20_2256_levels-page-review.md#december-20-2350-et--owner-implementation-receipt-and-unresolved-state-reader): PROME reports local repair/tests; hosted version unchanged, Monday publication/inspection pending (1757). Odds reader still returns ON for known single-line withdrawals; CATO replayed disclosed cases, not a new acceptance audit. Recommend one bounded extra repair/read only on Will's authorization; none granted here. Desks owe status lines. WQ-935 is ruled C, January follow-up PROME's. [Bank-event disposition](runs/2026-12-20_1636_wq943-review.md#december-20--wq-950-ruling-and-delivery-receipt-reconciled): Monday's conditional restart and existing owner actions remain at their assigned homes.
 
 ## Where to resume if asked
 
