@@ -1,0 +1,49 @@
+TERRY live option-chain fetch
+=============================
+Data only — no broker access, no execution recommendation.
+
+Underlying: KRE  Spot: 60.49 (as-of 2026-12-22 15:42)
+Expiry: 2027-01-15  Type: call  Rows: 14
+Greeks (Delta/Theta): N/A — yfinance does not provide them.
+
+Strike   Mny%    T  Bid    Ask    Mark   Sprd%   IV%     Vol    OI     Flag      LastTrade
+-------  ------  -  -----  -----  -----  ------  ------  -----  -----  --------  ----------------
+  54.00   -10.7  C   6.40   7.15   6.78   11.07   46.68     45    172  -         2026-12-08 15:07
+  55.00    -9.1  C   5.50   6.15   5.83   11.16   41.65     22    228  -         2026-12-17 14:34
+  56.00    -7.4  C   4.60   5.25   4.92   13.20   38.82      1    106  DIRINC    2026-12-17 11:22
+  57.00    -5.8  C   3.85   4.25   4.05    9.88   33.50      7    108  -         2026-12-18 11:44
+  58.00    -4.1  C   3.05   3.35   3.20    9.38   29.88      2     54  -         2026-12-17 15:44
+  59.00    -2.5  C   2.32   2.59   2.46   11.00   28.03      3    177  -         2026-12-22 13:26
+  60.00    -0.8  C   1.78   1.91   1.84    7.05   26.32    177   1237  -         2026-12-22 15:07
+  61.00     0.9  C   1.26   1.39   1.32    9.81   25.78    137   8504  -         2026-12-22 15:10
+  62.00     2.5  C   0.90   0.95   0.93    5.41   24.95    292  13318  -         2026-12-22 15:15
+  63.00     4.2  C   0.58   0.63   0.60    8.26   24.51    275   9459  -         2026-12-22 15:21
+  64.00     5.8  C   0.38   0.40   0.39    5.13   24.17     42  21175  -         2026-12-22 15:17
+  65.00     7.5  C   0.21   0.25   0.23   17.39   24.12    122  10150  -         2026-12-22 15:27
+  66.00     9.1  C   0.15   0.18   0.16   18.18   25.20     53  17689  -         2026-12-22 15:19
+  67.00    10.8  C   0.09   0.11   0.10   20.00   25.20     22  15678  -         2026-12-22 15:00
+
+TERRY liquidity flags
+- Wide spread rows >15% of mark: 3
+- Thin OI rows <100 OI: 1
+
+TERRY quote sanity
+
+Freshness: freshest trade in set = 2026-12-22 15:27 (fetch 2026-12-22 15:42).
+
+⚠️  BID/ASK AGE IS UNKNOWN AND UNKNOWABLE FROM THIS FEED.
+   The spot above is Yahoo-declared real-time. The option bid/ask carries NO
+   timestamp and no delay flag, and is NOT proven contemporaneous with it.
+   ⛔ THESE ARE SCREENING MARKS, NOT FIRE-TIME MARKS. Take the price you
+      actually transact on from the BROKER chain. (2026-09-11: this tool read
+      ~10% high on the bid vs the broker, on the side being sold.)
+
+🔴 DIRINC — 4 row(s) moved OPPOSITE the printed spot since the last --no-cache pull:
+         40.0 C  spot -6.285 but mark +21.150  [prev pull 19:16:36]
+         46.0 C  spot -6.285 but mark +15.000  [prev pull 19:16:36]
+         47.0 C  spot -6.285 but mark +14.100  [prev pull 19:16:36]
+         56.0 C  spot -6.285 but mark +4.925  [prev pull 19:16:36]
+     Delta has a sign; this is the shape of a quote reflecting an OLDER market state.
+     ⚠️  ADVISORY, never fatal — an IV move can do this legitimately. It is evidence,
+        not proof, and a flag cannot recover the true bid. Go to the broker.
+Trade-card reminder: feed these into a fire card's LIVE-MARKS block; execution still requires Will approval.

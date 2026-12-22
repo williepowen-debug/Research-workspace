@@ -1,0 +1,9 @@
+up 5+: n=264 separate~41 mean +3.3 median +5 same-way 56% >=10bp further 41% >=10bp back 30%
+down 5+: n=220 separate~41 mean -4.6 median -6 same-way 42% >=10bp further 30% >=10bp back 43%
+up 8+: n=115 separate~34 mean +3.9 median +4 same-way 57% >=10bp further 39% >=10bp back 32%
+down 8+: n=95 separate~29 mean +0.1 median +2 same-way 52% >=10bp further 38% >=10bp back 38%
+all days, up sense: n=1215 separate~49 mean +6.6 median +7 same-way 61% >=10bp further 44% >=10bp back 26%
+all days, down sense: n=1215 separate~49 mean -6.6 median -7 same-way 38% >=10bp further 26% >=10bp back 44%
+second close >5.00 dates 2026 ['2026-09-24']
+10Y second close over 5.00: n=1 separate~1 mean -19.0 median -19 same-way 0% >=10bp further 0% >=10bp back 100%
+10Y closes to 5.10+ [('2026-09-23', -10), ('2026-10-19', -20), ('2026-11-12', -7)]
