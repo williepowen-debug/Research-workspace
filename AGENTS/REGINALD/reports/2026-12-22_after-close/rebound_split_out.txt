@@ -1,0 +1,15 @@
+pulled 2026-12-22 16:17:17 ET
+log points; ret = total return, resid = after SPY, small caps, 10-year
+KRE   beta spy 0.51 size 0.67 10y -0.028 | 11-27->12-15 ret -15.51 resid -12.12 (-4.3 sd) | 12-15->12-22 ret  +1.39 resid  +0.73 (+0.4 sd) | 12-14->12-22 ret  -0.76 resid  -0.79 (-0.4 sd) | 11-27->12-22 ret -14.13 resid -11.39 (-3.4 sd)
+KBE   beta spy 0.53 size 0.63 10y -0.034 | 11-27->12-15 ret -14.65 resid -11.25 (-4.2 sd) | 12-15->12-22 ret  +2.37 resid  +1.53 (+0.9 sd) | 12-14->12-22 ret  +0.35 resid  +0.15 (+0.1 sd) | 11-27->12-22 ret -12.28 resid  -9.72 (-3.0 sd)
+KBWB  beta spy 0.81 size 0.38 10y -0.008 | 11-27->12-15 ret -12.49 resid  -6.70 (-2.3 sd) | 12-15->12-22 ret  +4.73 resid  +1.42 (+0.8 sd) | 12-14->12-22 ret  +3.20 resid  +1.01 (+0.5 sd) | 11-27->12-22 ret  -7.76 resid  -5.27 (-1.5 sd)
+SR    beta spy 0.66 size 0.57 10y -0.029 | 11-27->12-15 ret -16.34 resid -12.38 (-3.6 sd) | 12-15->12-22 ret  +4.29 resid  +2.42 (+1.1 sd) | 12-14->12-22 ret  +2.19 resid  +1.12 (+0.5 sd) | 11-27->12-22 ret -12.05 resid  -9.96 (-2.4 sd)
+MC    beta spy 0.95 size 0.10 10y -0.010 | 11-27->12-15 ret  -8.38 resid  -1.55 (-0.5 sd) | 12-15->12-22 ret  +5.06 resid  +0.48 (+0.2 sd) | 12-14->12-22 ret  +3.95 resid  +0.69 (+0.3 sd) | 11-27->12-22 ret  -3.32 resid  -1.07 (-0.3 sd)
+SPY 11-27->12-15 -5.61 | 12-15->12-22 +5.97 | 12-14->12-22 +4.69 | 11-27->12-22 +0.35
+IWM 11-27->12-15 -6.09 | 12-15->12-22 +3.47 | 12-14->12-22 +2.20 | 11-27->12-22 -2.62
+RSP 11-27->12-15 -5.14 | 12-15->12-22 +3.73 | 12-14->12-22 +2.40 | 11-27->12-22 -1.41
+^TNX {Timestamp('2026-12-11 00:00:00'): 4.883, Timestamp('2026-12-14 00:00:00'): 4.859, Timestamp('2026-12-15 00:00:00'): 4.839, Timestamp('2026-12-16 00:00:00'): 4.895, Timestamp('2026-12-17 00:00:00'): 4.971, Timestamp('2026-12-18 00:00:00'): 4.979, Timestamp('2026-12-21 00:00:00'): 5.01, Timestamp('2026-12-22 00:00:00'): 5.011}
+KRE holdings 2026-11-27->2026-12-15: n=172 median -13.88% up 0 | 40 largest weights median -14.99% | 40 smallest -12.74% | worst {'NBHC': -20.1, 'SFNC': -19.2, 'FBK': -19.0, 'DCOM': -18.5, 'RNST': -18.3, 'UCB': -17.8} | best {'CAC': -9.4, 'UNTY': -9.0, 'IBOC': -8.2, 'BHRB': -7.3, 'BCAL': -7.0, 'TBBK': -5.5}
+KRE holdings 2026-12-15->2026-12-22: n=172 median +0.98% up 117 | 40 largest weights median +2.31% | 40 smallest +0.39% | worst {'BANF': -4.0, 'FCBC': -3.1, 'ACNB': -2.8, 'PLBC': -2.7, 'CFFN': -2.4, 'CCNE': -2.2} | best {'EWBC': 4.7, 'PNFP': 4.7, 'TFC': 4.8, 'TFIN': 5.2, 'AX': 5.3, 'HBAN': 6.4}
+KRE holdings 2026-12-14->2026-12-22: n=172 median -1.24% up 47 | 40 largest weights median +0.37% | 40 smallest -1.69% | worst {'BANF': -7.6, 'BHRB': -5.7, 'PLBC': -5.4, 'CFFN': -5.4, 'FCBC': -4.8, 'ACNB': -4.3} | best {'CUBI': 2.8, 'EWBC': 2.9, 'BOKF': 3.1, 'PNFP': 3.1, 'CCB': 3.2, 'HBAN': 4.7}
+KRE holdings 2026-11-27->2026-12-22: n=172 median -13.02% up 0 | 40 largest weights median -12.57% | 40 smallest -12.42% | worst {'BANF': -19.4, 'BFC': -18.7, 'NBHC': -17.9, 'SFNC': -17.6, 'DCOM': -17.5, 'EBC': -17.3} | best {'IBOC': -8.5, 'CAC': -7.9, 'NBBK': -7.7, 'BCAL': -7.6, 'UNTY': -7.4, 'TBBK': -5.1}

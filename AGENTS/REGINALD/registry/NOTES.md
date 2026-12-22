@@ -342,6 +342,11 @@ The cohort was selected under **ratio-era priors**: MTB, HBAN and VLY were admit
   - WAL: Forms 4 ×9 on 11/17 (acc 0001628280-26-074486 to -074495). No 424B, S-1/S-3/S-4, 8-K 1.01 or 3.02.
   - EGBN: 10-Q 11/05 (acc 0001050441-26-000113), Forms 4 ×5 11/10 to 11/13, Forms 144 ×4 11/06 to 11/13, SC 13G 11/10 and 13G/A ×2 11/13, 11/16. No 424B, S-1/S-3/S-4, 8-K 1.01 or 3.02. No sub-debt issuance at either bank, so nothing to flag to Will.
   - Row state unchanged: OPEN, 10%. Counted issuance H2 to date: none.
+- **2026-12-22 15:58 ET (`date`), window 11/30–12/22 = NONE** (EDGAR submissions API; filer names verified WESTERN ALLIANCE BANCORPORATION / EAGLE BANCORP INC). An added attempt inside the window, not a registered scan date (WQ-952).
+  - WAL: 8-K 12/10 (8.01: a $400M common stock REPURCHASE program, the opposite of a raise; acc 0001628280-26-078267), Forms 4 ×10 12/15 to 12/16, 4/A 12/17. No 424B, S-1/S-3/S-4, 8-K 1.01 or 3.02.
+  - EGBN: Form 144 12/11, Form 4 12/15, 8-K 12/22 (5.02: director A. Leslie Ludwig retires effective 3/01/2027, no disagreement; acc 0001050441-26-000117). No 424B, S-1/S-3/S-4, 8-K 1.01 or 3.02.
+  - Row state unchanged: OPEN, 10%. Counted issuance H2 to date: none.
+- **WQ-952 A (Will 2026-12-22 10:29 ET, record `PROME/proposals/2026-12-22_wq952-RULED.md`; encoded 2026-12-22 16:10 ET):** a forecast graded on something NOT happening needs at least one dated search inside its window; the grade may be written later, and the later read must cover the days from that search to the window's end and grade the world-state. REG-06 meets the first part (scans 10/10, 10/31, 11/30, 12/22). The registered final scan of 2027-01-05 is unchanged and covers 12/22 through 12/31. No registered date or evidence requirement moves. No other open REGINALD row resolves on a search for something not happening: the rest are graded on a printed figure or a price.
 - **Next scans:** ~~2026-10-31~~ (done) · ~~2026-11-30~~ (done) · **2027-01-05 (final, covering through 12/31).**
 
 **Resolution:** TRUE on the first counted issuance in H2 2026. FALSE if the 2027-01-05 scan returns none.
