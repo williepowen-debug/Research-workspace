@@ -11,6 +11,11 @@ Reverse-chronological log of **structural** changes to CREED's docs, folders, sc
 
 ---
 
+## 2026-12-22 — `scripts/absee_refi_wall.py` added; STATUS rotation (DOCKET line 1833, PROME wake)
+
+- New manual research script: coverage of 2027-28 registered CMBS maturities at today's rate and 2026 outcomes. Reuses the office screen's cache, parsers and piece grouping. No test file; not a check, gate or boot step.
+- STATUS: the 12/13 PRIOR-update line and 12/13 BOTTOM LINE block moved verbatim to `archive/STATUS_ROTATION_2026-12-22.md`.
+
 ## 2026-12-21 — `scripts/absee_negative_leverage.py` added; STATUS rotation (DOCKET L1753, PROME wake)
 
 - New research script `scripts/absee_negative_leverage.py`: underwritten cap rate vs coupon by property type from ABS-EE tapes, reusing `absee_office_screen.py`'s cache and parsers. A research tool, not a check or gate; no test file (one run, output in `research/data/2026-12-21_absee_negative_leverage_*`).

@@ -1,7 +1,7 @@
 # CREED SCRATCH.md — Ephemeral Session State
 
-**Rewritten:** 2026-12-21 (Mon) 09:44 ET (from `date`), DOCKET L1753 wake by PROME (session prome-4f8). **Record:** `catchups/2026-12-21.md`, KB-173..176, cases 203-204, `research/2026-12-21_ABSEE_NEGATIVE_LEVERAGE.md`; memo `PROME/inbox/2026-12-21_from-CREED_apartment-negative-leverage-at-primary.md`. In one line: inbox 29 → 0; no trigger fired; 30/45; negative leverage on 2026 apartment conduit loans established at ABS-EE (81.2%); MSCI apartments Oct -6.3% YoY; case 024 → 203 808 Windsor; 204 Destiny USA.
-*PRIOR (12/13 20:56): Monday-readiness drain, KB-169..172, cases 201-202.*
+**Rewritten:** 2026-12-22 (Tue) 18:13 ET (from `date`), DOCKET line 1833 wake by PROME (session prome-fc5). **Record:** `catchups/2026-12-22.md`, KB-177..182, PRED-016, `research/2026-12-22_REFI_WALL.md`; packets to PROME, BOND, TERRY. In one line: inbox 7 → 0; no trigger fired; 30/45; 35.3% of tested registered CMBS due 2027-28 fails 1.25x at today's rate; Florida 14.4%.
+*PRIOR (12/21 09:44): apartment negative leverage at the primary, KB-173..176, cases 203-204.*
 **Purpose:** the *handoff* surface. Overwritten every session. **Durable analysis → STATUS / catchups / KB / research; structural → `MAINTENANCE.md`; nothing here is canonical.**
 
 > **Canonical-truth ordering, and this file is at the BOTTOM:** `STATUS.md` > `thesis/THESIS.md` > `research/REFRESH_*.md` > `workbook/` > `SCRATCH.md`. ⚠️ A crash lands here first: diff the commit log against this file before trusting it.
@@ -9,9 +9,10 @@
 ---
 
 ## ⛔ STANDING HAZARD — Kernel row pins
-Pins are ROW-scoped: `PRED-CREED-001/004/007`. **Raw-line sha256: 001 `498ffeea84` · 004 `50e84d2b8f` · 007 `19e4d1a003`** (PREDICTIONS.tsv untouched 12/21). Graded on this ledger; Kernel records stay OPEN. Gate C inactive. ⇒ **Never edit a pinned row without Will's ruling.**
+Pins are ROW-scoped: `PRED-CREED-001/004/007`. **Raw-line sha256: 001 `498ffeea84` · 004 `50e84d2b8f` · 007 `19e4d1a003`** (12/22: 015 note and 016 added; pinned rows verified unchanged). Graded on this ledger; Kernel records stay OPEN. Gate C inactive. ⇒ **Never edit a pinned row without Will's ruling.**
 
 ## 🔴 NEXT MOVES
+000. **12/22 adds:** `PRED-016` read ~2027-02-05: Benchmark 2022-B32 (CIK 1900454) January tape, Old Chicago Post Office paid in full? · Trepp January posts: how the December hard-maturity group ($4.88B) paid; my unscored 75% is under 45% · grade `PRED-015` at 4/07 covering 12/22 to 3/31 · **`PRED-002`: December SS ~mid-Jan** · case candidates (not adopted, title only): Greenville Mall NC (bids to 12/29), Woodies Building DC, Paramus Park NJ, Fresno Fashion Fair; from the tapes: 225 & 233 Park Ave South, 3 Park Ave, One West 34th, 123 William, Lafayette Centre DC, Hyatt at Olive 8 · CMCT Oakland maturity default and CLPR 250 Livingston: case candidates, read at the 10-Q · THESIS.md read only in part 12/22.
 00. **12/21 adds:** BXMT Q4 10-K/8-K: SF Hyatt sale and Terminal Warehouse write-down as realized write-offs for `T-08b` leg 2 (KB-175) · case candidates (not adopted): SF Hyatt (BXMT), Terminal Warehouse 261 11th Ave, Livingston Mall NJ, Saguaro Palm Springs, 205-225 N Wacker (75% discount, VX-5.01 candidate), 300 S Riverside, Northern Village Apts MO (MF → HOMER) · case updates owed: CASE-192 Selig appraisal $250.8M (Trepp 12/14), CASE-157 Westbrook $42.2M vs $84.5M (Trepp 12/17), CASE-036 Sangertown pendency date · MSCI November CPPI (published 12/18) is behind a free registration: needs Will's word for an account, or a relay · ABS-EE negative-leverage re-run on the January cycle only if asked (script `scripts/absee_negative_leverage.py`) · KB-072, -114, -119, -139 marked STALE 12/21: re-verify before citing · README and COVERAGE were not read 12/21 (boot steps 3-4 skipped for time).
 0. **Carried from 12/13:** MSC 2016-UBS12 December 10-D (CASE-201, CASE-199) · Q4 dividends of STWD, LADR, TRTX, ACRE, NREF (not re-checked 12/21) · NREF Q4 book value at the February print (KB-169) · Tribune Tower Oakland, Westborough SC, Mountaineer Inn, Hild Richmond (hearing 1/21), Battery Park City ACRIS re-check, SoLa Impact (MF → HOMER).
 1. **Dated:** Plaza Continental status hearing **Tue 2027-01-19 3:00 pm PT** (L517; DEWEY 12/16) · Arbor preferred declaration ~12/28-12/30; NYSE 30-session average under $1 ~12/30 (`PRED-015`) · Trepp December DQ ~early Jan · December SS ~mid-Jan (grades `PRED-002`, `T-01b`) · FDIC Q4 QBP ~late Feb 2027 (`T-03`) · Q4 mREIT prints Feb (`T-08b` leg 2) · Project Prime outcome (CASE-186) · Saks land loan · Illinois Center at the December 10-Ds.
@@ -25,7 +26,7 @@ Nothing new from CREED. Optional: a free MSCI registration to read the November 
 ## 🟡 STATE AT HANDOFF
 - **Base case HOLDS; 🟠 ELEVATED; convergence 30/45; broad CRE-to-bank transmission is not confirmed.**
 - **Trigger board:** `T-01a` FIRED (effective 11/2; 11.87 [Nov]) · `T-01b` 16.47 [Nov], not fired · `T-02` spent · `T-03` NOT FIRED (Q3) · `T-04` FIRED (effective 11/17) · `T-06b` fired, count 1 · `T-07` not fired · `T-08a` FIRED 9/24, +8.51 [12/11] (not recomputed 12/21) · `T-08b` NOT FIRED (Q3; leg 1 6 of 11; leg 2 at the Q4 prints, BXMT candidates KB-175).
-- **Counts:** VX 34 · KB **176** · PRED 16 (3 open: 002, 008, 015) · registry 11 · cases 204 · evals v2 4/4.
+- **Counts:** VX 34 · KB **182** · PRED 17 (4 open: 002, 008, 015, 016) · registry 11 · cases 204 · evals v2 4/4.
 
 ## ⚫ STANDING TRAPS — re-read before writing any number
 
@@ -83,9 +84,9 @@ Nothing new from CREED. Optional: a free MSCI registration to read the November 
 
 *Closed 10/30: DAEDALUS profile-refresh items 1–7, 9–12 (record `catchups/2026-10-30.md` §③).* *Closed 10/28: #25, #27, #7 (see `catchups/2026-10-28.md`).*
 
-## 📬 MAIL STATE (12/21; canonical record `board_log.tsv`)
-- **In:** 29 items: 1 packet (OZK case 024) + 28 WALTER cards (20261214-004 .. 20261221-004). All logged, filed to `processed/`. Real reads: OZK, 033, 034, 20261220-009, -013, -016; CREED rows of the rest.
-- **Out:** PROME memo; HOMER (ABS-EE MF negative leverage + MSCI apartments, info); CORAL (Florida slice: 19 FL 2026 MF loans, 14 negative, $633.5M; Sawgrass Pointe; Mizner Park buyer loan). No TERRY packet: PROME routes the tradeability line from the memo. No REGINALD or LIQUID packet: nothing fired.
-- **Tools:** SEC EDGAR 200 on full-index + 39 ABS-EE filings (declared contact string); MSCI PDF 200; RealPage 200; CRE Daily 200. No site stop hit. No live price cited.
+## 📬 MAIL STATE (12/22; canonical record `board_log.tsv`)
+- **In:** 7 items (2 PROME packets, 5 WALTER cards), all logged and filed to `processed/`.
+- **Out:** PROME memo, BOND packet, TERRY lead (listed landlords). No HOMER or CORAL packet: the apartment and Florida cuts travel in the memo and KB-177/-179.
+- **Tools:** EDGAR, Trepp, MBA, ConnectCRE, CRE Daily 200. No site stop. Prices live via fetch.py 12/22.
 
 ## 🔵 OWED OUT — none beyond the committed packets. CREED does not self-start.

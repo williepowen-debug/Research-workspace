@@ -24,6 +24,7 @@
 | ~~**~mid-Dec 2026**~~ | Trepp November SS | ✅ **GRADED 2026-12-08** (published 12/08, KB-160): office SS 16.47, `T-01b` not fired; `PRED-002` terms fixed 12/08, grades at the December report ~mid-Jan 2027 (needs +153bp). Marked done 2026-12-13 |
 | **~mid-Jan 2027** | Trepp December SS | grades `PRED-002` (last eligible print) and `T-01b` |
 | **~early Jan 2027** | Trepp December DQ | `T-01a` current reading (fire stands, WQ-792 A) |
+| **~2027-02-05** | SEC tape, Benchmark 2022-B32 (CIK 1900454), January 2027 distribution | `PRED-CREED-016`: Old Chicago Post Office loan, due 2027-01-01, paid in full? (STUCK if not filed by 2/15) |
 | **~late Dec 2026** (date UNKNOWN) | MSC 2016-UBS12 December 10-D | CASE-201 191 Peachtree + CASE-199 Huntington Center (Rialto): balance, transfer date, payment status, appraisal reduction |
 | ~~**~2026-12-01 to 12-03**~~ | Trepp November DQ | ✅ **GRADED 2026-12-01**: office 11.87, `PRED-014` RESOLVED-FALSE. Marked done 2026-12-13 |
 | ~~**now unblocked: October DQ graded 11/05**~~ | ~~Build the ABS-EE office lease-before-maturity screen~~ | ✅ **BUILT 2026-11-05, run 1 read** (`research/2026-11-05_ABS-EE_OFFICE_LEASE_SCREEN_RUN1.md`, `KB-102..105`). Control PARTIAL. No VX (WQ-613). Descriptive only, no recurring date (Will 11/05) |

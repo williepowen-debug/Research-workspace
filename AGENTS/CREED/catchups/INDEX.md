@@ -4,7 +4,8 @@
 
 | Catch-up | File | State |
 |---|---|---|
-| **2026-12-21** | `catchups/2026-12-21.md` | **CURRENT** |
+| **2026-12-22** | `catchups/2026-12-22.md` | **CURRENT** |
+| 2026-12-21 | `catchups/2026-12-21.md` | superseded 2026-12-22 |
 | 2026-12-13 | `catchups/2026-12-13.md` | superseded 2026-12-21 |
 | 2026-12-08 | `catchups/2026-12-08.md` | superseded 2026-12-13 |
 | 2026-12-05 | `catchups/2026-12-05.md` | superseded 2026-12-08 |

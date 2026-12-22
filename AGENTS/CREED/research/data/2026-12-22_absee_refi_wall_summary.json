@@ -1,0 +1,1213 @@
+{
+ "asof": "2026-12-15",
+ "trusts": 381,
+ "base_trusts": 338,
+ "dup": {},
+ "base_dup": {
+  "JPMDB Commercial Mortgage Securities Trust 2017-C7": "JPMCC Commercial Mortgage Securities Trust 2017-JP7"
+ },
+ "new_rates": {
+  "Retail": [
+   25,
+   456,
+   7.136
+  ],
+  "ALL": [
+   223,
+   4206,
+   6.757
+  ],
+  "Apartment": [
+   90,
+   1916,
+   6.317
+  ],
+  "Co-op": [
+   29,
+   129,
+   6.83
+  ],
+  "Other": [
+   6,
+   216,
+   6.951
+  ],
+  "Self storage": [
+   15,
+   184,
+   6.624
+  ],
+  "Mixed use": [
+   11,
+   218,
+   7.176
+  ],
+  "Office": [
+   21,
+   524,
+   7.277
+  ],
+  "Industrial": [
+   6,
+   168,
+   7.118
+  ],
+  "Hotel": [
+   13,
+   257,
+   7.487
+  ],
+  "Type not given": [
+   7,
+   137,
+   6.974
+  ]
+ },
+ "live_bn": 297.45,
+ "wall": {
+  "2027 ALL": {
+   "pieces": 2118,
+   "bal_musd": 36762,
+   "defeased_musd": 5193,
+   "loans": 1466,
+   "rate_now": 4.4,
+   "rate_new": 7.15,
+   "tested_musd": 28592,
+   "tested_loans": 1268,
+   "under125_loans": 346,
+   "under125_count_pct": 27.3,
+   "under125_bal_pct": 40.2,
+   "under135_bal_pct": 47.9,
+   "under100_bal_pct": 22.8,
+   "now_under100_bal_pct": 13.7,
+   "shortfall_musd": 4235,
+   "ss_musd": 4323
+  },
+  "2027 Apartment": {
+   "pieces": 147,
+   "bal_musd": 2149,
+   "defeased_musd": 125,
+   "loans": 117,
+   "rate_now": 4.31,
+   "rate_new": 6.32,
+   "tested_musd": 1786,
+   "tested_loans": 110,
+   "under125_loans": 19,
+   "under125_count_pct": 17.3,
+   "under125_bal_pct": 21.4,
+   "under135_bal_pct": 31.7,
+   "under100_bal_pct": 15.8,
+   "now_under100_bal_pct": 7.2,
+   "shortfall_musd": 138,
+   "ss_musd": 127
+  },
+  "2027 Co-op": {
+   "pieces": 76,
+   "bal_musd": 219,
+   "defeased_musd": 0,
+   "loans": 75,
+   "rate_now": 3.92,
+   "rate_new": 6.83,
+   "tested_musd": 2,
+   "tested_loans": 2,
+   "under125_loans": 2,
+   "under125_count_pct": 100.0,
+   "under125_bal_pct": 100.0,
+   "under135_bal_pct": 100.0,
+   "under100_bal_pct": 100.0,
+   "now_under100_bal_pct": 100.0,
+   "shortfall_musd": 3,
+   "ss_musd": 0
+  },
+  "2027 Hotel": {
+   "pieces": 230,
+   "bal_musd": 4233,
+   "defeased_musd": 47,
+   "loans": 192,
+   "rate_now": 4.87,
+   "rate_new": 7.49,
+   "tested_musd": 3901,
+   "tested_loans": 184,
+   "under125_loans": 58,
+   "under125_count_pct": 31.5,
+   "under125_bal_pct": 46.1,
+   "under135_bal_pct": 51.3,
+   "under100_bal_pct": 36.0,
+   "now_under100_bal_pct": 27.9,
+   "shortfall_musd": 907,
+   "ss_musd": 662
+  },
+  "2027 Industrial": {
+   "pieces": 72,
+   "bal_musd": 1036,
+   "defeased_musd": 118,
+   "loans": 65,
+   "rate_now": 4.64,
+   "rate_new": 7.12,
+   "tested_musd": 847,
+   "tested_loans": 60,
+   "under125_loans": 5,
+   "under125_count_pct": 8.3,
+   "under125_bal_pct": 7.1,
+   "under135_bal_pct": 16.8,
+   "under100_bal_pct": 1.0,
+   "now_under100_bal_pct": 1.0,
+   "shortfall_musd": 14,
+   "ss_musd": 0
+  },
+  "2027 Mixed portfolio": {
+   "pieces": 5,
+   "bal_musd": 164,
+   "defeased_musd": 60,
+   "loans": 2,
+   "rate_now": 4.39,
+   "rate_new": 6.76,
+   "tested_musd": 46,
+   "tested_loans": 2,
+   "under125_loans": 1,
+   "under125_count_pct": 50.0,
+   "under125_bal_pct": 79.5,
+   "under135_bal_pct": 79.5,
+   "under100_bal_pct": 0.0,
+   "now_under100_bal_pct": 0.0,
+   "shortfall_musd": 3,
+   "ss_musd": 9
+  },
+  "2027 Mixed use": {
+   "pieces": 134,
+   "bal_musd": 3258,
+   "defeased_musd": 0,
+   "loans": 105,
+   "rate_now": 4.41,
+   "rate_new": 7.18,
+   "tested_musd": 3037,
+   "tested_loans": 101,
+   "under125_loans": 43,
+   "under125_count_pct": 42.6,
+   "under125_bal_pct": 52.7,
+   "under135_bal_pct": 65.4,
+   "under100_bal_pct": 22.8,
+   "now_under100_bal_pct": 15.2,
+   "shortfall_musd": 496,
+   "ss_musd": 508
+  },
+  "2027 Office": {
+   "pieces": 373,
+   "bal_musd": 11229,
+   "defeased_musd": 77,
+   "loans": 273,
+   "rate_now": 4.25,
+   "rate_new": 7.28,
+   "tested_musd": 10762,
+   "tested_loans": 265,
+   "under125_loans": 113,
+   "under125_count_pct": 42.6,
+   "under125_bal_pct": 50.8,
+   "under135_bal_pct": 57.4,
+   "under100_bal_pct": 33.2,
+   "now_under100_bal_pct": 17.9,
+   "shortfall_musd": 2313,
+   "ss_musd": 2699
+  },
+  "2027 Other": {
+   "pieces": 143,
+   "bal_musd": 2303,
+   "defeased_musd": 1980,
+   "loans": 15,
+   "rate_now": 4.39,
+   "rate_new": 6.95,
+   "tested_musd": 323,
+   "tested_loans": 15,
+   "under125_loans": 2,
+   "under125_count_pct": 13.3,
+   "under125_bal_pct": 12.6,
+   "under135_bal_pct": 22.4,
+   "under100_bal_pct": 6.7,
+   "now_under100_bal_pct": 0.0,
+   "shortfall_musd": 8,
+   "ss_musd": 0
+  },
+  "2027 Retail": {
+   "pieces": 498,
+   "bal_musd": 6655,
+   "defeased_musd": 44,
+   "loans": 437,
+   "rate_now": 4.44,
+   "rate_new": 7.14,
+   "tested_musd": 6336,
+   "tested_loans": 419,
+   "under125_loans": 97,
+   "under125_count_pct": 23.2,
+   "under125_bal_pct": 28.5,
+   "under135_bal_pct": 36.5,
+   "under100_bal_pct": 8.5,
+   "now_under100_bal_pct": 4.8,
+   "shortfall_musd": 324,
+   "ss_musd": 116
+  },
+  "2027 Self storage": {
+   "pieces": 119,
+   "bal_musd": 1235,
+   "defeased_musd": 152,
+   "loans": 108,
+   "rate_now": 4.37,
+   "rate_new": 6.62,
+   "tested_musd": 1081,
+   "tested_loans": 107,
+   "under125_loans": 6,
+   "under125_count_pct": 5.6,
+   "under125_bal_pct": 4.9,
+   "under135_bal_pct": 6.5,
+   "under100_bal_pct": 1.0,
+   "now_under100_bal_pct": 0.4,
+   "shortfall_musd": 4,
+   "ss_musd": 0
+  },
+  "2027 Type not given": {
+   "pieces": 321,
+   "bal_musd": 4282,
+   "defeased_musd": 2589,
+   "loans": 89,
+   "rate_now": 4.07,
+   "rate_new": 6.97,
+   "tested_musd": 470,
+   "tested_loans": 14,
+   "under125_loans": 5,
+   "under125_count_pct": 35.7,
+   "under125_bal_pct": 53.5,
+   "under135_bal_pct": 71.6,
+   "under100_bal_pct": 0.0,
+   "now_under100_bal_pct": 0.0,
+   "shortfall_musd": 26,
+   "ss_musd": 202
+  },
+  "2028 ALL": {
+   "pieces": 2504,
+   "bal_musd": 44467,
+   "defeased_musd": 3510,
+   "loans": 1822,
+   "rate_now": 5.3,
+   "rate_new": 7.11,
+   "tested_musd": 36550,
+   "tested_loans": 1580,
+   "under125_loans": 420,
+   "under125_count_pct": 26.6,
+   "under125_bal_pct": 31.4,
+   "under135_bal_pct": 39.1,
+   "under100_bal_pct": 16.2,
+   "now_under100_bal_pct": 11.9,
+   "shortfall_musd": 4056,
+   "ss_musd": 4196
+  },
+  "2028 Apartment": {
+   "pieces": 234,
+   "bal_musd": 3650,
+   "defeased_musd": 125,
+   "loans": 209,
+   "rate_now": 5.22,
+   "rate_new": 6.32,
+   "tested_musd": 3177,
+   "tested_loans": 193,
+   "under125_loans": 37,
+   "under125_count_pct": 19.2,
+   "under125_bal_pct": 23.6,
+   "under135_bal_pct": 37.5,
+   "under100_bal_pct": 12.6,
+   "now_under100_bal_pct": 9.9,
+   "shortfall_musd": 245,
+   "ss_musd": 413
+  },
+  "2028 Co-op": {
+   "pieces": 58,
+   "bal_musd": 222,
+   "defeased_musd": 0,
+   "loans": 58,
+   "rate_now": 4.17,
+   "rate_new": 6.83,
+   "tested_musd": 18,
+   "tested_loans": 5,
+   "under125_loans": 3,
+   "under125_count_pct": 60.0,
+   "under125_bal_pct": 78.8,
+   "under135_bal_pct": 78.8,
+   "under100_bal_pct": 78.8,
+   "now_under100_bal_pct": 78.8,
+   "shortfall_musd": 11,
+   "ss_musd": 0
+  },
+  "2028 Hotel": {
+   "pieces": 265,
+   "bal_musd": 4790,
+   "defeased_musd": 22,
+   "loans": 225,
+   "rate_now": 5.83,
+   "rate_new": 7.49,
+   "tested_musd": 4469,
+   "tested_loans": 209,
+   "under125_loans": 53,
+   "under125_count_pct": 25.4,
+   "under125_bal_pct": 33.2,
+   "under135_bal_pct": 36.3,
+   "under100_bal_pct": 20.1,
+   "now_under100_bal_pct": 24.8,
+   "shortfall_musd": 704,
+   "ss_musd": 509
+  },
+  "2028 Industrial": {
+   "pieces": 129,
+   "bal_musd": 2541,
+   "defeased_musd": 85,
+   "loans": 110,
+   "rate_now": 5.08,
+   "rate_new": 7.12,
+   "tested_musd": 2302,
+   "tested_loans": 101,
+   "under125_loans": 16,
+   "under125_count_pct": 15.8,
+   "under125_bal_pct": 23.9,
+   "under135_bal_pct": 29.8,
+   "under100_bal_pct": 14.7,
+   "now_under100_bal_pct": 4.6,
+   "shortfall_musd": 185,
+   "ss_musd": 231
+  },
+  "2028 Mixed portfolio": {
+   "pieces": 30,
+   "bal_musd": 861,
+   "defeased_musd": 0,
+   "loans": 24,
+   "rate_now": 5.63,
+   "rate_new": 6.76,
+   "tested_musd": 653,
+   "tested_loans": 18,
+   "under125_loans": 1,
+   "under125_count_pct": 5.6,
+   "under125_bal_pct": 8.5,
+   "under135_bal_pct": 19.3,
+   "under100_bal_pct": 0.0,
+   "now_under100_bal_pct": 0.0,
+   "shortfall_musd": 6,
+   "ss_musd": 37
+  },
+  "2028 Mixed use": {
+   "pieces": 120,
+   "bal_musd": 2215,
+   "defeased_musd": 0,
+   "loans": 109,
+   "rate_now": 5.55,
+   "rate_new": 7.18,
+   "tested_musd": 2153,
+   "tested_loans": 104,
+   "under125_loans": 50,
+   "under125_count_pct": 48.1,
+   "under125_bal_pct": 53.4,
+   "under135_bal_pct": 59.6,
+   "under100_bal_pct": 24.0,
+   "now_under100_bal_pct": 17.4,
+   "shortfall_musd": 329,
+   "ss_musd": 166
+  },
+  "2028 Office": {
+   "pieces": 502,
+   "bal_musd": 12169,
+   "defeased_musd": 0,
+   "loans": 338,
+   "rate_now": 5.06,
+   "rate_new": 7.28,
+   "tested_musd": 11149,
+   "tested_loans": 319,
+   "under125_loans": 123,
+   "under125_count_pct": 38.6,
+   "under125_bal_pct": 40.8,
+   "under135_bal_pct": 49.6,
+   "under100_bal_pct": 26.3,
+   "now_under100_bal_pct": 17.4,
+   "shortfall_musd": 1952,
+   "ss_musd": 1821
+  },
+  "2028 Other": {
+   "pieces": 181,
+   "bal_musd": 2474,
+   "defeased_musd": 1834,
+   "loans": 26,
+   "rate_now": 5.71,
+   "rate_new": 6.95,
+   "tested_musd": 607,
+   "tested_loans": 25,
+   "under125_loans": 9,
+   "under125_count_pct": 36.0,
+   "under125_bal_pct": 26.3,
+   "under135_bal_pct": 26.7,
+   "under100_bal_pct": 6.8,
+   "now_under100_bal_pct": 3.4,
+   "shortfall_musd": 43,
+   "ss_musd": 103
+  },
+  "2028 Retail": {
+   "pieces": 582,
+   "bal_musd": 10432,
+   "defeased_musd": 77,
+   "loans": 482,
+   "rate_now": 5.33,
+   "rate_new": 7.14,
+   "tested_musd": 9852,
+   "tested_loans": 465,
+   "under125_loans": 114,
+   "under125_count_pct": 24.5,
+   "under125_bal_pct": 24.5,
+   "under135_bal_pct": 32.1,
+   "under100_bal_pct": 7.2,
+   "now_under100_bal_pct": 4.2,
+   "shortfall_musd": 489,
+   "ss_musd": 681
+  },
+  "2028 Self storage": {
+   "pieces": 129,
+   "bal_musd": 1516,
+   "defeased_musd": 122,
+   "loans": 124,
+   "rate_now": 5.06,
+   "rate_new": 6.62,
+   "tested_musd": 1330,
+   "tested_loans": 122,
+   "under125_loans": 10,
+   "under125_count_pct": 8.2,
+   "under125_bal_pct": 6.5,
+   "under135_bal_pct": 16.8,
+   "under100_bal_pct": 1.3,
+   "now_under100_bal_pct": 1.5,
+   "shortfall_musd": 12,
+   "ss_musd": 0
+  },
+  "2028 Type not given": {
+   "pieces": 274,
+   "bal_musd": 3596,
+   "defeased_musd": 1246,
+   "loans": 123,
+   "rate_now": 5.43,
+   "rate_new": 6.97,
+   "tested_musd": 841,
+   "tested_loans": 23,
+   "under125_loans": 5,
+   "under125_count_pct": 21.7,
+   "under125_bal_pct": 33.9,
+   "under135_bal_pct": 33.9,
+   "under100_bal_pct": 7.1,
+   "now_under100_bal_pct": 5.9,
+   "shortfall_musd": 79,
+   "ss_musd": 235
+  },
+  "both ALL": {
+   "pieces": 4622,
+   "bal_musd": 81229,
+   "defeased_musd": 8703,
+   "loans": 3287,
+   "rate_now": 4.91,
+   "rate_new": 7.13,
+   "tested_musd": 65141,
+   "tested_loans": 2847,
+   "under125_loans": 765,
+   "under125_count_pct": 26.9,
+   "under125_bal_pct": 35.3,
+   "under135_bal_pct": 43.0,
+   "under100_bal_pct": 19.1,
+   "now_under100_bal_pct": 12.7,
+   "shortfall_musd": 8291,
+   "ss_musd": 8518
+  },
+  "FL both ALL": {
+   "pieces": 222,
+   "bal_musd": 3747,
+   "defeased_musd": 136,
+   "loans": 181,
+   "rate_now": 5.24,
+   "rate_new": 7.17,
+   "tested_musd": 3430,
+   "tested_loans": 169,
+   "under125_loans": 24,
+   "under125_count_pct": 14.2,
+   "under125_bal_pct": 14.4,
+   "under135_bal_pct": 20.4,
+   "under100_bal_pct": 3.2,
+   "now_under100_bal_pct": 2.9,
+   "shortfall_musd": 99,
+   "ss_musd": 102
+  },
+  "both Apartment": {
+   "pieces": 381,
+   "bal_musd": 5799,
+   "defeased_musd": 250,
+   "loans": 326,
+   "rate_now": 4.89,
+   "rate_new": 6.32,
+   "tested_musd": 4963,
+   "tested_loans": 303,
+   "under125_loans": 56,
+   "under125_count_pct": 18.5,
+   "under125_bal_pct": 22.8,
+   "under135_bal_pct": 35.4,
+   "under100_bal_pct": 13.8,
+   "now_under100_bal_pct": 8.9,
+   "shortfall_musd": 383,
+   "ss_musd": 540
+  },
+  "FL both Apartment": {
+   "pieces": 25,
+   "bal_musd": 295,
+   "defeased_musd": 61,
+   "loans": 23,
+   "rate_now": 5.39,
+   "rate_new": 6.32,
+   "tested_musd": 220,
+   "tested_loans": 21,
+   "under125_loans": 1,
+   "under125_count_pct": 4.8,
+   "under125_bal_pct": 0.8,
+   "under135_bal_pct": 18.0,
+   "under100_bal_pct": 0.8,
+   "now_under100_bal_pct": 0.8,
+   "shortfall_musd": 0,
+   "ss_musd": 0
+  },
+  "both Co-op": {
+   "pieces": 134,
+   "bal_musd": 442,
+   "defeased_musd": 0,
+   "loans": 133,
+   "rate_now": 4.05,
+   "rate_new": 6.83,
+   "tested_musd": 20,
+   "tested_loans": 7,
+   "under125_loans": 5,
+   "under125_count_pct": 71.4,
+   "under125_bal_pct": 81.4,
+   "under135_bal_pct": 81.4,
+   "under100_bal_pct": 81.4,
+   "now_under100_bal_pct": 81.4,
+   "shortfall_musd": 13,
+   "ss_musd": 0
+  },
+  "both Hotel": {
+   "pieces": 495,
+   "bal_musd": 9023,
+   "defeased_musd": 69,
+   "loans": 417,
+   "rate_now": 5.38,
+   "rate_new": 7.49,
+   "tested_musd": 8370,
+   "tested_loans": 393,
+   "under125_loans": 111,
+   "under125_count_pct": 28.2,
+   "under125_bal_pct": 39.2,
+   "under135_bal_pct": 43.3,
+   "under100_bal_pct": 27.5,
+   "now_under100_bal_pct": 26.3,
+   "shortfall_musd": 1611,
+   "ss_musd": 1171
+  },
+  "FL both Hotel": {
+   "pieces": 48,
+   "bal_musd": 825,
+   "defeased_musd": 0,
+   "loans": 37,
+   "rate_now": 5.79,
+   "rate_new": 7.49,
+   "tested_musd": 785,
+   "tested_loans": 36,
+   "under125_loans": 7,
+   "under125_count_pct": 19.4,
+   "under125_bal_pct": 15.4,
+   "under135_bal_pct": 18.3,
+   "under100_bal_pct": 11.3,
+   "now_under100_bal_pct": 10.5,
+   "shortfall_musd": 60,
+   "ss_musd": 83
+  },
+  "both Industrial": {
+   "pieces": 201,
+   "bal_musd": 3577,
+   "defeased_musd": 203,
+   "loans": 175,
+   "rate_now": 4.96,
+   "rate_new": 7.12,
+   "tested_musd": 3149,
+   "tested_loans": 161,
+   "under125_loans": 21,
+   "under125_count_pct": 13.0,
+   "under125_bal_pct": 19.4,
+   "under135_bal_pct": 26.3,
+   "under100_bal_pct": 11.0,
+   "now_under100_bal_pct": 3.6,
+   "shortfall_musd": 199,
+   "ss_musd": 231
+  },
+  "FL both Industrial": {
+   "pieces": 10,
+   "bal_musd": 147,
+   "defeased_musd": 0,
+   "loans": 10,
+   "rate_now": 4.9,
+   "rate_new": 7.12,
+   "tested_musd": 137,
+   "tested_loans": 8,
+   "under125_loans": 0,
+   "under125_count_pct": 0.0,
+   "under125_bal_pct": 0.0,
+   "under135_bal_pct": 20.0,
+   "under100_bal_pct": 0.0,
+   "now_under100_bal_pct": 0.0,
+   "shortfall_musd": 0,
+   "ss_musd": 0
+  },
+  "both Mixed portfolio": {
+   "pieces": 35,
+   "bal_musd": 1024,
+   "defeased_musd": 60,
+   "loans": 26,
+   "rate_now": 5.5,
+   "rate_new": 6.76,
+   "tested_musd": 699,
+   "tested_loans": 20,
+   "under125_loans": 2,
+   "under125_count_pct": 10.0,
+   "under125_bal_pct": 13.2,
+   "under135_bal_pct": 23.3,
+   "under100_bal_pct": 0.0,
+   "now_under100_bal_pct": 0.0,
+   "shortfall_musd": 9,
+   "ss_musd": 46
+  },
+  "both Mixed use": {
+   "pieces": 254,
+   "bal_musd": 5473,
+   "defeased_musd": 0,
+   "loans": 214,
+   "rate_now": 4.87,
+   "rate_new": 7.18,
+   "tested_musd": 5190,
+   "tested_loans": 205,
+   "under125_loans": 93,
+   "under125_count_pct": 45.4,
+   "under125_bal_pct": 53.0,
+   "under135_bal_pct": 63.0,
+   "under100_bal_pct": 23.3,
+   "now_under100_bal_pct": 16.1,
+   "shortfall_musd": 825,
+   "ss_musd": 673
+  },
+  "FL both Mixed use": {
+   "pieces": 6,
+   "bal_musd": 124,
+   "defeased_musd": 0,
+   "loans": 6,
+   "rate_now": 5.72,
+   "rate_new": 7.18,
+   "tested_musd": 124,
+   "tested_loans": 6,
+   "under125_loans": 1,
+   "under125_count_pct": 16.7,
+   "under125_bal_pct": 4.0,
+   "under135_bal_pct": 17.0,
+   "under100_bal_pct": 4.0,
+   "now_under100_bal_pct": 4.0,
+   "shortfall_musd": 2,
+   "ss_musd": 0
+  },
+  "both Office": {
+   "pieces": 875,
+   "bal_musd": 23397,
+   "defeased_musd": 77,
+   "loans": 610,
+   "rate_now": 4.67,
+   "rate_new": 7.28,
+   "tested_musd": 21911,
+   "tested_loans": 583,
+   "under125_loans": 235,
+   "under125_count_pct": 40.3,
+   "under125_bal_pct": 45.7,
+   "under135_bal_pct": 53.4,
+   "under100_bal_pct": 29.7,
+   "now_under100_bal_pct": 17.6,
+   "shortfall_musd": 4265,
+   "ss_musd": 4520
+  },
+  "FL both Office": {
+   "pieces": 41,
+   "bal_musd": 618,
+   "defeased_musd": 14,
+   "loans": 32,
+   "rate_now": 5.62,
+   "rate_new": 7.28,
+   "tested_musd": 568,
+   "tested_loans": 30,
+   "under125_loans": 5,
+   "under125_count_pct": 16.7,
+   "under125_bal_pct": 32.9,
+   "under135_bal_pct": 35.2,
+   "under100_bal_pct": 1.8,
+   "now_under100_bal_pct": 1.8,
+   "shortfall_musd": 22,
+   "ss_musd": 20
+  },
+  "both Other": {
+   "pieces": 324,
+   "bal_musd": 4777,
+   "defeased_musd": 3814,
+   "loans": 41,
+   "rate_now": 5.26,
+   "rate_new": 6.95,
+   "tested_musd": 929,
+   "tested_loans": 40,
+   "under125_loans": 11,
+   "under125_count_pct": 27.5,
+   "under125_bal_pct": 21.6,
+   "under135_bal_pct": 25.2,
+   "under100_bal_pct": 6.7,
+   "now_under100_bal_pct": 2.2,
+   "shortfall_musd": 51,
+   "ss_musd": 103
+  },
+  "FL both Other": {
+   "pieces": 2,
+   "bal_musd": 38,
+   "defeased_musd": 0,
+   "loans": 2,
+   "rate_now": 7.29,
+   "rate_new": 6.95,
+   "tested_musd": 38,
+   "tested_loans": 2,
+   "under125_loans": 0,
+   "under125_count_pct": 0.0,
+   "under125_bal_pct": 0.0,
+   "under135_bal_pct": 27.3,
+   "under100_bal_pct": 0.0,
+   "now_under100_bal_pct": 0.0,
+   "shortfall_musd": 0,
+   "ss_musd": 0
+  },
+  "both Retail": {
+   "pieces": 1080,
+   "bal_musd": 17088,
+   "defeased_musd": 121,
+   "loans": 919,
+   "rate_now": 4.98,
+   "rate_new": 7.14,
+   "tested_musd": 16188,
+   "tested_loans": 884,
+   "under125_loans": 211,
+   "under125_count_pct": 23.9,
+   "under125_bal_pct": 26.1,
+   "under135_bal_pct": 33.9,
+   "under100_bal_pct": 7.7,
+   "now_under100_bal_pct": 4.5,
+   "shortfall_musd": 813,
+   "ss_musd": 797
+  },
+  "FL both Retail": {
+   "pieces": 76,
+   "bal_musd": 1557,
+   "defeased_musd": 13,
+   "loans": 58,
+   "rate_now": 4.75,
+   "rate_new": 7.14,
+   "tested_musd": 1463,
+   "tested_loans": 53,
+   "under125_loans": 10,
+   "under125_count_pct": 18.9,
+   "under125_bal_pct": 12.3,
+   "under135_bal_pct": 16.9,
+   "under100_bal_pct": 0.3,
+   "now_under100_bal_pct": 0.0,
+   "shortfall_musd": 16,
+   "ss_musd": 0
+  },
+  "both Self storage": {
+   "pieces": 248,
+   "bal_musd": 2751,
+   "defeased_musd": 274,
+   "loans": 232,
+   "rate_now": 4.76,
+   "rate_new": 6.62,
+   "tested_musd": 2411,
+   "tested_loans": 229,
+   "under125_loans": 16,
+   "under125_count_pct": 7.0,
+   "under125_bal_pct": 5.8,
+   "under135_bal_pct": 12.2,
+   "under100_bal_pct": 1.1,
+   "now_under100_bal_pct": 1.0,
+   "shortfall_musd": 16,
+   "ss_musd": 0
+  },
+  "FL both Self storage": {
+   "pieces": 13,
+   "bal_musd": 126,
+   "defeased_musd": 48,
+   "loans": 12,
+   "rate_now": 4.69,
+   "rate_new": 6.62,
+   "tested_musd": 78,
+   "tested_loans": 12,
+   "under125_loans": 0,
+   "under125_count_pct": 0.0,
+   "under125_bal_pct": 0.0,
+   "under135_bal_pct": 14.8,
+   "under100_bal_pct": 0.0,
+   "now_under100_bal_pct": 0.0,
+   "shortfall_musd": 0,
+   "ss_musd": 0
+  },
+  "both Type not given": {
+   "pieces": 595,
+   "bal_musd": 7878,
+   "defeased_musd": 3834,
+   "loans": 212,
+   "rate_now": 4.86,
+   "rate_new": 6.97,
+   "tested_musd": 1311,
+   "tested_loans": 37,
+   "under125_loans": 10,
+   "under125_count_pct": 27.0,
+   "under125_bal_pct": 40.9,
+   "under135_bal_pct": 47.4,
+   "under100_bal_pct": 4.5,
+   "now_under100_bal_pct": 3.8,
+   "shortfall_musd": 106,
+   "ss_musd": 437
+  },
+  "FL both Type not given": {
+   "pieces": 1,
+   "bal_musd": 17,
+   "defeased_musd": 0,
+   "loans": 1,
+   "rate_now": 4.6,
+   "rate_new": 6.97,
+   "tested_musd": 17,
+   "tested_loans": 1,
+   "under125_loans": 0,
+   "under125_count_pct": 0.0,
+   "under125_bal_pct": 0.0,
+   "under135_bal_pct": 0.0,
+   "under100_bal_pct": 0.0,
+   "now_under100_bal_pct": 0.0,
+   "shortfall_musd": 0,
+   "ss_musd": 0
+  }
+ },
+ "by_quarter_musd": {
+  "2027Q1": 7221,
+  "2027Q2": 10399,
+  "2027Q3": 9973,
+  "2027Q4": 9169,
+  "2028Q1": 9154,
+  "2028Q2": 11816,
+  "2028Q3": 11715,
+  "2028Q4": 11782
+ },
+ "past_maturity_live": [
+  318,
+  6831
+ ],
+ "outcomes_2026": {
+  "ALL": {
+   "pieces": 167,
+   "bal_musd": 3527,
+   "share_bal": {
+    "PAID OFF": 53.6,
+    "PAST MATURITY, UNPAID": 35.0,
+    "ROW GONE": 5.3,
+    "EXTENDED": 4.7,
+    "LIQUIDATED OR DISCOUNTED": 1.4
+   },
+   "count": {
+    "PAST MATURITY, UNPAID": 52,
+    "PAID OFF": 97,
+    "EXTENDED": 3,
+    "LIQUIDATED OR DISCOUNTED": 3,
+    "ROW GONE": 12
+   },
+   "still_owed_in_ss_pct": 29.2
+  },
+  "defeased": {
+   "pieces": 63,
+   "bal_musd": 718,
+   "share_bal": {
+    "PAID OFF": 94.0,
+    "LIQUIDATED OR DISCOUNTED": 4.3,
+    "ROW GONE": 1.8
+   },
+   "count": {
+    "PAID OFF": 60,
+    "LIQUIDATED OR DISCOUNTED": 1,
+    "ROW GONE": 2
+   },
+   "still_owed_in_ss_pct": 0.0
+  },
+  "Apartment": {
+   "pieces": 19,
+   "bal_musd": 200,
+   "share_bal": {
+    "PAID OFF": 93.5,
+    "PAST MATURITY, UNPAID": 6.5
+   },
+   "count": {
+    "PAID OFF": 18,
+    "PAST MATURITY, UNPAID": 1
+   },
+   "still_owed_in_ss_pct": 6.5
+  },
+  "Hotel": {
+   "pieces": 18,
+   "bal_musd": 306,
+   "share_bal": {
+    "PAID OFF": 60.1,
+    "PAST MATURITY, UNPAID": 36.8,
+    "LIQUIDATED OR DISCOUNTED": 3.1
+   },
+   "count": {
+    "PAID OFF": 11,
+    "PAST MATURITY, UNPAID": 6,
+    "LIQUIDATED OR DISCOUNTED": 1
+   },
+   "still_owed_in_ss_pct": 31.7
+  },
+  "Industrial": {
+   "pieces": 13,
+   "bal_musd": 246,
+   "share_bal": {
+    "PAID OFF": 58.2,
+    "ROW GONE": 38.5,
+    "PAST MATURITY, UNPAID": 3.3
+   },
+   "count": {
+    "PAID OFF": 8,
+    "ROW GONE": 4,
+    "PAST MATURITY, UNPAID": 1
+   },
+   "still_owed_in_ss_pct": 3.3
+  },
+  "Mixed portfolio": {
+   "pieces": 4,
+   "bal_musd": 196,
+   "share_bal": {
+    "PAID OFF": 100.0
+   },
+   "count": {
+    "PAID OFF": 4
+   },
+   "still_owed_in_ss_pct": 0.0
+  },
+  "Mixed use": {
+   "pieces": 12,
+   "bal_musd": 289,
+   "share_bal": {
+    "PAST MATURITY, UNPAID": 52.6,
+    "PAID OFF": 28.9,
+    "LIQUIDATED OR DISCOUNTED": 10.3,
+    "ROW GONE": 8.2
+   },
+   "count": {
+    "PAST MATURITY, UNPAID": 5,
+    "PAID OFF": 5,
+    "ROW GONE": 1,
+    "LIQUIDATED OR DISCOUNTED": 1
+   },
+   "still_owed_in_ss_pct": 33.6
+  },
+  "Office": {
+   "pieces": 46,
+   "bal_musd": 1383,
+   "share_bal": {
+    "PAST MATURITY, UNPAID": 57.3,
+    "PAID OFF": 26.9,
+    "EXTENDED": 12.0,
+    "ROW GONE": 3.7
+   },
+   "count": {
+    "PAST MATURITY, UNPAID": 25,
+    "PAID OFF": 14,
+    "EXTENDED": 3,
+    "ROW GONE": 4
+   },
+   "still_owed_in_ss_pct": 47.5
+  },
+  "Other": {
+   "pieces": 6,
+   "bal_musd": 112,
+   "share_bal": {
+    "PAID OFF": 81.9,
+    "PAST MATURITY, UNPAID": 18.1
+   },
+   "count": {
+    "PAID OFF": 4,
+    "PAST MATURITY, UNPAID": 2
+   },
+   "still_owed_in_ss_pct": 18.1
+  },
+  "Retail": {
+   "pieces": 29,
+   "bal_musd": 498,
+   "share_bal": {
+    "PAID OFF": 92.6,
+    "ROW GONE": 3.2,
+    "PAST MATURITY, UNPAID": 2.3,
+    "LIQUIDATED OR DISCOUNTED": 1.9
+   },
+   "count": {
+    "PAID OFF": 23,
+    "PAST MATURITY, UNPAID": 3,
+    "LIQUIDATED OR DISCOUNTED": 1,
+    "ROW GONE": 2
+   },
+   "still_owed_in_ss_pct": 2.3
+  },
+  "Self storage": {
+   "pieces": 4,
+   "bal_musd": 12,
+   "share_bal": {
+    "PAID OFF": 47.0,
+    "PAST MATURITY, UNPAID": 44.9,
+    "ROW GONE": 8.1
+   },
+   "count": {
+    "PAST MATURITY, UNPAID": 2,
+    "PAID OFF": 1,
+    "ROW GONE": 1
+   },
+   "still_owed_in_ss_pct": 44.9
+  },
+  "Type not given": {
+   "pieces": 16,
+   "bal_musd": 286,
+   "share_bal": {
+    "PAID OFF": 57.9,
+    "PAST MATURITY, UNPAID": 42.1
+   },
+   "count": {
+    "PAID OFF": 9,
+    "PAST MATURITY, UNPAID": 7
+   },
+   "still_owed_in_ss_pct": 42.1
+  },
+  "FL ALL": {
+   "pieces": 15,
+   "bal_musd": 279,
+   "share_bal": {
+    "PAID OFF": 76.4,
+    "LIQUIDATED OR DISCOUNTED": 10.6,
+    "PAST MATURITY, UNPAID": 7.2,
+    "ROW GONE": 5.8
+   },
+   "count": {
+    "PAID OFF": 10,
+    "LIQUIDATED OR DISCOUNTED": 1,
+    "PAST MATURITY, UNPAID": 2,
+    "ROW GONE": 2
+   },
+   "still_owed_in_ss_pct": 7.2
+  },
+  "FL Hotel": {
+   "pieces": 3,
+   "bal_musd": 38,
+   "share_bal": {
+    "PAID OFF": 100.0
+   },
+   "count": {
+    "PAID OFF": 3
+   },
+   "still_owed_in_ss_pct": 0.0
+  },
+  "FL Industrial": {
+   "pieces": 3,
+   "bal_musd": 72,
+   "share_bal": {
+    "PAID OFF": 100.0
+   },
+   "count": {
+    "PAID OFF": 3
+   },
+   "still_owed_in_ss_pct": 0.0
+  },
+  "FL Mixed use": {
+   "pieces": 3,
+   "bal_musd": 99,
+   "share_bal": {
+    "PAID OFF": 70.0,
+    "LIQUIDATED OR DISCOUNTED": 30.0
+   },
+   "count": {
+    "PAID OFF": 2,
+    "LIQUIDATED OR DISCOUNTED": 1
+   },
+   "still_owed_in_ss_pct": 0.0
+  },
+  "FL Office": {
+   "pieces": 3,
+   "bal_musd": 50,
+   "share_bal": {
+    "PAID OFF": 66.3,
+    "PAST MATURITY, UNPAID": 33.7
+   },
+   "count": {
+    "PAID OFF": 2,
+    "PAST MATURITY, UNPAID": 1
+   },
+   "still_owed_in_ss_pct": 33.7
+  },
+  "FL Retail": {
+   "pieces": 2,
+   "bal_musd": 16,
+   "share_bal": {
+    "ROW GONE": 100.0
+   },
+   "count": {
+    "ROW GONE": 2
+   },
+   "still_owed_in_ss_pct": 0.0
+  },
+  "FL Self storage": {
+   "pieces": 1,
+   "bal_musd": 3,
+   "share_bal": {
+    "PAST MATURITY, UNPAID": 100.0
+   },
+   "count": {
+    "PAST MATURITY, UNPAID": 1
+   },
+   "still_owed_in_ss_pct": 100.0
+  }
+ },
+ "separation": {
+  "under 1.00x": {
+   "PAST MATURITY, UNPAID": 75.5,
+   "TOTAL": 515,
+   "n": 23,
+   "PAID OFF": 19.6,
+   "LIQUIDATED OR DISCOUNTED": 1.8,
+   "ROW GONE": 3.1
+  },
+  "1.25-1.75x": {
+   "PAST MATURITY, UNPAID": 30.3,
+   "TOTAL": 1149,
+   "n": 50,
+   "PAID OFF": 55.5,
+   "LIQUIDATED OR DISCOUNTED": 3.4,
+   "ROW GONE": 10.8
+  },
+  "over 1.75x": {
+   "PAID OFF": 82.8,
+   "TOTAL": 834,
+   "n": 46,
+   "PAST MATURITY, UNPAID": 12.8,
+   "ROW GONE": 4.4
+  },
+  "1.00-1.25x": {
+   "PAID OFF": 40.3,
+   "TOTAL": 750,
+   "n": 27,
+   "PAST MATURITY, UNPAID": 36.2,
+   "EXTENDED": 22.2,
+   "ROW GONE": 1.3
+  }
+ }
+}
