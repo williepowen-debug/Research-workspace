@@ -1,0 +1,6 @@
+KRE 2026-12-21 60.7 needs -1.15% | 20d daily vol 1.15% | all: 58% (n=5130)
+KRE 2026-12-21 60.7 needs -1.15% | 20d daily vol 1.15% | since 2022: 61% (n=1240)
+KRE 2026-12-21 60.7 needs -1.15% | 20d daily vol 1.15% | vol within 20% of now: 55% (n=1607)
+^GSPC 2026-12-21 7349.16 needs -4.25% | 20d daily vol 1.68% | all: 8% (n=9284)
+^GSPC 2026-12-21 7349.16 needs -4.25% | 20d daily vol 1.68% | since 2022: 9% (n=1240)
+^GSPC 2026-12-21 7349.16 needs -4.25% | 20d daily vol 1.68% | vol within 20% of now: 19% (n=1147)

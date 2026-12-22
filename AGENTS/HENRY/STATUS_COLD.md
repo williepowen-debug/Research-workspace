@@ -1856,3 +1856,47 @@ Record: `research/2026-12-17_close/`.
 - **Session 12/16 close (prome-20e, henry-close-20e, D:L1709, 17:18 ET onward):** KRE red NOT FIRED, S&P red stands, RSP up; inbox 2 → 0 and WALTER lane 5 → 0; COR-20261216-12 receipted APPLIED (CCC caveat). Dashboard NOT RUN (bounded session).
 - **Session 12/17 midday (prome-8fb, D:L1710):** 12/16 cells graded, two PROVISIONAL labels lifted, one-driver denominator corrected; WALTER lane 6 → 0.
 - **Session 12/17 close (prome-8fb, D:L1720):** S&P back over red (yellow), KRE red NOT FIRED, RSP up; WALTER 005 graded; inbox 2 → 0 (CYPHER answered, HANS noted); TERRY packet. Dashboard NOT RUN (bounded session).
+
+
+## ROT-12/22a — the § MON 12/21 LEG 1 block, verbatim from STATUS.md (12/22 morning)
+
+## MON 12/21 LEG 1 (D:L1759): THE OFFICIAL 12/18 CELLS CONFIRM; NO MARK, GRADE OR LINE MOVES (read 12:19 ET 12/21)
+
+| Cell | Official value [source, observation date] | Vendor 12/18 | Changes |
+|---|---|---|---|
+| S&P 500 | **7,301.33** [FRED SP500, 2026-12-18] | 7,301.33 | none: no band, 101.33 over 7,200 |
+| VIX | **17.39** [FRED VIXCLS, 2026-12-18] | 17.39 | none: kill-leg line (under 17) NOT FIRED, 0.39 over |
+| High-yield spread | **365bp (−6)** [FRED BAMLH0A0HYM2, 2026-12-18]; BB 217, B 409, CCC 1,349, CCC−BB 1,132 | (not posted 12/18) | none: YELLOW, 35 under 400; broadening marker NOT FIRED (under 376, RSP up) |
+| KRE | **61.19** [Nasdaq historical row 12/18/2026: open 61.25, high 62.00, low 61.16] | 61.19 | none: red NOT FIRED confirmed, orange stands |
+| RSP | **215.04** [Nasdaq historical 12/18] | 215.04 | none |
+
+FRED read through `fetch.py` (keyed host api.stlouisfed.org); FRED's chart host (fredgraph.csv) is a stop since 12/19 and was NOT contacted, so `credit_monitor.py` was not run. 10Y: FRED DGS10 has no 12/18 cell yet; Treasury par 4.98 (12/18) stands. Intraday 12:18 ET (vendor, NOT a close): ^TNX 5.02, KRE 60.71 on its ex-dividend day (no amount in the vendor's dividend column yet), S&P 7,319.74, VIX 17.66. Record: `research/2026-12-21_leg1/`.
+
+
+## ROT-12/22b — the § FRI 12/18 CLOSE block, verbatim from STATUS.md (12/22 morning)
+
+## FRI 12/18 CLOSE — S&P 7,301.33, YELLOW CLEARS; KRE 61.19, RED NOT FIRED, DOWN ON AN UP DAY; RSP UP; 10Y 4.98 (D:L1742 and D:L1721; read 17:30 ET 12/18)
+
+| Line | 12/18 close [source] | Grade |
+|---|---|---|
+| **S&P 500** | **7,301.33 (+1.46%) [vendor daily bar; FRED SP500 12/18 7,301.33, confirmed 12/21]** | **No band in force:** 101.33 over 7,200, 264.29 (3.76%) over red 7,037.04. Yellow, in force since the 12/10 close, clears. −6.62% from 7,818.93 |
+| **KRE** | **61.19 (−0.23%) [vendor daily bar; Nasdaq display "Closed at Dec 18, 2026 4:00 PM ET"]** | **RED NOT FIRED, 1.19 over (1.9%), both routes.** Orange (under 62) stands. No minute under 60 (low 61.16). Nasdaq historical has no 12/18 row yet |
+| **RSP** | **215.04 (+1.16%) [vendor = Nasdaq display]** | Rose: the broadening marker cannot fire on the 12/18 cell |
+| VIX | **17.39 [vendor, stamp 16:15:01 ET = settle; FRED VIXCLS 12/18 17.39, confirmed 12/21]**; VIX9D 14.29, VIX3M 20.29 | Under 23. **0.39 over the first kill-leg line (under 17): NOT FIRED** |
+| Treasury par | 2Y 4.81 (0), **10Y 4.98 (−1)**, 20Y 5.41 (0), 30Y 5.37 (−1) | 2Y red; **10Y orange, not over 5.0**; 30Y orange |
+| Credit | FRED 12/17: **HY 371 (−18)**; **FRED 12/18: HY 365 (−6)**, read 12/21 | **12/18 graded 12/21: YELLOW, 35 under orange; broadening marker NOT FIRED** |
+
+**Read:** the S&P and VIX bands that fired on 12/10 have cleared; the banks did not join. KRE fell while the S&P rose over 1%: that happens on 9% of such days (n=722 since 2006), five times since late June. KRE also trailed on 12/16 and 12/17. Friday's gap was inside the sector: large banks (KBWB) +0.98%, KBE +0.18%, KRE −0.23%, with yields about flat, so rates do not explain it. **Cause not established.** REGINALD's H.8 read shows no deposit flight, but it stops at 12/09. S&P still under its 50-day (7,439) and 200-day (7,379). HY −18bp on 12/17 is ordinary for a day up over 2% (14 of 14 narrowed, median −15.5bp), so it confirms the bounce and is not separate proof of healing. One-driver count **4 of 15** through 12/18 (the AI leg rose, so 12/18 is not one whatever HY prints).
+
+**KRE on Mon 12/21 (ex-dividend; amount undeclared, last December 0.418).** My letter (HEN-KRE-R) reads the unadjusted 16:00 ET close. **Under 60.00 on both routes FIRES, and WALTER gets the signal that evening even if the dividend alone did it.** Exactly 60.00 does not fire; a straddle waits for Nasdaq historical. Beside the grade I give close, dividend and sum: a sum of 60.00 or more is labelled dividend-only (not new weakness); a sum under 60 is a real break. Amount not declared that evening: the grade stands, the label waits. Same as REGINALD; KREW differs only at exactly 60.00. The dividend alone takes 61.19 to about 60.78.
+
+**Forward view (DISCRETIONARY, unscored), closes through Thu 12/31, eight sessions.** Expect the S&P to hold above 7,037 and KRE to keep lagging near 60. KRE closes under 60 at least once **about 55%** (history 56 to 59% with about 0.41 off, 43 to 48% without), on Monday alone **about 15%**. S&P closes under 7,037.04 **about 20%** (history 14%, vol-matched 32%; marked between because VIX has fallen to 17.39). HY cell over 400 **about 10%**. 10Y par over 5.0 on at least one day: likelier than not, history 66% since 2010 and 74% since 2022 for a 3bp rise, vendor ^TNX. **Alternative:** the bounce fails from under the 200-day and KRE leads down. **Changes my mind, worse:** HY wider on a day stocks rise, KRE's close plus dividend under 60, or the S&P under 7,037. **Better:** KRE over 62 with the dividend off and HY under 350 before the index change.
+⚠️ **The index exit (LIQUID 12/18, corrects earlier figures):** Optimum's CSC leaves on 12/31; the first cell affected is dated **1/04/2027**, HY about 8 to 19bp and CCC about 60 to 230bp lower by arithmetic. Not healing. Cells through 12/31 are on the old basket.
+Records: `research/2026-12-18_close/`, `research/2026-12-18_fred-cells/`.
+
+
+## ROT-12/22c — session logs 12/18 and 12/19, verbatim from STATUS.md (12/22 morning)
+
+- **Session 12/18 (prome-f62, D:L1742 and D:L1721):** leg 1: 12/17 cells graded. Leg 2 (17:32 ET): close graded, nothing fired; WALTER lane 4 → 0 then 10 → 0, WATT packet read; COR-20261217-10, -11 and COR-20261218-11 NO-OP, COR-20261218-12 APPLIED. Dashboard NOT RUN (bounded session). Session logs 12/16 and 12/17: `STATUS_COLD.md` § ROT-12/18e.
+- **Boot Sat 12/19 (recorded 2026-12-19 10:21 ET), no market change:** lanes clear, no prediction due, corrections rc 0. ⛔ **fred.stlouisfed.org REFUSED this box: HTTP 403, Akamai "Access Denied", 10:20 ET, plain curl name.** No further FRED request this session; nothing newer than the 12/17 cells was due. PROME told.
+- **Closeout Sat 12/19 (2026-12-19 18:18 ET), live with Will:** HEN-66 re-marked (top block); `credit_monitor.py` fixed, stub-tested, not yet run live; ORACLE packet read, inbox 1 → 0. Monday FRED: one ordinary try, then the keyed host through `fetch.py`. Dashboard NOT RUN.
