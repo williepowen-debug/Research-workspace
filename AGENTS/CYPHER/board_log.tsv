@@ -218,3 +218,13 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-20T00:15-0500	SIG-W-20261218-009	logged	INBOX_WALTER	Row 16 Fedwire-outage warning and Hong Kong bank sites (titles only): KB-CYP-196; leads for 12/22 cluster watch
 2026-12-20T00:15-0500	SIG-W-20261218-003	acted	INBOX_WALTER	PRIORITY ACTION answered: the November FinCEN incident is CYB-INC-090 (note added 12/20); ARTEX-at-megabanks claim names no bank and states no breach, no row moves (row 3 needs a named victim, row 7 a government attribution); KB-CYP-194. Not verified at WSJ (paywalled); follow-up at 12/22
 2026-12-20T00:15-0500	SIG-W-20261217-013	logged	INBOX_WALTER	Row 5 Barr AI agents: KB-CYP-193, CYB-INC-019 note; row 6 wire delays and Schwab: already CYPHER's (119, 137, 138), no change; row 10 Node.js CVE-2026-143945: KB-CYP-195
+2026-12-22T08:24-0500	SIG-W-20261220-007	acted	INBOX_WALTER	NAB outage: CYB-INC-146 opened, DDoS, hours; row 8 NOT-FIRED (research/2026-12-22_due-row/RECORD.md)
+2026-12-22T08:24-0500	SIG-W-20261220-009	discarded	INBOX_WALTER	Destiny USA bonds, CREED lane; no cyber content (research/2026-12-22_due-row/RECORD.md)
+2026-12-22T08:24-0500	SIG-W-20261220-017	logged	INBOX_WALTER	Meridian Capital: nothing found at a primary; stays reported, no row (research/2026-12-22_due-row/RECORD.md)
+2026-12-22T08:24-0500	SIG-W-20261220-021	logged	INBOX_WALTER	Kansas and ARTEX/DEUTZ: CYB-INC-120 note (research/2026-12-22_due-row/RECORD.md)
+2026-12-22T08:24-0500	SIG-W-20261220-023	discarded	INBOX_WALTER	Blackstone and PJM items, not this desk (research/2026-12-22_due-row/RECORD.md)
+2026-12-22T08:24-0500	SIG-W-20261220-025	logged	INBOX_WALTER	Velera and Juniper detail: CYB-INC-128 note (research/2026-12-22_due-row/RECORD.md)
+2026-12-22T08:24-0500	SIG-W-20261221-004	logged	INBOX_WALTER	Infoblox: KB-CYP-201 (research/2026-12-22_due-row/RECORD.md)
+2026-12-22T08:24-0500	SIG-W-20261221-008	logged	INBOX_WALTER	Row 1 Forte: CYB-INC-141 note (research/2026-12-22_due-row/RECORD.md)
+2026-12-22T08:24-0500	SIG-W-20261222-005	acted	INBOX_WALTER	ACTION answered: CYB-INC-150 opened (PSE, Orlen, Tauron), one campaign NOT SHOWN; Kansas emergency on CYB-INC-120; LABOR packet sent (research/2026-12-22_due-row/RECORD.md)
+2026-12-22T08:24-0500	SIG-W-20261222-008	logged	INBOX_WALTER	Row 21: Herring Bank CYB-INC-149; CDIC and UK tax-office titles not opened (research/2026-12-22_due-row/RECORD.md)
