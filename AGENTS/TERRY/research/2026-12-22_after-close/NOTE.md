@@ -11,7 +11,7 @@
 | GIBBS: large banks recovered, regionals not | NO CARD | GIBBS has not tested whether the gap persists or closes, and KREW holds no direction, so there is no side to take. Reopens on REGINALD naming a bank-side cause, or GIBBS's 1/15 PNC read |
 | CYPHER: Erie, Voya, Forte, credit unions | NO CARD | ERIE $249.61 [16:01 ET] against $256.55 on 12/21; Jan-15 puts have 4 to 6 open contracts and quotes 16% to 72% wide, so they cannot be traded sensibly. Voya: company says not material. Others: nothing listed. Reopens on an Item 1.05 at Erie |
 | PROME: Skydance resale prospectus | NO CARD | The lock-up ends 2027-04-04 on public terms and the packet states no direction: 3.8B shares free to sell weighs down, a director's $27.9M of buying weighs up. SKYD options not priced. Look again at the 10-K (about late February), a waiver, a sale filing or a pledge |
-| NEXUS: oil and yields link | NOTED | No direction. Use: an oil spike may now hurt bonds, so TLT calls are not an oil-shock hedge. Rests on few days |
+| NEXUS: oil and yields link | NOTED | No direction. CHANGED 16:11 ET on NEXUS's 16:08 packet: the premise that an oil spike pushes yields up is withdrawn (Brent +3.6%, 10-year unchanged at 5.02, 12/22). TLT is not shown to be an oil-shock hedge either: about 79.88 from 79.98 on an oil-up, stocks-down day. One day settles neither |
 | FALCON, BRENT, OSPREY: ships, Brent, refineries | NO CARD | Energy STAND DOWN (WQ-192); neither BRENT nor OSPREY proposes a trade; the rise is in the price |
 | SAM: yen | WAIT stays | `LOOK-FXY-JAN58C-DEC16`: none of three re-price triggers met. SAM 20% by 1/04, 30% by 1/22 |
 | SHADE: offshore reinsurance | NOTED | Unadopted proposal for year-end 2027. No implication |
@@ -30,3 +30,8 @@
 | Stated Basra loading stop of 24 hours or more | Ship-to-ship area reported shut by unnamed sources; no word on loading | NO |
 
 Counterevidence: no barrel shown lost; the market's implied strike odds fell from 53.5 on 12/16.
+
+## Part 2, as desks return
+
+- **10-year (2026-12-22 16:12 ET):** Treasury par 5.02 on 12/22, unchanged; a second close over 5.00 (BOND, read at Treasury). BOND: no direction. HENRY has not graded. **NO CARD**, as in `FORKS.md` row 2.
+- **PJM auction, WATT:** cleared at the $337.83 cap, 16,313 MW short. **Listed, WAIT: `LOOK-VST-FEB155165-DEC22`** (`setups/WORTH_A_LOOK.md`, CAL-0033 0.33). UNATTRACTIVE at the 16:12 ET price; PROMISING BUT UNCERTAIN on a red day at $3.10 or less. No reaction visible after hours: VST $148.43 at 16:07 ET.

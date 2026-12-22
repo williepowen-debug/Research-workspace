@@ -1,0 +1,38 @@
+TERRY live option-chain fetch
+=============================
+Data only — no broker access, no execution recommendation.
+
+Underlying: CEG  Spot: 279.81 (as-of 2026-12-22 16:12)
+Expiry: 2027-02-19  Type: call  Rows: 11
+Greeks (Delta/Theta): N/A — yfinance does not provide them.
+
+Strike   Mny%    T  Bid    Ask    Mark   Sprd%   IV%     Vol    OI     Flag      LastTrade
+-------  ------  -  -----  -----  -----  ------  ------  -----  -----  --------  ----------------
+ 230.00   -17.8  C  52.50  56.40  54.45    7.16   50.35      3     45  -         2026-12-21 11:40
+ 240.00   -14.2  C  44.20  48.20  46.20    8.66   54.98      6    379  -         2026-12-22 11:35
+ 250.00   -10.7  C  36.50  39.90  38.20    8.90   51.09      8    292  -         2026-12-21 10:06
+ 260.00    -7.1  C  30.30  33.20  31.75    9.13   50.23      6    179  -         2026-12-21 15:19
+ 270.00    -3.5  C  23.80  26.90  25.35   12.23   48.75      2    260  -         2026-12-22 10:30
+ 280.00     0.1  C  18.70  21.10  19.90   12.06   46.88     10    467  -         2026-12-22 15:31
+ 290.00     3.6  C  15.00  16.70  15.85   10.73   46.53     19    233  -         2026-12-22 13:42
+ 300.00     7.2  C  11.00  12.40  11.70   11.97   44.79     52    324  -         2026-12-22 14:33
+ 310.00    10.8  C   7.70   9.10   8.40   16.67   43.70     92   1461  -         2026-12-22 14:41
+ 320.00    14.4  C   4.80   8.00   6.40   50.00   46.82     34    122  -         2026-12-22 15:44
+ 330.00    17.9  C   3.90   6.40   5.15   48.54   47.67    105    813  -         2026-12-22 13:58
+
+TERRY liquidity flags
+- Wide spread rows >15% of mark: 3
+- Thin OI rows <100 OI: 1
+
+TERRY quote sanity
+  ✓ no quote defects: no locked, crossed, dead or no-bid rows; strike monotonicity holds
+
+Freshness: freshest trade in set = 2026-12-22 15:44 (fetch 2026-12-22 16:12).
+
+⚠️  BID/ASK AGE IS UNKNOWN AND UNKNOWABLE FROM THIS FEED.
+   The spot above is Yahoo-declared real-time. The option bid/ask carries NO
+   timestamp and no delay flag, and is NOT proven contemporaneous with it.
+   ⛔ THESE ARE SCREENING MARKS, NOT FIRE-TIME MARKS. Take the price you
+      actually transact on from the BROKER chain. (2026-09-11: this tool read
+      ~10% high on the bid vs the broker, on the side being sold.)
+Trade-card reminder: feed these into a fire card's LIVE-MARKS block; execution still requires Will approval.
