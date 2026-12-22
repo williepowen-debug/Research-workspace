@@ -60,7 +60,7 @@ Tier 2 full closeout. This session after the 14:35:52Z light closeout: cards 202
 
 - **Gmail trial decision on Sun 2027-01-03:** keep, trim or drop.
 - **Gmail filter:** whether it was set up is not confirmed.
-- **Title-skim batch form (from WQ-849 G, 12/21):** Will's choice: declare the titles not carded or folded as ONE aggregate NO-ACTION row, or one NO-ACTION row per title (WALTER's practice since 12/14, e.g. BM-20261221-01, 145 rows). WQ-684 A says only 'in aggregate'; the charter repeats that and fixes no form; per-title continues until he chooses (research/2026-12-21_charter-rewrite/RECEIPT.md, change 4).
+- **Title-skim batch form: RULED B** (WILL_QUEUE 954, Will 2026-12-22 10:12 ET, in PROME's chat; PROME/proposals/2026-12-22_wq954-RULED.md, read by WALTER 2026-12-22T15:15:27Z): one NO-ACTION row per title, as now. Practice unchanged. Left: charter steps 7e(h) and 10.5 still say 'in aggregate'; the wording edit is not made, asked of Will in WALTER's window 12/22.
 
 ## FOLLOW-UP
 
