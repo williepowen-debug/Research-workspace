@@ -12,6 +12,8 @@ Read only entries relevant to Will's current assignment. This is historical evid
 
 ## December 21 — RED scheduled work
 
+[December 22 WQ-951 advice](runs/2026-12-21_red-scheduled-work.md#december-22--wq-951-retire-or-replace-decision-advice): recommend A, retirement without replacement or weight changes; Will has not ruled in this record. VIX observation remains. RS-4 identifies inconsistent sample/eligibility wording in B, material only if that alternative is pursued. RED owns implementation after approval; no CATO send or execution assignment.
+
 [Bounded review](runs/2026-12-21_red-scheduled-work.md): correct RED-27 no-verdict band and distinguish year-end prediction grading from weight changes. Corrections and CH-012 preparation completed per RED/NEON receipts (b852a8b973, 5c12c92283); no repeat assignment. RED owns scheduled grades, SAM reply, future Brent specification and FT-06 decision WQ-951. Report closeout also preserves PROME rulings 948/947/940 A, delivered TERRY review and HEARTBEAT advice/limits. No CATO execution or send authorized.
 
 ## December 20 — Decisions app
