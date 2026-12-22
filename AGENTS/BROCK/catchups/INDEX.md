@@ -1,10 +1,11 @@
 # BROCK catch-ups — INDEX
 
-**CURRENT:** `catchups/2026-12-21.md` (PROME prome-4f8 due-row wake D:L1697/D:L1753: Cable One +50.6% unexplained, average $2.736, no crossing · Car-Mart schedule to 12/29, 1/4, 1/7 (secondary) · Fitch PCDR 5.8% Nov, ORANGE held · Optimum: ADS 0.52% NA, JPM unsub loan at par · KB-BRK-645 to 651; no score change)
+**CURRENT:** `catchups/2026-12-22.md` (refinancing thread, private-credit leg, KB-BRK-652 to 658 · ADS run 2 · in-window searches BRK-18/25/26/37 · inbox drained; no score change)
 
 **Rule (since the 2026-10-02 split):** ONE FILE PER DAY — a later session the same day appends its own `## <time> session` section to that day's file. Each session's narrative — stamps, superseded BOTTOM LINEs, closed calendar rows, pre-grade records — goes to `catchups/YYYY-MM-DD.md`, never into STATUS. Mark the new file CURRENT here and move the previous line to *Superseded*. STATUS keeps only current state.
 
 ## Superseded catch-ups
+- `catchups/2026-12-21.md` (PROME prome-4f8 due-row wake D:L1697/D:L1753: Cable One +50.6% unexplained, average $2.736, no crossing · Car-Mart schedule to 12/29, 1/4, 1/7 (secondary) · Fitch PCDR 5.8% Nov, ORANGE held · Optimum: ADS 0.52% NA, JPM unsub loan at par · KB-BRK-645 to 651; no score change)
 - `catchups/2026-12-16.md` (PROME prome-20e due-row wake: WQ-916 A encoded, VX-BRK-008 ORANGE · Cable One funded, unconfirmed, stock -40% in two sessions · Car-Mart notes $249.3M · KB-BRK-639 to 643; no score change)
 - `catchups/2026-12-15.md` (PROME prome-737 evening spawn on Will's word: Brightspeed Ch 11 holders and read, KB-BRK-633 to 638 · BDC holders first-out only, each ≤2.1% NA · candidate, not explanation, for the 12/15 fall · WQ-916 A deferred to 12/16; no score change)
 - `catchups/2026-12-14.md` (resident day under PROME prome-95f: Carlyle Tactical mini-tender not a gate (KB-BRK-626) · Athene no read-through (KB-BRK-628) · APO -3.93% with all managers, BDCs up (KB-BRK-631) · VX review, VX-BRK-008 index to Will · D:L1641 done; no score change)

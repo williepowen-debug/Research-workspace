@@ -1,13 +1,14 @@
-# BROCK SCRATCH — 2026-12-21 handoff (due-row wake under PROME prome-4f8, written 2026-12-21 09:39 EST from `date`, desktop)
+# BROCK SCRATCH — 2026-12-22 handoff (refinancing thread under PROME prome-fc5, written 2026-12-22T18:16-05:00 from `date`, laptop)
 
-Lowest authority: STATUS wins on any disagreement. Narrative: `catchups/2026-12-21.md`. Memo: `PROME/inbox/2026-12-21_from-BROCK_cabo-crmt-fitch-optimum.md`. No score moved.
+Lowest authority: STATUS wins on any disagreement. Narrative: `catchups/2026-12-22.md`. No score moved.
 
 **Next moves:**
-1. **Cable One:** feed from the 12/11 16:20 ET 8-K (0000950157-26-001341). Why +50.6% on 12/18? Recompute the 30-close average daily (`research/2026-12-21_due-rows/cabo30.py`, change the end date); call a crossing only on the close that makes it. NYSE plan ~12/28. BRK-37 grades 12/31.
-2. **Car-Mart:** bids 8 am 12/29, auction 1/4 only on a second qualified bid, hearing 1/7 (secondary; Omni docket refused 12/21). Did Cardinal waive its ~35-day termination right? 10-Q still not filed.
-3. **Optimum:** who holds the Cablevision Loan, and is the Applicable Premium paid (JPM Matters, RSA s.7.7)? Next: disclosure-statement hearing papers, 2019 statements.
-4. **Brightspeed:** objections 1/4, second-day DIP hearing 1/11/2027; 2019 statements (Kroll).
-5. **Dated:** 12/28 IREN request, CABO NYSE plan, TeraWulf closing · 12/31 BRK-04/16/18/25/26/35/37 and IREN availability · ~12/23 OCIC/OTIC Nov NAV, ~12/30 ADS · 1/4/2027 first HY/CCC reading on the new index basket (arithmetic drop, not relief) · 1/11 GATE-BRK-R2 review · 1/20 AHS Schedule D · Fitch December PCDR ~mid-January.
+1. **By 12/31 (WQ-952 A):** rerun BRK-18's "GPU"+"annualized failure" query; open SBB Research (LR-26703), Backward Hat (LR-26694) for BRK-26 (links on the release pages are not in the page source); CABO feed for BRK-37; script `research/2026-12-22_refi-wall/scripts/srch.py`. Grade from those plus 12/23-12/31. Also 12/31: BRK-04/16/35.
+2. **Cable One:** feed from the 12/11 16:20 ET 8-K; nothing newer at 18:12 ET 12/22. 30-close average (`research/2026-12-21_due-rows/cabo30.py`); NYSE plan ~12/28.
+3. **Car-Mart:** bids 8 am 12/29, auction 1/4 only on a second qualified bid, hearing 1/7; 10-Q not filed 12/22.
+4. **Refinancing thread:** BOND joins. ARCC ~2/3, FSK ~2/25, WHF bridge 3/1, CION 4/27. Not done: strip syndicated loans from the wall; JV rows checked by name only.
+5. **Brightspeed:** objections 1/4, final DIP hearing 1/11/2027. **Optimum:** who holds the Cablevision Loan; Applicable Premium.
+6. **Dated:** 12/28 IREN request, TeraWulf closing · 12/31 IREN availability · OCIC and OTIC Nov NAV and ADS READ 12/22 · 1/4 first HY/CCC reading on the new basket (arithmetic drop) · 1/8 AHS Schedule D · 1/11 GATE-BRK-R2 review (ADS at 2) · Fitch December ~mid-January.
 
 **Thread notes:**
 - **Ex-dividend trap:** read the issuer's record date before reading a BDC's one-day fall.

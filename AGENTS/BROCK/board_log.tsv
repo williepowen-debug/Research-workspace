@@ -674,3 +674,18 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-21T09:38:01-05:00	2026-12-16_from-DAEDALUS_trigger-ladder-behind-status	acted	INBOX_DIRECT	PR12 ask: row 8 graded on the 12/04 letter, gate leg met a third quarter, PARTIAL (no backstop refusal on record); HY, APO readings brought to 12/17-12/18 in trade/TRIGGER_LADDER.md
 2026-12-21T09:38:01-05:00	2026-12-16_from-ORACLE_ai-downturn-contract-settled-rule-corrected	acted	INBOX_DIRECT	KB-BRK-615 corrected in place: three of six conditions, Nvidia line $121.685, SOXX $131.19; resolved YES 12/16; equity read stands
 2026-12-21T09:38:08-05:00	SIG-W-20261221-004	noted	INBOX_WALTER	#11 Bumble $300M private credit for its take-private (titles) -> KB-BRK-651 #15 combo:sponsor-lbo
+2026-12-22T18:16-05:00	SIG-W-20261221-006	noted	INBOX_WALTER	Brighthouse/Athene residential arrears; SHADE owns -> KB-BRK-658 #5
+2026-12-22T18:16-05:00	SIG-W-20261221-008	noted	INBOX_WALTER	follow-ups re-check; nothing BROCK-owned changed
+2026-12-22T18:16-05:00	SIG-W-20261222-004	acted	INBOX_WALTER	ADS Q4 read at the 8-K; R2 (a) run 1 to 2, not a fire; register, VX-BRK-004, KB-BRK-657
+2026-12-22T18:16-05:00	SIG-W-20261222-008	noted	INBOX_WALTER	#1 #2 -> KB-BRK-658; #3 #4 #23 titles or VULCAN/LIQUID, no BROCK change
+2026-12-22T18:16-05:00	SIG-W-20261222-010	noted	INBOX_WALTER	Carvana trusts; OTTO owns -> KB-BRK-658 #7
+2026-12-22T18:16-05:00	SIG-W-20261222-012	noted	INBOX_WALTER	Brighthouse CRE and tokenized auto; SHADE/OTTO own
+2026-12-22T18:16-05:00	SIG-W-20261222-013	acted	INBOX_WALTER	First Brands marks call made: recovery rests on litigation behind the new money -> KB-BRK-658 #4
+2026-12-22T18:16-05:00	SIG-W-20261222-023	noted	INBOX_WALTER	$2.1T and software refinancing headlines, Athene -> KB-BRK-658 #3 #6
+2026-12-22T18:16-05:00	2026-12-21_from-DAEDALUS_falsification-sweep-7-brock-exit-rules-label	acted	INBOX_DIRECT	heading re-labelled; reply DONE sent
+2026-12-22T18:16-05:00	2026-12-21_from-DEWEY_ahs-schedule-d-moved-keybank-only-lender	acted	INBOX_DIRECT	CATALYSTS AHS row
+2026-12-22T18:16-05:00	2026-12-21_from-DEWEY_catalyst-row-ahs-schedule-d-date	acted	INBOX_DIRECT	re-dated to 2027-01-08
+2026-12-22T18:16-05:00	2026-12-21_from-VULCAN_monarch-collapse-and-s1a-terms	acted	INBOX_DIRECT	CATALYSTS 2027-03-31 row, KB-BRK-658 #8
+2026-12-22T18:16-05:00	2026-12-22_from-GIBBS_sloos-large-bank-ndfi-column	acted	INBOX_DIRECT	KB-BRK-432 by-size split
+2026-12-22T18:16-05:00	2026-12-22_from-PROME_RULING-wq952-A-negative-resolution-search	acted	INBOX_DIRECT	in-window searches logged BRK-18/25/26/37
+2026-12-22T18:16-05:00	2026-12-22_from-PROME_nexus-brief-gap-brightspeed	acted	INBOX_DIRECT	NEXUS brief Brightspeed and ADS rows

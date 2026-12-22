@@ -1,0 +1,107 @@
+== fin.py
+25 lenders 130 dated debt cost 460.0 fv 456.1
+2026 17.0 3.7% fv/cost 0.933 spread 634 on 13.6
+2027 41.7 9.1% fv/cost 0.965 spread 577 on 34.7
+2028 81.5 17.7% fv/cost 0.979 spread 538 on 75.4
+2029 85.2 18.5% fv/cost 0.990 spread 544 on 76.8
+2030 71.3 15.5% fv/cost 1.002 spread 533 on 64.8
+2031 95.1 20.7% fv/cost 1.011 spread 487 on 91.8
+2032 58.8 12.8% fv/cost 1.006 spread 464 on 56.9
+2033 2.6 0.6% fv/cost 0.998 spread 623 on 1.9
+{'2027Q1': 6.9, '2027Q2': 8.0, '2027Q3': 11.5, '2027Q4': 15.3, '2028Q1': 11.6, '2028Q2': 15.4, '2028Q3': 23.7, '2028Q4': 30.8}
+BS FV 500.09258481 160
+26 lenders 142 dated debt cost 489.1 fv 478.7
+2026 3.0 0.6% fv/cost 0.881 spread 656 on 2.3
+2027 22.1 4.5% fv/cost 0.929 spread 614 on 19.6
+2028 67.2 13.7% fv/cost 0.959 spread 546 on 62.9
+2029 77.5 15.8% fv/cost 0.964 spread 547 on 71.7
+2030 84.2 17.2% fv/cost 0.985 spread 535 on 77.4
+2031 106.7 21.8% fv/cost 0.996 spread 498 on 101.9
+2032 88.8 18.2% fv/cost 0.993 spread 465 on 86.0
+2033 32.0 6.5% fv/cost 0.990 spread 485 on 30.1
+{'2027Q1': 1.9, '2027Q2': 4.6, '2027Q3': 7.1, '2027Q4': 8.5, '2028Q1': 9.1, '2028Q2': 13.7, '2028Q3': 19.3, '2028Q4': 25.1}
+BS FV 540.626302391 167
+== cov.py
+by share of dated debt due by 12/2028 marked under 90% of cost
+CION INVESTMENT CORP dated 1097 due<=2028 64% fv/cost 0.847 weak near-due 23.8% of book
+BLACKROCK TCP CAPITAL CORP. dated 606 due<=2028 34% fv/cost 0.899 weak near-due 20.7% of book
+TCW DIRECT LENDING VII LLC dated 666 due<=2028 51% fv/cost 0.826 weak near-due 18.2% of book
+COMMONWEALTH CREDIT PARTNERS BDC I,  dated 673 due<=2028 42% fv/cost 0.825 weak near-due 12.8% of book
+GOLDMAN SACHS PRIVATE MIDDLE MARKET  dated 1243 due<=2028 65% fv/cost 0.947 weak near-due 12.2% of book
+FS KKR CAPITAL CORP dated 9275 due<=2028 36% fv/cost 0.895 weak near-due 12.0% of book
+NEW MOUNTAIN PRIVATE CREDIT FUND dated 1791 due<=2028 31% fv/cost 0.937 weak near-due 10.5% of book
+NEW MOUNTAIN FINANCE CORP dated 1690 due<=2028 39% fv/cost 0.935 weak near-due 9.4% of book
+STELLUS CAPITAL INVESTMENT CORP dated 877 due<=2028 51% fv/cost 0.910 weak near-due 9.1% of book
+BAIN CAPITAL SPECIALTY FINANCE, INC. dated 1938 due<=2028 35% fv/cost 0.951 weak near-due 8.7% of book
+PROSPECT CAPITAL CORP dated 4976 due<=2028 43% fv/cost 0.923 weak near-due 8.0% of book
+MIDCAP FINANCIAL INVESTMENT CORP dated 2564 due<=2028 31% fv/cost 0.926 weak near-due 7.2% of book
+GOLDMAN SACHS BDC, INC. dated 2920 due<=2028 40% fv/cost 0.925 weak near-due 7.1% of book
+TCW DIRECT LENDING VIII LLC dated 648 due<=2028 36% fv/cost 0.938 weak near-due 6.6% of book
+RUNWAY GROWTH FINANCE CORP. dated 1035 due<=2028 47% fv/cost 0.984 weak near-due 5.8% of book
+PALMER SQUARE CAPITAL BDC INC. dated 1128 due<=2028 18% fv/cost 0.886 weak near-due 5.5% of book
+VARAGON CAPITAL CORP dated 844 due<=2028 27% fv/cost 0.939 weak near-due 5.4% of book
+CARLYLE CREDIT SOLUTIONS dated 2706 due<=2028 22% fv/cost 0.889 weak near-due 5.1% of book
+borrowers due by 12/2027, cost>60M, FV/cost<.85
+total 15.0 weak<85 2.5 weak<90 3.2
+393 fv/cost 0.84 InterDent, Inc. | Health Care Providers & Services ['2027-09'] ['PROSPECT CAPITAL C']
+369 fv/cost 0.55 Investment | Non-Affiliated Issuer | First Lien De ['2027-08'] ['BLACKSTONE PRIVATE', 'BLACKSTONE SECURED', 'CARLYLE CREDIT SOL', 'CARLYLE SECURED LE']
+152 fv/cost 0.83 Connatix Buyer, Inc. 3 | Non-Affiliated Issuer ['2027-07'] ['BLACKSTONE PRIVATE', 'BLACKSTONE SECURED']
+135 fv/cost 0.04 Loparex Midco B.V. 1 | Second lien senior secured  ['2027-02', '2027-07'] ['BLUE OWL CAPITAL C']
+130 fv/cost 0.72 3Pillar Global Inc | Software & Services 2 ['2026-11', '2027-11'] ['FS KKR CAPITAL COR']
+112 fv/cost 0.78 Windows Acquisition Holdings, Inc. | Non-Affiliate ['2026-12'] ['BLACKSTONE PRIVATE', 'BLACKSTONE SECURED']
+101 fv/cost 0.84 Heniff Transportation Systems LLC | Transportation ['2027-07'] ['FS KKR CAPITAL COR']
+57 fv/cost 0.85 Winebow Holdings, Inc. | One stop ['2027-12'] ['GOLUB CAPITAL BDC,', 'GOLUB CAPITAL PRIV', 'HPS CORPORATE CAPI']
+54 fv/cost 0.78 Flinn Scientific, Inc. and WCI-Quantum Holdings, I ['2027-04'] ['ARES CAPITAL CORP']
+53 fv/cost 0.36 VPROP Operating, LLC and V SandCo, LLC | First lie ['2026-11'] ['ARES CAPITAL CORP']
+52 fv/cost 0.82 CFS Management, LLC | First lien 2 ['2026-10', '2026-11'] ['NEW MOUNTAIN FINAN', 'NEW MOUNTAIN PRIVA']
+50 fv/cost 0.80 Saturn SHC Buyer Holdings, Inc. | Health Care Prov ['2027-11'] ['FRANKLIN BSP CAPIT']
+== flow3.py
+ALL due by 12/2027 at 9/30/25 36.7B filers 29
+gone 8.10B 22.1% borrowers-lender pairs 320 mark a yr ago 0.955  | start mark<.90: 0.84B <.95 0.98B
+reduced 4.64B 12.7% borrowers-lender pairs 434 mark a yr ago 0.932  | start mark<.90: 0.88B <.95 1.27B
+long 5.48B 14.9% borrowers-lender pairs 158 mark a yr ago 0.959 mark now 0.971 | start mark<.90: 0.96B <.95 1.04B
+short 6.15B 16.8% borrowers-lender pairs 177 mark a yr ago 0.968 mark now 0.945 | start mark<.90: 0.63B <.95 1.44B
+still 12.30B 33.5% borrowers-lender pairs 535 mark a yr ago 0.951 mark now 0.905 | start mark<.90: 2.01B <.95 2.69B
+marked<95 a yr ago 7.4B {'gone': 13.2, 'reduced': 17.1, 'long': 14.0, 'short': 19.4, 'still': 36.3}
+>=95 29.3B {'gone': 24.3, 'reduced': 11.5, 'long': 15.2, 'short': 16.1, 'still': 32.8}
+ARES CAPITAL CORP 2.79B {'gone': 29, 'reduced': 13, 'long': 12, 'short': 17, 'still': 30} | now due<=2027 826M fv/cost 0.908; 2028 2360M
+FS KKR CAPITAL CORP 1.90B {'gone': 18, 'reduced': 10, 'long': 7, 'short': 18, 'still': 47} | now due<=2027 903M fv/cost 0.889; 2028 2396M
+BLUE OWL CAPITAL CORP 2.67B {'gone': 28, 'reduced': 11, 'long': 6, 'short': 17, 'still': 38} | now due<=2027 889M fv/cost 0.843; 2028 3416M
+BLACKSTONE PRIVATE CREDIT  7.97B {'gone': 22, 'reduced': 15, 'long': 23, 'short': 18, 'still': 21} | now due<=2027 1755M fv/cost 0.872; 2028 12771M
+BLACKSTONE SECURED LENDING 2.56B {'gone': 23, 'reduced': 9, 'long': 10, 'short': 22, 'still': 36} | now due<=2027 942M fv/cost 0.941; 2028 2807M
+PROSPECT CAPITAL CORP 3.15B {'gone': 10, 'reduced': 3, 'long': 41, 'short': 20, 'still': 26} | now due<=2027 814M fv/cost 0.914; 2028 1321M
+GOLUB CAPITAL BDC, INC. 2.11B {'gone': 14, 'reduced': 13, 'long': 15, 'short': 11, 'still': 47} | now due<=2027 1021M fv/cost 0.938; 2028 1996M
+HPS CORPORATE LENDING FUND 1.13B {'gone': 46, 'reduced': 11, 'long': 1, 'short': 22, 'still': 20} | now due<=2027 469M fv/cost 0.983; 2028 1974M
+BLUE OWL CREDIT INCOME COR 1.17B {'gone': 14, 'reduced': 19, 'long': 15, 'short': 16, 'still': 35} | now due<=2027 442M fv/cost 0.994; 2028 4541M
+BLUE OWL TECHNOLOGY FINANC 1.19B {'gone': 22, 'reduced': 12, 'long': 4, 'short': 28, 'still': 35} | now due<=2027 427M fv/cost 0.978; 2028 2296M
+BXSL/FSK/ARCC near now
+FS KKR CAPIT 3Pillar Global Inc | Software & Services 2 2027-11 121 0.72
+FS KKR CAPIT Hibu Inc | Commercial & Professional Services 1 2027-05 116 1.01
+FS KKR CAPIT General Datatech LP | Software & Services 2027-06 101 1.0
+FS KKR CAPIT Oxford Global Resources LLC | Commercial & Professional Serv 2027-08 99 1.0
+FS KKR CAPIT American Vision Partners Corp | Health Care Equipment & Serv 2027-09 89 1.0
+FS KKR CAPIT Heniff Transportation Systems LLC | Transportation 1 2027-07 70 0.84
+FS KKR CAPIT Time Manufacturing Co | Capital Goods 1 2027-12 45 0.88
+FS KKR CAPIT Advanced Dermatology & Cosmetic Surgery | Health Care Equipm 2027-05 44 0.88
+FS KKR CAPIT Gracent LLC | Health Care Equipment & Services 2027-02 34 0.7
+ARES CAPITAL SOC Telemed, Inc. and PSC Spark Holdings, LP | First lien se 2027-08 110 0.99
+ARES CAPITAL Doxim Inc. | First lien senior secured loan 2 2027-11 84 1.0
+ARES CAPITAL Pritchard Industries, LLC and LJ Pritchard TopCo Holdings, L 2027-10 66 0.93
+ARES CAPITAL Internet Truckstop Group LLC | First lien senior secured loa 2027-04 39 1.0
+ARES CAPITAL Extrahop Networks, Inc. | First lien senior secured loan 1 2027-07 35 0.99
+ARES CAPITAL VPROP Operating, LLC and V SandCo, LLC | First lien senior s 2026-11 30 0.0
+BLUE OWL CAP Gaylord Chemical Company, L.L.C. | First lien senior secured 2027-12 184 1.0
+BLUE OWL CAP Loparex Midco B.V. | Second lien senior secured loan | Non-A 2027-07 110 0.03
+BLUE OWL CAP MHE Intermediate Holdings, LLC (dba OnPoint Group) | First l 2027-07 109 0.98
+BLUE OWL CAP Hg Saturn Luchaco Limited | Unsecured facility | Non-Affilia 2027-03 73 1.05
+BLUE OWL CAP Swipe Acquisition Corporation (dba PLI) | First lien senior  2027-11 72 1.0
+BLUE OWL CAP QAD, Inc. | First lien senior secured loan | Non-Affiliated 2027-11 69 1.01
+BLUE OWL CAP Sara Lee Frozen Bakery, LLC (fka KSLB Holdings, LLC) | First 2027-07 56 0.96
+BLUE OWL CAP Swipe Acquisition Corporation (dba PLI) | First lien senior  2027-11 49 1.0
+BLUE OWL CAP Premier Imaging, LLC (dba LucidHealth) | First lien senior s 2027-10 47 0.81
+== nii.py
+132 TII 12.076006486 11.524817225 NII 5.919383012 5.862055236 IntExp 3.80318475 3.350796022 NII+IE / IE 2.5564279416086744 2.7494515325648194
+== val.py
+1837532 {'2026': (16, 16), '2027': (197, 197), '2028': (1681, 1681), '2029': (2359, 2350), '2031': (7085, 7085)}
+1920145 {'2026': (0, 0), '2027': (80, 80), '2028': (704, 704), '2029': (1896, 1896), '2031': (5005, 5005)}
+1851322 {'2026': (40, 71), '2027': (224, 224), '2028': (1246, 1246), '2029': (1054, 1054), '2031': (1514, 1514)}
