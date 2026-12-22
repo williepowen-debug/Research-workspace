@@ -1907,3 +1907,36 @@ Records: `research/2026-12-18_close/`, `research/2026-12-18_fred-cells/`.
 - [2026-06-09] **Before declaring a cross-agent trigger "FIRED," verify BOTH the condition (sustained vs single-touch) AND the direction.** Self-caught on double-check: wrote "APO crossed $130 → BROCK trigger FIRED." Wrong twice — (1) BROCK's rule is APO >$130 *sustained 3+ sessions* ("entrenchment resumes"), so an intraday $131 touch is UN-FIRED (the exact single-print error LESSONS warns about + the "APO entrenched >$130 [5/21]" staleness the pilot convention exists to catch); (2) direction — BROCK holds APO Dec **$95 PUTS**, so APO *rising* is *adverse* to their thesis (alts resilient), NOT a bear-confirmation. Pull the sibling's literal trigger definition (threshold + duration + which side helps their position) before propagating. Cf. [[feedback_single_month_subcomponent_skepticism]].
 - [2026-06-15] *(PROMOTED to auto-memory, removed from local per promotion-discipline — they auto-load at boot):* sibling-staleness re-check + the spatial/temporal consumer-vantage umbrella → folded into [[feedback_verify_counts_before_propagating]]; surprise-vs-pricing prediction anchoring (HEN-33) → [[finding_anchor_prediction_to_surprise_not_priced]].
 - [2026-06-15] **A "verify w/ sibling" flag is cheap to actually resolve — pull the daily closes, don't leave it ambiguous.** Wrote APO "likely fired — verify BROCK 3-sess rule"; one yfinance `.history()` call confirmed 4 consecutive closes >$130 (6/9–6/12) = FIRED. Sibling STATUS was stale (6/8, un-fired) so it couldn't answer; the primary (daily closes) could in one call. Resolve the trigger-state yourself when the data is a single fetch away, then route the *confirmed* fact.
+
+## ROT-12/22e — the § MON 12/21 CLOSE block, verbatim from STATUS.md (12/22 evening)
+
+## MON 12/21 CLOSE: 10-YEAR 5.02, RED FIRED BY 2BP; KRE 60.70, RED NOT FIRED, THE DROP IS THE DIVIDEND; S&P NO BAND; VIX 17.00, NOT UNDER 17 (D:L1759 leg 2; read 08:08 to 08:15 ET 12/22)
+
+| Line | 12/21 close [source] | Grade |
+|---|---|---|
+| **10-year** | **5.02 (+4bp) [Treasury par CSV, 12/21/2026 row, official]** | **RED FIRED (over 5.0; red starts at 5.01).** First close over 5.0 since 12/08; the 36th of 2026 and the seventh cross. The row has no hold clause: this is a cross, not a regime |
+| 2Y / 5Y / 20Y / 30Y | 4.86 (+5) / 4.86 (+4) / 5.44 (+3) / 5.41 (+4) [same] | 2Y red; 30Y orange, 9bp under 5.50 |
+| **KRE (ex-dividend)** | **60.70 (−0.80%) [vendor daily bar = Nasdaq 4:00 PM display = Nasdaq historical row 12/21/2026]**; low 60.03 | **RED NOT FIRED, 0.70 over.** Dividend **0.472** (0.471904, State Street, read by REGINALD); **close plus dividend 61.17** against 61.19: **dividend-only.** Orange stands |
+| **S&P 500** | **7,349.16 (+0.66%) [vendor daily bar], PROVISIONAL:** FRED SP500 had no 12/21 cell at 08:14 ET | **No band:** 149.16 over 7,200; −6.01% from 7,818.93; under the 50-day (7,430) and 200-day (7,382) |
+| **VIX** | **17.00 [vendor daily bar; last minute bar 17.01], PROVISIONAL:** FRED VIXCLS had no 12/21 cell at 08:14 ET | **NOT FIRED: under 17 means 16.99 or lower.** No margin, so the FRED cell decides |
+| High-yield spread | **NOT POSTED for 12/21** at 08:14 ET (latest 365, 12/18) | not graded |
+| RSP | 214.79 (−0.12%); with its 0.807 dividend +0.26% [vendor = Nasdaq] | price down, holders up: the marker's RSP leg is an ex-dividend artifact on this cell |
+
+**Read:** yields rose about 4bp along the whole curve while stocks rose. FRED's 10-year breakeven went 2.14 to 2.15, so about 3 of the 4bp is real yield (own subtraction; the official real-yield cell is not posted). Banks did not weaken: KRE, KBE and KBWB were −0.03%, +0.03% and +0.13% with dividends. They still trailed the S&P. Cause of the yield rise not established.
+
+**What the red line means for stocks:** not a sell signal by itself. The S&P set its 10/06 record with the 10-year at 5.27. After a 2026 close over 5.0 the S&P's next session averaged −0.27% (n=35) against +0.09% on other days, t about −1.9: suggestive, not established, and the days cluster in a few episodes.
+
+**Forward view (DISCRETIONARY, unscored), closes through Thu 12/31, seven sessions.**
+
+| Event | My odds | History |
+|---|---:|---|
+| 10-year closes over 5.0 again on Tue 12/22 | about 57% | 61% (vendor ^TNX, since 2010 and since 2022); 3 of this year's 6 earlier crosses failed the next day |
+| 10-year has at least one close at 5.00 or lower | about 70% | 70 to 72% |
+| 10-year closes over 5.0 on 12/31 | about 53% | 54 to 59% |
+| 10-year reaches a 5.10 close | about 35% | 42 to 53%, marked down for a thin holiday week |
+| KRE closes under 60 at least once (needs −1.15%, no dividend left in the window) | about 55% | 55 to 61% |
+| S&P closes under 7,037.04 | about 15% (was 20%) | 8 to 9%, 19% at like volatility |
+
+Expect the 10-year to stay within about 10bp of 5.0, not to break away. **Why:** it has sat 4.98 to 5.02 for three closes, and a 1 to 2bp margin is inside a normal day. **Alternative:** a weak 20-year sale today (13:00 ET, $13B; BOND grades) or core PCE over 0.3 Wed 12/23 carries it to 5.10 and up, and stocks and KRE feel it. **Worse:** two more closes over 5.0 with the S&P down, or KRE falling with no dividend. **Better:** a close at 4.90 or lower with stocks up. My 12/18 call "over 5.0 on at least one day, likelier than not" came in on the first session.
+⚠️ **Index exit (LIQUID 12/18):** the HY and CCC cell dated 1/04/2027 drops by arithmetic; not healing (§ CREDIT).
+Record: `research/2026-12-22_1221-close/`.

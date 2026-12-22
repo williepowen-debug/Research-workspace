@@ -80,17 +80,17 @@
 
 ## Session Notes
 
-### CHANGES SINCE / LAST SESSION: Tue 2026-12-22 pre-open (laptop, PROME spawn prome-fc5, Claude Code, Opus 5.6); D:L1759 leg 2, levels are the 12/21 close
+### CHANGES SINCE / LAST SESSION: Tue 2026-12-22 evening (laptop, PROME spawn prome-fc5, Claude Code, Opus 5.6); D:L1806, levels are the 12/22 close
 
-- **10-year 5.02 (Treasury par): RED FIRED (over 5.0) by 2bp**; seventh cross of 2026. WALTER signal and TERRY packet sent. No `AGENTS/SIGNALS.md` row: the charter's send table has no 10Y row (same as 11/12).
-- **KRE 60.70, red NOT FIRED**; dividend 0.472, sum 61.17, dividend-only. S&P 7,349.16 and VIX 17.00 are vendor, PROVISIONAL.
-- Mon 12/21 leg 1 (12:20 ET): official 12/18 cells all confirmed; HY 365. HEN-66 stays 0.75 (scored 0.40).
-- FRED chart host (fredgraph.csv) is a stop since 12/19; use `fetch.py fred <series> --json` (keyed host; it caches for 5 minutes). `credit_monitor.py` uses the stopped host: do not run it.
+- **10-year 5.02 again (Treasury par): RED STANDS**, second close running. TERRY and WALTER packeted 16:12 ET. No `AGENTS/SIGNALS.md` row (no 10Y row in the send table). TERRY: no card on the 10-year.
+- **KRE 60.61, red NOT FIRED** (historical row pending). S&P 7,318.07 and VIX 17.35 vendor, PROVISIONAL. 12/21 finals: S&P 7,349.16, VIX 17.00 (not under 17), HY 357.
+- Treasury's par row was up by 16:05 ET; the vendor VIX settle carried its 16:15:01 stamp at 16:32 ET. A spawn that waits on a background timer is woken when it exits; tell PROME the time you will resume, or it reads you as stalled.
+- FRED chart host (fredgraph.csv) answered VIOLET 12/22 (SITE_STOPS), so it is open while it answers; HENRY used the keyed host (`fetch.py fred <series> --json`). `credit_monitor.py` not run.
 
 ### NEXT SESSION
 
-1. **FRED SP500, VIXCLS and HY for 12/21:** see STATUS § MON 12/21 CLOSE for what had posted. VIX 16.99 or lower fires the first all-clear step.
-2. **Tue 12/22 Treasury par close:** a second close over 5.0, or 5.00 or lower clears red. TERRY waits on this second close. 20-year sale 13:00 ET (BOND grades).
-3. PCE Wed 12/23 08:30 ET (core over 0.3 = hot). One-driver count 4 of 15 through 12/18; 12/21 needs its HY cell. HEN-61 grades 12/31. HY and CCC cell dated 1/04/2027: take out the CSC index exit first (HY 8 to 19bp, CCC 60 to 230bp lower, not healing).
+1. **Core PCE Wed 12/23 08:30 ET:** published m/m 0.4 or higher FIRES; 0.3 or lower does not. Record the unrounded figure and y/y (3.34% expected by Wells Fargo, so 3.4% is close).
+2. **Wed 12/23 closes:** 10-year (5.00 or lower clears; over 5.0 with the S&P down completes my "no edge" invalidator, now 1 of 2; then tell TERRY); KRE against 60; VIX against 17. Thu 12/24 stocks close 13:00 and bonds 14:00 ET.
+3. **Cells dated 12/22:** FRED SP500, VIXCLS, HY, KRE's Nasdaq historical row. One-driver count 4 of 16 through 12/21; banks and AI both fell 12/22, so HY +2bp or more makes it 5 of 17. HEN-61 grades 12/31. HY and CCC cell dated 1/04/2027: take out the CSC index exit first (HY 8 to 19bp, CCC 60 to 230bp lower, not healing).
 4. **HEN-66:** payrolls Fri 1/08, core CPI Wed 1/13, branches in STATUS top block; a Cook removal (no date) also bears on it.
 5. Offered to Will, not asked for: why regional banks lag. READS mode questions (PROME 12/09), six rows, unanswered. Dashboard republish (same URL; not run since 12/09). Nvidia 10-Q Other income line.

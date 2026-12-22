@@ -1284,3 +1284,4 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-22T16:13:56-05:00	2026-12-22_from-CYPHER_erie-voya-and-row-9	noted	INBOX_TOP	Row 9 gain leg stays CANNOT-EVALUATE; Erie, Voya info. No HENRY line touched. KB ML-HEN-341.
 2026-12-22T16:13:56-05:00	2026-12-22_from-WALTER_three-recurring-releases-missing-from-ECON_CALENDAR	acted	INBOX_TOP	All three added to domain/ECON_CALENDAR.md; Philadelphia January date read at source: Tue 2027-01-26 08:30 ET.
 2026-12-22T16:13:56-05:00	2026-12-22_from-WATT_pjm-auction-results	noted	INBOX_TOP	Capacity price input 337.83 (+3.9%): small for AI free cash flow; larger cost is outside the auction and unpriced. No score. KB ML-HEN-341.
+2026-12-22T16:33:38-05:00	2026-12-22_from-VIOLET_official-vix-close-12-21	acted	INBOX_TOP	Cboe file 17.00 = FRED VIXCLS 17.00: 12/21 VIX line NOT FIRED, final. KB ML-HEN-339.

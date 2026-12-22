@@ -1,0 +1,34 @@
+START 2026-12-22 16:32:00 ET
+KRE     2026-12-22 close 60.6100 prior 2026-12-21 60.7000 chg -0.148% low 60.2200 high 60.9400 vol 13333484
+RSP     2026-12-22 close 214.5200 prior 2026-12-21 214.7900 chg -0.126% low 213.6750 high 215.0400 vol 8166464
+SPY     2026-12-22 close 728.7000 prior 2026-12-21 731.4800 chg -0.380% low 724.5500 high 729.0500 vol 40170560
+^GSPC   2026-12-22 close 7318.0698 prior 2026-12-21 7349.1602 chg -0.423% low 7277.3599 high 7322.5400 vol 2670043000
+^VIX    2026-12-22 close 17.3500 prior 2026-12-21 17.0000 chg +2.059% low 17.0800 high 18.2200 vol 0
+^VIX9D  2026-12-22 close 15.0000 prior 2026-12-21 14.8300 chg +1.146% low 14.6900 high 16.2400 vol 0
+^VIX3M  2026-12-22 close 20.1300 prior 2026-12-21 19.8900 chg +1.207% low 19.9800 high 20.6500 vol 0
+HYG     2026-12-22 close 76.1200 prior 2026-12-21 76.1600 chg -0.053% low 76.0200 high 76.1500 vol 20703598
+JNK     2026-12-22 close 91.1100 prior 2026-12-21 91.7700 chg -0.719% low 90.8100 high 91.2100 vol 2570129
+QQQ     2026-12-22 close 669.1900 prior 2026-12-21 677.9900 chg -1.298% low 663.3600 high 670.2700 vol 36998639
+SMH     2026-12-22 close 443.8500 prior 2026-12-21 465.9300 chg -4.739% low 437.5900 high 445.2500 vol 9169089
+ORCL    2026-12-22 close 118.0600 prior 2026-12-21 120.9800 chg -2.414% low 116.1320 high 118.8527 vol 24580207
+KBE     2026-12-22 close 56.7000 prior 2026-12-21 56.6600 chg +0.071% low 56.3300 high 56.8100 vol 4133985
+KBWB    2026-12-22 close 78.6000 prior 2026-12-21 78.7200 chg -0.152% low 78.0400 high 78.7700 vol 1327959
+IWM     2026-12-22 close 265.5800 prior 2026-12-21 267.5900 chg -0.751% low 264.7800 high 267.2150 vol 15652260
+LQD     2026-12-22 close 102.9200 prior 2026-12-21 102.9700 chg -0.049% low 102.8500 high 103.0400 vol 23195663
+TLT     2026-12-22 close 79.8800 prior 2026-12-21 79.9800 chg -0.125% low 79.7901 high 80.1000 vol 18649267
+ORCL    2026-12-22 close 118.0600 prior 2026-12-21 120.9800 chg -2.414% low 116.1320 high 118.8527 vol 24580207
+VENDOR 2026-12-22 16:32:03 ET
+KRE 1m last bars:
+                                 High        Low      Close  Volume
+Datetime                                                          
+2026-12-22 15:57:00-05:00  60.654999  60.615002  60.645000   65376
+2026-12-22 15:58:00-05:00  60.660000  60.590000  60.605000  163006
+2026-12-22 15:59:00-05:00  60.630001  60.590000  60.610001  233854
+KRE minutes with low < 60: 0 []
+KRE display 2026-12-22 16:32:04 ET {"marketStatus": "Global Trading Session", "primaryData": {"lastSalePrice": "$60.8115", "netChange": "+0.2015", "percentageChange": "+0.33%", "deltaIndicator": "up", "lastTradeTimestamp": "Dec 22, 2026 4:32 PM ET", "isRealTime": true, "bidPrice": "$60.42", "askPrice": "$60.85", "bidSize": "1000", "askSize": "1000", "volume": "13,333,789.077120", "currency": null}, "secondaryData": {"lastSalePrice": "$60.61", "netChange": "-0.09", "percentageChange": "-0.15%", "deltaIndicator": "down", "lastTradeTimestamp": "Closed at Dec 22, 2026 4:00 PM ET", "isRealTime": false, "bidPrice": "", "askPrice": "", "bidSize": "", "askSize": "", "volume": "", "currency": null}}
+KRE historical 2026-12-22 16:32:04 ET [{"date": "12/21/2026", "close": "60.70", "volume": "19,399,710", "open": "60.80", "high": "60.97", "low": "60.03"}, {"date": "12/18/2026", "close": "61.19", "volume": "21,009,890", "open": "61.25", "high": "62.00", "low": "61.16"}]
+RSP display 2026-12-22 16:32:04 ET {"marketStatus": "Global Trading Session", "primaryData": {"lastSalePrice": "$214.6835", "netChange": "+0.1635", "percentageChange": "+0.08%", "deltaIndicator": "up", "lastTradeTimestamp": "Dec 22, 2026 4:31 PM ET", "isRealTime": true, "bidPrice": "$214.44", "askPrice": "$216.31", "bidSize": "3", "askSize": "232", "volume": "8,166,561.297757", "currency": null}, "secondaryData": {"lastSalePrice": "$214.52", "netChange": "-0.27", "percentageChange": "-0.13%", "deltaIndicator": "down", "lastTradeTimestamp": "Closed at Dec 22, 2026 4:00 PM ET", "isRealTime": false, "bidPrice": "", "askPrice": "", "bidSize": "", "askSize": "", "volume": "", "currency": null}}
+RSP historical 2026-12-22 16:32:05 ET [{"date": "12/21/2026", "close": "214.79", "volume": "9,870,710", "open": "214.805", "high": "215.10", "low": "213.68"}, {"date": "12/18/2026", "close": "215.04", "volume": "9,407,798", "open": "213.08", "high": "216.50", "low": "212.76"}]
+END 2026-12-22 16:32:05 ET
+VIX last minute bar 2026-12-22 15:14:00-06:00 17.36 | regularMarketTime 2026-12-22 16:15:01-05:00
+KRE dividends [('2025-09-22', 0.4), ('2025-12-22', 0.418), ('2026-03-23', 0.364), ('2026-06-22', 0.417), ('2026-09-21', 0.412), ('2026-12-21', 0.472)]

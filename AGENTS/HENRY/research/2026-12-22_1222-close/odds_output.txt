@@ -1,0 +1,26 @@
+10Y from 5.02, bp moves
+  next close over 5.0 (>=-1bp): all 62% (n=4260) | since 2022 61% (n=1241)
+  6th close over 5.0: all 55% (n=4260) | since 2022 60% (n=1241)
+  any close <=5.00: all 70% (n=4260) | since 2022 68% (n=1241)
+  any close >=5.10: all 39% (n=4260) | since 2022 50% (n=1241)
+  any close <=4.90: all 22% (n=4260) | since 2022 28% (n=1241)
+  next move >=+5bp: all 17% (n=4260) | since 2022 23% (n=1241)
+  next close >=5.10: all 7% (n=4260) | since 2022 12% (n=1241)
+  next move <=-5bp: all 17% (n=4260) | since 2022 21% (n=1241)
+KRE under 60 needs -1.01%, 20d vol 1.15%
+  next close: all 24% (n=5151) | since 2022 26% (n=1241)
+  any of 6: all 58% (n=5151) | since 2022 61% (n=1241)
+  vol within 20%: next 19% any 55% (n=1608)
+S&P under 7200 needs -1.61%, 20d vol 1.68%
+  next close: all 6% (n=9305) | since 2022 6% (n=1241)
+  any of 6: all 30% (n=9305) | since 2022 33% (n=1241)
+  vol within 20%: next 13% any 47% (n=1148)
+S&P under 7037.04 needs -3.84%, 20d vol 1.68%
+  next close: all 1% (n=9305) | since 2022 0% (n=1241)
+  any of 6: all 8% (n=9305) | since 2022 8% (n=1241)
+  vol within 20%: next 1% any 18% (n=1148)
+VIX under 17 needs -2.05 %
+  next close: all 37% (n=9308) | since 2022 39% (n=1244)
+  any of 6: all 71% (n=9308) | since 2022 73% (n=1244)
+  VIX 16 to 18.5: next 36% any 72% (n=1517)
+  year-end windows 12/23 to 12/31, 1990-2025: any close at or under that ratio 20 of 36
