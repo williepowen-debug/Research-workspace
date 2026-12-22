@@ -522,3 +522,24 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-18T21:00:55+00:00	SIG-W-20261218-005	info-only	INBOX_WALTER	US data. Foreigners added $668.2B of US assets in Q3, no split by buyer, so no Japan read.
 2026-12-18T21:00:55+00:00	SIG-W-20261218-007	info-only	INBOX_WALTER	Gulf notes: FALCON/BRENT lane. Brent February settle $90.01.
 2026-12-18T21:00:55+00:00	SIG-W-20261218-009	noted	INBOX_WALTER	#13 combo:BRENT/asia-supply: Vietnam refinery seeks urgent crude (title only); BRENT owns the theme, no SAM line moved.
+2026-12-22T19:45:17+00:00	SIG-W-20261218-011	info-only	INBOX_WALTER	Florida jobs correction (LABOR). SAM carries no Florida jobs figure.
+2026-12-22T19:45:17+00:00	SIG-W-20261219-002	info-only	INBOX_WALTER	Gulf notes: FALCON/BRENT lane.
+2026-12-22T19:45:17+00:00	SIG-W-20261220-009	info-only	INBOX_WALTER	Destiny USA bonds correction (CREED). SAM carries no line.
+2026-12-22T19:45:17+00:00	SIG-W-20261220-010	noted	INBOX_WALTER	#16 combo:SAM/japan-funding: Japanese companies raised a record $160.4B in overseas bonds, 1.5x domestic (headline, unread). No SAM theme of that name exists; logged here only.
+2026-12-22T19:45:17+00:00	SIG-W-20261220-011	noted	INBOX_WALTER	#11 combo:japan-fiscal-supply (KB-SAM-266): FY2027 new bonds about 40 tril. yen (headline).
+2026-12-22T19:45:17+00:00	SIG-W-20261220-013	info-only	INBOX_WALTER	OZK column check and correction: OZK lane. SAM carries no line.
+2026-12-22T19:45:17+00:00	SIG-W-20261220-014	info-only	INBOX_WALTER	Data-center bans check and correction: VULCAN/WATT lane. SAM carries no line.
+2026-12-22T19:45:17+00:00	SIG-W-20261220-015	noted	INBOX_WALTER	#5 combo:japan-fiscal-supply (KB-SAM-266): 10Y 12/3 called weak in a headline; the MOF result (BTC 3.303x, tail 1.8bp) is already on the row. Retail JGBs 8.1 tril. yen, highest since 2006 (headline).
+2026-12-22T19:45:17+00:00	SIG-W-20261220-018	info-only	INBOX_WALTER	UKMTO 255-26 off Al Faw: FALCON/BRENT lane.
+2026-12-22T19:45:17+00:00	SIG-W-20261220-019	acted	INBOX_WALTER	Correction: LILAC has NOT sunk (UKMTO Update 001). Supersedes the word "sunk" in this log at SIG-W-20261216-020. No SAM figure or threshold used it.
+2026-12-22T19:45:17+00:00	SIG-W-20261220-020	info-only	INBOX_WALTER	Basra drone hit and reported pumping pause: later denied by the operator (card 20261221-007). BRENT lane.
+2026-12-22T19:45:17+00:00	SIG-W-20261220-022	info-only	INBOX_WALTER	Houthi East-West pipeline claim, unconfirmed: FALCON/BRENT lane.
+2026-12-22T19:45:17+00:00	SIG-W-20261220-024	info-only	INBOX_WALTER	Iran full sweep to 12/20: FALCON/BRENT lane. Oil is SAM input through VECTOR-5 leg (b), not met 12/22.
+2026-12-22T19:45:17+00:00	SIG-W-20261220-026	info-only	INBOX_WALTER	imo.org is not a stopped site. SAM carries no such statement.
+2026-12-22T19:45:17+00:00	SIG-W-20261221-001	info-only	INBOX_WALTER	UKMTO 256-258: FALCON lane.
+2026-12-22T19:45:17+00:00	SIG-W-20261221-004	noted	INBOX_WALTER	#8 combo:usdjpy-160-intervention (KB-SAM-265): Nomura cannot rule out above 164 by year-end (title). #4 three Japanese AI firms on the US Entity List (title): VULCAN theme.
+2026-12-22T19:45:17+00:00	SIG-W-20261221-007	info-only	INBOX_WALTER	Basra Oil Company denies any halt: BRENT lane.
+2026-12-22T19:45:17+00:00	SIG-W-20261222-001	noted	INBOX_WALTER	LNG tanker and cargo ship hit off Khor Fakkan; Brent up about 3%. Japan energy-import channel: VECTOR-5 leg (b) re-read 12/22, not met.
+2026-12-22T19:45:17+00:00	SIG-W-20261222-002	info-only	INBOX_WALTER	Basra ship-to-ship transfers suspended: FALCON/BRENT lane.
+2026-12-22T19:45:17+00:00	SIG-W-20261222-003	noted	INBOX_WALTER	US-Iran exchange (Kuwait, Dhi Qar): FALCON lane. No yen haven bid visible: USD/JPY 161.68 at 14:44 ET 12/22 (vendor).
+2026-12-22T19:45:17+00:00	SIG-W-20261222-006	info-only	INBOX_WALTER	AI chip export bill passed, not reported signed: VULCAN/ZHAO lane.

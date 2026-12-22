@@ -65,3 +65,9 @@ receipt_date	correction_id	action	note
 2026-12-09T22:18Z	COR-20261208-24	NO-OP	scope=Kingdom Tower figures supersede card 019 - no SAM artifact carried card 019 figures (board_log info-only); 
 2026-12-16T16:42Z	COR-20261215-14	NO-OP	scope=SAM surfaces cite no Gulf shipping or Iraq claim from SIG-W-20261215-005, so nothing to correct; 
 2026-12-18T20:51Z	COR-20261217-10	NO-OP	scope=SAM surfaces cite no euro move on ECB day from SIG-W-20261217-001, so nothing to correct; 
+2026-12-22T19:45Z	COR-20261218-11	NO-OP	scope=SAM carries no Florida jobs figure (grep 5,200 over STATUS, MEMORY, THESIS, TIMELINE, KB, CALENDAR and board_log, 12/22); 
+2026-12-22T19:45Z	COR-20261220-09	NO-OP	scope=SAM carries no Destiny USA line (same grep set, 12/22); 
+2026-12-22T19:45Z	COR-20261220-13	NO-OP	scope=SAM carries no OZK or 42.97 line (same grep set, 12/22); 
+2026-12-22T19:45Z	COR-20261220-14	NO-OP	scope=SAM carries no Loudoun or data-center ban line (same grep set, 12/22); 
+2026-12-22T19:45Z	COR-20261220-19	APPLIED	artifact=AGENTS/SAM/board_log.tsv#SIG-W-20261220-019; validation_ref=NONE; 
+2026-12-22T19:45Z	COR-20261220-26	NO-OP	scope=SAM carries no statement on imo.org (same grep set, 12/22); 
