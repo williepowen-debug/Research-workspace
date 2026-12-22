@@ -83,7 +83,7 @@ The first-cross figures are cumulative and come from the same KRE history as the
 - **Nasdaq:** one request to the quote-info address timed out after 25 seconds (16:31:14 ET; no refusal, no challenge). One request to its historical address answered (16:32:08 ET) and runs through 12/21. Not a stop.
 - **State Street:** two files, one request each, both answered. **OCC and Yahoo:** answered. No stopped site was contacted.
 - **My slip:** OCC's open-interest file saved on 12/21 was left without its date label. I labelled it and tonight's file by a data test. At the 12/21 close: 2.51 puts per call.
-- `AGENTS/KREW/THESIS.md` § 4 says HENRY's under-$60 band is not fired through 12/21. HENRY's 12/22 grade was not written when I read its file.
+- HENRY's 12/22 grade (6672b450c9) agrees: KRE $60.61, its under-$60 band not fired.
 - Corrections check rc 0, ledger staleness rc 0, read cap rc 0 (no rotation due). I did not pull: other desks' files were uncommitted.
 
 ## COMPLETION — KREW — 2026-12-22

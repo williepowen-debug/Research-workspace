@@ -33,7 +33,7 @@
 
 **What remains unknown:** who created and is now redeeming KRE shares; whether the put openers bought or sold (Q30 read 12/05: FLAT, no informed-bet sign); whether the crypto and encryption fear has a channel into banks (theme `bank-tech-dependence`; not spreading as of 12/17). **What this does not show:** anything about bank credit, deposits or capital (REGINALD's).
 
-**Inputs named, not KREW's:** REGINALD 12/22 16:19 ET: no serious event open, nothing bank-wide, no restart to Will; Huntington a candidate; CF Bankshares 'other'; `REG-T-01` not fired ($0.61 above); KRE under $60 by 12/31 about 55% (unscored, same history as KREW's). LIQUID 12/21 (written 14:57 ET, titles only): no funding call or review stands; no 12/22 line. HENRY: KRE red (under $60) not fired at 12/21; its 12/22 grade not yet written when read. *Older reads:* `archive/STATUS_rotation_2026-12-22.md`.
+**Inputs named, not KREW's:** REGINALD 12/22 16:19 ET: no serious event open, nothing bank-wide, no restart to Will; Huntington a candidate; CF Bankshares 'other'; `REG-T-01` not fired ($0.61 above); KRE under $60 by 12/31 about 55% (unscored, same history as KREW's). LIQUID 12/21 (written 14:57 ET, titles only): no funding call or review stands; no 12/22 line. HENRY 12/22 (6672b450c9): KRE $60.61, red (under $60) not fired. *Older reads:* `archive/STATUS_rotation_2026-12-22.md`.
 
 ## Chart and relationships (SET 1, 2026-12-02; detail `workbook/CHART_MARKS.tsv`, `workbook/RELATIONSHIPS.tsv`, charts `collection/charts/2026-12-02/`)
 
