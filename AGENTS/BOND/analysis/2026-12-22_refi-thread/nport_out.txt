@@ -1,0 +1,77 @@
+
+## CCC 26-10 as of 2026-10-31: 176 bonds, 176 issuers, par $247.3M, coupon 7.77, price 78.4; default-flag 0, PIK 2 (0.3% par), below 80: 44.6% par, below 70: 30.7%
+2027:   3.1% par n=  6 coupon 6.42 price 70.0 par-median YTM 27.7 ; <80: 49%
+2028:  12.1% par n= 30 coupon 7.71 price 75.5 par-median YTM 15.9 ; <80: 45%
+2029:  31.6% par n= 54 coupon 6.99 price 72.3 par-median YTM 18.5 ; <80: 53%
+2030:  18.3% par n= 27 coupon 7.92 price 78.5 par-median YTM 13.9 ; <80: 47%
+2031:  13.2% par n= 24 coupon 8.62 price 75.8 par-median YTM 18.6 ; <80: 65%
+
+## B 26-10 as of 2026-10-31: 636 bonds, 633 issuers, par $95.7M, coupon 7.37, price 95.2; default-flag 0, PIK 0 (0.0% par), below 80: 6.5% par, below 70: 3.0%
+2027:   0.1% par n=  1 coupon 3.95 price 97.1 par-median YTM 7.0 ; <80: 0%
+2028:   7.5% par n= 58 coupon 6.38 price 98.8 par-median YTM 6.5 ; <80: 0%
+2029:  21.9% par n=148 coupon 7.09 price 97.2 par-median YTM 7.5 ; <80: 2%
+2030:  16.4% par n=110 coupon 7.67 price 95.5 par-median YTM 8.0 ; <80: 6%
+2031:  20.4% par n=123 coupon 7.84 price 95.5 par-median YTM 8.4 ; <80: 5%
+
+## BB 26-10 as of 2026-10-31: 999 bonds, 984 issuers, par $569.0M, coupon 6.11, price 96.4; default-flag 0, PIK 0 (0.0% par), below 80: 2.9% par, below 70: 1.9%
+2027:   1.2% par n= 19 coupon 4.68 price 98.9 par-median YTM 5.7 ; <80: 0%
+2028:   8.5% par n=103 coupon 5.12 price 98.5 par-median YTM 5.9 ; <80: 0%
+2029:  14.0% par n=158 coupon 5.57 price 97.7 par-median YTM 6.1 ; <80: 1%
+2030:  15.5% par n=146 coupon 6.00 price 97.4 par-median YTM 6.4 ; <80: 1%
+2031:  17.3% par n=152 coupon 6.12 price 94.4 par-median YTM 6.9 ; <80: 2%
+
+## CCC 26-07 as of 2026-07-31: 182 bonds, 182 issuers, par $293.8M, coupon 7.63, price 86.6; default-flag 3, PIK 1 (0.0% par), below 80: 26.3% par, below 70: 19.5%
+2027:   3.5% par n=  7 coupon 6.53 price 74.9 par-median YTM 21.6 ; <80: 49%
+2028:  13.4% par n= 33 coupon 7.70 price 84.3 par-median YTM 9.8 ; <80: 25%
+2029:  33.2% par n= 63 coupon 6.91 price 81.6 par-median YTM 9.7 ; <80: 36%
+2030:  17.4% par n= 26 coupon 7.98 price 87.2 par-median YTM 11.6 ; <80: 20%
+2031:  11.4% par n= 20 coupon 8.26 price 87.3 par-median YTM 11.1 ; <80: 38%
+
+## CCC 26-04 as of 2026-04-30: 188 bonds, 188 issuers, par $338.1M, coupon 7.53, price 86.5; default-flag 0, PIK 1 (0.2% par), below 80: 25.9% par, below 70: 18.3%
+2027:   5.4% par n= 10 coupon 6.39 price 85.4 par-median YTM 13.4 ; <80: 40%
+2028:  14.9% par n= 35 coupon 7.67 price 86.0 par-median YTM 11.3 ; <80: 26%
+2029:  35.9% par n= 67 coupon 6.95 price 85.3 par-median YTM 9.1 ; <80: 28%
+2030:  20.1% par n= 31 coupon 8.00 price 84.5 par-median YTM 10.4 ; <80: 19%
+2031:   8.4% par n= 18 coupon 7.71 price 81.4 par-median YTM 11.2 ; <80: 55%
+
+## CCC fund, matures through 12/2028, by price
+  25.8 12.875 2028-10-01 pik=N dflt=N 0.37% 588056BC4 MERCER INTL I 12.875% 10/01/28
+  26.2  5.500 2028-05-01 pik=N dflt=N 0.40% 38349YAB1 GOTO GROUP INC 5.5% 05/01/28
+  37.4  8.750 2028-08-01 pik=N dflt=N 0.59% 13323NAA0 CAMELOT RETURN  8.75% 08/01/28
+  39.2 10.500 2028-02-15 pik=N dflt=N 0.40% 01771YAA8 ALLEN MEDIA LLC 10.5% 02/15/28
+  42.8  5.000 2028-01-15 pik=N dflt=N 1.08% 02154CAF0 ALTICE FINANCING S 5% 01/15/28
+  45.3  6.875 2027-12-15 pik=N dflt=N 0.52% 00842XAA7 AFFINITY INTER 6.875% 12/15/27
+  47.4  6.750 2027-10-15 pik=N dflt=N 1.04% 50201DAA1 LCPR SR SECURED 6.75% 10/15/27
+  50.5 11.250 2028-05-15 pik=N dflt=N 0.34% 126307BM8 CSC HOLDINGS L 11.25% 05/15/28
+  50.5  5.375 2028-02-01 pik=N dflt=N 0.31% 126307AS6 CSC HOLDINGS L 5.375% 02/01/28
+  60.6  9.500 2028-10-01 pik=N dflt=N 0.54% 69356MAA4 PM GENERAL PURCH 9.5% 10/01/28
+  67.0  8.250 2028-02-15 pik=N dflt=N 0.40% 359678AC3 FULL HOUSE RESO 8.25% 02/15/28
+  71.6  6.125 2028-04-01 pik=N dflt=N 0.45% 521088AC8 LD HOLDINGS GR 6.125% 04/01/28
+  78.6  6.750 2028-10-01 pik=N dflt=N 0.58% 70478JAA2 DOMTAR CORP 6.75% 10/01/28
+  81.9  3.875 2028-08-15 pik=N dflt=N 0.36% 001846AA2 ANGI GROUP LLC 3.875% 08/15/28
+  84.3  5.000 2028-12-15 pik=N dflt=N 0.36% 12467AAF5 C&S GROUP ENTERPRI 5% 12/15/28
+  84.4  8.750 2027-11-01 pik=N dflt=N 0.31% 521088AD6 LD HOLDINGS GRO 8.75% 11/01/27
+  86.7 10.000 2028-12-15 pik=N dflt=N 0.36% 462914AA0 IRIS HOLDING INC 10% 12/15/28
+  90.1  4.875 2027-12-15 pik=N dflt=N 0.34% 475795AD2 JELD-WEN INC 4.875% 12/15/27
+  92.1  3.875 2028-08-15 pik=N dflt=N 0.39% 29089QAC9 EMERGENT BIOSO 3.875% 08/15/28
+  93.8  4.500 2028-10-15 pik=N dflt=N 0.36% 929566AL1 WABASH NATIONAL  4.5% 10/15/28
+  95.2  5.000 2027-10-15 pik=N dflt=N 0.60% 55342UAH7 MPT OPER PARTNERSP 5% 10/15/27
+  95.8  7.125 2028-12-15 pik=N dflt=N 0.31% 92837TAA0 VIRTUSA CORP 7.125% 12/15/28
+  96.0 12.750 2028-12-31 pik=N dflt=N 0.56% 89616RAC3 TRIDENT TPI HO 12.75% 12/31/28
+  96.2  3.950 2028-01-15 pik=N dflt=N 0.37% 44106MAX0 SERVICE PROPERT 3.95% 01/15/28
+  96.3  6.125 2028-12-01 pik=N dflt=N 0.45% 039524AB9 ARCHES BUYER I 6.125% 12/01/28
+  96.6  6.500 2028-10-01 pik=N dflt=N 0.21% 150190AK2 SIX FLAGS/CANADA 6.5% 10/01/28
+  97.0  4.750 2028-02-15 pik=N dflt=N 0.45% 81721MAM1 DIVERSIFIED HEA 4.75% 02/15/28
+  98.1  6.625 2027-11-15 pik=N dflt=N 0.35% 61978XAA5 MOTION BONDCO  6.625% 11/15/27
+  98.1  4.875 2028-06-01 pik=N dflt=N 0.17% 071734AN7 BAUSCH HEALTH  4.875% 06/01/28
+  99.3  6.500 2028-07-15 pik=N dflt=N 0.37% 92552VAN0 VIASAT INC 6.5% 07/15/28
+  99.9  6.625 2028-05-01 pik=N dflt=N 0.27% 00867FAA6 AHEAD DB HOLDI 6.625% 05/01/28
+ 100.0  6.750 2028-10-15 pik=N dflt=N 0.31% 911163AA1 UNITED NATURAL  6.75% 10/15/28
+ 102.3  9.750 2028-07-15 pik=N dflt=N 0.18% 131477AW1 CALUMET SPECIAL 9.75% 07/15/28
+ 103.3 11.500 2028-09-01 pik=N dflt=N 0.45% 57779EAA6 MAXIM CRANE WOR 11.5% 09/01/28
+ 105.0 14.500 2028-11-15 pik=N dflt=N 0.57% 45682RAC4 INFRABUILD AUST 14.5% 11/15/28
+ 105.5 11.000 2028-09-30 pik=N dflt=N 0.17% 071734AQ0 BAUSCH HEALTH COS 11% 09/30/28
+
+## CCC fund 4/30 holdings maturing through 2028: where at 10/31
+45 Counter({'still held': 32, 'gone': 13})
+[('GPS HOSPITALITY HO 7% 08/15/28', '2028-08-15', 49.0), ('CSC HOLDINGS LLC 5.5% 04/15/27', '2027-04-15', 84.4), ('BAUSCH HEALTH COS  5% 01/30/28', '2028-01-30', 85.8), ('ALLIANT HOLD /  6.75% 10/15/27', '2027-10-15', 100.0), ('B&G FOODS INC 5.25% 09/15/27', '2027-09-15', 97.0), ('RACKSPACE FINANC 3.5% 05/15/28', '2028-05-15', 49.8), ('CLEAR CHANNEL O 7.75% 04/15/28', '2028-04-15', 100.8), ('DEALER TIRE LLC/DT 8% 02/01/28', '2028-02-01', 99.4), ('XEROX HOLDINGS C 5.5% 08/15/28', '2028-08-15', 48.5), ('DISH DBS CORP 5.75% 12/01/28', '2028-12-01', 98.3), ('DISH DBS CORP 7.375% 07/01/28', '2028-07-01', 97.7), ('ALTICE FINANCI 9.625% 07/15/27', '2027-07-15', 77.7), ('IHEARTCOMMUNICA 4.75% 01/15/28', '2028-01-15', 95.8)]

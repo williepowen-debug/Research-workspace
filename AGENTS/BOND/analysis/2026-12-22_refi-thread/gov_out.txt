@@ -1,0 +1,26 @@
+MSPD 2026-11-30 895 of 895 fields ['record_date', 'security_type_desc', 'security_class1_desc', 'security_class2_desc', 'series_cd', 'interest_rate_pct', 'yield_pct', 'issue_date', 'maturity_date', 'interest_pay_date_1', 'interest_pay_date_2', 'interest_pay_date_3', 'interest_pay_date_4', 'issued_amt', 'inflation_adj_amt', 'redeemed_amt', 'outstanding_amt', 'src_line_nbr', 'record_fiscal_year', 'record_fiscal_quarter', 'record_calendar_year', 'record_calendar_quarter', 'record_calendar_month', 'record_calendar_day']
+{'Notes': 16420.1, 'Bills Maturity Value': 7608.6, 'Bonds': 5592.2, 'Inflation-Protected Securities': 2190.5, 'Floating Rate Notes': 682.8} sum $B 32494.2
+2026Q4 $218B wtd coupon 3.00%
+2027Q1 $723B wtd coupon 3.00%
+2027Q2 $738B wtd coupon 3.10%
+2027Q3 $771B wtd coupon 2.90%
+2027Q4 $813B wtd coupon 2.96%
+2028Q1 $851B wtd coupon 3.02%
+2028Q2 $869B wtd coupon 3.11%
+2028Q3 $864B wtd coupon 3.33%
+2028Q4 $786B wtd coupon 3.36%
+2029Q1 $666B wtd coupon 3.22%
+2029Q2 $635B wtd coupon 3.70%
+2029Q3 $635B wtd coupon 3.52%
+2029Q4 $541B wtd coupon 3.87%
+2030Q1 $421B wtd coupon 3.45%
+2026 $218B coupon 3.00% ; coupon<=2%: $99B ; extra cost at 4.86%: $4.0B/yr
+2027 $3046B coupon 2.99% ; coupon<=2%: $687B ; extra cost at 4.86%: $57.0B/yr
+2028 $3371B coupon 3.20% ; coupon<=2%: $832B ; extra cost at 4.86%: $55.9B/yr
+2029 $2477B coupon 3.56% ; coupon<=2%: $298B ; extra cost at 4.86%: $32.2B/yr
+2030 $1840B coupon 3.14% ; coupon<=2%: $463B ; extra cost at 4.86%: $31.6B/yr
+2026-11-30 {'Treasury Bills': '4.101', 'Treasury Notes': '3.451', 'Treasury Bonds': '3.495', 'Total Marketable': '3.625'}
+2024-12-31 {'Treasury Bills': '4.586', 'Treasury Notes': '2.851', 'Treasury Bonds': '3.222', 'Total Marketable': '3.336'}
+2021-12-31 [('Total Marketable', '1.432')]
+2024-11-30 [('Total Marketable', '3.355')]
+2025-11-30 [('Total Marketable', '3.382')]

@@ -15,3 +15,7 @@ Claude Code, model `claude-opus-5-6`, Linux/WSL (laptop). Written 2026-12-22 14:
 | DAEDALUS sweep 7 packet | DONE; reply sent | CHANGELOG note | none |
 | HANS OAT-Bund 133.6 [12/18] | INTEGRATED | KB-BND-713, VX-BND-19 | gate row |
 | Official curve and ICE credit 12/21 | READ | KB-BND-710, 711 | dashboard, matrix |
+| PROME, refinancing thread (Will's word) | BOND LEG DONE 18:02 ET; joined read waits on three desks | KB-BND-719, 720, 721 | credit paragraph, bottom line |
+| SAM, two Japan notes | READ, logged, no change | KB-BND-722 | none |
+| WALTER SIG-W-20261222-018 | READ | KB-BND-718 | none |
+| WALTER SIG-W-20261222-023 | READ, items 1, 4, 12 logged | KB-BND-723 | none |

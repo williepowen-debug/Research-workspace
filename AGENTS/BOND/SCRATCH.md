@@ -11,6 +11,7 @@ Prior SCRATCH (12/19): `git log -p -- AGENTS/BOND/SCRATCH.md`.
 - 14:54 ET, Will's ask via PROME: 12/23 PCE odds, touch odds and 1/29 range sent to TERRY, no edge either way (KB-BND-716). Grade the 12/23 odds at that close.
 - 15:43 ET, TERRY's trigger letters for forks 1 to 3: none, no direction (KB-BND-717). SAM's Japan-lead note read: no range change.
 - 16:11 ET, PROME's ask: 12/22 par curve to HENRY and TERRY (KB-BND-718). 10Y 5.02, second close over 5.00; both unscored calls for it came in. NEXUS_BRIEF rates line rewritten.
+- 18:02 ET, refinancing thread (Will via PROME; BOND leads): own leg written, `analysis/2026-12-22_refi-thread/BOND_LEG.md`, tests fixed first in `PRECOMMIT_TESTS.md` (KB-BND-719 to 721). Correction told to Will: the evening's "little has broken" left out Optimum (KB-BND-698). SAM's two Japan notes logged (KB-BND-722); WALTER cards 018 and 023 read (KB-BND-723).
 - No score, gate, position or token change. Written: STATUS, TRADE, NEXUS_BRIEF, KB, VX-BND-16, docket carrier row, RECEIPT. No-op: PREDICTIONS, FLOW, THESIS.md beyond the buyback count.
 
 ## WHAT I DID (14:04 ET wake)
@@ -18,11 +19,12 @@ Prior SCRATCH (12/19): `git log -p -- AGENTS/BOND/SCRATCH.md`.
 - 20Y-R `912810UZ9` graded REGISTERED CLEAN at 13:03 ET (KB-BND-708); packets to TERRY and HENRY.
 - HY issuance, week to 12/18: not posted at CAM, last read 14:04 ET (KB-BND-709). PENDING, not zero.
 - 10–20Y buyback 12/22: not posted by 14:04 ET; graded in the addendum below.
-- Inbox drained: 7 WALTER cards, DAEDALUS sweep 7 (changelog note written, DONE sent), HANS OAT-Bund 133.6 (KB-BND-712, 713).
+- Read and filed at the 14:04 ET wake: 7 WALTER cards, DAEDALUS sweep 7 (changelog note written, DONE sent), HANS OAT-Bund 133.6 (KB-BND-712, 713).
 - Credit 12/21 (KB-BND-710), curve 12/21 (KB-BND-711).
 
 ## NEXT (dated)
 
+- **Refinancing thread: when the REGINALD, BROCK and CREED packets are in, read them against `PRECOMMIT_TESTS.md`, write ONE joined read to `PROME/inbox/`, and send TERRY any tradeable name.** PROME's commissioning packet stays in the inbox until then.
 - 12/23 par close: grade the PCE-day odds (KB-BND-716: up 5bp+ 13%, inside 73%, down 14%; base 20Y 5.44, 30Y 5.41 [12/22]).
 - **Wed 12/23 13:00 ET: 5Y TIPS-R `91282CRR4` $24B on frozen bars (OLD 51.43 and 25.42, cover 2.10; no I′, not a counter auction).**
 - **HY closes for 12/22 and 12/23: two in a row at or below 350 = VX-BND-02 4 to 3, composite 17 (WQ-832 B).**
@@ -49,4 +51,4 @@ FLAT on this thesis. BOND executes nothing; no expiry reminders.
 
 ## MAIL
 
-General inbox empty; WALTER lane empty. Packets out: TERRY, HENRY, DAEDALUS, PROME; RED and PROME in the addendum.
+General inbox holds PROME's refinancing packet (open work); WALTER lane empty. Packets out: TERRY, HENRY, DAEDALUS, PROME; RED and PROME in the addendum.
