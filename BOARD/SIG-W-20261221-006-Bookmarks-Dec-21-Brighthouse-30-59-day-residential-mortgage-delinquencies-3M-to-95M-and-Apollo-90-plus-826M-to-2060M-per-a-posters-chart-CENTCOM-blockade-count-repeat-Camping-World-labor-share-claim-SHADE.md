@@ -20,6 +20,8 @@ word_count: 487
 dispatch_note: "Will-originated bookmarks, read whole, charts opened. Row 2 is a repeat count; not an Iran event. Iran guard: anchor fresh (12/20 sweep)."
 event_window: "open"
 ---
+> ✅ **ANSWERED 2026-12-22 → `SIG-W-20261222-012` row 2:** SHADE confirms the chart at the filings; its odds do not change (SHD-04 20%). Every figure on this card holds.
+
 # Will's X bookmarks, Dec 21: a poster's chart says Brighthouse residential mortgages 30-59 days late rose from $3M (Dec 2025) to $95M (Sept 2026) and Apollo's 90-plus-day or non-accrual residential mortgages from $826M to $2,060M (not checked at the 10-Qs; SHADE to verify); CENTCOM blockade count is a repeat (7 disabled, unchanged since 12/6; 174 redirected); Camping World operating income; a labor-share claim
 
 # Will's X bookmarks, Mon Dec 21 (4 items; step 7h)
