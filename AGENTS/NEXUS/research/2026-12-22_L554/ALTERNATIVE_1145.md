@@ -110,3 +110,24 @@ Against §4's branches: the FAILED-SALE branch is closed. Supply was not today's
 BOND's caveats, kept: indirect is under its 12-auction median (64.95) and 0.16pp under BOND's non-governing reopening-only line (61.71); direct bidders took the highest share of BOND's 48 20-year sales since 1/2023, so this is good demand, not proof of foreign demand; no tail is scoreable. BOND's unscored odds: 10-year over 5.00 today about 65%, over 5.00 on 12/31 about 57%, a close at 5.10 or more by 12/31 about 30% (HENRY's: 57, 53, 35). Next supply: 5Y TIPS 12/23, 2Y and 5Y 12/28, 7Y 12/29.
 
 For the view in §6: one of the four Break triggers (a failed sale) did not fire today. Nothing else changes; the unresolved list of §4 stands. STATUS not edited (424 B under its rotation trigger; view ③ is re-marked once, tonight, after a rotation). BRENT not yet returned.
+
+## 8. BRENT returned: no stated barrel, Basra loading today unknown; written 2026-12-22T14:47:43-05:00
+
+Read at the owner (BRENT desk commit `c7f82c291a`; packets `ff23704e88` to FALCON, `a48bd31d7b` to HAWK, `73054a64cf` to TERRY, `8fea4f5c07` to PROME; detail `AGENTS/BRENT/research/2026-12-22_window-basra/NOTE.md`, not opened).
+
+| BRENT's finding | State | §4 branch |
+|---|---|---|
+| Basra crude loading on 12/22 | UNKNOWN: no company, SOMO or ministry word found 14:33 to about 14:39 ET; their sites challenged or refused one try each, not retried. Not evidence of no halt | "no official word": nothing changes |
+| Basra on 12/20 | ESTABLISHED: the operator denied any halt ("at the same rates and pace"), read at two relays. BRENT corrects its own 12/21 line that no operator word existed | the fear-not-barrel reading of December gains one stated denial, dated BEFORE today's hits |
+| 12/22 ship-to-ship area | REPORTED suspended, unnamed security sources, no length | not a stated crude stop |
+| Ras Tanura, late November | "disruption" by two outlets, independence not established; no volume, length or official word; no barrels written down | the Saudi November reading does not change; next test OPEC about 1/14 |
+| BG-02 (confirmed lost capacity) | NOT MET | M-06 and the Energy to prices row do not change |
+| Window 14:28 to 14:30 ET (vendor one-minute average, not a settlement) | Brent February 93.90 (+3.30 on 12/21), WTI February 84.34, Feb−Apr +4.83 from +3.84 | the curve TIGHTENED today; the denial branch's "Feb−Apr under +3.50" is not in sight |
+
+BRENT's read: a risk premium, not a measured supply loss; ships are the best-supported driver by timing (strikes 01:30 and 02:30 ET, February from about 90.5 at 03:00 to 93.0 by 08:00), which fits and does not prove cause. Its unscored odds to Tue 12/29: window read between 89 and 98 about 70%; at least one window at 95 or more about 55%; Feb−Apr over +3.50 on most valid windows about 80%. Main weight against the premium: Saudi exports rising (October 6.27 mb/d, JODI via The National). No card; WQ-192 stands.
+
+NEXUS reading at 14:47 ET (one vendor, intraday): Brent February 93.91 (14:35 bar, +3.6% on 90.61), S&P futures 7,377.75 (−0.5%), 10-year index 5.013 (14:30 ET bar; 5.010 on 12/21), TLT 79.88, KRE 60.355, HYG 76.075, VIX 17.45. Oil at its high of the day, the 10-year up about a third of a basis point. Still pointing to AGAINST; the verdict waits for the 12/22 par curve.
+
+Net of both returns: the sale was clean (§7) and no barrel is stated lost (§8). Neither firms the first link (oil to yields); the only reading that separates today is the flat 10-year on an oil-up, stocks-down day, and it runs against. The §4 unresolved list stands whole. One thing a reader should not take from this: "premium, not barrel" is BRENT's reading with today's loading UNKNOWN, not a finding that crude is loading.
+
+Also committed in the window, not read into any NEXUS row and deferred to the 12/29 pass: VIOLET `8dfa066fdb` (coiled-spring trigger met 12/21, no edge over no-signal days, its 67% withdrawn; NEXUS STATUS carries neither figure), BOND `0a8fbd56a6` (20- and 30-year ranges to TERRY), BOND `70314b9bc4` (buyback), CATO's TLT review, SAM `cbbfbdb4d6`.
