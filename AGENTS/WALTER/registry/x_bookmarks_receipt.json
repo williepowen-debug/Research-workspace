@@ -1,45 +1,121 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-22T13:21:41Z",
-  "items": 7,
+  "checked_at": "2026-12-22T23:02:47Z",
+  "items": 26,
   "scan": {
-    "checked_at": "2026-12-22T13:10:14Z",
-    "head_checked_at": "2026-12-22T13:10:14Z",
+    "checked_at": "2026-12-22T23:00:13Z",
+    "head_checked_at": "2026-12-22T23:00:12Z",
     "head_checked_this_run": true,
     "incomplete": false,
     "attempts": 3
   },
   "review_recorded": true,
   "read_counts": {
-    "partly_read": 4,
-    "fully_read": 3
+    "fully_read": 17,
+    "partly_read": 9
   },
   "dispositions": {
-    "NO-ACTION": 1,
-    "DISPATCH": 3,
-    "NOTE": 1,
-    "FOLD": 2
+    "DUP": 10,
+    "FOLD": 13,
+    "DISPATCH": 2,
+    "NO-ACTION": 1
   },
   "follow_ups": [
     {
-      "id": "2135165168359256554",
-      "ref": "BOARD/SIG-W-20261222-005-Two-cyber-events-Dec-21-Poland-grid-operator-PSE-takes-main-website-down-after-attack-grid-systems-not-compromised-per-PSE-and-Kansas-governor-declares-disaster-emergency-over-AI-agent-unemployment-breach-CYPHER-LABOR.md"
+      "id": "2135493122511569252",
+      "ref": "BOARD/SIG-W-20261222-019-PJM-release-on-Dec-22-auction-existing-plants-leaving-for-data-center-contracts-price-cap-below-bilateral-terms-controlled-outages-possible-as-early-as-summer-2027-backstop-purchase-March-if-FERC-approves.md"
     },
     {
-      "id": "2135163910437077000",
-      "ref": "BOARD/SIG-W-20261222-005-Two-cyber-events-Dec-21-Poland-grid-operator-PSE-takes-main-website-down-after-attack-grid-systems-not-compromised-per-PSE-and-Kansas-governor-declares-disaster-emergency-over-AI-agent-unemployment-breach-CYPHER-LABOR.md"
+      "id": "2135485147570954457",
+      "ref": "BOARD/SIG-W-20261222-016-PJM-2029-30-capacity-auction-cleared-at-cap-337.83-and-16313-MW-short-more-than-double-last-auction-6831-reserve-margin-8.0-vs-20.4-target-WATT-14-and-WATT-15-HIT.md"
     },
     {
-      "id": "2135149079751483746",
-      "ref": "BOARD/SIG-W-20261222-004-Apollo-Debt-Solutions-BDC-Q4-requests-13.3pct-capped-at-5pct-fourth-straight-quarter-over-the-limit-down-from-14.7pct-fills-about-38pct-BROCK-R2.md"
+      "id": "2135501623728525350",
+      "ref": "BOARD/SIG-W-20261222-023-Small-items-Dec-22-evening-bookmarks-debt-limit-room-448.5bn-Vistra-12529MW-at-cap-Athene-zero-pension-deals-2.1tn-refinancing-headline-record-1.7tn-buybacks-Japan-budget-over-150tn-yen.md"
     },
     {
-      "id": "2134896210318102994",
-      "ref": "BOARD/SIG-W-20261222-008-Small-items-Dec-22-morning-NY-Fed-private-credit-bank-review-done-findings-unknown-auto-90-plus-5.66pct-Q3-Seattle-storm-500k-outages-ERCOT-hookups-resume-RBC-120-crude-Greenville-Mall-auction-malls-37pct-outstanding.md"
+      "id": "2135485908279296031",
+      "ref": "BOARD/SIG-W-20261222-016-PJM-2029-30-capacity-auction-cleared-at-cap-337.83-and-16313-MW-short-more-than-double-last-auction-6831-reserve-margin-8.0-vs-20.4-target-WATT-14-and-WATT-15-HIT.md"
     },
     {
-      "id": "2134854997204512969",
-      "ref": "BOARD/SIG-W-20261222-008-Small-items-Dec-22-morning-NY-Fed-private-credit-bank-review-done-findings-unknown-auto-90-plus-5.66pct-Q3-Seattle-storm-500k-outages-ERCOT-hookups-resume-RBC-120-crude-Greenville-Mall-auction-malls-37pct-outstanding.md"
+      "id": "2135487889765273933",
+      "ref": "BOARD/SIG-W-20261222-019-PJM-release-on-Dec-22-auction-existing-plants-leaving-for-data-center-contracts-price-cap-below-bilateral-terms-controlled-outages-possible-as-early-as-summer-2027-backstop-purchase-March-if-FERC-approves.md"
+    },
+    {
+      "id": "2135352919159349662",
+      "ref": "BOARD/SIG-W-20261222-023-Small-items-Dec-22-evening-bookmarks-debt-limit-room-448.5bn-Vistra-12529MW-at-cap-Athene-zero-pension-deals-2.1tn-refinancing-headline-record-1.7tn-buybacks-Japan-budget-over-150tn-yen.md"
+    },
+    {
+      "id": "2135485438123225593",
+      "ref": "BOARD/SIG-W-20261222-023-Small-items-Dec-22-evening-bookmarks-debt-limit-room-448.5bn-Vistra-12529MW-at-cap-Athene-zero-pension-deals-2.1tn-refinancing-headline-record-1.7tn-buybacks-Japan-budget-over-150tn-yen.md"
+    },
+    {
+      "id": "2135483810796224564",
+      "ref": "BOARD/SIG-W-20261222-016-PJM-2029-30-capacity-auction-cleared-at-cap-337.83-and-16313-MW-short-more-than-double-last-auction-6831-reserve-margin-8.0-vs-20.4-target-WATT-14-and-WATT-15-HIT.md"
+    },
+    {
+      "id": "2135483577819447526",
+      "ref": "BOARD/SIG-W-20261222-016-PJM-2029-30-capacity-auction-cleared-at-cap-337.83-and-16313-MW-short-more-than-double-last-auction-6831-reserve-margin-8.0-vs-20.4-target-WATT-14-and-WATT-15-HIT.md"
+    },
+    {
+      "id": "2135483175531073748",
+      "ref": "BOARD/SIG-W-20261222-016-PJM-2029-30-capacity-auction-cleared-at-cap-337.83-and-16313-MW-short-more-than-double-last-auction-6831-reserve-margin-8.0-vs-20.4-target-WATT-14-and-WATT-15-HIT.md"
+    },
+    {
+      "id": "2135118174022770828",
+      "ref": "BOARD/SIG-W-20261222-023-Small-items-Dec-22-evening-bookmarks-debt-limit-room-448.5bn-Vistra-12529MW-at-cap-Athene-zero-pension-deals-2.1tn-refinancing-headline-record-1.7tn-buybacks-Japan-budget-over-150tn-yen.md"
+    },
+    {
+      "id": "2135454157309952191",
+      "ref": "BOARD/SIG-W-20261222-022-US-speeding-up-plans-for-possible-strikes-on-Cuba-NYT-Dec-22-hundreds-of-Marines-and-special-forces-to-Guantanamo-no-final-decision-China-pledge-covers-its-companies-not-defense-CORAL-MARCO-CRUISE.md"
+    },
+    {
+      "id": "2135410283330019493",
+      "ref": "BOARD/SIG-W-20261222-023-Small-items-Dec-22-evening-bookmarks-debt-limit-room-448.5bn-Vistra-12529MW-at-cap-Athene-zero-pension-deals-2.1tn-refinancing-headline-record-1.7tn-buybacks-Japan-budget-over-150tn-yen.md"
+    },
+    {
+      "id": "2135376561243378169",
+      "ref": "BOARD/SIG-W-20261222-023-Small-items-Dec-22-evening-bookmarks-debt-limit-room-448.5bn-Vistra-12529MW-at-cap-Athene-zero-pension-deals-2.1tn-refinancing-headline-record-1.7tn-buybacks-Japan-budget-over-150tn-yen.md"
+    },
+    {
+      "id": "2135377290230145227",
+      "ref": "BOARD/SIG-W-20261222-023-Small-items-Dec-22-evening-bookmarks-debt-limit-room-448.5bn-Vistra-12529MW-at-cap-Athene-zero-pension-deals-2.1tn-refinancing-headline-record-1.7tn-buybacks-Japan-budget-over-150tn-yen.md"
+    },
+    {
+      "id": "2135397485472292901",
+      "ref": "BOARD/SIG-W-20261222-023-Small-items-Dec-22-evening-bookmarks-debt-limit-room-448.5bn-Vistra-12529MW-at-cap-Athene-zero-pension-deals-2.1tn-refinancing-headline-record-1.7tn-buybacks-Japan-budget-over-150tn-yen.md"
+    },
+    {
+      "id": "2135084886000308409",
+      "ref": "BOARD/SIG-W-20261222-023-Small-items-Dec-22-evening-bookmarks-debt-limit-room-448.5bn-Vistra-12529MW-at-cap-Athene-zero-pension-deals-2.1tn-refinancing-headline-record-1.7tn-buybacks-Japan-budget-over-150tn-yen.md"
+    },
+    {
+      "id": "2135386894196203560",
+      "ref": "BOARD/SIG-W-20261222-023-Small-items-Dec-22-evening-bookmarks-debt-limit-room-448.5bn-Vistra-12529MW-at-cap-Athene-zero-pension-deals-2.1tn-refinancing-headline-record-1.7tn-buybacks-Japan-budget-over-150tn-yen.md"
+    },
+    {
+      "id": "2135027647029588296",
+      "ref": "BOARD/SIG-W-20261222-023-Small-items-Dec-22-evening-bookmarks-debt-limit-room-448.5bn-Vistra-12529MW-at-cap-Athene-zero-pension-deals-2.1tn-refinancing-headline-record-1.7tn-buybacks-Japan-budget-over-150tn-yen.md"
+    },
+    {
+      "id": "2135358182793130408",
+      "ref": "BOARD/SIG-W-20261222-021-Evening-Dec-22-UKMTO-264-time-late-tanker-struck-near-Basrah-Oil-Terminal-0936Z-UKMTO-263-bulk-carrier-and-military-forces-1812Z-Guards-Navy-claims-four-tankers-exploded-Hormuz-claim-only-Army-navy-claims-one-FALCON.md"
+    },
+    {
+      "id": "2135367600280686765",
+      "ref": "BOARD/SIG-W-20261222-023-Small-items-Dec-22-evening-bookmarks-debt-limit-room-448.5bn-Vistra-12529MW-at-cap-Athene-zero-pension-deals-2.1tn-refinancing-headline-record-1.7tn-buybacks-Japan-budget-over-150tn-yen.md"
+    },
+    {
+      "id": "2135164413569028467",
+      "ref": "BOARD/SIG-W-20261222-023-Small-items-Dec-22-evening-bookmarks-debt-limit-room-448.5bn-Vistra-12529MW-at-cap-Athene-zero-pension-deals-2.1tn-refinancing-headline-record-1.7tn-buybacks-Japan-budget-over-150tn-yen.md"
+    },
+    {
+      "id": "2135389959720730726",
+      "ref": "BOARD/SIG-W-20261222-014-Data-Dec-22-consumer-confidence-92.2-from-102.4-labor-differential-5.9-from-12.2-expectations-73.8-inflation-expectations-5.4pct-Richmond-Fed-manufacturing-4-from-3-orders-minus-3.md"
+    },
+    {
+      "id": "2135362808988713087",
+      "ref": "BOARD/SIG-W-20261222-018-10-year-Treasury-par-5.02-Dec-22-second-close-over-HENRY-5.0-red-line-HENRY-graded-KRE-60.61-holds-60-line-by-0.61-VIX-17.3-SP-7318.md"
     }
   ],
   "requests": []
