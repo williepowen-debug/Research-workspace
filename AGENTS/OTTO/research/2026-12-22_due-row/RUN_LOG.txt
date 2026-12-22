@@ -1,0 +1,136 @@
+2026-12-22 08:15:13 EST equifax dec-2026 -> 404 application/xml; charset=UTF-8 239
+2026-12-22 08:15:14 EST equifax december-2026 -> 404 application/xml; charset=UTF-8 244
+2026-12-22 08:15:26 EST BLAST 2023-1 HTTP 200 Bridgecrest Lending Auto Securitization Trust 2023-1
+    10-D filed 2026-11-16 period 2026-10-31 0001104659-26-127773 2026-11-16T15:04:03.000Z
+    ABS-EE filed 2026-11-16 period 2026-10-31 0001104659-26-127780 2026-11-16T15:02:41.000Z
+    10-D filed 2026-10-15 period 2026-09-30 0001104659-26-116030 2026-10-15T14:03:54.000Z
+    ABS-EE filed 2026-10-15 period 2026-09-30 0001104659-26-116035 2026-10-15T14:02:40.000Z
+2026-12-22 08:15:26 EST BLAST 2024-1 HTTP 200 Bridgecrest Lending Auto Securitization Trust 2024-1
+    10-D filed 2026-11-16 period 2026-10-31 0001104659-26-127783 2026-11-16T15:10:24.000Z
+    ABS-EE filed 2026-11-16 period 2026-10-31 0001104659-26-127784 2026-11-16T15:09:01.000Z
+    10-D filed 2026-10-15 period 2026-09-30 0001104659-26-116044 2026-10-15T14:09:39.000Z
+    ABS-EE filed 2026-10-15 period 2026-09-30 0001104659-26-116045 2026-10-15T14:08:20.000Z
+2026-12-22 08:15:44 EST Bridgecrest Lending Auto Securitization Trust 10-D,10-D/A,NT 10-D 2026-11-10 2026-11-30 total 0
+2026-12-22 08:15:54 EST 20261116 lines 11079 10-D family 140 santander/drive 50 bridgecrest/carvana lines 53
+      10-D Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127773.txt
+      10-D Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127783.txt
+      10-D Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127792.txt
+      10-D Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127807.txt
+      10-D Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127825.txt
+      10-D Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127833.txt
+      10-D Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127841.txt
+      10-D Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127852.txt
+      10-D Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127863.txt
+      10-D Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127872.txt
+      10-D Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127882.txt
+      10-D Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127891.txt
+      10-D Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127902.txt
+      10-D Bridgecrest Lending Auto Securitization Trust 2023-1 1993328 20261116 edgar/data/1993328/0001104659-26-127773.txt
+      10-D Bridgecrest Lending Auto Securitization Trust 2024-1 2006743 20261116 edgar/data/2006743/0001104659-26-127783.txt
+      10-D Bridgecrest Lending Auto Securitization Trust 2024-2 2018148 20261116 edgar/data/2018148/0001104659-26-127792.txt
+      10-D Bridgecrest Lending Auto Securitization Trust 2024-3 2029465 20261116 edgar/data/2029465/0001104659-26-127807.txt
+      10-D Bridgecrest Lending Auto Securitization Trust 2024-4 2036955 20261116 edgar/data/2036955/0001104659-26-127825.txt
+      10-D Bridgecrest Lending Auto Securitization Trust 2025-1 2050168 20261116 edgar/data/2050168/0001104659-26-127833.txt
+      10-D Bridgecrest Lending Auto Securitization Trust 2025-2 2059166 20261116 edgar/data/2059166/0001104659-26-127841.txt
+      10-D Bridgecrest Lending Auto Securitization Trust 2025-3 2075766 20261116 edgar/data/2075766/0001104659-26-127852.txt
+      10-D Bridgecrest Lending Auto Securitization Trust 2025-4 2086742 20261116 edgar/data/2086742/0001104659-26-127863.txt
+      10-D Bridgecrest Lending Auto Securitization Trust 2026-1 2101434 20261116 edgar/data/2101434/0001104659-26-127872.txt
+      10-D Bridgecrest Lending Auto Securitization Trust 2026-2 2121064 20261116 edgar/data/2121064/0001104659-26-127882.txt
+      10-D Bridgecrest Lending Auto Securitization Trust 2026-3 2138886 20261116 edgar/data/2138886/0001104659-26-127891.txt
+      10-D Bridgecrest Lending Auto Securitization Trust 2026-4 2151184 20261116 edgar/data/2151184/0001104659-26-127902.txt
+      ABS-EE Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127780.txt
+      ABS-EE Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127784.txt
+      ABS-EE Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127793.txt
+      ABS-EE Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127816.txt
+      ABS-EE Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127829.txt
+      ABS-EE Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127836.txt
+      ABS-EE Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127843.txt
+      ABS-EE Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127853.txt
+      ABS-EE Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127869.txt
+      ABS-EE Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127873.txt
+      ABS-EE Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127885.txt
+      ABS-EE Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127893.txt
+      ABS-EE Bridgecrest Auto Funding LLC 1974820 20261116 edgar/data/1974820/0001104659-26-127906.txt
+      ABS-EE Bridgecrest Lending Auto Securitization Trust 2023-1 1993328 20261116 edgar/data/1993328/0001104659-26-127780.txt
+      ABS-EE Bridgecrest Lending Auto Securitization Trust 2024-1 2006743 20261116 edgar/data/2006743/0001104659-26-127784.txt
+      ABS-EE Bridgecrest Lending Auto Securitization Trust 2024-2 2018148 20261116 edgar/data/2018148/0001104659-26-127793.txt
+      ABS-EE Bridgecrest Lending Auto Securitization Trust 2024-3 2029465 20261116 edgar/data/2029465/0001104659-26-127816.txt
+      ABS-EE Bridgecrest Lending Auto Securitization Trust 2024-4 2036955 20261116 edgar/data/2036955/0001104659-26-127829.txt
+      ABS-EE Bridgecrest Lending Auto Securitization Trust 2025-1 2050168 20261116 edgar/data/2050168/0001104659-26-127836.txt
+      ABS-EE Bridgecrest Lending Auto Securitization Trust 2025-2 2059166 20261116 edgar/data/2059166/0001104659-26-127843.txt
+      ABS-EE Bridgecrest Lending Auto Securitization Trust 2025-3 2075766 20261116 edgar/data/2075766/0001104659-26-127853.txt
+      ABS-EE Bridgecrest Lending Auto Securitization Trust 2025-4 2086742 20261116 edgar/data/2086742/0001104659-26-127869.txt
+      ABS-EE Bridgecrest Lending Auto Securitization Trust 2026-1 2101434 20261116 edgar/data/2101434/0001104659-26-127873.txt
+      ABS-EE Bridgecrest Lending Auto Securitization Trust 2026-2 2121064 20261116 edgar/data/2121064/0001104659-26-127885.txt
+      ABS-EE Bridgecrest Lending Auto Securitization Trust 2026-3 2138886 20261116 edgar/data/2138886/0001104659-26-127893.txt
+      ABS-EE Bridgecrest Lending Auto Securitization Trust 2026-4 2151184 20261116 edgar/data/2151184/0001104659-26-127906.txt
+      SCHEDULE 13G/A CARVANA CO. 1690820 20261116 edgar/data/1690820/0000080255-26-000705.txt
+2026-12-22 08:15:55 EST 20261210 lines 3424 10-D family 2 santander/drive 0 bridgecrest/carvana lines 2
+      144 CARVANA CO. 1690820 20261210 edgar/data/1690820/0001950047-26-012127.txt
+      4 CARVANA CO. 1690820 20261210 edgar/data/1690820/0001607889-26-000046.txt
+2026-12-22 08:15:56 EST 20261211 lines 4131 10-D family 4 santander/drive 0 bridgecrest/carvana lines 2
+      4 CARVANA CO. 1690820 20261211 edgar/data/1690820/0001700537-26-000030.txt
+      4 CARVANA CO. 1690820 20261211 edgar/data/1690820/0001700542-26-000028.txt
+2026-12-22 08:16:00 EST 20261214 lines 3823 10-D family 1 santander/drive 0 bridgecrest/carvana lines 0
+2026-12-22 08:16:03 EST 20261215 lines 4438 10-D family 117 santander/drive 48 bridgecrest/carvana lines 0
+2026-12-22 08:16:04 EST 20261216 lines 4142 10-D family 1 santander/drive 0 bridgecrest/carvana lines 0
+2026-12-22 08:16:04 EST 20261217 lines 5036 10-D family 32 santander/drive 0 bridgecrest/carvana lines 0
+2026-12-22 08:16:05 EST 20261218 lines 4621 10-D family 39 santander/drive 0 bridgecrest/carvana lines 1
+      144 CARVANA CO. 1690820 20261218 edgar/data/1690820/0001949846-26-000740.txt
+2026-12-22 08:16:06 EST 20261221 lines 4975 10-D family 55 santander/drive 0 bridgecrest/carvana lines 1
+      4 CARVANA CO. 1690820 20261221 edgar/data/1690820/0001702455-26-000016.txt
+BLAST 2023-1 10-D filings 37
+   not on the 15th / next weekday: [('10-D', '2026-02-17', '2026-01-31', 1), ('10-D', '2025-02-18', '2025-01-31', 1), ('10-D', '2024-01-16', '2023-12-31', 1)]
+   first ('2023-11-15', '2023-10-31', '10-D') latest ('2026-11-16', '2026-10-31', '10-D')
+BLAST 2024-1 10-D filings 34
+   not on the 15th / next weekday: [('10-D', '2026-02-17', '2026-01-31', 1), ('10-D', '2025-02-18', '2025-01-31', 1)]
+   first ('2024-02-15', '2024-01-31', '10-D') latest ('2026-11-16', '2026-10-31', '10-D')
+20261110 0 []
+20261112 0 []
+20261113 19 ['10-D Carvana Auto Receivables Trust 2021-N2 1843643 20261113 edgar/data/1843643/0001843643-26-000046.txt', '10-D Carvana Auto Receivables Trust 2021-N3 1843653 20261113 edgar/data/1843653/0001843653-26-000046.txt', '10-D Carvana Auto Receivables Trust 2021-N4 1845211 20261113 edgar/data/1845211/0001845211-26-000046.txt', '10-D Carvana Auto Receivables Trust 2021-P2 1843657 20261113 edgar/data/1843657/0001843657-26-000046.txt']
+20261117 0 []
+20261015 43 ['10-D Bridgecrest Auto Funding LLC 1974820 20261015 edgar/data/1974820/0001104659-26-116030.txt', '10-D Bridgecrest Auto Funding LLC 1974820 20261015 edgar/data/1974820/0001104659-26-116044.txt', '10-D Bridgecrest Auto Funding LLC 1974820 20261015 edgar/data/1974820/0001104659-26-116047.txt', '10-D Bridgecrest Auto Funding LLC 1974820 20261015 edgar/data/1974820/0001104659-26-116051.txt']
+2026-12-22 08:17:00 EST
+Carvana trusts filing 2026-11-13: 19 ['2021-N2', '2021-N3', '2021-N4', '2021-P2', '2021-P3', '2021-P4', '2022-P1', '2022-P2', '2022-P3', '2024-P2', '2024-P3', '2024-P4', '2025-P1', '2025-P2', '2025-P3', '2025-P4', '2026-P1', '2026-P2', '2026-P3']
+2021-N2 n 65 latest three [('2026-11-13', '2026-10-31', '10-D'), ('2026-10-15', '2026-09-30', '10-D'), ('2026-09-15', '2026-08-31', '10-D')] day-of-month filed {13: 7, 14: 9, 15: 38, 16: 5, 17: 2, 18: 1, 19: 1, 20: 2}
+2021-N3 n 62 latest three [('2026-11-13', '2026-10-31', '10-D'), ('2026-10-15', '2026-09-30', '10-D'), ('2026-09-15', '2026-08-31', '10-D')] day-of-month filed {13: 7, 14: 9, 15: 38, 16: 4, 17: 1, 18: 1, 19: 1, 20: 1}
+2021-N4 n 59 latest three [('2026-11-13', '2026-10-31', '10-D'), ('2026-10-15', '2026-09-30', '10-D'), ('2026-09-15', '2026-08-31', '10-D')] day-of-month filed {13: 7, 14: 9, 15: 38, 16: 3, 17: 1, 19: 1}
+2021-P2 n 66 latest three [('2026-11-13', '2026-10-31', '10-D'), ('2026-10-15', '2026-09-30', '10-D'), ('2026-09-15', '2026-08-31', '10-D')] day-of-month filed {13: 7, 14: 9, 15: 38, 16: 5, 17: 2, 18: 1, 19: 1, 20: 2, 21: 1}
+2021-P3 n 63 latest three [('2026-11-13', '2026-10-31', '10-D'), ('2026-10-15', '2026-09-30', '10-D'), ('2026-09-15', '2026-08-31', '10-D')] day-of-month filed {13: 7, 14: 9, 15: 38, 16: 4, 17: 1, 18: 1, 19: 1, 20: 1, 21: 1}
+2021-P4 n 60 latest three [('2026-11-13', '2026-10-31', '10-D'), ('2026-10-15', '2026-09-30', '10-D'), ('2026-09-15', '2026-08-31', '10-D')] day-of-month filed {13: 7, 14: 9, 15: 38, 16: 3, 17: 1, 19: 1, 21: 1}
+2022-P1 n 57 latest three [('2026-11-13', '2026-10-31', '10-D'), ('2026-10-15', '2026-09-30', '10-D'), ('2026-09-15', '2026-08-31', '10-D')] day-of-month filed {13: 7, 14: 9, 15: 36, 16: 3, 17: 1, 21: 1}
+2022-P2 n 55 latest three [('2026-11-13', '2026-10-31', '10-D'), ('2026-10-15', '2026-09-30', '10-D'), ('2026-09-15', '2026-08-31', '10-D')] day-of-month filed {13: 7, 14: 8, 15: 36, 16: 2, 17: 1, 21: 1}
+2022-P3 n 51 latest three [('2026-11-13', '2026-10-31', '10-D'), ('2026-10-15', '2026-09-30', '10-D'), ('2026-09-15', '2026-08-31', '10-D')] day-of-month filed {13: 7, 14: 8, 15: 32, 16: 2, 17: 1, 21: 1}
+2024-P2 n 30 latest three [('2026-11-13', '2026-10-31', '10-D'), ('2026-10-15', '2026-09-30', '10-D'), ('2026-09-15', '2026-08-31', '10-D')] day-of-month filed {13: 6, 14: 4, 15: 19, 21: 1}
+2024-P3 n 27 latest three [('2026-11-13', '2026-10-31', '10-D'), ('2026-10-15', '2026-09-30', '10-D'), ('2026-09-15', '2026-08-31', '10-D')] day-of-month filed {13: 5, 14: 4, 15: 17, 21: 1}
+2024-P4 n 23 latest three [('2026-11-13', '2026-10-31', '10-D'), ('2026-10-15', '2026-09-30', '10-D'), ('2026-09-15', '2026-08-31', '10-D')] day-of-month filed {12: 1, 13: 4, 14: 4, 15: 14}
+2025-P1 n 20 latest three [('2026-11-13', '2026-10-31', '10-D'), ('2026-10-15', '2026-09-30', '10-D'), ('2026-09-15', '2026-08-31', '10-D')] day-of-month filed {13: 4, 14: 2, 15: 14}
+2025-P2 n 17 latest three [('2026-11-13', '2026-10-31', '10-D'), ('2026-10-15', '2026-09-30', '10-D'), ('2026-09-15', '2026-08-31', '10-D')] day-of-month filed {13: 3, 14: 2, 15: 12}
+2025-P3 n 14 latest three [('2026-11-13', '2026-10-31', '10-D'), ('2026-10-15', '2026-09-30', '10-D'), ('2026-09-15', '2026-08-31', '10-D')] day-of-month filed {13: 3, 14: 2, 15: 9}
+2025-P4 n 12 latest three [('2026-11-13', '2026-10-31', '10-D'), ('2026-10-15', '2026-09-30', '10-D'), ('2026-09-15', '2026-08-31', '10-D')] day-of-month filed {13: 3, 14: 1, 15: 8}
+2026-P1 n 8 latest three [('2026-11-13', '2026-10-31', '10-D'), ('2026-10-15', '2026-09-30', '10-D'), ('2026-09-15', '2026-08-31', '10-D')] day-of-month filed {13: 1, 14: 1, 15: 6}
+2026-P2 n 6 latest three [('2026-11-13', '2026-10-31', '10-D'), ('2026-10-15', '2026-09-30', '10-D'), ('2026-09-15', '2026-08-31', '10-D')] day-of-month filed {13: 1, 14: 1, 15: 4}
+2026-P3 n 3 latest three [('2026-11-13', '2026-10-31', '10-D'), ('2026-10-15', '2026-09-30', '10-D'), ('2026-09-15', '2026-08-31', '10-D')] day-of-month filed {13: 1, 15: 2}
+Carvana 2021-P2 newest 10-D 2026-11-13 | filed after the 15th: [('2025-02-21', '2024-11-30'), ('2023-01-17', '2022-12-31'), ('2022-01-19', '2021-12-31'), ('2021-12-20', '2021-11-30'), ('2021-10-18', '2021-09-30'), ('2021-08-17', '2021-07-31'), ('2021-07-20', '2021-06-30')]
+    ... S SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 10-D ASSET-BACKED ISSUER DISTRIBUTION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934. For the monthly distribution period from October 1
+    ... T PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934. For the monthly distribution period from October 1, 2026 to October 31, 2026 Commission File Number of issuing entity: 333-239650-05 Central Index Key Number 
+    ... 2) has been subject to such filing requirements for the past 90 days. Yes ☒ No ☐ PART I – DISTRIBUTION INFORMATION Item 1. Distribution and Pool Performance Information. Distribution and pool performance information with respect to 
+    ... g requirements for the past 90 days. Yes ☒ No ☐ PART I – DISTRIBUTION INFORMATION Item 1. Distribution and Pool Performance Information. Distribution and pool performance information with respect to the asset pool of Carvana Auto Re
+    ...  PART I – DISTRIBUTION INFORMATION Item 1. Distribution and Pool Performance Information. Distribution and pool performance information with respect to the asset pool of Carvana Auto Receivables Trust 2021-P2 (the “ Issuin g Entit y
+BLAST 2024-1 newest 10-D 2026-11-16 | filed after the 15th: [('2026-08-17', '2026-07-31'), ('2026-02-17', '2026-01-31'), ('2025-11-17', '2025-10-31'), ('2025-03-17', '2025-02-28'), ('2025-02-18', '2025-01-31'), ('2024-06-17', '2024-05-31')]
+    ... S SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 10-D ASSET-BACKED ISSUER DISTRIBUTION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the monthly distribution period from October 1,
+    ... RT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934 For the monthly distribution period from October 1, 2026 to October 31, 2026 Commission File Number of Issuing Entity: 333-271899-02 Central Index Key Number 
+    ... (2) has been subject to such ﬁling requirements for the past 90 days. Yes x No ¨ PART I – DISTRIBUTION INFORMATION Item 1. Distribution and Pool Performance Information. Distrib ution and pool performance information with respect to
+    ... g requirements for the past 90 days. Yes x No ¨ PART I – DISTRIBUTION INFORMATION Item 1. Distribution and Pool Performance Information. Distrib ution and pool performance information with respect to the asset pool of Bridgecrest Le
+10-D 2025-12-15 2025-11-30 0001843657-25-000053 a10-dxcrvna2021xp2november.htm
+10-D/A 2025-02-21 2024-11-30 0001843657-25-000010 a10-daxcrvna2021xp2novembe.htm
+    10-D/A Document UNITED STATES SECURITIES AND EXCHANGE COMMISSION Washington, D.C. 20549 FORM 10-D/A Amendment No. 1 ASSET-BACKED ISSUER DISTRIBUTION REPORT PURSUANT TO SECTION 13 OR 15(d) OF THE SECURITIES EXCHANGE ACT OF 1934. For the monthly distribution period from November 1, 2024 to November 30, 2024 Commission File Number of issuing entity: 333-239650-05 Central Index Key Number of issuing entity: 0001843657 Carvana Auto Receivables Trust 2021-P2 (Exact name of issuing entity as specified in its charter) Commission File Number of depositor: 333-239650 Central Index Key Number of depositor: 0001770373 Carvana Receivables Depositor LLC (Exact name of depositor as specified in its charter) Central Index Key Number of sponsor: 0001576462 Carvana, LLC (Exact name of sponsor as specified in its charter) Mike McKeever, President and Chief Executive Officer, (480) 719-8809 (Name and telephone number, including area code, of the person to contact in connection with this filing) Delaware (State or other jurisdiction of incorporation or organization of the issuing entity) 86-6435664 (I.R.S. Employer Identification No.) 300 East Rio Salado Parkway, Tempe, AZ 85281 (Address, including zip code, of principal executive offices of the issuing entity) (602) 922-9866 (Telephone number, including area code, of the issuing entity) Former name or former address, if changed since last report: Not applicable. Registered/reporting pursuant to (check one): Title of class Section 12(b) Section 1
+10-D 2024-12-13 2024-11-30 0001843657-24-000038 a10-dxcrvna2021xp2november.htm
+10-D 2023-12-15 2023-11-30 0001843657-23-000014 a10-dxcrvna2021xp2november.htm
+10-D 2022-12-15 2022-11-30 0001193125-22-305789 d425290d10d.htm
+10-D 2021-12-20 2021-11-30 0001193125-21-362373 d271454d10d.htm
+2024-11 10-D/A: the change described in the preceding sentence. Other than as set forth in Exhibit 99.1 hereto, this Amendment No. 1 does not reflect events occurring after the filing date of the Original Form 10-D. PART I – DISTRIBUTION INFORMATION Item 1. Distribution and Pool Performance Information. Distribution and pool performance information with respect to the asset pool of Carvana Auto Receivables Trust 2021-P2 (the “ Issuin g Entit y”) for the reporting period covered by this Form 10-D (the “ Reporting Period ”) is set forth in the Servicer’s Certificate, attached hereto as Exhibit 99.1 and incorporated by reference into this Item 1. No assets held by Issuing Entity were the subject of a demand to repurchase or replace for breach of the representations and warranties during the Reporting Period. Carvana Receivables Depositor LLC (Central Index Key Number: 0001770373), as securitizer, most recently filed a Form ABS-15G on January 16, 2025, with the Securities and Exchange Commission (the “ Commission ”) with respect to all asset-backed securities sponsored by it. Item 1A. Asset-Level Information. The asset-level data for the asset pool of the issuing entity included in Exhibit 102 to the Form ABS-EE filed by the issuing entity with the U.S. Securities and Exchange Commission on December 13, 2024 (the “ Form ABS-EE ”) is incorporated into this Form 10-D/A by reference. The additional asset-level information or explanatory language for the asset pool of the issuing entity included in Exhibit 103 to the Form ABS-EE is also incorporated into this Form 10-D/A by reference. Item 1B. Ass
+['0001843657-26-000046-index-headers.html', '0001843657-26-000046-index.html', '0001843657-26-000046.txt', '0001843657-26-000046.zip', '0001843657-26-000046-index.json', 'a10-dxcrvna2021xp2october2.htm', 'crvna2021-p2servicerrepo.htm', 'crvna2021-p2servicerrepo001.jpg', 'crvna2021-p2servicerrepo002.jpg', 'crvna2021-p2servicerrepo003.jpg', 'image_0.jpg', 'image_1a.jpg']
+crvna2021-p2servicerrepo.htm ... 99.1 crvna2021-p2servicerrepo CRVNA 2021-P2 Servicer Report Distribution Date: 11/10/2026 Collection Period: 10/1/2026 Through 10/31/2026 Accrual Period: 10/13/2026 Th
+crvna2021-p2servicerrepo.htm ... 86 0.00 -0.3% Unpaid Supplemental Servicing Fees from prior Distribution Date 0.00 0.00 0.0% Servicer Liquidation Reimbursements 18,385.53 0.00 7.6% Unpaid Servicer Li
+crvna2021-p2servicerrepo.htm ...  7.6% Unpaid Servicer Liquidation Reimbursements from prior Distribution Date 0.00 0.00 0.0% Available Funds 3,956,278.42 0.00 -1.9% 1 Serv. Strip Amount to Pay Servic
