@@ -1,39 +1,45 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-21T14:43:27Z",
-  "items": 4,
+  "checked_at": "2026-12-22T13:21:41Z",
+  "items": 7,
   "scan": {
-    "checked_at": "2026-12-21T14:41:57Z",
-    "head_checked_at": "2026-12-21T14:41:57Z",
+    "checked_at": "2026-12-22T13:10:14Z",
+    "head_checked_at": "2026-12-22T13:10:14Z",
     "head_checked_this_run": true,
     "incomplete": false,
-    "attempts": 2
+    "attempts": 3
   },
   "review_recorded": true,
   "read_counts": {
-    "fully_read": 3,
-    "partly_read": 1
+    "partly_read": 4,
+    "fully_read": 3
   },
   "dispositions": {
-    "DISPATCH": 1,
-    "FOLD": 3
+    "NO-ACTION": 1,
+    "DISPATCH": 3,
+    "NOTE": 1,
+    "FOLD": 2
   },
   "follow_ups": [
     {
-      "id": "2134818578218267028",
-      "ref": "BOARD/SIG-W-20261221-006-Bookmarks-Dec-21-Brighthouse-30-59-day-residential-mortgage-delinquencies-3M-to-95M-and-Apollo-90-plus-826M-to-2060M-per-a-posters-chart-CENTCOM-blockade-count-repeat-Camping-World-labor-share-claim-SHADE.md"
+      "id": "2135165168359256554",
+      "ref": "BOARD/SIG-W-20261222-005-Two-cyber-events-Dec-21-Poland-grid-operator-PSE-takes-main-website-down-after-attack-grid-systems-not-compromised-per-PSE-and-Kansas-governor-declares-disaster-emergency-over-AI-agent-unemployment-breach-CYPHER-LABOR.md"
     },
     {
-      "id": "2134792456239755657",
-      "ref": "BOARD/SIG-W-20261221-006-Bookmarks-Dec-21-Brighthouse-30-59-day-residential-mortgage-delinquencies-3M-to-95M-and-Apollo-90-plus-826M-to-2060M-per-a-posters-chart-CENTCOM-blockade-count-repeat-Camping-World-labor-share-claim-SHADE.md"
+      "id": "2135163910437077000",
+      "ref": "BOARD/SIG-W-20261222-005-Two-cyber-events-Dec-21-Poland-grid-operator-PSE-takes-main-website-down-after-attack-grid-systems-not-compromised-per-PSE-and-Kansas-governor-declares-disaster-emergency-over-AI-agent-unemployment-breach-CYPHER-LABOR.md"
     },
     {
-      "id": "2119367931469713720",
-      "ref": "BOARD/SIG-W-20261221-006-Bookmarks-Dec-21-Brighthouse-30-59-day-residential-mortgage-delinquencies-3M-to-95M-and-Apollo-90-plus-826M-to-2060M-per-a-posters-chart-CENTCOM-blockade-count-repeat-Camping-World-labor-share-claim-SHADE.md"
+      "id": "2135149079751483746",
+      "ref": "BOARD/SIG-W-20261222-004-Apollo-Debt-Solutions-BDC-Q4-requests-13.3pct-capped-at-5pct-fourth-straight-quarter-over-the-limit-down-from-14.7pct-fills-about-38pct-BROCK-R2.md"
     },
     {
-      "id": "2134665377204392116",
-      "ref": "BOARD/SIG-W-20261221-006-Bookmarks-Dec-21-Brighthouse-30-59-day-residential-mortgage-delinquencies-3M-to-95M-and-Apollo-90-plus-826M-to-2060M-per-a-posters-chart-CENTCOM-blockade-count-repeat-Camping-World-labor-share-claim-SHADE.md"
+      "id": "2134896210318102994",
+      "ref": "BOARD/SIG-W-20261222-008-Small-items-Dec-22-morning-NY-Fed-private-credit-bank-review-done-findings-unknown-auto-90-plus-5.66pct-Q3-Seattle-storm-500k-outages-ERCOT-hookups-resume-RBC-120-crude-Greenville-Mall-auction-malls-37pct-outstanding.md"
+    },
+    {
+      "id": "2134854997204512969",
+      "ref": "BOARD/SIG-W-20261222-008-Small-items-Dec-22-morning-NY-Fed-private-credit-bank-review-done-findings-unknown-auto-90-plus-5.66pct-Q3-Seattle-storm-500k-outages-ERCOT-hookups-resume-RBC-120-crude-Greenville-Mall-auction-malls-37pct-outstanding.md"
     }
   ],
   "requests": []

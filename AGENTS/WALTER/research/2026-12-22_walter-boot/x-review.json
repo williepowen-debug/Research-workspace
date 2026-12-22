@@ -1,0 +1,56 @@
+{
+ "schema": 2,
+ "staged_at": 1797945015.5486355,
+ "items": [
+  {
+   "id": "2135097993783120103",
+   "disposition": "NO-ACTION",
+   "read_state": "partly_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2135165168359256554",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261222-005-Two-cyber-events-Dec-21-Poland-grid-operator-PSE-takes-main-website-down-after-attack-grid-systems-not-compromised-per-PSE-and-Kansas-governor-declares-disaster-emergency-over-AI-agent-unemployment-breach-CYPHER-LABOR.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135163910437077000",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261222-005-Two-cyber-events-Dec-21-Poland-grid-operator-PSE-takes-main-website-down-after-attack-grid-systems-not-compromised-per-PSE-and-Kansas-governor-declares-disaster-emergency-over-AI-agent-unemployment-breach-CYPHER-LABOR.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135160604755099823",
+   "disposition": "NOTE",
+   "read_state": "partly_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2135149079751483746",
+   "disposition": "DISPATCH",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261222-004-Apollo-Debt-Solutions-BDC-Q4-requests-13.3pct-capped-at-5pct-fourth-straight-quarter-over-the-limit-down-from-14.7pct-fills-about-38pct-BROCK-R2.md",
+   "ask_user": null
+  },
+  {
+   "id": "2134896210318102994",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261222-008-Small-items-Dec-22-morning-NY-Fed-private-credit-bank-review-done-findings-unknown-auto-90-plus-5.66pct-Q3-Seattle-storm-500k-outages-ERCOT-hookups-resume-RBC-120-crude-Greenville-Mall-auction-malls-37pct-outstanding.md",
+   "ask_user": null
+  },
+  {
+   "id": "2134854997204512969",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261222-008-Small-items-Dec-22-morning-NY-Fed-private-credit-bank-review-done-findings-unknown-auto-90-plus-5.66pct-Q3-Seattle-storm-500k-outages-ERCOT-hookups-resume-RBC-120-crude-Greenville-Mall-auction-malls-37pct-outstanding.md",
+   "ask_user": null
+  }
+ ],
+ "stage_id": "f9bc45dc3e154acc88704723368a6107"
+}

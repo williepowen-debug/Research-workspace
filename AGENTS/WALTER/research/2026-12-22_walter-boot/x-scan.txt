@@ -1,0 +1,43 @@
+X-BOOKMARK scan — Will's new bookmarks
+================================================================
+
+Fetched 7 new bookmark ID(s) in this scan segment; see the review/coverage receipt below.
+
+[media] 4 image(s) saved under /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache (gitignored; open them to read charts)
+
+[NEW bookmarks to ROUTE — 7]  source: x-bookmark  (Will-originated — do not kill on Novelty without reading the body)
+
+  1. 2135097993783120103  @NBCNews  2026-12-21T19:40:04.000Z  [DIG: link]
+     │ An Illinois doctor was decapitated last year when his Tesla operating in “Autopilot” mode failed to stop for a big-rig truck that was crossing a rural highway and slammed directly into its trailer, according to lawsuit filed by his widow. https://t.co/OhUtfrZUU2
+     🔗 https://www.nbcnews.com/tech/tech-news/tesla-owner-was-decapitated-autopilot-crash-semi-truck-widows-lawsuit-rcna613884?cid=sm_npd_nn_tw_ma&taid=6b298094bf10a80001e93315&utm_campaign=trueanthem&utm_medium=social&utm_source=twitter
+
+  2. 2135165168359256554  @PolymarketMoney  2026-12-22T00:07:00.000Z
+     │ BREAKING: Poland's national power grid operator shuts down its website after a cyberattack.
+
+  3. 2135163910437077000  @PolymarketMoney  2026-12-22T00:02:00.000Z
+     │ BREAKING: Kansas declares a state of disaster after an AI agent breaches its unemployment system.
+
+  4. 2135160604755099823  @Citizenwatchrep  2026-12-21T23:48:52.000Z  [DIG: link, pointer]
+     │ Never buy an HOA home. 78 million Americans are living under private neighborhood governments. https://t.co/9Ql7xBMI3d
+     🔗 https://www.investmentwatchblog.com/never-buy-an-hoa-home-78-million-americans-are-living-under-private-neighborhood-governments/
+
+  5. 2135149079751483746  @business  2026-12-21T23:03:04.000Z  [DIG: link]
+     │ Apollo limited investors from pulling out of a private credit fund, marking a full year that shareholders have been blocked from getting back all the money they asked for https://t.co/bq2RSiX8mV
+     🔗 https://www.bloomberg.com/news/articles/2026-12-21/apollo-limits-private-credit-fund-redemptions-as-13-3-seek-exit?taid=6b29b0282716c600017c0736&utm_campaign=trueanthem&utm_content=business&utm_medium=social&utm_source=twitter  ⛔ STOP-LISTED (SITE_STOPS: Bloomberg): headline only, do not fetch
+
+  6. 2134896210318102994  @sentdefender  2026-12-21T06:18:15.000Z  [DIG: media]
+     │ Dozens of flights are stuck on the ground at Seattle-Tacoma International Airport in Washington tonight, while hundreds of thousands of residents are without power and trapped on highways throughout the city, amid a major snow storm slamming the Seattle Metropolitan Area less than a week before Christmas.
+     🖼  video: https://pbs.twimg.com/amplify_video_thumb/2134894999355494400/img/otH0vyEcgg9Szs3X.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-22/2134896210318102994_1.jpg
+     🖼  video: https://pbs.twimg.com/amplify_video_thumb/2134894999351222272/img/hwRJGO7ya9cbHPdQ.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-22/2134896210318102994_2.jpg
+     🖼  video: https://pbs.twimg.com/amplify_video_thumb/2134894999342903296/img/fMF8F1Q2ct6UEYNu.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-22/2134896210318102994_3.jpg
+
+  7. 2134854997204512969  @Barchart  2026-12-21T03:34:29.000Z  [DIG: media]
+     │ U.S. Car Loan Delinquencies (90+ Days) have surged to an all-time high of 5.66%, surpassing the Global Financial Crisis peak 🚨 https://t.co/FqoP11XpfP
+     🖼  photo: https://pbs.twimg.com/media/HaCHTqMW8AAowuT.png  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-22/2134854997204512969_1.png
+
+
+Bookmark receipt — 2026-12-22T13:10:15Z
+Fetched 7 item(s); review is not yet recorded.
+Returned traversal complete through its recorded head check; this is not owner consumption or a remote snapshot guarantee.
+Latest head check: 2026-12-22T13:10:14Z
+After routing: create --review-template <new-file.json>, fill read states/dispositions, then --mark --review <file.json>.

@@ -1,0 +1,65 @@
+RESEARCH-INTAKE scan — 2026-12-22 13:10Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-22T11:46:08Z (0 missed weekday runs, 0 calendar days)
+  MED  feed newsweep status=degraded
+  OK   news search items saved: 129 (trailing median 123 over 10 batches)
+  OK   data/2026-12-21/news.json: 0 of 153 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  OK   data/2026-12-22/news.json: 0 of 151 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  MED  data/2026-12-21/news.json was rewritten by the collector after --mark (fingerprint d4602077c55c -> 9c788e682cf2): re-scanning it whole; read its ordinary headlines too
+
+[news batches scanned — 2: 2026-12-21..2026-12-22]  (catch-up from last_marked_batch data/2026-12-21/news.json)
+
+[NEW breaches to ROUTE — 5]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  ROUTINE   INFO   -> (per-item agents field)  [4 NEW_WATCH]
+      4 NEW_WATCH item(s) — read data/2026-12-21/news.json
+  PRIORITY  ACTION -> BRENT  [WATCH_HIT [BRENT:'Russia diesel export']]
+      Russia Says Diesel Exports Hinge on Domestic Market Needs - Energy Intelligence
+  ROUTINE   INFO   -> HENRY,BRENT,SAM  [DEVELOPMENT [known entity Hormuz + escalation qualifier]]
+      Strait of Hormuz ship attacks reach new weekly record - BBC
+  PRIORITY  ACTION -> WATT  [WATCH_HIT [WATT:'PJM load shed']]
+      ‘Reliability Crossroads’: PJM Warns Load-Shedding Risks from Data Centers Could Emerge in 2027; 13-State FERC Complaint Seeks Grid Control - TD World
+  ROUTINE   INFO   -> (per-item agents field)  [5 NEW_WATCH]
+      5 NEW_WATCH item(s) — read data/2026-12-22/news.json
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 7 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:f9c361cad0c9  1 row(s), 2026-12-21..2026-12-21
+      Setara Financial and Voltry Begin Evaluating GPU Condition Data for an Independent Benchmark - Yahoo Finance
+      https://news.google.com/rss/articles/CBMipwFBVV95cUxQTERIaVFXRDJSZGVHM05ZMHBRcVh1Zl9PUUhfbjBVT0RpbzVTZ0xlRUdkRDR4c3hEU1BDVVQ0V0ktUFVucXVaMVVuTlllYmlFeVJMZFBUbjJNQUU2Y1NESVZEM3JxRl84S1NsRHdvU3NBOHNtYk4wLXZiVUdNNngxVnhzdmgwTWlDVnh4dGRwOUNkQUI5Mkg5aEFHaXJZVXBmZVdkdHk4WQ?oc=5
+  gpu:06db359f232b  1 row(s), 2026-12-21..2026-12-21
+      Hyundai Just Borrowed $1.3 Billion to Buy Around 20,000 AI Chips - Autoblog
+      https://news.google.com/rss/articles/CBMilwFBVV95cUxPbDdPZUJKbm5OYVY0WUNIZ3FSc0xOeUtqRXM5QmZYRVgyZzNKYm5jN3RTRXRhcUlBWUxQOVloM0xrV2N5WGxZZy1EYXVGVmc3YnNCY3pqSVBlMVNuaEg2amctUmdoeFRETy1jN0ZvS0xVaExSRy03a204aF95UnhKYU45bkVndTF3dVlLSWY2SWZjMnptQWVB?oc=5
+  gpu:a7e2db863bab  1 row(s), 2026-12-21..2026-12-21
+      Broadcom trades below $350 as Alex Sirois cites AI growth guidance and financing risks in a case for a $410 target. - Pluang
+      https://news.google.com/rss/articles/CBMilAFBVV95cUxPbU5jR0lJMEsxMHpqY29Ya2FITUpKTG05bzhicUpOMGxyT0R3eVozcFp0RWZEcFpMRXhvY1M5SW1HREdXV1g2N0thNnNKQ3Frem45Rm9qdlBmTGNhMkgxWWRFYktsYzVMVFB3Xy1yZDBPRUxOV0RacTd0YUduTTBSRmdqX2tLdTloV2VZRjZKZXN2bzd2?oc=5
+  gpu:11225e4efdd5  1 row(s), 2026-12-22..2026-12-22
+      ASUS suspends some AI server shipments as precaution; chairman says NVIDIA has not cut supply - International Business Times
+      https://news.google.com/rss/articles/CBMib0FVX3lxTFBaZ0c0cS1iLVcwLTRkMXo5eXpmaWdtc28yWVVZczhmVDZGUHZhVEdJWnZlZ1kzYTBmQVVUYTBsRzBmTE5Zc2gzNnpJWmt4cmIyYW0tcFdMMVA3SDZYYk5mZVJzNlZZRThMRU5XTEVqTQ?oc=5
+  gpu:adf41c6f493c  1 row(s), 2026-12-22..2026-12-22
+      ASUS Chairman S.Y. Hsu Defends Jensen Huang, Says Company Proactively Paused Shipments to Southeast Asia D:1 Countries - VOCO News
+      https://news.google.com/rss/articles/CBMie0FVX3lxTE5hVjJGc2Y4U2lvaWtuU2oyRDFBMGk4alh0OGt5U0JGUGktMkhZWmtOWWtnc1M2dVNQaDUzblR6SktMckg1SDJPUkR4dXo4U0ZyOEZLM1BqQmpaeF9KbGprYzgyd0Z0eHVwVjZUSFZUZUMzNWdwUFAyZFFXMA?oc=5
+  gpu:f1d63e24dc24  1 row(s), 2026-12-22..2026-12-22
+      JPMorgan says funding AI chips will be the toughest test for credit markets in 2027 - Startup Fortune
+      https://news.google.com/rss/articles/CBMisAFBVV95cUxNX1JaNUNZME1Ma09tR0N3Ql9GRjYxUU8yazFpNXdsSk84OHotaHAxYWk1aGtYOE9XVTU2ell5Qkg5R08yUFVDT3A1WDFOODRCcnpoNEV5SXNVVTduUDF6X2o2aFRjX1JfVHYzSmgwNFJaeUJNTHhHbW04LWVydlJBcWZVai1FNjhkeVNsSF9ERDFRU056NW9yZ0huLWc0M2lpZVJLLU5yTmZpbzExQUZIaw?oc=5
+  gpu:c83371f75133  1 row(s), 2026-12-22..2026-12-22
+      Lexus Introduces Residual Value Guarantee and 10-Year Battery Warranty for New ES Electric Vehicle in South Korea - finance.biggo.com
+      https://news.google.com/rss/articles/CBMidkFVX3lxTE1kU0hhazZWTlVwX3pRTUJyeFh2Z0lUZkVuMDBNM3E1N1dMbmhTcDdpQWxPZkZDTlZmUU5SZXEwNFZlaVJwOVlLY1NJUWZmSEhpUE1hbUdjMUh3dUp6VUhRbGpGWnVSOHhOZXpVN0VLU1BPVjN5cGc?oc=5
+
+[suppressed — still-true, already seen — 6]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=51.5 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.15 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=365.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=365bps [red] >280 X1-trigger reading (strictly abo)
+  edgar:MU_2026_12_17_2_02_9_01_  (MU 2026-12-17 ['2.02', '9.01'])
+  edgar:CCL_2026_12_18_2_02_9_01_  (CCL 2026-12-18 ['2.02', '9.01'])
+
+[batch fingerprints — 2]  (bound into the receipt below)
+  data/2026-12-21/news.json  9c788e682cf2
+  data/2026-12-22/news.json  ff55d3e5a465
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-22/news.json --receipt b34e4673e8f7
