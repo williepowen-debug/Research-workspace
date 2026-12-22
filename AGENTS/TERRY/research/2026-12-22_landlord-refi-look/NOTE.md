@@ -43,3 +43,9 @@ Added 2026-12-22 18:16 ET. Quotes in `chains_bdc.txt`, math in `fsk.py` and `fsk
 - **CION $5.38: NOT TRADEABLE** by options (no live bids or asks), although BROCK ranks it weakest.
 - **ARCC** is BROCK's strong comparison. The relative trade (long ARCC, short FSK) was NOT ASSESSED: a short has no capped loss.
 - **Limits:** after-close vendor quotes; dividends lower FSK's price by about $0.42 to $0.88 before May (assumed); the adjusted strike's deliverable must be checked at the broker before any card.
+
+## 6. Read at closeout (2026-12-22 18:31 ET)
+
+- **BOND, weak-debt company names** (LILA, MPT, LDI, JELD, XRX, HTZ, TROX): NOT ASSESSED. No prices or chains pulled. BOND claims no edge; carried to STATUS NEXT.
+- **VIOLET, cheap-tail alert:** accepted. A 4 of 4 reading is not a reason to build a card (its modelled call spread lost 44% on average). No live card relies on it.
+- **BOARD scan run:** 0 action-line signals unlogged past the two-day floor (`boot.py`, 18:30 ET).

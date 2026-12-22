@@ -12,6 +12,8 @@
 - **Held on the same bet:** none known in DHI. It shares the rates and housing driver with Will's regional-bank puts, whose state is unknown; combined dollars unknown.
 **Confidence in structure:** Medium. **Data freshness:** vendor screen 16:24 ET 12/22, wide after-hours quotes; broker position truth 12/02.
 
+**2026-12-22 18:31 ET, Will's interest, NOT an approval:** "Okay understood.  I am interested in it.  Lets check it tomorrow morning and close out here" (18:30 ET, TERRY window). Re-check Wed 12/23 after HOMER's 10:00 ET read. At 18:28 ET: natural still $4.45 (125P 5.20/5.90, 110P 1.45/1.85), after hours about $129.00 (the $132.49 above was an earlier print); open interest 43 and 21, so thin.
+
 ## 0. Caveats
 - [x] Price pulled live. [x] Chain is a vendor screen: broker quote required at order. [x] Report date at the issuer: Tue 2027-01-19 before the open (Business Wire 2026-12-14; investor.drhorton.com calendar; found by search, pages not opened). [ ] Position truth: Will.
 
