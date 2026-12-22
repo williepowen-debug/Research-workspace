@@ -1,5 +1,7 @@
 # NAIC Plenary outcome, Principal against the life basket, `T-SHADE-01` at the 12/14 close, offshore cession amounts (2026-12-15)
 
+> **CORRECTED 2026-12-22:** Lincoln's $14.1B was already superseded by a 10-K/A of 11/17/2026: $13.3B restated at 12/31/2025. The collateral reading of about 101% is replaced by 111.1% on Schedule S. See `SCHEDULE_S_TSHADE01_NAIC_2026-12-22.md` sections 1 and 2.
+
 **Session:** SHADE, launched by PROME prome-436 on DOCKET line 1643 (class C6 wake). Claude Code, Opus 5.5. Started 08:55 ET (`date`).
 **Bounds:** one pass. Nothing here moves a score, band, threshold, gate, registered forecast or X1 state. A named cause is a candidate and moves no odds.
 

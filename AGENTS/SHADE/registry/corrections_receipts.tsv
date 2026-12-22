@@ -30,3 +30,5 @@ receipt_date	correction_id	action	note
 2026-12-12T00:41Z	COR-20261211-09	NO-OP	scope=SHADE authored the Feb 2 reading this corrects (12/11 11:28 session, research/PRINCIPAL_DAY9_DISCOUNT_AND_INBOX_2026-12-11.md). No SHADE surface carries the withdrawn weeks-not-days inference; 
 2026-12-16T18:59Z	COR-20261215-36	NO-OP	scope=No SHADE surface carried either CVE number from card 20261215-007. SHADE used only its Principal status row, which the correction says survives. Card 036 read whole 2026-12-16.; 
 2026-12-19T15:34Z	COR-20261216-14	NO-OP	scope=SHADE read the 12/15 Guggenheim letter itself on 12/16 and recorded it as limited to the Guggenheim Private Investments matter (STATUS 0ap, NEXUS_BRIEF row, research/SDNY_LETTERS_AND_TSHADE01_2026-12-16.md). It never carried the merged reading, so nothing needed changing.; 
+2026-12-22T13:22Z	COR-20261219-05	NO-OP	scope=The correction carries SHADE's own 12/19 finding. STATUS already says A- is not a hard retail floor and B+ is the next line.; 
+2026-12-22T13:22Z	COR-20261219-09	NO-OP	scope=No SHADE surface carried SpaceX 32B as new December borrowing. SHADE cites the November Saturn deal.; 

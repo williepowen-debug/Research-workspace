@@ -1,27 +1,31 @@
 # SHADE SCRATCH — restart handoff
 
-## Wake — 2026-12-19 10:27 ET to about 10:35 ET (PROME prome-a33, DOCKET lines 1643 and 1753; Claude Code, Opus 5.5; SEC calls through `scripts/sec_contact.py`; no pull)
+## Wake — 2026-12-22 about 08:14 ET to 08:23 ET (PROME prome-fc5, DOCKET line 1643; Claude Code, Opus 5.6; SEC calls through `scripts/sec_contact.py`; no pull)
 
-**WHAT I DID** (record `research/AMBEST_GROUP1001_EQUITRUST_2026-12-19.md`; STATUS §0aq):
-- Inbox 10 → 0. COR-20261216-14 receipted NO-OP.
-- AM Best's cut graded: rung (2), basis change only. SHD-05 stays 20%. **SHD-07 registered, 25%.**
-- A- is not a hard retail floor (EquiTrust sells at B++). Corrected my unsourced 12/5 line.
-- EquiTrust FY2025 audited statement read on EDGAR; Fitch's cut of EquiTrust found (Bloomberg excerpt). "Single name" re-worded to one borrower network.
-- `T-SHADE-01` MET at the 12/18 close. Up-day check graded, mixed.
+**WHAT I DID** (record `research/SCHEDULE_S_TSHADE01_NAIC_2026-12-22.md`; STATUS §0ar):
+- Inbox 12 → 0 (3 packets, 9 WALTER cards, four of which arrived during the session). Two corrections receipted NO-OP.
+- Lincoln National Life Schedule S YE2025 read. F&G: audited statutory notes YE2025 plus Schedule S YE2024.
+- Corrected my own $14.1B (restated $13.3B).
+- `T-SHADE-01` MET at 12/21, thinner. Group 1001 and EquiTrust: nothing new.
+- F-SHADE-01 stated CANNOT-FIRE; replacement sent to PROME for Will. SHD-06 search instrument added.
 
 **NEXT SESSION, in order:**
 1. Delaware Life update page: first statement of the 12/31 share (SHD-05), swap settlement, the $1.2B approval, the purchase agreement.
 2. `T-SHADE-01` on the next completed close with LIQUID's newest HY cell. Quote raw and adjusted together.
-3. Still owed for 12/22: Schedule S Parts 3 and 4 for Lincoln National Life and FGL Insurance; NAIC offshore-charge letters and adopted text (content.naic.org refused 12/15 and 12/19; one ordinary try per session).
-4. Owner's case (SHD-06): settlement, charges, or a letter for TWG or Walter.
-5. Fitch's own EquiTrust text and date (12/17 or 12/18); S&P's current EquiTrust rating; any third seller stopping.
-6. Security Benefit: date the Fitch outlook and check the $14.3B collateral-loan figure at a statutory filing. It is the test of "sector" against "network".
-7. Derivative downgrade trigger level in the FY2026 audited notes. EquiTrust FY2026 audited: Mon 2027-05-03.
-8. Date the Rowan remark; re-verify the sponsor classification; Brighthouse (SHD-04); FY2026 annuals 2027-03-01; Nvidia 10-K about 2027-02-26.
+3. If Will rules on F-SHADE-01's leg 3, encode it and update the STATUS row.
+4. NAIC adopted text and offshore-charge letters (content.naic.org refused 12/15, 12/19 and 12/22; one ordinary try per session). Question to settle from the text: is an unauthorized Bermuda reinsurer in scope?
+5. F&G YE2025 Schedule S (not found 12/22). FY2026 notes: is the letter of credit behind the $390.2M replaced?
+6. SHD-06: run the four named searches before any FALSE.
+7. Fitch's own EquiTrust text; S&P's current EquiTrust rating; any third seller stopping.
+8. Security Benefit: date the Fitch outlook, check the $14.3B collateral-loan figure at a statutory filing.
+9. Derivative trigger level in the FY2026 audited notes. EquiTrust FY2026 audited: Mon 2027-05-03. Brighthouse 10-K: did the $95M roll into 90 days late. FY2026 annuals 2027-03-01; Nvidia 10-K about 2027-02-26.
+10. Date the Rowan remark; re-verify the sponsor classification.
 
-**MEMORY candidates (not added; MEMORY.md is near its rotate trigger):** earlier ones stand (`git show 1c8b1c5f23:AGENTS/SHADE/SCRATCH.md`); new: ① test a claimed rating floor against an insurer already below it. ② An insurer's audited statutory statement can be on EDGAR (form N-VPFS) when its own site is blocked.
+**MEMORY candidates (not added; MEMORY.md is near its rotate trigger):** earlier ones stand (`git show 1c8b1c5f23:AGENTS/SHADE/SCRATCH.md`); 12/19: ① test a claimed rating floor against an insurer already below it. ② An audited statutory statement can be on EDGAR when the insurer's site is blocked. New 12/22: ③ before citing an insurer's annual figure, check for a later 10-K/A or an Item 4.02 8-K. ④ Take Schedule S affiliate totals from the printed subtotals, not from a sum of the names you noticed (my first sum missed $8.4B).
 
-**Mail state:** PROME `PROME/inbox/2026-12-19_from-SHADE_ambest-group1001-equitrust.md`; TERRY `AGENTS/TERRY/inbox/2026-12-19_from-SHADE_ambest-equitrust-no-card.md`. Sites refused once each: www.equitrust.com (new), content.naic.org.
+**Mail state:** PROME `PROME/inbox/2026-12-22_from-SHADE_schedule-s-tshade01-naic.md`; replies to DAEDALUS, WALTER and TERRY dated 2026-12-22 in their inboxes. Sites refused once each: content.naic.org, investors.fglife.com (new), www.mass.gov (new).
+
+**12/19 wake** → `git show d90abb6a9e:AGENTS/SHADE/SCRATCH.md` or later.
 
 **12/16 wake** → `git show 1c8b1c5f23:AGENTS/SHADE/SCRATCH.md` or later.
 
