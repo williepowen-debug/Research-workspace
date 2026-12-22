@@ -1,6 +1,6 @@
 # BOND — Trade Recommendations
 
-**Last Updated:** 2026-12-19 17:58 ET — credit line and open-predictions count brought current; no gate, position, posture or token change · prior 2026-12-10 13:3x ET — auctions line brought to the 12/10 30Y-R (clean); no gate, position, posture or token change · prior 2026-12-09 19:0x ET — 'The view' and 'Next Review' brought from 11/5 to 12/09 (official 12/09 close, the 12/09 hike, December refunding 3Y and 10Y-R clean, HY 360 [12/08], ten of ten buybacks off-the-run), predictions line to OPEN 3; no gate, position, posture or token change · prior 2026-12-02 15:0x ET — WQ-814 A written into the credit-equity row · earlier 12/2 — credit-equity row corrected (it read 'Inactive watch 1/5' since the 10/29 move to 2); no gate, position or token change · prior 2026-11-05 — November QRA graded (F1/F3 NOT FIRED), auction health 4→3, WQ-592 decline confirmed at Treasury's statement; no new card, threshold or trade proposal.
+**Last Updated:** 2026-12-22 13:07 ET — auctions line brought to the 12/22 20Y-R (clean); no gate, position, posture or token change · prior 2026-12-19 17:58 ET — credit line and open-predictions count brought current; no gate, position, posture or token change · prior 2026-12-10 13:3x ET — auctions line brought to the 12/10 30Y-R (clean); no gate, position, posture or token change · prior 2026-12-09 19:0x ET — 'The view' and 'Next Review' brought from 11/5 to 12/09 (official 12/09 close, the 12/09 hike, December refunding 3Y and 10Y-R clean, HY 360 [12/08], ten of ten buybacks off-the-run), predictions line to OPEN 3; no gate, position, posture or token change · prior 2026-12-02 15:0x ET — WQ-814 A written into the credit-equity row · earlier 12/2 — credit-equity row corrected (it read 'Inactive watch 1/5' since the 10/29 move to 2); no gate, position or token change · prior 2026-11-05 — November QRA graded (F1/F3 NOT FIRED), auction health 4→3, WQ-592 decline confirmed at Treasury's statement; no new card, threshold or trade proposal.
 **Regime:** 🟠 ELEVATED — `thesis/THESIS.md` **v1.2.13** (November QRA graded, auction health 3) (C-36 TWO-PART, ruled 9/1: policy-path channel alive · term premium drove the July delta) · STATUS carries the same. *(This line read "🟡 WATCH escalating · v1.2.3" until 9/29 — a stale header, not a disagreement.)*
 <!-- bond-state: thesis=v1.2.13; regime=C-36-TWO-PART@2026-09-01; gate_a=MET@2026-09-10; rearm=MET@2026-09-23; add=DECLINED@WQ-280; kill=MET-REC@2026-10-01; posture=FLAT@2026-10-30 -->
 
@@ -15,7 +15,7 @@
 
 **Rates:** The Fed raised 25bp to 4.00–4.25% on 12/09 and lifted the 2027 median dot to 4.625 (KB-BND-666). The curve rallied into the close: Treasury par 2Y/10Y/30Y 4.78/4.92/5.31 [12/09], −5/−9/−7bp on the day; 2s10s 14bp, 4bp flatter (a bull flattener); 5s30s 53, unchanged; the 10Y fall mostly real yield (KB-BND-667). No decomposition identifies buyback causation.
 
-**Auctions and official demand:** December refunding 3Y (12/07), 10Y-R (12/08) and 30Y-R (12/10: indirect 70.78 vs I′ 63.89, dealers 8.13%, cover 2.57) REGISTERED CLEAN, counter 4 (KB-BND-652, 655, 670); no add gate moved (OLD test not met). Ten of ten stepped-up buybacks OFF-THE-RUN through 12/08; on 12/08 Treasury accepted $0.910B of the $6B cap (KB-BND-661). F1 and F3 NOT FIRED at the 11/4 QRA; next read 2/3/2027.
+**Auctions and official demand:** December refunding 3Y (12/07), 10Y-R (12/08) and 30Y-R (12/10: indirect 70.78 vs I′ 63.89, dealers 8.13%, cover 2.57) REGISTERED CLEAN (KB-BND-652, 655, 670); 20Y-R 12/22 REGISTERED CLEAN (indirect 61.55 vs I′ 57.11, dealers 6.27%, cover 2.80; KB-BND-708), counter 5; no add gate moved (OLD test not met). By BOND's own rules the 12/22 sale is not a reason to hold a duration-short view. Ten of ten stepped-up buybacks OFF-THE-RUN through 12/08; on 12/08 Treasury accepted $0.910B of the $6B cap (KB-BND-661). F1 and F3 NOT FIRED at the 11/4 QRA; next read 2/3/2027.
 
 **Credit:** HY has held above 350 since 12/04, so VX-BND-02 is 4 (WQ-761 A); the primary market is open and no pulled deal is named (census GAP). Live levels → `STATUS.md`. The first January HY reading falls on index arithmetic alone; that is not credit relief (WQ-944 C). X1 CLOSED/DONT-SIZE stays with its owners.
 
@@ -86,6 +86,6 @@
 ## Next Review — existing obligations only
 
 - ✅ 12/10: 30Y-R `912810UY2` graded REGISTERED CLEAN on its frozen bars (KB-BND-670).
-- 12/17: freeze the 20Y-R 12/22 and 5Y TIPS-R 12/23 bars after Treasury's announcement (the funding-lapse condition cleared 12/12: H.R. 1520 signed, KB-BND-684); BND-36 resolves on FR2004 as-of 12/9.
+- ✅ 12/22: 20Y-R `912810UZ9` graded REGISTERED CLEAN (KB-BND-708). 12/23: 5Y TIPS-R. 12/24: FR2004 as-of 12/16. 12/28 and 12/29: 2Y, 5Y, 7Y.
 - 12/31: BND-35 and BND-37 resolve. 2/3/2027: February QRA (F1/F3).
 - Live holdings/approvals remain FORGE/TERRY/PROME records. No expiry-reminder duty under USER October20.

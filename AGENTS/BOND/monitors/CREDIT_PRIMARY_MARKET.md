@@ -20,6 +20,7 @@
 | 11/27 | no post at 11/29 01:2x ET (Thanksgiving week) | not counted | |
 | 12/4 | $6.4B, three deals 'this week'; December month to date $4.4B; Thu 12/3 'no new bond sales launched' (CAM post 12/4, read 19:0x ET 12/9) | not counted | above the $3B freeze line; no pulled or postponed deal named; 'primary calendar is expected to grow steadily over the next week'; HY 355 [12/04]; written 5 days late (the Friday step was missed); KB-BND-668 |
 | 12/11 | nearly $8B, five deals; December month to date just over $12B (CAM post 12/11, read 21:01 ET 12/13) | not counted | priced through the 12/10 equity fall ('defied the broad risk-off mood'); second straight week above the $3B freeze line; no pulled or postponed deal named; HY 376 [12/10]; KB-BND-685 |
+| 12/18 | **PENDING, not zero**: no CAM high-yield post for the week at 13:05 ET 12/22 (newest is 12/11) | not counted | CAM's 12/18 investment-grade post says IG issuance has unofficially closed for the year; HY 365 [12/18]; KB-BND-709 |
 
 ⚠️ Limits: the volume column is a repost of Bloomberg, not a census, and posts skip weeks. EDGAR mixes investment grade with high yield and cannot see private 144A issuers. **Pulled deals: not observable from free sources.** Seven candidate 8-Ks were read and all were boilerplate. Absence of a reported failure is not zero failures. Do not grade Bloomberg figures against ICE lines.
 

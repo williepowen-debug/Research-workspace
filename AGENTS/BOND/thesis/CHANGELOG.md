@@ -4,6 +4,21 @@ Version history for `thesis/THESIS.md`. Newest first. Bump rules: **major (X.0)*
 
 **2026-12-09 maintenance (no version change, v1.2.13 stands):** current evidence legs 1–3, channel rows 1–4 and the prediction-ledger line brought from 12/1 to 12/09: official close 12/09 (2Y/10Y/30Y 4.78/4.92/5.31, bull flattener, KB-BND-667); 12/09 hike to 4.00–4.25% with 2027 dot 4.625 (KB-BND-666); December 3Y and 10Y-R registered clean, counter 3 (KB-BND-652, 655); HY 360 [12/08], three closes above 350; week-to-12/4 issuance $6.4B (KB-BND-668); ledger OPEN 3. No regime, gate, threshold, score or position change. The superseded legs are kept verbatim at `analysis/2026-12-09_checkpoint/THESIS_evidence_legs_as_of_2026-12-01.md`.
 
+**2026-12-22 dated note (no version change, v1.2.13 stands; answers DAEDALUS's falsification sweep 7):** score-rule rulings live in `workbook/VX.tsv` and resolutions in `thesis/PREDICTIONS.tsv`; this note indexes those since 11/05 so the log shows which rules govern the composite. From here each new one gets a dated line in this file.
+
+| Date | Ruling or resolution | Effect | Home |
+|---|---|---|---|
+| 11/29 | WQ-761 A | VX-BND-02: 4 = HY above 350 at a close, 5 also needs a shown freeze; VX-BND-13: 3 / 4 rule and 30-day step-down | VX-BND-02, 13 |
+| 12/02 | WQ-814 A, WQ-818 A | VX-BND-07 upgrade: two consecutive sessions in a fixed 335–360bp band entered from below, VIX under 20 | VX-BND-07 |
+| 12/04 (encoded 12/05) | WQ-832 B | VX-BND-02 steps 4 → 3 after two consecutive closes at or below 350 | VX-BND-02 |
+| 12/12 | WQ-895 A | VX-BND-04 measure in words = three-bucket FR2004 long end; no threshold or grade changed | VX-BND-04 |
+| 12/19 | WQ-944 C | Weeks ended 12/25 and 1/1 skipped in the low-issuance count; 350 line unchanged in January | VX-BND-02 |
+| 11/09 | BND-33 TRUE | 3Y indirect 55.48 below I′ 57.44 | PREDICTIONS |
+| 11/25 | BND-34 TRUE | HY 352 [11/19] | PREDICTIONS |
+| 12/17 | BND-36 NO-VERDICT | FR2004 $155.158B, inside the band | PREDICTIONS |
+
+No version bump: none changes the thesis argument, a channel, the kill, the regime or the position. The composite these rules govern is 18/35.
+
 ---
 
 ## v1.2.13 — 2026-11-05 (**November QRA graded; auction health 4→3**)
