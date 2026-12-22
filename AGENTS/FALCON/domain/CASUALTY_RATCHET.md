@@ -15,7 +15,11 @@
 | 🟢 **GREEN** | 30 days with zero confirmed killed in scope | same |
 **Revision policy:** bands change only through PROME to Will with the ledger evidence; the ledger itself is append-only (corrections as new rows with pointers). **Scope exclusions (registered):** Iranian military/IRGC combatants; Israel-front casualties (HAWK's); claim-only counts from Iranian or Houthi media without a second route.
 
-## 3. Current computed grade — 2026-12-18
+## 3. Current computed grade — 2026-12-22
+
+**RED on the rate-step.** 30 days 11/23-12/22: 8 killed, 53 injured; prior 30 days 10/24-11/22: 3 killed, 13 injured. Killed 2.7 times (line 2.0) and at least 5. Class-step NOT MET. Three of the eight are MULBERRY crew first listed as missing (IMO, as at 21 December). Moves no mark. Unknown cells excluded. KB-FALCON-759.
+
+**Prior grade 2026-12-18:**
 
 **ORANGE** on limb (i), narrowly. 30 days 11/19-12/18: 4 killed, 51 injured; prior 30 days 10/20-11/18: 6 killed, 23 injured (2.2 times, line 2.0). Rate-step NOT MET, class-step NOT MET (no US hostile death on or after 9/8 found). Unknown cells excluded. KB-FALCON-737.
 

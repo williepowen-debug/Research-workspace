@@ -540,3 +540,18 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-20T16:53:43-05:00	SIG-W-20261220-019	acted	WALTER	LILAC NOT SUNK: total_loss NO, census 8 to 7; override KB-722 STANDS (keyed on the attack); EXIT section 5 trigger WITHDRAWN; 253-26 = probably VI-0143, 254-26 = probably VI-0153. KB-750..752. COR-20261220-19 APPLIED.
 2026-12-20T16:53:43-05:00	SIG-W-20261220-018	acted	WALTER	UKMTO 255-26 rowed VI-0157; about 11 to 18 NM from the Basra Oil Terminal, not at a terminal; no rung moves; attribution read unchanged. KB-753.
 2026-12-20T16:53:43-05:00	SIG-W-20261220-009	info-only	WALTER	Destiny USA mall bonds correction: CREED's domain. COR-20261220-09 NO-OP. KB-755.
+2026-12-22T08:20:52-05:00	SIG-W-20261220-020	acted	WALTER	SHT2 = VI-0157 (IMO gives it the UKMTO 255-26 position); OPHELIA1 debris, no row. KB-756, KB-762.
+2026-12-22T08:20:52-05:00	SIG-W-20261220-022	acted	WALTER	Pumping station No. 5 and GASCO: claim only; OUT of the production rung either way. KB-757.
+2026-12-22T08:20:52-05:00	SIG-W-20261220-024	acted	WALTER	Weekly sweep folded into the 12/22 review; no mark moves. KB-764.
+2026-12-22T08:20:52-05:00	SIG-W-20261220-026	info-only	WALTER	COR-20261220-26 NO-OP. KB-766.
+2026-12-22T08:20:52-05:00	SIG-W-20261221-001	acted	WALTER	VI-0158 to VI-0160; Sohar widens the Gulf of Oman leg, no rung moves. KB-756.
+2026-12-22T08:20:52-05:00	SIG-W-20261221-002	acted	WALTER	Jazan berth graded: struck, not shut, OUT of rung; CAS-052. KB-757.
+2026-12-22T08:20:52-05:00	SIG-W-20261221-004	info-only	WALTER	Small items; no FALCON letter. KB-766.
+2026-12-22T08:20:52-05:00	SIG-W-20261221-005	info-only	WALTER	Small items; no FALCON letter. KB-766.
+2026-12-22T08:20:52-05:00	SIG-W-20261221-006	info-only	WALTER	Blockade count repeat 7 / 174. KB-766.
+2026-12-22T08:20:52-05:00	SIG-W-20261221-007	acted	WALTER	Basra denial: 12/20 stop graded NO. KB-762, KB-763.
+2026-12-22T08:20:52-05:00	SIG-W-20261221-008	info-only	WALTER	No change. KB-766.
+2026-12-22T08:20:52-05:00	SIG-W-20261222-001	acted	WALTER	Four events, VI-0161 to VI-0164; Fujairah-area view MET. KB-756, KB-763.
+2026-12-22T08:20:52-05:00	SIG-W-20261222-002	acted	WALTER	VI-0165, VI-0166; Iraqi waters view MET, Basra stop NO so far. KB-762, KB-763.
+2026-12-22T08:20:52-05:00	SIG-W-20261222-003	acted	WALTER	Neither event counts for FAL-09; quiet clock resets. KB-761.
+2026-12-22T08:22:21-05:00	SIG-W-20261222-008	info-only	WALTER	Titles only, October Saudi exports and a weekly record of Hormuz attacks; no figure to log. KB-766.

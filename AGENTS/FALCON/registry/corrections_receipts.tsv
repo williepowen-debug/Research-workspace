@@ -52,3 +52,4 @@ receipt_date	correction_id	action	note
 2026-12-16T16:50Z	COR-20261215-29	APPLIED	artifact=AGENTS/FALCON/workbook/KB.tsv#KB-FALCON-714; validation_ref=AGENTS/FALCON/domain/vessel-incidents/VESSELS.tsv#VI-2026-0142; 
 2026-12-20T21:53Z	COR-20261220-19	APPLIED	artifact=AGENTS/FALCON/domain/vessel-incidents/VESSELS.tsv#VI-2026-0147; validation_ref=AGENTS/FALCON/workbook/KB.tsv#KB-FALCON-750; 
 2026-12-20T21:53Z	COR-20261220-09	NO-OP	scope=Destiny USA mall-bond correction is CREED domain, FALCON carries no row or figure on it; 
+2026-12-22T13:22Z	COR-20261220-26	NO-OP	scope=imo.org was already treated as an open site here, no FALCON figure or stop entry changes; 

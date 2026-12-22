@@ -277,3 +277,7 @@ TIMELINE.md extended Sep 9 → Oct 29 in three chapters (the pipeline and the st
 ## 2026-11-06 — THESIS v3.1; EXIT v4; FAL-06 graded
 
 FAL-06 CONFIRMED at 70%, route (c) ungraded. Thesis break moved to FAL-08. The downgrade test v3.0 pre-registered on a CONFIRMED was run: NOT MET, D 85 held. Dated-state lines corrected (channel ⓸ no longer says no US strike since 9/8). Rewrite trigger re-dated to FAL-08 resolving or 2026-12-31. No mark, gate, band or threshold changed; EXIT §2a byte-identical. TIMELINE not extended this session: it stops at War Day 244, carried.
+
+## 2026-12-22 — THESIS.md exit-status line, two late entries (v3.1 retained)
+
+Logged on DAEDALUS sweep #7. **2026-12-10:** the line was edited to say the thesis kill cannot complete while kill condition 3 (war-risk) is CANNOT-FIRE, because every insurance quote had expired (WQ-298 item 3). **2026-12-18:** a new Hormuz quote (about 7%, McGill and Partners) made condition 3 gradeable again, NOT MET (KB-734); EXIT_PROTOCOL.md was updated that day and this line was not. **2026-12-22:** the line brought to the 12/18 state. No mark, gate, band or threshold changed.

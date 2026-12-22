@@ -1,37 +1,32 @@
-# FALCON SCRATCH — 2026-12-20 16:55 EST (`date` at write; cards SIG-W-20261220-019 and -018, PROME prome-6ab C8 wake, Claude Code, Opus 5.5, laptop)
+# FALCON SCRATCH — 2026-12-22 08:22 EST (`date` at write; weekly review, DOCKET line 1661, PROME prome-fc5, Claude Code, Opus 5.6, laptop)
 
 ## CURRENT MARKS (one line)
-B 1 / C 14 / D 85 HELD; convergence 43/50; **census of losses 7 (was 8: LILAC not sunk)**. FAL-08..12 OPEN to 12/31 (75 / 40 / 12 / 20 / 10%). GATE-FALCON-001 LIVE: leg 2 pre-read 94.5% on 12/19, NOT MET; override trigger of 12/16 stands. Casualty indicator ORANGE, unchanged. Brent is BRENT's.
+B 1 / C 14 / D 85 HELD; convergence 43/50; losses 7. FAL-08..12 OPEN to 12/31 (75 / 40 / 12 / 20 / 10%). GATE-FALCON-001 LIVE: leg 2 NOT MET, 110.8% on 12/21. Casualty indicator RED (rate-step), moves no mark. Brent is BRENT's.
 
-## CHANGES SINCE LAST SESSION (12/20 11:14 -> 16:55)
-- UKMTO's own Update 001 (17 Dec), relayed by WALTER from the email: LILAC has NOT sunk, still on fire, 4 missing. JMIC 124 the same.
-- UKMTO 255-26 (12/20): tanker struck 22.5 NM south of Al Faw, damage, no casualties, third-party report.
+## CHANGES SINCE LAST SESSION (12/20 16:55)
+- Ten new ship rows, VI-0157 named SHT2; MULBERRY's three missing are dead (IMO). Jazan oil berth hit 12/20. Basra ship-to-ship transfers suspended 12/22 (unnamed sources). Dhi Qar strike 12/21; IRGC missiles at Kuwait 12/22.
 
 ## WHAT I DID THIS SESSION
-- VI-0147 total_loss YES -> NO; census 7; KB-721 and KB-723 CORRECTED; EXIT section 5 trigger WITHDRAWN; override STANDS (KB-750, KB-751).
-- 253-26 = probably VI-0143, 254-26 = probably VI-0153 (KB-752). New VI-0157 Al Faw (KB-753). Forward view KB-754. KB-720 combo member added.
-- COR-20261220-19 APPLIED, -09 NO-OP. Packets BRENT, HAWK, RED, TERRY; PROME memo.
-- Skipped: pull (shared tree carries PROME's dirty files); 5b PMF read; facility sweep (mark 12/16, 4 days, not due); kharg (optional).
-- ukmto.org refused again 21:48:55Z (Cloudflare block): stop again for this session. NAVAREA IX list page 503.
+- Weekly review, gate grade, views graded, sweep mark 12/16 to 12/21, casualty recompute, THESIS line 77 and CHANGELOG (DAEDALUS), definition gaps noted in EXIT section 5. KB-756..766.
+- Skipped: pull (PROME instruction, shared tree); kharg (optional). PortWatch and bypass: 429 quota, not read.
 
 ## NEXT SESSION (dated, future-verifiable)
-1. **Tue 12/22** weekly review; GATE-FALCON-001 grade with TankerMap 12/20 and 12/21; facility sweep from 12/17 with the 11/29 Jizan power plant strike; CAS-032 count check; views to 12/22 and 12/23 (KB-727, KB-740: the Iraqi-waters view is met in substance, letter unclear, KB-753). **EXIT rewrite is NO LONGER owed 12/22** (trigger withdrawn); due at FAL-08 resolving or 12/31.
-2. **12/25** views (KB-740, KB-741). **12/27** views (KB-749, KB-754). **12/29** Hormuz quote goes stale.
-3. **12/30** combination review. **12/31** FAL-08..12 resolve; EXIT rewrite on the dated limb; charter pass. **1/1/2027** PGSA Israeli-port ban starts.
+1. Close the 12/22 and 12/23 views (NO grades of 12/22 were made in the morning), then 12/25 and 12/27. Re-try PortWatch strait and ports layers.
+2. **Tue 12/29** weekly review, gate grade, Hormuz quote stale. **12/30** combination review.
+3. **12/31** FAL-08..12 dated searches late ET, IMO read, EXIT rewrite with the three definition gaps, charter pass (TIMELINE row still says War Day 193).
 
 ## OPEN THREADS / WATCHES
-- 🔴 LILAC: sinking, tow, constructive total loss, claim or attribution. A sinking stated by UKMTO, JMIC, NAVAREA IX, the IMO table, Djibouti, Dominica or the operator counts; a CTL while afloat is carried CONTESTED and taken to the owner review.
-- 🔴 VI-0157 Al Faw: name, laden state, hour, position. Any Basra loading stop; any hit at the terminals or moorings.
-- 🔴 Yanbu: a stated hit, or loaded tankers turning back (four tests in STATUS).
-- 🔴 MEER GAS, FLORA B, AMINA; VI-0144 or VI-0145, VI-0146 MULBERRY, ACERS, EMIRATES 5: a loss needs a census read.
-- 🟡 Schema gap: no attacker value for the Saudi-led coalition; no written constructive-total-loss rule. Both to the 12/22 review as questions; any change of consequence is Will's.
-- Charter TIMELINE row still says "through War Day 193": fix at the 12/31 charter pass.
+- 🔴 Basra: is crude loading? Official word, SOMO or the operator. BRENT asked.
+- 🔴 GASLOG GREECE: charterer, cargo, Qatari link. FORTUNE GAS crew.
+- 🔴 LILAC; Yanbu; Ras Isa names (ANAYA or AMINA, RUHA GAS or MEER GAS).
+- 🟡 Names for UKMTO 256, 259, 260, 262. Whether SHENG HAI LONG is 257.
+- 🟡 CAS-032: a third Jordan death is not confirmed; before the anchor either way.
 
 ## PREDICTIONS DUE / DECISIONS PENDING
 None due before 12/31. No Will decision pending from this desk.
 
 ## MAIL STATE (one line per surface)
-Inbox top-level 0, WALTER 0. Packets out this session: BRENT, HAWK, RED, TERRY, PROME memo.
+Inbox top-level 0, WALTER 0 at write. Packets out: BRENT (cc HAWK), TERRY, DAEDALUS, PROME memo.
 
 ## PENDING PUSH / GIT (if any)
 Commits by exact path; safe-push at closeout (receipt in the closeout message).
