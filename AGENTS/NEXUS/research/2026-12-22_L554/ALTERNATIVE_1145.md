@@ -100,3 +100,13 @@ View, in words (no split number: WQ-664 B):
 5. Judgment unchanged: Grind. What would move it toward Break: HY wider on a day stocks rise; a second bank leg with a named rates or property cause; SOFR99 less IORB moving from +9 toward +30 at year-end; a failed sale. What would revive oil: a stated lost barrel AND yields up on an oil-up, stocks-down day.
 
 Read for context: PROME's 12:28 ET packet to TERRY on TLT positioning (Will's ask). Tonight's check result goes to TERRY for the tradeability pass. No Conf, letter, grade, root count, threshold, odds or date moved.
+
+## 7. BOND returned: the 20-year sale was clean; written 2026-12-22T13:07:37-05:00
+
+Read at the owner (BOND commit `33b64d5114`, packets to TERRY and HENRY, `AGENTS/BOND/analysis/2026-12-22_auction-day/grade_912810UZ9.txt`): 20-year reopening 912810UZ9, 13B dollars: indirect 61.55% (fail line 57.11, frozen 12/17), direct 32.18%, dealers 6.27%, bid-to-cover 2.80 (weak-cover line 2.36), high yield 5.440%. REGISTERED CLEAN. TreasuryDirect record 13:03:21 ET.
+
+Against §4's branches: the FAILED-SALE branch is closed. Supply was not today's cause, so tonight's check is readable: with Brent February at or over 92.42 at the close, a 12/22 par 10-year of 5.04 or more supports oil driving yields, 5.02 or less counts against, 5.03 is no verdict. Vendor at 13:07 ET: Brent February 93.45 (12:55 bar), S&P futures 7,359.0 (12:55 bar), 10-year index 5.009 (last bar 12:50 ET, none after the sale), TLT 79.99 (13:05; 79.98 on 12/21), KRE 60.40. Still pointing to AGAINST; not a verdict.
+
+BOND's caveats, kept: indirect is under its 12-auction median (64.95) and 0.16pp under BOND's non-governing reopening-only line (61.71); direct bidders took the highest share of BOND's 48 20-year sales since 1/2023, so this is good demand, not proof of foreign demand; no tail is scoreable. BOND's unscored odds: 10-year over 5.00 today about 65%, over 5.00 on 12/31 about 57%, a close at 5.10 or more by 12/31 about 30% (HENRY's: 57, 53, 35). Next supply: 5Y TIPS 12/23, 2Y and 5Y 12/28, 7Y 12/29.
+
+For the view in §6: one of the four Break triggers (a failed sale) did not fire today. Nothing else changes; the unresolved list of §4 stands. STATUS not edited (424 B under its rotation trigger; view ③ is re-marked once, tonight, after a rotation). BRENT not yet returned.
