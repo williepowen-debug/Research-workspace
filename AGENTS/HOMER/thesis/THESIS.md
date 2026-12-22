@@ -171,6 +171,17 @@ Entries 2026-10-15 to 2026-11-16 (0 of 5 legs at every entry): `archive/THESIS_h
 
 ---
 
+### 2026-12-22 — print since the 12/16 entry (mechanical update only; written 2026-12-22 16:13:22 ET, before KB Home's release was opened; DAEDALUS sweep 7)
+
+| Leg | First print integrated | Fired count |
+|---|---|---|
+| **A2** | **7.15% [12/17]** (Freddie CSV, issuer; `workbook/RATES.tsv`); 65bp above the 6.50% line | **0 / 4** |
+| C1 · C2 (both books) · A1 · A3 | no new print integrated since the 12/16 entry | unchanged: C1 and A1 UNGRADED, C2 0 / 3 and 0 / 3, A3 0 / 3 |
+
+**LITERAL FIRED-COUNT: 0 of 5 legs; two UNGRADED (C1, A1).** One builder's results key no leg, so KB Home changes nothing here.
+
+---
+
 ## 10. FORMAL GRADE — 2026-11-20: moved to `thesis/FORMAL_GRADES.md` (frozen, verbatim)
 
 0 of 5 legs killed (4 NOT FIRED, 1 UNGRADED: A1) ⇒ 🔴 holds. Next formal grade 2027-02-20, appended there.
