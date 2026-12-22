@@ -24,7 +24,7 @@ Recurring watches WINTERKORN should re-verify every run regardless of pre-fire w
 - **Tricolor SDNY criminal (US v. Chu, 1:25-cr-00579, Judge Castel).** Full DISCOVERY scope (spec universe row "Criminal-track milestone"). Current dates: CATALYSTS.tsv and the 11/27 "read this first" block above. Sources: CourtListener per-docket RSS feeds (ids 72046760 / 72046761 / 72046805) and storage.courtlistener.com RECAP PDFs only; no CourtListener HTML page, HTML search or SEARCH API. *(The 10/14 line, whose SEARCH API recipe is stale, moved verbatim to the archive § Moved 2026-12-07, OTTO s058.)*
 - **Tricolor Ch.7 (N.D. Tex., Judge Michelle V. Larson; Ch.7 trustee Anne Elizabeth Burns).** ⛔ No request of any kind to veritaglobal.net (header of this file). Docket entries come only from Will's hand exports in `AGENTS/OTTO/research/2026-12-01_sweep/manual/` (WQ-801 A); a document a run needs that is not there goes back to OTTO by docket number, and OTTO asks Will. *(The 12/01 line, which carried the old Verita recipe as history, moved verbatim to the archive § Moved 2026-12-07, OTTO s058.)*
 - **First Brands (S.D. Tex., Judge Christopher M. Lopez) — Ch.7 since 2026-09-01 (Dkt 3748); trustee Eva S. Engelhart.** Sources: CourtListener per-docket RSS feed 71483359 and RECAP storage PDFs only (the feed's 30 entries cover only a few days, so back-fill by storage entry with a positive control). *(The 10/14 line, whose SEARCH API recipe is stale, moved verbatim to the archive § Moved 2026-12-07, OTTO s058.)*
-- **First Brands criminal: US v. Patrick James & Edward James, 1:26-cr-00029 (SDNY, Judge Valerie E. Caproni)**, CourtListener dockets 72203330 / 72203217 / 72203326 (storage paths nysd.656996 and nysd.656995). *(Dates updated 2026-12-15.)* Trial **2027-05-03 9:30 AM**, final pretrial conference **2027-04-29 2:30 PM** (ECF 187, 12/08). Whether the 2/1/2027 conference (ECF 104) survives is UNKNOWN. Motion to quash the FBG subpoena (ECF 184): opposition 12/23, reply 12/30 (ECF 191, 12/11). Pending-motions table: ECF 185. **Cooperators' case: US v. Brumbergs, 1:26-cr-00025 (Torres)**, dockets 72208928 / 72353885, covering Peter Andrew Brumbergs and Stephen Graham. Graham's sentencing is adjourned sine die, with a status update due **2027-04-16** (ECF 32). Same DISCOVERY scope as Tricolor.
+- **First Brands criminal: US v. Patrick James & Edward James, 1:26-cr-00029 (SDNY, Judge Valerie E. Caproni)**, CourtListener dockets 72203330 / 72203217 / 72203326 (storage paths nysd.656996 and nysd.656995). *(Dates updated 2026-12-15.)* Trial **2027-05-03 9:30 AM**, final pretrial conference **2027-04-29 2:30 PM** (ECF 187, 12/08). Whether the 2/1/2027 conference (ECF 104) survives is UNKNOWN. Motion to quash the FBG subpoena (ECF 184): opposition 12/23, reply 12/30 (ECF 191, 12/11). Pending-motions table: ECF 185. *(12/22:)* no new date through ECF 203; ECF 197 (12/17) holds the motion to compel FBG (ECF 173) in abeyance pending the motion to quash; ECF 200 (12/18) denies the Rule 15 depositions, full opinion to follow. **Cooperators' case: US v. Brumbergs, 1:26-cr-00025 (Torres)**, dockets 72208928 / 72353885, covering Peter Andrew Brumbergs and Stephen Graham. Graham's sentencing is adjourned sine die, with a status update due **2027-04-16** (ECF 32). Same DISCOVERY scope as Tricolor.
 - **Carvana derivative / discovery (DE Chancery)**: verify production milestone dates from StockTitan / PRNewswire / direct Chancery filings. 10/14: one web search found no dated 2026 milestone (SEARCH-NOT-FOUND; OTTO holds the direct Chancery access).
 
 ### Recurring releases (verify forward two)
@@ -48,6 +48,8 @@ Recurring watches WINTERKORN should re-verify every run regardless of pre-fire w
 ---
 
 ## CALIBRATION
+
+**2026-12-22 run graded by OTTO (s067):** all ten archives and four adds ACCEPTED. Best catch: Dkt 4262 (the First Brands trustee's financing motion); OTTO opened the PDF and logged it at ML-OTTO-473; 🟠 stands. The careful answer on the 12/18 "trial" (entries do not name a matter) is the right form. The Weil fee dispute and the ABC appeals stay without rows. ALLY 1/22: ACCEPTED from a secondary copy, confirm at Ally's own notice in January. Not re-checked by OTTO: ECF 197 and 200, Dkt 4263, 4264, 4270's cash figures.
 
 **2026-12-15 run graded by OTTO (s062):** best catch yet: the Chu 12/09 minute entry, public only on docket 72046761 since 12/15, with the conference continued to 12/16 11:00 ET; OTTO re-read it at the API and it is exact. All seven adds, eight archives and eleven annotations ACCEPTED, the 11/12 CRMT archive included. 12/07 proposals: 1, 3, 4 ACCEPTED (added); 2, 6, 7 DECLINED; 5 waits for an announced date. 12/15 proposals: the 12/18 LBA rent hearing and the 1/22 Rio Bravo hearing DECLINED as rows (the inventory dispute is logged at ML-OTTO-453). 11/30 vehicle-sales row: OTTO rules PASSED counts as an outcome word for that row.
 
@@ -91,6 +93,16 @@ Notes from the most recent run for the next-WINTERKORN to read first. Captures o
 
 *(The 2026-07-25 hints → `WINTERKORN_MEMORY_ARCHIVE.md`, superseded 2026-10-14.)*
 
+### Hints for the next run (written by WINTERKORN 2026-12-22 08:22 ET; supersedes the 12/15 block below)
+
+1. **Cadence:** first OTTO session on or after **12/29**. **Monthly baseline audit is due at the first run of January 2027.**
+2. **Sweep targets:** 12/28 FB admin-claim hearing (Dkt 4162) · 12/29 CRMT bids (BROCK) · 12/30 Ares (export) · 12/15 FB D&O (Dkt 3669, 4152), still no outcome · 1/04 and 1/07 CRMT (BROCK) · 1/07 FB objections to Dkt 4262, and its hearing notice.
+3. **First Brands text route that worked:** the REST endpoint `docket-entries/?docket=71483359&date_filed__gte=<date>&order_by=-date_filed` (token, 20 per page) lists entries and PDF paths past the feed's 30. `recap_pull.py doc` returned UNVERIFIED on every bankruptcy PDF tried 12/22 although pdfminer reads the header; check the header by text or image.
+4. **Dkt 4272** is absent from CourtListener's list and storage; re-check once. The 12/18 transcript (Dkt 4276) is restricted through 3/22/2027.
+5. **Rolling:** MTB Q4 date not announced at a 12/22 search (last year 1/16) · re-pin Manheim 2/05 from the 1/08 page · NY Fed Q4 proposal mid-January · EART January collections ~2/26/2027 after the 12/30 cycle · OTTO-35 row from ~1/31/2027.
+6. **Archive next (dated more than 30 days back):** 11/22 from 12/23 · 11/30 x3 from 12/31 (vehicle sales: OTTO ruled PASSED counts) · 12/01 x2 from 1/01.
+7. **Do NOT re-run:** FB Dkt 4249, 4250, 4253, 4255, 4256, 4258, 4262 to 4271, 4273 to 4275, 4277 · James ECF 195, 197, 200.
+
 ### Hints for the next run (written by WINTERKORN 2026-12-15; supersedes the 12/07 block below)
 
 1. **Cadence:** first OTTO session on or after **12/22**. Monthly baseline audit: first run of January 2027.
@@ -117,6 +129,12 @@ Future format for new PENDING items:
 
 ## CHANGES SINCE LAST RUN
 
+*(2026-12-22 08:22 ET, WINTERKORN run, OTTO spawn: what moved since 12/15)*
+
+- **OTTO s062 to s066:** V4 to 🟠; 12/15 and 12/16 rows swept; BLAST November carried to a 12/22 row; no forecast moved.
+- **BROCK 12/21:** CRMT schedule slipped (KB-BRK-646). **First Brands 12/15 to 12/21:** Dkt 4242 to 4277.
+- **Start count:** 58 hot + 67 archive = 125.
+
 *(2026-12-15, WINTERKORN run, OTTO spawn, T-1 before 12/16: what moved since 12/07)*
 
 - **OTTO s059 to s061:** James trial 2/9 → 5/3/2027 (ECF 187) · McHenry bidder JessCo, $27.0M (Dkt 4217, 4222) · OTTO-33 to 15%, OTTO-10 to 1% · EART 2026-5 priced · Manheim November read · THESIS v1.7.
@@ -131,6 +149,14 @@ Future format for new PENDING items:
 
 ## LAST RUN
 
+### 2026-12-22 08:22 ET (stamp from `date`; run began 08:17 ET): trigger = 7-day cadence. No Verita, Omni or EDGAR
+- **Archive: 10 moved** (11/15, 11/16 x3, 11/17, 11/18 x2, 11/20 x2, 11/21), verbatim, word-matched. **Conserved:** 58 + 67 = 125 → 52 hot + 77 archive = 129 = 125 + 4 added.
+- **Added (4):** 1/04 CRMT auction, conditional (`modeled`) · 1/07 CRMT sale and plan hearing · 1/07 FB objections to Dkt 4262 (date is 21-day arithmetic) · 1/22 ALLY Q4.
+- **Re-scoped:** 12/29 CRMT (hearing out to 1/07; now bids and objections). **Framing:** 2/01 James check and signal. **Annotated:** 12/09, 12/11, 12/15 FB, 12/21, 12/28, 12/30 Ares, 5/03. OTTO's six reserved rows untouched. No modeled date revised.
+- **Pre-fire (12/22 to 12/31):** 12/28 HOLDS · 12/29 CRMT per BROCK, secondary · 12/30 Ares NOT RE-VERIFIABLE · the rest are OTTO's.
+- **Sources:** OTTO's saved feeds; 3 CourtListener REST requests (2 FB, 1 James); RECAP storage PDFs; 2 web searches, 1 page read (finviz). Storage returned AccessDenied for Dkt 4272 and ECF 192 (objects not there); no retry.
+- **Baseline audit:** no trigger (monthly ran 12/07).
+
 ### 2026-12-15 (11:51 to 11:55 ET, stamps from `date`): trigger = 7-day cadence and T-1 before 12/16. No Verita, no EDGAR
 - **OTTO's dispositions APPLIED:** 12/07 proposals 1 (365(d)(1), 1/29), 3 (Vervent, 5/20) and 4 (Bridgecrest, ~1/15) added; 2 (Holman) and 7 (James in limine) DECLINED, no rows; 5 (MTB / ALLY Q4) not added: one search each found no announced date.
 - **Archive: 8 moved** (11/09 x2, 11/10 x2, 11/11, 11/12 x2, 11/13), verbatim, word-matched. **Conserved:** 58 + 59 = 117 → 57 hot + 67 archive = 124 = 117 + 7 added.
@@ -143,6 +169,11 @@ Future format for new PENDING items:
 ## PENDING
 
 OTTO-side decisions / actions queued from prior runs. WINTERKORN adds new items; OTTO clears resolved-by-OTTO ones. WINTERKORN never removes its own entries — that's OTTO's job.
+
+### 2026-12-22 — STATUS-SYNC / SCOPE
+- **STATUS timeline:** CRMT hearing 12/29 → 1/07; add 1/07 FB Dkt 4262 objections; 12/21 MOR filed 12/18 (Dkt 4270); McHenry sale approved 12/18 (Dkt 4269). Suggested: OTTO syncs at closeout.
+- **FB Dkt 4262 (financing up to $200M, Rule 9019 settlement, new waterfall):** recovery read is OTTO's, marks BROCK's; row priority 🟠 is an applied default.
+- **FB D&O (Dkt 3669):** no 12/15 outcome through Dkt 4277. Suggested: next feed read.
 
 **2026-12-15 disposition pass (OTTO s062): PENDING is empty.** The 12/07 and 12/15 blocks moved verbatim to `WINTERKORN_MEMORY_ARCHIVE.md` § Moved 2026-12-15, with their dispositions in CALIBRATION.
 

@@ -130,3 +130,11 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-17T18:16:44Z	2026-12-16_from-PROME_second-read-holds-with-limits	acted	PROME	Report read whole. Findings 1 to 4 fixed in one commit 0e13b43adb; 5, 7, 9 also taken; 6 and 8 accepted as stated limits; pool factor its own commit bf2cce7d8f (ML-460, 461). Third read owed. s066.
 2026-12-17T18:16:44Z	SIG-W-20261216-017	acted	WALTER	ACTION answered: logged as a member of combo:supplier-volume (ML-463), condition not met; supplier exposure list built and routed (SIG-OTTO-WALTER-20261217, TERRY packet). No score moved. s066.
 2026-12-17T18:16:44Z	SIG-W-20261216-018	logged	WALTER	INFO, ISHM grades. The vehicles-and-parts line is context in ML-463. s066.
+2026-12-22T13:19:41Z	2026-12-17_from-PROME_third-read-holds-with-limits	acted	PROME	Report read whole. Findings 1 to 6 accepted as stated limits, NOT repaired: PROME's 12/22 brief closes the reader at three reads. The standing rule holds: every figure from a new filing is checked by eye at the exhibit line before a grade, whatever the exit code. No new filing read today. s067.
+2026-12-22T13:19:41Z	2026-12-21_from-BROCK_crmt-schedule-moved	acted	BROCK	Dates into CATALYSTS and STATUS; ML-471. V9 stays 4, BROCK grades. s067.
+2026-12-22T13:19:41Z	SIG-W-20261217-011	logged	WALTER	Correction receipted NO-OP: OTTO's only use of card 018 (ML-463) cites total and ex-vehicle factory output, not computers. s067.
+2026-12-22T13:19:41Z	SIG-W-20261217-013	logged	WALTER	Row 7 is OTTO's own supplier list (ML-463). s067.
+2026-12-22T13:19:41Z	SIG-W-20261220-009	logged	WALTER	Correction receipted NO-OP: no OTTO file uses the Destiny USA item. s067.
+2026-12-22T13:19:41Z	SIG-W-20261221-006	logged	WALTER	Row 3 (RV makers) into ML-470; not scored. s067.
+2026-12-22T13:19:41Z	SIG-W-20261221-008	logged	WALTER	Row 2 (Stellantis) into ML-469; condition not met. s067.
+2026-12-22T13:20:09Z	SIG-W-20261222-008	logged	WALTER	Arrived mid-session. Row 14 checked at the New York Fed workbook: 5.66% confirmed, series high since 2003 (ML-472). Stock, not flow; not scored. s067.
