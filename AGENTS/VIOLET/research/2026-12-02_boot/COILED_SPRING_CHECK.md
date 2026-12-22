@@ -30,6 +30,8 @@ Earliest arming about **12/17 to 12/18**, if SKEW holds at about 151 to 153 and 
 
 ## 3. Does a post-spike arming behave like the backtest?
 
+⚠️ **Rates in this section are WITHDRAWN 2026-12-22 (KB-VIO-450):** on Cboe History the post-spike figures are 81% and 26%, no better than matched no-signal days. See `research/2026-12-22_coiled-spring/READ.md`.
+
 Split of the 83 backtest fire days by the highest VIX close in the 25 sessions before the fire (covers the 20-session base window):
 
 | Fire days | n | Median 60-day forward VIX peak | Peak ≥ +15% | Peak ≥ +50% |

@@ -8,6 +8,8 @@
 
 ## BOTTOM LINE
 
+**12/22, 14:21 ET: the coiled spring (STRICT) was MET on the official 12/21 close, and it carries no measured edge.** SKEW 150.70 (+11.86 over 20 sessions), VIX 17.00, VVIX 87.38. After post-spike fires VIX peaked 15%+ higher within 60 sessions on 81% of days, against 87% on matched days with no signal; 50%+ higher 26% against 32%. The 67% and 38% given earlier are withdrawn. No trade follows. [Read](research/2026-12-22_coiled-spring/READ.md), KB-VIO-450.
+
 **12/21, first session after the expiry (vendor, PROVISIONAL):** VIX about 17 (16.92 to 17.01), VIX9D/VIX 0.873, VIX3M/VIX 1.171, VVIX about 87.3; S&P +0.66%, its first move under 1% after five over 1%. Index option open interest fell **13.7% net** across the expiry, not 24.9%: about 45% of the expired count was re-opened in later dates on Friday. One session: it fits expiry-amplified moves and holiday calm alike. LOW_VOL holds; no line near. [Read](research/2026-12-21_post-expiry/READ.md), KB-VIO-449.
 
 **The scare unwound in three sessions: VIX 25.40 [12/15] → 20.38 [12/17] → 17.39 [12/18], down 32%.** The S&P went from 6,893 to 7,301, junk spreads from 391 to 371, and the Bank of Japan, Micron and the quarterly expiry all passed without a shock. Regime **LOW_VOL, official on Cboe History** (status 🟡). Full read: [READ.md](research/2026-12-18_expiry-micron/READ.md).
@@ -56,7 +58,7 @@
 | Path-A VIX<20 filter | No gate (WQ-611 A) | |
 | OVX/VIX canary · JPY canary | **CALM / CALM** | Context only. |
 | Cheap-tail alert | **ARMING 3/4** [12/18]; was 2/4 [12/17] | Only VIX 16 or less is missing (17.39). OPEN (4/4) is Will's decision via TERRY. |
-| DIET / STRICT coiled spring | **NOT MET** 12/16, 12/17, 12/18 (SKEW 147.39, under 150.86) | KB-VIO-418. |
+| DIET / STRICT coiled spring | **STRICT MET** [12/21, Cboe History]: SKEW +11.86, VIX -18.89, VVIX -50.65 | Context only: no measured edge over no-signal days in the post-spike case. KB-VIO-450. |
 | GATE-LIQ-076 leg W3 | **Inputs meet 12/18: MOVE 87.04 (yfinance only, UNCORROBORATED), VIX 17.39 (Cboe official).** Not met 12/16, 12/17 | **LIQUID graded it MET 16:34 ET 12/19** on these figures; window 12/18 to 12/31. It met because VIX fell. 12/21 vendor: MOVE 86.94 (yfinance only), VIX about 17: inputs still meet; the thin margin is MOVE's (1.9 over 85). |
 | **VIO-PRED-14** | **PENDING**: a VIX close at 20.00 or more, 12/21 to 1/15; 55%. Day 1 (12/21): no, about 17 (vendor) | [letter](research/2026-12-18_expiry-micron/LETTERS.md). |
 | BIN-A / BIN-B | **STUCK / BLOCK ACTIVE** | CCC 13.54% [12/17]. |
@@ -96,7 +98,8 @@ Position truth is off-repo (Will and the broker), with the separately dated FORG
 5. **Will's three studies from 12/03, carried:** MOVE vs VIX catch-up; VIX round trip with the S&P 5%+ under its high; index vs single-name implied vol.
 6. **OPEN tool defects** (12/21: the Cboe quote-service calls in `thresholds.py` and `implied_corr.py` are both switched off in the code, read not run; the live `boot.py` hazards are its FRED chart-file step and `cftc_cot.py`'s www.cftc.gov path, so run steps one by one until fixed; fixes dated **Wed 12/23** (PROME's registered wake): FRED chart-file step in `boot.py`, www.cftc.gov path in `cftc_cot.py`, yen bar in `jpy_vol.py`): `jpy_vol.py` reads the vendor's daily yen bar, whose close runs about a day off (HENRY 12/18); CALM either way. `cftc_cot.py` still points at www.cftc.gov; the public service worked. `implied_corr.py` and `vix_options.py` stamp the wall-clock date. `backfill.py` writes a blank-basis yfinance row for today when run intraday.
 7. **Will-facing artifacts:** both pages refreshed 12/19 on the 12/18 official close.
-8. **C2:** validator cannot check ledgers other than KB (known limitation).
+8. **Thesis L1 table (92 to 94%) has no base rate beside it:** add the no-signal comparison and re-test the slow-build case by episode before anyone leans on it (KB-VIO-450).
+9. **C2:** validator cannot check ledgers other than KB (known limitation).
 
 **Closeout 12/21, 16:37 ET (`date`):** the closeout guard's write-back-ordering red is correct and intended. After the memo (df58b79e59), the only STATUS and SCRATCH change was dating the three tool fixes Wed 12/23, on PROME's closeout ask. No figure changed. PROME had already filed the memo under `processed/`, so it was not reopened.
 
