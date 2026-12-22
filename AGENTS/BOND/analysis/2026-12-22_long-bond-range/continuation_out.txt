@@ -1,0 +1,86 @@
+DGS20 since 2010 n=24
+   base, any day, UP                          N=4220 (~169 apart) ends>=+10 same way  34%  >=10 against  32%  median +1
+   any day UP 5+                              N=724 (~140 apart) ends>=+10 same way  33%  >=10 against  34%  median +0
+   any day UP 8+                              N=295 (~102 apart) ends>=+10 same way  33%  >=10 against  34%  median +0
+   PCE day UP 4+                              N= 39 (~36 apart) ends>=+10 same way  21%  >=10 against  49%  median -9
+   PCE day UP 5+                              N= 26 (~24 apart) ends>=+10 same way  19%  >=10 against  50%  median -12
+   base, any day, DOWN                        N=4220 (~169 apart) ends>=+10 same way  32%  >=10 against  34%  median -1
+   any day DOWN 5+                            N=695 (~138 apart) ends>=+10 same way  32%  >=10 against  36%  median -2
+   any day DOWN 8+                            N=261 (~89 apart) ends>=+10 same way  35%  >=10 against  34%  median -1
+   PCE day DOWN 4+                            N= 50 (~40 apart) ends>=+10 same way  26%  >=10 against  34%  median -1
+   PCE day DOWN 5+                            N= 38 (~33 apart) ends>=+10 same way  26%  >=10 against  34%  median -1
+   10Y 2nd close over a quarter-point level   N=248 (~105 apart) ends>=+10 same way  35%  >=10 against  35%  median +1
+   10Y first close 10bp over that level       N=132 (~75 apart) ends>=+10 same way  36%  >=10 against  38%  median -3
+DGS20 since 2022 n=24
+   base, any day, UP                          N=1217 (~49 apart) ends>=+10 same way  44%  >=10 against  26%  median +6
+   any day UP 5+                              N=264 (~41 apart) ends>=+10 same way  42%  >=10 against  29%  median +4
+   any day UP 8+                              N=115 (~34 apart) ends>=+10 same way  40%  >=10 against  31%  median +3
+   PCE day UP 4+                              N= 11 (~10 apart) ends>=+10 same way  18%  >=10 against  64%  median -22
+   PCE day UP 5+                              N=  7 (~6 apart) ends>=+10 same way  14%  >=10 against  86%  median -23
+   base, any day, DOWN                        N=1217 (~49 apart) ends>=+10 same way  26%  >=10 against  44%  median -6
+   any day DOWN 5+                            N=220 (~41 apart) ends>=+10 same way  30%  >=10 against  43%  median -5
+   any day DOWN 8+                            N= 95 (~29 apart) ends>=+10 same way  37%  >=10 against  39%  median -0
+   PCE day DOWN 4+                            N= 13 (~10 apart) ends>=+10 same way  23%  >=10 against  46%  median -7
+   PCE day DOWN 5+                            N=  8 (~7 apart) ends>=+10 same way  25%  >=10 against  38%  median -3
+   10Y 2nd close over a quarter-point level   N= 96 (~35 apart) ends>=+10 same way  48%  >=10 against  33%  median +6
+   10Y first close 10bp over that level       N= 56 (~27 apart) ends>=+10 same way  46%  >=10 against  23%  median +6
+DGS20 since 2024 n=24
+   base, any day, UP                          N=718 (~29 apart) ends>=+10 same way  34%  >=10 against  27%  median +3
+   any day UP 5+                              N=117 (~23 apart) ends>=+10 same way  31%  >=10 against  30%  median +0
+   any day UP 8+                              N= 46 (~19 apart) ends>=+10 same way  17%  >=10 against  33%  median -4
+   PCE day UP 4+                              N=  5 (~5 apart) ends>=+10 same way   0%  >=10 against  60%  median -22
+   PCE day UP 5+                              N=  2 (~2 apart) ends>=+10 same way   0%  >=10 against 100%  median -32
+   base, any day, DOWN                        N=718 (~29 apart) ends>=+10 same way  27%  >=10 against  34%  median -3
+   any day DOWN 5+                            N=105 (~23 apart) ends>=+10 same way  29%  >=10 against  32%  median -2
+   any day DOWN 8+                            N= 33 (~15 apart) ends>=+10 same way  27%  >=10 against  30%  median -0
+   PCE day DOWN 4+                            N=  6 (~5 apart) ends>=+10 same way  33%  >=10 against  33%  median -2
+   PCE day DOWN 5+                            N=  3 (~3 apart) ends>=+10 same way  33%  >=10 against  33%  median -7
+   10Y 2nd close over a quarter-point level   N= 46 (~19 apart) ends>=+10 same way  37%  >=10 against  43%  median -4
+   10Y first close 10bp over that level       N= 25 (~15 apart) ends>=+10 same way  32%  >=10 against  28%  median -3
+DGS20 month-end 2/5/7Y, from the LAST sale's close, n=21, corpus to 9/2026
+   0 misses N=0
+   1 misses N=0
+   2+ misses N=0
+DGS30 since 2010 n=24
+   base, any day, UP                          N=4220 (~169 apart) ends>=+10 same way  33%  >=10 against  31%  median +1
+   any day UP 5+                              N=715 (~139 apart) ends>=+10 same way  33%  >=10 against  32%  median +1
+   any day UP 8+                              N=286 (~96 apart) ends>=+10 same way  33%  >=10 against  34%  median +2
+   PCE day UP 4+                              N= 38 (~36 apart) ends>=+10 same way  29%  >=10 against  50%  median -9
+   PCE day UP 5+                              N= 29 (~27 apart) ends>=+10 same way  28%  >=10 against  48%  median -7
+   base, any day, DOWN                        N=4220 (~169 apart) ends>=+10 same way  31%  >=10 against  33%  median -1
+   any day DOWN 5+                            N=674 (~138 apart) ends>=+10 same way  30%  >=10 against  38%  median -3
+   any day DOWN 8+                            N=245 (~83 apart) ends>=+10 same way  34%  >=10 against  39%  median -4
+   PCE day DOWN 4+                            N= 51 (~41 apart) ends>=+10 same way  27%  >=10 against  37%  median -3
+   PCE day DOWN 5+                            N= 36 (~29 apart) ends>=+10 same way  25%  >=10 against  33%  median -3
+   10Y 2nd close over a quarter-point level   N=248 (~105 apart) ends>=+10 same way  34%  >=10 against  33%  median +0
+   10Y first close 10bp over that level       N=132 (~75 apart) ends>=+10 same way  34%  >=10 against  39%  median -3
+DGS30 since 2022 n=24
+   base, any day, UP                          N=1217 (~49 apart) ends>=+10 same way  44%  >=10 against  25%  median +7
+   any day UP 5+                              N=253 (~41 apart) ends>=+10 same way  41%  >=10 against  26%  median +5
+   any day UP 8+                              N=114 (~34 apart) ends>=+10 same way  39%  >=10 against  29%  median +4
+   PCE day UP 4+                              N= 11 (~11 apart) ends>=+10 same way  18%  >=10 against  64%  median -19
+   PCE day UP 5+                              N=  8 (~8 apart) ends>=+10 same way  12%  >=10 against  75%  median -20
+   base, any day, DOWN                        N=1217 (~49 apart) ends>=+10 same way  25%  >=10 against  44%  median -7
+   any day DOWN 5+                            N=215 (~39 apart) ends>=+10 same way  28%  >=10 against  45%  median -6
+   any day DOWN 8+                            N= 90 (~28 apart) ends>=+10 same way  33%  >=10 against  47%  median -6
+   PCE day DOWN 4+                            N= 15 (~11 apart) ends>=+10 same way  27%  >=10 against  40%  median -5
+   PCE day DOWN 5+                            N= 10 (~7 apart) ends>=+10 same way  20%  >=10 against  30%  median -4
+   10Y 2nd close over a quarter-point level   N= 96 (~35 apart) ends>=+10 same way  46%  >=10 against  31%  median +7
+   10Y first close 10bp over that level       N= 56 (~27 apart) ends>=+10 same way  45%  >=10 against  21%  median +6
+DGS30 since 2024 n=24
+   base, any day, UP                          N=718 (~29 apart) ends>=+10 same way  35%  >=10 against  26%  median +3
+   any day UP 5+                              N=114 (~23 apart) ends>=+10 same way  31%  >=10 against  24%  median +1
+   any day UP 8+                              N= 45 (~18 apart) ends>=+10 same way  24%  >=10 against  29%  median -4
+   PCE day UP 4+                              N=  6 (~6 apart) ends>=+10 same way   0%  >=10 against  67%  median -21
+   PCE day UP 5+                              N=  4 (~4 apart) ends>=+10 same way   0%  >=10 against  75%  median -28
+   base, any day, DOWN                        N=718 (~29 apart) ends>=+10 same way  26%  >=10 against  35%  median -3
+   any day DOWN 5+                            N=105 (~22 apart) ends>=+10 same way  23%  >=10 against  37%  median -4
+   any day DOWN 8+                            N= 32 (~15 apart) ends>=+10 same way  19%  >=10 against  41%  median -4
+   PCE day DOWN 4+                            N=  7 (~5 apart) ends>=+10 same way  43%  >=10 against  29%  median +2
+   PCE day DOWN 5+                            N=  4 (~3 apart) ends>=+10 same way  25%  >=10 against  25%  median -2
+   10Y 2nd close over a quarter-point level   N= 46 (~19 apart) ends>=+10 same way  39%  >=10 against  41%  median -1
+   10Y first close 10bp over that level       N= 25 (~15 apart) ends>=+10 same way  32%  >=10 against  24%  median -3
+DGS30 month-end 2/5/7Y, from the LAST sale's close, n=21, corpus to 9/2026
+   0 misses N=0
+   1 misses N=0
+   2+ misses N=0
