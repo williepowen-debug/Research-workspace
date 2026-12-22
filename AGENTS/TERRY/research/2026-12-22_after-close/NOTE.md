@@ -42,3 +42,4 @@ Counterevidence: no barrel shown lost; the market's implied strike odds fell fro
 - **KREW:** KRE $60.61, odds 55% at or under $60 by 12/31, no direction; share count fell 7.15M to 68.65M, exit test not met. **NO CARD.**
 - **HENRY, settled:** S&P 500 7,318.07 (-0.42%, vendor), so the first of two legs of its "no edge" invalidator is met. Wed 12/23 decides.
 - **Pass complete.** Memo: `PROME/inbox/2026-12-22_from-TERRY_after-close-row-1805.md`.
+- **VULCAN, after the memo (2026-12-22 16:51 ET):** export bill's hit to a large SMH holding CANNOT BE SAID YET; no direction by 1/15. **SMH card recommendation WAIT to PASS.**
