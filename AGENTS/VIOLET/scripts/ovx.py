@@ -67,7 +67,10 @@ ANALOGS = [
 ]
 
 
-def pull() -> dict:
+def pull(asof: str | None = None, official: dict | None = None) -> dict:
+    """`asof` cuts the series at a past session; `official` = {"ovx": x, "vix": y} puts Cboe's closes on that
+    session. History stays the vendor's: a Cboe-only window starts in 2009 and moves the WATCH line
+    from 2.95 to 3.01 (KB-VIO-370)."""
     import math
     import yfinance as yf
     import pandas as pd
@@ -78,7 +81,12 @@ def pull() -> dict:
         raise RuntimeError(f"^OVX history too short ({0 if ovx is None else len(ovx)} rows)")
     ovx.index = ovx.index.tz_localize(None)
     vix.index = vix.index.tz_localize(None)
-    df = pd.DataFrame({"ovx": ovx, "vix": vix}).dropna()
+    if asof:
+        ovx, vix = ovx[ovx.index <= asof], vix[vix.index <= asof]
+        for s, k in ((ovx, "ovx"), (vix, "vix")):
+            if official:
+                s.loc[pd.Timestamp(asof)] = official[k]
+    df = pd.DataFrame({"ovx": ovx, "vix": vix}).dropna().sort_index()
     df["gap"] = df.ovx - df.vix
     df["ratio"] = df.ovx / df.vix
 
@@ -135,7 +143,7 @@ def classify(d: dict) -> tuple[str, list[str]]:
     return state, lines
 
 
-def append_log(d: dict, state: str, note: str, supersede: bool = True) -> str:
+def append_log(d: dict, state: str, note: str, supersede: bool = True, day: str | None = None) -> str:
     """UPSERT today's row (KB-VIO-160) — see scripts/_daily_log.py.
 
     Was first-write-wins: an intraday oil-vol escalation after the day's first
@@ -145,7 +153,7 @@ def append_log(d: dict, state: str, note: str, supersede: bool = True) -> str:
            d["ratio_pctile"], d["gap_pctile"], d["ratio_ladder"]["p90"],
            d["ratio_ladder"]["p95"], d["level_ladder"]["p75"], d["level_ladder"]["p90"],
            state, note or "-", datetime.now(timezone.utc).isoformat(timespec="seconds")]
-    status, changes = upsert_row(DAILY_LOG, TSV_COLS, row, supersede=supersede)
+    status, changes = upsert_row(DAILY_LOG, TSV_COLS, row, supersede=supersede, today=day)   # day: settle_ledgers.py only
     return describe(status, d["asof"], changes, "OVX.tsv")
 
 

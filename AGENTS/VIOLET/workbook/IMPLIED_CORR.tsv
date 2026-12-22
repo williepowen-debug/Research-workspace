@@ -1,20 +1,42 @@
 date	cor1m	cor3m	cor30d	vix	constituent_vol_est	cor1m_prev_close	basis	source_ts	note
 2026-07-30	7.06	10.2	7.11	17.09	64.3	7.06	SETTLE	2026-07-31T01:29:28+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
-2026-07-31	6.88	9.84	6.77	16.58	63.2	7.06	TICK	2026-07-31T17:58:28+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-07-31	6.19	9.71	6.6	15.99	64.3	7.06	SETTLE	2026-12-22T22:17:54+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-08-03	5.64	9.08	6.76	15.86	66.8		SETTLE	2026-12-22T22:17:54+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-08-04	7.19	9.64	7.62	16.5	61.5	7.19	SETTLE	2026-08-05T02:24:21+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
-2026-08-10	7.82	10.93	8.45	15.35	54.9	7.38	TICK	2026-08-10T19:32:01+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
-2026-08-18	8.47	11.12	8.09	15.78	54.2	8.47	TICK	2026-08-18T13:21:14+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-08-05	7.08	9.33	7.05	15.81	59.4		SETTLE	2026-12-22T22:17:54+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-08-06	6.62	9.41	6.94	15.15	58.9		SETTLE	2026-12-22T22:17:55+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-08-07	7.38	10.48	8.05	14.9	54.8		SETTLE	2026-12-22T22:17:55+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-08-10	8.07	11.14	8.54	15.46	54.4	7.38	SETTLE	2026-12-22T22:17:55+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-08-11	8.95	11.57	8.82	15.28	51.1		SETTLE	2026-12-22T22:17:56+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-08-12	7.79	10.79	8.25	14.55	52.1		SETTLE	2026-12-22T22:17:56+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-08-13	7.69	10.8	8.27	14.63	52.8		SETTLE	2026-12-22T22:17:56+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-08-14	7.45	11.03	8.35	14.25	52.2		SETTLE	2026-12-22T22:17:57+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-08-17	8.47	11.12	8.09	15.19	52.2		SETTLE	2026-12-22T22:17:57+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-08-18	9.55	11.29	8.24	15.84	51.3	8.47	SETTLE	2026-12-22T22:17:57+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-08-19	7.95	10.32	7.63	14.89	52.8		SETTLE	2026-08-20 CBOE delayed_quotes prev_day_close (T-1 recovery)	BACKFILLED 2026-08-20 from CBOE prev_day_close. constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY. cor1m_prev_close left BLANK - not recoverable for a T-1 row.
 2026-08-20	9.46	10.68	7.75	16.01	52.1	7.95	SETTLE	2026-08-20T23:10:40+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-08-21	8.34	10.24	7.55	15.13	52.4		SETTLE	2026-12-22T22:17:57+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-08-24	9.28	10.82	7.96	15.85	52.0		SETTLE	2026-12-22T22:17:58+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-08-25	9.59	10.9	8.24	15.45	49.9		SETTLE	2026-12-22T22:17:58+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-08-26	9.09	10.7	7.98	15.21	50.4		SETTLE	2026-08-27 CBOE delayed_quotes prev_day_close (T-1 recovery)	BACKFILLED 2026-08-27 from CBOE prev_day_close after 6-day dark. 8/21, 8/24, 8/25 UNRECOVERABLE (dark exceeds T-1). See KB-VIO-209. cor1m_prev_close blank - not recoverable for a T-1 row. constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY.
-2026-08-27	9.47	10.53	8.02	14.72	47.8	9.09	TICK	2026-08-27T18:54:03+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-08-27	8.9	10.19	7.72	14.51	48.6	9.09	SETTLE	2026-12-22T22:17:59+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-08-28	8.87	10.17	7.48	14.43	48.5		SETTLE	2026-12-22T22:17:59+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-08-31	10.06	10.13	7.49	14.92	47.0		SETTLE	2026-12-22T22:17:59+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-09-01	12.64	11.15	8.2	16.34	46.0		SETTLE	2026-12-22T22:18:00+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-09-02	10.58	10.32	7.53	15.2	46.7	12.64	SETTLE	2026-09-03T00:16:52+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-09-03	9.54	10.12	7.58	14.32	46.4		SETTLE	2026-12-22T22:18:00+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-09-04	8.6	9.53	6.91	14.53	49.5	9.54	SETTLE	2026-09-04T23:47:06+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-09-06	8.6	9.53	6.91	14.53	49.5	8.6	TICK	2026-09-06T17:09:04+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-09-08	9.81	9.86	7.13	15.72	50.2		SETTLE	2026-12-22T22:18:00+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-09-09	11.36	10.67	7.63	16.46	48.8		SETTLE	2026-12-22T22:18:01+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-09-10	14.38	12.38	8.69	17.84	47.0		SETTLE	2026-12-22T22:18:01+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-09-11	11.18	11.21	8.04	15.84	47.4	14.38	SETTLE	2026-09-11T21:45:42+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-09-14	13.1	12.03	8.66	17.1	47.2	13.1	SETTLE	2026-09-15T02:29:48+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-09-15	13.59	12.41	8.98	17.2	46.7		SETTLE	2026-12-22T22:18:01+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-09-16	14.43	13.07	9.42	17.71	46.6		SETTLE	2026-12-22T22:18:02+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-09-17	10.79	11.58	8.48	15.44	47.0	10.79	SETTLE	2026-09-18T01:43:07+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
-2026-09-18	9.2	10.9	8.04	14.82	48.9	10.79	SETTLE	2026-09-18T20:22:18+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-09-18	9.23	10.98	8.09	14.81	48.7	10.79	SETTLE	2026-12-22T22:20:49+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-09-21	8.56	10.32	8.09	14.87	50.8		SETTLE	2026-12-22T22:18:02+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-09-22	7.59	9.53	7.39	14.21	51.6	8.56	SETTLE	2026-10-19T21:57:40.053786+00:00	Native COR series publisher-verified; same-date official VIX matched; constituent-vol estimate direction-only; recovered/audited October19, not original publication vintage; WQ410 first-tell RETIRED
 2026-09-23	8.79	10.11	7.53	15.18	51.2	7.59	SETTLE	2026-10-19T21:57:40.053786+00:00	Native COR series publisher-verified; same-date official VIX matched; constituent-vol estimate direction-only; recovered/audited October19, not original publication vintage; WQ410 first-tell RETIRED
 2026-09-24	9.17	10.66	7.91	15.67	51.7	9.17	SETTLE	2026-10-19T21:57:40.053786+00:00	Native COR series publisher-verified; same-date official VIX matched; constituent-vol estimate direction-only; recovered/audited October19, not original publication vintage; WQ410 first-tell RETIRED
@@ -34,7 +56,8 @@ date	cor1m	cor3m	cor30d	vix	constituent_vol_est	cor1m_prev_close	basis	source_ts
 2026-10-14	9.02	12.8	9.6	16.87	56.2	7.57	SETTLE	2026-10-19T21:57:40.053786+00:00	Native COR series publisher-verified; same-date official VIX matched; constituent-vol estimate direction-only; recovered/audited October19, not original publication vintage; WQ410 first-tell RETIRED
 2026-10-15	7.65	12.04	9.12	16.46	59.5	9.02	SETTLE	2026-10-19T21:57:40.053786+00:00	Native COR series publisher-verified; same-date official VIX matched; constituent-vol estimate direction-only; recovered/audited October19, not original publication vintage; WQ410 first-tell RETIRED
 2026-10-16	10.07	13.98	10.31	19.99	63.0	7.65	SETTLE	2026-10-19T21:57:40.053786+00:00	Native COR series publisher-verified; same-date official VIX matched; constituent-vol estimate direction-only; recovered/audited October19, not original publication vintage; WQ410 first-tell RETIRED
-2026-10-19	9.68	13.66	10.37	18.44	59.3	10.07	TICK	2026-10-19T22:53:54+00:00	Native COR publisher finals rechecked18:53ET; same-date VIX final still absent, composite VIX/constituent-vol estimate PROVISIONAL; no original publication vintage certified; WQ410 first-tell RETIRED
+2026-10-19	9.68	13.66	10.37	18.44	59.3	10.07	SETTLE	2026-12-22T22:18:04+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-10-20	8.35	12.86	9.93	17.31	59.9		SETTLE	2026-12-22T22:18:05+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-10-21	8.4	12.83	9.96	16.68	57.6	8.4	SETTLE	2026-10-22T02:05:50+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-10-22	10.88	14.56	11.2	19.03	57.7	8.4	SETTLE	2026-10-29T18:55:26+00:00	BACKFILL 10/29 from Cboe COR*/VIX_History.csv; constituent_vol_est DERIVED VIX/sqrt(rho), DIRECTION-ONLY
 2026-10-23	11.6	15.0	11.34	19.45	57.1	10.88	SETTLE	2026-10-29T18:55:26+00:00	BACKFILL 10/29 from Cboe COR*/VIX_History.csv; constituent_vol_est DERIVED VIX/sqrt(rho), DIRECTION-ONLY
@@ -49,26 +72,33 @@ date	cor1m	cor3m	cor30d	vix	constituent_vol_est	cor1m_prev_close	basis	source_ts
 2026-11-05	22.84	20.93	15.15	28.18	59.0	9.53	SETTLE	2026-11-05T21:48:12+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY; HISTORY-CONFIRMED 11/06: Cboe COR1M, COR3M, COR30D and VIX History match all four cells; SETTLE was stamped by clock (KB-VIO-365), KB-VIO-381
 2026-11-06	20.76	20.47	15.29	25.64	56.3	22.84	SETTLE	2026-11-06T22:10:08+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-11-09	13.23	14.84	11.32	19.92	54.8	20.76	SETTLE	2026-11-10T01:12:36+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
-2026-11-10	15.14	15.8	11.75	20.95	53.8	13.23	TICK	2026-11-10T16:09:47+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
-2026-11-11	11.1	12.91	10.17	18.21	54.7	12.35	TICK	2026-11-11T14:47:31+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-11-10	12.35	13.81	10.4	19.46	55.4	13.23	SETTLE	2026-12-22T22:18:05+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-11-11	9.79	11.76	8.87	17.49	55.9	12.35	SETTLE	2026-12-22T22:18:05+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-11-12	9.99	11.88	8.71	18.7	59.2		SETTLE	2026-12-22T22:18:05+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-11-13	11.8	13.12	9.49	19.3	56.2		SETTLE	2026-12-22T22:18:05+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-11-16	16.42	15.93	11.86	22.91	56.5	16.42	SETTLE	2026-11-17T01:48:48+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
-2026-11-17	20.59	18.92	14.28	25.72	56.7	16.42	TICK	2026-11-17T20:58:29+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
-2026-11-18	20.61	18.62	14.49	24.05	53.0	20.13	TICK	2026-11-18T15:36:01+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-11-17	20.13	18.74	14.38	25.46	56.7	16.42	SETTLE	2026-12-22T22:18:05+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-11-18	23.24	20.35	15.73	24.56	50.9	20.13	SETTLE	2026-12-22T22:18:05+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-11-19	30.22	25.34	19.71	28.44	51.7		SETTLE	2026-12-22T22:18:05+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-11-20	36.05	29.71	24.76	35.89	59.8		SETTLE	2026-11-21T23:04:04+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
-2026-11-23	26.96	23.53	18.03	27.2	52.4		TICK	2026-11-23T21:11:48+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-11-23	25.68	22.7	17.47	26.62	52.5		SETTLE	2026-12-22T22:18:05+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-11-24	24.62	21.99	16.9	26.36	53.1		SETTLE	2026-12-22T22:18:05+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-11-25	25.45	22.18	16.61	28.29	56.1		SETTLE	2026-11-25T21:38:01+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
-2026-11-27	19.96	19.11	14.88	23.81	53.3		SETTLE	2026-11-30T03:41:23+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY; row re-dated 11/29 -> 11/27 by VIOLET 2026-11-29 22:45 ET: the Sunday boot stamped wall-clock date on the 11/27 close (COR1M 19.96 = Cboe History 11/27), supersedes the 11/27 10:00 ET TICK row (23.97)
-2026-12-01	14.42	15.14	11.53	19.26	50.7		SETTLE	2026-12-01T23:36:53+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
-2026-12-02	14.2	15.3	11.64	19.15	50.8		TICK	2026-12-02T15:02:17+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
-2026-12-03	12.01	13.46	9.77	18.92	54.6		TICK	2026-12-03T18:51:33+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-11-27	19.96	19.11	14.88	23.76	53.2		SETTLE	2026-12-22T22:20:49+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-11-30	18.25	17.8	13.33	21.85	51.1		SETTLE	2026-12-22T22:18:05+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-12-01	14.42	15.14	11.53	19.08	50.2		SETTLE	2026-12-22T22:20:49+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-12-02	12.38	13.93	10.49	18.21	51.8		SETTLE	2026-12-22T22:18:05+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-12-03	11.36	12.89	9.59	18.46	54.8		SETTLE	2026-12-22T22:18:05+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-12-04	15.0	15.31	11.07	21.67	56.0		SETTLE	2026-12-05T00:57:18+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
-2026-12-07	17.33	16.62	12.07	22.78	54.7		TICK	2026-12-07T15:21:06+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
-2026-12-09	16.99	15.83	11.75	21.5	52.2		TICK	2026-12-09T17:41:28+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
-2026-12-10	25.35	21.48	16.23	26.05	51.7		TICK	2026-12-10T19:32:48+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-12-07	18.4	17.48	13.07	23.26	54.2		SETTLE	2026-12-22T22:18:05+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-12-08	17.07	16.14	11.87	21.83	52.8		SETTLE	2026-12-22T22:16:41+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-12-09	15.46	15.31	11.48	20.73	52.7		SETTLE	2026-12-22T22:16:43+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-12-10	26.25	21.55	16.38	26.23	51.2		SETTLE	2026-12-22T22:16:43+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-12-11	22.11	19.6	14.91	23.25	49.4		SETTLE	2026-12-11T21:32:12+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-12-14	24.43	20.67	15.84	24.61	49.8		SETTLE	2026-12-16T19:24:00+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-12-15	27.37	22.84	18.05	25.4	48.6		SETTLE	2026-12-16T19:24:00+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-12-16	22.23	19.62	15.37	23.77	50.4		SETTLE	2026-12-18T21:05:42+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-12-17	16.81	15.64	11.95	20.38	49.7		SETTLE	2026-12-18T21:05:42+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
 2026-12-18	12.7	13.38	10.06	17.39	48.8		SETTLE	2026-12-19T15:23:45+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
-2026-12-21	12.38	13.03	9.57	17.0	48.3		SETTLE	2026-12-22T21:11:37+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-12-21	12.38	13.03	9.57	17.0	48.3		SETTLE	2026-12-22T22:16:43+00:00	Cboe History files; constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY
+2026-12-22	13.15	12.9	9.43	17.35	47.8		TICK	2026-12-22T22:19:35+00:00	constituent_vol_est is DERIVED VIX/sqrt(rho), first-order, DIRECTION-ONLY

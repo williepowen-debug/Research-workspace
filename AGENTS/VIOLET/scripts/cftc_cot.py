@@ -1,33 +1,29 @@
 #!/usr/bin/env python3
 """VIOLET CFTC COT — VIX futures positioning from the TFF report.
 
-Source: CFTC Traders in Financial Futures (TFF) report. VIX futures contract:
-"VIX FUTURES - CBOE FUTURES EXCHANGE" (code 1170E1).
+Source: CFTC Traders in Financial Futures (TFF), futures only, from the CFTC's public reporting
+service (publicreporting.cftc.gov, dataset gpe5-46if), since 2026-12-22. www.cftc.gov, used before,
+is on and off the fleet stop list. VIX futures contract code 1170E1. Every fetch is one request; no
+release calendar is assumed (KB-VIO-243): we ask, and take what is newer than the ledger.
 
-Latest weekly text:
-  https://www.cftc.gov/dea/newcot/FinFutWk.txt              (no header, all contracts, current week)
-Historical annual zips (with CSV header):
-  https://www.cftc.gov/files/dea/history/fut_fin_txt_YYYY.zip
-
-Output: workbook/COT_VIX.tsv — one row per Tuesday report date with
+Output: workbook/COT_VIX.tsv — one row per report date with
 positions, NETs, 3yr rolling percentiles for the three speculator categories
 (lev_money, dealer, asset_mgr), and a flag derived from lev_money_net_pct3y.
 
 Usage:
   .venv/bin/python3 AGENTS/VIOLET/scripts/cftc_cot.py             # fetch latest, append if new
-  .venv/bin/python3 AGENTS/VIOLET/scripts/cftc_cot.py --backfill  # rebuild from 2023-current annual zips
+  .venv/bin/python3 AGENTS/VIOLET/scripts/cftc_cot.py --backfill  # re-read everything from 2023
   .venv/bin/python3 AGENTS/VIOLET/scripts/cftc_cot.py --summary   # print latest reading, no fetch
-  .venv/bin/python3 AGENTS/VIOLET/scripts/cftc_cot.py --boot      # freshness-gated: fetch only if local stale
+  .venv/bin/python3 AGENTS/VIOLET/scripts/cftc_cot.py --boot      # same as no flag (boot.py calls it so)
 """
 from __future__ import annotations
 
 import argparse
 import csv
-import io
 import re
 import sys
-import zipfile
-from datetime import date, datetime, timedelta
+import urllib.parse
+from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -42,29 +38,21 @@ COT_TSV = VIOLET_DIR / "workbook" / "COT_VIX.tsv"
 #   first line "STOPPED <iso ET>"  same ET day -> no request · an earlier day -> one ordinary try
 #   first line "OPEN <iso ET>"     the host answered; used like any other site
 # The ET day stands in for the session (stricter when two sessions share a day).
-STOP_FILE = VIOLET_DIR / "workbook" / "CFTC_SOURCE_STOP.txt"
+# This record is for publicreporting.cftc.gov. CFTC_SOURCE_STOP.txt beside it is the old record for
+# www.cftc.gov, which this script no longer contacts (2026-12-22).
+STOP_FILE = VIOLET_DIR / "workbook" / "CFTC_API_STOP.txt"
 
-WEEKLY_URL = "https://www.cftc.gov/dea/newcot/FinFutWk.txt"
-ANNUAL_URL = "https://www.cftc.gov/files/dea/history/fut_fin_txt_{year}.zip"
+API_URL = "https://publicreporting.cftc.gov/resource/gpe5-46if.json"   # TFF, futures only
 
-VIX_MARKET_NAME = "VIX FUTURES - CBOE FUTURES EXCHANGE"
 VIX_CONTRACT_CODE = "1170E1"
 
-# TFF column indices (0-based) — same field order in both weekly and annual zip
-COL_MARKET_NAME = 0
-COL_REPORT_DATE = 2          # "YYYY-MM-DD"
-COL_CONTRACT_CODE = 3
-COL_OPEN_INTEREST = 7
-COL_DEALER_LONG = 8
-COL_DEALER_SHORT = 9
-COL_ASSET_MGR_LONG = 11
-COL_ASSET_MGR_SHORT = 12
-COL_LEV_MONEY_LONG = 14
-COL_LEV_MONEY_SHORT = 15
-COL_OTHER_LONG = 17
-COL_OTHER_SHORT = 18
-COL_NONREPT_LONG = 22
-COL_NONREPT_SHORT = 23
+API_FIELDS = {   # category -> (long field, short field); the service's own names, irregular as they are
+    "dealer": ("dealer_positions_long_all", "dealer_positions_short_all"),
+    "asset_mgr": ("asset_mgr_positions_long", "asset_mgr_positions_short"),
+    "lev_money": ("lev_money_positions_long", "lev_money_positions_short"),
+    "other": ("other_rept_positions_long", "other_rept_positions_short"),
+    "nonrept": ("nonrept_positions_long_all", "nonrept_positions_short_all"),
+}
 
 OUTPUT_HEADER = [
     "report_date",
@@ -84,39 +72,17 @@ ROLLING_WEEKS = 156   # 3yr × 52 weeks
 MIN_WEEKS_FOR_PCT = 26  # 6 months minimum before computing pct
 
 
-def parse_row(fields: list[str]) -> dict | None:
-    """Parse one CSV row; return dict for VIX or None."""
-    if len(fields) < 25:
-        return None
-    # Strip quotes from market name
-    name = fields[COL_MARKET_NAME].strip().strip('"')
-    code = fields[COL_CONTRACT_CODE].strip()
-    if name != VIX_MARKET_NAME and code != VIX_CONTRACT_CODE:
-        return None
-    try:
-        out = {
-            "report_date": fields[COL_REPORT_DATE].strip(),
-            "open_interest": int(fields[COL_OPEN_INTEREST]),
-            "dealer_long": int(fields[COL_DEALER_LONG]),
-            "dealer_short": int(fields[COL_DEALER_SHORT]),
-            "asset_mgr_long": int(fields[COL_ASSET_MGR_LONG]),
-            "asset_mgr_short": int(fields[COL_ASSET_MGR_SHORT]),
-            "lev_money_long": int(fields[COL_LEV_MONEY_LONG]),
-            "lev_money_short": int(fields[COL_LEV_MONEY_SHORT]),
-            "other_long": int(fields[COL_OTHER_LONG]),
-            "other_short": int(fields[COL_OTHER_SHORT]),
-            "nonrept_long": int(fields[COL_NONREPT_LONG]),
-            "nonrept_short": int(fields[COL_NONREPT_SHORT]),
-        }
-        for cat in ("dealer", "asset_mgr", "lev_money", "other", "nonrept"):
-            out[f"{cat}_net"] = out[f"{cat}_long"] - out[f"{cat}_short"]
-        return out
-    except (ValueError, IndexError):
-        return None
+def parse_api(a: dict) -> dict:
+    """One service record -> ledger row. A missing field raises: never a silent zero."""
+    out = {"report_date": a["report_date_as_yyyy_mm_dd"][:10], "open_interest": int(a["open_interest_all"])}
+    for cat, (lo, sh) in API_FIELDS.items():
+        out[f"{cat}_long"], out[f"{cat}_short"] = int(a[lo]), int(a[sh])
+        out[f"{cat}_net"] = out[f"{cat}_long"] - out[f"{cat}_short"]
+    return out
 
 
 class SourceStop(RuntimeError):
-    """cftc.gov challenged or refused; no further request this ET day."""
+    """The CFTC service challenged or refused; no further request this ET day."""
 
 
 def now_et() -> datetime:
@@ -137,7 +103,7 @@ def stop_state() -> str:
 
 
 def cftc_get(url: str, timeout: int):
-    """The only door to cftc.gov. One request, honest client name, never a retry."""
+    """The only door to the CFTC. One request, honest client name, never a retry."""
     if stop_state() == "STOPPED_TODAY":
         raise SourceStop("stopped today; no request sent")
     r = requests.get(url, timeout=timeout, headers={"User-Agent": "research-bot/1.0"})
@@ -155,36 +121,12 @@ def cftc_get(url: str, timeout: int):
     return r
 
 
-def fetch_weekly() -> dict | None:
-    """Latest week. Single VIX row expected."""
-    r = cftc_get(WEEKLY_URL, 30)
-    reader = csv.reader(io.StringIO(r.text))
-    for fields in reader:
-        row = parse_row(fields)
-        if row is not None:
-            return row
-    return None
-
-
-def fetch_annual(year: int) -> list[dict]:
-    """All VIX rows for a given year (one per Tuesday)."""
-    url = ANNUAL_URL.format(year=year)
-    r = cftc_get(url, 60)
-    with zipfile.ZipFile(io.BytesIO(r.content)) as zf:
-        names = zf.namelist()
-        if not names:
-            return []
-        with zf.open(names[0]) as f:
-            text = io.TextIOWrapper(f, encoding="utf-8", errors="replace")
-            reader = csv.reader(text)
-            out = []
-            for i, fields in enumerate(reader):
-                if i == 0:
-                    continue  # header
-                row = parse_row(fields)
-                if row is not None:
-                    out.append(row)
-    return out
+def fetch_rows(since: str) -> list[dict]:
+    """VIX rows with report_date >= since, oldest first. ONE request whatever the span."""
+    q = urllib.parse.urlencode({
+        "$where": f"cftc_contract_market_code='{VIX_CONTRACT_CODE}' AND report_date_as_yyyy_mm_dd >= '{since}'",
+        "$order": "report_date_as_yyyy_mm_dd", "$limit": 2000})
+    return [parse_api(a) for a in cftc_get(f"{API_URL}?{q}", 60).json()]
 
 
 def percentile_rank(value: float, window: list[float]) -> float | None:
@@ -293,50 +235,12 @@ def normalize_loaded(rows: dict[str, dict]) -> list[dict]:
     return out
 
 
-def expected_latest_report_date(today: date) -> date:
-    """Most recent Tuesday whose Friday-publish has passed.
-
-    CFTC TFF releases Friday 3:30 PM ET for the prior Tuesday close.
-    If today is Mon-Thu, latest available is Tuesday of LAST week.
-    If today is Friday before 3:30 PM ET, also Tuesday of LAST week.
-    If today is Fri after 3:30 PM ET / Sat / Sun, Tuesday of THIS week.
-    We don't track hours here — treat Fri/Sat/Sun as "current week available."
-    """
-    # weekday(): Mon=0, Tue=1, ..., Sun=6
-    wd = today.weekday()
-    if wd >= 4:  # Fri/Sat/Sun
-        # Most recent Tuesday is in current week
-        days_since_tue = (wd - 1) % 7
-        return today - timedelta(days=days_since_tue)
-    # Mon-Thu: use prior week's Tuesday
-    days_since_tue = (wd - 1) % 7
-    last_tue = today - timedelta(days=days_since_tue)
-    return last_tue - timedelta(days=7)
-
-
 def main(argv=None):
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    p.add_argument("--backfill", action="store_true", help="Rebuild from 2023→present annual zips")
+    p.add_argument("--backfill", action="store_true", help="Re-read every report from 2023")
     p.add_argument("--summary", action="store_true", help="Print latest, no fetch")
-    p.add_argument("--boot", action="store_true", help="Freshness-gated: fetch only if local data is stale")
+    p.add_argument("--boot", action="store_true", help="Same as no flag")
     args = p.parse_args(argv)
-
-    if args.boot:
-        existing = load_existing()
-        if not existing:
-            print(f"COT VIX: no local data. Run --backfill first.")
-            return 1
-        latest_local = max(existing.keys())
-        expected = expected_latest_report_date(date.today()).isoformat()
-        if latest_local >= expected:
-            rows = normalize_loaded(existing)
-            print_summary(rows)
-            return 0
-        # Stale — fall through to default fetch path
-        print(f"COT VIX: local data ({latest_local}) older than expected ({expected}); fetching latest...")
-        args.backfill = False
-        args.summary = False
-        # fall through
 
     if args.summary:
         existing = load_existing()
@@ -348,61 +252,41 @@ def main(argv=None):
         return 0
 
     if stop_state() == "STOPPED_TODAY":
-        print("COT VIX: cftc.gov STOPPED this session (" + STOP_FILE.read_text()[:120].strip() + "); no fetch.")
+        print("COT VIX: CFTC service STOPPED this session (" + STOP_FILE.read_text()[:120].strip() + "); no fetch.")
         existing = load_existing()
         if existing:
             print_summary(normalize_loaded(existing))
         return 2
 
-    if args.backfill:
-        print(f"Backfilling CFTC TFF VIX history {2023}→{date.today().year}...")
-        rows = []
-        for year in range(2023, date.today().year + 1):
-            print(f"  Fetching {year}...", end=" ", flush=True)
-            try:
-                year_rows = fetch_annual(year)
-                rows.extend(year_rows)
-                print(f"{len(year_rows)} weeks")
-            except SourceStop as e:
-                print(f"STOPPED ({e}); ledger not rewritten")
-                return 2
-            except requests.HTTPError as e:
-                print(f"FAILED ({e})")
-        # Dedupe by report_date (keep latest if duplicates)
-        by_date = {r["report_date"]: r for r in rows}
-        rows = list(by_date.values())
-        compute_all_percentiles(rows)
-        write_tsv(rows)
-        print(f"\n✓ wrote {len(rows)} rows to {COT_TSV}")
-        print_summary(rows)
-        return 0
-
-    # Default: fetch latest week, append if new
     existing = load_existing()
-    print(f"Fetching latest week from CFTC...")
+    if not existing and not args.backfill:
+        print("COT VIX: no local data. Run --backfill first.")
+        return 1
+    since = "2023-01-01" if args.backfill else max(existing)
     try:
-        latest = fetch_weekly()
+        got = fetch_rows(since)
     except SourceStop as e:
-        print(f"  ⛔ cftc.gov STOPPED ({e}); stored data only, tell PROME.")
+        print(f"  ⛔ publicreporting.cftc.gov STOPPED ({e}); stored data only, tell PROME.")
         if existing:
             print_summary(normalize_loaded(existing))
         return 2
-    if latest is None:
-        print("  ✗ no VIX row found in weekly file")
+    if not got:   # `since` is itself a stored report, so an empty answer is a fault, never "nothing new"
+        print(f"  ✗ the service returned no VIX row from {since}; ledger not touched")
         return 1
-    print(f"  latest report_date: {latest['report_date']}")
-    if latest["report_date"] in existing:
-        print(f"  (already in {COT_TSV.name})")
-    else:
-        existing[latest["report_date"]] = {**latest, **{c: "" for c in OUTPUT_HEADER if c not in latest}}
-        print(f"  + new row appended")
-    rows = normalize_loaded(existing)
-    # If the new row was added, latest_normalized hasn't seen it processed; rebuild
-    if latest["report_date"] not in {r["report_date"] for r in rows}:
-        rows.append(latest)
-    compute_all_percentiles(rows)
-    write_tsv(rows)
-    print_summary(rows)
+    rows = {r["report_date"]: r for r in normalize_loaded(existing)}
+    new = [r["report_date"] for r in got if r["report_date"] not in rows]
+    revised = [r["report_date"] for r in got if r["report_date"] in rows
+               and any(rows[r["report_date"]].get(k) != v for k, v in r.items())]
+    if new or revised:
+        for r in got:
+            rows[r["report_date"]] = r
+        out = list(rows.values())
+        compute_all_percentiles(out)
+        write_tsv(out)
+    if revised:
+        print(f"  ⚠️ stored report(s) differed from the CFTC and were replaced: {', '.join(revised)}")
+    print(f"  {'+ added ' + ', '.join(new) if new else 'no newer report than ' + max(rows)} (CFTC public reporting service)")
+    print_summary(sorted(rows.values(), key=lambda r: r["report_date"]))
     return 0
 
 

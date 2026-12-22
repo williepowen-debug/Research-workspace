@@ -203,3 +203,20 @@ def describe(status: str, date_key: str, changes: dict, log_name: str,
                 f"If the stored row is genuinely wrong, repair it with backfill.py at the correct as-of.")
     return (f"⚠️ {head} but NOT written — workbook/{log_name} {date_key} row is STALE: "
             f"{detail}{more}. Re-run without --no-supersede to record it.")
+
+
+def session_today() -> str | None:
+    """Today's ET date if the US market has traded today, else None (weekend, holiday, before the open).
+
+    A snapshot script must not stamp the wall clock on another session's data. The S&P 500's own
+    daily bar decides: ^VIX prints on market holidays (KB-VIO-247), the S&P does not. A vendor failure
+    raises: unknown is not a session.
+    """
+    import yfinance as yf
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    today = datetime.now(ZoneInfo("America/New_York")).date().isoformat()
+    bars = yf.Ticker("^GSPC").history(period="5d")
+    if not len(bars):
+        raise RuntimeError("^GSPC returned no daily bars; cannot tell whether today is a session")
+    return today if str(bars.index[-1].date()) == today else None

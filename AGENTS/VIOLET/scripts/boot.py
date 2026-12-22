@@ -30,24 +30,16 @@ VENV_PY = WORKSPACE / ".venv" / "bin" / "python3"
 
 BOOT_SEQUENCE = [
     # (label, script, args, slow)
+    # First: official closes for any earlier session still missing or provisional (built 12/22).
+    ("Official closes into every ledger (Cboe History)", "settle_ledgers.py", [], True),
     ("Live thresholds + daily log", "thresholds.py", [], False),
     ("Credit gate (FRED · KB-VIO-096 block; BIN-A STUCK)", "fred_fetch.py", ["--summary"], True),
     ("VIX options positioning",     "vix_options.py", [], False),
     ("CFTC COT VIX positioning",    "cftc_cot.py", ["--boot"], False),
-    # MOVE has an OWNER now. `CANARY_MAP.md` has carried "investing.com primary;
-    # yf ^MOVE unreliable as sole source" as PROSE since 7/30 with no script
-    # implementing it — so every read went through the source the map already
-    # called unreliable, and I carried "confirm-3 BROKEN" for five sessions while
-    # MOVE was above its line every one of them (KB-VIO-177). Built 8/4.
-    # --strict added 2026-09-04 (DAEDALUS 🔴#5c): without it move.py returns 0
-    # even when the investing.com PRIMARY fails and it falls back to the labelled
-    # cross-check, so a primary outage read as a clean stage on the boot path.
-    # 2026-12-01: investing.com primary DISABLED (refused; PROME packet 11/30). --strict
-    # dropped: the outage is known and stated, so it would fail every boot. The yfinance
-    # read it prints is UNCORROBORATED and writes no ledger row.
-    # 2026-12-05: investing.com RE-ENABLED under WQ-847 B with a stop-for-good guard
-    # (workbook/MOVE_SOURCE_STOP.txt); --strict stays off so a stop prints, not fails boot.
-    ("MOVE rates-vol (investing.com primary, re-enabled 12/05 WQ-847 B; yfinance cross-check)", "move.py", ["--boot"], True),
+    # yfinance only since 2026-12-22: investing.com is on the fleet stop list. One vendor, so every row is
+    # marked UNCORROBORATED and no threshold is banked on it (KB-VIO-177). `move.py --try-primary` is the
+    # one logged try a session WQ-897 A allows; boot never makes it.
+    ("MOVE rates-vol (yfinance, single source, uncorroborated)", "move.py", ["--boot"], True),
     ("JPY carry-vol canary (scope 7/11; built 7/16)", "jpy_vol.py", ["--boot"], True),
     ("OVX oil-vol→equity-vol transmission canary (built 7/17)", "ovx.py", ["--boot"], True),
     ("Cheap-tail window alert (operator decision surface; built 7/23)", "cheap_tail.py", ["--boot"], True),
@@ -82,12 +74,6 @@ BOOT_SEQUENCE = [
     # STATUS asserted a sixth, same day — and no check in this agent could see it,
     # because a missed thesis bump ages nothing and reddens nothing. Built 8/4.
     ("Thesis currency (advisory; built 8/4)", "thesis_bump_check.py", ["--boot"], False),
-    # F-B is a falsifier this desk registered against its OWN cheap-vol verdict,
-    # pre-CPI, with nothing riding on it. A registered prediction whose resolver
-    # nobody runs is graded by whoever remembers it, which is how the 8/5 SOQ
-    # grade went 13 days late (KB-VIO-196). Wired at boot so the 9/16 grade is
-    # mechanical. Prints progress before the window closes; harmless after.
-    ("F-B falsifier (SPX realized vs 17.84% implied; built 9/11)", "fb_grade.py", [], False),
 ]
 
 KEY_MARKERS = (
@@ -104,7 +90,7 @@ KEY_MARKERS = (
     "CREDIT GATE", "VERDICT", "CCC", "Bin-A", "🟢",  # fred credit-gate summary (🟢 = block-lifted verdict)
     "JPY VOL", "FXY confirm",  # jpy_vol carry canary (RV spine + IV leg)
     "OVX", "oil-vol", "transmission channel", "CO-MOVE",  # ovx oil-vol→equity-vol canary
-    "MOVE [", "PRIMARY investing.com", "CROSS-CHECK", "UNCORROBORATED", "F1 (KB-VIO-116)", "confirm-3",  # move.py
+    "SETTLE", "MOVE [", "MOVE MISSING", "UNCORROBORATED", "F1 (KB-VIO-116)", "confirm-3",  # move.py
     "GRADING-NOTE", "thesis 3", "retraction",  # grading-note + thesis-currency checks
     "CHEAP-TAIL", "🟣", "ARMING", "VVIX cheap", "VIX complacency", "SKEW divergence",  # cheap-tail window alert
     "event-boxed", "OPERATOR DECISION", "Vehicle discipline", "SPREADS", "Rates-vol", "EVENT-BOXED", "Route: PROME",

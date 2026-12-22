@@ -29,7 +29,7 @@ VIOLET_DIR = SCRIPT_DIR.parent
 DAILY_LOG = VIOLET_DIR / "workbook" / "VIX_OPTIONS.tsv"
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _daily_log import upsert_row  # noqa: E402
+from _daily_log import upsert_row, session_today  # noqa: E402
 
 LOOKAHEAD_DAYS = 60
 TOP_N_STRIKES = 5
@@ -315,7 +315,10 @@ def main(argv=None):
     args = p.parse_args(argv)
 
     snapshot = fetch_snapshot()
-    appended, updated = (0, 0) if args.no_append else append_to_log(snapshot)
+    live = args.no_append or session_today() is not None
+    appended, updated = append_to_log(snapshot) if live and not args.no_append else (0, 0)
+    if not live and not args.json:
+        print("  · NOT A TRADING SESSION YET TODAY: shown only, no ledger row written")
 
     if args.json:
         out = dict(snapshot)

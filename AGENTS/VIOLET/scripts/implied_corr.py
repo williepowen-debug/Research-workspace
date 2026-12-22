@@ -55,7 +55,7 @@ VIOLET_DIR = Path(__file__).resolve().parents[1]
 LEDGER = VIOLET_DIR / "workbook" / "IMPLIED_CORR.tsv"
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from _daily_log import upsert_row, describe  # noqa: E402
+from _daily_log import upsert_row, describe, session_today  # noqa: E402
 ET = ZoneInfo("America/New_York")
 COLS = ["date", "cor1m", "cor3m", "cor30d", "vix", "constituent_vol_est",
         "cor1m_prev_close", "basis", "source_ts", "note"]
@@ -67,12 +67,6 @@ def cboe_quote(sym: str) -> dict | None:
     # yfinance; COR1M closes are graded from Cboe History (KB-VIO-321). Re-enable only
     # on Will's 12/07 source list (D:L1237).
     return None
-    url = f"https://cdn.cboe.com/api/global/delayed_quotes/quotes/{sym}.json"
-    req = urllib.request.Request(url, headers={"User-Agent": "research-bot/1.0"})
-    try:
-        return json.load(urllib.request.urlopen(req, timeout=25)).get("data")
-    except Exception:
-        return None
 
 
 def yf_last(ticker: str) -> float | None:
@@ -91,7 +85,9 @@ def main(argv=None) -> int:
 
     now = datetime.now(timezone.utc)
     et = now.astimezone(ET)
-    basis = "SETTLE" if (et.hour, et.minute) >= (16, 15) else "TICK"
+    # Always TICK: a vendor print at any hour is not a settle. settle_ledgers.py writes SETTLE from
+    # Cboe History.
+    basis = "TICK"
 
     c1 = cboe_quote("_COR1M") or {}
     c30 = cboe_quote("_COR30D") or {}
@@ -128,7 +124,12 @@ def main(argv=None) -> int:
     # That matters more here than anywhere else: `^COR*` has no daily history via
     # yfinance, so this series CANNOT be backfilled — a value lost is lost.
     log_msg = "· skipped (no COR1M this run)"
-    if cor1m is not None:
+    stored = [l.split("\t") for l in LEDGER.read_text().splitlines()]
+    if session_today() is None:
+        log_msg = "· not a trading session yet today: no row written"
+    elif any(l[0] == row["date"] and l[COLS.index("basis")] == "SETTLE" for l in stored if len(l) > 7):
+        log_msg = "· today's row is already SETTLE from Cboe History: kept"
+    elif cor1m is not None:
         status, changes = upsert_row(LEDGER, COLS, [row[c] for c in COLS],
                                      state_col="basis")
         log_msg = describe(status, row["date"], changes, LEDGER.name,

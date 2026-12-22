@@ -5,7 +5,7 @@ Built 2026-07-16 (PROME, Will-authorized cross-agent build; VIOLET ratifies)
 per the frozen scope: research/2026-07-11_jpy-vol-instrument-scope.md.
 The CBOE FX-vol index family (^JYVIX/^EVZ) is dead — this replaces it.
 
-Leg 1 (spine, always available): USDJPY realized vol from JPY=X daily closes —
+Leg 1 (spine, always available): USDJPY realized vol from JPY=X New York closes —
 rolling 10d/20d annualized RV, percentile-calibrated over a 3y window.
 THRESHOLDS ARE RE-DERIVED AT EVERY RUN (percentile-anchored, never hardcoded):
   p90 = WATCH (carry stress building)  → note in NEXUS_BRIEF cross-domain
@@ -20,12 +20,11 @@ Leg 2 (confirm, chain-quality-sensitive): FXY near-ATM call IV, OI-filtered
   RV > IV    = unwind underway (the Aug-2024 signature)
 FXY is yen-UP exposure — ATM IV is direction-agnostic; skew excluded (v1 scope).
 
-Data-minute discipline (KB-VIO-100/101 class): FX trades ~24h; the RV leg uses
-Yahoo's daily JPY=X bar as-is and stamps its date — with ONE guard: Yahoo rolls
-the FX day at ~5 PM ET, so an evening run sees a just-opened FUTURE-dated bar;
-any bar dated after "today in ET" is dropped as partial. A bar dated today is
-kept (intraday-so-far, like every live level pull). Chain quotes are only
-trustworthy intraday — off-RTH runs stamp a STALE caveat on the IV leg.
+Data-minute discipline (KB-VIO-100/101 class): FX trades about 24h. The RV leg uses New York
+session closes rebuilt by ny_closes(): Yahoo's own daily bar is labelled one session late. A run before
+17:00 ET carries today's price so far. Chain quotes are only trustworthy intraday: off-hours runs
+stamp a STALE caveat on the IV leg. Rows dated before 2026-12-21 were written on the late label
+(state CALM either way in the rows checked); they were not rewritten.
 
 UPSERTS one row per date into workbook/JPY_VOL.tsv: a re-run for the same
 date UPDATES that row (state changes are reported loudly) rather than skipping it.
@@ -68,18 +67,37 @@ TSV_COLS = ["date", "jpy_close", "rv10", "rv20", "rv10_pctile", "p90_watch",
             "state", "iv_leg_note", "stamp_utc"]
 
 
-def pull_realized() -> dict:
-    """Leg 1: JPY=X 3y daily -> rolling RV + percentile ladder (re-derived)."""
+def ny_closes(daily, hourly, today: date):
+    """USD/JPY by New York session date.
+
+    Yahoo's daily JPY=X bar runs on London time and its Close is the PREVIOUS New York session's
+    close (checked against the hourly series 2026-12-22, HENRY's 12/18 flag). So each daily close moves
+    back one weekday bar, and the hourly series (last bar starting before 17:00 ET) wins where it exists,
+    which also supplies the newest session."""
+    import pandas as pd
+    d = pd.Series(daily.values, index=[x.date() for x in daily.index]).dropna()
+    d = d[[x.weekday() < 5 for x in d.index]].shift(-1).dropna()
+    h = hourly.dropna().tz_convert(ET)
+    h = h[(h.index.hour < 17) & (h.index.weekday < 5)]
+    h = h.groupby([x.date() for x in h.index]).last()
+    s = h.combine_first(d).sort_index()
+    s = s[[x <= today for x in s.index]]
+    s.index = pd.DatetimeIndex(s.index)
+    return s
+
+
+def pull_realized(asof: date | None = None) -> dict:
+    """Leg 1: JPY=X 3y New York closes -> rolling RV + percentile ladder (re-derived)."""
     import yfinance as yf
 
-    hist = yf.Ticker("JPY=X").history(period=HISTORY, auto_adjust=False)
+    tk = yf.Ticker("JPY=X")
+    hist = tk.history(period=HISTORY, auto_adjust=False)
     if hist is None or len(hist) < 300:
         raise RuntimeError(f"JPY=X history too short ({0 if hist is None else len(hist)} rows)")
-    close = hist["Close"].dropna()
-    # Future-stamped bar guard: Yahoo rolls the FX day ~5 PM ET — an evening run
-    # sees a just-opened bar dated tomorrow. Drop bars dated past ET-today.
-    et_today = datetime.now(ET).date()
-    close = close[[d.date() <= et_today for d in close.index]]
+    hourly = tk.history(period="3mo", interval="1h", auto_adjust=False)
+    if hourly is None or len(hourly) < 100:
+        raise RuntimeError("JPY=X hourly series missing; the daily bar alone lacks the newest session")
+    close = ny_closes(hist["Close"], hourly["Close"], asof or datetime.now(ET).date())
     logret = (close / close.shift(1)).apply(math.log).dropna()
 
     rv = {}

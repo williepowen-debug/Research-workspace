@@ -1,4 +1,4 @@
-"""Fetch daily series from FRED (public CSV endpoint, no API key).
+"""Fetch daily series from FRED (keyed data host, through FORGE/tools/market-data/fetch.py).
 
 Cache model (rewritten 2026-06-23, KB-VIO-103): ONE canonical file per
 (series, start) — `{series_id}_{start}.csv` — that grows in place via
@@ -12,17 +12,16 @@ Use `latest_value()` / `--summary` to read the gate; never glob the cache.
 """
 from __future__ import annotations
 
-import io
-import os
+import sys
 from datetime import date
 from pathlib import Path
 
 import pandas as pd
-import requests
 from pandas.tseries.holiday import USFederalHolidayCalendar
 from pandas.tseries.offsets import CustomBusinessDay
 
 CACHE_DIR = Path(__file__).resolve().parent.parent / "workbook" / "fred_cache"
+MARKET_DATA = Path(__file__).resolve().parents[3] / "FORGE" / "tools" / "market-data"
 
 # Freshness is a BUSINESS-DAY question, not a calendar-day one (KB-VIO-133).
 #
@@ -58,6 +57,24 @@ def _expected_latest_obs(end: str | date) -> pd.Timestamp:
     return (pd.Timestamp(end) - _US_BDAY).normalize()
 
 
+def _keyed_series(series_id: str, start: str, end: str) -> pd.DataFrame:
+    """Observations from FRED's keyed data host, through the fleet's fetch.py (which holds the key).
+
+    Since 2026-12-22. The chart download this used (fred.stlouisfed.org/graph/fredgraph.csv) is on and
+    off the fleet stop list and took 11 requests a boot; the keyed host is the supported route.
+    Latest-revised values, as the chart file gave."""
+    if str(MARKET_DATA) not in sys.path:
+        sys.path.insert(0, str(MARKET_DATA))
+    import fetch
+    n = len(pd.bdate_range(start, end)) + 15
+    obs = fetch.fred_fetch(series_id, limit=n)
+    if not obs or "error" in obs[0]:
+        raise RuntimeError(f"FRED keyed host: {obs[0]['error'] if obs else 'no observations'}")
+    df = pd.DataFrame({series_id: [float(o["value"]) for o in obs]},
+                      index=pd.DatetimeIndex([o["date"] for o in obs], name="DATE")).sort_index()
+    return df.loc[start:end]
+
+
 def _cache_path(series_id: str, start: str) -> Path:
     # NOTE: end deliberately NOT in the filename — one canonical file per
     # (series, start), grown via merge-on-write. See module docstring.
@@ -89,21 +106,7 @@ def fetch_series(
             print(f"[FRED] {series_id}: cache stale "
                   f"(latest {cached.index.max().date()} < expected {expected.date()}), refetching")
 
-    url = (
-        f"https://fred.stlouisfed.org/graph/fredgraph.csv"
-        f"?id={series_id}&cosd={start}&coed={end}"
-    )
-    resp = requests.get(url, timeout=30)
-    resp.raise_for_status()
-
-    df = pd.read_csv(io.StringIO(resp.text))
-    date_col = [c for c in df.columns if "date" in c.lower()][0]
-    df[date_col] = pd.to_datetime(df[date_col])
-    df = df.set_index(date_col)
-    df.index.name = "DATE"
-    df.columns = [series_id]
-    df[series_id] = pd.to_numeric(df[series_id], errors="coerce")
-    df.dropna(inplace=True)
+    df = _keyed_series(series_id, start, end)
 
     # merge-on-write: never let a partial/past-window fetch SHRINK the
     # canonical file. Union by date; freshly-fetched values win on overlap.
