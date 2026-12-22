@@ -26,7 +26,7 @@ B 1 / C 14 / D 85 HELD; convergence 43/50; losses 7. FAL-08..12 OPEN to 12/31 (7
 None due before 12/31. No Will decision pending from this desk.
 
 ## MAIL STATE (one line per surface)
-Inbox top-level 0, WALTER 0 at write. Packets out: BRENT (cc HAWK), TERRY, DAEDALUS, PROME memo.
+Inbox top-level 0, WALTER 1: SIG-W-20261222-012 is logged (info-only) and only needs filing once WALTER has committed it. Packets out: BRENT (cc HAWK), TERRY, DAEDALUS, PROME memo.
 
 ## PENDING PUSH / GIT (if any)
-Commits by exact path; safe-push at closeout (receipt in the closeout message).
+Pushed 12/22; receipt in the closeout message.
