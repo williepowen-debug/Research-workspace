@@ -11,6 +11,10 @@
 > ⚠️ **This file has no length cap and needs none — it is cold. But it must never acquire an instruction.** If you find yourself writing "always do X" here, X belongs in `CLAUDE.md` or `TRADE.md`.
 
 
+## R-2026-12-22-WQ-952 — a forecast resolving on something NOT happening needs one dated search inside its window (Will 2026-12-22 10:29 ET, PROME chat, relayed; record PROME/proposals/2026-12-22_wq952-RULED.md)
+
+WHY: the 9/03 rule (WQ-172, FORGE/PREDICTION_DISCIPLINE.md) was read two ways: whether the search or the grade must fall inside the window. Will ruled the search; the grade may come later and must cover the remaining days, and each row keeps its original search dates and evidence terms. At BRENT it binds BRT-32 (first in-window search 2026-12-22, `thesis/prediction_notes/BRT-32.md`) and, if it ever starts its clock, BRT-07. BRT-34 settles on a named EIA print, so it is not in this class. The operating letter stays in PREDICTION_DISCIPLINE and the BRT-32 note.
+
 ## R-2026-12-01-WQ-796 — R-CURVE-VETO compares daily close with the daily-close base (Will 2026-12-01 16:57 ET, in this BRENT session, verbatim "A")
 
 WHY: after WQ-795 set a per-event base on the vendor daily close, PROME noted the day's reading was still a settle-window VWAP, a different instrument that can differ by cents on a volatile day (12/01: BZG27 window 94.78, daily 94.53). BRENT committed like-for-like text (39f0d7c609) calling it a clarification and told Will it could only make the check more cautious; that was wrong: under 0e38a805df a window-silent day refused, under the new text it can be measured from daily closes, so some days that refused may no longer. PROME registered it as WQ-796 (A keep, B revert); Will chose A. Binding letter: TRADE.md § FRAME-BREAKER dual-tracker rule 6; REGISTRY header ⑤.

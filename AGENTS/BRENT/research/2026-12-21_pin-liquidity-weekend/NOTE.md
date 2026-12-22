@@ -78,6 +78,8 @@ FALCON 12/20 (`inbox/processed/2026-12-20_from-FALCON_lilac-not-sunk-al-faw-hit.
 
 ## 5. Weekend items (12/19–12/21) and the gates
 
+> **Correction 2026-12-22:** the SHT2 row below says no operator statement was found. One existed: the Basra Oil Company denied any halt on 12/20 (carried by the Iraqi News Agency; WALTER 20261221-007). My searches missed it → [12/22 note](../2026-12-22_window-basra/NOTE.md) §2.
+
 | Item | Source (as read) | Three states | BG-02 / FAL-01 / registered line |
 |---|---|---|---|
 | Tanker struck 22.5 NM S of Al Faw, Iraq, 12/20, time unknown, damage, no casualties, name and laden state unknown | UKMTO 255-26 email, read whole by WALTER (`SIG-W-20261220-018`); FALCON VI-2026-0157 | attacked; damaged; shut: no | Not a sinking; no cargo or throughput loss confirmed. **BG-02 NOT MET.** |
