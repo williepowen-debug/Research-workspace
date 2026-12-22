@@ -21,3 +21,6 @@ receipt_date	correction_id	action	note
 2026-12-06T02:49Z	COR-20261202-03	NO-OP	scope=BRENT SPR claim never carried by GIBBS (oil is outside the desk), no GIBBS file holds it; 
 2026-12-06T02:49Z	COR-20261202-04	NO-OP	scope=NGF27 move never carried by GIBBS, no GIBBS file holds it; 
 2026-12-06T02:49Z	COR-20261203-02	NO-OP	scope=card 001 safety-net clause never carried, GIBBS uses vendor closes for 12/03 (KB-GIB-086); 
+2026-12-22T13:21Z	COR-20261220-13	NO-OP	scope=OZK 52-week-low row of 20261220-011 never carried by GIBBS; 
+2026-12-22T13:21Z	COR-20261220-14	NO-OP	scope=local data-center ban row of 20261220-011 never carried by GIBBS; 
+2026-12-22T13:22Z	COR-20261220-09	NO-OP	scope=Destiny USA senior-bond row never carried by GIBBS, KB-GIB-127 cites only row 2 of 20261214-006; 
