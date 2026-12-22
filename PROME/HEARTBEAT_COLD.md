@@ -1645,3 +1645,79 @@ Each block is the exact text removed, with the place it sat. Moved by PROME sess
 - [KI] Kill-on-sight, United Fidelity. Old: "(REGINALD ended the event 12/20 on the FDIC's no-loss statement; payment, and 12/02 as its date, stay REGINALD's inference)". New: "(REGINALD ended the event 12/20 on the FDIC's no-loss statement, read in an archive copy; payment to brokered holders is not established, and 12/02 as its date is REGINALD's inference)". Why: REWORDED: residue item (1): only the date is REGINALD's inference; payment to brokered holders is not established at all.
 - [KJ] Kill-on-sight, the 12/18 strikes. Old: "the Houthis' 12/18 strikes on Riyadh, Jizan or a gas plant as confirmed, or a hot Ghawar night 21 as proof of one (BRENT, FALCON)". New: "the Houthis' claimed 12/18 strikes on Riyadh, Jizan or a gas plant as confirmed (BRENT, FALCON; the Jazan berth hit of 12/20 or 12/21 is a separate, ministry-confirmed event)". Why: REWORDED. The clause on a hot night 21 is spent (night 21 read NOT ELEVATED). The Jazan note keeps this entry from contradicting channel 1.
 - [KK] Kill-on-sight, VIX official. Old: "; VIX 17.39 as official before Cboe posts it (VIOLET 12/18). Retirements and rewordings at this cut are named in cold §KOS.21-H.". New: ". Retirements and rewordings at this cut are named in cold §KOS.21-H; amendment 2's changes, and seventeen entries it demoted verbatim that STILL BIND, in cold §KOS.21-A2.". Why: RETIRED BY EVENT: Cboe's history file carries 17.39 for 12/18 (VIOLET 12/19; FRED VIXCLS the same, HENRY 12/21).
+
+## §55.A3 — text ROTATED OUT of the fifty-fifth base's hot page VERBATIM at amendment 3, 2026-12-22 (moved for space or superseded by the 12/21 closes and the 12/22 morning returns; where the hot page states a newer value, the hot page governs; Kill-on-sight was not edited at amendment 3)
+
+Moved by PROME session prome-fc5 at amendment 3 (DOCKET line 1760). Record, edit list, the one result read and the declared residue: `PROME/plans/2026-12-22_heartbeat-55th-amendment-3-RECORD.md`.
+
+**H2 — Base line, amendment chain:**
+
+> **2 (2026-12-21 12:42 ET, `date`, PROME prome-4f8, context 4f85684d, desktop; MIDDAY Mon 12/21: no 12/21 close is here, every 12/21 price is intraday and labelled):** the official 12/18 cells; HENRY's January-hike re-mark; the 12/21 desk returns where they supersede a line; rows 942, 945, 950; open decisions; Kill-on-sight changes (cold §KOS.21-A2); a rotation (cold §55.A2); DOCKET line 1760.
+
+**C2 — Central judgment, 'Since the close' and Mon 12/21:**
+
+> **Since the close:** Ghawar's episode ENDED on night 22 [12/19, BRENT]: no barrel measured lost, repair or shut-in not established. **Mon 12/21 (midday; no 12/21 close here):** Friday's official cells equal the vendor reads (HENRY); the day's desk returns are folded below where they change a line. None moves a score, a gate or a card.
+
+**E2 — 1. Energy, the LILAC, the weekend, the gate:**
+
+> The LILAC is unclaimed and has NOT sunk [UKMTO's update of 12/17, by WALTER's relay: on fire, 4 crew missing]; the attack stands. FALCON's re-grade [12/20]: confirmed total losses 7, not 8; its exit-rewrite trigger WITHDRAWN; the GATE-FALCON-001 review override STANDS (keyed on the attack); no mark moves. BG-02 NOT MET. **Weekend [BRENT 12/21]:** more ship hits (Iraq's approaches, the tanker SHT2 among them; Hormuz; one off Sohar, the first outside the Strait in this run), attribution not established, and a Saudi-confirmed hit on a Jazan berth (one worker killed, "without affecting operations"): no sinking, no measured export loss. A pumping pause at Basra rests on ONE unnamed source, no official statement found. No registered line moves (BRENT); FALCON grades its gate 12/22.
+
+**B3 — 7. Banks, United Fidelity:**
+
+> REGINALD ended United Fidelity's event on 12/20 on the FDIC's statement that no one lost money on deposits, read in an Internet Archive copy of 12/09 (the FDIC's site refused its one request at 17:07 ET 12/20; last read there 12/18): an assurance to all depositors, not proof that brokered holders have cash; its search for contrary evidence was limited; 12/02 as the payment date is REGINALD's inference.
+
+**T5 — Thresholds, open decisions:**
+
+> - **Open decisions (midday 12/21; live list: `PROME/WILL_QUEUE.md` § OPEN):** one decision OPEN with Will: 951 (RED's calm-market VIX trigger RED-FT-06: retire or replace, by 12/31); hands: 941 (PJM key), 728, 858. Every decision row the 12/20 list showed open is ruled, row 950 too; hands 907 and 929 are closed (the old list: cold §55.A2).
+
+**S1 — Skip:**
+
+> Unposted or pending at amendment 2 (midday Mon 12/21): every 12/21 close and grade; FRED's 10-year for 12/18 (Treasury's par 4.98 stands); LIQUID's read of the 12/18 high-yield cell and DTCC file; KRE's dividend amount; Japan's finance-ministry remarks of 12/18; India's urea result (not re-read since 12/16). FRED's chart-download page refused this box at 10:20 ET 12/19 (cause not established; not contacted 12/21); its keyed service answered at 12:19 ET 12/21. PROVISIONAL, relayed or single-sourced: every 12/21 intraday figure, QQQ's 12/18 close, the two 5-year swaps, Brent's settlement and proxy, the Basra statement and pause, the insurance quote, the LILAC, the index-exit sizes (a model), Micron's call, MOVE, the Monarch report, Fitch's rate, Car-Mart's dates. No return since 12/16 or earlier: ZHAO, NEXUS, YURI, FERT (12/16); GIBBS (12/14).
+
+**X1 — 1. Energy, Ghawar detail:**
+
+> Ghawar: the episode ENDED by BRENT's rule on night 22 [12/19]: 11/28 to 12/16, 18 elevated nights in 21 read, last elevated 12/16; nights 21 and 22 NOT ELEVATED, night 20 NO READING. Repair or shut-in is not established; OPEC's report about 1/14 is the first test of output.
+
+**X2 — 7. Banks, CF Bankshares, Census and OZK:**
+
+> CF Bankshares is a linked lesser creditor or investment loss, currently insufficient to establish a second serious bank event or bank-wide stress. Bank-wide
+
+**X3 — 7. Banks, Census and OZK:**
+
+>  Census Vintage 2026 [MARCO 12/21]: Florida's net domestic migration +63,565 (from +29,444), net international +19,914 (from +179,586); MAR-31 MISS. OZK took 808 Windsor on 9/29 (the Q3 foreclosure it reported in October): CONFIRMED 12/21 at the assessor's record (deed unread; an assessed value is not a market value); the separate Aperture claim UNVERIFIED.
+
+**X4 — 8. Metals / housing / food, CREED:**
+
+>  CREED [12/21, SEC loan tapes]: 81.2% of 2026 apartment conduit loans written at negative leverage; underwritten coverage at origination median 1.30x, none under 1.00x; CREED puts the risk in value and refinancing; 30/45.
+
+**X5 — 4. Japan, the 12/17 yen jump:**
+
+>  On 12/17 the yen jumped 0.69 per dollar in 15 minutes: no rate check or operation was reported, cause not established; the ministry's total about 12/30 settles whether it was an operation.
+
+**X6 — 8. Metals, gold trust and MIDAS-22:**
+
+>  The gold trust took in 14.24 t on 12/18, one day, no score moves. MIDAS-22 MISS: LME copper stocks 345,150 t [12/18, a mirror] against 350,000.
+
+**X7 — 6. AI capex, PJM load plan:**
+
+>  PJM now plans 37.7 GW of data-center load in 2030 (about 1 less) and 57.4 in 2035 (about 12 less), preliminary: vetting, not falling demand (WATT).
+
+**X8 — 2. Rates, Governor Cook:**
+
+>  Trump says he would like to remove Governor Cook; a White House report is still to come, no decision or date [WALTER's card 20261220-001].
+
+**X9 — 6. AI capex, Nscale:**
+
+> A partial steel-frame collapse at Nscale's Monarch data-center site is reported by the FT only. Nscale's filing keys no termination right to financing, but a financing delay that delays delivery reaches Anthropic's late-delivery termination right; the financing window is undisclosed (VULCAN, RED 12/21).
+
+**X10 — 8. Carnival:**
+
+>  Carnival beat: deposits +5.59%, 2027 net yield guided about +2.8% but Q1 about −0.9%; CRU-12, -14 CONFIRMED (CRUISE).
+
+**X11 — 7. Banks, KREW's old view:**
+
+>  KREW's old view ENDED; the new one has no direction (cold §55.A2).
+
+**X12 — Thresholds, Ghawar clock:**
+
+> Ghawar: no night count owed (episode ended 12/19), OPEC's report about 1/14; GATE-BRENT-COT-35B
