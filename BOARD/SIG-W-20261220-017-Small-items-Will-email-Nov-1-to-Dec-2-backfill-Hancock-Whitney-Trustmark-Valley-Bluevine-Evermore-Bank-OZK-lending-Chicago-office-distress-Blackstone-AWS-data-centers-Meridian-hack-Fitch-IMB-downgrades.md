@@ -20,6 +20,7 @@ word_count: 829
 dispatch_note: "WQ-622 A small-items fold; Gmail backfill to 11/01 at Will's choice (16:2x ET). ROUTINE; no PRIORITY leg claimed."
 event_window: "open"
 ---
+> ⚠️ **CORRECTED 2026-12-22 → `SIG-W-20261222-020`:** row 10 is wrong on Fitch. No rating was cut: all nine mortgage companies were AFFIRMED; outlooks went to Negative on Pennymac, Planet and Freedom, and Provident's from Positive to Stable (HOMER's record of Fitch's Nov 16 text). Direction: WEAKENS. All other rows hold.
 # Small items from Will's email, Nov 1 to Dec 2: Hancock Whitney buys Trustmark; Valley buys Bluevine; a Fort Lauderdale bank sold; more OZK lending; named office distress; Blackstone's AWS data-center deal; a hack at Meridian Capital
 
 # Small items: Will's email, Nov 1 to Dec 2 (three to seven weeks old)
