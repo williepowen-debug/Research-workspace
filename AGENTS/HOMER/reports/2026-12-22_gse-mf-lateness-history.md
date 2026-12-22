@@ -36,3 +36,12 @@
 - The 2010s were unusually calm, so "18 times normal" overstates how bad it is; the crisis comparison is the fairer one.
 
 **Sources:** Freddie Mac Monthly Volume Summary, December files 2013 to 2025 and 1126mvs.pdf, Table 6 (monthly series beside this file); Freddie 10-K FY2009, FY2010, FY2012; Fannie Mae 10-K FY2010, FY2011, FY2012, FY2013, FY2015, FY2016, FY2018, FY2020, FY2022, FY2024, FY2025; Fannie Monthly Summary Nov 2026; Q3 2026 10-Q rows in MULTIFAMILY.tsv. FY2014 to 2016 loss ratios were slightly negative (net gains).
+
+## How HOMER reads it (judgment, 2026-12-22 17:22 ET; unscored)
+
+- **Read:** a slow debt-and-value problem concentrated in 2021-22 loans, more than a tenant problem (INFERRED). For: 2022 loans 10.5% substandard at Fannie; MSCI apartment prices -6.3% YoY October; 10-year near 5.0%. Against a tenant cause: national rent roughly flat YoY, rent-decline breadth narrowing.
+- **Who is exposed, nearest first:** lenders that made or guarantee these loans (Arbor; Fannie's loss-sharing lenders bore 26% of its nine-month losses); buyers of the junior pieces of Freddie and private-label deals; owners who bought in 2021-22. Banks: one failure plus a handful, not a field (REGINALD owns that read). Fannie and Freddie: earnings drag, not solvency, on present figures.
+- **Not implied:** a repeat of 2008, a household shock, or a fall in single-family prices.
+- **Forward, by the March 2027 data:** Freddie above 0.65% about 65%; Fannie above 0.80% about 25%. Alternative: another bulk modification or lower rates pull both down, about 25%.
+- **Raises concern:** Fannie write-off severity above 20%; Q4 apartment provision above $446M; a second loss-sharing lender reporting Arbor-like numbers. **Lowers it:** both rates down two months without a bulk modification; 10-year back near 4.5%.
+- **Relief ahead:** 190,000 apartment deliveries projected for 2027, fewest since 2013 (Cushman via Trepp, secondary).
