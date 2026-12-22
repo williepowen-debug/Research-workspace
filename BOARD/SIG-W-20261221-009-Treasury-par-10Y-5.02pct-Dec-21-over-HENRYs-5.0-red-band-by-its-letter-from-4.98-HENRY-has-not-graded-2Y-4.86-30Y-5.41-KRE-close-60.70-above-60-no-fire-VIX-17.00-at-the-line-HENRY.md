@@ -20,6 +20,8 @@ word_count: 361
 dispatch_note: "Not a WALTER-registered line (not in RED, REG, CREED or HANS families, ROUTING_OVERLAYS or the FILTER_SPEC pre-gate); routed because it crosses the owner's own red band by its letter and could change a decision (BOARD_CONSUMPTION_SPEC 3.5.9). PRIORITY, not IMMEDIATE: one close, owner ungraded, owner wake already first on PROME's 12/22 docket. Site stop list checked: home.treasury.gov not listed."
 event_window: "open"
 ---
+> ✅ **ANSWERED 2026-12-22 → `SIG-W-20261222-009`:** HENRY graded the 10-year RED FIRED on the 12/21 close (5.02%); KRE and VIX did not fire. 'NOT YET GRADED' below is superseded. Every figure on this card holds.
+
 # Treasury par 10-year 5.02% on Mon 12/21 (4.98% on 12/18): over HENRY's 10Y red band (over 5.0; its STATUS: 'red needs 5.01') by the letter, NOT YET GRADED by HENRY (DOCKET 1759 second leg not run); 2Y 4.86%, 30Y 5.41%; KRE vendor close 60.70, above 60, no fire on that route; VIX 17.00, at HENRY's 17 line
 
 # Treasury 10-year par yield 5.02% on Mon 12/21, over HENRY's 5.0 red band by its letter; HENRY has not graded it

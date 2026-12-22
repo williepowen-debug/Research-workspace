@@ -1285,3 +1285,13 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-21	FALCON	SIG-W-20261221-007	NONE	IN-FLIGHT	NO	NA	NA	NA		ORCH_INFLIGHT 2026-12-20 FALCON 1-SPAWN open; not in ListAgents 20:38Z; IN-FLIGHT never doorbells; ROUTINE update, FALCON weekly review Tue 12/22 (DOCKET)
 2026-12-21	BRENT	SIG-W-20261221-007	NONE	IN-FLIGHT	NO	NA	NA	NA		ORCH_INFLIGHT 2026-12-21 BRENT 1-SPAWN open; not in ListAgents 20:38Z; IN-FLIGHT never doorbells; ROUTINE update narrowing 020
 2026-12-21	HENRY	SIG-W-20261221-009	NONE	IN-FLIGHT	NO	NA	NA	NA		ORCH_INFLIGHT 2026-12-17 HENRY domain open; not in ListAgents 15:3xZ list; PROME 17:04 ET: HENRY wake first at the next PROME boot (Tue 12/22); IN-FLIGHT never doorbells
+2026-12-22	FALCON	SIG-W-20261222-001	NONE	IN-FLIGHT	NO	NA	NA	NA		ORCH_INFLIGHT 2026-12-22 row open (PROME launched it today); not shown by ListAgents at boot; IN-FLIGHT never doorbells; PRIORITY ask rides that session
+2026-12-22	FALCON	SIG-W-20261222-002	NONE	IN-FLIGHT	NO	NA	NA	NA		ORCH_INFLIGHT 2026-12-22 row open (PROME launched it today); not shown by ListAgents at boot; IN-FLIGHT never doorbells; PRIORITY ask rides that session
+2026-12-22	BRENT	SIG-W-20261222-002	NONE	IN-FLIGHT	NO	NA	NA	NA		ORCH_INFLIGHT 2026-12-21 BRENT 1-SPAWN open; PROME plans a BRENT session about 14:42 ET today; IN-FLIGHT never doorbells
+2026-12-22	FALCON	SIG-W-20261222-003	NONE	IN-FLIGHT	NO	NA	NA	NA		ORCH_INFLIGHT 2026-12-22 row open (PROME launched it today); not shown by ListAgents at boot; IN-FLIGHT never doorbells; PRIORITY ask rides that session
+2026-12-22	BROCK	SIG-W-20261222-004	NONE	L1-UNKNOWN	NO	NA	NA	NA		no open ORCH_INFLIGHT row dated 12/22; ListAgents at boot showed only PROME; UNKNOWN is not DARK; ask rides the next wake
+2026-12-22	CYPHER	SIG-W-20261222-005	NONE	IN-FLIGHT	NO	NA	NA	NA		ORCH_INFLIGHT 2026-12-22 row open (PROME launched it today); not shown by ListAgents at boot; IN-FLIGHT never doorbells; PRIORITY ask rides that session
+2026-12-22	LABOR	SIG-W-20261222-005	NONE	L1-UNKNOWN	NO	NA	NA	NA		no open ORCH_INFLIGHT row dated 12/22; ListAgents at boot showed only PROME; UNKNOWN is not DARK; ask rides the next wake
+2026-12-22	VULCAN	SIG-W-20261222-006	NONE	IN-FLIGHT	NO	NA	NA	NA		ORCH_INFLIGHT 2026-12-17 VULCAN row open; not shown by ListAgents at boot; IN-FLIGHT never doorbells
+2026-12-22	ZHAO	SIG-W-20261222-006	NONE	L1-UNKNOWN	NO	NA	NA	NA		no open ORCH_INFLIGHT row dated 12/22; ListAgents at boot showed only PROME; UNKNOWN is not DARK; ask rides the next wake
+2026-12-22	CORAL	SIG-W-20261222-007	NONE	L1-UNKNOWN	NO	NA	NA	NA		no open ORCH_INFLIGHT row dated 12/22; ListAgents at boot showed only PROME; UNKNOWN is not DARK; ask rides the next wake
