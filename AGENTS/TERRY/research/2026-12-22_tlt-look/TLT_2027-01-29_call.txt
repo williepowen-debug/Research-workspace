@@ -1,0 +1,50 @@
+TERRY live option-chain fetch
+=============================
+Data only — no broker access, no execution recommendation.
+
+Underlying: TLT  Spot: 79.89 (as-of 2026-12-22 14:43)
+Expiry: 2027-01-29  Type: call  Rows: 23
+Greeks (Delta/Theta): N/A — yfinance does not provide them.
+
+Strike   Mny%    T  Bid    Ask    Mark   Sprd%   IV%     Vol    OI     Flag      LastTrade
+-------  ------  -  -----  -----  -----  ------  ------  -----  -----  --------  ----------------
+  75.50    -5.5  C   4.80   5.00   4.90    4.08   20.97     64     11  -         2026-12-22 13:34
+  76.00    -4.9  C   4.35   4.50   4.42    3.39   19.48     66     29  -         2026-12-18 15:52
+  77.00    -3.6  C   3.45   3.60   3.53    4.26   17.60     10     37  -         2026-12-22 11:32
+  77.50    -3.0  C   3.00   3.15   3.08    4.88   16.53     64     11  -         2026-12-22 13:34
+  78.00    -2.4  C   2.61   2.70   2.66    3.39   15.36      5     22  -         2026-12-22 10:41
+  78.50    -1.7  C   2.22   2.29   2.25    3.10   14.48    N/A     16  -         2026-12-10 14:12
+  79.00    -1.1  C   1.86   1.92   1.89    3.17   13.84     71     15  -         2026-12-21 13:20
+  79.50    -0.5  C   1.54   1.58   1.56    2.56   13.26     14     24  -         2026-12-22 14:12
+  80.00     0.1  C   1.26   1.28   1.27    1.57   12.82    139     64  -         2026-12-22 14:20
+  80.50     0.8  C   1.02   1.03   1.02    0.98   12.57      9    292  -         2026-12-22 13:20
+  81.00     1.4  C   0.80   0.82   0.81    2.47   12.40    589    222  -         2026-12-22 14:20
+  81.50     2.0  C   0.64   0.65   0.65    1.55   12.35     74    276  -         2026-12-22 09:48
+  82.00     2.6  C   0.50   0.51   0.51    1.98   12.35    707  174622  -         2026-12-22 14:21
+  82.50     3.3  C   0.40   0.41   0.41    2.47   12.53     44    216  -         2026-12-22 14:15
+  83.00     3.9  C   0.31   0.33   0.32    6.25   12.75    113   1883  -         2026-12-22 13:22
+  83.50     4.5  C   0.25   0.26   0.26    3.92   12.89    239    308  -         2026-12-22 11:58
+  84.00     5.2  C   0.20   0.21   0.21    4.88   13.14    251   8355  -         2026-12-22 12:57
+  84.50     5.8  C   0.16   0.17   0.17    6.06   13.38     33    150  -         2026-12-22 14:15
+  85.00     6.4  C   0.14   0.15   0.15    6.90   13.97    497    380  -         2026-12-22 12:08
+  85.50     7.0  C   0.11   0.12   0.11    8.70   14.16      2     39  -         2026-12-22 11:03
+  86.00     7.7  C   0.10   0.11   0.11    9.52   14.75    124  176275  -         2026-12-22 11:37
+  86.50     8.3  C   0.08   0.09   0.08   11.76   15.04     20    111  -         2026-12-22 14:25
+  87.00     8.9  C   0.07   0.08   0.08   13.33   15.48     75   1215  -         2026-12-22 10:35
+
+TERRY liquidity flags
+- Wide spread rows >15% of mark: 0
+- Thin OI rows <100 OI: 10
+
+TERRY quote sanity
+  ✓ no quote defects: no locked, crossed, dead or no-bid rows; strike monotonicity holds
+
+Freshness: freshest trade in set = 2026-12-22 14:25 (fetch 2026-12-22 14:43).
+
+⚠️  BID/ASK AGE IS UNKNOWN AND UNKNOWABLE FROM THIS FEED.
+   The spot above is Yahoo-declared real-time. The option bid/ask carries NO
+   timestamp and no delay flag, and is NOT proven contemporaneous with it.
+   ⛔ THESE ARE SCREENING MARKS, NOT FIRE-TIME MARKS. Take the price you
+      actually transact on from the BROKER chain. (2026-09-11: this tool read
+      ~10% high on the bid vs the broker, on the side being sold.)
+Trade-card reminder: feed these into a fire card's LIVE-MARKS block; execution still requires Will approval.
