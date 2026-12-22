@@ -44,8 +44,10 @@ Each range spans two treatments of carry: none, and +0.38 of price drift to 2/19
 
 ## What the arithmetic suggests (INFERRED; yours to confirm or refute)
 
-- On BOND's central spread (29bp) no position here is worth clearly more than it costs; the calls are worth less. Only with the widest spread BOND cites do the puts show a margin, and that is an assumption, not a finding.
-- Inside BOND's middle half (TLT about 77.5 to 81.8) every position loses at expiry, the single options all of their cost.
+- On BOND's central spread (29bp) the calls model below their cost; the puts model at about their cost (0.55 to 0.66 against 0.61 for the 78 put, 0.51 to 0.60 against 0.51 for the spread), which is an uncertain small advantage or disadvantage before fees and execution, not a settled valuation. With the widest spread BOND cites the puts show a margin; that is an assumption, not a finding. No advantage is demonstrated; fair pricing is not established either.
+- Inside BOND's middle half (TLT about 77.5 to 81.8) every position loses at expiry. The calls lose all of their cost across it. The puts lose all of it above 78 and less below: at 77.5 the 78 put loses 11 dollars of 61 and the put spread 1 of 51.
+- The expected-payoff figures rest on the whole assumed distribution, the tails above all. BOND gave a centre, a middle half and an 80% range; the normal curve PROME fitted to them is PROME's assumption, and BOND says its symmetric ranges understate sudden moves. State your own distribution before relying on any expected value.
+- (Three lines corrected 14:55 ET 12/22 after CATO's review of PROME's summary to Will; the tables are unchanged.)
 - Held to expiry only. A sale on a touch, time decay on the way, the volatility level at exit, early-assignment and IRA handling are not modelled.
 
 **Not done:** no executable quote, no skew or put-call relative pricing, no Jan-29 or Mar-19 comparison, no path (touch) analysis, no check of the distribution calendar at iShares.
