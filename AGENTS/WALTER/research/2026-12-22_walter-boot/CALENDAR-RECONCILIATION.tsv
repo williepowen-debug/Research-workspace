@@ -1,0 +1,16 @@
+release	period	scheduled	source_row	outcome	evidence
+Window	-	2026-12-21T14:33:53Z to 2026-12-22T13:32:31Z	cutoff from LAST_COMPLETION	-	step 7i, Tue 12/22 morning laptop boot
+Treasury daily par curve	12/21	2026-12-21 evening	HENRY STATUS; DOCKET 1759	COMPLETED BY OWNER, ROUTED	HENRY graded RED FIRED 5.02 (8dc6ec24f9); SIG-W-20261222-009
+Chicago Fed National Activity Index	November	2026-12-21 08:30 ET	not in the calendars the 12/21 pass used; Chicago Fed calendar read 12/22	PUBLISHED, ROUTED LATE (before the prior cutoff; missed 12/21)	-0.15, FRED; SIG-W-20261222-011
+Disney offer list	12/21	2026-12-21	DOCKET 1682	COMPLETED BY OWNER	CRUISE STATUS 12/22 08:18 ET, no sign crossed
+UK GDP quarterly national accounts	Q3	2026-12-22 02:00 ET	HANS theme; ONS	PUBLISHED, ROUTED	0.6% from 0.7%, one newspaper [P], ONS page not opened; SIG-W-20261222-011
+UK public sector net borrowing	November	2026-12-22 02:00 ET	HANS theme	PUBLISHED, ROUTED (title only)	FT title, less than expected, figure not read; SIG-W-20261222-008 row 26
+ADP weekly employment estimate	4 weeks to 12/05	2026-12-22 08:15 ET	ADP release schedule	PUBLISHED, ROUTED	4,750 a week; SIG-W-20261222-011
+Philadelphia Fed Nonmanufacturing survey	December	2026-12-22 08:30 ET	Philadelphia Fed calendar	PUBLISHED, ROUTED	region -12.7, firms -2.4; SIG-W-20261222-011
+Canada new housing price index	November	2026-12-22 08:30 ET	broker calendar	UNKNOWN	not read; no desk theme or gate found for it
+Conference Board consumer confidence	December	2026-12-22 10:00 ET	conference-board.org next-release line	NOT YET DUE	read after 10:00 ET
+Richmond Fed manufacturing	December	2026-12-22 about 10:00 ET	DOCKET 1724 (ISHM)	NOT YET DUE	read after 10:00 ET
+Treasury 20-year reopening	$13B	2026-12-22 13:00 ET	BOND	NOT YET DUE	BOND grades
+KB Home fiscal Q4	Q4	2026-12-22 after the close	HOMER	NOT YET DUE	HOMER grades
+PJM 2029/30 capacity auction	2029/30	2026-12-22 after 16:00 ET	DOCKET 1000, 1001 (WATT)	NOT YET DUE	WATT grades
+FRED high-yield and VIX cells	12/21	2026-12-22, time varies	LIQUID, HENRY	NOT YET POSTED	last HY cell 12/18 at 08:31 ET
