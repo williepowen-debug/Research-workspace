@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""VIOLET Cheap-Tail Window alert — surfaces the OPERATOR decision, never trades.
+"""VIOLET Cheap-Tail Window alert — INFORMATION ONLY since 2026-12-22 (Will), never trades.
 
 Built 2026-07-23 (Will-directed, after the 7/10 post-mortem). Closes the gap the
 7/10→7/23 episode exposed: VIOLET's vol framework had only a CONFIRMATION gate
@@ -9,8 +9,8 @@ cheapest. On 7/10 (VIX 15.03, VVIX 87.28, SKEW 144.27, CPI 4d / FOMC 19d out) th
 window was open and nobody put it in front of the operator. This alert does that.
 
 MEASURED 2026-12-22 (KB-VIO-453, research/2026-12-22_cheap-tail/READ.md): NO EDGE
-over other calm days, in VIX jumps or in modelled payoff. An OPEN is information
-about the surface, not a reason to buy. The July wording below is the design
+over other calm days, in VIX jumps or in modelled payoff. Will ruled the same day that
+an OPEN is information only: it no longer comes to him as a decision. The July wording below is the design
 intent, not a tested result.
 
 DESIGN PRINCIPLE — this is an ALERT, not a trade rule and not a gate. It does NOT
@@ -31,7 +31,7 @@ event-BOXES any tail so it isn't open-ended theta.
                         (default 21 cal days) — so the tail is bounded to a dated
                         event, not open-ended premium bleed.
 
-  4/4 -> 🟣 OPEN     window open; surface vehicle menu + operator decision.
+  4/4 -> 🟣 OPEN     window open; shown on the dashboard, nothing asked.
   3/4 -> 🟡 ARMING   one leg away; name the missing leg (early visibility).
   <=2 -> ⚪ DORMANT  not close.
 
@@ -43,10 +43,7 @@ cheap tail on the SETUP (defined-risk, event-boxed) is a distinct, legitimate pl
 from buying vol on the CONFIRMATION (which is a peak-marker entry, KB-VIO-034).
 The operator chooses whether to run it; the alert only makes the window legible.
 
-Vehicle discipline on OPEN: prefer rates-vol/TLT convexity (no VIX-futures
-roll-down) or VIX call SPREADS (cap the contango bleed) over outright VIX calls.
-Route: packet PROME/inbox -> PROME registers the WQ row for Will -> disposition (TAKEN / PASSED)
-returns by packet; log it on the alert. TERRY only if Will commissions a card. Never auto-executed.
+Route on OPEN: none (Will, 2026-12-22). The WQ-row and vehicle-menu route is retired.
 
 UPSERTS one row per date into workbook/CHEAP_TAIL.tsv: a re-run for the same
 date UPDATES that row (state changes are reported loudly) rather than skipping it.
@@ -252,18 +249,11 @@ def classify(d: dict, cat_days: int | None, cat_event: str,
     return state, met, scorecard, [name for name, ok, _ in legs if not ok]
 
 
-VEHICLE_MENU = [
+OPEN_NOTE = [
     "  🟣 CHEAP-TAIL WINDOW OPEN — VIX and VVIX are low, SKEW is high, and a dated catalyst is near.",
+    "     INFORMATION ONLY (Will, 2026-12-22): show it on the dashboard; no decision, WQ row or card is asked for.",
     "     MEASURED (KB-VIO-453): no edge. VIX rose 50%+ within 60 sessions after 60% of 35 episodes v 51-55% of like calm days;",
-    "     a modelled 45-day call spread lost 44% of premium on average and won 23%. Tell Will this with any OPEN.",
-    "     This is an OPERATOR DECISION, not a trade and not a gate — VIOLET does not execute.",
-    "     Vehicle discipline (best carry first):",
-    "       1. Rates-vol / TLT convexity — no VIX-futures roll-down; check overlap with any live 004-class leg first (double-count risk).",
-    "       2. VIX call SPREADS (not outright calls) — caps the contango roll-down bleed; defined risk.",
-    "       3. SPX/index put structures — HENRY/TERRY domain; flag, don't build here.",
-    "     Sizing: small, defined-risk, EVENT-BOXED — take it off after the catalyst if the tail doesn't fire.",
-    "     Distinct from the CONFIRMATION gate (KB-VIO-123): that fires late on independent channels; THIS is a setup-entry while vol is cheap.",
-    "     Route: packet PROME/inbox -> PROME registers the WQ row for Will -> disposition (TAKEN / PASSED) returns by packet; log it on the alert.",
+    "     a modelled 45-day call spread lost 44% of premium on average and won 23%.",
 ]
 
 
@@ -330,7 +320,7 @@ def backtest(d: dict, vvix_cheap: float, vix_low: float, skew_elev: float) -> li
 
 
 def main() -> int:
-    ap = argparse.ArgumentParser(description="VIOLET cheap-tail window alert (operator decision surface)")
+    ap = argparse.ArgumentParser(description="VIOLET cheap-tail window alert (information only)")
     ap.add_argument("--boot", action="store_true", help="collapsed boot output")
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--backtest", action="store_true", help="historical fire-rate of the market legs")
@@ -398,7 +388,7 @@ def main() -> int:
     if historical:
         print("  HISTORICAL ONLY: this observation does not establish a live opportunity. No construction request.")
     elif state == "OPEN":
-        for line in VEHICLE_MENU:
+        for line in OPEN_NOTE:
             print(line)
     elif state == "ARMING":
         print(f"  🟡 ARMING — one leg from open; missing: {', '.join(missing)}. Watch daily.")

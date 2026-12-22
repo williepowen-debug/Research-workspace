@@ -16,7 +16,7 @@ SKEW here means the **Cboe S&P 500 SKEW index**, not SPX delta-specific put skew
 | COT leveraged money | Crowding | Historical band (−75,000,0); percentile ≥90 informal extreme; KB-VIO-123 requires ≥95 | publicreporting.cftc.gov, asked every boot; report-date cadence + grace | COT_VIX.tsv; do not synthesize holiday release rules |
 | JPY vol | Carry transmission | RV p90 WATCH / p95 FIRE, recomputed per run; IV/RV >2 event premium | JPY=X New York closes + usable FXY IV; daily | JPY_VOL.tsv; SAM owns policy/causality |
 | OVX/VIX | Oil-vol transmission | Ratio p90 WATCH / p95 FIRE plus OVX p75 floor | OVX/VIX history; daily | OVX.tsv; BRENT/HAWK substance; inspect numerator and denominator |
-| Cheap-tail | Opportunity alert | VVIX ≤90 AND VIX ≤16 AND SKEW ≥140 AND catalyst ≤21d | One dated Cboe close + catalyst feed | CHEAP_TAIL.tsv; no partial reopen; GATE-VIO-RV1 remains retired |
+| Cheap-tail | Information only (Will 12/22; no measured edge, KB-VIO-453) | VVIX ≤90 AND VIX ≤16 AND SKEW ≥140 AND catalyst ≤21d | One dated Cboe close + catalyst feed | CHEAP_TAIL.tsv; no partial reopen; GATE-VIO-RV1 remains retired |
 | Implied correlation | Index-vs-constituent volatility | No new calibrated action threshold | Vendor intraday (TICK), Cboe History (SETTLE); daily | IMPLIED_CORR.tsv; derive daily change from distinct dated ledger rows |
 
 ## TIER 2 — OWNED, SCOPED / THRESHOLD TBD (honest holes)

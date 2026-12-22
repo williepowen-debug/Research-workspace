@@ -10,7 +10,7 @@
 
 **12/22: the coiled spring has no measured edge, and thesis v4.2 withdraws it as a signal.** VIX rises 15% or more within 60 sessions after 88% of 32 past fires, against 85 to 91% of comparable periods with none. The thesis had quoted 92 to 94% for six months with no comparison; the REAL-MONEY label and the 2% size line that rested on it are gone. It was met on the 12/21 close (SKEW 150.70, +11.86 over 20 sessions). Small samples: no evidence of an edge, not proof of none. No trade follows. [Read](research/2026-12-22_L1-retest/READ.md), KB-VIO-452.
 
-**12/22: the cheap-tail alert has no measured edge either.** VIX rises 50% or more within 60 sessions after 60% of 35 past alerts, against 51 to 55% of comparable calm days. A modelled 45-day VIX call spread lost 44% of its premium on average and won 23% of the time. The alert stays on as a description of a calm market; whether it should still ask Will for a decision is his call. Option prices are modelled, samples are small. [Read](research/2026-12-22_cheap-tail/READ.md), KB-VIO-453.
+**12/22: the cheap-tail alert has no measured edge either.** VIX rises 50% or more within 60 sessions after 60% of 35 past alerts, against 51 to 55% of comparable calm days. A modelled 45-day VIX call spread lost 44% of its premium on average and won 23% of the time. **Will ruled 12/22 (18:32 ET): keep it as information, and stop bringing it to him as a decision.** Option prices are modelled, samples are small. [Read](research/2026-12-22_cheap-tail/READ.md), KB-VIO-453.
 
 **12/22, vendor and PROVISIONAL: an ordinary volatility day over a chip-stock drop.** S&P -0.42%, Nasdaq-100 -1.33%, SMH -4.74%; VIX +0.27 to 17.27, against a usual +0.38 for an S&P fall this size (-0.07 on all days). No signal. S&P 20-session realized volatility is down to 20.4, so VIX is no longer far under recent movement. [Read](research/2026-12-22_tape/READ.md), KB-VIO-451.
 
@@ -61,7 +61,7 @@
 | Credit-vol WATCH (KB-VIO-328) | **CLOSED 11/17, not reopened** | |
 | Path-A VIX<20 filter | No gate (WQ-611 A) | |
 | OVX/VIX canary · JPY canary | **CALM / CALM** | Context only. |
-| Cheap-tail alert | **ARMING 3/4** [12/21] | Only VIX 16 or less is missing (17.00). **No measured edge (KB-VIO-453):** VIX up 50%+ in 60 sessions after 60% of episodes v 51-55% of like calm days; modelled call spread -44% on average. OPEN (4/4) is still Will's decision via TERRY. |
+| Cheap-tail alert | **ARMING 3/4** [12/21] | Only VIX 16 or less is missing (17.00). **No measured edge (KB-VIO-453):** VIX up 50%+ in 60 sessions after 60% of episodes v 51-55% of like calm days; modelled call spread -44% on average. Information only, by Will's word 12/22: an OPEN asks nothing of anyone. |
 | DIET / STRICT coiled spring | **STRICT MET** [12/21, Cboe History]: SKEW +11.86, VIX -18.89, VVIX -50.65 | Context only: no measured edge, post-spike or slow build. KB-VIO-452. |
 | GATE-LIQ-076 leg W3 | **Inputs meet 12/18: MOVE 87.04 (yfinance only, UNCORROBORATED), VIX 17.39 (Cboe official).** Not met 12/16, 12/17 | **LIQUID graded it MET 16:34 ET 12/19** on these figures; window 12/18 to 12/31. It met because VIX fell. 12/21 vendor: MOVE 86.94 (yfinance only), VIX about 17: inputs still meet; the thin margin is MOVE's (1.9 over 85). |
 | **VIO-PRED-14** | **PENDING**: a VIX close at 20.00 or more, 12/21 to 1/15; 55%. Day 1 (12/21): no, 17.00 official. Day 2 (12/22): no, 17.27 (vendor) | [letter](research/2026-12-18_expiry-micron/LETTERS.md). |

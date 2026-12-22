@@ -42,7 +42,7 @@ BOOT_SEQUENCE = [
     ("MOVE rates-vol (yfinance, single source, uncorroborated)", "move.py", ["--boot"], True),
     ("JPY carry-vol canary (scope 7/11; built 7/16)", "jpy_vol.py", ["--boot"], True),
     ("OVX oil-vol→equity-vol transmission canary (built 7/17)", "ovx.py", ["--boot"], True),
-    ("Cheap-tail window alert (operator decision surface; built 7/23)", "cheap_tail.py", ["--boot"], True),
+    ("Cheap-tail window alert (information only since 12/22)", "cheap_tail.py", ["--boot"], True),
     ("Implied correlation (KB-VIO-126 mechanism; built 7/30)", "implied_corr.py", ["--boot"], False),
     ("Catalyst countdown",          "catalyst_countdown.py", [], False),
     # L667 tooling rider (built 2026-10-21, KB-VIO-324): >=1 HIGH/MED row within 14
@@ -93,7 +93,7 @@ KEY_MARKERS = (
     "SETTLE", "MOVE [", "MOVE MISSING", "UNCORROBORATED", "F1 (KB-VIO-116)", "confirm-3",  # move.py
     "GRADING-NOTE", "thesis 3", "retraction",  # grading-note + thesis-currency checks
     "CHEAP-TAIL", "🟣", "ARMING", "VVIX cheap", "VIX complacency", "SKEW divergence",  # cheap-tail window alert
-    "event-boxed", "OPERATOR DECISION", "Vehicle discipline", "SPREADS", "Rates-vol", "EVENT-BOXED", "Route: PROME",
+    "event-boxed", "INFORMATION ONLY", "MEASURED", "modelled 45-day",
     "⚠️",
     "✓ appended", "already has a row",
     "FORWARD CALENDAR", "EMPTY-FORWARD",  # forward_calendar_check (L667)
