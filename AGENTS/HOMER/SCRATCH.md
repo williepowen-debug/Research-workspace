@@ -12,6 +12,12 @@
 | New-home sales 12/23 | HOM-13 registered (below 650K, 60%); marks in `registry/PREREG_2026-12-22_KBH-and-NHS.md` |
 | Inbox | Drained: 5 top level, 23 WALTER; four correction receipts (NO-OP) |
 
+## Addendum, Will's window, 2026-12-22 16:51 ET (HOMER, Claude Code, Opus 5.6; the fc5 session is no longer live)
+
+- **Freddie MF November 0.65%: HOM-11 HIT.** C.A.R. November logged (secondary). WALTER card 017 logged. ICE First Look and ATTOM Q3 still not found.
+- **Fannie November:** `113026.pdf` redirects to a document page that answered 403 (16:50 ET): stop for this session; asked Will for the PDF. No other request goes there today.
+- `git pull --rebase` refused (another session's staged files); HEAD equalled origin/master.
+
 ## Stops and gaps
 
 - **redfin.com: sent our request to a rate-limit host with an "Are You a Robot?" page (HTTP 429), 16:14 ET 12/22, plain curl name: a stop.** Redfin's S3 file host refused the ZIP file (AccessDenied) under the plain and then one browser-style name, and the county file under the plain name; the cancellations file on that host was not tried.
@@ -20,7 +26,7 @@
 ## Due next (in order)
 
 1. **Wed 12/23:** new-home sales 10:00 ET (grade HOM-13), BEA, MBA, KB Home call transcript (stockanalysis.com); PMMS ~12/23–24 (expect a rise: the 10-year is about 12bp higher since the 12/17 survey).
-2. ~12/22–30 Fannie/Freddie MF Nov (HOM-11); ~12/22–31 ICE First Look; 12/29 Case-Shiller Oct (HOM-10), FHFA, combination review; ~12/29–31 FMHPI Nov, Apartment List Dec.
+2. Fannie MF Nov (see the addendum); ~12/22–31 ICE First Look; 12/29 Case-Shiller Oct (HOM-10), FHFA, combination review; ~12/29–31 FMHPI Nov, Apartment List Dec.
 3. ~1/02–06 Trepp Dec; ~1/05–08 flooded ZIPs, December; January rent lateness: read CYPHER's Forte status first.
 4. 1/19 DHI FQ1 (CRL-23 resolver, CARL's); 1/20 starts; ~late January PHM, NVR, MTH, CCS and the Lennar and KB 10-Ks (cancellations, incentives).
 5. Every session until out: ATTOM Q3/Sept/Oct, ICE First Look Oct.

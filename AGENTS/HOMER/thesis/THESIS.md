@@ -180,6 +180,14 @@ Entries 2026-10-15 to 2026-11-16 (0 of 5 legs at every entry): `archive/THESIS_h
 
 **LITERAL FIRED-COUNT: 0 of 5 legs; two UNGRADED (C1, A1).** One builder's results key no leg, so KB Home changes nothing here.
 
+### 2026-12-22 16:51 ET — print since the 16:13 entry (mechanical update only)
+
+| Leg | First print integrated | Fired count |
+|---|---|---|
+| **C2 · GSE** | Freddie MF **0.65%** November (issuer, first print). Fannie November not read; the higher of the two is at least 0.65%, so the month cannot count toward the kill (< 0.50%) | **0 / 3** |
+
+**LITERAL FIRED-COUNT: 0 of 5 legs; two UNGRADED (C1, A1).**
+
 ---
 
 ## 10. FORMAL GRADE — 2026-11-20: moved to `thesis/FORMAL_GRADES.md` (frozen, verbatim)

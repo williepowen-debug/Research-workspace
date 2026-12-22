@@ -7,7 +7,7 @@
 
 ## ⚠️ DATA VINTAGE — READ BEFORE QUOTING ANY ROW
 
-✅ **12/22 (16:20 ET):** KB Home FQ4 at the SEC; flooded ZIPs for November (Realtor.com); **ICE First Look Oct/Nov and ATTOM Q3 not found** (one search each; C1 UNGRADED from 12/12); Fannie/Freddie November, C.A.R. and Toll 10-K not checked. ✅ **12/17:** Lennar call, PMMS, NAR pending, Census starts, Redfin to 12/06. Older → `archive/STATUS_rotated_2026-12-22.md`, `archive/STATUS_rotated_2026-12-17.md`.
+✅ **12/22 (16:20 ET):** KB Home FQ4 at the SEC; flooded ZIPs for November (Realtor.com); **ICE First Look Oct/Nov and ATTOM Q3 not found** (re-checked 16:50; C1 UNGRADED from 12/12); **Freddie Nov read, Fannie Nov 403**; C.A.R. Nov read; Toll 10-K not checked. ✅ **12/17:** Lennar call, PMMS, NAR pending, Census starts, Redfin to 12/06. Older → `archive/STATUS_rotated_2026-12-22.md`, `archive/STATUS_rotated_2026-12-17.md`.
 ⚠️ **YEAR TRAP (LESSONS §46 records n=3; a 4th instance was counted on STATUS 10/15 without a cold-register entry):** verify the page's publication YEAR, not just the month.
 
 ---
@@ -35,7 +35,7 @@
 ### Multifamily — GSE + CMBS Books
 | Metric | Value (as of) | Band |
 |---|---|---|
-| **★★★ Freddie MF DQ** | **0.62% OCT (+4bps; MVS Table 6, issuer)** · Sep 0.58 · Feb trough 0.42 · Oct-25 0.48. **Q3 10-Q: subordination 0.80% on $302.6B vs MSCR/MCIP 0.21%** ⇒ blend mix-suppressed; MF provision **$115M** vs $57M YoY. SF DQ 0.62% (+1bp) | 🔴 ⛔ **NO uncrossed rung — 12bps ABOVE RED (>0.50%).** September's dip mostly reversed |
+| **★★★ Freddie MF DQ** | **0.65% NOV (+3bps; MVS Table 6, issuer 12/22)** · Oct 0.62 · Feb trough 0.42 · Nov-25 0.48. **Q3 10-Q: subordination 0.80% on $302.6B vs MSCR/MCIP 0.21%** ⇒ blend mix-suppressed; MF provision **$115M** vs $57M YoY. SF DQ 0.64% (+2bp) | 🔴 ⛔ **NO uncrossed rung — 15bps ABOVE RED (>0.50%).** Highest of the table's 13 months |
 | **★★ Fannie MF serious DQ** | **0.65% OCT (+3bps; Monthly Summary, PDF from Will 11/24)** · Sep 0.62 · Aug 0.57 · Oct-25 0.71. **Q3 MF provision $446M vs $259M (+72% QoQ)** — the required pairing CONFIRMS deterioration (KB-HOMER-042). SF 0.63% (+1bp, +9 YoY) | 🟡 **AT the Orange line (>0.65%), not over it**; RED >0.80% untested |
 | **Fannie MF credit provision** | **$446M Q3 vs $259M Q2 (+72%) vs $174M Q1**; 9-month credit losses $692M vs $373M, REO $1.7B vs $1.0B [12/31] (10-Q re-read 11/25) | **two straight quarters of sharp rises — this pairing carries the GSE signal** |
 | **Realized MF marks + rent (ledger `MULTIFAMILY.tsv`)** | **FBRT Q3 (83% MF; TX 24%/FL 19%): realized $(24.2)M, 10 REO $339.5M** · TRTX MF foreclosure $30.1M · BANC $827.0M HFS · **Arbor Q3: non-performing 32 / $647.6M (19 / $428.8M), REO net $491.2M, dividend SUSPENDED 10/30** (⚠️ 6/30 REO basis UNRESOLVED) · **★ Arbor's Fannie DUS book $24.55B, 4.09% 60+ days late (~$1.0B; 10-Q, read 12/05) ≈ a quarter to a third of Fannie's MF serious-DQ balance (DERIVED, rough); ABR 0.92 [12/04], first three closes under $1** · S2: $0-to-LPs fund vs $1.2B workout · **Trepp TX floating agency MF DQ 5.89%, 2021–22 vintage 11.33%** · MAA SS NOI −1.8% · Census rental vacancy 7.6% · MSCI apartment prices −6.3% YoY Oct (via CREED) | **REALIZED marks, not ratios** — Sun Belt 2021–22 vintage concentrated. Named cases → CREED ledger |
@@ -81,7 +81,7 @@
 | FL | H1 FC rate *(CORAL-canonical)* | **#1: 0.27% (1-in-373), +32.7% YoY** — ⚠️ rank ≠ level | 🟠 level; speed is the anomaly |
 | FL | **METRO — HOMER-owned** | Punta Gorda 0.50% (#1 US metro, H1) · **#2 US metro in AUGUST (1 in 1,249)** · Lakeland 0.48% · **Miami-Dade condo NOV: 13.1mo; median $397,490 +0.63% YoY; sales +3%; inventory 12,370 −2.9%; cash 46.8%** (SF 5.5mo, $700K +4.3%, sales −11.9%; issuer release 12/15). Oct 12.7mo · Tampa $/sqft −5.6% YoY · Cape Coral HPI −2.3% YoY (ICE, Aug) | sub-statewide |
 | **NV** *(lane built 10/28)* | Las Vegas fallthrough · LVR · NY Fed | **LVR NOV: SF median $476K, −2.7% YoY (first YoY fall; Oct +0.1%), sales −15.5%, ~7 months' supply (5), distressed 1.3% (0.5%)** (Fox5 12/08, SECONDARY) · Fallthrough 18.97% NOV (#3; +3.4pp YoY; Oct restated 19.64%) · NY Fed NV mortgage 90+ 1.98% Q3 (doubled YoY) · FHFA Q3 −3.5%, Case-Shiller −0.8% | 🟠 observation, no band — worsening; price now slipping |
-| **CA** *(lane built 10/28)* | C.A.R. · ICE · fire-zone | **Oct sales 246,830, −12.7% YoY (lowest in nearly 3 years); median $886,760, flat YoY**; SoCal sales −18.9% · ICE non-current 2.4% (Sept) · LA fire-ZIP serious DQ 'more than double' pre-fire (no number) | 🟡 volume broke, price held. Insurance = AEOLUS |
+| **CA** *(lane built 10/28)* | C.A.R. · ICE · fire-zone | **Nov sales 241,670, −16% YoY (lowest since May 2020); median $856,380, +0.3% YoY** (secondary); SoCal sales −15% · ICE non-current 2.4% (Sept) · LA fire-ZIP serious DQ 'more than double' pre-fire (no number) | 🟡 volume broke, price held. Insurance = AEOLUS |
 | FL | **★ FLOOD BASIN (sub-statewide)** | **NOV ZIPs (Realtor.com): pending sales Cocoa −26% MoM and west DeLand −22%, counties −3% and −4%; Palm Bay, Rockledge and Broward ZIPs no break.** Small counts; December is the first full month. FHA moratorium to ~2027-02-21/24 → `STATE_HSG.tsv`, `PIPELINE.tsv`. **Punta Gorda −16.20% from 2022 peak (FMHPI Oct SA): 3.8pp from the −20% HENRY edge** | 🟠 volume effect in two of eight areas; HENRY trigger NOT crossed |
 
 ### ⚠️ STANDING CAVEATS
@@ -128,7 +128,8 @@
 | **HOM-07 · HOM-08** | ICE Oct: FC sales YoY <10.0% (55%) · FC starts YoY >0.0% (60%) | ⚪ **NO-VERDICT 12/16** (no print by 12/15); excluded from Brier |
 | **HOM-12** | LEN FQ4 new orders <20,018 homes (65%) | ✅ **HIT 12/16: 15,954.** Same basis both years, base not restated; −20% YoY reported separately (WQ-923 A). Brier 0.1225; running ~0.254 over 8 |
 | **HOM-13** | Census new-home sales Nov below 650K (60%), registered 12/22 | 🟡 OPEN, Wed 12/23 |
-| **HOM-10 · HOM-11** | Case-Shiller Oct ≤+2.0% (60%) · Freddie MF Nov ≥0.62% (60%) | 🟡 OPEN, ~12/29 · ~12/22–30 |
+| **HOM-11** | Freddie MF Nov ≥0.62% (60%) | ✅ **HIT 12/22: 0.65%.** Brier 0.16; running ~0.244 over 9 |
+| **HOM-10** | Case-Shiller Oct ≤+2.0% (60%) | 🟡 OPEN, ~12/29 |
 | **CRL-06 · CRL-23** | *(CARL-held; HOMER data owner)* | CRL-06 ✅ CONFIRMED 7/16 (basis = STARTS). CRL-23 🟡 OPEN — DHI guided to 18–18.5%, PHM still far |
 
 ⚠️ `Date_Resolved`/`Outcome` stay EMPTY while one arm of a two-arm kill has fired — that is not a resolution.
