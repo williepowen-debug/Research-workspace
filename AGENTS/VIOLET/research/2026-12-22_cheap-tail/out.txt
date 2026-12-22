@@ -1,0 +1,84 @@
+/home/willi/Research-workspace/AGENTS/VIOLET/research/2026-12-22_cheap-tail/test.py:23: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  df = pd.concat([rd(n) for n in ("VIX", "VVIX", "SKEW")], axis=1).dropna(); D = df.index; N = len(df)
+5167 sessions 2006-03-06 to 2026-12-21; fire days 226; episodes 35 (12 before 2018, 23 since)
+
+PART 1: % of episodes whose VIX closing peak was at least X% higher
+ 21d 15%+ all      n=35 signal  68.6 | A   55.5 (p 0.08, pool 4920) | B   65.1 (p 0.40, pool 453) | C   56.8 (p 0.10, pool 192)
+ 21d 15%+ 2006-17  n=12 signal  75.0 | A   55.6 (p 0.15, pool 4920) | B   58.1 (p 0.18, pool 479) | C   65.2 (p 0.36, pool 994)
+ 21d 15%+ 2018-26  n=23 signal  65.2 | A   55.3 (p 0.23, pool 4920) | B   68.7 (p 0.73, pool 402) | C   52.5 (p 0.16, pool 192)
+ 21d 30%+ all      n=35 signal  48.6 | A   30.7 (p 0.02, pool 4920) | B   39.0 (p 0.16, pool 453) | C   35.0 (p 0.07, pool 192)
+ 21d 30%+ 2006-17  n=12 signal  66.7 | A   30.5 (p 0.01, pool 4920) | B   32.0 (p 0.01, pool 479) | C   37.4 (p 0.04, pool 994)
+ 21d 30%+ 2018-26  n=23 signal  39.1 | A   30.7 (p 0.25, pool 4920) | B   42.5 (p 0.70, pool 402) | C   34.0 (p 0.37, pool 192)
+ 21d 50%+ all      n=35 signal  22.9 | A   14.9 (p 0.14, pool 4920) | B   19.8 (p 0.38, pool 453) | C   19.9 (p 0.39, pool 192)
+ 21d 50%+ 2006-17  n=12 signal  41.7 | A   14.9 (p 0.02, pool 4920) | B   15.1 (p 0.02, pool 479) | C   18.2 (p 0.05, pool 994)
+ 21d 50%+ 2018-26  n=23 signal  13.0 | A   14.9 (p 0.68, pool 4920) | B   22.3 (p 0.92, pool 402) | C   20.7 (p 0.88, pool 192)
+ 60d 15%+ all      n=35 signal  91.4 | A   77.1 (p 0.02, pool 4889) | B   92.2 (p 0.71, pool 450) | C   89.6 (p 0.50, pool 192)
+ 60d 15%+ 2006-17  n=12 signal 100.0 | A   77.2 (p 0.04, pool 4889) | B   87.6 (p 0.20, pool 479) | C   88.6 (p 0.23, pool 994)
+ 60d 15%+ 2018-26  n=23 signal  87.0 | A   77.1 (p 0.20, pool 4889) | B   94.5 (p 0.97, pool 401) | C   90.1 (p 0.81, pool 192)
+ 60d 30%+ all      n=35 signal  80.0 | A   57.3 (p 0.01, pool 4889) | B   78.1 (p 0.49, pool 450) | C   72.3 (p 0.20, pool 192)
+ 60d 30%+ 2006-17  n=12 signal  91.7 | A   57.5 (p 0.01, pool 4889) | B   75.4 (p 0.17, pool 479) | C   76.1 (p 0.18, pool 994)
+ 60d 30%+ 2018-26  n=23 signal  73.9 | A   57.2 (p 0.08, pool 4889) | B   79.7 (p 0.84, pool 401) | C   70.3 (p 0.45, pool 192)
+ 60d 50%+ all      n=35 signal  60.0 | A   36.2 (p 0.00, pool 4889) | B   55.2 (p 0.35, pool 450) | C   51.1 (p 0.19, pool 192)
+ 60d 50%+ 2006-17  n=12 signal  66.7 | A   36.3 (p 0.03, pool 4889) | B   50.9 (p 0.21, pool 479) | C   53.2 (p 0.26, pool 994)
+ 60d 50%+ 2018-26  n=23 signal  56.5 | A   36.4 (p 0.04, pool 4889) | B   57.4 (p 0.62, pool 401) | C   50.0 (p 0.34, pool 192)
+
+PART 2: mean % return per trade (options: on premium, modelled)
+ fut21        all      n=30 signal   -1.3 (median   -3.7, won 43%) | A   -3.8 (p 0.23, pool 2825) | B    0.9 (p 0.52, pool 296) | C   -2.0 (p 0.38, pool 160)
+ fut21        2006-17  n=10 signal    3.1 (median   -1.5, won 50%) | A   -4.0 (p 0.12, pool 2825) | B   -4.7 (p 0.07, pool 261) | C   -2.6 (p 0.15, pool 590)
+ fut21        2018-26  n=20 signal   -3.5 (median   -6.2, won 40%) | A   -3.8 (p 0.39, pool 2825) | B    3.7 (p 0.78, pool 318) | C   -1.7 (p 0.71, pool 160)
+ futexp       all      n=30 signal   -5.0 (median   -5.0, won 30%) | A   -6.3 (p 0.33, pool 2825) | B   -0.1 (p 0.62, pool 296) | C   -9.5 (p 0.07, pool 160)
+ futexp       2006-17  n=10 signal   -1.9 (median   -4.0, won 30%) | A   -6.5 (p 0.21, pool 2825) | B   -6.5 (p 0.23, pool 261) | C   -6.5 (p 0.21, pool 590)
+ futexp       2018-26  n=20 signal   -6.5 (median   -5.9, won 30%) | A   -6.3 (p 0.41, pool 2825) | B    3.4 (p 0.72, pool 318) | C  -11.1 (p 0.08, pool 160)
+ spread_hold  all      n=30 signal  -88.8 (median -100.0, won 3%) | A  -65.5 (p 0.85, pool 2825) | B  -63.0 (p 0.87, pool 296) | C  -81.7 (p 0.60, pool 160)
+ spread_hold  2006-17  n=10 signal  -69.8 (median -100.0, won 10%) | A  -65.3 (p 0.46, pool 2825) | B  -67.1 (p 0.44, pool 261) | C  -60.2 (p 0.49, pool 590)
+ spread_hold  2018-26  n=20 signal  -98.4 (median -100.0, won 0%) | A  -65.1 (p 0.88, pool 2825) | B  -61.4 (p 0.92, pool 318) | C  -92.4 (p 0.41, pool 160)
+ spread_2x    all      n=30 signal  -43.5 (median -100.0, won 23%) | A  -49.7 (p 0.36, pool 2825) | B  -36.9 (p 0.61, pool 296) | C  -41.2 (p 0.53, pool 160)
+ spread_2x    2006-17  n=10 signal   -7.4 (median -100.0, won 40%) | A  -50.3 (p 0.10, pool 2825) | B  -49.0 (p 0.13, pool 261) | C  -40.8 (p 0.17, pool 590)
+ spread_2x    2018-26  n=20 signal  -61.5 (median -100.0, won 15%) | A  -49.7 (p 0.68, pool 2825) | B  -30.9 (p 0.89, pool 318) | C  -41.4 (p 0.78, pool 160)
+ call_hold    all      n=30 signal  -95.0 (median -100.0, won 3%) | A  -38.0 (p 0.83, pool 2825) | B   20.0 (p 0.85, pool 296) | C  -84.7 (p 0.60, pool 160)
+ call_hold    2006-17  n=10 signal  -85.0 (median -100.0, won 10%) | A  -41.0 (p 0.43, pool 2825) | B  -64.4 (p 0.44, pool 261) | C  -63.5 (p 0.49, pool 590)
+ call_hold    2018-26  n=20 signal -100.0 (median -100.0, won 0%) | A  -40.3 (p 1.00, pool 2825) | B   65.3 (p 1.00, pool 318) | C  -95.4 (p 1.00, pool 160)
+ call_2x      all      n=30 signal  -21.3 (median -100.0, won 30%) | A  -27.0 (p 0.35, pool 2825) | B   -6.3 (p 0.62, pool 296) | C   -9.1 (p 0.67, pool 160)
+ call_2x      2006-17  n=10 signal   44.0 (median  109.4, won 60%) | A  -27.0 (p 0.08, pool 2825) | B    0.8 (p 0.19, pool 261) | C  -12.8 (p 0.09, pool 590)
+ call_2x      2018-26  n=20 signal  -53.9 (median -100.0, won 15%) | A  -27.9 (p 0.77, pool 2825) | B   -7.5 (p 0.91, pool 318) | C   -7.4 (p 0.92, pool 160)
+
+Sensitivity, call spread sold at 2x, all years
+ vol x0.85: n=30 signal -10.4 | A  -33.4 (p 0.14, pool 2825) | B  -18.0 (p 0.36, pool 296) | C   -8.7 (p 0.51, pool 160)
+ vol x1.15: n=30 signal -54.3 | A  -60.8 (p 0.33, pool 2825) | B  -52.1 (p 0.53, pool 296) | C  -58.9 (p 0.38, pool 160)
+
+Episodes:
+ 2006-03-16 VIX 11.98 VVIX 27.9 SKEW 142.0 | peak60 99% | spread_2x nan% | fut_exp nan%
+ 2013-12-20 VIX 13.79 VVIX 68.0 SKEW 143.2 | peak60 55% | spread_2x 191% | fut_exp 3%
+ 2014-06-20 VIX 10.85 VVIX 73.3 SKEW 143.3 | peak60 57% | spread_2x -100% | fut_exp -11%
+ 2014-07-02 VIX 10.82 VVIX 68.2 SKEW 140.4 | peak60 57% | spread_2x 115% | fut_exp -5%
+ 2014-07-18 VIX 12.06 VVIX 80.4 SKEW 141.2 | peak60 104% | spread_2x -100% | fut_exp -7%
+ 2014-09-18 VIX 12.03 VVIX 77.5 SKEW 142.1 | peak60 118% | spread_2x 102% | fut_exp 13%
+ 2014-11-24 VIX 12.62 VVIX 79.2 SKEW 140.2 | peak60 87% | spread_2x 118% | fut_exp 33%
+ 2017-01-18 VIX 12.48 VVIX 87.1 SKEW 143.4 | peak60 28% | spread_2x nan% | fut_exp nan%
+ 2017-02-16 VIX 11.76 VVIX 79.7 SKEW 141.4 | peak60 36% | spread_2x -100% | fut_exp -3%
+ 2017-03-06 VIX 11.24 VVIX 81.4 SKEW 140.2 | peak60 42% | spread_2x -100% | fut_exp -1%
+ 2017-04-24 VIX 10.84 VVIX 78.2 SKEW 144.4 | peak60 44% | spread_2x -100% | fut_exp -18%
+ 2017-07-27 VIX 10.11 VVIX 86.9 SKEW 140.8 | peak60 59% | spread_2x -100% | fut_exp -22%
+ 2018-08-03 VIX 11.64 VVIX 86.6 SKEW 146.2 | peak60 117% | spread_2x -100% | fut_exp -17%
+ 2018-09-14 VIX 12.07 VVIX 88.1 SKEW 151.6 | peak60 109% | spread_2x 219% | fut_exp 15%
+ 2023-06-01 VIX 15.65 VVIX 85.1 SKEW 152.0 | peak60 14% | spread_2x -100% | fut_exp -31%
+ 2023-06-29 VIX 13.54 VVIX 85.3 SKEW 143.1 | peak60 32% | spread_2x -100% | fut_exp -1%
+ 2023-07-25 VIX 13.86 VVIX 90.0 SKEW 142.2 | peak60 43% | spread_2x -100% | fut_exp -15%
+ 2023-08-30 VIX 13.88 VVIX 78.6 SKEW 142.1 | peak60 56% | spread_2x -100% | fut_exp 12%
+ 2023-09-14 VIX 12.82 VVIX 82.5 SKEW 144.3 | peak60 69% | spread_2x 135% | fut_exp 16%
+ 2023-11-03 VIX 14.91 VVIX 82.8 SKEW 140.1 | peak60 3% | spread_2x -100% | fut_exp -25%
+ 2023-11-15 VIX 14.18 VVIX 84.9 SKEW 143.0 | peak60 12% | spread_2x -100% | fut_exp -19%
+ 2023-12-11 VIX 12.63 VVIX 82.3 SKEW 140.9 | peak60 25% | spread_2x -100% | fut_exp 5%
+ 2024-01-09 VIX 12.76 VVIX 78.6 SKEW 140.9 | peak60 28% | spread_2x -100% | fut_exp 0%
+ 2024-04-26 VIX 15.03 VVIX 79.6 SKEW 140.9 | peak60 20% | spread_2x nan% | fut_exp nan%
+ 2024-05-14 VIX 13.42 VVIX 77.7 SKEW 140.2 | peak60 187% | spread_2x nan% | fut_exp nan%
+ 2024-09-26 VIX 15.37 VVIX 89.9 SKEW 158.7 | peak60 80% | spread_2x -100% | fut_exp -10%
+ 2024-11-07 VIX 15.20 VVIX 88.6 SKEW 152.1 | peak60 82% | spread_2x -100% | fut_exp -1%
+ 2024-11-25 VIX 14.60 VVIX 88.8 SKEW 167.3 | peak60 89% | spread_2x 115% | fut_exp -5%
+ 2025-07-23 VIX 15.37 VVIX 88.0 SKEW 159.3 | peak60 65% | spread_2x -100% | fut_exp -20%
+ 2025-08-22 VIX 14.22 VVIX 89.8 SKEW 146.4 | peak60 78% | spread_2x -100% | fut_exp -2%
+ 2025-12-19 VIX 14.91 VVIX 83.9 SKEW 155.9 | peak60 98% | spread_2x -100% | fut_exp 6%
+ 2026-05-29 VIX 15.32 VVIX 86.1 SKEW 144.2 | peak60 45% | spread_2x -100% | fut_exp -16%
+ 2026-07-06 VIX 15.57 VVIX 87.1 SKEW 145.4 | peak60 33% | spread_2x -100% | fut_exp -18%
+ 2026-08-19 VIX 14.89 VVIX 86.5 SKEW 142.9 | peak60 89% | spread_2x nan% | fut_exp nan%
+ 2026-09-17 VIX 15.44 VVIX 87.7 SKEW 145.7 | peak60 132% | spread_2x -100% | fut_exp -7%

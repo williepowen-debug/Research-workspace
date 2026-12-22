@@ -6,6 +6,12 @@ Trigger to log here: any closeout that updates `thesis/VIX_THESIS.md`.
 
 ---
 
+## December 22, 2026 — v4.2.1: the cheap-tail alert has no measured edge
+
+**Basis:** KB-VIO-453, `research/2026-12-22_cheap-tail/`; design fixed before the run, Will's go 18:21 ET.
+**Old view → new view:** a cheap window worth buying ahead of an event, with a pooled 60-session edge (KB-VIO-207) → **a description of a calm surface**. VIX rises 50%+ within 60 sessions after 60% of 35 episodes, against 51-55% of comparable calm days. A modelled 45-day call spread lost 44% of premium on average and won 23%.
+**Unchanged:** the alert, its four legs and its lines (Will directed it; retiring it is his call). It now prints this result when it opens. GATE-VIO-RV1 stays retired.
+
 ## December 22, 2026 — v4.2: the coiled spring has no measured edge
 
 **Basis:** KB-VIO-452, `research/2026-12-22_L1-retest/`; design fixed before the run. Prompted by PROME's base-rate question and Will's file review of 12/22. This corrects this desk's own work; it opens no gate, line or trade.

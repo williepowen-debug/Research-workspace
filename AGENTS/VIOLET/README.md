@@ -32,7 +32,7 @@ VIX complex, term structure, tail pricing and credit-to-vol transmission. **Revi
 ## Durable framework
 
 1. Credit may lead volatility when the shock is credit-originated and the conditioning requirements hold. Path-A F2 audit run 2026-11-05: not runnable, so Path A is a watch with no gate (WQ-611 A). Measured rates live in the thesis § CENTRAL CLAIM (KB-VIO-372).
-2. SKEW divergence (the coiled spring) has no measured edge over ordinary periods (KB-VIO-452). Quote its rate only with the comparison beside it.
+2. SKEW divergence (the coiled spring) has no measured edge over ordinary periods (KB-VIO-452). Quote its rate only with the comparison beside it. The cheap-tail alert has none either (KB-VIO-453).
 3. Term inversion is a peak-marker interpretation, not automatic permission to enter long volatility.
 
 Root operating instructions and the current frozen registrations retain authority over this navigation file.

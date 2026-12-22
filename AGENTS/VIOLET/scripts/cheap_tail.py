@@ -8,6 +8,11 @@ flags the CHEAP-TAIL window — the complacency floor where owning convex tails 
 cheapest. On 7/10 (VIX 15.03, VVIX 87.28, SKEW 144.27, CPI 4d / FOMC 19d out) the
 window was open and nobody put it in front of the operator. This alert does that.
 
+MEASURED 2026-12-22 (KB-VIO-453, research/2026-12-22_cheap-tail/READ.md): NO EDGE
+over other calm days, in VIX jumps or in modelled payoff. An OPEN is information
+about the surface, not a reason to buy. The July wording below is the design
+intent, not a tested result.
+
 DESIGN PRINCIPLE — this is an ALERT, not a trade rule and not a gate. It does NOT
 auto-execute. When the window opens it surfaces a vehicle menu and says "your
 call." It is deliberately CONSERVATIVE (all four legs required to fire) to avoid
@@ -248,7 +253,9 @@ def classify(d: dict, cat_days: int | None, cat_event: str,
 
 
 VEHICLE_MENU = [
-    "  🟣 CHEAP-TAIL WINDOW OPEN — the complacency floor + a dated catalyst; convex tails are cheap here.",
+    "  🟣 CHEAP-TAIL WINDOW OPEN — VIX and VVIX are low, SKEW is high, and a dated catalyst is near.",
+    "     MEASURED (KB-VIO-453): no edge. VIX rose 50%+ within 60 sessions after 60% of 35 episodes v 51-55% of like calm days;",
+    "     a modelled 45-day call spread lost 44% of premium on average and won 23%. Tell Will this with any OPEN.",
     "     This is an OPERATOR DECISION, not a trade and not a gate — VIOLET does not execute.",
     "     Vehicle discipline (best carry first):",
     "       1. Rates-vol / TLT convexity — no VIX-futures roll-down; check overlap with any live 004-class leg first (double-count risk).",

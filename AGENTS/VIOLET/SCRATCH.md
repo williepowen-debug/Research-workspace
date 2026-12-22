@@ -1,7 +1,7 @@
 # VIOLET — session handoff
 
 **As of:** December 22, 2026 (Tuesday), after the close. Will's own window (laptop, Claude Code, Opus 5.6).
-- **Canonical numbers:** [STATUS](STATUS.md). KB-VIO-449 to 452.
+- **Canonical numbers:** [STATUS](STATUS.md). KB-VIO-449 to 453.
 
 ## CHANGES SINCE (12/21 16:31 ET → 12/22 after the close)
 
@@ -11,6 +11,7 @@
 ## WHAT I DID
 
 - **Coiled spring retested: no measured edge** (88% of fires v 85-91% of comparable periods). Thesis v4.2; the 92-94% as a signal and the 2% size line withdrawn (KB-VIO-452; packets to TERRY, RED, PROME).
+- **Cheap-tail alert tested: no measured edge**, and the modelled trade lost on average (KB-VIO-453, thesis v4.2.1). The alert stays; whether it still asks Will for a decision is his call, asked 12/22.
 - **Files and tools overhaul at Will's request** (MAINTENANCE 2026-12-22): new `settle_ledgers.py`; FRED, CFTC, yen and MOVE sources repaired; F-B stage removed; documents, KB and outbox cleared; both pages refreshed.
 - D:L1803's 12/21 leg; tape read (KB-VIO-451).
 
@@ -19,7 +20,7 @@
 1. Run `boot.py` whole: it is safe again and writes the 12/22 official rows. If its first step says "still owed", Cboe had not posted; rerun `settle_ledgers.py` later. Then certify KB-VIO-451.
 2. BEA 12/23 08:30 ET: VIX9D/VIX before, close after. HENRY owns the substance.
 3. Post-expiry test through 12/24: moves over 1% count AGAINST expiry-amplified moves. Two of two under 1%.
-4. If cheap-tail completes (VIX 16 or less): to Will and TERRY with cost, and odds beside normal days (promised 12/22).
+4. If cheap-tail completes (VIX 16 or less): to Will and TERRY with the KB-VIO-453 result and live cost (promised 12/22).
 5. Re-score the convergence matrix (last scored on 12/18).
 
 ## CARRY-FORWARD
