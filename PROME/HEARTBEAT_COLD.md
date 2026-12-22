@@ -1721,3 +1721,109 @@ Moved by PROME session prome-fc5 at amendment 3 (DOCKET line 1760). Record, edit
 **X12 — Thresholds, Ghawar clock:**
 
 > Ghawar: no night count owed (episode ended 12/19), OPEC's report about 1/14; GATE-BRENT-COT-35B
+
+## §55.A4 — text ROTATED OUT of the fifty-fifth base's hot page VERBATIM at amendment 4, 2026-12-22 (moved for space or superseded by the 12/22 closes and the 12/22 after-close returns; where the hot page states a newer value, the hot page governs; Kill-on-sight was not edited at amendment 4)
+
+**H2 — Base line, amendment chain:**
+
+> **3 (2026-12-22 08:37 ET, `date`, PROME prome-fc5, context fc50c11d, laptop; MORNING Tue 12/22: 12/21 closes as graded; no 12/22 close is here, every 12/22 price is intraday and labelled):** HENRY's 10-year red; the returns of 12/21 evening and 12/22 morning where they supersede a line; open decisions; the calendar; a rotation (cold §55.A3); Kill-on-sight NOT edited (see Skip); DOCKET line 1760.
+
+**C0 — Central judgment, the 12/18 figures:**
+
+> QQQ closed at $677.90, up 1.57% (one vendor); the S&P 500 closed at 7,301.33, up 1.46%, over every line HENRY keeps (FRED, official, read 12/21). KRE fell 0.23% to $61.19. High yield is 365 bp [12/18, FRED], from 391 [12/15];
+
+**C2 — Central judgment, Mon 12/21 close and Tue 12/22 morning:**
+
+> **Mon 12/21 close:** KRE $60.70, its whole fall the dividend ($61.17 with it; nothing fired); S&P 500 7,349.16 and VIX 17.00 (one vendor, PROVISIONAL). **Tue 12/22 morning:** ship attacks have spread and Brent is about $94 intraday (channel 1). HENRY's red is the only line that fired; no score or gate moved, and TERRY has not yet answered the 12/22 packets.
+
+**K3 — Credit, five-year swaps:**
+
+> Five-year swaps [12/17, DTCC, PROVISIONAL]: CoreWeave 1,104 to 1,135 clean, Oracle 367 then 353.
+
+**B1 — Banks, KRE's close:**
+
+> KRE $60.70 [12/21, vendor and Nasdaq], ex-dividend $0.471904 (State Street, REGINALD's read): $61.17 with it against $61.19 on 12/18, so the day's fall is the dividend; REG-T-01 NOT FIRED by $0.70, HENRY's red too; its orange stands.
+
+**X1 — Base line, amendments 1 and 2 in the chain:**
+
+> 1 (12/19 10:38 ET, prome-a33; its list: cold §55.A2); in-place edits of 12/19 21:34 ET and 12/20 16:46, 16:57, 17:18 and 17:20 ET, all folded at 2. 2 (12/21 12:42 ET, prome-4f8, midday; its list: cold §55.A3).
+
+**X2 — Credit, insurers:**
+
+> **Insurers [12/19, SHADE]:** AM Best cut the Group 1001 insurers to B++ from A- on 12/18, the third agency this month; no score moves (20/30); SHADE expects a slow squeeze to mid-2027, not a run (unscored); cold §55.A2. SHADE 12/22: at 12/31/2025 Lincoln's Barbados reinsurance was 111.1% covered (101.9% without one annuity balance, an illustration); no score moved.
+
+**X3 — Credit, BROCK:**
+
+> BROCK: last read 12/21 (default gauge ORANGE held; Fitch's rate 5.8% for November, secondary; Cable One: no filing since 12/11, noteholders' receipt unconfirmed).
+
+**X4 — Energy, insurance cost:**
+
+> The cost shows in insurance (about 7% of hull value to cross Hormuz, one broker, FALCON).
+
+**X5 — Banks, CYPHER and GIBBS:**
+
+> CYPHER [12/22, no score moved]: a vendor to 900+ credit unions (eDOC) was breached; four credit unions on one host have had the mobile app down since 12/18 (provider inferred; no loss stated). AEOLUS 13/30 [12/21]. GIBBS [12/22]: the weakness is regional-led, not industry-wide (12/02 to 12/21: super-regionals −8.83%, money centers −4.03%, KRE −10.63%), by 0.80 point over its line; cause not established.
+
+**X6 — Thresholds, retired cards:**
+
+> QQQ bounce-put (`GATE-TERRY-QQQ-BOUNCEPUT-01`): VOID before a fill, DEAD, RETIRED 12/18 (QQQ $5.74 over the 672.16 void line); Will's 12/08 approval ended with it; no successor. KRE 62/58: DEAD, RETIRED.
+
+**X7 — Rates, HENRY's hike view detail:**
+
+> HENRY's own view 0.75, discretionary [re-marked from 0.42 at 17:58 ET 12/19; HEN-66 scored at 0.40, unchanged];
+
+**X8 — Thresholds, GATE-LIQ-076 detail:**
+
+> GATE-LIQ-076 INDETERMINATE, 1 leg met, no write-up owed [LIQUID 12/19; row 942 RULED A: both twice-weekly CFTC reports are graded, the cover test against the report seven days earlier].
+
+**X9 — AI capex, Micron's call:**
+
+> No data-center order cut is named, though its CEO said some neocloud demand was hit and larger buyers more than offset it.
+
+**X10 — Missing links, Ghawar row:**
+
+> | Ghawar → Saudi output | Episode ENDED on night 22 (12/19): 18 elevated nights in 21 read, last 12/16; no measured loss; repair or shut-in not established (BRENT) | OPEC's report about 1/14 |
+
+**X12 — Energy, HAWK detail:**
+
+> HAW-22 NO-VERDICT, not scored (its required search was not made inside its window); no mark moved;
+
+**X14 — Banks, the bank-event wording pointer:**
+
+> The bank-event wording is ADOPTED and encoded [row 943, RULED 12/20; its four homes: cold §55.A2].
+
+**X15 — Central judgment, LIQUID's 12/18 change:**
+
+> ; LIQUID dropped its view that junk was starting to break by itself [12/18].
+
+**X16 — Japan, the 12/17 yen jump pointer:**
+
+> The 12/17 yen jump (cause not established): cold §55.A3.
+
+**X17 — AI capex, Monarch and VULCAN-195:**
+
+> Nscale's Monarch site (collapse report FT-only; VULCAN 12/21): cold §55.A3. VULCAN-195 registered 0.35 (frozen); VULCAN's unscored view about 0.28.
+
+**X18 — Rates, CARL's pointer:**
+
+> CARL 52/70 (its deposit figure: cold §55.A2).
+
+**X19 — Banks, Census and OZK pointer:**
+
+> Census Vintage 2026 and OZK's 808 Windsor [12/21]: cold §55.A3.
+
+**X20 — AI capex, the promised rules:**
+
+> The promised data-center and chip-location rules are not out (VULCAN by 1/15: 55% and 40%, unscored).
+
+**X21 — Rates, ECB and Bank of England:**
+
+> ECB 2.75%, Bank of England held 4.00% [12/17, HANS].
+
+**X22 — Metals, MIDAS-22:**
+
+> MIDAS-22 MISS [12/18; cold §55.A3].
+
+**X23 — Housing, CRUISE:**
+
+> CRUISE [12/22]: Disney's 12/21 offer list crossed no sign.
