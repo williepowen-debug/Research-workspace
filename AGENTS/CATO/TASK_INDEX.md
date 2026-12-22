@@ -4,7 +4,7 @@ Read only entries relevant to Will's current assignment. This is historical evid
 
 ## December 22 — WQ-952 search and grading advice
 
-[Bounded review](runs/2026-12-22_1013_wq952-search-and-grade.md): recommend A with the full card's existing final-coverage condition and original forecast-specific deadlines preserved. HAW-22 missed its own December 15–21 search requirement and stays NO-VERDICT under either option. Advice only; Will has not ruled, no canon edit or regrade, no CATO send. PROME owns coordination and desks own searches. No open CATO assignment.
+[Review and ruling receipt](runs/2026-12-22_1013_wq952-search-and-grade.md): WQ-952 ruled A with remaining-window coverage and original forecast-specific terms preserved; CATO read the ruling, did not audit packet delivery or implementation. HAW-22 stays NO-VERDICT. PROME owns year-end coordination (1825) and checking FAL-11's dated record before its December 24 window ends; desks own searches. No canon edit or regrade, no CATO send or launch. No open CATO assignment.
 
 ## December 21 — WALTER headline logging
 
