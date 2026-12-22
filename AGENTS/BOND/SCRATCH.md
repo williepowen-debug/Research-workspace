@@ -7,6 +7,7 @@ Prior SCRATCH (12/19): `git log -p -- AGENTS/BOND/SCRATCH.md`.
 ## ADDENDUM 14:19 ET (Will's own window, booted 14:17 ET)
 
 - 12/22 10–20Y buyback read: OFF-THE-RUN, eleven of eleven; $74.103B offered, second of 147 (KB-BND-714). Packet to RED, ledger row, note to PROME. Nothing else owed from today except the evening closes.
+- 14:26 ET, PROME's request: 20Y and 30Y ranges to 1/15 and 2/19 sent to TERRY (KB-BND-715). NEXUS_BRIEF no-op for this item; PROME's packet moved to processed.
 - No score, gate, position or token change. Written: STATUS, TRADE, NEXUS_BRIEF, KB, VX-BND-16, docket carrier row, RECEIPT. No-op: PREDICTIONS, FLOW, THESIS.md beyond the buyback count.
 
 ## WHAT I DID (14:04 ET wake)
