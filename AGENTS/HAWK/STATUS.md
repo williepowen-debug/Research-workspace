@@ -1,6 +1,20 @@
 # HAWK STATUS
 
-**Updated:** December 21, 2026 (Mon; written 09:31 EST from `date`). HAWK woken by PROME prome-4f8 on its due row D:L1772 (has Romania formally requested NATO Article 4 consultations?). Claude Code, Opus 5.5 (`claude-opus-5-5`); session id UNKNOWN. **Article 4: UNRESOLVED at primary, no request found at search level (KB-659).** **Inbox drained (2 direct + 12 WALTER). LILAC correction applied (census 7). No mark, band, score, gate or letter moved.** Prior: December 19 (FININFRA-01 to ORANGE on Will's word).
+**Updated:** December 22, 2026 (Tue; written 08:15 EST from `date`). HAWK spawned by PROME prome-fc5 on due row D:L1648. Claude Code, Opus 5.6 (`claude-opus-5-6`); session id UNKNOWN. **HAW-22 resolved NO-VERDICT (KB-665).** Inbox drained (8 WALTER). No mark, band, gate or letter moved. Prior: December 21 (Article 4 unresolved at primary).
+
+## December 22 (Tue, due row D:L1648): HAW-22 resolves NO-VERDICT (KB-665..668)
+
+| Item | Read 12/22 |
+|---|---|
+| **Grade** | **NO-VERDICT, not scored.** The letter allows CONFIRMED only with a final search between 12/15 and 12/21. HAWK made none; it was deferred to 12/22 at four sessions. HAWK's miss |
+| **Warning, verbatim** | undisclosed damage can produce a misleading CONFIRM — a CONFIRM on this letter is a claim about what was DISCLOSED, never about capacity |
+| **What the 12/22 search found** | No October candidate: Ras Tanura 10/27 rests on one unnamed source with loading continuing; Yanbu 10/01 on one security firm; Yanbu 10/22 a claim. Transneft, KPC, ADNOC, NIOC and SOMO pages not readable |
+| **Row 952** | Does not decide it: the search missed the row's own dates, whichever way Will rules |
+| **Ras Tanura, November (KB-666)** | MEES 11/27: imagery shows two crude tanks damaged in the 11/25 strikes, loadings disrupted. Four very large crude carriers there about 12/15, most since 11/22. Not a lasting halt; sent to FALCON and BRENT |
+| **Basra, Romania (KB-667)** | Basra Oil Company denies any halt (read secondhand). CNN 12/21: Romania has not invoked Article 4 |
+| **This morning (KB-668)** | Basra: two tankers hit; **ship-to-ship transfers suspended** per one unnamed security source; no word that crude loading stopped. An LNG tanker and a cargo ship hit off Khor Fakkan, UAE. IRGC claims a strike on a Patriot site in Kuwait; US officials (relayed) say US forces killed four in southern Iraq 12/21. IRAQ-01 YELLOW held |
+
+**FORWARD VIEW to 12/31 (unscored):** a stated stop of 24 hours or more in CRUDE loading at Basra's terminals about 8%; IRAQ-01 to ORANGE about 6% (was 4% on 12/19). Expected instead: more ships hit, ship-to-ship transfers stopping and restarting, crude still loading, because the hits remain on ships in the transfer area and the operator has kept terminals running. Alternative: owners refuse Basra or a terminal is hit. Mind-changers: a SOMO, ministry or Basra Oil Company loading statement; several days without a hit.
 
 ## December 21 (Mon, due row D:L1772): no Article 4 request found; Romania now names Russia (KB-659..663)
 
@@ -17,35 +31,9 @@
 
 **FORWARD VIEW to 12/31 (unscored; HAW-26 stays as registered at 10%):** I expect **no formal request** (my current view about 7%). **Why:** in 2026 Bucharest has named Article 4 as available four times (May Galati, July, October and November Sulina) and asked each time for assets instead; NATO answers with air policing and counter-drone kit, and the shootdown was done under it. **Meaningful alternative:** a death confirmed among crew in Romanian waters, or a hit on Romanian soil or a port (Sulina, Constanta, Neptun Deep works), would make a request likely within days. **Mind-changers:** a presidency or MFA text naming Article 4, an extraordinary North Atlantic Council meeting announced, or a confirmed fatality. **Tradeable on my evidence: NO;** a request would move EURMIL to RED (flagged to Will and PROME, not made silently) but carries no clean instrument; TERRY's call through PROME.
 
-## December 19 (Sat, ruling install, clarified the same day): Gulf financial infrastructure goes to ORANGE on Will's ruling (KB-647, -648, -656, -657)
+**December 19 ruling-install block** (FININFRA-01 to ORANGE, WQ-930; its state is in the decisions table; step-down day 90 is 2027-03-09, first review 2027-03-16; KB-647, -648, -656, -657) rotated verbatim to `archive/STATUS_ROTATED_2026-12-22.md` § Block 1 (2426 B, crc32 796604837).
 
-| Item | Read 12/19 |
-|---|---|
-| **Mark** | **FININFRA-01 🟠 ORANGE: physical exposure, no operational interruption established.** Not a banking outage, and not a claim that all services ran normally |
-| **Dates** | Event 2026-11-19 · discovered 2026-12-16 (27 days late, HAWK's miss) · mark changed 2026-12-19, not backdated |
-| **Official** | Civil Defence via SPA (read): a Houthi attack on a tower in Riyadh's financial district, material damage to several floors and neighbouring buildings, no injuries. **The text names no building** |
-| **Press** | Reuters (three people familiar; and that SPA's photograph shows it) and Bloomberg (an eyewitness): the Public Investment Fund Tower, the sovereign wealth fund's headquarters |
-| **Correction** | My 12/16 wording 'Civil Defence named the building' was WRONG: the name was The National's |
-| **11/24** | Attack and 11 injuries official; PIF Tower on three AFP witnesses; **new damage not separately established, so it does not restart the clock** |
-| **12/09, re-made** | **Kingdom Tower QUALIFIES (KB-656).** Kingdom Holding is an investment company listed under Financial Services (assets SAR 74.9 billion at end-2025) with its headquarters in the tower it owns. Official: material damage, 13 injured, tower not named. Owner and press name it. My judgement on 'major financial institution': it is an investor, not a bank. Citi's regional headquarters is on the 12th floor (Citi's site); a supporting fact only |
-| **Will's clarifications** | Location is not a test. Only disruption caused by a qualifying attack can hold the mark: neither precautionary remote work nor silence about operations establishes it (KB-657) |
-| **Step-down** | 90 days (policy convention) now run from 12/09, the latest qualifying attack: day 90 is 2027-03-09 (was 2027-02-17); first ordinary review after it is still the 45-day backstop due 2027-03-16 |
-| **Gaps** | No PIF, Kingdom Holding or Citi statement on operations found; interruption not established either way; repair status unknown. One stock-commentary page (Simply Wall St, 12/11) says Citi confirmed an incident and began continuity measures: not adopted, it misdates the attack and cites no statement. October's remote-work orders predate both attacks: precautionary |
-
-## December 19 (Sat afternoon, inbox drain): oil still moves, but moving it costs more (KB-649..655)
-
-| Item | Read 12/19 | Letter touched |
-|---|---|---|
-| **Basra** | **Loading reported normal** by a SOMO official (Iraq Oil Report, page undated; FALCON, BRENT). No new hit in Iraqi waters found 12/17 or 12/18. This replaces my 12/16 line that nobody says loading is normal | IRAQ-01 YELLOW held (KB-649) |
-| **Militia clock** | Kataib Hezbollah's brigades left Jurf al-Sakhar from 12/17 with no fight found; completeness unverified | None (KB-649) |
-| **Ships** | At least eight tankers hit in 24 hours to 12/17 (Reuters, unnamed sources), now at the Fujairah anchorage too; LILAC struck off Djibouti 12/16, unclaimed (corrected 12/21: NOT sunk, afloat and on fire, UKMTO Update 001; losses 7, KB-661). No loading halt found anywhere | FALCON's marks unchanged (KB-650) |
-| **Cost and price** | **Hormuz war-risk cover about 7% of hull value, up from about 5%:** the first Gulf quote either desk has adopted since about 10/6. Brent February 83.17 to 90.01 from 12/15 to 12/18 | K1 observable on one leg, not graded (KB-650) |
-| **EU sanctions** | 22nd package ADOPTED 12/17; economic sanctions now run to the end of December 2029, not six months at a time | Catalyst closed (KB-651) |
-| **Holiday truces** | Russian order confirmed at primary (YURI); Black Sea added on a condition (Kremlin 12/17); energy sites not named; not in force | None (KB-652) |
-| **US-China** | Beijing says it is working toward an extension; no date, no text. January 9 to 10 clocks stand | TRADE01 ORANGE held (KB-653) |
-| **Ghawar (BRENT)** | Night 21 NOT ELEVATED in both boxes under clear sky; one more low night ends the episode. Low heat also fits a shut-in | None (KB-654) |
-
-**FORWARD VIEW to 12/31 (unscored; the 12/16 numbers stay on file as made):** IRAQ-01 to ORANGE about 4% (was 7%), to GREEN about 2%; the militia dispute stated to have stopped or damaged a field, the Dora line or a Basra terminal about 3% (was 10%). **Why lower:** the group left without a fight and loading is reported normal. **What I expect instead:** more ships hit at anchorages, dearer cover, oil still moving. FALCON's odds carried once: another tanker hit around Fujairah by 12/25 about 75%, a halt there about 10%. **Alternative:** a large owner or insurer stops calling, which turns cost into lost barrels. **Mind-changers:** a stated halt, a laden hull lost, or a week without hits. The 12/15 views (Saudi loss to 1/14; truce to 12/26) stand.
+**December 19 inbox-drain block** (Basra loading reported normal, Hormuz cover about 7%, EU 22nd package, truces; KB-649..655; its 12/31 forward view is replaced by the 12/22 one above; its other views stand as made) rotated verbatim to `archive/STATUS_ROTATED_2026-12-22.md` § Block 2 (2519 B, crc32 497073472).
 
 **December 16 block** (Basra tankers hit; Riyadh financial district never tested; KB-639..646; its forward view is restated above) rotated verbatim to `archive/STATUS_ROTATED_2026-12-19.md` § Block 1 (3470 B, crc32 4207199709).
 
@@ -77,10 +65,10 @@
 |---|---|
 | **C3 / WQ-637 A** | **KILLED by OSPREY 11/27, limb 1 only; the kill STANDS after OSPREY read Palaemon 16–22 and 23–29 Nov (11/30: no qualifying tanker; KB-574).** Limb 2 graded by HAWK (c) NOT MEASURED, does not block (KB-556). Mark ⚪1 DORMANT-ARMED; C3 55/21 from AFRAMAX RIO 10/6. Re-arms at 3 on the next qualifying tanker strike; a later window needs a new HAWK limb-2 grade with a canvass in its last three days. OSP-12 graded CONFIRMED by OSPREY 12/07 on HAWK's 11/27 grade; WQ-857 A (Will 12/07; flaw and own-act conflict marked). The letter stays the WQ-470 joint text (KB-503). |
 | **FLOW-21 falsifier terms (WQ-772, RULED 11/29 23:30 ET)** | **ENCODED 11/30 23:32 ET** (04:32Z 12/01) in FLOW-HAWK-21 Notes after the row's falsifier sentence (`68e9d14e1d`): A1, the ratio of realized TCE per day to the same-quarter segment-matched index mean ("toward" = ratio rises); B2, MET when more than half of the counted segment-matched names move toward by more than 0.02; blended reporters excluded. Q3 NOT MET stands, not re-graded (Dorian dissenting, KB-569). PROME verifies at the file 12/02 (D:L1330). Q4 prints Jan–Feb 2027 graded on these terms. **12/05: WILL_QUEUE 837 (registered 12/04) asks Will the same question; it duplicates this ruling and encode. Flagged to PROME to close; HAWK does not decide it.** |
-| **HAW-22** (65% UNCALIBRATED) | OPEN, not due; final search 12/15–12/21, resolves 12/22. **undisclosed damage can produce a misleading CONFIRM — a CONFIRM on this letter is a claim about what was DISCLOSED, never about capacity**. |
+| **HAW-22** (65% UNCALIBRATED) | **RESOLVED 12/22: NO-VERDICT**, no Brier datum (required 12/15 to 12/21 search not made; KB-665). **undisclosed damage can produce a misleading CONFIRM — a CONFIRM on this letter is a claim about what was DISCLOSED, never about capacity**. |
 | **HAW-23..26** | CIT S301 55%, Majlis floor vote 20%, PRC-named Taiwan exercise 14%, Article 4 request 10%; all resolve 12/31. **None met at the 11/29 lane search (KB-563):** no CIT opinion after the 9/30 argument; no Majlis open-session vote; November PLA activity reported unannounced; no 2026 Article 4 request. Dated searches 12/31 late ET. **12/21 (KB-659): HAW-26 still not met; UNRESOLVED at primary after the Sulina strikes and the 12/19 shootdown.** |
 | **FININFRA-01 definition (WQ-930, RULED 12/19 16:18 ET)** | **A with guardrails, ENCODED 12/19** on VX and FALSIFICATION section 4: attack-caused damage to a major financial institution's headquarters counts without a service interruption; two-part proof; 90-day step-down as a policy convention. **Clarified by Will 16:53 ET and ENCODED:** location is not a test; precautionary remote work or silence is not attack-caused disruption. WQ-320 cloud rule and RED unchanged. Record `PROME/proposals/2026-12-19_wq930-RULED.md` and its addendum (KB-648, -657). |
-| **Forward physical-loss window** | **WQ-698 WITHDRAWN by Will, 11/16 18:26 ET, verbatim "WQ-698 ok go with your rec"**: no physical-loss log, no successor forecast, no desk assigned a barrels-lost read. HAW-22 runs to 12/22 on its own letter. A confidence basis or a reachable barrels-lost source later is a new question for Will through PROME, not a reopening. |
+| **Forward physical-loss window** | **WQ-698 WITHDRAWN by Will, 11/16 18:26 ET, verbatim "WQ-698 ok go with your rec"**: no physical-loss log, no successor forecast, no desk assigned a barrels-lost read. HAW-22 ended NO-VERDICT 12/22. A confidence basis or a reachable barrels-lost source later is a new question for Will through PROME, not a reopening. |
 | HAW-20 | CONFIRMED at 65%, LATE SEARCH, Brier 0.1225 (KB-485); stands as graded (PROME 11/6). |
 | **HAW-03 (outside audit, 11/16)** | Kept FAILED in the Brier book, not withdrawn or VOIDED; dated note at `thesis/PREDICTIONS_ARCHIVE.md#hawk-03` says it was registered 46 days after the event it denied, a research failure scored at forecast prices. Frozen letter not edited (KB-542). |
 | **Stale KB (Will 11/16, "yes lets do this")** | 11/18: 300 rows past Stale_By; 230 set to STALE; 70 held ACTIVE because a live surface cites them (KB-542). **11/29 (KB-566):** 107 ACTIVE rows past Stale_By; the 13 that STATUS or NEXUS_BRIEF cite are dispositioned (9 SUPERSEDED by newer rows, 3 re-verified, 1 STALE); **94 remain past Stale_By, not re-verified** (the 70 held class plus 24), none cited by a STATUS current judgment; owed (Deferred). |
@@ -132,9 +120,11 @@ Marks (re-swept 12/08: VEN, TWN, CODIF; FININFRA moved 12/19, WQ-930): VEN GREEN
 
 ## BOTTOM LINE
 
+**December 22:** the forecast that no crude export terminal would suffer a disclosed, lasting loss from an October attack ends without a grade, because I did not run its required last search on time. The late search found no such loss, but five of seven operator sites could not be read. The oil read is unchanged: no measured net crude loss in either war, and Basra's operator denied the 12/20 pause; this morning transfers between ships there were suspended after two more hits, with no word that crude loading stopped. Single most important watch: a stated loading stop at Basra, Yanbu or Ras Tanura.
+
 **December 21:** Romania has not been found asking NATO for Article 4 talks, but I could not read the two Romanian sites most likely to say so (both returned server errors), so the answer is 'not found', not 'no'. What did change: Romania's president now says outright that Russian drones hit three ships in Romanian waters. On the Gulf side nothing changes the oil read: attacks reached Jeddah's gas storage and the Iraqi approach, one tanker loss was withdrawn (LILAC did not sink), and no barrel is stated lost. Single most important watch: a death or a hit on Romanian soil, which would make a request likely.
 
-**December 19:** there is still no measured net crude loss in either war, and the Basra scare eased: loading is reported normal and the militia standoff ended without a fight. The pressure moved instead. Eight tankers were hit in a day, attacks reached the Fujairah anchorage, war-risk cover for Hormuz rose to about 7%, and Brent gained about 8% in three sessions. So the war is raising the cost of moving oil, not yet the amount. Separately, Will's ruling moved Gulf financial infrastructure to ORANGE: two damaged headquarters (November 19 and December 9), with no interruption established. The single most important watch: whether a large owner, insurer or loading port stops, because that is where cost becomes lost barrels.
+**December 19 bottom line** rotated verbatim to `archive/STATUS_ROTATED_2026-12-22.md` § Block 3 (731 B, crc32 4235027385).
 
 **December 16 bottom line** rotated verbatim to `archive/STATUS_ROTATED_2026-12-19.md` § Block 3 (699 B, crc32 51566110).
 

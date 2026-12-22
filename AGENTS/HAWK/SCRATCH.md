@@ -1,28 +1,23 @@
-# HAWK SCRATCH — December 21, 2026
+# HAWK SCRATCH — December 22, 2026
 
-**As of:** written 09:32 EST 12/21 (from `date`). HAWK on PROME prome-4f8's launch, due row D:L1772 (Article 4). Claude Code / Opus 5.5 (`claude-opus-5-5`); session id UNKNOWN. Research only: zero dollars, no order. Persistent learnings live in `LESSONS.md` and `memory/auto/`; the cross-agent twin is `NEXUS_BRIEF.md`.
+**As of:** written 08:15 EST 12/22 (from `date`). HAWK on PROME prome-fc5's spawn, due row D:L1648 (HAW-22). Claude Code / Opus 5.6; session id UNKNOWN. Research only: zero dollars, no order. Persistent learnings live in `LESSONS.md` and `memory/auto/`; the cross-agent twin is `NEXUS_BRIEF.md`.
 
 ## CURRENT MARKS (one line)
 
-- No trade book. VEN G; TWN/TWNMIL/IRAQ Y; TRADE01/TRADE02/CODIF/EURMIL/FININFRA O; SULPHUR R (historical carry); CEASEFIRE superseded. Open: HAW-22 (65% UNCALIBRATED; a CONFIRM is a claim about what was DISCLOSED, never about capacity), HAW-23 55%, HAW-24 20%, HAW-25 14%, HAW-26 10%.
+- No trade book. VEN G; TWN/TWNMIL/IRAQ Y; TRADE01/TRADE02/CODIF/EURMIL/FININFRA O; SULPHUR R (historical carry); CEASEFIRE superseded. Open: HAW-23 55%, HAW-24 20%, HAW-25 14%, HAW-26 10%.
 
-## CHANGES SINCE LAST SESSION (12/19 16:57 EST → 12/21)
+## CHANGES SINCE LAST SESSION (12/21 → 12/22)
 
-- **Article 4 (D:L1772):** no request found; UNRESOLVED at primary (presidency.ro, mae.ro, nato.mae.ro HTTP 503, not read; MApN, gov.ro, NATO topic page read). Romania's president names Russia for the 12/18 Sulina ship strikes; F-16s shot down a drone 12/19 (KB-659, -660; EUR-2026-024). HAW-26 and EURMIL unchanged.
-- **Gulf:** LILAC did not sink, census 7 (KB-661, correction applied). Attacks reached Khazeen LPG Jeddah, the Iraqi approach (Al Faw; SHT2) and, 12/20 to 12/21, two hulls in the Strait and one off Sohar; Jazan port berth hit with one dead, operations unaffected (KB-662, -664). No stated crude loss. Ghawar episode ended night 22.
-
-## WHAT I DID THIS SESSION
-
-- Boot: root CLAUDE.md (4 pages), AGENTS.md (1), USER.md (3), desk charter (4), all to EOF; STATUS, SCRATCH, both sibling briefs; HAW-26 letter by id. Staleness rc 0; corrections rc 1 then 0 after two receipts (COR-20261220-19 APPLIED, COR-20261220-26 NO-OP); derived freshness rc 1 then PASS after review and record. LESSONS.md not re-read this session (read 12/19).
-- Inbox 2 + WALTER 12 → 0 (git mv to processed); plus SIG-W-20261221-001 and -002 read and logged but left in place (WALTER had not committed them at read time). KB-HAWK-659..664; EURMIL VX event-check entry.
-- Sites: presidency.ro, mae.ro, nato.mae.ro answered HTTP 503 (server error, not a stop; one retry each by the helper on the first pass, none after). nato.int listings render no items; nato.int/en/news-and-events/news 404.
+- **HAW-22 NO-VERDICT (KB-665):** required 12/15 to 12/21 search never made; the 12/22 search found no candidate. undisclosed damage can produce a misleading CONFIRM — a CONFIRM on this letter is a claim about what was DISCLOSED, never about capacity.
+- Ras Tanura November tank damage per MEES (KB-666), packets to FALCON and BRENT. Basra operator denies a halt; Romania has not invoked Article 4 per CNN (KB-667).
+- Basra ship-to-ship transfers suspended 12/22, crude loading not reported stopped; ships hit off Khor Fakkan (KB-668).
+- New site stops for PROME's list: adnoc.ae, en.nioc.ir. somooil.gov.iq still refuses.
 
 ## NEXT SESSION (dated, future-verifiable)
 
-1. **Tue 12/22:** HAW-22: final disclosure search over 12/15 to 12/21 (cutoff 12/21 23:59 UTC), resolve on its letter (D:L1648). Event window was October, so the December tanker hits cannot count. FALCON's weekly review the same day.
-2. **Next session:** git mv inbox/WALTER/SIG-W-20261221-001 and -002 to processed once WALTER has committed them (already logged in board_log.tsv).
-3. **12/24 to 26, 12/31 to 1/2, 1/6 to 8:** truce windows (Western reaction mine). **By 12/29:** read K1 on the Hormuz leg with BRENT's settles before the quote goes stale. **12/30:** EURMIL native check (re-try presidency.ro and mae.ro once each for Article 4), four November incursion rows owed. **12/31 late ET:** HAW-23..26 dated searches (HAW-26 needs the dated NATO read).
-4. **1/9 to 1/10:** US-China clocks. **About 1/14:** OPEC December figures. **1/22:** VEN, TWN, CODIF backstop. **1/30:** IRAQ, FININFRA, SULPHUR, EURMIL backstop. **3/16:** first FININFRA step-down read. FLOW-21 Q4 prints Jan-Feb 2027. 94 KB rows past Stale_By: at sessions with room.
+1. **12/31, late ET, ON THE DAY (a later search is NO-VERDICT by letter):** HAW-23 (US trade court opinions list), HAW-24 (English and Persian), HAW-25, HAW-26 (NATO news and Article 4 page).
+2. **12/24 to 26, 12/31 to 1/2, 1/6 to 8:** truce windows (Western reaction mine). **By 12/29:** read K1 on the Hormuz leg with BRENT's settles before the quote goes stale. **12/30:** EURMIL native check (re-try presidency.ro and mae.ro once each), four November incursion rows owed.
+3. **1/9 to 1/10:** US-China clocks. **About 1/14:** OPEC December figures. **1/22:** VEN, TWN, CODIF backstop. **1/30:** IRAQ, FININFRA, SULPHUR, EURMIL backstop. **3/16:** first FININFRA step-down read. FLOW-21 Q4 prints Jan-Feb 2027. 94 KB rows past Stale_By: at sessions with room.
 
 ## OPEN THREADS / WATCHES
 
@@ -33,11 +28,11 @@
 
 ## PREDICTIONS DUE / DECISIONS PENDING
 
-- HAW-22 on 12/22; HAW-23..26 on 12/31. No Will decision pending.
+- HAW-23..26 on 12/31. No Will decision pending from HAWK.
 
 ## MAIL STATE (one line per surface)
 
-- Inbox: clear. WALTER lane: clear through SIG-W-20261220-026; SIG-W-20261221-001 and -002 consumed, files not yet moved. Outbox: none.
+- Inbox: clear. WALTER lane: clear through SIG-W-20261221-008; SIG-W-20261222-001 to -003 and -005 logged, files to move once WALTER commits them. Outbox: none; packets to FALCON and BRENT 12/22.
 
 ## PENDING PUSH / GIT (if any)
 

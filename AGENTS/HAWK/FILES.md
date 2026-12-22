@@ -147,3 +147,5 @@ December 10 session (reconciled against the tree 12/10 09:29 ET): `research/2026
 December 16 session (reconciled against the tree 12/16): `archive/STATUS_ROTATED_2026-12-16.md` (December 15 header and block, its trade line, the November 18 sweep line and the December 15 bottom line), moved verbatim; historical, never cite as current: existing archived-STATUS class.
 
 December 15 session (reconciled against the tree 12/15): `archive/STATUS_ROTATED_2026-12-15.md` (December 13 block and header, the December 1 reconciliation table, the December 1 to 13 trade lines, bottom lines of December 13, 10 and 9) and `archive/FALSIFICATION_REVIEWS_ROTATED_2026-12-15.md` (review lines of November 29 night back to November 26), all moved verbatim; historical, never cite as current: existing archived-STATUS and archived-review classes.
+
+December 22 session: `research/2026-12-22_HAW-22_GRADE.md` (HAW-22 NO-VERDICT grade record) and `archive/STATUS_ROTATED_2026-12-22.md` (December 19 ruling-install block).

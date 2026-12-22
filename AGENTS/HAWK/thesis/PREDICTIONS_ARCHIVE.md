@@ -136,3 +136,15 @@ Calibration: the Canadian default required an affirmative legal act; that act ap
 All four instruments stood at or above their August 20 rung on October 31; no suspension, injunction, rescission, headline-rate cut, withdrawal or repudiation was found. Legs (a) and (b) rest on primaries; legs (c) and (d) on secondaries, with the named primaries unreachable or thin. The search ran six days after the resolve date. WQ-172 would make that NO-VERDICT, but it is forward-only and this row predates it; the shape matches OSP-04. Full record: [grade](../research/2026-11-06_HAW-20_GRADE.md).
 
 Calibration: Brier 0.1225. The narrow softening definition did the work I priced it to do: P.11076 removed lines and could not fire. This confirmation says little about the court cases, which were still undecided on the date; HAW-23 tests the larger one.
+
+---
+
+## HAW-22
+
+**Disclosed crude-export-terminal loss** | made 2026-09-26 | 65% UNCALIBRATED | resolve-by 2026-12-22 | **NO-VERDICT, graded 2026-12-22**.
+
+'undisclosed damage can produce a misleading CONFIRM — a CONFIRM on this letter is a claim about what was DISCLOSED, never about capacity'
+
+The letter required a final search between 12/15 and 12/21. HAWK sat four times in that week and deferred it to 12/22 each time. The 12/22 search found no candidate and no qualifying disclosure, but it cannot stand in for the one the letter named. Not scored. Full record: [grade](../research/2026-12-22_HAW-22_GRADE.md).
+
+Calibration: none available. Process lesson: `LESSONS.md` 2026-12-22.
