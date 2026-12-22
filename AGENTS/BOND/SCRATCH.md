@@ -12,7 +12,7 @@ Prior SCRATCH (12/19): `git log -p -- AGENTS/BOND/SCRATCH.md`.
 - 15:43 ET, TERRY's trigger letters for forks 1 to 3: none, no direction (KB-BND-717). SAM's Japan-lead note read: no range change.
 - 16:11 ET, PROME's ask: 12/22 par curve to HENRY and TERRY (KB-BND-718). 10Y 5.02, second close over 5.00; both unscored calls for it came in. NEXUS_BRIEF rates line rewritten.
 - 18:02 ET, refinancing thread (Will via PROME; BOND leads): own leg written, `analysis/2026-12-22_refi-thread/BOND_LEG.md`, tests fixed first in `PRECOMMIT_TESTS.md` (KB-BND-719 to 721). Correction told to Will: the evening's "little has broken" left out Optimum (KB-BND-698). SAM's two Japan notes logged (KB-BND-722); WALTER cards 018 and 023 read (KB-BND-723).
-- 18:19 ET: joined read of four desks to `PROME/inbox/` (KB-BND-724); company names to TERRY; docket row 2/10 added.
+- 18:19 ET: joined read of four desks to `PROME/inbox/` (KB-BND-724); company names to TERRY; docket row 2/10 added. 18:21 ET: NEXUS's join notes read, addendum packet sent to PROME, no odds changed.
 - No score, gate, position or token change. Written: STATUS, TRADE, NEXUS_BRIEF, KB, VX-BND-16, docket carrier row, RECEIPT. No-op: PREDICTIONS, FLOW, THESIS.md beyond the buyback count.
 
 ## WHAT I DID (14:04 ET wake)

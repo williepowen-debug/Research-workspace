@@ -17,6 +17,7 @@ Claude Code, model `claude-opus-5-6`, Linux/WSL (laptop). Written 2026-12-22 14:
 | Official curve and ICE credit 12/21 | READ | KB-BND-710, 711 | dashboard, matrix |
 | PROME, refinancing thread (Will's word) | BOND LEG DONE 18:02 ET; JOINED READ DELIVERED 18:19 ET | KB-BND-719, 720, 721, 724 | credit paragraph, bottom line |
 | REGINALD, CREED, BROCK refinancing packets | READ, joined | KB-BND-724 | credit paragraph |
+| NEXUS refinancing join notes | READ, addendum packet to PROME | KB-BND-724 | none |
 | SAM, two Japan notes | READ, logged, no change | KB-BND-722 | none |
 | WALTER SIG-W-20261222-018 | READ | KB-BND-718 | none |
 | WALTER SIG-W-20261222-023 | READ, items 1, 4, 12 logged | KB-BND-723 | none |
