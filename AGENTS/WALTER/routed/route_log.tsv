@@ -2903,3 +2903,5 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-22T15:13:29Z	SIG-W-20261222-014	scheduled release (step 7i)	Consumer confidence 92.2 from 102.4; labor differential +5.9 from +12.2; Richmond mfg 4, orders -3, non-mfg revenues -8	PRIORITY		CARL,LABOR,HENRY,ISHM,OTTO,HOMER,CRUISE,RED,PROME	0.95
 2026-12-22T18:06:52Z	SIG-W-20261222-015	scheduled release (step 7i)	20Y-R clean: 5.440%, cover 2.80, indirect 61.55, dealers 6.27; HY OAS 357 [12/21]	ROUTINE		HENRY,LIQUID,BOND,RED,PROME	0.95
 2026-12-22T21:11:36Z	SIG-W-20261222-016	scheduled release (step 7i)	PJM 2029/30: cap $337.83, short 16,313 MW vs 6,831; WATT-14 and WATT-15 HIT	PRIORITY		VULCAN,HENRY,CARL,WATT,NEXUS,RED,PROME	0.95
+2026-12-22T21:17:51Z	SIG-W-20261222-017	scheduled release (step 7i)	KBH FQ4: orders 1,827 (-24.3%), cancels 25%, Q1 margin guide 11.2-12.8%; HOMER to grade	PRIORITY		HOMER,CORAL,CARL,RED,PROME	0.95
+2026-12-22T21:17:51Z	SIG-W-20261222-018	HENRY packet 2026-12-22 16:12 ET	10Y par 5.02 second close over 5.0, RED STANDS (HENRY); KRE 60.61 above 60	ROUTINE		LIQUID,BOND,REGINALD,RED,PROME	0.95
