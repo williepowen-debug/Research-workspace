@@ -1,5 +1,7 @@
 # WALTER — LAST COMPLETION
 
+**Tier 1 light closeout, Tue 2026-12-22 morning boot (2026-12-22T13:33:38Z), LAPTOP (WilliePOwen), Claude Code Opus 5.6, window started by PROME prome-fc5. The session stays open; a FULL closeout is due today when PROME asks.** Boot PARTIAL (research/2026-12-22_walter-boot/BOOT-RECEIPT.md, which also answers the first-at-boot list (a) to (i) below). Last card **20261222-013**. **Still due today:** consumer confidence and Richmond Fed (10:00 ET); 20-year reopening (13:00, BOND); KRE close, needs a turn at or after 16:15 ET; KB Home and PJM 2029/30 results after the close; Basra official word; CSG Forte line for CYPHER. New ACTION asks today: FALCON 001, 002, 003; BRENT 002; BROCK 004; CYPHER and LABOR 005; VULCAN and ZHAO 006; CORAL 007. Standing flag for OTTO: any headline naming Bridgecrest, a Carvana trust or a new Chu trial date. The 12/21 full record follows.
+
 **Tier 2 FULL closeout of Mon 2026-12-21 (stamp 2026-12-21T22:18:14Z by `date`), DESKTOP (DESKTOP-BC6EF81), Claude Code Opus 5.5 (claude-opus-5-5), Will's own window [612e4a], booted about 09:2x ET. Will's asks this session: the full WALTER boot; X re-authorization; 'Whats going on? What was told or not told?' (DOCKET 1467); 'What exactly remains for me to review in the instruction rewrite?'; the WQ-849 G go (13:36 ET, research/2026-12-21_charter-rewrite/RULING.md); 'Okay what has been completed and what still has not?'; 'Okay lets have you check out the older follow-ups in order' (15:31 ET); 'close out' (17:15 ET). Clears the light-closeout deferrals of 2026-12-21T03:16:36Z and 14:35:52Z. The record this replaces is kept verbatim in research/2026-12-21_walter-full-closeout/LC-ROTATED.md.**
 
 ## RESUME (do these first)
@@ -10,9 +12,9 @@
 
 **Gmail trial (WQ-907, step 7k, runs to Sun 2027-01-03):** listed senders are read, labelled WALTER, archived, and once dispositioned trashed; **UKMTO (watchkeepers@ukmto.org) KEPT (labelled, archived, never trashed)**. Sender list: research/2026-12-04_walter-c7/GMAIL-FEED-PLAN.md § Addendum 4 and its updates.
 
-Gmail coverage cutoff: 2026-12-21T14:25:00Z (unchanged at the 12/21 full closeout: no Gmail read after the boot). Message IDs 12/21: UKMTO 1a295c6f1ad20a55 (256), 1a296094a86486b9 (257), 1a2986da8fe68017 (258), kept; trashed after disposition: 1a298fb587aec83f, 1a298fb583124082, 1a298fb569eea586, 1a298b87d82f716d, 1a298b110101ed41, 1a298b0901927ebc (Google Alerts), 1a2989d8027c2c49 (Trepp), 1a29895237e2d2d3 (Lighthouse), 1a2984726f8c5f89 (NMN), 1a298bca6deed9ef, 1a297e794b3301ce (Sun Sentinel). Before: 1a295610f1acd172 (12/20 evening). Earlier IDs: research/2026-12-20_walter-evening-boot/LC-ROTATED.md.
+Gmail coverage cutoff: 2026-12-22T13:11:00Z (step 7k, 12/22 boot). Message IDs 12/22: UKMTO 1a29c621dcb1c418 (259), 1a29cbe0936e6c04 (260), 1a29cfd012b82e3b (261), 1a29d79f6bd5c63f (262), kept; trashed after disposition: 1a29dc163e88980b (Trepp), 1a29d6adb6f9e160 (NMN), 1a29dde7d8cd60b4, 1a29ddad7491a769, 1a29dd791aa52b62, 1a29a4e9f5acc666, 1a29a342bf33ed44, 1a29921a00d386a4, 1a299201241e6e6b (Google Alerts), 1a29dd842fee615f, 1a29a9925525dea9, 1a2997a399856380, 1a2995b6a694ebbf, 1a2990e496888567 (Sun Sentinel). Message IDs 12/21: UKMTO 1a295c6f1ad20a55 (256), 1a296094a86486b9 (257), 1a2986da8fe68017 (258), kept; trashed after disposition: 1a298fb587aec83f, 1a298fb583124082, 1a298fb569eea586, 1a298b87d82f716d, 1a298b110101ed41, 1a298b0901927ebc (Google Alerts), 1a2989d8027c2c49 (Trepp), 1a29895237e2d2d3 (Lighthouse), 1a2984726f8c5f89 (NMN), 1a298bca6deed9ef, 1a297e794b3301ce (Sun Sentinel). Before: 1a295610f1acd172 (12/20 evening). Earlier IDs: research/2026-12-20_walter-evening-boot/LC-ROTATED.md.
 
-Calendar coverage cutoff: 2026-12-21T14:33:53Z (unchanged: step 7i ran at the 12/21 morning boot only; research/2026-12-21_walter-boot/CALENDAR-RECONCILIATION.tsv).
+Calendar coverage cutoff: 2026-12-22T13:32:31Z (step 7i, 12/22 boot; research/2026-12-22_walter-boot/CALENDAR-RECONCILIATION.tsv).
 
 **Time-bound:**
 - **First at the next boot:** (a) **UKMTO email:** read any new warnings first (step 7k); a sinking, a mine on a hull or an attack on a US ship goes FLASH to Will and PROME. 256 to 258 (card 001): no fire update and no vessel names as of 12/21 20:3xZ (card 008). **(a2) Jazan (card 002):** the refinery's status and any coalition strike in reply (12/21: none found). (b) **Basra (cards 020, 007):** the Basra Oil Company denies any halt (read secondhand); still open: a SOMO or Oil Ministry word, and BRENT's own call on 020. (c) **Houthi pipeline claim (card 022):** any Saudi Energy Ministry, Aramco or SPA word (12/21: none). (d) **CSG Forte (20261220-003):** re-read csgi.com/csg-service-update (last 12/20 10:00 PM EST: back online in stages, no date) and status.forte.net (still degraded 12/21 about 15:30 ET); CYPHER owns. (e) **Romania (20261219-007):** a formal Article 4 request or a NATO council meeting goes to HAWK at once (12/21: not invoked, CNN). (f) **Cook:** a removal or a dated decision (12/21: no change). (g) **OTTO:** any supplier naming Stellantis late payment (12/21: none). (h) **Fermi (VULCAN, Will's watch since 12/11):** a lease signing or new filing (12/21: Form 144 of 12/17 for 1M shares; no lease found). (i) **HENRY's grade of the Treasury 10-year at 5.02% (card 009):** if HENRY grades red and sends a signal, route it; HEARTBEAT's rates line is PROME's and was stale at 4.98 (PROME, 12/21 17:04 ET).
@@ -70,6 +72,8 @@ WQ-849 G LANDED 12/21 on Will's go (13:36 ET, research/2026-12-21_charter-rewrit
 
 ## CLOSEOUT RECEIPT
 
+**Tier 1 light, laptop, 2026-12-22T13:33:38Z.** Publication: 2e15311502 (cards 001 to 009), 6ab5cd4529 (010), 2f35ddf1c1 (012), 8f42234937 (011, 013), on origin/master by scripts/safe-push.sh ('Pushed. CONFIRMED: HEAD 8f42234937 is on origin/master (fresh fetch).'); reconcile_delivery_log.py --apply flipped 80 rows: 80 of 80 for 12/22. Delivered is not consumed. **Gmail trial counts (7k):** 18 emails read (4 UKMTO, 7 Google Alerts, Trepp, NMN, 5 Sun Sentinel); cards or folds from mail 4 (001; Trepp, NMN and the Bank OZK alert on 008); all 18 new; text not otherwise readable: NMN. **WQ-849 trial, 12/22 so far:** boots COMPLETE 0 of 1 (PARTIAL); cards PRIORITY 9, ROUTINE 4; corrections 0. **Own slip:** the Chicago Fed index of 12/21 08:30 ET was not in the calendar sources and went uncarded for a day (card 011).
+
 **Tier 2 FULL, desktop, 2026-12-21T22:18:14Z.** Publication: 9e5389a929 (charter install), df5dbce845 (boot basis re-hash, PROME packet consumed), abbb175280 (cards 007, 008; DEWEY handoff consumed), a236a3e4c4 (card 009), a16916890f (card 010), all on origin/master; last push by scripts/safe-push.sh 'Pushed. CONFIRMED: HEAD a16916890f is on origin/master (fresh fetch).' (it also carried PROME's, TERRY's and DEWEY's local commits, among them DEWEY 143ae2ce0c). reconcile_delivery_log.py --apply flipped 24 rows: 61 of 61 for 12/21. This closeout commit goes out by safe-push; its receipt line is reported to Will. Delivered is not consumed. **Gmail trial counts (7k, after the boot):** none read; the boot's counts are in the light receipt below.
 
 **WQ-849 trial, day 12 (12/21):**
@@ -88,65 +92,56 @@ Tier 2 FULL closeout, laptop, 2026-12-21T01:05:14Z. Publication: b6193352af (rul
 <!-- CLOSEOUT_RECEIPT_JSON
 {
  "schema": 1,
- "as_of": "2026-12-21T22:18:14Z",
+ "as_of": "2026-12-22T13:33:38Z",
  "next_review": "2026-12-22",
  "publication": [
   {
-   "commit": "9e5389a929",
+   "commit": "2e15311502",
    "state": "published",
-   "note": "WQ-849 G charter rewrite installed"
+   "note": "cards 20261222-001 to -009"
   },
   {
-   "commit": "df5dbce845",
+   "commit": "6ab5cd4529",
    "state": "published",
-   "note": "boot basis re-hash after PROME reads_check fix; PROME packet consumed"
+   "note": "card 010; registry; bookmarks"
   },
   {
-   "commit": "abbb175280",
+   "commit": "2f35ddf1c1",
    "state": "published",
-   "note": "cards 20261221-007 and -008; DEWEY handoff consumed"
+   "note": "card 012; intake marked"
   },
   {
-   "commit": "a236a3e4c4",
+   "commit": "8f42234937",
    "state": "published",
-   "note": "card 20261221-009, Treasury 10-year 5.02 and KRE close"
-  },
-  {
-   "commit": "a16916890f",
-   "state": "published",
-   "note": "card 20261221-010, flood re-read"
+   "note": "cards 011 and 013; calendar"
   }
  ],
  "delivery": {
-  "signal_date": "20261221",
-  "total": 61,
-  "delivered": 61
+  "signal_date": "20261222",
+  "total": 80,
+  "delivered": 80
  },
  "owner_review": {
   "scope": "manual evidence review; no automatic completion",
   "evidence": [
    {
-    "path": "AGENTS/WALTER/research/2026-12-21_followups/GULF.md",
-    "sha256": "25e1086a42cf1799861a2fe383e7355465c38b5c02d82eee4ea36c51e3fe9d0e"
+    "path": "AGENTS/WALTER/research/2026-12-22_walter-boot/BOOT-RECEIPT.md",
+    "sha256": "037ef756cdefaff99f5b36f76f2b156779c6cf0cf90133467ff1f6137c04a681"
    },
    {
-    "path": "AGENTS/WALTER/research/2026-12-21_followups/OTHER.md",
-    "sha256": "3972c17613c277bb5e2dd6841fbeede19aacd883093b7805507122d40bbfdc70"
+    "path": "AGENTS/WALTER/research/2026-12-22_walter-boot/CALENDAR-RECONCILIATION.tsv",
+    "sha256": "fbf88d6b4a64f8017fc8d432a7172eac27991ba38728b1f61a61e5d0d876eff7"
    },
    {
-    "path": "AGENTS/WALTER/research/2026-12-21_followups/treasury-par-2026.csv",
-    "sha256": "3198424e6900cdd95a1568604bfcf77bd4dad528b5477d1653eccf38255763d8"
-   },
-   {
-    "path": "AGENTS/WALTER/research/2026-12-21_charter-rewrite/RECEIPT.md",
-    "sha256": "dab652989e92872d7fb944256bf3124388c4e76c80eaf869594ce67f9ab9832a"
+    "path": "AGENTS/WALTER/research/2026-12-22_walter-boot/x-review.json",
+    "sha256": "e48dd5201b5eb6711b238eb9e23160921fa54bf56dccb920be95c57ae97b76a7"
    }
   ]
  },
  "procedure": {
-  "tier": "full",
-  "boot": "desktop, Will's own window [612e4a], PARTIAL, Opus 5.5",
-  "session": "Mon 12/21: boot, cards 001 to 010, WQ-849 G charter install, follow-ups re-checked, KRE and Treasury close read, REGISTRY 9 rows"
+  "tier": "light",
+  "boot": "laptop, started by PROME prome-fc5, PARTIAL, Opus 5.6",
+  "session": "Tue 12/22 morning: boot, cards 001 to 013"
  }
 }
 END_CLOSEOUT_RECEIPT -->
