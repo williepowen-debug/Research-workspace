@@ -22,3 +22,4 @@ receipt_date	correction_id	action	note
 2026-12-12T03:04Z	COR-20261211-09	NO-OP	scope=CYPHER 12/11 record research/2026-12-11_wire-fsoc-states-followup/RECORD.md line 108 already carried the weeks inference as WALTER's inference and the Feb 2 date as the sponsor's choice, so no CYPHER surface asserted the withdrawn claim; 
 2026-12-16T15:10Z	COR-20261215-36	NO-OP	scope=CYPHER raised this correction. CYB-INC-132 carries CVE-2026-142748 as NemesIIS and names 105519 as the second flaw, CYB-INC-133 ties the government breaches to NemesIIS, and every other live 105519 mention describes the second flaw (grep of AGENTS/CYPHER 2026-12-16); 
 2026-12-20T05:10Z	COR-20261219-09	NO-OP	scope=SpaceX debt figure is the LIQUID lane, CYPHER holds no SpaceX row or figure, card filed 2026-12-20 in board_log; 
+2026-12-22T13:25Z	COR-20261220-09	NO-OP	scope=CYPHER holds no Destiny USA bond figure; 
