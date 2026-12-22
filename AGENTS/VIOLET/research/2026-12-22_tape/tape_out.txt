@@ -1,0 +1,30 @@
+read 2026-12-22T16:19:03
+^GSPC   2026-12-22 O 7313.68 H 7322.54 L 7277.36 C 7318.07 prev 7349.16 [2026-12-21] -0.42%
+^NDX    2026-12-22 O 27504.84 H 27551.22 L 27290.38 C 27528.26 prev 27897.92 [2026-12-21] -1.33%
+RSP     2026-12-22 O 214.86 H 215.04 L 213.68 C 214.52 prev 214.79 [2026-12-21] -0.13%
+QQQ     2026-12-22 O 670.20 H 670.27 L 663.36 C 669.19 prev 677.99 [2026-12-21] -1.30%
+^VIX    2026-12-22 O 17.50 H 18.22 L 17.08 C 17.27 prev 17.00 [2026-12-21] +1.59%
+^VIX9D  2026-12-22 O 15.51 H 16.24 L 14.69 C 14.94 prev 14.83 [2026-12-21] +0.74%
+^VIX3M  2026-12-22 O 20.18 H 20.65 L 19.98 C 20.06 prev 19.89 [2026-12-21] +0.85%
+^VIX6M  2026-12-22 O 22.30 H 22.53 L 22.03 C 22.13 prev 22.18 [2026-12-21] -0.23%
+^VVIX   2026-12-22 O 89.18 H 91.25 L 87.14 C 87.23 prev 87.38 [2026-12-21] -0.17%
+^SKEW   2026-12-21 O 150.70 H 150.70 L 150.70 C 150.70 prev 147.39 [2026-12-18] +2.25%
+^COR1M no data IndexError
+^OVX    2026-12-22 O 38.77 H 39.98 L 38.62 C 39.74 prev 38.70 [2026-12-21] +2.69%
+^VXN    2026-12-22 O 23.59 H 24.93 L 23.58 C 23.85 prev 22.70 [2026-12-21] +5.07%
+SMH     2026-12-22 O 444.79 H 445.25 L 437.59 C 443.85 prev 465.93 [2026-12-21] -4.74%
+IWM     2026-12-22 O 266.96 H 267.21 L 264.78 C 265.62 prev 267.59 [2026-12-21] -0.74%
+
+12/22: {'spx': -0.0042, 'ndx': -0.0133, 'dv': 0.27, 'pv': 1.5882, 'lag': 17.0, 'dvv': -0.15, 'dr': -0.0084, 'd9': -0.0073, 'gap': -0.009}
+all sessions                                               | dv: n 9306 med -0.070 [p10 -1.470, p90 +1.490] pct<=today 65% | dvv: n 5127 med -0.370 [p10 -5.252, p90 +5.578] pct<=today 53% | dr: n 4306 med +0.002 [p10 -0.044, p90 +0.042] pct<=today 36% | d9: n 3980 med -0.005 [p10 -0.063, p90 +0.071] pct<=today 47%
+all sessions, prior VIX 15-20                              | dv: n 2901 med -0.070 [p10 -1.230, p90 +1.440] pct<=today 64% | dvv: n 1682 med -0.290 [p10 -5.240, p90 +6.740] pct<=today 52% | dr: n 1571 med +0.001 [p10 -0.046, p90 +0.041] pct<=today 38% | d9: n 1469 med -0.005 [p10 -0.061, p90 +0.073] pct<=today 48%
+S&P move within 0.15pt of -0.42%                           | dv: n 973 med +0.350 [p10 -0.456, p90 +1.098] pct<=today 45% | dvv: n 513 med +1.050 [p10 -2.548, p90 +5.276] pct<=today 33% | dr: n 446 med -0.013 [p10 -0.048, p90 +0.015] pct<=today 60% | d9: n 412 med +0.013 [p10 -0.036, p90 +0.079] pct<=today 28%
+  same, prior VIX 15-20                                    | dv: n 329 med +0.380 [p10 -0.348, p90 +1.184] pct<=today 43% | dvv: n 187 med +1.400 [p10 -2.124, p90 +5.982] pct<=today 29% | dr: n 173 med -0.012 [p10 -0.041, p90 +0.011] pct<=today 62% | d9: n 166 med +0.012 [p10 -0.036, p90 +0.067] pct<=today 29%
+  same, and Nasdaq-100 lagging S&P by today's gap or more  | dv: n 123 med +0.290 [p10 -0.370, p90 +1.006] pct<=today 48% | dvv: n 29 med -0.120 [p10 -2.874, p90 +6.022] pct<=today 48% | dr: n 22 med -0.020 [p10 -0.052, p90 +0.003] pct<=today 68% | d9: n 21 med +0.006 [p10 -0.017, p90 +0.075] pct<=today 14%
+  same, both                                               | dv: n 26 med +0.465 [p10 -0.140, p90 +1.305] pct<=today 35% | dvv: n 8 med +1.870 [p10 -0.130, p90 +6.318] pct<=today 12% | dr: n 7 med -0.011 [p10 -0.033, p90 -0.004] pct<=today 71% | d9: n 7 med +0.011 [p10 -0.000, p90 +0.058] pct<=today 0%
+Nasdaq-100 down 1.1-1.5%, prior VIX 15-20                  | dv: n 166 med +0.770 [p10 -0.165, p90 +2.095] pct<=today 23% | dvv: n 86 med +3.635 [p10 -0.600, p90 +10.210] pct<=today 15% | dr: n 81 med -0.023 [p10 -0.052, p90 +0.003] pct<=today 77% | d9: n 76 med +0.018 [p10 -0.031, p90 +0.072] pct<=today 26%
+
+Nasdaq-100 minus S&P gap -0.90%: as wide or wider on 9.4% of all sessions since 1990, 3.7% since 2010
+RV20 20.4 last seven moves 12/14 -1.15% 12/15 -1.30% 12/16 +1.17% 12/17 +3.19% 12/18 +1.46% 12/21 +0.66% 12/22 -0.42%
+second session after quarterly expiry: n 147, |move|<1% 76%
+second session after December expiry: n 36, |move|<1% 81%
