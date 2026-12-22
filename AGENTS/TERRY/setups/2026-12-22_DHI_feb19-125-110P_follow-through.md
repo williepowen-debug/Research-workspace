@@ -47,7 +47,7 @@ Alternatives: 125/115 costs less ($3.55 natural) but caps at $1,000; 130/115 is 
 
 - **Maximum loss $376.30** ($375 plus about $1.30 opening fees). **Maximum gain about $1,124** at $110 or lower. Under the $500 default; X1 CLOSED, so a fill is Will's per-card exception, and approving a NOT-FIRED card is his exception to the fired-trigger rule.
 - **Odds.** Options imply about 35% at or below $121.25 on 2/19 from $129.98, and 30% from $132.50. TERRY adopts 0.35: no claimed edge.
-- **Base rate** (`research/2026-12-22_after-close/base_DHI.txt`; anchor $128.23 of 12/21): Window: 40 NYSE sessions after the latest close, ending 2027-02-19. Finished at or below $121.25: 28.1% (8,657 starts since 1992, about 216 separate windows). Reached at some daily close: 58.7%.
+- **Base rate** (`research/2026-12-22_after-close/base_DHI.txt`; anchor $128.23 of 12/21): Window: 40 NYSE sessions after the latest close, ending 2027-02-19. Finished at or below $121.25: 28.1% (8,657 starts since 1992, about 216 separate windows). Reached at some daily close: 58.7%. Volatility-matched: finished 29.1%, reached 57.3%. Script lines carried: the 12/22 bar was dropped (run before 16:30 ET); CALENDAR LIMIT, closed days and missing sessions are checked for 2024 to 2027 only; one gap over 5 days (2001-09-10 to 09-17); one one-day move of 30% or more (2008-11-25, +38.0%).
 - **Value:** at $3.75 the market's own odds make it about fair to slightly negative (model $3.80 at $129.98, $3.30 at $132.49). It is worth buying only if HOMER's raised odds are not fully priced: a 2% lower average outcome adds about $60. TERRY's assumption, unproven.
 - **Kelly:** about zero on market odds, so one contract at most.
 - **Invalidation before a fill:** HOMER withdraws the group read, or a DHI close at or above $140. **After a fill:** the fixed maximum loss is the only protection. No sell or roll plan is written (USER.md).
@@ -61,7 +61,7 @@ Builders have been falling since 12/08 and the market shrugged at KB's report in
 
 ## 8b. Trigger forecast
 - **Event:** on a regular session 12/23 to 1/15 with DHI above its prior close, HOMER's group read standing and no DHI close at or above $140 before it, the 125/110 spread is offered at $3.75 or less (125P ask less 110P bid).
-- **Deadline:** 2027-01-15 16:00 ET. **Basis:** `chain_fetch.py` DHI 2027-02-19, or Will's broker. **Probability:** 0.60, subjective (CAL-0034).
+- **Deadline:** 2027-01-15 16:00 ET. **Basis:** `chain_fetch.py` DHI 2027-02-19, or Will's broker. **Probability:** 0.60, subjective (CAL-0034). **Omitted § 2 lines:** the forecast does not test Horton's report date moving past 2/19; an offer with either leg lacking a two-sided quote does not count.
 
 ## 9. Decision
 - [ ] APPROVE the conditional order as written
