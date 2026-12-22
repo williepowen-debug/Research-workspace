@@ -70,6 +70,7 @@ Exit codes: 0 = clear to close out; 1 = at least one contract RED.
 """
 from __future__ import annotations
 import argparse, subprocess, sys
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -145,9 +146,12 @@ def main() -> int:
     print("  VIOLET CLOSEOUT GUARD")
     print("═" * 62)
 
+    # The checks are independent and read-only, so they run side by side (12/22); output keeps list order.
+    with ThreadPoolExecutor(4) as pool:
+        done = dict(zip([s for _, s, _ in BLOCKING + ADVISORY], pool.map(lambda c: run(c[1], c[2]), BLOCKING + ADVISORY)))
     red = []
     for label, script, args in BLOCKING:
-        rc, out = run(script, args)
+        rc, out = done[script]
         if rc != 0:
             red.append(label)
             print(f"\n  🔴 {label}")
@@ -156,7 +160,7 @@ def main() -> int:
             print(f"  ✓ {label}")
 
     for label, script, args in ADVISORY:
-        rc, out = run(script, args)
+        rc, out = done[script]
         if not a.quiet or rc != 0:
             print(f"\n  ℹ️  {label} (advisory — never blocks)")
             print(out)

@@ -132,11 +132,13 @@ def _rel(name: str) -> str:
     return name if not paths else str(paths[0].relative_to(REPO))
 
 
-def _one_ts(p: Path) -> tuple[int, str]:
-    rel = str(p.relative_to(REPO))
-    if _git("status", "--porcelain", "--", rel):
+def _newest_ts(paths: list[Path]) -> tuple[int, str]:
+    """One status and one log over ALL paths: the newest commit touching any of them. Asking per file
+    took 91 seconds once the memo folder held about 130 (2026-12-22)."""
+    rels = [str(p.relative_to(REPO)) for p in paths]
+    if _git("status", "--porcelain", "--", *rels):
         return int(time.time()), "dirty (being written now)"
-    out = _git("log", "-1", "--format=%ct|%h|%ad", "--date=format:%m-%d %H:%M", "--", rel)
+    out = _git("log", "-1", "--format=%ct|%h|%ad", "--date=format:%m-%d %H:%M", "--", *rels)
     if not out:
         return 0, "never committed"
     ct, sha, when = out.split("|", 2)
@@ -153,7 +155,7 @@ def effective_ts(name: str) -> tuple[int, str]:
     paths = [p for p in resolve(name) if p.exists()]
     if not paths:
         return 0, "MISSING"
-    return max((_one_ts(p) for p in paths), key=lambda t: t[0])
+    return _newest_ts(paths)
 
 
 def names_status_revision(cited: str, status_rel: str, repo: Path | None = None) -> bool:
