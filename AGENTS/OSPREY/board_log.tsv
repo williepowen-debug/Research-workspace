@@ -295,3 +295,20 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-17T18:07Z	2026-12-16_from-YURI_ceasefire-order-covers-all-ukraine	integrated	YURI	Defence Ministry order, primary; KB-404 (a).
 2026-12-17T18:07Z	2026-12-15_from-HAWK_holiday-ceasefires-agreed	integrated	HAWK	Both sides' words, parameters unagreed; KB-404 (b).
 2026-12-17T18:07Z	2026-12-16_from-DAEDALUS_rotate-before-the-17-and-18-grades	integrated	DAEDALUS	ACTION: STATUS and PREDICTIONS rotated 12/17 under 22,785 B.
+2026-12-22T13:18Z	2026-12-19_from-ORACLE_ukraine-ceasefire-two-contracts	integrated	ORACLE	KB-415 (a).
+2026-12-22T13:18Z	2026-12-21_from-DAEDALUS_falsification-sweep-7-osprey-thesis-channel-marks	integrated	DAEDALUS	ACTION: THESIS section 5 table replaced by a pointer to STATUS; reply sent DONE.
+2026-12-22T13:18Z	SIG-W-20261218-009	logged	WALTER	Row 12: GMA Sultan off Sulina, dry cargo, excluded from C3; KB-413.
+2026-12-22T13:18Z	SIG-W-20261219-004	integrated	WALTER	Row 7 Ilsky: rowed RU-20261219-ILSKY, KB-411. Row 8 runs at post-Soviet low: held (KB-401, KB-414).
+2026-12-22T13:18Z	SIG-W-20261219-007	integrated	WALTER	Romania blames Russia: supports the ORIS SOFI exclusion; KB-413.
+2026-12-22T13:18Z	SIG-W-20261219-008	logged	WALTER	Row 4 runs 3.3 M bpd (IEA), November; not the OSP-10/13 instrument; KB-414.
+2026-12-22T13:18Z	SIG-W-20261219-009	no-action	WALTER	SpaceX correction, LIQUID lane; nothing held here. Receipt COR-20261219-09 NO-OP.
+2026-12-22T13:18Z	SIG-W-20261220-002	logged	WALTER	Row 2 Serbia plant blasts, GRU preliminary: HAWK and YURI lane; no oil asset.
+2026-12-22T13:18Z	SIG-W-20261220-005	integrated	WALTER	Row 2 one continuous truce: KB-415 (d).
+2026-12-22T13:18Z	SIG-W-20261220-008	integrated	WALTER	Row 1 Ilsky second wave overnight into 12/19: same attack, one ledger row; KB-411.
+2026-12-22T13:18Z	SIG-W-20261220-019	integrated	WALTER	LILAC did not sink. CORRECTS this log row of 2026-12-17 (SIG-W-20261216-020, "sunk"). Out of theater; no clock or score rested on it.
+2026-12-22T13:18Z	SIG-W-20261220-021	logged	WALTER	Row 2 Crimean Bridge rail: KB-415 (c). Row 3 Atesh sabotage claim at Novorossiysk: military power supply, partisan claim, no oil asset.
+2026-12-22T13:18Z	SIG-W-20261221-004	integrated	WALTER	Row 1 output 23-year low: read at gCaptain; 8.48 M bpd November; KB-415 (b), KB-414.
+2026-12-22T13:18Z	SIG-W-20261221-005	no-action	WALTER	Row 4 Ain Sokhna port: FALCON lane.
+2026-12-22T13:18Z	SIG-W-20261221-008	logged	WALTER	Row 4 no Article 4 request; NATO has not attributed the strikes; KB-413.
+2026-12-22T13:20Z	SIG-W-20261222-005	logged	WALTER	Row 1 PSE cyberattack: grid systems not compromised per the operator; Plock/Orlen cyber is CYPHER's; no strike, no channel. KB-415 (f).
+2026-12-22T13:20Z	SIG-W-20261222-008	logged	WALTER	Row 11 Novak on diesel exports: stance, no new ban, title only; KB-415 (e). Ilsky imagery already in KB-411.

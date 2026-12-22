@@ -247,3 +247,24 @@ CONFIRMED = any in-window first-published 4-wk figure below 3.50. FAILED = all i
 ```
 Registered 2026-11-06 by OSPREY (osprey-1106), commit f4414148c 11:16:28 ET; stamp corrected from a narrative "~11:50 ET" the same day, no letter or probability changed. BASE RATE: of the 4-wk prints held from 8/16 to 11/1 only one is under 3.50 (3.46 to 8/23); lows since are 3.54 and 3.55; the 8/30 and 9/6 prints are missing. The series now sits at 3.65 with a 3.97 weekly in it, so a sub-3.50 print needs several weak weeks. FOR: Kpler expects near-term storm and icing losses; a Novorossiysk hit. AGAINST: refinery outages free crude for export (Bloomberg 11/6). Comparison: none published. No BRENT row covers this print (checked 11/6); BRENT owns the oil read, this desk owns the C2 limb. Consumer: BRENT, HAWK.
 ```
+
+## Header stamp 2026-12-18 (moved 2026-12-22) VERBATIM
+**bytes:** 229 · **crc32:** 1877586188
+
+```
+# As of 2026-12-18: 5 CONFIRMED / 5 FAILED / 0 PARTIALLY / 0 VOIDED / 4 OPEN (OSP-09, -10, -13, -14). OSP-11 resolved FAILED 12/18 at 25% (Brier 0.0625, KB-OSPREY-405). Prior stamps → thesis/PREDICTIONS_ARCHIVE.md (2026-12-18).
+```
+
+## OSP-10 · `Notes` (moved 2026-12-22) VERBATIM
+**bytes:** 1182 · **crc32:** 1017876708
+
+```
+Registered 2026-11-06 by OSPREY (osprey-1106), commit f4414148c 11:16:28 ET; stamp corrected from a narrative "~11:50 ET" the same day, no letter or probability changed. BASE RATE: every monthly figure held since June is under 4.5: June 3.8, July 3.6, August 3.8, September under 4, October about 4.3 est. (Kpler); but late October ran about 5. COMPARISON: Kpler 10/28 gives 4.0-4.5 if attacks resume and 5.0-5.5 if not, no probabilities; attacks resumed 10/30. DIFFERENCE from a simple Kpler read: the month starts near 5, so outages must average about 500 kb/d; YANOS alone is about 300 kb/d design if the halt holds. Nameplate is not throughput, so 60%, not higher. Feeds the band re-derivation OWED-52. Consumer: BRENT. || RE-MARK 2026-11-20 (osprey-1120): new evidence since registration, Reuters 11/10 (~500k t/d, ~3.7 M bpd, KB-277) and 11/18 (~400k t/d, ~2.9 M bpd, KB-300). Bins on this row's instrument, conditional on a print: <3.00 10% / 3.00-3.79 55% (OSP-13) / 3.80-4.49 25% / >=4.50 10%; this row is the union of the lower three = 90%. Question, instrument and grading conditions UNCHANGED. EVALUATED: the 90% scores; the 60% is first-call calibration. KB-OSPREY-311.
+```
+
+## OSP-13 · `Notes` (moved 2026-12-22) VERBATIM
+**bytes:** 999 · **crc32:** 1258615762
+
+```
+Registered 2026-11-20 by OSPREY (osprey-1120) on PROME prome-77's letter item 4 (the 11/19 forward view's unscored '3.0 to 3.8, about 70%'). BINS on the binding instrument, conditional on a print (no mass on NO-VERDICT): <3.00 10% / 3.00-3.79 55% / 3.80-4.49 25% / >=4.50 10%; OSP-10 re-marked to 90% the same day for coherence. The 70% of 11/19 is SUPERSEDED, not scored. BASE: end-October ~700k t/d (~5.1 M bpd), Reuters 11/10 ~500k (~3.7), 11/18 ~400k (~2.9) on my 7.33 bbl/t conversion; a day-weighted month ~3.5. SPREAD ~0.4 because Reuters' industry tonnes, EA and Kpler are different bases (October: Kpler ~4.3 est.). WHAT WOULD CHANGE IT: a fast repair wave (late-October precedent: ~5 within weeks) pushes toward 3.80-4.49; a strike lull from a truce would too; a second wave keeps it low. Material: feeds the band re-derive (OWED-52, Will-gated) and BRENT's products read. Data-decree risk: no print = NO-VERDICT. DIRECTION: CONFIRMED fits this desk's C1 5. Consumer: BRENT. KB-OSPREY-311.
+```

@@ -38,15 +38,11 @@ On **8/8** a US-brokered understanding had Ukraine agree not to strike **CPC inf
 - **Two ledger-completeness failures found late** (Taman 7/30 after 21 days; the Yanina sinking 8/1 after 38 days): a sweep anchored on a facility list or an object class certifies coverage it cannot deliver. **The Channel-3 instrument is now a dated-window maritime bulletin run first**, before any name query (LESSONS 7, 8).
 - **Two label failures (9/2, 9/8):** a DARK mark licensed a ~45%-stale floating-storage figure, and an uncited June table cell travelled as a "May-vintage" Urals discount. **A label is not provenance**; this desk now carries no figure it cannot trace to a KB row.
 
-## 5. Channel state and what to watch (reconciled 2026-10-29 — `STATUS.md` is canonical)
+## 5. Channel state and what to watch
 
-| Channel | Mark | What would move it |
-|---|---|---|
-| Refineries/products | **5 🔴** (Will, WQ-276, executed 9/29) | Down: EXIT RULES §1b. 5→4 needs an independent capacity-offline aggregate <40% on two prints AND 14 days with no refinery row (leg A met 10/29; no aggregate since 9/8, blackout day 60 = 11/2). 4→3 needs runs ≥4.5 M bpd for two months. |
-| Crude-export terminals | **5 🔴** (re-armed 10/18 on the St Petersburg oil terminal) | Down: §1b (Bloomberg 4-wk ≥3.9 twice). Kill: 30 days with no in-geography row AND ≥3.5 with no shut-in, earliest 11/17. |
-| Shadow-fleet / perimeter | **3 🟠** | Kill needs 21 days with no qualifying tanker strike (met since 10/27) AND no war-risk repricing (NOT met: general-transit repricing; WQ-470 rescopes it forward). Up: a named crude tanker sunk in geography. |
+**Marks, clocks and evidence live in `STATUS.md` § THREE-CHANNEL DASHBOARD; what moves each mark lives in `CLAUDE.md` § EXIT RULES.** No mark is repeated here (changed 2026-12-22 on DAEDALUS's 12/21 packet: the table of 10/29 still showed terminals 5 and tankers 3 after the 11/25 step-down and the 11/27 kill; that table is in git history).
 
-**The single most important observable is now whether Ukraine resumes refinery strikes** (`OSP-07`): it decides whether C1's quiet is leverage or an end state. Second: the weekly Bloomberg seaborne-crude print (3.59 to 10/18, the lowest in a month). Third: any independent capacity-offline aggregate or runs print, without which the C1 downgrade test is unreachable after 11/2.
+**What decides the picture:** whether Ukraine keeps striking refineries through the holiday truces; the weekly Bloomberg seaborne-crude print; the monthly refinery-runs print.
 *(v1.0 table of 2026-09-16, which read C1 = 4, is in git history.)*
 
 ## 6. Known holes in the model, written down so they are distinguishable from blind spots

@@ -158,3 +158,4 @@ Key accounts for real-time military tracking:
 | **CREA** (energyandcleanair.org) | Shadow-fleet flagging/enforcement data | Via Kyiv Independent 9/25. HAWK owns enforcement. |
 | **Caliber.az · TradeWinds** | Vessel-strike confirmation (Aroyat 9/27) | TradeWinds paywalled — headline + timestamp only. |
 | **Kommersant** | Russian port loadings (Novorossiysk) | Relay-level; figures conflicted between two relays 9/29. |
+| **NASA FIRMS** 7-day CSV (firms.modaps.eosdis.nasa.gov/data/active_fire/…/csv/…_Russia_Asia_7d.csv) | Independent heat detection at a named plant | No key needed; answered 12/22. Keeps 7 days only: pull within a week of a strike. Silence proves nothing without a clear pass after the strike; refinery flares also show. |
