@@ -1,0 +1,87 @@
+# The strongest alternative to Grind, and the 12/21 credit cell
+
+Written 2026-12-22T11:49:32-05:00. NEXUS, Will's own window (Claude Code, Fable 5.2, laptop). Asked by Will 11:44 ET 12/22. Built on the morning pass (`RECORD.md`, same folder). No Conf, letter, grade, root count or threshold moved. The 12/22 views keep their odds and dates.
+
+## 1. New data since the 08:26 ET pass
+
+| Item | Reading | Source, time read |
+|---|---|---|
+| HY, obs 12/21, first-published | **357 bp** (365 on 12/18, 391 on 12/15) | FRED API `BAMLH0A0HYM2`, 11:45 ET 12/22 |
+| Tiers, obs 12/21 | BB 210 (−7), B 399 (−10), CCC 1,342 (−7), IG 96 (−1) | FRED API, 11:45 ET |
+| Same day, 12/21 | S&P 500 +0.65% (FRED 7,349.2, matches the vendor's 7,349.16), Brent February +0.65%, 10-year par +4 bp to 5.02 | FRED, vendor, Treasury |
+| Midday 12/22, intraday | Brent February 93.35 (+3.0% on 90.61), March 91.18 (+2.9%), April 89.19; Feb−Apr 4.16; S&P futures 7,362.25 (−0.7%); 10-year index 5.018 from 5.010 (about +1 bp); KRE 60.535; VIX 17.79 | one vendor, 11:45 ET, not closes |
+
+Check on the 357: one source (ICE through FRED); four tiers moved the same way; FRED's S&P cell for the same date matches the vendor. LIQUID owns the series and has not graded it. A second FRED download path returned nothing on one try and was not retried.
+
+## 2. The alternative: an oil-led squeeze through rates
+
+Grind says: slow damage (payrolls −6K, CRE recognition, auto delinquency), no break, because funding is quiet and credit is narrowing.
+The alternative says: Gulf attacks lift oil; oil lifts inflation compensation; that holds the 10-year over 5.0 and makes a January hike surer; higher-for-longer lands on small banks, CRE and the low-end consumer, already the weak points; credit joins last.
+Why it is the strongest: the evidence behind Grind (funding, credit spreads, claims) sits at the END of this chain and cannot test its start. It would also give the December small-bank fall a cause and join R2 to R1.
+The other alternative, plain relief (the December fear has unwound and nothing is wrong), is weaker: payrolls, OREO, CMBS re-defaults and auto 90+ do not depend on the tape. The 357 cell supports relief in credit; it does not support the oil squeeze.
+
+## 3. Fits the oil explanation, or separates it
+
+Competing causes for the rise in yields: the Fed path on domestic prices (core CPI +0.245%, PPI 4.90%); a global rates move (ECB +25 on 12/17, BOJ +25 on 12/18; Bund, gilt and JGB rose 8 to 9 bp with Treasuries on 12/17); the unwinding of December's fear (stocks and yields up together); supply and term premium (dealer long-end stock $155.158B, the auctions). For the banks: a cyber scare, or something not named (REGINALD 40 / 30 / 30, all unconfirmed).
+
+| Evidence | Class | Why |
+|---|---|---|
+| 10-year 5.02 [12/21]; January hike about 82% [12/19, ORACLE] | fits only | every competing cause gives the same |
+| Brent and the 10-year together 0.73, 11/27 to 12/21 | fits only | on 12/16 and 12/17 stocks rose too; 0.39 without four days; start date chosen after the fact |
+| Brent up about 3% today after the ship news | fits only | shows oil answers attacks; says nothing about yields |
+| KRE left out of the rebound | fits only | fits higher-for-longer from any cause, or cyber |
+| Bund, gilt and JGB up with Treasuries 12/17 | fits only | oil is global, so are the ECB and BOJ |
+| A day with oil up and stocks DOWN (today): do yields rise? | separates | a risk-appetite swing puts yields down or flat; oil puts them up. 11:45 ET: about +1 bp against about +3 to +4 implied by the 11/27 to 12/21 fit. Weak so far |
+| Hourly, 12/17: futures followed stocks (0.64), not oil (0.10) | separates, against | the largest day of the window was not oil's |
+| Breakeven against real part: 12/15 to 12/21, 10-year +18 = real +10, breakeven +8 | separates, in part | the breakeven part is oil's (0.68 bp per 1%, t 4.5); the real part is the Fed path or supply, unless the Fed is answering oil |
+| 20-year sale today (BOND) | separates | clean sale: supply is not today's cause. Failed sale: a competing cause for today |
+| A stated loading halt (BRENT) | separates | a lost barrel lasts; a risk premium fades. Every December episode so far was premium, no barrel |
+| HY 357 [12/21], narrower on the day the 10-year crossed 5.0 | separates, against the credit leg | rates and oil are not reaching credit so far |
+| HY wider on an up day for stocks (my registered mind-changer) | would separate | wider on a down day is ordinary and fits only |
+
+## 4. What BOND and BRENT can change today, and what stays open
+
+BOND (after the 13:00 ET 20-year reopening, $13B; fail line indirect bidders under 57.11%; BOND about 70% clean; 12/22 par curve tonight):
+
+| Outcome | Effect on the alternative |
+|---|---|
+| Clean sale, Brent February closes 2% or more over 90.61, par 5.04 or more | first separating day FOR oil → yields; n = 1; also HENRY's second close over 5.0 |
+| Clean sale, par 5.02 or less | counts AGAINST on the cleanest day available: a 3% oil day moved the close by nothing |
+| Par 5.03 | no verdict, as frozen this morning |
+| Failed sale | tonight's check unreadable (the confound named this morning); rates worsen by a different door, supply, not oil |
+
+BRENT (about 14:35 ET, after the settle window; FALCON's ask: is Basra crude loading; HAWK's: two Ras Tanura tanks reported damaged 11/25, MEES):
+
+| Outcome | Effect |
+|---|---|
+| Official Basra crude halt (FALCON about 20% to 12/29; a day or more about 6%) | first stated barrel: M-06 and the Energy → prices chain row change; the oil move gains duration |
+| Official denial, Feb−Apr back under +3.50 | a premium again; today's move likelier to fade |
+| No official word (most likely) | nothing changes |
+| Ras Tanura tanks accepted | changes the reading of Saudi November (T-10 / T-29), not today's link |
+
+Open whatever they find:
+1. Yields → small banks: cause of the December fall UNKNOWN; no desk measures KRE against oil or rate days.
+2. Banks → credit: HY 357 and narrowing; no REG-39 window TRUE.
+3. Credit → funding: NO through 12/21, and LIQUID's gate is blind 12/29 to 1/05.
+4. Whether one day generalises: the link was near zero in October and November.
+5. The causes of 12/17 and 12/21.
+6. Who is firing; December Saudi output (about 1/14); Hormuz flow (ungradeable, L12).
+7. Oil → US consumer prices: gasoline and diesel were falling to 12/14 (CARL); no desk joins BRENT, CARL, BOND and ORACLE on whether $93 Brent moves the Fed.
+
+So today can firm or weaken the FIRST link only. The links that would turn Grind into Break have later tests: KRE under $60 with deposits falling in the H.8; HY wider on an up day; view ① below.
+
+## 5. Forecasts, as made, with the new cell beside them
+
+| Forecast | Set | As made | With HY 365 [12/18] | With HY 357 [12/21] |
+|---|---|---|---|---|
+| Bank fall does not join credit or funding, windows to 12/18 | 12/15 | about 85%; 70% on 12/16 | HELD, read back 12/22 08:26 ET, unscored | closed; unchanged (357 is after its window) |
+| PRED-51: 12/31 HY cell at 352 or more | 11/20 | 40% | YES side by 13 bp | YES side by 5 bp, seven cells to go. Base rate, not a re-mark: seven cells on, no more than 5 bp lower in 64% of 777 windows, 40% of 128 starting 330 to 400 |
+| View ①: no cell dated 12/22 to 12/30 at 385 or more | 12/22 08:26 ET | about 80% | needed +20: happened in 18% (23%) | needs +28 in six cells: 8% of 778 (14% of 129). The 80% stands as made |
+| View ②: an oil-shock day 12/23 to 12/31 | 12/22 08:26 ET | about 30% | — | window opens tomorrow; today is outside it |
+| View ③: tonight's link check, NOT a clean forecast | 12/22 08:26 ET, oil already up | no odds | — | 11:45 ET: the +2% oil condition is met intraday; the 10-year points to 5.03 or lower |
+| RED-27 (peak to 12/30 under 395), RED's | — | RED's | 30 bp clear | 38 bp clear |
+| LIQ-08 (any cell 400 or more), LIQUID's about 12% | — | LIQUID's | needs +35 | needs +43 (3% of 777; 5.5% of 128) |
+
+Also: 357 is 7 bp over BOND's 350 line (two closes at or under it step VX-BND-02 down). A crossing before the 1/04 cell would be narrowing; from 1/04 the CSC step (8 to 19 bp, LIQUID, one source) is arithmetic. QUBE's third repair leg (HY under 365) is QUBE's to grade.
+
+Base-rate script: the morning's `base_rates.py` method on FRED cells 2023-12-26 to 2026-12-21, run inline 11:45 ET, not saved.
