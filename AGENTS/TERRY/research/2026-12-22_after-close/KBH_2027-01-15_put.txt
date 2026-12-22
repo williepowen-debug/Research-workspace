@@ -1,0 +1,43 @@
+TERRY live option-chain fetch
+=============================
+Data only — no broker access, no execution recommendation.
+
+Underlying: KBH  Spot: 38.70 (as-of 2026-12-22 16:24)
+Expiry: 2027-01-15  Type: put  Rows: 13
+Greeks (Delta/Theta): N/A — yfinance does not provide them.
+
+Strike   Mny%    T  Bid    Ask    Mark   Sprd%   IV%     Vol    OI     Flag      LastTrade
+-------  ------  -  -----  -----  -----  ------  ------  -----  -----  --------  ----------------
+  33.00   -14.7  P   0.35   0.45   0.40   25.00   57.52    220      0  -         2026-12-22 15:59
+  34.00   -12.1  P   0.50   0.60   0.55   18.18   56.06    206      2  -         2026-12-22 15:59
+  35.00    -9.6  P   0.70   0.80   0.75   13.33   54.74    480    364  NONMONO   2026-12-22 15:59
+  36.00    -7.0  P   0.65   1.05   0.85   47.06   54.79    173     13  NONMONO   2026-12-22 15:59
+  37.00    -4.4  P   1.35   1.40   1.38    3.64   53.61    196     84  -         2026-12-22 15:59
+  38.00    -1.8  P   1.75   1.80   1.77    2.82   52.64    710     84  NONMONO   2026-12-22 15:59
+  39.00     0.8  P   1.70   2.30   2.00   30.00   52.98    189    160  NONMONO   2026-12-22 15:59
+  40.00     3.4  P   2.70   2.85   2.78    5.41   50.20    232    565  -         2026-12-22 15:59
+  41.00     5.9  P   3.20   3.80   3.50   17.14   51.90      6     13  -         2026-12-22 15:59
+  42.00     8.5  P   3.60   4.30   3.95   17.72   54.20     47   1538  -         2026-12-22 15:57
+  43.00    11.1  P   4.60   5.50   5.05   17.82   53.66      8      4  -         2026-12-21 15:40
+  44.00    13.7  P   5.20   6.40   5.80   20.69   51.27      6     11  -         2026-12-22 14:38
+  45.00    16.3  P   5.80   8.00   6.90   31.88   60.45      3   1846  -         2026-12-22 09:58
+
+TERRY liquidity flags
+- Wide spread rows >15% of mark: 9
+- Thin OI rows <100 OI: 8
+
+TERRY quote sanity
+  ⚠️  NONMONO    4 row(s)
+     NONMONO base rate: 4/13 rows = 31% of the displayed strip.
+     ⚠️  It flags BOTH sides of an inverted pair and does NOT say which one is wrong — usually the one with the OLDER lastTradeDate. Check that before blaming a strike.
+     🟠 CHAIN-QUALITY READ: at 31% the STRIP is broadly unreliable, not any one strike. Trust high-OI / round-number strikes and re-pull anything else before it carries a number.
+
+Freshness: freshest trade in set = 2026-12-22 15:59 (fetch 2026-12-22 16:24).
+
+⚠️  BID/ASK AGE IS UNKNOWN AND UNKNOWABLE FROM THIS FEED.
+   The spot above is Yahoo-declared real-time. The option bid/ask carries NO
+   timestamp and no delay flag, and is NOT proven contemporaneous with it.
+   ⛔ THESE ARE SCREENING MARKS, NOT FIRE-TIME MARKS. Take the price you
+      actually transact on from the BROKER chain. (2026-09-11: this tool read
+      ~10% high on the bid vs the broker, on the side being sold.)
+Trade-card reminder: feed these into a fire card's LIVE-MARKS block; execution still requires Will approval.

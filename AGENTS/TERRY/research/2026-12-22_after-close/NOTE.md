@@ -35,3 +35,5 @@ Counterevidence: no barrel shown lost; the market's implied strike odds fell fro
 
 - **10-year (2026-12-22 16:12 ET):** Treasury par 5.02 on 12/22, unchanged; a second close over 5.00 (BOND, read at Treasury). BOND: no direction. HENRY has not graded. **NO CARD**, as in `FORKS.md` row 2.
 - **PJM auction, WATT:** cleared at the $337.83 cap, 16,313 MW short. **Listed, WAIT: `LOOK-VST-FEB155165-DEC22`** (`setups/WORTH_A_LOOK.md`, CAL-0033 0.33). UNATTRACTIVE at the 16:12 ET price; PROMISING BUT UNCERTAIN on a red day at $3.10 or less. No reaction visible after hours: VST $148.43 at 16:07 ET.
+- **KB Home, HOMER:** orders -24.3%, next-quarter margin guide 11.2% to 12.8%. WQ-898 C follow-through test met on the 12/16 Horton view: **card `IDEA-DHI-FOLLOW-DEC22`, CONDITIONAL, NOT-FIRED, NOT approved, rec WAIT** (125/110 February put spread, $3.75 or less on a green day). KB Home itself: PASS stands, the event is spent.
+- **REGINALD:** KRE $60.61 settled, REG-T-01 NOT FIRED; no bank event; 55% for a close under $60 by 12/31, no edge. **NO CARD.** HY 357 [12/21].

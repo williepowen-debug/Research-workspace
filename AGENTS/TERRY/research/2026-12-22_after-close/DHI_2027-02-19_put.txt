@@ -1,0 +1,36 @@
+TERRY live option-chain fetch
+=============================
+Data only — no broker access, no execution recommendation.
+
+Underlying: DHI  Spot: 129.98 (as-of 2026-12-22 16:24)
+Expiry: 2027-02-19  Type: put  Rows: 9
+Greeks (Delta/Theta): N/A — yfinance does not provide them.
+
+Strike   Mny%    T  Bid    Ask    Mark   Sprd%   IV%     Vol    OI     Flag      LastTrade
+-------  ------  -  -----  -----  -----  ------  ------  -----  -----  --------  ----------------
+ 110.00   -15.4  P   1.45   1.85   1.65   24.24   42.77      5     21  -         2026-12-21 14:20
+ 115.00   -11.5  P   2.35   2.75   2.55   15.69   41.19     10     18  -         2026-12-22 14:11
+ 120.00    -7.7  P   3.30   4.10   3.70   21.62   40.31     20     76  -         2026-12-22 14:11
+ 125.00    -3.8  P   5.20   5.90   5.55   12.61   39.57      5     43  -         2026-12-21 14:06
+ 130.00     0.0  P   7.50   8.10   7.80    7.69   38.53     11    119  -         2026-12-22 13:55
+ 135.00     3.9  P  10.10  10.90  10.50    7.62   38.06      2    195  -         2026-12-22 15:34
+ 140.00     7.7  P  13.20  14.20  13.70    7.30   37.79      1    148  -         2026-12-21 10:02
+ 145.00    11.6  P  17.10  18.00  17.55    5.13   38.09      1     59  -         2026-12-17 09:30
+ 150.00    15.4  P  20.80  22.90  21.85    9.61   43.45      2     86  -         2026-12-21 10:48
+
+TERRY liquidity flags
+- Wide spread rows >15% of mark: 3
+- Thin OI rows <100 OI: 6
+
+TERRY quote sanity
+  ✓ no quote defects: no locked, crossed, dead or no-bid rows; strike monotonicity holds
+
+Freshness: freshest trade in set = 2026-12-22 15:51 (fetch 2026-12-22 16:24).
+
+⚠️  BID/ASK AGE IS UNKNOWN AND UNKNOWABLE FROM THIS FEED.
+   The spot above is Yahoo-declared real-time. The option bid/ask carries NO
+   timestamp and no delay flag, and is NOT proven contemporaneous with it.
+   ⛔ THESE ARE SCREENING MARKS, NOT FIRE-TIME MARKS. Take the price you
+      actually transact on from the BROKER chain. (2026-09-11: this tool read
+      ~10% high on the bid vs the broker, on the side being sold.)
+Trade-card reminder: feed these into a fire card's LIVE-MARKS block; execution still requires Will approval.
