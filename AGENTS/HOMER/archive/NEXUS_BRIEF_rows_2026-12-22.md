@@ -1,0 +1,15 @@
+# NEXUS_BRIEF rows replaced 2026-12-22 (verbatim, pre-edit)
+
+> Historical. The brief is current.
+
+**Status:** 🔴 **Thesis formally graded 11/20: 0 of 5 legs killed, 🔴 holds** (next grade 2027-02-20). FHA delinquency fell a second quarter (11.74%) while the FHA foreclosure rate hit 1.89%, a 9-year high (migration into foreclosure; HOM-02 MISSED; HUD: FHA starts +36% YoY but new 90+ −18.4%, so old distress converting, fresh distress not shown accelerating). Builders: NAHB HMI 24 Dec, 42% cutting prices (Orange), average cut 7%; **Lennar Q4 orders −20%, next-quarter margin guide about 11%; call read 12/17: orders mostly the market, margin depth mainly Lennar's own**. **Pending sales −18.8% YoY Nov (12/17), new series low;** **existing-home sales 3.49M Nov, NAR's lowest since July 2010 (HOM-09 HIT)**. Trepp MF DQ 8.25% / SS 9.31% (Nov); 90+/FC 882K ORANGE (Sept; no ICE print since; C1 UNGRADED from 12/12). **PMMS 7.15% [12/17]; spread ~225bp.**
+
+**As of:** 2026-12-17 12:58 ET: Lennar call, builders view, pending sales, Census starts, PMMS, catalysts; other rows carry their own dates (prior As-of lines: git log -p of this file). Rows replaced today, verbatim: `archive/NEXUS_BRIEF_rows_2026-12-17.md`.
+
+| **CARL, LABOR, REGINALD, CORAL, MARCO** | 🔴 **UPDATED 12/17 — Lennar broke on volume AND margin (8-K 12/16; call 12/17, third-party transcript):** FQ4 (Sep–Nov) orders **15,954 homes, −20%** (East −32%, West −24%); GM **12.2%, 14.4% before $163M impairments** (17.0%), under its 15.5–16.0% guide. **FQ1 guide: GM ~11% = SG&A ~11%, orders 16,000 (−14%); FY27 deliveries ~70,000 (77,670)**. **Call: incentives 12.8% (12.0%) and more no longer brought sales; cancellations not mentioned, bulk share not given (both UNKNOWN); unsold finished homes 2.5 per community (1.8).** Earlier, 12/08: Toll contracts −14.7%, HOV −12.7% (secondary), DHI −7% | 🔴 HIGH | LABOR: about 10% fewer Lennar deliveries planned for 2027. REGINALD: earnings, not solvency (no revolver draw, debt/capital 16.6%), but option-held land is being carried longer and impaired. CARL: retail and bulk rental buyers both slowed. MARCO: Lennar reports a small rise in cycle time and cost as immigration enforcement "became more prevalent". CORAL: East = FL, NJ, PA, not a Florida figure. **Orders: mostly the market. Margin depth: mainly Lennar's land; do not carry 11% to peers.** Tests: KB Home 12/22 after close (same months), DHI 1/19 |
+
+- **Builders (12/17, after the Lennar call):** the orders fall is the group's, the margin collapse mainly Lennar's. Unscored: KB Home orders down YoY 12/22 ~85%, down 15% or more ~50%; DHI orders down YoY 1/19 ~85%, DHI margin ≤17.5% ~40%; Nov new-home sales below 701K ~80%. Changes my mind: KB down less than 10%, DHI inside 18–18.5% with orders flat or up, or NAHB traffic ≥20. Counter: Oct new-home sales +7.5% YoY (ns).
+
+| **12/22 after close** | **KB Home FQ4 (issuer-stated; call 17:00 ET)** | orders YoY over the same months as Lennar's −20%; cancels (18% FQ3) |
+
+| 12/23 | Census new-home sales, BEA | new-home sales vs 701K |

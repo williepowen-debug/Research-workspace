@@ -17,3 +17,7 @@ receipt_date	correction_id	action	note
 2026-12-06T04:42Z	COR-20261205-08	NO-OP	scope=HOMER carries no Citizens board date on any surface (grep of STATUS, KB_LIVE, CATALYSTS, NEXUS_BRIEF, STATE_HSG 2026-12-05). FL statewide insurance is CORAL's; 
 2026-12-08T17:22Z	COR-20261208-11	APPLIED	artifact=AGENTS/HOMER/workbook/BUILDER.tsv#TOL FQ4-2026 CANCELS 8.4% OF SIGNED (FLAT); validation_ref=PROME/inbox/processed/2026-12-08_from-HOMER_housing-cards-12-08.md#Facts row 3; HOMER authored the IS: carried on BUILDER TOL row 126 and STATUS Builder earnings since 12/08 12:07 ET; no further change
 2026-12-16T16:39Z	COR-20261215-34	APPLIED	artifact=AGENTS/HOMER/workbook/MULTIFAMILY.tsv#MSCI RCA CPPI (via WALTER); validation_ref=AGENTS/HOMER/workbook/KB_LIVE.tsv#KB-HOMER-044; 
+2026-12-22T21:15Z	COR-20261219-09	NO-OP	scope=SpaceX debt is LIQUID's and no HOMER row used it; 
+2026-12-22T21:15Z	COR-20261220-09	NO-OP	scope=Destiny USA mall bonds are CREED's (retail, not multifamily) and no HOMER row cites them; 
+2026-12-22T21:15Z	COR-20261220-13	NO-OP	scope=Bank OZK claims belong to OZK and REGINALD and no HOMER row cites card 011 row 1; 
+2026-12-22T21:15Z	COR-20261220-14	NO-OP	scope=Data-center bans are outside HOMER's domain and no HOMER row cites card 011 row 7; 

@@ -258,3 +258,30 @@ SIG-W-20261001-013	2026-10-02	noted-off-domain	electricity price = ENERGY/BLS; H
 2026-12-17T17:58Z	SIG-W-20261217-006	INTEGRATED	WALTER	ACTION done: starts and permits recorded from Census CB26-201 at the issuer (PRICING row 2026-11); every housing and PMMS figure on the card agrees. Claims and Philadelphia Fed are LABOR and ISHM. No band.
 2026-12-17T17:58Z	SIG-W-20261217-007	INTEGRATED	WALTER	INFO: Florida Realtors November statewide. CORAL owns every statewide Florida figure, so none is recorded here; pointer only. No score moved.
 2026-12-17T17:59Z	2026-12-17_from-BOND_mortgage-spread-225bp	INTEGRATED	INBOX	INFO: PMMS 7.15%, 10Y 4.90% [12/16], spread 225bp: agrees with HOMER RATES row of 12/17. One figure, two desks. 10Y about 4.98 at midday (BOND, vendor) noted, not recorded as a close.
+2026-12-22T21:17Z	SIG-W-20261217-013	INTEGRATED	WALTER	UWMC 0.99 close 12/16 added to KB-HOMER-045 (servicers). No score, band or count moved.
+2026-12-22T21:17Z	SIG-W-20261218-008	INFO-LOGGED	WALTER	St. Johns steady, no homes line reached; read beside the flood ZIP row (STATE_HSG 12/22). CORAL and AEOLUS own the gauges. No score, band or count moved.
+2026-12-22T21:17Z	SIG-W-20261218-009	INTEGRATED	WALTER	Claros Arizona apartment foreclosure ($100.9M carry at 9/30) added to KB-HOMER-044; named case is CREED's ledger. No score, band or count moved.
+2026-12-22T21:17Z	SIG-W-20261219-004	INFO-LOGGED	WALTER	Northern Village (St. Louis County) named case; CREED's ledger. Not Sun Belt and loan size unknown, so not a theme member. No score, band or count moved.
+2026-12-22T21:17Z	SIG-W-20261219-009	INFO-LOGGED	WALTER	SpaceX correction, receipt NO-OP (COR-20261219-09). No score, band or count moved.
+2026-12-22T21:17Z	SIG-W-20261220-003	INTEGRATED	WALTER	CSG Forte outage: caveat on January rent-lateness readings, carried with CYPHER's 12/22 packet (KB-HOMER-049). No score, band or count moved.
+2026-12-22T21:17Z	SIG-W-20261220-009	INFO-LOGGED	WALTER	Destiny USA mall correction, receipt NO-OP (COR-20261220-09). Retail, CREED's. No score, band or count moved.
+2026-12-22T21:17Z	SIG-W-20261220-010	INTEGRATED	WALTER	Row 3 (2021-22 apartment coverage) added to KB-HOMER-044; row 15 (home equity) to KB-HOMER-049. No score, band or count moved.
+2026-12-22T21:17Z	SIG-W-20261220-011	INTEGRATED	WALTER	Row 8 (originations, credit supply) to KB-HOMER-049; row 9 (Ginnie servicers, an opinion column) to KB-HOMER-045; row 13 (Las Vegas -2.7%) already held from LVR 12/08. No score, band or count moved.
+2026-12-22T21:17Z	SIG-W-20261220-012	INFO-LOGGED	WALTER	Florida population growth +78,530; MARCO and CORAL own it, no HOMER row. No score, band or count moved.
+2026-12-22T21:17Z	SIG-W-20261220-013	INFO-LOGGED	WALTER	OZK; receipt NO-OP (COR-20261220-13). No score, band or count moved.
+2026-12-22T21:17Z	SIG-W-20261220-014	INFO-LOGGED	WALTER	Data-center bans; receipt NO-OP (COR-20261220-14). No score, band or count moved.
+2026-12-22T21:17Z	SIG-W-20261220-015	INTEGRATED	WALTER	BCG on servicers reworking books for cash, and reverse-mortgage endorsements, added to KB-HOMER-045 (headline level). No score, band or count moved.
+2026-12-22T21:17Z	SIG-W-20261220-017	INTEGRATED	WALTER	Row 10 CONFLICTS with HOMER's record: Fitch text via Will 11/25 says all nine affirmed, outlooks cut on three, no rating downgrade. HOMER keeps its record; packet to WALTER 12/22. Rest already held. No score, band or count moved.
+2026-12-22T21:17Z	SIG-W-20261220-021	INFO-LOGGED	WALTER	Florida condo tax-value cap, title only; CORAL owns. No score, band or count moved.
+2026-12-22T21:17Z	SIG-W-20261220-023	INFO-LOGGED	WALTER	No HOMER row; the pending-sales repeat cites HOMER correctly. No score, band or count moved.
+2026-12-22T21:17Z	SIG-W-20261221-004	INTEGRATED	WALTER	Row 17 (apartment deliveries, RealPage November concessions) to MULTIFAMILY; row 18 (SPS suit, VA bill) noted, blurbs only. No score, band or count moved.
+2026-12-22T21:17Z	SIG-W-20261221-006	INFO-LOGGED	WALTER	Insurer-held residential mortgage lateness, poster's chart unchecked; SHADE verifies. Would matter to HOMER only after that read. No score, band or count moved.
+2026-12-22T21:17Z	SIG-W-20261221-008	INTEGRATED	WALTER	Forte still degraded 12/21; carried with KB-HOMER-049. No score, band or count moved.
+2026-12-22T21:17Z	SIG-W-20261221-009	INFO-LOGGED	WALTER	10-year 5.02 on 12/21; HENRY grades direction. Spread is re-read at the 12/23 or 12/24 PMMS. No score, band or count moved.
+2026-12-22T21:17Z	SIG-W-20261222-008	INTEGRATED	WALTER	Row 15 (new-home applications down a fifth month, no figure) used in the 12/23 new-home forward view; row 16 (Fannie foreclosure timelines from Jan 1) title only, docket note. No score, band or count moved.
+2026-12-22T21:17Z	SIG-W-20261222-009	INFO-LOGGED	WALTER	HENRY's 10-year grade read. No HOMER band keys on it. No score, band or count moved.
+2026-12-22T21:17Z	SIG-W-20261222-014	INFO-LOGGED	WALTER	Confidence 92.2; home-buying plans fell. Used as context for the new-home view, no figure given on the card. No score, band or count moved.
+2026-12-22T21:17Z	2026-12-18_from-REGINALD_united-fidelity-bid-summary	INTEGRATED	INBOX	Loan-pool bids 22.31% and 11.22% of book, both losing: MULTIFAMILY row 12/22 with REGINALD's caution. No score, band or count moved.
+2026-12-22T21:17Z	2026-12-21_from-CREED_absee-mf-negative-leverage	INTEGRATED	INBOX	MSCI October -6.3% YoY and negative leverage: MULTIFAMILY rows 12/22, CREED's pull cited. No score, band or count moved.
+2026-12-22T21:17Z	2026-12-21_from-DAEDALUS_falsification-sweep-7-homer-section-9-print	INTEGRATED	INBOX	DONE: section 9 entry written 16:13:22 ET 12/22, before the KB Home release was opened; commit 843ef9bd25. Reply sent.
+2026-12-22T21:17Z	2026-12-22_from-CYPHER_forte-outage-and-january-rent	INTEGRATED	INBOX	Caveat on January rent lateness: KB-HOMER-049; CYPHER re-checks 12/28. No score, band or count moved.
