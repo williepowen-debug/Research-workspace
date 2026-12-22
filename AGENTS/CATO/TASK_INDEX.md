@@ -8,7 +8,7 @@ Read only entries relevant to Will's current assignment. This is historical evid
 
 ## December 21 — WALTER headline logging
 
-[Investigation](runs/2026-12-21_walter-headline-logging.md): recommend keeping numbered title dispositions; actual ledger is one batch row with 145 items, not 145 rows. One-item aggregation would weaken existing input accounting unless redesigned. Final keep-current prompt drafted for Will, including handoff correction and clearing WILL_NEEDS; sending/application not verified. No build or CATO send; rewrite stays closed. See report closeout for owner limits.
+[December 22 update and receipts](runs/2026-12-21_walter-headline-logging.md#december-22--first-rewritten-boot-operator-preferences-and-ruling-receipts): WQ-954 ruled B, per-title logging retained; open-choice carry superseded. WQ-953 A implemented per PROME receipt, not independently accepted by CATO. Will wants persistent WALTER work until explicit closeout and intends a direct NEXUS window; coordination/adoption unverified. European-yield cadence suggestion is unapproved. Boot receipt evidence supports ongoing work, not a fresh rewrite acceptance audit. [Original investigation](runs/2026-12-21_walter-headline-logging.md): actual ledger is one batch row with 145 items, not 145 rows. No CATO build, send or launch.
 
 ## December 21 — RED scheduled work
 

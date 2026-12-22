@@ -2,7 +2,11 @@
 
 ## Next session
 
-**Orient and await Will. No open CATO assignment.** December 21 work is delivered: [RED and PROME dispositions](runs/2026-12-21_red-scheduled-work.md#december-21--later-owner-receipts-and-session-closeout), [WALTER logging investigation and final prompt](runs/2026-12-21_walter-headline-logging.md#december-21--final-discussion-and-session-closeout). Start follow-up with those receipts and changed evidence, not a repeated audit. WALTER's keep-current prompt was drafted for Will; its delivery/application is not verified. RED prep is complete at owner/NEON-reported scope; scheduled grades remain with RED. PROME's TERRY review is delivered, no policy change authorized. Levels-page publication/hosted inspection remains unverified here; no fourth parser edit/read cycle. Prior handoff/bank-event and approval limits stay in TASK_INDEX.
+**December 22 checkpoint: resume decision support with Will; no implementation assignment.** [WQ-951 review](runs/2026-12-21_red-scheduled-work.md#december-22--wq-951-retire-or-replace-decision-advice) delivered: recommend A, retire without replacement or weight changes. Still open at checkpoint; check for a subsequent ruling before continuing. B's sample/eligibility contradiction matters only if pursued. **955 and 956 are the next unreviewed choices** from Will's request for help; only provisional advice so far. Reuse completed reviews and their limits.
+
+**[WQ-952 ruled A](runs/2026-12-22_1013_wq952-search-and-grade.md):** later grading covers the remaining window; original search dates/evidence requirements survive. PROME owns FAL-11's December 24 search coverage check and year-end coordination (1825); no CATO monitoring or launch. **[953 A and 954 B receipts](runs/2026-12-21_walter-headline-logging.md#december-22--first-rewritten-boot-operator-preferences-and-ruling-receipts):** PROME reports charter mirrors implemented; per-title logging retained. CATO read receipts, did not independently audit implementation. The old logging choice is settled.
+
+**Will wants persistent working sessions:** finish startup and keep working; do not suggest WALTER closeout unless he asks. Relay/adoption of the drafted clarification is unverified. He intends a direct NEXUS window; avoid duplicating PROME's already-reported session, handoff/launch unverified. European-yield cadence simplification was advice only, not approved. WALTER boot observations and earlier owner limits are in the linked report; no new rewrite or fleet audit follows.
 
 ## Where to resume if asked
 
