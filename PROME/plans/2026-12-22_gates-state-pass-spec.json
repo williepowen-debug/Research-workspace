@@ -1,0 +1,43 @@
+{
+ "date": "2026-12-22",
+ "tag": "s3",
+ "docket": "DOCKET line 1800, DAEDALUS sweep 6 finding S3",
+ "plan": "PROME/plans/2026-12-22_gates-state-pass-PLAN.md",
+ "state": {
+  "GATE-HY-REKILL": "LIVE — NOT FIRED 0 of 2 through the 12/18 cell: HY 365 first-published, 105 above 260 (LIQUID grade 12/21); ⚠️ the index exit lowers the 1/04/2027 cell by composition, not healing",
+  "GATE-LIQ-069": "LIVE — legs fired stay 4 of 5, no new consequence; 12/18 cell: L1 NOT FIRED (BB 217), L4 NOT FIRED; L2, L3, L5 not re-read 12/21, L2 PROVISIONAL from 12/17 (LIQUID grade 12/21)",
+  "GATE-LIQ-072": "LIVE — leg (2) FIRED on the 11/20 cell (IG 98, above 94), consequence taken 11/24; basis 266 vs under 180 not met; legs (1), (4) UNGRADED, leg (3) CANNOT-FIRE (LIQUID 11/24)",
+  "GATE-LIQ-076": "LIVE — INDETERMINATE, 1 leg met (W3 12/18, MOVE uncorroborated), no write-up owed; first gradeable W1 covers: as-of 12/21 and 12/23; ⚠️ 942 A: about 2x the chances at 300,000",
+  "GATE-LIQ-079": "LIVE — NOT ARMED: SOFR99-IORB +9 bp [12/18] against +30 on two consecutive non-calendar days; cannot arm 12/29 to 1/05, next eligible 1/06 (LIQUID grade 12/21)",
+  "GATE-FALCON-001": "LIVE — leg 1 FIRED 7/23; leg 3 FIRED 8/15; leg 2 NOT MET (FALCON grade 12/22: 110.8% on 12/21 against 65% or less); override's second trigger (Jizan tanker hit 12/20) reviewed 12/22",
+  "GATE-OSPREY-001": "LIVE — ✅ OWNER-GRADED 12/18 (OSPREY 6d69dd4764), window 11/18 to 12/18: (a) CPC damage NOT FIRED, ⚠️ absence-based; (b) FIRED 7/24, stays; (c) Tengiz FM NOT FIRED, search-not-found",
+  "GATE-BRENT-COT-35B": "LIVE — vintage #20 [as-of 12/16] JOINT NOT-SPENT, 14th: MM gross shorts 143,632, OI share 7.8395% (BRENT 12/18, raw file matched); ⚠️ twice-weekly since 12/16, counts not comparable",
+  "GATE-FERT-G5": "LIVE — FIRED 2026-11-25; ABOVE the line at the 12/16 read: MAP $1,005, $5 over; DAP $943 (FERT, KB-FERT-191); fire-once rule (WQ-834 A): nothing re-grades; next state read DTN 12/23",
+  "GATE-FERT-G3": "LIVE — NOT FIRED both legs, 10th re-read [12/16, FERT, KB-FERT-193; absence rests on free sources]; leg 2 wording still HELD, NOT in force (WQ-834 A); FERT withdrew its revision 12/16",
+  "GATE-CORAL-MSI-01": "LIVE — Reading #19 (Parcl data date 12/15): 1-of-5 over 6.00 (Tampa 6.71), re-fire reading FAILS, clock at zero, leg 🟠; the fall is national: not Florida firming, not an all-clear",
+  "GATE-BRK-R2": "LIVE — (a) FIRED ×3 (North Haven 9/25, OCIC 10/2, BCRED 12/04; latch on (a) RULED, WQ-563 A); (b) NOT FIRED on both Q3 finals; MONROE RESET 2 to 0, Q4 final met in full (BROCK 12/04)",
+  "GATE-HOMER-THESIS-KILL": "LIVE — owner first formal grade 11/20: 0 of 5 legs killed, red holds; A1 UNGRADED; A1's first conjunct re-worded 11/24 (WQ-725), 0 of 2 on the new wording; next grade 2027-02-20",
+  "GATE-BRK-OTIC": "LIVE — REGISTERED 10/15 on Will's word, pre-data at that date; first Leg S read = the Q4-2026 SC TO-I (~late Nov/early Dec, backstop 12/31); first Leg R read ~2027-01-04 INFERRED",
+  "GATE-REG-28": "LIVE — OPEN at 65%; 10/27 checkpoint read 10/29 (REGINALD 85e342c8b): both maturities unknown, h=0 x=0 u=4; next observation EGBN Q3 10-Q about 11/6; grade at the Q4-2026 release"
+ },
+ "terminal": [
+  "GATE-NEXUS-SEAT-01",
+  "GATE-OP-SCALE-01",
+  "GATE-TERRY-ROLL70-EXIT",
+  "GATE-TERRY-VLO-SCALE",
+  "GATE-NEXUS-T12S-DFII10",
+  "GATE-TERRY-VLO-HELD-01",
+  "GATE-NEXUS-WQ459-HY",
+  "GATE-ORC-11",
+  "GATE-ORC-12",
+  "GATE-TERRY-UNG-01",
+  "GATE-TERRY-RSP-01",
+  "GATE-TERRY-HYG-FOLLOW-01",
+  "GATE-TERRY-CRWV-AIFIN-01"
+ ],
+ "held": {
+  "GATE-TERRY-QQQ-BOUNCEPUT-01": "RETIRED 2026-12-18, four days before the pass: not yet seven days. Its long state cell stays whole so the row archives verbatim at the next pass.",
+  "GATE-TERRY-KRE-FOLLOW-01": "RETIRED 2026-12-15, seven days before the pass, but its review_by is 2026-12-31 and has not passed; held on the 2026-10-09 precedent (a terminal row with a review date still ahead stayed live). Its long state cell stays whole.",
+  "GATE-REG-27, GATE-REG-29, GATE-REG-30": "already at or under 220 characters; untouched (they carry no history pointer because no history was cut)."
+ }
+}
