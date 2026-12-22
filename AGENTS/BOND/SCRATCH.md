@@ -12,6 +12,7 @@ Prior SCRATCH (12/19): `git log -p -- AGENTS/BOND/SCRATCH.md`.
 - 15:43 ET, TERRY's trigger letters for forks 1 to 3: none, no direction (KB-BND-717). SAM's Japan-lead note read: no range change.
 - 16:11 ET, PROME's ask: 12/22 par curve to HENRY and TERRY (KB-BND-718). 10Y 5.02, second close over 5.00; both unscored calls for it came in. NEXUS_BRIEF rates line rewritten.
 - 18:02 ET, refinancing thread (Will via PROME; BOND leads): own leg written, `analysis/2026-12-22_refi-thread/BOND_LEG.md`, tests fixed first in `PRECOMMIT_TESTS.md` (KB-BND-719 to 721). Correction told to Will: the evening's "little has broken" left out Optimum (KB-BND-698). SAM's two Japan notes logged (KB-BND-722); WALTER cards 018 and 023 read (KB-BND-723).
+- 18:19 ET: joined read of four desks to `PROME/inbox/` (KB-BND-724); company names to TERRY; docket row 2/10 added.
 - No score, gate, position or token change. Written: STATUS, TRADE, NEXUS_BRIEF, KB, VX-BND-16, docket carrier row, RECEIPT. No-op: PREDICTIONS, FLOW, THESIS.md beyond the buyback count.
 
 ## WHAT I DID (14:04 ET wake)
@@ -24,7 +25,7 @@ Prior SCRATCH (12/19): `git log -p -- AGENTS/BOND/SCRATCH.md`.
 
 ## NEXT (dated)
 
-- **Refinancing thread: when the REGINALD, BROCK and CREED packets are in, read them against `PRECOMMIT_TESTS.md`, write ONE joined read to `PROME/inbox/`, and send TERRY any tradeable name.** PROME's commissioning packet stays in the inbox until then.
+- **Refinancing thread: joined read delivered; next dated read 2/10 (docket). OFFERED TO WILL, awaiting his word: the old-rate against new-rate test on junk-rated public companies with debt due through 2029.** Second idea: trace who takes the loans repaid to banks.
 - 12/23 par close: grade the PCE-day odds (KB-BND-716: up 5bp+ 13%, inside 73%, down 14%; base 20Y 5.44, 30Y 5.41 [12/22]).
 - **Wed 12/23 13:00 ET: 5Y TIPS-R `91282CRR4` $24B on frozen bars (OLD 51.43 and 25.42, cover 2.10; no I′, not a counter auction).**
 - **HY closes for 12/22 and 12/23: two in a row at or below 350 = VX-BND-02 4 to 3, composite 17 (WQ-832 B).**
@@ -51,4 +52,4 @@ FLAT on this thesis. BOND executes nothing; no expiry reminders.
 
 ## MAIL
 
-General inbox holds PROME's refinancing packet (open work); WALTER lane empty. Packets out: TERRY, HENRY, DAEDALUS, PROME; RED and PROME in the addendum.
+General inbox and WALTER lane read and filed. Packets out: TERRY, HENRY, DAEDALUS, PROME; RED and PROME in the addendum.
