@@ -2,6 +2,10 @@
 
 Read only entries relevant to Will's current assignment. This is historical evidence and retained authority, not an automatic task queue. Moved from CONTINUITY.md on October 1, 2026; pre-move record at `c8a8fb86a969688c4b8e9ee25b130770d40be0c2`. Current resume point: [CONTINUITY.md](CONTINUITY.md). Dates and owner states below are last-checked observations, not fresh verification. Moving a record neither closes a finding nor revokes its approval.
 
+## December 22 — WQ-952 search and grading advice
+
+[Bounded review](runs/2026-12-22_1013_wq952-search-and-grade.md): recommend A with the full card's existing final-coverage condition and original forecast-specific deadlines preserved. HAW-22 missed its own December 15–21 search requirement and stays NO-VERDICT under either option. Advice only; Will has not ruled, no canon edit or regrade, no CATO send. PROME owns coordination and desks own searches. No open CATO assignment.
+
 ## December 21 — WALTER headline logging
 
 [Investigation](runs/2026-12-21_walter-headline-logging.md): recommend keeping numbered title dispositions; actual ledger is one batch row with 145 items, not 145 rows. One-item aggregation would weaken existing input accounting unless redesigned. Final keep-current prompt drafted for Will, including handoff correction and clearing WILL_NEEDS; sending/application not verified. No build or CATO send; rewrite stays closed. See report closeout for owner limits.
