@@ -1,15 +1,16 @@
 # BOND SCRATCH — 2026-12-22 TUESDAY DUE-ROW WAKE, spawned by PROME prome-fc5 (D:L1740, D:L1766)
 
-> STATE AT WRITING (2026-12-22 14:19 ET): Composite **18/35** (unchanged). Clean-nominal counter **5**; auction health 3; HY function VX-BND-02 **4** (HY 357 [12/21], 7bp above the step-down line); credit-equity VX-BND-07 2; dealers VX-BND-04 2 (FR2004 long end $155.158B [as-of 12/09], a first build); VX-BND-13 3; VX-BND-17 1; VX-BND-19 3. Treasury par 12/21 2Y/10Y/30Y 4.86/5.02/5.41; real 10Y 2.87. OPEN predictions 2 (BND-35, 37). Position **FLAT**. THESIS v1.2.13, token unchanged.
+> STATE AT WRITING (2026-12-22 16:11 ET): Composite **18/35** (unchanged). Clean-nominal counter **5**; auction health 3; HY function VX-BND-02 **4** (HY 357 [12/21], 7bp above the step-down line); credit-equity VX-BND-07 2; dealers VX-BND-04 2 (FR2004 long end $155.158B [as-of 12/09], a first build); VX-BND-13 3; VX-BND-17 1; VX-BND-19 3. Treasury par 12/22 2Y/10Y/30Y 4.85/5.02/5.41; real 10Y 2.86. OPEN predictions 2 (BND-35, 37). Position **FLAT**. THESIS v1.2.13, token unchanged.
 
 Prior SCRATCH (12/19): `git log -p -- AGENTS/BOND/SCRATCH.md`.
 
 ## ADDENDUM 14:19 ET (Will's own window, booted 14:17 ET)
 
-- 12/22 10–20Y buyback read: OFF-THE-RUN, eleven of eleven; $74.103B offered, second of 147 (KB-BND-714). Packet to RED, ledger row, note to PROME. Nothing else owed from today except the evening closes.
+- 12/22 10–20Y buyback read: OFF-THE-RUN, eleven of eleven; $74.103B offered, second of 147 (KB-BND-714). Packet to RED, ledger row, note to PROME. Nothing else owed from today; the HY cell for 12/22 posts 12/23.
 - 14:26 ET, PROME's request: 20Y and 30Y ranges to 1/15 and 2/19 sent to TERRY (KB-BND-715). NEXUS_BRIEF no-op for this item; PROME's packet moved to processed.
 - 14:54 ET, Will's ask via PROME: 12/23 PCE odds, touch odds and 1/29 range sent to TERRY, no edge either way (KB-BND-716). Grade the 12/23 odds at that close.
 - 15:43 ET, TERRY's trigger letters for forks 1 to 3: none, no direction (KB-BND-717). SAM's Japan-lead note read: no range change.
+- 16:11 ET, PROME's ask: 12/22 par curve to HENRY and TERRY (KB-BND-718). 10Y 5.02, second close over 5.00; both unscored calls for it came in. NEXUS_BRIEF rates line rewritten.
 - No score, gate, position or token change. Written: STATUS, TRADE, NEXUS_BRIEF, KB, VX-BND-16, docket carrier row, RECEIPT. No-op: PREDICTIONS, FLOW, THESIS.md beyond the buyback count.
 
 ## WHAT I DID (14:04 ET wake)
@@ -22,7 +23,7 @@ Prior SCRATCH (12/19): `git log -p -- AGENTS/BOND/SCRATCH.md`.
 
 ## NEXT (dated)
 
-- Tonight's 12/22 par close: grades the 12/17 unscored view (10Y above 5.00 about 48%) and the 13:06 ET one (about 65%).
+- 12/23 par close: grade the PCE-day odds (KB-BND-716: up 5bp+ 13%, inside 73%, down 14%; base 20Y 5.44, 30Y 5.41 [12/22]).
 - **Wed 12/23 13:00 ET: 5Y TIPS-R `91282CRR4` $24B on frozen bars (OLD 51.43 and 25.42, cover 2.10; no I′, not a counter auction).**
 - **HY closes for 12/22 and 12/23: two in a row at or below 350 = VX-BND-02 4 to 3, composite 17 (WQ-832 B).**
 - **Thu 12/24 about 16:15 ET (may slip): FR2004 as-of 12/16. Above $155.158B = second build = VX-BND-04 2 to 3, composite +1.** Same day: PMMS, H.4.1. VX-BND-13 steps down to 2 about 12/24.
