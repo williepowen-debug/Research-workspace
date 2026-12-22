@@ -85,3 +85,18 @@ So today can firm or weaken the FIRST link only. The links that would turn Grind
 Also: 357 is 7 bp over BOND's 350 line (two closes at or under it step VX-BND-02 down). A crossing before the 1/04 cell would be narrowing; from 1/04 the CSC step (8 to 19 bp, LIQUID, one source) is arithmetic. QUBE's third repair leg (HY under 365) is QUBE's to grade.
 
 Base-rate script: the morning's `base_rates.py` method on FRED cells 2023-12-26 to 2026-12-21, run inline 11:45 ET, not saved.
+
+## 6. NEXUS view, asked by Will (prompt clock 12:50 ET 12/22); written 2026-12-22T12:51:25-05:00
+
+Will, verbatim: "Okay what is your view as NEXUS. When you look at all of this what do you see?"
+
+Reading at 12:50 ET (one vendor, intraday, before the 13:00 ET 20-year sale; not closes): Brent February 93.60 (+3.3% on 90.61), S&P futures 7,353.25 (−0.8% on 7,414.75), 10-year index 5.011 (5.010 on 12/21, flat), KRE 60.41 (−0.5%), VIX 18.07, HYG 76.045 (−0.15%). Oil up, stocks down, yields flat: the separating reading of §3 is so far AGAINST oil driving yields. The verdict is tonight's, on the par curve, as set at 08:26 ET.
+
+View, in words (no split number: WQ-664 B):
+1. The board is one story, rates. Effective N is 1 established root plus 2 candidates; about 25 desks mostly report the same 5% 10-year from different seats. Desk count is not confirmation, of Break or of Grind.
+2. Oil is the loudest story and the least tested link. If tonight confirms the midday reading, oil news is not a bond signal, and a quieter Gulf would not bring yields down. The drivers to watch are then the Fed (1/26 to 1/27), supply, and domestic prices.
+3. The calm sits in the lagging places (funding, spreads), in the two thinnest weeks of the year, with LIQUID's gate blind 12/29 to 1/05 and the CSC step on the 1/04 cell. Spread readings to 1/04 are weak confirmation of Grind.
+4. The unexplained piece is the small banks: fell in December, left out of the rebound, cause unknown at REGINALD, measured by no desk. That is where Grind would turn first.
+5. Judgment unchanged: Grind. What would move it toward Break: HY wider on a day stocks rise; a second bank leg with a named rates or property cause; SOFR99 less IORB moving from +9 toward +30 at year-end; a failed sale. What would revive oil: a stated lost barrel AND yields up on an oil-up, stocks-down day.
+
+Read for context: PROME's 12:28 ET packet to TERRY on TLT positioning (Will's ask). Tonight's check result goes to TERRY for the tradeability pass. No Conf, letter, grade, root count, threshold, odds or date moved.
