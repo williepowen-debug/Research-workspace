@@ -1,15 +1,15 @@
 # VIOLET workbook state register
 
-Reviewed October 14, 2026. Raw TSV schemas remain intact; do not prepend banners that would break their readers. Current observations and source frontiers live in STATUS; this register describes use and refresh contracts.
+Reviewed December 22, 2026. Raw TSV schemas remain intact; do not prepend banners that would break their readers. Current observations and source frontiers live in STATUS; this register describes use and refresh contracts.
 
 | Surface | State / use | Refresh contract |
 |---|---|---|
 | VX_DAILY | LIVE daily record plus explicitly labelled current TICK | Cboe exact-date daily closes certify SETTLE; incomplete publication stays TICK; futures retain their own date |
-| MOVE, JPY_VOL, OVX, CHEAP_TAIL, IMPLIED_CORR | LIVE | Boot, actual observation dates; IV/prev-close caveats in STATUS |
+| MOVE, JPY_VOL, OVX, CHEAP_TAIL, IMPLIED_CORR | LIVE | Boot writes the day's provisional row; settle_ledgers.py upgrades all but MOVE to official closes. MOVE is one vendor, uncorroborated. JPY_VOL rows before 2026-12-21 written live carry the vendor's one-session-late label |
 | COT_VIX | LIVE weekly positioning | Actual published CFTC report date and cadence/grace; never assume the next release exists |
 | VIX_OPTIONS | LIVE dated chain snapshots | Regular-hours/source-quality checks; retain bad rows as labelled artifacts; gross OI is not initiated net flow |
 | CATALYSTS | LIVE future events | Official dates and twin check |
-| PREDICTIONS | Navigation index, six resolved entries | Frozen source and dated grade always win; no new authority or copied full branch rules |
+| PREDICTIONS | Navigation index, resolved and pending entries | Frozen source and dated grade always win; no new authority or copied full branch rules |
 | KB | DATED EVIDENCE | Historical empirical facts are not today's state. Past Stale_By alone does not refute a finding; validator explains this. Current-live claims are revalidated separately. |
 | FLOW / board_log / corrections receipts | EVENT LOGS | Append only on actual send/read/receipt; no daily market cadence; exact-ID lookup, never a truncated whole-read |
 | VX_M1_HISTORY | FROZEN research sample through July 29 | Not a pure M1 series: DTE composition defect KB-VIO-212; do not use as live curve |

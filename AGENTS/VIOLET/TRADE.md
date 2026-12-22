@@ -6,7 +6,7 @@ VIX-linked positions and trade framework.
 
 ## ACTIVE POSITIONS
 
-**Current holdings reference: `FORGE/STATUS.md` (its own header carries the reconcile vintage: 12/02 intraday captures as read 12/09 16:2x ET), stale between exports.** No VIX-linked line (VIX, VX, UVXY, VXX) appears there on the 12/09 read; no VIOLET-owned VIX position is established; `TRY-VIOLET-VIXCS` closed July 30. Broker capture/fill times and working orders are UNKNOWN; position truth remains off-repo. Will chose PASS on the pre-CPI card under WQ-418, recorded October 11 and consumed October 14. That event window ended October 14 at 08:30 ET. No new proposal or trade instruction.
+**Current holdings reference: `FORGE/STATUS.md` (its own header carries the reconcile vintage: Fidelity 12/02, Robinhood 12/10), stale between exports.** No VIX-linked line (VIX, VX, UVXY, VXX) appears there on the 12/22 read; no VIOLET-owned VIX position is established; `TRY-VIOLET-VIXCS` closed July 30. Broker capture/fill times and working orders are UNKNOWN; position truth remains off-repo. Will chose PASS on the pre-CPI card under WQ-418, recorded October 11 and consumed October 14. That event window ended October 14 at 08:30 ET. No new proposal or trade instruction.
 
 ---
 
@@ -193,8 +193,8 @@ TERRY owns structure and sizing; Will approves execution. No sizing table or gen
 
 ### DIET / STRICT Coiled-Spring Trade (L1 population signal)
 
-Owned by `thesis/VIX_THESIS.md` § The DIET Coiled-Spring Trade — setup, tiers, and the **L1 canonical base-rate table (KB-VIO-079)** live there; this file does not duplicate them. Sizing rule of thumb: quote the base rate at the threshold the structure actually needs (≥+15%: 92-94% episode-level; ≥+50%: 56-60%) — far-OTM strikes price off the lower number.
-**Status:** last fire 5/20-5/29 paid forward 6/5 (+40% at td-4). Current state: STATUS § GATE STATUS "Coiled spring (STRICT / DIET)" (pointer only — the state and its date live there).
+Owned by `thesis/VIX_THESIS.md` § The DIET Coiled-Spring Trade — setup, tiers, and the **L1 canonical base-rate table (KB-VIO-452)** live there. **No measured edge (thesis v4.2, 12/22): the setup opens no trade and carries no size line.**
+**Status:** context only. Current state: STATUS § GATE STATUS "Coiled spring (STRICT / DIET)" (pointer only — the state and its date live there).
 
 ### Term Structure Inversion (REVISED v3.1)
 

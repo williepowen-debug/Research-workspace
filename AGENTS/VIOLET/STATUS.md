@@ -3,12 +3,12 @@
 **As of:** December 22, 2026 (Tuesday), after the close (Will's own window, laptop, Claude Code, Opus 5.6). **Official levels below are the 12/21 close, on Cboe History** (read 16:10 ET 12/22). 12/22 levels are vendor and PROVISIONAL. Prior text: `git log -p -- AGENTS/VIOLET/STATUS.md`.
 - **Close basis:** 12/16 to 12/21 are Cboe History, all six closes. VX settles 12/21 from the CFE file.
 - **Credit:** HY **357 [12/21]**, 365 [12/18]; CCC 13.42 [12/21] (FRED, read 12/22) [LIQUID owns]. **Index step ahead:** the first HY reading on the January basket (dated 1/04, published about 1/05) should fall about 8 to 19bp and CCC about 60 to 230bp because Optimum and others leave the index (LIQUID via SIG-W-20261218-012; the CCC range is wide because ICE's pricing of a defaulted bond is unverified). That is arithmetic, not relief: leave it out of the credit score, the credit-flat row and the HY 389 mind-changer from 1/04. No letter changed.
-- **Sources:** Cboe History answered 12/19. **FRED's chart file refuses this machine (PROME's stop, 10:20 ET 12/19);** my boot script and one re-run had both tried it before the notice, over the one-request limit, with no data. Cboe's quote service, investing.com and www.cftc.gov were not contacted. MOVE is **yfinance only, UNCORROBORATED**.
-- **Last real data refresh:** 2026-12-21 (Cboe History and CFE settles through 12/21; CFTC report 12/16; FRED HY and CCC through 12/21). Thesis **v4.1.17**. Last KB-VIO-451.
+- **Sources, repaired 12/22:** FRED by its keyed host, CFTC by its public reporting service, official closes from Cboe History by `settle_ledgers.py`. Not used: FRED's chart file, www.cftc.gov, Cboe's quote service, investing.com. MOVE is **yfinance only, UNCORROBORATED**.
+- **Last real data refresh:** 2026-12-22 (Cboe History, CFE settles, FRED HY and CCC through 12/21; CFTC report 12/16; vendor rows for 12/22). Thesis **v4.2**. Last KB-VIO-452.
 
 ## BOTTOM LINE
 
-**12/22, 14:21 ET: the coiled spring (STRICT) was MET on the official 12/21 close, and it carries no measured edge.** SKEW 150.70 (+11.86 over 20 sessions), VIX 17.00, VVIX 87.38. After post-spike fires VIX peaked 15%+ higher within 60 sessions on 81% of days, against 87% on matched days with no signal; 50%+ higher 26% against 32%. The 67% and 38% given earlier are withdrawn. No trade follows. [Read](research/2026-12-22_coiled-spring/READ.md), KB-VIO-450.
+**12/22: the coiled spring has no measured edge, and thesis v4.2 withdraws it as a signal.** VIX rises 15% or more within 60 sessions after 88% of 32 past fires, against 85 to 91% of comparable periods with none. The thesis had quoted 92 to 94% for six months with no comparison; the REAL-MONEY label and the 2% size line that rested on it are gone. It was met on the 12/21 close (SKEW 150.70, +11.86 over 20 sessions). Small samples: no evidence of an edge, not proof of none. No trade follows. [Read](research/2026-12-22_L1-retest/READ.md), KB-VIO-452.
 
 **12/22, vendor and PROVISIONAL: an ordinary volatility day over a chip-stock drop.** S&P -0.42%, Nasdaq-100 -1.33%, SMH -4.74%; VIX +0.27 to 17.27, against a usual +0.38 for an S&P fall this size (-0.07 on all days). No signal. S&P 20-session realized volatility is down to 20.4, so VIX is no longer far under recent movement. [Read](research/2026-12-22_tape/READ.md), KB-VIO-451.
 
@@ -37,7 +37,7 @@
 | SKEW | **150.70** [12/21]; 147.39 [12/18] | [CONF History]. RED owns FT-10. |
 | MOVE | **86.89** [12/22], 87.04 [12/18], yfinance only | UNCORROBORATED. BOND owns rates. |
 | OVX / OVX:VIX | 38.70 / **2.28** CALM [12/21]; 37.86 / 2.18 [12/18] | [CONF History]. |
-| JPY RV10 / USD/JPY | RV10 **3.76%** [12/21], CALM; USD/JPY 161.69 | [EST] vendor daily bar, about a day off. SAM owns substance. |
+| JPY RV10 / USD/JPY | RV10 **3.63%** [12/21], CALM; USD/JPY 161.65 | [EST] vendor, New York closes (dating repaired 12/22). SAM owns substance. |
 | Implied correlation | COR1M **12.38** [12/21]; 12.70 [12/18]; 27.37 [12/15] | [CONF History]. |
 | S&P 20-session realized volatility | **20.4** [12/22]; 26.2 [12/21]; 29.3 [12/18] | Own calculation, vendor closes. |
 | Credit (owner refs) | HY **357** [12/21], 365 [12/18]; CCC 13.42 [12/21] | [CONF FRED; LIQUID owns]. |
@@ -60,10 +60,10 @@
 | Path-A VIX<20 filter | No gate (WQ-611 A) | |
 | OVX/VIX canary · JPY canary | **CALM / CALM** | Context only. |
 | Cheap-tail alert | **ARMING 3/4** [12/21] | Only VIX 16 or less is missing (17.00). OPEN (4/4) is Will's decision via TERRY. |
-| DIET / STRICT coiled spring | **STRICT MET** [12/21, Cboe History]: SKEW +11.86, VIX -18.89, VVIX -50.65 | Context only: no measured edge over no-signal days in the post-spike case. KB-VIO-450. |
+| DIET / STRICT coiled spring | **STRICT MET** [12/21, Cboe History]: SKEW +11.86, VIX -18.89, VVIX -50.65 | Context only: no measured edge, post-spike or slow build. KB-VIO-452. |
 | GATE-LIQ-076 leg W3 | **Inputs meet 12/18: MOVE 87.04 (yfinance only, UNCORROBORATED), VIX 17.39 (Cboe official).** Not met 12/16, 12/17 | **LIQUID graded it MET 16:34 ET 12/19** on these figures; window 12/18 to 12/31. It met because VIX fell. 12/21 vendor: MOVE 86.94 (yfinance only), VIX about 17: inputs still meet; the thin margin is MOVE's (1.9 over 85). |
 | **VIO-PRED-14** | **PENDING**: a VIX close at 20.00 or more, 12/21 to 1/15; 55%. Day 1 (12/21): no, 17.00 official. Day 2 (12/22): no, 17.27 (vendor) | [letter](research/2026-12-18_expiry-micron/LETTERS.md). |
-| BIN-A / BIN-B | **STUCK / BLOCK ACTIVE** | CCC 13.54% [12/17]. |
+| BIN-A / BIN-B | **STUCK / BLOCK ACTIVE** | CCC 13.42% [12/21]. |
 
 ## CONVERGENCE MATRIX
 
@@ -89,23 +89,23 @@
 
 ## POSITIONS
 
-Position truth is off-repo (Will and the broker), with the separately dated FORGE mirror and TERRY owning trade construction. No VIX-linked line in the mirror (read 12/09). **$0 moved.**
+Position truth is off-repo (Will and the broker), with the separately dated FORGE mirror and TERRY owning trade construction. No VIX-linked line in the mirror (read 12/22; Fidelity vintage 12/02, Robinhood 12/10). **$0 moved.**
 
 ## RESEARCH QUEUE AND OPERATING LIMITS
 
-1. **Wed 12/23 after the close (D:L1803, what remains):** the 12/22 ledger rows from Cboe History and the vendor cells of KB-VIO-451; the BEA 08:30 ET release (PCE prices, Q3 GDP) as it bears on volatility; the post-expiry test through 12/24 (so far two of two sessions under 1%); the three tool fixes in item 6. The 12/21 leg is done.
+1. **Wed 12/23 after the close (D:L1803, what remains):** run `boot.py` (it writes the 12/22 official rows itself); certify KB-VIO-451; the BEA 08:30 ET release as it bears on volatility; the post-expiry test through 12/24 (two of two sessions under 1% so far). The three tool fixes are done.
 2. **VIO-PRED-14** to 1/15, graded on History.
 3. **Expiry base rates** now exist (`expiry_base.py`). Proposing a written rule from them needs more than n = 8 for December at this VIX level.
-4. **Sources:** a second MOVE source (KB-VIO-432); `fred_fetch.py` needs another route while FRED's chart file refuses (PROME names the keyed host read through `FORGE/tools/market-data/fetch.py`). Read `PROME/registry/SITE_STOPS.md` before any first fetch.
+4. **Sources:** a second MOVE source is still missing (KB-VIO-432).
 5. **Will's three studies from 12/03, carried:** MOVE vs VIX catch-up; VIX round trip with the S&P 5%+ under its high; index vs single-name implied vol.
-6. **OPEN tool defects** (12/21: the Cboe quote-service calls in `thresholds.py` and `implied_corr.py` are both switched off in the code, read not run; the live `boot.py` hazards are its FRED chart-file step and `cftc_cot.py`'s www.cftc.gov path, so run steps one by one until fixed; fixes dated **Wed 12/23** (PROME's registered wake): FRED chart-file step in `boot.py`, www.cftc.gov path in `cftc_cot.py`, yen bar in `jpy_vol.py`): `jpy_vol.py` reads the vendor's daily yen bar, whose close runs about a day off (HENRY 12/18); CALM either way. `cftc_cot.py` still points at www.cftc.gov; the public service worked. `implied_corr.py` and `vix_options.py` stamp the wall-clock date. `backfill.py` writes a blank-basis yfinance row for today when run intraday.
-7. **Will-facing artifacts:** both pages refreshed 12/19 on the 12/18 official close.
-8. **Thesis L1 table (92 to 94%) has no base rate beside it:** add the no-signal comparison and re-test the slow-build case by episode before anyone leans on it (KB-VIO-450).
+6. **Known tool limits:** `backfill.py` run by hand intraday writes a blank-basis vendor row for today (the next boot settles it). JPY_VOL rows written live before 12/21 carry the vendor's one-session-late label; state CALM either way where checked. VIX_OPTIONS and MOVE have no official file, so missed sessions there stay missing.
+7. **Will-facing pages:** both refreshed 12/22 on the 12/21 official close.
+8. **Convergence re-score** on current closes: last done on 12/18.
 9. **C2:** validator cannot check ledgers other than KB (known limitation).
 
-**Closeout 12/21, 16:37 ET (`date`):** the closeout guard's write-back-ordering red is correct and intended. After the memo (df58b79e59), the only STATUS and SCRATCH change was dating the three tool fixes Wed 12/23, on PROME's closeout ask. No figure changed. PROME had already filed the memo under `processed/`, so it was not reopened.
+**Done 12/22:** file and tool overhaul at Will's request (MAINTENANCE 2026-12-22); every session since mid-July now official in five ledgers; thesis v4.2; both pages; the 12/21 leg of D:L1803.
 
-**Done 12/21:** post-expiry read on vendor closes (READ.md, KB-VIO-449); index open interest -13.7% net across the expiry; 12/21 catalyst row fired, BEA 12/23 row added (BEA schedule, read 12/21).
+**Done 12/21:** post-expiry read (KB-VIO-449); index open interest -13.7% net across the expiry.
 
 **Done 12/19:** 12/18 ledger rows on Cboe History; LOW_VOL confirmed; thesis v4.1.17; both Will-facing pages; SIG-W-20261218-012 and COR-20261218-12 processed.
 

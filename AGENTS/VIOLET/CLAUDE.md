@@ -23,7 +23,7 @@ Read→write pairings: STATUS (read 1 → write 7), SCRATCH (read 2 → write 11
 2. **Read `SCRATCH.md`** — ephemeral handoff from last session (CHANGES SINCE / WHAT I DID / NEXT SESSION action items). The canonical "where are we" file.
 3. **Read `MEMORY.md`** — curated insights, regime definitions, KB-VIO-036 divergence framework, METRIC SEMANTICS. Session notes are in `archive/MEMORY_SESSION_NOTES_COLD.md`: on demand, not a boot read.
 4. **Read `CALENDAR.md`** — VIX expirations, FOMC, CPI/PPI, BOJ, NVDA-class catalysts; cross-check against `workbook/CATALYSTS.tsv`
-5. **Run `scripts/boot.py`** — live vol surface + FRED credit + catalyst countdown in ~10s:
+5. **Run `scripts/boot.py`** — live vol surface + FRED credit + catalyst countdown in about 30s; its first step writes any missing official closes (`settle_ledgers.py`):
    ```
    (cd "$(git rev-parse --show-toplevel)" && .venv/bin/python3 AGENTS/VIOLET/scripts/boot.py)
    ```
@@ -125,7 +125,7 @@ Read→write pairings: STATUS (read 1 → write 7), SCRATCH (read 2 → write 11
 
 - **Durable trigger lines** (the four standing regime lines, correctly framed): `SIGNAL_INTAKE.md § ACTIVE THRESHOLDS`
 - **Live values, margins, breach state:** `STATUS.md` Signal Dashboard
-- **Full threshold logic + calibration** (incl. the L1 canonical base-rate table, KB-VIO-079): `thesis/VIX_THESIS.md`
+- **Full threshold logic + calibration** (incl. the L1 canonical base-rate table, KB-VIO-452): `thesis/VIX_THESIS.md`
 
 ---
 
@@ -167,10 +167,10 @@ Live research queue: `STATUS.md § RESEARCH QUEUE` (priority-ordered, refreshed 
 | `thesis/VIX_THESIS.md` | Core framework + L1 canonical base-rate table | When thesis evolves |
 | `thesis/CHANGELOG.md` | Old view → new view at each thesis version bump + dated POV pivots | At version bump / POV pivot |
 | `workbook/KB.tsv` | Knowledge base (validate against SCHEMA.tsv + VOCABULARIES.tsv) | Every significant finding |
-| `workbook/VX_DAILY.tsv` | Daily vol-surface closes (auto-append via `thresholds.py`; gap-check after skipped days, KB-VIO-076) | Daily when markets open |
+| `workbook/VX_DAILY.tsv` | Daily vol-surface closes (auto-append via `thresholds.py`; official closes and skipped days via `settle_ledgers.py`) | Daily when markets open |
 | `workbook/FLOW.tsv` | **Formal cross-agent sends only** (outbox SIGs, LIAISON packets) — not routine NEXUS_BRIEF cycles | Per formal send |
 | `workbook/VIX_OPTIONS.tsv` | VIX options snapshots (C/P OI, strike concentration) | When `vix_options.py` is run |
-| `workbook/MOVE.tsv` | Rates-vol daily closes (machine feed for `move.py`) — **investing.com PRIMARY, yfinance cross-check only.** Built 8/4 after carrying a broken confirm for five sessions on the source `CANARY_MAP` already called unreliable (KB-VIO-177) | Every boot via `move.py --boot` |
+| `workbook/MOVE.tsv` | Rates-vol daily closes (machine feed for `move.py`) — **yfinance only, UNCORROBORATED; investing.com is stopped** (KB-VIO-177) | Every boot via `move.py --boot` |
 | `workbook/COT_VIX.tsv` | CFTC TFF VIX-futures speculator positioning + 3yr percentiles (machine feed for `cftc_cot.py`) | Weekly Fri 3:30pm ET via `cftc_cot.py --boot` (auto in boot.py) |
 | `workbook/CATALYSTS.tsv` | Source of truth for dated catalysts (machine feed for `catalyst_countdown.py`) | At closeout when calendar shifts |
 | `MAINTENANCE.md` | Structural-change log (docs/scripts/protocol — the "why is VIOLET organized this way" record; OTTO template, ~300-line cap) | Write-back step 13a, when structure changes |

@@ -1,0 +1,46 @@
+joint sessions 5017, 2007-01-03 to 2026-12-21
+
+STRICT, all: 19 episodes, 50 fire days | actual >=15%: 89% (17) >=30%: 74% (14) >=50%: 53% (10)
+   A: 19 matched, median pool 4802 | >=15%: 89% v 84% (p 0.41)  >=30%: 74% v 66% (p 0.32)  >=50%: 53% v 43% (p 0.26)
+   B: 19 matched, median pool 788 | >=15%: 89% v 89% (p 0.64)  >=30%: 74% v 70% (p 0.46)  >=50%: 53% v 47% (p 0.38)
+   C: 18 matched, median pool 41 | >=15%: 89% v 90% (p 0.73)  >=30%: 72% v 63% (p 0.29)  >=50%: 50% v 44% (p 0.39)
+
+STRICT, slow build: 11 episodes, 27 fire days | actual >=15%: 91% (10) >=30%: 82% (9) >=50%: 64% (7)
+   A: 11 matched, median pool 4853 | >=15%: 91% v 83% (p 0.43)  >=30%: 82% v 64% (p 0.19)  >=50%: 64% v 41% (p 0.12)
+   B: 11 matched, median pool 1056 | >=15%: 91% v 94% (p 0.88)  >=30%: 82% v 80% (p 0.63)  >=50%: 64% v 57% (p 0.44)
+   C: 11 matched, median pool 42 | >=15%: 91% v 93% (p 0.83)  >=30%: 82% v 74% (p 0.42)  >=50%: 64% v 56% (p 0.43)
+
+STRICT, after a spike: 8 episodes, 23 fire days | actual >=15%: 88% (7) >=30%: 62% (5) >=50%: 38% (3)
+   A: 8 matched, median pool 4783 | >=15%: 88% v 86% (p 0.68)  >=30%: 62% v 67% (p 0.76)  >=50%: 38% v 45% (p 0.78)
+   B: 8 matched, median pool 99 | >=15%: 88% v 81% (p 0.53)  >=30%: 62% v 55% (p 0.47)  >=50%: 38% v 33% (p 0.54)
+   C: 7 matched, median pool 39 | >=15%: 86% v 85% (p 0.73)  >=30%: 57% v 48% (p 0.45)  >=50%: 29% v 26% (p 0.60)
+
+DIET, all: 24 episodes, 33 fire days | actual >=15%: 92% (22) >=30%: 71% (17) >=50%: 50% (12)
+   A: 24 matched, median pool 4853 | >=15%: 92% v 81% (p 0.13)  >=30%: 71% v 61% (p 0.23)  >=50%: 50% v 39% (p 0.18)
+   B: 24 matched, median pool 972 | >=15%: 92% v 92% (p 0.70)  >=30%: 71% v 78% (p 0.86)  >=50%: 50% v 53% (p 0.71)
+   C: 24 matched, median pool 125 | >=15%: 92% v 91% (p 0.65)  >=30%: 71% v 77% (p 0.83)  >=50%: 50% v 54% (p 0.74)
+
+DIET, slow build: 21 episodes, 29 fire days | actual >=15%: 90% (19) >=30%: 67% (14) >=50%: 48% (10)
+   A: 21 matched, median pool 4853 | >=15%: 90% v 81% (p 0.21)  >=30%: 67% v 61% (p 0.40)  >=50%: 48% v 39% (p 0.29)
+   B: 21 matched, median pool 1089 | >=15%: 90% v 93% (p 0.83)  >=30%: 67% v 79% (p 0.94)  >=50%: 48% v 54% (p 0.80)
+   C: 21 matched, median pool 130 | >=15%: 90% v 92% (p 0.74)  >=30%: 67% v 78% (p 0.94)  >=50%: 48% v 55% (p 0.81)
+
+DIET, after a spike: 3 episodes, 4 fire days | actual >=15%: 100% (3) >=30%: 100% (3) >=50%: 67% (2)
+   A: 3 matched, median pool 4853 | >=15%: 100% v 80% (p 0.52)  >=30%: 100% v 60% (p 0.22)  >=50%: 67% v 38% (p 0.33)
+   B: 3 matched, median pool 39 | >=15%: 100% v 84% (p 0.59)  >=30%: 100% v 67% (p 0.27)  >=50%: 67% v 42% (p 0.39)
+   C: 3 matched, median pool 23 | >=15%: 100% v 90% (p 0.70)  >=30%: 100% v 68% (p 0.27)  >=50%: 67% v 50% (p 0.50)
+
+ANY FIRE, all: 32 episodes, 83 fire days | actual >=15%: 88% (28) >=30%: 66% (21) >=50%: 47% (15)
+   A: 32 matched, median pool 4802 | >=15%: 88% v 85% (p 0.45)  >=30%: 66% v 66% (p 0.60)  >=50%: 47% v 43% (p 0.40)
+   B: 32 matched, median pool 964 | >=15%: 88% v 91% (p 0.85)  >=30%: 66% v 74% (p 0.92)  >=50%: 47% v 51% (p 0.76)
+   C: 32 matched, median pool 116 | >=15%: 88% v 90% (p 0.81)  >=30%: 66% v 72% (p 0.86)  >=50%: 47% v 50% (p 0.72)
+
+ANY FIRE, slow build: 24 episodes, 56 fire days | actual >=15%: 88% (21) >=30%: 67% (16) >=50%: 50% (12)
+   A: 24 matched, median pool 4802 | >=15%: 88% v 83% (p 0.42)  >=30%: 67% v 64% (p 0.50)  >=50%: 50% v 41% (p 0.26)
+   B: 24 matched, median pool 1065 | >=15%: 88% v 94% (p 0.96)  >=30%: 67% v 81% (p 0.98)  >=50%: 50% v 57% (p 0.81)
+   C: 24 matched, median pool 125 | >=15%: 88% v 93% (p 0.91)  >=30%: 67% v 79% (p 0.94)  >=50%: 50% v 57% (p 0.81)
+
+ANY FIRE, after a spike: 8 episodes, 27 fire days | actual >=15%: 88% (7) >=30%: 62% (5) >=50%: 38% (3)
+   A: 8 matched, median pool 4729 | >=15%: 88% v 87% (p 0.72)  >=30%: 62% v 69% (p 0.78)  >=50%: 38% v 45% (p 0.79)
+   B: 8 matched, median pool 99 | >=15%: 88% v 82% (p 0.54)  >=30%: 62% v 55% (p 0.47)  >=50%: 38% v 33% (p 0.53)
+   C: 8 matched, median pool 48 | >=15%: 88% v 81% (p 0.53)  >=30%: 62% v 52% (p 0.39)  >=50%: 38% v 30% (p 0.44)

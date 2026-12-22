@@ -868,3 +868,136 @@
 
 ---
 
+<!-- moved verbatim from MAINTENANCE.md 2026-12-22 -->
+
+## October14,2026 — accuracy sweep and daily-basis source repair
+
+**Trigger:** Will asked whether VIOLET files were current and accurate and requested a sweep.
+**What changed:** exact-date publisher daily closes now certify SETTLE in thresholds.py; wall-clock time alone never does. All six daily values replace delayed values before ratios. Otherwise the row remains TICK, with quote last_trade_time retained per column in JSON; independently dated futures unchanged. Added9offline regressions through existing suite discovery. Thesis advisory parses patch versions and explicitly excludes same-day/older semantic review from its assurance. Navigation/state-register/source-description repairs remove September-live claims and false unresolved counts;49KB lifecycle reviews are dated without new numerical rules. The same-day memo-bound defect is also repaired: current STATUSphase anchors all delivery/addendum comparisons, original A/C birth is tracked through recipient Rmoves, and missing Git evidence fails closed;8isolated Git cases pass.
+**Files touched:** scripts/thresholds.py, scripts/thesis_bump_check.py, scripts/tests/test_official_daily_basis.py, scripts/surface_agreement.py, scripts/tests/test_surface_agreement_bound.py and test_surface_agreement_sessions.py; README/workbook README/SIGNAL_INTAKE; owned evidence and write-back surfaces. Analytical grade correction lives in thesis/CHANGELOG.md.
+**Boot-impact:** after16:15ET, up to6parallel daily-history requests, bounded12stimeout each. Earlier boots unchanged. No new boot stage or monitor; offline suite discovered by existing runner. Current live control remains TICK with a missing official October14SKEWbar, even though futures have an October14settlement.
+**Lessons:** a green schema/staleness check is not semantic validation; a publication clock is not publication evidence; a counterfactual arithmetic success is not automatically the stronger registered forecast's success.
+
+---
+
+## 2026-10-14 — approved L667 alert repairs and post-CPI source archive
+
+**Trigger:** L667 October14 ride-along authorizes the forward-catalyst emptiness warning and explicit past-row regrade; the post-CPI boot printed an OPEN vehicle menu from October13 data against an already-fired CPI row.
+**What changed:** cheap_tail.py accepts paired --as-of / --catalysts-file for an exact-date CBOE-only historical evaluation; excludes later data from percentiles; refuses missing date/provisional/future regrades; preserves DISPOSITION notes. Default stale-date reads cannot insert or supersede rows or print a construction menu. Missing HIGH/MEDIUM forward calendar coverage prints a warning. Generic daily-log guard, four numerical lines and routing unchanged.
+**Files touched:** scripts/cheap_tail.py; scripts/tests/test_cheap_tail_regrade.py; research/2026-10-14_post-CPI/; ordinary state/ledger write-back.
+**Boot-impact:** same network pulls; one date/path check and warning. New regression suite discovered by existing closeout runner. Seven focused tests pass; full guard result in closeout receipt.
+**Lessons:** a stale observation can issue a current-sounding menu even when its ledger write is refused. Display and write safeguards both need the observation date. Historical regrade uses an explicit calendar snapshot and never erases Will's disposition.
+
+## 2026-10-10 — `convexity_read.py` rounds before comparing (L546); false COR1M-history caveat replaced in MEMORY and `implied_corr.py`; charter step 5c takes the WQ-399 receipt form
+
+**Trigger:** Dark-window catch-up (violet-1010, Will's "Okay lets do A and C", item C) and its write-back tail (violet-1010b). DAEDALUS L546 packet (10/8, float-tie class, LATENT); the CBOE history CSV for COR1M found 10/10 (KB-VIO-321); WQ-399 (Will 10/8) changed the receipt writer's required fields.
+
+**What changed:**
+1. **`scripts/convexity_read.py` `pct_rank()`** returns `round(x, 6)` of the ×100 product before `verdict()` compares it to the 25 / 75 edges (commit `5470f1445`). Check run 10/10 (violet-1010b, ad hoc, not frozen): exact-edge 25.0 → CHEAP, 75.0 → RICH; the float case 29/100 reads 28.999999999999996 raw and 29.0 rounded. **No frozen test was added** — DAEDALUS's DONE WHEN ("one exact-on-edge case lands on the letter's side") is met by that run, not by a suite.
+2. **`MEMORY.md` data caveat REPLACED** (not annotated): CBOE publishes full COR1M/COR3M/COR30D history from 2006 (and DSPX/VIXEQ from 2014) at `daily_prices/{SYMBOL}_History.csv`; grade from it. The same false paragraph in **`scripts/implied_corr.py`'s docstring** was replaced (comment only; behaviour unchanged).
+3. **`CLAUDE.md` step 5c** now shows the WQ-399 field-bearing receipt forms (APPLIED `--artifact` + `--validation-ref` · NO-OP `--scope` · DEFERRED `--review` · CONTESTED). C4 own-charter edit: no authority, route or threshold moved; mirrors FALCON/BOND.
+4. **`TRADE.md` coiled-spring status line** → pointer-only (it restated a STATUS date that went stale).
+
+**Files touched:** `scripts/convexity_read.py` · `scripts/implied_corr.py` · `MEMORY.md` · `CLAUDE.md` · `TRADE.md` · `MAINTENANCE.md`.
+
+**Boot-impact:** none in count or order. `convexity_read.py` is not a boot stage. Receipts written in the old field-less form were already refused by the writer (rc 2), so 5c only stops teaching a refused command.
+
+**Lessons:**
+- 🔑 **A source caveat written as settled fact stops anyone looking — third instance here** (VX settlement axis, KB-VIO-158; COR1M prev_day_close depth, KB-VIO-202; COR1M full history, KB-VIO-321). It produced two wrong first-fire dates (KB-VIO-201 "not fired", KB-VIO-314 "9/02"); the real first fire was 8/18. Before writing "cannot be reconstructed", ask the publisher for the same file it serves for VIX.
+- ⚠️ **One false claim lived in two places** (MEMORY and a script docstring). Fixing only the file named in the ask would have left the second live.
+
+## 2026-09-28 (post-close) — Charter line 194 goes pointer-form; KB staleness sweep (71 STALE); stale-intel sweep of live docs
+
+**Trigger:** Dark-day catch-up session (Will: "catch up on any missed data"), then Will's in-session asks: WQ-333 ("Approve WQ-333 pointer form", confirmed in this session), "do a sweep for any dated/stale/broken intel", "yes mark the stale KB rows and fix the CLAUDE.md table".
+
+**What changed:**
+1. **`CLAUDE.md:194` no longer restates an artifact refresh date** — it points at the memory twins (`reference_violet_vol_cheatsheet` / `reference_violet_operating_picture`), which carry date, version and next trigger. The restated date went stale twice (9/14 edited-unpublished; 9/28 WQ-259 republish).
+2. **`CLAUDE.md` FILES table:** MEMORY.md row no longer claims the session-note trajectory (moved 9/2 to `archive/MEMORY_SESSION_NOTES_COLD.md`).
+3. **`workbook/KB.tsv` status sweep:** 112 ACTIVE rows past Stale_By → **71 STALE** (dated readings / episode states / event reads, closing-disposition note per the 8/4 convention), **KB-VIO-308 → CONFIRMED**, **40 kept ACTIVE** (instrument builds, registered rules, studies, defect classes, rows cited as anchors). Verified: only Status changed and Notes only appended; CRLF preserved.
+4. **Live-doc sweep:** TRADE.md stale HY copy → pointer, DIET status → pointer, trade-log table rejoined; CALENDAR L411 "still owed" corrected; CANARY_MAP frozen "Today is 9/4" dated; SIGNAL_INTAKE MOVE pause/resume cell stripped of live levels its header forbids; MEMORY dead "SCRATCH 7f" pointer.
+5. Both Will-facing artifacts republished to standing URLs (v7) under WQ-259.
+
+**Files touched:** `CLAUDE.md` · `workbook/KB.tsv` · `TRADE.md` · `CALENDAR.md` · `CANARY_MAP.md` · `SIGNAL_INTAKE.md` · `MEMORY.md` · `artifacts/*.html`.
+
+**Boot-impact:** `validate_workbook` past-Stale_By warning drops 112 → 40 (the 40 are durable rows whose Stale_By was a review reminder; not re-dated — carried to SCRATCH). No script changed.
+
+**Lessons:** (a) a charter line that restates a date another surface owns is a second clock — point, don't copy. (b) A registered line (COR1M first-tell) fired 9/2 the same day a STATUS rewrite dropped its gate row; nothing re-surfaced it for 26 days (KB-VIO-314). Grading registered mechanical lines belongs in boot code — PROME DOCKET row keyed next-VIOLET-session.
+
+## September 17, 2026 (post-close) — MEMORY.md hot/cold split; two research files retired; board_log repair
+
+**Trigger.** Catch-up session (Will: *"a pass searching for stale data we need to update or owed tasks we need to do"*). Three structural items surfaced and were closed in the same session.
+
+**What changed.**
+1. **`MEMORY.md` hot/cold split — READ-CAP rotation finished, not just triggered.** `read_cap_check.py --agent VIOLET` read 🟡 **78% of the 32,550 B budget** (rotate-tier ≥75%; rule 5's STOP is <70%, and the rule explicitly warns that stopping at the 75% trigger re-breaches on the next append). New cold file **`archive/MEMORY_DATA_CAVEATS_COLD.md`** now holds the *resolved correction narratives* — how each data defect was found, what the entry used to claim, why the wrong version was wrong — for six DATA SOURCES bullets plus the crisis-analog citation rule and the SESSION NOTES pointer. **Every operative rule stayed HOT**, each with a pointer to its narrative. Result **25,089 → 22,757 B (70% STOP cleared by 28 B)**.
+2. **Two research files retired** under the >60d rule (>60 days old · not boot-read · **zero inbound references** from any live analytical or protocol doc — checked by name against STATUS/SCRATCH/MEMORY/CALENDAR/CANARY_MAP/TRADE/README/MAINTENANCE/SIGNAL_INTAKE/NEXUS_BRIEF/thesis/workbook): `research/2026-06-11_march_episode_ccc_analog.md`, `research/2026-06-14_stale_data_audit.md` → `archive/`. A reference sweep over 10 candidate files found the other 8 all cited by a live doc — the analog table's 2026-08-04 citation discipline is doing its job.
+3. **`board_log.tsv` repaired — my own defect, caught in-session.** A `printf` whose *format string* carried the note text broke on a literal `%` in "3.75-4.00%", writing one truncated **unterminated** row; the retry then concatenated its own row onto that fragment. Caught within the minute by a field-count audit over the whole file. Corrupt line removed (backup in scratchpad), both signals re-verified present exactly once. File now **155 rows, all 5 fields, zero duplicate signal IDs**.
+
+**Files touched.** `MEMORY.md` · `archive/MEMORY_DATA_CAVEATS_COLD.md` (new) · `archive/2026-06-11_march_episode_ccc_analog.md`, `archive/2026-06-14_stale_data_audit.md` (moved, `git mv`) · `board_log.tsv` · `STATUS.md` · `thesis/CHANGELOG.md` · `workbook/KB.tsv` (KB-VIO-300–303) · `workbook/VX_DAILY.tsv`.
+
+**Boot-impact.** Boot step 3 (`MEMORY.md`) is ~2.3 KB lighter and under the 70% STOP; nothing a boot needs moved. Boot step 5a lane empty. `closeout_guard.py` `^SKEW bar continuity` went 🔴 → ✅ after the VX_DAILY repair. No boot step added, removed or reordered.
+
+**Lessons.**
+- **Measure the cap in the instrument's unit.** Three trim passes came up short because `len(str)` counts *characters* and the checker counts *bytes* — this file is dense with em-dashes and emoji, so the two differ by ~200 B at this size. The gap is invisible while you are "almost there" and it is exactly the size of the last trim you think you need.
+- **A format string is not a template.** Putting caller data in `printf`'s *first* argument makes every `%` in that data executable. The corruption it produced was not a bad row but an **unterminated** one, which is worse: the next append silently becomes part of it, so the damage lands on a record written later and correctly. Use `printf '%s\t%s\n' "$a" "$b"`.
+- **A hot/cold split should cut narrative, never rules.** The test applied to every candidate: *would a session that has only the hot text still do the right thing?* Where the answer was yes, the story moved; where the story WAS the rule (the CFTC "usually is not a schedule" line, the SKEW "never schedule off an assumed hour" line), it stayed.
+
+## September 14, 2026 — user-directed inbox consumption and boot lookup
+
+**Trigger:** Will asked to resolve the Wednesday question, formally process the reviewed inbox, and reconcile docket descriptions.
+**What changed:** explicit field-2 search/error handling in CLAUDE boot step; 24 byte-preserving consume moves and individual receipts; offline rule-specification examples; self-authored coordination replies; user-authorized L276 description-only correction.
+**Boot-impact:** no truncating board-log membership reads; historical log stays cold and intact. Processed packets' open obligations persist in STATUS/SCRATCH and the docket.
+**Lesson:** processing intake closes the intake record, not the underlying owner decision. A changed archive is not proof of coverage through a target session.
+
+---
+
+## September 14, 2026 — important-file and current-data sweep
+
+**Trigger:** Will asked to bring VIOLET up to speed with current data/news and sweep its important files.
+**What changed:** archived pre-sweep live documents with SHA-256 manifest; rebuilt current dashboard/calendar/handoff; created a navigation-only prediction index, workbook state register and explicit ledger coverage; corrected stale trade state, beta citation, futures roll date and source references; refreshed local artifact live bands. No script, frozen letter, threshold or charter changed.
+**Files touched:** root desk surfaces, workbook ledgers/index/KB, thesis pointer/changelog, reports, separate frozen-letter erratum and local HTML.
+**Boot-impact:** STATUS/README/CALENDAR now contain current owner-grounded state; README no longer claims nonexistent enforcement or an obsolete stage count. Exact-ID lookup prevents truncating board-log membership checks; CLAUDE remains unchanged.
+**Lessons:** file age does not certify section currency; source-date windows must begin at the source's publication, not the day a relay arrived; recovering data is separate from fixing the writer that produced an empty row.
+
+---
+
+> 📄 *The **2026-08-18** and **2026-08-20** entries are archived verbatim → `archive/MAINTENANCE_ARCHIVE.md` (crc32 `dfd3e19c`), rotated 2026-09-06 PM2 on the ~300-line cap.*
+
+> 📄 *The **2026-09-02** entry (READ-CAP hot/cold split of MEMORY.md; `^SKEW` basis ruled to CBOE; 31-item two-lane inbox drain) is archived verbatim → `archive/MAINTENANCE_ARCHIVE.md` (crc32 `d4ed7154`), rotated 2026-09-06 PM3 on the ~300-line cap.*
+
+> 📄 *The six **2026-09-04** entries (Amendment-10 ordering check built; five queued tool defects; three review rounds; the DAEDALUS profile refresh) are archived verbatim → `archive/MAINTENANCE_ARCHIVE.md` (crc32 `610ede72`), rotated 2026-09-11 evening on the ~300-line cap.*
+
+> 📄 *The three **2026-09-06** (PM, PM2, PM3) entries are archived verbatim → `archive/MAINTENANCE_ARCHIVE.md`, rotated 2026-11-23 on the ~300-line cap.*
+
+> 📄 *The **2026-09-11 ~14:5x ET** entry (three closeout-guard contracts wrong; `scripts/tests/` created) is archived verbatim → `archive/MAINTENANCE_ARCHIVE.md`, rotated 2026-12-01 on the ~300-line cap.*
+
+## 2026-09-11 (evening) — The stale-column guard's WITNESS could not see an EOD-only series; `run_tests.py` built and wired as the 9th blocking contract
+
+**Trigger:** Taking the 9/11 settle that the 14:5x session left owed. `thresholds.py --supersede` wrote NULL for `skew` and printed *"the quote belonged to a PRIOR session"* — but the suppressed value **154.49** differed from the 9/10 close **147.02**, so the stated reason was false on its face.
+
+**What changed:**
+1. **`thresholds.py` — source and witness both re-pointed to the publisher.** New `cboe_quote()` fetches value **and** `last_trade_time` from CBOE's delayed-quotes API in ONE call; `fetch_spot()` tries it first and falls back to yfinance + `last_bar_et_date()` only when CBOE is unreachable or serves an unusable payload. Each column records `<key>_src`. The guard's stale message now names the **witnessed date** instead of asserting a fixed cause.
+2. **`scripts/tests/test_stale_column_witness.py` created — 27 checks**, frozen and offline (clock, publisher and mirror are all fixtures).
+3. **`scripts/run_tests.py` created** — discovers `tests/test_*.py`, aggregates, and **fails CLOSED** on a missing dir, an empty discovery, or a count below `MIN_SUITES=3`.
+4. **`closeout_guard.py` — 9th BLOCKING contract added:** *Offline regression suites*.
+5. **`MAINTENANCE.md` rotated** — the six 2026-09-04 entries archived (crc32 `610ede72`); 320 → 164 lines, clearing the ~300 cap `thresholds.py` had been flagging every run.
+
+**Files touched:** `scripts/thresholds.py` · `scripts/run_tests.py` (new) · `scripts/tests/test_stale_column_witness.py` (new) · `scripts/closeout_guard.py` · `MAINTENANCE.md` + `archive/MAINTENANCE_ARCHIVE.md` · `workbook/{VX_DAILY,COT_VIX,KB}.tsv` · `STATUS.md` · `SCRATCH.md` · `NEXUS_BRIEF.md` · `AGENTS/RED/inbox/` (carve-out ①) · `PROME/inbox/` (carve-out ①).
+
+**Boot-impact:** boot stage 1 (`thresholds.py`) now makes up to 6 CBOE HTTP calls before falling back; measured 2.2–3.1s, unchanged in practice. **Closeout is now 9 blocking contracts, and a new test suite requires no wiring** — dropping a `test_*.py` into `scripts/tests/` is enough.
+
+**Lessons:**
+- 🔑 **A witness must be able to SEE the thing it certifies.** `^SKEW` publishes EOD only, so a 5-minute intraday feed structurally cannot observe its same-day print — the guard was **guaranteed** to blank `^SKEW` on every post-close run, not occasionally. The arithmetic was right, the threshold was right, the **reference** was wrong: the same class as all three contracts fixed at 14:5x the same day. `[[finding_instrument_reports_clean_against_the_wrong_reference]]`
+- 🔑 **A fixed reason string eventually prints for a case it does not fit, and the wrong reason is what the reader acts on.** The message asserted a cause ("do not publish pre-open") rather than reporting the observation. **State the witnessed fact.**
+- 🔑 **Self-healing hid the defect.** `backfill.py` refills the cell from CBOE the next session, so exactly **one** blank existed across 420 rows and every completeness check passed green. **The ledger looked perfect; the closeout reading it did not have the bar** — and this is the OMISSION mode (KB-VIO-281 mode 1) arriving from my own instrument rather than the mirror. **A sustain counter that never receives a qualifying bar reads 0-of-4 forever, and nothing looks wrong.**
+- ⚠️ **Validating source A's value with source B's timestamp is itself a wrong-reference pair** — fixing only the witness would have left it. Value and timestamp now come from one call.
+- ⚠️ **Discovery-based wiring has a mirror-image failure**: an emptied or renamed directory makes a naive runner report success. `MIN_SUITES` is a floor that only a deliberate edit may lower — the DAEDALUS 🔴#5a defect (`return 0` for a missing script) re-appearing in a new place.
+- ⚠️ **ORDERING ANOMALY, recorded not fixed:** this log is declared reverse-chronological, but the 2026-09-11 14:5x entry was appended at the BOTTOM and this entry follows it there. **The 9/06 → 9/04 block above is reverse-chron; the two 9/11 entries are not.** Left as-is rather than restructured mid-session; **flagged for a deliberate pass.**
+
+## 2026-10-29 — cheap_tail.py route text corrected (PROME 10/23 packet, L413)
+
+**Trigger:** PROME packet 2026-10-23: the printed route promised a TERRY step that is not part of the registered route.
+**What changed:** `scripts/cheap_tail.py` docstring (:43) and the OPEN-alert printed line (:259) now read "packet PROME/inbox -> PROME registers the WQ row for Will -> disposition (TAKEN / PASSED) returns by packet; log it on the alert." No threshold, leg or logic change.
+**Files touched:** `scripts/cheap_tail.py`.
+**Boot-impact:** none (text only; regrade suite re-run at closeout).
+**Lessons:** a printed route is an instruction its reader follows; it must name the route that is actually run.
+

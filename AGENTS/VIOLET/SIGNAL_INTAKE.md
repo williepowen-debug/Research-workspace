@@ -21,7 +21,7 @@ Routing rules are durable; **dated state is not in this file.** Live source map:
 
 Per auto-memory `[[project_messaging_overhaul]]`: don't extend or patch routing infra here. New operational routing logic (auto-scan/auto-dispatch trigger rows) is negotiated via LIAISON with Will sign-off — registry pattern (future `VIO-T-NN` per the RED-FT-NN / REG-T-NN schema), not this file. **This file is scope-of-attention + exclusions + keywords + a short durable-lines table.**
 
-VIOLET self-pulls at boot (don't route raw data): vol surface (Cboe publisher quotes and archive; yfinance cross-check), FRED credit, CFTC COT VIX, VIX options OI. What VIOLET needs routed is what boot can't compute: **news, narrative, structural events, and other agents' domain reads.**
+VIOLET self-pulls at boot (don't route raw data): vol surface (Cboe History files for official closes; vendor values intraday), FRED credit, CFTC COT VIX, VIX options OI. What VIOLET needs routed is what boot can't compute: **news, narrative, structural events, and other agents' domain reads.**
 
 ---
 

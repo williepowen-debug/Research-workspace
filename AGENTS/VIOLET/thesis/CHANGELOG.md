@@ -6,6 +6,14 @@ Trigger to log here: any closeout that updates `thesis/VIX_THESIS.md`.
 
 ---
 
+## December 22, 2026 — v4.2: the coiled spring has no measured edge
+
+**Basis:** KB-VIO-452, `research/2026-12-22_L1-retest/`; design fixed before the run. Prompted by PROME's base-rate question and Will's file review of 12/22. This corrects this desk's own work; it opens no gate, line or trade.
+**Old view → new view (L1):** the real-money signal, 92-94% → **context only**. VIX rises 15%+ within 60 sessions after 88% of 32 fires, against 85-91% of comparable periods with no fire. The slow-build case, which v4.1.13 left standing, has none either (88% v 83-94%).
+**Withdrawn:** the REAL-MONEY label; the 2% size line; "L1 fires the trade"; the SKEW>150 cohort as support; prediction #5's High confidence.
+**What was wrong:** the rate was right and never compared with anything. A 15% VIX rise in three months is what a low VIX usually does.
+**Unchanged:** Path A (a WATCH with no gate), the peak-marker reading, every registered line. SKEW stays on the dashboard as the price of tail cover.
+
 ## December 19, 2026 — v4.1.17: LOW_VOL on History
 
 **Basis:** Cboe History 12/18 read 10:21 ET 12/19 (VIX 17.39, VIX9D 14.29, VIX3M 20.29, VIX6M 22.32, VVIX 87.58, SKEW 147.39, COR1M 12.70), equal to the vendor close on every cell that had one; `backfill.py` 2,928 cells agreed, 0 corrected, row SETTLE. KB-VIO-448. No ruling needed: a regime classification change; no line, gate, threshold or size moved.
