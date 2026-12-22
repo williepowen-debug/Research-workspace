@@ -608,3 +608,44 @@ Fires at 3 of 4 voting families the same way; a fire registers a 21-session call
 - **CHECKS:** fetch.py and yfinance agree at 16:11 and 16:30 ET; no second vendor (Nasdaq's reply empty, not retried); corrections rc 0, ledger staleness rc 0, read cap rc 0; no PREDICTIONS row past due; inbox 3 of 3 filed. `term_split.py` repaired (an expiry with no 678 put stopped it), author-tested on one run. SKIPPED: git pull (other desks' work in the tree); Q-advance (Q2 blocked); participation rows (12/21); NDX positioning.
 - **DELIVERY:** two TERRY packets, two PROME packets dated 2026-12-18.
 - **OPEN:** HY cell and DAY bands 12/21; 4A grade 2 12/22; WEEK bands 12/24; CM-QUB-026 12/28; QUB-03 12/31, QUB-06 1/12, QUB-01 1/15, QUB-05 2/25.
+
+## Moved 2026-12-22 16:33 EST (superseded 12/21 sections, verbatim)
+
+**Mon 12/21 close (packet `PROME/inbox/2026-12-21_from-QUBE_after-close.md`):** QQQ **677.99 (+0.01%)** [Yahoo daily bar, unadjusted; read 16:15 ET, settled by routine.py 16:30 ET; one vendor: Nasdaq's quote request failed with no reply, Invesco confirms only the 12/18 base 677.90]. **QQQ went ex-dividend today, $1.18121 a share** (Invesco, the issuer; not the estimated 0.75 to 0.80), so with the dividend added back the day was +0.19%. ^NDX +0.26%, SPY +0.56%, RSP −0.12%, SMH −0.99%. Cause of the chip fall not established. Stack 0 DOWN, 1 UP, no fire.
+
+- **What QUBE expects (to 2027-02-25):** **no directional edge** (THESIS v11, unchanged; rules fixed before the close read, a11e447798). Two-way swings around history's mild upward drift. A re-test of 608.45 is about a 1 in 5 risk.
+- **The repair test, graded at its letter: NOT COMPLETE, 2 of 3.** THESIS.md § 3 line 51 (written at v4, 5f401a9d62): "the HY spread back under 365 bp". The 12/18 cell is 365 bp exactly (FRED 3.65, keyed host, 16:02 ET; LIQUID the same). 365 is not under 365. The other two parts stand MET: two closes over ~657, VIX3M/VIX 1.17. QUBE's 12/18 "about 362" estimate (UNSCORED) was 3 bp low.
+- **What would change QUBE's mind:** the 12/21 HY cell, posting Tue 12/22: 364 or lower completes the test and the view is re-cut toward repair that day. Back to the lower lean: line D at 50% or more. Lower still: a close under 600.41.
+- **⚠️ January trap (LIQUID 12/18):** from the 1/04 cell, about 8 to 19 bp of any HY fall is CSC Holdings leaving the index; take it out before reading the credit part as met.
+- **Not known:** why chips fell while the S&P rose; whether options are cheap (VIOLET's). One price vendor today.
+
+**Base case and odds (`THESIS.md` v11, rule v1 on the settled 12/21 close 677.99 at ^VXN 22.70):** by 12/31 at or under 608.45 **3%** (QUB-03, unchanged, anchor 2.6); QUB-01 (1/15 at or above 650) **80%** (unchanged, anchor 79.7); QUB-05 (at or under 608.45 by 2/25) **20%** (was 25, anchor 21.7); QUB-06 (the 1/12 close below 632.60) held at **45%**, anchor 9.7% beside. QUB-02 HIT 12/10, QUB-04 HIT 12/18. `collection/odds/RESULT_2026-12-21.txt`. ⚠️ A judgment rule, not a calibrated forecast; the lines follow price, on the unadjusted close (the dividend counts).
+
+**Expected moves:** 12/21 DAY on +0.01%: all four **INSIDE** (EM-QUB-0079..0082; +0.19% with the dividend back, still inside all four). Record DAY: straddle 7 of 10, VXN 6 of 8, RV20 8 of 10, RV252 6 of 10; WEEK 1 each: TOO FEW TO SAY. **12/22 DAY** (base 677.99): straddle ±0.95% (671.55-684.43), VXN ±1.43%, RV20 ±2.38%, RV252 ±1.54% (EM-QUB-0091..0094). **WEEK to 12/24** still live from 677.90 (EM-QUB-0083..0086; straddle 663.30-692.50). Term split `collection/expected_move/term_split/2026-12-21_1630.txt`.
+
+**12/21 (routine as-of 12/21, run 16:30 ET; `collection/routine/2026-12-21/`):** marking-test header check passed. No OPEN marking newly MET, HELD, BROKE or FILLED; **CM-QUB-012 (50-day, now 676.67) MET 12/18, 1 of 5 sessions** (outcome Mon 12/28, CM-QUB-026); no outcome row due. Readings REL-QUB-175..182: QQQ/SPY 20s +5.08% (98th pctile), 63s −4.10% (9th); NDXE/NDX 20s −1.45% (21st), 63s +4.59% (95th); SMH/QQQ 20s +4.52% (87th), 63s −15.44% (1st); ^VXN 22.70. **In words:** QQQ closed 677.99, just over its 50-day (676.67) and 1.39% under its 200-day (687.53). Above: 687.53, then 698.63-711.62. Below: the flip ~665-667, 661.73-670.01, then 627.61-635.77. Participation rows skipped (member list not re-pulled). Q-advance SKIPPED: Q2 blocked.
+
+**12/21 close run, 16:15 ET (`collection/positioning/2026-12-21_close/`, Yahoo chain, OI = 12/18 trading, Cboe not contacted):** **POSITIVE** at both horizons (+2.1 / +2.5 $B per 1%), today's expiry excluded; flip ~665 / ~667 (from ~660 / ~662), call wall 680, put wall 675 (14d), UNRESOLVED (35d). ⚠️ Vendor-chain proxy: flip and sign only. Options snapshot `collection/options/2026-12-21_1615/`: volume put/call 0.90 (12/21 session), OI put/call 1.22.
+
+Fires at 3 of 4 voting families the same way; a fire registers a 21-session call with the history baseline beside it. Price counts once. Latest: **2026-12-21 close, 0 of 4 DOWN, 1 of 4 UP, NO FIRE** (`collection/stack/2026-12-21/`; REL-QUB-183..187). 12/18: 1 DOWN, 1 UP. **12/10 FIRST FIRE DOWN** (REL-QUB-091..095), call QUB-06 45%, baseline 33.7%; it lasted one session. ⚠️ `build_stack.py` read FRED's chart host (a fleet stop since 12/19); repaired 12/21 to the keyed host, values checked against fetch.py (365 / 355 agree).
+
+| Family | Lean | Reading, 12/21 close |
+|---|---|---|
+| Price (counts once) | NEUTRAL | close 677.99 under the 200-day 687.53, 50-day 676.67 falling; chips NEUTRAL (SMH/QQQ −3.85% vs its 50-day, 20-session +4.52%); down/up volume 1.012 |
+| Positioning and volatility | UP | net gamma POSITIVE, flip ~665-667; VIX3M/VIX 1.17 (19.89/17.00) |
+| Credit | NEUTRAL | HY OAS 365 bp [12/18], +10 over 10 observations (base 355 [12/04]); 15 needed. From DOWN |
+| Events and fundamentals (judgment) | NEUTRAL | VULCAN's Micron grade (12/17): MIXED; vote fixed before the close read |
+| History (baseline, no vote) | — | ^NDX 10-15% under the high: 21 sessions later lower 34.2% / higher 65.8%, median +2.52% (n 844 overlapping days, 1987 on, ex 1999–2003) |
+
+**For the 12/22 close:** credit votes DOWN again if the 12/21 cell is 15 bp or more over the cell 10 observations back (12/07, 363): 378 or higher; UP at 348 or lower. An UP fire needs price and one more family to turn UP.
+
+**Written 2026-12-21 16:34 EST:**
+- **Tue 12/22 (carried 2026-12-21, PROME closeout ask; DOCKET line 1667 re-dated to 12/22):** FRED's 12/21 high-yield cell (364 or lower completes the repair test; re-cut the view toward repair that day; 378 or higher puts credit back DOWN in the stack); a second vendor for the 12/21 close 677.99 if one answers (Nasdaq gave no reply 12/21; stooq stays STOPPED, no try); 4A grade 2 (DOCKET line 1421); `collection/stack/build_stack.py` keyed-host repair is AUTHOR-TESTED ONLY until someone other than QUBE checks it; after the close DAY bands EM-QUB-0091..0094, routine, positioning, options, stack, THESIS. Re-pull the member list before the next `--refresh-members` run (DAEDALUS item 3).
+- **Thu 12/24 (half day):** WEEK bands EM-QUB-0083..0086. **Mon 12/28:** CM-QUB-026 outcome (50-day average).
+
+## BOTTOM LINE — 2026-12-21 16:34 EST (spawned after-close session qube-1667-4f8, DOCKET line 1667)
+
+- **WORK:** 12/21 settled close 677.99 (+0.01%; ex-dividend $1.18121 per Invesco, +0.19% with it back); repair test graded at its letter: 12/18 HY cell exactly 365 against "under 365 bp", NOT MET, 2 of 3; THESIS v11 (B 3 / QUB-01 80 / D 20), call unchanged; DAY bands 4 of 4 INSIDE, 12/22 bands written; stack 0 DOWN 1 UP, NO FIRE; odds state ON on the levels page; OBS-QUB-158..161.
+- **CHECKS:** one price vendor (Nasdaq request failed, no reply; Invesco confirms the 12/18 base only); FRED keyed host only; `build_stack.py` repaired off the stopped FRED chart host (IMPLEMENTED, values checked against fetch.py, not independently verified); stooq contacted once by mistake (a stopped site; 404, no data). SKIPPED: git pull (other desks' work in the tree); Q-advance (Q2 blocked); participation rows; NDX positioning.
+- **DELIVERY:** TERRY packet and PROME after-close packet dated 2026-12-21.
+- **OPEN:** HY cell and 4A grade 2 12/22; WEEK bands 12/24; CM-QUB-026 12/28; QUB-03 12/31, QUB-06 1/12, QUB-01 1/15, QUB-05 2/25.

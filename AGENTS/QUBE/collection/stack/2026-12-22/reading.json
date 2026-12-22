@@ -1,0 +1,58 @@
+{
+ "asof": "2026-12-22",
+ "qqq_close": 669.19,
+ "depth_vs_252_high": -0.1191,
+ "price": {
+  "family": "DOWN",
+  "trend": "DOWN",
+  "close": 669.19,
+  "sma200": 687.84,
+  "sma50": 675.13,
+  "sma50_10ago": 694.55,
+  "leadership": "DOWN",
+  "smh_qqq_vs_50d": -0.0678,
+  "smh_qqq_20d": -0.0608,
+  "flows": "NEUTRAL",
+  "vol_down_over_up_20d": 1.053
+ },
+ "positioning_vol": {
+  "family": "NEUTRAL",
+  "gamma": "NEGATIVE",
+  "gamma_src": "AGENTS/QUBE/collection/positioning/2026-12-22_close/qqq_run.txt",
+  "vix_asof": "2026-12-22",
+  "vix": 17.35,
+  "vix3m": 20.13,
+  "vix3m_over_vix": 1.16
+ },
+ "credit": {
+  "family": "NEUTRAL",
+  "hy_oas_bp": 357.0,
+  "hy_asof": "2026-12-21",
+  "hy_10obs_change_bp": -6.0,
+  "hy_10obs_ago": "2026-12-07",
+  "ten_year": 5.02,
+  "ten_asof": "2026-12-21"
+ },
+ "events": {
+  "family": "NEUTRAL",
+  "src": "VULCAN, Micron grade 614f952b6e, 2026-12-17 16:53 ET (unchanged 12/18 e0dd20f3fe), MIXED"
+ },
+ "votes": {
+  "PRICE": "DOWN",
+  "POSITIONING_VOL": "NEUTRAL",
+  "CREDIT": "NEUTRAL",
+  "EVENTS": "NEUTRAL"
+ },
+ "stack": "1 of 4 DOWN, 0 of 4 UP",
+ "state": "NONE",
+ "prev_state_used": "NONE",
+ "prev_state_source": "2026-12-21",
+ "fire": false,
+ "baseline": {
+  "bucket": "10-15",
+  "n_days": 844,
+  "share_down": 0.342,
+  "share_up": 0.658,
+  "median_21d": 0.0252
+ }
+}

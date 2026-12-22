@@ -1,0 +1,32 @@
+spot 669.19 (12/22 regular-session close; Yahoo daily bar 16:15:20 ET and Nasdaq's quote page 'Closed at Dec 22, 2026 4:00 PM ET' agree)
+45d005aa8a
+277503f0f99aa30f70feedee4a144acd0f6047fbb87673c10a05dae14ced39c7  AGENTS/HENRY/scripts/gamma_flip.py
+chain: Yahoo (yfinance), pulled after the 12/22 close; open interest = OCC's prior-session figure (12/21 trading), not verified per contract; Cboe not contacted. QUBE's read, not HENRY's; free-tier proxy, flip and sign only
+===== QQQ GAMMA FLIP  (asof 2026-12-22, <= 14d, 1,448 contracts, src=yfinance) =====
+  ⛔ NOT THE CANONICAL CHAIN (cboe delayed-quote endpoint DISABLED (blocked since 2026-11-20; no request sent)): sign, flip and walls here are unreliable, publish nothing.
+  QQQ spot        669.19   (--spot override; feed price 669.19)
+  Net GEX @ spot  -0.0 $B/1%   -> NEGATIVE (dealers AMPLIFY)
+  Zero-gamma FLIP ~669
+                  spot is -0 pts BELOW (neg-gamma) the flip
+  Call wall       670  (clean #1, +44% over #2)
+  Put wall       670  (clean #1, +42% over #2)  <- QQQ BELOW put wall (intensified downside feedback)
+  ⚠️⚠️ PUT WALL == CALL WALL — structurally impossible as stated; treat the put side as UNRESOLVED at this horizon (see LESSONS 7/23).
+  (FREE-TIER proxy: absolute $B assumes long-call/short-put dealer gamma; the FLIP + sign are the robust reads)
+
+===== QQQ GAMMA FLIP  (asof 2026-12-22, <= 35d, 2,136 contracts, src=yfinance) =====
+  ⛔ NOT THE CANONICAL CHAIN (cboe delayed-quote endpoint DISABLED (blocked since 2026-11-20; no request sent)): sign, flip and walls here are unreliable, publish nothing.
+  QQQ spot        669.19   (--spot override; feed price 669.19)
+  Net GEX @ spot  -0.1 $B/1%   -> NEGATIVE (dealers AMPLIFY)
+  Zero-gamma FLIP ~670
+                  spot is -0 pts BELOW (neg-gamma) the flip
+  Call wall       670  (clean #1, +11% over #2)
+  Put wall       670  (clean #1, +13% over #2)  <- QQQ BELOW put wall (intensified downside feedback)
+  ⚠️⚠️ PUT WALL == CALL WALL — structurally impossible as stated; treat the put side as UNRESOLVED at this horizon (see LESSONS 7/23).
+  (FREE-TIER proxy: absolute $B assumes long-call/short-put dealer gamma; the FLIP + sign are the robust reads)
+
+===== CROSS-HORIZON CHECK (audit E2) =====
+  Flip band       669-670  (14d ~669 · 35d ~670)
+  Regime          14d NEGATIVE · 35d NEGATIVE
+  Call  wall      ✓ PUBLISH: 670 at both horizons (clean at both)
+  Put   wall      ⛔ WITHHOLD: put wall == call wall at 14d, 35d — put side UNRESOLVED
+  PUBLISHED.tsv NOT written (pass --publish to record this read)
