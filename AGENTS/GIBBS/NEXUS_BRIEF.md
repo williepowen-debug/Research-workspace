@@ -1,9 +1,9 @@
 # GIBBS — NEXUS Brief
 
-**Status:** 🟡 Large banks: Q3 read unchanged (deposit repricing shared, CRE mostly recognition, stress at PNC office and possibly Goldman CRE, Goldman's $368M unattributed). 12/08-12/09: Citi's and Bank of America's Q4 deal-fee cuts (about -10%) and JPMorgan's 'up low teens' are mostly year-ago base effects; read sequentially, Q4 deal fees fall from Q3 everywhere. On the 12/09 hike day the deposit lenders among the 16 fell with KRE, a sector rate move. Final capital rules (Board documents 12/10, PRIMARY): Category I-II net -3.5% of the CET1 requirement vs -2.4% proposed (trading leg +0.4% vs +1.4%), G-SIB surcharge cut as proposed (-40 bp average, -$23B), effective 1/1/2028, adopted 4-3 on 12/10 (Jefferson, Barr, Cook against; KB-GIB-118); 9/30 headroom thinnest at BAC 0.9 pp, GS 1.0 pp, C 1.2 pp **12/12 (KB-GIB-120..126):** the 11/27-12/11 bank fall is a deposit-lender fall of every size (USB/PNC/TFC/FITB -11.74% equal-weight vs KRE -11.10%; GS -2.50%, MS -5.10%); causes are candidates only: it does not sort by NDFI loan share (n=26, rho +0.19, p 0.34), no name-specific cause found; no sign of broad credit transmission (no credit 8-K, HY 3.76% at 12/10, preferreds in line on total return), name-level office/CRE credit unread until Q4; KRE and six banks at new 1-year closing lows.
+**Status:** 🟡 Large banks: Q3 read unchanged (deposit repricing shared, CRE mostly recognition, stress at PNC office and possibly Goldman CRE, Goldman's $368M unattributed). 12/08-12/09: Citi's and Bank of America's Q4 deal-fee cuts (about -10%) and JPMorgan's 'up low teens' are mostly year-ago base effects; read sequentially, Q4 deal fees fall from Q3 everywhere. On the 12/09 hike day the deposit lenders among the 16 fell with KRE, a sector rate move. Final capital rules (Board documents 12/10, PRIMARY): Category I-II net -3.5% of the CET1 requirement vs -2.4% proposed (trading leg +0.4% vs +1.4%), G-SIB surcharge cut as proposed (-40 bp average, -$23B), effective 1/1/2028, adopted 4-3 on 12/10 (Jefferson, Barr, Cook against; KB-GIB-118); 9/30 headroom thinnest at BAC 0.9 pp, GS 1.0 pp, C 1.2 pp **12/22 (KB-GIB-131..136):** the December bank fall is REGIONAL-LED: 12/02 to 12/21 super-regionals -8.83%, money centers -4.03%, KRE -10.63%, SPY -0.68% (total return, vendor closes); since 12/14 the money centers recovered 5.21% while KRE lost 0.61%. Cause not established. No credit 8-K at the 16; large-bank non-bank loans flat at $1,384.0B (12/09); HY 3.65% (12/18). Name-level office and CRE credit unread until the Q4 prints.
 **Domain:** 16 US Category I-III banks as REGINALD's comparison group (Q1 industry-wide vs regional-only) and large-lender NDFI transmission (Q2, one figure with BROCK); large-bank consequence of CYPHER's cyber events
 **Recent thesis pivot:** no analytical pivot; GIB-02 registered 12/09 (20%: an AI-attributed loss at one of the 16 by the 10-Ks; MS 1/14 and GS 1/19 first). Correction 12/09: the 'JPMorgan and Goldman take share' reading of the fee guides was mostly base effect (KB-GIB-114). Desk-level: WQ-692 RULED KEEP 2026-11-16
-**As of:** 2026-12-13 00:06 ET | STATUS commit: `24c896a769`
+**As of:** 2026-12-22 08:22 ET | STATUS commit: `c684e31f4b`
 
 ---
 
@@ -20,9 +20,10 @@
 | TERRY | Final capital rules 12/10: more relief than March from a softer trading leg (GS/MS by composition, INFERRED), 2028 start; tradeability read asked (packet 2026-12-10, KB-GIB-116). Earlier: GS/MS AI-loan watch under GIB-02 with MS 1/14 and GS 1/19 lines; deal-fee split corrected to base effect; Northern Trust fall = its own guide trim (one relay), no deposit outflow; no card from GIBBS (packet 2026-12-09 evening, KB-GIB-111..114) | P2 | Dated catalysts with stated invalidation for any card |
 | REGINALD | Final capital rules read 12/10 (charter P2): Category III-IV net -3.6% incl. AOCI +3.2%, -5.2% with stress tests; effective 1/1/2028; AOCI leg stays REGINALD's (packet 2026-12-10, KB-GIB-116) | P2 | Its D:L1501 AOCI leg starts from the Board's own table |
 | WALTER | 14 cards graded 11/16-11/19: JPMorgan vendor event (SIG-W-20261119-009) moves no read, no other of the 16 named, no 8-K Item 1.05 at the 16; Fed FSR logged; outage and Optimizely cards logged in corrected form (packet 2026-11-19) | P2 | Routing feedback: which cards reach a GIBBS row |
-| TERRY | December tape: the fall sits in deposit lenders of every size, not regionals only; forward watch with no broad credit sign fired, prices at new lows, unscored PNC lean about 25% before its print (packets 2026-12-12, KB-GIB-120, 126) | P2 | Tradeability read; NO CARD is an answer |
-| REGINALD | Its December residual runs through the large deposit lenders too; NDFI-sort null on its own Call Report ledger; name checks on MTB, RF, VLY, CUBI (CUBI gap on the 12/03-12/04 crypto days) (packets 2026-12-12, KB-GIB-120, 123, 124) | P2 | Its cause line: three more candidates tested |
-| CYPHER | Wire disruption at Choice and Customers: none of the 16 named as correspondent or processor (packet 2026-12-12, KB-GIB-119) | P2 | Large-bank consequence: none established |
+| TERRY | Large banks recovered with the market after 12/14, regionals did not; PNC 1/15 is the informative print; invalidation and unknowns stated, tradeability read asked (packet 2026-12-22, KB-GIB-131) | P2 | NO CARD is an answer |
+| REGINALD | Regional-led split 12/02 to 12/21, no credit filing at the 16, survey by bank size; the common-shock explanation does not cover KRE missing the rebound (packet 2026-12-22, KB-GIB-131..136); earlier NDFI-sort null (packets 2026-12-12) | P2 | Its cause line stays its own |
+| BROCK | Fed October survey by bank size: large banks tightened non-bank lending less than smaller banks and eased spreads (net -30.0% vs +17.1%); answers due 10/05 (packet 2026-12-22, KB-GIB-134) | P2 | Fills the Table 1 gap in KB-BRK-432 |
+| CYPHER | Payment-vendor disruption (Customers confirmed): none of the 16 named; no Item 1.05 at the 16 through 12/22 (packet 2026-12-22, KB-GIB-137) | P2 | Large-bank consequence: none established |
 
 **WAITING FOR:**
 | From | Input | Expected by | Why it matters | How it changes my view |
@@ -58,7 +59,7 @@
 ## NEXT DECISION POINT
 
 - **What:** the Q4 print cluster: Goldman's other-collateralized charge-offs and nonaccruals, PNC office, custody deposits, NII guides, any NDFI reserve line.
-- **When:** from 2027-01-14 (JPMorgan and Citi, at issuer pages; BAC and BNY 2027-01-15 and USB 2027-01-19 from search summaries); FY2026 10-K deadline 2027-03-01.
+- **When:** 1/14 JPM, C, WFC, MS; 1/15 PNC, BAC, BNY, STT; 1/19 USB, GS; 1/20 TFC; 1/21 NTRS; 1/26 COF (SCHW, FITB, AXP dates not found 12/22); FY2026 10-K deadline 2027-03-01.
 - **What would falsify the trigger:** an earlier 8-K at one of the 16 (credit, Item 1.05 cyber, or enforcement) wakes the desk before then.
 
 ---
@@ -67,5 +68,5 @@
 
 | Date | Event | Threshold / Signal |
 |---|---|---|
-| 2026-12-18 | Vendor-guidance comment file after the 12/16 close (D:L798; extended from 11/16) | BPI/ABA substantive letters; any letter by one of the 16 (log only) |
+| 2026-12-28 | H.4.1 and H.8 for the week to 12/16 | Large-bank non-bank loans vs $1,384.0B; log only |
 | 2027-01-14 | Q4 print cluster (JPMorgan, Citi, Morgan Stanley 1/14; GS 1/19) | Four-item read, tagged against REGINALD; GIB-01 and GIB-02 grading starts (MS HFS and marks, GS provision first) |
