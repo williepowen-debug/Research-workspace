@@ -1,0 +1,7 @@
+count 2026-12-21: 68,652,585 (-7,150,000, -9.43%), NAV 60.666426, about $-434M; rank of fall since 2012: 27 of 3767
+files: As of 17-Dec-2026 167 names; As of 21-Dec-2026 172 names
+ADDED [('BWFG', 'BANKWELL FINANCIAL GROUP INC', np.float64(0.137)), ('FCBC', 'FIRST COMMUNITY BANKSHARES', np.float64(0.157)), ('GABC', 'GERMAN AMERICAN BANCORP', np.float64(0.228)), ('MCBS', 'METROCITY BANKSHARES INC', np.float64(0.115)), ('PLBC', 'PLUMAS BANCORP', np.float64(0.107))]
+REMOVED []
+shares held ratio, continuing names: median 0.8396, middle half 0.7912 to 0.9093 (rebalance inside the interval, so not a clean count reading)
+net assets implied by each of 12 names, $B: {'CBC': 3.971, 'CFR': 3.971, 'WAL': 3.971, 'BOKF': 3.971, 'FLG': 3.971, 'EWBC': 3.971, 'AX': 3.971, 'OZK': 3.971, 'PNFP': 3.971, 'HBAN': 3.971, 'ONB': 3.971, 'FHB': 3.971}
+median 3.971B / NAV 60.6664 = 65.45M shares: the implied next count (12/22), range 65.45 to 65.45M
