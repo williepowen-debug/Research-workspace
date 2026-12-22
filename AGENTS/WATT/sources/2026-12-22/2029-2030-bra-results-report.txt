@@ -1,0 +1,378 @@
+2029/2030 Base Residual 
+Auction Report 
+December 22, 2026 
+For Public Use 
+2029/2030 Base Residual Auction Report 
+This page is intentionally left blank. 
+PJM © 2026 
+www.pjm.com | For Public Use 
+i | P a g e  
+2029/2030 Base Residual Auction Report 
+Contents 
+Introduction .................................................................................................................................................................. 1 
+Executive Summary ..................................................................................................................................................... 3 
+Detailed Report ............................................................................................................................................................ 6 
+Summary of results and associated Installed Reserve Margin ........................................................................... 6 
+Clearing price trend, offered and cleared capacity by LDA, and new/uprate generation ................................. 7 
+New Generation/Updates and Installed Capacity accounting ............................................................................. 9 
+RTO offered and cleared unforced capacity by type trend ................................................................................ 11 
+Capacity import participation and seasonal resource participation ................................................................. 13 
+Demand Response, Price Responsive Demand and Distributed Energy Resources ...................................... 14 
+Appendix ..................................................................................................................................................................... 17 
+BRA Clearing Simulation Without Cap and Floor ............................................................................................... 17 
+PJM © 2026 
+www.pjm.com | For Public Use 
+ii | P a g e  
+2029/2030 Base Residual Auction Report 
+Introduction 
+This document provides information for PJM stakeholders regarding the results of the 2029/2030 Reliability Pricing 
+Model (RPM) Base Residual Auction (BRA).  
+In each BRA, PJM seeks to procure a target capacity reserve level for the RTO in a least-cost manner while 
+recognizing the following reliability-based constraints on the location and type of capacity that can be committed: 
+• 
+Internal PJM locational constraints are established by setting up Locational Deliverability Areas (LDAs) with 
+each LDA having a separate target capacity reserve level and a maximum limit on the amount of capacity that 
+it can import from resources located outside of the LDA. 
+•  Summer and winter seasonal sell offers must be matched to clear in order to meet the required annual 
+commitment.  
+The clearing solution may be required to commit capacity resources in out-of-merit order, but still in a least-cost 
+manner, to ensure that all of these constraints are respected. In those cases where one or more of the constraints 
+result in an out-of-merit commitment in the auction solution, resource clearing prices will be reflective of the price of 
+resources selected in out-of-merit order to meet the necessary requirements. 
+An LDA was modeled in the BRA and had a separate VRR Curve if: (1) the LDA has a CETO/CETL margin that is 
+less than 115%; or (2) the LDA had a Locational Price Adder in any of the three immediately preceding BRAs; or 
+(3) the LDA is EMAAC, SWMAAC and MAAC. An LDA not otherwise qualifying under the above three tests may also 
+be modeled if PJM finds that the LDA is determined to be likely to have a Locational Price Adder based on historic 
+offer price levels or if such LDA is required to achieve an acceptable level of reliability consistent with the Reliability 
+Principles and Standards.  
+As a result of the above criteria, MAAC, EMAAC, SWMAAC, PJM WEST, PSEG, PS-NORTH, DPL-SOUTH, 
+PEPCO, ATSI, ATSI-Cleveland, COMED, BGE, PPL, DAY, DOM, DEOK and JCPL were modeled as LDAs in the 
+2029/2030 RPM BRA. A Locational Price Adder represents the difference in Resource Clearing Prices for the 
+Capacity Performance product between a resource in a constrained LDA and the immediate higher-level LDA. 
+PJM © 2026 
+www.pjm.com | For Public Use 
+1 | P a g e  
+2029/2030 Base Residual Auction Report 
+Locational Deliverability Area Definition 
+Locational Deliverability Areas 
+(LDAs) defined as “(rest of)” 
+do not include figures from 
+modeled child LDAs contained 
+within the parent LDA. For 
+example, the PS (rest of) LDA 
+does not include PS-NORTH 
+within its totals.  
+Map 1.  PJM LDAs 
+•  EMAAC total includes DPL-SOUTH,  
+PS-NORTH, PS (rest of), JCPL, 
+EMAAC (rest of). 
+• SWMAAC total includes PEPCO, 
+BGE, SWMAAC (rest of). 
+• MAAC total includes EMAAC total, 
+SWMAAC total, PPL, MAAC (rest of). 
+RTO total includes MAAC total, 
+PJM WEST total, DOM, RTO 
+(rest of). 
+PJM WEST total includes ATSI 
+(rest of), ATSI-Cleveland, 
+COMED, DAY, DEOK, PJM 
+WEST (rest of). 
+See Map 1. 
+PJM © 2026 
+www.pjm.com | For Public Use 
+2 | P a g e  
+2029/2030 Base Residual Auction Report 
+Executive Summary 
+The 2029/2030 Reliability Pricing Model (RPM) Base Residual Auction (BRA) cleared 131,466.2 MW of Unforced 
+Capacity (UCAP) in the RTO from annual and summer-period and winter-period matched resources. A price cap 
+below the established VRR Curve can reduce the amount of investment, and therefore supply, in the PJM region. 
+The Fixed Resource Requirement (FRR) committed 10,932.9 MW UCAP to meet the FRR obligation and a significant 
+amount of MWs above the current obligation to serve future expected load above the 2026 long term load forecast. 
+The total procured capacity in the RTO, which includes RPM and the amount of FRR committed to meet the FRR 
+obligation, is 142,399.1 MW UCAP or 16,313.3 MW UCAP below the RTO Reliability Requirement.  Please note this 
+value excludes the amount of capacity committed in the FRR plan above the current FRR obligation as mentioned 
+above. This is a significant increase in the projected shortage from the prior BRA (6,831.3 MW UCAP) to this BRA 
+(16,313.3 MW UCAP). The increased shortfall is driven by a combination of increased demand and reduced supply. 
+Much of the reduction in supply is due to resources committing to serve counterparties outside of the RPM auction. 
+Such a large projected shortage means there is increased risk to the ability to reliably serve all load at all times 
+during the Delivery Year. Since the demand included and the supply cleared in this auction are projections, PJM will 
+not know the final amount of reserves available to serve load until immediately prior to the delivery year. 
+RPM cleared at a 7.1% Installed Reserve Margin (IRM) or 13.3 percentage points below the 20.4% target IRM. The 
+target IRM is the reserve margin determined to be necessary to maintain a one-day-in-10-year Loss of Load 
+Expectation (LOLE). This is the third BRA in a row where PJM has cleared more than one percentage point below 
+the IRM. PJM continues to proactively work on a variety of changes to help address the current supply and demand 
+imbalance.  
+-  Critical Issue Fast Path – Reliability Backstop Procurement / Connect & Manage - This resulted in a pending 
+FERC filing1 to conduct a reliability backstop procurement based on the capacity shortfall stemming from the 
+2028/2029 Base Residual Auction and suspension of the existing Reliability Backstop Auction2 rules. While 
+FERC rejected PJM’s initial filing that proposed an Interim Resource Adequacy Service (IRAS),3 PJM is 
+actively engaged with stakeholders to develop a revised FERC filing to address the treatment of Large 
+Loads during shortage conditions. 
+-  PJM filed proposed tariff revisions for Large Loads for further compliance with the Order to Show Cause 
+issued by the Commission in Docket No. EL26-67-000. This includes the new Fast Energization process 
+and new transmission services for large loads. 
+-  Powering Reliability through Market Design – This is focused a holistic review of the PJM capacity market 
+design and investment incentives. This includes consideration for a change to a prompt auction, seasonal 
+1 PJM Interconnection, L.L.C., Proposed Amendments to the Reliability Backstop Procurement and Request for Waiver of Tariff 
+Attachment DD, Sections 16.2 and 16.3, Docket No. ER27-454-000 (Nov. 9, 2026). 
+2 See OATT Attachment DD, section 16 – The current Tariff provision requires a Reliability Backstop Auction to be conducted if 
+three consecutive BRAs clear more than one percentage point below the IRM or if the Base Load Generation Resources 
+committed are less the forecast minimum hourly load in three consecutive BRAs. 
+3 PJM Interconnection, L.L.C., 197 FERC ¶ 61,019 (Oct. 7, 2026). 
+PJM © 2026 
+www.pjm.com | For Public Use 
+3 | P a g e  
+2029/2030 Base Residual Auction Report 
+market, enhancements to ELCC, long-term commitment framework, exploring voluntary hedging 
+opportunities, and other reforms to Capacity Performance and energy markets.  
+Supply offered into the RPM capacity market (annual plus summer plus winter, inclusive of Demand Response) 
+decreased by 6061.1 MW (UCAP) from 139,594.6 MW (UCAP) in the 2028/2029 BRA to 133,533.5 MW (UCAP) in 
+the 2029/2030 BRA. The decrease in the offered amount of capacity resources in RPM is primarily from: i) 
+resources changed commitments from RPM to the FRR entities’ capacity commitment above the FRR obligation to 
+serve load above the current 2026 load forecast, ii) decrease in the pool wide accredited UCAP factor because of 
+increased severe winter weather risk where resource performance is lower, and (iii) a decline in DR resource offers 
+and iv) other miscellaneous factors. The total amount of new generation and generation uprates relative to the 
+2028/2029 BRA was 1,343.7 MW UCAP. The number of constrained LDAs remained at zero in the 2029/2030 BRA 
+since the total amount cleared was less than the RTO Reliability Requirement. The total amount of capacity in RPM 
+(annual plus matched seasonal, inclusive of Demand Response (DR)) that cleared decreased by 6,851.6 MW 
+(UCAP) from 138,317.8 MW (UCAP) in the 2028/2029 BRA to 131,466.2 MW (UCAP) in the 2029/2030 BRA.  
+The RTO, as a whole, failed the Market Structure Test (i.e., the Three-Pivotal Supplier Test), which resulted in the 
+application of market power mitigation to all Existing Generation Capacity Resources. Mitigation was applied to a 
+supplier’s existing generation resources which resulted in the utilization of the lesser of the supplier’s approved 
+Market Seller Offer Cap for such resource or the supplier’s submitted offer price for such resource in the RPM 
+Auction clearing process. 
+  Comparison of BRA Clearing Prices by Delivery Year by LDA 
+Table 1 summarizes the prices ($/MW-day UCAP) from the previous BRA and this BRA. For the 2029/2030 BRA, all 
+prices cleared at the price cap of $337.83. In the 2028/2029 BRA, the RTO also cleared at the price cap of $325.00.4  
+The sum of the product of total cleared supply by LDA and the associated clearing price in the 2029/2030 BRA was 
+$16.2 billion, which was a decrease from the $16.4 billion value in the 2028/2029 BRA. Since the RPM Auction 
+cleared 16,313.3 MW UCAP less than the Reliability Requirement, the product of cleared supply and the associated 
+clearing price is estimated to be $2.0 billion less than it would have been if the RPM cleared enough capacity to meet 
+the IRM. Note that the $16.2 billion value does not equate to a total cost to all loads because certain load that is 
+hedged through self-supply or bilateral contracts may not be exposed to the clearing prices in the auction.  
+4 The temporary price cap and floor were defined in $ MW-day ICAP and therefore the $ MW-day UCAP value can vary based on 
+the reference resource accredited UCAP Factor. The decline in the reference resource accredited UCAP factor in 2029/30 
+resulted in a higher $ MW-day UCAP cap. 
+PJM © 2026 
+www.pjm.com | For Public Use 
+4 | P a g e  
+Capacity TypeBRA2029/3012028/2921) Cap of $337.83    2) Cap of $325.00Capacity PerformanceBRA Resource Clearing Prices ($/UCAP MW-day)RTO$337.83$325.00 
+2029/2030 Base Residual Auction Report 
+The following is a non-exhaustive list of significant planning parameter and market rule changes that may have impacted 
+the auction results: 
+•  Key planning parameter changed [please see the Planning Parameters Report (PDF)] including: 
+−  RTO Forecast Peak Load (MW) increased 5,963 (or a 3.6% increase) mainly from additional Large Loads which 
+helped increase the RTO Reliability Requirement by 2,699 MW (UCAP). 
+−  The Pool Wide Accredited UCAP Factor declined from 78.30% to 76.70% which led to a significant reduction in 
+the conversion of ICAP to UCAP to serve load. 
+• 
+Implemented a cap of $256.75 $/MW-ICAP ($337.83 $/MW-UCAP) and a floor of $138.25 $/MW-ICAP 
+($181.91 $/MW-UCAP) to the VRR Curve.5 This cap and floor were also in effect for the 2026/2027, 
+2027/2028 and 2028/2029 BRAs and is the final year for the cap and floor based on the existing rules. All 
+offers below the floor were cleared, and all offers above the cap were not cleared. 
+•  PJM submitted $0 offers for specific Reliability Must-Run units and will allocate the revenue as a credit to the 
+associated load. 
+•  The COMED CETL declined by 68% because of a combination of increases in load, particularly from data centers 
+and impacts to the system model from regions external to PJM. CETL increases in the BGE and SWMAAC LDAs 
+are results of new transmission upgrades in the PECO and BGE zones, including a new 500kv substation and a 
+new 500kv transmission line from the Peach Bottom area in PECO to the Graceton area in BGE. 
+•  PJM West was added as a new modelled LDA because the CETL/CETO ratio < 1.15, which also triggers a 
+minimum internal resource requirement for any FRR entity in such LDA. 
+Note: This BRA was conducted under a compressed auction schedule where the auction occurred ~30 months 
+prior to the start of the delivery year. A typical BRA is held more than three years before the start of the 
+delivery year. The prior BRA was conducted under a similar compressed auction schedule (~24 months prior to the 
+start of the delivery year). 
+5 Approximate cap/floor price of $337.83/$181.91 $/MW-UCAP filed in Docket No. ER25-1357 was based on preliminary 
+Reference Resource Accredited UCAP Factor. Actual Reference Resource AUCAP Factor resulted in stated $/MW-UCAP 
+values. 
+PJM © 2026 
+www.pjm.com | For Public Use 
+5 | P a g e  
+2029/2030 Base Residual Auction Report 
+Detailed Report 
+Summary of results and associated Installed Reserve Margin 
+  RPM Base Residual Auction Resource Clearing Price Results in the RTO 
+Table 2 contains a summary of the RTO clearing prices, cleared Unforced Capacity (UCAP) and estimated procured 
+installed reserve margins for the 2019/2020 through 2029/2030 RPM BRAs. The estimated reserve margin presented 
+in Table 2 represents the percentage of installed capacity (ICAP) cleared in the RPM and committed by FRR entities, 
+up to the FRR obligation, in excess of the RTO load. The estimated reserve margin used a pool-wide EFORd prior to 
+2025/2026 Delivery Year and a pool-wide Accredited UCAP factor in subsequent delivery years to convert from 
+cleared UCAP to cleared ICAP, which may result in a difference from the actual reserve margin. The reserve margin 
+procured for the entire RTO, which includes FRR and RPM load, is 8.0%, or 12.4 percentage points lower (21,280.6 
+MW ICAP lower) than the target reserve margin of 20.4% included in the Reliability Requirement to meet one-day-in-
+10-year Loss of Load Expectation (LOLE) (or 0.1 loss-of-load days per year). 
+PJM © 2026 
+www.pjm.com | For Public Use 
+6 | P a g e  
+Delivery YearResource Clearing PriceCleared UCAP (MW)Installed Reserve MarginProjected RPM Reserve Margin1Projected Total Reserve Margin1,2,6Cleared MW Times Clearing Price ($B)2019/20  $100.00167,305.916.0%22.9%22.4%$7.02020/213$76.53165,109.215.5%23.9%23.3%$7.02021/22  $140.00163,627.314.7%22.0%21.5%$9.32022/23  $50.00144,477.314.9%21.1%19.9%$3.92023/24  $34.13144,870.614.9%21.6%20.3%$2.22024/25  $28.92147,478.917.7%21.7%20.4%$2.22025/264$269.92135,684.017.8%18.6%18.5%$14.72026/275$329.17134,205.318.6%18.9%18.9%$16.12027/28$333.44134,478.120.0%14.4%14.9%$16.42028/29$325.00138,317.820.0%14.4%14.7%$16.42029/30$337.83131,466.220.4%7.1%8.0%$16.2Auction Results1Projected Reserve Margins based on current forecast and resource UCAP commitments and converted to ICAP using Pool-Wide AUCAP Factor or EFORd prior to 2025/26 DY, PRD removed from Reliability Requirement in calculation of RPM Reserve Margin;2Total Reserve Margin includes FRR+RPM (Total ICAP/Total Peak-1); 3 Beginning 2020/2021 Cleared UCAP (MW) includes Annual and matched Seasonal Capacity Performance sell offers;4 DOM zone included in RPM; 5EE removed from Market; 6Total Reserve margin does not include FRR commitments above the FRR obligation. 
+2029/2030 Base Residual Auction Report 
+Clearing price trend, offered and cleared capacity by LDA, and new/uprate generation 
+  BRA Clearing Prices by Delivery Year for Major LDAs  
+Figure 1 represents the trend in BRA capacity price by delivery year for RTO, EMAAC, SWMAAC and MAAC. For 
+2029/2030, all four LDAs cleared at $337.83. This clearing price was an increase from $325.00 in the RTO in the 
+2028/2029 BRA. The number of constrained LDAs remained at zero.  
+PJM © 2026 
+www.pjm.com | For Public Use 
+7 | P a g e  
+  Offered and Cleared Megawatt and Associated Prices by LDA 
+2029/2030 Base Residual Auction Report 
+Table 3 provides the total offered and cleared megawatts and associated prices by LDA. This table provides an 
+indication of how much supply did not clear for each LDA where the supply that did not clear was primarily winter 
+seasonal resources in excess of summer seasonal resources.  
+Since there were no constrained LDAs in the 2029/2030 BRA, Capacity Transfer Rights (CTRs) have no value for the 
+2029/2030 Delivery Year. CTRs are allocated by load ratio share to all Load Serving Entities (LSEs) in a constrained 
+LDA that has a higher clearing price than the unconstrained region. CTRs serve as a credit back to the LSEs in the 
+constrained LDA for use of the transmission system to import less expensive capacity into that constrained LDA and 
+are valued at the difference in the clearing prices of the constrained and unconstrained regions.  
+PJM © 2026 
+www.pjm.com | For Public Use 
+8 | P a g e  
+Offered MW1Cleared MW2PJM-WEST58,412.256,731.4$337.83$0.00$337.83ATSI7,422.87,406.4$337.83$0.00$337.83ATSI-CLEVELAND1,337.71,337.7$337.83$0.00$337.83COMED20,969.720,146.4$337.83$0.00$337.83DAY969.3969.3$337.83$0.00$337.83DEOK2,363.82,360.2$337.83$0.00$337.83DOM21,438.221,290.4$337.83$0.00$337.83MAAC52,644.252,206.9$337.83$0.00$337.83PPL8,760.68,706.0$337.83$0.00$337.83EMAAC24,171.724,155.7$337.83$0.00$337.83DPL-SOUTH961.3961.3$337.83$0.00$337.83PSEG4,176.94,176.9$337.83$0.00$337.83PS-NORTH2,406.42,406.4$337.83$0.00$337.83JCPL2,582.72,582.7$337.83$0.00$337.83SWMAAC6,789.26,526.9$337.83$0.00$337.83BGE2,352.42,262.0$337.83$0.00$337.83PEPCO2,276.12,140.8$337.83$0.00$337.83RTO133,533.5131,466.2$337.83$0.00$337.831) Offered MW values include sum of Annual, Summer-Period, and Winter-Period Capacity Performance sell offers. 2) Cleared MW values include sum of Annual and matched Seasonal Capacity Performance sell offers within the LDA.3) Locational Price Adder is with respect to the immediate parent LDA MW (UCAP)System Marginal PriceLocationalPrice Adder3Resource Clearing PriceLDA 
+2029/2030 Base Residual Auction Report 
+New Generation/Updates and Installed Capacity accounting 
+  Cleared Megawatts (UCAP) by New Generation/Uprates by Delivery Year 
+As seen in Figure 2, the 2029/2030 BRA procured 1,028.4 MW UCAP of capacity from new generation and 315.3 
+MW UCAP from uprates to existing or planned generation. New generation is primarily planned generators that are 
+offered for the first time in this BRA. Uprates include any increase in ICAP for a planned or existing generator that 
+participated in the prior BRA. Reactivated resources represent resources that were retired or mothballed for the prior 
+BRA but now qualify and offer in this BRA. The total quantity of new, uprated and reactivated generation increased 
+from 524.7 MW in 2028/2029 to 1,343.7 MW in 2029/2030.  
+  Total RTO Generation Resources (RPM + FRR) Installed Capacity eligible to participate in RPM BRA 
+PJM © 2026 
+www.pjm.com | For Public Use 
+9 | P a g e  
+2019/202020/212021/222022/232023/242024/252025/2622026/272027/283,42028/292029/30Internal PJM Gen Capacity5195,203.0197,804.7198,726.6193,412.2189,704.7191,133.4186,134.2187,022.1191,580.6193,378.9196,334.4Internal PJM DR+PRD Capacity10,859.28,245.510,694.89,501.29,517.29,626.18,233.78,135.18,052.67,713.76,849.8Imports Offered 4,821.45,440.54,725.01,649.11,601.21,617.11,485.21,492.31,360.61,195.61,194.6210,883.6211,490.7214,146.4204,562.5200,823.1202,376.6195,853.1196,649.5200,993.8202,288.2204,378.8Exports1,318.21,319.81,319.81,525.31,518.91,522.71,525.31,426.32,441.13,210.72,770.0FRR Commitments615,385.313,931.613,657.433,297.133,500.734,584.213,184.514,837.514,372.213,765.619,456.7Excused/Unoffered1,454.58,384.49,433.82,190.09,949.612,207.49,819.01,984.44,722.45,326.25,202.519,454.818,158.024,411.037,012.444,969.248,314.324,528.818,248.221,535.722,302.527,429.2191,428.8193,332.7189,735.4167,550.1155,853.9154,062.3171,324.3178,401.3179,458.1179,985.7176,949.6Generation Offered181,866.4178,807.1178,823.5157,872.2146,571.7144,741.2163,314.6170,381.2171,520.5172,272.0170,099.8DR Offered10,859.29,047.810,911.99,677.99,282.29,321.18,009.78,020.17,937.67,713.76,849.8192,725.6187,854.9189,735.4167,550.1155,853.9154,062.3171,324.3178,401.3179,458.1179,985.7176,949.6Delivery Year (All values in ICAP)1Eligible RPM CapacityEligible PJM Capacity Excluded From RPMEligible RPM CapacityTotal Eligible RPM Capacity: Offered1) Offered MW values include sum of Annual, Summer-Period, and Winter-Period Capacity Performance sell offers. 2) Includes DOM zone load previously under the FRR Alternative. 3) Includes DEOK zone load previously under the FRR Alternative. 4) Process changed to report MWs (Annual) based on approved must-offer exceptions for exports starting with this DY. Actual exports is not known until prior to delivery year.5) Includes Planned and Existing Generation modelled in Capacity Exchange at the time of the auction. 6) Includes FRR commitments above the FRR obligation.  Auction Supply 
+2029/2030 Base Residual Auction Report 
+Table 4 contains a summary of the RTO resources for each cleared BRA from 2019/2020 through the 2029/2030 delivery 
+years in terms of ICAP. The summary includes all resources located in the RTO (including FRR).  
+A total of 204,378.8 MW of ICAP was eligible to be offered into the 2029/2030 BRA or used in an FRR Capacity Plan. The 
+total amount of supply in PJM increased from 202,288.2 MW ICAP to 204,378.8 MW ICAP, or an increase in the total 
+amount of supply by 2,090.6 MW ICAP.  
+A total of 176,949.6 MW (ICAP) of Generation Capacity Resources and Demand Response Resources were offered into 
+the Base Residual Auction. This is a decrease of 3,036.1 MW (ICAP) offered when compared to the 2028/2029 BRA. The 
+total Demand Response offered into the auction declined from 7,713.7 MW ICAP to 6,849.8 MW ICAP.  
+A total of 27,429.2 MW (ICAP) of Generation Capacity Resources were not offered into the auction. This includes 
+resources that received a must-offer exception to Export (2,770 MW ICAP), included in an FRR plan (19,456.7 MW 
+ICAP), or were otherwise Excused/Unoffered (5,202.5 MW ICAP). The Excused/Unoffered included the following reasons: 
+-Generation Capacity Resources that were subject to MOPR (e.g.: did not submit a certification prior to deadline) and 
+were required to offer above the auction cap or were removed because MOPR price > market seller offer cap or there 
+was no default MOPR price and the resource did not request a unit specific MOPR price,  
+- Planned Generation Capacity Resources that did not submit an NOI or did submit an NOI and did not offer or offered 
+less than their ICAP/UCAP amount, 
+- Existing Generation Capacity Resources that received a must offer exception (for reasons other than an Export) or were 
+approved for a Removal of Capacity Status (convert to “Energy Only” resource) and did not offer, 
+- Existing Generation Capacity Resources that offered above the auction cap based on unit specific market seller offer 
+cap or were required to offer above the cap based on the planned generation offer cap or simply offered above the offer 
+cap6. 
+All MWs that were unoffered but required to offer are considered “unoffered” and may not be used as capacity in PJM for 
+the delivery year. This means they may not be used to participate in an incremental auction or bilateral transaction or be 
+included in an FRR plan. Any seller with unoffered megawatts is subject to further review by PJM and the Independent 
+Market Monitor (“IMM”). Such review may result in a referral to the FERC Office of Investigation for a comprehensive 
+investigation to ensure the seller did not withhold in order to exercise market power. 
+6 MSOC includes Market Seller Offer Cap outlined in OATT 6.4 and Planned Generation offer price cap included in OATT 6.5. 
+PJM © 2026 
+www.pjm.com | For Public Use 
+10 | P a g e  
+RTO offered and cleared unforced capacity by type trend 
+  Capacity Resource Offered and Cleared by Type by Delivery Year (UCAP) 
+2029/2030 Base Residual Auction Report 
+Table 5 shows the Generation, DR and EE Resources offered and cleared in the RTO in UCAP MWs. Until the 2025/2026 Delivery Year, participants’ sell offers for 
+thermal resources used EFORd values to convert a resource’s ICAP values into UCAP values. Effective for 2025/2026, the appropriate Accredited UCAP Factor is 
+used to convert ICAP values into UCAP values. Prior to the 2025/2026 Delivery Year, DR sell offers and EE sell offers were converted into UCAP using the 
+appropriate Forecast Pool Requirement (FPR). Beginning in 2025/2026, DR sell offers are converted into UCAP using the appropriate DR Accredited UCAP Factor, 
+while EE sell offers were calculated by multiplying the EE nominated value by the FPR. Beginning in 2026/2027, EE Resources were not eligible to participate as a 
+capacity resource in PJM.  
+Total offered Generation and DR (UCAP) used to meet the Reliability Requirement decreased from 139,594.6 MW to 133,533.5 MW. Please note that UCAP for 
+delivery years prior to 2025/2026 were not calculated using the marginal ELCC methodology, and changes going forward from 2025/2026 are in part responsible for 
+the subsequent decreases in offered and cleared UCAP. 
+PJM © 2026 
+www.pjm.com | For Public Use 
+11 | P a g e  
+Auction Results (UCAP) 12019/202020/21 22021/222022/232023/242024/252025/262026/27 32027/282028/292029/30Generation 172,071.2171,262.3171,663.2152,128.6141,026.7138,799.3129,607.5129,661.2128,849.0132,577.2127,369.4DR 11,818.09,846.711,886.810,513.010,116.710,146.46,084.85,530.67,298.67,017.46,164.1Total GEN/DR Offered183,889.2181,109.0183,550.0162,641.6151,143.4148,945.7135,692.3135,191.8136,147.6139,594.6133,533.5EE 1,650.32,242.52,954.85,056.85,471.18,417.01,459.80.00.00.00.0Generation 155,442.8155,976.5150,385.0131,541.6131,777.4132,423.1128,607.5128,845.5127,448.1131,630.3125,633.1DR 10,348.07,820.411,125.88,811.98,096.27,992.76,064.75,530.67,298.67,017.46,164.1Total GEN/DR Cleared165,790.8163,399.0160,795.8139,666.7139,399.5139,810.2134,224.2134,205.3134,478.1138,317.8131,466.2EE 1,515.11,710.22,832.04,810.65,471.17,668.71,459.80.00.00.00.0Uncleared GEN/DR18,098.417,312.122,039.222,288.111,269.88,529.91,020.1815.71,400.91,276.82,067.3Delivery YearNotes: 1) RTO numbers include all LDAs. UCAP calculated using ELCC values for Generation Resources. DR and EE UCAP values include appropriate DR AUCAP Factor and FPR.2) Starting 2020/2021:Offered values include sum of Annual, Summer-Period, and Winter-Period CP sell offers. Cleared values include sum of Annual and matched Seasonal cleared offers  3) EE no longer eligible to participate as a capacity resource,OfferedCleared 
+2029/2030 Base Residual Auction Report 
+  Offered and Cleared MWs by Type for RPM and Committed FRR by BRA 
+Table 6 shows the offered and cleared megawatts by resource type for RPM plus FRR over the last four delivery 
+years. The committed FRR MW (UCAP) does include all FRR committed in the FRR plans including FRR commitment 
+above the FRR obligation. Intermittent and Capacity Storage Resources (Solar, Wind, Water, Battery/Hybrid) offers 
+plus FRR commitments declined 414 MW UCAP, while Gas powered resources offered or committed decreased by 
+1,464 MW UCAP. The primary reason for the decline was a reduction in ELCC accreditation. Demand Response offers 
+declined by 923 MW UCAP although DR has been recently dispatched frequently. 
+PJM © 2026 
+www.pjm.com | For Public Use 
+12 | P a g e  
+TypeOffered Committed (UCAP MW)Cleared Committed (UCAP MW)Offered Committed (UCAP MW)Cleared Committed (UCAP MW)Offered Committed (UCAP MW)Cleared Committed (UCAP MW)Offered Committed (UCAP MW)Cleared Committed (UCAP MW)Offered Committed (UCAP MW)Cleared Committed (UCAP MW)Coal30,948    30,948    30,366    29,766    26,825    26,825    26,661.2 26,661.2 (164)         (164)         Distillate Oil (No.2)2,608      2,608      2,421      2,421       2,515      2,515      2,459.8    2,459.8    (55)           (55)           Gas63,377    63,377    62,800    62,634    68,350    68,273    67,325.1 66,809.3 (1,025)     (1,464)      Nuclear30,562    30,562    30,552    30,552    30,678    30,678    30,894.3 30,894.3 217          217          Oil1,155      1,155      1,167      1,167       1,141      1,141      1,196.4    1,196.4    56            56             Solar1,584      1,567      1,481      1,465       2,116      2,116      1,706.7    1,706.7    (409)         (409)         Water5,597      5,597      6,002      6,002       6,034      6,034      5,945.1    5,943.8    (89)           (90)           Wind4,507      3,717      4,144      3,526       4,283      3,413      4,596.1    3,376.9    313          (36)           Battery/Hybrid35            35            205          205          478         478          599.4       599.4       121          121          Other899         899         1,005      1,005       1,006      1,006      973.6       973.6       (32)           (32)           Demand Response5,795      5,795      7,641      7,641       7,365      7,365      6,442.1    6,442.1    (923)         (923)         Aggregate Resource58            49            -           -           -          -           -           -           -           -           Total147,125 146,309 147,786  146,385  150,790 149,843  148,800  147,064  (1,990)     (2,779)      2029/30                        2029/30–2028/29 Change2026/27                        2027/28                        2028/29                        Notes:1) The table shows the UCAP MW quantities that offered and cleared in the BRA of each DY plus the UCAP MW committed to FRR Capacity Plans.2) Offered and Cleared MW quantities include sum of Annual, Summer-Period, and Winter-Period Capacity Performance sell offers. 3) Other consists of: Kerosene, Other Gas, Other Liquid, Other Solid, Wood. 
+2029/2030 Base Residual Auction Report 
+Capacity import participation and seasonal resource participation 
+  Capacity Imports (UCAP) Offered and Cleared by Region 
+Table 7 shows the quantity of capacity imports cleared in the 2029/2030 BRA at 1,028.3 MW (UCAP). Certain external 
+generation capacity that has cleared are Prior CIL Exception External Resources that qualify for an exception for the 
+2029/2030 Delivery Year to satisfy the enhanced pseudo-tie requirements established by FERC Order ER17-1138. 
+  Offered and Cleared (UCAP) by Resource Type by Season 
+Table 8 provides a breakdown of the offered and cleared megawatts by season by resource type. There were 331 MW 
+of summer capability and 1,551.5 MW of winter capability offered in the auction. All 331 MW of Summer Resources 
+were matched with Winter Resources to meet the annual Capacity Performance capability requirement. 
+PJM © 2026 
+www.pjm.com | For Public Use 
+13 | P a g e  
+2025/262026/272027/282028/292029/30Offered MW (UCAP)1,268.51,281.71,144.81,040.61,028.3Cleared MW (UCAP)1,268.51,281.71,005.91,040.61,028.3External Resource (Imports) Totals1External Resources receive RTO Clearing Price1) Offered and Cleared MW quantities include resources that received CIL Exception and those associated with pre-OATT grandfathered transmission. Attachment G of Manual 14B provides a mapping of outside Balancing Authorities to the External Source Zones. Resource TypeAnnualSummerWinterAnnualSummerWinter GEN125,817.9      -                 1,551.5          125,302.1       -                   331.0             DR5,833.1          331.0             -                  5,833.1           331.0               -                  PRD-                  -                 -                  -                   -                   -                  Grand Total131,651.0      331.0             1,551.5          131,135.2       331.0               331.0             Offered MW (UCAP)Cleared MW (UCAP)Capacity Performance 
+2029/2030 Base Residual Auction Report 
+Demand Response, Price Responsive Demand and Distributed Energy Resources 
+  DR and PRD Offered and Cleared and EE Cleared MW (UCAP) by Delivery Year 
+Figure 3 displays the trend in offered and cleared DR and Price Responsive Demand (PRD) and cleared EE prior to 
+2026/2027 by delivery year. DR offered and cleared amounts decreased for 2029/2030 to 6,164.1 MW, about 850 MW 
+fewer than in 2028/2029. There were no PRD offers in the 2029/2030 Delivery Year. EE was no longer eligible to 
+participate as a capacity resource effective with the 2026/2027 Delivery Year. 
+PJM © 2026 
+www.pjm.com | For Public Use 
+14 | P a g e  
+2029/2030 Base Residual Auction Report 
+  DR Offered and Cleared by LDA 
+Table 9 provides a breakdown of offered and cleared DR by LDA. COMED cleared the most DR (1,184.8 MW), 
+followed by AEP (853 MW) and DOM (649.7 MW).  
+PJM © 2026 
+www.pjm.com | For Public Use 
+15 | P a g e  
+LDAZoneOffered MW (UCAP)1Cleared MW (UCAP)1% ClearedEMAACAECO31.4                31.4                100.0%EMAAC/DPL-SDPL124.3              124.3             100.0%JCPLJCPL54.7                54.7                100.0%EMAACPECO272.9              272.9             100.0%PSEG/PS-NPSEG209.7              209.7             100.0%694.7              694.7             100.0%PEPCOPEPCO277.0              277.0             100.0%BGEBGE261.8              261.8             100.0%MAACMETED119.5              119.5             100.0%MAACPENELEC147.2              147.2             100.0%PPLPPL320.8              320.8             100.0%1,821.0          1,821.0          100.0%PJM WESTAEP853.0              853.0             100.0%PJM WESTAPS499.8              499.8             100.0%ATSI/ATSI-CATSI559.1              559.1             100.0%COMEDCOMED1,184.8          1,184.8          100.0%DAYDAY147.5              147.5             100.0%DEOKDEOK166.2              166.2             100.0%PJM WESTDUQ105.7              105.7             100.0%3,693.4          3,693.4          100.0%DOMDOM649.7              649.7             100.0%6,164.1          6,164.1          100.0%EMAAC Total3MAAC Total2,3PJM WEST Total3RTO Grand Total31) MW values include sum of Annual and Summer-Period Capacity Performance DR2) MAAC sub-total includes all MAAC Zones3) Parent LDA totals may not match sum of child zone totals.  This is due to confidentiality reporting concerns. 
+2029/2030 Base Residual Auction Report 
+PRD is provided by a PJM Member that represents retail customers having the ability to predictably reduce 
+consumption in response to energy wholesale prices. In the PJM capacity market, a PRD Provider may voluntarily 
+make a firm commitment of the quantity of PRD that will reduce its consumption in response to real-time energy price 
+during a delivery year. A PRD Provider that is committing PRD in a BRA must also submit a PRD election in the 
+Capacity Exchange system that indicates the Nominal PRD Value in megawatts that the PRD Provider is willing to 
+commit at different reservation prices ($/MW-day). The VRR Curve of the RTO and each affected LDA is shifted 
+leftward along the horizontal axis by the UCAP megawatt quantity of elected PRD where the leftward shift occurs only 
+for the portion of the VRR Curve at or above the PRD Reservation Price. The planning parameters include a 
+breakdown of elected PRD in ICAP, which can be converted to UCAP by taking ICAP * FPR. The VRR Curve of the 
+RTO and each affected LDA is shifted leftward along the horizontal axis by the UCAP megawatt value of these 
+quantities at the PRD Reservation Price. Once committed in a BRA, a PRD commitment cannot be replaced; the 
+commitment can only be satisfied through the registration of price response load in the DR Hub system prior to or 
+during the delivery year. 
+For the 2029/2030 Delivery Year, zero Price Responsive Demand offers were submitted. 
+Distributed Energy Resources (“DER”) are comprised of Distributed Generators (“DG”) connected directly to the 
+distribution system and approved by the electric distribution company and DR.  DER was eligible to participate in the 
+capacity market for the first time in the 2028/2029 BRA. For the 2029/2030 Delivery Year, zero DER offers were 
+submitted. 
+PJM © 2026 
+www.pjm.com | For Public Use 
+16 | P a g e  
+2029/2030 Base Residual Auction Report 
+Appendix 
+BRA Clearing Simulation Without Cap and Floor 
+  RPM Auction Resource Clearing Prices results in the RTO with No Cap or Floor Simulation 
+Table 1 contains a summary of the estimated RTO clearing prices,7 cleared UCAP and estimated procured reserve 
+margins for the 2029/2030 RPM BRA without the cap and floor applied. Cleared UCAP and estimated reserve margins 
+are both slightly higher as compared to the actual results with the cap and floor applied, and the estimated resource 
+clearing prices increased substantially, which resulted in the product of the cleared megawatt times the associated 
+prices to increase $16.2 billion over actual results. 
+  RPM Simulated Base Residual Auction Resource Clearing Price Results 
+Table 2 summarizes the prices ($/MW-day UCAP) from the previous simulated BRAs with no cap and floor and the 
+2029/2030 simulated BRA with no cap and floor. For the 2029/2030 simulated BRA, most LDAs cleared at $594.48 
+except the COMED LDA, which cleared at $892.16, while MAAC and associated child LDAs cleared at $674.08. In the 
+2028/2029 simulated BRA, all prices cleared at $554.72 except the COMED LDA, which cleared at $776.69. 
+7 The PJM simulation included existing offers provided by Capacity Market Sellers. PJM does not know how offers may have 
+changed if the temporary cap and floor was not implemented. 
+PJM © 2026 
+www.pjm.com | For Public Use 
+17 | P a g e  
+Delivery YearRTO Resource Clearing PriceCleared UCAP (MW)Installed Reserve MarginRPM Reserve MarginTotal Reserve Margin (RPM+FRR)Cleared MW Times Clearing Price ($ billion)12029/30$594.48131,965.620.4%7.8%8.7%$32.4Auction Simulation – Estimated Impact of No Cap or Floor1)  Estimated total clearing price in $ for this simulation includes the impact of higher clearing prices in LDAs with price separationCapacity TypeBRARTODOMCOMEDMAAC2027/28$529.80$542.83--2028/29$554.72-$776.69-2029/30$594.48-$892.16$674.08Capacity PerformanceNote: Clearing prices in bold indicate constrained LDAResource Clearing Prices ($/MW-day, UCAP) 
+

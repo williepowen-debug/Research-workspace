@@ -329,7 +329,7 @@ def scan(cutoff_utc, now_utc, fetch_fn, demand_fn):
     if latest:
         n_unv = sum(1 for v in src.values() if v == "unverified")
         tail = (f"tape ends {ept(latest)} EPT; the {max(0, int((now_utc - latest) / timedelta(minutes=1)))} "
-                f"min before the scan are NOT read; {n_unv} of {len(tape)} intervals rest on the unverified "
+                f"min after that last print, up to the scan, are NOT read; {n_unv} of {len(tape)} intervals rest on the unverified "
                 f"feed alone (the letter is graded on the verified feed)")
         L.append(f"  {tail}")
 
@@ -414,10 +414,11 @@ def scan(cutoff_utc, now_utc, fetch_fn, demand_fn):
             f"{ept(r[0])} ${tape[r[0]]:,.2f}" for r in transients))
 
     rc = 2 if (unknown or failures) else (1 if (runs or review_singles) else 0)
-    return rc, L + verdict(rc, runs, review_singles, failures, unknown)
+    n_unv = sum(1 for v in src.values() if v == "unverified")
+    return rc, L + verdict(rc, runs, review_singles, failures, unknown, n_unv, len(tape))
 
 
-def verdict(rc, runs, review_singles, failures, unknown):
+def verdict(rc, runs, review_singles, failures, unknown, n_unv=0, n_all=0):
     L = []
     for a, b in unknown:
         L.append(f"  UNKNOWN span {ept(a)} to {ept(b)} EPT: not read on either feed; P1 there is UNKNOWN, not quiet")
@@ -428,7 +429,9 @@ def verdict(rc, runs, review_singles, failures, unknown):
     elif rc == 1:
         L.append(f"  TAPE SCAN: REVIEW — {len(runs)} price-limb run(s), {len(review_singles)} edge print(s); desk grades by the P1 letter")
     else:
-        L.append("  TAPE SCAN: 0 price-limb runs from the scan start to the last print, on the feeds read. This "
+        basis = ("UNVERIFIED FEED ONLY, not compared with the verified feed" if n_unv == n_all
+                 else f"{n_unv} of {n_all} intervals on the unverified feed alone")
+        L.append(f"  TAPE SCAN: 0 price-limb runs from the scan start to the last print ({basis}). This "
                  "says nothing about the minutes after it, postings or EEA declarations (not read).")
     return L
 

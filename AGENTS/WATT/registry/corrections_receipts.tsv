@@ -16,3 +16,6 @@ receipt_date	correction_id	action	note
 2026-12-09T22:20Z	COR-20261205-08	NO-OP	scope=WATT never carried the Citizens Property Insurance board date from card 20261205-007 row 3 (KB-241 logged rows 5 and 7 of that card only), so no WATT surface holds the corrected date; 
 2026-12-14T01:55Z	COR-20261210-05	NO-OP	scope=WATT holds no Anthropic-Nscale contract-termination figure or claim in STATUS KB THESIS TRADE or NEXUS_BRIEF. Monarch pause logged KB-WATT-247 as financing-driven timing only; 
 2026-12-14T01:55Z	COR-20261210-17	NO-OP	scope=WATT holds no Anthropic-Nscale termination-right claim. The financing-period exit is VULCAN's to grade and no WATT figure depends on it (KB-WATT-247); 
+2026-12-22T21:08Z	COR-20261219-09	NO-OP	scope=WATT holds no SpaceX debt figure on any surface; 
+2026-12-22T21:08Z	COR-20261220-13	NO-OP	scope=WATT holds no Bank OZK figure on any surface; 
+2026-12-22T21:08Z	COR-20261220-14	APPLIED	artifact=AGENTS/WATT/workbook/KB.tsv#KB-WATT-290; validation_ref=NONE; 

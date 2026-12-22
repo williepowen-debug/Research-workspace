@@ -260,7 +260,8 @@ check("neighbour: one interval simply not sent between two $40 prints => rc 0 as
 
 # R5 — the unread tail and the feed are stated
 rc, out, _ = q(quiet(drop=tuple(f"23:{m:02d}" for m in range(5, 60, 5))))
-check("R5 rc 0 with a 58-minute tail says so", rc == 0 and "the 58 min before the scan are NOT read" in out
+check("R5 rc 0 with a 58-minute tail says so", rc == 0 and "the 58 min after that last print, up to the scan, are NOT read" in out
+      and "UNVERIFIED FEED ONLY" in out.splitlines()[-1]
       and "unverified feed alone" in out and "whole span" not in out, out)
 
 # R7 — totalRows

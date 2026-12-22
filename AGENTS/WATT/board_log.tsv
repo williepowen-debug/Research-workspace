@@ -211,3 +211,17 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-18T20:56:20Z	SIG-W-20261216-027	noted	INBOX_WALTER	13 PJM states and DC ask FERC to change PJM governance: no price or capacity rule moves now; complaint not read. KB-281.
 2026-12-18T20:56:20Z	SIG-W-20261217-009	noted	INBOX_WALTER	PJM road map read at the primary: the May 2027 auction would move to 2030, not be cancelled; proposal, FERC filing February 2027. KB-281.
 2026-12-18T20:58:07Z	SIG-W-20261218-009	noted	INBOX_WALTER	Row 15: ERCOT study report October 8, 2027 read at the primary; Texas large-load transmission cost rule (Project 58000) secondary, not read. KB-282. PJM slides KB-279/280.
+2026-12-22T21:08:19Z	SIG-W-20261219-004	noted	INBOX_WALTER	Core Scientific 731 MW ERCOT Base Load, title only. KB-290.
+2026-12-22T21:08:19Z	SIG-W-20261219-009	info-only	INBOX_WALTER	SpaceX debt correction; no WATT figure. COR-20261219-09 NO-OP.
+2026-12-22T21:08:19Z	SIG-W-20261220-011	noted	INBOX_WALTER	507 local bans; corrected by 20261220-014. KB-290.
+2026-12-22T21:08:19Z	SIG-W-20261220-012	noted	INBOX_WALTER	Sabal Trail extension title, Florida gas; no PJM channel. KB-290.
+2026-12-22T21:08:19Z	SIG-W-20261220-013	info-only	INBOX_WALTER	OZK; no WATT content. COR-20261220-13 NO-OP.
+2026-12-22T21:08:19Z	SIG-W-20261220-014	noted	INBOX_WALTER	Bans are local, mostly one-year; Loudoun pauses votes, not filings; no hyperscaler project stopped. KB-290.
+2026-12-22T21:08:19Z	SIG-W-20261220-015	noted	INBOX_WALTER	Drax Selby data-center talks, UK; no WATT channel.
+2026-12-22T21:08:19Z	SIG-W-20261220-017	noted	INBOX_WALTER	Blackstone and AWS data-center sale; VULCAN's figure.
+2026-12-22T21:08:19Z	SIG-W-20261220-021	acted	INBOX_WALTER	2029/30 cap $337.83: result read at PJM, KB-286.
+2026-12-22T21:08:19Z	SIG-W-20261220-023	acted	INBOX_WALTER	PJM possible data-center cuts next summer; auction report repeats the reliability risk. KB-286/290.
+2026-12-22T21:08:19Z	SIG-W-20261220-025	noted	INBOX_WALTER	507 count still unseen at its source. KB-290.
+2026-12-22T21:08:19Z	SIG-W-20261221-003	noted	INBOX_WALTER	Nscale Monarch frame collapse, unverified; VULCAN grades. KB-290.
+2026-12-22T21:08:19Z	SIG-W-20261222-005	info-only	INBOX_WALTER	Poland PSE website attack; no US grid channel.
+2026-12-22T21:08:19Z	SIG-W-20261222-008	acted	INBOX_WALTER	Rows 6, 7, 8, 13: PJM auction read at the primary, KB-286; rest logged KB-290.
