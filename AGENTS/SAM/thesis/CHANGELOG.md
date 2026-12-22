@@ -8,6 +8,10 @@ Tracks all changes to THESIS.md and TIMELINE.md. Reverse chronological. Each ent
 
 ---
 
+## 2026-12-22 17:14 ET — THESIS: three Channel 1 pointers repaired (v1.7 unchanged)
+
+- Lines 37, 57 and 170 relied on a reactivation test the 11/30 cut had moved out; they now name `insurers/TRACKER.md` § CHANNEL 1 STATUS (METSUKE Run 27 E1). Old view → new view: none.
+
 ## 2026-12-18 15:51 ET — THESIS CURRENT STATE and PREDICTIONS: BOJ at 1.5%; TIMELINE: decision resolved (v1.7 unchanged)
 
 - Old view: a December rise likely (SAM-43 85%; unscored ~92%). New view: raised to 1.5% on 12/18, 7–2; SAM-43 CONFIRMED; no pace for 2027. No level, operator or instrument moved.

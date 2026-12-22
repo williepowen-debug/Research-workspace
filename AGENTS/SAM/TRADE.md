@@ -191,7 +191,7 @@
 
 ## Carry Unwind Probability (v1.6.11 — 2026-08-02 amplifier step; last full four-anchor recompute 2026-07-16)
 
-*Canonical numbers in STATUS.md § CARRY UNWIND PROBABILITY — 🔧 **but they are NOT "live": STATUS now labels them a HISTORICAL decomposed estimate last assessed 2026-08-07, with no re-pencil since.** Methodology in THESIS § CARRY-UNWIND PROBABILITY METHOD (retitled *historical calibration only*); the vintage and re-pencil rules moved to `STATUS_REFERENCE.md` § CARRY UNWIND PROBABILITY on 2026-09-11. Snapshot here; refresh on every thesis-level reframe.*
+*Canonical numbers in STATUS.md § CARRY UNWIND PROBABILITY — 🔧 **but they are NOT "live": STATUS now labels them a HISTORICAL decomposed estimate last assessed 2026-08-07, with no re-pencil since.** Methodology in `thesis/THESIS_HISTORY_v1.6.md` § CARRY-UNWIND PROBABILITY METHOD (historical calibration only; moved 2026-11-30); the vintage and re-pencil rules moved to `STATUS_REFERENCE.md` § CARRY UNWIND PROBABILITY on 2026-09-11. Snapshot here; refresh on every thesis-level reframe.*
 
 | Timeframe | current estimate (v1.6.11, 8/2 amplifier step) | vs v1.6 baseline |
 |-----------|---------------------|------------|
@@ -233,8 +233,8 @@ Private credit cascade (APO, ARES — 9 funds gated; BCRED Q1 redemptions ~7.9%,
 | **CFTC covers below −108K (leg-1 SPF)** | 🔴 **FIRED 2026-08-07 — this was NOT a tail** | Frame → LOW (positioning unwinds without a trigger) | Weekly CFTC re-check (cftc_jpy.py); pre-registered downgrade (SAM-29). 🔴 **RESOLVED: the Aug-4 data printed −45,473 / 25.3% *(as published; the percentage label was later corrected to 24.2% of R = −188,077 — the contract counts are unaffected)* — through the line by 62,527 contracts. SAM-29 FAILED; frame → LOW.** ⚠️ **The caveat in this very cell called it right and the probability still did not follow:** it said margin-driven covering was *"the **modal** expectation, not a tail"* (SAM-22) — while the row header said "Tail — materially further out" and the resolver carried ~25%. **The mechanism was named in the same sentence that under-weighted it.** |
 | **Modal bleed widens** — ⚠️ **regime SUSPENDED 2026-08-02, not merely re-priced** | pending | pending | The path this row describes ("Warsh-hawkish + USD-haven persists → USDJPY 165-167") is **the exact regime STRATEGY § THE ASYMMETRY suspended by name** when the modal band was withdrawn: USD/JPY reversed to a **157.40** close, ~6 figures the other way. The risk is not gone — it is **not currently derivable** until the 8/7 print settles regime-change-vs-spike. Stop $55.50 unchanged and now **+3.9% ABOVE spot** (FXY $57.66) — the buffer WIDENED, the first time this cycle *(supersedes the stale "−2.3% below spot")*. Re-derive this row with the modal band. |
 | **Oil/MOU re-escalation → Phase-2 yen bid** | **~10-11% (60d tail)** — thesis-ALIGNED *if* Phase-2 fires; ⚠️ **de-escalation risk now cuts the other way** | Phase-2 yen bid (FXY up) | Tail route 5 (re-armed 8%→~10-11%/60d, 7/16 formal Hormuz closure). **Phase-1 regime LIVE but the level round-tripped: Brent $90.12** (from $100.43 [7/23]); June TB −¥406.9B deficit stands. The cluster is RISK-PREMIUM not supply-loss (FAL-01 unfired → reversible; BRENT/FALCON own sustain). **🆕 8/1-8/2: strikes on Iranian energy sites ordered then CANCELLED on claimed deal parameters; daily exchange PAUSED (3rd of the cycle — the 7/24 pause broke in 4 days); Tehran unconfirmed.** A genuine de-escalation *removes* this route's trigger rather than firing it. Still needs the Phase-2 yen-haven bid, un-fired. |
-| **Channel 1 reactivates** (DIRECT foreign-SALES print, not JGB-30Y) | Low | +convexity (re-add Channel 1) | **RETIRED in v1.6** (4-of-4 grew US credit). Re-add tripwire = net foreign-credit SALES across ≥2 consecutive disclosure windows at ≥2 of {Big-3 mutuals, Norinchukin}; JGB-30Y/ESR = accelerant only. Next disclosure ~Nov 2026 / May 2027. |
-| **Takaichi political collision** — 🔴 **THE NEXT HIKE BEYOND 1.00% HAS HAPPENED (2026-09-18, →1.25%)** — this row's trigger is spent and its timing premise is falsified | ~~medium-term (2027+)~~ → **LIVE NOW** | Limits structural appreciation | June hike delivered (1.00%); the ceiling risk now governs the *next* hike. Sato seat (Jun 30) tilts the board dovish (dissent bloc 3→2). |
+| **Channel 1 reactivates** (DIRECT foreign-SALES print, not JGB-30Y) | Low | +convexity (re-add Channel 1) | **RETIRED in v1.6** (4-of-4 grew US credit). Re-add tripwire = net foreign-credit SALES across ≥2 consecutive disclosure windows at ≥2 of {Big-3 mutuals, Norinchukin}; JGB-30Y/ESR = accelerant only. Disclosure reads → `insurers/TRACKER.md`; next full-year window May 2027. |
+| **Takaichi political collision** — 🔴 **THE NEXT HIKE BEYOND 1.00% HAS HAPPENED (2026-09-18, →1.25%)** — this row's trigger is spent and its timing premise is falsified | ~~medium-term (2027+)~~ → **LIVE NOW** | Limits structural appreciation | June hike delivered (1.00%); the ceiling risk governs any further hike (1.5% since Dec-21; current rate → STATUS). Sato seat (Jun 30) tilts the board dovish (dissent bloc 3→2). |
 
 ---
 
@@ -242,7 +242,7 @@ Private credit cascade (APO, ARES — 9 funds gated; BCRED Q1 redemptions ~7.9%,
 
 ### 🟠 EWJ (Japan ETF) — PUTS
 
-**Thesis:** Japan is in a binary trap. 75% of mortgages are FLOATING RATE (linked to BOJ policy rate). BOJ hikes (**1.00% Jun-16 → 1.25% Sep-18**, 50bp above the Takaichi ceiling) → household stress → consumption drag → recession risk. BOJ doesn't hike → JGB crisis deepens → yen collapse → forced UST selling.
+**Thesis:** Japan is in a binary trap. 75% of mortgages are FLOATING RATE (linked to BOJ policy rate). BOJ hikes (**1.00% Jun-16 → 1.25% Sep-18 → 1.5% Dec-18, effective Dec-21**, 75bp above the Takaichi ceiling) → household stress → consumption drag → recession risk. BOJ doesn't hike → JGB crisis deepens → yen collapse → forced UST selling.
 
 **Entry Triggers (updated post-Jun-16 / v1.6):**
 - [x] BOJ hikes to 1.00% ✅ (Jun 16 — hiked as-priced, SAM-21 CONFIRMED) — mortgage transmission begins
@@ -256,7 +256,7 @@ Private credit cascade (APO, ARES — 9 funds gated; BCRED Q1 redemptions ~7.9%,
 - Real wages sustain positive (Jan was +1.4% — first positive in 13 months)
 - Oil shock resolves (Brent sub-$95, MOU framework hardening) — **Historical watch condition; no current anti-trigger certification.** The earlier price/status stamps were superseded, including the incorrect August 27 figure. Evaluate price and physical/framework conditions separately from current STATUS and the owner energy assessment. A price leg alone cannot establish physical resolution.
 
-**Status:** ⏳ WATCHING — rate trigger ✅ FIRED **TWICE** (1.00% Jun-16, SAM-21 CONFIRMED; **1.25% Sep-18, 7–2**). Both anti-triggers that could have delayed transmission are now resolved negative. **Remaining leg is the one that was always the hard one: actual Japanese mortgage-transmission DATA (DQ spikes), which has not printed.** ⛔ Rate level is not evidence of transmission — do not read the second hike as the watchlist firing.
+**Status:** ⏳ WATCHING — rate trigger ✅ FIRED **THREE TIMES** (1.00% Jun-16, SAM-21 CONFIRMED; 1.25% Sep-18, 7–2; **1.5% Dec-18, 7–2, SAM-43 CONFIRMED**; later steps → STATUS § CHANNELS · BOJ · FED). Both anti-triggers that could have delayed transmission are now resolved negative. **Remaining leg is the one that was always the hard one: actual Japanese mortgage-transmission DATA (DQ spikes), which has not printed.** ⛔ Rate level is not evidence of transmission — do not read any of the rate rises as the watchlist firing.
 
 ---
 
@@ -270,9 +270,9 @@ Private credit cascade (APO, ARES — 9 funds gated; BCRED Q1 redemptions ~7.9%,
 - Hedged UST return now negative vs JGB by ~0.34% — structural incentive to sell
 - FY-end repatriation active through Mar 31
 
-**⚠️ v1.6 note (2026-06-22):** **Channel 1 RETIRED** (was deferred) — 4-of-4 institutions (Big 3 mutuals + Norinchukin record ¥10.1T CLO, +¥1.8T YoY) GREW US credit through their 2026 disclosure windows. Re-add tripwire = a DIRECT foreign-credit SALES print across ≥2 consecutive disclosure windows at ≥2 of {Big-3 mutuals, Norinchukin} — NOT a JGB-30Y move (that's Pillar 2, domestic). The Japan-lifer UST-selling transmission is off for the foreseeable horizon. Next disclosure reads: Norinchukin interim ~Nov 2026 / FY2026 ESR May 2027.
+**⚠️ v1.6 note (2026-06-22):** **Channel 1 RETIRED** (was deferred) — 4-of-4 institutions (Big 3 mutuals + Norinchukin record ¥10.1T CLO, +¥1.8T YoY) GREW US credit through their 2026 disclosure windows. Re-add tripwire = a DIRECT foreign-credit SALES print across ≥2 consecutive disclosure windows at ≥2 of {Big-3 mutuals, Norinchukin} — NOT a JGB-30Y move (that's Pillar 2, domestic). The Japan-lifer UST-selling transmission is off for the foreseeable horizon. Next disclosure reads → `insurers/TRACKER.md` (Norinchukin interim published November 2026, holdings unread; FY2026 ESR May 2027).
 
-**Status:** Research watch; LIQUID owns the trade assessment, SAM the Japan flow signal. Channel 1 stays retired. Reactivation requires direct net foreign-credit sales across at least two consecutive disclosure windows at at least two of {Nippon Life, Meiji Yasuda, Sumitomo Life, Norinchukin}, per THESIS § Channel 1. JGB/ESR stress is an accelerant only; a single Norinchukin reversal cannot satisfy the rule. Domestic JGB roll-ups alone do not establish repatriation.
+**Status:** Research watch; LIQUID owns the trade assessment, SAM the Japan flow signal. Channel 1 stays retired. Reactivation requires direct net foreign-credit sales across at least two consecutive disclosure windows at at least two of {Nippon Life, Meiji Yasuda, Sumitomo Life, Norinchukin}, per `insurers/TRACKER.md` § CHANNEL 1 STATUS. JGB/ESR stress is an accelerant only; a single Norinchukin reversal cannot satisfy the rule. Domestic JGB roll-ups alone do not establish repatriation.
 
 ---
 

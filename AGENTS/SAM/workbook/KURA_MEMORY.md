@@ -8,10 +8,10 @@ State file for KURA, SAM's workbook librarian. The brief is `KURA.md`. Open work
 
 ## WATERMARK
 
-Watermark: 2026-12-18 2d39442a91 (SAM set 2026-12-18 16:00 ET on Run 22's coverage)
+Watermark: 2026-12-22 3f86855e1b (SAM set 2026-12-22 on Run 23's coverage)
 Last AUDIT: 2026-12-10 (Run 20, a v1 run that read the whole table)
 
-The harvest window is `2d39442a91..HEAD`. Never find the window with `--since=<bare date>`.
+The harvest window is `3f86855e1b..HEAD`. Never find the window with `--since=<bare date>`.
 
 ## RUN LEDGER
 
@@ -20,6 +20,7 @@ The harvest window is `2d39442a91..HEAD`. Never find the window with `--since=<b
 | 1-20 | 2026-06-01 to 2026-12-10 | v1 | mixed | not recorded | to dd8381918c | about 727,000 at Run 20 | see archive | v1 prose; 59 still-open asks carried as Q-0001 to Q-0059 | `KURA_MEMORY_ARCHIVE.md`, `KURA_SPEC_HISTORY.md` | M2 sort ruled 2026-12-10: 31 OPEN, 4 DEFERRED, 8 APPLIED, 8 DECLINED, 8 MOOT |
 | 21 | 2026-12-10 | HARVEST | propose-only | Opus | dd8381918c..8bee2bc6c9 | 148,756 measured (plus an unmeasured remainder estimated under 20,000) | none (propose-only; no SUPERSEDED rows) | 6 CORRECT: Q-0060 (answers MONITOR Q-0041), Q-0061 K1-VELOCITY, Q-0062 and Q-0063 RUN20-RESIDUE, Q-0064 and Q-0065 MOF-SPRING-SUM; 0 ADD | `kura_runs/RUN_21_2026-12-10.md` | SAM 2026-12-10: 6 of 6 applied as drafted, 0 declined; errors caught 3 (stale Run 20 text on KB-269/270, a false sum on KB-170/269, a contested claim on KB-229); KURA errors found 0; SAM found the same residue class on KB-246 (Q-0066). Read 148,756 B measured, over the ~108,000 B design estimate (step 4 diff 16,757 B) |
 | 22 | 2026-12-18 | HARVEST | full | Opus | 8bee2bc6c9..2d39442a91 | 217,258 measured (plus unmeasured searches and table tails) | none (no SUPERSEDED rows) | 11: CORRECT Q-0067, Q-0068 to Q-0070 ME-SHARE, Q-0071 LANDED-COST, Q-0073 combo-rows; XREF Q-0072 LANDED-COST, Q-0076 CFTC-OI-STEP; ADD Q-0074, Q-0075 CFTC-OI-STEP; MONITOR Q-0077 | `kura_runs/RUN_22_2026-12-18.md` | SAM 2026-12-18: 10 of 10 asks applied (3 with wording changes), 0 declined; monitor Q-0077 kept; Q-0036, 0039, 0048 closed; KB-263 collapsed under Q-0001. Errors caught by KURA: 2 (KB-255 wrong since 10/1; KB-271 cross-reference) |
+| 23 | 2026-12-22 | HARVEST | full | Opus | 2d39442a91..3f86855e1b | up to 232,929 (plus unmeasured searches and evidence passages) | none (no SUPERSEDED rows) | 8: CORRECT Q-0078 to Q-0081 FUNDING-SECURITIES, Q-0082, Q-0083, Q-0084; ADD Q-0085 | `kura_runs/RUN_23_2026-12-22.md` | EARLY RUN, ordered by Will (schedule read not due). SAM 2026-12-22: 8 of 8 applied as drafted, 0 declined; KB-274 added. Errors caught 4 (stale funding text on three rows, wrong source labels on KB-266) plus two omissions in SAM's 12/22 reads (July 2024 is weak support; the weekly 10Y result was left out) |
 
 ## CALIBRATION (SAM's standing rules; distilled 2026-12-10 from the v1 notes on Runs 1 to 18)
 
@@ -39,12 +40,12 @@ The harvest window is `2d39442a91..HEAD`. Never find the window with `--since=<b
 
 ## NEXT RUN HINTS
 
-1. Run 22 opened Q-0067 to Q-0077. Check their State cells before proposing anything on KB-188, 218, 254 to 257, 260, 263, 270 or 271. KB-272 and KB-273 were provisional IDs.
-2. The window starts at the watermark SAM sets. Run 22 proposed `2d39442a91`.
-3. Intervention: the MOF total about 12/30 covers 12/17 (Q-0035). Until then the 12/17 yen jump has no established cause. 2026 total so far ¥27,134.2B; the spring components sum to ¥11,734.8B against MOF's stated ¥11,734.9B (rounding).
+1. Run 23 opened Q-0078 to Q-0085. Check their State cells before proposing anything on KB-209, 229, 259, 262, 265, 266 or 272. KB-274 was a provisional ID.
+2. The window starts at the watermark SAM sets. Run 23 proposed `3f86855e1b`.
+3. Intervention: MOF total Wed 12/30 05:00 ET, window 11/27 to 12/28, covers 12/17 (Q-0035). 2026 so far ¥27,134.2B. A new operation re-tests the funding answer: compare that month's reserve securities and deposits.
 4. KB-270's fourth point (Q-0077): +5, +10 and +20 completed sessions after 12/18, from the 12/17 close 161.496. Do not write "four rises" before the horizons elapse.
-5. Issuance plan about 12/25 and the food-tax funding feed KB-266 only. KB-262 review is due 12/21.
-6. BOJ: the transcript of the 12/18 press conference upgrades the SECONDARY Ueda line in Q-0074; Summary of Opinions 12/28; next decision 1/22. Grade from the statement, never Totan.
+5. Issuance plan about 12/25 and the budget feed KB-266 (matters-if; review 12/28) and KB-260 (food-tax funding).
+6. BOJ: minutes 12/23, Ueda 12/24, Summary of Opinions 12/28, decision 1/22. Grade from the statement, never Totan.
 7. December customs 1/21: Middle East share (Q-0038) and the landed premium (Q-0037).
-8. Q-0001 (combo-row collapse) is due; RUN_22 holds a draft for KB-263. Do KB-265 after the MOF total.
-9. At an AUDIT, check processed inbox packets against the rows they correct: KB-255 stayed wrong from 10/1 because its correction arrived that way.
+8. Q-0001 (combo-row collapse): KB-265 after the MOF total, then 262, 264, 266.
+9. AUDIT due 1/9: check processed inbox packets against the rows they correct (KB-255 stayed wrong from 10/1 that way).

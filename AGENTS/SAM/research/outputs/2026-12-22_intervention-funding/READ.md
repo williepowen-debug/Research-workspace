@@ -15,6 +15,6 @@ Reserves: MOF month-end tables, $ million, PRIMARY (`evidence/`). Custody: LIQUI
 
 **Next operation:** about 90% that securities pay for most of it (SAM judgment, unscored; four operation months). Expect a custody fall mostly in the second and third weekly prints.
 
-**Limits:** month-end stocks include price and currency changes, so amounts do not match exactly. "Securities" are not named as Treasuries. Custody covers every foreign official holder. Four months, two of them this year.
+**Limits:** month-end stocks include price and currency changes, so amounts do not match exactly. "Securities" are not named as Treasuries. Custody covers every foreign official holder. Four months, two of them this year. **July 2024 is weak support (added 12/22, KURA Run 23):** securities fell $17.1B against an operation of about $37B (KB-SAM-039), so about half is unexplained by this table; deposits did not fall then either. The 2026 months carry the finding.
 **What would settle the rest:** a Finance Ministry breakdown by instrument or maturity. None is known, so SAM stops carrying this as an open question. It reopens only with a new operation.
 **For Treasuries:** a real but small and delayed supply effect so far. TLT was -0.06% and -0.40% five sessions after the 2026 operations.

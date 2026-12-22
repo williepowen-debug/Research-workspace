@@ -66,3 +66,5 @@ U.S. 10Y par +18bp. Futures account for about 14.7bp: about 4 in Tokyo hours, ab
 - 12/21 U.S. par values are from the Treasury, not yet on FRED.
 
 **Files:** `lead.py`, `split.py`, `evidence/lead_out.txt`, `evidence/split_out.txt`. **Sources:** MOF jgbcme_all and jgbcme; FRED DGS10, DGS30; yfinance ZN, ZB, Brent; event dates `AGENTS/KREW/collection/events/EVENT_DATES.tsv`.
+
+**Omitted at first, added 12/22 (KURA Run 23):** the weekly 10Y test since 2022 (n 259, `evidence/lead_out.txt`) has a rise in Japan's yield followed by an OPPOSITE US move the next week, -0.46 per 1bp, t -2.3. It gives no support to 'Japan pulls US yields higher' and does not change the answer. It is one significant result among several tests and is not a trading signal.

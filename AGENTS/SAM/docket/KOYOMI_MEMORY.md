@@ -10,11 +10,24 @@ State file for the docket-steward sub-agent. Spec is in [`KOYOMI.md`](KOYOMI.md)
 
 ## CHANGES SINCE LAST RUN
 
+Run 27 — December 22, 2026 (17:09 EST, 07:09 JST 12/23): twelve days since Run 26. SAM applied the Run 26 rows 12/10 and kept the docket by hand 12/13, 12/16, 12/18 and 12/22. Resolved since: Tankan 12/14, food-tax bill enacted 12/14, customs and the BOJ 25Y+ operation 12/16, 20Y auction 12/17 AMBIGUOUS, BOJ 12/18 to 1.5% (7-2, SAM-43 CONFIRMED), National CPI 12/18. Fifteen USD/JPY closes above 160 through 12/21; intervention leg LIVE, not FIRED (STATUS). SAM's hand edits checked clean: 8 columns, sorted, same set in both files.
+
 Run 26 — December 10, 2026 (10:46 EST, 00:46 JST 12/11): ten days since Run 25. SAM applied the Run 25 PENDING rows 11/30 and kept the docket current on 11/30, 12/5, 12/8, 12/9 and 12/10 (all in CALENDAR Updated notes). Resolved since: Ueda press conference and transcript, BOJ December purchase dates, MOF 11/30 total ¥0, 10Y 12/3, end-November reserves, 30Y 12/8 AMBIGUOUS, Q3 GDP 2nd prelim −0.8%, FOMC 12/9 +25bp, US CPI 12/10 in line, 5Y 12/10. USD/JPY closed above 160 on seven sessions 12/1–12/9 (STATUS). Totan Dec 97% on 12/10. SAM-43 registered 12/2. Two inherited defects found: TSV out of date order (12/28 before 12/25) and the 12/18 TSV row one Totan chart behind CALENDAR.
 
 Run 25 — November 30, 2026 (00:1x ET, 14:1x JST): six weeks since Run 24. SAM already added the December rows 11/29; resolved since: BOJ Oct 30 hold, MOF monthly Oct total (zero), Oct/Nov auctions through the 11/30 2Y (BTC 3.478x), Tokyo Nov CPI, 11/12-13 160 touches, SoftBank Q2, Ueda speech text. Pending today: Ueda press conference 13:30 JST, BOJ December purchase dates 17:00 JST, MOF monthly total ~19:00 JST, CFTC 11/24.
 
 ## LAST RUN
+
+### Run 27 — 2026-12-22 ET (docket sync ordered by Will; clock from `date`: 17:09 EST start, write-back 17:13 EST)
+
+Runtime: Claude Code sub-agent (Opus 5.6), spawned by SAM. Edited only CALENDAR, CATALYSTS, RELEASES (append-only) and this file. No git writes. **No audit trigger this run** (December and January covered in Run 26).
+
+**Pruned:** CALENDAR "Updated" notes for events through 12/14, the September 18 read-order paragraph, the Tankan and food-tax items (8 days), the older prune notes. Full earlier text: commit `6293266d2b`. Kept: 12/16 to 12/18 resolved items (4 to 6 days). No TSV row was past. CALENDAR 31,286 B to about 14 KB.
+**Added:** 2027-01-29 MOF monthly intervention total (window 12/29 to 1/27), step 2 recurring series, see PENDING. 22 forward rows.
+**Refreshed:** Ueda 12/24 (was framed "above all a hold"); budget row (12/22 check); BOJ 1/22 (Totan 12/18 8% to 12/22 10%); minutes row (18:50 ET on 12/22); open predictions (SAM-43 was still listed open); intervention pointer (12/9 to 12/22; 12/30 no longer an estimate); Channel 1 next reads (H2 plans read, not met).
+
+**Sources read 17:10 EST:** BOJ release calendar (last update 12/18) and MPM table; MOF 2612e/2701e (unchanged; alteration pages 404); MOF intervention schedule; MOF weekly release schedule; MOF dealer-meeting record 12/14; Stats Bureau, Customs, Fed calendars (January dates unchanged); MOF ITS schedule; BEA. Two guessed MOF English `feio` URLs and one Kantei URL returned 404 (wrong paths). Kanagawa Shimbun answered WebFetch with a redirect and was not retried. No CAPTCHA, block page or refusal at an official site. BLS and CME not contacted.
+**Roller report-only (17:11 EST):** would roll Runs 23, 22, 21, 20 and PENDING-from-Run 23: 738 to 560 lines, 146K to 104K. Not applied.
 
 ### Run 26 — 2026-12-10 ET (monthly baseline Dec+Jan + docket sync; clock from `date`: 10:46 EST = 00:46 JST 12/11)
 
@@ -453,6 +466,20 @@ CALIBRATION declined-classes checked first: none declined. Sources fetched: MOF 
 
 ## PENDING (escalations SAM hasn't yet resolved)
 
+### PENDING from Run 27 — December 22, 2026 — SAM DISPOSITIONED 2026-12-22 (CLOSED): 1/29 MOF total row ACCEPTED; Uchida 1/12 ACCEPTED and added to both files; US PCE row DECLINED (US data outside the universe; one day out); purchase-plan decline (c) stands, STATUS carries the date; escalation 1 CONFIRMED at the MOF page and applied to STATUS § Fiscal, BOND told; 2 to 4 noted; 5 followed up in `insurers/norinchukin.md`
+
+- **ESCALATION-LOG (applied, veto-able):** 2027-01-29 MOF monthly intervention total added at 🔴, same routing as the 12/30 row. Basis: known recurring series already tracked; MOF schedule OBSERVED.
+- **Supplemental proposals, NOT APPLIED:**
+  - `2026-12-23	US PCE, November, 08:30 ET	Headline/core vs consensus	Descriptive; US-leg input to the differential	🟡	SAM,HENRY	BEA schedule OBSERVED 12/22	external` (outside the audit universe, which names US CPI only; SAM's 12/22 READ lists it as a next observation)
+  - `2027-01-12	BOJ Deputy Governor Uchida speech, Gunma, around 10:30 JST	Guidance before the January meeting	Guidance event ten days before 1/22	🟡	SAM	BOJ calendar OBSERVED 12/22	external`
+- **Declined item (c), new date evidence only:** the BOJ January-March purchase plan date 12/25 is now corroborated by a MOF document (12/14 dealer-meeting material, p.19). The 17:00 JST time is still SAM's own read. Whether that changes the decline is SAM's call.
+- **Escalations (noticed, not acted on):**
+  1. **MOF held its 122nd dealer meeting 12/14** (`https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214.html`). No trace found in SAM or BOND files; STATUS cites only the 11/26 meeting. MOF said it sees no strong need to cut super-long bonds at this point, and room to cut 2Y in favour of bills. This bears on SAM's issuance-plan odds. It is also a resolved event that was never in the docket.
+  2. FY2027 budget and issuance plan: still no official date. MOF's weekly release schedule (12/21-12/25, 12/28-1/1) lists neither.
+  3. BOJ October minutes print 18:50 ET on 12/22, not on the ET day 12/23.
+  4. MOF's next quarterly intervention record is scheduled 2/1 to 2/5, day not given; no TSV row possible yet.
+  5. Norinchukin's interim (~Nov 2026): no read recorded in STATUS (carried from Run 26).
+
 ### PENDING from Run 26 — December 10, 2026 — SAM DISPOSITIONED 2026-12-10 10:5x ET: all 12 January rows ACCEPTED as proposed into both files (FOMC Jan kept 🟡); supplementals (a) 12/16 25Y+ op sam-internal, (b) 12/24 Ueda Keidanren 🟠, (d) 1/12 investor-type ACCEPTED; (c) 12/25 purchase plan, (e) 1/27 minutes, (f) 2/1 SoO DECLINED for now (28 forward rows, sync checked); 2027 holiday table APPLIED to `catalyst_countdown.py` (coverage warning cleared, MAX_YEAR still derived); escalation 1 APPLIED (November investor-type read: life insurers −¥132.8B; STATUS row replaced); 2, 3 noted for the successor frame after 12/18; 4, 5, 6 carried (monthly Dec+Jan baseline: 12 January gaps, propose-only · 6 supplemental · 2027 holiday list ready · 6 escalations)
 
 - **Mandatory-universe gaps, proposed TSV rows (NOT APPLIED; all dates OBSERVED 12/10 unless marked):**
@@ -679,7 +706,7 @@ It proposed rolling **Run 17** again. Run 20 already diagnosed it — the termin
 - BOJ pricing source: reviewed BOJ_MEETING_OIS; current source-age expiry Oct24 15:15 JST. Never conflate incremental equivalents with cumulative hikes. Source changes require SAM review.
 - 20Y/30Y frozen grading bars unchanged; precision rule unchanged. 40Y descriptive only, no imported tail grade; owner decides n=5 review.
 - CPI base always named; dual publication through December does not license cross-base comparison.
-- MOF monthly/quarterly and FRBNY dates remain estimates unless explicitly source-announced; no-show is RESOLVED-LATER, not missed catch. NBIM January25 is a report deadline, not executed flows.
+- MOF publishes its intervention dates (`feio/index.html`, 公表予定; next 12/30, 1/29, 2/1-2/5): read them, never infer. FRBNY dates remain estimates unless source-announced; no-show is RESOLVED-LATER, not missed catch. NBIM January25 is a report deadline, not executed flows.
 - BND11: no replacement without BOND-ratified four-week terms; spent three-week and stood-down single-week forms remain so.
 - Routine MOF weekly/CFTC prints excluded; specific live preregistered gates follow CALIBRATION.
 - Memory roller report-only: known body-wide closure false-positive remains unresolved. Preserve live PENDING and SAM-owned CALIBRATION. Never anchor edits on an unqualified heading substring; line-start match + uniqueness/assert preserved history.
@@ -690,14 +717,15 @@ It proposed rolling **Run 17** again. Run 20 already diagnosed it — the termin
 
 ## NEXT RUN HINTS
 
-Updated Run 26, December 10 ET.
+Updated Run 27, December 22 ET.
 
-1. Apply SAM's rulings on the Run 26 PENDING rows (12 January rows; 6 supplementals) first, then re-derive counts from the TSV.
-2. Holiday table: if SAM has applied the 2027 list, confirm the countdown warning is gone; if not, the list is ready in PENDING Run 26.
-3. Prune by the >7d rule: rows resolving 12/12–12/18 become prune-eligible from 12/20–12/26. The 12/18 BOJ decision and CPI rows need the outcome from STATUS before moving to a RESOLVED block.
-4. FY2027 budget/issuance plan (12/25 INFERRED): re-date when the cabinet date is announced (MOF primary-dealer meeting mid-December is the precedent preview).
-5. First January run owes the Jan+Feb audit (MOF 2702e, BOJ calendar, Q4 GDP 1st prelim mid-Feb at ESRI, Feb CPI dates, Fed none in Feb, US CPI Feb 11 SECONDARY).
-6. Run the roller report-only; never --apply. CALIBRATION unchanged. Anchor edits on line-start regex only.
+1. Apply SAM's rulings on the Run 27 PENDING rows first, then re-derive counts from the TSV.
+2. First January run owes the January+February audit: MOF 2702e, BOJ calendar, Q4 GDP 1st prelim at ESRI, CPI 2/19 and 2/26 (Stats Bureau, seen 12/22), Customs 2027 table, US CPI 2/11 SECONDARY, no FOMC in February.
+3. Prune: the 12/16 item from 12/24, the 12/17 item from 12/25, the 12/18 items from 12/26 (rule is more than 7 days).
+4. Budget and issuance plan: check `https://www.mof.go.jp/public_relations/weekly_schedule/index.htm` first; re-date or resolve.
+5. MOF dealer-meeting records: `https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/index.html`.
+6. Keep dated update notes in CALENDAR to the latest run; git holds the rest.
+7. Run the roller report-only; never --apply. Anchor edits on line-start regex only.
 
 ## CALIBRATION (SAM-owned — declined release classes + scope rulings; KOYOMI reads, never writes)
 

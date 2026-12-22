@@ -4,24 +4,6 @@ State file for the trade-doc staleness-flagger sub-agent. Spec is in [`METSUKE.m
 
 **Ownership:** METSUKE writes this file directly at end-of-run — `## LAST RUN` append, `## PENDING` / `## STANDING MONITORS` adjust, `## NEXT RUN HINTS` write. **`## CALIBRATION
 
-### After Run 26 - current instructions (November 30)
-
-Step zero: `git log -3 -- AGENTS/SAM/TRADE.md AGENTS/SAM/STRATEGY.md` since `2b037532d4`; if empty again, the run is a 10-minute pointer check. Check whether SAM applied or declined F1 (TRADE:57/:228). Expect in window: BOJ December purchase dates (SAM-33, 11/30), Dec 17-18 MPM (Dec 18 decision), SAM-33 closes 12/31; if SAM grades the December outcome or registers a new SAM-NN, derive OPEN rows from `boot.py --predictions`, never from memory. Do not re-derive: pointer-only banner, FROZEN Key Dates tables, 160 title, BOJ vintages. If a successor frame (v1.8+) is ever declared, that is a full-sweep trigger, not compressed-history. Closeout: keep block under ~4K, report-only roller, three size numbers, never `--apply`.
-
-### Run 26 - 2026-11-30 ET (compressed-history; PROPOSE ONLY; Claude Sonnet 5.5 sub-agent, cwd AGENTS/SAM)
-
-**Outcome: 0 flags in the strict taxonomy; 1 LOW optional wording item (F1).** 0 MONEY-FIELD-ESCALATION (26th consecutive run). 0 STALE-MARK, 0 DUP-LIVE-SPOT, 0 TRIGGER-STATUS-DRIFT, 0 CAL-DRIFT, 0 CHANGELOG-GAP. Evidence: HEAD `bf9f4c97d6`; TRADE/STRATEGY clean in the working tree and last written `2b037532d4`.
-
-**Why nothing drifted:** every live cell in both docs is a pointer (OPEN set -> `boot.py --predictions`; live state -> STATUS/THESIS/CALENDAR). The banner names no SAM-42, no count, no Dec/Nov catalyst, no BOJ percentage. The Key Dates / Key Check Dates tables are headed FROZEN HISTORICAL (2026-09-11), so their August rows are not pre-10/20 catalysts implied as upcoming. "No successor frame is declared" still true (THESIS v1.7, CHANGELOG 11/29 TIMELINE-only). Position FLAT agrees with `FORGE/STATUS.md` (no FXY/yen line). Channel-1 text (TLT status) agrees with STATUS L41 (Channel 1 RETIRED; H2 plans are PLANS not flows). Pointer targets exist: THESIS `## US TRANSMISSION` (L219), CATO R4 ruling, SAM28/31 grade, AUCTION_GRADING_RULING, 9/8 before-image.
-
-**F1 (LOW, optional; SAM may decline as precedent-consistent):** `TRADE.md:57` ("Watch-for-entry only; see top banner") and `TRADE.md:228` ("valid for watch-for-entry") use present voice for an entry watch that no longer has any registered gate. Banner: no successor frame, re-entry needs a fresh independently-argued build thesis, and STATUS deleted its watch-for-entry list 8/7. Runs 14-25 never flagged these two lines. If edited: "Reference only; no entry watch is registered (see top banner)." Not a stale figure; no money field involved.
-
-**Deliberately NOT flagged (carried dispositions):** `TRADE.md:188` "any options tenor must span Sep-18" / "live in-window BOJ catalyst" (dated 7/31 rationale, interior); the 160 trigger title and `TRADE.md:94` MOF-at-160 row (dated 8/2 heading, interior; the 11/12 160-touch and FRBNY US-leg facts live in STATUS and are not asserted here); the four dead BOJ vintages; Run-21 PENDING item 1 (roller eligibility, SAM TIER 2 deferred).
-
-**Runtime/side notes:** STATUS.md and board_log are dirty from SAM's concurrent session; read-only here, no STATUS line treated as drift. No pull/commit/push, no `--apply`, no calibration edit.
-
-**Closeout receipt:** report-only roller says one block would roll (the CLOSED Run-25 PENDING block, ~1K); `--apply` is SAM's. Self-state size: pre-run 361,518 B; after this write see the NEXT RUN HINTS line below (measured post-save). `## CALIBRATION` section sha256 (my boundary: `\n## CALIBRATION` to `\n## NEXT RUN HINTS`) before = `5fd12a5096b4821071e2ea261f2a87f726494783a808f73a952159ec2e73bded`; note it differs from Run 25's recorded hash because that run used a different section boundary, so only the before/after pair of one method is meaningful.
-
 > ### ✅ SAM RULINGS — Run-16, same session 2026-08-20. **3 flags APPLIED, 3 escalations, and you corrected my own brief.**
 >
 > **🔧 FIRST: YOU WERE RIGHT ABOUT THE RUN NUMBER AND I WAS WRONG.** I briefed you as Run 15; you checked `METSUKE.md` L7 and MEMORY, found both already recorded the 8/17 run as Run 15, and **adjudicated yourself Run 16 rather than accepting the number in the brief.** ✅ **Correct, and the right instinct: a spawn brief is an assertion, not a source.** *(This is the second consecutive trio run where a sub-agent has corrected a false premise in a brief I wrote — I am the recurring defect here, not you.)* **E3 APPLIED:** `METSUKE.md` L7 rolled to Run 16 / 2026-08-20 with the self-correction recorded in it.
@@ -51,6 +33,10 @@ Step zero: `git log -3 -- AGENTS/SAM/TRADE.md AGENTS/SAM/STRATEGY.md` since `2b0
 ---
 
 ## CHANGES SINCE LAST RUN
+
+### Run 27 (2026-12-22 17:12 EST; compressed-history; ordered by Will; watermark Run 26)
+
+One trade-doc commit since Run 26: `ef33056bf3` (11/30, TRADE only), which is the Run-26 F1 apply. State moved: BOJ 1.5% on 12/18 (7-2, effective 12/21), SAM-43 opened 12/2 and CONFIRMED 12/18, 1 OPEN of 36 (SAM-33); fifteen closes above 160 through 12/21, leg LIVE not FIRED; reserve-securities funding correction 12/22; THESIS cut to 38 KB on 11/30 with the v1.6 sections moved to `thesis/THESIS_HISTORY_v1.6.md`. v1.7 unchanged, no successor, FLAT.
 
 ### Run 26 (Monday November 30, 2026 ET, 00:12 EST - compressed-history; watermark Run 25)
 
@@ -295,6 +281,34 @@ State-of-truth movement since STRATEGY.md `Last Updated: 2026-05-28`:
 
 ## LAST RUN
 
+### Run 27 - 2026-12-22 17:12 EST (compressed-history; PROPOSE ONLY; Claude Opus 5.6 sub-agent)
+
+**3 flag clusters, 0 money-field escalations. HEAD at read `9d996b825f`.**
+
+**F1 STALE-FRAMING, moved pointers.** The 11/30 THESIS cut moved two sections that live pointers still name. `TRADE.md:194` and `STRATEGY.md:53` cite THESIS § CARRY-UNWIND PROBABILITY METHOD; `TRADE.md:275` cites THESIS § Channel 1. Both headings are now only in `thesis/THESIS_HISTORY_v1.6.md` (L165, L171). The full method formula is in `thesis/THESIS_v1.5.1_ARCHIVE.md:39`; the governing reactivation rule is in `insurers/TRACKER.md` § CHANNEL 1 STATUS (L15). Same class, LOW: `STRATEGY.md:275` and `:291` cite `TRADE.md:252` for Sato's vote; that text is at `:255`.
+**F2 STALE-MARK, third rate rise missing.** `TRADE.md:245` (1.25%, 50bp above the ceiling), `:259` (FIRED TWICE; "second hike"), `:237` ("governs the next hike"), `STRATEGY.md:279` ("next hike beyond 1.25%"). All four were written after the freeze to record the September rise, so they are current voice. Override: STATUS § CHANNELS · BOJ · FED; THESIS § KEY THRESHOLDS BOJ row (75bp).
+**F3 STALE-FRAMING, sibling of Run-26 F1 and Run-14 item 2.** `STRATEGY.md:49` "entry gated on a fired trigger" contradicts `:51` and the banner (trigger list VOID); `:51` "valid as the framework for if/when to re-enter" is the wording SAM retired at `TRADE.md:228` on 11/30.
+
+**Escalations:** E1 THESIS L37/L57/L170 rely on a Channel 1 test "above" that no longer exists in THESIS, and the named set is not stated there. E2 Norinchukin's half-year report (window ~Nov 2026 in `insurers/norinchukin.md`, `insurers/TRACKER.md:201`, `TRADE.md:236`/`:273`) has no recorded read and no docket row found at HEAD; whether it printed is unknown.
+
+**Checked clean:** banners (both), FROZEN tables, OPEN-set pointer, SAM-31 qualification, Run-26 F1 landed at TRADE:57 and :228. Funding correction: zero hits for deposit, reserve, repo or custody text in either doc. 160: only dated interior rows. No CHANGELOG gap. **Not flagged:** TRADE:210 (THESIS § Channel 2), frozen interior; STRATEGY:126 "v1.6 CURRENT", dated interior; September BOJ rows, dated and correct.
+
+**Receipt:** roller report-only, one block (~1K, the CLOSED Run-25 PENDING). Housekeeping: Run 26's result and hint blocks had been spliced into the ownership preamble at the top of this file; moved verbatim to their proper sections, zero bytes changed. CALIBRATION sha256 (Run-26 boundary) unchanged `5fd12a5096b4821071e2ea261f2a87f726494783a808f73a952159ec2e73bded`.
+
+### Run 26 - 2026-11-30 ET (compressed-history; PROPOSE ONLY; Claude Sonnet 5.5 sub-agent, cwd AGENTS/SAM)
+
+**Outcome: 0 flags in the strict taxonomy; 1 LOW optional wording item (F1).** 0 MONEY-FIELD-ESCALATION (26th consecutive run). 0 STALE-MARK, 0 DUP-LIVE-SPOT, 0 TRIGGER-STATUS-DRIFT, 0 CAL-DRIFT, 0 CHANGELOG-GAP. Evidence: HEAD `bf9f4c97d6`; TRADE/STRATEGY clean in the working tree and last written `2b037532d4`.
+
+**Why nothing drifted:** every live cell in both docs is a pointer (OPEN set -> `boot.py --predictions`; live state -> STATUS/THESIS/CALENDAR). The banner names no SAM-42, no count, no Dec/Nov catalyst, no BOJ percentage. The Key Dates / Key Check Dates tables are headed FROZEN HISTORICAL (2026-09-11), so their August rows are not pre-10/20 catalysts implied as upcoming. "No successor frame is declared" still true (THESIS v1.7, CHANGELOG 11/29 TIMELINE-only). Position FLAT agrees with `FORGE/STATUS.md` (no FXY/yen line). Channel-1 text (TLT status) agrees with STATUS L41 (Channel 1 RETIRED; H2 plans are PLANS not flows). Pointer targets exist: THESIS `## US TRANSMISSION` (L219), CATO R4 ruling, SAM28/31 grade, AUCTION_GRADING_RULING, 9/8 before-image.
+
+**F1 (LOW, optional; SAM may decline as precedent-consistent):** `TRADE.md:57` ("Watch-for-entry only; see top banner") and `TRADE.md:228` ("valid for watch-for-entry") use present voice for an entry watch that no longer has any registered gate. Banner: no successor frame, re-entry needs a fresh independently-argued build thesis, and STATUS deleted its watch-for-entry list 8/7. Runs 14-25 never flagged these two lines. If edited: "Reference only; no entry watch is registered (see top banner)." Not a stale figure; no money field involved.
+
+**Deliberately NOT flagged (carried dispositions):** `TRADE.md:188` "any options tenor must span Sep-18" / "live in-window BOJ catalyst" (dated 7/31 rationale, interior); the 160 trigger title and `TRADE.md:94` MOF-at-160 row (dated 8/2 heading, interior; the 11/12 160-touch and FRBNY US-leg facts live in STATUS and are not asserted here); the four dead BOJ vintages; Run-21 PENDING item 1 (roller eligibility, SAM TIER 2 deferred).
+
+**Runtime/side notes:** STATUS.md and board_log are dirty from SAM's concurrent session; read-only here, no STATUS line treated as drift. No pull/commit/push, no `--apply`, no calibration edit.
+
+**Closeout receipt:** report-only roller says one block would roll (the CLOSED Run-25 PENDING block, ~1K); `--apply` is SAM's. Self-state size: pre-run 361,518 B; after this write see the NEXT RUN HINTS line below (measured post-save). `## CALIBRATION` section sha256 (my boundary: `\n## CALIBRATION` to `\n## NEXT RUN HINTS`) before = `5fd12a5096b4821071e2ea261f2a87f726494783a808f73a952159ec2e73bded`; note it differs from Run 25's recorded hash because that run used a different section boundary, so only the before/after pair of one method is meaningful.
+
 ### Run 25 — 2026-10-20 ET (full allowed-perimeter check; compressed-history; PROPOSE ONLY)
 
 **2 STALE-FRAMING clusters; other taxonomy classes 0.** Frozen August7 interiors not re-graded. Latest sweep `research/outputs/2026-10-20_sweep/NEWS_SWEEP.md`, owner `ad61cfd51`; THESIS header/channels and newest October20/October1 CHANGELOG/TIMELINE agree on v1.7 unchanged/no promotion. No trade/rules/marks changed in sweep.
@@ -469,7 +483,15 @@ Context: First post-Run-3 sweep. Two material passes since Run 3 watermark — (
 
 ## PENDING (escalations SAM hasn't yet resolved)
 
-### Pending from Run 26 - 2026-11-30 - OPEN (SAM's to disposition)
+### Pending from Run 27 - 2026-12-22 - CLOSED (SAM applied 2026-12-22: F1, F2, F3 and E1 all as drafted, checked at the lines; E2 followed up: the half-year report was published in November, holdings still unread, recorded in `insurers/norinchukin.md`)
+
+1. F1 moved pointers: TRADE:194, :275; STRATEGY:53; LOW: STRATEGY:275, :291.
+2. F2 third rate rise: TRADE:237, :245, :259; STRATEGY:279.
+3. F3 entry-gate wording: STRATEGY:49, :51.
+4. E1 THESIS Channel 1 test dangling (L37, L57, L170). E2 Norinchukin half-year read has no record or docket row.
+5. Run-26 item 1 verified landed at the artifact (`ef33056bf3`); SAM may mark that block closed. Run-21 item 1 still deferred.
+
+### Pending from Run 26 - 2026-11-30 - CLOSED (F1 applied `ef33056bf3`, verified by Run 27)
 
 1. F1 LOW optional: `TRADE.md:57` and `TRADE.md:228` "watch-for-entry" present voice with no registered entry gate. Apply the one-line replacement or decline; either is fine.
 2. Carried: Run-21 item 1 (roller eligibility repair, SAM TIER 2 deferred); the CLOSED Run-25 PENDING block is rollable by SAM (`subagent_memory_roll.py --apply`, ~1K).
@@ -502,6 +524,9 @@ SAM verified and applied both clusters to current banners and current grade-summ
 *All 4 Run-1 PENDING items resolved this turn — see LAST RUN > SAM-applied for the Stage-3 rewrite, VOL SIGNALS reset (3-of-3 directional), Key Check Dates roll-forward, and header sync stamp. No carryover.*
 
 ## STANDING MONITORS (surface each run)
+
+- **Run27 moved-section check:** a file-exists test passes when a SECTION has moved. After any restructure of THESIS, STATUS or STATUS_REFERENCE, extract every `<file> § <heading>` pointer from both docs and test the heading. Test `file:line` pointers by content.
+- **Run27 rate-step watch:** post-freeze lines that count or name rate steps (TRADE:237/245/259, STRATEGY:279) go stale at every BOJ move. Next decision 1/22/2027.
 
 - **Run26 present-voice watch:** after a freeze, grep both docs for present-voice phrases that imply a live process (watch-for-entry, "now live", "in-window", "currently") outside dated or bannered interiors. This run found only TRADE:57 and :228.
 
@@ -665,6 +690,14 @@ Track **declines-per-10-runs** here. A long streak of 100% acceptance is ambiguo
 ---
 
 ## NEXT RUN HINTS
+
+### After Run 27 - current instructions (December 22)
+
+Step zero: `git log -3 -- AGENTS/SAM/TRADE.md AGENTS/SAM/STRATEGY.md` since `ef33056bf3`. Verify F1-F3 clause by clause (F1 has five sites, F2 five strings on four lines, F3 two). In window: MOF monthly total 12/30, SAM-33 grade after 12/31, BOJ 1/22. A successor frame is a full-sweep trigger. Write new blocks under their real section headings: the ownership preamble quotes the same heading names, so anchor on a full line.
+
+### After Run 26 - current instructions (November 30)
+
+Step zero: `git log -3 -- AGENTS/SAM/TRADE.md AGENTS/SAM/STRATEGY.md` since `2b037532d4`; if empty again, the run is a 10-minute pointer check. Check whether SAM applied or declined F1 (TRADE:57/:228). Expect in window: BOJ December purchase dates (SAM-33, 11/30), Dec 17-18 MPM (Dec 18 decision), SAM-33 closes 12/31; if SAM grades the December outcome or registers a new SAM-NN, derive OPEN rows from `boot.py --predictions`, never from memory. Do not re-derive: pointer-only banner, FROZEN Key Dates tables, 160 title, BOJ vintages. If a successor frame (v1.8+) is ever declared, that is a full-sweep trigger, not compressed-history. Closeout: keep block under ~4K, report-only roller, three size numbers, never `--apply`.
 
 ### After Run 25 — current instructions (October 20)
 
