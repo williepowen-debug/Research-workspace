@@ -7,7 +7,7 @@
 
 ## ⚠️ DATA VINTAGE — READ BEFORE QUOTING ANY ROW
 
-✅ **12/22 (16:20 ET):** KB Home FQ4 at the SEC; flooded ZIPs for November (Realtor.com); **ICE First Look Oct/Nov and ATTOM Q3 not found** (re-checked 16:50; C1 UNGRADED from 12/12); **Freddie Nov read, Fannie Nov 403**; C.A.R. Nov read; Toll 10-K not checked. ✅ **12/17:** Lennar call, PMMS, NAR pending, Census starts, Redfin to 12/06. Older → `archive/STATUS_rotated_2026-12-22.md`, `archive/STATUS_rotated_2026-12-17.md`.
+✅ **12/22 (16:20 ET):** KB Home FQ4 at the SEC; flooded ZIPs for November (Realtor.com); **ICE First Look Oct/Nov and ATTOM Q3 not found** (re-checked 16:50; C1 UNGRADED from 12/12); **Fannie and Freddie Nov read**; C.A.R. Nov read; Toll 10-K not checked. ✅ **12/17:** Lennar call, PMMS, NAR pending, Census starts, Redfin to 12/06. Older → `archive/STATUS_rotated_2026-12-22.md`, `archive/STATUS_rotated_2026-12-17.md`.
 ⚠️ **YEAR TRAP (LESSONS §46 records n=3; a 4th instance was counted on STATUS 10/15 without a cold-register entry):** verify the page's publication YEAR, not just the month.
 
 ---
@@ -36,7 +36,7 @@
 | Metric | Value (as of) | Band |
 |---|---|---|
 | **★★★ Freddie MF DQ** | **0.65% NOV (+3bps; MVS Table 6, issuer 12/22)** · Oct 0.62 · Feb trough 0.42 · Nov-25 0.48. **Q3 10-Q: subordination 0.80% on $302.6B vs MSCR/MCIP 0.21%** ⇒ blend mix-suppressed; MF provision **$115M** vs $57M YoY. SF DQ 0.64% (+2bp) | 🔴 ⛔ **NO uncrossed rung — 15bps ABOVE RED (>0.50%).** Highest of the table's 13 months |
-| **★★ Fannie MF serious DQ** | **0.65% OCT (+3bps; Monthly Summary, PDF from Will 11/24)** · Sep 0.62 · Aug 0.57 · Oct-25 0.71. **Q3 MF provision $446M vs $259M (+72% QoQ)** — the required pairing CONFIRMS deterioration (KB-HOMER-042). SF 0.63% (+1bp, +9 YoY) | 🟡 **AT the Orange line (>0.65%), not over it**; RED >0.80% untested |
+| **★★ Fannie MF serious DQ** | **0.70% NOV (+5bps; Monthly Summary, PDF from Will 12/22)** · Oct 0.65 · Aug 0.57 · Nov-25 0.75. **Q3 MF provision $446M vs $259M (+72% QoQ)** — the required pairing CONFIRMS deterioration (KB-HOMER-042). SF 0.65% (+2bp, +8 YoY) | 🟠 **ORANGE crossed (>0.65%) by 5bp; RED (>0.80%) 10bp away** |
 | **Fannie MF credit provision** | **$446M Q3 vs $259M Q2 (+72%) vs $174M Q1**; 9-month credit losses $692M vs $373M, REO $1.7B vs $1.0B [12/31] (10-Q re-read 11/25) | **two straight quarters of sharp rises — this pairing carries the GSE signal** |
 | **Realized MF marks + rent (ledger `MULTIFAMILY.tsv`)** | **FBRT Q3 (83% MF; TX 24%/FL 19%): realized $(24.2)M, 10 REO $339.5M** · TRTX MF foreclosure $30.1M · BANC $827.0M HFS · **Arbor Q3: non-performing 32 / $647.6M (19 / $428.8M), REO net $491.2M, dividend SUSPENDED 10/30** (⚠️ 6/30 REO basis UNRESOLVED) · **★ Arbor's Fannie DUS book $24.55B, 4.09% 60+ days late (~$1.0B; 10-Q, read 12/05) ≈ a quarter to a third of Fannie's MF serious-DQ balance (DERIVED, rough); ABR 0.92 [12/04], first three closes under $1** · S2: $0-to-LPs fund vs $1.2B workout · **Trepp TX floating agency MF DQ 5.89%, 2021–22 vintage 11.33%** · MAA SS NOI −1.8% · Census rental vacancy 7.6% · MSCI apartment prices −6.3% YoY Oct (via CREED) | **REALIZED marks, not ratios** — Sun Belt 2021–22 vintage concentrated. Named cases → CREED ledger |
 | **★★ Bank MF, ex United Fidelity** *(FDIC call reports)* | **1.424% Q3 past due + nonaccrual** (Q2 1.405, Q3-25 1.379; HOMER sum, 4,284 banks) · ≥$10B 1.496% (1.545) · **<$10B 1.230% (1.027)**, five banks 68% of its net 30–89 rise (38% of gross); not UF-shaped (DEWEY) · Q3 charge-offs $258M ($338M). **United Fidelity FAILED 11/27** (DIF cost $1.83B, 31% of assets); with it 1.735% | 🟡 observation, no band. **One bank plus a handful, not a field.** ⚠️ Q4 headline falls mechanically when UF leaves the data |
@@ -121,11 +121,10 @@
 ---
 
 ## PREDICTIONS
-*Ledger: `thesis/PREDICTIONS.tsv`. Closed rows (HOM-01 to 06, 09) → `archive/STATUS_rotated_2026-12-13.md` § moved rows.*
+*Ledger: `thesis/PREDICTIONS.tsv`. Closed rows: HOM-01 to 06, 09 → `archive/STATUS_rotated_2026-12-13.md`; HOM-07/08 (no verdict) → `…-12-22.md`.*
 
 | ID | Call | State |
 |---|---|---|
-| **HOM-07 · HOM-08** | ICE Oct: FC sales YoY <10.0% (55%) · FC starts YoY >0.0% (60%) | ⚪ **NO-VERDICT 12/16** (no print by 12/15); excluded from Brier |
 | **HOM-12** | LEN FQ4 new orders <20,018 homes (65%) | ✅ **HIT 12/16: 15,954.** Same basis both years, base not restated; −20% YoY reported separately (WQ-923 A). Brier 0.1225; running ~0.254 over 8 |
 | **HOM-13** | Census new-home sales Nov below 650K (60%), registered 12/22 | 🟡 OPEN, Wed 12/23 |
 | **HOM-11** | Freddie MF Nov ≥0.62% (60%) | ✅ **HIT 12/22: 0.65%.** Brier 0.16; running ~0.244 over 9 |
@@ -138,4 +137,4 @@
 
 ## BOTTOM LINE
 
-**2026-12-22 16:20 ET, KB Home wake (PROME prome-fc5, D:L1726).** ① **Weak orders are the whole builder group.** KB Home −24.3% (1,827 homes against 2,414), Lennar −20%, same months; my first mark (down 15% or more) is met. KB uses few incentives and Lennar many: neither held volume. ② **My error, corrected at TERRY:** I said margins elsewhere would stay far from Lennar's 11%. KB guides 11.2 to 12.8%, below its overhead. ③ **Forward (unscored):** DHI orders down on 1/19 ~90%, down 10% or more ~60%; DHI margin ≤17.5% ~50% (was 40%). Horizon one to two quarters. Alternative: rates ease, spring orders recover, and Q1 is the low as KB says. Changes my mind: new-home sales 701K or more with October held at 680K or more; DHI inside 18–18.5% with orders flat or up; NAHB traffic ≥20. ④ **Counter-evidence:** KB's Southwest only −3%; October new-home sales +7.5% YoY (ns). ⑤ **Flooded ZIPs:** Cocoa and west DeLand broke, six areas did not. ⑥ **Still blind:** no ICE or ATTOM foreclosure print since September and August data. No band, gate, kill count or thesis score moved. **Will decision required: none.**
+**2026-12-22 17:13 ET, Will's window (12/22; KB Home session's full text → `archive/STATUS_rotated_2026-12-22.md`).** ① **Apartment lateness rose at both agencies in November: Fannie 0.70% (+5bp), over the Orange line; Freddie 0.65% (+3bp), 15bp past Red.** Fannie is still 5bp under a year ago. Cause not stated. HOM-11 HIT ("no change" would also have hit). ② **California sales −16% YoY, lowest since May 2020; median +0.3%** (secondary). ③ **Weak orders are the whole builder group:** KB Home −24.3%, Lennar −20%; KB guides margin to 11.2–12.8%. ④ **Forward (unscored):** DHI 1/19 orders down ~90%, down 10%+ ~60%; margin ≤17.5% ~50%; PMMS above 7.15% this week ~90%. Alternative: rates ease and spring orders recover. Changes my mind: new-home sales 701K+ with October held at 680K+; DHI inside 18–18.5% with orders flat or up; NAHB traffic ≥20. ⑤ **Counter-evidence:** KB Southwest only −3%; October new-home sales +7.5% YoY (ns). ⑥ **Still blind:** no ICE or ATTOM foreclosure print since September and August data. One band moved (Fannie to Orange); no kill count or score. **Will decision required: none.**

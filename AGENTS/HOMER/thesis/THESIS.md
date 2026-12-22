@@ -184,7 +184,7 @@ Entries 2026-10-15 to 2026-11-16 (0 of 5 legs at every entry): `archive/THESIS_h
 
 | Leg | First print integrated | Fired count |
 |---|---|---|
-| **C2 · GSE** | Freddie MF **0.65%** November (issuer, first print). Fannie November not read; the higher of the two is at least 0.65%, so the month cannot count toward the kill (< 0.50%) | **0 / 3** |
+| **C2 · GSE** | Freddie MF **0.65%** November (issuer) and Fannie MF serious **0.70%** November (issuer PDF from Will, added 2026-12-22 17:15 ET); maximum 0.70% ≥ 0.50% | **0 / 3** |
 
 **LITERAL FIRED-COUNT: 0 of 5 legs; two UNGRADED (C1, A1).**
 

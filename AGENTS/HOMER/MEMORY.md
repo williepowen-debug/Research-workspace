@@ -52,7 +52,9 @@ Each row is the LAST observation, dated. Reachability changes; re-test before ca
 | NAHB | read 11/20 | HMI history `.xls` (`xlrd` is in `.venv`); NAHB Eye On Housing carries BEA residential |
 | SEC EDGAR · api.fdic.gov · OpenFEMA | work 11/24–25 | EDGAR 10-Qs open with `sec_ua("HOMER-Research {}")` from `scripts/sec_contact.py` (used 11/25; never write the address in a file); confirm a disaster declaration at OpenFEMA, not press |
 | MIAMI REALTORS | October release read 11/23 by a retrieval helper; empty to curl | issuer site |
-| Fannie Monthly Summary | 403 to automation 11/24 | Will supplied October's PDF; quarter-end values from the 10-Q at EDGAR |
+| Fannie Monthly Summary | `/media/document/pdf/113026.pdf` redirected to `/media/58756/display`, which gave 403 on 12/22 (403 also 11/24) | Will supplies the PDF; quarter-end values from the 10-Q at EDGAR |
+| Freddie Monthly Volume Summary | works 12/22 (November file already up) | `freddiemac.com/investors/financials/pdf/<MMYY>mvs.pdf` (`1126mvs.pdf`), Table 6; plain text extraction scrambles the table, so read by page position and check against the highlights sentence |
+| C.A.R. monthly | NBC San Diego page works 12/22 | quotes the release with a page date (SECONDARY); search results do not show the date, so open it |
 | MBA (mba.org) | 403 site-wide | `newslink.mba.org`; CalculatedRisk verbatim copies (SECONDARY) |
 | National Mortgage News · American Banker | headline and bullets only (subscription) | sister titles by one author: never two sources |
 | The Real Deal · Las Vegas Realtors | 403 (9/29) · 429 (11/11) | CRE Daily or Yahoo copies · Fox5/News3LV (SECONDARY) |
