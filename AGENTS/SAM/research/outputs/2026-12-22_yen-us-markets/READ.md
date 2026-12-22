@@ -31,7 +31,7 @@
 | A. Tokyo operation funded from reserves | Mild pressure, lagged. Deposits held outside the Fed ($151.6B, end-Nov) can pay a ~$73B operation first; a July-sized or repeated one showed as a ~$70B custody fall over about three weeks (LIQUID) | Little by itself | Conditional |
 | B. Disorderly carry unwind | Haven bid: TLT UP | Down; VIX up; HY wider | Not developing |
 | C. Life-insurer repatriation | Pressure: TLT DOWN | Tighter conditions | Not met: residents bought Y611.5B foreign long-term debt in the week to 12/12, +Y239.5B over four weeks; November insurers -Y132.8B, small |
-| D. JGB yields lift global term premium | Pressure: TLT DOWN | Valuation drag | Most plausible slow channel; not separately measured. BOND: US term premium +11.6bp in five sessions; cause not attributed to Japan |
+| D. JGB yields lift global term premium | Pressure: TLT DOWN | Valuation drag | MEASURED later on 12/22: no usable lead at a day to a week; New York leads Tokyo more (`../2026-12-22_japan-us-yield-lead/READ.md`). A slow pull over months is untested. BOND: US term premium +11.6bp in five sessions; cause not attributed to Japan |
 
 **What happened before (vendor closes, change from the prior close; `comove.py`):**
 

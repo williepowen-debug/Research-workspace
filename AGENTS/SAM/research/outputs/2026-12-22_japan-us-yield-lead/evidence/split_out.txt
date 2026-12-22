@@ -1,0 +1,33 @@
+event classes {'CPI': {'count': 151, 'max': '2026-12-10'}, 'FOMC': {'count': 100, 'max': '2027-01-27'}, 'JPM_EARN': {'count': 48, 'max': '2026-10-13'}, 'PAYROLLS': {'count': 146, 'max': '2026-12-04'}, 'REGIONAL_PEAK': {'count': 48, 'max': '2026-10-23'}}
+
+=== 10Y ZN scale -13.5bp/pt, corr futures/par -0.95
+ Aug2024+ n=548: JP[t]~US futures in Tokyo hours beta +0.42 t +8.2 | JP[t]->US after fixing beta +0.01 t +0.1 R2 0.009 | US prior NY hours->JP[t] beta +0.34 t +9.9 R2 0.192 | sd Asia 2.6 post 4.2
+ 2026 n=223: JP[t]~US futures in Tokyo hours beta +0.45 t +6.7 | JP[t]->US after fixing beta +0.01 t +0.2 R2 0.008 | US prior NY hours->JP[t] beta +0.58 t +12.7 R2 0.318 | sd Asia 2.6 post 3.7
+ 2026 ex event days n=188: JP[t]~US futures in Tokyo hours beta +0.53 t +6.9 | JP[t]->US after fixing beta +0.05 t +0.5 R2 0.014 | US prior NY hours->JP[t] beta +0.58 t +10.7 R2 0.316 | sd Asia 2.8 post 3.7
+ Aug2024+ ex event days n=462: JP[t]~US futures in Tokyo hours beta +0.51 t +8.8 | JP[t]->US after fixing beta +0.04 t +0.5 R2 0.009 | US prior NY hours->JP[t] beta +0.32 t +9.3 R2 0.194 | sd Asia 2.7 post 4.0
+  Japan-origin up (>4.4bp) n=35 (2026: 17): Tokyo hours +2.7bp, after fixing +0.9bp, higher 60% (base +0.2, 51%)
+  Japan-origin down (>4.4bp) n=26 (2026: 17): Tokyo hours -3.1bp, after fixing +1.7bp, higher 62% (base +0.2, 51%)
+             dJ  asia  post   dU
+2026-12-14  0.5   1.3  -3.6 -2.0
+2026-12-15  3.0   0.2  -2.5 -2.0
+2026-12-16 -0.7   0.6   4.2  6.0
+2026-12-17  8.7   2.9   3.4  9.0
+2026-12-18  3.2   0.4   0.2 -1.0
+2026-12-21  1.1  -0.0   2.9  4.0
+ sum 12/16-12/21: Tokyo hours 4.0, after fixing 10.7, par 18.0
+
+=== 30Y ZB scale -6.5bp/pt, corr futures/par -0.95
+ Aug2024+ n=548: JP[t]~US futures in Tokyo hours beta +0.29 t +5.8 | JP[t]->US after fixing beta +0.06 t +1.2 R2 0.020 | US prior NY hours->JP[t] beta +0.35 t +6.1 R2 0.135 | sd Asia 2.6 post 3.9
+ 2026 n=223: JP[t]~US futures in Tokyo hours beta +0.28 t +4.8 | JP[t]->US after fixing beta +0.14 t +2.7 R2 0.041 | US prior NY hours->JP[t] beta +0.53 t +7.6 R2 0.162 | sd Asia 2.6 post 3.3
+ 2026 ex event days n=188: JP[t]~US futures in Tokyo hours beta +0.30 t +4.5 | JP[t]->US after fixing beta +0.16 t +2.7 R2 0.055 | US prior NY hours->JP[t] beta +0.56 t +6.9 R2 0.174 | sd Asia 2.7 post 3.4
+ Aug2024+ ex event days n=462: JP[t]~US futures in Tokyo hours beta +0.31 t +5.9 | JP[t]->US after fixing beta +0.06 t +1.3 R2 0.019 | US prior NY hours->JP[t] beta +0.36 t +5.5 R2 0.138 | sd Asia 2.7 post 3.8
+  Japan-origin up (>5.2bp) n=26 (2026: 13): Tokyo hours +2.6bp, after fixing +0.2bp, higher 54% (base +0.1, 51%)
+  Japan-origin down (>5.2bp) n=26 (2026: 17): Tokyo hours -2.5bp, after fixing -0.3bp, higher 46% (base +0.1, 51%)
+             dJ  asia  post   dU
+2026-12-14 -1.2   0.2  -2.8 -2.0
+2026-12-15 -0.4   0.8  -1.2  0.0
+2026-12-16 -1.2   0.4   5.1  6.0
+2026-12-17  7.2   3.4   2.4  8.0
+2026-12-18  1.4   0.2   0.6 -1.0
+2026-12-21  2.4   0.2   2.0  4.0
+ sum 12/16-12/21: Tokyo hours 4.2, after fixing 10.1, par 17.0
