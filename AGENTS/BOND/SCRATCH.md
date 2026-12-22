@@ -1,20 +1,24 @@
 # BOND SCRATCH — 2026-12-22 TUESDAY DUE-ROW WAKE, spawned by PROME prome-fc5 (D:L1740, D:L1766)
 
-> STATE AT WRITING (2026-12-22 14:04 ET): Composite **18/35** (unchanged). Clean-nominal counter **5**; auction health 3; HY function VX-BND-02 **4** (HY 357 [12/21], 7bp above the step-down line); credit-equity VX-BND-07 2; dealers VX-BND-04 2 (FR2004 long end $155.158B [as-of 12/09], a first build); VX-BND-13 3; VX-BND-17 1; VX-BND-19 3. Treasury par 12/21 2Y/10Y/30Y 4.86/5.02/5.41; real 10Y 2.87. OPEN predictions 2 (BND-35, 37). Position **FLAT**. THESIS v1.2.13, token unchanged.
+> STATE AT WRITING (2026-12-22 14:19 ET): Composite **18/35** (unchanged). Clean-nominal counter **5**; auction health 3; HY function VX-BND-02 **4** (HY 357 [12/21], 7bp above the step-down line); credit-equity VX-BND-07 2; dealers VX-BND-04 2 (FR2004 long end $155.158B [as-of 12/09], a first build); VX-BND-13 3; VX-BND-17 1; VX-BND-19 3. Treasury par 12/21 2Y/10Y/30Y 4.86/5.02/5.41; real 10Y 2.87. OPEN predictions 2 (BND-35, 37). Position **FLAT**. THESIS v1.2.13, token unchanged.
 
 Prior SCRATCH (12/19): `git log -p -- AGENTS/BOND/SCRATCH.md`.
 
-## WHAT I DID
+## ADDENDUM 14:19 ET (Will's own window, booted 14:17 ET)
+
+- 12/22 10–20Y buyback read: OFF-THE-RUN, eleven of eleven; $74.103B offered, second of 147 (KB-BND-714). Packet to RED, ledger row, note to PROME. Nothing else owed from today except the evening closes.
+- No score, gate, position or token change. Written: STATUS, TRADE, NEXUS_BRIEF, KB, VX-BND-16, docket carrier row, RECEIPT. No-op: PREDICTIONS, FLOW, THESIS.md beyond the buyback count.
+
+## WHAT I DID (14:04 ET wake)
 
 - 20Y-R `912810UZ9` graded REGISTERED CLEAN at 13:03 ET (KB-BND-708); packets to TERRY and HENRY.
 - HY issuance, week to 12/18: not posted at CAM, last read 14:04 ET (KB-BND-709). PENDING, not zero.
-- 10–20Y buyback 12/22: results not posted at FiscalData at 13:05, 14:03 or 14:04 ET. UNGRADED.
+- 10–20Y buyback 12/22: not posted by 14:04 ET; graded in the addendum below.
 - Inbox drained: 7 WALTER cards, DAEDALUS sweep 7 (changelog note written, DONE sent), HANS OAT-Bund 133.6 (KB-BND-712, 713).
 - Credit 12/21 (KB-BND-710), curve 12/21 (KB-BND-711).
 
 ## NEXT (dated)
 
-- **OWED FIRST: 12/22 buyback F2 read.** `python3 monitors/buyback_f2.py --op 2026-12-22`, packet to `AGENTS/RED/inbox/`, then a row in `registry/f2_reads.tsv`. Usual posting is about 14:15 ET.
 - Tonight's 12/22 par close: grades the 12/17 unscored view (10Y above 5.00 about 48%) and the 13:06 ET one (about 65%).
 - **Wed 12/23 13:00 ET: 5Y TIPS-R `91282CRR4` $24B on frozen bars (OLD 51.43 and 25.42, cover 2.10; no I′, not a counter auction).**
 - **HY closes for 12/22 and 12/23: two in a row at or below 350 = VX-BND-02 4 to 3, composite 17 (WQ-832 B).**
@@ -41,4 +45,4 @@ FLAT on this thesis. BOND executes nothing; no expiry reminders.
 
 ## MAIL
 
-General inbox empty; WALTER lane empty. Packets out: TERRY, HENRY, DAEDALUS, PROME.
+General inbox empty; WALTER lane empty. Packets out: TERRY, HENRY, DAEDALUS, PROME; RED and PROME in the addendum.

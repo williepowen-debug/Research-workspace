@@ -1,11 +1,11 @@
 # BOND receipt — 2026-12-22 Tuesday, due-row wake by PROME prome-fc5
 
-Claude Code, model `claude-opus-5-6`, Linux/WSL (laptop). Written 2026-12-22 14:04 ET.
+Claude Code, model `claude-opus-5-6`, Linux/WSL (laptop). Written 2026-12-22 14:04 ET; buyback row updated 14:19 ET in Will's window.
 
 | Item | Action | Workbook rows | STATUS change |
 |---|---|---|---|
 | D:L1740, 20Y-R `912810UZ9` | GRADED: REGISTERED CLEAN | KB-BND-708, VX-BND-01, 08, 13 | auction row, counter 5 |
-| D:L1740, 10–20Y buyback | NOT POSTED at 14:04 ET; UNGRADED, F2 read owed to RED | | |
+| D:L1740, 10–20Y buyback | GRADED 14:19 ET: OFF-THE-RUN; F2 read sent to RED | KB-BND-714, VX-BND-16 | dashboard, gate row |
 | D:L1766, HY issuance to 12/18 | READ: not posted, PENDING | KB-BND-709, VX-BND-02 | credit paragraph |
 | Seven WALTER cards (12/20 to 12/22) | READ, one `board_log.tsv` row each | KB-BND-711, 712 | rates paragraph |
 | DAEDALUS sweep 7 packet | DONE; reply sent | CHANGELOG note | none |
