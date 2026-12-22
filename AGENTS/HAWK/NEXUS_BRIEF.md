@@ -3,7 +3,7 @@
 **Status:** ELEVATED. 12/19: **no measured net crude loss in either war; the war is raising the cost of moving oil, not yet the amount.** Basra loading reported normal and the Jurf al-Sakhar militia left without a fight found; at least eight tankers hit in 24 hours to 12/17, now at the Fujairah anchorage too; Hormuz war-risk cover about 7% of hull value, up from about 5% (FALCON); Brent February 83.17 to 90.01 from 12/15 to 12/18 (BRENT). **Gulf financial infrastructure (FININFRA-01) is ORANGE since 12/19 on Will's ruling WQ-930: physical exposure, no operational interruption established.** EU economic sanctions on Russia now run to end December 2029. Ghawar night 21 low, episode open. Russia 5 / 4 / ⚪1 (OSPREY 12/18); Gulf B 1 / C 14 / D 85 (FALCON 12/18). HAW-22 resolved NO-VERDICT 12/22, not scored (its required 12/15 to 12/21 search was not made; the 12/22 search found no candidate; undisclosed damage can produce a misleading CONFIRM — a CONFIRM on this letter is a claim about what was DISCLOSED, never about capacity); HAW-23..26 OPEN to 12/31.
 **Domain:** Cross-war synthesis and dormant geopolitical book.
 **As of:** 2026-12-22 08:15 EST (from `date`; HAW-22 line, Basra and Ras Tanura rows only; NATO-edge row 12-21, the rest 2026-12-19 16:29), HAWK on PROME prome-fc5's spawn (D:L1648). Owner evidence: FALCON brief 12/20 16:55 EST, OSPREY brief 12/18 15:50 ET, WALTER cards to SIG-W-20261221-002. Rows dated earlier stand as of their own dates.
-**STATUS commit:** `9cfc859e60` (12/19)
+**STATUS commit:** `68a2248a1e` (12/22)
 
 | Consumer | Material result | Limitation |
 |---|---|---|
