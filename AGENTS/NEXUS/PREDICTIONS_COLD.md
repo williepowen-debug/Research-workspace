@@ -415,3 +415,7 @@ Apply when entering, updating, or resolving any prediction. Came from real misse
 ### §P12 — 2026-12-15T09:02:11-05:00: the 2026-12-08 pass header, verbatim from the live file, crc32 1ce7fa09
 
 **L554 weekly 2026-12-08T10:24:36-05:00 (record `research/2026-12-08_L554/RECORD.md`):** nothing past trigger, nothing graded. PRED-51 latest 355 [12/04 FRED] (YES side of 352 today; only the 12/31 cell decides). PRED-52 2 of 6 first prints (189K, 181K). Funding expires 12/11 (P.L. 119-103, read at the primary by HENRY 12/08): a lapse from 12/12 may leave the w/e 12/12–12/26 prints unpublished (LABOR: DOL stopped weekly claims in the 2025 lapse); under the row's n rule all-published-under-240K with any unpublished is ⚪ RESOLUTION-UNVERIFIED, not NO.
+
+### §P13 — 2026-12-22T08:27:16-05:00: the 2026-12-15 pass header, verbatim from the live file, crc32 416f733c
+
+**L554 weekly 2026-12-15T09:02:11-05:00 (record `research/2026-12-15_L554/RECORD.md`):** nothing past trigger, nothing graded. PRED-51 latest 380 [12/11 FRED], on the YES side by 28 bp; only the 12/31 cell decides. PRED-52 3 of 6 first prints (189K, 181K, 193K). Government funding was signed 12/12, so the releases are not at risk. The 12/17 print may read low (LABOR: outages in MD, KS, NJ, WI, about 3,314 to 10,804) and a later week may read high as filings catch up; the first print still governs, and a HIT made by catch-up filings would be TRUE-in-letter, FALSE-in-spirit (Disc-A). The 12/08 header → COLD §P12.

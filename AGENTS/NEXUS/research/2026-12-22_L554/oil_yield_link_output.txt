@@ -1,0 +1,14 @@
+2026-09-16 2026-10-31 n 32 dropped [] corr with Brent {'DGS2': np.float64(-0.13), 'DGS10': np.float64(0.04), 'DFII10': np.float64(-0.02), 'breakeven_residual': np.float64(0.17), 'spx': np.float64(-0.6)} | S&P with 10Y 0.03
+2026-11-01 2026-11-26 n 17 dropped [] corr with Brent {'DGS2': np.float64(-0.07), 'DGS10': np.float64(0.12), 'DFII10': np.float64(-0.13), 'breakeven_residual': np.float64(0.65), 'spx': np.float64(-0.5)} | S&P with 10Y 0.38
+2026-11-27 2026-12-21 n 17 dropped [] corr with Brent {'DGS2': np.float64(0.73), 'DGS10': np.float64(0.73), 'DFII10': np.float64(0.57), 'breakeven_residual': np.float64(0.81), 'spx': np.float64(0.42)} | S&P with 10Y 0.53
+2026-11-27 2026-12-21 n 13 dropped ['2026-12-01', '2026-12-11', '2026-12-16', '2026-12-17'] corr with Brent {'DGS2': np.float64(0.57), 'DGS10': np.float64(0.39), 'DFII10': np.float64(0.2), 'breakeven_residual': np.float64(0.56), 'spx': np.float64(0.27)} | S&P with 10Y 0.37
+DGS2 bp per +1% Brent 1.09 t 3.4 | bp per +1% S&P 1.62 t 2.8
+DGS10 bp per +1% Brent 1.38 t 3.3 | bp per +1% S&P 1.07 t 1.4
+DFII10 bp per +1% Brent 0.7 t 1.9 | bp per +1% S&P 0.93 t 1.4
+breakeven_residual bp per +1% Brent 0.68 t 4.5 | bp per +1% S&P 0.14 t 0.5
+            DGS2  DGS10  DFII10  breakeven_residual  brent   spx
+2026-12-15  -5.0   -2.0    -1.0                -1.0  -1.92 -1.31
+2026-12-16   4.0    6.0     4.0                 2.0   3.56  1.16
+2026-12-17  10.0    9.0     5.0                 4.0   3.96  3.14
+2026-12-18   0.0   -1.0    -2.0                 1.0   0.40  1.44
+2026-12-21   5.0    4.0     3.0                 1.0   0.65  0.65

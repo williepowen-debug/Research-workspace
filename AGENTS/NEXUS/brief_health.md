@@ -4,6 +4,28 @@
 
 ---
 
+# ROLLUP #8 — 2026-12-22T08:27:16-05:00 (DOCKET L1270, due Tue 12/22, on time; rides the L554 wake). Window: rows dated after 2026-11-25T00:34 through this pass → **13 non-digest rows across 11 passes** (11/25 afternoon · 11/29 · 11/30 · 12/02 · 12/05 · 12/08 ×2 · 12/10 ×2 · 12/15 · 12/22); `digest` rows excluded per legend. The whole window uses the post-11/18 meaning of `stale` (content disagreement, WQ-719 A).
+
+| brief-gap | stale | convergence | uncertainty | Rows |
+|---:|---:|---:|---:|---:|
+| 2 (OTTO 12/15, BROCK 12/22) | 11 | 0 | 0 | 13 |
+
+| Desk | stale | brief-gap |
+|---|---:|---:|
+| BROCK | 2 | 1 |
+| OTTO | 1 | 1 |
+| ZHAO · REGINALD · LABOR · LIQUID · RED · CYPHER · HAWK · GIBBS | 1 each | 0 |
+
+**`brief-gap` rate = 2/13 (15.4%)**, from 1/8 at #7. **Pin coverage and class, beside it (schema §4.4; `scripts/brief_pin_check.py`, run 2026-12-22 08:27 ET, rc 0):** 31 briefs: OK-PINNED 19 · OK-SAME-COMMIT 10 · STALE-PIN 1 (VIOLET, 2 commits, advisory) · UNPINNED 1 (RED).
+
+**Decision rules applied (CLAUDE.md 9a):** ① `brief-gap` 15%, under the provisional 40–50%: no fix-or-drop conversation. ② `stale` is 11 of 13, spread over ten desks: ordinary lag, no chronic desk. BROCK has the most rows (3): below the six-row floor, so nothing is judged. ③ No `convergence` or `uncertainty` row in four weeks. That is not a healthy zero: this pass read owner artifacts directly for its cross-domain question, and direct reads log nothing.
+
+⚠️ **Limit (carried from #6 and #7):** the log records a NEXUS fallback, not brief quality. This pass's readers listed stale or self-contradicting lines in most of the 31 briefs (record `research/2026-12-22_L554/digest/`), and only one became a row.
+
+**Next: ROLLUP #9 — Tue 2027-01-19** (4 weeks; rides that day's L554 wake). A new EOF DOCKET row asked of PROME in the 12/22 memo; L1270 is never re-dated.
+
+---
+
 # ROLLUP #7 — 2026-11-25T00:34-05:00 (DOCKET L850, due Tue 11/24; one day late, the machine was off about 25 hours; rides the L554 wake). Window: rows dated after 2026-10-26 through 2026-11-25 → **8 non-digest rows across 9 passes** (10/31 · 11/2 · 11/4 · 11/5 · 11/6 · 11/10 · 11/16 · 11/17 · 11/25); 7 `digest` rows excluded per legend.
 
 **The window spans 2026-11-18, when `stale` changed meaning (WQ-719 A), so the two periods are reported separately:**

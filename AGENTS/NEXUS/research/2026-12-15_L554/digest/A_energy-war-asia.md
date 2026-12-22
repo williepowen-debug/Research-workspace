@@ -24,7 +24,7 @@ All ten briefs were read whole, in the working tree on 12/15. L = line in that d
   - 12/14: Iran claims a hit on Ali Al Salem air base, Kuwait. Kuwait confirms only that it engaged drones. The US strike on Hengam is an Iranian claim (L12).
   - Tanker hit off Limah 00:05Z 12/14; IMO 160 incidents / 27 deaths as at 12/14 (L12).
   - 12/11: House 213-208 and Eisenkot 58-50 move no rung (L13).
-  - FAL-09 span ended at 2 of 5 (L63). Gate pre-read 12/13: 77.4% vs ≤65%, NOT MET (L64).
+  - FAL-09 span ended at 2 of 5 (L63). Gate pre-read 12/13: 77.4% vs ≤65%, NOT MET (L64). [NEXUS note 2026-12-22: superseded pre-read; FALCON's grade is 78.6% for 12/13 and 81.2% for 12/14, also NOT MET.]
   - No prediction graded.
 - CALIBRATION: unscored to 12/16: US acknowledges Hengam ~35%, stated Ali Al Salem damage ~10%, another recorded hull ~65% (L12). 4C/3F/1P (L52).
 - FORWARD: 12/15 weekly review and gate; 12/16 Riyadh views; 12/26–29 Senate deadlines; 12/31 FAL-08..12; 1/1 Iran ban (L57, L64-69).
