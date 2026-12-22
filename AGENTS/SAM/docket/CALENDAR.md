@@ -84,7 +84,7 @@ Live observations belong in STATUS; evidence and source limits in `../reports/20
 | Trigger / Item | Action Expected | Notes |
 |---|---|---|
 | September 7–8 official-action attribution | Compare independently timestamped broker fiscal baseline with BOJ forecasts and final actuals | Gross drains and forecast misses do not identify intervention size. Verify joint settlement calendar; Japanese data cannot exclude US-only action. |
-| July/August reserve-stock funding question | Await transaction evidence and quarterly disclosures | Stock valuation and reporting-window differences remain; no named UST sale or Japan-specific FIMA usage is established. |
+| July/August reserve-stock funding question | CLOSED 12/22 on securities against deposits; reopens only with a new operation | Stock valuation and reporting-window differences remain; no named UST sale or Japan-specific FIMA usage is established. |
 | Disorderly move / official statement | Preserve source and clock; use playbook | USDJPY 155 crossing alone does not establish systemic liquidation or reactivate the retired frame. |
 | BOJ policy surprise | Compare decision with dated reviewed meeting OIS | New source image requires SAM review; no restated probability here. |
 

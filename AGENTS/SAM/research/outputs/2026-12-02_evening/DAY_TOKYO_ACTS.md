@@ -12,7 +12,7 @@
 | 4. US words | A US Treasury statement that the US took part | treasury.gov | July only; ¥79.4B from the ESF; "the Federal Reserve did not intervene" (FRBNY Q3) |
 | 5. Confirmation | MOF monthly intervention total | MOF FX-intervention page, about **12/30** (window from 11/27 to about 12/25–12/28, INFERRED from the month-end pattern) | The only same-month official number; ¥0 means no operation |
 | 6. Daily dates | MOF quarterly report | MOF, **February 2027** for Oct–Dec | Gives each day's amount (how SAM knows 4/30, 5/4, 5/6, 7/30, 7/31, 8/3) |
-| 7. Funding | Fed weekly H.4.1: custody holdings of marketable Treasuries for foreign official accounts (FRED WMTSECL1) first; then the foreign official reverse repo pool, foreign official deposits and FIMA repo | LIQUID's half (below, merged 2026-12-05) | Custody fell for three weeks after each 2026 operation: −$68.2B (5/06–5/20) and −$70.5B (8/05–8/19); deposits at the Fed and FIMA repo did not move. Deposits held outside the Fed ($150.7B at 10/31, MOF) can fund a first operation without touching Fed custody |
+| 7. Funding | Fed weekly H.4.1: custody holdings of marketable Treasuries for foreign official accounts (FRED WMTSECL1) first; then the foreign official reverse repo pool, foreign official deposits and FIMA repo | LIQUID's half (below, merged 2026-12-05) | Custody fell for three weeks after each 2026 operation: −$68.2B (5/06–5/20) and −$70.5B (8/05–8/19); deposits at the Fed and FIMA repo did not move. Corrected 12/22: deposits held outside the Fed ($150.7B at 10/31) could fund one, but securities paid for both 2026 operations (`../2026-12-22_intervention-funding/READ.md`) |
 
 **How SAM names it:** an operation is identified by a source report or an official number, never by the price shape alone. On 9/18 a reported rate check (a phone call for quotes, not a trade) came with 157.87 → 156.75, and there was no operation.
 
@@ -29,7 +29,7 @@
 2. **How big it was.** Wait for the monthly total (~12/30); press estimates from BOJ money-market projections are estimates.
 3. **That the top is in.** Both operations were given back within 7–13 sessions.
 4. **That a carry unwind has started.** Speculators are long the yen, not short; a fast yen gain from an operation can trip SAM's 2% yen-gap test mechanically without the unwind mechanism behind it.
-5. **That Japan sold Treasuries.** Deposits come first; only the Fed's weekly lines and the monthly reserve data can show it (LIQUID).
+5. **That Japan sold Treasuries.** Its securities did fall after both 2026 operations (corrected 12/22; not named as Treasuries); only the Fed's weekly lines and the monthly reserve data can show it (LIQUID).
 6. **That the US joined**, unless the US Treasury says so.
 
 **Routing on the day:** SAM's signal row "MOF intervention (yen-buying) → HENRY, PROME 🔴" goes through WALTER once the operation is identified, not on the price move alone.

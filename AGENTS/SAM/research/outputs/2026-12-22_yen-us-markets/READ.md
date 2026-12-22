@@ -28,7 +28,7 @@
 
 | Channel | Treasuries / TLT | Stocks, credit | State |
 |---|---|---|---|
-| A. Tokyo operation funded from reserves | Mild pressure, lagged. Deposits held outside the Fed ($151.6B, end-Nov) can pay a ~$73B operation first; a July-sized or repeated one showed as a ~$70B custody fall over about three weeks (LIQUID) | Little by itself | Conditional |
+| A. Tokyo operation funded from reserves | Mild pressure, lagged. CORRECTED later 12/22: reserve securities paid for both 2026 operations, and custody fell ~$70B over about three weeks after each (`../2026-12-22_intervention-funding/READ.md`) | Little by itself | Conditional |
 | B. Disorderly carry unwind | Haven bid: TLT UP | Down; VIX up; HY wider | Not developing |
 | C. Life-insurer repatriation | Pressure: TLT DOWN | Tighter conditions | Not met: residents bought Y611.5B foreign long-term debt in the week to 12/12, +Y239.5B over four weeks; November insurers -Y132.8B, small |
 | D. JGB yields lift global term premium | Pressure: TLT DOWN | Valuation drag | MEASURED later on 12/22: no usable lead at a day to a week; New York leads Tokyo more (`../2026-12-22_japan-us-yield-lead/READ.md`). A slow pull over months is untested. BOND: US term premium +11.6bp in five sessions; cause not attributed to Japan |
@@ -75,9 +75,9 @@ Two operations only, and other U.S. news moved those windows: this shows no forc
 
 **Dates verified 12/22 at the publisher:** BOJ minutes 12/23, Ueda 12/24, Summary of Opinions 12/28, BOJ meeting 1/21-22 (BOJ); MOF total 12/30, then 1/29 (MOF); PCE 12/23 (BEA); CFTC 12/23, 12/30, 1/4 (tentative schedule). H.4.1 is due Thu 12/24 by its normal rule; the holiday-week date was not separately confirmed.
 
-## 6. Funding question: bounded, not closed
+## 6. Funding question: answered later on 12/22
 
-A first ~$73B operation can be paid from deposits and would leave no Fed weekly trace; a larger or repeated one should show in custody in weeks two to three. Attribution of any one operation needs MOF month-end reserves as well. With no operation established since the summer, there is nothing current to attribute.
+Reserve securities, not deposits, paid for the 2026 operations. This replaces the earlier text here, which said a first operation could leave no Fed trace. See `../2026-12-22_intervention-funding/READ.md`.
 
 ## 7. Disposition
 
