@@ -1,0 +1,15 @@
+header: ['Date', 'Ship Name (IMO Number)', 'Location', 'Description']
+data rows: 176
+date column index 0 | unparsed rows: 0
+years seen in date cells: [None]
+rows dated inside 2026-11-07..2026-12-24: 45 on 28 distinct dates
+distinct dates: 11/07 11/10 11/11 11/13 11/15 11/16 11/17 11/18 11/20 11/21 11/22 11/23 11/25 11/26 11/27 11/28 12/02 12/04 12/05 12/06 12/07 12/11 12/13 12/14 12/16 12/17 12/20 12/22
+empty stretches inside the window, longest first:
+  3 days: 2026-11-29 to 2026-12-01
+  3 days: 2026-12-08 to 2026-12-10
+  2 days: 2026-11-08 to 2026-11-09
+  2 days: 2026-12-18 to 2026-12-19
+  2 days: 2026-12-23 to 2026-12-24
+  1 days: 2026-11-12 to 2026-11-12
+stretch of 7 or more: NO
+newest row: 2026-12-22 ['22 December', 'GASLOG GREECE (IMO 9687019)', '7NM southeast of Khor Fakkan, UAE', 'Damaged']
