@@ -2,7 +2,7 @@
 **Date:** 2026-12-22 (written 2026-12-22 16:38 ET, `date`)
 **Setup ID:** IDEA-SMH-FOLLOW-DEC22 (from `LOOK-SMH-JAN440425-DEC17`)
 **Thesis owner:** VULCAN (chips), **no direction for SMH by 1/15** (16:45 ET 12/22). TERRY's own 12/17 listing is the earlier view.
-**Terry verdict:** CONDITIONAL, NOT-FIRED. **NOT approved. No order exists.**
+**Terry verdict:** DEAD (terminal): **REJECTED by Will.** WQ-959 RULED B, Will 2026-12-22 17:08 ET in PROME's chat, "959 B is ok." Record `PROME/proposals/2026-12-22_wq959-RULED.md`. Never fired, no order, $0. The text below is as written before the ruling. (Encoded 2026-12-22 17:09 ET.)
 **Why this card exists:** WQ-898 C (`RISK_SCORING.md` § 1b). On 12/17 TERRY listed a chip fade with SMH at $464.61. SMH closed $443.85 on 12/22, -4.74% on the day. The listed 440/425 spread's mid went from $4.05 to $5.83, though its sell-side quote ($4.40) is still under the $5.15 it would have cost at the listing quote. The test is met on the price and the mid, so a priced choice is due this session.
 **Recommendation: PASS** (changed from WAIT, 2026-12-22 16:51 ET, on VULCAN's read of 16:45 ET, `inbox/processed/2026-12-22_from-VULCAN_export-bill-materiality.md`). Reason, timing: the bill's possible damage is in chip-tool makers (16.5% of SMH) over two to four quarters. Commerce's tool list comes about 3/23 to 4/02/2027 and the rules about 5/22 to 6/01, if signed 12/23 to 1/02. This spread expires 1/15. VULCAN: "no direction for SMH by 1/15"; about 0.10 that it names a material hit by 1/08. **§ 2's first condition is NOT MET.**
 - **Reopens as a new, re-priced card** if a tool maker (KLA, ASML, Applied Materials, Lam) puts a number on the hit, or VULCAN names a material hit; a longer expiry on those names would be compared first. Not priced tonight.
@@ -63,7 +63,7 @@ No desk says chip shares fall. The history rate is half what options charge for.
 
 ## 9. Decision
 - [ ] APPROVE the conditional order as written
-- [ ] REJECT
+- [x] REJECT (Will, 2026-12-22 17:08 ET, WQ-959 B)
 - [ ] REWORK
 
 **APPROVAL REQUIRED — Will must approve/reject before execution.**
