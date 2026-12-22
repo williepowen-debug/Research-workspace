@@ -1,5 +1,5 @@
 # REGINALD ROADMAP — "Where are we"
-**Updated:** 2026-12-18 16:25 ET: after the 12/18 close (PROME prome-f62, desktop): United Fidelity leg 1 read (bid summary, agreement), discount split undisclosed; H.8 quiet; WQ-934 wording still not encoded; no thread opened. Prior line → `archive/ROADMAP_rotation_2026-12-18.md` BLOCK R42, crc32 `82270072`. Each row keeps its own observation dates; dated items live in `CALENDAR.md` only.
+**Updated:** 2026-12-22 16:21 ET: after the 12/22 close (PROME prome-fc5, laptop): no fire; December-gap location narrowed to branch lenders, super-regionals included (KB ML-REG-444); CFR lead closed; WQ-952 encoded; no thread opened. Prior line → `archive/ROADMAP_rotation_2026-12-22.md` BLOCK R43, crc32 `b7cfe385`. Each row keeps its own observation dates; dated items live in `CALENDAR.md` only.
 
 October20 key-file audit: `reports/2026-10-20_key-file-sweep/REPORT.md` inventories owed work and stale reminders; rows below retain their dates. Persistent state-of-REGINALD tracker across sessions. **SCRATCH** = loose notes, intra-day workspace. **MEMORY.md Session Notes** = session-bridge handoff (what just happened, what's next). **STATUS** = live dashboard. **ROADMAP** = what threads are open, what data we're waiting on, what questions are unresolved, what we want to investigate next, what just got done.
 
