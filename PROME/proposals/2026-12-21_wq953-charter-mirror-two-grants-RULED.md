@@ -1,6 +1,10 @@
-# WILL_QUEUE 953: put two grants you already gave into PROME's charter (PROPOSAL)
+# WILL_QUEUE 953: RULED A, the two grants Will already gave go into PROME's charter
 
-**Written:** 2026-12-21 14:10 ET (`date`) by PROME prome-4f8 (resumed context 08f03a5a, desktop). **Status: PROPOSAL, not ruled.** Nothing in `PROME/CLAUDE.md` is edited before Will's word. Origin: DAEDALUS's spine sweep 6, finding S1 (`PROME/inbox/processed/2026-12-21_from-DAEDALUS_prome-sweep-6-no-urgent-own-rule-5.md`; reader record `AGENTS/DAEDALUS/runs/2026-12-21_PROME_SWEEP_06_READER.md`), carried from its sweep 5. DOCKET line 1800.
+**RULED A.** Will, in PROME's chat (laptop), prompt-hook clock 10:12 ET Tue 2026-12-22, verbatim, the whole message: "953 A and 954 B". Recorded 2026-12-22 10:13 ET (`date`) by PROME prome-fc5 (context fc50c11d, laptop). What he was shown: queue row 953 and its card (`PROME/proposals/wq953-app-options.md`), PROME recommending A, in the 12/21 and 12/22 boot reports and again at 10:11 ET 12/22. Option A below is the ruled text. The sections below are the proposal as it stood at his word, unedited; the execution receipts are in § Execution at the foot. Row 954 has its own record, `PROME/proposals/2026-12-22_wq954-RULED.md`.
+
+## The proposal as ruled on
+
+**Written:** 2026-12-21 14:10 ET (`date`) by PROME prome-4f8 (resumed context 08f03a5a, desktop). **Status at writing: PROPOSAL, not ruled** (ruled A on 12/22, see the head of this file). Nothing in `PROME/CLAUDE.md` was edited before Will's word. Origin: DAEDALUS's spine sweep 6, finding S1 (`PROME/inbox/processed/2026-12-21_from-DAEDALUS_prome-sweep-6-no-urgent-own-rule-5.md`; reader record `AGENTS/DAEDALUS/runs/2026-12-21_PROME_SWEEP_06_READER.md`), carried from its sweep 5. DOCKET line 1800.
 
 ## The question
 
