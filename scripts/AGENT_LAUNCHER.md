@@ -275,11 +275,13 @@ new model choices and history format. Agent terminal sessions can remain open.
 
 ## Defaults and scope
 
-- The app and terminal launcher default to **Claude Opus**, except CATO and NEON.
+- The app and terminal launcher default to **Claude Opus 5.6**, except CATO and NEON.
 - Choosing Codex Sol uses **gpt-6.1-sol** with full access and approval prompts disabled.
-- Claude uses `--dangerously-skip-permissions` and an explicit `--model opus`
+- Claude uses `--dangerously-skip-permissions` and an explicit `--model claude-opus-5-6`
   or `--model fable` for both new and resumed conversations. The selection
   overrides older configured Claude model flags, including CYPHER's.
+  The **Claude Opus** menu choice and saved Opus groups request 5.6 explicitly;
+  already-running agent sessions keep their current model.
   Legacy `--claude` and saved-group Claude entries resolve to Fable for PROME
   and Opus for other agents. Existing saved groups with explicit Sol keep Sol.
 - Codex choices explicitly request `gpt-6.1-sol` or `gpt-6-astra`.

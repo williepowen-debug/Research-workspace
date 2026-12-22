@@ -681,3 +681,47 @@ CATO has no catalyst, calendar or status file. Orphan advisory and scoped
 whitespace checks passed. No financial figure, ledger, auto-memory or launcher
 implementation changed. Exact delivery paths are this report and CATO
 `CONTINUITY.md`; publication receipt and any carried owner commits are in chat.
+
+## December 22 — Opus launcher selection pinned to 5.6
+
+**Outcome and authority:** Will asked to update the agent launcher to spawn Opus
+5.6. Against starting HEAD `9d996b825f`, CATO changed the shared command builder
+in `scripts/agents.py` to map the stable `opus` selection to the explicit model
+ID `claude-opus-5-6`. GUI clicks, saved Opus groups, terminal launches and resumes
+use that builder. Other runtime choices and legacy PROME-to-Fable routing remain
+as configured. Existing running sessions retain their model. The installed
+`agents` and `agents-gui` wrappers point into this checkout, so no reinstall is
+needed. No outstanding CATO implementation action remains for this request.
+
+**Evidence:** Anthropic's [Opus 5.6 overview](https://platform.claude.com/docs/en/models/opus-5-6/overview)
+identifies the model ID; [Claude Code model configuration](https://code.claude.com/docs/en/model-config)
+documents explicit version selection. Installed Claude Code is 2.1.356 and its
+help accepts full model IDs. CATO read the GUI bridge and installed wrappers;
+this is author verification, not an independent review or live account-access
+check. No agent session was launched and no native window transport was retested.
+
+**Implementation and validation:** updated the launcher guide and existing tests
+for exact Opus new/resume argv, legacy Claude routing, GUI dispatch and defaults
+across the 54 configured targets. The first run exposed one remaining test
+expecting the old alias; after correcting that expectation, all **44 tests passed**
+with `python3 -B -m unittest discover -s scripts/tests -p test_agents_launcher.py`.
+Installed-wrapper dry-runs for SAM new/resume emitted `--model claude-opus-5-6`;
+PROME's explicit Fable dry-run retained `--model fable`. These verify command
+construction and local dependencies, not provider login or model entitlement.
+
+**Delivery scope:** exact files are `scripts/agents.py`,
+`scripts/tests/test_agents_launcher.py`, `scripts/AGENT_LAUNCHER.md` and this report.
+Concurrent SAM and WALTER work is excluded. Startup files, financial figures,
+ledgers and auto-memory are unchanged; corresponding conditional checks do not
+apply. Continuity stays at its existing adviser resume point. Publication and
+any shared commits carried by the push are reported in chat.
+
+**Delivery checks:** all five weekday inputs existed and were readable:
+`PROME/DOCKET.tsv`, `PROME/GATES.tsv`, `PROME/WILL_QUEUE.md`, the launcher guide
+and this report. No flags in the changed documents. The checker returned 14
+advisories: the ten previously reviewed DOCKET date-context flags, plus DOCKET
+1667/1668 and WILL_QUEUE 58. The four new matches refer to January 2027 following
+December 2026; their Monday/Friday/Tuesday labels are correct for that year.
+No owner date edits are warranted. Scoped whitespace checking passed. The orphan
+advisory listed concurrent SAM work and the three authorized shared launcher
+files; only the latter are CATO-authored. Other-owner work remains untouched.

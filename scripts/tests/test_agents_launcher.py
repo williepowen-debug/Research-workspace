@@ -121,6 +121,7 @@ class LauncherTests(unittest.TestCase):
         self.assertEqual(launch.call_count, 1)
         plan = launch.call_args.args[0]
         self.assertEqual(plan.runtime, 'opus')
+        self.assertEqual(plan.argv[plan.argv.index('--model') + 1], 'claude-opus-5-6')
         self.assertTrue(plan.argv[-1].endswith(task))
         self.assertTrue(json.loads(request.with_suffix('.result.json').read_text())['ok'])
 
@@ -171,7 +172,7 @@ class LauncherTests(unittest.TestCase):
         self.assertEqual(result.returncode, 0, result.stderr)
         args = json.loads(self.capture.read_text())['args']
         self.assertIn('--resume', args)
-        self.assertEqual(args[args.index('--model') + 1], 'opus')
+        self.assertEqual(args[args.index('--model') + 1], 'claude-opus-5-6')
 
     def test_dry_run_and_list_do_not_dispatch_or_create_locks(self):
         for args in [('fixture', '--dry-run'), ('--list',)]:
@@ -268,7 +269,7 @@ class LauncherTests(unittest.TestCase):
 
     def test_explicit_models_new_resume_and_legacy_defaults(self):
         for runtime, model in [('sol', 'gpt-6.1-sol'), ('astra', 'gpt-6-astra'),
-                               ('opus', 'opus'), ('fable', 'fable')]:
+                               ('opus', 'claude-opus-5-6'), ('fable', 'fable')]:
             for action in ('new', 'resume'):
                 result = self.cli('fixture', '--' + runtime, '--' + action)
                 self.assertEqual(result.returncode, 0, result.stderr)
@@ -281,7 +282,11 @@ class LauncherTests(unittest.TestCase):
         for entry in entries.values():
             for action in ('new', 'resume'):
                 expected = entry['default_runtime']
-                self.assertEqual(agents.build_plan(entry, None, action).runtime, expected)
+                plan = agents.build_plan(entry, None, action)
+                self.assertEqual(plan.runtime, expected)
+                if expected == 'opus':
+                    self.assertEqual(plan.argv[plan.argv.index('--model') + 1], 'claude-opus-5-6')
+                    self.assertEqual(plan.argv.count('--model'), 1)
         self.assertEqual(agents.build_plan(entries['PROME'], 'opus', 'new').runtime, 'opus')
         for action in ('new', 'resume'):
             args = agents.build_plan(entries['CYPHER'], 'fable', action).argv

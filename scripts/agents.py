@@ -33,6 +33,7 @@ RUNTIME_LABELS = {'sol': 'Codex Sol', 'astra': 'Codex Astra',
                   'opus': 'Claude Opus', 'fable': 'Claude Fable', 'claude': 'Claude',
                   'kimi': 'Kimi K3.1 Pro', 'gemini': 'Gemini 4 Neon High'}
 KIMI_MODEL = 'kimi-code/k3.1-pro'
+OPUS_MODEL = 'claude-opus-5-6'
 
 
 def kimi_executable() -> str:
@@ -188,7 +189,7 @@ def build_plan(entry: dict, runtime: str | None, action: str,
                 next(extras, None)
             elif not flag.startswith('--model='):
                 argv.append(flag)
-        argv += ['--model', runtime]
+        argv += ['--model', OPUS_MODEL if runtime == 'opus' else runtime]
         if action == 'new':
             argv += ['--', prompt]
     elif runtime == 'gemini':
