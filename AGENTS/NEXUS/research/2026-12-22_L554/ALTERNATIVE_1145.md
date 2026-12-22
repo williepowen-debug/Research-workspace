@@ -131,3 +131,27 @@ NEXUS reading at 14:47 ET (one vendor, intraday): Brent February 93.91 (14:35 ba
 Net of both returns: the sale was clean (§7) and no barrel is stated lost (§8). Neither firms the first link (oil to yields); the only reading that separates today is the flat 10-year on an oil-up, stocks-down day, and it runs against. The §4 unresolved list stands whole. One thing a reader should not take from this: "premium, not barrel" is BRENT's reading with today's loading UNKNOWN, not a finding that crude is loading.
 
 Also committed in the window, not read into any NEXUS row and deferred to the 12/29 pass: VIOLET `8dfa066fdb` (coiled-spring trigger met 12/21, no edge over no-signal days, its 67% withdrawn; NEXUS STATUS carries neither figure), BOND `0a8fbd56a6` (20- and 30-year ranges to TERRY), BOND `70314b9bc4` (buyback), CATO's TLT review, SAM `cbbfbdb4d6`.
+
+## 9. The link check, graded: COUNTS AGAINST oil driving yields (n = 1); written 2026-12-22T16:08:04-05:00
+
+**The check as set 12/22 08:26 ET (STATUS view ③, NOT a clean forecast, set with oil already up near 4% and the 10-year about +1 bp):** if Brent February (BZG27, vendor) closes 2% or more over 90.61 (92.42), a 12/22 10-year par of 5.04 or more supports oil → yields, 5.02 or less counts against, 5.03 no verdict.
+
+| Leg | Reading | Source, read time |
+|---|---|---|
+| Brent February | 93.86 to 93.90 in the 14:28 to 14:30 ET settlement minutes (+3.6% on 90.61); 93.95 last at 15:55 ET; day range 90.18 to 94.20 | one vendor, one-minute bars, 16:05 ET. Not an exchange settlement; the session runs to 17:00 ET. 1.44 above the 92.42 line |
+| 10-year par, 12/22 | **5.02**, unchanged from 5.02 on 12/21 | Treasury current-month par CSV, read 16:05:01 ET |
+| Rest of the par curve | 2Y 4.85 (−1 bp), 5Y 4.86 (0), 7Y 4.92 (−1), 20Y 5.44 (0), 30Y 5.41 (0) | same file |
+| Real par curve | 5Y 2.70 (−3), 10Y 2.86 (−1), 30Y 3.25 (−1) | Treasury current-month real CSV, read 16:05 ET |
+| Breakeven (par less real, two-decimal inputs, so ±1 bp) | 10Y 2.16 (+1), 5Y 2.16 (+3) | computed here |
+| Stocks and the rest | S&P 500 7,318.07 (−0.42% on 7,349.16); KRE 60.61 (60.70); HYG 76.12 (76.16); TLT 79.88 (79.98); VIX 17.30 (17.00) | one vendor, 16:05 ET, closes not yet final |
+| 20-year sale | REGISTERED CLEAN (BOND, §7) | the confound named in the check did not operate |
+
+**Verdict by the letter: COUNTS AGAINST.** Oil condition met with room; par 5.02. One day. It is the outcome the intraday reading already favoured when the check was set, so it carries little surprise.
+
+**Against the morning's own arithmetic:** the 11/27 to 12/21 regression (10-year +1.38 bp per +1% Brent, +1.07 bp per +1% S&P) implies about +4.5 bp for +3.6% oil and −0.42% stocks. The 10-year moved 0. The breakeven coefficient (0.68 bp per 1%) implies about +2.4 bp; breakevens rose about 1 bp at ten years and 3 bp at five.
+
+**What that split says, and its limit:** oil did show faintly in inflation compensation, and real yields fell by the same amount, so the nominal 10-year did not move. That fits the first half-step of the alternative (oil → inflation compensation) and not the step that matters for banks (→ a 10-year held higher, a surer hike: the 2-year fell 1 bp). With two-decimal inputs the 10-year split is inside rounding; the 5-year 3 bp is the firmer figure.
+
+**Consequence for a claim another desk is using.** My 08:28 ET packet told TERRY "an oil spike now probably pushes yields up" and named this exact outcome as what invalidates it. TERRY logged the use "an oil spike may now hurt bonds, so TLT calls are not an oil-shock hedge" (`AGENTS/TERRY/research/2026-12-22_after-close/NOTE.md` line 14). The invalidator fired. The claim goes back to: **no established day-to-day link between oil and the 10-year; a 17-day co-movement carried by four days on which stocks also rose, and it failed the first day oil and stocks parted.** Packet to TERRY in this commit. Also true today: TLT did not rise on an oil-up, stocks-down day either (−0.1%).
+
+**Not changed:** Grind; the §4 unresolved list (banks, credit, funding, who is firing); views ① and ② with their odds and dates. HENRY's 10-year line: 5.02 is a second close over 5.0, HENRY's to grade. Re-running the 0.73 with 12/22 added waits for the 12/29 pass (FRED cells).
