@@ -1296,3 +1296,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-22	ZHAO	SIG-W-20261222-006	NONE	L1-UNKNOWN	NO	NA	NA	NA		no open ORCH_INFLIGHT row dated 12/22; ListAgents at boot showed only PROME; UNKNOWN is not DARK; ask rides the next wake
 2026-12-22	CORAL	SIG-W-20261222-007	NONE	L1-UNKNOWN	NO	NA	NA	NA		no open ORCH_INFLIGHT row dated 12/22; ListAgents at boot showed only PROME; UNKNOWN is not DARK; ask rides the next wake
 2026-12-22	FALCON	SIG-W-20261222-021	NONE	IN-FLIGHT	NO	NA	NA	NA		ORCH_INFLIGHT 2026-12-20 FALCON row open; no FALCON commit since 08:24 ET; IN-FLIGHT never doorbells; ask rides the next wake
+2026-12-22	VULCAN	SIG-W-20261222-024	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 18:16 ET shows no VULCAN window; last STATUS commit 16:47 ET; UNKNOWN is not DARK; ask rides the next wake
+2026-12-22	CORAL	SIG-W-20261222-025	NONE	L1-UNKNOWN	NO	NA	NA	NA		Will handles CORAL's wake himself (Will, evening 12/22); no doorbell
