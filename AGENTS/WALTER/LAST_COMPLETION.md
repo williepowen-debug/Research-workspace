@@ -60,7 +60,7 @@ Tier 2 full closeout. This session after the 14:35:52Z light closeout: cards 202
 
 - **Gmail trial decision on Sun 2027-01-03:** keep, trim or drop.
 - **Gmail filter:** whether it was set up is not confirmed.
-- **Title-skim batch form: RULED B** (WILL_QUEUE 954, Will 2026-12-22 10:12 ET, in PROME's chat; PROME/proposals/2026-12-22_wq954-RULED.md, read by WALTER 2026-12-22T15:15:27Z): one NO-ACTION row per title, as now. Practice unchanged. Left: charter steps 7e(h) and 10.5 still say 'in aggregate'; the wording edit is not made, asked of Will in WALTER's window 12/22.
+- **Title-skim batch form: RULED B** (WILL_QUEUE 954, Will 2026-12-22 10:12 ET, in PROME's chat; PROME/proposals/2026-12-22_wq954-RULED.md, read by WALTER 2026-12-22T15:15:27Z): one NO-ACTION row per title, as now. Practice unchanged. Charter steps 7e(h) and 10.5 now say so (Will 11:06 ET 12/22, in WALTER's window, verbatim 'you may change your instructions regarding 1'). DONE.
 
 ## FOLLOW-UP
 
