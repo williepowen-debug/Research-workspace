@@ -38,7 +38,7 @@
 | 🟡 Fri Dec 25 2026 | Tokyo CPI, December | 2025 base | *(OBSERVED)* | SAM |
 | 🟠 ~Fri Dec 25 2026 | FY2027 draft budget and MOF JGB issuance plan (date NOT announced) | Total and super-long issuance vs FY2026 plan | Long-end supply path *(date INFERRED: FY2026 precedent 12/26 for both, previewed at the mid-Dec MOF primary-dealer meeting; re-date when announced)* | SAM,BOND,LIQUID |
 | 🟡 Mon Dec 28 2026 | BOJ Summary of Opinions, December MPM | Board views on pace | *(OBSERVED)* | SAM |
-| 🔴 Wed Dec 30 2026 | MOF monthly intervention total (11/27 to about 12/25), date est. | Yen-buying amount | Zero = none in window; RED CH-012 grades on the Dec-30 close *(date and window INFERRED)* | SAM,PROME,BOND,LIQUID |
+| 🔴 Wed Dec 30 2026 | MOF monthly intervention total (11/27 to 12/28), 19:00 JST / 05:00 ET | Yen-buying amount | Zero = none in window; RED CH-012 grades on the Dec-30 close *(MOF schedule OBSERVED 12/22)* | SAM,PROME,BOND,LIQUID |
 | 🟡 Tue Jan 5 2027 | JGB 10Y auction | BTC, tail | Descriptive; first coupon auction of 2027 *(MOF Jan calendar OBSERVED 12/10)* | SAM,BOND |
 | 🟠 Thu Jan 7 2027 | JGB 30Y auction | BTC, tail vs frozen bars | 30Y 11/10 SOFT, 12/8 AMBIGUOUS *(MOF Jan calendar OBSERVED 12/10)* | SAM,BOND |
 | 🟡 Tue Jan 12 2027 | MOF investor-type securities flows, December | Life insurers' and trust banks' net foreign bond purchases | Descriptive; the monthly cross-check on the weekly flows *(MOF schedule OBSERVED 12/10 (KOYOMI Run 26 supplemental, SAM accepted))* | SAM,LIQUID |
