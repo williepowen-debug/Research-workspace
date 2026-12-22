@@ -1,2 +1,6 @@
 Tue Dec 22 13:04:40 EST 2026
 HTTP 200 https://www.cambonds.com/?s=high+yield+weekly
+HTTP 200
+https://www.cambonds.com/2026/12/04/cam-high-yield-weekly-insight/
+https://www.cambonds.com/2026/12/11/cam-high-yield-weekly-insight-2/
+Tue Dec 22 14:04:23 EST 2026

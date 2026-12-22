@@ -1,0 +1,2 @@
+[buyback_f2] 2026-12-22 Nominal Coupons / 10Y to 20Y / Liquidity Support -> IN SCOPE
+   results NOT published in security_details -- nothing to grade (do not quote the ops row)

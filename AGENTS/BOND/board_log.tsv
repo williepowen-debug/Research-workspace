@@ -227,3 +227,4 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-22T13:07:58-05:00	SIG-W-20261221-008	noted	INBOX_WALTER	Row 5 Cook, no change; row 9 HY 365 [12/18] agrees with KB-BND-710. KB-BND-712
 2026-12-22T13:07:58-05:00	SIG-W-20261221-009	noted	INBOX_WALTER	10Y par 5.02 [12/21]; matches BOND primary read. KB-BND-711
 2026-12-22T13:07:58-05:00	SIG-W-20261222-009	acted	INBOX_WALTER	HENRY graded 10Y red at 5.02, a cross; 20Y grade sent to HENRY. KB-BND-711, 708
+2026-12-22T14:04:45-05:00	SIG-W-20261222-015	noted	INBOX_WALTER	WALTER's relay of BOND's own 20Y-R grade and HY 357; source rows KB-BND-708, 710

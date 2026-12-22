@@ -1,13 +1,13 @@
-# BOND receipt — 2026-12-19 Saturday, session launched by Will
+# BOND receipt — 2026-12-22 Tuesday, due-row wake by PROME prome-fc5
 
-Claude Code, model `claude-opus-5-5`, Linux/WSL (desktop). Written 2026-12-19 17:58 ET.
+Claude Code, model `claude-opus-5-6`, Linux/WSL (laptop). Written 2026-12-22 14:04 ET.
 
 | Item | Action | Workbook rows | STATUS change |
 |---|---|---|---|
-| WQ-944 ruling (C), PROME packet | ENCODED, words checked at the record | KB-BND-705, VX-BND-02 | 12/18 paragraph, matrix row 4 |
-| Eight WALTER cards (12/17 and 12/18) | READ at boot, one `board_log.tsv` row each | KB-BND-703, 704 | index-exit size, BoJ |
-| Corrections COR-20261217-10, 20261218-11, 20261218-12 | NO-OP, NO-OP, APPLIED | KB-BND-703 | superseded estimate removed |
-| 2Y, 5Y, 7Y bars for 12/28 and 12/29 | FROZEN | KB-BND-702 | frozen-bars line |
-| Official curve 12/18, ICE credit 12/17 | READ | KB-BND-700, 701 | dashboard, matrix |
-| Bund 10Y to 12/18 | READ; WQ400 leg NOT MET | KB-BND-706, VX-BND-19 | gate row, dashboard |
-| Fed 2027 calendar; January coupon dates | RECORDED; DOCKETED | KB-BND-707 | catalysts |
+| D:L1740, 20Y-R `912810UZ9` | GRADED: REGISTERED CLEAN | KB-BND-708, VX-BND-01, 08, 13 | auction row, counter 5 |
+| D:L1740, 10–20Y buyback | NOT POSTED at 14:04 ET; UNGRADED, F2 read owed to RED | | |
+| D:L1766, HY issuance to 12/18 | READ: not posted, PENDING | KB-BND-709, VX-BND-02 | credit paragraph |
+| Seven WALTER cards (12/20 to 12/22) | READ, one `board_log.tsv` row each | KB-BND-711, 712 | rates paragraph |
+| DAEDALUS sweep 7 packet | DONE; reply sent | CHANGELOG note | none |
+| HANS OAT-Bund 133.6 [12/18] | INTEGRATED | KB-BND-713, VX-BND-19 | gate row |
+| Official curve and ICE credit 12/21 | READ | KB-BND-710, 711 | dashboard, matrix |
