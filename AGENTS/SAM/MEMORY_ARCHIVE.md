@@ -2,6 +2,15 @@
 
 Cold history; not a boot read.
 
+## 2026-12-18 and 12/10 session notes rotated out 2026-12-22 18:24 ET (verbatim)
+
+### CHANGES SINCE LAST SESSION
+- 12/16 11:42 → 12/18 15:42 ET: BOJ raised to 1.5%, 7–2. Closes 12/16 162.136, 12/17 161.496: THIRTEEN above 160. The yen jumped 0.69 in 15 minutes on 12/17 (07:45–08:00 ET), cause unknown. 20Y AMBIGUOUS (tail 1.9). National CPI 2.5 / 2.6 / 2.2. CFTC +4,824. MOF 12/17 10Y 2.701, 30Y 3.939. Brent Feb ~90.4.
+
+### LAST SESSION
+- **2026-12-18 15:52 ET (`date`), BOJ-decision owner session (PROME launch prome-f62, DOCKET line 1378), after the fact:** SAM-43 CONFIRMED; the 160 row closed out; leg kept LIVE with its end conditions written; 11 cards of 12/16–12/17 plus ZHAO and BOND packets drained; Totan 12/18 ingested; SAM-33 audited 12/17–12/18. Record `research/outputs/2026-12-18_boj-decision/READ.md`. Lessons: **read the hourly bars before the news: the 12/17 jump was in the bars and in no card.** **For a suspected operation, read the BOJ projection for trade day + 2 (index link, `jp` file) the same evening; it rotates.** **MOF now posts some non-cabinet Katayama press conferences (12/17, after the G7 call): read the conference index, not only Tuesdays and Fridays.**
+- **2026-12-10 15:0x–15:5x ET (`date`), same session: KURA v2 changeover, WILL_QUEUE 890 RULED A (Will in this chat 15:46 ET, verbatim "approve A go ahead"; PROME recorded d48c896ae8).** Design and backlog sort by DAEDALUS (card `AGENTS/DAEDALUS/upgrades/2026-12-10_SAM_KURA_V2.md`); SAM's owner view c16907637c, all ten points folded. M1: v1 `KURA.md` verbatim → `workbook/KURA_SPEC_HISTORY.md` (crc 565c3e8a), v1 `KURA_MEMORY.md` verbatim → end of `KURA_MEMORY_ARCHIVE.md` (crc 2cc8c6b7). M2: 59 carried asks ruled into `workbook/KURA_QUEUE.tsv` (31 OPEN, 4 DEFERRED, 8 APPLIED, 8 DECLINED, 8 MOOT); the sort record is in `workbook/kura_runs/M2_2026-12-10/`. M3: new brief (15.0K, five SAM edits: vintage, "only independent write to a live table", MOOT state, rows append at file end per Q-0058, no block check), state file 5K, boot `KURA:` due line (`kura_due_line()`, tested on four dates and two broken inputs), charter step 12b, `kura_proposal_roll.py` RETIRED. KB-265 grade MEDIUM → THEME. Tests unchanged (7 old failures, 126 pass). **M4 (Run 21, HARVEST, propose-only, Opus) 15:5x: 6 CORRECT asks, all applied as drafted (stale Run 20 text on KB-269/270; KB-229 velocity claim; KB-173 November lifer flow; the spring sum is ¥11,734.8B from MOF's rounded parts against a stated ¥11,734.9B, so no '=' on KB-170/269 and the 12/2 playbook); SAM found the same residue on KB-246 (Q-0066). Read 148,756 B against the ~108,000 B estimate. Watermark → 8bee2bc6c9.**
+
 ## 2026-12-16 session notes rotated out 2026-12-18 15:52 ET (verbatim)
 
 ### CHANGES SINCE LAST SESSION

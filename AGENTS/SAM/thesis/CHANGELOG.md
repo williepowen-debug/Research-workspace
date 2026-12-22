@@ -8,6 +8,11 @@ Tracks all changes to THESIS.md and TIMELINE.md. Reverse chronological. Each ent
 
 ---
 
+## 2026-12-22 18:24 ET — TIMELINE: intervention funding answered; FY2027 budget (v1.7 unchanged)
+
+- Old view: a first operation could be paid from deposits, leaving no trace in Fed custody data. New view: reserve securities pay for most of it (~90%, unscored); both 2026 operations show it, July 2024 only weakly.
+- Old view: super-long supply holds or is cut ~85%, raised ~15%. New view: unchanged 75%, cut 17%, raised 8% (MOF 12/14 minutes). No level, operator or instrument moved.
+
 ## 2026-12-22 17:14 ET — THESIS: three Channel 1 pointers repaired (v1.7 unchanged)
 
 - Lines 37, 57 and 170 relied on a reactivation test the 11/30 cut had moved out; they now name `insurers/TRACKER.md` § CHANNEL 1 STATUS (METSUKE Run 27 E1). Old view → new view: none.

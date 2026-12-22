@@ -1,5 +1,15 @@
 # SAM TIMELINE
 
+## 2026-12-21 to 12-22 (ET; block written 2026-12-22 18:24 ET, Will's session) — ✅ RESOLVED: how Japan pays for yen buying; the budget outgrows its headline
+
+USD/JPY closed at 161.779 (12/18) and 161.693 (12/21), fifteen above 160 in a row, with no operation or rate check reported. MOF's month-end reserves show securities, not deposits, fell with both 2026 operations (May −$75.6B, August −$87.8B). The FY2027 budget is reported over ¥150T with new bonds still near ¥40T; at its 12/14 dealer meeting MOF saw no strong need to cut super-long supply. The 10Y JGB rose 1.0bp on 12/22 (Kyodo).
+
+**Why it matters:** the next operation would probably press on Treasuries, mostly in the second and third weekly Fed reports, though the effect on TLT was small both times this year. Japanese long yields showed no usable lead over U.S. ones, so budget news alone is not a TLT signal.
+
+**Forward (unscored):** operation by 12/31 ~15%, by 1/4 ~20%, by 1/22 ~30%; securities fund most of the next one ~90%; last 2026 close 160–163 70%, below 18%, above 12%; super-long supply unchanged 75%, cut 17%, raised 8%. Branch points: Ueda 12/24, budget and issuance plan ~12/25, MOF total 12/30, BOJ 1/22. → `../../research/outputs/2026-12-22_intervention-funding/READ.md`, `../../research/outputs/2026-12-22_evening-sweep/READ.md`.
+
+---
+
 ## 2026-12-17 to 12-18 (ET; block written 2026-12-18 15:51 ET, BOJ-decision wake, after the fact) — ✅ RESOLVED: the BOJ raises to 1.5%; the yen jumps the evening before for no established reason, then drifts back
 
 The BOJ raised to 1.5% at 11:53 JST on 12/18, 7–2, Asada and Sato for no change. The statement says rises will continue and gives weight to inflation going above 2%; Ueda gave no pace and said each meeting, January included, will be decided on its data. USD/JPY went 161.05 → 161.41 → 160.77 and was back above 161.7 by the New York afternoon. The evening before (07:45–08:00 ET 12/17) it fell 0.69 yen in 15 minutes on heavy futures volume; traders talked of a rate check or an operation, nobody reported one, and the BOJ's projection for the settlement day shows no drain. Closes: 12/16 162.136, 12/17 161.496, thirteen above 160 in a row. Speculators are almost flat (+4,824, CFTC 12/16).
