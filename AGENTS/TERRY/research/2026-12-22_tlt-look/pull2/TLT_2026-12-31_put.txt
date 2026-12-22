@@ -1,0 +1,38 @@
+TERRY live option-chain fetch
+=============================
+Data only — no broker access, no execution recommendation.
+
+Underlying: TLT  Spot: 79.88 (as-of 2026-12-22 14:53)
+Expiry: 2026-12-31  Type: put  Rows: 9
+Greeks (Delta/Theta): N/A — yfinance does not provide them.
+
+Strike   Mny%    T  Bid    Ask    Mark   Sprd%   IV%     Vol    OI     Flag      LastTrade
+-------  ------  -  -----  -----  -----  ------  ------  -----  -----  --------  ----------------
+  76.00    -4.9  P   0.00   0.01   0.01  200.00   14.06     21   6880  NOBID     2026-12-22 13:10
+  77.00    -3.6  P   0.01   0.02   0.01   66.67   12.11      1   6223  -         2026-12-22 12:32
+  78.00    -2.4  P   0.03   0.04   0.04   28.57    9.77    128   8107  -         2026-12-22 13:34
+  79.00    -1.1  P   0.13   0.14   0.14    7.41    8.59    911  27847  -         2026-12-22 13:47
+  80.00     0.2  P   0.46   0.48   0.47    4.26    7.91   1230  10083  -         2026-12-22 14:31
+  81.00     1.4  P   1.11   1.19   1.15    6.96    7.67    552   3967  -         2026-12-22 14:26
+  82.00     2.7  P   2.04   2.15   2.09    5.25    9.86    320   4446  -         2026-12-22 14:37
+  83.00     3.9  P   3.00   3.15   3.08    4.88   13.28    132     66  -         2026-12-22 13:35
+  84.00     5.2  P   4.00   4.15   4.08    3.68   16.60     10   2893  -         2026-12-22 10:03
+
+TERRY liquidity flags
+- Wide spread rows >15% of mark: 3
+- Thin OI rows <100 OI: 1
+
+TERRY quote sanity
+  🔴 NOBID      1 row(s)
+  🔴 1 row(s) carry a HARD defect and MUST NOT be used to compute a net debit:
+         76.00 P  bid 0.00 / ask 0.01  [NOBID]
+
+Freshness: freshest trade in set = 2026-12-22 14:37 (fetch 2026-12-22 14:53).
+
+⚠️  BID/ASK AGE IS UNKNOWN AND UNKNOWABLE FROM THIS FEED.
+   The spot above is Yahoo-declared real-time. The option bid/ask carries NO
+   timestamp and no delay flag, and is NOT proven contemporaneous with it.
+   ⛔ THESE ARE SCREENING MARKS, NOT FIRE-TIME MARKS. Take the price you
+      actually transact on from the BROKER chain. (2026-09-11: this tool read
+      ~10% high on the bid vs the broker, on the side being sold.)
+Trade-card reminder: feed these into a fire card's LIVE-MARKS block; execution still requires Will approval.
