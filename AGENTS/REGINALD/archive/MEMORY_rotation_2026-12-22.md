@@ -30,3 +30,10 @@
 ## BLOCK M125: item 0d (crc32 `001bcc15`)
 
 0d. **Owed whole at the next session (scoped 12/21 after-close):** LESSONS.md, ROADMAP.md (refresh Last Touched), STATUS.md below the threshold table. Also the 12/21 CCC/HY cell (posts 12/22) is the third count over 3.6×: still HY-led = no escalation; CCC-led = escalate.
+
+## BLOCK M126: 12/22 after-close session entry (crc32 `2858f72d`)
+
+### LAST SESSION — 2026-12-22 15:56 to about 16:30 ET, PROME prome-fc5 spawn for D:L1623 after-close, laptop (Claude Code, Opus 5.6 `claude-opus-5-6`, launched from `PROME/`, label reginald-1623-fc5)
+- **Boot:** root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, this charter 5, all to eof. The reads owed from 12/21 are done: STATUS, LESSONS, ROADMAP, CALENDAR, MEMORY whole. No pull (other desks' dirty files).
+- **Work:** 12/22 grades: KRE $60.61 NOT FIRED; REG-39 window 7 +0.52%; WAL $62.27; HY 357 and CCC/HY 3.76× [12/21], third count, HY-led, benign. 12/21 closes re-read, no revision. CFR lead closed. WQ-952 encoded and an added REG-06 search run (none). GIBBS's rebound packet tested: the gap was made in the fall, since then KRE moves with its beta. KB ML-REG-443 to 445; inbox drained 10; packets to TERRY, GIBBS, CYPHER. Report `reports/2026-12-22_after-close/`. Commit 936accdd55 and the packet commits after it.
+- **Learned:** Huntington's two preferreds pay on different dates: HBANL (Series J) about 12/31, HBANM record 2/15/2027; read each series' own 8-K, never one line for both. Fed releases due on a closed 12/24 came out the Monday after in 2020 and 2025.

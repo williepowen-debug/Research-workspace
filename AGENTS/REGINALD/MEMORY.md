@@ -22,14 +22,15 @@
 
 Original contiguous blocks B01–B08 → `archive/2026-10-20_organisation-cleanup_MEMORY.md`; exact source-line/section map and verified CRCs → `reports/2026-10-20_organisation-cleanup/RECEIPT.md`.
 
-⛔ **Resume here first:** read `STATUS.md` § NOW, then `CALENDAR.md` § THIS WEEK. Last session: Tue 12/22 after the close, D:L1623 (PROME prome-fc5, laptop), entry below; next grade Wed 12/23 after 16:15 ET, morning re-read first (item 0c). Prior resume line → `archive/MEMORY_rotation_2026-12-22.md` BLOCK M119, crc32 `21fb70ca`.
+⛔ **Resume here first:** read `STATUS.md` § NOW, then `CALENDAR.md` § THIS WEEK. Last session: Tue 12/22 evening, D:L1833 refinancing leg (PROME prome-fc5, laptop), entry below; next grade Wed 12/23 after 16:15 ET, morning re-read first (item 0c). Prior resume line → `archive/MEMORY_rotation_2026-12-22.md` BLOCK M119, crc32 `21fb70ca`.
 
 ⚠️ **Open question:** which candidate explains the December fall: a higher-for-longer repricing of lenders' 2027 earnings, or a cyber/encryption scare? This week's sessions separate them: does KRE's residual follow 2-year and Fed-funds moves on data and Fed-speaker days, or breach and encryption headlines while cyber stocks rise (KB ML-REG-409, 410; CALENDAR)? *(Prior question, REG-T-06 endpoints, carried as item 9 → BLOCK M79, crc32 `080365e8`.)*
 
-### LAST SESSION — 2026-12-22 15:56 to about 16:30 ET, PROME prome-fc5 spawn for D:L1623 after-close, laptop (Claude Code, Opus 5.6 `claude-opus-5-6`, launched from `PROME/`, label reginald-1623-fc5)
-- **Boot:** root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, this charter 5, all to eof. The reads owed from 12/21 are done: STATUS, LESSONS, ROADMAP, CALENDAR, MEMORY whole. No pull (other desks' dirty files).
-- **Work:** 12/22 grades: KRE $60.61 NOT FIRED; REG-39 window 7 +0.52%; WAL $62.27; HY 357 and CCC/HY 3.76× [12/21], third count, HY-led, benign. 12/21 closes re-read, no revision. CFR lead closed. WQ-952 encoded and an added REG-06 search run (none). GIBBS's rebound packet tested: the gap was made in the fall, since then KRE moves with its beta. KB ML-REG-443 to 445; inbox drained 10; packets to TERRY, GIBBS, CYPHER. Report `reports/2026-12-22_after-close/`. Commit 936accdd55 and the packet commits after it.
-- **Learned:** Huntington's two preferreds pay on different dates: HBANL (Series J) about 12/31, HBANM record 2/15/2027; read each series' own 8-K, never one line for both. Fed releases due on a closed 12/24 came out the Monday after in 2020 and 2025.
+### LAST SESSION — 2026-12-22 about 17:58 to 18:11 ET, PROME prome-fc5 spawn for D:L1833, laptop (Claude Code, Opus 5.6 `claude-opus-5-6`, launched from `PROME/`, label reginald-refi-fc5)
+- **Boot:** root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, this charter 5; desk boot files whole. No pull.
+- **Work:** regional leg of BOND's refinancing question: `reports/2026-12-22_refinancing-leg/README.md`; KB ML-REG-446, 447; memo to PROME, packets to BOND and TERRY (NOT-FIRED). Inbox drained 2 (WALTER -020, -023); correction receipt NO-OP.
+- **Learned:** Call Report nonaccruals include loans held for sale (Banc of California $510M against $97M in the book it keeps): check held-for-sale before naming an outlier. A troubled rate can rise with flat dollars when good loans leave (Flagstar).
+*12/22 after-close session entry → `archive/MEMORY_rotation_2026-12-22.md` BLOCK M126, crc32 `2858f72d`.*
 *12/21 after-close session entry → `archive/MEMORY_rotation_2026-12-22.md` BLOCK M120, crc32 `c3fd8fea`.*
 *12/20 17:03 ET (WQ-943 adoption) session entry → `archive/MEMORY_rotation_2026-12-21.md` BLOCK M118, crc32 `13a96aa5`.*
 *12/17 16:03 ET (after-close) session entry → `archive/MEMORY_rotation_2026-12-18.md` BLOCK M109, crc32 `ec248cd3`.*

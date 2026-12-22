@@ -55,3 +55,7 @@
 ## BLOCK T259: funding plumbing row (crc32 `e836a3f8`)
 
 | <a id="sofr-iorb-fhlb"></a>**Funding plumbing** | *(`REG-T-08` SOFR−IORB >+15 ×3)* | SOFR−IORB **+2bp** [12/17: 4.17 − 4.15, FRED read 16:09 ET 12/18]; +3bp [12/16]; +5bp [12/15, tax date]; −1bp [12/14]. Discount window primary credit **$8.921B** [Wed 12/16, H.4.1 of 12/17, read 16:30 ET], +$62M on the week; $8.859B [Wed 12/09]; $9.125B [Wed 12/02]. NY Fed Desk restarts reserve-management bill purchases, about $10B for 12/14 to 1/14 (LIQUID, read 16:04 ET 12/11) | **`REG-T-08` NOT FIRED, run 0 of 3**. The Desk restart bears on market plumbing, not on small-bank deposits. LIQUID owns the structural read. Prior row → `archive/STATUS_rotation_2026-12-17.md` BLOCK T217, crc32 `0eb5fd65` |
+
+## BLOCK T261: Last Updated line of 12/22 16:19 ET (crc32 `4af55b9c`)
+
+**Last Updated:** 2026-12-22 16:19 ET, AFTER the close, Tue 12/22 (PROME prome-fc5, D:L1623, laptop): no fire. KRE $60.61, $0.61 above $60; REG-39 window 7 +0.52%; WAL $62.27, exit run 0; HY 357 [12/21]; CCC/HY 3.76×, third reading over 3.6× in a row, HY-led, so no escalation. No serious bank event open. No score, trigger, threshold or registered odds moved. Prior line → `archive/STATUS_rotation_2026-12-22.md` BLOCK T246, crc32 `8bb8cf64`.

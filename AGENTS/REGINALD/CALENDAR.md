@@ -1,6 +1,6 @@
 # REGINALD CALENDAR
 
-**Last Updated:** 2026-12-22 16:19 ET: 12/22 close graded; remaining REG-39 windows, HBANL amount, H.4.1 and H.8 dates set (PROME prome-fc5, laptop). Prior stamp → `archive/CALENDAR_rotation_2026-12-22.md` BLOCK C87, crc32 `dff89e05`.
+**Last Updated:** 2026-12-22 18:11 ET: Flagstar and Valley Q4 refinancing read added (D:L1833). Prior stamp → `archive/CALENDAR_rotation_2026-12-22.md` BLOCK C92, crc32 `21410bdc`.
 
 ---
 
@@ -22,6 +22,7 @@
 | ✅ Fri 12/04 to Thu 12/10 | Done or past rows (12/04 H.8 and cells; final capital rules 12/10, relief; H.4.1 12/10, primary credit $8.859B; FOMC 12/09, +25bp; FDIC Chair Hill's answers, logging only) moved verbatim → `archive/CALENDAR_rotation_2026-12-11.md` BLOCKS C56 (the done row 'Fri 12/04 (and the 12/04 cells read Mon 12/07)', crc32 `cd3dcaaa`); C57 (the done row 'Thu 12/10 final capital rules', crc32 `e86d74a2`); C58 (the done row 'Thu 12/10 H.4.1', crc32 `4748d00e`); C59 (the done row 'Wed 12/09 FOMC decision', crc32 `2c97e27b`); C60 (the past row 'Fri 12/04 FDIC Chair Hill answers', crc32 `faf25443`) | — | — |
 | ✅ Wed 12/16 · **Thu 12/31 rebalance · first new-basket cell dated Mon 1/04/2027, posts about 1/05** | **CSC Holdings (Optimum), in Chapter 11 since 12/16, leaves the high-yield index.** LIQUID's size (12/18): **HY −8 to −19 bp, CCC −60 to −230 bp**, leaning to the upper half; Brightspeed adds about 2 and 9 if it is a member. Cells dated to 12/31 are the old basket | Not relief and not a CCC-led move: state it beside any `REG-T-04` exit count and `VX-REG-18.04` from that cell on. It cannot by itself reach 330 | LIQUID packet 12/18; WALTER SIG-W-20261218-012; KB ML-REG-434; prior row → `archive/CALENDAR_rotation_2026-12-18.md` BLOCK C83, crc32 `eaf4ca84` |
 | ✅ Superseded 12/18 | The Brightspeed-only figures (CCC 5 to 21 bp) are withdrawn by LIQUID; use the CSC row above. Prior row → `archive/CALENDAR_rotation_2026-12-18.md` BLOCK C84, crc32 `fa39dc33` | — | — |
+| **About Fri 1/29/2027 (estimate; neither date announced)** | **Refinancing read (D:L1833, unregistered):** Flagstar Q4 release, weak-rated apartment and commercial-property par payoffs (total times substandard share; Q3 $0.42B). Cross-check: Valley deck, 'Paid Off & Left' share of maturing loans (Q3 12%) | FLG $0.50B or more = handling it (30%); $0.35B to $0.50B = neither (45%); under $0.35B = slow damage (25%). Valley 20% or more against 12% or less. Read with FLG nonaccruals and 30 to 89 days ($461M) | `reports/2026-12-22_refinancing-leg/README.md`; send the result to BOND |
 
 *Monday 11/30 transmission tests T1 to T4 and the 11/27 reference closes (leg 8 closed 12/02, T2 NOT MET) → `archive/CALENDAR_rotation_2026-12-04.md` BLOCK C36, crc32 `42edbbf0`.*
 

@@ -19,3 +19,7 @@
 ## BLOCK C91: H.8 row (crc32 `631afef8`)
 
 | ✅ Fri 12/18 (read 16:15 ET) · **next: w/e 12/16, date not found (about Thu 12/24 to Mon 12/28; the Fed's H.8 page gives it)** | Fed H.8 of 12/18 (w/e 12/09), the first to cover the selloff: small-bank deposits +$12.7B, borrowings −$2.1B to $286.3B SA; line NOT MET (KB ML-REG-432). The w/e 12/16 release is the first to cover the 12/10 to 12/15 falls | A rise of more than about $7B in a week in small-bank borrowings, with deposits down, is my change-of-mind line. Compare within one release only (re-based 12/18) | Fed H.8 Table 8; prior row → `archive/CALENDAR_rotation_2026-12-18.md` BLOCK C82, crc32 `6ee85cf1` |
+
+## BLOCK C92: Last Updated line (crc32 `21410bdc`)
+
+**Last Updated:** 2026-12-22 16:19 ET: 12/22 close graded; remaining REG-39 windows, HBANL amount, H.4.1 and H.8 dates set (PROME prome-fc5, laptop). Prior stamp → `archive/CALENDAR_rotation_2026-12-22.md` BLOCK C87, crc32 `dff89e05`.
