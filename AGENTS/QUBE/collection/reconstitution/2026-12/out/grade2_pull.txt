@@ -1,0 +1,3 @@
+2026-12-22T16:04:07 200 21525 59901d4341b60f925234d92bcd0c13e98f8d5899cfb6c8fca96313c7e184491f ndx_constituents_2026-12-22_1604.json https://api.nasdaq.com/api/quote/list-type/nasdaq100
+2026-12-22T16:04:07 200 37671 739cc0959ba97f9fbc4c3f3a9087980dc2dc3de3757adc6f7bc20e33759dd32d invesco_qqq_holdings_2026-12-22_1604.json https://dng-api.invesco.com/cache/v1/accounts/en_US/shareclasses/46090E103/holdings/fund?idType=cusip&productType=ETF
+2026-12-22T16:05:04 200 Mon, 21 Dec 2026 20:01:45 GMT 422314 30949663d86e59f3a26422e1e18102edabae347ea315a3a01b9fbb2a0097a70d methodology_NDX_2026-12-22.pdf https://indexes.nasdaqomx.com/docs/methodology_NDX.pdf

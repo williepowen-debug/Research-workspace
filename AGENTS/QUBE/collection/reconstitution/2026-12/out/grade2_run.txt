@@ -1,0 +1,41 @@
+Invesco effective 2026-12-21 rows 106 pct sum 100.0
+     ticker                                 issuerName        units  percentageOfTotalNetAssets                  securityTypeName
+40     ASML                            ASML Holding NV   1911353.00                    0.564037  American Depository Receipt - NY
+54      ARM                           ARM Holdings PLC   9171257.00                    0.378902       American Depository Receipt
+74      PDD                           PDD Holdings Inc  13885241.00                    0.255236       American Depository Receipt
+101     NaN                            CASH COLLATERAL  83316141.73                    0.017455               Currency Collateral
+102     USD                     CASH &amp; EQUIVALENTS  13025227.76                    0.002729                          Currency
+103    NQH7         CME E-Mini NASDAQ 100 Index Future        10.00                    0.001181                      Index Future
+104     NaN  CONTRA FUTURE NASDAQ 100 E-MINI MAR27NQH7       -10.00                   -0.001181                    Synthetic Cash
+105  USDPDV                      USD Pending Dividends         0.00                         NaN                          Currency
+Nasdaq list dated Dec 22, 2026 101 | vs Dec 2, 2026 101
+ in: ['ANT', 'GM', 'HLT', 'KMB', 'MDLN']  out: ['ALNY', 'CRWV', 'DXCM', 'MCHP', 'ODFL']
+fund not list: ['NQH7', 'USD'] | list not fund: []
+file price vs Yahoo 12/21 close, over 0.2% apart: [] | missing 12/18: []
+   ticker        units     p18     p21    w18    w21   cum18  percentageOfTotalNetAssets
+0    AAPL  104519200.0  337.76  342.01  7.420  7.495   7.420                       7.489
+1    NVDA  173333417.0  141.22  141.44  5.145  5.140  12.566                       5.146
+2    MSFT   53411099.0  452.15  458.76  5.076  5.137  17.642                       5.133
+3    AMZN   77770899.0  264.38  269.62  4.322  4.396  21.963                       4.393
+4    AVGO   51306486.0  391.05  399.79  4.217  4.300  26.181                       4.305
+6     AMD   34406454.0  512.84  504.94  3.709  3.642  29.890                       3.640
+5      MU   21836414.0  806.37  800.00  3.701  3.663  33.591                       3.660
+7    META   23800915.0  712.46  722.49  3.564  3.605  37.155                       3.605
+9    SPCX  109318240.0  154.00  151.77  3.539  3.478  40.694                       3.476
+8    TSLA   42483835.0  393.33  391.54  3.512  3.487  44.206                       3.485
+10    WMT  115951498.0  121.78  121.66  2.968  2.958  47.174                       2.961
+11    ANT   89931339.0  155.07  148.50  2.931  2.800  50.105                       2.798
+12  GOOGL   42348033.0  282.49  290.16  2.515  2.576  52.620                       2.574
+13   GOOG   40125615.0  278.61  285.87  2.350  2.405  54.970                       2.403
+14   CSCO   81957855.0  130.97  131.50  2.256  2.260  57.226                       2.258
+15   PLTR   47953104.0  204.26  207.04  2.059  2.082  59.285                       2.080
+   ticker    w18    w21
+11    ANT  2.931  2.800
+59    HLT  0.341  0.341
+60     GM  0.314  0.336
+71    KMB  0.276  0.274
+95   MDLN  0.160  0.158
+94   AXON  0.157  0.158
+98   CPRT  0.131  0.135
+99   NBIS  0.120  0.112
+equity value 12/21 $B 477.0 | five largest at reset 26.181 | on 12/21 26.469

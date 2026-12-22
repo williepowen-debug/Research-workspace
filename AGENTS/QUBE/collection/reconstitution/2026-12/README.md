@@ -131,3 +131,39 @@ Weight per $1B of value: 0.0047 percentage points (median of 88 uncapped full-fl
 **Index-fund flow, the names the frozen table did not size** (⚠️ the frozen proxy: full value at 11/30 x 0.0047 points per $1B, against $569.9B in QQQ plus QQQM at 12/03; a floor, other trackers exist): Medline about +0.25%, about +$1.4B of buying; Old Dominion about -0.17%, -$1.0B; Microchip about -0.16%, -$0.9B; DexCom about -0.14%, -$0.8B. The frozen table's CoreWeave figure stands: about -0.11%, -$0.62B, 0.17 days of its 20-session dollar volume. Index funds trade these at or near the Fri 12/18 close (also the December expiry). QQQ's own past record over announcement-to-effective windows is TOO FEW TO SAY (8 years, above).
 
 **Grade 2:** Tue 2026-12-22 (DOCKET line 1421), against Nasdaq's constituent list and Invesco's QQQ holdings after the 12/21 open: names, entry weights (Anthropic about 1.46% on the proxy) and whether the 38.5% cap on the five largest was applied as predicted.
+
+---
+
+## GRADE 2 (written 2026-12-22 16:06 EST; DOCKET line 1421): the frozen table against the post-effective index
+
+**Sources, both primary:** Nasdaq's constituent list, dated Dec 22, 2026, and Invesco's own QQQ holdings file, **effective 2026-12-21** (106 rows: 101 stocks, cash and futures lines). One successful request each, 16:04 ET; status and sha256 in `out/grade2_pull.txt`. Invesco's file price matches Yahoo's 12/21 close within 0.2% on every stock. The frozen table and its rules are not edited. Scripts: `grade2.py`, `grade2_reference.py`, `grade2_cap_sim.py`.
+
+### Names: nothing changed between the announcement and the effective date
+
+In: ANT, GM, HLT, KMB, MDLN. Out: ALNY, CRWV, DXCM, MCHP, ODFL. The list and the fund hold the same 101 stocks. **Grade 1's counts stand:** firm calls 6 of 7 right; Nebius wrong (it stays); three of the five removals and Medline not predicted.
+
+### Entry weights
+
+Invesco's units, priced at the reference date (11/30, the frozen proxy's own basis) and at the last close before the change (12/18).
+
+| Company | Frozen proxy | At 11/30 prices | At 12/18 closes | On 12/21 | Read |
+|---|---|---|---|---|---|
+| Anthropic | 1.46% | **2.09%** | **2.93%** | 2.80% | **MISS, half the real size.** Two causes: the index counts about 4.3B shares, not 2.94B (DERIVED), and the stock rose 46% from 11/30 (106.45) to 12/18 (155.07) |
+| Hilton | 0.38% | 0.37% | 0.34% | 0.34% | right |
+| General Motors | 0.33% | 0.32% | 0.31% | 0.34% | right |
+| Kimberly-Clark | 0.31% | 0.30% | 0.28% | 0.27% | right |
+| Medline (sized 12/13) | 0.25% | 0.16% | 0.16% | 0.16% | too high; the index counts fewer shares than its full value |
+
+QQQ alone holds 89.9M Anthropic shares, $13.9B at the 12/18 close, against $8.3B predicted for QQQ and QQQM together. The proxy of 0.0047 points per $1B was good: the 67 uncapped full-float names sit at 0.0045.
+
+### The cap: WRONG. A cap bound, but not the one predicted
+
+- **Predicted:** the five largest securities cut to 38.5%, every other security capped at the lesser of 4.4% or the fifth-largest.
+- **Actual:** the five largest are **27.8%** at 11/30 prices and **26.2%** at the 12/18 close (Apple 7.42, Nvidia 5.15, Microsoft 5.08, Amazon 4.32, Broadcom 4.22). That is 10.7 points under 38.5% on the reference basis.
+- **What bound (INFERRED, after the result):** the company-level rule, "companies over 4.5% summing to 48% or more are cut to 40%", applied twice. Apple, Nvidia, Microsoft and Amazon carry one common scale factor (35% of an uncapped name's weight), and Tesla and Broadcom a second (52%). Applying that rule repeatedly gives Apple 8.04, Nvidia 5.74, Microsoft 5.65, Amazon 4.37 against 8.08, 5.78, 5.69, 4.40 observed (guessed share counts for Walmart and SpaceX; other guesses fit less well). The four-way tie at 3.294% (Walmart, SpaceX, Micron, Meta) is not reproduced; the methodology's rank-order clause may explain it.
+- **The reading error:** the frozen rules treated the 48% test as live only if one company passed 24%. The weights say it runs without that. The methodology served today is byte-identical to the April copy (sha256 30949663...), so the rules did not change; QUBE misread them.
+- **Lesson for December 2027:** run the company-level 48% test first, whatever the largest company's weight, and use a wider share-count range for a recent IPO.
+
+### What it means for QQQ
+
+The fund is less top-heavy: Apple, Nvidia, Microsoft, Amazon and Alphabet together lost about 2.9 points, and Anthropic (2.9) and Broadcom (about +1.1) gained most. Chips are about flat, 28.6% to 28.1%. ⚠️ "Before" is an estimate: 9/30 filed shares at 12/18 prices. A special rebalance (one company over 24%, or the over-4.5% group at 48%) is far away: the largest company is 7.5% and the group about 23%.
