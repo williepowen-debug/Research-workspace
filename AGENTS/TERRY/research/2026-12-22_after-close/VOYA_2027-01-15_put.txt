@@ -1,0 +1,41 @@
+TERRY live option-chain fetch
+=============================
+Data only — no broker access, no execution recommendation.
+
+Underlying: VOYA  Spot: 88.53 (as-of 2026-12-22 16:01)
+Expiry: 2027-01-15  Type: put  Rows: 8
+Greeks (Delta/Theta): N/A — yfinance does not provide them.
+
+Strike   Mny%    T  Bid    Ask    Mark   Sprd%   IV%     Vol    OI     Flag      LastTrade
+-------  ------  -  -----  -----  -----  ------  ------  -----  -----  --------  ----------------
+  80.00    -9.6  P   0.00   1.10   0.55  200.00   45.51      8    119  NOBID,NONMONO  2026-12-18 13:21
+  82.50    -6.8  P   0.50   0.85   0.68   51.85   32.84      5    433  NONMONO   2026-12-22 11:43
+  85.00    -4.0  P   1.00   1.45   1.23   36.73   31.76      1     27  -         2026-12-17 12:23
+  87.50    -1.2  P   1.85   2.45   2.15   27.91   31.96      2      7  -         2026-12-22 11:20
+  90.00     1.7  P   3.10   3.80   3.45   20.29   32.29      8      5  -         2026-12-22 15:16
+  92.50     4.5  P   4.80   5.30   5.05    9.90   30.62     10     93  -         2026-12-11 15:17
+  95.00     7.3  P   5.70   8.70   7.20   41.67   50.00    178    200  -         2026-12-04 15:36
+  97.50    10.1  P   8.40  10.90   9.65   25.91   54.03      1      3  -         2026-12-03 15:54
+
+TERRY liquidity flags
+- Wide spread rows >15% of mark: 7
+- Thin OI rows <100 OI: 5
+
+TERRY quote sanity
+  🔴 NOBID      1 row(s)
+  ⚠️  NONMONO    2 row(s)
+  🔴 1 row(s) carry a HARD defect and MUST NOT be used to compute a net debit:
+         80.00 P  bid 0.00 / ask 1.10  [NOBID,NONMONO]
+     NONMONO base rate: 2/8 rows = 25% of the displayed strip.
+     ⚠️  It flags BOTH sides of an inverted pair and does NOT say which one is wrong — usually the one with the OLDER lastTradeDate. Check that before blaming a strike.
+     🟠 CHAIN-QUALITY READ: at 25% the STRIP is broadly unreliable, not any one strike. Trust high-OI / round-number strikes and re-pull anything else before it carries a number.
+
+Freshness: freshest trade in set = 2026-12-22 15:16 (fetch 2026-12-22 16:01).
+
+⚠️  BID/ASK AGE IS UNKNOWN AND UNKNOWABLE FROM THIS FEED.
+   The spot above is Yahoo-declared real-time. The option bid/ask carries NO
+   timestamp and no delay flag, and is NOT proven contemporaneous with it.
+   ⛔ THESE ARE SCREENING MARKS, NOT FIRE-TIME MARKS. Take the price you
+      actually transact on from the BROKER chain. (2026-09-11: this tool read
+      ~10% high on the bid vs the broker, on the side being sold.)
+Trade-card reminder: feed these into a fire card's LIVE-MARKS block; execution still requires Will approval.

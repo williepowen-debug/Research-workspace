@@ -1,0 +1,30 @@
+TERRY live option-chain fetch
+=============================
+Data only — no broker access, no execution recommendation.
+
+Underlying: ERIE  Spot: 249.61 (as-of 2026-12-22 16:01)
+Expiry: 2027-01-15  Type: put  Rows: 3
+Greeks (Delta/Theta): N/A — yfinance does not provide them.
+
+Strike   Mny%    T  Bid    Ask    Mark   Sprd%   IV%     Vol    OI     Flag      LastTrade
+-------  ------  -  -----  -----  -----  ------  ------  -----  -----  --------  ----------------
+ 240.00    -3.9  P   2.95   6.30   4.62   72.43   40.74      5      6  -         2026-12-16 14:18
+ 250.00     0.2  P   6.90  10.00   8.45   36.69   37.61      4      4  -         2026-12-21 13:15
+ 260.00     4.2  P  13.10  15.40  14.25   16.14   34.96    N/A      5  -         2026-12-16 14:18
+
+TERRY liquidity flags
+- Wide spread rows >15% of mark: 3
+- Thin OI rows <100 OI: 3
+
+TERRY quote sanity
+  ✓ no quote defects: no locked, crossed, dead or no-bid rows; strike monotonicity holds
+
+⚠️  FRESHNESS: freshest trade in set = 2026-12-21 13:15 (NOT today 2026-12-22). Marks may be stale (after-hours/weekend). Re-confirm live broker marks before any fill.
+
+⚠️  BID/ASK AGE IS UNKNOWN AND UNKNOWABLE FROM THIS FEED.
+   The spot above is Yahoo-declared real-time. The option bid/ask carries NO
+   timestamp and no delay flag, and is NOT proven contemporaneous with it.
+   ⛔ THESE ARE SCREENING MARKS, NOT FIRE-TIME MARKS. Take the price you
+      actually transact on from the BROKER chain. (2026-09-11: this tool read
+      ~10% high on the bid vs the broker, on the side being sold.)
+Trade-card reminder: feed these into a fire card's LIVE-MARKS block; execution still requires Will approval.
