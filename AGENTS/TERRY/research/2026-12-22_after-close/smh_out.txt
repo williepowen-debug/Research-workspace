@@ -1,0 +1,16 @@
+Jan-15 0.45 440/425 natural 7.25 mid 5.83 worth 6.36 BE 432.75 P(BE) 0.43 P(max) 0.37 P(zero) 0.52
+Jan-15 0.45 425/410 natural 4.90 mid 3.80 worth 4.66 BE 420.10 P(BE) 0.33 P(max) 0.26 P(zero) 0.63
+Jan-15 0.45 425/405 natural 5.75 mid 4.62 worth 5.86 BE 419.25 P(BE) 0.32 P(max) 0.22 P(zero) 0.63
+Jan-15 0.45 420/400 natural 5.00 mid 4.35 worth 5.17 BE 415.00 P(BE) 0.29 P(max) 0.19 P(zero) 0.67
+Jan-15 0.45 410/390 natural 3.95 mid 3.12 worth 3.89 BE 406.05 P(BE) 0.23 P(max) 0.14 P(zero) 0.74
+Jan-15 0.6 440/425 natural 7.25 mid 5.83 worth 6.84 BE 432.75 P(BE) 0.46 P(max) 0.41 P(zero) 0.50
+Jan-15 0.6 425/410 natural 4.90 mid 3.80 worth 5.51 BE 420.10 P(BE) 0.38 P(max) 0.32 P(zero) 0.59
+Jan-15 0.6 425/405 natural 5.75 mid 4.62 worth 7.06 BE 419.25 P(BE) 0.38 P(max) 0.30 P(zero) 0.59
+Jan-15 0.6 420/400 natural 5.00 mid 4.35 worth 6.49 BE 415.00 P(BE) 0.35 P(max) 0.27 P(zero) 0.62
+Jan-15 0.6 410/390 natural 3.95 mid 3.12 worth 5.39 BE 406.05 P(BE) 0.30 P(max) 0.22 P(zero) 0.68
+Feb-19 0.45 425/410 natural 6.25 mid 4.78 worth 5.82 BE 418.75 P(BE) 0.39 P(max) 0.35 P(zero) 0.57
+Feb-19 0.45 410/395 natural 5.60 mid 4.18 worth 4.70 BE 404.40 P(BE) 0.32 P(max) 0.28 P(zero) 0.65
+Feb-19 0.45 400/385 natural 4.85 mid 3.38 worth 4.00 BE 395.15 P(BE) 0.28 P(max) 0.23 P(zero) 0.70
+Feb-19 0.6 425/410 natural 6.25 mid 4.78 worth 6.54 BE 418.75 P(BE) 0.44 P(max) 0.41 P(zero) 0.54
+Feb-19 0.6 410/395 natural 5.60 mid 4.18 worth 5.66 BE 404.40 P(BE) 0.38 P(max) 0.35 P(zero) 0.59
+Feb-19 0.6 400/385 natural 4.85 mid 3.38 worth 5.08 BE 395.15 P(BE) 0.35 P(max) 0.31 P(zero) 0.63
