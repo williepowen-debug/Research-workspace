@@ -1,24 +1,23 @@
-# Inbox Processing Receipt — 2026-12-21 14:31 UTC
+# Inbox Processing Receipt — 2026-12-22 13:18 UTC
 ## Agent: CRUISE
 
 ### Signals Processed
 | # | Signal File | Action | KB Entries Created | VX/FLOW Changes |
 |---|-------------|--------|-------------------|-----------------|
-| 1 | WALTER/SIG-W-20261219-004.md (row 10) | LOG (noted) | KB-CRU-310 | none |
-| 2 | WALTER/SIG-W-20261219-008.md (row 9) | LOG (noted) | KB-CRU-311 | none |
-| 3 | WALTER/SIG-W-20261219-009.md | info-only; COR-20261219-09 NO-OP | none | none |
-| 4 | WALTER/SIG-W-20261220-021.md (row 8) | LOG (noted) | KB-CRU-312 | none (not Gulf; VX-CRU-04 untouched) |
+| 1 | 2026-12-21_from-DAEDALUS_falsification-sweep-7-cruise-CRU-11-contradiction.md | INTEGRATE (acted; STATUS wording) | none (no new evidence) | none |
+| 2 | WALTER/SIG-W-20261222-008.md (row 20) | LOG (noted) | KB-CRU-315 | none |
 
-Top-level inbox: no packets (PROTOCOL.md and this receipt only).
+WALTER lane: 1, delivered while this session ran. The top level's other two files are PROTOCOL.md and this receipt.
 
 ### STATUS.md Changes
-- Header and a December 21 section: Disney offer read UNAVAILABLE (list not posted at 09:29 ET); desk score unchanged 8/20.
+- CRU-11 wording in Exit rules: "open and frozen" → FAILED 11/14; heading re-dated to 2026-12-18
+- Disney offer signs: 12/21 list read (85 unchanged; 63 vs 71 last year; median rates 218/232/231/279)
 
 ### Outbox Signals Written
-- (none)
+- to-DAEDALUS: sweep #7 DONE (delivered to its inbox)
 
 ### Files Modified
-KB.tsv, board_log.tsv, registry/corrections_receipts.tsv, STATUS.md
+KB.tsv (KB-CRU-313 to 315), board_log.tsv, STATUS.md, research/2026-12-22_disney-offers/
 
 ### Skipped / Issues
-- Disney offer list for 12/21 returned HTTP 404 at 09:29:45 EST (not posted); one request only, per DOCKET L1682.
+- (none)

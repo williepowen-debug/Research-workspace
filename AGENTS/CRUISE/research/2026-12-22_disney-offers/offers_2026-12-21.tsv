@@ -1,0 +1,222 @@
+offer	ship	sail_date	nights	port	lowest_category	currency	rate_pp_per_night	new_this_week_bold
+CAN	Destiny	2027-01-07	4	Fort Lauderdale	6A	UNSTATED	274.5	N
+CAN	Destiny	2027-01-21	4	Fort Lauderdale	6A	UNSTATED	263.25	N
+CAN	Destiny	2027-02-13	5	Fort Lauderdale	11B	UNSTATED	269.25	N
+CAN	Destiny	2027-03-04	4	Fort Lauderdale	11B	UNSTATED	240.0	N
+CAN	Destiny	2027-03-08	5	Fort Lauderdale	11B	UNSTATED	286.5	N
+CAN	Destiny	2027-03-18	4	Fort Lauderdale	11B	UNSTATED	297.0	N
+CAN	Destiny	2027-04-01	4	Fort Lauderdale	11B	UNSTATED	257.25	N
+CAN	Destiny	2027-04-10	5	Fort Lauderdale	11B	UNSTATED	219.75	N
+CAN	Destiny	2027-04-24	5	Fort Lauderdale	11B	UNSTATED	224.25	N
+CAN	Destiny	2027-05-08	5	Fort Lauderdale	11B	UNSTATED	222.75	N
+CAN	Dream	2027-01-11	4	Fort Lauderdale	11B	UNSTATED	219.75	N
+CAN	Dream	2027-01-18	4	Fort Lauderdale	7A	UNSTATED	207.0	N
+CAN	Dream	2027-01-22	7	Fort Lauderdale	11B	UNSTATED	207.75	N
+CAN	Dream	2027-02-08	4	Fort Lauderdale	11B	UNSTATED	225.75	N
+CAN	Dream	2027-02-19	7	Fort Lauderdale	11B	UNSTATED	248.25	N
+CAN	Dream	2027-03-01	4	Fort Lauderdale	11B	UNSTATED	208.5	N
+CAN	Dream	2027-03-05	3	Fort Lauderdale	11B	UNSTATED	224.25	N
+CAN	Dream	2027-03-08	4	Fort Lauderdale	11B	UNSTATED	271.5	N
+CAN	Dream	2027-03-12	3	Fort Lauderdale	11B	UNSTATED	234.0	N
+CAN	Dream	2027-03-26	3	Fort Lauderdale	11B	UNSTATED	260.25	N
+CAN	Dream	2027-04-09	3	Fort Lauderdale	11B	UNSTATED	214.5	N
+CAN	Dream	2027-04-27	3	Port Canaveral	11B	UNSTATED	230.25	N
+CAN	Dream	2027-04-30	3	Port Canaveral	11B	UNSTATED	231.0	N
+CAN	Dream	2027-05-03	4	Port Canaveral	11B	UNSTATED	232.5	N
+CAN	Dream	2027-05-17	4	Port Canaveral	11B	UNSTATED	249.0	N
+CAN	Dream	2027-05-21	3	Port Canaveral	11B	UNSTATED	282.0	N
+CAN	Dream	2027-05-24	4	Port Canaveral	11B	UNSTATED	318.0	N
+CAN	Dream	2027-05-31	4	Port Canaveral	11B	UNSTATED	321.75	N
+CAN	Dream	2027-06-14	4	Port Canaveral	11B	UNSTATED	323.25	N
+CAN	Dream	2027-06-28	4	Port Canaveral	11B	UNSTATED	340.5	N
+CAN	Fantasy	2027-01-06	4	Port Canaveral	11B	UNSTATED	199.5	N
+CAN	Fantasy	2027-01-20	4	Port Canaveral	9D	UNSTATED	207.75	N
+CAN	Fantasy	2027-02-03	4	Port Canaveral	11B	UNSTATED	207.0	N
+CAN	Fantasy	2027-03-17	4	Port Canaveral	11B	UNSTATED	308.25	N
+CAN	Magic	2027-01-11	4	Galveston	9B	UNSTATED	168.75	N
+CAN	Magic	2027-01-15	5	Galveston	11B	UNSTATED	153.0	N
+CAN	Magic	2027-01-24	7	Galveston	11B	UNSTATED	155.25	N
+CAN	Magic	2027-01-31	7	Galveston	11B	UNSTATED	159.75	N
+CAN	Magic	2027-02-21	5	Galveston	11B	UNSTATED	152.25	N
+CAN	Magic	2027-03-07	5	Galveston	11B	UNSTATED	246.75	N
+CAN	Magic	2027-03-12	5	Galveston	11B	UNSTATED	227.25	N
+CAN	Magic	2027-03-26	5	Galveston	11B	UNSTATED	204.0	N
+CAN	Magic	2027-05-09	4	San Diego	9C	UNSTATED	180.8	N
+CAN	Magic	2027-05-27	7	Vancouver	11B	UNSTATED	189.6	N
+CAN	Magic	2027-06-03	7	Vancouver	11A	UNSTATED	195.75	N
+CAN	Treasure	2027-01-09	7	Port Canaveral	11B	UNSTATED	229.5	N
+CAN	Treasure	2027-01-16	7	Port Canaveral	7A	UNSTATED	309.75	N
+CAN	Treasure	2027-01-30	7	Port Canaveral	11B	UNSTATED	252.0	N
+CAN	Treasure	2027-02-06	7	Port Canaveral	11B	UNSTATED	235.5	N
+CAN	Treasure	2027-02-27	7	Port Canaveral	11B	UNSTATED	261.75	N
+CAN	Treasure	2027-03-06	7	Port Canaveral	11B	UNSTATED	285.75	N
+CAN	Treasure	2027-03-20	7	Port Canaveral	11B	UNSTATED	331.5	N
+CAN	Treasure	2027-04-17	7	Port Canaveral	11B	UNSTATED	240.75	N
+CAN	Treasure	2027-04-24	7	Port Canaveral	11B	UNSTATED	255.75	N
+CAN	Treasure	2027-05-01	7	Port Canaveral	11B	UNSTATED	238.5	N
+CAN	Treasure	2027-05-08	7	Port Canaveral	11B	UNSTATED	251.25	N
+CAN	Treasure	2027-05-15	7	Port Canaveral	11B	UNSTATED	243.0	N
+CAN	Treasure	2027-05-29	7	Port Canaveral	11B	UNSTATED	311.25	N
+CAN	Wish	2027-01-22	3	Port Canaveral	9B	UNSTATED	246.0	N
+CAN	Wish	2027-01-29	3	Port Canaveral	7A	UNSTATED	279.0	N
+CAN	Wish	2027-02-15	4	Port Canaveral	11B	UNSTATED	358.5	N
+CAN	Wish	2027-02-22	4	Port Canaveral	11B	UNSTATED	264.0	N
+CAN	Wish	2027-03-08	4	Port Canaveral	11B	UNSTATED	301.5	N
+CAN	Wish	2027-03-22	4	Port Canaveral	11B	UNSTATED	421.5	N
+CAN	Wonder	2027-01-10	5	San Diego	11B	UNSTATED	146.25	N
+CAN	Wonder	2027-01-18	4	San Diego	11B	UNSTATED	150.0	N
+CAN	Wonder	2027-01-22	3	San Diego	11B	UNSTATED	165.0	N
+CAN	Wonder	2027-01-25	4	San Diego	11B	UNSTATED	133.5	N
+CAN	Wonder	2027-01-29	3	San Diego	11B	UNSTATED	182.25	N
+CAN	Wonder	2027-02-05	7	San Diego	11B	UNSTATED	149.25	N
+CAN	Wonder	2027-03-08	4	San Diego	11B	UNSTATED	149.25	N
+CAN	Wonder	2027-03-22	4	San Diego	11B	UNSTATED	231.75	N
+CAN	Wonder	2027-03-29	4	San Diego	11B	UNSTATED	238.5	N
+CAN	Wonder	2027-04-14	5	San Diego	11B	UNSTATED	166.5	N
+CAN	Wonder	2027-04-19	4	San Diego	11B	UNSTATED	150.75	N
+CAN	Wonder	2027-04-30	6	San Diego	11B	UNSTATED	146.25	N
+CAN	Wonder	2027-05-06	4	San Diego	11B	UNSTATED	135.75	N
+CAN	Wonder	2027-05-24	7	Vancouver	11B	UNSTATED	193.5	N
+CAN	Wonder	2027-08-30	7	Vancouver	11B	UNSTATED	211.2	N
+CAN	Wonder	2027-09-20	4	Vancouver	11B	UNSTATED	137.25	N
+FLR	Destiny	2027-01-07	4	Fort Lauderdale	5C	USD	257.6	N
+FLR	Destiny	2027-01-11	5	Fort Lauderdale	11B	USD	213.5	N
+FLR	Destiny	2027-01-16	5	Fort Lauderdale	11B	USD	203.7	N
+FLR	Destiny	2027-01-21	4	Fort Lauderdale	5A	USD	253.4	N
+FLR	Destiny	2027-01-25	5	Fort Lauderdale	11B	USD	207.9	N
+FLR	Destiny	2027-01-30	7	Fort Lauderdale	9B	USD	244.3	N
+FLR	Destiny	2027-02-06	7	Fort Lauderdale	11B	USD	246.35	N
+FLR	Destiny	2027-02-13	5	Fort Lauderdale	11C	USD	249.9	N
+FLR	Destiny	2027-02-22	5	Fort Lauderdale	11C	USD	245.7	N
+FLR	Destiny	2027-02-27	5	Fort Lauderdale	11B	USD	207.9	N
+FLR	Dream	2027-01-03	5	Fort Lauderdale	11B	USD	250.6	N
+FLR	Dream	2027-01-11	4	Fort Lauderdale	11C	USD	203.7	N
+FLR	Dream	2027-01-18	4	Fort Lauderdale	5B	USD	203.0	N
+FLR	Dream	2027-01-22	7	Fort Lauderdale	11B	USD	193.9	N
+FLR	Dream	2027-02-08	4	Fort Lauderdale	7A	USD	250.6	N
+FLR	Dream	2027-02-15	4	Fort Lauderdale	11B	USD	238.0	N
+FLR	Dream	2027-02-19	7	Fort Lauderdale	11B	USD	231.7	N
+FLR	Dream	2027-02-26	3	Fort Lauderdale	7A	USD	215.6	N
+FLR	Dream	2027-03-01	4	Fort Lauderdale	11B	USD	180.7	N
+FLR	Dream	2027-03-05	3	Fort Lauderdale	11B	USD	194.35	N
+FLR	Dream	2027-03-08	4	Fort Lauderdale	11B	USD	235.3	N
+FLR	Dream	2027-03-12	3	Fort Lauderdale	11B	USD	218.4	N
+FLR	Dream	2027-03-19	3	Fort Lauderdale	11B	USD	224.7	N
+FLR	Fantasy	2027-01-06	4	Port Canaveral	11C	USD	198.0	N
+FLR	Fantasy	2027-01-10	5	Port Canaveral	11C	USD	216.0	N
+FLR	Fantasy	2027-01-15	5	Port Canaveral	11C	USD	248.25	N
+FLR	Fantasy	2027-01-20	4	Port Canaveral	9D	USD	207.75	N
+FLR	Fantasy	2027-01-24	5	Port Canaveral	7A	USD	264.75	N
+FLR	Fantasy	2027-01-29	5	Port Canaveral	7A	USD	244.5	N
+FLR	Fantasy	2027-02-03	4	Port Canaveral	7A	USD	228.9	N
+FLR	Fantasy	2027-02-07	5	Port Canaveral	7A	USD	304.5	N
+FLR	Fantasy	2027-02-12	5	Port Canaveral	11C	USD	276.75	Y
+FLR	Fantasy	2027-02-26	5	Port Canaveral	11C	USD	210.0	Y
+FLR	Fantasy	2027-03-03	4	Port Canaveral	11C	USD	231.7	N
+FLR	Fantasy	2027-03-07	5	Port Canaveral	11C	USD	231.7	Y
+FLR	Treasure	2027-01-09	7	Port Canaveral	11C	USD	210.7	N
+FLR	Treasure	2027-01-16	7	Port Canaveral	7A	USD	289.1	N
+FLR	Treasure	2027-01-23	7	Port Canaveral	9D	USD	224.0	N
+FLR	Treasure	2027-01-30	7	Port Canaveral	11C	USD	231.0	N
+FLR	Treasure	2027-02-06	7	Port Canaveral	11C	USD	215.6	N
+FLR	Treasure	2027-02-13	7	Port Canaveral	11C	USD	279.3	N
+FLR	Treasure	2027-02-20	7	Port Canaveral	11C	USD	217.0	N
+FLR	Treasure	2027-02-27	7	Port Canaveral	11C	USD	240.1	N
+FLR	Treasure	2027-03-06	7	Port Canaveral	11C	USD	261.8	N
+FLR	Treasure	2027-05-15	7	Port Canaveral	11C	USD	222.6	N
+FLR	Treasure	2027-05-29	7	Port Canaveral	11C	USD	285.6	N
+FLR	Wish	2027-01-08	3	Port Canaveral	7A	USD	279.0	N
+FLR	Wish	2027-01-11	4	Port Canaveral	7A	USD	261.0	N
+FLR	Wish	2027-01-22	3	Port Canaveral	7A	USD	279.0	N
+FLR	Wish	2027-01-25	4	Port Canaveral	11C	USD	213.0	N
+FLR	Wish	2027-01-29	3	Port Canaveral	7A	USD	279.0	N
+FLR	Wish	2027-02-22	4	Port Canaveral	11C	USD	262.5	N
+FLR	Wish	2027-03-01	4	Port Canaveral	11B	USD	290.5	Y
+FLR	Wish	2027-03-05	3	Port Canaveral	11C	USD	255.0	N
+FLR	Wish	2027-03-08	4	Port Canaveral	11B	USD	281.4	Y
+MIL	Destiny	2027-01-02	5	Fort Lauderdale	11B	USD	196.3	N
+MIL	Destiny	2027-01-07	4	Fort Lauderdale	5C	USD	239.2	N
+MIL	Destiny	2027-01-11	5	Fort Lauderdale	11B	USD	198.25	N
+MIL	Destiny	2027-01-16	5	Fort Lauderdale	11B	USD	189.15	N
+MIL	Destiny	2027-01-21	4	Fort Lauderdale	5A	USD	235.3	N
+MIL	Destiny	2027-01-25	5	Fort Lauderdale	11B	USD	193.05	N
+MIL	Destiny	2027-01-30	7	Fort Lauderdale	9B	USD	226.85	N
+MIL	Destiny	2027-02-06	7	Fort Lauderdale	11B	USD	246.35	N
+MIL	Destiny	2027-02-13	5	Fort Lauderdale	11C	USD	232.05	N
+MIL	Destiny	2027-02-22	5	Fort Lauderdale	11C	USD	228.15	N
+MIL	Destiny	2027-02-27	5	Fort Lauderdale	11B	USD	193.05	N
+MIL	Dream	2027-01-03	5	Fort Lauderdale	11B	USD	232.7	N
+MIL	Dream	2027-01-11	4	Fort Lauderdale	9D	USD	200.85	N
+MIL	Dream	2027-01-22	7	Fort Lauderdale	9D	USD	189.15	N
+MIL	Dream	2027-02-01	4	Fort Lauderdale	11B	USD	193.2	N
+MIL	Dream	2027-02-08	4	Fort Lauderdale	7A	USD	232.7	N
+MIL	Dream	2027-02-15	4	Fort Lauderdale	11B	USD	221.0	N
+MIL	Dream	2027-02-19	7	Fort Lauderdale	11B	USD	215.15	N
+MIL	Dream	2027-02-26	3	Fort Lauderdale	7A	USD	200.2	Y
+MIL	Dream	2027-03-01	4	Fort Lauderdale	11B	USD	180.7	N
+MIL	Dream	2027-03-05	3	Fort Lauderdale	11B	USD	194.35	N
+MIL	Dream	2027-03-05	3	Fort Lauderdale	7A	USD	226.85	N
+MIL	Dream	2027-03-08	4	Fort Lauderdale	11B	USD	235.3	N
+MIL	Dream	2027-03-12	3	Fort Lauderdale	9D	USD	214.5	N
+MIL	Fantasy	2027-01-06	4	Port Canaveral	11C	USD	184.8	N
+MIL	Fantasy	2027-01-10	5	Port Canaveral	11C	USD	201.6	N
+MIL	Fantasy	2027-01-15	5	Port Canaveral	11C	USD	231.7	N
+MIL	Fantasy	2027-01-20	4	Port Canaveral	9D	USD	193.9	N
+MIL	Fantasy	2027-01-24	5	Port Canaveral	7A	USD	247.1	N
+MIL	Fantasy	2027-01-29	5	Port Canaveral	7A	USD	228.2	N
+MIL	Fantasy	2027-02-03	4	Port Canaveral	7A	USD	228.9	N
+MIL	Fantasy	2027-02-07	5	Port Canaveral	7A	USD	284.2	N
+MIL	Fantasy	2027-02-12	5	Port Canaveral	11C	USD	258.3	Y
+MIL	Fantasy	2027-02-26	5	Port Canaveral	11C	USD	210.0	Y
+MIL	Fantasy	2027-03-03	4	Port Canaveral	11C	USD	231.7	N
+MIL	Fantasy	2027-03-07	5	Port Canaveral	11C	USD	231.7	Y
+MIL	Magic	2027-01-11	4	Galveston	11B	USD	141.4	N
+MIL	Magic	2027-01-15	5	Galveston	11B	USD	142.8	N
+MIL	Magic	2027-01-24	7	Galveston	11B	USD	144.9	N
+MIL	Magic	2027-01-31	7	Galveston	11B	USD	149.1	N
+MIL	Magic	2027-02-12	5	Galveston	11B	USD	166.6	N
+MIL	Magic	2027-02-17	4	Galveston	11B	USD	172.9	N
+MIL	Magic	2027-02-21	5	Galveston	11B	USD	142.1	N
+MIL	Magic	2027-02-26	5	Galveston	11B	USD	142.1	N
+MIL	Magic	2027-03-31	4	Galveston	11B	USD	193.2	Y
+MIL	Magic	2027-04-04	5	Galveston	11B	USD	180.75	Y
+MIL	Magic	2027-04-09	5	Galveston	11B	USD	153.75	Y
+MIL	Magic	2027-04-14	4	Galveston	11B	USD	186.75	Y
+MIL	Treasure	2027-01-09	7	Port Canaveral	11C	USD	195.65	N
+MIL	Treasure	2027-01-16	7	Port Canaveral	7A	USD	268.45	N
+MIL	Treasure	2027-01-23	7	Port Canaveral	9D	USD	224.0	N
+MIL	Treasure	2027-01-30	7	Port Canaveral	11C	USD	214.5	N
+MIL	Treasure	2027-02-06	7	Port Canaveral	11C	USD	200.2	N
+MIL	Treasure	2027-02-13	7	Port Canaveral	11C	USD	259.35	N
+MIL	Treasure	2027-02-20	7	Port Canaveral	11C	USD	201.5	N
+MIL	Treasure	2027-02-27	7	Port Canaveral	11C	USD	222.95	N
+MIL	Treasure	2027-03-06	7	Port Canaveral	11C	USD	243.1	N
+MIL	Wish	2027-01-08	3	Port Canaveral	7A	USD	260.4	N
+MIL	Wish	2027-01-11	4	Port Canaveral	7A	USD	243.6	N
+MIL	Wish	2027-01-22	3	Port Canaveral	7A	USD	260.4	N
+MIL	Wish	2027-01-25	4	Port Canaveral	11C	USD	198.8	N
+MIL	Wish	2027-01-29	3	Port Canaveral	7A	USD	260.4	N
+MIL	Wish	2027-02-15	4	Port Canaveral	11C	USD	309.4	N
+MIL	Wish	2027-02-22	4	Port Canaveral	11B	USD	246.4	N
+MIL	Wish	2027-03-01	4	Port Canaveral	11B	USD	269.75	Y
+MIL	Wish	2027-03-08	4	Port Canaveral	11B	USD	261.3	Y
+MIL	Wonder	2027-01-07	3	San Diego	9D	USD	173.55	N
+MIL	Wonder	2027-01-10	5	San Diego	11B	USD	126.75	N
+MIL	Wonder	2027-01-18	4	San Diego	11B	USD	130.0	N
+MIL	Wonder	2027-01-22	3	San Diego	11B	USD	143.0	N
+MIL	Wonder	2027-01-25	4	San Diego	11C	USD	111.15	N
+MIL	Wonder	2027-01-29	3	San Diego	11C	USD	154.05	N
+MIL	Wonder	2027-02-01	4	San Diego	11B	USD	128.7	N
+SCAL	Wonder	2027-01-10	5	San Diego	11B	USD	146.25	N
+SCAL	Wonder	2027-01-18	4	San Diego	11B	USD	140.0	N
+SCAL	Wonder	2027-01-22	3	San Diego	9D	USD	182.0	N
+SCAL	Wonder	2027-01-25	4	San Diego	11B	USD	124.6	N
+SCAL	Wonder	2027-01-29	3	San Diego	11B	USD	170.1	N
+SCAL	Wonder	2027-02-01	4	San Diego	11B	USD	138.6	N
+SCAL	Wonder	2027-02-22	4	San Diego	11B	USD	128.7	N
+SCAL	Wonder	2027-02-26	3	San Diego	11B	USD	140.4	Y
+SCAL	Wonder	2027-03-01	4	San Diego	11B	USD	130.0	N
+SCAL	Wonder	2027-03-05	3	San Diego	11B	USD	159.25	N
+SCAL	Wonder	2027-09-20	4	Vancouver	11B	USD	118.95	Y
+SCAL	Wonder	2027-09-24	7	San Diego	11B	USD	130.0	Y
+SCAL	Wonder	2027-09-24	7	San Diego	6A	USD	209.95	Y
