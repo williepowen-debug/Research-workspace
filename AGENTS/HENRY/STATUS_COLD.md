@@ -1978,3 +1978,47 @@ Record: `research/2026-12-22_1222-close/`.
 
 - **Session Tue 12/22 morning (prome-fc5, henry-1759-fc5, laptop):** 12/21 closes graded; 10Y red to WALTER and TERRY; WALTER lane 2 → 0; corrections rc 0. Dashboard, gamma and `credit_monitor.py` NOT RUN (bounded session; the monitor uses the stopped chart host).
 - **Session Tue 12/22 evening (prome-fc5, henry-1806-fc5, laptop):** 12/22 closes and 12/21 official cells graded; packets to TERRY and WALTER 16:12 ET; inbox and WALTER lane to 0 (VIOLET's VIX packet included); three releases added to ECON_CALENDAR; corrections rc 0. Dashboard, gamma and `credit_monitor.py` NOT RUN.
+
+## ROT-12/23c — pointer blocks for 11/30 to 12/21, volatility rows 12/08 to 12/16 and the full credit table, verbatim from STATUS.md (12/23 evening)
+
+## MON 12/21 CLOSE BLOCK rotated verbatim to `STATUS_COLD.md` § ROT-12/22e. Still live from it: 12/21 settled S&P 7,349.16, VIX 17.00 (FRED), 10-year 5.02, KRE 60.70 ex-dividend 0.472 (sum 61.17), RSP 214.79; the red line is not a sell signal by itself (record S&P close 10/06 with the 10-year at 5.27; next-session mean −0.27%, n=35, t about −1.9, clustered).
+
+## MON 12/21 LEG 1 AND FRI 12/18 CLOSE BLOCKS rotated verbatim to `STATUS_COLD.md` § ROT-12/22a and § ROT-12/22b. Still live from them: 12/18 settled S&P 7,301.33, VIX 17.39, HY 365 (FRED), KRE 61.19, RSP 215.04 (Nasdaq historical); KRE trailed on 12/16, 12/17 and 12/18, cause not established; one-driver count 4 of 15 through 12/18.
+
+## FRI 12/18 LEG 1 AND THU 12/17 CLOSE (D:L1720) BLOCKS rotated verbatim to `STATUS_COLD.md` § ROT-12/18c and § ROT-12/18d. Still live from them: 12/17 settled S&P 7,196.60, VIX 20.38 (FRED), KRE 61.33, RSP 212.57 (Nasdaq historical); the vendor's daily dollar-yen bar closes at its own open, so take FX day changes from hourly bars.
+
+## THU 12/17 MIDDAY (D:L1710) AND WED 12/16 CLOSE (D:L1709) BLOCKS rotated verbatim to `STATUS_COLD.md` § ROT-12/18a and § ROT-12/18b (12/18). Still live from them: KRE 12/16 settled 60.54, S&P 12/16 6,974.08 red (FRED); the one-driver count denominator is corrected (4 of 13 through 12/16); KRE ex-dividend Mon 12/21 (State Street schedule, REGINALD), no dividend allowance in my letter: a 16:00 close under 60 that day FIRES and I report close, dividend and sum.
+
+## WED 12/16 MIDDAY BLOCK (D:L1705) rotated verbatim to `STATUS_COLD.md` § ROT-12/17b (12/17 close). Still live from it: S&P red FIRED 12/14 (FRED 6,984.58); KRE 12/15 settled 60.24; November PPI −0.1%, no band; the broadening marker FIRED on the 12/11, 12/14 and 12/15 cells; HY 391 [12/15] is the 2026 high.
+
+## SUN 12/13 NIGHT AND MON 12/14 CLOSE BLOCKS rotated verbatim to `STATUS_COLD.md` § ROT-12/16a and § ROT-12/16b (12/16). Still live from them: federal funding runs to 2027-03-19; KRE orange and S&P red FIRED on the 12/14 close; the TWO STORIES read, with its count corrected above.
+
+## FRI 12/11 CLOSE BLOCK (D:L1610) rotated verbatim to `STATUS_COLD.md` § ROT-12/14a (12/14). Still live from it: KRE 12/11 settled 62.54 (two routes, orange NOT FIRED then); S&P 12/11 7,066.17 (FRED, red NOT FIRED then); KRE fell 1.90% on 12/11 while the S&P rose and yields fell.
+
+## FRI 12/11 MORNING BLOCK (D:L1599) rotated verbatim to `STATUS_COLD.md` § ROT-12/13b (12/13). Still live from it: **HEN-KRE-Y FIRED on the 12/10 close (63.75, two routes)**; S&P yellow and orange FIRED on the 12/10 close (7,046.57 FRED); VIX 12/10 settle 26.23, backwardation; no duration bid on the −2.9% day; HEN-66 0.42 and its conditionals SUPERSEDED 12/19 (0.75, top block).
+
+## THU 12/10 08:30 ET — NOVEMBER CPI BLOCK rotated verbatim to `STATUS_COLD.md` § ROT-12/13a (12/13). Still live from it: core +0.245% m/m (0.2), third deceleration (0.335, 0.296, 0.245), 3-month annualised 3.56% [api.bls.gov]; headline −0.083% on gasoline; shelter +0.41, food at home +0.65; leg (a) NOT MET (HEN-66 re-marked 12/19, top block).
+
+## WED 12/09 CLOSE — rotated verbatim to `STATUS_COLD.md` § ROT-12/11a (12/11). Still live from it: 12/02 grading order RANGE, confirmed on FRED SP500 12/09 (7,258.07); VIX 12/09 settle 20.73 (FRED VIXCLS; the 20.66 vendor read was 0.07 low).
+
+## WED 12/09 14:00 ET — FOMC BLOCK rotated verbatim to `STATUS_COLD.md` § ROT-12/10a (12/10). Still live from it: hike to 4.00–4.25 (12–0), guidance dropped; 2027 median dot 4.625; HEN-63 RESOLVED-HIT (Brier 0.09); branch A by its dot test, not its tape; press conference from secondary reports only ("no January promise").
+
+## EARLIER BLOCKS (12/02 – 12/09 boot) — rotated verbatim to `STATUS_COLD.md` § ROT-12/09b (12/09 closeout) and § ROT-12/10a (the 12/09 14:00 ET block), which also holds the pointers to § ROT-12/09a, ROT-12/08a, ROT-12/07g
+
+Still live from them: **HEN-66 kill = one figure (2027 median dot above 4.125)**, the 12/08 memo's 4.375 was a slip; **repo leg withdrawn** (LIQUID owns the standing-repo figure). Forward view to Fri 12/11 (12/08, DISCRETIONARY): a close under 7,000 about 25%, over the 200-day about 20%, range about 55%. Federal funding lapses 12:00 a.m. Sat 12/12 without a new law (P.L. 119-103 Div. A Sec. 106(3)); lost while it lasts: PPI 12/15, BEA 12/18, GDP and PCE 12/23. Nvidia 10-Q **filed on time 12/9 16:41:29 ET** (my DISCRETIONARY 55% on time: the on-time side; § WED 12/09 CLOSE).
+
+| 12/08 | **7,257.08** [FRED] | **21.83** [FRED] | 23.37 | 22.82 | VIX9D over VIX: front end bid into the decision |
+| 12/09 FOMC | **7,258.07 (+0.01%)** [FRED] | **20.73** [FRED; vendor 20.66 at 16:20 ET was 0.07 low] | 21.69 | 22.06 | contango restored (VIX3M/VIX 1.07); the event premium came out |
+| **12/10** | **7,046.57 (−2.92%)** [FRED] | **26.23** [FRED] | 28.34 | 25.83 | **backwardation** (VIX3M/VIX 0.985; VIX9D over VIX): a sell-off with no single cause found (WALTER 009) |
+| 12/11 | 7,066.17 (+0.28%) [FRED] | 23.25 [FRED] | 23.29 | 24.22 | contango (VIX3M/VIX 1.04) |
+| 12/14 | 6,984.58 (−1.15%) [FRED] | 24.61 [FRED] | 25.27 | 25.06 | VIX9D over VIX |
+| **12/15** | **6,893.46 (−1.30%)** [FRED] | **25.40** [FRED] | 26.04 | 25.83 | VIX9D over VIX; VIX3M/VIX 1.02 |
+| 12/16 | 6,974.08 (+1.17%) [FRED] | 23.77 [FRED] | 23.25 | 24.51 | contango (VIX3M/VIX 1.03; VIX9D under VIX) |
+
+| Series | 12/01 | 12/02 | 12/03 | 12/04 | 12/07 | 12/08 | 12/09 | 12/10 | 12/11 | 12/14 | 12/15 | 12/16 | 12/17 | 12/18 | 12/21 | 12/22 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| HY OAS | 351bp | 348bp | 348bp | 355bp | 363bp | 360bp | 365bp | **376bp** | 380bp | 385bp | **391bp** | **389bp** | **371bp** | **365bp** | **357bp** | **358bp** |
+| BB OAS | 206bp | 204bp | 204bp | 210bp | 217bp | 214bp | 217bp | **227bp** | 230bp | 236bp | **241bp** | **239bp** | **222bp** | **217bp** | **210bp** | **211bp** |
+| B OAS | 386bp | 381bp | 381bp | 388bp | 399bp | 397bp | 404bp | **417bp** | 421bp | 428bp | **437bp** | **437bp** | **416bp** | **409bp** | **399bp** | **399bp** |
+| CCC OAS | 1,353bp | 1,346bp | 1,350bp | 1,358bp | 1,364bp | 1,359bp | 1,369bp | **1,381bp** | 1,380bp | 1,374bp | **1,370bp** | **1,370bp** | **1,354bp** | **1,349bp** | **1,342bp** | **1,341bp** |
+| CCC−BB | 1,147bp | 1,142bp | 1,146bp | 1,148bp | 1,147bp | 1,145bp | 1,152bp | **1,154bp** | 1,150bp | 1,138bp | **1,129bp** | **1,131bp** | **1,132bp** | **1,132bp** | **1,132bp** | **1,130bp** |
