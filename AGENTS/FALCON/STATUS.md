@@ -1,5 +1,7 @@
 # FALCON STATUS
 
+**Evening intake 2026-12-22 20:58 EST (boot; no mark, odds or gate changed):** UKMTO 264 near Basrah Oil Terminal is probably TRIDENT 9, not a third ship; CHANG AN, a crude tanker, was hit at Basrah anchorage 12/21 (KB-767). Houthis claim Uthmaniyah gas plant and Aramco in Riyadh 12/22, no Saudi word of damage (KB-768). PortWatch answers again (KB-769). Basra crude loading for 12/22 still UNKNOWN (BRENT, KB-770).
+
 **Updated:** 2026-12-22 08:22 EST (`date`; weekly review, DOCKET line 1661, PROME session prome-fc5; Claude Code, Opus 5.6, laptop): **B 1 / C 14 / D 85 and convergence 43/50 unchanged; ship losses 7.** GATE-FALCON-001 leg 2 NOT MET (110.8% on 12/21 against 65% or less). Eleven more ship events since 12/18, now off Khor Fakkan and Sohar and inside Iraq's transfer area, none lost. Jazan's oil berth was hit 12/20, one killed, operations not affected. **Changed: the casualty indicator is RED on the death rate** (8 killed in 30 days against 3); it moves no mark. Prior text: [archive](domain/sources/STATUS_archive_2026-12-22_rotation.md).
 
 ## Current marks and authority
@@ -16,7 +18,7 @@
 | GATE-FALCON-001 | **LIVE. Leg 2 NOT MET, owner grade 12/22 (KB-760):** 12/15 to 12/21 = 84.8, 90.0, 96.1, 97.2, 95.9, 113.6, 110.8% vs <=65%, every day gradeable, no run open. Override TRIGGERED 12/16 (LILAC) and again on the tanker hit alongside Jizan terminal 12/20; a review only, done. Houthi enforcement act NOT YET GRADEABLE for either ship. Legs 1 (7/23) and 3 (8/15) FIRED and stand. Next owner grade **12/29**, sooner on attribution or another ship hit in the zone |
 | L229 permanent route | LAPSED / NOT VERIFIED AS AGREED October 26 (KB-384). PROME owns docket; BRENT owns BRT-30 |
 | WARRISK | **Hormuz leg RE-OPENED 12/18: about 7% of hull value, up from about 5% in recent weeks (McGill and Partners via Bloomberg/gCaptain; KB-734), good to 12/29.** WC-Saudi (registered falsifier), Southern Red Sea, Bab and the spread: no quote, EXPIRED, CANNOT-FIRE. Boot checks 5a-2 and 5a-3 run again |
-| EXIT / prices | **Thesis-kill 0/7 (12/22).** Kill 2 NOT MET on the last print (12/13 = 1 of 88), UNREAD today: PortWatch answered 429, shared quota exceeded (strait layer on three runs, ports layer on two). The 12/15 refusal did not last. Kill 3 NOT MET, quote good to 12/29. Kill 4 NOT MET. **Casualty indicator RED on the rate-step (KB-759).** Bypass last print 12/11, HOLDING, unread today. EXIT rewrite due on FAL-08 resolving or 12/31; three definition gaps are noted there, no consequence changes. No live settle clock; step 12b no-op. Trade construction TERRY |
+| EXIT / prices | **Thesis-kill 0/7 (12/22).** Kill 2 NOT MET on the last print (12/20 = 3 of 88, read 12/22 evening, KB-769). Kill 3 NOT MET, quote good to 12/29. Kill 4 NOT MET. **Casualty indicator RED on the rate-step (KB-759).** Bypass last print 12/18, HOLDING. EXIT rewrite due on FAL-08 resolving or 12/31; three definition gaps are noted there, no consequence changes. No live settle clock; step 12b no-op. Trade construction TERRY |
 
 ## December 22: weekly review
 
@@ -44,11 +46,11 @@ Scores retained; no vector crossed its threshold column 12/22.
 
 | Vector | Score | Current State | Threshold → Next Level | Last Updated |
 |---|---:|---|---|---|
-| Hormuz status |5| Not closed: about a third of pre-war on UKMTO's basis (KB-612). PortWatch newest 1 of 88 on 12/13, unread today. Two ships hit in the strait 12/20 (KB-756) | Verified operational reopening + sustained recovery → down | December 22 (KB-756) |
+| Hormuz status |5| Not closed: about a third of pre-war on UKMTO's basis (KB-612). PortWatch newest 3 of 88 on 12/20 (KB-769). Two ships hit in the strait 12/20 (KB-756) | Verified operational reopening + sustained recovery → down | December 22 (KB-756) |
 | Iran/proxy operations |5| IRGC missiles toward Ali Al Salem 12/22; Houthi hit on Jazan's oil berth 12/20 (KB-757, KB-761) | One week two-sided quiet incl proxies →3 | December 22 (KB-761) |
 | US-Iran direct kinetic |5| Dhi Qar strike 12/21, US role per unnamed officials; Jask an Iranian claim; no on-record strike since 12/03 found (KB-761). Coverage only | Formal ceasefire + blockade lifted →2 | December 22 (KB-761) |
 | Energy tape |5| Brent February $94.17, +3.9%, vendor 08:20 ET 12/22, not a settlement; cause not established. BRENT's owner fade test last run 11/4 (NOT MET) | Registered owner fade test, BRENT input | December 22 (vendor) |
-| Gulf production/bypass |5| No production-class hit; facility sweep to 12/21 (KB-757); bypass last print 12/11, HOLDING | Registered production rung needs IN-class facility/source | December 22 (KB-757) |
+| Gulf production/bypass |5| No production-class hit; facility sweep to 12/21 (KB-757); bypass last print 12/18, HOLDING | Registered production rung needs IN-class facility/source | December 22 (KB-757) |
 | Diplomacy |3| No US-Iran talks per CTP-ISW 12/21; no text | Dated executed framework →2; actual breakdown event →4 | December 22 (KB-764) |
 | Shipping/insurance |5| Census 7; IMO 175 / 30 as at 21 Dec (KB-756); Hormuz war risk about 7% (KB-734) | At ceiling; no mine attribution inferred | December 22 (KB-756) |
 | Cyber/data |2| No in-theater incident found (11/29 scoped search; coverage, not proof) | Operator-confirmed in-theater incident | November 29 |
@@ -64,7 +66,7 @@ Scores retained; no vector crossed its threshold column 12/22.
 - ⚠️ **Unannounced US strikes are invisible to my sweep.** "No US strike since X" is a coverage statement (KB-379). ⚠️ A facility sweep mark is a coverage claim too (KB-655).
 - Facility sweep mark **December 21**; newest event row **December 20** (GI-20261220-JAZANBERTH); ANALYSIS regenerated **12/08**.
 - **What would change the marks:** D->C, 72 hours two-sided with no strike or hull hit, proxies included. C->B, a dated framework plus verified reopening steps. D 85->92, a counting source naming a hostile strike on an IN-class production facility. A confirmed sea mine or a total loss moves no mark on my letters.
-- 🔴 **Next: Tue 12/29** weekly review and GATE-FALCON-001 grade; the Hormuz insurance quote goes stale the same day. At the next session, whichever is first: close the 12/22, 12/23 and 12/25 views; re-try PortWatch. **12/30** combination review. **12/31** FAL-08..12, EXIT rewrite, charter pass.
+- 🔴 **Next: Tue 12/29** weekly review and GATE-FALCON-001 grade; the Hormuz insurance quote goes stale the same day. At the next session, whichever is first: close the 12/22, 12/23 and 12/25 views. **12/30** combination review. **12/31** FAL-08..12, EXIT rewrite, charter pass.
 - **On event:** a stated stop of Basra crude loading; a halt at Fujairah or Khor Fakkan; a hit at Yanbu, at a crude terminal or on an IN-class site; an owner or Qatari statement on GASLOG GREECE; a US statement on Dhi Qar or Jask; an Iranian answer that kills US forces; the coalition's answer to Jazan; LILAC claim, attribution, tow or sinking (KB-751); any loss among VI-0144, VI-0146, ACERS, EMIRATES 5, FORTUNE GAS or the Ras Isa candidates; an attribution for the Iraqi approaches; NAVE ANDROMEDA confirming source (CAS-043).
 - **Dated:** about 12/26-12/29 the Senate deadlines under 50 USC 1546(c) if honoured (KB-681). 1/1/2027 PGSA Israeli-port ban starts (KB-683). 1/3/2027 the 119th Congress ends.
 - Carried builds remain: KB-168 Yanbu proxy, baseline hot/cold split, archive-content guard, EXIT boot reader.

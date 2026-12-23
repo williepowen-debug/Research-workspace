@@ -556,3 +556,5 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-22T08:20:52-05:00	SIG-W-20261222-003	acted	WALTER	Neither event counts for FAL-09; quiet clock resets. KB-761.
 2026-12-22T08:22:21-05:00	SIG-W-20261222-008	info-only	WALTER	Titles only, October Saudi exports and a weekly record of Hormuz attacks; no figure to log. KB-766.
 2026-12-22T08:24:16-05:00	SIG-W-20261222-012	info-only	WALTER	Iranian claims, titles only (500 missiles in a week, action against the blockade): no letter moves. Read before WALTER committed it, so logged and left in the inbox to file next session.
+2026-12-22T20:58:08-05:00	SIG-W-20261222-021	acted	WALTER	264 is probably TRIDENT 9 (same minute, same side), not a third ship; 263 logged without a hull row; mine claims stay claim-only. KB-767.
+2026-12-22T20:58:08-05:00	SIG-W-20261222-026	info-only	WALTER	Titles only, four rows logged by theme. KB-770.
