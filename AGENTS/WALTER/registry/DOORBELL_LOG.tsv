@@ -1312,3 +1312,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-23	VULCAN	SIG-W-20261223-019	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents about 16:01 ET: only WALTER and PROME on this machine; Remote Control off, so other desks UNKNOWN, not DARK; no doorbell (row written 16:02 ET)
 2026-12-23	VULCAN	SIG-W-20261223-021	NONE	L1-UNKNOWN	NO	NA	NA	NA		Remote Control off; desk state not visible from this laptop, UNKNOWN not DARK
 2026-12-23	BROCK	SIG-W-20261223-021	NONE	L1-UNKNOWN	NO	NA	NA	NA		Remote Control off; desk state not visible from this laptop, UNKNOWN not DARK
+2026-12-23	CORAL	SIG-W-20261223-023	NONE	L1-UNKNOWN	NO	NA	NA	NA		Remote Control off; no session evidence read
