@@ -369,3 +369,4 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-23T10:40:04-05:00	SIG-W-20261223-002	acted	INBOX_WALTER	10.3 ft used; exposure table for four counties, STATUS_DETAIL BB2 -> ML-CORAL-257
 2026-12-23T10:40:04-05:00	SIG-W-20261223-004	noted	INBOX_WALTER	HOMER grades; South line -> ML-CORAL-262
 2026-12-23T10:40:04-05:00	SIG-W-20261223-007	acted	INBOX_WALTER	Palm Coast read at source -> ML-CORAL-259
+2026-12-23T12:15:27-05:00	SIG-W-20261223-009	acted	INBOX_WALTER	Blackwater 16.5 ft confirmed at NWPS and NWS; homes in reach, no count; no event row; STATUS_DETAIL BB2 addendum -> ML-CORAL-268

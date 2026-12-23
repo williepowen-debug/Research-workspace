@@ -19,7 +19,7 @@
 ## NEXT SESSION / OWED
 
 - **Wed 12/30:** MSI #21. **12/31:** CORAL-03 (OIR Isaias ≥ $800M), CORAL-04 (FEMA notice), SIRS, BKU Call Report.
-- **Next session, first:** Panhandle flood: any declaration (OpenFEMA), any gauge at major (Choctawhatchee crests 12/27–28), damage counts. Any one opens an event row.
+- **Next session, first:** Panhandle flood: any declaration (OpenFEMA), any gauge at major (Choctawhatchee crests 12/27–28), damage counts; **did homes flood below the Highway 4 bridge at Baker (Blackwater crest forecast 16.5 ft, 12/24 ~01:00 ET)**. Any one opens an event row.
 - **First January session:** FLOOD RE-SIZE 2 (Broward 12/17 check included); OLD-FILE RETIREMENT (charter step 18b).
 - **Thu 1/14/2027:** FL Realtors December; closes the Oct–Dec reading guide.
 - **2/16/2027 falsify grade:** criterion 4 evidence for condo building insurance (§ BA3); look for a second insurer first.
@@ -34,5 +34,6 @@
 
 ## MAIL STATE
 
+**12:15 ET 12/23, second session (Will-launched window, boot):** SIG-W-20261223-009 acted, `inbox/WALTER/` 0. Not a closeout; NEXUS_BRIEF untouched (no figure or send changed).
 `inbox/` top-level 0 · `inbox/WALTER/` 0. Outbound: PROME memo; packets to TERRY, AEOLUS.
 Session-end checks 12/23: 1b orphan run · 1c consumer check on 22,517 → 63,565: 29 candidates, 0 certified stale, no packet (MARCO owns the figure) · 1c-bis not run (no LEDGER_GLOB file; KB updated) · 1d not applicable (no auto-memory) · 1e weekday check clean.
