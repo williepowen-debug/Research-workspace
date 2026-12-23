@@ -1,10 +1,10 @@
-# BOND receipt — 2026-12-23 Wednesday, morning wake by PROME prome-ebe
+# BOND receipt — 2026-12-23 Wednesday, second wake by PROME prome-ebe
 
-Claude Code, model `claude-opus-5-6`, Linux/WSL (desktop). Written 2026-12-23 10:46 ET. The 12/22 receipt is in git history.
+Claude Code, model `claude-opus-5-6`, Linux/WSL (desktop). Written 2026-12-23 11:09 ET. The morning receipt is in git history.
 
 | Item | Action | Workbook rows | STATUS change |
 |---|---|---|---|
-| D:L1838, comparison spec | FROZEN and sent to REGINALD and CREED (84ee0c3a80) | KB-BND-727 | credit paragraph |
-| D:L1740, 5Y TIPS-R `91282CRR4` | ARMED, not graded: sale 13:00 ET | none | none |
-| D:L1766, encode of WILL_QUEUE 944 C; HY count to 12/18 | LOCATED at VX.tsv line 3; count not posted 10:43 ET | KB-BND-709 | credit paragraph |
-| WALTER SIG-W-20261223-003 | READ, one `board_log.tsv` row | KB-BND-726 | forward view |
+| D:L1838, REGINALD bank cells (61c7df699a) | READ whole, joined, five points ruled; packet to processed | KB-BND-728, 729 | regional-bank paragraph |
+| D:L1838, CREED securitized cells (96ea0d6e88) | READ whole, joined, modification leg ruled; packet to processed | KB-BND-728; caveats on 724, 725 | refinancing figures caveated |
+| D:L1740, 5Y TIPS-R `91282CRR4` | Not this session: separate wake after 13:00 ET | none | none |
+| D:L1766, high-yield count to 12/18 | Not looked at: nothing fetched this session | none | none |

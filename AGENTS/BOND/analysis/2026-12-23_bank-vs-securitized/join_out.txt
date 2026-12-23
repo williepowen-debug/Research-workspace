@@ -1,0 +1,192 @@
+
+## AS WRITTEN => ('LOCAL TROUBLE', 7, 1, 1, 5)
+   NYC-MF UNCLEAR 
+   NYC-NOO UNCLEAR 
+   FL-MF COPING 
+   FL-NOO UNCLEAR was COPING; ex_largest->UNCLEAR
+   CA-MF UNCLEAR was HIDDEN; ex_growth_over_25pct->VISIBLE
+   CA-NOO CALM 
+   TX-MF VISIBLE 
+   TX-NOO CALM 
+   DC-MF THIN 
+   DC-NOO UNCLEAR was COPING; ex_largest->UNCLEAR
+
+## 1 June figures for blanks (primary read only; reruns unchanged) => ('LOCAL TROUBLE', 7, 1, 1, 5)
+   NYC-MF UNCLEAR 
+   NYC-NOO UNCLEAR 
+   FL-MF COPING 
+   FL-NOO UNCLEAR was COPING; ex_largest->UNCLEAR
+   CA-MF UNCLEAR was HIDDEN; ex_growth_over_25pct->VISIBLE
+   CA-NOO CALM 
+   TX-MF VISIBLE 
+   TX-NOO CALM 
+   DC-MF THIN 
+   DC-NOO UNCLEAR was COPING; ex_largest->UNCLEAR
+
+## 2 void a rerun under 5 banks => ('LOCAL TROUBLE', 7, 1, 2, 4)
+   NYC-MF UNCLEAR 
+   NYC-NOO UNCLEAR 
+   FL-MF COPING 
+   FL-NOO UNCLEAR was COPING; ex_largest->UNCLEAR
+   CA-MF UNCLEAR was HIDDEN; ex_growth_over_25pct->VISIBLE
+   CA-NOO CALM 
+   TX-MF VISIBLE 
+   TX-NOO CALM 
+   DC-MF THIN 
+   DC-NOO COPING 
+
+## 3 lost E2 is not a changed result => ('LOCAL TROUBLE', 7, 1, 2, 4)
+   NYC-MF UNCLEAR 
+   NYC-NOO UNCLEAR 
+   FL-MF COPING 
+   FL-NOO UNCLEAR was COPING; ex_largest->UNCLEAR
+   CA-MF UNCLEAR was HIDDEN; ex_growth_over_25pct->VISIBLE
+   CA-NOO CALM 
+   TX-MF VISIBLE 
+   TX-NOO CALM 
+   DC-MF THIN 
+   DC-NOO COPING 
+
+## 5 any single bank, not only the largest => ('UNINFORMATIVE (line 5)', 7, 0, 1, 6)
+   NYC-MF UNCLEAR 
+   NYC-NOO UNCLEAR 
+   FL-MF COPING 
+   FL-NOO UNCLEAR was COPING; ex_largest->UNCLEAR; without CITY NB OF FLORIDA->UNCLEAR; without BANKUNITED NATIONAL ASSN->HIDDEN
+   CA-MF UNCLEAR was HIDDEN; ex_growth_over_25pct->VISIBLE; without EAST WEST BANK->VISIBLE; without CITY NATIONAL BANK->VISIBLE; without CATHAY BANK->VISIBLE
+   CA-NOO CALM 
+   TX-MF UNCLEAR was VISIBLE; without FROST BANK->HIDDEN
+   TX-NOO CALM 
+   DC-MF THIN 
+   DC-NOO UNCLEAR was COPING; ex_largest->UNCLEAR
+
+## 6 VISIBLE<->HIDDEN is not a changed result => ('LOCAL TROUBLE', 7, 2, 1, 4)
+   NYC-MF UNCLEAR 
+   NYC-NOO UNCLEAR 
+   FL-MF COPING 
+   FL-NOO UNCLEAR was COPING; ex_largest->UNCLEAR
+   CA-MF HIDDEN 
+   CA-NOO CALM 
+   TX-MF VISIBLE 
+   TX-NOO CALM 
+   DC-MF THIN 
+   DC-NOO UNCLEAR was COPING; ex_largest->UNCLEAR
+
+## 5+6 => ('LOCAL TROUBLE', 7, 2, 1, 4)
+   NYC-MF UNCLEAR 
+   NYC-NOO UNCLEAR 
+   FL-MF COPING 
+   FL-NOO UNCLEAR was COPING; ex_largest->UNCLEAR; without CITY NB OF FLORIDA->UNCLEAR; without BANKUNITED NATIONAL ASSN->HIDDEN
+   CA-MF HIDDEN 
+   CA-NOO CALM 
+   TX-MF VISIBLE 
+   TX-NOO CALM 
+   DC-MF THIN 
+   DC-NOO UNCLEAR was COPING; ex_largest->UNCLEAR
+
+## C modification only if serviced => ('LOCAL TROUBLE', 6, 1, 1, 4)
+   NYC-MF UNCLEAR 
+   NYC-NOO UNCLEAR 
+   FL-MF COPING 
+   FL-NOO CALM 
+   CA-MF UNCLEAR was HIDDEN; ex_growth_over_25pct->VISIBLE
+   CA-NOO CALM 
+   TX-MF VISIBLE 
+   TX-NOO CALM 
+   DC-MF THIN 
+   DC-NOO UNCLEAR was COPING; ex_largest->UNCLEAR
+
+## C2 no modification leg => ('LOCAL TROUBLE', 5, 1, 1, 3)
+   NYC-MF CALM 
+   NYC-NOO UNCLEAR 
+   FL-MF COPING 
+   FL-NOO CALM 
+   CA-MF UNCLEAR was HIDDEN; ex_growth_over_25pct->VISIBLE
+   CA-NOO CALM 
+   TX-MF VISIBLE 
+   TX-NOO CALM 
+   DC-MF THIN 
+   DC-NOO UNCLEAR was COPING; ex_largest->UNCLEAR
+
+## S same trusts => ('LOCAL TROUBLE', 9, 1, 1, 7)
+   NYC-MF UNCLEAR 
+   NYC-NOO UNCLEAR 
+   FL-MF COPING 
+   FL-NOO UNCLEAR was COPING; ex_largest->UNCLEAR
+   CA-MF UNCLEAR was HIDDEN; ex_growth_over_25pct->VISIBLE
+   CA-NOO UNCLEAR was COPING; ex_largest->UNCLEAR; ex_banc_of_california->UNCLEAR
+   TX-MF VISIBLE 
+   TX-NOO UNCLEAR 
+   DC-MF THIN 
+   DC-NOO UNCLEAR was COPING; ex_largest->UNCLEAR
+
+## S no hotels => ('LOCAL TROUBLE', 6, 1, 1, 4)
+   NYC-MF UNCLEAR 
+   NYC-NOO UNCLEAR 
+   FL-MF COPING 
+   FL-NOO CALM 
+   CA-MF UNCLEAR was HIDDEN; ex_growth_over_25pct->VISIBLE
+   CA-NOO CALM 
+   TX-MF VISIBLE 
+   TX-NOO CALM 
+   DC-MF THIN 
+   DC-NOO UNCLEAR was COPING; ex_largest->UNCLEAR
+
+## S under $25M => ('UNINFORMATIVE (line 1)', 4, 1, 0, 3)
+   NYC-MF UNCLEAR 
+   NYC-NOO CALM 
+   FL-MF CALM 
+   FL-NOO UNCLEAR was COPING; ex_largest->UNCLEAR
+   CA-MF UNCLEAR was HIDDEN; ex_growth_over_25pct->VISIBLE
+   CA-NOO CALM 
+   TX-MF VISIBLE 
+   TX-NOO CALM 
+   DC-MF THIN 
+   DC-NOO CALM 
+
+## ALL: 1,2,3,5,6,C => ('LOCAL TROUBLE', 6, 2, 2, 2)
+   NYC-MF UNCLEAR 
+   NYC-NOO UNCLEAR 
+   FL-MF COPING 
+   FL-NOO CALM 
+   CA-MF HIDDEN 
+   CA-NOO CALM 
+   TX-MF VISIBLE 
+   TX-NOO CALM 
+   DC-MF THIN 
+   DC-NOO COPING 
+
+## leave-one-out: results that differ from the primary, E2 treated as unchanged
+NYC-MF primary UNCLEAR [('VALLEY NATIONAL BANK', 'COPING', 0.085, 0.019, 20.5, -0.527), ('AMALGAMATED BANK', 'COPING', 0.055, 0.079, 45.4, -0.26)]
+NYC-NOO primary UNCLEAR []
+FL-MF primary COPING []
+FL-NOO primary COPING [('CITY NB OF FLORIDA', 'UNCLEAR', -0.87, 0.107, 18.2, -0.283), ('BANKUNITED NATIONAL ASSN', 'HIDDEN', 0.307, -0.231, -38.0, 0.541)]
+CA-MF primary HIDDEN [('EAST WEST BANK', 'VISIBLE', 0.567, 0.391, 114.3, 0.269), ('CITY NATIONAL BANK', 'VISIBLE', 0.547, 0.369, 114.3, 0.256), ('CATHAY BANK', 'VISIBLE', 0.51, 0.367, 116.0, 0.246), ('MECHANICS BANK', 'VISIBLE', 0.544, 0.381, 111.9, 0.26), ('CITIZENS BUSINESS BANK NA', 'VISIBLE', 0.505, 0.346, 114.0, 0.239), ('FARMERS&MERCHANTS BK LONG BE', 'VISIBLE', 0.564, 0.337, 114.0, 0.231), ('RIVER CITY BANK', 'VISIBLE', 0.508, 0.35, 114.0, 0.24), ('FIVE STAR BANK', 'VISIBLE', 0.504, 0.347, 114.0, 0.239)]
+CA-NOO primary COPING []
+TX-MF primary VISIBLE [('FROST BANK', 'HIDDEN', 0.246, 0.291, 18.0, -0.374)]
+TX-NOO primary UNCLEAR [('INTERBANK', 'COPING', -0.037, 0.048, 19.7, 0.047), ('MOODY NATIONAL BANK', 'COPING', 0.065, 0.066, 24.8, -0.024)]
+DC-MF primary VISIBLE []
+DC-NOO primary COPING []
+
+## B1 split, primary and all-130
+primary NYC-MF late+nonaccrual pt 0.489 $ 252.6 nco 29.0 147.5
+primary NYC-NOO late+nonaccrual pt -0.343 $ -123.9 nco 52.2 94.7
+primary FL-MF late+nonaccrual pt -0.412 $ -15.9 nco 3.1 6.9
+primary FL-NOO late+nonaccrual pt -0.498 $ -101.9 nco 15.6 0.6
+primary CA-MF late+nonaccrual pt 0.253 $ 89.7 nco 9.2 73.0
+primary CA-NOO late+nonaccrual pt 0.094 $ 94.7 nco 51.2 72.7
+primary TX-MF late+nonaccrual pt 1.419 $ 93.0 nco 0.5 7.6
+primary TX-NOO late+nonaccrual pt 0.088 $ 44.5 nco 3.9 25.6
+primary DC-MF late+nonaccrual pt 3.499 $ 47.4 nco 14.7 20.3
+primary DC-NOO late+nonaccrual pt 0.322 $ 12.1 nco 168.2 27.2
+{('nonaccrual_musd', 25): 1856.4, ('nonaccrual_musd', 26): 2156.8, ('pd90_musd', 25): 6.6, ('pd90_musd', 26): 98.5, ('modified_musd', 25): 1491.9, ('modified_musd', 26): 991.1, ('e1_musd', 25): 666.9, ('e1_musd', 26): 868.5, ('balance_musd', 25): 242517.8, ('balance_musd', 26): 262174.6, ('nco_ytd_musd', 25): 347.6, ('nco_ytd_musd', 26): 476.1}
+desk_all NYC-MF late+nonaccrual pt 0.434 $ 245.6 nco 32.3 152.4
+desk_all NYC-NOO late+nonaccrual pt -0.248 $ -86.2 nco 53.0 100.0
+desk_all FL-MF late+nonaccrual pt -0.386 $ -15.9 nco 3.1 6.9
+desk_all FL-NOO late+nonaccrual pt -0.456 $ -96.4 nco 15.6 0.6
+desk_all CA-MF late+nonaccrual pt 0.221 $ 88.9 nco 9.2 74.8
+desk_all CA-NOO late+nonaccrual pt 0.112 $ 121.1 nco 56.7 75.8
+desk_all TX-MF late+nonaccrual pt 1.481 $ 117.1 nco 0.5 6.8
+desk_all TX-NOO late+nonaccrual pt 0.053 $ 39.0 nco 3.9 26.0
+desk_all DC-MF late+nonaccrual pt 2.803 $ 45.1 nco 14.9 21.7
+desk_all DC-NOO late+nonaccrual pt 0.229 $ 9.7 nco 168.4 29.0
+{('nonaccrual_musd', 25): 2022.4, ('nonaccrual_musd', 26): 2405.2, ('pd90_musd', 25): 13.8, ('pd90_musd', 26): 99.0, ('modified_musd', 25): 1566.3, ('modified_musd', 26): 1101.0, ('e1_musd', 25): 759.6, ('e1_musd', 26): 1002.6, ('balance_musd', 25): 271969.5, ('balance_musd', 26): 294712.5, ('nco_ytd_musd', 25): 357.6, ('nco_ytd_musd', 26): 494.0}
