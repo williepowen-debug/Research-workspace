@@ -59,7 +59,7 @@
 | Metric | Value (as of) | Band |
 |---|---|---|
 | **NAHB HMI** | **24 DEC (−1), tied with the lowest since Dec 2011 (NAHB)**; sales 26, expectations 30, **traffic 16**. **Price cutters 42%** (Nov 46), **avg explicit cut 7%** (6; largest since Dec 2022); **incentives 64%** (68). ISSUER 12/16 | 🟠 **cutters ORANGE, 3pp below RED (>45%)**: fewer cut, deeper. A3 HMI ≥40 ×3 **0/3** (16 pts away). Explicit cuts understate total concessions |
-| **Builder earnings — `BUILDER.tsv`** | **★★ KBH FQ4 (Sep–Nov, SEC 12/22): orders 1,827, −24.3%; cancels 25%** (18%); adj GM 15.3% (17.8%; guide low end 16.0%). **FQ1 GUIDE: GM 11.2–12.8%, under SG&A 12.7–13.7%.** **LEN FQ4: orders 15,954, −20%**; GM 14.4% before impairments; **FQ1 GUIDE GM ~11%**; incentives 12.8% and more no longer brought sales; cancellations and bulk share UNKNOWN. **TOL −14.7%**, HOV −12.7% (secondary). **DHI FQ4 GM 19.5%, FQ1 GUIDE 18–18.5%**; orders −7%, cancels 23% | 🟠 **orders: the whole group. Margins: KB's guide sits beside Lennar's, so the 12/17 "mainly Lennar's" is withdrawn**. CRL-23 legs: **DHI ≤17.5% 50bp below guide low end** (1/19/27), PHM ≤22.0% 280bp |
+| **Builder earnings — `BUILDER.tsv`** | **★★ KBH FQ4 (Sep–Nov, SEC 12/22): orders 1,827, −24.3%; cancels 25%** (18%); adj GM 15.3% (17.8%; guide low end 16.0%). **FQ1 GUIDE: GM 11.2–12.8%, under SG&A 12.7–13.7%.** Call: ~55 communities tested for write-downs (23). **LEN FQ4: orders 15,954, −20%**; GM 14.4% before impairments; **FQ1 GUIDE GM ~11%**; incentives 12.8% and more no longer brought sales; cancellations and bulk share UNKNOWN. **TOL −14.7%**, HOV −12.7% (secondary). **DHI FQ4 GM 19.5%, FQ1 GUIDE 18–18.5%**; orders −7%, cancels 23% | 🟠 **orders: the whole group. Margins: KB's guide sits beside Lennar's, so the 12/17 "mainly Lennar's" is withdrawn**. CRL-23 legs: **DHI ≤17.5% 50bp below guide low end** (1/19/27), PHM ≤22.0% 280bp |
 | **★★ Residential construction employment** | **NOV −3.7K; OCT REVISED −16.4K → about −9.0K** (the first-print 'largest since March 2021' is erased); trailing 12 months **−35.3K** (Oct first print −40.2K); 21st month of YoY decline (FRED, HOMER sums, 12/05) | 🟠 still shrinking, more slowly than first printed |
 | Q3 GDP residential fixed investment | **−3.4% SAAR, second estimate** (Q2 +2.8): single-family −4.8%, other structures −3.7%, multifamily ~0; GDP +4.3% (FRED carrying BEA, 11/25) | 🟠 confirmed negative |
 
@@ -110,7 +110,6 @@
 | Date | Event | Watch |
 |---|---|---|
 | ~12/23–24 · 12/23 | PMMS (holiday week) · MBA wk 12/18 | A2 ≤6.50 (7.15% [12/17]); the 10-year is about 12bp higher since that survey |
-| **12/23+** | KB Home call transcript | incentives, December, cancellations |
 | **Wed 12/23 10:00 ET** | Census new-home sales (BEA same day) | **HOM-13: below 650K, 60%**; 701K+ with Oct held at 680K+ changes my mind |
 | **open** | ICE First Look Oct (Nov edition ~12/22–31 by pattern) | NOT PUBLISHED at 12/16 11:35 ET. **C1 UNGRADED from 12/12**; 90+/FC vs 882K is September data |
 | **2027-02-20** | **Next THESIS formal grade** | early only if A1 reaches its count. **A1 answered by PROME 11/25 (§7 V6):** cure half stays unreadable; UNGRADED with halves reported if the first half is not met |

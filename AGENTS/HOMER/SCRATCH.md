@@ -8,6 +8,7 @@
 |---|---|
 | KB Home FQ4 (earlier session) | Orders −24.3%; guide GM 11.2–12.8%. TERRY has it |
 | Flood ZIPs, November | Done on Realtor.com; packet to CORAL. December ~1/05–08 |
+| KB Home call (read 2026-12-22 20:43 ET) | About 55 communities checked for write-downs, from 23; no December or cancellation answer. TERRY told. 10-K (~late January) confirms the 55 |
 | Freddie MF November | 0.65%, HOM-11 HIT |
 | Fannie MF November | 0.70%, ORANGE crossed. PDF from Will (page images, no text layer: read by eye) |
 | History (Will) | `reports/2026-12-22_gse-mf-lateness-history.md` |
@@ -22,7 +23,7 @@
 
 ## Due next (in order)
 
-1. **Wed 12/23:** new-home sales 10:00 ET (grade HOM-13), BEA, MBA, KB Home call transcript (stockanalysis.com); PMMS ~12/23–24 (expect a rise: the 10-year is about 12bp higher since the 12/17 survey).
+1. **Wed 12/23:** new-home sales 10:00 ET (grade HOM-13), BEA, MBA; PMMS ~12/23–24 (expect a rise: the 10-year is about 12bp higher since the 12/17 survey).
 2. ~12/22–31 ICE First Look; 12/29 Case-Shiller Oct (HOM-10), FHFA, combination review; ~12/29–31 FMHPI Nov, Apartment List Dec.
 3. ~1/02–06 Trepp Dec; ~1/05–08 flooded ZIPs, December; January rent lateness: read CYPHER's Forte status first.
 4. 1/19 DHI FQ1 (CRL-23 resolver, CARL's); 1/20 starts; ~late January PHM, NVR, MTH, CCS and the Lennar and KB 10-Ks (cancellations, incentives).
