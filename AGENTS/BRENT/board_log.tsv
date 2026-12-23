@@ -1151,3 +1151,13 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-22 14:45:37 EST	2026-12-22_from-FALCON_basra-khor-fakkan-jazan.md	acted	INBOX	ACTION answered by packet AGENTS/FALCON/inbox/2026-12-22_from-BRENT_basra-loading-answer.md.
 2026-12-22 14:45:37 EST	2026-12-22_from-HAWK_ras-tanura-tanks-mees.md	acted	INBOX	ACTION answered by packet AGENTS/HAWK/inbox/2026-12-22_from-BRENT_ras-tanura-read.md: disruption by two outlets, no barrels, BG-02 NOT MET, no INCIDENTS row.
 2026-12-22 14:45:37 EST	2026-12-22_from-PROME_RULING-wq952-A-negative-resolution-search.md	acted	INBOX	Encoded: RULINGS R-2026-12-22-WQ-952; BRT-32 first in-window search 12/22 14:43 ET logged in thesis/prediction_notes/BRT-32.md; second search owed on or near 12/31. No row edited. Other open rows checked: BRT-07 (clock not started), BRT-34 (named print, not in the class).
+2026-12-23 14:44:20 EST	SIG-W-20261222-021	noted	INBOX_WALTER	UKMTO 263 and 264, Guards' four-tanker claim (claim only): logged on combo:gulf-access-cost. FALCON grades.
+2026-12-23 14:44:20 EST	SIG-W-20261222-026	info-only	INBOX_WALTER	Row 15 TTF off four-month lows, title only; no BRENT level read from it.
+2026-12-23 14:44:20 EST	SIG-W-20261223-001	acted	INBOX_WALTER	Al Shamal and the oil fall: causes used in the 12/23 note section 1; logged on combo:gulf-access-cost.
+2026-12-23 14:44:20 EST	SIG-W-20261223-008	noted	INBOX_WALTER	API estimate superseded by EIA week 12/18 read at source the same day.
+2026-12-23 14:44:20 EST	SIG-W-20261223-010	acted	INBOX_WALTER	EIA week 12/18 read at EIA's API: distillate 115.001M, BRT-34 FAILED; Cushing 25.452M.
+2026-12-23 14:44:20 EST	SIG-W-20261223-011	acted	INBOX_WALTER	UKMTO 266: BG-02 tested, NOT MET. Oil Ministry denial found and sent to WALTER.
+2026-12-23 14:44:20 EST	SIG-W-20261223-013	acted	INBOX_WALTER	Three Basra hits: note section 4; WALTER told of the ministry denial and the contradicted one-source stop claim.
+2026-12-23 14:44:20 EST	2026-12-22_from-FALCON_basra-precedents-and-loadings-lead.md	acted	INBOX	ACTION answered: no second source held. Packet AGENTS/FALCON/inbox/2026-12-23_from-BRENT_basra-export-answers.md.
+2026-12-23 14:44:20 EST	2026-12-23_from-FALCON_basra-exports-limited-effect.md	acted	INBOX	ACTION answered: loading assumption carries no reduction. Same packet.
+2026-12-23 14:44:20 EST	2026-12-23_from-YURI_petrol-exchange-norm-and-window.md	noted	INBOX	Petrol norm logged on combo:diesel-buffer; no reply owed; no energy-site truce, no price view.
