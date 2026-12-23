@@ -2923,3 +2923,5 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-23T15:36:49Z	SIG-W-20261223-008	RESEARCH-INTAKE	Small items 2 Dec 23: API stocks, Nvidia notes +6bp, KBRA, Morningstar	ROUTINE		BRENT,VULCAN,BROCK,REGINALD,CARL,RED,PROME	0.6
 2026-12-23T17:05:01Z	SIG-W-20261223-009	NWS	Blackwater River near Baker crest 16.5 ft over 16.0 residential level tonight; new considerable-tag warnings Walton, Holmes, Jackson; no emergency	ROUTINE	CORAL	AEOLUS,REGINALD	0.95
 2026-12-23T17:05:01Z	SIG-W-20261223-010	LABOR/ISHM	EIA Cushing +1.2M, distillates 115.0M; claims 181K early; core capex orders -1.5%	ROUTINE		BRENT,HENRY,CARL,LABOR,ISHM,RED,PROME	0.8
+2026-12-23T17:07:48Z	SIG-W-20261223-011	UKMTO	UKMTO 266 tanker struck south of Basra 12/23, crew safe, minor damage; Guards claim more mine hits, unconfirmed	PRIORITY	FALCON	BRENT,HANS,NEXUS,RED,PROME	0.9
+2026-12-23T17:07:48Z	SIG-W-20261223-012	WEB	PJM market monitor urges halt to new data center hookups after 16.3 GW gap; not binding	ROUTINE		WATT,VULCAN,NEXUS,RED,PROME	0.85
