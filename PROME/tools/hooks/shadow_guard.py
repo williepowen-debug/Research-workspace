@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# RETIRED 2026-12-23: NOT WIRED to any agent definition. Kept as history only; do not wire it and do not repair it.
+# It failed its last read (five forms let through). Record: PROME/proposals/2026-12-23_shadow-simplify-RULED.md.
 """PreToolUse(Bash) hook for the `shadow` helper definition: refuses the direct shell
 forms of three written limits on the shadow page. Conditions G1 to G10:
 PROME/proposals/2026-12-23_wq971-RULED.md. Repaired to P1 to P6 of the same record.
