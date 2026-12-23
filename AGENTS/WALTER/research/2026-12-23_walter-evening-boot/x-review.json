@@ -1,0 +1,77 @@
+{
+ "schema": 2,
+ "staged_at": 1798059441.3525927,
+ "items": [
+  {
+   "id": "2135800025175462069",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261223-020-Small-items-5-Dec-23-late-afternoon-California-north-coast-major-tidal-flooding-forecast-Thursday-rig-count-614-mortgage-applications-down-6pct-Nightingale-Manor-Miami-Beach-foreclosure-grid-equipment.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135795069080969261",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261223-020-Small-items-5-Dec-23-late-afternoon-California-north-coast-major-tidal-flooding-forecast-Thursday-rig-count-614-mortgage-applications-down-6pct-Nightingale-Manor-Miami-Beach-foreclosure-grid-equipment.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135773677736386637",
+   "disposition": "DUP",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261223-004-New-home-sales-562000-in-November-down-25.8pct-on-year-October-cut-to-632000-from-701000-supply-10.1-months-South-341000-from-440000-HOM-13-letter-under-650000-met-HOMER.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135473197986570738",
+   "disposition": "NOTE",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2135731399336595793",
+   "disposition": "DUP",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261215-009-Small-items-Dec-15-morning-Russia-LPG-export-ban-China-November-loans-220bn-UK-real-pay-flat-car-finance-redress-dropped-Redfin-72.6pct-Fed-data-on-nonbank-loans-and-time-deposits-QQQ-2000-claim-corrected.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135595832468734370",
+   "disposition": "NO-ACTION",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2135450080131850633",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261223-020-Small-items-5-Dec-23-late-afternoon-California-north-coast-major-tidal-flooding-forecast-Thursday-rig-count-614-mortgage-applications-down-6pct-Nightingale-Manor-Miami-Beach-foreclosure-grid-equipment.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135518364235674051",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261223-020-Small-items-5-Dec-23-late-afternoon-California-north-coast-major-tidal-flooding-forecast-Thursday-rig-count-614-mortgage-applications-down-6pct-Nightingale-Manor-Miami-Beach-foreclosure-grid-equipment.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135750517330440559",
+   "disposition": "NOTE",
+   "read_state": "unread",
+   "follow_up": "BOARD/SIG-W-20261222-016-PJM-2029-30-capacity-auction-cleared-at-cap-337.83-and-16313-MW-short-more-than-double-last-auction-6831-reserve-margin-8.0-vs-20.4-target-WATT-14-and-WATT-15-HIT.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135730539675996460",
+   "disposition": "DUP",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261223-003-Data-Dec-23-core-PCE-0.2pct-on-month-3.4pct-on-year-from-3.3-not-over-HENRY-hot-line-saving-rate-4.2pct-real-spending-0.3-Q3-GDP-4.3pct-third-estimate-durable-goods-minus-1.6pct-HENRY-CARL-ISHM.md",
+   "ask_user": null
+  }
+ ],
+ "stage_id": "27688dcb20f5450887c97da89d45c623"
+}

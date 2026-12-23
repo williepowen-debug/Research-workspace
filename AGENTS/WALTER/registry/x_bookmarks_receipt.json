@@ -1,13 +1,58 @@
 {
-  "kind": "fetched",
-  "checked_at": "2026-12-23T15:52:19Z",
-  "items": 0,
+  "kind": "marked",
+  "checked_at": "2026-12-23T21:03:59Z",
+  "items": 10,
   "scan": {
-    "checked_at": "2026-12-23T15:52:19Z",
-    "head_checked_at": "2026-12-23T15:52:19Z",
+    "checked_at": "2026-12-23T20:57:21Z",
+    "head_checked_at": "2026-12-23T20:57:20Z",
     "head_checked_this_run": true,
     "incomplete": false,
-    "attempts": 1
+    "attempts": 3
   },
-  "review_recorded": false
+  "review_recorded": true,
+  "read_counts": {
+    "fully_read": 9,
+    "unread": 1
+  },
+  "dispositions": {
+    "FOLD": 4,
+    "DUP": 3,
+    "NOTE": 2,
+    "NO-ACTION": 1
+  },
+  "follow_ups": [
+    {
+      "id": "2135800025175462069",
+      "ref": "BOARD/SIG-W-20261223-020-Small-items-5-Dec-23-late-afternoon-California-north-coast-major-tidal-flooding-forecast-Thursday-rig-count-614-mortgage-applications-down-6pct-Nightingale-Manor-Miami-Beach-foreclosure-grid-equipment.md"
+    },
+    {
+      "id": "2135795069080969261",
+      "ref": "BOARD/SIG-W-20261223-020-Small-items-5-Dec-23-late-afternoon-California-north-coast-major-tidal-flooding-forecast-Thursday-rig-count-614-mortgage-applications-down-6pct-Nightingale-Manor-Miami-Beach-foreclosure-grid-equipment.md"
+    },
+    {
+      "id": "2135773677736386637",
+      "ref": "BOARD/SIG-W-20261223-004-New-home-sales-562000-in-November-down-25.8pct-on-year-October-cut-to-632000-from-701000-supply-10.1-months-South-341000-from-440000-HOM-13-letter-under-650000-met-HOMER.md"
+    },
+    {
+      "id": "2135731399336595793",
+      "ref": "BOARD/SIG-W-20261215-009-Small-items-Dec-15-morning-Russia-LPG-export-ban-China-November-loans-220bn-UK-real-pay-flat-car-finance-redress-dropped-Redfin-72.6pct-Fed-data-on-nonbank-loans-and-time-deposits-QQQ-2000-claim-corrected.md"
+    },
+    {
+      "id": "2135450080131850633",
+      "ref": "BOARD/SIG-W-20261223-020-Small-items-5-Dec-23-late-afternoon-California-north-coast-major-tidal-flooding-forecast-Thursday-rig-count-614-mortgage-applications-down-6pct-Nightingale-Manor-Miami-Beach-foreclosure-grid-equipment.md"
+    },
+    {
+      "id": "2135518364235674051",
+      "ref": "BOARD/SIG-W-20261223-020-Small-items-5-Dec-23-late-afternoon-California-north-coast-major-tidal-flooding-forecast-Thursday-rig-count-614-mortgage-applications-down-6pct-Nightingale-Manor-Miami-Beach-foreclosure-grid-equipment.md"
+    },
+    {
+      "id": "2135750517330440559",
+      "ref": "BOARD/SIG-W-20261222-016-PJM-2029-30-capacity-auction-cleared-at-cap-337.83-and-16313-MW-short-more-than-double-last-auction-6831-reserve-margin-8.0-vs-20.4-target-WATT-14-and-WATT-15-HIT.md"
+    },
+    {
+      "id": "2135730539675996460",
+      "ref": "BOARD/SIG-W-20261223-003-Data-Dec-23-core-PCE-0.2pct-on-month-3.4pct-on-year-from-3.3-not-over-HENRY-hot-line-saving-rate-4.2pct-real-spending-0.3-Q3-GDP-4.3pct-third-estimate-durable-goods-minus-1.6pct-HENRY-CARL-ISHM.md"
+    }
+  ],
+  "requests": []
 }
