@@ -33,7 +33,7 @@
 - The HY and CCC cells dated 1/04 fall on index arithmetic (HY about 8 to 19bp). Not relief; see STATUS Credit line.
 - `workbook/KB.tsv`: append in binary with CRLF. `regime_termination.py` rewrites a research file on every run: restore it from HEAD.
 - **My 12/18 re-price condition for TERRY was faulty** (a 20-session window keeps December's moves to 1/08); corrected by packet 12/22: count only sessions from 12/23.
-- Orange for the VIX +30% / HY 25bp row is proposed to Will, not applied.
+- **The VIX +30% / HY 25bp row is ORANGE (WILL_QUEUE 961 A, 12/22).** A fire goes in the NEXUS brief, no separate sent file. The charter table (CLAUDE.md) still shows red until Will OKs that edit in this window; the ruling governs.
 - Will has not answered the suggested plainer name "crash cover stays expensive".
 
 ## OPEN HYPOTHESES (unscored unless registered)

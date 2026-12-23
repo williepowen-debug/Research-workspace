@@ -11,7 +11,7 @@ Will's scope, 19:56 ET: clarification, feasibility and planning only. No study w
 | 11/05 close | 17.20 to 28.18 (+63.8%) | 326 to 348 (+22bp) | 11/06 10:29 ET | RED: no weight or trigger state moved. HENRY: no line changes |
 | 11/17 close | 19.46 to 25.46 (+30.8%) | 330 to 343 (+13bp) | 11/18 10:39 ET | HENRY: gamma context, "Investment implication: none new", no TERRY packet |
 
-**Priority: I propose orange, with red kept for the acute case. NOT applied; Will's call.** Red means act now. This alert cannot be graded before the next session, because the HY figure is published a day later, and neither fire changed what HENRY or RED did. In both, the inversion row (red, gradeable the same evening) had also fired, so urgency was already carried. **The cost:** orange goes in the NEXUS brief rather than a separate sent file, so HENRY and RED would see it at their next read. A fire without an inversion would lose its push. Two cases only; neither recipient has been asked.
+**Priority: I propose orange, with red kept for the acute case. NOT applied; Will's call.** **[RULED A, orange, 20:13 ET 12/22: `PROME/proposals/2026-12-22_wq961-RULED.md`.]** Red means act now. This alert cannot be graded before the next session, because the HY figure is published a day later, and neither fire changed what HENRY or RED did. In both, the inversion row (red, gradeable the same evening) had also fired, so urgency was already carried. **The cost:** orange goes in the NEXUS brief rather than a separate sent file, so HENRY and RED would see it at their next read. A fire without an inversion would lose its push. Two cases only; neither recipient has been asked.
 
 ## 2. Would a cheap-versus-expensive study help TERRY? Not enough to plan it
 
