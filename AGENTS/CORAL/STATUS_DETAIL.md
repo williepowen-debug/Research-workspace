@@ -3001,3 +3001,76 @@ Miami-Dade condo, HOMER's read of the same release: 13.1 months (Oct 12.7), 788 
 **change line:** **What would change the read:** a named flood-hit association with an assessment, or any past-due in USCB's or Avidia's association books (Q4, late Jan) · Citizens' 2027 rate recommendation above zero, or a PR-M forced-flood count · household aid for Lake; first PA or IHP dollars after inspections; county borrowing · BKU's $21.3M at 90+, non-accrual or charged off (12/31 Call Report) · FL Realtors Nov–Dec condo financed per 100 SF ≤ 22.2 (rate-confounded) · MSI back to 4-of-5 within two readings, or Cape Coral >6.00 with the other four held · a county or rating action citing Amendment 3. Full line → § AW0.
 
 **next line:** **Next (dates → `CALENDAR.md`; boot.py lists every open row by urgency):** **12/17** FL Realtors Nov re-check + D:L1404 piece 3 · **12/23** MSI #20 · **12/31** SIRS, CORAL-03 and -04 · **1/1** Citizens flood mandate · **first January session** FLOOD RE-SIZE 2 · **1/14** FL Realtors Dec. Full line → § AZ0.
+
+## BB. 2026-12-23 (Wed, from 10:35 ET) — coral-1223: PROME prome-ebe due-row wake on D:L1727 (GATE-CORAL-MSI-01 reading #20); inbox 7 top-level + 31 WALTER — evidence
+
+### BB1. Parcl MSI reading #20 (session 200 at 15:36:37Z 12/23, browser-style client name; tile build 20261223T100906Z; bundles 20261223T101224Z)
+Tile summary == bundle `all` daily last point dated **2026-12-22** for all five; `context_as_of` 12/22; `as_of_week` 12/14.
+| Metro | #20 (12/22) | #19 as recorded (12/15) | 12/15 in this build | Listings | % cutting | Month (weekly series) | Year |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Tampa | **6.64** | 6.71 | 6.73 | 24,104 | 49.7% | −7.9% | −1.2% |
+| Lakeland | **5.91** | 5.92 | 5.94 | 7,614 | 45.6% | −8.1% | +2.0% |
+| North Port | **5.76** | 5.84 | 5.85 | 11,763 | 42.8% | −7.4% | −6.7% |
+| Punta Gorda | **5.73** | 5.89 | 5.90 | 4,425 | 43.2% | −4.9% | −2.8% |
+| Cape Coral | **5.52** | 5.58 | 5.60 | 13,962 | 42.4% | −6.4% | −2.8% |
+
+**Grade (WQ-241 letter, WQ-475 A basis, WQ-834 A (d)): 1-of-5 > 6.00 ⇒ re-fire reading FAILS, clock at zero; stand-down N/A (leg already 🟠); leg 🟠.** Lakeland 5.91 sits in the 5.90–6.00 buffer (makes a re-fire reading fail).
+**Build rule (d):** the build graded is 20261223T101224Z, the first pulled that carries 12/22. Builds of 12/17–12/22 were not pulled; each build seen so far ends the day before it was made, so an earlier build carrying 12/22 is unlikely (INFERRED). Revisions against the #19 extract, 316 dates × 5: 0.00 to +0.03, never negative. #19 stands.
+**National share (the row's ask):** month on month 890 of 927 metros down (**96.0%**), median **−11.2%** (12/16: 91.4%, −8.8%); week on week 87.8% down, median −4.5%; all 29 Florida metros down on the month, median −7.9%. Year on year 490 of 926 down (52.9%), median −1.2%. 256 of 927 metros are above 6.00. Percentages are Parcl's weekly fields, a different instrument from the graded daily value.
+**Four tests.** Cause: not isolated. A national fall that nearly vanishes on the year fits a seasonal pull-back; rates (7.15% on 12/17, HOMER) and withdrawn listings also lower the index. Cape Coral, North Port and Punta Gorda have fallen since April–May, so December season is not their whole story. Funding: not applicable. Horizon: if season is the driver, the five should turn up by end-February 2027; still at or below 6.00 on 2/28 with the national year-on-year near zero would point to something local. Search limits: the free tile has no December 2025 daily values, so the daily series cannot test season itself.
+Extract `sources/parcl/parcl_msi_daily_5metros_build20261223T101224Z.csv`.
+
+### BB2. Panhandle flash flood and rivers (NWPS bounding box and api.weather.gov, one request each, ~15:36Z 12/23, provisional; WALTER SIG-W-20261223-002)
+St. Johns: Sanford 8.19, DeLand 5.98, Astor 4.04, above Lake Harney 11.09 (all still major), Cocoa 16.55 (moderate); no forecast above a line. Panhandle forecasts: Shoal at Crestview 10.3 ft 12/25 (minor), Shoal at Mossy Head 15.48, Perdido 14.8, Blackwater 12.2, Big Coldwater 10.5, Apalachicola at Blountstown 17.8 (all minor); **Choctawhatchee at Caryville 16 (12/27) and near Bruce 17.7 (12/28), both moderate**. Flash flood warnings tagged CONSIDERABLE: Gadsden, Jackson, Washington, Walton, Okaloosa/Santa Rosa.
+**Rule (FLOOD_EVENTS.md § 1):** no gauge outside the open event observes major, no registered line reached, OpenFEMA shows no new Florida declaration (newest DR-4957, 11/26), NFIP file still 11/16 ⇒ **no new row on 12/23**. It opens on a declaration, a major-stage observation, or 250 claims in a week.
+**Exposure WALTER asked for (Okaloosa, Walton, Washington, Jackson):**
+| County | Homes with flood cover (FEMA NFIP, 11/18) | In the high-risk zone | Citizens policies / insured value (8/31, wind and multi-peril, not flood) | Bank deposits 6/30, largest |
+|---|---:|---:|---|---|
+| Okaloosa | 7,966 of 79,303, **10.1%** | 93.1% | 1,285 / $496M | $5.25B, Pinnacle 14.1% |
+| Walton | 8,454 of 53,389, **15.8%** | 56.2% | 1,360 / $621M | $3.09B, Regions 20.1% |
+| Washington | 119 of 13,655, **0.9%** | 10.0% | not pulled | not pulled |
+| Jackson | 99 of 18,696, **0.5%** | 13.5% | not pulled | not pulled |
+| Also: Holmes 0.9% · Bay 14.0% · Santa Rosa 11.7% · Escambia 8.0% | | | | |
+Read: inland losses would fall on households, not insurers. CORAL's seven watchlist banks have almost no branches in Okaloosa, Walton, Bay, Santa Rosa and Escambia (§ T4); deposits are not loans. Same coast as Isaias (landfall near Destin 10/9). **No named loan and no insured building found damaged; damage was not searched for beyond WALTER's one news search.** Private flood cover is not in the FEMA rate.
+
+### BB3. Census Vintage 2026, Florida (www2.census.gov NST-EST2026-ALLDATA.csv, HTTP 200, 12/23; matches MARCO 12/21)
+Net domestic 2021 to 2026: 254,632 · 310,579 · 183,014 · 56,916 · 29,444 · **63,565**. International: 48,167 · 296,166 · 366,257 · 356,808 · 179,586 · **19,914**. Total 2026 +78,530. 2026 against the 2022 domestic peak: −79.5%, same vintage. **MARCO's figure adopted; nothing to reconcile.** Limits: revised every vintage; no county read; the year ends July 2026, before Amendment 3.
+
+### BB4. Palm Coast and Amendment 3 (flaglerlive.com/palm-coast-buyouts/, HTTP 200, read 12/23, PRESS)
+Buyouts of $5,000 to $20,000 to 500+ staff; notice by 1/08, answers 1/15, last day 1/29; council workshop in February. The manager ordered a 20% cut and seeks $17M of an $88M general fund; REC puts the city's loss at $12.4M from 10/1/2027 and $21M the next year. **WALTER's card says the city "must cut $17M": that is the manager's target; the council had not discussed or approved the buyouts.** Theme ML-CORAL-142 named "the first county budget cut or rating action citing Amendment 3"; this is a city, not a county, so that marker is near, not met.
+
+### BB5. Checks closed
+OpenFEMA: DR-4957 areas refreshed 12/19, Lake County public and household aid none ⇒ the Lake watch (to 12/22) closes with no amendment. NFIP: newest file date 11/16; Florida losses on or after 11/13: 0 rows, so FLOOD RE-SIZE 2 is not brought forward. Corrections: five NAMED corrections receipted NO-OP (claims never carried here).
+
+### BB0. Rotated from STATUS 2026-12-23, verbatim (header · MSI · flooding · migration · labor · state fiscal · §A State · owed AC · 12/17 bottom line · next line)
+
+**header:** **Last Updated:** 2026-12-17 13:03 ET (Thu, **coral-1217**: PROME prome-8fb due-row wake, D:L1177 + D:L1404 piece 3). November report read: financing channel, no break. Condo building insurance now measured: easing, which counts against the cost-squeeze half. No colour, gate or score moved. Prior header → STATUS_DETAIL § BA0.
+
+**MSI row:** | **🟠 MSI supply-side leg** | **Reading #19 (Parcl data date 12/15; build 20261216T101200Z; current series): 1-of-5 > 6.00** — Tampa 6.71 · Lakeland 5.92 · Punta Gorda 5.89 · North Port 5.84 · **Cape Coral 5.58** ⇒ re-fire fails, clock at zero; narrowest of 19. The monthly fall is national (91.4% of 927 US metros down, median −8.8%; the five −3.7% to −7.5%). **CORAL-01 FALSE (12/16).** ⛔ Not an all-clear, not bank evidence. Letter → OQ §A / §A2 / §A3; evidence § AZ1 | 🟠 |
+
+**flooding row:** | Coastal flooding + fall rain | Ledger `workbook/FLOOD_EVENTS.tsv`: FL-FLOOD-2026-11 OPEN. **Re-size 1 (12/10): homes damaged ESTIMATE ~6,400 (3,300–10,700); damage ~$0.4B ($0.13–1.1B), one figure with AEOLUS.** **12/17 12:50 ET (WALTER relay):** Sanford 8.63 (line 9.5) · Astor 4.30 (4.5) · Cocoa 16.87 (17.2); Arcadia 11.6, crest 12.0 (homes 13.0); flash flood warning Fort Lauderdale and Hollywood to 13:15 ET, 3–4 in, damage not looked for. **No new event row** (KB ML-CORAL-254). Prior → § BA0 | 🟡 |
+
+**migration row:** | **Migration (7)** | Net domestic **+22,517** (2025, −93% from 2022 peak); intl **+178,674, −37.0% same-vintage** (V2025). School enrollment → VX-CORAL-ENRL-01, ⛔ a CONFOUNDED proxy, not domestic out-migration. Brevard schools: ~4,400 fewer students since 2022-23, $40–60M gap (press 12/15), causes not separated. Full row → § AS0 | 🔴 |
+
+**labor row:** | **Labor** | LABOR-owned: FL initial claims 4-wk **−8.3% YoY** (w/e 9/5) — ⚠️ STALE since 9/5, not refreshed by CORAL; LABOR's current read governs | 🟢 dated |
+
+**state fiscal row:** | **State fiscal (9)** | **Amendment 3 certified 11/17, ~62% yes, as reported (secondaries; state hosts a stop).** Local revenue (REC 7/10): **−$4.93B FY27-28 · −$11.83B recurring**. County commissions, first year: Brevard **−$67.6M** · Seminole **−$75.1M** · Volusia **−$91.4M**, about double when recurring. **Vote rule (s.200.065(5)(a), PRIMARY): a rate reset to last year's dollars needs a simple majority; growth above needs two-thirds or more (INFERRED for this exemption)** ⇒ tax shift to non-homestead condos (~$270–320 a year) as likely as cuts. Draft bills carry no fee ban; Legislature 3/2/2027. No rating action found (12/17). Donalds (R) governor from 1/5/2027. Evidence § BA2; prior row → § BA0 | 🟠 |
+
+**§A State paragraph:** **State:** leg **🟠 since 2026-09-13** (stood down on a COUNT, not because Florida improved). Reading #19 (data date 12/15, 1-of-5, Cape Coral 5.58, re-fire fails, clock at zero) → dashboard row above. #10–#18 stand as recorded (WQ-475 (c); §A3 (d)). **Next reading #20 by 2026-12-23** (weekly cadence). Prior paragraph → § AZ0; pull evidence § AZ1.
+
+**owed row AC:** | AC | **Amendment 3 + floods** (done items → § AW3): **owed: IH for Lake; first PA dollars; Citizens 2027 rate recommendation (next board 3/31/2027); NFIP load after 11/16; county borrowing (Volusia repair-fee waiver 12/01, press); OIR order 2026-109 (scanned, unread); Citizens PR-M flood count; Space Coast MLS Nov; Brevard and Seminole reserves; insurance pricing by building age.** | Lake watch to **12/22** · **12/31** SIRS · **3/2/2027** session · **3/31/2027** Citizens board | OPEN |
+
+**bottom line:** **12/17 (due-row wake):** two of the three ways I expected condo owners' trouble to reach banks look weaker. Agency loans are not drying up for condos (24.7 financed condos per 100 financed houses, 23.4 a year ago). Condo building insurance, which I had carried as unmeasured and rising, is getting cheaper (American Coastal −25.6%). The property-tax cut is large for Brevard, Seminole and Volusia but lands on services and non-homestead owners; no bank route found. **The bank half survives only as a named address (Popular first), with no loss seen**; its live feeder is repair and reserve assessments. Forward (unscored): Oct–Dec ratio ≤22.2 ~1% (was ~5%); ACIC net pricing down ≥10% again at Q4 ~85%; one of the three counties raises its general rate for FY27-28 ~60%; a rating or outlook cut naming Amendment 3 there by 6/30/2027 ~12%; Popular Q4 clean ~85%; MSI re-fire by 2/28 ~7%. ⛔ No loss, bank or price conclusion. Prior line → § BA0.
+
+**next line:** **Next (dates → `CALENDAR.md`; boot.py lists every open row by urgency):** **12/23** MSI #20 · **12/31** SIRS, BKU Call Report, CORAL-03 and -04 · **1/1** Citizens flood mandate · **first January session** FLOOD RE-SIZE 2 · **1/14** FL Realtors Dec · **late Jan** Popular Q4 · **2/16** falsify grade (criterion 4 evidence now exists). Full line → § BA0.
+
+**NEXUS_BRIEF 12/04 block, rotated 2026-12-23, verbatim:**
+
+#### 2026-12-04 — ISAIAS AT 75% FLAT · NO HAZARD MITIGATION · RIVER TURNING · COUNTIES SPEND FIRST (no colour moves; evidence `STATUS_DETAIL.md` § AT; research L784 § 10)
+| # | What | So what / who |
+|---|---|---|
+| 1 | ⭐ **DR-4955 (Isaias) PA first obligations 11/20 at exactly 75.00% federal: $146.0M project, $109.5M federal, $36.5M state+local (OpenFEMA P1, 12/04); HM none on DR-4955/4956/4957; FEMA FR notice not yet (SBA notices only)** | PROME (L784 trigger: first FEMA-agency FR notice, check-by 1/15/2027), CARL, REGINALD — 75% is also ordinary practice for a storm this size (4 of 12 FL hurricane DRs 2016–24 stayed 75%), so not proof of the posture |
+| 2 | **St. Johns: DeLand crest ≈6.51 ft (6.6 fc not reached); Cocoa 17.68, fc back to the 17.2 homes line ≈12/10; Sanford 9.19 fc 9.0** (NWPS P1 provisional, 12/04). One figure sent to AEOLUS | AEOLUS, HOMER |
+| 3 | **County money before federal money:** Palm Beach approved $4.5M own flood aid 12/01; Volusia >1,700 properties damaged, ~$40.5M preliminary, no federal household aid (press). Federal household aid paid: $21,820 / $8,284 on 8,780 / 5,373 registrations | CARL, HOMER, REGINALD (municipal) |
+| 4 | **No Amendment 3 special session** (Governor, press 12/02): implementing law and any fee rule wait for 3/2/2027; certification still not confirmed | CARL, REGINALD |
+| 5 | USCB association loans $137M (Q3 deck); Popular's "$6B+" unverified, filings cap at $2.62B U.S. C&I (REGINALD 12/02) | REGINALD — feeds 12/10 lender session |

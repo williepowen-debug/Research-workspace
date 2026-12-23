@@ -19,3 +19,8 @@ receipt_date	correction_id	action	note
 2026-12-06T04:44Z	COR-20261205-08	NO-OP	scope=CORAL STATUS, CALENDAR and NEXUS_BRIEF already carry Citizens board Wed 12/09 from citizensfla.com (found by CORAL 12/05), no CORAL surface carried 12/07 as current; 
 2026-12-08T17:22Z	COR-20261208-11	NO-OP	scope=CORAL carries no Toll or builder cancellation-rate comparison on any surface (grep of STATUS, NEXUS_BRIEF, KB at 12/08 12:2x ET). Toll Florida point received as info via HOMER packet only; 
 2026-12-16T16:39Z	COR-20261215-10	NO-OP	scope=No CORAL surface carried the 33 ft High Springs flood stage (grep of STATUS, NEXUS_BRIEF, COVERAGE and workbook 12/16). Card 006 was first read together with 010. Live NWPS read used, KB ML-CORAL-245; 
+2026-12-23T15:38Z	COR-20261218-11	NO-OP	scope=CORAL surfaces grepped 2026-12-23 (STATUS, NEXUS_BRIEF, COVERAGE, THESIS, KB, VX): corrected claim never carried, nothing to change; 
+2026-12-23T15:38Z	COR-20261220-09	NO-OP	scope=CORAL surfaces grepped 2026-12-23 (STATUS, NEXUS_BRIEF, COVERAGE, THESIS, KB, VX): corrected claim never carried, nothing to change; 
+2026-12-23T15:38Z	COR-20261220-13	NO-OP	scope=CORAL surfaces grepped 2026-12-23 (STATUS, NEXUS_BRIEF, COVERAGE, THESIS, KB, VX): corrected claim never carried, nothing to change; 
+2026-12-23T15:38Z	COR-20261220-14	NO-OP	scope=CORAL surfaces grepped 2026-12-23 (STATUS, NEXUS_BRIEF, COVERAGE, THESIS, KB, VX): corrected claim never carried, nothing to change; 
+2026-12-23T15:38Z	COR-20261222-20	NO-OP	scope=CORAL surfaces grepped 2026-12-23 (STATUS, NEXUS_BRIEF, COVERAGE, THESIS, KB, VX): corrected claim never carried, nothing to change; 
