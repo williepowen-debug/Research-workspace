@@ -26,7 +26,7 @@
 1. **Wed 12/23:** new-home sales 10:00 ET (grade HOM-13), BEA, MBA; PMMS ~12/23–24 (expect a rise: the 10-year is about 12bp higher since the 12/17 survey).
 2. ~12/22–31 ICE First Look; 12/29 Case-Shiller Oct (HOM-10), FHFA, combination review; ~12/29–31 FMHPI Nov, Apartment List Dec.
 3. ~1/02–06 Trepp Dec; ~1/05–08 flooded ZIPs, December; January rent lateness: read CYPHER's Forte status first.
-4. 1/19 DHI FQ1 (CRL-23 resolver, CARL's); 1/20 starts; ~late January PHM, NVR, MTH, CCS and the Lennar and KB 10-Ks (cancellations, incentives).
+4. 1/19 DHI FQ1 (CRL-23 resolver, CARL's); 1/20 starts; ~late January PHM, NVR, MTH, CCS and the Lennar and KB 10-Ks (cancellations, incentives, KB's count of communities tested).
 5. ~late February: Walker & Dunlop, KeyCorp, CBRE, NexPoint Q4 reports (docket row).
 6. Every session until out: ATTOM Q3/Sept/Oct, ICE First Look Oct.
 
@@ -43,5 +43,4 @@ Script 1 `tools/fetch_series.py`: keep or delete by the end of the December refr
 - Lesson candidate 12/16 evening: HOM-12 at 65% leaned on the company guide when three of three peers had already printed −7 to −15%.
 - Lesson candidate 12/17: I sent TERRY a PATTERN date (KB Home about mid-January) while the issuer's notice had been out eight days. Check the issuer before sending any report date (§20/§51 class).
 - Lesson candidate 12/22: I told TERRY other builders' margins would stay "nowhere near" Lennar's 11% on one company's explanation, five days before a peer guided 11.2 to 12.8%. A company-specific cause needs a peer's figure before it is used to clear the peers (§33 class).
-- Lesson candidate 12/22: I read a positive combined income line as "not marked down"; the note split it into interest and losses. Open the note behind any net line before saying no loss.
 - No new kill tests, bands or rules (Will 11/24 23:33 ET).

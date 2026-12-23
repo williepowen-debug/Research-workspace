@@ -182,4 +182,4 @@ Rule lives at: CLAUDE.md Standing peer edges → `LESSONS_COLD_2.md` §48
 **Rule:** A unique text match does not prove the right section: print the heading above the match, read the diff after, and never write a new print under an older-dated heading. → `LESSONS_COLD_2.md` §57
 
 **58. [Data] — I Sized a Cash Flow From the Change in a Net Balance**
-**Rule:** For "how much cash did X use", read the cash flow statement line and its prior-year pair, because a balance change hides write-offs, provisions and reclassifications; unopened means size unknown, not small. → `LESSONS_COLD_2.md` §58
+**Rule:** For "how much cash did X use", read the cash flow statement line and its prior-year pair, because a balance change hides write-offs, provisions and reclassifications; unopened means size unknown, not small. Same for a net income line: read its components before saying "no losses" (n=2, 12/22). → `LESSONS_COLD_2.md` §58

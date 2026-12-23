@@ -27,6 +27,9 @@
 - CREED now keeps its own `workbook/` (KB, FLOW, PREDICTIONS; checked 2026-09-29 — the July note that it had none is superseded). The MF seam is unchanged: CREED pulls the whole Trepp print and owns non-MF property types; the MF row is mine (`CREED-T-05`). Check `PROME/ROSTER.md` for CREED's current tier; don't infer it from here.
 - **WALTER's RESEARCH-INTAKE lane does NOT fetch homebuilder earnings or the ATTOM monthly foreclosure report** (verified 2026-09-29 with WALTER's own read-only harness: 0 lane hits for Lennar/KB over 6/29–9/28 although both reported). ⇒ **HOMER pulls these itself off per-name / recurring docket rows; never assume "WALTER would have routed it."** Matcher fact: all-caps 2–5 char tokens (KB, NVR, LGI) ARE kept; other ≤3-char words drop.
 
+- **Who takes the first loss on GSE apartment loans (established 2026-12-22):** Fannie shares losses with its lenders. Freddie sold the first loss to outside investors until a 2025 strategy change; since then it keeps it on most new securitizations. Do not say "bondholders lose before Freddie" without naming the book. `reports/2026-12-22_freddie-first-loss-holders.md`, `reports/2026-12-22_fannie-loss-sharing-lenders.md`.
+- **Scale for GSE apartment lateness:** 2010 year-ends were Fannie 0.71% and Freddie 0.26%. Full history, with the monthly Freddie series from 2012: `reports/2026-12-22_gse-mf-lateness-history.md`.
+
 ## Ownership seams added 2026-10-28
 
 - **Named MF cases → CREED's case ledger** (`AGENTS/CREED/cases/CASES.tsv`, by packet; Will 10/28). HOMER keeps the aggregate figure only.
