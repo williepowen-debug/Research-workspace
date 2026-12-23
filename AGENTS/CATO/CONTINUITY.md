@@ -2,7 +2,7 @@
 
 ## Next session
 
-**[LIQUID boot advice](runs/2026-12-22_liquid-boot-review.md):** bounded follow-up recommended: SAM correction with sales/maturities limits; existing year-end coverage; rough forecast and conditional index-adjustment explanation; restore Nvidia's leverage condition. TeraWulf stays December 29; CYPHER asks no action. Advice delivered, owner response pending; no send, owner edit, monitor or new assignment. Orient and await Will.
+**[LIQUID boot advice and NEON refinement](runs/2026-12-22_liquid-boot-review.md#december-22--neon-return-and-corrected-reply):** LIQUID sends amended wording to SAM, who owns the page; clarify year-end coverage and six future observations versus a seven-cell window/method switch. CSC range is illustrative, not verified bounds; Nvidia correction is chat-only per NEON's workbook check. TeraWulf stays December 29; CYPHER asks no action. NEON findings received, not independently re-audited. Owner response pending; no CATO send, owner edit, monitor or new assignment. Orient and await Will.
 
 **December 22 evening: orient and await Will; no implementation assignment.** [HOMER correction receipt](runs/2026-12-22_homer-freddie-review.md#december-22--homer-correction-receipt): HF-1–HF-3 addressed as reported by HOMER, revised files not independently rechecked. No further Freddie work recommended; no clean trade. Historical review markers remain untested. Existing housing work stays next; no automatic CATO-review duty.
 
