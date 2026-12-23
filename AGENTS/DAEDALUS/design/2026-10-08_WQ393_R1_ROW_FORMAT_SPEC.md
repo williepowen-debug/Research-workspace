@@ -14,6 +14,7 @@ The receipt route (`scripts/corrections_boot_check.py`) reads only `correction_i
 | correcting claim | `summary`, second clause | `; IS <figure + unit> (<basis or source>); <what still holds>` |
 | source signal id | `pointer` | Path of the **correcting** BOARD file. Its filename carries `-to-YYYYMMDD-NNN` (same-day form `-to-NNN`) naming the corrected signal |
 | affected desks | `targets` | **Corrected signal's `action` ∪ `info` ∪ correcting signal's `action` ∪ `info`.** `ALL` only with a `date_cap` |
+| affected desks, exception (WQ-970, Will 2026-12-23; added by DAEDALUS 2026-12-23) | `targets` | When the correcting card's front matter reads exactly `correction_delivery: "ROW-HOLDERS"` (written by WALTER's card tool, never by hand), each corrected card whose BOARD filename says small-items contributes only its `action` line; every other corrected card, and the correcting card, contribute `action` ∪ `info` as above |
 
 Unchanged: `corrector` (one token), `date_cap` (WALTER uses +14 days), `status` `LIVE` at write, `direction` (HOLD · WEAKEN · FLIP · N/A) mandatory.
 

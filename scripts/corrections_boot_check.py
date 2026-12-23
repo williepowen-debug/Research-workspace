@@ -427,7 +427,7 @@ def board_frontmatter(path):
         if ln.strip() == "---":
             return fm, True
         k, sep, v = ln.partition(":")
-        if sep and k.strip() in ("signal_type", "dispatch_note", "corrects"):
+        if sep and k.strip() in ("signal_type", "dispatch_note", "corrects", "correction_delivery"):
             fm[k.strip()] = v.strip().strip("\"'")   # quoted `signal_type: "correction"` normalised (WALTER 10/16)
     return fm, False
 
@@ -446,17 +446,27 @@ def cmd_write_compliance(board_dir, reg_path, since):
     if not board_dir.is_dir():
         die2(f"BOARD dir not found at {board_dir}")
 
-    def recipients(sid):
+    def recipients(sid, roles=("action", "info")):
         hits = sorted(board_dir.glob(f"{sid}-*.md")) or sorted(board_dir.glob(f"{sid}.md"))
         if not hits:
             return None
         got = set()
         for ln in hits[0].read_text(errors="replace").splitlines()[:80]:
             m2 = ROUTE_RE.match(ln.strip())
-            if m2:
+            if m2 and m2.group(1) in roles:
                 got.update(t.strip().strip("\"'").upper() for t in m2.group(2).split(",") if t.strip())
         return got
 
+    def is_small_items(sid):
+        """A small-items card says so in its BOARD filename (55 of 55 sliced cards, checked 2026-12-23). A card that
+        does not is held to the full standard: the error is a false SHORT-TARGETS, never a missed desk."""
+        return any("small-items" in p.name.lower() for p in board_dir.glob(f"{sid}-*.md"))
+
+    # WQ-970 (Will 2026-12-23): a correction to one row of a small-items card goes to the row's holders. WALTER's card
+    # tool marks it `correction_delivery: "ROW-HOLDERS"` (exact; a WIDE value gets the full check). For such a card a
+    # small-items original contributes only its ACTION recipients; any other original contributes everyone, as before.
+    # This check does NOT work out who held the row: that is dispatch_card.py's, and its tests'.
+    row_holder_rows = 0
     short_targets, unresolved, bad_pointer = [], 0, []
     scanned, owed, exempt, ok_rows, no_fm = 0, [], [], 0, 0
     for f in sorted(board_dir.iterdir()):
@@ -498,6 +508,9 @@ def cmd_write_compliance(board_dir, reg_path, since):
             if dead:          # a filename-derived original not on BOARD: not checkable, as before
                 unresolved += 1
                 continue
+            if fm.get("correction_delivery", "") == "ROW-HOLDERS" and any(is_small_items(i) for i in ids):
+                row_holder_rows += 1
+                got = [(i, recipients(i, ("action",)) if is_small_items(i) else r) for i, r in got]
             need = set().union(*(r for _, r in got)) | (recipients(sid) or set())   # corrected ∪ correcting
             if tgt.strip().upper() != "ALL":
                 missing = sorted(need - {t.strip().upper() for t in tgt.split(",") if t.strip()})
@@ -519,7 +532,8 @@ def cmd_write_compliance(board_dir, reg_path, since):
             f"{no_fm} without a closed frontmatter block (title-only basis) · "
             f"{ok_rows - unresolved - len(bad_pointer)} row(s) target-checked against the corrected ∪ correcting recipients, "
             f"{unresolved} not checkable (no explicit `corrects:` SIG id and no unambiguous filename pointer, or a filename-derived original not on BOARD) · "
-            f"{len(bad_pointer)} explicit `corrects:` pointer(s) resolving to no BOARD file")
+            f"{len(bad_pointer)} explicit `corrects:` pointer(s) resolving to no BOARD file · "
+            f"{row_holder_rows} ROW-HOLDERS row(s) (WQ-970) checked against ACTION ∪ correcting recipients only; whether every holder of the row is listed is NOT checked here")
     if owed or short_targets or bad_pointer:
         print(f"R1-WRITE 1 OWED: {len(owed)} correction-class signal(s) with NO register row · "
               f"{len(short_targets)} row(s) whose targets miss a recipient of the corrected or correcting signal · "
@@ -533,7 +547,8 @@ def cmd_write_compliance(board_dir, reg_path, since):
                   f"not targeted: {','.join(missing)}")
         print("  → NO-ROW: write the row (BOARD_CONSUMPTION_SPEC §3.6 item 4, same commit as the signal), or put "
               "'not correction-class: <why>' in its dispatch_note if it changes no published figure. "
-              "SHORT-TARGETS: add the named desks to `targets` (corrected ∪ correcting recipients)")
+              "SHORT-TARGETS: add the named desks to `targets` (corrected ∪ correcting recipients; a ROW-HOLDERS card: "
+              "corrected ACTION ∪ correcting recipients)")
         return 1
     print(f"R1-WRITE 0 OK: every correction-class signal has a register row and every checkable row "
           f"targets the corrected signal's recipients — {head}")
@@ -803,6 +818,29 @@ def cmd_selftest():
     got, out = run_r1(lambda b: (base(b), corr(b, "SIG-W-20261015-005-CORRECTION-to-20261014-018-z.md", "BROCK", "sig-w-20261014-018")), "BROCK")
     good = got == 1 and "BAD-POINTER" in out; ok = ok and good; npass += good
     print(f"  {'PASS' if good else 'FAIL'}  R1h malformed explicit pointer (lower-case id) ⇒ 1 BAD-POINTER, never quiet (independent read CE1): rc={got} (want 1)")
+    # ---- WQ-970 (2026-12-23): ROW-HOLDERS exception, small-items originals only ----
+    print("SELFTEST WQ-970 — ROW-HOLDERS narrows a small-items original to its ACTION recipients, nothing else:")
+    def base970(b):
+        sig(b, "SIG-W-20261014-018-Small-items-x.md", "HENRY", "BROCK,REGINALD"); sig(b, "SIG-W-20261015-014-y.md", "SAM", "ZHAO")
+    def corr970(b, ids, mark, info="BROCK"):
+        (b / "SIG-W-20261015-005-CORRECTION-z.md").write_text(
+            f'---\nsignal_type: "correction"\ncorrects: [{ids}]\ncorrection_delivery: "{mark}"\naction: []\ninfo: [{info}]\n---\nbody\n')
+    S, T = '"SIG-W-20261014-018"', '"SIG-W-20261015-014"'
+    r970 = [
+        ("narrow: holder + ACTION recipient targeted ⇒ 0", S, "ROW-HOLDERS", "BROCK,HENRY", 0, "1 ROW-HOLDERS row(s)"),
+        ("corrected card's ACTION recipient missed ⇒ 1", S, "ROW-HOLDERS", "BROCK", 1, "not targeted: HENRY"),
+        ("the correcting card's own recipient missed ⇒ 1", S, "ROW-HOLDERS", "HENRY", 1, "not targeted: BROCK"),
+        ("WIDE value gets the full check ⇒ 1", S, "WIDE (x: text outside the table)", "BROCK,HENRY", 1, "not targeted: REGINALD"),
+        ("a value that only starts with ROW-HOLDERS is not the mark ⇒ 1", S, "ROW-HOLDERS by hand", "BROCK,HENRY", 1, "not targeted: REGINALD"),
+        ("mark on a single-topic original changes nothing ⇒ 1", T, "ROW-HOLDERS", "BROCK,SAM", 1, "not targeted: ZHAO"),
+        ("mixed originals: the single-topic one keeps everyone ⇒ 1", S + ", " + T, "ROW-HOLDERS", "BROCK,HENRY,SAM", 1, "not targeted: ZHAO"),
+        ("mixed originals, all listed ⇒ 0", S + ", " + T, "ROW-HOLDERS", "BROCK,HENRY,SAM,ZHAO", 0, None),
+    ]
+    for label, ids, mark, targets, want, needle in r970:
+        got, out = run_r1(lambda b: (base970(b), corr970(b, ids, mark)), targets)
+        good = got == want and (needle is None or needle in out)
+        ok = ok and good; npass += good
+        print(f"  {'PASS' if good else 'FAIL'}  {label}: rc={got} (want {want})" + ("" if good else f" | out={out.strip()[:300]!r}"))
     # ---- L875 title marker (2026-10-30): whole words + inflections only; money vocabulary is not a marker ----
     print("SELFTEST L875 — title marker bounded by letters:")
     tm = [("SIG-W-20261029-048-binance-hot-wallet-withdrawals-paused-CYPHER.md", False),
@@ -817,7 +855,7 @@ def cmd_selftest():
         good = bool(TITLE_MARK_RE.search(name)) == want
         ok = ok and good; npass += good
         print(f"  {'PASS' if good else 'FAIL'}  {name[:60]} ⇒ {'marker' if want else 'not a marker'}")
-    total = len(cases) + len(d4) + len(w399) + len(r1) + 1 + len(tm)
+    total = len(cases) + len(d4) + len(w399) + len(r1) + 1 + len(r970) + len(tm)
     print(f"SELFTEST {'0 PASS' if ok else '1 FAIL'}: {npass}/{total} cases")
     return 0 if ok else 1
 
