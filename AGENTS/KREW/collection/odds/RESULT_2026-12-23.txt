@@ -1,0 +1,4 @@
+# base_odds.py 5 60 68.32, run 2026-12-23 16:36 ET at the 12/23 settled close; 12/22 close from KREW's stored bar (Yahoo no longer serves it)
+KRE settled close 61.01 on 2026-12-23; 21-session realized volatility 16.4; horizon 5 sessions; windows since 2012: 3761 (volatility-matched 1444)
+  60.00 (-1.66%): unconditional 40.5% | volatility-matched 35.5%
+  68.32 (+11.98%): unconditional 1.0% | volatility-matched 0.3%

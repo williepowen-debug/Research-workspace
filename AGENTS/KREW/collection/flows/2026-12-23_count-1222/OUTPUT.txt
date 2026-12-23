@@ -1,0 +1,19 @@
+Date
+2026-12-10    56102585.0
+2026-12-11    50552585.0
+2026-12-14    46002585.0
+2026-12-15    51102585.0
+2026-12-16    65302585.0
+2026-12-17    74652585.0
+2026-12-18    75802585.0
+2026-12-21    68652585.0
+2026-12-22    65452585.0
+Date
+2026-12-17    61.256569
+2026-12-18    61.214066
+2026-12-21    60.666426
+2026-12-22    60.617521
+count 2026-12-22: 65,452,585 (-3,200,000, -4.66%), about $-194M; rank of fall since 2012: 176 of 3768; 21-session shares +49.4%
+files: As of 21-Dec-2026 172 names; As of 22-Dec-2026 172 names; ADDED [] REMOVED []
+shares-held ratio: median 0.9196, middle half 0.9196 to 0.9198; times the last posted count before it: see README
+price method: 0 of 12 top names have a Yahoo bar on 2026-12-22
