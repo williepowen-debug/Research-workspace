@@ -61,6 +61,13 @@ def row(**over):
 
 
 class Parsing(unittest.TestCase):
+    def test_trust_key_skips_the_depositor_in_either_order(self):
+        trust = "COMPANY CONFORMED NAME: BANK 2022-BNK40\n CENTRAL INDEX KEY: 0001900001\n"
+        dep = "COMPANY CONFORMED NAME: Some Depositor Inc\n CENTRAL INDEX KEY: 0000850779\n"
+        for head in (trust + dep, dep + trust):
+            self.assertEqual(s.trust_key("<DEPOSITOR-CIK>0000850779\n" + head), "BANK 2022-BNK40|0001900001")
+        self.assertEqual(s.trust_key("nothing here", "fallback"), "fallback")
+
     def test_header_class(self):
         self.assertEqual(s.header_value(FILING, "ABS ASSET CLASS"), s.CMBS_CLASS)
 

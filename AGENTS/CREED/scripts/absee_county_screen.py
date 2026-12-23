@@ -134,7 +134,7 @@ def load_filings(cache):
     for rec in manifest:
         with gzip.open(os.path.join(cache, rec["path"].replace("/", "_") + ".gz"), "rb") as fh:
             text = fh.read().decode("latin1")
-        trust = base.header_value(text, "COMPANY CONFORMED NAME") or rec["name"]
+        trust = base.trust_key(text, rec["name"])
         period = base.header_value(text, "CONFORMED PERIOD OF REPORT") or ""
         filings[trust].append((period, rec["date"], rec["path"], text))
     for items in filings.values():

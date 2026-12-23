@@ -94,6 +94,20 @@ def header_value(text, label):
     return m.group(1).strip() if m else None
 
 
+def trust_key(text, fallback=""):
+    """'ISSUER NAME|CIK' of the issuing trust.
+
+    A filing header lists the depositor and the trust in no fixed order. Keying on the first
+    name (the rule until 2026-12-23) merged every trust whose depositor came first into one.
+    """
+    filers = re.findall(r"COMPANY CONFORMED NAME:\s*(.+)\n\s*CENTRAL INDEX KEY:\s*(\d+)", text[:20000])
+    depositor = re.search(r"<DEPOSITOR-CIK>(\d+)", text)
+    issuers = [f for f in filers if not depositor or f[1] != depositor.group(1)] or filers
+    if not issuers:
+        return header_value(text, "COMPANY CONFORMED NAME") or fallback
+    return f"{issuers[-1][0].strip()}|{issuers[-1][1]}"
+
+
 def extract_ex102(text):
     """Return the EX-102 XML of a full-submission text, or None."""
     for doc in re.finditer(r"<DOCUMENT>(.*?)</DOCUMENT>", text, re.S):
@@ -577,7 +591,7 @@ def load_rows(cache):
     for rec in manifest:
         with gzip.open(os.path.join(cache, rec["path"].replace("/", "_") + ".gz"), "rb") as fh:
             text = fh.read().decode("latin1")
-        trust = header_value(text, "COMPANY CONFORMED NAME") or rec["name"]
+        trust = trust_key(text, rec["name"])
         period = header_value(text, "CONFORMED PERIOD OF REPORT") or ""
         filings[trust].append((period, rec["date"], rec["path"], text))
     rows, errors = [], []

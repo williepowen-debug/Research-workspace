@@ -82,7 +82,7 @@ def extract(cache, out):
     tapes, heads, errors = {}, collections.defaultdict(list), []
     for r in man:
         t = gzip.open(os.path.join(cache, r["path"].replace("/", "_") + ".gz")).read().decode("latin1")
-        trust = b.header_value(t, "COMPANY CONFORMED NAME") or r["name"]
+        trust = b.trust_key(t, r["name"])
         per = b.header_value(t, "CONFORMED PERIOD OF REPORT") or ""
         try:
             rows = [record(a, trust, per) for a in b.parse_assets(b.extract_ex102(t) or "")]
@@ -165,7 +165,9 @@ def report(basep, endp, prefix):
                     loans=len(groups(nd)), rate_now=round(100 * sum(r["bal"] * r["rate"] for r in fix) / sum(r["bal"] for r in fix), 2) if fix else None,
                     rate_new=round(100 * sum(r["bal"] * r["newrate"] for r in nd) / bal, 2) if bal else None,
                     tested_musd=round(tb / 1e6), tested_loans=len(gs), under125_loans=cnt, under125_count_pct=pct(cnt, len(gs)),
-                    under125_bal_pct=pct(w(1.25), tb), under135_bal_pct=pct(w(1.35), tb), under100_bal_pct=pct(w(1.0), tb),
+                    under125_bal_pct=pct(w(1.25), tb), under125_own_old_rate_pct=pct(sum(r["bal"] for r in t if r["dy"] / (r["rate"] * 365 / 360) < MIN_COV), tb),
+                    under125_new_rate_plus50bp_pct=pct(sum(r["bal"] for r in t if r["dy"] / ((r["newrate"] + 0.005) * 365 / 360) < MIN_COV), tb),
+                    under125_new_rate_minus100bp_pct=pct(sum(r["bal"] for r in t if r["dy"] / ((r["newrate"] - 0.01) * 365 / 360) < MIN_COV), tb), under135_bal_pct=pct(w(1.35), tb), under100_bal_pct=pct(w(1.0), tb),
                     now_under100_bal_pct=pct(sum(r["bal"] for r in t if r["dscr"] < 1), tb), shortfall_musd=round(short / 1e6),
                     ss_musd=round(sum(r["bal"] for r in nd if in_ss(r)) / 1e6))
     wall = [r for r in live if r["maturity"] and r["maturity"].year in (2027, 2028)]
@@ -187,13 +189,15 @@ def report(basep, endp, prefix):
     out["past_maturity_live"] = [len(past), round(sum(r["bal"] for r in past) / 1e6)]
 
     # 2026 outcomes: loans alive in the base tape, undefeased, maturing between base and end of Oct
-    end = {(r["trust"], r["asset"]): r for r in E["rows"]}
-    have = {r["trust"] for r in E["rows"]}
+    # match on the CIK: a trust's filed name can change between tapes
+    cik = lambda r: r["trust"].rsplit("|", 1)[-1]
+    end = {(cik(r), r["asset"]): r for r in E["rows"]}
+    have = {cik(r) for r in E["rows"]}
     cohort = [r for r in B["rows"] if r["bal"] > 0 and r["maturity"] and dt.date(2026, 1, 1) <= r["maturity"] <= dt.date(2026, 10, 31)]
     res = []
     for r in cohort:
-        e = end.get((r["trust"], r["asset"]))
-        if r["trust"] not in have: o = "TRUST NOT IN END SET"
+        e = end.get((cik(r), r["asset"]))
+        if cik(r) not in have: o = "TRUST NOT IN END SET"
         elif e is None: o = "ROW GONE"
         elif e["bal"] <= 0:
             o = "PAID OFF" if e["liq"] in PAYOFF else ("LIQUIDATED OR DISCOUNTED" if e["liq"] in LOSS else ("REPURCHASED" if e["liq"] == "4" else "ZERO, NO CODE"))

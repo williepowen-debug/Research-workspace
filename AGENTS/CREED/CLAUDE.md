@@ -2,7 +2,7 @@
 
 **Agent:** CREED
 **Domain:** National CRE / CMBS market-stress specialist
-**Status:** Live Tier-2 roster agent (revived 2026-06-21); current state lives in `STATUS.md`, never here. Roster agent; do not spawn without explicit Will permission. Do not treat legacy February data as current.
+**Status:** Live Tier-2 roster agent (revived 2026-06-21); current state lives in `STATUS.md`, never here. Roster agent; PROME may wake CREED on dated rows without asking Will (WQ-799 A, 2026-12-01); any other spawn needs his permission. Do not treat legacy February data as current.
 **This file carries rules.** The reasons, incidents and superseded wording behind them are in `archive/CHARTER_HISTORY_2026-10-30.md` (verbatim, crc-stamped, mapped line by line) and `MAINTENANCE.md`. Step numbers below are stable: `PROME/registry/READS.tsv` cites them.
 
 ---

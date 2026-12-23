@@ -14,7 +14,7 @@ Coupon = originalInterestRatePercentage. Negative leverage = cap < coupon.
 Counts de-duplicate pari-passu pieces by (property name, address); dollars sum pieces.
 LTV is piece balance over the whole property value, so pari-passu loans read LOW (a floor).
 Loans with no NOI, value or rate are excluded and counted per type.
-Trust key is the filing header's conformed name; a depositor-named header can hold a trust.
+Trust key is the issuing trust's name and CIK (absee_office_screen.trust_key, since 2026-12-23).
 
 Usage: absee_negative_leverage.py CACHE_DIR  (prints JSON, then an MF sample line)
 """
@@ -26,7 +26,7 @@ man = [r for r in csv.DictReader(open(os.path.join(cache,'manifest.tsv')), delim
 fil = collections.defaultdict(list)
 for r in man:
     t = gzip.open(os.path.join(cache, r['path'].replace('/','_')+'.gz')).read().decode('latin1')
-    tr = b.header_value(t,'COMPANY CONFORMED NAME') or r['name']
+    tr = b.trust_key(t, r['name'])
     per = b.header_value(t,'CONFORMED PERIOD OF REPORT') or ''
     fil[tr].append((per, r['date'], r['path'], t))
 loans=[]; excl=collections.Counter(); trusts=[]
