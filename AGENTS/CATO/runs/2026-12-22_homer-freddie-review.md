@@ -2,7 +2,7 @@
 
 ## Current assessment
 
-Correct NREF's markdown claim and its copy in TERRY's packet, clarify the exposure comparisons, then return to the scheduled housing work. Freddie's structural correction is supported; this review does not establish a trade. No larger holder search or new monitoring program is warranted by this finding alone.
+HOMER reports HF-1–HF-3 corrected across the report, TERRY packet, data record and handoff. CATO accepts the completion report for the advisory disposition; the revised files have not been independently rechecked. No further Freddie work is recommended now; return to scheduled housing work. Freddie's structural correction remains supported and no clean trade is established. The initial findings below preserve the review history.
 
 Will brought HOMER's evening result for advice. CATO independently checked relevant primary-source sections and the live producer/consumer documents at `3ceda1c1f80b8132dea79c9a594ad88dceea5a8d` on shared `master`; working tree and index were empty before CATO's edits. This is a bounded review, not acceptance of every number or all of HOMER's paperwork. No HOMER/TERRY files changed and no peer message sent. Recommendations remain advice; HOMER owns any corrections and propagation.
 
@@ -48,3 +48,11 @@ Sufficient evidence to recommend a correction and preserve the no-trade disposit
 All ten checker inputs were confirmed readable. Read-cap passed for `AGENTS/CATO/AGENTS.md`, `AGENTS/CATO/CHARTER.md`, `AGENTS/CATO/CONTINUITY.md`, root `CLAUDE.md`, `USER.md` and `AGENTS.md`. Weekday check covered `PROME/DOCKET.tsv`, `PROME/GATES.tsv`, `PROME/WILL_QUEUE.md`, CATO CONTINUITY and this report: no CATO flags; the same 14 previously inspected mixed-year advisories in PROME's files remain, not new failures. Orphan check clean; `git diff --check` passed. Exact-path delivery covers this report and CONTINUITY only; receipt is delivered in-session.
 
 No threshold or operating figure was replaced, no owner STATUS or auto-memory changed; ledger, memory and numeric-consumer checks are not triggered. The material qualitative claim was traced directly to its live consumer above. No implementation or demonstrated repair benefit is claimed.
+
+## December 22 — HOMER correction receipt
+
+Will supplied HOMER's completion report. HF-1: HOMER acknowledges the markdown error, separates interest from realized and unrealized losses, and reports dated corrections to all four active records named above. HF-2: maximum loss is now unknown, financing is described as non-recourse with possible limited guarantees but the agreement unread, the company measures are explicitly incomparable, and Starwood's markdown status is now “not established.” HF-3: the 8% ratio is descriptive only, loan age is an untested hypothesis, and a forecast of rising total losses has been removed. These satisfy the requested content changes as reported; independent implementation verification remains unperformed, not a pending assignment.
+
+HOMER replaces the combined-income warning with separate quarterly review markers: realized losses above $0.8M or unrealized losses above $3.4M. HOMER explicitly calls these previously observed levels, not tested thresholds. CATO's advice is to retain them as prompts for review, not predictive risk gates or trade signals. No testing program or financing-agreement review is commissioned. “No clean trade” remains the disposition, and the existing housing-release work stays next. No send, new owner obligation or automatic CATO review follows.
+
+Receipt recorded at repository HEAD `1f9215976688ec8b83183084ae19e1325865bfce`; working tree/index initially clean. This was discussion/record reconciliation, not a fresh acceptance audit. Original source checks remain applicable within their stated scope. Required checks used the same ten readable inputs and exact paths listed above: six-file read-cap passed; weekday check had the same 14 PROME advisories, no CATO flags; orphan check clean; diff check passed. Conditional ledger/memory/numeric-consumer checks remain inapplicable. Exact-path commit/push receipt delivered in-session.

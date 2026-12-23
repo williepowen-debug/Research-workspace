@@ -2,7 +2,7 @@
 
 ## Next session
 
-**December 22 evening: orient and await Will; no implementation assignment.** [HOMER Freddie review](runs/2026-12-22_homer-freddie-review.md): structural correction supported; NREF's positive income does not mean no markdowns (HF-1, also in TERRY's packet). Recommend HOMER correct both copies and distinguish financed capital from maximum loss, delinquency from loss, and structure from vintage (HF-2/3). Advice only, no owner edits or sends; scheduled housing work remains next. No automatic CATO-review duty.
+**December 22 evening: orient and await Will; no implementation assignment.** [HOMER correction receipt](runs/2026-12-22_homer-freddie-review.md#december-22--homer-correction-receipt): HF-1–HF-3 addressed as reported by HOMER, revised files not independently rechecked. No further Freddie work recommended; no clean trade. Historical review markers remain untested. Existing housing work stays next; no automatic CATO-review duty.
 
 **[VIOLET next-work return](runs/2026-12-22_violet-gauges-review/README.md#december-22--bounded-next-work-return-and-wq-961-advice):** pricing plan stopped; label correction read in charter. TERRY's live re-price sentence remains uncorrected (VG-5; packet exists). WQ-961 unruled: CATO recommends B pending recipient view on losing the separate push. VIXEQ redundancy check proposed after scheduled work, with data/method limits; not run. December 23 rescore pending. Earlier stops, NEON attribution and CS-1/CS-2 limits remain in the report. No send or monitor duty.
 
