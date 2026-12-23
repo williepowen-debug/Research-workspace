@@ -1,0 +1,29 @@
+INPUT GSPC: 7035 rows, 0 nulls, 1999-01-04 to 2026-12-21
+INPUT VIX: 9342 rows, 0 nulls, 1990-01-02 to 2026-12-21
+INPUT SKEW: 9295 rows, 0 nulls, 1990-01-02 to 2026-12-21
+INPUT VVIX: 5173 rows, 0 nulls, 2006-03-06 to 2026-12-22
+INPUT MOVE: 5961 rows, 0 nulls, 2002-11-12 to 2026-12-21
+INPUT VIX9D: 4016 rows, 0 nulls, 2011-01-04 to 2026-12-22
+INPUT VIX3M: 4342 rows, 0 nulls, 2009-09-18 to 2026-12-22
+INPUT OVX: 4340 rows, 0 nulls, 2009-09-18 to 2026-12-22
+INPUT COR1M: 5276 rows, 0 nulls, 2006-01-03 to 2026-12-22
+CALENDAR 7034 joint GSPC/VIX rows; final complete outcome 2026-11-19
+VIX rank correlation / realized volatility: 0.728512, n=1403
+VIX rank correlation / VIX peak: -0.249836, n=1403
+VIX rank correlation / worst closing fall: 0.200565, n=1403
+EVENT SKEW high: n=46, pre=32, post=14
+  VIX +30%: 12/46=0.260870; exact mean matched pool=0.270685
+  S&P -5%: 2/46=0.043478; exact mean matched pool=0.170481
+EVENT 3M/VIX low since 2018: n=19, pre=0, post=19
+  VIX +30%: 5/19=0.263158; exact mean matched pool=0.289908
+  S&P -5%: 8/19=0.421053; exact mean matched pool=0.207209
+EVENT COR1M low 504: n=41, pre=23, post=18
+  VIX +30%: 23/41=0.560976; exact mean matched pool=0.367417
+  S&P -5%: 7/41=0.170732; exact mean matched pool=0.115439
+  Mean control-pool share with a low-state day in prior 21 sessions: 0.454272
+  Pools with adjacent candidate dates: 41/41
+  Current 12.38; rolling tenth 7.716000
+EVENT COR1M low 252, matched RV: n=44, pre=24, post=20
+  VIX +30%: 16/44=0.363636; exact mean matched pool=0.359392
+  S&P -5%: 3/44=0.068182; exact mean matched pool=0.142556
+Q1 comparison cells = 7 * 3 * 2 = 42; Q2 = 7 * 2 * 2 * 2 = 56; initial total = 98 (dependent).
