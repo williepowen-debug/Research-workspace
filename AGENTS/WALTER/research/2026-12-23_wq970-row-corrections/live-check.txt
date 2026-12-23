@@ -1,0 +1,26 @@
+sliced cards 55 rows 632 missed holders 0 extra desks 0 copies not found 0
+
+ 20261219-009 corrects SIG-W-20261219-004 row 14 kill ['SpaceX: $32B of new debt']
+  undeclared: ['outside_text must say "carries it" or "does not carry it": does any of this make the wrong claim, in any words? FILENAME: SIG-W-20261219-004-Small-items-Dec-19-Northern-Village-St-Louis-County-foreclosure-KCOM-to-lenders-Brighthouse-sale-restarted-CFO-leaving-Bermuda-asset-claims-unverified-Ilsky-refinery.md | TITLE: Small items']
+  declared absent: []
+  narrow list: ([], {'RED', 'LIQUID', 'PROME'}, None)
+
+ 20261220-009 corrects SIG-W-20261214-006 row 9 kill ['INDETERMINATE: no source shows a 100% AAA loss']
+  undeclared: ['outside_text must say "carries it" or "does not carry it": does any of this make the wrong claim, in any words? FILENAME: SIG-W-20261214-006-Small-items-Will-X-bookmarks-Dec-14-KRE-KBE-ten-straight-down-sessions-minus-11pct-KBRA-lower-middle-market-defaults-BCRED-cap-SoftBank-CDS-Stellantis-idles-nine-plants-Destiny-USA-CMBS-FHA']
+  declared absent: []
+  narrow list: ([], {'CARL', 'CREED', 'PROME', 'REGINALD'}, None)
+
+ 20261220-013 corrects SIG-W-20261220-011 row 1 kill ['52-week low of $42.97 on 12/16']
+  undeclared: ['outside_text must say "carries it" or "does not carry it": does any of this make the wrong claim, in any words? FILENAME: SIG-W-20261220-011-Small-items-Will-email-Dec-6-to-13-catch-up-OZK-next-to-fail-headline-and-52-week-low-property-prices-down-2nd-quarter-507-local-data-center-bans-Fannie-cuts-Q4-originations-Fed-thresholds.']
+  declared absent: []
+  narrow list: ([], {'OZK', 'PROME', 'RED', 'REGINALD'}, None)
+
+ 20261220-014 corrects SIG-W-20261220-011 row 7 kill ['Loudoun County, Virginia paused new applications for up to 12 months']
+  undeclared: ['outside_text must say "carries it" or "does not carry it": does any of this make the wrong claim, in any words? FILENAME: SIG-W-20261220-011-Small-items-Will-email-Dec-6-to-13-catch-up-OZK-next-to-fail-headline-and-52-week-low-property-prices-down-2nd-quarter-507-local-data-center-bans-Fannie-cuts-Q4-originations-Fed-thresholds.']
+  declared absent: []
+  narrow list: ([], {'RED', 'WATT', 'VULCAN', 'CORAL', 'CREED', 'PROME'}, None)
+
+ 20261222-020 corrects SIG-W-20261220-017 row 10 kill ['Fitch downgraded 4 of 9 rated independent mortgage banks']
+  undeclared: ['outside_text must say "carries it" or "does not carry it": does any of this make the wrong claim, in any words? FILENAME: SIG-W-20261220-017-Small-items-Will-email-Nov-1-to-Dec-2-backfill-Hancock-Whitney-Trustmark-Valley-Bluevine-Evermore-Bank-OZK-lending-Chicago-office-distress-Blackstone-AWS-data-centers-Meridian-hack-Fitch-IM']
+  declared absent: []
+  narrow list: ([], {'HOMER', 'PROME', 'RED'}, None)

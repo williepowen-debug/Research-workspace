@@ -28,6 +28,13 @@ Refusals (nothing is written for ANY card in the batch if one card is refused):
   * TERRY on the INFO line (TERRY is BOARD-only; Rule 10)
   * a correction card without corrects (SIG-W ids, not its own) or without kill_strings (a non-empty list; use
     ["NONE — <why>"] when there is no literal), or a correction field also given in extra_fm
+  * a correction to a small-items card (WQ-970, Will 2026-12-23) without corrects_rows ({SIG id: [row labels] or
+    "all"}), outside_text ({SIG id: "carries it" | "does not carry it"} for each card whose rows are named:
+    does its title, filename or text outside the table make the wrong claim in any words? every slice held those),
+    reported_by (list, [] if no desk) and register ({summary, direction}), or with a hand-written info
+    line; or with a kill string found in that shared text, or in a row not named, unless declared "carries it" or
+    "all" (DAEDALUS F1, 2026-12-23). The tool fills info: holders of the row, ACTION recipients, whole-card holders, the reporter, and the
+    pull-complete desks as before; every recipient when the holders cannot be told. It writes the register row.
   * a recipient with no AGENTS/<NAME>/ directory, a duplicate recipient, or an existing card/handoff path
   * a cluster that is not a name in design/CLUSTER_TAXONOMY.md's numbered table, read under --root at every
     run with gen_board_index.py's own parse (Will 2026-12-20 19:39 ET, ruling packet
@@ -150,7 +157,10 @@ DAMAGE = [
 ]
 NOTE = "walter Claude Code; create-only; no recipient state edits. Delivered != consumed."
 WEEKDAY_FIELDS = ("title", "body", "route_summary", "source", "dispatch_note")
-CORRECTION_FIELDS = ("corrects", "corrects_direction", "kill_strings")
+CORRECTION_FIELDS = ("corrects", "corrects_direction", "kill_strings", "corrects_rows", "outside_text",
+                     "reported_by", "correction_delivery")
+REGISTER = Path("AGENTS") / "WALTER" / "registry" / "CORRECTIONS.tsv"
+REGISTER_COLS = ["correction_id", "date", "corrector", "targets", "pointer", "date_cap", "status", "summary", "direction"]
 
 
 def correction_problems(card):
@@ -339,6 +349,204 @@ def small_items_slices(card, root, board_rel):
     return [], out
 
 
+def _board_card(root, sid):
+    """{title, body, action, info} of a card already on BOARD, or None when it cannot be read."""
+    hits = list((root / "BOARD").glob(f"{sid}-*.md"))
+    if len(hits) != 1:
+        return None
+    try:
+        head, body = hits[0].read_text(encoding="utf-8").split("\n---\n", 1)
+        get = {k: json.loads(re.search(rf"^{k}: (.*)$", head, re.M).group(1)) for k in ("action", "info")}
+    except (ValueError, AttributeError):
+        return None
+    m = re.search(r"^# (.*)$", body, re.M)
+    return dict(title=m.group(1) if m else "", body=body, file=hits[0].name, **get)
+
+
+def _copies(root, sid):
+    """{desk: True when every copy logged for it was a slice} from delivery_log.tsv (DAEDALUS F2)."""
+    path = root / "AGENTS" / "WALTER" / "routed" / "delivery_log.tsv"
+    if not path.is_file():
+        return {}
+    rows = [ln.split("\t") for ln in path.read_text(encoding="utf-8").splitlines()]
+    out = {}
+    for f in rows:
+        if len(f) > 8 and f[1] == sid:
+            out[f[2]] = out.get(f[2], True) and "small-items slice" in f[8].lower()
+    return out
+
+
+def _norm(text):
+    """Lower case, one form for a figure in prose and in a filename ('16%' and '16pct', '$1,250' and '1250')."""
+    t = re.sub(r"(?<=\d),(?=\d)", "", text.lower()).replace("%", "pct").replace("$", "")
+    return re.sub(r"[^a-z0-9.]+", " ", t).strip()
+
+
+def _owner_table(body):
+    """(lines outside the owner table, its row lines), or None when there is no owner table."""
+    lines = body.split("\n")
+    hi = next((i for i, ln in enumerate(lines) if ln.lstrip().startswith("|")
+               and any(c.lower() == "owner" for c in _cells(ln))), None)
+    if hi is None:
+        return None
+    end = hi + 2
+    while end < len(lines) and lines[end].lstrip().startswith("|"):
+        end += 1
+    return lines[:hi] + lines[end:], lines[hi + 2:end]
+
+
+def shared_text_problems(old, labels, declared, kill):
+    """DAEDALUS F1: every slice carries the title, the filename and the text outside the table, so a wrong claim
+    there reached every desk. Refuses when that is undeclared, or when a kill string is there or in a row the
+    author did not name. A correction banner already on the card quotes the wrong figure and is not read."""
+    parts = _owner_table(old["body"])
+    if parts is None:
+        return []  # no holders can be told: goes wide
+    outside = [ln for ln in parts[0] if ln.strip() and not (ln.lstrip().startswith(">") and "correct" in ln.lower())]
+    if declared not in ("carries it", "does not carry it"):
+        return ['outside_text must say "carries it" or "does not carry it": does any of this make the wrong claim, in'
+                " any words? FILENAME: " + old["file"] + " | TITLE: " + old["title"] + " | TEXT: " + " / ".join(outside)]
+    if declared == "carries it":
+        return []
+    places = [("title", old["title"]), ("filename", old["file"]), ("text outside the table", "\n".join(outside))]
+    places += [(f"row {_cells(ln)[0]}, not named in corrects_rows", ln) for ln in parts[1]
+               if _cells(ln)[0].lstrip("#") not in labels]
+    return [f'kill string "{k}" is also in the corrected card\'s {where}: name that row, or use "all"'
+            for k in kill if not k.strip().upper().startswith("NONE") and _norm(k)
+            for where, text in places if _norm(k) in _norm(text)]
+
+
+def _copy_differs(root, desk, sid, planned):
+    """DAEDALUS F4: True when the desk's own inbox copy is found and is not the slice today's BOARD table gives
+    (an owner cell or a row edited after dispatch)."""
+    for p in (root / "AGENTS" / desk / "inbox").rglob(f"{sid}*.md"):
+        text = p.read_text(encoding="utf-8")
+        if "rows " in text and (planned.split(";", 1)[0] not in text
+                                or any(ln not in text.split("\n") for ln in planned.split("\n") if ln.startswith("|"))):
+            return True
+    return False
+
+
+def _row_holders(old, copies, labels, root):
+    """(errors, desks, why_wide). desks = holders of the named rows, ACTION recipients, whole-card holders and
+    the pull-complete desks. why_wide is set, and desks is None, whenever the holders cannot be told."""
+    e, slices = small_items_slices(old, root, "x")
+    if e:
+        return [], None, "the corrected card's owner table cannot be read"
+    got = [r for r in old["info"] if r not in PULL_INFO_ONLY | BOARD_ONLY | {"PROME"}]
+    if any(r not in copies or copies[r] != (r in slices) for r in got):
+        return [], None, "the delivery log does not show the copies this table would produce"
+    if set(copies) - set(old["action"]) - set(old["info"]):
+        return [], None, "the delivery log names a desk that is not on the corrected card"
+    if any(r in slices and _copy_differs(root, r, old["sid"], slices[r]) for r in got):
+        return [], None, "a desk's inbox copy does not match the BOARD table"
+    table = _owner_table(old["body"])[1]
+    hit = []
+    for lab in labels:
+        same = [ln for ln in table if _cells(ln)[0].lstrip("#") == lab]
+        if not same:
+            return [f"corrects_rows names row {lab}, which is not in the corrected card's table"], None, None
+        if len(same) > 1 or table.count(same[0]) > 1:
+            return [], None, f"row label {lab} appears more than once"
+        hit += same
+    keep = {r for r in got if r not in slices or any(ln in slices[r].split("\n") for ln in hit)}
+    pull = {r for r in old["info"] if r in PULL_INFO_ONLY | {"PROME"}}
+    return [], keep | pull | set(old["action"]), None
+
+
+def correction_recipients(card, root):
+    """WQ-970 (Will 2026-12-23 14:57 ET; BOARD_CONSUMPTION_SPEC section 3.2 condition 5): who gets a correction to
+    a small-items card. Returns (errors, card); the card comes back with its info line and correction_delivery
+    filled in. A correction whose targets are all single-topic cards is returned untouched."""
+    keys = [k for k in ("corrects_rows", "outside_text", "reported_by", "register") if k in card]
+    if "correction_delivery" in card:
+        return ["correction_delivery is written by the tool; remove it"], card
+    cor = card.get("corrects")
+    if card.get("signal_type") != "correction" or not isinstance(cor, list) or not cor or correction_problems(card):
+        return ([f"{k} belongs only on a valid correction card" for k in keys], card)
+    olds = {sid: _board_card(root, sid) for sid in cor}
+    logs = {sid: _copies(root, sid) for sid in cor}
+    small = {sid for sid, o in olds.items() if any(logs[sid].values()) or (o and is_small_items(o))}
+    if not small:
+        return ([f"{k} is only for a correction to a small-items card" for k in keys], card)
+    rows, rep, reg = card.get("corrects_rows"), card.get("reported_by"), card.get("register")
+    errs = [f"{sid} is not one readable card on BOARD" for sid, o in olds.items() if o is None]
+    if not isinstance(rows, dict) or set(rows) != small or not all(
+            v == "all" or (isinstance(v, list) and v and all(isinstance(x, str) and x.strip() for x in v))
+            for v in rows.values()):
+        errs.append(f'corrects_rows must map each of {sorted(small)} to a list of row labels, or to "all" when the'
+                    " error is in the card's text outside its owner table")
+    if not isinstance(rep, list) or not all(isinstance(r, str) and (r == "PROME" or (root / "AGENTS" / r).is_dir()) for r in rep):
+        errs.append("reported_by must list the desk(s) that reported the error ([] when no desk did)")
+    if card["info"]:
+        errs.append("info must be [] on a correction to a small-items card: the tool fills it (WQ-970)")
+    if not isinstance(reg, dict) or not all(isinstance(reg.get(k), str) and reg[k].strip()
+                                            and not re.search(r"[\t\r\n]", reg[k]) for k in ("summary", "direction")):
+        errs.append("register must carry one-line summary and direction for registry/CORRECTIONS.tsv")
+    if errs:
+        return errs, card
+    said = card.get("outside_text", {})
+    named = {sid for sid in small if rows[sid] != "all"}
+    if not isinstance(said, dict) or set(said) - named:
+        return [f"outside_text must map only the card(s) whose rows are named: {sorted(named)}"], card
+    want, wide = set(rep) - {"WALTER"}, []
+    for sid, old in olds.items():
+        everyone = set(old["action"]) | set(old["info"]) | (set(logs[sid]) if sid in small else set())
+        if sid not in small:
+            want |= everyone
+        elif rows[sid] == "all":
+            want |= everyone
+            wide.append(f"{sid}: text outside the table")
+        elif said.get(sid) == "carries it":
+            want |= everyone
+            wide.append(f"{sid}: text outside the table carries the claim")
+        else:
+            labels = [x.strip().lstrip("#") for x in rows[sid]]
+            errs += [f"{sid}: {x}" for x in shared_text_problems(old, labels, said.get(sid), card["kill_strings"])]
+            e, desks, why = _row_holders(dict(old, sid=sid), logs[sid], labels, root)
+            errs += [f"{sid}: {x}" for x in e]
+            want |= everyone if desks is None else desks
+            if why:
+                wide.append(f"{sid}: {why}")
+    try:
+        never = roster_never_route(root)
+    except ValueError:
+        never = {}  # plan() fails closed on the same roster
+    for r in sorted(want & set(never)):
+        print(f"NOTE {card['id']}: {r} received the corrected card and no longer runs; dropped")
+    want -= set(never)
+    if "TERRY" in want and "TERRY" not in card["action"]:
+        errs.append("TERRY was an ACTION recipient of the corrected card: put TERRY on action (never on INFO)")
+    info = sorted(want - set(card["action"]))
+    how = "WIDE (" + "; ".join(wide) + ")" if wide else "ROW-HOLDERS"
+    return errs, dict(card, info=info, correction_delivery=how)
+
+
+def register_row(card, board_rel):
+    """The CORRECTIONS.tsv row. Its targets are the card's own action and info lines, so they equal the delivery list."""
+    day = datetime.date(int(card["id"][6:10]), int(card["id"][10:12]), int(card["id"][12:14]))
+    cap = card["register"].get("date_cap") or (day + datetime.timedelta(days=14)).isoformat()
+    return "\t".join([f"COR-{card['id'][6:14]}-{int(card['id'][-3:]):02d}", day.isoformat(), "WALTER",
+                      ",".join(card["action"] + card["info"]), board_rel, cap, "LIVE",
+                      card["register"]["summary"].strip(), card["register"]["direction"].strip()])
+
+
+def register_problems(card, root):
+    path = root / REGISTER
+    if not path.is_file():
+        return [f"{REGISTER} not found"]
+    text = path.read_text(encoding="utf-8")
+    out = []
+    if "\t".join(REGISTER_COLS) not in text.split("\n"):
+        out.append(f"{REGISTER} header is not the expected nine columns")
+    if not text.endswith("\n"):
+        out.append(f"{REGISTER} does not end with a newline")
+    cid = register_row(card, "x").split("\t")[0]
+    if re.search(rf"^{cid}\t", text, re.M):
+        out.append(f"{REGISTER} already has {cid}")
+    return out
+
+
 def plan(card, root, runtime, clusters=None):
     """(errors, plan dict). No file is touched. clusters: the taxonomy names (main reads them once a batch);
     None reads them here."""
@@ -375,6 +583,11 @@ def plan(card, root, runtime, clusters=None):
         elif wk:
             errs += [f"weekday mismatch, {w} (fix it, or set weekday_override with a stated reason)" for w in wk]
     errs += correction_problems(card)
+    if re.fullmatch(r"SIG-W-\d{8}-\d{3}", sid):
+        e, card = correction_recipients(card, root)
+        errs += e
+        if "correction_delivery" in card and not e:
+            errs += register_problems(card, root)
     errs += search_summary_problems(card)
     recips = [(r, "ACTION") for r in card["action"]] + [(r, "INFO") for r in card["info"]]
     names = [r for r, _ in recips]
@@ -451,6 +664,9 @@ def write(p, root):
     if rows:
         with open(routed / "delivery_log.tsv", "a", encoding="utf-8") as f:
             f.write("\n".join(rows) + "\n")
+    if "correction_delivery" in c:
+        with open(root / REGISTER, "a", encoding="utf-8") as f:
+            f.write(register_row(c, p["board_rel"]) + "\n")
     # post-write verification: every handoff carries the card's body verbatim (11/13 header-only failure),
     # or, for a small-items slice, exactly its planned slice, and each slice's rows are rows of the BOARD card
     board_text = (root / p["board_rel"]).read_text(encoding="utf-8")
@@ -463,6 +679,11 @@ def write(p, root):
         if piece and not {ln for ln in hb.splitlines() if ln.lstrip().startswith("|")} <= board_rows:
             raise RuntimeError(f"small-items slice holds a row that is not on the BOARD card: {rel}")
     return ts, [h[2] for h in p["handoffs"]]
+
+
+def _say_delivery(card):
+    if "correction_delivery" in card:
+        print(f"  correction list {card['correction_delivery']}: action {card['action']} info {card['info']}")
 
 
 def main(argv=None):
@@ -497,6 +718,7 @@ def main(argv=None):
     if a.check:
         for p in plans:
             print(f"OK {p['card']['id']}  {p['board_rel']}  handoffs: {len(p['handoffs'])}")
+            _say_delivery(p["card"])
         for line in doorbell_prompt(cards, root):
             print(line)
         return 0
@@ -504,6 +726,7 @@ def main(argv=None):
     for p in plans:
         ts, hs = write(p, root)
         print(f"{p['card']['id']} {ts} {p['board_rel']} handoffs: {len(hs)}")
+        _say_delivery(p["card"])
         out.append([p["board_rel"], hs])
         new += [p["board_rel"]] + hs
     if a.out:
@@ -514,6 +737,8 @@ def main(argv=None):
     logs = ["AGENTS/WALTER/routed/route_log.tsv"]
     if any(p["handoffs"] for p in plans):
         logs.append("AGENTS/WALTER/routed/delivery_log.tsv")
+    if any("correction_delivery" in p["card"] for p in plans):
+        logs.append(str(REGISTER))
     print("Commit paths (new files, git add then commit by path):")
     for rel in new:
         print("  " + rel)

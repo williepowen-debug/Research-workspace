@@ -585,6 +585,176 @@ class ClusterName(Base):
         self.assertFalse({"PRIVATE_CREDIT", "CLIMATE_PHYSICAL", "GEOPOL_ENERGY"} & live)
 
 
+class RowCorrections(Base):
+    """WQ-970: a correction to one row of a small-items card goes to the desks that held the row."""
+    BODY = ("Intro.\n\n| # | Item | Owner |\n|---|---|---|\n| 1 | one | CYPHER |\n| 2 | two | CYPHER, GIBBS |\n"
+            "| 3 | three | VIOLET |\n| 4 | four | combo:none |\n\nEnd.")
+
+    def setUp(self):
+        super().setUp()
+        reg = self.root / "AGENTS" / "WALTER" / "registry"
+        reg.mkdir(parents=True, exist_ok=True)
+        self.reg = reg / "CORRECTIONS.tsv"
+        self.reg.write_text("# note\n" + "\t".join(d.REGISTER_COLS) + "\n")
+
+    def old(self, n=1, **kw):
+        c = dict(title="Small items 1", body=self.BODY, action=[], info=["CYPHER", "GIBBS", "VIOLET", "RED", "PROME"])
+        c.update(kw)
+        rc, out = self.run_cards([card(n, **c)])
+        self.assertEqual(rc, 0, out)
+
+    def fix(self, rows, n=9, **kw):
+        c = dict(signal_type="correction", corrects=["SIG-W-20991231-001"], kill_strings=["zzz"], action=[], info=[],
+                 corrects_rows={"SIG-W-20991231-001": rows}, reported_by=[],
+                 register=dict(summary="said 1; IS 2", direction="HOLDS"))
+        if isinstance(rows, list):
+            c["outside_text"] = {"SIG-W-20991231-001": "does not carry it"}
+        c.update(kw)
+        return self.run_cards([card(n, **c)])
+
+    def refused(self, got, *words):
+        self.assertEqual(got[0], 2, got[1])
+        for w in words:
+            self.assertIn(w, got[1])
+        self.assertEqual(self.sent(), set())
+        self.assertEqual(len(self.reg.read_text().splitlines()), 2)
+
+    def edit(self, path, a, b):
+        t = path.read_text()
+        self.assertIn(a, t)
+        path.write_text(t.replace(a, b, 1))
+
+    def sent(self, n=9):
+        return {x.name for x in (self.root / "AGENTS").iterdir()
+                if (x / "inbox" / "WALTER" / f"SIG-W-20991231-{n:03d}.md").exists()}
+
+    def ok(self, got, want):
+        self.assertEqual(got[0], 0, got[1])
+        self.assertEqual(self.sent(), set(want))
+        row = self.reg.read_text().splitlines()[-1].split("\t")
+        self.assertEqual(row[0], "COR-20991231-09")
+        fm = next((self.root / "BOARD").glob("SIG-W-20991231-009-*")).read_text()
+        info = json.loads(next(x for x in fm.splitlines() if x.startswith("info: "))[6:])
+        action = json.loads(next(x for x in fm.splitlines() if x.startswith("action: "))[8:])
+        self.assertEqual(set(row[3].split(",")), set(action) | set(info))
+        self.assertEqual(set(row[3].split(",")) - {"RED", "PROME", "CARL", "TERRY"}, set(want))
+        return fm
+
+    def test_R1_row_held_by_one_desk(self):
+        self.old()
+        fm = self.ok(self.fix(["1"]), {"CYPHER"})
+        self.assertIn('correction_delivery: "ROW-HOLDERS"', fm)
+
+    def test_R2_row_with_two_owners(self):
+        self.old()
+        self.ok(self.fix(["2"]), {"CYPHER", "GIBBS"})
+
+    def test_R3_action_recipient_of_corrected_card_included(self):
+        self.old(action=["HENRY"])
+        self.ok(self.fix(["1"]), {"CYPHER", "HENRY"})
+
+    def test_R4_info_desk_with_whole_card_included(self):
+        self.old(info=["CYPHER", "GIBBS", "VIOLET", "HENRY"])
+        self.ok(self.fix(["1"]), {"CYPHER", "HENRY"})
+
+    def test_R5_card_from_before_slicing_goes_wide(self):
+        self.old()
+        log = self.root / "AGENTS" / "WALTER" / "routed" / "delivery_log.tsv"
+        log.write_text(log.read_text().replace(" Small-items slice.", ""))
+        self.assertIn("WIDE", self.ok(self.fix(["1"]), {"CYPHER", "GIBBS", "VIOLET"}))
+
+    def test_R6_one_hand_made_copy_goes_wide(self):
+        self.old()
+        log = self.root / "AGENTS" / "WALTER" / "routed" / "delivery_log.tsv"
+        log.write_text(log.read_text().replace(" Small-items slice.", "", 1))
+        self.assertIn("WIDE", self.ok(self.fix(["1"]), {"CYPHER", "GIBBS", "VIOLET"}))
+
+    def test_R7_two_rows_is_the_union(self):
+        self.old()
+        self.ok(self.fix(["1", "3"]), {"CYPHER", "VIOLET"})
+
+    def test_R8_reporter_included_and_text_outside_table_is_wide(self):
+        self.old()
+        self.ok(self.fix(["1"], reported_by=["HENRY"]), {"CYPHER", "HENRY"})
+
+    def test_R9_text_outside_table_goes_to_everyone(self):
+        self.old()
+        self.assertIn("WIDE", self.ok(self.fix("all"), {"CYPHER", "GIBBS", "VIOLET"}))
+
+    def test_R10_refusals_write_nothing(self):
+        self.old()
+        before = self.reg.read_text()
+        for bad in (dict(rows=["99"]), dict(rows=["1"], info=["CYPHER"]), dict(rows=["1"], corrects_rows=None),
+                    dict(rows=["1"], register=None), dict(rows=["1"], reported_by=None),
+                    dict(rows=["1"], correction_delivery="ROW-HOLDERS")):
+            rc, out = self.fix(bad.pop("rows"), **bad)
+            self.assertEqual(rc, 2, out)
+            self.assertEqual(self.sent(), set())
+        self.assertEqual(self.reg.read_text(), before)
+
+    def test_R11_single_topic_correction_unchanged(self):
+        self.assertEqual(self.run_cards([card(1, action=[], info=["CYPHER", "GIBBS"])])[0], 0)
+        rc, out = self.run_cards([card(9, signal_type="correction", corrects=["SIG-W-20991231-001"],
+                                       kill_strings=["x"], action=[], info=["CYPHER", "GIBBS"])])
+        self.assertEqual(rc, 0, out)
+        self.assertEqual(self.sent(), {"CYPHER", "GIBBS"})
+        self.assertEqual(len(self.reg.read_text().splitlines()), 2)
+
+    def test_R12_mixed_small_items_and_single_topic(self):
+        self.old()
+        self.assertEqual(self.run_cards([card(2, action=[], info=["HENRY"])])[0], 0)
+        self.ok(self.fix(["1"], corrects=["SIG-W-20991231-001", "SIG-W-20991231-002"]), {"CYPHER", "HENRY"})
+
+    def test_R13_banner_on_corrected_card_does_not_break_the_read(self):
+        self.old()
+        b = next((self.root / "BOARD").glob("SIG-W-20991231-001-*"))
+        b.write_text(b.read_text().replace("\n---\n", "\n---\n> CORRECTED: row 1 said zzz, see 008\n", 1))
+        self.ok(self.fix(["1"]), {"CYPHER"})
+
+    def test_R14_title_carries_the_claim_in_other_words_and_field_absent(self):
+        self.old(title="Small items 1: Fitch downgrades mortgage banks")
+        self.refused(self.fix(["1"], outside_text={}), "Fitch downgrades mortgage banks", "Intro.", "End.", "FILENAME")
+
+    def test_R15_declared_carries_it_goes_to_everyone(self):
+        self.old()
+        fm = self.ok(self.fix(["1"], outside_text={"SIG-W-20991231-001": "carries it"}), {"CYPHER", "GIBBS", "VIOLET"})
+        self.assertIn('correction_delivery: "WIDE', fm)
+
+    def test_R16_kill_string_in_title_intro_slug_or_second_row(self):
+        self.old(title="Small items 1: 16% of loans", slug="Small-items-1-rate-cut-7.5pct")
+        self.refused(self.fix(["1"], kill_strings=["16% of loans"]), "title")
+        self.refused(self.fix(["1"], kill_strings=["rate cut 7.5%"]), "filename")
+        self.refused(self.fix(["1"], kill_strings=["intro"]), "text outside the table")
+        self.refused(self.fix(["1"], kill_strings=["two"]), "row 2, not named")
+
+    def test_R17_kill_string_in_the_named_row_only_is_narrow(self):
+        self.old()
+        self.ok(self.fix(["2"], kill_strings=["two"]), {"CYPHER", "GIBBS"})
+
+    def test_R18_desk_logged_whole_then_slice_keeps_the_whole_card(self):
+        self.old()
+        log = self.root / "AGENTS" / "WALTER" / "routed" / "delivery_log.tsv"
+        row = next(x for x in log.read_text().splitlines() if "\tVIOLET\t" in x)
+        log.write_text(row.replace(" Small-items slice.", "") + "\n" + log.read_text())
+        self.assertIn("VIOLET", self.sent_after(self.fix(["1"])))
+
+    def sent_after(self, got):
+        self.assertEqual(got[0], 0, got[1])
+        return self.sent()
+
+    def test_R19_logged_desk_not_on_the_card_goes_wide_and_is_included(self):
+        self.old()
+        log = self.root / "AGENTS" / "WALTER" / "routed" / "delivery_log.tsv"
+        row = next(x for x in log.read_text().splitlines() if "\tVIOLET\t" in x)
+        log.write_text(log.read_text() + row.replace("\tVIOLET\t", "\tHENRY\t") + "\n")
+        self.assertIn("WIDE", self.ok(self.fix(["1"]), {"CYPHER", "GIBBS", "VIOLET", "HENRY"}))
+
+    def test_R20_owner_cell_edited_after_dispatch_goes_wide(self):
+        self.old()
+        self.edit(next((self.root / "BOARD").glob("SIG-W-20991231-001-*")), "| 2 | two | CYPHER, GIBBS |", "| 2 | two | GIBBS |")
+        self.assertIn("WIDE", self.ok(self.fix(["2"]), {"CYPHER", "GIBBS", "VIOLET"}))
+
+
 import unittest.mock  # noqa: E402
 
 if __name__ == "__main__":

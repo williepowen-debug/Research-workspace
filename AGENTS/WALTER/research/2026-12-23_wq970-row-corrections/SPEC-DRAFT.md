@@ -1,6 +1,6 @@
 # DRAFT: BOARD_CONSUMPTION_SPEC v0.39, corrections to one row of a small-items card (WQ-970)
 
-**State:** DRAFT, not live. Will approved the rule 2026-12-23 14:57 ET (WILL_QUEUE row 970; packet `inbox/2026-12-23_from-PROME_RULING-wq970-correction-copies.md`). Reader asked: DAEDALUS, who read v0.38.
+**State:** INSTALLED 2026-12-23 as v0.39 with DAEDALUS F1 to F4; the live text is in BOARD_CONSUMPTION_SPEC.md, this draft is history. Will approved the rule 2026-12-23 14:57 ET (WILL_QUEUE row 970; packet `inbox/2026-12-23_from-PROME_RULING-wq970-correction-copies.md`). Reader asked: DAEDALUS, who read v0.38.
 
 ## Section 3.2, condition (5): replacement text
 
