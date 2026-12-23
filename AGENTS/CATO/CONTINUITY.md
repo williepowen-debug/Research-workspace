@@ -2,7 +2,7 @@
 
 ## Next session
 
-**[OSPREY/WQ-955 review](runs/2026-12-22_osprey-boot-wq955-review.md):** return the choice for corrected wording: original OSP-09 already requires confirmation for FAILED and permits NO-VERDICT for unresolved date/class; proposed identity test also differs from the cited condensate rule. Prepare existing OWED-52 proposal with throughput/capacity distinction. Advice complete, no ruling/send/owner edit; await Will or owner return.
+**[OSPREY/WQ-955 review and NEON return](runs/2026-12-22_osprey-boot-wq955-review.md#december-22--neon-return):** return the choice for corrected wording; original OSP-09 confirmation/NO-VERDICT terms govern grading. Add six-row identity-rule test, reconcile the band's changed denominator and throughput/capacity distinction, preserve sweep evidence. NEON's added artifact checks received, not independently re-audited. Advice complete, no ruling/send/owner edit; await Will or owner return.
 
 **[LIQUID boot advice and NEON refinement](runs/2026-12-22_liquid-boot-review.md#december-22--neon-return-and-corrected-reply):** LIQUID sends amended wording to SAM, who owns the page; clarify year-end coverage and six future observations versus a seven-cell window/method switch. CSC range is illustrative, not verified bounds; Nvidia correction is chat-only per NEON's workbook check. TeraWulf stays December 29; CYPHER asks no action. NEON findings received, not independently re-audited. Owner response pending; no CATO send, owner edit, monitor or new assignment. Orient and await Will.
 
