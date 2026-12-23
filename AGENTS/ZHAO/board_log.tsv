@@ -174,3 +174,14 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-16T17:01:59Z	SIG-W-20261215-035	noted	INBOX_WALTER	COR-20261215-35: ZHAO had not carried the wrong link. Receipted NO-OP. KB-ZHAO-382.
 2026-12-16T17:01:59Z	SIG-W-20261216-002	noted	INBOX_WALTER	Row 2: CGB 10Y under 1.5% NOT confirmed at ChinaBond (1.5010 on 12/15, 1.5018 on 12/16). KB-ZHAO-376.
 2026-12-16T17:01:59Z	SIG-W-20261216-007	noted	INBOX_WALTER	Row 15: TE 1.52% vs ChinaBond primary 1.5018. KB-ZHAO-376, combo:cgb-yield.
+2026-12-23T21:11:37Z	SIG-W-20261216-011	noted	INBOX_WALTER	Chinese readout and Nvidia pause; ZHAO's 12/16 read stands (KB-ZHAO-379). KB-ZHAO-392.
+2026-12-23T21:11:37Z	SIG-W-20261217-009	noted	INBOX_WALTER	Row 3: HIBOR 3.768 confirmed at HKMA; now 4.152. KB-ZHAO-387, combo:hibor.
+2026-12-23T21:11:37Z	SIG-W-20261218-009	noted	INBOX_WALTER	Row 14 replaced by -013; row 17 HIBOR 3.922 confirmed at HKMA. KB-ZHAO-387.
+2026-12-23T21:11:37Z	SIG-W-20261218-013	noted	INBOX_WALTER	Row 2: 47 firms on the Entity List; VULCAN's read. KB-ZHAO-392.
+2026-12-23T21:11:37Z	SIG-W-20261220-008	noted	INBOX_WALTER	Row 2: diesel exports, title only. KB-ZHAO-392.
+2026-12-23T21:11:37Z	SIG-W-20261221-004	noted	INBOX_WALTER	Rows 4-7: HIBOR 4.010 confirmed at HKMA (12/21); LPR held, titles only; China's threat read at MOFCOM. KB-ZHAO-387, 388, 392.
+2026-12-23T21:11:37Z	SIG-W-20261222-006	acted	INBOX_WALTER	ACTION done: MOFCOM 12/22 statement read at the ministry; chipmaker summons not confirmed at an official source. KB-ZHAO-388.
+2026-12-23T21:11:37Z	SIG-W-20261222-026	noted	INBOX_WALTER	Row 4: China's criticism read at MOFCOM. Row 3 is VULCAN's. KB-ZHAO-388.
+2026-12-23T21:11:37Z	SIG-W-20261223-007	noted	INBOX_WALTER	Row 1: USA Rare Earth, search summary only. KB-ZHAO-392, combo:export-control.
+2026-12-23T21:11:37Z	SIG-W-20261223-019	info-only	INBOX_WALTER	AI servers and SpaceX: VULCAN's; no ZHAO vector.
+2026-12-23T21:11:37Z	SIG-W-20261223-020	noted	INBOX_WALTER	Row 13: idle AI computing, title only. KB-ZHAO-392.
