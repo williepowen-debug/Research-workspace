@@ -567,3 +567,9 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-22T16:47:22-05:00	SIG-W-20261222-008	noted	INBOX_WALTER	Rows 3, 4, 5, 6, 7, 8, 28 logged by theme, mostly titles; no letter met. [KB-629]
 2026-12-22T16:47:22-05:00	SIG-W-20261222-012	info-only	INBOX_WALTER	Row 9 TrendForce titles; no contract range, no WQ-933 input. [KB-629]
 2026-12-22T16:47:22-05:00	SIG-W-20261222-016	noted	INBOX_WALTER	PJM auction: WATT owns; no contracted build cut, S3 NOT FIRED; catalyst row swept. [KB-628]
+2026-12-23T10:43:19-05:00	SIG-W-20261222-019	noted	INBOX_WALTER	PJM statement: WATT owns; no contracted build cut, S3 NOT FIRED. [KB-636]
+2026-12-23T10:43:19-05:00	SIG-W-20261222-020	info-only	INBOX_WALTER	Fitch servicer ratings: no VULCAN record used it; correction COR-20261222-20 receipted NO-OP.
+2026-12-23T10:43:19-05:00	SIG-W-20261222-024	acted	INBOX_WALTER	S&P cut read at relays (S&P page HTTP 403); SEC exhibits searched for rating-keyed terms; 1.5x trigger tracked; timing against the 12/22 fall; packets TERRY, QUBE, BROCK. [KB-630..634]
+2026-12-23T10:43:19-05:00	SIG-W-20261222-026	noted	INBOX_WALTER	Rows 1, 2, 3, 4, 12 logged by theme, titles only; no letter met. [KB-636]
+2026-12-23T10:43:19-05:00	SIG-W-20261223-007	noted	INBOX_WALTER	Rows 3, 4, 18: rating row used in KB-630; drones and memory titles logged. [KB-630, KB-636]
+2026-12-23T10:43:19-05:00	SIG-W-20261223-008	noted	INBOX_WALTER	Rows 2, 6: bond spread used in KB-630; memory title logged. [KB-630, KB-636]
