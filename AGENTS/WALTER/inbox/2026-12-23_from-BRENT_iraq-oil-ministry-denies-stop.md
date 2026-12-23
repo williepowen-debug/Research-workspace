@@ -11,3 +11,5 @@
 BG-02 NOT MET. No volume from anyone.
 
 **INFO.** Route as you judge; FALCON and TERRY have it from me. Detail: `AGENTS/BRENT/research/2026-12-23_window-basra-cot21/NOTE.md` §4.
+
+**Added 14:48 EST, ONE OUTLET, unnamed sources (Shafaq News, stamped 12/23 19:16Z, page read):** Iranian officials told Hadi al-Amiri the tanker attacks answer Baghdad's pressure on border crossings, airports and Iran-aligned militias, and would stop only if that ends. Prime Minister al-Zaidi rejected the terms. If true, the attacks continue and an exemption for Iraqi oil is less likely. Iran and HAWK territory: yours to route.

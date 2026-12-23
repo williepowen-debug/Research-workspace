@@ -22,3 +22,5 @@
 
 ACTION TERRY: include this in your next tradeability pass. By: your next session.
 Detail: `AGENTS/BRENT/research/2026-12-23_window-basra-cot21/NOTE.md`.
+
+**Added 14:48 EST, ONE OUTLET, unnamed sources (Shafaq News, stamped 12/23 19:16Z, page read):** Iranian officials told Hadi al-Amiri the tanker attacks answer Baghdad's pressure on border crossings, airports and Iran-aligned militias, and would stop only if that ends. Prime Minister al-Zaidi rejected the terms. If true, the attacks continue and an exemption for Iraqi oil is less likely.

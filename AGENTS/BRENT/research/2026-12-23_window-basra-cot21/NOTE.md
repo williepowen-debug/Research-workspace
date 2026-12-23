@@ -64,6 +64,8 @@ ICE's own Brent expiry page (ice.com/products/219, one ordinary request, 14:34 E
 | Reported | The attacks affected the ship-to-ship loading area | Basra province security head (dpa 12/23, read) | No length or volume |
 | **UNKNOWN** | Barrels actually loaded today or this month; when ship-to-ship work restarts; any Basra Oil Company or SOMO statement on 12/23 | | SEARCH-NOT-FOUND, 14:34 to 14:43 EST |
 
+**Added 14:48 EST, ONE-SOURCE (Shafaq News, unnamed sources, 12/23 19:16Z, page read):** Iranian officials told Hadi al-Amiri the attacks would stop only if Baghdad ends its pressure on border crossings, airports and Iran-aligned militias; the prime minister rejected that. If true, more attacks follow and the "down" case in §5 is less likely. HAWK and FALCON grade attribution. The ministry's denial was re-read in Shafaq's English edition (19:07Z).
+
 **BG-02: NOT MET.** Tested first, by the desk rule. The Al Jazeera line is a claim of a stop for one day, states no 24 hours, comes from one unnamed source, and the ministry denies it. No measured fall in Gulf exports, no laden hull lost.
 
 **FALCON's two questions.** (a) *Second source for a December fall:* **none held.** What I hold points the other way or explains noise: SOMO rolled about 30M barrels from November into early December, with congestion and delays of up to two weeks expected (Reuters via Baird 11/30, read); November was 3.292 mb/d (Kpler, provisional); early counts are revised up. (b) *Does my loading assumption carry a reduction?* **No.** Iraqi loadings stay at the November level, flagged UNVERIFIED for December. A "limited" effect with no figure is not a number.
