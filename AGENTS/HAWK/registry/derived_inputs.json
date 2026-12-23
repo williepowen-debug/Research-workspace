@@ -1,26 +1,26 @@
 {
   "version": 1,
-  "recorded_at": "2026-12-21T14:33:07.391051+00:00",
+  "recorded_at": "2026-12-23T03:34:53.218816+00:00",
   "products": {
     "AGENTS/HAWK/domain/energy-strikes/CROSS_WAR_SUMMARY.md": {
-      "sha256": "9e19e96d1687b1a3df5411fdcaaee38c78648b228f7fa8f3861bc7b16137f256",
+      "sha256": "c97715afb1565699f7ad5702ffd1aed4fb4c3988cbf00f6bf2af81087af53299",
       "inputs": {
-        "AGENTS/OSPREY/domain/energy-strikes/STRIKES.tsv": "56e30549e64e7e3e07e5da83a901219b52d2d417d695507bd52038fc50dc1457",
-        "AGENTS/FALCON/domain/energy-strikes/STRIKES.tsv": "2918f8b2e05ae385b3fe4cbea1805298a83adb7359444e192bbd7576f33218f5",
+        "AGENTS/OSPREY/domain/energy-strikes/STRIKES.tsv": "19df4d5146d23967a87fbfec28f3e260abff65bb68653cf402b9778970ec73df",
+        "AGENTS/FALCON/domain/energy-strikes/STRIKES.tsv": "187bf194d21d7ee9016640267e88e3795b8729ff1d8c782f71770692216cb950",
         "AGENTS/OSPREY/research/2026-09-16_cross-war-oil/REPORT.md": "8a64ef06d1983df3b2a8562ec25d5b34216cf53bbb59d775324723547eaa1fd9",
         "AGENTS/FALCON/reports/2026-09-16_cross-war-oil-review.md": "2c461cbb97aaef8bf2a5b98ea859f111ecfed0a49cf222566dd53b250a377480",
-        "AGENTS/FALCON/domain/vessel-incidents/VESSELS.tsv": "91948df3d3a616732e81fe47a24c95590241241c07d168c97db49ace3c00b3c2",
-        "AGENTS/OSPREY/NEXUS_BRIEF.md": "1df4980b7318c002707692a2e5651dff45123845c1e9163c3b52d5a58f669ce7",
-        "AGENTS/FALCON/NEXUS_BRIEF.md": "6ffc88b6e9cec299ec936ac7cb67da2f6ad59d1003ce48464a6131204d77a867"
+        "AGENTS/FALCON/domain/vessel-incidents/VESSELS.tsv": "a110a4ebdc17a0a9e4c4810e6e50838606023acf235ce4b33569a069cceadcf4",
+        "AGENTS/OSPREY/NEXUS_BRIEF.md": "421a3c55728d5057b655685a7b717b7fee228e8891f87ca1dd0c708fcda94cef",
+        "AGENTS/FALCON/NEXUS_BRIEF.md": "8952fd2e04cc1fed0ffbaf32cf4ae1c4fe7de46f0aceaaba7ffe8da215c9fd70"
       }
     },
     "AGENTS/HAWK/domain/war-risk/CROSS_THEATER_WAR_RISK.md": {
-      "sha256": "7df2a2bafa8a004667fd3aceccc64a1cc0d4ce2740269f3328f70b0d4a303be1",
+      "sha256": "32d871f33b602320cdc9db4b76e5f82382806e620a37dfbca4ba7c7424b2b559",
       "inputs": {
         "AGENTS/OSPREY/workbook/WARRISK.tsv": "50817297e6b7262a491b9b8c53c144629771a9e06f7356f19d7a89340c8e4fa3",
         "AGENTS/FALCON/workbook/WARRISK.tsv": "a0653d2f6841faca8a493aa094e1e40717fd8309c4035437fa57f71fbd242e2c",
-        "AGENTS/OSPREY/NEXUS_BRIEF.md": "1df4980b7318c002707692a2e5651dff45123845c1e9163c3b52d5a58f669ce7",
-        "AGENTS/FALCON/NEXUS_BRIEF.md": "6ffc88b6e9cec299ec936ac7cb67da2f6ad59d1003ce48464a6131204d77a867"
+        "AGENTS/OSPREY/NEXUS_BRIEF.md": "421a3c55728d5057b655685a7b717b7fee228e8891f87ca1dd0c708fcda94cef",
+        "AGENTS/FALCON/NEXUS_BRIEF.md": "8952fd2e04cc1fed0ffbaf32cf4ae1c4fe7de46f0aceaaba7ffe8da215c9fd70"
       }
     }
   }

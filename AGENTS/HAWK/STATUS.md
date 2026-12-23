@@ -1,6 +1,6 @@
 # HAWK STATUS
 
-**Updated:** December 22, 2026 (Tue; written 08:15 EST from `date`). HAWK spawned by PROME prome-fc5 on due row D:L1648. Claude Code, Opus 5.6 (`claude-opus-5-6`); session id UNKNOWN. **HAW-22 resolved NO-VERDICT (KB-665).** Inbox drained (8 WALTER). No mark, band, gate or letter moved. Prior: December 21 (Article 4 unresolved at primary).
+**Updated:** December 22, 2026 (Tue; closeout 22:34 EST from `date`). Evening session on Will's launch, Claude Code, Opus 5.6 (`claude-opus-5-6`); session id UNKNOWN. **CUBA-01 installed YELLOW on Will's word.** No other mark, band, gate or letter moved. Morning session same day: HAW-22 resolved NO-VERDICT (KB-665).
 
 ## December 22 (Tue, due row D:L1648): HAW-22 resolves NO-VERDICT (KB-665..668)
 
@@ -14,7 +14,7 @@
 | **Basra, Romania (KB-667)** | Basra Oil Company denies any halt (read secondhand). CNN 12/21: Romania has not invoked Article 4 |
 | **This morning (KB-668)** | Basra: two tankers hit; **ship-to-ship transfers suspended** per one unnamed security source; no word that crude loading stopped. An LNG tanker and a cargo ship hit off Khor Fakkan, UAE. IRGC claims a strike on a Patriot site in Kuwait; US officials (relayed) say US forces killed four in southern Iraq 12/21. IRAQ-01 YELLOW held |
 
-**Evening boot (20:55 EST, KB-670, KB-671):** no mark moved. Whether Basra crude is loading is still UNKNOWN: no company, SOMO or ministry word today. A further tanker strike near the terminal (09:36Z) was logged late; whether it is a third ship is FALCON's to say. FALCON and BRENT took the Ras Tanura item: disruption reported by two outlets, no barrels written down. **WQ-952 ruled A** (one search inside the window, the grade may follow): HAW-23 to HAW-26 keep their stricter terms, a search ON 12/31, and HAW-22 stays NO-VERDICT. Cuba: US strike planning reported by several outlets, no decision; row installed later this evening.
+**Evening boot (20:55 EST, KB-670, KB-671):** no mark moved. Whether Basra crude is loading is still UNKNOWN: no company, SOMO or ministry word today. A further tanker strike near the terminal (09:36Z) was logged late; FALCON reads it as probably Trident 9, not a third ship. FALCON and BRENT took the Ras Tanura item: disruption reported by two outlets, no barrels written down. **WQ-952 ruled A** (one search inside the window, the grade may follow): HAW-23 to HAW-26 keep their stricter terms, a search ON 12/31, and HAW-22 stays NO-VERDICT. Cuba: US strike planning reported by several outlets, no decision; row installed later this evening.
 
 **Sweep (21:43 EST, KB-672 to KB-676), no mark moved:** (1) Cuba: Marines and special forces to Guantanamo within days, new Treasury listings 12/18, strike planning, no decision; **CUBA-01 installed YELLOW**, no ORANGE trigger met; a private year-end exile date is reported, Rubio denies a deadline; by 1/31 ORANGE about 30%, strike about 12% (unscored; KB-677). (2) US-China: chip-export bill passed Congress, unsigned, 18 days before the 1/10 truce clock; lapse with no extension about 7% (unscored). (3) Treasury dropped nine tankers of an Iran-oil network 12/18 with no reason given; EU rule on Russian-insured tankers starts 2027-03-19. (4) Taiwan ordinary (17 aircraft in the latest day, 0 to 9 before). (5) No tariff-court ruling to 12/21; CITGO bond date moved to 2027-01-22; no Article 4 request found.
 
@@ -80,32 +80,32 @@
 | YUR-004 / WQ-622 | YUR-004 consumer read null (KB-487). WQ-622 combo logging live; logging is not scoring. |
 
 
-## Reconciliation, December 19 — current read (KB-630..655)
+## Reconciliation, December 22 — current read (KB-630..678)
 
 Owner-dated pointers; the November 29 and December 1 table rotated verbatim to `archive/STATUS_ROTATED_2026-12-15.md` § Block 3 (3528 B, crc32 2685645944).
 
-| Item | Read 12/19 | Owner / limit |
+| Item | Read, dated in the owner column | Owner / limit |
 |---|---|---|
 | Russia | 5 / **4** / ⚪1 (C3 KILLED 11/27). C1 newest row Ilsky 12/19, leg A earliest 2027-01-02 (OSPREY 12/22); C2 from Ust-Luga 12/11, earliest stand-down 2027-01-10; exports 3.83 M bpd (4-wk to 12/13); refinery runs about 3.3 M bpd in early December; November 3.7 (Energy Aspects) or 3.2 (Kpler) | OSPREY 12/22; exports 12/18 |
 | Gulf production | Rung NOT FIRED; FAL-08 NOT FIRED; B 1 / C 14 / D 85. Ghawar 18 elevated nights in 20 observed, night 21 low; cause and crude effect UNKNOWN. Jizan power plant struck 12/16 (power, not crude) | FALCON 12/18; BRENT 12/19 |
 | Gulf route and loading | Middle East oil shipments about 23 mb/d in early December, near pre-war (Kpler via FALCON); ship counts through Hormuz are lower and on other bases, never mixed with it. Census 7 losses (LILAC not sunk, FALCON 12/20), IMO 171 / 27 as at 17 Dec; eight tankers hit in a day to 12/17 | FALCON, BRENT |
-| **Iraq loading** | Basrah loadings 3.2 mb/d in November; tankers hit 12/15 and 12/16; loading reported normal since (one official, undated page) | Hulls FALCON; volumes BRENT; IRAQ-01 HAWK |
+| **Iraq loading** | Basrah loadings 3.2 mb/d in November; tankers hit 12/15 and 12/16; loading reported normal to 12/20 by the operator; **12/22 UNKNOWN**. **Open lead, one weak source:** loadings near 2.2 mb/d over two weeks (KB-678) | Hulls FALCON; volumes BRENT; IRAQ-01 HAWK |
 | Saudi Red Sea | Jazan port and refinery hit 11/25 to 11/26 (confirmed); Houthi claims of 12/12, 12/15 and 12/18 on pipeline, refinery and gas sites unconfirmed; LILAC struck at the southern exit 12/16, not sunk (FALCON 12/20), attacker not established; no stated Yanbu loading loss | FALCON |
 | Saudi supply | November UP on OPEC's independent output estimate and on supply to market; DOWN on Saudi's own production figure, EIA and Bloomberg | BRENT (KB-630) |
 | Odds | Read ORACLE's brief; none carried here | ORACLE |
 | NATO edge | **12/21: no Article 4 request found; UNRESOLVED at primary (presidency.ro, mae.ro 503).** Romania's president names Russia for the 12/18 Sulina ship strikes; F-16s shot down a drone 12/19 (KB-659, -660). Russian embassy in The Hague 12/16 reserves retaliation, no act found (YURI) | HAWK; EURMIL ORANGE held |
 
-**Double-count check:** current text in `domain/energy-strikes/CROSS_WAR_SUMMARY.md` (12/19 pass).
+**Double-count check:** current text in `domain/energy-strikes/CROSS_WAR_SUMMARY.md` (12/22 pass).
 
-**Combined oil-risk read:** no measured net crude loss in either war. Russia's loss is refining capacity; the Gulf's is route, waiting areas and cost. **The price now carries a risk premium: BRENT reads the 12/16 to 12/18 rise as tanker hits with no barrel lost.** Insurer willingness is measured on one leg only (Hormuz, about 7%): cover is dearer but still sold.
+**Combined oil-risk read (12/22):** no measured net crude loss in either war; one unconfirmed lead that Iraqi loadings are down is BRENT's to settle. Russia's loss is refining capacity; the Gulf's is route, waiting areas and cost. **The price now carries a risk premium: BRENT reads the 12/16 to 12/18 rise as tanker hits with no barrel lost.** Insurer willingness is measured on one leg only (Hormuz, about 7%): cover is dearer but still sold.
 
-**War-risk aggregate (12/19 pass):** Hormuz about 7%, FRESH to 12/29 (FALCON). Southern Red Sea and Yanbu 86 days old, Bab 149, Black Sea 71 / 74: all STALE or CANNOT-FIRE. Matched ratio UNKNOWN: never divide the fresh leg by a stale one.
+**War-risk aggregate (12/22 pass):** Hormuz about 7%, FRESH to 12/29 (FALCON). Southern Red Sea and Yanbu 89 days old, Bab 152, Black Sea 74 / 77: all STALE or CANNOT-FIRE. Matched ratio UNKNOWN: never divide the fresh leg by a stale one.
 
 **What would falsify the decoupling read next:** (1) a Saudi ministry, Aramco or SPA statement of capacity offline at a production or processing site (FALCON's D 85→92 rung, FAL-08); Ghawar heat is a cue to look, not a fire. (2) A stated Yanbu loading stop, or Ras Tanura's halt confirmed and lasting while Hormuz runs at about a third of pre-war. (3) Dated Brent re-opening a premium over the front future (BRENT's). (4) A dated Gulf hull quote stepping up with no price response (K1). (5) December agency prints showing Saudi November supply falling back: **GRADED 12/15, NOT MET** (KB-630): OPEC's independent output estimate and Saudi's supply-to-market figure both rose, no cause on record. The condition is spent: it named the November prints only. No successor is registered; December's figures (about 14 January) are read under (1), a stated loss. **Iraq is not on this list (KB-645): a stated multi-day Basra stop would break the reading in plain words, and I would say so.**
 
 ## Trade-assessment line (WQ-696, HAWK's own words, 12/19)
 
-**The 12/16 conditional (a stated Basra stop) is weaker by its own terms:** a SOMO official says loading is normal, and the militia clock passed without a fight. **What the evidence implies:** a higher cost of moving Gulf oil, already partly in the price (Brent February up about 8% in three sessions), and no lost barrels. **Horizon:** to about 12/29, when the Hormuz quote goes stale. **What would invalidate it:** upward, a stated loading halt or a laden tanker lost; downward, a week without hits or a Hormuz quote back near 5%. **Unknown:** who is attacking, what regular customers actually pay, how much of the rise is the tanker attacks. **Tradeable today on my evidence: NO;** the energy STAND DOWN stands, and the price read is BRENT's. HAWK holds no instrument or level. The 12/16 line rotated verbatim to `archive/STATUS_ROTATED_2026-12-19.md` § Block 2 (1089 B, crc32 2027578689).
+**The 12/16 conditional (a stated Basra stop) is weaker by its own terms:** a SOMO official said loading was normal (to 12/18; 12/22 is unknown), and the militia clock passed without a fight. **What the evidence implies:** a higher cost of moving Gulf oil, already partly in the price (Brent February up about 8% in three sessions), and no lost barrels. **Horizon:** to about 12/29, when the Hormuz quote goes stale. **What would invalidate it:** upward, a stated loading halt or a laden tanker lost; downward, a week without hits or a Hormuz quote back near 5%. **Unknown:** who is attacking, what regular customers actually pay, how much of the rise is the tanker attacks. **Tradeable today on my evidence: NO;** the energy STAND DOWN stands, and the price read is BRENT's. HAWK holds no instrument or level. The 12/16 line rotated verbatim to `archive/STATUS_ROTATED_2026-12-19.md` § Block 2 (1089 B, crc32 2027578689).
 
 ## Dormant book
 
@@ -124,7 +124,7 @@ Marks (re-swept 12/08: VEN, TWN, CODIF; FININFRA moved 12/19, WQ-930): VEN GREEN
 
 ## BOTTOM LINE
 
-**December 22:** the forecast that no crude export terminal would suffer a disclosed, lasting loss from an October attack ends without a grade, because I did not run its required last search on time. The late search found no such loss, but five of seven operator sites could not be read. The oil read is unchanged: no measured net crude loss in either war, and Basra's operator denied the 12/20 pause; this morning transfers between ships there were suspended after two more hits, with no word that crude loading stopped. Single most important watch: a stated loading stop at Basra, Yanbu or Ras Tanura.
+**December 22:** the oil read is unchanged: attacks on ships are spreading and cover is dearer, but no crude is measured lost in either war. Two things could break that: nobody official has said whether Basra loaded today, and one weak source says Iraqi loadings are already down. New tonight: a Cuba row at YELLOW (US strike by 1/31 about 12%, unscored), and a China chip bill waiting for a signature 18 days before the trade truce runs out. HAW-22 ended ungraded because I missed its search window; the four 12/31 forecasts need their search that day. Single most important watch: a stated loading stop at Basra, Yanbu or Ras Tanura.
 
 **December 21:** Romania has not been found asking NATO for Article 4 talks, but I could not read the two Romanian sites most likely to say so (both returned server errors), so the answer is 'not found', not 'no'. What did change: Romania's president now says outright that Russian drones hit three ships in Romanian waters. On the Gulf side nothing changes the oil read: attacks reached Jeddah's gas storage and the Iraqi approach, one tanker loss was withdrawn (LILAC did not sink), and no barrel is stated lost. Single most important watch: a death or a hit on Romanian soil, which would make a request likely.
 

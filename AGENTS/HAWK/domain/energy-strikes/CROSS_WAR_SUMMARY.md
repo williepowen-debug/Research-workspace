@@ -1,5 +1,12 @@
 # Cross-war energy-strike aggregate — HAWK, derived
 
+**Owner pass applied: 2026-12-22 22:34 EST (`date` at the edit), HAWK closeout on Will's word.** Read as diffs since HAWK's 12/21 record: OSPREY STRIKES (swept to 12/20 BOUNDED) and brief (22:14 ET); FALCON STRIKES (swept to 12/21), VESSELS (20:58 EST) and brief (22:18 EST), KB-FALCON-767 to -772.
+
+- **Russia (OSPREY 12/22):** 5 / 4 / ⚪1 unchanged. +Ilsky refinery 12/19 (counted; C1 leg A earliest 2027-01-02), +Sinop bulk carrier 12/14 (not a tanker), +Kerch oil terminal 12/20 (NOT ESTABLISHED). From 12/22 a refinery hit counts only with the plant identified (WQ-955 A). Refining is now two lines, never blended (WQ-963 A): throughput 30 to 43% below a July norm, or capacity above 60% offline.
+- **Gulf (FALCON 12/22):** B 1 / C 14 / D 85 HELD; losses 7; IMO 175 incidents / 30 deaths / 3 sunk as at 21 Dec. +Jazan oil berth 12/20 (one killed; ministry: operations not affected). VI-0158 to VI-0167 added: ships now hit off Sohar and Khor Fakkan and in Basra's transfer area.
+- **Reconciliation delta:** **still no measured net crude loss in either war, with one open lead against that line:** a single source (BigMint 12/21) puts Iraqi loadings near 2.2 mb/d over two weeks against 3.29 in November. FALCON grades it a lead, not a finding: early tanker counts are revised up, and Kpler had Middle East shipments near pre-war in the week to 12/7. BRENT owns the level. Basra crude loading on 12/22 is UNKNOWN.
+- **Double-count check:** UKMTO 264-26 is PROBABLY TRIDENT 9, and UKMTO 259-26 PROBABLY CHANG AN (FALCON): one row each. UKMTO 260-26 and the Jazan berth are probably one attack: berth in STRIKES, ship in VESSELS, never summed. The March Basra stop was Hormuz closing, not the tanker hits. The Guards' four-tanker claim of 12/22 is a claim, not a row.
+
 **Owner pass applied: 2026-12-21 09:29 EST (`date` at the edit), HAWK due-row wake on PROME prome-4f8's launch (D:L1772).** Read as diffs since HAWK's 12/19 record: FALCON brief (12/20 16:55 EST, `d89508d7d1`), FALCON's correction packet of 12/20 and WALTER cards SIG-W-20261220-004, -006, -019, -020, -022, -024; OSPREY brief unchanged since 12/18 15:50 ET.
 
 - **Russia (OSPREY 12/18):** 5 / 4 / ⚪1 unchanged. ORIS SOFI (12/18, off Romania, bound for Izmail) is excluded from C3 by OSPREY (KB-OSPREY-407, -408).
