@@ -1,48 +1,13 @@
 {
-  "kind": "marked",
-  "checked_at": "2026-12-23T15:37:32Z",
-  "items": 6,
+  "kind": "fetched",
+  "checked_at": "2026-12-23T15:52:19Z",
+  "items": 0,
   "scan": {
-    "checked_at": "2026-12-23T15:30:47Z",
-    "head_checked_at": "2026-12-23T15:30:47Z",
+    "checked_at": "2026-12-23T15:52:19Z",
+    "head_checked_at": "2026-12-23T15:52:19Z",
     "head_checked_this_run": true,
     "incomplete": false,
-    "attempts": 3
+    "attempts": 1
   },
-  "review_recorded": true,
-  "read_counts": {
-    "partly_read": 4,
-    "fully_read": 2
-  },
-  "dispositions": {
-    "FOLD": 5,
-    "DUP": 1
-  },
-  "follow_ups": [
-    {
-      "id": "2135420745711034777",
-      "ref": "BOARD/SIG-W-20261223-007-Small-items-Dec-23-morning-USA-Rare-Earth-says-1.6B-federal-deal-could-default-Palm-Coast-layoffs-from-Amendment-3-Nvidia-chips-in-Iranian-drones-NYT-Capital-One-Cars.com-993M-Cuba-no-immediate-situation.md"
-    },
-    {
-      "id": "2135425568057246110",
-      "ref": "BOARD/SIG-W-20261223-007-Small-items-Dec-23-morning-USA-Rare-Earth-says-1.6B-federal-deal-could-default-Palm-Coast-layoffs-from-Amendment-3-Nvidia-chips-in-Iranian-drones-NYT-Capital-One-Cars.com-993M-Cuba-no-immediate-situation.md"
-    },
-    {
-      "id": "2135448787003081114",
-      "ref": "BOARD/SIG-W-20261223-007-Small-items-Dec-23-morning-USA-Rare-Earth-says-1.6B-federal-deal-could-default-Palm-Coast-layoffs-from-Amendment-3-Nvidia-chips-in-Iranian-drones-NYT-Capital-One-Cars.com-993M-Cuba-no-immediate-situation.md"
-    },
-    {
-      "id": "2135485627076612482",
-      "ref": "BOARD/SIG-W-20261223-007-Small-items-Dec-23-morning-USA-Rare-Earth-says-1.6B-federal-deal-could-default-Palm-Coast-layoffs-from-Amendment-3-Nvidia-chips-in-Iranian-drones-NYT-Capital-One-Cars.com-993M-Cuba-no-immediate-situation.md"
-    },
-    {
-      "id": "2135485622412517518",
-      "ref": "BOARD/SIG-W-20261222-016-PJM-2029-30-capacity-auction-cleared-at-cap-337.83-and-16313-MW-short-more-than-double-last-auction-6831-reserve-margin-8.0-vs-20.4-target-WATT-14-and-WATT-15-HIT.md"
-    },
-    {
-      "id": "2135494206630289786",
-      "ref": "BOARD/SIG-W-20261223-007-Small-items-Dec-23-morning-USA-Rare-Earth-says-1.6B-federal-deal-could-default-Palm-Coast-layoffs-from-Amendment-3-Nvidia-chips-in-Iranian-drones-NYT-Capital-One-Cars.com-993M-Cuba-no-immediate-situation.md"
-    }
-  ],
-  "requests": []
+  "review_recorded": false
 }
