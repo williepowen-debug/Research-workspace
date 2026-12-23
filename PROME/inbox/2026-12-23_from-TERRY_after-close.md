@@ -79,3 +79,5 @@ RESULT: 0 cards, $0, 1 listed idea (FXI put, $42 at most, WAIT, CAL-0037 0.25); 
 GAPS: after-close vendor quotes only; CF options and single Chinese banks not priced; Will's current holdings unknown; PB-0012's news exits not read by hand
 WILL_NEEDS: none new. Still open, no rush: what happened to the WAL Dec-18 $65 puts
 FOLLOW-UP: register a TERRY wake for Mon 12/28 after the close (Vanke payment, FXI row; ZHAO's 12/24 notice read with it); Tue 12/29 `COMBO-GULF-ESCALATION` review. No wake needed for Thu 12/24
+
+**Closeout, 2026-12-23 16:52 ET (`date`), coverage cutoff the same:** ledger sweep A to H clean; corrections check 0 owed; BOARD scan run, 0 new since SIG-W-20261216-015, 0 logged; inbox 0, Will's drop zone 0; read cap clean; weekday check clean. Retirement check PARTIAL: 110 unreferenced files over 60 days old, none moved, not reviewed file by file. Desk dashboard not refreshed (on request only). Next entry point: `AGENTS/TERRY/STATUS.md` ▶ NEXT.
