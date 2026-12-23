@@ -1,0 +1,20 @@
+VLY   Call Report 9/30/26 MF 9,025 NOO 11,001 | Commercial real estate [COMBINED] 26,773->28,034 crit 2,971.8->2,868.5
+PFS   Call Report 9/30/26 MF 3,837 NOO 7,337 | Multi-family [MF] 3,667->3,842 crit 44.5->24.7 | Commercial mortgage [NOO] 7,399->7,605 crit 216.3->221.2
+OCFC  Call Report 9/30/26 MF 2,420 NOO 5,537 | Commercial real estate - investor [COMBINED] 5,421->9,328 crit 73.3->338.5
+CNOB  Call Report 9/30/26 MF 3,737 NOO 2,696 | Commercial real estate [COMBINED] 8,055->7,982 crit 226.9->177.9
+CLBK  Call Report 9/30/26 MF 3,961 NOO 2,283 | Multifamily [MF] 1,678->3,704 crit 51.2->35.0 | Commercial real estate [COMBINED] 2,513->3,248 crit 74.8->84.2
+DCOM  Call Report 9/30/26 MF 2,954 NOO 2,754 | Multifamily residential and residential mixed-use [MF] 3,425->2,952 crit 234.2->201.3 | Non-owner-occupied commercial real estate [NOO] 2,933->2,754 crit 130.7->169.0
+BKU   Call Report 9/30/26 MF 1,202 NOO 5,175 | CRE [COMBINED] 6,811->7,073 crit 665.7->427.4
+SBCF  Call Report 9/30/26 MF 511 NOO 3,837 | CRE - non-owner occupied [COMBINED] 4,255->4,485 crit 178.3->162.8
+AMTB  Call Report 9/30/26 MF 220 NOO 1,529 | Multi-family residential [MF] 322->220 crit 54.1->0.4 | Non-owner occupied [NOO] 1,592->1,469 crit 90.3->96.3
+EWBC  Call Report 9/30/26 MF 4,877 NOO 13,230 | Multifamily residential [MF] 5,112->5,530 crit 14.3->14.2 | CRE [COMBINED] 15,407->15,811 crit 582.0->517.6
+BANC  Call Report 9/30/26 MF 5,568 NOO 2,583 | Real estate mortgage: multi-family [MF] 6,089->5,377 crit 382.7->232.3 | Real estate mortgage: commercial [COMBINED] 4,315->3,999 crit 424.6->304.0
+CATY  Call Report 9/30/26 MF 2,620 NOO 5,279 | Commercial real estate loans [COMBINED] 10,556->10,511 crit 562.4->238.5
+CVBF  Call Report 9/30/26 MF 1,254 NOO 4,921 | Commercial real estate loans [COMBINED] 6,574->9,033 crit 271.1->376.3
+PB CommercialRealEstateIncludesMultifamilyResidential 2025-12-31 NOT PRINTED
+PB    Call Report 9/30/26 MF 1,186 NOO 5,173 | Commercial real estate (includes multifamily residential) [COMBINED] 0->10,228 crit 0.0->439.4
+CFR   Call Report 9/30/26 MF 298 NOO 3,619 | Commercial real estate: non-owner occupied [COMBINED] 3,773->4,219 crit 203.1->126.2
+TCBI  Call Report 9/30/26 MF 1,063 NOO 1,758 | Commercial real estate [COMBINED] 5,379->4,787 crit 255.2->253.6
+SBSI  Call Report 9/30/26 MF 546 NOO 1,835 | Commercial real estate [COMBINED] 2,393->2,416 crit 220.6->235.0
+EGBN  Call Report 9/30/26 MF 692 NOO 1,590 | Income producing - commercial real estate [COMBINED] 3,351->2,588 crit 559.1->440.6
+JMSB  Call Report 9/30/26 MF 97 NOO 789 | Real estate - commercial [COMBINED] 1,174->1,215 crit 12.7->12.5

@@ -1,0 +1,26 @@
+bank	class_as_filed	mapped_to	note
+VALLEY NATIONAL BANK	Commercial real estate	COMBINED	includes apartments and owner-occupied; construction is a separate class
+PROVIDENT BANK	Multi-family	MF	
+PROVIDENT BANK	Commercial mortgage	NOO	owner-occupied is filed under commercial loans
+OCEANFIRST BANK NA	Commercial real estate - investor	COMBINED	includes apartments AND construction; Flushing loans re-risked at acquisition, which the bank says raised this line
+CONNECTONE BANK	Commercial real estate	COMBINED	includes apartments, owner-occupied and land
+COLUMBIA BANK	Multifamily	MF	excludes purchased credit-deteriorated loans
+COLUMBIA BANK	Commercial real estate	COMBINED	exceeds the Call Report NOO line, so read as including owner-occupied; excludes purchased credit-deteriorated loans
+DIME COMMERCIAL BANK	Multifamily residential and residential mixed-use	MF	
+DIME COMMERCIAL BANK	Non-owner-occupied commercial real estate	NOO	
+BANKUNITED NATIONAL ASSN	CRE	COMBINED	includes apartments AND construction and land; owner-occupied is in C&I
+SEACOAST NATIONAL BANK	CRE - non-owner occupied	COMBINED	ties to the Call Report only with apartments added, so read as including them
+AMERANT BANK NATIONAL ASSN	Multi-family residential	MF	
+AMERANT BANK NATIONAL ASSN	Non-owner occupied	NOO	
+EAST WEST BANK	Multifamily residential	MF	grades printed as criticized accrual and criticized nonaccrual
+EAST WEST BANK	CRE	COMBINED	19% owner-occupied at 9/30/2026; grades printed as criticized accrual and nonaccrual
+BANC OF CALIFORNIA	Real estate mortgage: multi-family	MF	held for investment only
+BANC OF CALIFORNIA	Real estate mortgage: commercial	COMBINED	exceeds the Call Report NOO line, so read as including owner-occupied; held for investment only
+CATHAY BANK	Commercial real estate loans	COMBINED	includes apartments and owner-occupied (26%)
+CITIZENS BUSINESS BANK NA	Commercial real estate loans	COMBINED	includes owner-occupied (about 31%) and apartments
+PROSPERITY BANK	Commercial real estate (includes multifamily residential)	COMBINED	includes owner-occupied; the 10-Q prints 9/30/2026 ONLY
+FROST BANK	Commercial real estate: non-owner occupied	COMBINED	ties to the Call Report only with apartments added; grade 10 = special mention, 11 to 13 = classified, grade 9 watch is pass
+TEXAS CAPITAL BANK	Commercial real estate	COMBINED	one property class; contents not defined in the 10-Q text
+SOUTHSIDE BANK	Commercial real estate	COMBINED	includes apartments and farmland; owner-occupied is separate
+EAGLEBANK	Income producing - commercial real estate	COMBINED	includes apartments; the MD&A splits it by collateral type, see README
+JOHN MARSHALL BANK	Real estate - commercial	COMBINED	includes apartments and owner-occupied

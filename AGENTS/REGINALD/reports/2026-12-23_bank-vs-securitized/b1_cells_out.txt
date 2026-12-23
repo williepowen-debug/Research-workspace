@@ -1,0 +1,11 @@
+FLG check: {'rssd': '694904', 'name': 'FLAGSTAR BANK, NATIONAL ASSOCIATION', 'form': '031', 'upd': '2026-10-30T11:37:56'}
+NYC-MF: roster local 30, usable 22; largest VALLEY NATIONAL BANK; grew >25%: ['OCEANFIRST BANK NA', 'COLUMBIA BANK', 'AMALGAMATED BANK']
+NYC-NOO: roster local 30, usable 22; largest VALLEY NATIONAL BANK; grew >25%: ['OCEANFIRST BANK NA', 'COLUMBIA BANK', 'AMALGAMATED BANK']
+FL-MF: roster local 12, usable 10; largest CITY NB OF FLORIDA; grew >25%: ['PIBANK NATIONAL ASSN']
+FL-NOO: roster local 12, usable 10; largest CITY NB OF FLORIDA; grew >25%: ['PIBANK NATIONAL ASSN']
+CA-MF: roster local 48, usable 31; largest BANC OF CALIFORNIA; grew >25%: ['CITIZENS BUSINESS BANK NA', 'COMMUNITY WEST BANK', 'BANK OF THE ORIENT']
+CA-NOO: roster local 48, usable 31; largest EAST WEST BANK; grew >25%: ['CITIZENS BUSINESS BANK NA', 'COMMUNITY WEST BANK', 'BANK OF THE ORIENT']
+TX-MF: roster local 33, usable 23; largest PROSPERITY BANK; grew >25%: ['PROSPERITY BANK', 'CITY BANK']
+TX-NOO: roster local 33, usable 23; largest PROSPERITY BANK; grew >25%: ['PROSPERITY BANK', 'CITY BANK']
+DC-MF: roster local 7, usable 5; largest EAGLEBANK; grew >25%: ['FORBRIGHT BANK']
+DC-NOO: roster local 7, usable 5; largest EAGLEBANK; grew >25%: ['FORBRIGHT BANK']
