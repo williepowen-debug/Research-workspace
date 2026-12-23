@@ -1,0 +1,63 @@
+mapped companies 275 tested 130 dropped {'maturity table reads zero though a bond is due': 24, 'no current interest': 33, 'lender/insurer/broker': 13, 'no operating income or depreciation': 27, 'old rate implausible, check by hand': 7, 'no maturity table': 34, 'no current debt': 5, 'no data': 2}
+tier    n fail now | rate alone | pass   (median cover old -> new)   added cost $B
+CCC    16    8        1        7   1.04 -> 0.86  stress rate-alone 4  add 0.91 debt fail-now 17 rate 5 all 70
+B      51   13        1       37   2.35 -> 1.80  stress rate-alone 1  add 2.34 debt fail-now 66 rate 7 all 221
+BB     63    8        1       54   3.28 -> 2.81  stress rate-alone 1  add 2.91 debt fail-now 210 rate 10 all 497
+ALL   130   29        3       98   2.53 -> 2.06  stress rate-alone 6  add 6.16 debt fail-now 292 rate 22 all 787
+
+BOTH MEASURES (first, second): {'CCC': {('pass', 'pass'): 6, ('weak', 'weak'): 5, ('weak', 'rate'): 2, ('weak', 'pass'): 1, ('pass', 'weak'): 1, ('rate', 'rate'): 1}, 'B': {('pass', 'pass'): 35, ('weak', 'pass'): 8, ('weak', 'weak'): 5, ('pass', 'weak'): 2, ('rate', 'weak'): 1}, 'BB': {('pass', 'pass'): 51, ('weak', 'pass'): 4, ('rate', 'pass'): 1, ('weak', 'weak'): 4, ('pass', 'weak'): 3}, 'ALL': {('pass', 'pass'): 92, ('weak', 'weak'): 14, ('weak', 'rate'): 2, ('weak', 'pass'): 13, ('pass', 'weak'): 6, ('rate', 'rate'): 1, ('rate', 'weak'): 1, ('rate', 'pass'): 1}}
+CCC second measure alone: weak 6 rate 3 of 16 median 1.18 -> 0.90
+B second measure alone: weak 8 rate 0 of 51 median 2.08 -> 1.77
+BB second measure alone: weak 7 rate 0 of 63 median 3.18 -> 2.79
+ALL second measure alone: weak 21 rate 3 of 130 median 2.38 -> 2.07
+
+## RATE ALONE ON THE SECOND MEASURE ONLY
+
+## RATE ALONE
+tick tier name | debt due27-29 old% | cover old->new (stress) | cash-check old->new | cash, low px
+LYV   BB  Live Nation Entertainment, Inc    9827   4851   3.8 |  1.21  0.86 (0.86) | 2.71 1.92 | 8257 97.8  
+IHRT  CCC iHeartMedia, Inc.                 5024   3227   7.7 |  1.12  0.88 (0.60) | 1.16 0.91 | 140 81.9  
+WHR   B   WHIRLPOOL CORP /DE/               6838   1982   4.8 |  1.24  1.00 (1.00) | 0.79 0.63 | 1103 89.6  
+
+## RATE ALONE ONLY AT 18.2% STRESS
+tick tier name | debt due27-29 old% | cover old->new (stress) | cash-check old->new | cash, low px
+BHC   CCC Bausch Health Companies Inc.     20168   6134   7.9 |  1.29  1.15 (0.92) | 2.31 2.06 | 2485 98.1  
+CLMT  CCC Calumet, Inc. /DE                 2206    625   9.3 |  1.18  1.12 (0.93) | 2.11 2.0 | 225 102.3  
+DHC   CCC DIVERSIFIED HEALTHCARE TRUST      2441    645   6.5 |  1.44  1.22 (0.97) | 1.56 1.32 | 111 97.0 REIT pretax plus interest used
+
+## NARROW PASS at new rate (1.0 to 1.3)
+tick tier name | debt due27-29 old% | cover old->new (stress) | cash-check old->new | cash, low px
+AAP   BB  ADVANCE AUTO PARTS INC            3039    650   7.0 |  1.00  1.00 (1.00) | 1.35 1.35 | 3085 96.0  
+URI   BB  UNITED RENTALS, INC.             13064   4135   5.5 |  1.09  1.01 (1.01) | 3.8 3.51 | 153 98.7  
+ACI   BB  Albertsons Companies, Inc.        9328   1436   5.9 |  1.04  1.01 (1.01) | 1.74 1.69 | 282 94.2  
+CWEN  BB  Clearway Energy, Inc.             9510   3249   3.6 |  1.41  1.06 (1.06) | 2.81 2.12 | 333 98.6  
+COTY  BB  COTY INC.                         2782    566   6.1 |  1.16  1.13 (1.13) | 3.46 3.36 | 211 97.3  
+VYX   B   NCR Voyix Corp                    1101   1053   5.6 |  1.76  1.14 (1.14) | 0.45 0.29 | 275 96.7  
+BLCO  B   Bausch & Lomb Corp                5065   1496   7.6 |  1.27  1.21 (1.21) | 1.65 1.57 | 513 102.1  
+RITM  B   Rithm Capital Corp.              37877  18250   4.9 |  1.69  1.22 (1.22) | 0.23 0.16 | 1709 99.2 REIT interest paid used;pretax plus interest used
+PENN  B   PENN Entertainment, Inc.          2807    899  15.4 |  1.23  1.23 (1.23) | 1.93 1.93 | 1045 94.4  
+SMC   B   Summit Midstream Corp             1251   1034   8.3 |  1.35  1.29 (1.29) | 1.18 1.12 | 12 103.4  pretax plus interest used
+
+## SECOND MEASURE RATE-ONLY
+tick tier name | debt due27-29 old% | cover old->new (stress) | cash-check old->new | cash, low px
+SVC   CCC Service Properties Trust          5505   3603   6.8 |  0.55  0.39 (0.26) | 1.21 0.86 | 40 93.3 REIT pretax plus interest used
+FLL   CCC FULL HOUSE RESORTS INC             470    470   9.6 |  0.96  0.84 (0.51) | 1.03 0.9 | 31 67.0  
+
+## FAIL NOW ON BOTH
+tick tier name | debt due27-29 old% | cover old->new (stress) | cash-check old->new | cash, low px
+AAL   BB  American Airlines Group Inc.     25395  15824   6.6 | -0.88 -0.85 (-0.85) | 0.9 0.87 | 1228 98.7  
+VG    BB  Venture Global, Inc.             44612  12303   4.2 | -3.21 -2.72 (-2.72) | -3.22 -2.72 | 3420 95.0  
+IRM   BB  IRON MOUNTAIN INC                18096   6132   4.9 |  0.45  0.39 (0.39) | 0.43 0.37 | 188 96.9 REIT 
+NCLH  B   Norwegian Cruise Line Holdings   15498   3822   4.4 | -0.09 -0.07 (-0.07) | 0.57 0.46 | 257 102.8  
+CLF   B   CLEVELAND-CLIFFS INC.             7712   2102   7.8 |  0.28  0.27 (0.27) | 0.07 0.07 | 77 97.2  
+      CCC Domtar CORP                       2786   2046   8.3 | -1.97 -1.58 (-1.04) | 0.14 0.12 | 63 78.6  
+TROX  CCC Tronox Holdings plc               3183   1901   6.9 | -0.42 -0.31 (-0.21) | 0.81 0.6 | 136 51.1  
+CRK   B   COMSTOCK RESOURCES INC            3357   1884   6.6 | -1.86 -1.57 (-1.57) | -2.74 -2.31 | 19 100.1  
+MERCQ CCC MERCER INTERNATIONAL INC.         1621   1615   7.5 | -2.49 -1.71 (-1.03) | -0.14 -0.09 | 71 18.0  
+EAF   CCC GRAFTECH INTERNATIONAL LTD        1201   1125   8.2 | -0.92 -0.70 (-0.43) | -0.73 -0.56 | 134 66.4  
+ACHC  B   Acadia Healthcare Company, Inc    2352   1063   6.4 | -6.50 -5.57 (-5.57) | 0.66 0.57 | 163 97.5  pretax plus interest used
+JELD  CCC JELD-WEN Holding, Inc.            1286    800   5.7 | -0.44 -0.28 (-0.19) | -0.67 -0.42 | 97 90.1  
+TWI   B   TITAN INTERNATIONAL INC            567    559   7.0 |  0.33  0.26 (0.26) | 0.37 0.29 | 173 98.7  
+COHR  BB  COHERENT CORP.                    4001    136   4.4 | -0.48 -0.47 (-0.47) | -9.32 -9.14 | 1553 97.4  interest paid used;pretax plus interest used
+
+## dropped CCC/B: [('WNC', 'CCC', 'mt0'), ('MPT', 'CCC', 'int'), ('HTZ', 'CCC', 'int'), ('ANGI', 'CCC', 'op'), ('OPTU', 'CCC', 'int'), ('ALTG', 'CCC', 'rate 16.6'), ('CODI', 'CCC', 'op'), ('LILA', 'CCC', 'mt0'), ('ARKO', 'CCC', 'mt'), ('CODQL', 'CCC', 'rate 19.9'), ('FUN', 'CCC', 'mt'), ('XRX', 'CCC', 'op'), ('VSAT', 'CCC', 'op'), ('AMBP', 'CCC', 'int'), ('USAC', 'B', 'mt'), ('NGVT', 'B', 'mt'), ('CSV', 'B', 'mt0'), ('IEP', 'B', 'debt'), ('HPP', 'B', 'int'), ('VAC', 'B', 'op'), ('UAN', 'B', 'mt'), ('MSC', 'B', 'int'), ('CC', 'B', 'mt'), ('AMN', 'B', 'mt0'), ('UPBD', 'B', 'debt'), ('PLTK', 'B', 'op'), ('LGIH', 'B', 'rate 0.0'), ('THC', 'B', 'mt'), ('ASTL', 'B', 'int'), ('HGV', 'B', 'mt0'), ('CAR', 'B', 'op'), ('CNDT', 'B', 'mt'), ('APG', 'B', 'op'), ('LXU', 'B', 'mt0'), ('ITT', 'B', 'mt0'), ('GEL', 'B', 'mt'), ('PSFE', 'B', 'int'), ('HUBG', 'B', 'int'), ('ECHO', 'B', 'mt'), ('TRS', 'B', 'op'), ('MMLP', 'B', 'mt'), ('RIG', 'B', 'mt0'), ('BXC', 'B', 'rate 16.6'), ('PEB', 'B', 'op'), ('SMG', 'B', 'op'), ('ACCO', 'B', 'mt'), ('DY', 'B', 'mt0'), ('SSP', 'B', 'mt0'), ('MAGN', 'B', 'mt0'), ('GTM', 'B', 'op'), ('CZR', 'B', 'rate 19.6'), ('CTOS', 'B', 'mt'), ('ITHEY', 'B', 'err'), ('GRFS', 'B', 'int')]
