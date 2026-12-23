@@ -16,6 +16,6 @@
 | ISHM core orders | NO CARD. ISHM sees no investment implication: the headline is 91% aircraft and backlog rose. Reopens on ISM orders and production both under 50 on 1/05 |
 | CORAL Florida | NO CARD. No bank, insurer or bond loss. Reopens on a rating action citing Amendment 3 or large insured Panhandle losses |
 | VULCAN Nvidia cut and bill clock | NO CARD. No filed contract term is triggered by AA-, and the cut came after most of SMH's 12/22 fall. Export bill: a material hit is still CANNOT SAY YET, so my reopen line for chips is not met; the SMH card stays DEAD |
-| CARL vacation plans | NO CARD; Disney stays WAIT. 40.3% is under CARL's 42% line, but it is one preliminary month and none of the row's three evidence legs. Noted on the row. CARL's file was uncommitted when read, so it stays in `inbox/` until CARL commits it |
+| CARL vacation plans | NO CARD; Disney stays WAIT. 40.3% is under CARL's 42% line, but it is one preliminary month and none of the row's three evidence legs. Noted on the row. CARL's file, staged by CARL, was committed inside TERRY's aacfec6a7c by accident; content unchanged |
 
 Nothing added to WORTH_A_LOOK: none had an interesting shape. BOND's weak-debt names (LILA, MPT, LDI, JELD, XRX, HTZ, TROX) stay NOT ASSESSED.

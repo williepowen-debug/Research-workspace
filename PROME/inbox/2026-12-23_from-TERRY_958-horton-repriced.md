@@ -58,7 +58,7 @@ HOMER's odds are about the business, not the share price, so they cannot be set 
 
 ```
 STATUS: ✅ DONE (D:L1835, row 958)
-CHANGED: Horton card § 0a, STATUS, SETUPS, INDEX, TRADE_BOOK, WORTH_A_LOOK, SIGNALS, PAPER_BOOK marks, research/2026-12-23_morning/, 9 inbox files to processed/ (CARL read, left until CARL commits it)
+CHANGED: Horton card § 0a, STATUS, SETUPS, INDEX, TRADE_BOOK, WORTH_A_LOOK, SIGNALS, PAPER_BOOK marks, research/2026-12-23_morning/, 10 inbox files to processed/ (CARL's staged packet went in with my commit aacfec6a7c by accident, content unchanged)
 RESULT: Row 958: recommend A as written, low conviction, cap stays $3.75. NOT-FIRED at 10:43 ET: DHI $130.46 is above $129.98 (MET); spread $4.65 natural, $3.675 mid (NOT MET). Max loss $376.30, max gain about $1,124, break-even $121.25; odds 35% (TERRY), 33% to 34% (options). VIX condition retired; 10 packets, no new card.
 GAPS: Vendor quotes only. No fresh base rate: the vendor lacks the 12/22 bar. No analyst estimate for Horton's orders found. BOND's seven weak-debt names not assessed.
 WILL_NEEDS: Ruling on row 958 (A, B or C). When convenient, whether his account shows short 400 WAL shares.
