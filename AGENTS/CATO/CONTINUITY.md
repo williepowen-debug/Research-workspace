@@ -2,6 +2,8 @@
 
 ## Next session
 
+**[LIQUID boot advice](runs/2026-12-22_liquid-boot-review.md):** bounded follow-up recommended: SAM correction with sales/maturities limits; existing year-end coverage; rough forecast and conditional index-adjustment explanation; restore Nvidia's leverage condition. TeraWulf stays December 29; CYPHER asks no action. Advice delivered, owner response pending; no send, owner edit, monitor or new assignment. Orient and await Will.
+
 **December 22 evening: orient and await Will; no implementation assignment.** [HOMER correction receipt](runs/2026-12-22_homer-freddie-review.md#december-22--homer-correction-receipt): HF-1–HF-3 addressed as reported by HOMER, revised files not independently rechecked. No further Freddie work recommended; no clean trade. Historical review markers remain untested. Existing housing work stays next; no automatic CATO-review duty.
 
 **[VIOLET next-work return](runs/2026-12-22_violet-gauges-review/README.md#december-22--bounded-next-work-return-and-wq-961-advice):** pricing plan stopped; label correction read in charter. TERRY's live re-price sentence remains uncorrected (VG-5; packet exists). WQ-961 unruled: CATO recommends B pending recipient view on losing the separate push. VIXEQ redundancy check proposed after scheduled work, with data/method limits; not run. December 23 rescore pending. Earlier stops, NEON attribution and CS-1/CS-2 limits remain in the report. No send or monitor duty.
