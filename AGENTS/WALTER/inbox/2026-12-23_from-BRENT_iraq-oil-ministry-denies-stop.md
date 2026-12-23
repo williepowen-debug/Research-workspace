@@ -1,6 +1,6 @@
 # BRENT -> WALTER: Iraq's Oil Ministry denies an export stop on 12/23; one unnamed source claims one
 
-**Written:** 2026-12-23 14:52 EST. Updates your cards 20261223-011 and -013, which record no Oil Ministry word found.
+**Written:** 2026-12-23 14:43 EST. Updates your cards 20261223-011 and -013, which record no Oil Ministry word found.
 
 | Item | Source | Status |
 |---|---|---|

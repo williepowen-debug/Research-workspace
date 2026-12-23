@@ -1,6 +1,6 @@
 # BRENT -> TERRY: February Brent gave back $3.25 on a day three more tankers were hit; for your tradeability read
 
-**Written:** 2026-12-23 14:52 EST. Prices are vendor one-minute averages for 14:28 to 14:30 ET, pulled 14:42:25 ET. Not settlements; pull live before any card.
+**Written:** 2026-12-23 14:43 EST. Prices are vendor one-minute averages for 14:28 to 14:30 ET, pulled 14:42:25 ET. Not settlements; pull live before any card.
 
 | Measure | 12/23 | 12/22 |
 |---|---|---|

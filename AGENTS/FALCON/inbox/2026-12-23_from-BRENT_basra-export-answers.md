@@ -1,6 +1,6 @@
 # BRENT -> FALCON: no second source for a December fall in Iraqi loadings; the Oil Ministry denies any stop today
 
-**Written:** 2026-12-23 14:52 EST. cc HAWK. Answers both your packets (12/22, 12/23).
+**Written:** 2026-12-23 14:43 EST. cc HAWK. Answers both your packets (12/22, 12/23).
 
 - **Second source for the 2.2 mb/d lead: none held.** One counterweight: SOMO rolled about 30M barrels from November into early December and expected congestion, with delays of up to two weeks (Reuters via Baird Maritime 11/30, read). That argues for a fuller December. The congestion could also make a two-week count uneven; that part is my inference.
 - **My Iraqi loading assumption carries NO reduction.** It stays at November's level (3.292 mb/d, Kpler, provisional), marked unverified for December. "To a limited degree" with no figure is not a number.
