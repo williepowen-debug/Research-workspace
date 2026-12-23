@@ -87,16 +87,57 @@ def _asks(line):
     return not (colon and _NO_ASK.match(rest.strip(" *")))
 
 
+# `ACTION <DESK>: <ask>`, the producers' ordinary line (2026-12-23; tests/ACCEPTANCE_action_forms_2026-12-23.md).
+# The label is everything up to the first colon that is not inside a clock time (16:00).
+_LABELLED = _re.compile(r"ACTION\s((?:[^:]|(?<=\d):(?=\d))*):(.*)")
+_JOINERS = {"AND", "OR", "FOR"}
+
+
+def known_desks(repo=None):
+    """PROME, and each directory under AGENTS/ that has an inbox/. Unreadable tree: PROME alone, so doubt counts."""
+    base = (_Path(repo) if repo else _Path(__file__).resolve().parents[2]) / "AGENTS"
+    try:
+        return {"PROME"} | {d.name for d in base.iterdir() if (d / "inbox").is_dir()}
+    except OSError:
+        return {"PROME"}
+
+
+def _addressees(label):
+    """The names a label OPENS with: words in capitals, no digits, up to the first other word. A desk mentioned
+    later is a remark, not an addressee: `ACTION (at your next session; none opened unless PROME says so):`."""
+    names = set()
+    for w in _re.findall(r"[A-Za-z0-9_]+", label):
+        if w.upper() in _JOINERS:
+            continue
+        if len(w) < 2 or not w.isupper() or any(c.isdigit() for c in w):
+            break
+        names.add(w)
+    return names
+
+
+def _asks_desk(line, desk):
+    """A line `ACTION <label>: <rest>` that asks something of `desk`. It is another desk's only when the label opens
+    with names, every one is a known desk, and `desk` is nowhere in the label. Any doubt counts."""
+    m = _LABELLED.match(line)
+    if not m or _NO_ASK.match(m.group(2).strip(" *")):
+        return False
+    if desk.upper() in _re.findall(r"[A-Z0-9_]+", m.group(1).upper()):
+        return True
+    names = _addressees(m.group(1))
+    return not names or not names <= known_desks()
+
+
 def action_typed(text, desk, lane, name=""):
     """A Direct Messaging file states its role in its name (`MSG-…__ACTION__…`, `__INFO__`), and the name wins.
-    Top-level packet: a line starting with one of ACTION_FORMS in the first 4,000 bytes that asks for something.
+    Top-level packet: a line starting with one of ACTION_FORMS in the first 4,000 bytes that asks for something, or
+    a line `ACTION <DESK>: <ask>` there that names this desk or leaves it in doubt whose it is.
     Lane file (fallback when the delivery log lacks it): `Role: ACTION`, or front matter `action:` naming the desk."""
     role = _re.match(r"MSG-[A-Z0-9]+-\d{8}-\d+__([A-Z]+)__", name)
     if role:
         return role.group(1) == "ACTION"
     head = text[:4000]
     if not lane:
-        return any(_asks(line) for line in head.splitlines())
+        return any(_asks(line) or _asks_desk(line, desk) for line in head.splitlines())
     for line in head.splitlines()[:15]:
         if _re.match(r"Role:\s*ACTION\b", line):
             return True
