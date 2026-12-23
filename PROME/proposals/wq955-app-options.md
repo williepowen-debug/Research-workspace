@@ -6,28 +6,34 @@ Question, options, context and conditions are decision terms. Queue Notes are op
 {
   "schema_version": "decisions-options/3",
   "wq_id": "955",
-  "queue_terms_sha256": "9a5b7b87e2ede5ad493611ed0aa22a09ff255662522c5e0fd63dfa72fac4e47e",
+  "queue_terms_sha256": "98639ad9d995881d38acdc1f45286bdd0eff4791e92a32a1b38de85cb5ebbcbc",
   "choices": [
     {
       "id": "A",
-      "label": "Require it from now on",
-      "meaning": "A refinery hit counts only when an official source or an independent source names the plant, for strikes from your ruling date on. Ryazan stays counted as recorded.",
-      "consequence": "OSPREY grades its 14-day-gap forecast (OSP-09) on the ledger as it stands, at about 5% by its own figure. The refinery score becomes easier to leave later, which works against OSPREY's own score."
+      "label": "Identity rule from now on",
+      "meaning": "From the ruling date a refinery strike counts toward OSPREY's refinery clocks when a Russian official or the plant's operator names the plant, or two independent identification chains place the hit there. All Ukrainian state bodies together are at most one chain; a repeat, a possible or a preliminary is none.",
+      "consequence": "An unconfirmed strike is listed UNRESOLVED and resets no clock. Earlier rows stay as recorded. A step-down waits until each unresolved strike in its window has had a re-read about 5 days later."
     },
     {
       "id": "B",
-      "label": "Require it, and re-test Ryazan",
-      "meaning": "The same test, applied back to the 12/17 Ryazan fire as well, which no independent source places inside the refinery.",
-      "consequence": "Ryazan drops out of the count and OSPREY's forecast OSP-09 (registered at 30%) would very likely be scored a hit. The refinery score stays 5 either way."
+      "label": "Identity rule, and re-label earlier rows",
+      "meaning": "The same rule as A, and OSPREY also re-labels earlier rows that fail it.",
+      "consequence": "On present evidence TANECO 12/03 and Ryazan 12/17 are re-labelled; rows before 11/26 are untested. The score stays 5 either way."
+    },
+    {
+      "id": "C",
+      "label": "No identity rule",
+      "meaning": "OSPREY keeps deciding case by case which refinery strikes count.",
+      "consequence": "Nothing changes. This is also what happens with no answer."
     }
   ],
   "recommended_choice_id": "A",
-  "context": "OSPREY counts Russian refinery strikes toward its score of 5 and a registered forecast. Its written rule never says what confirms which plant was hit; only condensate plants have such a test, by your ruling of 10/29. The 12/17 Ryazan fire is counted on Ukraine's General Staff plus a governor's statement that names no plant. OSPREY and PROME recommend A: it closes the gap going forward without re-grading a forecast after the fact.",
+  "context": "OSPREY's written rule counts any refinery-class row in its strike ledger toward its refinery clocks (its score of 5 and the step-down from it) and never says what confirms which plant was hit; only condensate plants have such a test. This card replaces the first wording, which Will declined to rule on as drafted.",
   "conditions": [
-    "With no answer the count stands as it is.",
-    "The refinery score cannot step down before Sat 2027-01-02 under any answer: the Ilsky refinery was hit on 12/18 to 12/19 and that strike is well supported.",
-    "PROME has not read OSPREY's sources; the facts are OSPREY's memo of 12/22.",
-    "No money and no trade. Needed before OSPREY grades the forecast on 2027-01-04."
+    "This does NOT decide OSPREY's forecast OSP-09, which is graded on or after 2027-01-04 under its own terms; OSPREY says present evidence points to NO-VERDICT.",
+    "Effect is on future clock resets only: the score stays 5 and the earliest step-down stays 2027-01-02 under A, B and C unless there is a new strike.",
+    "A makes the score of 5 easier to leave, which goes against OSPREY's own position.",
+    "On six recent rows the test is met by three and not by TANECO, Perm or Ryazan; not met means not confirmed, never no strike. PROME read OSPREY's record, not its sources."
   ],
   "confirmation": {
     "mode": "chat",
