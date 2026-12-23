@@ -36,6 +36,7 @@
 - **Base rate:** the shared script returned STALE FEED (the vendor lacks the 12/22 bar), so no new figure is given. The 28.1% in § 6 is for a 5.4% fall; 7.1% is now needed, so it overstates today's.
 - **Invalidates it before 1/19:** HOMER withdraws the group read, or a DHI close at $140 or higher. **Weakens it (HOMER):** builder-sentiment traffic at 20 or more, mortgage rates under 7.00%, or Horton saying orders are holding.
 - **Recommendation: A, approve as written, low conviction, one spread, cap NOT raised.** The loss is fixed, the payout is about 3 to 1, the event is dated and the one desk with a view strengthened it. It is not a claim of edge, and B costs nothing but the idea. No rework: 125/115 is $3.75 natural but caps the gain at $625; 120/110 needs a 10% fall; 130/115 is over $500.
+- **Will, 10:44 ET 12/23, in WALTER's window, relayed by PROME:** "okay we will wait I suppose if that is what is recommended." Neither an approval nor a rejection; he is waiting for this priced choice.
 - Approval would be used as a Day limit at $3.75, only while DHI is above its prior close, after a broker quote.
 
 ## 0. Caveats

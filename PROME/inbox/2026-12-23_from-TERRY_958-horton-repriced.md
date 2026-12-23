@@ -18,7 +18,7 @@
 
 | Entry condition | State |
 |---|---|
-| DHI above its prior close | **MET, by $0.48:** $130.46 against $129.98 |
+| DHI above its prior close | **MET, by $0.48 (+0.4%):** $130.46 against the Tue 12/22 close of $129.98 (Yahoo previous-close field, read 10:41 and 10:43 ET; the last 12/22 five-minute bar reads $130.00) |
 | Spread at $3.75 or less | **NOT MET** at the quoted $4.65. A $3.75 limit might fill between the quotes; only the broker can show that |
 
 | | At the $3.75 cap | At today's $4.65 (not proposed) |

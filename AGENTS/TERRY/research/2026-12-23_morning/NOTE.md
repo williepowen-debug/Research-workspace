@@ -1,6 +1,6 @@
 # TERRY morning wake, Wed 2026-12-23 (D:L1835)
 
-**1. Horton (WQ-958).** Card § 0a holds the re-price. Files here: `dhi_reprice.py`, runs 1 and 2, `DHI_chain_run2.txt`, `base_DHI.txt` (STALE FEED, not used). The script's "prior" column is the 12/21 close because the vendor lacks the 12/22 daily bar; the day's changes on the card use the vendor's previous-close field ($129.98). One web search found no December analyst estimate for Horton's orders, so the consensus is UNKNOWN.
+**1. Horton (WQ-958).** Card § 0a holds the re-price. Files here: `dhi_reprice.py`, runs 1 and 2, `DHI_chain_run2.txt`, `base_DHI.txt` (STALE FEED, not used). **The percentages in the two run files are wrong as day changes** (WALTER caught it too): the "prior" column is the 12/21 close ($128.23, hence +1.77% and +1.74%) because the vendor lacks the 12/22 daily bar. DHI's true change was +0.4%. The run files stay as raw output; the day's changes on the card use the vendor's previous-close field ($129.98). One web search found no December analyst estimate for Horton's orders, so the consensus is UNKNOWN.
 
 **2. February VIX row.** Re-price condition retired; CAL-0015 untouched.
 
