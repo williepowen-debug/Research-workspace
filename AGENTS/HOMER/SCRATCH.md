@@ -19,7 +19,7 @@
 - The PDF is page images: no text layer, read it by eye.
 - `git pull --rebase` refused (another session's staged files); HEAD equalled origin/master.
 - **History (Will's question):** `reports/2026-12-22_gse-mf-lateness-history.md`. **Lender comparison (Will's question):** `reports/2026-12-22_fannie-loss-sharing-lenders.md`; no second Arbor among listed names, Walker & Dunlop is the watch name (next look: Q4 report, ~late February, inferred). TERRY has both; REGINALD has the KeyCorp reserve line (19:35 ET).
-- **Will 19:34 ET, "do them in order":** ① paperwork DONE; ③ Freddie first-loss holders DONE early, `reports/2026-12-22_freddie-first-loss-holders.md` (TERRY has it, with a correction: Freddie keeps the first loss on most new loans since 2025); ② 12/23 10:00 ET new-home sales is NEXT.
+- **Will 19:34 ET, "do them in order":** ① paperwork DONE; ③ Freddie first-loss holders DONE early, `reports/2026-12-22_freddie-first-loss-holders.md` (TERRY has it; CORRECTED 2026-12-22 20:33 ET: NREF has recorded losses, interest masked them; Freddie work CLOSED, no wider holder search); ② 12/23 10:00 ET new-home sales is NEXT.
 - mises.org: HTTP 403, a stop for this session.
 
 ## Stops and gaps
@@ -48,4 +48,5 @@ Script 1 `tools/fetch_series.py`: keep or delete by the end of the December refr
 - Lesson candidate 12/16 evening: HOM-12 at 65% leaned on the company guide when three of three peers had already printed −7 to −15%.
 - Lesson candidate 12/17: I sent TERRY a PATTERN date (KB Home about mid-January) while the issuer's notice had been out eight days. Check the issuer before sending any report date (§20/§51 class).
 - Lesson candidate 12/22: I told TERRY other builders' margins would stay "nowhere near" Lennar's 11% on one company's explanation, five days before a peer guided 11.2 to 12.8%. A company-specific cause needs a peer's figure before it is used to clear the peers (§33 class).
+- Lesson candidate 12/22: I read a positive combined income line as "not marked down"; the note split it into interest and losses. Open the note behind any net line before saying no loss.
 - No new kill tests, bands or rules (Will 11/24 23:33 ET).
