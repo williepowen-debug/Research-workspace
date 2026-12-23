@@ -68,7 +68,7 @@
 | **Mon 2027-01-18** | **GATE-OSPREY-001 owner review** (KB-406), sooner on any CPC terminal strike or mooring incident | Mine; PROME mirrors. |
 | **2027-01-10** | **C2 kill grade, earliest** (30/30 from 12/11), after a fresh mechanism-level sweep that settles Kerch 12/20; holiday-truce windows fall inside it (KB-393) | Mine. |
 | **~11/8–11/10** | **+5d re-reads: YANOS 11/3 (halt, units), Ryazan 11/5 (CDU-6, damage)** · Afipsky ~11/11 | Mine. |
-| **DELIVERED 12/22** | **OWED-52: band proposal** (two lines, throughput and capacity) | With PROME to register, then Will. Band unchanged until he rules → `domain/energy-strikes/OWED52_BAND_PROPOSAL_2026-12-22.md` |
+| **DELIVERED 12/22** | **OWED-52: band proposal** (two lines, throughput and capacity) | **WQ-963, OPEN** (registered 12/22; A recommended). Band unchanged until Will rules → `domain/energy-strikes/OWED52_BAND_PROPOSAL_2026-12-22.md` |
 | **~12/01–12/03** | **+5d re-reads: Perm 11/23, Syzran + Kuibyshev 11/25, Slavyansk ECO 11/26, Novoshakhtinsk 11/28** (halt, units); Nurlino flow claim (Transneft intake notice?) | Mine. Novoshakhtinsk date RESOLVED 11/29 PM (KB-328). |
 | **before 12/11** | **Azov depots 11/16 class question** (is Transit-Express a port oil terminal?); counting it is Will's word via PROME (favours my mark) | Mine to establish; Will to rule if it is. KB-293. |
 | **when posted** | **Kerch fairway: a Russian navigation notice or clearing report; any oil or products volumes via Azov** | Mine. KB-291. |

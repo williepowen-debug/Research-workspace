@@ -21,7 +21,7 @@
 2. **By 12/27:** §5 re-read and combination review. **~12/28–29:** Palaemon 21–27 Dec.
 3. **2027-01-02:** C1 leg A earliest. **01-04:** OSP-09. **01-10:** C2 kill grade after a mechanism-level sweep. **01-18:** GATE-OSPREY-001.
 4. **By 12/31:** OSP-09 sweep (daily EN and RU queries 11/29–12/17, one time-indexed list, then 12/23–12/31). ⛔ Copy the day's FEED_CANDIDATES before any second same-day feed run.
-5. OWED-52 is with PROME and Will. At the §5 re-read raise the charter kill baseline (~5.5–6M bpd, unsourced).
+5. OWED-52 = WQ-963, WQ-955 reworded: both OPEN with Will; encode nothing before he rules. Desktop feed files: DOCKET line 1843. At the §5 re-read raise the charter kill baseline (~5.5–6M bpd, unsourced).
 
 ## OPEN THREADS / WATCHES
 - 🟠 Ryazan identity (rule silent). 🟠 Kerch 12/20 (would move C2 to 1/19). 🟡 Heat at Nizhnekamsk 12/20–21 on NASA FIRMS, no report found. 🟡 Kerch depot 6/21 and 6/23 unrowed. 🟡 FLOW.tsv data clock 11/06 (no pathway change).
