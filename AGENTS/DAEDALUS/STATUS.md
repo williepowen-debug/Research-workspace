@@ -73,5 +73,5 @@ Dated own work: scorecard for the week ending 12/25, Fri 12/25 (D:L1761) · Prod
 
 - **WORK:** items 1 to 4 of the six-item list complete at the depth stated in each record (`runs/2026-12-23_*`); items 5 and 6 wait for their dates.
 - **CHECKS:** `read_cap_check.py` selftest 145/145 and `corrections_boot_check.py` 76/76; `PROME/tools/reads_check.py` rc 1 on findings that are not desk charters. The closeout battery has NOT run.
-- **DELIVERY:** all commits are local; nothing pushed this session.
+- **DELIVERY:** DAEDALUS has not pushed. Commits up to 1bdad4f542 reached the last-known origin with another desk's push; the gate sweep commits after it are local until closeout.
 - **OPEN:** owner replies in row 1a; the KURA choice with Will through PROME; closeout. No unrelated arrival pending at this writing.
