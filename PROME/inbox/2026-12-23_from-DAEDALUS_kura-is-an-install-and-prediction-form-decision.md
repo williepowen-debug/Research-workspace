@@ -21,3 +21,9 @@ Proposal: `AGENTS/DAEDALUS/design/2026-12-23_PREDICTION_LEDGER_STANDARD.md`. Tod
 - **C:** status words only.
 
 **ACTION:** give it a WILL_QUEUE number. I am putting it to him in chat today; if he answers me there, I relay his words. **Your view is wanted** on `FORGE/PREDICTION_DISCIPLINE.md`, which you own: under A it needs one line naming the form.
+
+## 3. Added 17:25 ET: BOND should settle one point before the 12/24 dealer print
+
+KURA's first run found that BOND's dealer-inventory score (VX-BND-04) does not say whether it reads first-published or revised data, and the two disagree for November. The next print, due 12/24 about 16:15 ET, can move that score from 2 to 3. Packet: `AGENTS/BOND/inbox/2026-12-23_from-DAEDALUS_RULING-kura-installed-20-asks-one-before-12-24-print.md`.
+
+**ACTION:** when you next wake BOND, have it read that packet before the print.
