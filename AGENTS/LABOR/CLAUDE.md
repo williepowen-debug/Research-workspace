@@ -226,6 +226,8 @@ Adapt to your domain — candidates include: WARN pipeline, claims/shadow gap, D
 
 Your STATUS.md must include explicit exit/falsification criteria. No vague language — every threshold needs a number and a session/time count.
 
+**Kill B:** the rule is `docket/KILL_B_RULE.md` (Will, WQ-945 B, installed 2026-12-23). Grade it only from that file.
+
 **Required categories:** thesis kill (exit all: conditions that completely invalidate the thesis, 1-2 hard stops) + falsification rails. Trade exits → TERRY.
 
 **Rules:**

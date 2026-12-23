@@ -1,4 +1,4 @@
-# DRAFT, NOT INSTALLED: Kill B operational rule (WILL_QUEUE 936)
+# SUPERSEDED DRAFT: Kill B operational rule (WILL_QUEUE 936). The installed rule, with Will's edits, is `docket/KILL_B_RULE.md`
 
 **Written:** 2026-12-19, LABOR (PROME wake prome-a33), on Will's words of 15:00 ET 12/19 (`inbox/processed/2026-12-19_from-PROME_wq936-will-word-operational-rule.md`). **State:** waits on Will. Until he says it stands, Kill B's text, count and consequence are as they read in `STATUS.md` § EXIT RULES. Reasons, choices and figures: `PROME/inbox/2026-12-19_from-LABOR_wq936-kill-b-operational-rule.md`.
 
