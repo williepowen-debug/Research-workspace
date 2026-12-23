@@ -11,7 +11,9 @@ Usage (repo root):
   .venv/bin/python3 AGENTS/REGINALD/scripts/settled_bars.py WAL [--days 10]   # + Nasdaq cross-check
   .venv/bin/python3 AGENTS/REGINALD/scripts/settled_bars.py --selftest
 Exit (CLI): 0 = closes printed and both routes agree on every shared date ·
-            2 = a route failed or the routes disagree — grade nothing from this run.
+            2 = a route failed, the routes disagree, or one route lacks a settled date the other has
+                (12/23/2026: Yahoo had dropped its 12/22 bars; the old code printed only Yahoo's dates and
+                returned 0). Grade nothing from this run without naming the single route used.
 """
 import json
 import math
@@ -61,6 +63,13 @@ def nasdaq_closes(ticker, start, end):
     return out
 
 
+def missing_dates(primary, other, today):
+    """Settled dates the second route has and the first lacks, from the first route's oldest printed date on."""
+    if not primary:
+        return []
+    return sorted(d for d in set(other) - set(primary) if min(primary) <= d < today)
+
+
 def selftest():
     import pandas as pd
     now = datetime(2026, 10, 9, 20, 30, tzinfo=ET)
@@ -77,7 +86,19 @@ def selftest():
         ok = [round(float(v), 2) for v in got] == want_vals and len(excl) == want_excl
         fails += not ok
         print(f"  {'PASS' if ok else 'FAIL'}  kept {len(got)} excluded {len(excl)}  {name}")
-    print(f"SETTLED-BARS SELFTEST {'PASS' if not fails else 'FAIL'}: {len(cases) - fails}/{len(cases)}")
+    D = lambda n: datetime(2026, 12, n).date()  # noqa: E731
+    gap_cases = [
+        ("12/22 on Nasdaq only -> reported", [D(18), D(21)], [D(18), D(21), D(22)], [D(22)]),
+        ("same dates -> nothing", [D(21), D(22)], [D(21), D(22)], []),
+        ("today and older-than-window dates ignored", [D(21), D(22)], [D(17), D(21), D(22), D(23)], []),
+        ("first route empty -> nothing (caller reports the failure)", [], [D(22)], []),
+    ]
+    for name, a, b, want in gap_cases:
+        ok = missing_dates(a, b, D(23)) == want
+        fails += not ok
+        print(f"  {'PASS' if ok else 'FAIL'}  {name}")
+    n = len(cases) + len(gap_cases)
+    print(f"SETTLED-BARS SELFTEST {'PASS' if not fails else 'FAIL'}: {n - fails}/{n}")
     return 1 if fails else 0
 
 
@@ -108,9 +129,15 @@ def main():
         d = ts.date()
         other = nq.get(d)
         agree = "—" if other is None else ("agree" if abs(other - float(v)) < 0.005 else f"DISAGREE ({other:.2f})")
-        if other is not None and agree != "agree":
+        if (other is None and not nq_err) or (other is not None and agree != "agree"):
             rc = 2
         print(f"  {d}  {float(v):.2f}   nasdaq {other if other is not None else 'n/a':>8}   {agree}")
+    if s.empty:
+        print("  ⚠️  no settled bar on the first route — grade nothing")
+        rc = 2
+    for d in missing_dates([ts.date() for ts in s.tail(days).index], nq, datetime.now(ET).date()):
+        print(f"  {d}  MISSING on Yahoo; nasdaq {nq[d]:.2f} — one route only; name it in any grade")
+        rc = 2
     for d, why in excl:
         print(f"  {d}  NOT GRADED — {why}")
     if nq_err:

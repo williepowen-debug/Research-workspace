@@ -1,5 +1,5 @@
 # REGINALD ROADMAP — "Where are we"
-**Updated:** 2026-12-23 10:58 ET: bank half of the bank-against-securitized comparison delivered (D:L1838). Prior line → `archive/ROADMAP_rotation_2026-12-23.md` BLOCK R45, crc32 `e8e1e60b`. Each row keeps its own observation date.
+**Updated:** 2026-12-23 16:22 ET: 12/23 close graded, no fire (D:L1623); `settled_bars.py` missing-date repair awaits an independent reader. Prior line → `archive/ROADMAP_rotation_2026-12-23.md` BLOCK R46, crc32 `e65d03ca`. Each row keeps its own observation date.
 
 October20 key-file audit: `reports/2026-10-20_key-file-sweep/REPORT.md` inventories owed work and stale reminders; rows below retain their dates. Persistent state-of-REGINALD tracker across sessions. **SCRATCH** = loose notes, intra-day workspace. **MEMORY.md Session Notes** = session-bridge handoff (what just happened, what's next). **STATUS** = live dashboard. **ROADMAP** = what threads are open, what data we're waiting on, what questions are unresolved, what we want to investigate next, what just got done.
 

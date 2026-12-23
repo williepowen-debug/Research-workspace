@@ -1,0 +1,7 @@
+pulled 2026-12-23 16:19:22 ET last bar 2026-12-23 61.01
+needs -1.66% within 5 sessions; 20-day vol now 1.02%/day
+all since 2010: 41% (n=4264, overlapping)
+since 2023: 45% (n=992, overlapping)
+20-day vol within 25% of now: 37% (n=1639, overlapping)
+random walk, daily sd 1.02%: 33%
+random walk, daily sd 1.19%: 38%
