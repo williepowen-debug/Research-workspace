@@ -3,7 +3,7 @@
 **Status:** 🟠 — Ilsky refinery hit 12/18–19: the refinery channel cannot step down before 2027-01-02. November runs 3.7 M bpd. Marks unchanged 5 / 4 / ⚪1.
 **Domain:** Russia/Ukraine military and energy-infrastructure evidence (refineries, export terminals, tanker strikes); prices owned by BRENT; feeds BRENT direct, HAWK via this brief.
 **Recent thesis pivot:** C2 5 → 4 (11/25, Will's WQ-835 A) — Bloomberg exports held ≥3.9 two prints and no in-geography strike for 14 days.
-**As of:** 2026-12-22 08:20 ET (from `date`) (osprey-1731-fc5, PROME prome-fc5, D:L1731) | STATUS commit: `feeaea3836`
+**As of:** 2026-12-22 22:08 ET (from `date`) (Will's follow-up; prior rewrite osprey-1731-fc5 08:20 ET) | STATUS commit: `dc84d8ec70`
 
 ---
 
@@ -23,7 +23,7 @@
 | Public sources | Kerch TES-Terminal-1: was an oil terminal hit 12/20 | before 2027-01-10 | One hedged channel so far | If confirmed, C2 stand-down moves 1/10 → 1/19 |
 | Kyiv / Moscow texts | Whether the truces cover refineries and ports | before 12/24 | Three windows inside the C2 clock | A kept, energy-inclusive truce moves C2 toward stand-down (against me) |
 | Palaemon | 21–27 Dec bulletin | ~12/28–29 | Time-indexed tanker check | A qualifying tanker hit re-arms C3 |
-| Public sources | December runs print | by 2027-01-31 | Grades OSP-14 | Band ~30% is stale against 33–47% on the November prints (OWED-52, Will-gated) |
+| Public sources | December runs print | by 2027-01-31 | Grades OSP-14 | Band ~30% is stale: November runs are 30–43% below a July norm; capacity offline is a separate S&P figure, above 60% (OWED-52, Will-gated) |
 
 ---
 
@@ -63,6 +63,6 @@
 | 12/24–26, 12/31–1/2, 1/6–8 | Holiday-truce windows | strikes dated inside a window; a text naming refineries or ports |
 | by 12/27 | §5 EXIT RULES re-read | — |
 | 2027-01-02 | C1 leg A earliest (14 days from Ilsky 12/19) | no refinery-class row 12/20–1/02; leg B must also be met |
-| ~1/04 | OSP-09 grade | 14-day refinery gap by 12/31 (30% registered; about 5% unscored) |
+| ~1/04 | OSP-09 grade | 14-day refinery gap by 12/31 (30% registered; present evidence points to NO-VERDICT) |
 | 2027-01-10 | C2 kill grade, earliest | no in-geography terminal row 12/12–1/10 AND 4-wk ≥ 3.5, no shut-in |
 | 2027-01-18 | GATE-OSPREY-001 review | CPC mooring damage confirmed, or Tengiz force majeure |
