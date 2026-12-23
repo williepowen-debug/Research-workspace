@@ -48,7 +48,7 @@ Git-ignored: `feed/FEED_CANDIDATES_*.tsv` (`.gitignore:1`), so per-run candidate
 | Thesis structure | `thesis/THESIS.md` §1–7 | v1.1 (2026-10-29): core thesis, price ownership, diplomatic overlay, model errors, channel state, known holes; §7 points to the charter rail | Yes |
 | Convergence / scoring | `STATUS.md:23-28` THREE-CHANNEL DASHBOARD; spec `CLAUDE.md:140` | Per channel: Score, mark state, evidence / upgrade test, clock / downgrade test; deliberately no composite | Yes |
 | Invalidation / exit | `CLAUDE.md:144-218` EXIT RULES §1, §1b, §2, §3, §4, §5 | Channel kills with geography and hull letters, downgrade path, sequenced thesis kill, Brent attribution test, prediction retirement, review cadence | Yes |
-| Thresholds | Rail numbers in `CLAUDE.md` §1/§1b (30/30/21 days; Bloomberg 4-wk ≥3.9 / ≥4.1; runs ≥4.5); refining band KB-OSPREY-029 (`CLAUDE.md:217`); `GATE-OSPREY-001` in `PROME/GATES.tsv:9` | Inline in the rail; band in KB; gate PROME-owned | Yes |
+| Thresholds | Rail numbers in `CLAUDE.md` §1/§1b (30/30/21 days; Bloomberg 4-wk ≥3.9 / ≥4.1; runs ≥4.5); refining: the single band KB-OSPREY-029 is RETIRED (WQ-963 A, 2026-12-22); two separate measures, KB-OSPREY-424; `GATE-OSPREY-001` in `PROME/GATES.tsv:9` | Inline in the rail; band in KB; gate PROME-owned | Yes |
 | Predictions | `thesis/PREDICTIONS.tsv` | OSP-01..13; scoreboard 4 CONFIRMED / 4 FAILED / 5 OPEN (OSP-09..13) stamped 2026-11-20 | Yes |
 | Cross-agent routing | `CLAUDE.md:244-260`; `NEXUS_BRIEF.md`; `outbox/` | Send/receive tables; acute-direct rule; outbox is 🔴 only | Yes |
 | Trade surface | none | No `TRADE.md`, no charter no-book line; only "dormant-book" as a thesis-kill outcome (`CLAUDE.md:184`) | Absent |
@@ -93,7 +93,7 @@ Supporting clocks the scanner should read, not kill surfaces: `STRIKES.tsv:2` "#
 7. **ANALYSIS and event files are regenerated, never edited in place**; live analysis is the newest-dated file (`CLAUDE.md:287-288`).
 8. **THESIS §7 is a pointer**; do not copy the rail into it (`THESIS.md:65`).
 9. **Frozen HAWK pointer block** (`CLAUDE.md:294`), verbatim-migrated `VX-HAWK-*` and `FLOW-HAWK-*` rows.
-10. **Canonical refining band KB-OSPREY-029** and its proxy caveat; re-centre is Will-gated (`CLAUDE.md:217-218`).
+10. **Refining: two measures, never averaged or converted** (crude processed; capacity offline), KB-OSPREY-424. The single band KB-OSPREY-029 was retired by Will 2026-12-22 (WQ-963 A).
 
 *Old items now dead:* "do not fix the two defective falsifiers (:153, :159)" and "the NOT-APPLIED flag must survive" — both defects were ruled (8/10, 8/15) and the line numbers now point at different text; item 1 above replaces them. The "in-session retraction pair" item was not re-located at the cutoff.
 

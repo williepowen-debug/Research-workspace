@@ -1,0 +1,2 @@
+trade perimeter: 28 agent(s) with a matching trade surface graded; 17 agent(s) matched NO trade surface and are NOT certified by this pass: ATHENA, CREED, DAEDALUS, FALCON, HANS, HENRY, HOMER, KREW, LIQUID, NEXUS, OSPREY, QUBE, RED, SENTRY, WALTER, YEYOU, YURI
+rc 0
