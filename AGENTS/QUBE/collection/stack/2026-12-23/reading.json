@@ -1,0 +1,61 @@
+{
+ "asof": "2026-12-23",
+ "qqq_close": 677.26,
+ "depth_vs_252_high": -0.1085,
+ "price": {
+  "family": "DOWN",
+  "trend": "DOWN",
+  "close": 677.26,
+  "sma200": 688.19,
+  "sma50": 673.8,
+  "sma50_10ago": 692.87,
+  "leadership": "DOWN",
+  "adj_sessions_filled": [
+   "2026-12-22"
+  ],
+  "smh_qqq_vs_50d": -0.0594,
+  "smh_qqq_20d": -0.0019,
+  "flows": "NEUTRAL",
+  "vol_down_over_up_20d": 1.06
+ },
+ "positioning_vol": {
+  "family": "UP",
+  "gamma": "POSITIVE",
+  "gamma_src": "AGENTS/QUBE/collection/positioning/2026-12-23_close/qqq_run.txt",
+  "vix_asof": "2026-12-23",
+  "vix": 15.68,
+  "vix3m": 19.16,
+  "vix3m_over_vix": 1.222
+ },
+ "credit": {
+  "family": "NEUTRAL",
+  "hy_oas_bp": 358.0,
+  "hy_asof": "2026-12-22",
+  "hy_10obs_change_bp": -2.0,
+  "hy_10obs_ago": "2026-12-08",
+  "ten_year": 5.02,
+  "ten_asof": "2026-12-22"
+ },
+ "events": {
+  "family": "NEUTRAL",
+  "src": "VULCAN, Micron grade 2026-12-17 16:53 ET: MIXED (4 sessions back); export bill NO GRADE (packets 12/22, 12/23)"
+ },
+ "votes": {
+  "PRICE": "DOWN",
+  "POSITIONING_VOL": "UP",
+  "CREDIT": "NEUTRAL",
+  "EVENTS": "NEUTRAL"
+ },
+ "stack": "1 of 4 DOWN, 1 of 4 UP",
+ "state": "NONE",
+ "prev_state_used": "NONE",
+ "prev_state_source": "2026-12-22",
+ "fire": false,
+ "baseline": {
+  "bucket": "10-15",
+  "n_days": 844,
+  "share_down": 0.342,
+  "share_up": 0.658,
+  "median_21d": 0.0252
+ }
+}

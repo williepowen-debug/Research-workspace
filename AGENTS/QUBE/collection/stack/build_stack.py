@@ -19,6 +19,17 @@ trend = ("DOWN" if c.iloc[-1] < sma200.iloc[-1] and sma50.iloc[-1] < sma50.iloc[
          "UP" if c.iloc[-1] > sma200.iloc[-1] and sma50.iloc[-1] > sma50.iloc[-11] else "NEUTRAL")
 # leadership on ADJUSTED closes, as Q18 defines the chip state (fix 2026-12-04 after the independent read)
 adj = yf.download(["QQQ", "SMH"], period="2y", interval="1d", auto_adjust=False, progress=False)["Adj Close"].dropna()
+# 2026-12-23: Yahoo's history dropped its 12/22 bars, which shifts the 20- and 50-session windows by a session with no tell.
+# A session the running price files hold and the download lacks is filled from the running close x the next session's
+# adjustment factor (wrong only if that next session is an ex-date), and named in reading.json; a gap neither side can fill stops the run.
+gaps = []
+if adj.index[-1] == asof:
+    for d_ in [x for x in q.index[-120:] if x not in adj.index]:
+        nx = adj.index[adj.index > d_][0]
+        if d_ not in s.index or nx not in s.index: raise SystemExit(f"STOP: {d_.date()} missing from the adjusted pull and cannot be filled from the running files")
+        adj.loc[d_, ["QQQ", "SMH"]] = [q.Close[d_] * adj.loc[nx, "QQQ"] / q.Close[nx], s.Close[d_] * adj.loc[nx, "SMH"] / s.Close[nx]]
+        gaps.append(str(d_.date()))
+    adj = adj.sort_index()
 adj.to_csv(src / "yahoo_QQQ_SMH_adjclose.csv")
 if adj.index[-1] != asof: raise SystemExit(f"STOP: adjusted SMH/QQQ last date {adj.index[-1].date()} != QQQ running file {asof.date()}")
 r = adj["SMH"] / adj["QQQ"]; r50 = r.rolling(50).mean(); r20 = r.iloc[-1] / r.iloc[-21] - 1
@@ -74,7 +85,7 @@ base = {"bucket": str(mybin), "n_days": int(len(sel)), "share_down": round(float
 res = dict(asof=str(asof.date()), qqq_close=round(float(c.iloc[-1]), 2), depth_vs_252_high=round(float(depth), 4),
            price=dict(family=price, trend=trend, close=round(float(c.iloc[-1]), 2), sma200=round(float(sma200.iloc[-1]), 2),
                       sma50=round(float(sma50.iloc[-1]), 2), sma50_10ago=round(float(sma50.iloc[-11]), 2),
-                      leadership=lead, smh_qqq_vs_50d=round(float(r.iloc[-1] / r50.iloc[-1] - 1), 4), smh_qqq_20d=round(float(r20), 4),
+                      leadership=lead, adj_sessions_filled=gaps, smh_qqq_vs_50d=round(float(r.iloc[-1] / r50.iloc[-1] - 1), 4), smh_qqq_20d=round(float(r20), 4),
                       flows=flows, vol_down_over_up_20d=round(float(vr), 3)),
            positioning_vol=dict(family=posv, gamma=A.gamma, gamma_src=A.gamma_src, vix_asof=str(vd.date()),
                                 vix=round(float(vix["^VIX"].iloc[-1]), 2), vix3m=round(float(vix["^VIX3M"].iloc[-1]), 2), vix3m_over_vix=round(float(term), 3)),

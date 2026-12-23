@@ -649,3 +649,48 @@ Fires at 3 of 4 voting families the same way; a fire registers a 21-session call
 - **CHECKS:** one price vendor (Nasdaq request failed, no reply; Invesco confirms the 12/18 base only); FRED keyed host only; `build_stack.py` repaired off the stopped FRED chart host (IMPLEMENTED, values checked against fetch.py, not independently verified); stooq contacted once by mistake (a stopped site; 404, no data). SKIPPED: git pull (other desks' work in the tree); Q-advance (Q2 blocked); participation rows; NDX positioning.
 - **DELIVERY:** TERRY packet and PROME after-close packet dated 2026-12-21.
 - **OPEN:** HY cell and 4A grade 2 12/22; WEEK bands 12/24; CM-QUB-026 12/28; QUB-03 12/31, QUB-06 1/12, QUB-01 1/15, QUB-05 2/25.
+
+## Moved 2026-12-23 16:39 EST (superseded 12/22 sections, verbatim)
+
+**Last Updated: 2026-12-22 16:33 EST (spawned after-close session qube-1667-fc5 under PROME prome-fc5, DOCKET lines 1667 and 1421).** Latest settled close **669.19** [12/22, Yahoo daily bar, unadjusted; Nasdaq agrees]. The 12/22 close routine is DONE. Prior headers: `archive/STATUS_history.md` and `git log -p -- AGENTS/QUBE/STATUS.md`.
+
+**Tue 12/22 close (packet `PROME/inbox/2026-12-22_from-QUBE_after-close.md`):** QQQ **669.19 (−1.30%)** [Yahoo daily bar, settled 16:30 ET, and Nasdaq's quote page agree; Nasdaq's history also confirms 677.99 for 12/21]. ^NDX −1.33%, SPY −0.38%, RSP −0.13%, SMH −4.74%. Chips were about nine-tenths of the fall; 49 of 101 members rose. Cause not established; the chip export bill is the candidate. Stack 1 DOWN, 0 UP, no fire.
+
+- **What QUBE expects (to 2027-02-25): a weak repair lean** (THESIS v12; exits fixed 602ce6f241 before the settled close). The 608.45 low more likely than not holds (re-test about 1 in 4); the path leans up at about history's rate.
+- **The repair test is COMPLETE** on the 12/21 readings: HY 357 bp (under 365), VIX3M/VIX 1.17, closes over ~657. It moves no odds and was never tested as a predictor.
+- **The meaningful alternative:** chips keep falling and take QQQ with them while the broad market holds (P4). The test has no chip leg.
+- **What would change QUBE's mind:** any one of two closes in a row under 657; VIX3M/VIX under 1.00; two HY cells in a row at 365 or higher ends the lean. Line D at 50% or more: lower lean. A close under 600.41: lower still.
+- **⚠️ January trap (LIQUID 12/18):** from the 1/04 cell, about 8 to 19 bp of any HY fall is CSC Holdings leaving the index; add it back first.
+
+**Base case and odds (`THESIS.md` v12, rule v1 on 669.19 at ^VXN 23.72):** QUB-03 (at or under 608.45 by 12/31) **2%** (was 3, anchor 1.8); QUB-01 (1/15 at or above 650) **75%** (was 80, anchor 73.9); QUB-05 (at or under 608.45 by 2/25) **25%** (was 20, anchor 26.4); QUB-06 (the 1/12 close below 632.60) held at **45%**, anchor 13.2% beside. `collection/odds/RESULT_2026-12-22.txt`. ⚠️ A judgment rule, not a calibrated forecast; the lines follow price.
+
+**Expected moves:** 12/22 DAY on −1.30%: straddle **OUTSIDE-DOWN** (−1.37 sd), the other three **INSIDE** (EM-QUB-0091..0094). Record DAY: straddle 7 of 11, VXN 7 of 9, RV20 9 of 11, RV252 7 of 11: TOO FEW TO SAY. **12/23 DAY** (base 669.19): straddle ±1.15% (661.47-676.91), VXN ±1.49%, RV20 ±1.91%, RV252 ±1.54% (EM-QUB-0099..0102). **WEEK to 12/24** still live from 677.90 (EM-QUB-0083..0086; straddle 663.30-692.50).
+
+**12/22 (routine as-of 12/22, run 16:30 ET; `collection/routine/2026-12-22/`):** marking-test header check passed. No OPEN marking newly MET, HELD, BROKE or FILLED; **CM-QUB-012 (50-day, now 675.13) MET 12/18, 2 of 5 sessions** (outcome Mon 12/28, CM-QUB-026). Readings REL-QUB-188..195: QQQ/SPY 20s +1.89% (76th pctile), 63s −4.87% (6th); NDXE/NDX 20s +0.24% (63rd), 63s +4.39% (94th); SMH/QQQ 20s −6.17% (5th), 63s −18.26% (0th). **In words:** QQQ closed 669.19, back under its 50-day (675.13), 2.7% under its 200-day (687.84) and inside the old zone 661.73-670.01. Below that: ~657, then 627.61-635.77. Participation rows skipped (member list not re-pulled). Q-advance SKIPPED: Q2 blocked.
+
+**12/22 close run, 16:15 ET (`collection/positioning/2026-12-22_close/`, Yahoo chain, OI = 12/21 trading, Cboe not contacted):** **on the flip, barely NEGATIVE** (−0.0 / −0.1 $B per 1%); flip ~669 / ~670 (from ~665 / ~667), call wall 670, put wall UNRESOLVED. ⚠️ Vendor-chain proxy; the sign is not robust this close to the flip. Options snapshot `collection/options/2026-12-22_1616/`: volume put/call 1.03, OI put/call 1.21.
+
+Latest: **2026-12-22 close, 1 of 4 DOWN, 0 of 4 UP, NO FIRE** (`collection/stack/2026-12-22/`; REL-QUB-196..200). 12/21: 0 DOWN, 1 UP. **12/10 FIRST FIRE DOWN** (REL-QUB-091..095), call QUB-06 45%, baseline 33.7%; it lasted one session. ⚠️ `build_stack.py`'s keyed-host repair of 12/21 is author-tested only; a second run 12/22 matched a direct FRED read (357, 363).
+
+| Family | Lean | Reading, 12/22 close |
+|---|---|---|
+| Price (counts once) | DOWN | close 669.19 under the 200-day 687.84, 50-day 675.13 falling; chips lagging (SMH/QQQ −6.78% vs its 50-day, 20-session −6.08%); down/up volume 1.053 |
+| Positioning and volatility | NEUTRAL | net gamma barely NEGATIVE, on the flip; VIX3M/VIX 1.16 (20.13/17.35) |
+| Credit | NEUTRAL | HY OAS 357 bp [12/21], −6 over 10 observations (base 363 [12/07]); 15 needed |
+| Events and fundamentals (judgment) | NEUTRAL | VULCAN's Micron grade (12/17): MIXED; in the 5-session window through the 12/24 close |
+| History (baseline, no vote) | — | ^NDX 10-15% under the high: 21 sessions later lower 34.2% / higher 65.8%, median +2.52% (n 844 overlapping days, 1987 on, ex 1999–2003) |
+
+**For the 12/23 close:** credit votes DOWN if the 12/22 cell is 15 bp or more over the 12/08 cell (360): 375 or higher; UP at 345 or lower. A DOWN fire needs price plus two more.
+
+| VULCAN | is the chip export bill adverse, favourable or mixed for QQQ's chip holdings (the stack's events vote) | 2026-12-22 | OPEN (`AGENTS/VULCAN/inbox/2026-12-22_from-QUBE_export-bill-grade-ask.md`) |
+
+**Written 2026-12-22 16:33 EST:**
+- **Wed 12/23:** FRED's 12/22 high-yield cell, about midday (one cell at 365 or higher is a warning; two in a row end the lean); after the close DAY bands EM-QUB-0099..0102, routine, positioning, options, stack, THESIS. VULCAN's answer on the export bill, if it lands.
+- **Thu 12/24, closes 13:00 ET (13:15 for eligible options; NYSE's calendar, read 12/22):** WEEK bands EM-QUB-0083..0086. The scripts settle and write only after 16:30 ET, so the run is still 16:30 or later. Then the week band to 12/31.
+
+## BOTTOM LINE — 2026-12-22 16:33 EST (spawned after-close session qube-1667-fc5, DOCKET lines 1667 and 1421)
+
+- **WORK:** 12/22 settled close 669.19 (−1.30%, two vendors); repair test COMPLETE (HY 357 bp [12/21]); view re-cut to a weak repair lean, THESIS v12 (QUB-03 2 / QUB-01 75 / QUB-05 25); DAY bands 1 OUTSIDE-DOWN, 3 INSIDE; stack 1 DOWN 0 UP, NO FIRE; reconstitution grade 2 done; WALTER card -006 filed; OBS-QUB-162..166.
+- **CHECKS:** lean and exits fixed before the settled close, after PROME's unsettled look (disclosed). SKIPPED: git pull (other desks' work in the tree); Q-advance (Q2 blocked); participation rows; NDX positioning.
+- **DELIVERY:** TERRY packet, VULCAN ask and PROME after-close packet dated 2026-12-22.
+- **OPEN:** HY cell 12/23; WEEK bands 12/24; CM-QUB-026 12/28; QUB-03 12/31, QUB-06 1/12, QUB-01 1/15, QUB-05 2/25.
