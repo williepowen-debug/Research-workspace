@@ -22,14 +22,14 @@
 | BNPL stacking, 2+ at once | **63%** flat; 25% hold 3+ | 🔴 held; P01's >70% not reached | LendingTree, fielded 3/3–6/26 |
 | Affirm 30+ DQ (ex-Peloton) | **2.5%** @ 6/30/26 | 🟢 | Affirm 10-K, filed 8/27/26 |
 | Klarna credit-loss provision | **0.52%** of GMV (Q2-26) | 🟢 | Klarna release 8/18/26 |
-| Fintech failures (cumulative) | **3**; none new since 2025 | 🟠 | `COCKROACH.tsv` (null 10/28) |
+| Fintech failures (cumulative) | **3 counted; five 2026 candidates found 12/23, CARL rules 12/31** | 🟠 | `COCKROACH.tsv` (12/23) |
 | Phantom-DTI gap | ⛔ **no valid reading** (legacy ~12pp not supported) | not graded | `FRAMEWORKS.md` §2.2 |
 
 **🔴 FLOW-PHAN-06 trigger ACTIVE, breakpoint NOT met.** Affirm quarterly provision YoY **+1.8 → +40.0 → +33.5 → +42.5%**; NCO YoY **+12.6 → +16.5 → +22.2 → +36.9%** while headline DQ fell. ⚠️ **Two CARL-verified quarters above the bar, not three** (FQ4 is PHAN-derived). Leg 2 UNRESOLVABLE (Will 10/28: do not grade or report); leg 3 (gas >$4.50) not met. NCO re-instrumentation → CARL ~11/12. *`FRAMEWORKS.md` §2.6.*
 
 **Distress, not failure (count stays 3):** **LendingPoint** (KBRA six-class cut, May-26) · **Coastal Financial (CCB/CCBX)**: Q2-26 net loss $42.1M on a $68.8M credit expense, stock −43.5% in a session; **Q3 reports 10/29 before open**. LendingPoint↔Coastal link is Fintech Business Weekly's, not company-confirmed.
 
-**Regulatory:** Rule 1033 **enjoined + under reconsideration** (not withdrawn); the rewrite NPRM has been at OIRA since ~8/6, **unpublished at 10/28**. NYDFS BNPL proposal 7/15, comments closed 9/14, **no final rule**. P07 state-AG count **4 of 5** (NY, MN, DC, CO); Montgomery Co. PA DA v. MoneyLion/Dave (~9/28) is a county suit, counting ruling with CARL.
+**Regulatory:** Rule 1033 **enjoined + under reconsideration** (not withdrawn); the rewrite NPRM has been at OIRA since ~8/6, **unpublished at 10/28**. NYDFS BNPL proposal 7/15, comments closed 9/14, **no final rule**. P07 state-AG count **5 of 5** (NY, MN, DC, CO, MD; found 12/23, KB-CARL-714); Montgomery Co. PA DA v. MoneyLion/Dave (~9/28) is a county suit, counting ruling with CARL.
 
 **Counter-evidence (→ RED, memo OWED):** FICO Score 10 BNPL raises heavy users' scores · Fed SHED late rate flat · LendingTree 10/14: 90% of users who asked got late fees waived or reduced.
 
@@ -136,10 +136,10 @@ The step *invisible → visibility → sudden adverse repricing* (FLOW-PHAN-01/-
 | P01 | BNPL stacking >70% | 25% | H2 2026 | OPEN; PYMNTS 74% counting ruling with CARL |
 | P02 | Klarna credit losses >1.0% | 2% | FY2026 | ⚠️ ledger RESOLVED MIXED 7/10; the 9/10 re-mark conflicts, ruling with CARL |
 | P03 | CFPB 1033 enforcement delayed beyond 2026 | 98% | EOY 2026 | OPEN, tracking HIT |
-| P04 | ≥2 more fintech failures | 12% | 2026 | OPEN; zero in-scope failures so far |
+| P04 | ≥2 more fintech failures | 12% | 2026 | OPEN; earlier zero count was wrong, five candidates (KB-CARL-715); grade 12/31 |
 | P05 | BNPL-linked FHA defaults identifiable | 15% | Q3–Q4 2026 | OPEN; the data to identify them does not exist |
 | P06 | NY comprehensive BNPL licensing | MIXED | 2026 | RESOLVED 7/10 (law signed 5/9/25, before the forecast) |
-| P07 | Cash-advance AG enforcement ≥5 states | 88% | 2026 | OPEN; 4 of 5; county-DA ruling with CARL |
+| P07 | Cash-advance AG enforcement ≥5 states | 88% | 2026 | OPEN; 5 of 5 since 10/27 (Maryland); grade 12/31 |
 
 ---
 

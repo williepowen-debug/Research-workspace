@@ -134,7 +134,7 @@ Top 40%: paycheck-deduction squeeze (+9% contribution vs +3.7% wages), 2027 +8�
 | DOC-P02 | KFF EHBS 2026 confirms 9-11% employer cost increase | 75% (as-made) | Sep 2026 | **MISSED 10/28** | Premium +5%. Direction right, magnitude wrong: the push went to worker share (+9%) and to 2027. |
 | DOC-P03 | Medical CPI >4% at least once in 2026 | **3%** ↓ (was 30%) | Any 2026 print | WEAKENING | Sep 1.5%, drug-led decline. Resolves on Dec CPI (Jan 2027). |
 | DOC-P04 | Rural closures >200 since 2010 | 100% | — | CONFIRMED 8/10 | 206 (Chartis 2026). |
-| DOC-P05 | Care deferral approaches 40% | 60% (as-made) | Q3 2026 | ⚠ **DUE-UNRESOLVED** [DATA-NEEDED: Gallup-West Health 2026 annual] | MISSED grade reverted 10/28 (CARL ruling: the named instrument is Gallup only). A miss is very likely (~1 in 3 vs ≥40%). Grade on the Gallup print: ≥40% = CONFIRMED. Basis defect (36% baseline) and successor P12 stand. |
+| DOC-P05 | Care deferral approaches 40% | 60% (as-made) | Q3 2026 | **MISSED 2026-12-23** | West Health-Gallup 2026: 33% (published 12/02), under the 40% bar. Graded by CARL (bounded read), KB-CARL-712. Successor P12 stands. |
 | DOC-P06 | Medical debt in collections rises visibly H2 2026–H1 2027 | 75% | H1 2027 | STRENGTHENING | Provider bad debt +13% for; HHDC flat against. Q3 HHDC is the next test. |
 | DOC-P07 | Mid-size employers exclude GLP-1 for weight loss in 2027 design | n/a | Q4 2026 | **NO-VERDICT-BY-INSTRUMENT 10/28** (CARL ruling) | 82–84% of 200+ firms already excluded at registration. A change-measure successor may be registered later. |
 | DOC-P08 | Healthcare #1 consumer financial worry through Nov 2026 | 80% | Nov 2026 | TRACKING | KFF: 62% worried; affordability top economic anxiety. Grade after Nov 3. |
@@ -156,7 +156,6 @@ Top 40%: paycheck-deduction squeeze (+9% contribution vs +3.7% wages), 2027 +8�
 | **Tue 2026-11-03** | Midterm elections | DOC-P08 grade window closes |
 | Early-mid Nov 2026 (date unconfirmed) | NY Fed HHDC Q3 2026 | Collections share + average (ML-DOC-29 re-test; DOC-P06) |
 | **Tue 2026-11-10** | Oct CPI | Medical care; hospital services |
-| Nov-Dec 2026 | Gallup-West Health 2026 annual (Jun-Aug field) | **DOC-P05 grade** (≥40% = CONFIRMED, else MISSED) |
 | Jan 2027 | HCA/UHS/Tenet Q4 calls | Uninsured share of admissions after 2027 OEP |
 | Year-end 2026 | Mercer/Marsh final 2027 survey | Confirms the +8.2% prelim |
 | **2026-12-31 / 2027-01-01** | OBBBA Medicaid redeterminations + national work requirements | DOC-P09 loader (NE/MT/IA already live per-state) |

@@ -75,3 +75,5 @@ receipt_date	correction_id	action	note
 2026-12-16T15:10Z	COR-20261215-26	NO-OP	scope=CARL never carried OTTO's wrong Santander cumulative-loss figures 10.22 and 9.19 (grep of AGENTS/CARL 2026-12-16), corrected 10.42 and 9.37 used in KB-CARL-698; 
 2026-12-16T15:10Z	COR-20261215-37	NO-OP	scope=CARL never carried card 011's Cass December +6 to 7 pct figure, corrected +10 pct recorded in KB-CARL-699; 
 2026-12-18T20:54Z	COR-20261217-11	NO-OP	scope=CARL never cited the computers-down-2.1pct reading (grep of AGENTS/CARL 2026-12-18), card 018 was logged noted only; 
+2026-12-23T15:44Z	COR-20261220-09	NO-OP	scope=CARL never carried the Destiny USA mall bonds, grep of AGENTS/CARL 2026-12-23; 
+2026-12-23T15:44Z	COR-20261218-11	NO-OP	scope=CARL carries Florida payrolls only as +1.05% y/y (KB-CARL-707), no monthly jobs figure, grep 2026-12-23; 

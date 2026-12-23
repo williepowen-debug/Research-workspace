@@ -194,3 +194,4 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-16T10:09:51-05:00	SIG-W-20261215-018	deferred	source=INBOX_WALTER	SDART November broad 0/3 on OTTO's figures, V2 PROVISIONAL holds 4; CARL SEC check deferred to 2026-12-30. KB-CARL-698.
 2026-12-16T10:09:51-05:00	SIG-W-20261215-026	acted	source=INBOX_WALTER	Correction applied in KB-CARL-698 (10.42 vs 9.37); CARL never carried the wrong figures; COR-20261215-26 NO-OP.
 2026-12-17T12:57:01-05:00	SIG-W-20261216-010	acted	source=INBOX_WALTER	V14 already graded 12/16 on both confirmed closes: 3 HOLDS (judgment-scored, no letter, WQ-726); 12/16 close 6,974.08 (FRED). KB-CARL-697.
+2026-12-23T10:43:29-05:00	SIG-W-20261223-003	acted	source=INBOX_WALTER	CRL-32 already resolved MISSED 11/25; November read at BEA 26-57 (KB-CARL-710). No further grade owed.
