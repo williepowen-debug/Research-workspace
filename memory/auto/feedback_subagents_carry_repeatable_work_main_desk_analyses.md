@@ -1,7 +1,7 @@
 ---
 name: feedback_subagents_carry_repeatable_work_main_desk_analyses
 description: Will's design direction for desks like SAM — mundane, repeatable actions belong on sub-agents so the main analytical desk stays free for research, analysis and synthesis
-symptoms: PROME about to build an approved tool itself while desks or Will wait; writing a long builder brief; about to fork PROME (a fork runs on Fable); about to propose retiring or trimming a desk's sub-agent on cost alone; a desk does calendar, filing, logging or rotation work by hand every session; grading a desk's sub-agent layer only as file hygiene; a sub-agent runs only when Will asks
+symptoms: Will says "shadow clone"; PROME about to build an approved tool itself while desks or Will wait; writing a long builder brief; about to fork PROME (a fork runs on Fable); about to propose retiring or trimming a desk's sub-agent on cost alone; a desk does calendar, filing, logging or rotation work by hand every session; grading a desk's sub-agent layer only as file hygiene; a sub-agent runs only when Will asks
 metadata:
   type: feedback
 ---
@@ -21,5 +21,6 @@ metadata:
 - An approved, self-contained build goes to an Opus builder; PROME does not build it in the main chat by default. A context copy on Opus does not exist in this harness (the fork ignores a model override), so "clone" is met by a builder that reads the record, never by a Fable fork.
 - The brief stays short: pointers, not prose. The acceptance conditions PROME already writes before any repair or build ARE the brief; add the files to touch, the files never to touch (WILL_QUEUE, DOCKET, SCRATCH, ledgers), "do not commit", and where Will's verbatim word is recorded. If a brief runs past about ten lines, the conditions file is what is missing. (The ten-line figure is PROME's interpretation, not Will's.)
 - PROME checks the result at the files and commits; the builder's summary is not evidence.
+- **Name: "shadow clone"** (Will, 2026-12-23 14:25 ET, verbatim: "I want to call these clones \"shadow clones\".  So like Naruto your just poofing jn a copy to go do what you tell it"). When Will says "shadow clone" he means this Opus builder launched by PROME for one approved task; use the name with him. It is still not a context copy and never a Fable fork.
 
 Related: [[feedback_fewer_checkers_and_rules]] (a sub-agent that carries work is not a new checker), [[feedback_check_existing_grants_before_asking_will]]. Record: `AGENTS/DAEDALUS/upgrades/2026-12-10_SAM_PROCESS_ANALYSIS.md`.
