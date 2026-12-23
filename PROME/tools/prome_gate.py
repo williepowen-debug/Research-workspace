@@ -1028,9 +1028,10 @@ def check_aged_waits():
 
 def check_owner_unconsumed():
     """Boot advisory (S1; DOCKET L730, WQ-401, ONE line by WQ-577): desks with no self-commit for ≥7 days that hold
-    inbox items ≥7 days old. A backlog fact and at most a launch CANDIDATE, never an authorization. Facts come from
+    unread inbox items: items ≥7 days old at any roster desk, and (DOCKET line 1824) newer mail only at an ACTIVE or
+    TIER-2 desk. A backlog fact; the line itself launches nothing. Facts come from
     inbox_census.owner_unconsumed; liveness = spawn_list.Liveness.last_self_commit (a git error reads UNKNOWN)."""
-    name = "owner-unconsumed (S1): desks dark ≥7d holding inbox items ≥7d"
+    name = "owner-unconsumed (S1): desks dark ≥7d holding unread inbox items"
     try:
         sys.path.insert(0, str(ROOT / "PROME/tools"))
         import inbox_census as ic  # noqa: E402
@@ -1042,9 +1043,13 @@ def check_owner_unconsumed():
         record(ADVISE, name, False, f"UNKNOWN — {type(e).__name__}: {e}",
                "run by hand: python3 PROME/tools/inbox_census.py <DESK> and git log for the desk's last self-commit")
         return
-    record(ADVISE, name, not ic.launchable_hits(r) and not r["unknown"] and not r["undated"], detail,
-           "a backlog fact, never a launch authorization: an ACTION item ≥7d at a dark owner is the WQ-206 class "
-           "(L0 drain CANDIDATE; same-minute preflight first); untyped backlog: a ⛔ wait row ⇒ WQ-221, else Will's word; "
+    record(ADVISE, name,
+           not ic.launchable_hits(r) and not r["recent"] and not r["unknown"] and not r["undated"], detail,
+           "a backlog fact; this line itself launches nothing: an ACTION item ≥7d at a dark owner is the WQ-206 class "
+           "(L0 drain CANDIDATE); a ⛔ wait row ⇒ WQ-221; any other unread mail at an ACTIVE or TIER-2 desk dark ≥7d ⇒ "
+           "ONE catch-up session without a further ask (Will 2026-11-27; PROME/CLAUDE.md § Dark-owner triage ③: memory "
+           "permitting, reported the same day under \"Done without asking\", only inside a PROME session Will started, "
+           "never a retired or dormant seat); same-minute Desk-spawn preflight before any launch; "
            "file names: python3 PROME/tools/inbox_census.py <DESK>")
 
 

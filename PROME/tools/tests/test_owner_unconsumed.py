@@ -224,7 +224,7 @@ class OwnerUnconsumedTests(unittest.TestCase):
                 self.assertEqual(x.run()["hits"][0]["action"], expected)
 
     def test_a15_clean_line_and_overflow(self):
-        t = Tree(self).put("ALPHA", f"{day(2)}_from-BETA_x.md")
+        t = Tree(self).put("ALPHA", f"{day(2)}_from-BETA_x.md", dark=3)   # a LIVE desk: since DOCKET line 1824 a dark one is named
         r = t.run()
         line = ic.render_owner_unconsumed(r)
         self.assertTrue(line.startswith("none — searched 1 desks · 1 items"))
@@ -234,6 +234,69 @@ class OwnerUnconsumedTests(unittest.TestCase):
             many.put(f"D{i:02d}", f"{day(10 + i)}_from-ALPHA_x.md")
         line = ic.render_owner_unconsumed(many.run(roster=roster))
         self.assertIn("+4 more desk(s)", line)
+        self.assertEqual(line.count("item(s)"), 8)
+        self.assertNotIn("\n", line)
+
+    # DOCKET line 1824 (acceptance: ACCEPTANCE_owner_unconsumed_catchup_grant_2026-12-23.md)
+    @staticmethod
+    def gate_passes(r):   # the pass expression of prome_gate.check_owner_unconsumed, kept in step by hand
+        return not ic.launchable_hits(r) and not r["recent"] and not r["unknown"] and not r["undated"]
+
+    def test_l1824_a3_recent_mail_only_at_a_dark_launchable_desk_is_named(self):
+        t = Tree(self).put("ALPHA", f"{day(2)}_from-BETA_x.md").put("ALPHA", f"{day(6)}_from-BETA_y.md")
+        t.put("DELTA", f"{day(0)}_from-BETA_z.md", dark=7)
+        r = t.run()
+        self.assertEqual(names(r), [])
+        self.assertEqual([(h["desk"], h["items"], h["dark"]) for h in r["recent"]], [("ALPHA", 2, 30), ("DELTA", 1, 7)])
+        line = ic.render_owner_unconsumed(r)
+        self.assertTrue(line.startswith("mail under 7d only: ALPHA 2 item(s) · dark 30d, DELTA 1 item(s) · dark 7d — "), line)
+        self.assertFalse(self.gate_passes(r))
+
+    def test_l1824_a4_aged_mail_reads_as_before_and_is_named_once(self):
+        t = Tree(self).put("ALPHA", f"{day(9)}_from-BETA_old.md").put("ALPHA", f"{day(1)}_from-BETA_new.md")
+        r = t.run()
+        self.assertEqual(names(r), ["ALPHA"])
+        self.assertEqual(r["recent"], [])
+        line = ic.render_owner_unconsumed(r)
+        self.assertTrue(line.startswith("ALPHA 2 item(s) · oldest 9d · dark 30d — "), line)
+        self.assertNotIn("mail under 7d only", line)
+
+    def test_l1824_a5_a6_live_special_and_dormant_desks_are_not_recent(self):
+        t = Tree(self).put("ALPHA", f"{day(1)}_from-BETA_x.md", dark=6)
+        t.put("SLEEPY", f"{day(1)}_from-BETA_x.md", dark=90).put("MANUAL", f"{day(1)}_from-BETA_x.md", dark=90)
+        t.put("OLDONE", f"{day(1)}_from-BETA_x.md", dark=90)
+        r = t.run()
+        self.assertEqual((names(r), r["recent"], r["unknown"], r["outside"]), ([], [], [], []))
+        self.assertTrue(ic.render_owner_unconsumed(r).startswith("none — "))
+        self.assertTrue(self.gate_passes(r))
+
+    def test_l1824_a7_unknown_liveness_with_recent_mail_is_unknown_for_launchable_desks_only(self):
+        t = Tree(self).put("ALPHA", f"{day(1)}_from-BETA_x.md").put("SLEEPY", f"{day(1)}_from-BETA_x.md")
+        t.live.pop("ALPHA"); t.live.pop("SLEEPY")
+        r = t.run()
+        self.assertEqual((r["unknown"], r["recent"]), (["ALPHA"], []))
+        t.live["ALPHA"] = ("!ERR", "git failed")
+        self.assertEqual(t.run()["unknown"], ["ALPHA"])
+        self.assertFalse(self.gate_passes(t.run()))
+
+    def test_l1824_a8_due_excluded_scaffold_and_undated_files_are_not_recent_mail(self):
+        t = Tree(self).put("ALPHA", f"{day(1)}_from-BETA_x.md", f"due: {day(-5)}\nbody\n").put("ALPHA", "README.md")
+        r = t.run()
+        self.assertEqual((r["recent"], names(r), r["undated"]), ([], [], []))
+        t.put("ALPHA", "no-date_from-BETA_y.md")
+        r = t.run()
+        self.assertEqual((r["recent"], r["undated"]), ([], [("ALPHA", 1)]))
+        t.put("ALPHA", f"{day(3)}_from-BETA_z.md")
+        r = t.run()
+        self.assertEqual(([(h["desk"], h["items"]) for h in r["recent"]], r["undated"]), ([("ALPHA", 1)], [("ALPHA", 1)]))
+
+    def test_l1824_overflow_of_the_recent_segment(self):
+        many = Tree(self)
+        roster = "## ACTIVE\n| Agent | D |\n|---|---|\n" + "".join(f"| D{i:02d} | x |\n" for i in range(10))
+        for i in range(10):
+            many.put(f"D{i:02d}", f"{day(1)}_from-ALPHA_x.md")
+        line = ic.render_owner_unconsumed(many.run(roster=roster))
+        self.assertIn(", +2 more desk(s) — ", line)
         self.assertEqual(line.count("item(s)"), 8)
         self.assertNotIn("\n", line)
 

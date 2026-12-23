@@ -188,8 +188,10 @@ def desk_backlog(repo, desk, today, delivery):
 
 
 def owner_unconsumed(repo, today, last_self_commit, roster_text, delivery=None):
-    """Desks DARK >= MIN_DAYS (no self-commit) that hold inbox items aged >= MIN_DAYS. A backlog fact, never a
-    launch authorization. `last_self_commit(desk)` -> (iso date, sha) | None | ("!ERR", message)  [spawn_list.Liveness].
+    """Desks DARK >= MIN_DAYS (no self-commit) that hold inbox items aged >= MIN_DAYS (`hits`), and ACTIVE or TIER-2
+    desks dark that long whose unread mail is all newer (`recent`; DOCKET line 1824, Will's catch-up word of
+    2026-11-27 names no mail age). A backlog fact; the list itself launches nothing.
+    `last_self_commit(desk)` -> (iso date, sha) | None | ("!ERR", message)  [spawn_list.Liveness].
     A git error or an unfound self-commit is UNKNOWN for that desk: never dark, never clean."""
     repo = _Path(repo)
     log_read = True
@@ -201,7 +203,7 @@ def owner_unconsumed(repo, today, last_self_commit, roster_text, delivery=None):
     roster = perimeter(roster_text)
     if not roster:
         raise ValueError("no ACTIVE, TIER-2, DORMANT or SPECIAL desk parsed from the roster")
-    out = dict(hits=[], unknown=[], undated=[], outside=[], searched=0, items=0, skipped=0, excluded=0, log_read=log_read,
+    out = dict(hits=[], recent=[], unknown=[], undated=[], outside=[], searched=0, items=0, skipped=0, excluded=0, log_read=log_read,
                as_of=today.isoformat())
     for d in sorted((repo / "AGENTS").iterdir()):
         desk = d.name
@@ -216,8 +218,8 @@ def owner_unconsumed(repo, today, last_self_commit, roster_text, delivery=None):
             continue
         out["searched"] += 1
         out["items"] += b["items"]; out["skipped"] += b["skipped"]; out["excluded"] += b["excluded"]
-        if not b["aged"] and not b["undated"]:
-            continue
+        if not b["aged"] and not b["undated"] and (not b["items"] or roster[desk] != ""):
+            continue  # nothing unread, or only recent mail at a special or dormant seat (never a catch-up launch)
         live = last_self_commit(desk)
         if not live or live[0] == "!ERR":
             out["unknown"].append(desk)
@@ -232,6 +234,9 @@ def owner_unconsumed(repo, today, last_self_commit, roster_text, delivery=None):
         if b["undated"]:  # no clock in the name: the age is unknown, so say so instead of staying silent
             out["undated"].append((desk, b["undated"]))
         if not b["aged"]:
+            fresh = b["items"] - b["undated"]
+            if fresh and roster[desk] == "":
+                out["recent"].append(dict(desk=desk, items=fresh, dark=dark, last=live))
             continue
         tag = roster[desk]
         out["hits"].append(dict(desk=desk, tag=tag, items=b["items"], aged=b["aged"], oldest=b["oldest"], dark=dark,
@@ -257,6 +262,11 @@ def render_owner_unconsumed(r, shown=8):
         parts.append(f"{h['desk']} {h['items']} item(s) · oldest {h['oldest'][0]}d · dark {h['dark']}d{act}")
     if len(named) > shown:
         parts.append(f"+{len(named) - shown} more desk(s)")
+    recent = r.get("recent", [])
+    if recent:  # DOCKET line 1824: dark a week or more, every unread item newer than that
+        parts.append(f"mail under {MIN_DAYS}d only: " + ", ".join(
+            f"{h['desk']} {h['items']} item(s) · dark {h['dark']}d" for h in recent[:shown])
+            + (f", +{len(recent) - shown} more desk(s)" if len(recent) > shown else ""))
     tail = (f"searched {r['searched']} desks · {r['items']} items · {r['skipped']} scaffold file(s) skipped · "
             f"{r['excluded']} excluded by a due: date")
     if quiet:
