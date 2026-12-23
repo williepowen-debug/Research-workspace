@@ -2958,6 +2958,42 @@
         "2026-12-22"
       ],
       "closed": "2026-12-22T23:18:44Z"
+    },
+    "gpu:b913740b3c36": {
+      "title": "Hyundai Lands $1.3B Loan to Buy 20,000 GPUs - shattered.io",
+      "disposition": "DUP",
+      "ref": "SIG-W-20261222-008 row 4",
+      "days": [
+        "2026-12-23"
+      ],
+      "closed": "2026-12-23T15:37:04Z"
+    },
+    "gpu:be0cb28013ad": {
+      "title": "Flop Testnet distributes first miner rewards, supports AI model deployment on Intel Gaudi 2 - WEEX",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: crypto testnet",
+      "days": [
+        "2026-12-23"
+      ],
+      "closed": "2026-12-23T15:37:04Z"
+    },
+    "gpu:ec4bb8b408f0": {
+      "title": "Nvidia’s credit downgrade tightens financing risks for neoclouds: analysis By Investing.com - Investing.com India",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed (investing.com stopped); folded with a search summary on SIG-W-20261223-008 row 2",
+      "days": [
+        "2026-12-23"
+      ],
+      "closed": "2026-12-23T15:37:05Z"
+    },
+    "gpu:53967e4e8f53": {
+      "title": "Wire We Still Waiting | BAAJA and the Data Center Power Race - Enverus",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: data-center power commentary",
+      "days": [
+        "2026-12-23"
+      ],
+      "closed": "2026-12-23T15:37:05Z"
     }
   }
 }

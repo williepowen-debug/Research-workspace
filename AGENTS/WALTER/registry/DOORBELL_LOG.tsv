@@ -1303,5 +1303,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-23	HENRY	SIG-W-20261223-003	NONE	L1-UNKNOWN	NO	NA	NA	NA		session list at boot showed PROME only; Remote Control off, so other desks UNKNOWN, not DARK
 2026-12-23	CARL	SIG-W-20261223-003	NONE	IN-FLIGHT	NO	NA	NA	NA		PROME ORCH_LOG 12/23 wake open at dispatch; IN-FLIGHT never doorbells
 2026-12-23	ISHM	SIG-W-20261223-003	NONE	IN-FLIGHT	NO	NA	NA	NA		PROME ORCH_LOG 12/23 wake open at dispatch; IN-FLIGHT never doorbells
-2026-12-23	HOMER	SIG-W-20261223-004	NONE	L1-UNKNOWN	NO	NA	NA	NA		session list at boot showed PROME only; Remote Control off, so other desks UNKNOWN, not DARK
+2026-12-23	HOMER	SIG-W-20261223-004	NONE	IN-FLIGHT	NO	NA	NA	NA		PROME message 12/23 10:37 ET: HOMER live in-session; its 12/23 packet to TERRY already grades HOM-13 HIT on the same figures
 2026-12-23	FLG	SIG-W-20261223-006	NONE	L1-UNKNOWN	NO	NA	NA	NA		session list at boot showed PROME only; Remote Control off, so other desks UNKNOWN, not DARK
