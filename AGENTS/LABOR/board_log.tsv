@@ -201,3 +201,18 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-18 16:09 ET	SIG-W-20261218-009	noted	INBOX_WALTER	Rows 7 to 9 (Nike, Cleveland TX hospital, Kindbody) -> KB-LAB-320 combo:corporate-cuts, combo:health. No letter met.
 2026-12-19 15:07 ET	SIG-W-20261218-011	info-only	INBOX_WALTER	Florida November payrolls +4,600, not +5,200. LABOR raised the correction and already carries +4,600 (KB-LAB-318). COR-20261218-11 receipted NO-OP. combo:florida
 2026-12-19 15:07 ET	2026-12-19_from-PROME_wq936-will-word-operational-rule	acted	INBOX_PROME	Will favors consecutive for Kill B and asks for one short rule. Drafted, NOT INSTALLED: docket/DRAFT_KILL_B_RULE_20261219.md; memo PROME/inbox/2026-12-19_from-LABOR_wq936-kill-b-operational-rule.md.
+2026-12-23 10:41 ET	SIG-W-20261222-005	acted	INBOX_WALTER	Kansas count NOT usable: a DOL estimate (1,734), 0.60% of the nation, about 300 SA high. The real holes are unmarked: Texas, Georgia, Mississippi (0), about 6,300 to 7,600 SA short, national reads LOW. Answer: docket/PREPRINT_CAVEAT_20261224_claims.md s.4, s.5; KB-LAB-323. Print out early 12/23, not graded. combo:ui-systems
+2026-12-23 10:41 ET	SIG-W-20261219-008	noted	INBOX_WALTER	Row 5 (Axios claims-data story): same subject, answered in KB-LAB-323. Axios refused the fetch tool 12/23 (403), not read. combo:claims-data
+2026-12-23 10:41 ET	SIG-W-20261220-009	info-only	INBOX_WALTER	Destiny USA mall bonds correction: no LABOR figure or claim used the corrected row. COR-20261220-09 receipted NO-OP.
+2026-12-23 10:41 ET	SIG-W-20261220-012	noted	INBOX_WALTER	Row 1, Florida population: KB-LAB-328 combo:florida. Other rows are CORAL lane.
+2026-12-23 10:41 ET	SIG-W-20261220-021	acted	INBOX_WALTER	Row 4, Kansas claims route: covers weekly certifications only, not new claims (KCTV5 12/21). Folded in KB-LAB-323. combo:ui-systems
+2026-12-23 10:41 ET	SIG-W-20261221-004	noted	INBOX_WALTER	Row 16, WSJ cuts down 41% (title): KB-LAB-325 combo:layoffs
+2026-12-23 10:41 ET	SIG-W-20261221-006	acted	INBOX_WALTER	Row 4 labor-share claim checked at FRED: HOLDS, compensation/GDP 49.75% in 2026 Q3, first quarter under 50% since 1947. KB-LAB-324 combo:labor-share
+2026-12-23 10:41 ET	SIG-W-20261222-008	noted	INBOX_WALTER	Rows 24, 25 (Skydance, Waltham 297, Dentsu 200+; titles): KB-LAB-325 combo:layoffs
+2026-12-23 10:41 ET	SIG-W-20261222-011	noted	INBOX_WALTER	ADP weekly and Philadelphia Fed jobs lines: KB-LAB-327 combo:hiring-surveys. No letter reads them.
+2026-12-23 10:41 ET	SIG-W-20261222-012	noted	INBOX_WALTER	Row 8, AI jobs (title): KB-LAB-326 combo:ai-jobs
+2026-12-23 10:41 ET	SIG-W-20261222-014	noted	INBOX_WALTER	Consumer jobs gap 5.9 from 12.2: KB-LAB-327 combo:hiring-surveys. No letter reads it.
+2026-12-23 10:41 ET	SIG-W-20261222-026	acted	INBOX_WALTER	Row 13, Kansas weekly filing route: existing claims only. KB-LAB-323 combo:claims-quality
+2026-12-23 10:41 ET	2026-12-22_from-CYPHER_state-claims-systems-before-12-24	acted	INBOX_CYPHER	State list used in the caveat file s.4; Georgia added; CYPHER told. KB-LAB-323 combo:ui-systems
+2026-12-23 10:41 ET	2026-12-19_from-PROME_wq945-RULED-B-with-edits	deferred	INBOX_PROME	Read. Kill B amend-and-install stays on PROME DOCKET line 1723 per the 12/23 brief; carried in STATUS pickup item 0. Packet stays in inbox/ until installed.
+2026-12-23 10:42 ET	SIG-W-20261223-007	noted	INBOX_WALTER	Row 2, Palm Coast buyouts and expected layoffs: KB-LAB-329 combo:state-local, combo:florida. Arrived mid-session.

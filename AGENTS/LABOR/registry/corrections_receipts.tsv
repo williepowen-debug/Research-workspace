@@ -16,3 +16,4 @@ receipt_date	correction_id	action	note
 2026-12-10T14:13Z	COR-20261205-08	NO-OP	scope=LABOR never carried the Citizens board date: 20261205-007 row 3 was not dispositioned into any LABOR file (KB, STATUS and board_log grep for Citizens empty 12/10). Row 2 (KB-LAB-306) is unaffected; 
 2026-12-18T21:09Z	COR-20261217-11	NO-OP	scope=LABOR never carried the wrong figure. Its only use of SIG-W-20261216-018 is the 12/17 board_log row, which says manufacturing -0.2 pct (unchanged and right). grep of STATUS, NEXUS_BRIEF, KB, board_log and docket for computer output or -2.1 pct finds no G.17 use 2026-12-18; 
 2026-12-19T20:07Z	COR-20261218-11	NO-OP	scope=LABOR raised this correction and never carried +5,200 as total payrolls: KB-LAB-318, STATUS and NEXUS_BRIEF read +4,600, with +5.2K labelled private; 
+2026-12-23T15:41Z	COR-20261220-09	NO-OP	scope=No LABOR file or figure used the corrected Destiny USA bond row; 

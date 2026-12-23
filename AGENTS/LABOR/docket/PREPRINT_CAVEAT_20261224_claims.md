@@ -89,3 +89,26 @@ Expected 2026 count = 2025 count × `169,347 / 196,510 = 0.8618` (this year's pa
 6. This screen is separate from the Kill B outage test, which stays with the installed rule on line 1723.
 
 **Unknown:** DOL's estimating method, Texas phone intake volume, backlog counts in every state, fraudulent filings, and Georgia's exact dates.
+
+## 5. What the state table shows (read after §4 was committed, `ff163ea032`)
+
+**Written:** 2026-12-23 10:41 ET (`date`). Source: DOL release of Wed 2026-12-23 08:30 ET, advance state table (sha256 `f5e10cc345078336`). **Facts and sizing only. No band, Kill B leg or run is graded here; that is line 1723.**
+
+| State | w/e Dec 19 advance, NSA | DOL mark | Expected (§4 pace) | Short (+), NSA | SA, at `218,957 / 181,000 = 1.2097` |
+|---|---|---|---|---|---|
+| **Kansas** | 1,734 | DOL estimate | 1,363 | −371 | **−306 (reads slightly high)** |
+| Maine | 1,053 | DOL estimate | 911 | −142 | −117 |
+| Maryland | 2,231 | state estimate | 2,304 | 73 | 61 |
+| Connecticut | 4,922 | state estimate | 4,637 | −285 | −235 |
+| **Mississippi** | **0** | **no mark** | 941 | 941 | **778** |
+| **Texas** | 7,937 | no mark | 14,411 | 6,474 | **5,352** |
+| **Georgia** | 2,162 | no mark | 3,589 | 1,427 | **1,180** |
+| New Jersey | 12,114 | no mark | 12,491 | 377 | 312 |
+| Missouri | 2,451 | no mark | 4,972 | 2,521 | 2,084, but Missouri ran at 2,295 to 2,881 in the three weeks to Dec 5, so most of this is not the outage |
+
+1. **Mississippi is a true hole.** The 53 listed jurisdictions sum to 218,957, the published total, with Mississippi at zero. Its continuing claims are zero too (5,978 the week before), and those also sum to the published 1,716,019. DOL estimated Mississippi last week and did not this week. A revision should fill it.
+2. **Four states are starred** (Kansas, Maine by DOL; Connecticut, Maryland by the state), down from six. The release text gives no outage note. Its comment for Texas is "No comment."
+3. **Sizing: Texas, Mississippi and Georgia together are about `(6,474 + 941 + 1,427) / 1.2097 = 7,310` SA claims short.** Direction: the national figure reads LOW. This compares with about 6,300 in §4's working case. On this week's own pace outside the 13 states listed in §4 and card §4 (`164,703 / 187,193 = 0.8799`) it is about 7,600.
+4. **Texas is the soft part.** It ran below the national pace before the outage (`15,707 / 19,853 = 0.791` in w/e Dec 5). On that pace its gap is `16,723 × 0.791 − 7,937 = 5,294` NSA, about 4,400 SA, and the three-state total is about 6,300. **Range: about 6,300 to 7,600.** It is consistent with outages, not measured missing claims.
+5. **§4 correction:** I wrote that DOL's estimates are exact repeats. That holds for the revised figures of w/e Dec 5 and Dec 12. This week's advance estimates are near repeats (Kansas 1,734 against 1,732; Maine 1,053 against 1,104). The conclusion stands: Kansas is not a measurement.
+
