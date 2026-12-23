@@ -2,7 +2,7 @@
 **Date:** 2026-12-22 (written 2026-12-22 16:25 ET, `date`)
 **Setup ID:** IDEA-DHI-FOLLOW-DEC22 (from `LOOK-DHI-FEB125P-DEC16`)
 **Thesis owner:** HOMER (housing). **Reference:** `inbox/processed/2026-12-22_from-HOMER_kb-home-orders-down-24-margin-guide-12.md`
-**Terry verdict:** CONDITIONAL, NOT-FIRED. **NOT approved. No order exists.**
+**Terry verdict:** DEAD (terminal): **REJECTED by Will.** WQ-958 RULED B, Will 2026-12-23 11:52 ET in PROME's chat, "okay we will B for now". Record `PROME/proposals/2026-12-23_wq958-RULED.md`. Never fired, no order, $0. A later Horton trade is a NEW card on a NEW queue row. CAL-0025 and CAL-0034 stay locked and are graded. The text below is as written before the ruling. (Encoded 2026-12-23 16:43 ET.)
 **Why this card exists:** WQ-898 C (`RISK_SCORING.md` § 1b, Follow-through). A dated earlier view is on record (12/16), DHI has since fallen from $132.73 to $129.98, and HOMER raised its odds tonight. TERRY must bring a priced choice this session.
 **Recommendation, 12/23 10:43 ET: approve the conditional order (WQ-958 A), low conviction; place nothing until both entry conditions in § 4 hold. Current figures: § 0a.** (12/22: WAIT for both.)
 - **Cause:** new-home demand is falling across builders and margins with it. Known: Lennar orders -20%, KB Home -24.3%, both missed their own margin guides. Unproven: that Horton follows. View: HOMER's; HOMER holds no view on the share price (no lean).
@@ -92,7 +92,7 @@ Builders have been falling since 12/08 and the market shrugged at KB's report in
 
 ## 9. Decision
 - [ ] APPROVE the conditional order as written
-- [ ] REJECT
+- [x] REJECT (Will, 2026-12-23 11:52 ET, WQ-958 B, "for now")
 - [ ] REWORK
 
 **APPROVAL REQUIRED — Will must approve/reject before execution.**
