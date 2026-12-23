@@ -1827,3 +1827,133 @@ Moved by PROME session prome-fc5 at amendment 3 (DOCKET line 1760). Record, edit
 **X23 — Housing, CRUISE:**
 
 > CRUISE [12/22]: Disney's 12/21 offer list crossed no sign.
+
+## §55.A7 — text ROTATED OUT of the fifty-fifth base's hot page VERBATIM at amendment 7, 2026-12-23 (moved for space or superseded by the 12/23 closes and the 12/23 returns; where the hot page states a newer value, the hot page governs; Kill-on-sight was not edited at amendment 7)
+
+**H2 — Base line, amendment chain items 4 to 6:**
+
+> **4 (2026-12-22 16:52 ET, `date`, PROME prome-fc5, context 2a912470, laptop; EVENING Tue 12/22: the 12/22 closes as graded):** the after-close returns where they supersede a line; TERRY's two cards, NOT fired; open decisions; the calendar; a rotation (cold §55.A4); Kill-on-sight NOT edited (see Skip); DOCKET line 1760. **5 (2026-12-22 22:06 ET, `date`, PROME prome-fc5, context 4cb1357f, laptop; a BOUNDED CORRECTION, night Tue 12/22, nothing else re-read):** the Credit line per LIQUID's 21:42 ET note (the 12/21 cells graded, the odds of 400, the January range); the Cards and Open-decisions lines per rulings 959 B, 960 A and 961 B; record `PROME/plans/2026-12-22_heartbeat-55th-amendment-5-RECORD.md`. **6 (2026-12-23 10:53 ET, `date`, PROME prome-ebe, context ebeb97a0, desktop; a BOUNDED CORRECTION, morning Wed 12/23, nothing else re-read):** the Near-term calendar line (claims came out 12/23, not 12/24; the first ceasefire window opens 16:01 ET 12/23, the page had carried the Moscow date) per LABOR's and YURI's 12/23 memos; the Open-decisions line per the 12/22 night rulings 955 A, 962 A, 963 A and TERRY's 12/23 re-price. The refresh after the 12/23 closes is amendment 7 (DOCKET line 1760).
+
+**C3 — Central judgment, the Tue 12/22 close:**
+
+> **Tue 12/22 close:** QQQ fell 1.30% to $669.19, nearly all of it chips (SMH −4.74%; cause not established); S&P 500 7,318.07, −0.42%, and VIX 17.35 (one vendor, PROVISIONAL); KRE $60.61, nothing fired. Brent rose about $3.30 as ship attacks spread (cause not established); no barrel shown lost. KB Home's orders fell 24.3%; PJM's capacity auction cleared at its cap, 16,313 MW short. No score or gate moved. TERRY: two cards, NOT fired, NOT approved (rows 958, 959).
+
+**E0 — Energy, FALCON's inference on the rise:**
+
+> FALCON infers from timing that the ship attacks drive the rise; no source states the cause.
+
+**E2 — Energy, Basra:**
+
+> Basra Oil Company denied a halt on 12/20 (its statement read at two relays, BRENT); whether the crude terminals loaded on 12/22 is UNKNOWN (a search found nothing: not evidence of no halt).
+
+**E3 — Energy, FALCON's 12/22 detail:**
+
+> Basra's ship-to-ship area is reported suspended [12/22] by unnamed security sources. The Jazan berth hit [12/20] is confirmed by the Saudi Energy Ministry (one killed, operations not affected).
+
+**E4 — Energy, FALCON's marks and gate detail:**
+
+> Marks HELD (B 1 / C 14 / D 85); GATE-FALCON-001 leg 2 NOT MET (110.8% of the prior week on 12/21 against 65% or less); casualty indicator RED (8 killed in 30 days against 3), no mark moves.
+
+**E5 — Energy, Ghawar, HAWK and OSPREY:**
+
+> Ghawar: the episode ENDED 12/19, no loss measured, repair or shut-in not established; OPEC's report about 1/14 (cold §55.A4). HAWK [12/22]: HAW-22 NO-VERDICT, not scored; no mark moved; FININFRA-01 ORANGE (row 930). OSPREY [12/22]: the Ilsky refinery was hit 12/18 to 12/19, so its refinery score (5) cannot step down before 1/2/2027.
+
+**R2 — Rates, the 20-year sale:**
+
+> The 20-year sale [12/22] was CLEAN by BOND's frozen bars (5.440%, cover 2.80, indirect 61.55%); indirect bidders took less than their median, so good demand, not proof foreign demand is back.
+
+**J0 — Japan, SAM's funding correction:**
+
+> SAM corrected itself [12/22]: Japan paid for its 2024 and 2026 operations from securities, not deposits (which securities is unknown), so an operation should show in the Fed's custody holdings.
+
+**J1 — China:**
+
+> China, last read 12/16 (ZHAO 29/60): local-government spread 97.4 bp, 2.6 under its orange line; Vanke's vote 12/23.
+
+**V1 — Equity-vol, S&P 500:**
+
+> S&P 500 7,318.07 [12/22, one vendor, PROVISIONAL], −0.42%: no band of HENRY's is in force, 281.03 over red (7,037.04). Not an all-clear: still under its 50-day (7,430) and 200-day (7,382) averages [HENRY 12/22]; a close under red by 12/31 is about 15% (HENRY 12/22, unscored).
+
+**V2a — Equity-vol, QQQ and QUBE's lean:**
+
+> QQQ $669.19 [12/22, two sources], −1.30%: a chip fall, cause not established. QUBE [12/22]: its repair test is COMPLETE (high yield 357 bp [12/21], under its 365 line), so its call is a WEAK repair lean to 2/25;
+
+**V3 — Equity-vol, VIX:**
+
+> VIX 17.35 [12/22, one vendor, PROVISIONAL]; 17.00 [12/21, Cboe's file and FRED, official]: HENRY's line (a close under 17) NOT FIRED on either; VIOLET's regime reads low-volatility on the official close. VIO-PRED-14: a VIX close at 20 or higher by 1/15, 55% (registered; VIOLET chose its comparison after seeing 12/18).
+
+**A0 — AI capex, the PJM auction:**
+
+> PJM's 2029/30 capacity auction [12/22] cleared at its cap ($337.83 per MW-day) and 16,313 MW short of the reliability requirement; WATT-14 and WATT-15 HIT; no score moved (14/20); row 957 A replaces WATT's spent thesis-kill.
+
+**B0 — Banks, the dividend rule, United Fidelity and row 950:**
+
+> All three desks grade the unadjusted close and label a cross the dividend alone explains dividend-only. REGINALD ended United Fidelity's event on 12/20 (its basis and limits: Kill-on-sight below; cold §55.A3). Bank-wide is read under row 950 [RULED 12/20]; its limits are in Kill-on-sight below.
+
+**B2 — Banks, KREW's odds, the share count and REGINALD:**
+
+> KREW's odds stay ON [12/22] under row 950 (LIQUID's latest line is dated 12/21): at or under $60.00 by 12/31 55%, back at $68.32 1%, with cautions (LIQUID's 12/21 check read titles only). The fund's share count fell 7.15 million to 68.65 million [12/21], the first redemption since 12/14; KREW's exit test is NOT MET and who redeemed is unknown. REGINALD [12/22]: no serious event open, nothing bank-wide; KRE's missed rebound since 12/15 is mostly market beta, the gap was made in the fall, cause unconfirmed.
+
+**B3 — Banks, CYPHER:**
+
+> CYPHER [12/22]: two credit-union vendor troubles, no score moved; REGINALD reads no credit consequence (cold §55.A4).
+
+**B4 — Banks, GIBBS; CORAL added:**
+
+> GIBBS [12/22]: the weakness is regional-led, not industry-wide; cause not established (cold §55.A4).
+
+**M1 — Housing, KB Home and new-home sales:**
+
+> HOMER [12/22]: KB Home's net orders fell 24.3%, past HOMER's 15% mark: weak ordering is the builder group; cancellations 25%; next quarter's gross margin guide 11.2% to 12.8% (HOMER's 12/17 'nowhere near Lennar's 11%' is withdrawn). HOM-13: November new-home sales under 650,000 [12/23], 60%.
+
+**L3 — Missing links, yields to stocks:**
+
+> | Yields → stocks | The 10-year closed over 5.0 on 12/21 and 12/22; the S&P fell 0.42% on 12/22, from chips by HENRY's read; after such a close in 2026 the S&P's next session averaged −0.27% (n=35) against +0.09%: suggestive, not established (HENRY). NEXUS's one-day check ran AGAINST oil driving yields [12/22] | Core PCE 12/23; the 12/23 par close (HENRY: two more closes over 5.0 with the S&P down end its 'no edge in the 10-year'; 12/22 was the first) |
+
+**T2 — Thresholds, cards:**
+
+> - **Cards (approval is not a fill):** none live. QQQ bounce-put and KRE 62/58: DEAD, RETIRED (cold §55.A4). CoreWeave: PASS (row 901 C). TERRY [12/22]: two cards, NOT-FIRED, TERRY claiming no edge on either: a D.R. Horton put spread, NOT approved (row 958, open; TERRY 12/22: WAIT; re-priced 12/23: TERRY recommends approve as written, low conviction; no order exists) and an SMH put spread, REJECTED by Will (row 959 RULED B, 12/22; no order existed; its first condition, VULCAN naming a material hit from the export bill, was NOT MET; TERRY: PASS, was WAIT); no card elsewhere; Oracle stays WAIT. TERRY cannot see the broker.
+
+**T6 — Thresholds, open decisions (amendment 6's residue, item 1):**
+
+> - **Open decisions (morning 12/23; live list: `PROME/WILL_QUEUE.md` § OPEN):** three OPEN with Will [as of 12/23 morning, amendment 6]: 958 (TERRY's D.R. Horton card, re-priced 12/23: TERRY recommends approve as written at low conviction, NOT fired, no order exists), 951 (RED-FT-06: retire or replace, by 12/31), 956 (SHADE's test leg); hands: 941 (PJM key), 728, 858. Ruled 12/22: 952 A, 953 A, 954 B, 955 A, 957 A, 959 B, 960 A (in VIOLET's window), 961 B, 962 A, 963 A.
+
+**T7 — Thresholds, near-term calendar:**
+
+> - **Near-term calendar:** Wed 12/23: core PCE 08:30 ET (HENRY, line 1830); new-home sales 10:00 ET (HOMER, line 1828); Vanke's vote; 5-year TIPS 13:00 ET; the after-close rows (lines 1623, 1667, 1668, 1831). Also Wed 12/23 [amendment 6]: jobless claims came out a day EARLY, 08:30 ET 12/23: 181,000 for the week ended 12/19, unchanged, and about 6,300 to 7,600 too LOW on Texas, Georgia and Mississippi outages (LABOR's sizing, not measured missing claims; its read at the Labor Department); LABOR installed the Kill B rule as ruled in row 945, count 0 of 5, earliest firing 2/4/2027 (line 1723); the first Russian ceasefire window OPENS 16:01 ET Wed 12/23 and runs to 16:01 ET Fri 12/25 (YURI's conversion; 12/24 and 12/25 are the Moscow dates; a conditional order that names no energy site, refinery or port). Thu 12/24: stocks close 13:00 ET; dealer positions. Mon 12/28: the H.8 and H.4.1 (REGINALD first, then KREW); the Carvana trusts' November reports fall due about then (OTTO). Tue 12/29: LIQUID's gates; FALCON's gate (line 1809). → `PROME/state/CALENDAR.md`.
+
+**S1 — Skip:**
+
+> Unposted or pending at amendment 4 (evening Tue 12/22): FRED's 12/22 cells for the S&P 500, VIX and high yield; a Brent settlement for 12/22; official word on Basra crude loading; what drove the 10-year and the chip fall; the export bill's signature and any tool maker's own number; KB Home's call (not heard); the junk-bond issuance count (BOND, line 1766); why the Carvana trusts are silent; India's urea result (not re-read since 12/16). **Kill-on-sight is NOT edited at amendment 4:** three clauses in it are stale (KREW's 45% or 56% as SUSPENDED; its odds as back before the 12/21 close; REGINALD's about 60%, now about 55%); they stay until the next base. PROVISIONAL, relayed or single-sourced: the 12/22 S&P 500 and VIX closes, Brent's 12/22 window, Brent's 12/18 settlement and proxies, every Basra report, the ship names, the index-exit sizes (a model), MOVE, the Monarch report, Car-Mart's dates, TERRY's option quotes (a vendor screen after the close). No return since 12/16 or earlier: ZHAO, YURI, FERT (12/16).
+
+**X1 — Energy, the 12/18 settlement's detail:**
+
+> Brent February settled near $90.01 [12/18, by relay; BRENT's window proxy 90.0094], up over 6% on the week (Reuters, by WALTER's relay);
+
+**X2 — Energy, FALCON's 12/22 census:**
+
+> **FALCON 12/22:** eleven ship events since 12/18, now off Khor Fakkan and Sohar (outside the Strait) and in Iraq's transfer area; none lost (losses stay 7), no authority names an attacker, the ship names rest on one security firm.
+
+**X3 — Credit, LIQUID's odds of 400:**
+
+> HY at 400 or wider by the 12/30 cell: about 5%, a rough judgment, plausibly 2% to 8% (LIQUID 12/22 evening, unscored; was about 12% on 12/18; its registered LIQ-08 stays at 10%).
+
+**X4 — AI capex, VULCAN-195:**
+
+> VULCAN-195 (Monarch financing) registered 0.35; cold §55.A4.
+
+**X5 — Metals, copper:**
+
+> Copper $5.47 [12/18, vendor last trade] is under that day's $5.496 line: red, score 3 (2 on 12/17): the line moved, no fresh alarm (MIDAS).
+
+**X7 — Credit, OTTO:**
+
+> OTTO [12/22]: 0 of 32 Carvana-linked auto trusts have filed a November report; not late in law until about 12/28 and 12/30; cause unknown; OTTO about 85% nothing unusual (unscored).
+
+**X8 — Rates, Governor Cook:**
+
+> ; Governor Cook: no decision or date [12/20; cold §55.A3].
+
+**X9 — Metals, gold:**
+
+> Gold's three-week test NOT MET, by $0.41 on its fund leg (the issuer's closes confirm it, MIDAS 12/21); gold stays 2, metals 13/20.
