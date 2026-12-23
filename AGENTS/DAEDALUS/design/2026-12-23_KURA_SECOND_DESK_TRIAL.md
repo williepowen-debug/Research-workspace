@@ -1,6 +1,8 @@
 # KURA at a second desk: the read-only trial (plan)
 
-**Written:** 2026-12-23 17:15 ET, DAEDALUS. **State:** PLAN; nothing has run and no desk's file has changed.
+> **SUPERSEDED 2026-12-23 17:15 ET, before anything ran.** Will, verbatim: "Lets just do a full install honestly.  I dont want to wait for trials.  The trials will be as I go". KURA is installed at BOND (`AGENTS/BOND/workbook/KURA.md`, commit subject "BOND: install KURA workbook librarian"). The decision rule below no longer gates anything; its 4-confirmed and three-quarters bars stay as the yardstick for reading run 1.
+
+**Written:** 2026-12-23 17:15 ET, DAEDALUS. **State when written:** PLAN; nothing has run and no desk's file has changed.
 **Authority:** Will, DAEDALUS's chat, 2026-12-23 17:13 ET, verbatim: "yes lets spread KURA." DAEDALUS reads this as option A of the three-run report (the recommended one, put to him in that chat as "one read-only trial after SAM's 1/9 audit"). An install at a second desk is a separate step and waits for the trial result.
 
 | Item | Plan |
