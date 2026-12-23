@@ -2939,3 +2939,4 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-23T23:06:25Z	SIG-W-20261223-024	WILL-REQUEST	Will asks CORAL for ranked list: flood damage plus Amendment 3 cuts, by reserves; Palm Coast flood claim unconfirmed	ROUTINE	CORAL	AEOLUS,CARL,PROME	0.7
 2026-12-23T23:06:25Z	SIG-W-20261223-025	WILL-REQUEST	US-China truce extended to 7/10/2027 per Bessent, Greer; China unconfirmed; chip bill unsigned	IMMEDIATE	CARL	HENRY,REGINALD,RED,MARCO,ISHM,ZHAO,VULCAN,PROME	0.9
 2026-12-23T23:06:25Z	SIG-W-20261223-026	WILL-REQUEST	First Brands DIP nearly gone; Starlink capped in Ukraine; Chevron Permian +9%; FL flight delays	ROUTINE		BROCK,OTTO,OSPREY,BRENT,CORAL,PROME	0.5
+2026-12-23T23:17:22Z	SIG-W-20261223-027	WILL-REQUEST	023 corrected: FL disaster fund 163.1M at 9/1, 1.5B is worst case; storm plus A3 overlap: Santa Rosa, Seminole thinnest	ROUTINE	CORAL	AEOLUS,HOMER,CARL,REGINALD,PROME	0.8
