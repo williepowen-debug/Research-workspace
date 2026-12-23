@@ -558,3 +558,5 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-22T08:24:16-05:00	SIG-W-20261222-012	info-only	WALTER	Iranian claims, titles only (500 missiles in a week, action against the blockade): no letter moves. Read before WALTER committed it, so logged and left in the inbox to file next session.
 2026-12-22T20:58:08-05:00	SIG-W-20261222-021	acted	WALTER	264 is probably TRIDENT 9 (same minute, same side), not a third ship; 263 logged without a hull row; mine claims stay claim-only. KB-767.
 2026-12-22T20:58:08-05:00	SIG-W-20261222-026	info-only	WALTER	Titles only, four rows logged by theme. KB-770.
+2026-12-23T10:47:13-05:00	SIG-W-20261223-001	acted	WALTER	Al Shamal rowed as VI-0168, PROBABLY UKMTO 265-26 (12:30Z in the PDF); Qatari-hull view graded YES; no mark moves. KB-773, KB-776, KB-777.
+2026-12-23T10:47:13-05:00	SIG-W-20261223-007	info-only	WALTER	Iraq and Sanaa rows logged by theme, titles or summaries only. KB-774.

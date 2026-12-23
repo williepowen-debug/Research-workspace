@@ -15,7 +15,11 @@
 | 🟢 **GREEN** | 30 days with zero confirmed killed in scope | same |
 **Revision policy:** bands change only through PROME to Will with the ledger evidence; the ledger itself is append-only (corrections as new rows with pointers). **Scope exclusions (registered):** Iranian military/IRGC combatants; Israel-front casualties (HAWK's); claim-only counts from Iranian or Houthi media without a second route.
 
-## 3. Current computed grade — 2026-12-22
+## 3. Current computed grade — 2026-12-23
+
+**RED on the rate-step, unchanged.** 30 days 11/24-12/23: 8 killed, 53 injured; prior 30 days 10/25-11/23: 3 killed, 13 injured. Al Shamal: no casualties. Class-step NOT MET. KB-FALCON-776.
+
+**Prior grade 2026-12-22:**
 
 **RED on the rate-step.** 30 days 11/23-12/22: 8 killed, 53 injured; prior 30 days 10/24-11/22: 3 killed, 13 injured. Killed 2.7 times (line 2.0) and at least 5. Class-step NOT MET. Three of the eight are MULBERRY crew first listed as missing (IMO, as at 21 December). Moves no mark. Unknown cells excluded. KB-FALCON-759.
 
