@@ -2,6 +2,8 @@
 
 **Evening intake 2026-12-22 20:58 EST (boot; no mark, odds or gate changed):** UKMTO 264 near Basrah Oil Terminal is probably TRIDENT 9, not a third ship; CHANG AN, a crude tanker, was hit at Basrah anchorage 12/21 (KB-767). Houthis claim Uthmaniyah gas plant and Aramco in Riyadh 12/22, no Saudi word of damage (KB-768). PortWatch answers again (KB-769). Basra crude loading for 12/22 still UNKNOWN (BRENT, KB-770).
 
+**Basra precedents 2026-12-22 22:18 EST ([report](reports/2026-12-22_basra-stop-precedents.md), KB-771, KB-772):** March's closure came from Hormuz, not the tanker attack. Eight attack days since exports recovered: two short pauses reported, both denied, none of a day or more found. A REPORTED short pause by 12/29 about 35% (unscored); a day or more about 6%, unchanged. Lead, one source: Iraqi loadings near 2.2 mb/d against 3.29 in November.
+
 **Updated:** 2026-12-22 08:22 EST (`date`; weekly review, DOCKET line 1661, PROME session prome-fc5; Claude Code, Opus 5.6, laptop): **B 1 / C 14 / D 85 and convergence 43/50 unchanged; ship losses 7.** GATE-FALCON-001 leg 2 NOT MET (110.8% on 12/21 against 65% or less). Eleven more ship events since 12/18, now off Khor Fakkan and Sohar and inside Iraq's transfer area, none lost. Jazan's oil berth was hit 12/20, one killed, operations not affected. **Changed: the casualty indicator is RED on the death rate** (8 killed in 30 days against 3); it moves no mark. Prior text: [archive](domain/sources/STATUS_archive_2026-12-22_rotation.md).
 
 ## Current marks and authority

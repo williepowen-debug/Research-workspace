@@ -18,7 +18,7 @@ B 1 / C 14 / D 85 HELD; convergence 43/50; losses 7. FAL-08..12 OPEN to 12/31 (7
 3. **12/31** FAL-08..12 dated searches late ET, IMO read, EXIT rewrite with the three definition gaps, charter pass (TIMELINE row still says War Day 193).
 
 ## OPEN THREADS / WATCHES
-- 🔴 Basra: is crude loading? Official word, SOMO or the operator. BRENT asked.
+- 🔴 Basra: is crude loading after 12/22? Named official or port agent. Is the 2.2 mb/d loadings figure (BigMint 12/21, one source) confirmed by Kpler, Vortexa or Bloomberg? KB-771, KB-772.
 - 🔴 GASLOG GREECE: charterer, cargo, Qatari link. FORTUNE GAS crew.
 - 🟡 LPG tanker said hit in Hormuz 12/21 (Indian minister, one extract): find a name or drop it.
 - 🔴 LILAC; Yanbu; Ras Isa names (ANAYA or AMINA, RUHA GAS or MEER GAS).
