@@ -12,20 +12,23 @@
 - Boot: root CLAUDE.md (4 pages), AGENTS.md (1), USER.md (3), own charter (9), each to eof with boot_read.py; STATUS, SCRATCH, LESSONS read; PREDICTIONS header and open rows. SKIPPED: git pull (PROME's instruction, shared tree); VOCABULARIES and SCHEMA not re-read; war-risk outlets not canvassed.
 - Ryazan and Perm re-read (KB-409, KB-410); Ilsky rowed (KB-411); Kerch (KB-412); Palaemon, mark to 12/20 (KB-413); OSP-10 and OSP-13 CONFIRMED (KB-414); context (KB-415). THESIS §5 table replaced by a pointer. Two corrections receipted.
 
-- **Evening boot 20:56 ET (Will's window, laptop):** pull 0/0; checks 5a to 5b run; feed 27 rows, none a new oil strike; WQ-952 packet integrated (KB-416, KB-417). The evening feed run overwrote the morning's local candidate file, notes included; the morning dispositions survive only as KB-413 and the ledger header.
+- **Evening boot 20:56 ET (Will's window, laptop):** pull 0/0; checks 5a to 5b run; feed 27 rows, none a new oil strike; WQ-952 packet integrated (KB-416, KB-417). The evening feed run overwrote the morning's local candidate file, notes included; the morning dispositions were recovered later that evening (KB-418).
+
+- **Will's follow-up, 2026-12-22 22:07 ET (checkpoint; session stays open):** three records in `domain/energy-strikes/` (WQ955_IDENTITY_AND_OSP09, OWED52_BAND_PROPOSAL, OSP09_SWEEP_RECORD, all 2026-12-22) plus the feed evidence file; packet to PROME; KB-418…422. The morning notes WERE recoverable, from that session's transcript.
 
 ## NEXT SESSION (dated, future-verifiable)
 1. **~12/24:** Ilsky +5d; Kerch TES-Terminal-1 site; Bloomberg 4-wk to 12/20. First truce window 12/24–26.
 2. **By 12/27:** §5 re-read and combination review. **~12/28–29:** Palaemon 21–27 Dec.
 3. **2027-01-02:** C1 leg A earliest. **01-04:** OSP-09. **01-10:** C2 kill grade after a mechanism-level sweep. **01-18:** GATE-OSPREY-001.
-4. OWED-52: band re-derive to Will via PROME (inputs now in hand, KB-414).
+4. **By 12/31:** OSP-09 sweep (daily EN and RU queries 11/29–12/17, one time-indexed list, then 12/23–12/31). ⛔ Copy the day's FEED_CANDIDATES before any second same-day feed run.
+5. OWED-52 is with PROME and Will. At the §5 re-read raise the charter kill baseline (~5.5–6M bpd, unsourced).
 
 ## OPEN THREADS / WATCHES
 - 🟠 Ryazan identity (rule silent). 🟠 Kerch 12/20 (would move C2 to 1/19). 🟡 Heat at Nizhnekamsk 12/20–21 on NASA FIRMS, no report found. 🟡 Kerch depot 6/21 and 6/23 unrowed. 🟡 FLOW.tsv data clock 11/06 (no pathway change).
 - FIRMS keeps 7 days: pull within a week of a strike.
 
 ## PREDICTIONS DUE / DECISIONS PENDING
-- OSP-09 ≥ 2027-01-04; OSP-14 on the December print. Will, through PROME: does a refinery hit count when no official or independent source names the plant?
+- OSP-09 ≥ 2027-01-04 (points to NO-VERDICT, not graded); OSP-14 on the December print. Will, through PROME: WQ-955 as reworded; the OWED-52 two-line proposal.
 
 ## §12 FALSIFICATION CHECK (12/22)
 - No kill, re-arm or step fired: C1 leg A 3/14 and leg B not met · C2 11/30 · C3 killed, no qualifying tanker · theater clock not running · model-falsification no.
