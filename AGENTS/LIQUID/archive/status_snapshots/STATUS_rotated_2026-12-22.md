@@ -43,3 +43,49 @@ cells 12/21 to 12/28 (12/18 graded 12/21)
 ## kb range (rotated 2026-12-22 20:56 ET, crc32 f9f91c42)
 
 (KB-LIQ-001..194; 191 to 194 = combination-watch rows of 12/21;
+
+# Follow-up corrections 21:42 ET 12/22: replaced text, verbatim (several files)
+
+## AGENTS/LIQUID/STATUS.md (crc32 710e53d4)
+
+HY 357, fifth tighter day
+
+## AGENTS/LIQUID/STATUS.md (crc32 b5400ee5)
+
+Three packets sit unprocessed in `inbox/` (SAM asks for a correction).
+
+## AGENTS/LIQUID/STATUS.md (crc32 4c5772a1)
+
+the fifth day running from the 12/15 high (391)
+
+## AGENTS/LIQUID/STATUS.md (crc32 0181d512)
+
+HY ≥400 on any cell about 5%; expected range 330 to 380. Basis: from HY 320 to 400, a rise of 43 bp or more within 7 observations followed 12 of 211 starts since 12/2023, in three episodes (overlapping, latest-revised).
+
+## AGENTS/LIQUID/STATUS.md (crc32 d2f91972)
+
+I lean to the upper half. That is index mechanics, not relief.**
+
+## AGENTS/LIQUID/STATUS.md (crc32 43ae74af)
+
+On those days only an official announcement and the facility read cover.
+
+## AGENTS/LIQUID/STATUS.md (crc32 7330f904)
+
+at what size and yield, any 069 leg (PROME packet 12/22)**
+
+## AGENTS/LIQUID/NEXUS_BRIEF.md (crc32 e73f526f)
+
+its exit gets 8 to 19 bp of index mechanics on 1/04.
+
+## AGENTS/LIQUID/NEXUS_BRIEF.md (crc32 6f1a8629)
+
+fresh YES about 52%, unscored)
+
+## AGENTS/LIQUID/workbook/KB.tsv (crc32 6015fef7)
+
+one named trigger for another cut is debt above 1.5 times EBITDA from
+
+## AGENTS/LIQUID/workbook/CATALYSTS.tsv (crc32 4b814132)
+
+from CSC Holdings leaving = index mechanics, not relief;
