@@ -54,7 +54,7 @@
 |---|---|---|
 | VIX regime line 30 (SETTLE) | FIRED 11/20 (35.89); **NOT re-fired** | |
 | VIX regime line 40 | **NOT FIRED** | |
-| VIX up more than 30% over 5 sessions, HY widening no more than 25bp | **NOT MET** [12/14 to 12/21]: VIX **-30.9%** (24.61 → 17.00), HY **-28bp** (385 → 357) | 🟠 HENRY, RED, through the NEXUS brief (WILL_QUEUE 961 A, Will 12/22). |
+| VIX up more than 30% over 5 sessions, HY widening no more than 25bp | **NOT MET** [12/14 to 12/21]: VIX **-30.9%** (24.61 → 17.00), HY **-28bp** (385 → 357) | 🔴 HENRY, RED: no send. Stays red (WILL_QUEUE 961 B, Will 12/22). |
 | VIX3M/VIX cash inversion | MET 12/10 only (0.9848); **1.1700** [12/21] | 🔴 LIQUID, HENRY as a peak-marker: sent 12/11. |
 | VVIX 120 daily | **NOT MET** (87.38 [12/21]) | |
 | Credit +50bp, VIX unmoved | **NOT MET** (HY 391 [12/15] → 357 [12/21], narrower) | |
