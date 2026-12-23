@@ -35,3 +35,4 @@
 ## MAIL STATE
 
 `inbox/` top-level 0 · `inbox/WALTER/` 0. Outbound: PROME memo; packets to TERRY, AEOLUS.
+Session-end checks 12/23: 1b orphan run · 1c consumer check on 22,517 → 63,565: 29 candidates, 0 certified stale, no packet (MARCO owns the figure) · 1c-bis not run (no LEDGER_GLOB file; KB updated) · 1d not applicable (no auto-memory) · 1e weekday check clean.
