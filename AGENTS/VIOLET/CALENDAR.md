@@ -1,18 +1,19 @@
 # VIOLET CALENDAR
 
-Updated December 22, 2026. Machine twin: [CATALYSTS](workbook/CATALYSTS.tsv) (canonical). At least one HIGH/MEDIUM row must sit within 14 calendar days (`scripts/forward_calendar_check.py`, KB-VIO-353). Resolved entries before December 2026: `archive/CALENDAR_RESOLVED_2026.md`; earlier header text: git history.
+Updated December 23, 2026. Machine twin: [CATALYSTS](workbook/CATALYSTS.tsv) (canonical). At least one HIGH/MEDIUM row must sit within 14 calendar days (`scripts/forward_calendar_check.py`, KB-VIO-353). Resolved entries before December 2026: `archive/CALENDAR_RESOLVED_2026.md`; earlier header text: git history.
 
 ## ACTIVE FORWARD CATALYSTS
 
 | Date | Event | Impact | VIOLET checkpoint |
 |---|---|---|---|
-|Dec 23 (Wed)|BEA 08:30 ET: November personal income and PCE prices; Q3 GDP third estimate (BEA schedule, read 12/21)|MEDIUM|VIX9D/VIX before, the close after; the post-expiry week test (S&P moves under 1%) runs through 12/24. HENRY owns the macro substance.|
+|Dec 30 (Wed)|FOMC minutes of the December 8-9 meeting, 14:00 ET (Fed calendar, read 12/23)|MEDIUM|VIX9D/VIX before, the close after; thin year-end trading. HENRY owns the substance.|
 |Jan 15, 2027 (Fri)|VIO-PRED-14 window ends (a VIX close at or above 20.00 from 12/21)|MEDIUM|Grade on Cboe History; 55% as made.|
-|Jan 20, 2027 (Wed)|VIX January expiration (AM SOQ, VX F7 final)|MEDIUM|F7 settled 19.2039 [12/21].|
+|Jan 20, 2027 (Wed)|VIX January expiration (AM SOQ, VX F7 final)|MEDIUM|F7 settled 19.0050 [12/23].|
 |Mar 17, 2027 (Wed)|VIX March expiration and M1:M2 historical-average re-check (KB-VIO-310, KB-VIO-440)|LOW|Replace 5.6 only if the median differs by more than 0.5 points.|
 
 ## RESOLVED — fired catalysts and their grades
 
+- **December 23 BEA release (08:30 ET):** fired. Core PCE +0.2% m/m, 3.4% y/y; Q3 GDP +4.3%. Not a volatility event: VIX 17.10 at 08:30 and 17.29 at 09:00 ET (vendor); it fell after the stock open to about 15.7 (vendor, PROVISIONAL). VIX9D/VIX the night before 0.8646. HENRY grades core PCE. [Read](research/2026-12-23_after-close/READ.md), KB-VIO-455.
 - **December 21 post-expiry read (DOCKET line 1756):** fired. Certified on Cboe History 12/22: VIX 17.00, VIX9D/VIX 0.8724, VIX3M/VIX 1.1700, VVIX 87.38; S&P +0.66% (vendor), the first move under 1% after five over 1%. Index option open interest fell 13.7% net across the expiry, not 24.9%. [Read](research/2026-12-21_post-expiry/READ.md), KB-VIO-449.
 - **December 18 quarterly options expiry, Nasdaq-100 trade, BOJ decision:** fired. VIX **17.39** (confirmed on Cboe History 12/19), VIX3M/VIX 1.1668, G7 over F7 +4.11%. 24.9% of S&P index option contracts expired (vendor chain), 94% of them on the opening settlement. Dealer gamma not established. BOJ rose to 1.5% (SAM); yen canary CALM. [Read](research/2026-12-18_expiry-micron/READ.md), KB-VIO-443, KB-VIO-445.
 - **December 17 Micron FQ1 FY27:** fired. Implied ±6.9%, realized -6.2%, 0.90 of implied; VIX9D/VIX 0.9558 and no index event premium. VULCAN owns the results. KB-VIO-444.

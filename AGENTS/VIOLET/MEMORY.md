@@ -164,6 +164,8 @@ The "+7.98% re-armed" M1:M2 read for 6/10 was the **6/9 settlement** — `vix_fu
 - **Live VX futures quotes: `www.cboe.com/us/futures/api/get_quotes_combined/?symbol=VX&rootsymbol=null` (KB-VIO-400, 2026-11-17).** Plain curl; gives last, high, low, prev_close and settle per contract, but **no trade time**: stamp the pull and call it delayed. `cdn.cboe.com/api/global/delayed_quotes/futures/*` returns 403, and yfinance has no VX future. The `settlement` field holds the latest CFE settle (same day after about 16:15 ET).
 - **`^MOVE`:** yfinance is the only source and is UNCORROBORATED; it once froze for 17 sessions (KB-VIO-151/177), so `move.py` names any session it lacks. investing.com is stopped (403 on 12/08 and 12/17); `move.py --try-primary` is the one logged try a session WQ-897 A allows. Never bank a threshold on this series.
 - **Yahoo's daily `JPY=X` bar is labelled one session late:** the bar dated D holds the prior New York close (median gap to the hourly close 0.40 yen raw, 0.09 relabelled, n 450). `jpy_vol.py` corrects it from 12/21/2026; older ledger rows were not rewritten.
+- **Yahoo intraday `^VIX`, `^TNX` bars carry Chicago time; `^GSPC`, `^VIX9D`, `ES=F` carry New York.** Convert to ET before reading a release window: on 12/23/2026 an unconverted read made VIX appear to fall on the 08:30 ET data when it fell after 09:30. Yahoo can also drop a daily bar (12/22/2026), which turns a one-day change into two.
+
 ## SESSION NOTES — trajectory log → **COLD, on-demand**
 
 > **Moved 2026-09-02 to `archive/MEMORY_SESSION_NOTES_COLD.md`** (verbatim, 21,363 B) under the READ-CAP ruling — **not a boot read.** Arc: 2026-04-16 → 2026-07-30. Durable lessons already live above in CORE PRINCIPLES / SKEW PATTERNS / METRIC SEMANTICS / DATA SOURCES.

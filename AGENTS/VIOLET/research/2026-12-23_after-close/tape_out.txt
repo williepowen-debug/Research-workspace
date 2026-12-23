@@ -1,0 +1,35 @@
+read 2026-12-23T16:21:05
+Yahoo has 12/22 bar: False None
+official last row 2026-12-22
+12/23 vendor: {'VIX': 15.729999542236328, 'VIX9D': 12.729999542236328, 'VIX3M': 19.190000534057617, 'VVIX': 81.6500015258789} {'spx': 0.0082, 'lag': 17.35, 'dv': -1.62, 'd9': -2.27, 'dvv': -5.7, 'dr': 0.0597, 'r9': -0.0553}
+
+all, prior VIX 15-20: n 2902
+   dv   n  2902 med -0.070 p10 -1.230 p90 +1.440 | today -1.620, 5% at or below
+   d9   n  1470 med -0.115 p10 -2.091 p90 +2.624 | today -2.270, 9% at or below
+   dvv  n  1683 med -0.280 p10 -5.240 p90 +6.740 | today -5.700, 9% at or below
+   dr   n  1572 med +0.001 p10 -0.046 p90 +0.041 | today +0.060, 97% at or below
+   r9   n  1470 med -0.005 p10 -0.061 p90 +0.073 | today -0.055, 13% at or below
+
+S&P within 0.15pt of +0.82%, prior VIX 15-20: n 235
+   dv   n   235 med -0.840 p10 -1.620 p90 +0.032 | today -1.620, 10% at or below
+   d9   n   124 med -1.545 p10 -2.537 p90 -0.285 | today -2.270, 21% at or below
+   dvv  n   142 med -2.715 p10 -8.116 p90 +1.033 | today -5.700, 22% at or below
+   dr   n   133 med +0.028 p10 +0.001 p90 +0.052 | today +0.060, 93% at or below
+   r9   n   124 med -0.035 p10 -0.076 p90 +0.014 | today -0.055, 23% at or below
+
+second-last session before Christmas, 1990-2025: n 36
+   dv   n    36 med -0.360 p10 -1.830 p90 +0.555 | today -1.620, 11% at or below
+   d9   n    15 med -0.710 p10 -1.528 p90 +1.328 | today -2.270, 7% at or below
+   dvv  n    20 med -0.695 p10 -5.335 p90 +3.517 | today -5.700, 10% at or below
+   dr   n    17 med +0.011 p10 -0.018 p90 +0.059 | today +0.060, 94% at or below
+   r9   n    15 med -0.027 p10 -0.076 p90 +0.022 | today -0.055, 27% at or below
+
+RV20 20.6 | moves 12/11 +0.28% 12/14 -1.15% 12/15 -1.30% 12/16 +1.17% 12/17 +3.19% 12/18 +1.46% 12/21 +0.66% 12/22 -0.42% 12/23 +0.82%
+December: first 3 sessions all under 1%: 56% of 36; after an expiry week with 4+ moves over 1%: 0 of 2
+December: first 4 sessions all under 1%: 50% of 36; after an expiry week with 4+ moves over 1%: 0 of 2
+quarterly: first 3 sessions all under 1%: 49% of 147; after an expiry week with 4+ moves over 1%: 1 of 11
+quarterly: first 4 sessions all under 1%: 39% of 147; after an expiry week with 4+ moves over 1%: 0 of 11
+any 3 sessions in a row all under 1%: 47%
+last official VIX closes 16 or less: [('2026-10-09', 14.84), ('2026-10-12', 15.21), ('2026-10-13', 15.27)] | 15.74 or less: 2026-10-13
+start 15-16.5, next 15 sessions, n 1035: >=20 32%, >=25 6%, >=30 2%, <=15 66%
+  same, starts 12/18-12/31 only, n 19, years 7: >=20 42%, <=15 16%

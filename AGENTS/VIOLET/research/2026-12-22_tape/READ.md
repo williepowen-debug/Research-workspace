@@ -8,6 +8,8 @@
 - **12/22 does not count toward the post-expiry test:** S&P 7,318.07, down 0.42%, under 1%. Two sessions of two under 1%.
 - **VIX barely rose because the index barely fell.** The drop was in chip stocks: SMH -4.74%, Nasdaq-100 -1.33%, equal-weight S&P -0.13%. VIX +0.27 to 17.27 is close to the usual +0.38 for an S&P fall this size. VVIX was softer than usual (-0.15 against +1.40), inside the normal range.
 
+**Certified 12/23 on Cboe History 12/22:** VIX 17.35 (+0.35), VVIX 87.35 (-0.03), VIX9D/VIX 0.8646, VIX3M/VIX 1.1602, COR1M 13.15, SKEW 152.34. The reading is unchanged ([12/23 read](../2026-12-23_after-close/READ.md) section 2). The text below is as written on 12/22.
+
 ⚠️ Every 12/22 figure is a VENDOR print (Yahoo, 16:19 ET), PROVISIONAL until Cboe History. No grade rests on one.
 
 ## 2. 12/21: vendor figures against the official file
