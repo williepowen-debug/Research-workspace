@@ -22,14 +22,15 @@
 
 Original contiguous blocks B01–B08 → `archive/2026-10-20_organisation-cleanup_MEMORY.md`; exact source-line/section map and verified CRCs → `reports/2026-10-20_organisation-cleanup/RECEIPT.md`.
 
-⛔ **Resume here first:** read `STATUS.md` § NOW, then `CALENDAR.md` § THIS WEEK. Last session: Tue 12/22 evening, D:L1833 refinancing leg (PROME prome-fc5, laptop), entry below; next grade Wed 12/23 after 16:15 ET, morning re-read first (item 0c). Prior resume line → `archive/MEMORY_rotation_2026-12-22.md` BLOCK M119, crc32 `21fb70ca`.
+⛔ **Resume here first:** read `STATUS.md` § NOW, then `CALENDAR.md` § THIS WEEK. Last session: Wed 12/23 morning, D:L1838 bank cells (PROME prome-ebe, desktop), entry below; next grade TODAY, Wed 12/23, after 16:15 ET (D:L1623), not started. Prior resume line → `archive/MEMORY_rotation_2026-12-23.md` BLOCK M127, crc32 `52b07756`.
 
 ⚠️ **Open question:** which candidate explains the December fall: a higher-for-longer repricing of lenders' 2027 earnings, or a cyber/encryption scare? This week's sessions separate them: does KRE's residual follow 2-year and Fed-funds moves on data and Fed-speaker days, or breach and encryption headlines while cyber stocks rise (KB ML-REG-409, 410; CALENDAR)? *(Prior question, REG-T-06 endpoints, carried as item 9 → BLOCK M79, crc32 `080365e8`.)*
 
-### LAST SESSION — 2026-12-22 about 17:58 to 18:11 ET, PROME prome-fc5 spawn for D:L1833, laptop (Claude Code, Opus 5.6 `claude-opus-5-6`, launched from `PROME/`, label reginald-refi-fc5)
-- **Boot:** root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, this charter 5; desk boot files whole. No pull.
-- **Work:** regional leg of BOND's refinancing question: `reports/2026-12-22_refinancing-leg/README.md`; KB ML-REG-446, 447; memo to PROME, packets to BOND and TERRY (NOT-FIRED). Inbox drained 2 (WALTER -020, -023); correction receipt NO-OP.
-- **Learned:** Call Report nonaccruals include loans held for sale (Banc of California $510M against $97M in the book it keeps): check held-for-sale before naming an outlier. A troubled rate can rise with flat dollars when good loans leave (Flagstar).
+### LAST SESSION — 2026-12-23 to 10:58 ET, PROME prome-ebe spawn for D:L1838, desktop (Claude Code, Opus 5.6 `claude-opus-5-6`, launched from `PROME/`)
+- **Work:** ten region cells and 19 10-Qs for BOND: `reports/2026-12-23_bank-vs-securitized/README.md`; KB ML-REG-448, 449; packets to BOND, TERRY (no implication), memo to PROME. Inbox 8 to 0; corrections 0. Blind to CREED's half.
+- **Learned:** short-form (051) banks leave K160 and K162 blank in September and fill them in June: a year-on-year screen that needs them drops about a third of small banks. A largest-bank test misses a small holder that carries the change (Frost). Texas Capital is missing from SEC's ticker file: use CIK 1077428.
+- **Not run:** 12/23 after-close grades (separate wake). Intraday vendor quotes at about 10:57 ET, not grades: KRE $60.63, WAL $62.17.
+*12/22 evening session entry → `archive/MEMORY_rotation_2026-12-23.md` BLOCK M128, crc32 `68df66dd`.*
 *12/22 after-close session entry → `archive/MEMORY_rotation_2026-12-22.md` BLOCK M126, crc32 `2858f72d`.*
 *12/21 after-close session entry → `archive/MEMORY_rotation_2026-12-22.md` BLOCK M120, crc32 `c3fd8fea`.*
 *12/20 17:03 ET (WQ-943 adoption) session entry → `archive/MEMORY_rotation_2026-12-21.md` BLOCK M118, crc32 `13a96aa5`.*
