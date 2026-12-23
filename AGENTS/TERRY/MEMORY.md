@@ -4,7 +4,11 @@
 Activity detail lives in commit messages, daytrading/JOURNAL.md, and `memory/auto/`.
 Keep this load-bearing: append a Durable Finding only when it survives the episode.
 
-## Current pickup — 2026-12-21 17:2x EST
+## Current pickup — 2026-12-23 morning
+
+Claude Code, Opus 5.6, PROME prome-ebe spawn (D:L1835). **Done:** Horton re-priced (card § 0a, rec A at low conviction, NOT-FIRED, no order; row 958 with Will); February VIX re-price condition retired; ten packets, no new card. **Next:** after-close pass D:L1831, a fresh wake; re-mark the paper book then (this morning's marks are intraday). **Lessons (not yet durable):** the vendor's daily bars can skip yesterday, so take the prior close from the previous-close field and check its date; build a commit's inbox path list from files I moved, not from the shared index. Retirement assessment not done this session.
+
+## Prior pickup — 2026-12-21 17:2x EST
 
 Claude Code, Opus 5.5, Will's own window (desktop), 09:26 ET boot to 17:2x closeout on his word; PROME prome-4f8 rang in packets all day. **Done:** nine boot packets and eight more NO CARD; LILAC corrected in `SIGNALS.tsv` and `WORTH_A_LOOK.md`; apartment REITs against MSCI measured (no gap; EQR and AVB merged, history broken in the vendor); `LOOK-FED-NOJANHIKE-DEC21` listed, CAL-0032 0.25; after-close row D:L1754 delivered (`PROME/inbox/2026-12-21_from-TERRY_after-close-row-1754.md`); both 12/12 reader cautions taken; STATUS rotated (crc `2e0d4baa`). Coverage cutoff 17:2x EST: inbox 0, WILL drop zone 0. **Next:** Tue 12/22 after the close (Gulf review, KB Home, PJM, HY 12/21 cell, HENRY's 10-year grade). **Open with Will:** WAL Dec-18 $65 puts ×4 finished $2.63 in the money, disposition UNKNOWN. **Not done:** retirement assessment (last 12/18, under the 60-day clock for anything new); PB-0012 news exits by hand; `IDEA-FED-NOJANHIKE-DEC08` deliberately NOT retired (WQ-870 governs). **Lesson (not yet durable):** a vendor history that ends abruptly or reads 'possibly delisted' can be a corporate event (here the EQR and AVB merger), not a data fault; search the fleet's record before dropping or trusting the name. A provisional close two minutes after 16:00 used an estimated dividend ($0.41) where the issuer's was $0.4719: wait for the issuer figure before computing an ex-dividend move.
 
