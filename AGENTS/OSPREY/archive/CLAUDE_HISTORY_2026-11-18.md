@@ -61,3 +61,35 @@ SUPERSEDED 2026-08-15 (prior text, unconditional, no attribution clause):
 
 - **OSP-04 / OSP-05 — RESOLVED** (CONFIRMED-discounted 9/2; FAILED recorded 9/1 per WQ-87). Retained above for the record; their retire paths are exhausted.
 - **OSP-06 (no sustained recovery to ≥3.9 M bpd on Bloomberg's 4-wk series by Oct 15):** CONFIRMED = no such print with an as-of date ≤ 10/15; FAILED = any such print in-window. **VOID path:** the named instrument goes dark (series discontinued/suspended, or no 4-wk figure at all 9/2→10/15) — it does NOT resolve CONFIRMED on the instrument's silence. **Unreadable ≠ dark** (KB-OSPREY-074): a paywalled print that exists does not arm VOID. Per WQ-172 the guard's "logged in KB.tsv" clause is a process requirement, not a grading limb; the world-state test governs; ceiling 10/8–10/15 stands.
+
+## §12 — text replaced or moved by the WQ-955 A and WQ-963 A encode, 2026-12-22 22:14 ET
+
+*Exact lines removed from CLAUDE.md. Superseded: the band lines (§5). Moved only: the amendment stamp, the Surgut note and the §2 justification paragraph (Block 5), and Blocks 6 and 7.*
+
+**Block 1, crc32 2057123219:**
+
+**Newest rail amendment: 2026-12-05** — §1b C2 step-down rows and Bloomberg news-page reading RULED, WQ-835 A and WQ-836 A (KB-369, KB-370). Prior: 2026-11-06, C3 limb 2 RULED, WQ-637 A. *(History moved verbatim → `archive/CLAUDE_HISTORY_2026-11-18.md` §1, WQ-701 A2 trim 2026-11-18.)*
+
+**Block 2, crc32 1359927492:**
+
+    **Surgut ZSK 10/16 does NOT qualify today** (identity PROBABLE only, KB-202/215/242). If its identity is confirmed later, it qualifies on the motor-fuel test (outlets report diesel, gasoline, jet and LPG output) and becomes the C1 anchor (10/16, one day after Ryazan 10/15).
+
+**Block 3, crc32 1163992985:**
+
+- **Canonical-band expiry (POINTER REPAIRED 2026-08-20 — this line named a dead row for 18 days):** the live canonical refining-offline band is **KB-OSPREY-029** (~30%, 25-35% [EST], runs-anchored, re-derived 7/31). It supersedes KB-OSPREY-025, which supersedes KB-OSPREY-011 (the row this line used to name; its Stale_By 2026-08-02 has passed). The rail was re-derived twice without this pointer moving [DAEDALUS 8/15 hygiene bundle, action 2]. ⚠️ **The runs-decline-is-a-PROXY caveat rides with the band and must be carried by every consumer:** runs can fall for non-damage reasons (feedstock, demand, maintenance) and capacity can be offline while surviving units run harder. The band is a reasoned convergence, not a measurement. If no independent aggregate replaces KB-029, re-derive; never silently extend.
+
+**Block 4, crc32 3753297434:**
+
+- **Band re-centre ~30% → ~33%: WITHDRAWN by Will 2026-09-08.** **The band is unchanged: ~30%, 25-35% [EST], KB-OSPREY-029, now anchored on July 3.6 + August 3.8.** OWED-6 closes. Any future re-centre is re-derived on the newest monthly print before it is presented. A re-centre approved on month N's print is re-derived on N+1 before it executes (MEMORY.md 9/8). *(History moved verbatim → `archive/CLAUDE_HISTORY_2026-11-18.md` §5, WQ-701 A2 trim 2026-11-18.)*
+
+**Block 5 (§2), crc32 3350121958:**
+
+  - ⚠️ **Why this is NOT a weakening of my own falsifier, stated because a self-ruled kill-repair invites exactly that suspicion:** the prior text was *unsatisfiable*, so it could never retire the overlay however de-escalated the theater became. Sequencing makes the kill **reachable** — i.e. **easier to trigger**, which is the direction `DELEGATION_TIER` test 4 requires. It does not lower any individual channel's kill bar: §1's 30/30/21-day clocks and their independent-source requirements are **unchanged**.
+
+**Block 6 (§1 Channel 2, R2 text), crc32 1590375254:**
+
+R2 superseded text: *"no `crude-terminal`/`pipeline`/`oil-port`-class row for **30+ days** AND seaborne crude exports hold ≥3.5M bpd 4-wk-avg (Kpler/Bloomberg) with no shut-in signal."*
+
+**Block 7 (FILES row, ended test), crc32 377875646:**
+
+**Acceptance test running 9/8 → 10/6:** feed surfaces ≥1 event the manual sweep missed, or an independent backfill finds 0 misses. 

@@ -3,7 +3,7 @@
 *Rewritten in full at 2026-12-22 08:20 ET (from `date`). The 12/18 SCRATCH is in git history.*
 
 ## CURRENT MARKS (one line)
-- Refineries/products **5** (leg A 3/14 from Ilsky 12/19, earliest **2027-01-02**; leg B NOT MET) · crude-export terminals **4** (11/30 from Ust-Luga 12/11; earliest stand-down 2027-01-10) · tankers **⚪1 KILLED 11/27** (77/21 from RIO 10/6) · band ~30% [EST] STALE (OWED-52, Will) · Brent: BRENT's.
+- Refineries/products **5** (leg A 3/14 from Ilsky 12/19, earliest **2027-01-02**; leg B NOT MET) · crude-export terminals **4** (11/30 from Ust-Luga 12/11; earliest stand-down 2027-01-10) · tankers **⚪1 KILLED 11/27** (77/21 from RIO 10/6) · refining: two lines, throughput and capacity (WQ-963 A) · Brent: BRENT's.
 
 ## CHANGES SINCE LAST SESSION (12/18 15:50 ET → 12/22)
 - Ilsky refinery hit 12/18–19. Possible Kerch oil-terminal fire 12/20 (one channel). Crimean Bridge rail line out. November runs: Energy Aspects 3.7, Kpler 3.2 M bpd.
@@ -21,14 +21,14 @@
 2. **By 12/27:** §5 re-read and combination review. **~12/28–29:** Palaemon 21–27 Dec.
 3. **2027-01-02:** C1 leg A earliest. **01-04:** OSP-09. **01-10:** C2 kill grade after a mechanism-level sweep. **01-18:** GATE-OSPREY-001.
 4. **By 12/31:** OSP-09 sweep (daily EN and RU queries 11/29–12/17, one time-indexed list, then 12/23–12/31). ⛔ Copy the day's FEED_CANDIDATES before any second same-day feed run.
-5. OWED-52 = WQ-963, WQ-955 reworded: both OPEN with Will; encode nothing before he rules. Desktop feed files: DOCKET line 1843. At the §5 re-read raise the charter kill baseline (~5.5–6M bpd, unsourced).
+5. WQ-955 A and WQ-963 A RULED and encoded 12/22 (KB-423, KB-424). Apply the identity test to every new refinery strike. Desktop feed files: DOCKET line 1843. At the §5 re-read raise the charter kill baseline (~5.5–6M bpd, unsourced).
 
 ## OPEN THREADS / WATCHES
 - 🟠 Ryazan identity (rule silent). 🟠 Kerch 12/20 (would move C2 to 1/19). 🟡 Heat at Nizhnekamsk 12/20–21 on NASA FIRMS, no report found. 🟡 Kerch depot 6/21 and 6/23 unrowed. 🟡 FLOW.tsv data clock 11/06 (no pathway change).
 - FIRMS keeps 7 days: pull within a week of a strike.
 
 ## PREDICTIONS DUE / DECISIONS PENDING
-- OSP-09 ≥ 2027-01-04 (points to NO-VERDICT, not graded); OSP-14 on the December print. Will, through PROME: WQ-955 as reworded; the OWED-52 two-line proposal.
+- OSP-09 ≥ 2027-01-04 (points to NO-VERDICT, not graded); OSP-14 on the December print. Nothing pending with Will.
 
 ## §12 FALSIFICATION CHECK (12/22)
 - No kill, re-arm or step fired: C1 leg A 3/14 and leg B not met · C2 11/30 · C3 killed, no qualifying tanker · theater clock not running · model-falsification no.
