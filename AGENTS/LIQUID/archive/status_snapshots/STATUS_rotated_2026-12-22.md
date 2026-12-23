@@ -89,3 +89,33 @@ one named trigger for another cut is debt above 1.5 times EBITDA from
 ## AGENTS/LIQUID/workbook/CATALYSTS.tsv (crc32 4b814132)
 
 from CSC Holdings leaving = index mechanics, not relief;
+
+# Closeout rotation 22:22 ET 12/22 (verbatim, from the committed STATUS)
+
+## header (crc32 bd2c8311)
+
+**Last Updated:** 2026-12-22 20:56 ET (LIQUID, Will's own window, laptop, Claude Code / Opus 5.6; boot pass, not a closeout). **12/21 credit cells read (HY 357, fourth tighter day), no gate changed state; funding line re-dated 12/22: no call, no review; WALTER lane 11 → 0 (KB-LIQ-195, 196).** Follow-up 21:42 ET on Will's word: three direct packets processed, forecast basis corrected, year-end coverage stated (`research/2026-12-22_follow-up/NOTE.md`). Last real data refresh: 2026-12-22 (SOFR99 and ICE cells 12/21, facility 12/22, reserves as-of 12/16). Prior header: git history.
+
+## §1 funding (crc32 efe1715e)
+
+**Funding:** **SOFR above same-date IORB on 19 of the last 28 sessions to 12/17; 10Y 4.90 [12/16, DGS10], 4.99 [12/17, Treasury par via BOND] (both shown per WQ-874; not escalation lines, not a calm read).** **SOFR 4.18 [12/16] and 4.17 [12/17] (IORB +3, +2); 99th percentile IORB +10 and +9;** EFFR 4.14, its 75th percentile equal to IORB 4.15 [12/17]. **Facility (rate 4.25): $0.001B [12/16], $0.001B [12/17], $1.002B [12/18], the largest in two weeks, under my $5B mark.** Reverse repo $19.502B [12/17] from 4 counterparties, $0.468B [12/18], cause unknown. Month-end comparator 11/30 $41.67B. **H.4.1 as-of Wed 12/16 (week averages, first-published):** reserves **$2,995.7B** (+$3.4B, $195.7B above $2.8T; Wednesday level $2,919.5B); TGA $849.7B (Wednesday $924.4B); primary credit $8.75B; swap lines $0.114B. Delivery fails $92.4B [as-of 12/09] (under the $129B ES-LIQ-04 line). **Read: no strain after the tax date, the ECB move or the BOJ move; the EUR/USD basis is unmeasured.** Forward (unscored): 079 arming by 12/28 about 1%; 12/31 facility ≥ $25B about 40% (LIQ-11 frozen at 30%), ≥ $50B about 18%. I change on a facility draw ≥ $5B on a non-calendar day, EFFR at or above IORB, a quiet-day 99th ≥ +15, or the Desk raising its purchases mid-period. → `research/2026-12-18_due-row/NOTE.md` §7. Prior text rotated verbatim (crc32 9474dc00).
+
+## §1 October TIC (crc32 26386a73)
+
+**October TIC [Treasury table 3 via ZHAO 12/16, not re-read by me]:** net flows, not levels (Rule Zero): total foreign −$13.3B, long-term −$22.8B; official −$13.3B. **Saudi Arabia, UAE and Kuwait −$23.6B in October, −$25.7B over three months (worst of 43 windows since 4/2023), cause unknown; everyone else net bought about $10.2B, so not a general exit.** China −$12.3B, Korea +$0.2B (the >$50B a quarter route not met). Belgium holdings $503.4B, second month above $500B (bare level; no China inference). ZHAO grades. Prior text rotated verbatim (crc32 4b4c304c).
+
+## §2 069 older cells (crc32 bc48f086)
+
+ **12/18 cell: L1 NOT FIRED (BB 217, under the 220 line; CCC 5-session −31 vs 12/11, not flat); L4 NOT FIRED (HY −6; worst NBIS +3.74%, all four names up). L1 last FIRED on the 12/16 cell (BB 239, CCC flat). 12/17 cell: L1 NOT FIRED (BB 222 still above 220, CCC −27 is not flat); L4 NOT FIRED (HY −18; worst APLD +5.27%).**
+
+## §6 KB list (crc32 e6b3d679)
+
+(KB-LIQ-001..196; 191 to 196 = combination-watch rows of 12/21 and 12/22; 169 = facility collateral mix and the combo:srf row; 171 = third-party excess-liquidity charts, logged and not adopted; 172 = HY prices the broad market, not the chip crash; 173 = combo watch, AI and private-capital financing frictions; 174 = facility month-end record; 179 = the Desk's reserve-purchase restart of 12/11; 180 = combo watch, Treasury market operations; 181 = combo watch, AI financing 12/15; 182 = what 069 leg 1 cannot see; 183 = Brightspeed: one company's default, not a funding event, and index removal at month-end; 184 = combo watch, broadband and telecom credit; 185 = junk spreads against their usual relation to stocks, CCC lags; 186 = combo watch, crypto to credit through Strategy; 187 = CSC exit from the index at 12/31, sized; 188 = credit test 12/16 and 12/17 NOT MET, junk healed with stocks; 189 = combo watch, AI credit and fallen-angel risk 12/18; 190 = why CCC lagged).
+
+## §1 index exits, withdrawn figures (crc32 8fa8eca0)
+
+⚠️ **Withdrawn: my −5 to −9 and −12 to −21 CCC figures** (Brightspeed only, and on an 11% CCC share; it is about 7.1%). Brightspeed's 10.50% 2031 notes are NOT in SPHY, so ICE membership is doubtful; if members, add about −2 HY and −9 CCC. CCC cells to 12/31 also carry CSC price noise (about +8 bp 12/15 to 12/17, estimated). 
+
+## §2 076 W1 and W3 detail (crc32 0c62ae9c)
+
+**W1:** level NOT MET (as-of 12/14 net −2,298,262; as-of 12/16 −2,226,367); cover UNGRADEABLE for these two prints only: neither has a report seven days back (+133,693 over eight days is no sign of a fire). **W3: 12/16 and 12/17 closes not met (VIX 23.77, 20.38, official); 12/18 MET (owner grade 16:34 ET 12/19 on VIOLET's figures: VIX 17.39 Cboe official, MOVE 87.04 yfinance only, uncorroborated), the first since 12/03. It met because VIX fell, not because rates volatility rose. New window runs 12/18 to 12/31, and it also reaches back to 12/05. 12/21 also MET on the yfinance witness (MOVE 86.93, VIX 17.00; VIOLET's figure governs); still one leg, W1 ungraded.** ⚠️ W2 as-of 12/16 (about 12/24) is the last open cell of the window from W3's 12/03; I had missed it. 
