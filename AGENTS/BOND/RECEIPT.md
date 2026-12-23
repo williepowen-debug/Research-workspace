@@ -19,6 +19,7 @@ Claude Code, model `claude-opus-5-6`, Linux/WSL (laptop). Written 2026-12-22 14:
 | REGINALD, CREED, BROCK refinancing packets | READ, joined | KB-BND-724 | credit paragraph |
 | NEXUS refinancing join notes | READ, addendum packet to PROME | KB-BND-724 | none |
 | PROME, company rate split (Will's ask) | DONE 19:34 ET | KB-BND-725 | credit paragraph |
+| PROME, rate-split check notes | ACCEPTED, correction sent | KB-BND-725 | credit paragraph |
 | SAM, two Japan notes | READ, logged, no change | KB-BND-722 | none |
 | WALTER SIG-W-20261222-018 | READ | KB-BND-718 | none |
 | WALTER SIG-W-20261222-023 | READ, items 1, 4, 12 logged | KB-BND-723 | none |

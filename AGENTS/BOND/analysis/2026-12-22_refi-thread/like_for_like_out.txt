@@ -1,0 +1,17 @@
+CREED property, by balance: old 15.9 new 35.3 rate share of failures 55%
+due 2027-29  line 1.0: CCC n= 16 now  8 rate  1 | rate share by count 11% ; by debt: now 24% rate 7% share 23% 
+due 2027-29  line 1.0: B   n= 51 now 13 rate  1 | rate share by count 7% ; by debt: now 30% rate 3% share 9% 
+due 2027-29  line 1.0: BB  n= 63 now  8 rate  1 | rate share by count 11% ; by debt: now 42% rate 2% share 4% 
+due 2027-29  line 1.0: ALL n=130 now 29 rate  3 | rate share by count 9% ; by debt: now 37% rate 3% share 7% ['IHRT', 'WHR', 'LYV']
+due 2027-29  line 1.25: CCC n= 16 now 10 rate  2 | rate share by count 17% ; by debt: now 34% rate 32% share 49% 
+due 2027-29  line 1.25: B   n= 51 now 15 rate  3 | rate share by count 17% ; by debt: now 34% rate 20% share 37% 
+due 2027-29  line 1.25: BB  n= 63 now 13 rate  1 | rate share by count 7% ; by debt: now 50% rate 2% share 4% 
+due 2027-29  line 1.25: ALL n=130 now 38 rate  6 | rate share by count 14% ; by debt: now 44% rate 10% share 18% ['BHC', 'DHC', 'VYX', 'BLCO', 'RITM', 'CWEN']
+all debt     line 1.0: CCC n= 16 now  8 rate  4 | rate share by count 33% ; by debt: now 24% rate 43% share 64% 
+all debt     line 1.0: B   n= 51 now 13 rate  2 | rate share by count 13% ; by debt: now 30% rate 20% share 40% 
+all debt     line 1.0: BB  n= 63 now  8 rate  4 | rate share by count 33% ; by debt: now 42% rate 8% share 17% 
+all debt     line 1.0: ALL n=130 now 29 rate 10 | rate share by count 26% ; by debt: now 37% rate 15% share 28% ['BHC', 'DHC', 'CLMT', 'IHRT', 'WHR', 'RITM', 'ACI', 'LYV', 'URI', 'CWEN']
+all debt     line 1.25: CCC n= 16 now 10 rate  3 | rate share by count 23% ; by debt: now 34% rate 49% share 59% 
+all debt     line 1.25: B   n= 51 now 15 rate  4 | rate share by count 21% ; by debt: now 34% rate 21% share 38% 
+all debt     line 1.25: BB  n= 63 now 13 rate  1 | rate share by count 7% ; by debt: now 50% rate 2% share 4% 
+all debt     line 1.25: ALL n=130 now 38 rate  8 | rate share by count 17% ; by debt: now 44% rate 11% share 21% ['BHC', 'DHC', 'UNIT', 'PRKS', 'VYX', 'BLCO', 'RITM', 'CWEN']

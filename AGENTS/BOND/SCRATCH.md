@@ -14,6 +14,7 @@ Prior SCRATCH (12/19): `git log -p -- AGENTS/BOND/SCRATCH.md`.
 - 18:02 ET, refinancing thread (Will via PROME; BOND leads): own leg written, `analysis/2026-12-22_refi-thread/BOND_LEG.md`, tests fixed first in `PRECOMMIT_TESTS.md` (KB-BND-719 to 721). Correction told to Will: the evening's "little has broken" left out Optimum (KB-BND-698). SAM's two Japan notes logged (KB-BND-722); WALTER cards 018 and 023 read (KB-BND-723).
 - 18:19 ET: joined read of four desks to `PROME/inbox/` (KB-BND-724); company names to TERRY; docket row 2/10 added. 18:21 ET: NEXUS's join notes read, addendum packet sent to PROME, no odds changed.
 - 19:34 ET: company rate split done after PROME relayed Will asking for it; memo to `PROME/inbox/`, note to TERRY. Offered to Will, awaiting his word: REGINALD and CREED compare bank loans with securitized ones by type and region.
+- 19:37 ET: PROME's check notes accepted; correction sent. Like for like, the rate's share of failing CCC debt is 59%, close to property's 55%.
 - No score, gate, position or token change. Written: STATUS, TRADE, NEXUS_BRIEF, KB, VX-BND-16, docket carrier row, RECEIPT. No-op: PREDICTIONS, FLOW, THESIS.md beyond the buyback count.
 
 ## WHAT I DID (14:04 ET wake)
