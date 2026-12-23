@@ -18,6 +18,9 @@
 - **Fannie November 0.70% (+5bp): ORANGE crossed.** PDF from Will 17:13 ET, integrated 2026-12-22 17:15 ET (MULTIFAMILY, PIPELINE, HB-01, THESIS §9, docket). fanniemae.com gave 403 at 16:50 ET: stop for this session. TERRY and PROME packets sent.
 - The PDF is page images: no text layer, read it by eye.
 - `git pull --rebase` refused (another session's staged files); HEAD equalled origin/master.
+- **History (Will's question):** `reports/2026-12-22_gse-mf-lateness-history.md`. **Lender comparison (Will's question):** `reports/2026-12-22_fannie-loss-sharing-lenders.md`; no second Arbor among listed names, Walker & Dunlop is the watch name (next look: Q4 report, ~late February, inferred). TERRY has both; REGINALD has the KeyCorp reserve line (19:35 ET).
+- **In progress (Will 19:34 ET, "do them in order"):** ① this paperwork, ② 12/23 10:00 ET new-home sales, ③ who holds the first-loss slices of Freddie's apartment bonds.
+- mises.org: HTTP 403, a stop for this session.
 
 ## Stops and gaps
 
