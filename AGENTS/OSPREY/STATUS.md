@@ -3,6 +3,7 @@
 **Evening boot, 12/22 20:56 ET:** nothing new moved. OSP-09 in-window search logged under WQ-952 A (KB-416); "Ilsky 16 December" reports are the 11/16 strike misdated, no ledger gap; no refinery, terminal or tanker strike newer than Kerch 12/20 found.
 **Follow-up for Will, 2026-12-22 22:07 ET (checkpoint, not a closeout):** WQ-955 reworded, OSP-09 separated from it, sweep evidence preserved, band proposal delivered (KB-418…422). No mark, band, gate, probability or letter moved.
 **RULED by Will 12/22 22:13 ET:** WQ-955 A (refinery identity test, forward only) and WQ-963 A (refining band retired, two lines). Encoded 2026-12-22 22:14 ET, KB-423, KB-424. Scores and clocks unchanged: 5 / 4 / ⚪1.
+**Desktop file copy, 2026-12-23 10:45 ET (D:L1843):** OSP-09 feed notes for 11/06 to 12/18 committed; the 12/11 run has no row notes and no committed run holds a news item dated 12/14 (KB-425). No feed run, no sweep, no mark moved; war news after 12/22 evening not read.
 **Evidence:** KB-OSPREY-409…424 · `STRIKES.tsv` +3 rows (Ilsky, Kerch, Sinop) · feed 28/28 dispositioned · mark 12/13 → 12/20 BOUNDED · inbox 2 and WALTER 15 → 0.
 **History:** the 12/18 STATUS with its 12/17 and 12/18 blocks → `archive/STATUS_ROTATED_2026-12-22.md`; to 12/13 → `archive/STATUS_ROTATED_2026-12-17.md`.
 
@@ -49,7 +50,7 @@
 ## Predictions
 **Scoreboard 7 CONFIRMED / 5 FAILED / 2 OPEN.** Resolved history → `thesis/PREDICTIONS.tsv` and its archive.
 - **OSP-10 (90%) and OSP-13 (55%) CONFIRMED 12/22** on one print, so not two independent hits (KB-414).
-- **OSP-09** (a 14-day refinery gap by 12/31, 30%), grade ≥ 2027-01-04, NOT graded. Only 12/04–12/17 (or 11/29–12/12) can still matter. **Present evidence points to NO-VERDICT:** Ryazan, Perm and TANECO are not confirmed enough for FAILED, and that does not make it CONFIRMED (KB-419). The earlier unscored "about 5%" is withdrawn. Sweep still owed by 12/31: daily EN and RU queries for 11/29–12/17, one time-indexed list, then 12/23–12/31 → `domain/energy-strikes/OSP09_SWEEP_RECORD_2026-12-22.md`.
+- **OSP-09** (a 14-day refinery gap by 12/31, 30%), grade ≥ 2027-01-04, NOT graded. Only 12/04–12/17 (or 11/29–12/12) can still matter. **Present evidence points to NO-VERDICT:** Ryazan, Perm and TANECO are not confirmed enough for FAILED, and that does not make it CONFIRMED (KB-419). The earlier unscored "about 5%" is withdrawn. Sweep still owed by 12/31: daily EN and RU queries for 11/29–12/17, one time-indexed list, then 12/23–12/31 (search 12/14 first, KB-425) → `domain/energy-strikes/OSP09_SWEEP_RECORD_2026-12-22.md`.
 - **OSP-14** (December under 3.50, 70%): waits on the December print. Kpler sees about 3.5 to 3.6. No re-mark.
 
 ## OWED REGISTER — every live obligation, dated
