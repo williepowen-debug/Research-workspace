@@ -1,0 +1,15 @@
+ base, also matched on realized vol, all      n=41  56% v  36% (one-sided p 0.007)
+ base, also matched on realized vol, before 2018 n=23  48% v  32% (one-sided p 0.072)
+ base, also matched on realized vol, since 2018 n=18  67% v  43% (one-sided p 0.029)
+ base, before 2018                            n=23  48% v  35% (one-sided p 0.132)
+ lowest 5%                                    n=34  44% v  36% (one-sided p 0.201)
+ lowest 20%                                   n=34  59% v  37% (one-sided p 0.006)
+ rank over 252 sessions                       n=44  36% v  36% (one-sided p 0.530)
+ rank over 1008 sessions                      n=31  45% v  39% (one-sided p 0.291)
+ VIX up 15%+                                  n=41  71% v  63% (one-sided p 0.176)
+ VIX up 50%+                                  n=41  20% v  18% (one-sided p 0.458)
+ 60 sessions, VIX up 50%+                     n=16  50% v  50% (one-sided p 0.593)
+ benchmark: rank correlation of VIX alone with next-21 S&P realized vol: +0.73
+ benchmark: rank correlation of VIX alone with next-21 VIX peak %: -0.25
+ benchmark: rank correlation of VIX alone with next-21 S&P worst fall %: +0.20
+ COR1M lowest-tenth line on 12/21: 7.72; reading 12.38; last session in the zone: 2026-10-15

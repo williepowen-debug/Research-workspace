@@ -4,13 +4,15 @@
 - **Close basis:** 12/16 to 12/21 are Cboe History, all six closes. VX settles 12/21 from the CFE file.
 - **Credit:** HY **357 [12/21]**, 365 [12/18]; CCC 13.42 [12/21] (FRED, read 12/22) [LIQUID owns]. **Index step ahead:** the first HY reading on the January basket (dated 1/04, published about 1/05) should fall about 8 to 19bp and CCC about 60 to 230bp because Optimum and others leave the index (LIQUID via SIG-W-20261218-012; the CCC range is wide because ICE's pricing of a defaulted bond is unverified). That is arithmetic, not relief: leave it out of the credit score, the credit-flat row and the HY 389 mind-changer from 1/04. No letter changed.
 - **Sources, repaired 12/22:** FRED by its keyed host, CFTC by its public reporting service, official closes from Cboe History by `settle_ledgers.py`. Not used: FRED's chart file, www.cftc.gov, Cboe's quote service, investing.com. MOVE is **yfinance only, UNCORROBORATED**.
-- **Last real data refresh:** 2026-12-22 (Cboe History, CFE settles, FRED HY and CCC through 12/21; CFTC report 12/16; vendor rows for 12/22). Thesis **v4.2.1**. Last KB-VIO-453.
+- **Last real data refresh:** 2026-12-22 (Cboe History, CFE settles, FRED HY and CCC through 12/21; CFTC report 12/16; vendor rows for 12/22). Thesis **v4.2.1**. Last KB-VIO-454.
 
 ## BOTTOM LINE
 
 **12/22: the coiled spring has no measured edge, and thesis v4.2 withdraws it as a signal.** VIX rises 15% or more within 60 sessions after 88% of 32 past fires, against 85 to 91% of comparable periods with none. The thesis had quoted 92 to 94% for six months with no comparison; the REAL-MONEY label and the 2% size line that rested on it are gone. It was met on the 12/21 close (SKEW 150.70, +11.86 over 20 sessions). Small samples: no evidence of an edge, not proof of none. No trade follows. [Read](research/2026-12-22_L1-retest/READ.md), KB-VIO-452.
 
 **12/22: the cheap-tail alert has no measured edge either.** VIX rises 50% or more within 60 sessions after 60% of 35 past alerts, against 51 to 55% of comparable calm days. A modelled 45-day VIX call spread lost 44% of its premium on average and won 23% of the time. **Will ruled 12/22 (18:32 ET): keep it as information, and stop bringing it to him as a decision.** Option prices are modelled, samples are small. [Read](research/2026-12-22_cheap-tail/READ.md), KB-VIO-453.
+
+**12/22: none of seven tracked gauges reliably adds to the VIX level at one month** (SKEW, VVIX, MOVE, both curve ratios, oil volatility, correlation). They describe what is priced; they are not warnings. High SKEW was not followed by more VIX jumps (26% v 27%). One fragile lead: very low correlation. The convergence total has never been tested as a forecast. [Read](research/2026-12-22_gauges/READ.md), KB-VIO-454.
 
 **12/22, vendor and PROVISIONAL: an ordinary volatility day over a chip-stock drop.** S&P -0.42%, Nasdaq-100 -1.33%, SMH -4.74%; VIX +0.27 to 17.27, against a usual +0.38 for an S&P fall this size (-0.07 on all days). No signal. S&P 20-session realized volatility is down to 20.4, so VIX is no longer far under recent movement. [Read](research/2026-12-22_tape/READ.md), KB-VIO-451.
 
@@ -99,7 +101,7 @@ Position truth is off-repo (Will and the broker), with the separately dated FORG
 2. **VIO-PRED-14** to 1/15, graded on History.
 3. **Expiry base rates** now exist (`expiry_base.py`). Proposing a written rule from them needs more than n = 8 for December at this VIX level.
 4. **Sources:** a second MOVE source is still missing (KB-VIO-432).
-5. **Audit of other signals against a fair comparison** (VIX +30% with calm credit; OVX and JPY canaries), offered to Will 12/22. Then **his three studies from 12/03, carried:** MOVE vs VIX catch-up; VIX round trip with the S&P 5%+ under its high; index vs single-name implied vol.
+5. **Audit of other signals against a fair comparison** (VIX +30% with calm credit; yen canary; HY spreads; the convergence total itself). Gauges done 12/22 (KB-VIO-454). Then **his three studies from 12/03, carried:** MOVE vs VIX catch-up; VIX round trip with the S&P 5%+ under its high; index vs single-name implied vol.
 6. **Known tool limits:** `backfill.py` run by hand intraday writes a blank-basis vendor row for today (the next boot settles it). JPY_VOL rows written live before 12/21 carry the vendor's one-session-late label; state CALM either way where checked. VIX_OPTIONS and MOVE have no official file, so missed sessions there stay missing.
 7. **Will-facing pages:** both refreshed 12/22 on the 12/21 official close.
 8. **Convergence re-score** on current closes: last done on 12/18.

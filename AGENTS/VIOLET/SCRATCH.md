@@ -1,7 +1,7 @@
 # VIOLET — session handoff
 
 **As of:** December 22, 2026 (Tuesday), after the close. Will's own window (laptop, Claude Code, Opus 5.6).
-- **Canonical numbers:** [STATUS](STATUS.md). KB-VIO-449 to 453.
+- **Canonical numbers:** [STATUS](STATUS.md). KB-VIO-449 to 454.
 
 ## CHANGES SINCE (12/21 16:31 ET → 12/22 after the close)
 
@@ -12,6 +12,7 @@
 
 - **Coiled spring retested: no measured edge** (88% of fires v 85-91% of comparable periods). Thesis v4.2; the 92-94% as a signal and the 2% size line withdrawn (KB-VIO-452; packets to TERRY, RED, PROME).
 - **Cheap-tail alert tested: no measured edge**, and the modelled trade lost on average (KB-VIO-453, thesis v4.2.1). Will ruled A (18:32 ET): information only, never again a decision for him.
+- **Seven gauges tested against the VIX level: none adds reliably** (KB-VIO-454). Next, if Will agrees: test the convergence total.
 - **Files and tools overhaul at Will's request** (MAINTENANCE 2026-12-22): new `settle_ledgers.py`; FRED, CFTC, yen and MOVE sources repaired; F-B stage removed; documents, KB and outbox cleared; both pages refreshed.
 - D:L1803's 12/21 leg; tape read (KB-VIO-451).
 
