@@ -1,31 +1,24 @@
-# HOMER SCRATCH — 2026-12-22 Tuesday (KB Home wake, prome-fc5, D:L1726; written 2026-12-22 16:20 ET)
+# HOMER SCRATCH — 2026-12-22 Tuesday (Will's window, CLOSED OUT 2026-12-22 20:38 ET)
 
-**Runtime/session:** Claude Code, Opus 5.6 (`claude-opus-5-6`), spawned by PROME (homer-1726-fc5, laptop). Four instruction files read to the end. Not pulled (tree carried other desks' work; origin was level at 16:13 ET). Prior handoff: `git log -p -- AGENTS/HOMER/SCRATCH.md`.
+**Runtime/session:** Claude Code, Opus 5.6 (`claude-opus-5-6`), laptop. Follows the same day's KB Home session (prome-fc5). Prior handoff: `git log -p -- AGENTS/HOMER/SCRATCH.md`.
 
-## Done
+## Done today
 
 | Item | Result |
 |---|---|
-| DAEDALUS sweep-7 packet | Section 9 fixed 16:13:22 ET, before the release existed; reply sent |
-| **KB Home FQ4** | Orders −24.3%, mark 1 MET; guide GM 11.2–12.8%. TERRY packet d8faa735a1, with a correction to my 12/17 margin answer |
-| **Flood ZIP read** | Done for November on Realtor.com; packet to CORAL. December ~1/05–08 |
-| New-home sales 12/23 | HOM-13 registered (below 650K, 60%); marks in `registry/PREREG_2026-12-22_KBH-and-NHS.md` |
-| Inbox | Drained: 5 top level, 23 WALTER; four correction receipts (NO-OP) |
-
-## Addendum, Will's window, 2026-12-22 16:51 ET (HOMER, Claude Code, Opus 5.6; the fc5 session is no longer live)
-
-- **Freddie MF November 0.65%: HOM-11 HIT.** C.A.R. November logged (secondary). WALTER card 017 logged. ICE First Look and ATTOM Q3 still not found.
-- **Fannie November 0.70% (+5bp): ORANGE crossed.** PDF from Will 17:13 ET, integrated 2026-12-22 17:15 ET (MULTIFAMILY, PIPELINE, HB-01, THESIS §9, docket). fanniemae.com gave 403 at 16:50 ET: stop for this session. TERRY and PROME packets sent.
-- The PDF is page images: no text layer, read it by eye.
-- `git pull --rebase` refused (another session's staged files); HEAD equalled origin/master.
-- **History (Will's question):** `reports/2026-12-22_gse-mf-lateness-history.md`. **Lender comparison (Will's question):** `reports/2026-12-22_fannie-loss-sharing-lenders.md`; no second Arbor among listed names, Walker & Dunlop is the watch name (next look: Q4 report, ~late February, inferred). TERRY has both; REGINALD has the KeyCorp reserve line (19:35 ET).
-- **Will 19:34 ET, "do them in order":** ① paperwork DONE; ③ Freddie first-loss holders DONE early, `reports/2026-12-22_freddie-first-loss-holders.md` (TERRY has it; CORRECTED 2026-12-22 20:33 ET: NREF has recorded losses, interest masked them; Freddie work CLOSED, no wider holder search); ② 12/23 10:00 ET new-home sales is NEXT.
-- mises.org: HTTP 403, a stop for this session.
+| KB Home FQ4 (earlier session) | Orders −24.3%; guide GM 11.2–12.8%. TERRY has it |
+| Flood ZIPs, November | Done on Realtor.com; packet to CORAL. December ~1/05–08 |
+| Freddie MF November | 0.65%, HOM-11 HIT |
+| Fannie MF November | 0.70%, ORANGE crossed. PDF from Will (page images, no text layer: read by eye) |
+| History (Will) | `reports/2026-12-22_gse-mf-lateness-history.md` |
+| Fannie loss-sharing lenders (Will) | `reports/2026-12-22_fannie-loss-sharing-lenders.md`: no second Arbor among listed names; Walker & Dunlop is the watch name. TERRY, REGINALD told |
+| Freddie first-loss holders (Will) | `reports/2026-12-22_freddie-first-loss-holders.md`: CORRECTED 20:33 ET after CATO's review (NexPoint has recorded losses; interest masked them). No clean trade. **CLOSED: no wider holder search** |
+| Inbox | Empty; two WALTER cards logged, one receipt (NO-OP) |
 
 ## Stops and gaps
 
-- **redfin.com: sent our request to a rate-limit host with an "Are You a Robot?" page (HTTP 429), 16:14 ET 12/22, plain curl name: a stop.** Redfin's S3 file host refused the ZIP file (AccessDenied) under the plain and then one browser-style name, and the county file under the plain name; the cancellations file on that host was not tried.
-- Not found by one search each: ICE First Look Oct/Nov, ATTOM Q3. Still not checked: Toll 10-K, servicer rating actions (Freddie and C.A.R. November were read later, see the addendum).
+- Stopped this session: fanniemae.com (403), redfin.com (robot page, 429), mises.org (403; PROME told). One ordinary try each is allowed next session.
+- Not found by one search each: ICE First Look Oct/Nov, ATTOM Q3. Not checked: Toll 10-K, servicer rating actions.
 
 ## Due next (in order)
 
@@ -33,7 +26,8 @@
 2. ~12/22–31 ICE First Look; 12/29 Case-Shiller Oct (HOM-10), FHFA, combination review; ~12/29–31 FMHPI Nov, Apartment List Dec.
 3. ~1/02–06 Trepp Dec; ~1/05–08 flooded ZIPs, December; January rent lateness: read CYPHER's Forte status first.
 4. 1/19 DHI FQ1 (CRL-23 resolver, CARL's); 1/20 starts; ~late January PHM, NVR, MTH, CCS and the Lennar and KB 10-Ks (cancellations, incentives).
-5. Every session until out: ATTOM Q3/Sept/Oct, ICE First Look Oct.
+5. ~late February: Walker & Dunlop, KeyCorp, CBRE, NexPoint Q4 reports (docket row).
+6. Every session until out: ATTOM Q3/Sept/Oct, ICE First Look Oct.
 
 ## PLAN OF RECORD (Will 2026-11-25 17:19 ET; carry until done)
 
