@@ -3044,6 +3044,35 @@ Buyouts of $5,000 to $20,000 to 500+ staff; notice by 1/08, answers 1/15, last d
 ### BB5. Checks closed
 OpenFEMA: DR-4957 areas refreshed 12/19, Lake County public and household aid none ⇒ the Lake watch (to 12/22) closes with no amendment. NFIP: newest file date 11/16; Florida losses on or after 11/13: 0 rows, so FLOOD RE-SIZE 2 is not brought forward. Corrections: five NAMED corrections receipted NO-OP (claims never carried here).
 
+### BC1. CORRECTION 12:40 ET 12/23: Palm Coast was not the first Amendment 3 staff cut (Newsweek county roundup via Yahoo, published 12/18 17:35Z, HTTP 200, read whole, PRESS)
+**Wrong line, withdrawn:** "first Florida city staff cuts: Palm Coast" (STATUS, NEXUS_BRIEF, KB ML-CORAL-259, packets to TERRY and PROME, 12/23 morning). No source said "first"; it was CORAL's inference from its own record. Forward odds withdrawn with it: "another city or county announcing layoffs or buyouts by 3/31/2027 ~85%" was already met when written.
+**Done or approved:** Miami Shores 155 → 148 employees (also Florida Politics and Miami Times, likely one source) · Wakulla −24 full-time equivalents by attrition and restructuring, 6 posts permanent · Sumter: funding for 23 vacant posts removed, two libraries to close by 6/1/2027, veterans office by September · Lee: ~80 posts held, land programme paused six months, $30.6M and $6.7M projects dropped · Manatee: 134 posts frozen, library hours cut · Walton −$4M county, −$2.3M sheriff · St. Johns ~$100M capital on hold · Osceola ~$92M capital postponed, $7M tuition programme and $8M school-officer share ending · Lantana posts frozen or cut · Orange 10% cut in the FY26-27 budget (before the vote).
+**Proposed or warned, not adopted:** Osceola 100–150 posts (vacancies and possible layoffs) · Hernando −29 posts, $7.2M · Oviedo ~71 posts over two years · Palm Beach County $113.1M short FY27-28, rate 4.5 → 4.7641 mills (+5.9%), still ~$20M short, retreat 1/19 · Dunedin ~20 posts · Seminole sheriff "hundreds" of posts · Sanford possible layoffs.
+**First-year loss, governments' own figures:** Broward $195M (their FY2027 label) · Pinellas ~$153M · Pasco ~$145.8M · Osceola ~$94.5M a year · St. Lucie ~$63M · St. Johns $58.9M · Sarasota $49.5M · Seminole $40M general fund (REC county $75.1M, a different basis). ⚠️ Not summed: years and bases differ.
+**Fees are the parallel route:** Winter Haven, Auburndale, Sanford and St. Petersburg kept fire assessments open; Titusville, Flagler County and Taylor County rejected them.
+**Rivals and limits:** some cuts were in budgets adopted before the vote and some governments may cite the amendment for cuts wanted anyway; one press roundup. No rating action, bank loss or bond loss in it. **ML-CORAL-142 marker "first county budget cut citing Amendment 3": MET** (Walton, Sumter). It moves no score.
+**Flood, 17:26Z warning (NWS Mobile):** 6 to 9 inches fallen, 2 to 3 more possible, CONSIDERABLE, to 18:30 ET: Fort Walton Beach, Shalimar, Niceville, Destin, Mary Esther. This is built-up coast, unlike the rivers. Two searches found no report of flooded homes or rescues; weak evidence. Blackwater observed 9.69 ft at 17:00Z, forecast unchanged. No event-row trigger met.
+
+### BC0. Rotated from STATUS 2026-12-23 midday, verbatim (read-cap)
+
+**§A2 consequence:** Consequence: readings #1–#10 stay as recorded; the current series' history is a recorded fact, not a grade. L227 leg (a) got no pre-registered rule — CORAL may propose one with threshold and basis. Full text → § AA0; discontinuity evidence § V1.
+
+**what would change the read:** **What would change the read:** a named flood-hit association with an assessment, or any past-due in USCB's or Avidia's association books (Q4, late Jan) · Citizens' 2027 rate recommendation above zero, or a PR-M forced-flood count · household aid for Lake; first PA or IHP dollars after inspections; county borrowing · BKU's $21.3M at 90+, non-accrual or charged off (12/31 Call Report) · insurers refusing older buildings while average prices fall · MSI back to 4-of-5 within two readings, or Cape Coral >6.00 with the other four held · a county or rating action citing Amendment 3. Full line → § AW0.
+
+**§A3 consequence:** Consequence: readings #1–#17 stand as recorded; nothing re-graded. ⚠️ Direction: revisions so far upward or nil, +0.00 to +0.07 (n=7), so (d) leans against a re-fire; seven data dates is a small sample.
+
+**reconcile with MARCO:** **All ✅ ONE number.** Latest: St. Johns gauges one figure with AEOLUS (live NWPS 12/02); Canadian owner sales = MARCO's adopted DEWEY figures, condo slice 441 → 540 added (packets 12/01 → 12/02). Prior paragraph → § AS0.
+
+**CRE row:** | **CRE (4)** | Broward MF occupancy **94.2%**, effective rents −1.5% YoY (C&W Q2). Trepp Oct: zero named FL loans. CORAL owes the Pembroke Lakes check; Wymore 360 in special servicing. Fort Myers 400-unit agency apartment loan reported 30 days delinquent (CRED iQ post, unnamed, unverifiable; KB ML-CORAL-220). Full row → § AS0 | 🟡 |
+
+**Labor row:** | **Labor** | LABOR-owned (12/18): FL unemployment **4.1% Nov** (4.3% Oct), on the month from hiring, not exit; payrolls +4,600 (not significant), +104,100 on the year; initial claims 4-wk avg **4,662 vs 5,349, −12.8% YoY** (w/e 12/12). Survey week predates the floods; first flood-exposed print 1/26/2027 | 🟢 dated |
+
+**NFIP row:** | NFIP | **Carried to 2027-03-19 by the stopgap — INFERRED** (House text per NLC 12/11, secondary; signature Sat 12/12 per HAWK, relayed); hours of lapse on 12/12 and retroactivity NOT ESTABLISHED · residential take-up FL **13.7%**, Brevard 11.8%, Seminole 4.0% (FEMA 8/03) · claims file asOfDate **still 11/16** (re-read 12/10): 1,157 FL, $4.84M building paid. KB ML-CORAL-243; full row → § AY0 | 🟡 dated |
+
+**row:** | Condo building (association) insurance | **EASING, first measured 12/17:** American Coastal (FL commercial residential) **net pricing −25.6% YoY, policies +6.6%** (10-Q 9/30/2026, PRIMARY); Citizens commercial residential **1,501 policies vs 2,995** a year earlier (11/30, part takeouts). ⚠️ One insurer, not the market; older buildings unseen; Citizens' own condo rates still rose 7/1 (+7.7% / +14.1%, secondary). Criterion 4 evidence for 2/16, not a re-grade. Evidence § BA3 | 🟠 held to 2/16 |
+
+**row:** | FIGA / insolvency | 1% assessment **ended 9/30**; no new FL insurer failure Aug–Sep (re-checked 10/1); takeout-carrier solvency = parent willingness to recapitalize, unobservable (§ R9). Full row → § AS0 | 🟡 |
+
 ### BB0. Rotated from STATUS 2026-12-23, verbatim (header · MSI · flooding · migration · labor · state fiscal · §A State · owed AC · 12/17 bottom line · next line)
 
 **header:** **Last Updated:** 2026-12-17 13:03 ET (Thu, **coral-1217**: PROME prome-8fb due-row wake, D:L1177 + D:L1404 piece 3). November report read: financing channel, no break. Condo building insurance now measured: easing, which counts against the cost-squeeze half. No colour, gate or score moved. Prior header → STATUS_DETAIL § BA0.

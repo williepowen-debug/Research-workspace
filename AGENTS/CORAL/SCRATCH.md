@@ -6,7 +6,7 @@
 ## CHANGES SINCE 12/17 (what the world did)
 
 - Seller gauge fell again, nationally. Census V2026 raised Florida domestic migration and cut international.
-- Palm Coast offered buyouts over Amendment 3. Flash flooding began in the Panhandle this morning.
+- Amendment 3 cuts are statewide (corrected 12:40 ET; Palm Coast was not the first, § BC1). Flash flooding began in the Panhandle this morning.
 
 ## WHAT I DID
 
@@ -34,6 +34,6 @@
 
 ## MAIL STATE
 
-**12:15 ET 12/23, second session (Will-launched window, boot):** SIG-W-20261223-009 acted, `inbox/WALTER/` 0. Not a closeout; NEXUS_BRIEF untouched (no figure or send changed).
+**12:15 ET 12/23, second session (Will-launched window, boot):** SIG-W-20261223-009 acted, `inbox/WALTER/` 0. Not a closeout; Update pass 12:40 ET on Will's ask: Amendment 3 "first" claim corrected in STATUS, KB, NEXUS_BRIEF; correction packets to TERRY and PROME.
 `inbox/` top-level 0 · `inbox/WALTER/` 0. Outbound: PROME memo; packets to TERRY, AEOLUS.
 Session-end checks 12/23: 1b orphan run · 1c consumer check on 22,517 → 63,565: 29 candidates, 0 certified stale, no packet (MARCO owns the figure) · 1c-bis not run (no LEDGER_GLOB file; KB updated) · 1d not applicable (no auto-memory) · 1e weekday check clean.
