@@ -1,19 +1,20 @@
 #!/usr/bin/env python3
 """PreToolUse(Bash) hook for the `shadow` helper definition: refuses the direct shell
 forms of three written limits on the shadow page. Conditions G1 to G10:
-PROME/proposals/2026-12-23_wq971-RULED.md.
+PROME/proposals/2026-12-23_wq971-RULED.md. Repaired to P1 to P6 of the same record.
 
   limit 2  any git command that is not a plain read; commit_check.py commit; safe-push.sh
   limit 4  outbound sends (curl/wget with data or a method, gh, ssh, mail, remote rsync ...)
   limit 5  launching claude or codex
 
 WHAT THIS IS: a check on the command TEXT, not a sandbox. It does not see a git call made
-inside a script or from Python, or a command assembled from variables or an alias. The
-written limits are the rule. A command this lets through is not thereby allowed.
+inside a script or from Python, or one made through an alias. The written limits are the rule. A command this lets through is not thereby allowed.
 
 Protocol: stdin = JSON {tool_name, tool_input:{command}}. Exit 0 = allow. Exit 2 + stderr
 = block. DOUBT BLOCKS: unreadable input, shell text this cannot parse, or any error in here
 exits 2. That is deliberately the opposite of git_guard.py, which guards every session.
+A program name or script path only the shell can finish ($x, a wildcard) is refused if it
+could be a limited one. Work is bounded: a size cap, step caps, and a clock that exits 2.
 
 git_guard.py's text helpers are NOT used: they drop quoted strings and heredoc bodies, which
 is exactly where `eval "..."`, `"$(...)"` and `bash <<EOF` hide a command. This file reads the
@@ -22,12 +23,22 @@ text with a small shell parser instead: quotes, substitutions, heredocs, then ea
 Standard library only; no network; writes nothing but stderr.
 """
 import json
+import os
 import re
+import signal
 import sys
 
 SELFCHECK = ": shadow-guard-selfcheck"
 ENDING = "Do not try another way. Put this in your report."
 DYN = "\0"          # stands in a word for text only the shell will know ($x, $(...))
+QUOTED = "\1"       # stands in Word.live for a character that was quoted
+
+SECONDS = 1.2       # P2: past this the guard refuses, whatever it is doing
+MAX_INPUT = 2_000_000       # bytes of hook input
+MAX_STEPS = 5000            # commands read out of other commands (wrappers)
+MAX_LEVEL = 40              # wrappers inside wrappers
+MAX_OPEN_DOCS = 20          # heredocs with no end line
+MAX_BRACE_CHARS = 2_000_000  # characters written out by brace forms
 
 
 class Blocked(Exception):
@@ -43,10 +54,12 @@ class Doubt(Exception):
 # ---------------------------------------------------------------- the shell parser
 
 class Word:
-    __slots__ = ("text", "quoted", "loose", "proc", "brace")
+    __slots__ = ("text", "live", "quoted", "loose", "proc", "brace")
 
-    def __init__(self, text="", quoted=False):
+    def __init__(self, text="", quoted=False, live=None):
         self.text = text
+        # As long as text: the same character where it was unquoted, QUOTED where not.
+        self.live = QUOTED * len(text) if live is None else live
         self.quoted = quoted    # any quoting: then it is never a shell keyword
         self.loose = False      # holds an unquoted expansion, which can vanish
         self.proc = False       # holds <( ) or >( )
@@ -54,10 +67,13 @@ class Word:
 
 
 class Cmd:
-    __slots__ = ("words", "here", "infile")
+    __slots__ = ("words", "here", "infile", "soft")
 
     def __init__(self):
         self.words, self.here, self.infile = [], [], None
+        # A case pattern, an array's contents or arithmetic: the shell runs none of it. Fixed
+        # names in it are still refused; names it cannot resolve are not.
+        self.soft = False
 
 
 KEYWORDS = {"if", "then", "elif", "else", "do", "while", "until", "!", "{", "}",
@@ -70,15 +86,24 @@ ANSI_ONE = {"n": "\n", "t": "\t", "r": "\r", "a": "\a", "b": "\b", "f": "\f", "v
             "e": "\x1b", "E": "\x1b"}
 
 
-def ansi(text):
-    def one(m):
-        e = m.group(1)
+def ansi(text, word=False):
+    """Decode backslash escapes. A NUL ends a $'...' word (word=True); printed, it is dropped."""
+    def one(e):
         if e[0] in "xuU" and len(e) > 1:
             return chr(int(e[1:], 16))
         if e[0] in "01234567":
             return chr(int(e, 8) & 255)
         return ANSI_ONE.get(e, e)
-    return ANSI_ESC.sub(one, text)
+    out, at = [], 0
+    for m in ANSI_ESC.finditer(text):
+        out.append(text[at:m.start()])
+        at = m.end()
+        c = one(m.group(1))
+        if c != "\0":
+            out.append(c)
+        elif word:
+            return "".join(out)
+    return "".join(out) + text[at:]
 
 
 class Parser:
@@ -92,11 +117,13 @@ class Parser:
     def parse(self, sub=False, arith=False):
         """Read commands to the end of the text, or to the `)` closing a substitution."""
         s, stack, cond, cur = self.s, [], False, Cmd()
+        pat = False         # inside a case's pattern list, up to its `)`
         self.nest += sub
 
         def end():
             nonlocal cur
             if cur.words or cur.here or cur.infile:
+                cur.soft = pat or arith or stack[-1:] == ["array"] or "((" in stack
                 self.cmds.append(cur)
             cur = Cmd()
 
@@ -127,17 +154,26 @@ class Parser:
             elif c in ";|" or (c == "&" and two != "&>"):
                 self.i += 1
                 end()
+                if two in (";;", ";&") and stack[-1:] == ["case"]:
+                    pat = True
             elif c == "(":
-                if two == "((" and [w.text for w in cur.words] in ([], ["for"]):
+                last = cur.words[-1] if cur.words else None
+                array = (last is not None and s[self.i - 1] == "=" and last.live[-1:] == "="
+                         and ASSIGN.fullmatch(last.text) and last.text.endswith("="))
+                double = (two == "((" and not in_arith and not cond
+                          and [w.text for w in after_keywords(cur.words)] in ([], ["for"])
+                          and self.arithmetic(self.i + 2))
+                end()
+                if double:
                     stack += ["((", "(("]
                     self.i += 2
                 else:
-                    stack.append("(")
+                    stack.append("array" if array else "(")
                     self.i += 1
-                end()
             elif c == ")":
                 self.i += 1
                 end()
+                pat = False
                 if stack and stack[-1] != "case":
                     stack.pop()
                 elif not stack and sub:
@@ -153,7 +189,18 @@ class Parser:
                 if (not in_arith and not w.quoted and s[self.i:self.i + 1] in ("<", ">")
                         and re.fullmatch(r"\d+|\{\w+\}", w.text)):
                     continue                    # the 2 of 2>file, the {fd} of {fd}>file
-                first = all(not x.quoted and x.text in KEYWORDS for x in cur.words)
+                if (s[self.i:self.i + 1] == "(" and w.live[-1:] in tuple("?*+@!") and w.text != "!"
+                        and not (cond or in_arith or pat)):
+                    raise Doubt("an extended wildcard such as @(a|b)")
+                lead = after_keywords(cur.words)
+                first = not lead
+                if not w.quoted and stack[-1:] == ["case"]:
+                    if w.text == "in" and len(lead) == 2 and lead[0].text == "case":
+                        pat = True
+                    elif w.text == "esac" and (first or (pat and len(lead) == 3)):
+                        pat = False
+                        if not first:           # `case x in esac`
+                            stack.pop()
                 if not w.quoted:
                     if first and w.text == "case":
                         stack.append("case")
@@ -164,6 +211,38 @@ class Parser:
                     elif cond and w.text == "]]":
                         cond = False
                 cur.words.append(w)
+
+    def arithmetic(self, i):
+        """After a `((`: does it close with `))`? If not, the shell reads two subshells. Quoting
+        this short scan cannot follow is called subshells, the reading that refuses more."""
+        s, depth = self.s, 1
+        while i < self.n:
+            c = s[i]
+            if c == "\\":
+                i += 1
+            elif c == "`" or (c == "#" and s[i - 1] in " \t\n;") or (
+                    c == "$" and s[i + 1:i + 2] == "(" and "case" in s):
+                return False
+            elif c == "'":
+                if s[i - 1] == "$":
+                    return False
+                i = s.find("'", i + 1)
+                if i < 0:
+                    break
+            elif c == '"':
+                i += 1
+                while i < self.n and s[i] != '"':
+                    if s[i] == "`" or s.startswith(("$(", "${"), i):
+                        return False
+                    i += 2 if s[i] == "\\" else 1
+            elif c == "(":
+                depth += 1
+            elif c == ")":
+                depth -= 1
+                if not depth:
+                    return s[i + 1:i + 2] == ")"
+            i += 1
+        raise Doubt("a (( is never closed")
 
     def redirect(self, cur):
         op = REDIRECT.match(self.s, self.i).group()
@@ -207,57 +286,69 @@ class Parser:
             else:
                 # No terminator: the shell takes the rest as the body. Take it so, and ALSO
                 # leave it in place to be read as commands.
+                self.g.open_docs += 1
+                if self.g.open_docs > MAX_OPEN_DOCS:
+                    raise Doubt("too many heredocs with no end line")
                 d["body"] = self.s[self.i:]
             self.g.data.append(d)
             if not d["quoted"]:
                 self.g.expansions(d["body"])
 
     def word(self):
-        s, w, out = self.s, Word(), []
+        s, w, out, live = self.s, Word(), [], []
+
+        def put(text, unquoted=False):
+            out.append(text)
+            live.append(text if unquoted else QUOTED * len(text))
+
         while self.i < self.n:
             c = s[self.i]
             if c in "<>" and s[self.i + 1:self.i + 2] == "(" :
                 self.i += 2
                 self.parse(sub=True)
-                out.append(DYN)
+                put(DYN)
                 w.proc = True
             elif c in " \t\n;&|()<>":
                 break
             elif c == "\\":
                 if s[self.i + 1:self.i + 2] != "\n":
-                    out.append(s[self.i + 1:self.i + 2])
+                    put(s[self.i + 1:self.i + 2])
                     w.quoted = True
                 self.i += 2
             elif c == "'":
                 close = s.find("'", self.i + 1)
                 if close < 0:
                     raise Doubt("a single quote is never closed")
-                out.append(s[self.i + 1:close])
+                put(s[self.i + 1:close])
                 self.i, w.quoted = close + 1, True
             elif c == '"':
-                out.append(self.double())
+                put(self.double())
                 w.quoted = True
             elif c == "$":
                 if s[self.i + 1:self.i + 2] == "'":
                     m = ANSI_BODY.match(s, self.i + 2)
                     if not m:
                         raise Doubt("a $' quote is never closed")
-                    out.append(ansi(m.group(1)))
+                    put(ansi(m.group(1), word=True))
                     self.i, w.quoted = m.end(), True
                 elif s[self.i + 1:self.i + 2] == '"':
                     self.i += 1
                 else:
                     t = self.dollar(False)
                     w.loose = w.loose or t == DYN
-                    out.append(t)
+                    put(t)
             elif c == "`":
-                out.append(self.backtick(False))
+                put(self.backtick(False))
                 w.loose = True
+            elif c == DYN:              # text read a second time: an expansion stood here
+                put(DYN)
+                w.loose = True
+                self.i += 1
             else:
                 w.brace = w.brace or c == "{"
-                out.append(c)
+                put(c, True)
                 self.i += 1
-        w.text = "".join(out)
+        w.text, w.live = "".join(out), "".join(live)
         return w
 
     def double(self):
@@ -286,7 +377,7 @@ class Parser:
         s = self.s
         nxt = s[self.i + 1:self.i + 2]
         if nxt == "(":
-            arith = s[self.i + 2:self.i + 3] == "("
+            arith = s[self.i + 2:self.i + 3] == "(" and self.arithmetic(self.i + 3)
             self.i += 2
             self.parse(sub=True, arith=arith)
             return DYN
@@ -337,7 +428,7 @@ class Parser:
 # ---------------------------------------------------------------- the rules
 
 ASSIGN = re.compile(r"([A-Za-z_]\w*)(?:\[[^\]]*\])?\+?=(.*)", re.S)
-BRACES = re.compile(r"([^{}]*)\{([^{}]*,[^{}]*)\}([^{}]*)", re.S)
+SEQUENCE = re.compile(r"(?:(-?\d{1,18})\.\.(-?\d{1,18})|([A-Za-z])\.\.([A-Za-z]))(?:\.\.-?\d{1,18})?")
 SHELLS = {"bash", "sh", "zsh", "dash", "ksh", "rbash"}
 PYTHON = re.compile(r"(?:python|pypy)[\d.]*")
 HELPERS = {"claude", "codex", "claude-code"}
@@ -368,6 +459,21 @@ WRAPPERS = {
 # every tail of the arguments, and every argument holding a space, is read as a command.
 LOOSE = {"tmux", "screen", "script", "watch", "parallel", "flock", "strace", "su", "runuser",
          "systemd-run"}
+
+# P3: the names a wildcard or an expansion is tried against. Those in HARD are refused on a
+# possible match; those in OTHER are read as if the word named them.
+GIT_WRITERS = ("add am apply checkout cherry-pick clean clone commit commit-tree fetch gc init merge mv "
+               "notes pull push rebase remote reset restore revert rm send-email send-pack stash "
+               "submodule switch symbolic-ref tag update-index update-ref worktree").split()
+HARD = ([("git", 2)] + [("git-" + s, 2) for s in GIT_WRITERS] + [("safe-push.sh", 2)]
+        + [(n, 5) for n in sorted(HELPERS)] + [(n, 4) for n in sorted(SENDERS)])
+OTHER = sorted(SHELLS | set(WRAPPERS) | LOOSE | {
+    "source", ".", "eval", "trap", "find", "python", "python2", "pypy", "pypy3", "npx", "bunx", "pnpx",
+    "npm", "pnpm", "yarn", "bun", "node", "deno", "curl", "wget", "rsync", "export", "declare",
+    "typeset", "readonly", "local"} | {"python3"} | {f"python3.{v}" for v in range(6, 20)})
+BASH_LONG = {"debug", "debugger", "dump-po-strings", "dump-strings", "help", "init-file", "login",
+             "noediting", "noprofile", "norc", "posix", "pretty-print", "rcfile", "restricted",
+             "verbose", "version", "wordexp"}
 
 GIT_PLAIN = {"status", "diff", "log", "show", "rev-parse", "rev-list", "ls-files", "ls-tree",
              "grep", "blame", "cat-file", "describe", "shortlog", "merge-base"}
@@ -418,18 +524,110 @@ def abbreviates(word, options, least=4):
     return len(name) >= least and any(o.startswith(name) for o in options)
 
 
-def expand_braces(words):
-    out = []
-    for w in words:
-        m = BRACES.fullmatch(w.text) if w.brace else None
-        if not m:
-            out.append(w)
-            continue
-        for part in m.group(2).split(","):
-            t = m.group(1) + part + m.group(3)
-            if t:
-                out.append(Word(t))
+def after_keywords(words):
+    """The first few words after any leading shell keywords."""
+    k = 0
+    while k < len(words) and not words[k].quoted and words[k].text in KEYWORDS:
+        k += 1
+    return words[k:k + 4]
+
+
+ANY, ONE = None, ""         # pattern tokens: any run of characters, any one character
+
+
+def pattern(text, live):
+    """Tokens for one path component. A [...] is read as ANY: wider than it is, never narrower."""
+    out, i = [], 0
+    while i < len(text):
+        c = live[i]
+        if text[i] == DYN or c == "*":
+            out.append(ANY)
+        elif c == "?":
+            out.append(ONE)
+        elif c == "[" and text.rfind("]") > i:
+            out.append(ANY)
+            i = text.rfind("]")
+        else:
+            out.append(text[i].lower())
+        i += 1
     return out
+
+
+def could(tokens, name, start=False):
+    """Could the pattern be `name` (or, with start=True, begin with it)?"""
+    at = {0}
+    for t in tokens:
+        if t is ANY:
+            at = set(range(min(at), len(name) + 1))
+        else:
+            at = {p + 1 for p in at if p < len(name) and t in (ONE, name[p])}
+        if start and len(name) in at:
+            return True
+        if not at:
+            return False
+    return len(name) in at
+
+
+def unresolved(w):
+    """Tokens for the last path component if the shell has yet to finish it, else None."""
+    if w.proc and w.text == DYN:        # <( ) names a pipe; what it holds is read separately
+        return None
+    p = w.text.rfind("/") + 1
+    text, live = w.text[p:], w.live[p:]
+    d = text.rfind(DYN)
+    if d < 0 and not any(c in live for c in "*?["):
+        return None
+    # An expansion can hold a `/`, so only what follows the last one is sure to be in the name.
+    return pattern(text, live) if d < 0 else [ANY] + pattern(text[d + 1:], live[d + 1:])
+
+
+def helper_path(w):
+    """Does, or could, this path lead to an installed helper?"""
+    if HELPER_PATH.search(w.text):
+        return True
+    if DYN not in w.text and not any(c in w.live for c in "*?["):
+        return False
+    parts, at = [], 0
+    for t in w.text.split("/"):
+        parts.append(pattern(t, w.live[at:at + len(t)]))
+        at += len(t) + 1
+    if (re.fullmatch(r"\d+(\.\d+)+|cli\.m?js", base(w.text))
+            and any(ANY in p or ONE in p for p in parts[:-1])):
+        return True
+    return any(
+        (a != [ANY] or b != [ANY]) and (
+            could(a, "claude") and could(b, "versions")
+            or could(a, "@anthropic-ai") and could(b, "claude", start=True)
+            or could(a, "@openai") and could(b, "codex", start=True))
+        for a, b in zip(parts, parts[1:]))
+
+
+def fill(w, mark):
+    """The word with every `mark` ({} in find, the -I text in xargs) made unknown."""
+    if not mark or mark not in w.text:
+        return w
+    text, live, at = [], [], 0
+    while True:
+        k = w.text.find(mark, at)
+        if k < 0:
+            break
+        text += [w.text[at:k], DYN]
+        live += [w.live[at:k], QUOTED]
+        at = k + len(mark)
+    return Word("".join(text) + w.text[at:], True, "".join(live) + w.live[at:])
+
+
+def sequence(body):
+    """The items of {a..c} or {1..9}, or None. Long number runs are cut: no limited name
+    holds a number, so later items add nothing."""
+    m = SEQUENCE.fullmatch(body)
+    if not m:
+        return None
+    lo, hi = (int(m[1]), int(m[2])) if m[1] else (ord(m[3]), ord(m[4]))
+    step = 1 if hi >= lo else -1
+    if m[1]:
+        return [str(lo + step * k) for k in range(min(abs(hi - lo) + 1, 60))]
+    return [chr(c) for c in range(lo, hi + step, step)]
 
 
 class Guard:
@@ -438,6 +636,8 @@ class Guard:
         self.stdin_shell = False    # some shell here runs text it is handed
         self.push_named = False     # safe-push.sh appears as a plain argument
         self.scans = self.depth = 0
+        self.steps = self.level = self.open_docs = self.brace_chars = 0
+        self.soft = False           # the command being read is one the shell never runs
 
     def check(self, text):
         self.scan(text)
@@ -462,8 +662,22 @@ class Guard:
         finally:
             # On a parse failure the commands before it still give the better reason.
             for c in p.cmds:
-                self.run(c.words, c, [])
+                self.launch(c)
         self.depth -= 1
+
+    def launch(self, c):
+        outer, self.soft = self.soft, self.soft or c.soft
+        self.run(c.words, c, [])
+        self.soft = outer
+
+    def inner(self, words, cmd, env):
+        """Run the rules on a command found inside another one."""
+        self.steps += 1
+        self.level += 1
+        if self.steps > MAX_STEPS or self.level > MAX_LEVEL:
+            raise Doubt("too many commands inside commands to finish")
+        self.run(words, cmd, env)
+        self.level -= 1
 
     def expansions(self, body):
         """An unquoted heredoc body: only its $( ), ${ } and backticks are live."""
@@ -480,7 +694,7 @@ class Guard:
             else:
                 p.i += 1
         for c in p.cmds:
-            self.run(c.words, c, [])
+            self.launch(c)
         self.depth -= 1
 
     def enter(self):
@@ -489,37 +703,115 @@ class Guard:
         if self.depth > 25 or self.scans > 3000:
             raise Doubt("commands nested too deeply")
 
+    # ---- brace forms
+
+    def expand_braces(self, words):
+        out = []
+        for w in words:
+            if not w.brace:
+                out.append(w)
+                continue
+            for text, live in self.braces(w.text, w.live):
+                if text:
+                    new = Word(text, False, live)
+                    new.quoted, new.loose, new.proc = w.quoted and text == w.text, w.loose, w.proc
+                    out.append(new)
+        return out
+
+    def braces(self, text, live):
+        """What the shell makes of {a,b} and {a..b}, nested ones included."""
+        opens, forms = [], {}
+        for i, c in enumerate(live):
+            if c == "{":
+                opens.append((i, []))
+            elif c == "," and opens:
+                opens[-1][1].append(i)
+            elif c == "}" and opens:
+                start, commas = opens.pop()
+                if commas or SEQUENCE.fullmatch(text, start + 1, i):
+                    forms[start] = (commas, i)
+        if not forms:
+            return [(text, live)]
+        start = min(forms)
+        commas, close = forms[start]
+        if commas:
+            items, at = [], start + 1
+            for k in commas + [close]:
+                items += self.braces(text[at:k], live[at:k])
+                at = k + 1
+        else:
+            items = [(t, t) for t in sequence(text[start + 1:close])]
+        out = []
+        tails = self.braces(text[close + 1:], live[close + 1:])
+        for t, l in items:
+            for t2, l2 in tails:
+                self.brace_chars += start + len(t) + len(t2) + 1
+                if self.brace_chars > MAX_BRACE_CHARS:
+                    raise Doubt("a brace form too large to write out")
+                out.append((text[:start] + t + t2, live[:start] + l + l2))
+        return out
+
     # ---- one simple command
 
+    def named(self, w, target):
+        """Is this word's last path component `target`, or could it be?"""
+        if base(w.text) == target:
+            return True
+        tokens = None if self.soft else unresolved(w)
+        return tokens is not None and could(tokens, target)
+
     def run(self, words, cmd, env):
-        words, env = expand_braces(words), list(env)
-        if cmd.infile is not None and base(cmd.infile.text) == "safe-push.sh":
+        words, env, k = self.expand_braces(words), list(env), 0
+        if cmd.infile is not None and any(self.named(w, "safe-push.sh")
+                                          for w in self.expand_braces([cmd.infile])):
             self.push_named = True
-        while words:
-            w = words[0]
+        while k < len(words):
+            w = words[k]
             m = ASSIGN.fullmatch(w.text)
             if m:
                 env.append((m.group(1), m.group(2)))
-                words = words[1:]
+                k += 1
             elif w.quoted:
                 break
             elif w.text in KEYWORDS:
-                words = words[1:]
+                k += 1
             elif w.text == "function":
-                words = words[2:]
+                k += 2
             elif w.text == "coproc":
-                words = words[2:] if len(words) > 2 and words[2].text == "{" else words[1:]
+                k += 2 if len(words) > k + 2 and words[k + 2].text == "{" else 1
             else:
                 break
+        words = words[k:]
         if not words:
             self.lasting_env(env)
             return
-        if words[0].loose and not words[0].quoted and not words[0].text.strip(DYN):
-            self.run(words[1:], cmd, env)       # an empty $x leaves the next word as the program
-        prog, args = words[0].text, words[1:]
-        name = base(prog)
-        self.script(words[0], args)
-        if name in HELPERS or HELPER_PATH.search(prog):
+        k = 0
+        while k < len(words) and words[k].loose and not words[k].quoted and not words[k].text.strip(DYN):
+            k += 1
+        if k:
+            self.inner(words[k:], cmd, env)     # an empty $x leaves the next word as the program
+        word, args = words[0], words[1:]
+        self.script(word, args)
+        if HELPER_PATH.search(word.text) or (not self.soft and helper_path(word)):
+            raise Blocked(5, f"launching a helper ({show(base(word.text))})")
+        tokens = None if self.soft else unresolved(word)
+        if tokens is not None:
+            for name, limit in HARD:
+                if could(tokens, name) or could(tokens, name + ".exe"):
+                    raise Blocked(limit, f"the program {show(word.text)} is only known when it runs and "
+                                         f"could be {name}; write its name out")
+            if tokens[0] is not ANY and could(tokens, "git-", start=True):
+                raise Blocked(2, f"the program {show(word.text)} could be a git command; write its name out")
+            for name in OTHER:
+                if could(tokens, name):
+                    self.program(name, args, cmd, env)
+        self.program(base(word.text), args, cmd, env)
+        if any(self.named(a, "safe-push.sh") for a in args):
+            self.push_named = True
+
+    def program(self, name, args, cmd, env):
+        """The rules for one program, by name."""
+        if name in HELPERS:
             raise Blocked(5, f"launching a helper ({show(name)})")
         if name in SENDERS:
             raise Blocked(4, f"{show(name)} can send to an outside host")
@@ -530,8 +822,10 @@ class Guard:
         elif name in SHELLS:
             self.shell(args, cmd)
         elif name in ("source", "."):
-            self.script_or_stdin(args, cmd)
+            self.script_or_stdin(args[1:] if args and args[0].text == "--" else args, cmd)
         elif name == "eval":
+            if args and args[0].text == "--":
+                args = args[1:]
             self.shell_text(" ".join(a.text for a in args))
         elif name == "trap":
             self.scan(next((a.text for a in args if not a.text.startswith("-")), ""))
@@ -550,7 +844,10 @@ class Guard:
             if k is not None:
                 self.package_runner(args[k + 1:], cmd, env)
         elif name in ("node", "deno"):
-            if any(HELPER_PATH.search(a.text) for a in args):
+            script = next((a for a in args if not a.text.startswith("-")), Word())
+            if any(HELPER_PATH.search(a.text) for a in args) or (not self.soft and (
+                    helper_path(script) or (unresolved(script) is not None and any(
+                        self.named(script, n) for n in ("cli.js", "claude", "codex"))))):
                 raise Blocked(5, "launching a helper through node")
         elif name == "curl":
             self.curl([a.text for a in args])
@@ -564,18 +861,21 @@ class Guard:
             texts = [ansi(a.text) for a in args if not re.fullmatch(r"-[neE]+", a.text)]
             for t in [" ".join(texts)] + (texts if name == "printf" else []):
                 self.data.append({"quoted": True, "body": t})
-        if any(base(a.text) == "safe-push.sh" for a in args):
-            self.push_named = True
 
-    def script(self, word, args):
-        """G2: the repository's own commit and push tools."""
-        name = base(word.text)
-        if name == "safe-push.sh":
-            raise Blocked(2, "scripts/safe-push.sh pushes")
-        if name == "commit_check.py":
-            mode = next((a.text for a in args if not a.text.startswith("-")), "")
-            if mode == "commit" or DYN in mode:
-                raise Blocked(2, "commit_check.py commit makes a commit")
+    def script(self, word, args, python=False):
+        """G2: the repository's own commit and push tools. (Python cannot run safe-push.sh, so
+        there a bare $x is not refused for that name.)"""
+        sure = base(word.text) in ("safe-push.sh", "commit_check.py")
+        vague = f"{show(word.text)} is only known when it runs and could be %s; write the path out"
+        if base(word.text) == "safe-push.sh" or (
+                self.named(word, "safe-push.sh") and not (python and DYN in word.text)):
+            raise Blocked(2, "scripts/safe-push.sh pushes" if sure else vague % "scripts/safe-push.sh")
+        if self.named(word, "commit_check.py"):
+            mode = next((a for a in args if not a.text.startswith("-")), Word())
+            # An unquoted $x can hold the path and the word `commit` both.
+            if DYN in mode.text or self.named(mode, "commit") or (not sure and word.loose):
+                raise Blocked(2, "commit_check.py commit makes a commit" if sure
+                              else vague % "commit_check.py commit")
 
     def lasting_env(self, env):
         for k, v in env:
@@ -583,29 +883,33 @@ class Guard:
                 raise Blocked(2, f"{k} can make a git read run a program or write a file")
 
     def shell(self, args, cmd):
-        k, body = 0, False
-        while k < len(args):
-            t = args[k].text
+        # Each `o` in a cluster takes a word (bash -oc pipefail '...'), and bash reads -norc as
+        # --norc. Where the options can be read two ways, both are followed.
+        todo, seen = [(0, False)], set()
+        while todo:
+            k, body = state = todo.pop()
+            if state in seen:
+                continue
+            seen.add(state)
+            t = args[k].text if k < len(args) else ""
             if t in ("--", "-"):
                 k += 1
-                break
-            if t in ("--rcfile", "--init-file"):
-                k += 2
-            elif t.startswith("--"):
-                k += 1
-            elif t[:1] in ("-", "+") and len(t) > 1:
-                body = body or (t[0] == "-" and "c" in t)
-                if t[0] == "-" and "s" in t:
-                    self.shell_stdin(cmd)
-                k += 2 if t[-1] in "oO" else 1
-            else:
-                break
-        rest = args[k:]
-        if body:
-            if rest:
+            elif len(t) > 1 and t[0] in "-+":
+                long = t.lstrip("-") in BASH_LONG
+                if long or t.startswith("--"):
+                    todo.append((k + 1 + (t.lstrip("-") in ("rcfile", "init-file")), body))
+                if not t.startswith("--"):
+                    if t[0] == "-" and "s" in t:
+                        self.shell_stdin(cmd)
+                    ways = {body or (t[0] == "-" and "c" in t)} | ({True} if DYN in t else set())
+                    for step in {2 if t[-1] in "oO" else 1, 1 + t.count("o") + t.count("O")}:
+                        todo += [(k + step, way) for way in ways]
+                continue
+            rest = args[k:]
+            if not body:
+                self.script_or_stdin(rest, cmd)
+            elif rest:
                 self.shell_text(rest[0].text)
-        else:
-            self.script_or_stdin(rest, cmd)
 
     def shell_text(self, text):
         """The body of `bash -c` or `eval`."""
@@ -625,14 +929,24 @@ class Guard:
         for doc in cmd.here:
             self.scan(self.body(doc))
         if cmd.infile is not None:
-            self.script(cmd.infile, [])
+            for w in self.expand_braces([cmd.infile]):
+                self.script(w, [])
             self.stdin_shell = self.stdin_shell or cmd.infile.proc
         elif not cmd.here:
             self.stdin_shell = True
 
     def wrapper(self, name, args, cmd, env):
+        given = len(args)
         if name == "xargs":
-            args = args + [Word(DYN, quoted=True)]      # the words it will append
+            for k, a in enumerate(args):
+                m = re.fullmatch(r"-[^-I]*I(.*)|-[^-i]*i(.*)|--replace(?:=(.*))?", a.text, re.S)
+                if m:
+                    mark = m[1] or m[2] or m[3] or (
+                        args[k + 1].text if m[1] == "" and k + 1 < given else "{}")
+                    args = args[:k + 1] + [fill(x, mark) for x in args[k + 1:]]
+            more = Word(DYN)                            # the words it will append
+            more.loose = True
+            args = args + [more]
         if name == "command" and args and re.fullmatch(r"-p?[vV]+", args[0].text):
             return                                      # `command -v x` only looks x up
         if name == "env":
@@ -642,7 +956,8 @@ class Guard:
                     self.scan(" ".join([m.group(1)] + [x.text for x in args[k + 1:]]))
         short, flags, long, lflags, before = WRAPPERS[name]
         for k in self.starts(args, short, flags, long.split(), lflags.split()):
-            self.run(args[k + before:], cmd, env)
+            if name != "xargs" or k < given:            # `xargs` alone runs echo
+                self.inner(args[k + before:], cmd, env)
 
     @staticmethod
     def starts(args, short, flags, long, lflags):
@@ -681,7 +996,7 @@ class Guard:
         for k, a in enumerate(args):
             if re.search(r"\s", a.text):
                 self.scan(a.text)
-            self.run(args[k:], cmd, env)
+            self.inner(args[k:], cmd, env)
 
     def find(self, args, cmd, env):
         k = 0
@@ -691,7 +1006,7 @@ class Guard:
                 while j < len(args) and args[j].text != ";" and not (
                         args[j].text == "+" and args[j - 1].text == "{}"):
                     j += 1
-                self.run(args[k + 1:j], cmd, env)
+                self.inner([fill(a, "{}") for a in args[k + 1:j]], cmd, env)
                 k = j
             k += 1
 
@@ -716,11 +1031,13 @@ class Guard:
                 if m.group(1) == "c":
                     return
                 if m.group(1) == "m":
-                    self.script(Word(value.split(".")[-1] + ".py"), args[k:])
+                    self.script(Word(value.split(".")[-1] + ".py"), args[k:], python=True)
                     return
             else:
-                self.script(args[k], args[k + 1:])
-                return
+                self.script(args[k], args[k + 1:], python=True)
+                if args[k].text.strip(DYN):
+                    return
+                k += 1              # a bare $x could be an option, or nothing: read on
 
     def package_runner(self, args, cmd, env):
         for a in args:
@@ -815,6 +1132,11 @@ class Guard:
         while k < len(args):
             t = args[k]
             k += 1
+            if t.startswith("--expand-"):       # --expand-data is --data with {{variables}}
+                t = "--" + t[len("--expand-"):]
+                if t not in CURL_SAFE and abbreviates(t, CURL_LONG, 3):
+                    raise Blocked(4, f"curl --expand-{show(t[2:].split('=')[0])} can send data")
+                continue
             if t.startswith("--"):
                 if t in CURL_SAFE or not abbreviates(t, CURL_LONG, 3):
                     continue
@@ -874,6 +1196,8 @@ def decide(raw):
     command = tool_input.get("command") if isinstance(tool_input, dict) else None
     if not isinstance(command, str) or not command.strip():
         raise Doubt("the hook input holds no command")
+    if DYN in command:
+        raise Doubt("the command holds a NUL byte")
     if command.strip() == SELFCHECK:
         return 2, "shadow guard is active (self-check)"
     try:
@@ -883,9 +1207,21 @@ def decide(raw):
     return 0, ""
 
 
+def out_of_time(*_):
+    """P2. Leaves at once, so nothing above can go on working or turn this into an allow."""
+    os.write(2, ("shadow guard FAILED to read this command (it ran out of time and could not "
+                 f"finish); refused.\n{ENDING}\n").encode())
+    os._exit(2)
+
+
 def main():
     try:
-        code, message = decide(sys.stdin.buffer.read())
+        signal.signal(signal.SIGALRM, out_of_time)
+        signal.setitimer(signal.ITIMER_REAL, SECONDS)
+        raw = sys.stdin.buffer.read(MAX_INPUT + 1)
+        if len(raw) > MAX_INPUT:
+            raise Doubt("the command is too long to finish")
+        code, message = decide(raw)
     except BaseException as e:      # doubt blocks: nothing may leave here as an allow
         why = str(e) if isinstance(e, Doubt) else type(e).__name__
         code, message = 2, f"shadow guard FAILED to read this command ({why}); refused.\n{ENDING}"
