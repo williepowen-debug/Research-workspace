@@ -27,3 +27,5 @@
 | Changes my mind | 701K or more WITH October revised to no lower than 680K: buyers are still signing, and the builders' falls are cancellations and lost share more than market demand |
 | Between | says little: the monthly error band has been about 14 to 23 points either side |
 | Reading trap | Census does not subtract cancelled contracts; builders report orders after cancellations. With KB's cancellations at 25% (18% a year ago), Census can look better than the builders without contradicting them |
+
+**GRADE, written 2026-12-23 10:37 ET. Release 2026-12-23 10:00 ET, opened 10:34 ET (`date`).** Read in the fixed order: October **701K revised to 632K**, then November **562K**. HOM-13 **HIT**. "Supports the group read": both arms met (below 650K; October at 660K or lower). "Changes my mind": not met. Unscored calls: below 701K yes; below 757K yes; my centre (about 640K) was 78K too high. Source: Census CB26-205.

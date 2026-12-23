@@ -7,7 +7,7 @@
 
 ## ⚠️ DATA VINTAGE — READ BEFORE QUOTING ANY ROW
 
-✅ **12/22 (16:20 ET):** KB Home FQ4 at the SEC; flooded ZIPs for November (Realtor.com); **ICE First Look Oct/Nov and ATTOM Q3 not found** (re-checked 16:50; C1 UNGRADED from 12/12); **Fannie and Freddie Nov read**; C.A.R. Nov read; Toll 10-K not checked. ✅ **12/17:** Lennar call, PMMS, NAR pending, Census starts, Redfin to 12/06. Older → `archive/STATUS_rotated_2026-12-22.md`, `archive/STATUS_rotated_2026-12-17.md`.
+✅ **12/23 (10:40 ET):** Census new-home sales Nov, BEA Q3 third estimate (issuer); PMMS not out (Thu 12/24); MBA wk 12/18 and **ICE First Look Oct/Nov not found** (one search each; C1 UNGRADED from 12/12). ATTOM Q3 last searched 12/22. ✅ **12/22:** KB Home FQ4 and call, flooded ZIPs, Fannie and Freddie Nov, C.A.R. Nov. ✅ **12/17:** Lennar call, PMMS, NAR pending, Census starts, Redfin to 12/06. Older → `archive/STATUS_rotated_2026-12-22.md`.
 ⚠️ **YEAR TRAP (LESSONS §46 records n=3; a 4th instance was counted on STATUS 10/15 without a cold-register entry):** verify the page's publication YEAR, not just the month.
 
 ---
@@ -53,7 +53,7 @@
 | **Existing home sales (SAAR)** | **3.49M NOVEMBER (−6.2% MoM, −14.7% YoY)**, NAR issuer 12/09 10:00 ET; **Oct REVISED 3.75 → 3.72M**; all four regions down (West −21.3% YoY); 5.2 months (4.2 a year ago); inventory 1.50M (−3.2% MoM, +4.2% YoY); **median $409,400, −0.1% YoY, NAR: second straight yearly decline (Oct revised to −0.2%; the first-print +0.4% and "40th gain" are erased)**; distressed 3% (2%). NAR: "lowest since July 2010" (first-print superlative, NAR's) | 🔴 **RED (<4.0M) crossed by 510K**; no uncrossed rung. **HOM-09 HIT.** Median is mix-affected, not an HPI |
 | **Pending home sales (NAR)** | **NOV −0.6% MoM, −18.8% YoY** (issuer 12/17); index 62.7 (secondary; Oct 63.0). South −20.5%, West −25.4% YoY | **new series low (Reuters relay)**; the YoY fall widened from −16.7%: points to weak Dec/Jan closings |
 | **★★ Starts / permits / completions** | **NOV: starts 1,191K** (−7.1% ±12.6, ns; SF 786K, ns) · **permits 1,191K (−8.2%), SF permits 743K (−4.4%)** · **completions 1,109K (−12.4%, significant; −23.1% YoY)**. Oct REVISED starts 1,309→1,282K (Census CB26-201, issuer) | 🟠 starts, permits and completions all down; only completions is statistically clear |
-| **★★ New-home sales** | **701K OCT** (+14.2% ±22.6, ns; +7.5% YoY, ns); **SEPT REVISED 676→614K**, so the gain is off a cut base; 3-mo avg 665K; all of it South. Supply 8.0 mo (Sept 9.3); median $391,300 (ns); **AVERAGE $459,900, −12.1% YoY (significant)** (CB26-188): **about half or more is regional/high-end mix on a tiny Northeast sample**; Q3 same-house index −2.4%. **Nov print 12/23** (funding flag off: stopgap signed 12/12, to 2027-03-19; relayed via PROME/WALTER) | 🟠 demand soft; buydowns outside every price |
+| **★★ New-home sales** | **562K NOV** (−11.1% ±11.5, ns; **−25.8% YoY ±9.5, significant**); **OCT REVISED 701→632K**; Sep–Nov average 603K, −14.8% YoY; lowest since Sep-2022 (first print). South −22.5% (significant). **Completed homes sold 297K vs 375K Oct, 468K a year ago.** Supply 10.1 mo (Oct 8.9); median $411,800 (ns); average $525,200, −2.4% YoY (ns), so October's −12.1% did not persist (CB26-205, issuer 12/23). Next 1/27 | 🟠 demand falling; buydowns outside every price; no band |
 
 ### Builder Distress
 | Metric | Value (as of) | Band |
@@ -61,7 +61,7 @@
 | **NAHB HMI** | **24 DEC (−1), tied with the lowest since Dec 2011 (NAHB)**; sales 26, expectations 30, **traffic 16**. **Price cutters 42%** (Nov 46), **avg explicit cut 7%** (6; largest since Dec 2022); **incentives 64%** (68). ISSUER 12/16 | 🟠 **cutters ORANGE, 3pp below RED (>45%)**: fewer cut, deeper. A3 HMI ≥40 ×3 **0/3** (16 pts away). Explicit cuts understate total concessions |
 | **Builder earnings — `BUILDER.tsv`** | **★★ KBH FQ4 (Sep–Nov, SEC 12/22): orders 1,827, −24.3%; cancels 25%** (18%); adj GM 15.3% (17.8%; guide low end 16.0%). **FQ1 GUIDE: GM 11.2–12.8%, under SG&A 12.7–13.7%.** Call: ~55 communities tested for write-downs (23). **LEN FQ4: orders 15,954, −20%**; GM 14.4% before impairments; **FQ1 GUIDE GM ~11%**; incentives 12.8% and more no longer brought sales; cancellations and bulk share UNKNOWN. **TOL −14.7%**, HOV −12.7% (secondary). **DHI FQ4 GM 19.5%, FQ1 GUIDE 18–18.5%**; orders −7%, cancels 23% | 🟠 **orders: the whole group. Margins: KB's guide sits beside Lennar's, so the 12/17 "mainly Lennar's" is withdrawn**. CRL-23 legs: **DHI ≤17.5% 50bp below guide low end** (1/19/27), PHM ≤22.0% 280bp |
 | **★★ Residential construction employment** | **NOV −3.7K; OCT REVISED −16.4K → about −9.0K** (the first-print 'largest since March 2021' is erased); trailing 12 months **−35.3K** (Oct first print −40.2K); 21st month of YoY decline (FRED, HOMER sums, 12/05) | 🟠 still shrinking, more slowly than first printed |
-| Q3 GDP residential fixed investment | **−3.4% SAAR, second estimate** (Q2 +2.8): single-family −4.8%, other structures −3.7%, multifamily ~0; GDP +4.3% (FRED carrying BEA, 11/25) | 🟠 confirmed negative |
+| Q3 GDP residential fixed investment | **−4.3% SAAR, third estimate** (second −3.4; Q2 +2.8): single-family −7.4%, other structures −3.5%; GDP +4.3% (FRED carrying BEA, 12/23) | 🟠 revised down |
 
 ### Pricing / Inventory
 | Metric | Value (as of) | Band |
@@ -109,8 +109,8 @@
 
 | Date | Event | Watch |
 |---|---|---|
-| ~12/23–24 · 12/23 | PMMS (holiday week) · MBA wk 12/18 | A2 ≤6.50 (7.15% [12/17]); the 10-year is about 12bp higher since that survey |
-| **Wed 12/23 10:00 ET** | Census new-home sales (BEA same day) | **HOM-13: below 650K, 60%**; 701K+ with Oct held at 680K+ changes my mind |
+| Thu 12/24 noon (DERIVED) · open | PMMS · MBA wk 12/18 (not found 12/23) | A2 ≤6.50 (7.15% [12/17]); 10-year 5.02% [12/21] vs 4.90% at that survey: expect a rise, ~90% |
+| **Tue 1/19 pre-open** | D.R. Horton FQ1 (CRL-23 resolver) | orders down 10%+ ~70%; margin ≤17.5% ~50% (unscored) |
 | **open** | ICE First Look Oct (Nov edition ~12/22–31 by pattern) | NOT PUBLISHED at 12/16 11:35 ET. **C1 UNGRADED from 12/12**; 90+/FC vs 882K is September data |
 | **2027-02-20** | **Next THESIS formal grade** | early only if A1 reaches its count. **A1 answered by PROME 11/25 (§7 V6):** cure half stays unreadable; UNGRADED with halves reported if the first half is not met |
 | **~12/29–31** | Apartment List Dec | breadth row (Nov file read 12/01: 30/100) |
@@ -120,12 +120,11 @@
 ---
 
 ## PREDICTIONS
-*Ledger: `thesis/PREDICTIONS.tsv`. Closed rows: HOM-01 to 06, 09 → `archive/STATUS_rotated_2026-12-13.md`; HOM-07/08 (no verdict) → `…-12-22.md`.*
+*Ledger: `thesis/PREDICTIONS.tsv`. Closed rows: HOM-01 to 06, 09 → `archive/STATUS_rotated_2026-12-13.md`; HOM-07/08 (no verdict) → `…-12-22.md`; HOM-12 (HIT) → `…-12-23.md`.*
 
 | ID | Call | State |
 |---|---|---|
-| **HOM-12** | LEN FQ4 new orders <20,018 homes (65%) | ✅ **HIT 12/16: 15,954.** Same basis both years, base not restated; −20% YoY reported separately (WQ-923 A). Brier 0.1225; running ~0.254 over 8 |
-| **HOM-13** | Census new-home sales Nov below 650K (60%), registered 12/22 | 🟡 OPEN, Wed 12/23 |
+| **HOM-13** | Census new-home sales Nov below 650K (60%), registered 12/22 | ✅ **HIT 12/23: 562K.** Brier 0.16; running ~0.236 over 10 |
 | **HOM-11** | Freddie MF Nov ≥0.62% (60%) | ✅ **HIT 12/22: 0.65%.** Brier 0.16; running ~0.244 over 9 |
 | **HOM-10** | Case-Shiller Oct ≤+2.0% (60%) | 🟡 OPEN, ~12/29 |
 | **CRL-06 · CRL-23** | *(CARL-held; HOMER data owner)* | CRL-06 ✅ CONFIRMED 7/16 (basis = STARTS). CRL-23 🟡 OPEN — DHI guided to 18–18.5%, PHM still far |
@@ -136,4 +135,4 @@
 
 ## BOTTOM LINE
 
-**2026-12-22 20:38 ET, Will's window (KB Home session's full text → `archive/STATUS_rotated_2026-12-22.md`).** ① **Apartment lateness rose at both agencies in November: Fannie 0.70% (+5bp), over the Orange line; Freddie 0.65% (+3bp), 15bp past Red.** Fannie is still 5bp under a year ago. Cause not stated. 2010 year-ends: Fannie 0.71%, Freddie 0.26%. Freddie keeps first loss on most new loans since 2025. ② **California sales −16% YoY, lowest since May 2020; median +0.3%** (secondary). ③ **Weak orders are the whole builder group:** KB Home −24.3%, Lennar −20%; KB guides margin to 11.2–12.8%. ④ **Forward (unscored):** DHI 1/19 orders down ~90%, down 10%+ ~60%; margin ≤17.5% ~50%; PMMS above 7.15% this week ~90%. Alternative: rates ease and spring orders recover. Changes my mind: new-home sales 701K+ with October held at 680K+; DHI inside 18–18.5% with orders flat or up; NAHB traffic ≥20. ⑤ **Counter-evidence:** KB Southwest only −3%; October new-home sales +7.5% YoY (ns). ⑥ **Still blind:** no ICE or ATTOM foreclosure print since September and August data. One band moved (Fannie to Orange); no kill count or score. **Will decision required: none.**
+**2026-12-23 10:37 ET, PROME wake (D:L1828).** ① **New-home sales fell to 562K in November and October was cut from 701K to 632K.** The month's change is just inside the error band; the year's (−25.8%) is outside it. HOM-13 HIT. ② **It is buyers, not only cancellations:** Census does not subtract cancellations, and Sep–Nov averages −14.8% YoY beside KB Home −24.3% and Lennar −20%. ③ **Finished homes took the fall** (sold −21% MoM, −37% YoY), which bears on spec builders. ④ **Forward (unscored), Horton 1/19:** orders down ~93% (was 90), **down 10%+ ~70% (was 60)**: in Jul–Sep the market fell 6.6% and Horton 7%; Oct–Nov runs −15.3%. Margin ≤17.5% stays ~50%: no margin evidence here. PMMS above 7.15% Thu ~90%. Alternative: rates ease, spring orders recover, or Horton takes share. Changes my mind: Horton orders flat or up inside 18–18.5%; NAHB traffic ≥20; PMMS under 7.00. ⑤ **Counter-evidence:** first prints here move 60–70K; Nov-2025 was a high base; completed unsold homes are fewer than a year ago (116K vs 124K). ⑥ **Carried from 12/22:** apartment lateness rose at both agencies (Fannie 0.70%, over Orange; Freddie 0.65%, 15bp past Red). ⑦ **Still blind:** no ICE or ATTOM foreclosure print since September and August data. No band, kill count or score moved. **Will decision required: none.**
