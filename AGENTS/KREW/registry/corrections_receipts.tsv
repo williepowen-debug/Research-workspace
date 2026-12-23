@@ -4,3 +4,4 @@ receipt_date	correction_id	action	note
 2026-12-04T14:53Z	COR-20261203-04	APPLIED	artifact=AGENTS/KREW/THESIS.md#RC-01; validation_ref=AGENTS/KREW/workbook/OBSERVATIONS.tsv#OBS-KRW-059; 
 2026-12-09T02:44Z	COR-20261208-21	NO-OP	scope=KREW never cited MeridianLink or a ticker for it (grep of AGENTS/KREW finds only the card), and the incident is logged as OBS-KRW-109 under combo:bank-tech-dependence for the 12/10 theme check; 
 2026-12-20T22:15Z	COR-20261220-09	NO-OP	scope=KREW cites card SIG-W-20261214-006 only for its KRE down-streak claim (OBS-KRW-148 -151 -153). Row 9 (Destiny USA mall bonds) appears in no KREW file outside the inbox. Nothing to correct.; 
+2026-12-23T21:38Z	COR-20261222-20	NO-OP	scope=KREW used card SIG-W-20261220-017 only for rows 1-2 (OBS-KRW-193). Row 10 (Fitch and the mortgage servicers) appears in no KREW file outside the inbox. Nothing to correct.; 

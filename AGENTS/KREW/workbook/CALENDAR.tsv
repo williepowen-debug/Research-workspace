@@ -1,4 +1,4 @@
-# LIVE — Last real data refresh: 2026-12-22 | KREW market-dates calendar for the levels page (WILL_QUEUE 828 A, PROME packet 2026-12-03). Read by PROME/tools/levels_page.py.
+# LIVE — Last real data refresh: 2026-12-23 | KREW market-dates calendar for the levels page (WILL_QUEUE 828 A, PROME packet 2026-12-03). Read by PROME/tools/levels_page.py.
 # Dates from today to about 75 days ahead. Add a row when a date becomes known; look it over once a week at a close routine. Remove nothing: a past date stays as record.
 # Measured_Effect = what the date has done to KRE before, from KREW's own studies: co-movement size, not direction, unless the cell says so. "none measured" = tested, nothing the sample supports; "not tested" = no study. One price vendor (Yahoo), FRED, EDGAR.
 # Not yet held: January and February payrolls and CPI dates (not on the release calendar KREW saved 12/02); added when known. Bank earnings dates other than those named are ESTIMATED from last year.
