@@ -1,0 +1,685 @@
+cell	date	name	city	state	sub	bal	trust	asset	legal	status	paid	workout	mod	ss	s2	hidden	inherit	basis_geo
+NYC MF	2025	Yorkshire Towers	New York	NY	MF	70000000.0	BMO 2022-C2 Mortgage Trust|0001932997	1	2027-06-06	0	2025-10-06	98		True	False	ss	False	county
+NYC MF	2025	Yorkshire Towers	New York	NY	MF	66000000.0	Benchmark 2022-B36 Mortgage Trust|0001927678	2	2027-06-06	0	2025-10-06	98		True	False	ss	False	county
+NYC MF	2025	Yorkshire Towers	New York	NY	MF	65000000.0	BBCMS Mortgage Trust 2022-C16|0001924780	2	2027-06-06	0	2025-10-06	98		True	False	ss	False	county
+NYC MF	2025	Yorkshire Towers	New York	NY	MF	60000000.0	Citigroup Commercial Mortgage Trust 2022-GC48|0001924870	1	2027-06-06	0	2025-10-06	98		True	False	ss	False	county
+NYC MF	2025	1499 Bedford	Brooklyn	NY	MF	53000000.0	BMO 2025-5C11 Mortgage Trust|0002061936	2	2030-06-06	0	2025-10-06		2025-06-06	False	True		False	county
+NYC MF	2025	88 North 1st Street	Brooklyn	NY	MF	43200000.0	BMO 2024-5C7 Mortgage Trust|0002038433	11	2029-10-06	3	2025-03-06	98		True	True		False	county
+NYC MF	2025	Yorkshire Towers	New York	NY	MF	37000000.0	BMO 2022-C3 Mortgage Trust|0001942599	3	2027-06-06	0	2025-10-06	98		True	False	ss	False	county
+NYC MF	2025	26 PRINCE	NEW YORK	NY	MF	32000000.0	CD 2018-CD7 Mortgage Trust|0001746406	8	2028-06-01	3	2021-03-01	2		True	True		False	county
+NYC MF	2025	The Centre	Cliffside Park	NJ	MF	30000000.0	BENCHMARK 2019-B12 MORTGAGE TRUST|0001781089	15	2024-07-06	4	2025-10-06	98		True	False	matured	False	county
+NYC MF	2025	81-83 Stockholm Street	Brooklyn	NY	MF	24800000.0	CF 2019-CF3 Mortgage Trust|0001793744	13	2029-12-01	3	2022-12-01	3		True	True		False	county
+NYC MF	2025	Yorkshire Towers	New York	NY	MF	20000000.0	BBCMS Mortgage Trust 2022-C17|0001937985	19-A-10	2027-06-06		2025-10-06	13		True	False	ss	False	county
+NYC MF	2025	244-246 East 78th Street	New York	NY	MF	17717948.0	JPMCC Commercial Mortgage Securities Trust 2019-COR5|0001774801	13	2026-05-01	0	2025-10-01	8	2024-11-16	False	True		False	county
+NYC MF	2025	244-246 East 78th Street	New York	NY	MF	17717948.0	BENCHMARK 2019-B12 MORTGAGE TRUST|0001781089	17	2026-05-01	0	2025-10-01	8	2024-11-16	False	True		False	county
+NYC MF	2025	Hayes Court	Jackson Heights	NY	MF	17100000.0	BBCMS Mortgage Trust 2021-C12|0001891818	21	2031-11-01	3	2024-03-01	2		True	True		False	county
+NYC MF	2025	The Centre	Cliffside Park	NJ	MF	15000000.0	CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC41|0001783287	27	2024-07-06	5	2025-09-06	98		True	True		False	county
+NYC MF	2025	The Centre	Cliffside Park	NJ	MF	15000000.0	CF 2019-CF2 Mortgage Trust|0001787001	22	2024-07-06	4	2025-10-06	98		True	False	matured	False	county
+NYC MF	2025	7105 - 7115 37TH AVENUE	Jackson Heights	NY	MF	14500000.0	UBS Commercial Mortgage Trust 2019-C18|0001793856	18	2029-09-05	3	2023-08-05	2		True	True		False	county
+NYC MF	2025	Bronx Multifamily Portfolio	Bronx	NY	MF	14210000.0	BBCMS Mortgage Trust 2020-C7|0001812604	19	2030-04-01	3	2024-04-01	2		True	True		False	county
+NYC MF	2025	The Alhambra Lofts	Brooklyn	NY	MF	12400000.0	BBCMS Mortgage Trust 2020-C6|0001797679	30	2029-12-06	0	2025-10-06	8	2025-05-28	False	True		False	county
+NYC MF	2025	1442 LEXINGTON AVE	New York	NY	MF	11600000.0	Wells Fargo Commercial Mortgage Trust 2018-C44|0001736659	25	2023-05-06	5	2020-04-06	7		True	False	reo	False	county
+NYC MF	2025	97 Second Avenue	New York	NY	MF	9300000.0	Morgan Stanley Capital I Trust 2019-L2|0001766660	32	2029-02-01	3	2025-02-01	2		True	True		False	county
+NYC MF	2025	372 Baltic Street	Brooklyn	NY	MF	6275000.0	BBCMS Mortgage Trust 2023-C19|0001966434	31	2033-03-06	3	2024-07-06	2		True	True		False	county
+NYC MF	2025	856 Greene Avenue	Brooklyn	NY	MF	6200000.0	Morgan Stanley Capital I Trust 2019-H6|0001773339	31	2029-04-06	3	2021-03-06	7		True	False	reo	False	county
+NYC MF	2025	47 East 129th St	New York	NY	MF	5500000.0	BBCMS Mortgage Trust 2023-5C23|0001998392	26	2028-10-06	3	2025-02-06	98		True	True		False	county
+NYC MF	2025	610 East 9Th Street	New York	NY	MF	1186651.92	JPMCC Commercial Mortgage Securities Trust 2019-COR5|0001774801	39	2026-01-01	0	2025-10-01	8	2025-01-01	False	True		False	county
+NYC MF	2025	350 East 13Th Street	New York	NY	MF	1094529.68	JPMCC Commercial Mortgage Securities Trust 2019-COR5|0001774801	37	2026-01-01	0	2025-10-01	8	2025-01-01	False	True		False	county
+NYC MF	2025	522 East 5Th Street	New York	NY	MF	749444.07	JPMCC Commercial Mortgage Securities Trust 2019-COR5|0001774801	43	2026-01-01	0	2025-10-01	8	2025-01-01	False	True		False	county
+NYC MF	2025	106 Bedford Avenue	Brooklyn	NY	MF	665905.61	JPMCC Commercial Mortgage Securities Trust 2019-COR5|0001774801	44	2026-01-01	0	2025-10-01	8	2025-01-01	False	True		False	county
+NYC NOO	2025	650 Madison Avenue	New York	NY	other	115000000.0	CITIGROUP COMMERCIAL MORTGAGE TRUST 2020-GC46|0001800294	1	2029-12-08	1	2025-08-08	98		True	False	ss	False	county
+NYC NOO	2025	WORLDWIDE PLAZA	New York	NY	office	100000000.0	GS Mortgage Securities Trust 2017-GS8|0001718483	1	2027-11-06	0	2025-10-06	9	2025-01-24	True	True		False	county
+NYC NOO	2025	65 Broadway	New York	NY	office	96000000.0	CF 2019-CF1 Mortgage Trust|0001771200	41004-B	2024-04-06	5	2024-03-06	1		True	True		False	county
+NYC NOO	2025	3 PARK AVENUE	New York	NY	office	88000000.0	BENCHMARK 2019-B9 MORTGAGE TRUST|0001764759	1	2028-12-06	0	2025-10-06	13		True	False	ss	False	county
+NYC NOO	2025	141 Livingston Street	Brooklyn	NY	office	75000000.0	Benchmark 2021-B24 Mortgage Trust|0001844998	4	2031-03-06	B	2025-09-06	2		True	True		False	county
+NYC NOO	2025	214-224 WEST 29TH STREET	New York	NY	office	74000000.0	BANK 2019-BNK20|0001784958	3	2029-07-01	3	2025-04-01	2		True	True		False	county
+NYC NOO	2025	85 BROAD STREET	New York	NY	office	72000000.0	CSAIL 2017-C8 Commercial Mortgage Trust|0001708131	1B	2027-06-05	0	2025-10-05	13		True	False	ss	True	county
+NYC NOO	2025	110 Allen Road	Basking Ridge	NJ	office	70304998.86	Morgan Stanley Capital I Trust 2021-L7|0001883246	1	2031-09-06	1	2025-08-06	2		True	True		False	county
+NYC NOO	2025	85 BROAD STREET	New York	NY	office	70000000.0	CSAIL 2017-C8 Commercial Mortgage Trust|0001708131	1	2027-06-05	0	2025-10-05	13		True	False	ss	False	county
+NYC NOO	2025	225 & 233 PARK AVENUE SOUTH	New York	NY	office	70000000.0	Wells Fargo Commercial Mortgage Trust 2017-C39|0001710798	1	2027-06-06	0	2025-10-06	8	2025-07-08	False	True		False	county
+NYC NOO	2025	90 HUDSON	Jersey City	NJ	office	70000000.0	Benchmark 2018-B1 Mortgage Trust|0001722194	1	2027-11-01	2	2025-07-01	2		True	True		False	county
+NYC NOO	2025	16 COURT STREET	Brooklyn	NY	office	66600000.0	Wells Fargo Commercial Mortgage Trust 2017-C42|0001723291	2	2027-11-01	3	2025-05-01	2		True	True		False	county
+NYC NOO	2025	Kingswood Center	Brooklyn	NY	other	65500000.0	COMM 2018-COR3 Mortgage Trust|0001735733	3	2028-02-06	3	2024-09-06	7		True	False	reo	False	county
+NYC NOO	2025	225 & 233 PARK AVENUE SOUTH	New York	NY	office	60000000.0	CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P8|0001715824	1	2027-06-06	0	2025-10-06	8	2025-07-08	False	True		False	county
+NYC NOO	2025	225 & 233 PARK AVENUE SOUTH	New York	NY	office	60000000.0	Wells Fargo Commercial Mortgage Trust 2017-C40|0001716187	1	2027-06-06	0	2025-10-06	8	2025-07-08	False	True		False	county
+NYC NOO	2025	3 Park Avenue	New York	NY	office	60000000.0	Benchmark 2019-B10 Mortgage Trust|0001766367	2	2028-12-06		2025-10-06	13		True	False	ss	False	county
+NYC NOO	2025	650 Madison Avenue	New York	NY	other	60000000.0	BBCMS Mortgage Trust 2020-C6|0001797679	2	2029-12-08	1	2025-08-08	98		True	False	ss	False	county
+NYC NOO	2025	681 Fifth Avenue	New York	NY	other	57500000.0	CITIGROUP COMMERCIAL MORTGAGE TRUST 2016-P6|0001690255	2	2026-11-06	3	2023-11-06	2	2020-07-02	True	True		False	county
+NYC NOO	2025	1166 AVENUE OF THE AMERICAS	New York	NY	office	56250000.0	BBCMS Mortgage Trust 2017-C1|0001696707	2	2027-02-06	3	2024-12-06	13		True	True		False	county
+NYC NOO	2025	2 Executive	Fort Lee	NJ	other	54500000.0	BBCMS Mortgage Trust 2023-C19|0001966434	3	2033-04-06	3	2024-06-06	2		True	True		False	county
+NYC NOO	2025	GATEWAY I & II	New York	NY	other	50566814.63	JPMDB Commercial Mortgage Securities Trust 2017-C5|0001699099	6	2027-02-06	3	2025-01-06	2		True	True		False	county
+NYC NOO	2025	COLUMBIA PARK SHOPPING CENTER	North Bergen	NJ	retail	50000000.0	Wells Fargo Commercial Mortgage Trust 2017-C39|0001710798	5	2027-06-06	0	2025-10-06	1		True	False	ss	False	county
+NYC NOO	2025	650 Madison Avenue	New York	NY	other	50000000.0	GS Mortgage Securities Trust 2020-GC45|0001798388	8	2029-12-08	1	2025-08-08	98		True	False	ss	False	county
+NYC NOO	2025	650 Madison Avenue	New York	NY	other	50000000.0	Benchmark 2020-B17 Mortgage Trust|0001802215	4	2029-12-08	1	2025-08-08	98		True	False	ss	False	county
+NYC NOO	2025	315-325 W 36th Street	New York	NY	office	47000000.0	COMM 2018-COR3 Mortgage Trust|0001735733	7	2028-03-06	3	2024-04-06	2		True	True		False	county
+NYC NOO	2025	225 & 233 PARK AVENUE SOUTH	New York	NY	office	45000000.0	Wells Fargo Commercial Mortgage Trust 2017-C38|0001707817	6	2027-06-06	0	2025-10-06	8	2025-07-08	False	True		False	county
+NYC NOO	2025	85 Broad Street	New York	NY	office	45000000.0	CSAIL 2017-CX9 Commercial Mortgage Trust|0001716602	7	2027-06-05		2025-10-05	13		True	False	ss	False	county
+NYC NOO	2025	900 and 990 Stewart Avenue	Garden City	NY	office	45000000.0	Benchmark 2019-B13 Mortgage Trust|0001785881	6	2024-08-01	4	2025-10-01	2		True	True		False	county
+NYC NOO	2025	650 Madison Avenue	New York	NY	other	45000000.0	Benchmark 2020-B16 Mortgage Trust|0001797288	9	2029-12-08	1	2025-08-08	98		True	False	ss	False	county
+NYC NOO	2025	16 Court Street	Brooklyn	NY	office	44400000.0	CCUBS Commercial Mortgage Trust 2017-C1|0001720748	3	2027-11-01	3	2025-05-01	2		True	True		False	county
+NYC NOO	2025	QUEENS PLACE	Elmhurst	NY	retail	42000000.0	CSAIL 2018-CX12 Commercial Mortgage Trust|0001745511	5	2028-05-05	2	2025-07-05	13		True	False	ss	False	county
+NYC NOO	2025	65 Broadway	New York	NY	office	40000000.0	CF 2019-CF1 Mortgage Trust|0001771200	4	2024-04-06	4	2025-10-06	1		True	False	matured	False	county
+NYC NOO	2025	APX Morristown	Morristown	NJ	office	39471295.75	CSAIL 2019-C17 Commercial Mortgage Trust|0001786008	5	2029-09-05	B	2025-09-05	8	2025-05-08	False	True		False	county
+NYC NOO	2025	625 Fordham	Bronx	NY	office	39450000.0	Morgan Stanley Capital I Trust 2018-H4|0001758882	5	2028-12-06	0	2025-10-06	8	2024-12-31	False	True		False	county
+NYC NOO	2025	900 and 990 Stewart Avenue	Garden City	NY	office	39000000.0	Benchmark 2019-B14 Mortgage Trust|0001790013	11	2024-08-01	4	2025-10-01	2		True	True		False	county
+NYC NOO	2025	650 Madison Avenue	New York	NY	other	37900000.0	Benchmark 2020-IG1 Mortgage Trust|0001801338	13	2029-12-08	1	2025-08-08	98		True	False	ss	False	county
+NYC NOO	2025	90 FIFTH AVENUE	New York	NY	other	37000000.0	GS Mortgage Securities Trust 2017-GS7|0001710765	11	2027-07-06	2	2025-07-06	2		True	True		False	county
+NYC NOO	2025	Center 78	Warren	NJ	office	35863276.94	CSAIL 2017-CX9 Commercial Mortgage Trust|0001716602	11	2027-08-09	3	2024-12-09	13		True	True		False	county
+NYC NOO	2025	WORLDWIDE PLAZA	New York	NY	office	35000000.0	GS Mortgage Securities Trust 2018-GS9|0001731056	9	2027-11-06	0	2025-10-06	9		True	False	ss	False	county
+NYC NOO	2025	HOLIDAY INN FIDI	New York	NY	hotel	35000000.0	Wells Fargo Commercial Mortgage Trust 2018-C47|0001753233	6	2028-10-06	1	2025-08-06	11	2025-06-25	True	True		False	county
+NYC NOO	2025	22 W 38th Street	New York	NY	office	34750000.0	UBS Commercial Mortgage Trust 2018-C9|0001731058	7	2028-03-06	3	2023-01-06	7		True	False	reo	False	county
+NYC NOO	2025	681 Fifth Avenue	New York	NY	other	34000000.0	CFCRE 2016-C7 Mortgage Trust|0001690110	6	2026-11-06	3	2023-11-06	2	2020-07-02	True	True		False	county
+NYC NOO	2025	85 Broad Street	New York	NY	office	34000000.0	UBS Commercial Mortgage Trust 2017-C2|0001711142	6	2027-06-05	1	2025-08-05	98		True	False	ss	False	county
+NYC NOO	2025	156-168 BLEECKER	New York	NY	retail	34000000.0	Benchmark 2018-B1 Mortgage Trust|0001722194	17	2029-12-06	3	2025-03-06	7		True	False	reo	False	county
+NYC NOO	2025	3 PARK AVENUE	New York	NY	office	34000000.0	GS Mortgage Securities Trust 2019-GC38|0001763207	8	2028-12-06	B	2025-09-06			True	False	ss	False	county
+NYC NOO	2025	765 Broad Street	Newark	NJ	office	33850000.0	BBCMS Mortgage Trust 2019-C5|0001790441	9	2024-06-05	5	2025-09-05	2		True	True		False	county
+NYC NOO	2025	90 FIFTH AVENUE	New York	NY	other	33750000.0	GS Mortgage Securities Trust 2017-GS8|0001718483	13	2027-07-06	2	2025-07-06	2		True	True		False	county
+NYC NOO	2025	90 FIFTH AVENUE	New York	NY	other	33750000.0	GS Mortgage Securities Trust 2018-GS9|0001731056	10	2027-07-06	2	2025-07-06	2		True	True		False	county
+NYC NOO	2025	75 BROAD STREET	New York	NY	office	33000000.0	UBS Commercial Mortgage Trust 2017-C1|0001706060	7	2027-04-05	0	2025-10-05	1	2025-08-04	True	True		False	county
+NYC NOO	2025	16 East 40th Street	New York	NY	office	31500000.0	CD 2017-CD3 Mortgage Trust|0001693368	15	2027-01-06	3	2023-03-06	2		True	True		False	county
+NYC NOO	2025	100 Bradley Parkway	Blauvelt	NY	other	30995629.16	Benchmark 2021-B25 Mortgage Trust|0001851115	12	2031-04-06	0	2025-10-06		2025-02-06	False	True		False	county
+NYC NOO	2025	1140 AVENUE OF THE AMERICAS	New York	NY	office	30000000.0	Wells Fargo Commercial Mortgage Trust 2016-C37|0001688957	6	2026-07-06	3	2025-03-06	2		True	True		False	county
+NYC NOO	2025	WORLDWIDE PLAZA	New York	NY	office	30000000.0	Benchmark 2018-B1 Mortgage Trust|0001722194	5	2027-11-06	0	2025-10-06	9	2025-01-24	True	True		False	county
+NYC NOO	2025	Worldwide Plaza	New York	NY	office	30000000.0	BENCHMARK 2018-B2 Mortgage Trust|0001728339	10 A-2-C2	2027-11-06		2025-10-06	9	2025-01-24	True	True		False	county
+NYC NOO	2025	90 Hudson	Jersey City	NJ	office	30000000.0	BENCHMARK 2018-B2 Mortgage Trust|0001728339	21	2027-11-01	2	2025-07-01	2		True	True		False	county
+NYC NOO	2025	315-325 W 36th Street	New York	NY	office	30000000.0	BENCHMARK 2018-B3 COMMERCIAL MORTGAGE TRUST|0001734103	15	2028-03-06	3	2024-04-06	2		True	True		False	county
+NYC NOO	2025	90 Hudson	Jersey City	NJ	office	30000000.0	BENCHMARK 2018-B3 COMMERCIAL MORTGAGE TRUST|0001734103	16	2027-11-01	2	2025-07-01	2		True	True		False	county
+NYC NOO	2025	1166 AVENUE OF THE AMERICAS	New York	NY	office	28750000.0	Wells Fargo Commercial Mortgage Trust 2017-RB1|0001699462	8	2027-02-06	3	2024-12-06	13		True	True		False	county
+NYC NOO	2025	681 Fifth Avenue	New York	NY	other	28500000.0	CD 2017-CD3 Mortgage Trust|0001693368	17	2026-11-06	3	2023-11-06	2	2020-07-02	True	True		False	county
+NYC NOO	2025	184 Liberty Corner Road	Warren	NJ	office	28000000.0	UBS Commercial Mortgage Trust 2017-C3|0001713226	10	2027-08-09	1	2025-08-09	98		True	False	ss	False	county
+NYC NOO	2025	20 West 37th Street	New York	NY	other	27500000.0	GS Mortgage Securities Trust 2017-GS5|0001693737	16	2027-01-06	3	2024-05-06	2		True	True		False	county
+NYC NOO	2025	55 Prospect Street	Brooklyn	NY	office	27322422.54	Benchmark 2018-B8 Mortgage Trust|0001758901	15	2023-09-06	0	2025-10-06	8	2025-09-10	False	True		False	county
+NYC NOO	2025	HOLIDAY INN FIDI	New York	NY	hotel	27025000.0	CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-C6|0001757925	9	2028-10-06	1	2025-08-06	9		True	False	ss	False	county
+NYC NOO	2025	APX Morristown	Morristown	NJ	office	25656342.25	CSAIL 2020-C19 Commercial Mortgage Trust|0001803702	13	2029-09-05	B	2025-09-05	8	2025-05-08	False	True		False	county
+NYC NOO	2025	Greenleaf at Howell	Howell	NJ	retail	25623719.52	Benchmark 2019-B11 Mortgage Trust|0001775756	15	2029-05-01	0	2023-09-01	1	2023-10-31	True	False	ss	False	county
+NYC NOO	2025	141 FIFTH AVENUE	New York	NY	retail	25000000.0	Morgan Stanley Bank of America Merrill Lynch Trust 2017-C33|0001702746	10	2027-05-05	3	2025-06-05			True	True		False	county
+NYC NOO	2025	1515 Broad Street	Bloomfield	NJ	other	25000000.0	Morgan Stanley Capital I Trust 2018-L1|0001751743	16	2028-10-06	B	2025-09-06	6		True	False	ss	False	county
+NYC NOO	2025	HOLIDAY INN FIDI	New York	NY	hotel	25000000.0	CSAIL 2018-C14 Commercial Mortgage Trust|0001752594	9	2028-10-06	1	2025-08-06	11	2025-06-25	True	True		False	county
+NYC NOO	2025	1140 AVENUE OF THE AMERICAS	New York	NY	office	24000000.0	JPMCC Commercial Mortgage Securities Trust 2016-JP4|0001689111	14	2026-07-06	3	2025-03-06	2		True	True		False	county
+NYC NOO	2025	260 West 36th Street	New York	NY	other	23500000.0	CD 2017-CD4 Mortgage Trust|0001702745	10	2027-03-06	3	2025-04-06	2		True	True		False	county
+NYC NOO	2025	650 MADISON AVENUE	New York	NY	other	21450000.0	BBCMS Mortgage Trust 2020-C7|0001812604	13	2029-12-08	0	2025-10-08	13		True	False	ss	False	county
+NYC NOO	2025	199 Lafayette	New York	NY	retail	21000000.0	Morgan Stanley Capital I Trust 2019-L2|0001766660	19	2029-02-06	3	2022-10-06	2		True	True		False	county
+NYC NOO	2025	85 BROAD STREET	New York	NY	office	20000000.0	CSAIL 2017-C8 Commercial Mortgage Trust|0001708131	1A	2027-06-05	0	2025-10-05	13		True	False	ss	True	county
+NYC NOO	2025	WORLDWIDE PLAZA	New York	NY	office	20000000.0	Benchmark 2018-B1 Mortgage Trust|0001722194	5A	2027-11-06	0	2025-10-06	9	2025-01-24	True	True		True	county
+NYC NOO	2025	Worldwide Plaza	New York	NY	office	20000000.0	BENCHMARK 2018-B2 Mortgage Trust|0001728339	10 A-2-C4	2027-11-06		2025-10-06	9	2025-01-24	True	True		False	county
+NYC NOO	2025	1515 Broad Street	Bloomfield	NJ	other	20000000.0	UBS Commercial Mortgage Trust 2018-C13|0001749360	10	2028-10-06	B	2025-09-06	6		True	False	ss	False	county
+NYC NOO	2025	57 East 11th Street	New York	NY	office	20000000.0	Benchmark 2019-B11 Mortgage Trust|0001775756	20	2029-05-06	B	2025-09-06	2	2021-06-30	True	True		False	county
+NYC NOO	2025	57 East 11th Street	New York	NY	office	20000000.0	GS Mortgage Securities Trust 2019-GC40|0001778232	15	2029-05-06	A	2025-09-06	2	2021-06-30	True	True		False	county
+NYC NOO	2025	45-55 West 28Th Street	New York	NY	other	19300000.0	UBS Commercial Mortgage Trust 2018-C11|0001740040	17	2025-07-01	5	2025-09-01	1	2023-11-30	True	True		False	county
+NYC NOO	2025	SPRINGHILL SUITES NEWARK AIRPORT	Newark	NJ	hotel	18503930.92	JPMCC Commercial Mortgage Securities Trust 2017-JP7|0001709967	13	2027-07-06	3	2020-10-06	7		True	False	reo	False	county
+NYC NOO	2025	63 Spring Street	New York	NY	other	18500000.0	CD 2019-CD8 Mortgage Trust|0001782003	17	2029-06-01	3	2020-06-01	2		True	True		False	county
+NYC NOO	2025	25 Jay Street	Brooklyn	NY	other	18500000.0	Benchmark 2020-B17 Mortgage Trust|0001802215	22	2030-02-06	3	2022-12-06	3		True	True		False	county
+NYC NOO	2025	1515 Broad Street	Bloomfield	NJ	other	18000000.0	Benchmark 2018-B7 Mortgage Trust|0001757018	27	2028-10-06	B	2025-09-06	6		True	False	ss	False	county
+NYC NOO	2025	65 Broadway	New York	NY	office	15500000.0	Morgan Stanley Capital I Trust 2019-H6|0001773339	12	2024-04-06	5	2025-09-06	1		True	True		False	county
+NYC NOO	2025	681 FIFTH AVENUE	New York	NY	other	15000000.0	CSMC 2016-NXSR Commercial Mortgage Trust|0001691198	13	2026-11-06	3	2023-11-06	2		True	True		False	county
+NYC NOO	2025	57 East 11th Street	New York	NY	office	15000000.0	GS Mortgage Securities Trust 2019-GC39|0001771501	16	2029-05-06	A	2025-09-06	2	2021-06-30	True	True		False	county
+NYC NOO	2025	24 COMMERCE STREET	Newark	NJ	office	14500000.0	Wells Fargo Commercial Mortgage Trust 2019-C50|0001770572	28	2024-04-06	5	2022-07-06	7		True	False	reo	False	county
+NYC NOO	2025	COLUMBIA PARK SHOPPING CENTER	North Bergen	NJ	retail	12700000.0	Wells Fargo Commercial Mortgage Trust 2017-C41|0001719199	26	2027-06-06	0	2025-10-06	1		True	False	ss	False	county
+NYC NOO	2025	141 Livingston Street	Brooklyn	NY	office	12500000.0	Benchmark 2021-B25 Mortgage Trust|0001851115	31	2031-03-06	B	2025-09-06	2		True	True		False	county
+NYC NOO	2025	141 Livingston	Brooklyn	NY	office	12500000.0	Benchmark 2021-B26 Mortgage Trust|0001858289	27	2031-03-06	B	2025-09-06	2		True	True		False	county
+NYC NOO	2025	140 Charles Street	New York	NY	retail	10250000.0	BBCMS Mortgage Trust 2023-C22|0001994342	20	2033-10-06	B	2025-09-06	98		True	False	ss	False	county
+NYC NOO	2025	3820 BROADWAY	New York	NY	other	10000000.0	Wells Fargo Commercial Mortgage Trust 2022-C62|0001916018	21	2032-03-06	3	2025-03-06	2		True	True		False	county
+NYC NOO	2025	100 Philips Parkway	Montvale	NJ	office	10000000.0	BBCMS Mortgage Trust 2023-C22|0001994342	21	2028-10-01	3	2024-05-01	2		True	True		False	county
+NYC NOO	2025	Greenleaf at Howell	Howell	NJ	retail	9669328.03	JPMCC Commercial Mortgage Securities Trust 2019-COR5|0001774801	20	2029-05-01	0	2023-09-01	1	2023-10-31	True	False	ss	False	county
+NYC NOO	2025	Greenleaf at Howell	Howell	NJ	retail	9669328.03	BENCHMARK 2019-B12 MORTGAGE TRUST|0001781089	34	2029-05-01	0	2023-09-01	1	2023-10-31	True	False	ss	False	county
+NYC NOO	2025	3450 BROADWAY	New York	NY	other	8950000.0	Wells Fargo Commercial Mortgage Trust 2022-C62|0001916018	23	2032-02-06	3	2025-03-06	7		True	False	reo	False	county
+NYC NOO	2025	ROCKAWAY COMMONS	Rockaway	NJ	retail	8870091.49	Wells Fargo Commercial Mortgage Trust 2019-C49|0001763001	28	2028-12-06	1	2025-08-06	2		True	True		False	county
+NYC NOO	2025	TRI STATE NEIGHBORHOOD CENTER	Montague	NJ	retail	8859427.07	Benchmark 2018-B1 Mortgage Trust|0001722194	33	2024-11-01	5	2025-04-01	5		True	True		False	county
+NYC NOO	2025	120 SPRING STREET	New York	NY	retail	8788671.15	BENCHMARK 2019-B9 MORTGAGE TRUST|0001764759	32	2023-12-01	0	2025-10-01	11	2023-12-01	True	False	matured	False	county
+NYC NOO	2025	50 Bond Street	New York	NY	retail	8500000.0	CD 2017-CD4 Mortgage Trust|0001702745	31	2027-04-06	3	2022-07-06	7		True	False	reo	False	county
+NYC NOO	2025	735 BEDFORD AVENUE	Brooklyn	NY	other	7500000.0	BENCHMARK 2019-B9 MORTGAGE TRUST|0001764759	38	2029-02-06	0	2025-10-06	8	2024-11-18	False	True		False	county
+NYC NOO	2025	Upper West Side Mixed-Use	New York	NY	other	6600000.0	GS Mortgage Securities Trust 2020-GSA2|0001833522	31	2030-11-06	B	2025-08-06	98		True	False	ss	False	county
+NYC NOO	2025	BOONTON INDUSTRIAL	Boonton	NJ	other	6391936.29	WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C60|0001867467	35	2031-07-06	3	2022-09-06	2		True	True		False	county
+NYC NOO	2025	Greenwood Heights Industrial	Brooklyn	NY	other	6309629.53	Morgan Stanley Capital I Trust 2019-H7|0001778749	42	2029-05-06	3	2021-08-06	7		True	False	reo	False	county
+NYC NOO	2025	659 BROADWAY	New York	NY	retail	5800000.0	Wells Fargo Commercial Mortgage Trust 2019-C49|0001763001	46	2029-01-06	3	2021-01-06	7		True	False	reo	False	county
+NYC NOO	2025	47 Ann Street	New York	NY	other	5700000.0	Benchmark 2020-B20 Mortgage Trust|0001824482	32	2025-10-06	4	2025-10-06			False	False	matured	False	county
+NYC NOO	2025	2021 Avenue X	Brooklyn	NY	office	5500000.0	BMO 2023-C6 Mortgage Trust|0001987419	28	2033-08-06	3	2024-05-06	98		True	True		False	county
+NYC NOO	2025	534 FLATBUSH AVE-BROOKLYN	Brooklyn	NY	other	4052122.21	CSMC 2016-NXSR Commercial Mortgage Trust|0001691198	29	2026-12-06	3	2024-09-06	2		True	True		False	county
+NYC NOO	2025	93 GRAND STREET	New York	NY	other	3600000.0	UBS Commercial Mortgage Trust 2018-C10|0001736862	47	2028-04-01	1	2025-08-01	13		True	False	ss	False	county
+NYC NOO	2025	320-324 West 14th Street	New York	NY	other	3596556.78	JPMCC Commercial Mortgage Securities Trust 2019-COR5|0001774801	28	2026-01-01	0	2025-10-01	8	2025-01-01	False	True		False	county
+NYC NOO	2025	1835 AMSTERDAM AVENUE	New York	NY	other	3570000.0	Wells Fargo Commercial Mortgage Trust 2022-C62|0001916018	41	2032-02-06	3	2025-02-06	7		True	False	reo	False	county
+NYC NOO	2025	561 Clinton Street	Brooklyn	NY	other	3500000.0	BMO 2022-C3 Mortgage Trust|0001942599	44	2032-09-06	3	2024-08-06	2		True	True		False	county
+NYC NOO	2025	71 Leonard Street	New York	NY	other	2300000.0	Benchmark 2020-B20 Mortgage Trust|0001824482	34	2025-10-06	5	2025-09-06			False	True		False	county
+NYC NOO	2025	84 Hoyt Street	Brooklyn	NY	other	2025000.0	BMO 2023-5C2 Mortgage Trust|0001994754	35	2028-09-06	3	2025-01-06	2		True	True		False	county
+NYC NOO	2025	1384 First Avenue	New York	NY	other	1306469.01	JPMCC Commercial Mortgage Securities Trust 2019-COR5|0001774801	35	2026-01-01	0	2025-10-01	8	2025-01-01	False	True		False	county
+NYC NOO	2025	316 West 14Th Street	New York	NY	other	732991.89	JPMCC Commercial Mortgage Securities Trust 2019-COR5|0001774801	40	2026-01-01	0	2025-10-01	8	2025-01-01	False	True		False	county
+FL MF	2025	Westcreek II	Jacksonville	FL	MF	5956602.18	BBCMS Mortgage Trust 2023-C22|0001994342	22	2033-08-06	3	2024-08-06	2		True	True		False	state
+FL MF	2025	VILLAS AT THE WOODLANDS	Jacksonville	FL	MF	3297380.6	WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C60|0001867467	50	2031-07-06	3	2025-01-06	2		True	True		False	state
+FL NOO	2025	Hilton Melbourne	Melbourne	FL	hotel	24500000.0	Benchmark 2019-B11 Mortgage Trust|0001775756	17	2024-06-01	5	2025-09-01	7	2024-06-01	True	False	reo	False	state
+FL NOO	2025	8800 BAYMEADOWS	Jacksonville	FL	office	16881001.46	WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C59|0001851817	14	2026-02-06	0	2025-10-06	1		True	False	ss	False	state
+FL NOO	2025	The Nexus Portfolio		FL	office	14251335.63	Morgan Stanley Capital I Trust 2018-H3|0001742383	20	2025-06-06	5	2024-10-06	13		True	True		False	state
+FL NOO	2025	1458 Ocean Drive & 1437 Collins Avenue	Miami Beach	FL	retail	11728893.68	Morgan Stanley Capital I Trust 2019-H7|0001778749	21	2029-07-11	1	2025-08-11	2	2020-11-30	True	True		False	state
+FL NOO	2025	Sarasota Retail Portfolio		FL	retail	10884397.88	UBS Commercial Mortgage Trust 2017-C4|0001716263	28	2027-08-06	1	2025-08-06	13		True	False	ss	False	state
+FL NOO	2025	LAKE HILLS PLAZA	Eustis	FL	retail	8181996.69	Wells Fargo Commercial Mortgage Trust 2019-C50|0001770572	39	2029-01-11	3	2024-01-11	2	2020-10-01	True	True		False	state
+FL NOO	2025	Plantation Medical Offices		FL	office	4087657.54	Morgan Stanley Capital I Trust 2018-H3|0001742383	60	2028-06-06	3	2025-01-06	13		True	True		False	state
+CA MF	2025	Parkmerced	San Francisco	CA	MF	65000000.0	BBCMS Mortgage Trust 2020-C6|0001797679	1	2024-12-09	5	2025-09-09	2		True	True		False	state
+CA MF	2025	PARKMERCED	San Francisco	CA	MF	60000000.0	BBCMS Mortgage Trust 2020-C7|0001812604	1	2024-12-09	5	2025-09-09	2		True	True		False	state
+CA MF	2025	Parkmerced	San Francisco	CA	MF	45000000.0	Benchmark 2020-IG1 Mortgage Trust|0001801338	10	2024-12-09	5	2025-09-09	2		True	True		False	state
+CA MF	2025	Parkmerced	San Francisco	CA	MF	37500000.0	GS Mortgage Securities Trust 2020-GC45|0001798388	14	2024-12-09	5	2025-09-09	2		True	True		False	state
+CA MF	2025	THE COVE AT TIBURON	Tiburon	CA	MF	35000000.0	BBCMS Mortgage Trust 2020-C7|0001812604	3	2025-03-08	4	2025-10-08	13		True	False	matured	False	state
+CA MF	2025	Parkmerced	San Francisco	CA	MF	27500000.0	CITIGROUP COMMERCIAL MORTGAGE TRUST 2020-GC46|0001800294	18	2024-12-09	5	2025-09-09	2		True	True		False	state
+CA MF	2025	PARKMERCED	San Francisco	CA	MF	25000000.0	Wells Fargo Commercial Mortgage Trust 2020-C56|0001803858	13	2024-12-09	5	2025-09-09			True	True		False	state
+CA MF	2025	CLUB ROYALE APARTMENTS	Rialto	CA	MF	22968238.82	Morgan Stanley Bank of America Merrill Lynch Trust 2016-C32|0001690577	10	2026-11-06	0	2025-10-06	11		True	False	ss	False	state
+CA MF	2025	THE COVE AT TIBURON	Tiburon	CA	MF	15000000.0	BBCMS Mortgage Trust 2020-C7|0001812604	3A	2025-03-08	4	2025-10-08	13		True	False	matured	True	state
+CA MF	2025	STUDIO VILLAGE	North Hollywood	CA	MF	9973596.07	Wells Fargo Commercial Mortgage Trust 2016-C37|0001688957	23	2026-11-06	0	2025-10-06	11		True	False	ss	False	state
+CA MF	2025	CASA DEL SOL (SIERRA SPRINGS)	San Bernardino	CA	MF	9245233.08	BBCMS Mortgage Trust 2017-C1|0001696707	13	2026-11-06	0	2025-10-06	13		True	False	ss	False	state
+CA MF	2025	BOARDWALK-PARK PLACE	Buena Park	CA	MF	8877397.19	BBCMS Mortgage Trust 2017-C1|0001696707	14	2026-11-06	B	2025-09-06	13		True	False	ss	False	state
+CA MF	2025	Terrace Pointe (570)	Van Nuys	CA	MF	8276842.83	CITIGROUP COMMERCIAL MORTGAGE TRUST 2016-P6|0001690255	34	2026-11-06	0	2025-10-06	11		True	False	ss	False	state
+CA MF	2025	PARK POINTE	Los Angeles	CA	MF	7366390.67	Wells Fargo Commercial Mortgage Trust 2016-C37|0001688957	8	2026-11-06	0	2025-10-06	11		True	False	ss	False	state
+CA MF	2025	HOLLYWOOD POINTE - INGLEWOOD	Inglewood	CA	MF	5876558.11	BBCMS Mortgage Trust 2017-C1|0001696707	36	2026-11-06	0	2025-10-06	13		True	False	ss	False	state
+CA MF	2025	Woodman Townhomes	Van Nuys	CA	MF	5700000.0	Benchmark 2024-V10 Mortgage Trust|0002034418	29	2029-07-06	2	2025-07-06	98		True	False	ss	False	state
+CA MF	2025	HOLLYWOOD POINTE - YUCCA	Los Angeles	CA	MF	4800569.38	Wells Fargo Commercial Mortgage Trust 2016-C37|0001688957	40	2026-11-06	0	2025-10-06	11		True	False	ss	False	state
+CA MF	2025	ROSE TERRACE - WHITTIER	Whittier	CA	MF	4014268.41	Wells Fargo Commercial Mortgage Trust 2016-C37|0001688957	42	2026-11-06	0	2025-10-06	11		True	False	ss	False	state
+CA MF	2025	Woodland Pointe	Canoga Park	CA	MF	3873562.01	CITIGROUP COMMERCIAL MORTGAGE TRUST 2016-P6|0001690255	45	2026-11-06	0	2025-10-06	11		True	False	ss	False	state
+CA MF	2025	VALENCIA APARTMENTS	Hawthorne	CA	MF	3641811.22	Morgan Stanley Bank of America Merrill Lynch Trust 2016-C32|0001690577	44	2026-11-06	0	2025-10-06	11		True	False	ss	False	state
+CA MF	2025	BURNET HOUSE APARTMENTS	North Hills	CA	MF	3476273.44	Morgan Stanley Bank of America Merrill Lynch Trust 2016-C32|0001690577	47	2026-11-06	0	2025-10-06	11		True	False	ss	False	state
+CA MF	2025	Cove Apartments	Sun Valley	CA	MF	3434889.26	CITIGROUP COMMERCIAL MORTGAGE TRUST 2016-P6|0001690255	48	2026-11-06	0	2025-10-06	11		True	False	ss	False	state
+CA MF	2025	Columbus Gardens	North Hills	CA	MF	3426613.05	CITIGROUP COMMERCIAL MORTGAGE TRUST 2016-P6|0001690255	49	2026-11-06	0	2025-10-06	11		True	False	ss	False	state
+CA MF	2025	NORTH POINTE - RAYEN	Panorama City	CA	MF	3310736.88	BBCMS Mortgage Trust 2017-C1|0001696707	51	2026-11-06	0	2025-10-06	13		True	False	ss	False	state
+CA MF	2025	SUNTREE	Rialto	CA	MF	2979663.88	Wells Fargo Commercial Mortgage Trust 2016-C37|0001688957	45	2026-11-06	0	2025-10-06	11		True	False	ss	False	state
+CA MF	2025	COURTYARD - HAWTHORNE	Hawthorne	CA	MF	2648589.47	Wells Fargo Commercial Mortgage Trust 2016-C37|0001688957	52	2026-11-06	0	2025-10-06	11		True	False	ss	False	state
+CA MF	2025	Central Park East	Redlands	CA	MF	2648589.47	CITIGROUP COMMERCIAL MORTGAGE TRUST 2016-P6|0001690255	52	2026-11-06	0	2025-10-06	11		True	False	ss	False	state
+CA MF	2025	PARKWOOD PATIO APARTMENTS	Palmdale	CA	MF	2615481.61	Bank of America Merrill Lynch Commercial Mortgage Trust 2017-BNK3|0001694649	57	2026-11-06	0	2025-10-06	13		True	False	ss	False	state
+CA MF	2025	INDIAN CREEK VILLAS	Tehachapi	CA	MF	2400284.73	BBCMS Mortgage Trust 2017-C1|0001696707	55	2026-11-06	0	2025-10-06	13		True	False	ss	False	state
+CA MF	2025	MOUNTAIN GATE	San Bernardino	CA	MF	2358900.52	Wells Fargo Commercial Mortgage Trust 2016-C37|0001688957	55	2026-11-06	0	2025-10-06	11		True	False	ss	False	state
+CA MF	2025	PARK ROYALE APARTMENTS	Glendale	CA	MF	1647091.34	Morgan Stanley Bank of America Merrill Lynch Trust 2016-C32|0001690577	55	2026-11-06	0	2025-10-06	11		True	False	ss	False	state
+CA NOO	2025	29903 Agoura Property	Agoura	CA	office	67369871.37	JPMDB Commercial Mortgage Securities Trust 2020-COR7|0001814389	1	2030-02-06	2	2025-07-06	1		True	False	ss	False	state
+CA NOO	2025	1000 WILSHIRE	Los Angeles	CA	office	65250000.0	GS Mortgage Securities Trust 2018-GS10|0001742373	2	2025-03-06	4	2025-10-06	13		True	False	matured	False	state
+CA NOO	2025	1350 West Middlefield Road	Mountain View	CA	other	65000000.0	BENCHMARK 2019-B12 MORTGAGE TRUST|0001781089	3	2024-06-06	5	2025-09-05	7		True	False	reo	False	state
+CA NOO	2025	CENTRAL TOWER	San Francisco	CA	office	63700000.0	BANK 2019-BNK18|0001774962	6	2029-05-06	B	2025-09-06	13		True	False	ss	False	state
+CA NOO	2025	55 Hawthorne	San Francisco	CA	office	61500000.0	JPMCC Commercial Mortgage Securities Trust 2017-JP5|0001695154	6	2027-01-01	2	2025-07-01	98		True	False	ss	False	state
+CA NOO	2025	225 Bush Street	San Francisco	CA	office	60000000.0	Benchmark 2019-B14 Mortgage Trust|0001790013	2	2024-11-06	5	2025-06-06	13		True	True		False	state
+CA NOO	2025	9800 Wilshire	Beverly Hills	CA	office	55000000.0	Benchmark 2019-B10 Mortgage Trust|0001766367	5	2029-02-06		2025-10-06	8	2025-07-24	False	True		False	state
+CA NOO	2025	1350 West Middlefield Road	Mountain View	CA	other	55000000.0	CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC41|0001783287	8	2024-06-06	5	2025-09-05	7		True	False	reo	False	state
+CA NOO	2025	One California Plaza	Los Angeles	CA	office	50000000.0	CSAIL 2017-CX10 Commercial Mortgage Trust|0001720474	5	2024-11-06	4	2025-10-06	2		True	True		False	state
+CA NOO	2025	225 Bush Street	San Francisco	CA	office	50000000.0	COMM 2019-GC44 Mortgage Trust|0001792157	5	2024-11-06	5	2025-06-06	2		True	True		False	state
+CA NOO	2025	55 Green Street	San Francisco	CA	office	36600000.0	COMM 2019-GC44 Mortgage Trust|0001792157	9	2029-11-06	B	2025-09-05	9		True	False	ss	False	state
+CA NOO	2025	225 BUSH	San Francisco	CA	office	35000000.0	UBS Commercial Mortgage Trust 2019-C18|0001793856	1	2024-11-06	5	2025-06-06	2		True	True		False	state
+CA NOO	2025	Central Tower Office	San Francisco	CA	office	34300000.0	Benchmark 2019-B11 Mortgage Trust|0001775756	13	2029-05-06	1	2025-08-06	98		True	False	ss	False	state
+CA NOO	2025	HARVARD PARK	Sacramento	CA	office	34000000.0	BANK 2018-BNK15|0001756271	7	2028-10-01	3	2025-06-01	13		True	True		False	state
+CA NOO	2025	1019 Market Street	San Francisco	CA	other	33500000.0	Benchmark 2020-B16 Mortgage Trust|0001797288	15	2030-01-01	3	2025-01-01	7		True	False	reo	False	state
+CA NOO	2025	225 Bush Street	San Francisco	CA	office	28600000.0	CF 2019-CF3 Mortgage Trust|0001793744	7	2024-11-06	5	2025-06-06	2		True	True		False	state
+CA NOO	2025	Radisson Oakland	Oakland	CA	hotel	28582910.64	UBS Commercial Mortgage Trust 2018-C9|0001731058	8	2028-03-06	3	2024-02-06	98		True	True		False	state
+CA NOO	2025	166 Geary Street	San Francisco	CA	retail	28500000.0	CD 2017-CD3 Mortgage Trust|0001693368	18	2027-01-01	3	2024-05-01	5		True	True		False	state
+CA NOO	2025	444 WEST OCEAN	Long Beach	CA	office	25647592.27	Morgan Stanley Bank of America Merrill Lynch Trust 2017-C34|0001715846	14	2027-09-01	3	2024-08-01	2		True	True		False	state
+CA NOO	2025	222 Kearny St	San Francisco	CA	other	23750000.0	GS Mortgage Securities Trust 2019-GC42|0001787000	21	2029-09-06	3	2024-01-05	5		True	True		False	state
+CA NOO	2025	222 KEARNY STREET	San Francisco	CA	office	23750000.0	CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC43|0001791183	13	2029-09-06	3	2024-01-06	5		True	True		False	state
+CA NOO	2025	CAHUENGA WEST OFFICE BUILDING	Los Angeles	CA	office	23657615.12	CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P7|0001700668	17	2027-02-05	3	2024-11-05	2		True	True		False	state
+CA NOO	2025	Carlton Plaza	Woodland Hills	CA	office	22500000.0	BENCHMARK 2018-B6 MORTGAGE TRUST|0001751874	14	2028-10-01	3	2025-04-01	2		True	True		False	state
+CA NOO	2025	Gateway Plaza	Santa Clarita	CA	office	22403905.01	BENCHMARK 2018-B2 Mortgage Trust|0001728339	26	2027-12-06		2025-10-06	13		True	False	ss	False	state
+CA NOO	2025	SAP BUILDING	Palo Alto	CA	office	21424097.68	CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P7|0001700668	18	2027-03-05	3	2024-06-05	2		True	True		False	state
+CA NOO	2025	644 Broadway	San Francisco	CA	other	21200000.0	COMM 2018-COR3 Mortgage Trust|0001735733	16	2028-04-06	3	2022-11-06	13	2020-06-06	True	True		False	state
+CA NOO	2025	166 Geary Street	San Francisco	CA	office	18414626.54	Benchmark 2019-B10 Mortgage Trust|0001766367	24	2029-03-01	3	2024-09-01	7	2021-10-26	True	False	reo	False	state
+CA NOO	2025	DOUBLETREE BERKELEY MARINA	Berkeley	CA	hotel	18183010.35	Wells Fargo Commercial Mortgage Trust 2017-C41|0001719199	14	2027-09-06	0	2025-10-06	11		True	False	ss	False	state
+CA NOO	2025	1000 WILSHIRE	Los Angeles	CA	office	17826052.0	GS Mortgage Securities Trust 2018-GS10|0001742373	2E	2025-03-06	4	2025-10-06	13		True	False	matured	True	state
+CA NOO	2025	Doubletree By Hilton - Berkeley Marina	Berkeley	CA	hotel	17076583.05	UBS Commercial Mortgage Trust 2017-C5|0001719195	16	2027-09-06	B	2025-09-06	11	2021-06-16	True	False	ss	False	state
+CA NOO	2025	604 Mission Street	San Francisco	CA	office	16643652.93	GS Mortgage Securities Trust 2017-GS5|0001693737	19	2027-01-06	3	2023-11-06	2		True	True		False	state
+CA NOO	2025	4851 South Alameda Street	Los Angeles	CA	other	16542787.17	UBS Commercial Mortgage Trust 2018-C8|0001727836	17	2028-02-06	B	2025-09-06	9		True	False	ss	False	state
+CA NOO	2025	Tesla Long Beach	Long Beach	CA	retail	16500000.0	FIVE 2023-V1 Mortgage Trust|0001961629	17	2028-02-06	3	2025-04-06	98		True	True		False	state
+CA NOO	2025	MERGE OFFICE	Westminster	CA	office	15809016.6	Wells Fargo Commercial Mortgage Trust 2019-C49|0001763001	11	2029-01-11	3	2025-06-11	13		True	True		False	state
+CA NOO	2025	340 BRYANT	San Francisco	CA	office	15475823.39	CFCRE 2017-C8 Mortgage Trust|0001703075	13	2027-03-06	3	2024-10-06	7		True	False	reo	False	state
+CA NOO	2025	1000 WILSHIRE	Los Angeles	CA	office	14732632.0	GS Mortgage Securities Trust 2018-GS10|0001742373	2C	2025-03-06	4	2025-10-06	13		True	False	matured	True	state
+CA NOO	2025	1000 WILSHIRE	Los Angeles	CA	office	14260000.0	GS Mortgage Securities Trust 2018-GS10|0001742373	2D	2025-03-06	4	2025-10-06	13		True	False	matured	True	state
+CA NOO	2025	340 BRYANT	San Francisco	CA	office	14218412.65	Wells Fargo Commercial Mortgage Trust 2017-RB1|0001699462	17	2027-03-06	3	2024-10-06	7		True	False	reo	False	state
+CA NOO	2025	SPRING & ALAMEDA	Los Angeles	CA	office	13200000.0	Wells Fargo Commercial Mortgage Trust 2018-C44|0001736659	22	2028-02-06	B	2025-09-06	13		True	False	ss	False	state
+CA NOO	2025	Mama Shelter LA	Los Angeles	CA	hotel	13143096.84	Morgan Stanley Capital I Trust 2018-H4|0001758882	22	2029-01-01	3	2024-11-01	98		True	True		False	state
+CA NOO	2025	DOUBLETREE BERKELEY MARINA	Berkeley	CA	hotel	12500820.06	UBS Commercial Mortgage Trust 2017-C4|0001716263	23	2027-09-06	0	2025-10-06	11		True	False	ss	False	state
+CA NOO	2025	Malibu Office	Malibu	CA	office	11574932.47	CD 2017-CD4 Mortgage Trust|0001702745	25	2027-05-06	3	2025-05-06	7		True	False	reo	False	state
+CA NOO	2025	1000 WILSHIRE	Los Angeles	CA	office	10843158.0	GS Mortgage Securities Trust 2018-GS10|0001742373	2B	2025-03-06	4	2025-10-06	13		True	False	matured	True	state
+CA NOO	2025	Homewood Suites Oakland Waterfront	Oakland	CA	hotel	10366673.79	UBS Commercial Mortgage Trust 2017-C3|0001713226	19	2027-08-01	0	2025-10-01	9		True	False	ss	False	state
+CA NOO	2025	Rohnert Park Center	Rohnert Park	CA	retail	9728569.6	CD 2018-CD7 Mortgage Trust|0001746406	22	2028-06-06	1	2025-08-06	98	2021-10-31	True	False	ss	False	state
+CA NOO	2025	LA QUINTA INN BERKELEY	Berkeley	CA	hotel	9528899.73	BENCHMARK 2019-B9 MORTGAGE TRUST|0001764759	33	2026-02-01	3	2025-02-01	13		True	True		False	state
+CA NOO	2025	The Atrium	Bakersfield	CA	office	9492229.05	JPMCC Commercial Mortgage Securities Trust 2017-JP6|0001701638	26	2027-01-06	1	2025-08-06	98		True	False	ss	False	state
+CA NOO	2025	2415 MISSION STREET	San Francisco	CA	other	9350000.0	Wells Fargo Commercial Mortgage Trust 2018-C46|0001748940	32	2028-08-06	3	2020-04-06	7		True	False	reo	False	state
+CA NOO	2025	2260 University Drive	Newport Beach	CA	office	8937075.47	BBCMS Mortgage Trust 2020-C8|0001823722	23	2030-10-06	B	2025-09-06	2		True	True		False	state
+CA NOO	2025	Fresno E Street Office	Fresno	CA	office	8765966.3	Benchmark 2018-B7 Mortgage Trust|0001757018	35	2028-07-06	3	2025-01-06	2		True	True		False	state
+CA NOO	2025	Yosemite Hotels Portfolio	Sonora	CA	hotel	7931914.68	BBCMS Mortgage Trust 2024-C26|0002020017	32	2034-05-06	3	2024-10-06	2		True	True		False	state
+CA NOO	2025	1000 WILSHIRE	Los Angeles	CA	office	5463158.0	GS Mortgage Securities Trust 2018-GS10|0001742373	2A	2025-03-06	4	2025-10-06	13		True	False	matured	True	state
+CA NOO	2025	2679 Redondo	Long Beach	CA	office	5100000.0	Benchmark 2021-B28 Mortgage Trust|0001871630	65	2031-08-06	3	2024-12-06	98		True	True		False	state
+CA NOO	2025	Silver Lake Office	Los Angeles	CA	office	2151978.63	CITIGROUP COMMERCIAL MORTGAGE TRUST 2016-P6|0001690255	53	2026-11-06	0	2025-10-06	11		True	False	ss	False	state
+TX MF	2025	Starburst Apartments	Austin	TX	MF	75000000.0	Benchmark 2023-V2 Mortgage Trust|0001970781	2	2028-05-06	3	2025-02-06	98		True	True		False	state
+TX MF	2025	The Muse	Dallas	TX	MF	66000000.0	BBCMS Mortgage Trust 2023-C22|0001994342	2	2033-10-06	1	2025-08-06	98		True	False	ss	False	state
+TX MF	2025	Falls Houston Multifamily Portfolio	Houston	TX	MF	64500000.0	Wells Fargo Commercial Mortgage Trust 2024-5C1|0002028411	2	2029-07-11	3	2025-04-11	13		True	True		False	state
+TX MF	2025	Langdon at Walnut Park	Austin	TX	MF	60000000.0	BBCMS Mortgage Trust 2024-5C29|0002034721	6	2029-09-06		2025-10-06	13		True	False	ss	False	state
+TX MF	2025	Rockridge Apartments	Houston	TX	MF	54000000.0	BBCMS Mortgage Trust 2023-5C23|0001998392	6	2028-11-06	3	2024-09-06	3		True	True		False	state
+TX MF	2025	The Onyx	Houston	TX	MF	38000000.0	Benchmark 2022-B32 Mortgage Trust|0001900454	18	2031-12-06	0	2025-10-06	98		True	False	ss	False	state
+TX MF	2025	Starburst Apartments	Austin	TX	MF	35000000.0	Benchmark 2023-V3 Mortgage Trust|0001982178	10	2028-05-06	3	2025-02-06	98		True	True		False	state
+TX MF	2025	The Pointe	Pasadena	TX	MF	33377955.01	BMO 2024-5C5 Mortgage Trust|0002027304	11	2029-05-06	3	2025-04-06	98		True	True		False	state
+TX MF	2025	FALLS OF WESTPARK	Houston	TX	MF	29000000.0	Wells Fargo Commercial Mortgage Trust 2025-5C3|0002047317	12	2029-12-06	3	2025-06-06	1		True	True		False	state
+TX MF	2025	Falls of Deer Park Apartments	Pasadena	TX	MF	25043684.67	Benchmark 2021-B29 Mortgage Trust|0001880187	13	2031-09-06	2	2025-07-06	98		True	False	ss	False	state
+TX MF	2025	BLE Portfolio	Houston	TX	MF	19110000.0	MSWF Commercial Mortgage Trust 2023-2|0002002215	6	2033-10-06	3	2025-05-06			False	True		False	state
+TX MF	2025	BOSTON CREEK APARTMENTS	Lubbock	TX	MF	16352960.38	UBS Commercial Mortgage Trust 2017-C1|0001706060	24	2027-01-05	3	2019-08-05	7		True	False	reo	False	state
+TX MF	2025	The Muse	Dallas	TX	MF	15610000.0	BBCMS Mortgage Trust 2024-C24|0002006370	17-A-1-3	2033-10-06	1	2025-08-06	13		True	False	ss	False	state
+TX MF	2025	Legends at Kingsville	Kingsville	TX	MF	12704267.74	JPMCC Commercial Mortgage Securities Trust 2019-COR5|0001774801	17	2029-05-01	3	2024-04-01	13		True	True		False	state
+TX MF	2025	The Pointe & Oak Shadows		TX	MF	11493126.55	BBCMS Mortgage Trust 2024-5C27|0002022685	27	2029-05-06	3	2025-04-06	13		True	True		False	state
+TX NOO	2025	13785 Research Boulevard	Austin	TX	office	65000000.0	UBS Commercial Mortgage Trust 2018-C9|0001731058	1	2028-03-06	3	2025-01-06	7	2022-12-19	True	False	reo	False	state
+TX NOO	2025	PIN OAK NORTH MEDICAL OFFICE	Bellaire	TX	office	53636865.56	GS Mortgage Securities Trust 2018-GS9|0001731056	7	2028-02-06	3	2024-07-06	2		True	True		False	state
+TX NOO	2025	The Colonnade Office Complex	Addison	TX	office	47000000.0	UBS Commercial Mortgage Trust 2019-C16|0001769322	1	2024-02-06	5	2024-03-06	98		True	True		False	state
+TX NOO	2025	Midland Office Portfolio		TX	office	43850853.18	CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC43|0001791183	8	2029-09-06	0	2025-10-06	7		True	False	reo	False	state
+TX NOO	2025	Le Meridien Hotel Dallas	Dallas	TX	hotel	40415922.03	Morgan Stanley Capital I Trust 2019-L2|0001766660	4	2029-03-01	3	2025-05-01	2	2023-01-18	True	True		False	state
+TX NOO	2025	3000 Post Oak Boulevard	Houston	TX	office	35000000.0	Benchmark 2020-B18 Mortgage Trust|0001816147	10	2025-03-01	4	2025-10-01	98		True	False	matured	False	state
+TX NOO	2025	801 BARTON SPRINGS	Austin	TX	office	34500000.0	BANK 2019-BNK18|0001774962	11	2028-05-01	B	2025-09-01	9	2025-08-29	True	True		False	state
+TX NOO	2025	Brass Professional Center	San Antonio	TX	office	31751641.56	Benchmark 2020-B18 Mortgage Trust|0001816147	13	2030-08-06	3	2023-07-06	7		True	False	reo	False	state
+TX NOO	2025	MIDTOWN CENTRAL SQUARE	Houston	TX	office	30650267.51	Wells Fargo Commercial Mortgage Trust 2022-C62|0001916018	3	2032-03-06	1	2025-08-06	7	2025-05-02	True	False	reo	False	state
+TX NOO	2025	The Colonnade Office Complex	Addison	TX	office	30000000.0	BBCMS Mortgage Trust 2019-C3|0001772527	10	2024-02-06	5	2024-03-06	98		True	True		False	state
+TX NOO	2025	3000 Post Oak Boulevard	Houston	TX	office	30000000.0	Benchmark 2020-B17 Mortgage Trust|0001802215	15	2025-03-01	4	2025-10-01	98		True	False	matured	False	state
+TX NOO	2025	SUGAR CREEK CENTER	Sugar Land	TX	office	26575622.5	Wells Fargo Commercial Mortgage Trust 2019-C52|0001780678	8	2029-06-06	3	2024-07-06	98		True	True		False	state
+TX NOO	2025	Preston Plaza	Dallas	TX	office	25478422.74	JPMDB Commercial Mortgage Securities Trust 2017-C7|0001716186	17	2027-08-06	3	2025-02-06	7		True	False	reo	False	state
+TX NOO	2025	CROWNE PLAZA DALLAS	Dallas	TX	hotel	24690487.51	Wells Fargo Commercial Mortgage Trust 2017-C39|0001710798	15	2027-07-04	0	2025-09-04	3	2020-10-04	True	False	ss	False	state
+TX NOO	2025	Copeland Tower And Stadium Place	Arlington	TX	office	19349630.16	UBS Commercial Mortgage Trust 2018-C12|0001744982	9	2028-07-01	3	2022-06-01	7		True	False	reo	False	state
+TX NOO	2025	Permian Basin Office	Midland	TX	office	17753658.14	GS Mortgage Securities Trust 2019-GC42|0001787000	25	2029-09-06	A	2025-09-05	7		True	False	reo	False	state
+TX NOO	2025	Deerbrook Medical Center	Humble	TX	office	16279742.1	Benchmark 2023-B39 Mortgage Trust|0001979859	20	2033-06-06	3	2025-01-06	2		True	True		False	state
+TX NOO	2025	THE COLONNADE OFFICE COMPLEX	Addison	TX	office	15000000.0	Wells Fargo Commercial Mortgage Trust 2019-C50|0001770572	8	2024-02-06	5	2024-03-06	13		True	True		False	state
+TX NOO	2025	3000 Post Oak Boulevard	Houston	TX	office	15000000.0	DBJPM 2020-C9 Mortgage Trust|0001818254	18	2025-03-01	4	2025-10-01	98		True	False	matured	False	state
+TX NOO	2025	GRANDVIEW SHOPPING CENTER	San Antonio	TX	retail	14754944.4	UBS Commercial Mortgage Trust 2017-C4|0001716263	18	2027-09-06	B	2025-09-06	98		True	False	ss	False	state
+TX NOO	2025	GALLERIA OAKS	Austin	TX	retail	14224181.67	Wells Fargo Commercial Mortgage Trust 2018-C43|0001729832	15	2028-02-06	3	2024-12-06	2		True	True		False	state
+TX NOO	2025	Staybridge Suites - Austin Airport	Austin	TX	hotel	13000000.0	BBCMS Mortgage Trust 2023-5C23|0001998392	17	2028-11-06	3	2025-06-06	98		True	True		False	state
+TX NOO	2025	Brass Professional Center	San Antonio	TX	office	12137477.59	DBJPM 2020-C9 Mortgage Trust|0001818254	21	2030-08-06	3	2023-07-06	7		True	False	reo	False	state
+TX NOO	2025	Brass Professional Center	San Antonio	TX	office	12137477.59	BENCHMARK 2020-B19 MORTGAGE TRUST|0001821946	26	2030-08-06	3	2023-07-06	7		True	False	reo	False	state
+TX NOO	2025	THE COLONNADE OFFICE COMPLEX	Addison	TX	office	10000000.0	Wells Fargo Commercial Mortgage Trust 2019-C50|0001770572	8B	2024-02-06	5	2024-03-06	13		True	True		True	state
+TX NOO	2025	Fairfield Inn & Suites Lubbock	Lubbock	TX	hotel	8535008.31	Morgan Stanley Capital I Trust 2019-H6|0001773339	23	2029-04-06	2	2025-07-06	98		True	False	ss	False	state
+TX NOO	2025	STAYBRIDGE SUITES ODESSA INTERSTATE HIGHWAY 20	Odessa	TX	hotel	8098054.24	Wells Fargo Commercial Mortgage Trust 2019-C50|0001770572	38	2029-04-06	3	2022-10-06	7		True	False	reo	False	state
+TX NOO	2025	Colony Retail	The Colony	TX	retail	7682956.67	Benchmark 2019-B10 Mortgage Trust|0001766367	42	2029-03-01		2025-10-01	13		True	False	ss	False	state
+TX NOO	2025	TEXAS PARKWAY SHOPPING CENTER	Missouri City	TX	retail	7575000.0	BMO 2024-C8 Mortgage Trust|0002012263	17	2034-03-06	B	2025-09-06	13		True	False	ss	False	state
+TX NOO	2025	A-Affordable Storage - Waxahachie	Midlothian	TX	other	7346606.95	BBCMS Mortgage Trust 2022-C14|0001901814	34	2032-01-06	3	2025-04-06	2		True	True		False	state
+TX NOO	2025	La Quinta - College Station	College Station	TX	hotel	5948730.43	UBS Commercial Mortgage Trust 2018-C14|0001758292	33	2028-11-06	0	2025-10-06	98	2025-07-16	True	True		False	state
+TX NOO	2025	GALVESTON SELF STORAGE	Galveston	TX	other	5199444.04	BANK 2022-BNK40|0001907569	35	2027-03-01	B	2025-09-01	9		True	False	ss	False	state
+TX NOO	2025	24 Hour Fitness - Cedar Hill Village	Cedar Hill	TX	retail	4235000.0	UBS Commercial Mortgage Trust 2018-C12|0001744982	58	2025-07-06	5	2020-07-06	7		True	False	reo	False	state
+TX NOO	2025	1111 STUDEWOOD	Houston	TX	retail	4109690.27	BANK 2017-BNK5|0001706303	54	2027-06-01	1	2025-08-01	13		True	False	ss	False	state
+TX NOO	2025	WALGREENS - RICHARDSON, TX	Richardson	TX	retail	3376775.0	Wells Fargo Commercial Mortgage Trust 2019-C51|0001776721	46	2029-05-11	1	2025-08-11	13		True	False	ss	False	state
+TX NOO	2025	THE COLONNADE OFFICE COMPLEX	Addison	TX	office	3000000.0	Wells Fargo Commercial Mortgage Trust 2019-C50|0001770572	8A	2024-02-06	5	2024-03-06	13		True	True		True	state
+TX NOO	2025	WALGREENS - FORT WORTH TX	Fort Worth	TX	retail	2900000.0	BANK 2021-BNK37|0001889297	62	2031-11-01	0	2025-10-01	13		True	False	ss	False	state
+DC MF	2025	Cunningham Apartments	Washington	DC	MF	18500000.0	Benchmark 2024-V11 Mortgage Trust|0002039535	19	2029-11-06	3	2025-03-06	98		True	True		False	state
+DC NOO	2025	Lafayette Centre	Washington	DC	office	82500000.0	GS Mortgage Securities Trust 2017-GS5|0001693737	2	2027-03-06	0	2025-10-06	98		True	False	ss	False	state
+DC NOO	2025	Lafayette Centre	Washington	DC	office	80250000.0	GS Mortgage Securities Trust 2017-GS6|0001704459	2	2027-03-06	0	2025-10-06	98		True	False	ss	False	state
+DC NOO	2025	LAFAYETTE CENTRE	Washington	DC	office	80250000.0	GS Mortgage Securities Trust 2017-GS7|0001710765	3	2027-03-06	B	2025-09-06	13		True	False	ss	False	state
+DC NOO	2025	D.C. Office Portfolio		DC	office	68677812.16	BANK 2017-BNK4|0001698685	1	2027-03-01	1	2025-08-01	13		True	False	ss	False	state
+DC NOO	2025	1100 First Street NE	Washington	DC	office	65000000.0	Benchmark 2021-B30 Mortgage Trust|0001885855	5	2031-10-01	1	2025-08-01	2		True	True		False	state
+DC NOO	2025	Unizo Four for 1100 First Street	Washington	DC	office	65000000.0	BBCMS Mortgage Trust 2021-C12|0001891818	3	2031-10-01	3	2025-03-01	2		True	True		False	state
+DC NOO	2025	1100 First Street NE	Washington	DC	office	60000000.0	BBCMS Mortgage Trust 2022-C14|0001901814	3	2031-10-01	1	2025-08-01	2		True	True		False	state
+DC NOO	2025	Braddock Metro Center	Alexandria	VA	office	42626793.56	BENCHMARK 2018-B2 Mortgage Trust|0001728339	13	2028-02-06	3	2024-11-06	2		True	True		False	county
+DC NOO	2025	Reston Eastpointe	Reston	VA	office	38000000.0	JPMCC Commercial Mortgage Securities Trust 2017-JP5|0001695154	12	2023-12-01	5	2025-07-01	98		True	True		False	county
+DC NOO	2025	D.C. Office Portfolio		DC	office	34338906.08	Morgan Stanley Bank of America Merrill Lynch Trust 2017-C33|0001702746	8	2027-03-01	1	2025-08-01	13		True	False	ss	False	state
+DC NOO	2025	2U Headquarters	Lanham	MD	office	31875364.55	CCUBS Commercial Mortgage Trust 2017-C1|0001720748	7	2027-11-06	3	2024-08-06	11	2025-04-22	True	True		False	county
+DC NOO	2025	Braddock Metro Center	Alexandria	VA	office	28932212.8	CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-B2|0001731044	12	2028-02-06	3	2025-05-06	2		True	True		False	county
+DC NOO	2025	TAKOMA METRO CENTER	Washington	DC	other	27600000.0	Wells Fargo Commercial Mortgage Trust 2019-C54|0001791239	6	2029-10-06	0	2025-10-06	9	2025-06-05	True	True		False	state
+DC NOO	2025	4201 Connecticut Avenue Northwest	Washington	DC	office	21000000.0	BBCMS Mortgage Trust 2019-C3|0001772527	16	2029-05-06	3	2025-03-06	98		True	True		False	state
+DC NOO	2025	1100 First Street NE	Washington	DC	office	21000000.0	BBCMS Mortgage Trust 2022-C15|0001913593	18	2031-10-01	1	2025-08-01	2		True	True		False	state
+DC NOO	2025	2U HEADQUARTERS	LANHAM	MD	office	18750214.58	UBS Commercial Mortgage Trust 2017-C6|0001721905	13	2027-11-06	3	2024-08-06	11	2025-04-06	True	True		False	county
+DC NOO	2025	7828 Georgia Ave NW	Washington	DC	retail	13520000.0	Benchmark 2021-B25 Mortgage Trust|0001851115	30	2031-04-06	0	2025-10-06	2		True	True		False	state
+DC NOO	2025	Quince Diamond Executive Park	Gaithersburg	MD	office	8183806.38	UBS Commercial Mortgage Trust 2019-C16|0001769322	28	2029-03-06	3	2024-05-06	13		True	True		False	county
+NYC MF	2026	2 Washington Street	New York	NY	MF	80000000.0	Benchmark 2021-B29 Mortgage Trust|0001880187	4	2031-08-06	3	2026-04-06	98		True	True		False	county
+NYC MF	2026	Yorkshire Towers	New York	NY	MF	70000000.0	BMO 2022-C2 Mortgage Trust|0001932997	1	2027-06-06	0	2026-10-06	8	2025-11-07	False	True		False	county
+NYC MF	2026	Yorkshire Towers	New York	NY	MF	66000000.0	Benchmark 2022-B36 Mortgage Trust|0001927678	2	2027-06-06	0	2026-10-06	8	2025-11-07	False	True		False	county
+NYC MF	2026	Yorkshire Towers	New York	NY	MF	65000000.0	BBCMS Mortgage Trust 2022-C16|0001924780	2	2027-06-06	0	2026-10-06	8	2025-11-07	False	True		False	county
+NYC MF	2026	Yorkshire Towers	New York	NY	MF	60000000.0	Citigroup Commercial Mortgage Trust 2022-GC48|0001924870	1	2027-06-06	0	2026-10-06	8	2025-11-07	False	True		False	county
+NYC MF	2026	The Rockwell	New Rochelle	NY	MF	54000000.0	BMO 2025-5C13 Mortgage Trust|0002061933	1	2030-12-06	0	2026-10-05		2026-07-02	False	True		False	county
+NYC MF	2026	88 North 1st Street	Brooklyn	NY	MF	43200000.0	BMO 2024-5C7 Mortgage Trust|0002038433	11	2029-10-06	1	2026-08-06	8	2025-12-19	False	True		False	county
+NYC MF	2026	3004 Heath Avenue	Bronx	NY	MF	39000000.0	BBCMS Mortgage Trust 2022-C14|0001901814	8	2031-12-06	3	2026-02-06	2		True	True		False	county
+NYC MF	2026	832/834 Lexington Avenue	Brooklyn	NY	MF	38000000.0	CITIGROUP COMMERCIAL MORTGAGE TRUST 2020-GC46|0001800294	10	2030-02-06	0	2026-10-06	2		True	True		False	county
+NYC MF	2026	Yorkshire Towers	New York	NY	MF	37000000.0	BMO 2022-C3 Mortgage Trust|0001942599	3	2027-06-06	0	2026-10-06	8	2025-11-07	False	True		False	county
+NYC MF	2026	Jersey City Group 2	Jersey City	NJ	MF	32217696.11	JPMDB Commercial Mortgage Securities Trust 2019-COR6|0001792158	10	2029-11-01	3	2026-02-01	1		True	True		False	county
+NYC MF	2026	26 PRINCE	NEW YORK	NY	MF	32000000.0	CD 2018-CD7 Mortgage Trust|0001746406	8	2028-06-01	3	2021-03-01	2		True	True		False	county
+NYC MF	2026	92-96 Highland Avenue	Jersey City	NJ	MF	31222735.39	Benchmark 2019-B14 Mortgage Trust|0001790013	17	2029-11-01	2	2026-07-01	2		True	True		False	county
+NYC MF	2026	3143-3149 Kennedy Boulevard	Jersey City	NJ	MF	30306998.38	Benchmark 2019-B14 Mortgage Trust|0001790013	18	2029-11-01	2	2026-07-01	2		True	True		False	county
+NYC MF	2026	2 Washington Street	New York	NY	MF	26500000.0	3650R 2021-PF1 Commercial Mortgage Trust|0001890702	14	2031-08-06	3	2026-04-06	98		True	True		False	county
+NYC MF	2026	2 Washington Street	New York	NY	MF	25000000.0	Benchmark 2021-B28 Mortgage Trust|0001871630	20	2031-08-06	3	2026-04-06	98		True	True		False	county
+NYC MF	2026	Brooklyn Multi Portfolio	Brooklyn	NY	MF	22500000.0	Benchmark 2021-B28 Mortgage Trust|0001871630	24	2031-08-06	3	2026-05-06	98		True	True		False	county
+NYC MF	2026	65 4th Avenue	Brooklyn	NY	MF	21000000.0	BMO 2024-5C7 Mortgage Trust|0002038433	17	2029-10-06	1	2026-08-06		2026-05-29	False	True		False	county
+NYC MF	2026	Teller Avenue Portfolio	Bronx	NY	MF	18543369.2	Wells Fargo Commercial Mortgage Trust 2025-5C3|0002047317	14	2030-01-06	3	2026-05-06	2		True	True		False	county
+NYC MF	2026	Hayes Court	Jackson Heights	NY	MF	17100000.0	BBCMS Mortgage Trust 2021-C12|0001891818	21	2031-11-01	3	2024-03-01	3		True	True		False	county
+NYC MF	2026	7105 - 7115 37TH AVENUE	Jackson Heights	NY	MF	14500000.0	UBS Commercial Mortgage Trust 2019-C18|0001793856	18	2029-09-05	3	2023-08-05	2		True	True		False	county
+NYC MF	2026	Bronx Multifamily Portfolio	Bronx	NY	MF	14210000.0	BBCMS Mortgage Trust 2020-C7|0001812604	19	2030-04-01	3	2024-04-01	2		True	True		False	county
+NYC MF	2026	836 DEKALB AVENUE	Brooklyn	NY	MF	12500000.0	CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC43|0001791183	18	2029-10-06	3	2026-06-06	13		True	True		False	county
+NYC MF	2026	1433 DEKALB AVENUE	Brooklyn	NY	MF	12500000.0	CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC43|0001791183	19	2029-10-06	3	2025-10-06	2		True	True		False	county
+NYC MF	2026	105-107 VANDERVEER STREET & 96 DE SALES PLACE	Brooklyn	NY	MF	12200000.0	CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC43|0001791183	20	2029-10-06	B	2026-09-06	13		True	False	ss	False	county
+NYC MF	2026	1442 LEXINGTON AVE	New York	NY	MF	11600000.0	Wells Fargo Commercial Mortgage Trust 2018-C44|0001736659	25	2023-05-06	5	2020-04-06	7		True	False	reo	False	county
+NYC MF	2026	884 RIVERSIDE DRIVE	New York	NY	MF	10575000.0	WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C60|0001867467	23	2031-06-06	3	2026-01-06	2		True	True		False	county
+NYC MF	2026	97 Second Avenue	New York	NY	MF	9300000.0	Morgan Stanley Capital I Trust 2019-L2|0001766660	32	2029-02-01	3	2025-07-01	2		True	True		False	county
+NYC MF	2026	1281 Hoe Avenue	Bronx	NY	MF	8450000.0	BMO 2024-5C4 Mortgage Trust|0002016125	29	2029-04-06	3	2026-04-06	2		True	True		False	county
+NYC MF	2026	322 GRAHAM AVENUE	Brooklyn	NY	MF	8200000.0	BBCMS Mortgage Trust 2024-5C27|0002022685	40	2029-02-06	3	2026-05-06	13		True	True		False	county
+NYC MF	2026	302 GRAHAM AVENUE	Brooklyn	NY	MF	8000000.0	Benchmark 2024-V8 Mortgage Trust|0002024274	30	2029-06-06	1	2026-08-06			True	False	ss	False	county
+NYC MF	2026	105 VAN CORTLANDT PARK	Yonkers	NY	MF	7868832.47	UBS Commercial Mortgage Trust 2019-C18|0001793856	37	2029-12-06	2	2026-07-06			True	False	ss	False	county
+NYC MF	2026	The Rockwell	New Rochelle	NY	MF	7250000.0	BMO 2026-5C15 Mortgage Trust|0002128774	24	2030-12-06	0	2026-10-05		2026-07-02	False	True		False	county
+NYC MF	2026	Upper West Side Mixed-Use	New York	NY	MF	6600000.0	GS Mortgage Securities Trust 2020-GSA2|0001833522	31	2030-11-06	0	2026-10-06	3		True	False	ss	False	county
+NYC MF	2026	372 Baltic Street	Brooklyn	NY	MF	6275000.0	BBCMS Mortgage Trust 2023-C19|0001966434	31	2033-03-06	3	2024-07-06	2		True	True		False	county
+NYC MF	2026	856 Greene Avenue	Brooklyn	NY	MF	6200000.0	Morgan Stanley Capital I Trust 2019-H6|0001773339	31	2029-04-06	3	2021-03-06	7		True	False	reo	False	county
+NYC MF	2026	47 East 129th St	New York	NY	MF	5500000.0	BBCMS Mortgage Trust 2023-5C23|0001998392	26	2028-10-06	3	2025-02-06	2		True	True		False	county
+NYC MF	2026	1337 Nostrand Ave	Brooklyn	NY	MF	4650000.0	BMO 2024-5C6 Mortgage Trust|0002034419	31	2029-09-06	3	2026-06-06	98		True	True		False	county
+NYC NOO	2026	One SoHo Square	New York	NY	office	135000000.0	Benchmark 2021-B28 Mortgage Trust|0001871630	1	2028-08-06	B	2026-09-06	98		True	False	ss	False	county
+NYC NOO	2026	One SoHo Square	New York	NY	office	112000000.0	Benchmark 2021-B29 Mortgage Trust|0001880187	1	2028-08-06	B	2026-09-06	98		True	False	ss	False	county
+NYC NOO	2026	WORLDWIDE PLAZA	New York	NY	office	100000000.0	GS Mortgage Securities Trust 2017-GS8|0001718483	1	2027-11-06	3	2025-11-06	2	2025-01-24	True	True		False	county
+NYC NOO	2026	685 FIFTH AVENUE RETAIL	New York	NY	retail	100000000.0	BANK 2018-BNK14|0001749973	1	2028-07-01	0	2026-10-01	13		True	False	ss	False	county
+NYC NOO	2026	1384 Broadway	New York	NY	office	88000000.0	CD 2017-CD3 Mortgage Trust|0001693368	2	2027-01-06	0	2026-10-06	6		True	False	ss	False	county
+NYC NOO	2026	28-40 West 23rd Street	New York	NY	other	80000000.0	Benchmark 2024-V7 Mortgage Trust|0002016841	1	2029-04-06	0	2026-10-06		2026-03-26	False	True		False	county
+NYC NOO	2026	8 Times Square & 1460 Broadway	New York	NY	other	75000000.0	CITIGROUP COMMERCIAL MORTGAGE TRUST 2016-P6|0001690255	1	2026-11-06	A	2026-09-06	98		True	False	ss	False	county
+NYC NOO	2026	85 Tenth Avenue	New York	NY	other	75000000.0	CD 2017-CD3 Mortgage Trust|0001693368	3	2026-12-06	A	2026-09-06	98		True	False	ss	False	county
+NYC NOO	2026	250 Livingston Street	Brooklyn	NY	office	75000000.0	GS Mortgage Securities Trust 2019-GC40|0001778232	2	2029-06-06	3	2025-09-06	98		True	True		False	county
+NYC NOO	2026	141 Livingston Street	Brooklyn	NY	office	75000000.0	Benchmark 2021-B24 Mortgage Trust|0001844998	4	2031-03-06	0	2026-10-06	8	2025-12-24	False	True		False	county
+NYC NOO	2026	ONE SOHO SQUARE	New York	NY	office	75000000.0	BANK 2021-BNK37|0001889297	4	2028-08-06	0	2026-10-06	13		True	False	ss	False	county
+NYC NOO	2026	214-224 WEST 29TH STREET	New York	NY	office	74000000.0	BANK 2019-BNK20|0001784958	3	2029-07-01	3	2025-04-01	13		True	True		False	county
+NYC NOO	2026	85 BROAD STREET	New York	NY	office	72000000.0	CSAIL 2017-C8 Commercial Mortgage Trust|0001708131	1B	2027-06-05	0	2026-10-05	2		True	True		True	county
+NYC NOO	2026	85 BROAD STREET	New York	NY	office	70000000.0	CSAIL 2017-C8 Commercial Mortgage Trust|0001708131	1	2027-06-05	0	2026-10-05	2		True	True		False	county
+NYC NOO	2026	90 HUDSON	Jersey City	NJ	office	70000000.0	Benchmark 2018-B1 Mortgage Trust|0001722194	1	2027-11-01	3	2025-12-01	5		True	True		False	county
+NYC NOO	2026	65 Broadway	New York	NY	office	69500000.0	CF 2019-CF1 Mortgage Trust|0001771200	4Sb	2028-12-06		2024-06-06	8	2025-12-02	False	True		False	county
+NYC NOO	2026	111 Livingston Street	Brooklyn	NY	office	67000000.0	CD 2017-CD3 Mortgage Trust|0001693368	7	2027-01-06	0	2026-10-06	6		True	False	ss	False	county
+NYC NOO	2026	16 COURT STREET	Brooklyn	NY	office	66600000.0	Wells Fargo Commercial Mortgage Trust 2017-C42|0001723291	2	2027-11-01	3	2025-05-01	2		True	True		False	county
+NYC NOO	2026	685 FIFTH AVENUE RETAIL	New York	NY	retail	60000000.0	BANK 2018-BNK15|0001756271	4	2028-07-01	0	2026-10-01	13		True	False	ss	False	county
+NYC NOO	2026	681 Fifth Avenue	New York	NY	other	57500000.0	CITIGROUP COMMERCIAL MORTGAGE TRUST 2016-P6|0001690255	2	2026-11-06	3	2023-11-06	7	2020-07-02	True	False	reo	False	county
+NYC NOO	2026	The Essex	New York	NY	other	56900000.0	Benchmark 2019-B14 Mortgage Trust|0001790013	4	2026-11-01	0	2026-10-01	98		True	False	ss	False	county
+NYC NOO	2026	1166 AVENUE OF THE AMERICAS	New York	NY	office	56250000.0	BBCMS Mortgage Trust 2017-C1|0001696707	2	2027-02-06	3	2024-12-06	2		True	True		False	county
+NYC NOO	2026	1501 Broadway	New York	NY	other	55000000.0	Benchmark 2020-IG1 Mortgage Trust|0001801338	5	2030-01-06	0	2026-10-06		2026-07-02	False	True		False	county
+NYC NOO	2026	2 Executive	Fort Lee	NJ	other	54500000.0	BBCMS Mortgage Trust 2023-C19|0001966434	3	2033-04-06	3	2024-06-06	98		True	True		False	county
+NYC NOO	2026	445 SOUTH STREET	Morristown	NJ	office	53600000.0	BANK 2019-BNK19|0001780859	7	2029-07-01	3	2026-04-01	13		True	True		False	county
+NYC NOO	2026	250 Livingston Street	Brooklyn	NY	office	50000000.0	BENCHMARK 2019-B12 MORTGAGE TRUST|0001781089	9	2029-06-06	3	2025-09-06	98		True	True		False	county
+NYC NOO	2026	1501 Broadway	New York	NY	other	50000000.0	Benchmark 2020-B17 Mortgage Trust|0001802215	6	2030-01-06	0	2026-10-06		2026-07-02	False	True		False	county
+NYC NOO	2026	ONE SOHO SQUARE	New York	NY	office	50000000.0	BBCMS Mortgage Trust 2021-C11|0001881326	1	2028-08-06	0	2026-10-06	13		True	False	ss	False	county
+NYC NOO	2026	28-40 West 23rd Street	New York	NY	other	50000000.0	BMO 2024-5C4 Mortgage Trust|0002016125	3	2029-04-06	0	2026-10-06		2026-03-26	False	True		False	county
+NYC NOO	2026	GATEWAY I & II	New York	NY	other	49961695.63	JPMDB Commercial Mortgage Securities Trust 2017-C5|0001699099	6	2027-02-06	3	2025-08-06	2		True	True		False	county
+NYC NOO	2026	315-325 W 36th Street	New York	NY	office	47000000.0	COMM 2018-COR3 Mortgage Trust|0001735733	7	2028-03-06	3	2024-04-06	7		True	False	reo	False	county
+NYC NOO	2026	85 Broad Street	New York	NY	office	45000000.0	CSAIL 2017-CX9 Commercial Mortgage Trust|0001716602	7	2027-06-05		2026-10-05	2		True	True		False	county
+NYC NOO	2026	200 Park Avenue	Florham Park	NJ	office	45000000.0	UBS Commercial Mortgage Trust 2018-C8|0001727836	6	2028-02-06	0	2026-10-06	2		True	True		False	county
+NYC NOO	2026	16 Court Street	Brooklyn	NY	office	44400000.0	CCUBS Commercial Mortgage Trust 2017-C1|0001720748	3	2027-11-01	3	2025-05-01	2		True	True		False	county
+NYC NOO	2026	20 Times Square	New York	NY	other	43164555.3	UBS Commercial Mortgage Trust 2018-C11|0001740040	1	2026-05-05	5	2026-09-05	98		True	True		False	county
+NYC NOO	2026	COLUMBIA PARK SHOPPING CENTER	North Bergen	NJ	retail	42931419.46	Wells Fargo Commercial Mortgage Trust 2017-C39|0001710798	5	2027-06-06	0	2026-10-06	8	2025-12-03	False	True		False	county
+NYC NOO	2026	QUEENS PLACE	Elmhurst	NY	retail	42000000.0	CSAIL 2018-CX12 Commercial Mortgage Trust|0001745511	5	2028-05-05	3	2025-07-05	2		True	True		False	county
+NYC NOO	2026	599 Broadway	New York	NY	retail	40000000.0	BENCHMARK 2018-B2 Mortgage Trust|0001728339	17	2028-02-01	3	2025-12-01	2		True	True		False	county
+NYC NOO	2026	65 Broadway	New York	NY	office	40000000.0	CF 2019-CF1 Mortgage Trust|0001771200	4	2028-12-06		2026-10-06	8	2025-12-02	False	True		False	county
+NYC NOO	2026	DITSON BUILDING	New York	NY	office	37500000.0	BANK 2018-BNK13|0001744707	11	2028-08-01	3	2026-03-01	2		True	True		False	county
+NYC NOO	2026	90 FIFTH AVENUE	New York	NY	other	37000000.0	GS Mortgage Securities Trust 2017-GS7|0001710765	11	2027-07-06	3	2026-03-06	2		True	True		False	county
+NYC NOO	2026	Center 78	Warren	NJ	office	35863276.94	CSAIL 2017-CX9 Commercial Mortgage Trust|0001716602	11	2027-08-09	3	2025-08-09	7		True	False	reo	False	county
+NYC NOO	2026	The Essex	New York	NY	other	35100000.0	COMM 2019-GC44 Mortgage Trust|0001792157	10	2026-11-01	0	2026-10-01	98		True	False	ss	False	county
+NYC NOO	2026	Hyatt Regency Jersey City	Jersey City	NJ	hotel	35000000.0	CITIGROUP COMMERCIAL MORTGAGE TRUST 2016-P6|0001690255	7	2026-10-01	5	2026-09-01	98	2021-03-01	True	True		False	county
+NYC NOO	2026	WORLDWIDE PLAZA	New York	NY	office	35000000.0	GS Mortgage Securities Trust 2018-GS9|0001731056	9	2027-11-06	3	2025-11-06	2		True	True		False	county
+NYC NOO	2026	599 Broadway	New York	NY	retail	35000000.0	BENCHMARK 2018-B3 COMMERCIAL MORTGAGE TRUST|0001734103	12	2028-02-01	3	2025-12-01	2		True	True		False	county
+NYC NOO	2026	22 W 38th Street	New York	NY	office	34750000.0	UBS Commercial Mortgage Trust 2018-C9|0001731058	7	2028-03-06	3	2023-01-06	7		True	False	reo	False	county
+NYC NOO	2026	681 Fifth Avenue	New York	NY	other	34000000.0	CFCRE 2016-C7 Mortgage Trust|0001690110	6	2026-11-06	3	2023-11-06	7	2020-07-02	True	False	reo	False	county
+NYC NOO	2026	85 Broad Street	New York	NY	office	34000000.0	UBS Commercial Mortgage Trust 2017-C2|0001711142	6	2027-06-05	0	2026-10-05	2		True	True		False	county
+NYC NOO	2026	26 Broadway	New York	NY	office	33900000.0	Morgan Stanley Capital I Trust 2022-L8|0001912724	5	2032-02-06	3	2026-06-06	98		True	True		False	county
+NYC NOO	2026	26 Broadway	New York	NY	office	33900000.0	BBCMS Mortgage Trust 2022-C15|0001913593	10	2032-02-06	3	2026-06-06	98		True	True		False	county
+NYC NOO	2026	90 FIFTH AVENUE	New York	NY	other	33750000.0	GS Mortgage Securities Trust 2017-GS8|0001718483	13	2027-07-06	3	2026-03-06	2		True	True		False	county
+NYC NOO	2026	90 FIFTH AVENUE	New York	NY	other	33750000.0	GS Mortgage Securities Trust 2018-GS9|0001731056	10	2027-07-06	3	2026-03-06	2		True	True		False	county
+NYC NOO	2026	75 BROAD STREET	New York	NY	office	33000000.0	UBS Commercial Mortgage Trust 2017-C1|0001706060	7	2027-04-05	0	2026-10-05	1	2025-08-04	True	False	ss	False	county
+NYC NOO	2026	384-390 Fulton Street	New York City	NY	other	32000000.0	Morgan Stanley Capital I Trust 2021-L7|0001883246	9	2026-10-06	4	2026-10-06			False	False	matured	False	county
+NYC NOO	2026	16 East 40th Street	New York	NY	office	31500000.0	CD 2017-CD3 Mortgage Trust|0001693368	15	2027-01-06	3	2023-03-06	2		True	True		False	county
+NYC NOO	2026	1140 AVENUE OF THE AMERICAS	New York	NY	office	30000000.0	Wells Fargo Commercial Mortgage Trust 2016-C37|0001688957	6	2026-07-06	5	2025-03-06	2		True	True		False	county
+NYC NOO	2026	WORLDWIDE PLAZA	New York	NY	office	30000000.0	Benchmark 2018-B1 Mortgage Trust|0001722194	5	2027-11-06	3	2025-11-06	2	2025-01-24	True	True		False	county
+NYC NOO	2026	Worldwide Plaza	New York	NY	office	30000000.0	BENCHMARK 2018-B2 Mortgage Trust|0001728339	10 A-2-C2	2027-11-06	3	2025-11-06	2		True	True		False	county
+NYC NOO	2026	90 Hudson	Jersey City	NJ	office	30000000.0	BENCHMARK 2018-B2 Mortgage Trust|0001728339	21	2027-11-01	3	2025-12-01	5		True	True		False	county
+NYC NOO	2026	315-325 W 36th Street	New York	NY	office	30000000.0	BENCHMARK 2018-B3 COMMERCIAL MORTGAGE TRUST|0001734103	15	2028-03-06	3	2024-04-06	7		True	False	reo	False	county
+NYC NOO	2026	90 Hudson	Jersey City	NJ	office	30000000.0	BENCHMARK 2018-B3 COMMERCIAL MORTGAGE TRUST|0001734103	16	2027-11-01	3	2025-12-01	5		True	True		False	county
+NYC NOO	2026	Cross Island Plaza	Rosedale	NY	office	30000000.0	BMO 2023-C5 Mortgage Trust|0001972920	8	2033-05-06	0	2026-10-06	98		True	False	ss	False	county
+NYC NOO	2026	111 LIVINGSTON STREET	Brooklyn	NY	office	29000000.0	CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P7|0001700668	13	2027-01-06	B	2026-09-06	6		True	False	ss	False	county
+NYC NOO	2026	1166 AVENUE OF THE AMERICAS	New York	NY	office	28750000.0	Wells Fargo Commercial Mortgage Trust 2017-RB1|0001699462	8	2027-02-06	3	2024-12-06	2		True	True		False	county
+NYC NOO	2026	681 Fifth Avenue	New York	NY	other	28500000.0	CD 2017-CD3 Mortgage Trust|0001693368	17	2026-11-06	3	2023-11-06	7	2020-07-02	True	False	reo	False	county
+NYC NOO	2026	184 Liberty Corner Road	Warren	NJ	office	28000000.0	UBS Commercial Mortgage Trust 2017-C3|0001713226	10	2027-08-09	3	2025-12-09	7		True	False	reo	False	county
+NYC NOO	2026	524 Courtlandt Avenue	Bronx	NY	other	27700000.0	Benchmark 2021-B29 Mortgage Trust|0001880187	12	2026-09-06	4	2026-10-06			False	False	matured	False	county
+NYC NOO	2026	20 West 37th Street	New York	NY	other	27500000.0	GS Mortgage Securities Trust 2017-GS5|0001693737	16	2027-01-06	3	2024-05-06	7		True	False	reo	False	county
+NYC NOO	2026	55 Prospect Street	Brooklyn	NY	office	27322422.54	Benchmark 2018-B8 Mortgage Trust|0001758901	15	2023-09-06	5	2026-09-06	98	2025-09-10	True	True		False	county
+NYC NOO	2026	65 Broadway	New York	NY	office	26500000.0	CF 2019-CF1 Mortgage Trust|0001771200	41004-B	2028-12-06		2026-10-06	8	2025-12-02	False	True		False	county
+NYC NOO	2026	Greenleaf at Howell	Howell	NJ	retail	25318156.66	Benchmark 2019-B11 Mortgage Trust|0001775756	15	2029-05-01	0	2024-06-01	1	2023-10-31	True	False	ss	False	county
+NYC NOO	2026	One SoHo Square	New York	NY	office	25176796.0	3650R 2021-PF1 Commercial Mortgage Trust|0001890702	15	2028-08-06	B	2026-09-06	98		True	False	ss	False	county
+NYC NOO	2026	8 Times Square & 1460 Broadway	New York	NY	other	25000000.0	CD 2017-CD3 Mortgage Trust|0001693368	21	2026-11-06	0	2026-10-06	98		True	False	ss	False	county
+NYC NOO	2026	85 TENTH AVENUE	New York	NY	office	25000000.0	Bank of America Merrill Lynch Commercial Mortgage Trust 2017-BNK3|0001694649	4	2026-12-06	B	2026-09-06	13		True	False	ss	False	county
+NYC NOO	2026	85 TENTH AVENUE	New York	NY	office	25000000.0	Bank of America Merrill Lynch Commercial Mortgage Trust 2017-BNK3|0001694649	4A	2026-12-06	B	2026-09-06	13		True	False	ss	True	county
+NYC NOO	2026	141 FIFTH AVENUE	New York	NY	retail	25000000.0	Morgan Stanley Bank of America Merrill Lynch Trust 2017-C33|0001702746	10	2027-05-05	3	2025-06-05	5		True	True		False	county
+NYC NOO	2026	236 Atlantic Avenue	Brooklyn	NY	other	25000000.0	CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-C5|0001740450	7	2028-04-06	A	2026-09-06	98		True	False	ss	False	county
+NYC NOO	2026	The Essex	New York	NY	other	25000000.0	BENCHMARK 2019-B15 MORTGAGE TRUST|0001793651	14	2026-11-01	0	2026-10-01	98		True	False	ss	False	county
+NYC NOO	2026	1140 AVENUE OF THE AMERICAS	New York	NY	office	24000000.0	JPMCC Commercial Mortgage Securities Trust 2016-JP4|0001689111	14	2026-07-06	5	2025-03-06	2		True	True		False	county
+NYC NOO	2026	111 Livingston Street	Brooklyn	NY	office	24000000.0	CD 2017-CD4 Mortgage Trust|0001702745	8	2027-01-06	0	2026-10-06	6		True	False	ss	False	county
+NYC NOO	2026	One SoHo Square	New York	NY	office	24000000.0	Morgan Stanley Capital I Trust 2021-L7|0001883246	2-A-3-C-1	2028-08-06		2026-10-06	13		True	False	ss	False	county
+NYC NOO	2026	260 West 36th Street	New York	NY	other	23500000.0	CD 2017-CD4 Mortgage Trust|0001702745	10	2027-03-06	3	2025-09-06	2		True	True		False	county
+NYC NOO	2026	20 Times Square	New York	NY	other	21582303.42	UBS Commercial Mortgage Trust 2018-C12|0001744982	6	2026-05-05	5	2026-09-05	98		True	True		False	county
+NYC NOO	2026	199 Lafayette	New York	NY	retail	21000000.0	Morgan Stanley Capital I Trust 2019-L2|0001766660	19	2029-02-06	3	2023-12-06	7		True	False	reo	False	county
+NYC NOO	2026	85 BROAD STREET	New York	NY	office	20000000.0	CSAIL 2017-C8 Commercial Mortgage Trust|0001708131	1A	2027-06-05	0	2026-10-05	2		True	True		True	county
+NYC NOO	2026	WORLDWIDE PLAZA	New York	NY	office	20000000.0	Benchmark 2018-B1 Mortgage Trust|0001722194	5A	2027-11-06	3	2025-11-06	2	2025-01-24	True	True		True	county
+NYC NOO	2026	Worldwide Plaza	New York	NY	office	20000000.0	BENCHMARK 2018-B2 Mortgage Trust|0001728339	10 A-2-C4	2027-11-06	3	2025-11-06	2		True	True		False	county
+NYC NOO	2026	57 East 11th Street	New York	NY	office	20000000.0	Benchmark 2019-B11 Mortgage Trust|0001775756	20	2029-05-06	2	2026-07-06	7	2021-06-30	True	False	reo	False	county
+NYC NOO	2026	57 East 11th Street	New York	NY	office	20000000.0	GS Mortgage Securities Trust 2019-GC40|0001778232	15	2029-05-06	2	2026-07-06	7	2021-06-30	True	False	reo	False	county
+NYC NOO	2026	ONE SOHO SQUARE	New York	NY	office	20000000.0	BBCMS Mortgage Trust 2021-C11|0001881326	1A	2028-08-06	0	2026-10-06	13		True	False	ss	True	county
+NYC NOO	2026	SPRINGHILL SUITES NEWARK AIRPORT	Newark	NJ	hotel	18503930.92	JPMCC Commercial Mortgage Securities Trust 2017-JP7|0001709967	13	2027-07-06	3	2020-10-06	7		True	False	reo	False	county
+NYC NOO	2026	63 Spring Street	New York	NY	other	18500000.0	CD 2019-CD8 Mortgage Trust|0001782003	17	2029-06-01	3	2020-06-01	2		True	True		False	county
+NYC NOO	2026	25 Jay Street	Brooklyn	NY	other	18500000.0	Benchmark 2020-B17 Mortgage Trust|0001802215	22	2030-02-06	3	2022-12-06	3		True	True		False	county
+NYC NOO	2026	80 PARK PLAZA	Newark	NJ	office	18399783.64	Wells Fargo Commercial Mortgage Trust 2016-C37|0001688957	13	2026-10-06	5	2026-09-06			False	True		False	county
+NYC NOO	2026	80 PARK PLAZA	Newark	NJ	office	17961693.24	JPMCC Commercial Mortgage Securities Trust 2016-JP4|0001689111	18	2026-10-06	5	2026-09-06			False	True		False	county
+NYC NOO	2026	200 Park Avenue	Florham Park	NJ	office	17500000.0	UBS Commercial Mortgage Trust 2018-C9|0001731058	21	2028-02-06	0	2026-10-06	2		True	True		False	county
+NYC NOO	2026	One SoHo Square	New York	NY	office	16000000.0	Morgan Stanley Capital I Trust 2021-L7|0001883246	2-A-3-C-2	2028-08-06		2026-10-06	13		True	False	ss	False	county
+NYC NOO	2026	65 Broadway	New York	NY	office	15500000.0	Morgan Stanley Capital I Trust 2019-H6|0001773339	12	2028-12-06	0	2026-10-06	8	2025-12-02	False	True		False	county
+NYC NOO	2026	681 FIFTH AVENUE	New York	NY	other	15000000.0	CSMC 2016-NXSR Commercial Mortgage Trust|0001691198	13	2026-11-06	3	2023-11-06	7		True	False	reo	False	county
+NYC NOO	2026	57 East 11th Street	New York	NY	office	15000000.0	GS Mortgage Securities Trust 2019-GC39|0001771501	16	2029-05-06	2	2026-07-06	7	2021-06-30	True	False	reo	False	county
+NYC NOO	2026	2857 West 8th Street	Brooklyn	NY	other	14300000.0	COMM 2018-COR3 Mortgage Trust|0001735733	20	2028-04-06	0	2026-10-06	2		True	True		False	county
+NYC NOO	2026	205-16 Linden Boulevard	Saint Albans	NY	other	14000000.0	BMO 2025-5C10 Mortgage Trust|0002057363	19	2030-03-06	2	2026-07-06	98		True	False	ss	False	county
+NYC NOO	2026	1-11 South Market Street	Passaic	NJ	other	13758259.44	BENCHMARK 2021-B27 MORTGAGE TRUST|0001862080	25	2026-05-06	4	2026-10-06	11		True	False	matured	False	county
+NYC NOO	2026	350 West Broadway	New York	NY	other	13276797.36	Benchmark 2020-B22 Mortgage Trust|0001833563	20	2030-12-01	0	2026-10-01	7		True	False	reo	False	county
+NYC NOO	2026	592-594 Dean Street	Brooklyn	NY	office	12923413.96	COMM 2017-COR2 Mortgage Trust|0001714154	23	2027-09-06	3	2026-05-06	98		True	True		False	county
+NYC NOO	2026	3 Independence Way	Princeton	NJ	office	12917745.28	Morgan Stanley Capital I Trust 2019-H7|0001778749	17	2029-05-06	0	2026-10-06	9	2026-07-06	True	True		False	county
+NYC NOO	2026	141 Livingston Street	Brooklyn	NY	office	12500000.0	Benchmark 2021-B25 Mortgage Trust|0001851115	31	2031-03-06	0	2026-10-06	8	2025-12-24	False	True		False	county
+NYC NOO	2026	Cross Island Plaza	Rosedale	NY	office	12500000.0	BBCMS 2023-C20|0001981769	23-A-2	2033-05-06		2026-10-06	98		True	False	ss	False	county
+NYC NOO	2026	One SoHo Square	New York	NY	office	11823204.0	Morgan Stanley Capital I Trust 2021-L7|0001883246	2-A-3-C-3	2028-08-06		2026-10-06	13		True	False	ss	False	county
+NYC NOO	2026	COLUMBIA PARK SHOPPING CENTER	North Bergen	NJ	retail	10904580.54	Wells Fargo Commercial Mortgage Trust 2017-C41|0001719199	26	2027-06-06	0	2026-10-06	8	2025-12-03	False	True		False	county
+NYC NOO	2026	140 Charles Street	New York	NY	retail	10250000.0	BBCMS Mortgage Trust 2023-C22|0001994342	20	2033-10-06	2	2026-07-06	98		True	False	ss	False	county
+NYC NOO	2026	3820 BROADWAY	New York	NY	other	10000000.0	Wells Fargo Commercial Mortgage Trust 2022-C62|0001916018	21	2032-03-06	3	2025-03-06	2		True	True		False	county
+NYC NOO	2026	Greenleaf at Howell	Howell	NJ	retail	9554021.26	JPMCC Commercial Mortgage Securities Trust 2019-COR5|0001774801	20	2029-05-01	0	2024-06-01	1	2023-10-31	True	False	ss	False	county
+NYC NOO	2026	Greenleaf at Howell	Howell	NJ	retail	9554021.26	BENCHMARK 2019-B12 MORTGAGE TRUST|0001781089	34	2029-05-01	0	2024-06-01	1	2023-10-31	True	False	ss	False	county
+NYC NOO	2026	3450 BROADWAY	New York	NY	other	8950000.0	Wells Fargo Commercial Mortgage Trust 2022-C62|0001916018	23	2032-02-06	3	2025-03-06	7		True	False	reo	False	county
+NYC NOO	2026	ROCKAWAY COMMONS	Rockaway	NJ	retail	8870091.49	Wells Fargo Commercial Mortgage Trust 2019-C49|0001763001	28	2028-12-06	3	2025-08-06	2		True	True		False	county
+NYC NOO	2026	Tonnelle Square Two	North Bergen	NJ	other	8125000.0	Benchmark 2021-B29 Mortgage Trust|0001880187	36	2026-09-06	5	2026-08-06	98		True	True		False	county
+NYC NOO	2026	180 1ST AVENUE	New York	NY	other	7100000.0	BANK5 2024-5YR11|0002041680	23	2029-11-01	3	2026-05-01	2		True	True		False	county
+NYC NOO	2026	BOONTON INDUSTRIAL	Boonton	NJ	other	6207113.29	WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C60|0001867467	35	2031-07-06	3	2024-07-06	2		True	True		False	county
+NYC NOO	2026	1566 THIRD AVENUE	New York	NY	other	6000000.0	CD 2017-CD5 MORTGAGE TRUST|0001710360	39	2027-06-06	3	2026-05-06	2	2021-02-16	True	True		False	county
+NYC NOO	2026	1815-1817 Putnam Avenue	Ridgewood	NY	other	5650000.0	BMO 2023-5C2 Mortgage Trust|0001994754	28	2028-09-06	3	2026-05-06	98		True	True		False	county
+NYC NOO	2026	2021 Avenue X	Brooklyn	NY	office	5500000.0	BMO 2023-C6 Mortgage Trust|0001987419	28	2033-08-06	3	2024-05-06	2		True	True		False	county
+NYC NOO	2026	452 Broadway	New York	NY	retail	5000000.0	CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-B2|0001731044	46	2028-03-06	0	2026-10-06		2026-01-23	False	True		False	county
+NYC NOO	2026	328 Bowery	New York	NY	retail	5000000.0	Morgan Stanley Capital I Trust 2019-L2|0001766660	43	2029-02-06	2	2026-07-06	98		True	False	ss	False	county
+NYC NOO	2026	534 FLATBUSH AVE-BROOKLYN	Brooklyn	NY	other	4052122.21	CSMC 2016-NXSR Commercial Mortgage Trust|0001691198	29	2026-12-06	3	2024-09-06	2		True	True		False	county
+NYC NOO	2026	93 GRAND STREET	New York	NY	other	3600000.0	UBS Commercial Mortgage Trust 2018-C10|0001736862	47	2028-04-01	1	2026-08-01	13		True	False	ss	False	county
+NYC NOO	2026	1835 AMSTERDAM AVENUE	New York	NY	other	3570000.0	Wells Fargo Commercial Mortgage Trust 2022-C62|0001916018	41	2032-02-06	3	2025-02-06	7		True	False	reo	False	county
+NYC NOO	2026	561 Clinton Street	Brooklyn	NY	other	3500000.0	BMO 2022-C3 Mortgage Trust|0001942599	44	2032-09-06	3	2024-08-06	2		True	True		False	county
+NYC NOO	2026	1624 UNIVERSITY	Bronx	NY	other	2600000.0	BBCMS Mortgage Trust 2025-5C38|0002091664	41	2030-10-06	3	2026-05-06	13		True	True		False	county
+NYC NOO	2026	84 Hoyt Street	Brooklyn	NY	other	2025000.0	BMO 2023-5C2 Mortgage Trust|0001994754	35	2028-09-06	3	2025-01-06	2		True	True		False	county
+FL MF	2026	Estates at Palm Bay	Fort Walton Beach	FL	MF	60721486.67	BBCMS Mortgage Trust 2024-5C29|0002034721	4	2029-09-06	3	2026-01-06	3		True	True		False	state
+FL MF	2026	THE WYMORE 360	Altamonte Springs	FL	MF	33000000.0	BMO 2024-5C8 Mortgage Trust|0002044614	10	2029-11-06	2	2026-07-06	2		True	True		False	state
+FL MF	2026	Westcreek II	Jacksonville	FL	MF	5956602.18	BBCMS Mortgage Trust 2023-C22|0001994342	22	2033-08-06	3	2024-08-06	2		True	True		False	state
+FL MF	2026	VILLAS AT THE WOODLANDS	Jacksonville	FL	MF	3259854.68	WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C60|0001867467	50	2031-07-06	3	2025-08-06	98		True	True		False	state
+FL MF	2026	ARBOR GLADE	Ocala	FL	MF	2705000.0	BMO 2025-C12 Mortgage Trust|0002061839	36	2035-02-01	B	2026-09-01	13		True	False	ss	False	state
+FL NOO	2026	Crowne Plaza Melbourne	Melbourne	FL	hotel	34437318.54	Benchmark 2018-B8 Mortgage Trust|0001758901	11	2028-11-06	0	2026-10-06	98	2020-09-04	True	False	ss	False	state
+FL NOO	2026	Tru by Hilton Orlando	Orlando	FL	hotel	34250000.0	Benchmark 2023-V3 Mortgage Trust|0001982178	11	2028-07-06	0	2026-10-06		2025-12-01	False	True		False	state
+FL NOO	2026	Summit at Southpoint	Jacksonville	FL	office	24674916.21	BBCMS Mortgage Trust 2022-C14|0001901814	11	2031-10-05	2	2026-07-05	98		True	False	ss	False	state
+FL NOO	2026	Hilton Melbourne	Melbourne	FL	hotel	24500000.0	Benchmark 2019-B11 Mortgage Trust|0001775756	17	2024-06-01	5	2025-09-01	7	2024-06-01	True	False	reo	False	state
+FL NOO	2026	DOUBLETREE ORLANDO	Orlando	FL	hotel	22738219.36	UBS Commercial Mortgage Trust 2017-C4|0001716263	11	2027-09-06	3	2026-06-06	2	2020-10-06	True	True		False	state
+FL NOO	2026	8800 BAYMEADOWS	Jacksonville	FL	office	16519440.46	WELLS FARGO COMMERCIAL MORTGAGE TRUST 2021-C59|0001851817	14	2026-08-06	5	2026-07-06	2	2026-05-08	True	True		False	state
+FL NOO	2026	Crowne Plaza at Jacksonville	Jacksonville	FL	hotel	15514881.62	UBS Commercial Mortgage Trust 2018-C14|0001758292	12	2028-11-06	2	2026-07-06	98		True	False	ss	False	state
+FL NOO	2026	1458 Ocean Drive & 1437 Collins Avenue	Miami Beach	FL	retail	11728893.68	Morgan Stanley Capital I Trust 2019-H7|0001778749	21	2029-07-11	3	2025-08-11	2	2020-11-30	True	True		False	state
+FL NOO	2026	Cardinal Point at Gateway	St. Petersburg	FL	office	10300000.0	BENCHMARK 2018-B6 MORTGAGE TRUST|0001751874	32	2028-08-06	3	2025-11-06	98		True	True		False	state
+FL NOO	2026	Sheraton- Orlando North	Maitland	FL	hotel	10146285.04	UBS Commercial Mortgage Trust 2017-C2|0001711142	24	2027-07-06	0	2026-10-06	98	2020-05-06	True	False	ss	False	state
+FL NOO	2026	MEDICAL VILLAGE AT PINE HILLS	Orlando	FL	office	9574171.54	Wells Fargo Commercial Mortgage Trust 2018-C46|0001748940	25	2028-08-11	3	2025-12-11	2	2023-08-30	True	True		False	state
+FL NOO	2026	LAKE HILLS PLAZA	Eustis	FL	retail	8181996.69	Wells Fargo Commercial Mortgage Trust 2019-C50|0001770572	39	2029-01-11	3	2024-01-11	7	2020-10-01	True	False	reo	False	state
+FL NOO	2026	CityLine Port Charlotte	Port Charlotte	FL	other	3179610.0	Benchmark 2021-B28 Mortgage Trust|0001871630	71	2026-07-06	5	2026-06-06	98		True	True		False	state
+CA MF	2026	Parkmerced	San Francisco	CA	MF	65000000.0	BBCMS Mortgage Trust 2020-C6|0001797679	1	2024-12-09	5	2026-09-09	2		True	True		False	state
+CA MF	2026	PARKMERCED	San Francisco	CA	MF	60000000.0	BBCMS Mortgage Trust 2020-C7|0001812604	1	2024-12-09	4	2026-10-09			True	False	matured	False	state
+CA MF	2026	Parkmerced	San Francisco	CA	MF	45000000.0	Benchmark 2020-IG1 Mortgage Trust|0001801338	10	2024-12-09	5	2026-09-09	2		True	True		False	state
+CA MF	2026	Parkmerced	San Francisco	CA	MF	37500000.0	GS Mortgage Securities Trust 2020-GC45|0001798388	14	2024-12-09	5	2026-09-09	2		True	True		False	state
+CA MF	2026	THE COVE AT TIBURON	Tiburon	CA	MF	35000000.0	BBCMS Mortgage Trust 2020-C7|0001812604	3	2026-10-08	5	2026-09-08		2025-11-21	True	True		False	state
+CA MF	2026	449 SOUTH BROADWAY	Los Angeles	CA	MF	31750000.0	CSAIL 2017-C8 Commercial Mortgage Trust|0001708131	10	2027-06-05	3	2025-11-05	13		True	True		False	state
+CA MF	2026	Parkmerced	San Francisco	CA	MF	27500000.0	CITIGROUP COMMERCIAL MORTGAGE TRUST 2020-GC46|0001800294	18	2024-12-09	5	2026-09-09	2		True	True		False	state
+CA MF	2026	PARKMERCED	San Francisco	CA	MF	25000000.0	Wells Fargo Commercial Mortgage Trust 2020-C56|0001803858	13	2024-12-09	4	2026-10-09	2		True	True		False	state
+CA MF	2026	THE COVE AT TIBURON	Tiburon	CA	MF	15000000.0	BBCMS Mortgage Trust 2020-C7|0001812604	3A	2026-10-08	5	2026-09-08		2025-11-21	True	True		True	state
+CA MF	2026	CAMPUS WALK CHICO APARTMENTS	Chico	CA	MF	11002979.14	BANK 2020-BNK25|0001797056	35	2030-01-01	3	2026-05-01	2		True	True		False	state
+CA MF	2026	STUDIO VILLAGE	North Hollywood	CA	MF	9686678.19	Wells Fargo Commercial Mortgage Trust 2016-C37|0001688957	23	2026-11-06	0	2026-10-06	13		True	False	ss	False	state
+CA MF	2026	CASA DEL SOL (SIERRA SPRINGS)	San Bernardino	CA	MF	8979268.4	BBCMS Mortgage Trust 2017-C1|0001696707	13	2026-11-06	0	2026-10-06	13		True	False	ss	False	state
+CA MF	2026	BOARDWALK-PARK PLACE	Buena Park	CA	MF	8601448.39	BBCMS Mortgage Trust 2017-C1|0001696707	14	2026-11-06	0	2026-10-06	13		True	False	ss	False	state
+CA MF	2026	PARK POINTE	Los Angeles	CA	MF	7154476.24	Wells Fargo Commercial Mortgage Trust 2016-C37|0001688957	8	2026-11-06	0	2026-10-06	13		True	False	ss	False	state
+CA MF	2026	HOLLYWOOD POINTE - INGLEWOOD	Inglewood	CA	MF	5707502.67	BBCMS Mortgage Trust 2017-C1|0001696707	36	2026-11-06	0	2026-10-06	13		True	False	ss	False	state
+CA MF	2026	Woodman Townhomes	Van Nuys	CA	MF	5700000.0	Benchmark 2024-V10 Mortgage Trust|0002034418	29	2029-07-06	3	2025-11-06	2		True	True		False	state
+CA MF	2026	HOLLYWOOD POINTE - YUCCA	Los Angeles	CA	MF	4662467.87	Wells Fargo Commercial Mortgage Trust 2016-C37|0001688957	40	2026-11-06	0	2026-10-06	13		True	False	ss	False	state
+CA MF	2026	ROSE TERRACE - WHITTIER	Whittier	CA	MF	3898786.85	Wells Fargo Commercial Mortgage Trust 2016-C37|0001688957	42	2026-11-06	0	2026-10-06	13		True	False	ss	False	state
+CA MF	2026	NORTH POINTE - RAYEN	Panorama City	CA	MF	3215494.38	BBCMS Mortgage Trust 2017-C1|0001696707	51	2026-11-06	0	2026-10-06	13		True	False	ss	False	state
+CA MF	2026	SUNTREE	Rialto	CA	MF	2893945.7	Wells Fargo Commercial Mortgage Trust 2016-C37|0001688957	45	2026-11-06	0	2026-10-06	13		True	False	ss	False	state
+CA MF	2026	COURTYARD - HAWTHORNE	Hawthorne	CA	MF	2572395.47	Wells Fargo Commercial Mortgage Trust 2016-C37|0001688957	52	2026-11-06	0	2026-10-06	13		True	False	ss	False	state
+CA MF	2026	PARKWOOD PATIO APARTMENTS	Palmdale	CA	MF	2540239.96	Bank of America Merrill Lynch Commercial Mortgage Trust 2017-BNK3|0001694649	57	2026-11-06	0	2026-10-06	13		True	False	ss	False	state
+CA MF	2026	INDIAN CREEK VILLAS	Tehachapi	CA	MF	2337217.83	BBCMS Mortgage Trust 2017-C1|0001696707	55	2026-11-06	B	2026-09-06	13		True	False	ss	False	state
+CA MF	2026	MOUNTAIN GATE	San Bernardino	CA	MF	2291040.31	Wells Fargo Commercial Mortgage Trust 2016-C37|0001688957	55	2026-11-06	0	2026-10-06	13		True	False	ss	False	state
+CA NOO	2026	FRESNO FASHION FAIR MALL	Fresno	CA	retail	80000000.0	JPMCC Commercial Mortgage Securities Trust 2016-JP4|0001689111	2	2026-11-01	0	2026-10-01	13		True	False	ss	False	state
+CA NOO	2026	Fresno Fashion Fair Mall	Fresno	CA	retail	69000000.0	JPMCC Commercial Mortgage Securities Trust 2017-JP5|0001695154	4	2026-11-01	1	2026-08-01	98		True	False	ss	False	state
+CA NOO	2026	29903 Agoura Property	Agoura	CA	office	67181748.92	JPMDB Commercial Mortgage Securities Trust 2020-COR7|0001814389	1	2030-02-06	3	2025-09-06	13		True	True		False	state
+CA NOO	2026	1000 WILSHIRE	Los Angeles	CA	office	65250000.0	GS Mortgage Securities Trust 2018-GS10|0001742373	2	2025-03-06	4	2026-10-06	13		True	False	matured	False	state
+CA NOO	2026	CENTRAL TOWER	San Francisco	CA	office	63700000.0	BANK 2019-BNK18|0001774962	6	2029-05-06	3	2026-04-06	2		True	True		False	state
+CA NOO	2026	55 Hawthorne	San Francisco	CA	office	61500000.0	JPMCC Commercial Mortgage Securities Trust 2017-JP5|0001695154	6	2027-01-01	3	2025-07-01	98		True	True		False	state
+CA NOO	2026	188 SPEAR STREET	San Francisco	CA	office	60000000.0	BBCMS Mortgage Trust 2019-C4|0001780131	2	2029-06-06	0	2026-10-06	13		True	False	ss	False	state
+CA NOO	2026	1350 West Middlefield Road	Mountain View	CA	other	59173610.0	BENCHMARK 2019-B12 MORTGAGE TRUST|0001781089	3	2024-06-06	4	2026-10-06	7		True	False	reo	False	state
+CA NOO	2026	12655 West Jefferson Blvd	Playa Vista	CA	office	54000000.0	JPMDB Commercial Mortgage Securities Trust 2019-COR6|0001792158	4	2029-10-06	0	2026-10-06	98		True	False	ss	False	state
+CA NOO	2026	EBAY NORTH FIRST COMMONS	San Jose	CA	office	51000000.0	Benchmark 2018-B5 Mortgage Trust|0001745529	3	2026-03-31	5	2026-04-06	6	2023-06-15	True	True		False	state
+CA NOO	2026	1350 West Middlefield Road	Mountain View	CA	other	50069977.69	CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC41|0001783287	8	2024-06-06	5	2026-09-04	7		True	False	reo	False	state
+CA NOO	2026	188 SPEAR STREET	San Francisco	CA	office	47000000.0	Wells Fargo Commercial Mortgage Trust 2019-C51|0001776721	2	2029-06-06	0	2026-10-06	13		True	False	ss	False	state
+CA NOO	2026	One California Plaza	Los Angeles	CA	office	43382352.94	CSAIL 2017-CX10 Commercial Mortgage Trust|0001720474	5	2024-11-06	4	2026-10-06	2		True	True		False	state
+CA NOO	2026	Culver Steps	Culver City	CA	other	41250000.0	Benchmark 2024-V10 Mortgage Trust|0002034418	6	2029-08-06	0	2026-10-06		2026-09-16	False	True		False	state
+CA NOO	2026	Fresno Fashion Fair Mall	Fresno	CA	retail	41000000.0	CFCRE 2016-C7 Mortgage Trust|0001690110	4	2026-11-01	1	2026-08-01	98		True	False	ss	False	state
+CA NOO	2026	SIXTY HOTEL BEVERLY HILLS	Beverly Hills	CA	hotel	37000000.0	CSAIL 2018-CX12 Commercial Mortgage Trust|0001745511	6	2026-08-05	0	2026-07-05	98	2020-09-04	True	False	matured	False	state
+CA NOO	2026	Fresno Fashion Fair Mall	Fresno	CA	retail	35000000.0	CITIGROUP COMMERCIAL MORTGAGE TRUST 2016-P6|0001690255	6	2026-11-01	1	2026-08-01	98		True	False	ss	False	state
+CA NOO	2026	Portola Hotel & Spa	Monterey	CA	hotel	35000000.0	DBJPM 2017-C6 Mortgage Trust|0001706403	12	2027-05-01	0	2026-10-01		2026-06-03	False	True		False	state
+CA NOO	2026	Central Tower Office	San Francisco	CA	office	34300000.0	Benchmark 2019-B11 Mortgage Trust|0001775756	13	2029-05-06	3	2026-04-06	98		True	True		False	state
+CA NOO	2026	HARVARD PARK	Sacramento	CA	office	34000000.0	BANK 2018-BNK15|0001756271	7	2028-10-01	3	2025-07-01	1		True	True		False	state
+CA NOO	2026	1019 Market Street	San Francisco	CA	other	33500000.0	Benchmark 2020-B16 Mortgage Trust|0001797288	15	2030-01-01	0	2026-10-01	7		True	False	reo	False	state
+CA NOO	2026	ONE STOCKTON	San Francisco	CA	retail	30000000.0	Wells Fargo Commercial Mortgage Trust 2020-C55|0001799385	8	2029-12-06	0	2026-10-06	8	2026-10-06	False	True		False	state
+CA NOO	2026	VALENCIA TOWN CENTER	Santa Clarita	CA	other	29165386.47	Benchmark 2018-B1 Mortgage Trust|0001722194	2	2027-12-06	3	2026-05-06	13		True	True		False	state
+CA NOO	2026	South Pasadena Medical Center	South Pasadena	CA	office	28750000.0	BMO 2025-5C9 Mortgage Trust|0002048804	9	2030-03-07	0	2026-10-07		2025-12-17	False	True		False	state
+CA NOO	2026	925 N La Brea Avenue	Los Angeles	CA	other	26816987.99	CITIGROUP COMMERCIAL MORTGAGE TRUST 2016-P6|0001690255	8	2026-10-06	A	2026-09-06			False	False	matured	False	state
+CA NOO	2026	444 WEST OCEAN	Long Beach	CA	office	25212610.0	Morgan Stanley Bank of America Merrill Lynch Trust 2017-C34|0001715846	14	2027-09-01	3	2025-07-01	2		True	True		False	state
+CA NOO	2026	FDS MANUFACTURING	Pomona	CA	other	24000000.0	Wells Fargo Commercial Mortgage Trust 2025-C64|0002053102	12	2035-01-01	3	2026-03-01	13		True	True		False	state
+CA NOO	2026	CAHUENGA WEST OFFICE BUILDING	Los Angeles	CA	office	23657615.12	CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P7|0001700668	17	2027-02-05	3	2024-11-05	2		True	True		False	state
+CA NOO	2026	Carlton Plaza	Woodland Hills	CA	office	22500000.0	BENCHMARK 2018-B6 MORTGAGE TRUST|0001751874	14	2028-10-01	3	2025-07-01	98		True	True		False	state
+CA NOO	2026	Gateway Plaza	Santa Clarita	CA	office	21982071.52	BENCHMARK 2018-B2 Mortgage Trust|0001728339	26	2027-12-06		2026-10-06	1		True	False	ss	False	state
+CA NOO	2026	644 Broadway	San Francisco	CA	other	21200000.0	COMM 2018-COR3 Mortgage Trust|0001735733	16	2028-04-06	3	2022-11-06	13	2020-06-06	True	True		False	state
+CA NOO	2026	SAP BUILDING	Palo Alto	CA	office	21172080.0	CITIGROUP COMMERCIAL MORTGAGE TRUST 2017-P7|0001700668	18	2027-03-05	3	2024-08-05	2		True	True		False	state
+CA NOO	2026	166 Geary Street	San Francisco	CA	office	18414626.54	Benchmark 2019-B10 Mortgage Trust|0001766367	24	2029-03-01	3	2024-09-01	7	2021-10-26	True	False	reo	False	state
+CA NOO	2026	188 SPEAR STREET	San Francisco	CA	office	18000000.0	Wells Fargo Commercial Mortgage Trust 2019-C52|0001780678	18	2029-06-06	0	2026-10-06	13		True	False	ss	False	state
+CA NOO	2026	1000 WILSHIRE	Los Angeles	CA	office	17826052.0	GS Mortgage Securities Trust 2018-GS10|0001742373	2E	2025-03-06	5	2025-10-06	13		True	True		True	state
+CA NOO	2026	DOUBLETREE BERKELEY MARINA	Berkeley	CA	hotel	17801015.4	Wells Fargo Commercial Mortgage Trust 2017-C41|0001719199	14	2027-09-06	0	2026-10-06	2		True	True		False	state
+CA NOO	2026	Doubletree By Hilton - Berkeley Marina	Berkeley	CA	hotel	16719895.5	UBS Commercial Mortgage Trust 2017-C5|0001719195	16	2027-09-06	B	2026-09-06	2	2021-06-16	True	True		False	state
+CA NOO	2026	604 Mission Street	San Francisco	CA	office	16553696.02	GS Mortgage Securities Trust 2017-GS5|0001693737	19	2027-01-06	3	2024-02-06	2		True	True		False	state
+CA NOO	2026	Tesla Long Beach	Long Beach	CA	retail	16500000.0	FIVE 2023-V1 Mortgage Trust|0001961629	17	2028-02-06	3	2025-07-06	3		True	True		False	state
+CA NOO	2026	4851 South Alameda Street	Los Angeles	CA	other	16238406.54	UBS Commercial Mortgage Trust 2018-C8|0001727836	17	2028-02-06	B	2026-09-06	1		True	False	ss	False	state
+CA NOO	2026	Brier Corporate Center	San Bernardino	CA	office	15878092.18	JPMCC Commercial Mortgage Securities Trust 2019-COR4|0001763501	17	2028-11-06	0	2026-10-06		2025-12-23	False	True		False	state
+CA NOO	2026	MERGE OFFICE	Westminster	CA	office	15611402.53	Wells Fargo Commercial Mortgage Trust 2019-C49|0001763001	11	2029-01-11	3	2026-01-11	2		True	True		False	state
+CA NOO	2026	1000 WILSHIRE	Los Angeles	CA	office	14732632.0	GS Mortgage Securities Trust 2018-GS10|0001742373	2C	2025-03-06	5	2025-10-06	13		True	True		True	state
+CA NOO	2026	1000 WILSHIRE	Los Angeles	CA	office	14260000.0	GS Mortgage Securities Trust 2018-GS10|0001742373	2D	2025-03-06	5	2025-10-06	13		True	True		True	state
+CA NOO	2026	SOS Storage Center	Torrance	CA	other	14000000.0	BMO 2023-C7 Mortgage Trust|0001995500	24	2033-09-06	0	2026-10-06		2025-11-17	False	True		False	state
+CA NOO	2026	SHERMAN OAKS FIRST PLAZA	Sherman Oaks	CA	retail	13927097.67	BANK5 Trust 2024-5YR6|0002017898	22	2029-02-11	0	2026-10-11	13		True	False	ss	False	state
+CA NOO	2026	SPRING & ALAMEDA	Los Angeles	CA	office	13200000.0	Wells Fargo Commercial Mortgage Trust 2018-C44|0001736659	22	2028-02-06	3	2026-02-06	2		True	True		False	state
+CA NOO	2026	403 SOUTH RAYMOND AVENUE	Pasadena	CA	other	12850000.0	GS Mortgage Securities Trust 2021-GSA3|0001895116	18	2031-12-06	3	2026-02-06	3		True	True		False	state
+CA NOO	2026	DOUBLETREE BERKELEY MARINA	Berkeley	CA	hotel	12238198.62	UBS Commercial Mortgage Trust 2017-C4|0001716263	23	2027-09-06	0	2026-10-06	2		True	True		False	state
+CA NOO	2026	Malibu Office	Malibu	CA	office	11470515.69	CD 2017-CD4 Mortgage Trust|0001702745	25	2027-05-06	3	2025-12-06	7		True	False	reo	False	state
+CA NOO	2026	321 East 2nd Street	Los Angeles	CA	office	11250000.0	CSAIL 2018-CX11 Commercial Mortgage Trust|0001732963	29	2028-02-06	0	2026-10-06	98		True	False	ss	False	state
+CA NOO	2026	Residence Inn By Marriott Lax	Los Angeles	CA	hotel	11225459.05	CFCRE 2016-C7 Mortgage Trust|0001690110	18	2026-05-06	5	2026-06-06	98		True	True		False	state
+CA NOO	2026	1000 WILSHIRE	Los Angeles	CA	office	10843158.0	GS Mortgage Securities Trust 2018-GS10|0001742373	2B	2025-03-06	5	2025-10-06	13		True	True		True	state
+CA NOO	2026	Rohnert Park Center	Rohnert Park	CA	retail	9601301.9	CD 2018-CD7 Mortgage Trust|0001746406	22	2028-06-06	3	2026-03-06	2	2021-10-31	True	True		False	state
+CA NOO	2026	284 West Shaw and 1701 Santa Clara		CA	retail	9399496.5	Wells Fargo Commercial Mortgage Trust 2020-C58|0001827054	25	2030-02-11	3	2026-03-11	13		True	True		False	state
+CA NOO	2026	2415 MISSION STREET	San Francisco	CA	other	9350000.0	Wells Fargo Commercial Mortgage Trust 2018-C46|0001748940	32	2028-08-06	3	2020-11-06	7		True	False	reo	False	state
+CA NOO	2026	The Atrium	Bakersfield	CA	office	9301950.48	JPMCC Commercial Mortgage Securities Trust 2017-JP6|0001701638	26	2027-01-06	1	2026-08-06	2		True	True		False	state
+CA NOO	2026	LA QUINTA INN BERKELEY	Berkeley	CA	hotel	9247799.7	BENCHMARK 2019-B9 MORTGAGE TRUST|0001764759	33	2026-02-01	5	2026-07-01	13		True	True		False	state
+CA NOO	2026	Fresno E Street Office	Fresno	CA	office	8630806.76	Benchmark 2018-B7 Mortgage Trust|0001757018	35	2028-07-06	3	2025-12-06	2		True	True		False	state
+CA NOO	2026	Yosemite Hotels Portfolio	Sonora	CA	hotel	7931914.68	BBCMS Mortgage Trust 2024-C26|0002020017	32	2034-05-06	3	2024-10-06	2		True	True		False	state
+CA NOO	2026	Torrey Corner	San Diego	CA	retail	7218001.34	Benchmark 2018-B7 Mortgage Trust|0001757018	41	2028-11-06	3	2026-06-06	13		True	True		False	state
+CA NOO	2026	8000 JARVIS AVENUE	Newark	CA	office	6100000.0	Wells Fargo Commercial Mortgage Trust 2018-C43|0001729832	35	2028-02-06	3	2026-05-06	2		True	True		False	state
+CA NOO	2026	1000 WILSHIRE	Los Angeles	CA	office	5463158.0	GS Mortgage Securities Trust 2018-GS10|0001742373	2A	2025-03-06	5	2025-10-06	13		True	True		True	state
+CA NOO	2026	BEST WESTERN PLUS RANCHO CORDOVA	Rancho Cordova	CA	hotel	5429174.46	BBCMS Mortgage Trust 2017-C1|0001696707	37	2027-02-06	B	2026-09-06	13		True	False	ss	False	state
+CA NOO	2026	2679 Redondo	Long Beach	CA	office	5100000.0	Benchmark 2021-B28 Mortgage Trust|0001871630	65	2031-08-06	3	2025-08-06	7		True	False	reo	False	state
+CA NOO	2026	Rite Aid - Yucca Valley	Yucca Valley	CA	retail	4441720.84	Benchmark 2020-B21 Mortgage Trust|0001827183	35	2030-11-06	1	2026-08-06	2		True	True		False	state
+CA NOO	2026	STAXUP SELF STORAGE - ENTERPRISE	Calexico	CA	other	2314818.89	Morgan Stanley Bank of America Merrill Lynch Trust 2017-C33|0001702746	44	2026-10-01	5	2026-09-01			False	True		False	state
+TX MF	2026	Starburst Apartments	Austin	TX	MF	75000000.0	Benchmark 2023-V2 Mortgage Trust|0001970781	2	2028-05-06	3	2025-02-06	98		True	True		False	state
+TX MF	2026	The Muse	Dallas	TX	MF	66000000.0	BBCMS Mortgage Trust 2023-C22|0001994342	2	2033-10-06	B	2026-09-06	98		True	False	ss	False	state
+TX MF	2026	Falls Houston Multifamily Portfolio	Houston	TX	MF	63259460.03	Wells Fargo Commercial Mortgage Trust 2024-5C1|0002028411	2	2029-07-11	3	2026-01-11	7		True	False	reo	False	state
+TX MF	2026	Waterford Grove Apartments	Houston	TX	MF	60000000.0	Morgan Stanley Bank of America Merrill Lynch Trust 2025-5C1|0002056713	4	2030-03-06	2	2026-07-06	8	2026-06-29	False	True		False	state
+TX MF	2026	Langdon at Walnut Park	Austin	TX	MF	55000000.0	BBCMS Mortgage Trust 2024-5C29|0002034721	6	2029-09-06		2026-10-06	8	2025-12-06	False	True		False	state
+TX MF	2026	Rockridge Apartments	Houston	TX	MF	54000000.0	BBCMS Mortgage Trust 2023-5C23|0001998392	6	2028-11-06	3	2024-09-06	2		True	True		False	state
+TX MF	2026	Providence at Heights & Legacy at Westchase	Houston	TX	MF	50500000.0	Benchmark 2025-V17 Mortgage Trust|0002063065	4	2030-06-06	1	2026-08-06	1		True	False	ss	False	state
+TX MF	2026	Domain At Waco	Waco	TX	MF	44746117.18	BMO 2024-C9 Mortgage Trust|0002024812	7	2034-06-06	0	2026-10-06	8	2026-07-28	False	True		False	state
+TX MF	2026	HAVEN AT BELLAIRE	Richmond	TX	MF	41600000.0	Benchmark 2025-V18 Mortgage Trust|0002089470	15	2030-10-06	2	2026-07-06	13		True	False	ss	False	state
+TX MF	2026	The Onyx	Houston	TX	MF	38000000.0	Benchmark 2022-B32 Mortgage Trust|0001900454	18	2031-12-06	B	2026-09-06	1		True	False	ss	False	state
+TX MF	2026	Starburst Apartments	Austin	TX	MF	35000000.0	Benchmark 2023-V3 Mortgage Trust|0001982178	10	2028-05-06	3	2025-02-06	98		True	True		False	state
+TX MF	2026	THE RILEY	Richardson	TX	MF	33750000.0	BBCMS Mortgage Trust 2024-C26|0002020017	4	2034-05-06	2	2026-07-06	13		True	False	ss	False	state
+TX MF	2026	The Pointe	Pasadena	TX	MF	33377955.01	BMO 2024-5C5 Mortgage Trust|0002027304	11	2029-05-06	3	2025-04-06	2		True	True		False	state
+TX MF	2026	STEEPLES APARTMENTS	Houston	TX	MF	28300000.0	BANK 2020-BNK26|0001803308	12	2030-01-01	3	2026-05-01	13		True	True		False	state
+TX MF	2026	PROVIDENCE AT CHAMPIONS	Houston	TX	MF	27500000.0	Benchmark 2025-V18 Mortgage Trust|0002089470	20	2030-06-06	0	2026-10-06	13		True	False	ss	False	state
+TX MF	2026	FALLS OF WESTPARK	Houston	TX	MF	26277384.06	Wells Fargo Commercial Mortgage Trust 2025-5C3|0002047317	12	2029-12-06	3	2026-01-06	7		True	False	reo	False	state
+TX MF	2026	Falls of Deer Park Apartments	Pasadena	TX	MF	24999451.2	Benchmark 2021-B29 Mortgage Trust|0001880187	13	2031-09-06	3	2025-08-06	7		True	False	reo	False	state
+TX MF	2026	South 400 Apartments	Fort Worth	TX	MF	22550000.0	CSAIL 2019-C17 Commercial Mortgage Trust|0001786008	13	2029-09-06	0	2026-10-10		2026-07-29	False	True		False	state
+TX MF	2026	THE RILEY	Richardson	TX	MF	20000000.0	BBCMS Mortgage Trust 2024-C26|0002020017	4A	2034-05-06	2	2026-07-06	13		True	False	ss	True	state
+TX MF	2026	Falls of West Oaks	Houston	TX	MF	18298994.17	3650R 2021-PF1 Commercial Mortgage Trust|0001890702	22	2031-06-05	3	2025-10-05	98		True	True		False	state
+TX MF	2026	BOSTON CREEK APARTMENTS	Lubbock	TX	MF	16308782.13	UBS Commercial Mortgage Trust 2017-C1|0001706060	24	2027-01-05	3	2019-10-05	7		True	False	reo	False	state
+TX MF	2026	The Muse	Dallas	TX	MF	15610000.0	BBCMS Mortgage Trust 2024-C24|0002006370	17-A-1-3	2033-10-06	B	2026-09-06	98		True	False	ss	False	state
+TX MF	2026	Legends at Kingsville	Kingsville	TX	MF	12704267.74	JPMCC Commercial Mortgage Securities Trust 2019-COR5|0001774801	17	2029-05-01	3	2024-04-01	13		True	True		False	state
+TX MF	2026	The Pointe & Oak Shadows		TX	MF	11493126.55	BBCMS Mortgage Trust 2024-5C27|0002022685	27	2029-05-06	3	2025-04-06	2		True	True		False	state
+TX MF	2026	Domain At Waco	Waco	TX	MF	10000000.0	BBCMS Mortgage Trust 2024-C30|0002039612	25	2034-06-06	0	2026-10-06	8	2026-07-28	False	True		False	state
+TX MF	2026	Parker Square Apartments	Houston	TX	MF	7589095.48	BENCHMARK 2018-B6 MORTGAGE TRUST|0001751874	38	2028-08-06	3	2026-02-06	2		True	True		False	state
+TX MF	2026	VILLAGE PLACE APARTMENTS	Odessa	TX	MF	7400000.0	BBCMS Mortgage Trust 2025-5C34|0002061325	31	2030-04-06	3	2026-05-06			False	True		False	state
+TX MF	2026	Bender Creek Apartments	Humble	TX	MF	4385739.29	BENCHMARK 2018-B6 MORTGAGE TRUST|0001751874	49	2028-09-06	3	2026-02-06	2		True	True		False	state
+TX NOO	2026	13785 Research Boulevard	Austin	TX	office	65000000.0	UBS Commercial Mortgage Trust 2018-C9|0001731058	1	2028-03-06	3	2025-01-06	7	2022-12-19	True	False	reo	False	state
+TX NOO	2026	PIN OAK NORTH MEDICAL OFFICE	Bellaire	TX	office	53636865.56	GS Mortgage Securities Trust 2018-GS9|0001731056	7	2028-02-06	3	2024-07-06	2		True	True		False	state
+TX NOO	2026	The Colonnade Office Complex	Addison	TX	office	47000000.0	UBS Commercial Mortgage Trust 2019-C16|0001769322	1	2024-02-06	5	2024-03-06	1		True	True		False	state
+TX NOO	2026	Midland Office Portfolio		TX	office	43504836.87	CITIGROUP COMMERCIAL MORTGAGE TRUST 2019-GC43|0001791183	8	2029-09-06	3	2026-02-06	7		True	False	reo	False	state
+TX NOO	2026	Le Meridien Hotel Dallas	Dallas	TX	hotel	40364725.11	Morgan Stanley Capital I Trust 2019-L2|0001766660	4	2029-03-01	3	2025-06-01	2	2023-01-18	True	True		False	state
+TX NOO	2026	MIDTOWN CENTRAL SQUARE	Houston	TX	office	30650267.51	Wells Fargo Commercial Mortgage Trust 2022-C62|0001916018	3	2032-03-06	0	2026-10-06	7	2025-05-02	True	False	reo	False	state
+TX NOO	2026	The Colonnade Office Complex	Addison	TX	office	30000000.0	BBCMS Mortgage Trust 2019-C3|0001772527	10	2024-02-06	5	2024-03-06	1		True	True		False	state
+TX NOO	2026	3300 RENNER	Richardson	TX	office	28560000.0	Wells Fargo Commercial Mortgage Trust 2019-C52|0001780678	9	2029-08-06	1	2026-08-06	2		True	True		False	state
+TX NOO	2026	SUGAR CREEK CENTER	Sugar Land	TX	office	26575622.5	Wells Fargo Commercial Mortgage Trust 2019-C52|0001780678	8	2029-06-06	3	2024-07-06	2		True	True		False	state
+TX NOO	2026	HOLIDAY INN AUSTIN-TOWN LAKE	Austin	TX	hotel	25927998.09	UBS Commercial Mortgage Trust 2017-C1|0001706060	8	2027-06-06	B	2026-09-06	13		True	False	ss	False	state
+TX NOO	2026	Copeland Tower And Stadium Place	Arlington	TX	office	19349630.16	UBS Commercial Mortgage Trust 2018-C12|0001744982	9	2028-07-01	3	2022-06-01	7		True	False	reo	False	state
+TX NOO	2026	Permian Basin Office	Midland	TX	office	17612349.1	GS Mortgage Securities Trust 2019-GC42|0001787000	25	2029-09-06	3	2026-01-06	7		True	False	reo	False	state
+TX NOO	2026	Deerbrook Medical Center	Humble	TX	office	16279742.1	Benchmark 2023-B39 Mortgage Trust|0001979859	20	2033-06-06	3	2025-01-06	2		True	True		False	state
+TX NOO	2026	ALOFT LUBBOCK	Lubbock	TX	hotel	15656635.28	Wells Fargo Commercial Mortgage Trust 2025-C64|0002053102	23	2035-02-06	3	2025-11-06	13		True	True		False	state
+TX NOO	2026	THE COLONNADE OFFICE COMPLEX	Addison	TX	office	15000000.0	Wells Fargo Commercial Mortgage Trust 2019-C50|0001770572	8	2024-02-06	5	2024-03-06	1		True	True		False	state
+TX NOO	2026	GRANDVIEW SHOPPING CENTER	San Antonio	TX	retail	14464977.73	UBS Commercial Mortgage Trust 2017-C4|0001716263	18	2027-09-06	1	2026-08-06	11		True	False	ss	False	state
+TX NOO	2026	Staybridge Suites Lubbock	Lubbock	TX	hotel	11567576.77	Benchmark 2023-B40 Mortgage Trust|0001991192	17	2033-12-06	0	2026-10-06	98		True	False	ss	False	state
+TX NOO	2026	Staybridge Suites - Austin Airport	Austin	TX	hotel	10533459.02	BBCMS Mortgage Trust 2023-5C23|0001998392	17	2028-11-06	1	2026-08-06	3		True	False	ss	False	state
+TX NOO	2026	THE COLONNADE OFFICE COMPLEX	Addison	TX	office	10000000.0	Wells Fargo Commercial Mortgage Trust 2019-C50|0001770572	8B	2024-02-06	5	2024-03-06	1		True	True		True	state
+TX NOO	2026	Fairfield Inn & Suites Lubbock	Lubbock	TX	hotel	8320036.53	Morgan Stanley Capital I Trust 2019-H6|0001773339	23	2029-04-06	B	2026-09-06	2		True	True		False	state
+TX NOO	2026	Courtyard - Lubbock	Lubbock	TX	hotel	8221506.52	Benchmark 2021-B28 Mortgage Trust|0001871630	54	2026-08-06	5	2026-07-06	98		True	True		False	state
+TX NOO	2026	STAYBRIDGE SUITES ODESSA INTERSTATE HIGHWAY 20	Odessa	TX	hotel	7651279.65	Wells Fargo Commercial Mortgage Trust 2019-C50|0001770572	38	2029-04-06	3	2024-04-06	7		True	False	reo	False	state
+TX NOO	2026	TEXAS PARKWAY SHOPPING CENTER	Missouri City	TX	retail	7575000.0	BMO 2024-C8 Mortgage Trust|0002012263	17	2034-03-06	3	2026-03-06	2		True	True		False	state
+TX NOO	2026	Colony Retail	The Colony	TX	retail	7562830.14	Benchmark 2019-B10 Mortgage Trust|0001766367	42	2029-03-01	B	2026-09-01	98		True	False	ss	False	state
+TX NOO	2026	A-Affordable Storage - Waxahachie	Midlothian	TX	other	7312757.38	BBCMS Mortgage Trust 2022-C14|0001901814	34	2032-01-06	3	2025-07-06	2		True	True		False	state
+TX NOO	2026	HOME2 SUITES LUBBOCK	Lubbock	TX	hotel	6380074.26	JPMCC Commercial Mortgage Securities Trust 2016-JP4|0001689111	31	2026-10-06	5	2026-09-06			False	True		False	state
+TX NOO	2026	Radisson Fort Worth	FORT WORTH	TX	hotel	6132108.42	UBS Commercial Mortgage Trust 2019-C16|0001769322	34	2029-02-06	0	2026-10-06	11		True	False	ss	False	state
+TX NOO	2026	La Quinta Inn & Suites Lubbock South	Lubbock	TX	hotel	5870135.07	BMO 2023-C6 Mortgage Trust|0001987419	27	2033-08-06	B	2026-09-06	98		True	False	ss	False	state
+TX NOO	2026	La Quinta - College Station	College Station	TX	hotel	5862268.71	UBS Commercial Mortgage Trust 2018-C14|0001758292	33	2028-11-06	2	2026-07-06	2	2025-07-16	True	True		False	state
+TX NOO	2026	Northshore Plaza	Portland	TX	retail	5664769.33	JPMCC Commercial Mortgage Securities Trust 2019-COR4|0001763501	34	2028-12-06	0	2026-10-06		2026-04-02	False	True		False	state
+TX NOO	2026	The Shops At Bee Cave	Bee Cave	TX	retail	4300000.0	GS Mortgage Securities Trust 2019-GC39|0001771501	35	2029-03-06	1	2026-08-06	98		True	False	ss	False	state
+TX NOO	2026	THE COLONNADE OFFICE COMPLEX	Addison	TX	office	3000000.0	Wells Fargo Commercial Mortgage Trust 2019-C50|0001770572	8A	2024-02-06	5	2024-03-06	1		True	True		True	state
+DC MF	2026	Cunningham Apartments	Washington	DC	MF	18500000.0	Benchmark 2024-V11 Mortgage Trust|0002039535	19	2029-11-06	3	2025-05-06	98		True	True		False	state
+DC NOO	2026	Lafayette Centre	Washington	DC	office	82500000.0	GS Mortgage Securities Trust 2017-GS5|0001693737	2	2027-03-06	A	2026-09-04	98		True	False	ss	False	state
+DC NOO	2026	Lafayette Centre	Washington	DC	office	80250000.0	GS Mortgage Securities Trust 2017-GS6|0001704459	2	2027-03-06	A	2026-09-04	98		True	False	ss	False	state
+DC NOO	2026	LAFAYETTE CENTRE	Washington	DC	office	80250000.0	GS Mortgage Securities Trust 2017-GS7|0001710765	3	2027-03-06	B	2026-09-06	13		True	False	ss	False	state
+DC NOO	2026	GSK R&D Centre	Rockville	MD	office	72500000.0	GS Mortgage Securities Trust 2017-GS5|0001693737	4	2027-01-06	A	2026-09-04	98		True	False	ss	False	county
+DC NOO	2026	1812 North Moore	Arlington	VA	office	69783071.31	Benchmark 2024-V7 Mortgage Trust|0002016841	2	2029-05-06	0	2026-10-06		2026-05-13	False	True		False	county
+DC NOO	2026	D.C. Office Portfolio		DC	office	68677812.16	BANK 2017-BNK4|0001698685	1	2027-03-01	B	2026-09-01	98		True	False	ss	False	state
+DC NOO	2026	GSK R&D Centre	Rockville	MD	office	65500000.0	GS Mortgage Securities Trust 2017-GS6|0001704459	5	2027-01-06	A	2026-09-04	98		True	False	ss	False	county
+DC NOO	2026	1100 First Street NE	Washington	DC	office	65000000.0	Benchmark 2021-B30 Mortgage Trust|0001885855	5	2031-10-01	1	2026-08-01	2		True	True		False	state
+DC NOO	2026	Unizo Four for 1100 First Street	Washington	DC	office	65000000.0	BBCMS Mortgage Trust 2021-C12|0001891818	3	2031-10-01	3	2026-04-01	2		True	True		False	state
+DC NOO	2026	Sentinel Square II	Washington	DC	office	64000000.0	FIVE 2023-V1 Mortgage Trust|0001961629	4	2028-12-06	0	2026-10-06		2026-06-01	False	True		False	state
+DC NOO	2026	425 EYE STREET	Washington	DC	office	62400000.0	GS Mortgage Securities Trust 2021-GSA3|0001895116	1	2029-01-06	0	2026-10-06	8	2026-07-31	False	True		False	state
+DC NOO	2026	1100 First Street NE	Washington	DC	office	60000000.0	BBCMS Mortgage Trust 2022-C14|0001901814	3	2031-10-01	1	2026-08-01	2		True	True		False	state
+DC NOO	2026	Springfield Town Center	Springfield	VA	retail	46000000.0	BBCMS Mortgage Trust 2025-5C37|0002077702	5	2030-07-06	0	2026-10-06		2026-06-16	False	True		False	county
+DC NOO	2026	Braddock Metro Center	Alexandria	VA	office	42626793.56	BENCHMARK 2018-B2 Mortgage Trust|0001728339	13	2028-02-06	3	2024-11-06	7		True	False	reo	False	county
+DC NOO	2026	425 Eye Street	Washington	DC	office	39818000.0	Benchmark 2022-B32 Mortgage Trust|0001900454	17	2029-01-06	0	2026-10-06	8	2026-07-31	False	True		False	state
+DC NOO	2026	Reston Eastpointe	Reston	VA	office	38000000.0	JPMCC Commercial Mortgage Securities Trust 2017-JP5|0001695154	12	2023-12-01	5	2026-02-01	98		True	True		False	county
+DC NOO	2026	1812 North Moore	Arlington	VA	office	37882238.74	BMO 2024-5C5 Mortgage Trust|0002027304	9	2029-05-06	0	2026-10-06		2026-05-13	False	True		False	county
+DC NOO	2026	SILVER SPRING PLAZA	Silver Spring	MD	office	35000000.0	Wells Fargo Commercial Mortgage Trust 2018-C46|0001748940	4	2026-07-11	5	2026-09-11	98	2023-12-14	True	True		False	county
+DC NOO	2026	D.C. Office Portfolio		DC	office	34338906.08	Morgan Stanley Bank of America Merrill Lynch Trust 2017-C33|0001702746	8	2027-03-01	B	2026-09-01	98		True	False	ss	False	state
+DC NOO	2026	2U Headquarters	Lanham	MD	office	31875364.55	CCUBS Commercial Mortgage Trust 2017-C1|0001720748	7	2027-11-06	3	2024-08-06	13	2025-04-22	True	True		False	county
+DC NOO	2026	3300 75th Avenue	Landover	MD	other	30680000.0	Benchmark 2023-B39 Mortgage Trust|0001979859	12	2033-06-01	0	2026-10-01	8	2026-05-06	False	True		False	county
+DC NOO	2026	1812 North Moore	Arlington	VA	office	29907030.58	BMO 2024-5C4 Mortgage Trust|0002016125	12	2029-05-06	0	2026-10-06		2026-05-13	False	True		False	county
+DC NOO	2026	Springfield Town Center	Springfield	VA	retail	29000000.0	BMO 2025-5C13 Mortgage Trust|0002061933	7	2030-07-06	0	2026-10-06		2026-06-16	False	True		False	county
+DC NOO	2026	Braddock Metro Center	Alexandria	VA	office	28932212.8	CITIGROUP COMMERCIAL MORTGAGE TRUST 2018-B2|0001731044	12	2028-02-06	3	2025-05-06	7		True	False	reo	False	county
+DC NOO	2026	ELLSWORTH PLACE	Silver Spring	MD	retail	22450375.87	Wells Fargo Commercial Mortgage Trust 2018-C47|0001753233	10	2028-08-06	3	2025-11-06	2	2020-06-06	True	True		False	county
+DC NOO	2026	4201 Connecticut Avenue Northwest	Washington	DC	office	21000000.0	BBCMS Mortgage Trust 2019-C3|0001772527	16	2029-05-06	3	2025-03-06	98		True	True		False	state
+DC NOO	2026	1100 First Street NE	Washington	DC	office	21000000.0	BBCMS Mortgage Trust 2022-C15|0001913593	18	2031-10-01	1	2026-08-01	2		True	True		False	state
+DC NOO	2026	2U HEADQUARTERS	LANHAM	MD	office	18750214.58	UBS Commercial Mortgage Trust 2017-C6|0001721905	13	2027-11-06	3	2024-08-06	11	2025-04-06	True	True		False	county
+DC NOO	2026	Ellsworth Place	Silver City	MD	retail	18708646.6	UBS Commercial Mortgage Trust 2018-C13|0001749360	11	2028-08-06	3	2025-11-06	2	2020-06-05	True	True		False	county
+DC NOO	2026	Ellsworth Place	Silver City	MD	retail	14031485.15	UBS Commercial Mortgage Trust 2018-C14|0001758292	13	2028-08-06	3	2025-11-06	2	2020-06-05	True	True		False	county
+DC NOO	2026	7828 Georgia Ave NW	Washington	DC	retail	13520000.0	Benchmark 2021-B25 Mortgage Trust|0001851115	30	2031-04-06	0	2026-10-06	8	2026-01-08	False	True		False	state
+DC NOO	2026	8701 GEORGIA AVENUE	Silver Spring	MD	office	11929926.4	BENCHMARK 2019-B9 MORTGAGE TRUST|0001764759	24	2029-01-06	1	2026-08-06	2		True	True		False	county
+DC NOO	2026	Sentinel Square II	Washington	DC	office	10000000.0	Benchmark 2023-B38 Mortgage Trust|0001966002	20	2028-12-06	0	2026-10-06		2026-06-01	False	True		False	state
+DC NOO	2026	1812 North Moore	Arlington	VA	office	9969010.19	BMO 2024-C9 Mortgage Trust|0002024812	29	2029-05-06	0	2026-10-06		2026-05-13	False	True		False	county
+DC NOO	2026	Ellsworth Place	Silver City	MD	retail	9354323.1	UBS Commercial Mortgage Trust 2018-C15|0001760337	26	2028-08-06	3	2025-11-06	2	2020-06-05	True	True		False	county
+DC NOO	2026	Hampton Inn Bowie	Bowie	MD	hotel	7310899.3	BMO 2023-C4 Mortgage Trust|0001957662	36	2032-10-06	3	2026-05-06	98		True	True		False	county

@@ -1,0 +1,1340 @@
+{
+ "2025": {
+  "trusts": 331,
+  "live": 271624.2,
+  "defeased": 10197.9,
+  "other_region": 103572.3,
+  "unplaced": [
+   611,
+   14736.4
+  ],
+  "unplaced_touching_a_region": 100.0,
+  "multi": {
+   "NYC": 1949.8,
+   "FL": 4317.0,
+   "CA": 2959.9,
+   "TX": 5340.7,
+   "DC": 1010.3
+  },
+  "multi_any": 9189.0,
+  "unplaced_by_type": {
+   "MF": 1970.1,
+   "NOO": 7678.0,
+   "MIXED": 0.0,
+   "UNTYPED": 4212.1,
+   "OUT": 876.2
+  },
+  "unplaced_state_given": {
+   "MD": 40.9,
+   "NJ": 281.1,
+   "NY": 1912.1,
+   "VA": 309.7,
+   "WV": 0.0
+  },
+  "unplaced_s1": 887.3,
+  "inherited": [
+   593,
+   8883.0
+  ],
+  "placed_by": {
+   "NYC": {
+    "county": 2760,
+    "zip": 2
+   },
+   "FL": {
+    "state": 840
+   },
+   "CA": {
+    "state": 1909
+   },
+   "TX": {
+    "state": 1009
+   },
+   "DC": {
+    "county": 228,
+    "state": 81,
+    "county+state": 1
+   }
+  },
+  "NYC": {
+   "MIXED": 208.0,
+   "UNTYPED": 196.5,
+   "OUT": 3662.7,
+   "defeased": 0.0
+  },
+  "NYC MF": {
+   "components_musd": {
+    "late90": 173.1,
+    "fc": 93.4,
+    "mnp": 26.6,
+    "mod12": 104.5,
+    "reo": 17.8,
+    "ss": 562.7,
+    "unknown_status": 0.0
+   },
+   "s2_only_because_modified": 104.5,
+   "fc_or_reo_code_not_in_ss": 0.0,
+   "s2_only_because_fc_code_not_in_ss": 0.0,
+   "reo_by_property_code_only": 0.0,
+   "fc_by_property_code_only": 0.0,
+   "largest": [
+    [
+     "Yorkshire Towers",
+     318.0,
+     "S1-ss"
+    ],
+    [
+     "The Centre",
+     60.0,
+     "S2"
+    ],
+    [
+     "1499 Bedford",
+     53.0,
+     "S2"
+    ],
+    [
+     "88 North 1st Street",
+     43.2,
+     "S2"
+    ],
+    [
+     "244-246 East 78th Street",
+     35.4,
+     "S2"
+    ]
+   ]
+  },
+  "NYC NOO": {
+   "components_musd": {
+    "late90": 1069.8,
+    "fc": 1300.6,
+    "mnp": 190.3,
+    "mod12": 704.0,
+    "reo": 200.4,
+    "ss": 3277.7,
+    "unknown_status": 0.0
+   },
+   "s2_only_because_modified": 704.0,
+   "fc_or_reo_code_not_in_ss": 0.0,
+   "s2_only_because_fc_code_not_in_ss": 0.0,
+   "reo_by_property_code_only": 0.0,
+   "fc_by_property_code_only": 0.0,
+   "largest": [
+    [
+     "650 Madison Avenue",
+     379.4,
+     "S1-ss"
+    ],
+    [
+     "85 BROAD STREET",
+     241.0,
+     "S1-ss"
+    ],
+    [
+     "225 & 233 PARK AVENUE SOUTH",
+     235.0,
+     "S2"
+    ],
+    [
+     "WORLDWIDE PLAZA",
+     235.0,
+     "S2"
+    ],
+    [
+     "3 PARK AVENUE",
+     182.0,
+     "S1-ss"
+    ]
+   ]
+  },
+  "FL": {
+   "MIXED": 0.0,
+   "UNTYPED": 53.2,
+   "OUT": 77.1,
+   "defeased": 134.6
+  },
+  "FL MF": {
+   "components_musd": {
+    "late90": 9.3,
+    "fc": 9.3,
+    "mnp": 0.0,
+    "mod12": 0.0,
+    "reo": 0.0,
+    "ss": 9.3,
+    "unknown_status": 0.0
+   },
+   "s2_only_because_modified": 0.0,
+   "fc_or_reo_code_not_in_ss": 0.0,
+   "s2_only_because_fc_code_not_in_ss": 0.0,
+   "reo_by_property_code_only": 0.0,
+   "fc_by_property_code_only": 0.0,
+   "largest": [
+    [
+     "Westcreek II",
+     6.0,
+     "S2"
+    ],
+    [
+     "VILLAS AT THE WOODLANDS",
+     3.3,
+     "S2"
+    ]
+   ]
+  },
+  "FL NOO": {
+   "components_musd": {
+    "late90": 12.3,
+    "fc": 19.9,
+    "mnp": 38.8,
+    "mod12": 0.0,
+    "reo": 24.5,
+    "ss": 90.5,
+    "unknown_status": 0.0
+   },
+   "s2_only_because_modified": 0.0,
+   "fc_or_reo_code_not_in_ss": 0.0,
+   "s2_only_because_fc_code_not_in_ss": 0.0,
+   "reo_by_property_code_only": 0.0,
+   "fc_by_property_code_only": 0.0,
+   "largest": [
+    [
+     "Hilton Melbourne",
+     24.5,
+     "S1-reo"
+    ],
+    [
+     "8800 BAYMEADOWS",
+     16.9,
+     "S1-ss"
+    ],
+    [
+     "The Nexus Portfolio",
+     14.3,
+     "S2"
+    ],
+    [
+     "1458 Ocean Drive & 1437 Collins Avenue",
+     11.7,
+     "S2"
+    ],
+    [
+     "Sarasota Retail Portfolio",
+     10.9,
+     "S1-ss"
+    ]
+   ]
+  },
+  "CA": {
+   "MIXED": 0.0,
+   "UNTYPED": 371.4,
+   "OUT": 651.1,
+   "defeased": 20.8
+  },
+  "CA MF": {
+   "components_musd": {
+    "late90": 0.0,
+    "fc": 235.0,
+    "mnp": 260.0,
+    "mod12": 0.0,
+    "reo": 0.0,
+    "ss": 435.6,
+    "unknown_status": 0.0
+   },
+   "s2_only_because_modified": 0.0,
+   "fc_or_reo_code_not_in_ss": 0.0,
+   "s2_only_because_fc_code_not_in_ss": 0.0,
+   "reo_by_property_code_only": 0.0,
+   "fc_by_property_code_only": 0.0,
+   "largest": [
+    [
+     "Parkmerced",
+     260.0,
+     "S2"
+    ],
+    [
+     "THE COVE AT TIBURON",
+     50.0,
+     "S1-matured"
+    ],
+    [
+     "CLUB ROYALE APARTMENTS",
+     23.0,
+     "S1-ss"
+    ],
+    [
+     "STUDIO VILLAGE",
+     10.0,
+     "S1-ss"
+    ],
+    [
+     "CASA DEL SOL (SIERRA SPRINGS)",
+     9.2,
+     "S1-ss"
+    ]
+   ]
+  },
+  "CA NOO": {
+   "components_musd": {
+    "late90": 449.0,
+    "fc": 299.1,
+    "mnp": 293.6,
+    "mod12": 55.0,
+    "reo": 222.5,
+    "ss": 1325.0,
+    "unknown_status": 0.0
+   },
+   "s2_only_because_modified": 55.0,
+   "fc_or_reo_code_not_in_ss": 0.0,
+   "s2_only_because_fc_code_not_in_ss": 0.0,
+   "reo_by_property_code_only": 0.0,
+   "fc_by_property_code_only": 0.0,
+   "largest": [
+    [
+     "225 Bush Street",
+     173.6,
+     "S2"
+    ],
+    [
+     "1000 WILSHIRE",
+     128.4,
+     "S1-matured"
+    ],
+    [
+     "1350 West Middlefield Road",
+     120.0,
+     "S1-reo"
+    ],
+    [
+     "29903 Agoura Property",
+     67.4,
+     "S1-ss"
+    ],
+    [
+     "CENTRAL TOWER",
+     63.7,
+     "S1-ss"
+    ]
+   ]
+  },
+  "TX": {
+   "MIXED": 5.6,
+   "UNTYPED": 105.0,
+   "OUT": 214.8,
+   "defeased": 140.6
+  },
+  "TX MF": {
+   "components_musd": {
+    "late90": 350.5,
+    "fc": 0.0,
+    "mnp": 0.0,
+    "mod12": 0.0,
+    "reo": 16.4,
+    "ss": 536.1,
+    "unknown_status": 0.0
+   },
+   "s2_only_because_modified": 0.0,
+   "fc_or_reo_code_not_in_ss": 0.0,
+   "s2_only_because_fc_code_not_in_ss": 0.0,
+   "reo_by_property_code_only": 0.0,
+   "fc_by_property_code_only": 0.0,
+   "largest": [
+    [
+     "Starburst Apartments",
+     110.0,
+     "S2"
+    ],
+    [
+     "The Muse",
+     81.6,
+     "S1-ss"
+    ],
+    [
+     "Falls Houston Multifamily Portfolio",
+     64.5,
+     "S2"
+    ],
+    [
+     "Langdon at Walnut Park",
+     60.0,
+     "S1-ss"
+    ],
+    [
+     "Rockridge Apartments",
+     54.0,
+     "S2"
+    ]
+   ]
+  },
+  "TX NOO": {
+   "components_musd": {
+    "late90": 345.4,
+    "fc": 131.9,
+    "mnp": 109.2,
+    "mod12": 71.1,
+    "reo": 270.4,
+    "ss": 746.2,
+    "unknown_status": 0.0
+   },
+   "s2_only_because_modified": 40.4,
+   "fc_or_reo_code_not_in_ss": 0.0,
+   "s2_only_because_fc_code_not_in_ss": 0.0,
+   "reo_by_property_code_only": 0.0,
+   "fc_by_property_code_only": 0.0,
+   "largest": [
+    [
+     "The Colonnade Office Complex",
+     105.0,
+     "S2"
+    ],
+    [
+     "3000 Post Oak Boulevard",
+     80.0,
+     "S1-matured"
+    ],
+    [
+     "13785 Research Boulevard",
+     65.0,
+     "S1-reo"
+    ],
+    [
+     "Brass Professional Center",
+     56.0,
+     "S1-reo"
+    ],
+    [
+     "PIN OAK NORTH MEDICAL OFFICE",
+     53.6,
+     "S2"
+    ]
+   ]
+  },
+  "DC": {
+   "MIXED": 0.0,
+   "UNTYPED": 150.0,
+   "OUT": 26.5,
+   "defeased": 0.0
+  },
+  "DC MF": {
+   "components_musd": {
+    "late90": 18.5,
+    "fc": 0.0,
+    "mnp": 0.0,
+    "mod12": 0.0,
+    "reo": 0.0,
+    "ss": 18.5,
+    "unknown_status": 0.0
+   },
+   "s2_only_because_modified": 0.0,
+   "fc_or_reo_code_not_in_ss": 0.0,
+   "s2_only_because_fc_code_not_in_ss": 0.0,
+   "reo_by_property_code_only": 0.0,
+   "fc_by_property_code_only": 0.0,
+   "largest": [
+    [
+     "Cunningham Apartments",
+     18.5,
+     "S2"
+    ]
+   ]
+  },
+  "DC NOO": {
+   "components_musd": {
+    "late90": 216.4,
+    "fc": 296.1,
+    "mnp": 38.0,
+    "mod12": 78.2,
+    "reo": 0.0,
+    "ss": 787.5,
+    "unknown_status": 0.0
+   },
+   "s2_only_because_modified": 27.6,
+   "fc_or_reo_code_not_in_ss": 0.0,
+   "s2_only_because_fc_code_not_in_ss": 0.0,
+   "reo_by_property_code_only": 0.0,
+   "fc_by_property_code_only": 0.0,
+   "largest": [
+    [
+     "Lafayette Centre",
+     243.0,
+     "S1-ss"
+    ],
+    [
+     "1100 First Street NE",
+     146.0,
+     "S2"
+    ],
+    [
+     "D.C. Office Portfolio",
+     103.0,
+     "S1-ss"
+    ],
+    [
+     "Braddock Metro Center",
+     71.6,
+     "S2"
+    ],
+    [
+     "Unizo Four for 1100 First Street",
+     65.0,
+     "S2"
+    ]
+   ]
+  }
+ },
+ "2026": {
+  "trusts": 374,
+  "live": 293512.7,
+  "defeased": 13350.3,
+  "other_region": 110636.2,
+  "unplaced": [
+   645,
+   15434.4
+  ],
+  "unplaced_touching_a_region": 254.9,
+  "multi": {
+   "NYC": 2037.3,
+   "FL": 4914.8,
+   "CA": 2952.7,
+   "TX": 5382.8,
+   "DC": 735.3
+  },
+  "multi_any": 9758.0,
+  "unplaced_by_type": {
+   "MF": 2204.1,
+   "NOO": 8164.0,
+   "MIXED": 0.0,
+   "UNTYPED": 4273.7,
+   "OUT": 792.6
+  },
+  "unplaced_state_given": {
+   "MD": 39.9,
+   "NJ": 275.5,
+   "NY": 2038.8,
+   "VA": 310.9,
+   "WV": 0.0
+  },
+  "unplaced_s1": 1219.3,
+  "inherited": [
+   632,
+   9236.9
+  ],
+  "placed_by": {
+   "NYC": {
+    "county": 3070,
+    "zip": 2
+   },
+   "FL": {
+    "state": 871,
+    "zip": 1
+   },
+   "CA": {
+    "state": 2030
+   },
+   "TX": {
+    "state": 1061
+   },
+   "DC": {
+    "state": 90,
+    "county": 248,
+    "county+state": 1
+   }
+  },
+  "NYC": {
+   "MIXED": 302.0,
+   "UNTYPED": 245.0,
+   "OUT": 4160.9,
+   "defeased": 0.0
+  },
+  "NYC MF": {
+   "components_musd": {
+    "late90": 405.7,
+    "fc": 270.4,
+    "mnp": 11.6,
+    "mod12": 423.4,
+    "reo": 17.8,
+    "ss": 551.5,
+    "unknown_status": 0.0
+   },
+   "s2_only_because_modified": 423.4,
+   "fc_or_reo_code_not_in_ss": 0.0,
+   "s2_only_because_fc_code_not_in_ss": 0.0,
+   "reo_by_property_code_only": 0.0,
+   "fc_by_property_code_only": 0.0,
+   "largest": [
+    [
+     "Yorkshire Towers",
+     298.0,
+     "S2"
+    ],
+    [
+     "2 Washington Street",
+     131.5,
+     "S2"
+    ],
+    [
+     "92-96 Highland Avenue",
+     93.7,
+     "S2"
+    ],
+    [
+     "The Rockwell",
+     61.2,
+     "S2"
+    ],
+    [
+     "88 North 1st Street",
+     43.2,
+     "S2"
+    ]
+   ]
+  },
+  "NYC NOO": {
+   "components_musd": {
+    "late90": 1826.4,
+    "fc": 1238.5,
+    "mnp": 225.6,
+    "mod12": 545.8,
+    "reo": 458.4,
+    "ss": 3785.1,
+    "unknown_status": 69.5
+   },
+   "s2_only_because_modified": 545.8,
+   "fc_or_reo_code_not_in_ss": 0.0,
+   "s2_only_because_fc_code_not_in_ss": 0.0,
+   "reo_by_property_code_only": 0.0,
+   "fc_by_property_code_only": 12.5,
+   "largest": [
+    [
+     "One SoHo Square",
+     469.0,
+     "S1-ss"
+    ],
+    [
+     "85 BROAD STREET",
+     241.0,
+     "S2"
+    ],
+    [
+     "WORLDWIDE PLAZA",
+     235.0,
+     "S2"
+    ],
+    [
+     "685 FIFTH AVENUE RETAIL",
+     160.0,
+     "S1-ss"
+    ],
+    [
+     "65 Broadway",
+     151.5,
+     "S2"
+    ]
+   ]
+  },
+  "FL": {
+   "MIXED": 0.0,
+   "UNTYPED": 111.1,
+   "OUT": 86.5,
+   "defeased": 165.6
+  },
+  "FL MF": {
+   "components_musd": {
+    "late90": 69.9,
+    "fc": 39.0,
+    "mnp": 0.0,
+    "mod12": 0.0,
+    "reo": 0.0,
+    "ss": 105.6,
+    "unknown_status": 0.0
+   },
+   "s2_only_because_modified": 0.0,
+   "fc_or_reo_code_not_in_ss": 0.0,
+   "s2_only_because_fc_code_not_in_ss": 0.0,
+   "reo_by_property_code_only": 0.0,
+   "fc_by_property_code_only": 0.0,
+   "largest": [
+    [
+     "Estates at Palm Bay",
+     60.7,
+     "S2"
+    ],
+    [
+     "THE WYMORE 360",
+     33.0,
+     "S2"
+    ],
+    [
+     "Westcreek II",
+     6.0,
+     "S2"
+    ],
+    [
+     "VILLAS AT THE WOODLANDS",
+     3.3,
+     "S2"
+    ],
+    [
+     "ARBOR GLADE",
+     2.7,
+     "S1-ss"
+    ]
+   ]
+  },
+  "FL NOO": {
+   "components_musd": {
+    "late90": 62.5,
+    "fc": 60.6,
+    "mnp": 44.2,
+    "mod12": 50.8,
+    "reo": 32.7,
+    "ss": 191.5,
+    "unknown_status": 0.0
+   },
+   "s2_only_because_modified": 34.2,
+   "fc_or_reo_code_not_in_ss": 0.0,
+   "s2_only_because_fc_code_not_in_ss": 0.0,
+   "reo_by_property_code_only": 0.0,
+   "fc_by_property_code_only": 0.0,
+   "largest": [
+    [
+     "Crowne Plaza Melbourne",
+     34.4,
+     "S1-ss"
+    ],
+    [
+     "Tru by Hilton Orlando",
+     34.2,
+     "S2"
+    ],
+    [
+     "Summit at Southpoint",
+     24.7,
+     "S1-ss"
+    ],
+    [
+     "Hilton Melbourne",
+     24.5,
+     "S1-reo"
+    ],
+    [
+     "DOUBLETREE ORLANDO",
+     22.7,
+     "S2"
+    ]
+   ]
+  },
+  "CA": {
+   "MIXED": 0.0,
+   "UNTYPED": 365.3,
+   "OUT": 648.7,
+   "defeased": 20.8
+  },
+  "CA MF": {
+   "components_musd": {
+    "late90": 48.5,
+    "fc": 216.7,
+    "mnp": 225.0,
+    "mod12": 50.0,
+    "reo": 0.0,
+    "ss": 423.0,
+    "unknown_status": 0.0
+   },
+   "s2_only_because_modified": 0.0,
+   "fc_or_reo_code_not_in_ss": 0.0,
+   "s2_only_because_fc_code_not_in_ss": 0.0,
+   "reo_by_property_code_only": 0.0,
+   "fc_by_property_code_only": 0.0,
+   "largest": [
+    [
+     "Parkmerced",
+     260.0,
+     "S2"
+    ],
+    [
+     "THE COVE AT TIBURON",
+     50.0,
+     "S2"
+    ],
+    [
+     "449 SOUTH BROADWAY",
+     31.8,
+     "S2"
+    ],
+    [
+     "CAMPUS WALK CHICO APARTMENTS",
+     11.0,
+     "S2"
+    ],
+    [
+     "STUDIO VILLAGE",
+     9.7,
+     "S1-ss"
+    ]
+   ]
+  },
+  "CA NOO": {
+   "components_musd": {
+    "late90": 595.5,
+    "fc": 315.3,
+    "mnp": 187.0,
+    "mod12": 164.9,
+    "reo": 187.1,
+    "ss": 1551.8,
+    "unknown_status": 0.0
+   },
+   "s2_only_because_modified": 164.9,
+   "fc_or_reo_code_not_in_ss": 0.0,
+   "s2_only_because_fc_code_not_in_ss": 0.0,
+   "reo_by_property_code_only": 40.2,
+   "fc_by_property_code_only": 0.0,
+   "largest": [
+    [
+     "FRESNO FASHION FAIR MALL",
+     225.0,
+     "S1-ss"
+    ],
+    [
+     "1000 WILSHIRE",
+     128.4,
+     "S2"
+    ],
+    [
+     "188 SPEAR STREET",
+     125.0,
+     "S1-ss"
+    ],
+    [
+     "1350 West Middlefield Road",
+     109.2,
+     "S1-reo"
+    ],
+    [
+     "29903 Agoura Property",
+     67.2,
+     "S2"
+    ]
+   ]
+  },
+  "TX": {
+   "MIXED": 29.1,
+   "UNTYPED": 101.3,
+   "OUT": 203.6,
+   "defeased": 126.0
+  },
+  "TX MF": {
+   "components_musd": {
+    "late90": 418.4,
+    "fc": 110.8,
+    "mnp": 0.0,
+    "mod12": 192.3,
+    "reo": 130.8,
+    "ss": 704.0,
+    "unknown_status": 0.0
+   },
+   "s2_only_because_modified": 192.3,
+   "fc_or_reo_code_not_in_ss": 0.0,
+   "s2_only_because_fc_code_not_in_ss": 0.0,
+   "reo_by_property_code_only": 0.0,
+   "fc_by_property_code_only": 0.0,
+   "largest": [
+    [
+     "Starburst Apartments",
+     110.0,
+     "S2"
+    ],
+    [
+     "The Muse",
+     81.6,
+     "S1-ss"
+    ],
+    [
+     "Falls Houston Multifamily Portfolio",
+     63.3,
+     "S1-reo"
+    ],
+    [
+     "Waterford Grove Apartments",
+     60.0,
+     "S2"
+    ],
+    [
+     "Langdon at Walnut Park",
+     55.0,
+     "S2"
+    ]
+   ]
+  },
+  "TX NOO": {
+   "components_musd": {
+    "late90": 320.5,
+    "fc": 194.5,
+    "mnp": 119.6,
+    "mod12": 5.7,
+    "reo": 183.8,
+    "ss": 593.5,
+    "unknown_status": 0.0
+   },
+   "s2_only_because_modified": 5.7,
+   "fc_or_reo_code_not_in_ss": 0.0,
+   "s2_only_because_fc_code_not_in_ss": 0.0,
+   "reo_by_property_code_only": 47.9,
+   "fc_by_property_code_only": 0.0,
+   "largest": [
+    [
+     "The Colonnade Office Complex",
+     105.0,
+     "S2"
+    ],
+    [
+     "13785 Research Boulevard",
+     65.0,
+     "S1-reo"
+    ],
+    [
+     "PIN OAK NORTH MEDICAL OFFICE",
+     53.6,
+     "S2"
+    ],
+    [
+     "Midland Office Portfolio",
+     43.5,
+     "S1-reo"
+    ],
+    [
+     "Le Meridien Hotel Dallas",
+     40.4,
+     "S2"
+    ]
+   ]
+  },
+  "DC": {
+   "MIXED": 0.0,
+   "UNTYPED": 150.0,
+   "OUT": 26.5,
+   "defeased": 0.0
+  },
+  "DC MF": {
+   "components_musd": {
+    "late90": 18.5,
+    "fc": 0.0,
+    "mnp": 0.0,
+    "mod12": 0.0,
+    "reo": 0.0,
+    "ss": 18.5,
+    "unknown_status": 0.0
+   },
+   "s2_only_because_modified": 0.0,
+   "fc_or_reo_code_not_in_ss": 0.0,
+   "s2_only_because_fc_code_not_in_ss": 0.0,
+   "reo_by_property_code_only": 0.0,
+   "fc_by_property_code_only": 0.0,
+   "largest": [
+    [
+     "Cunningham Apartments",
+     18.5,
+     "S2"
+    ]
+   ]
+  },
+  "DC NOO": {
+   "components_musd": {
+    "late90": 280.0,
+    "fc": 287.5,
+    "mnp": 73.0,
+    "mod12": 443.0,
+    "reo": 71.6,
+    "ss": 995.0,
+    "unknown_status": 0.0
+   },
+   "s2_only_because_modified": 443.0,
+   "fc_or_reo_code_not_in_ss": 0.0,
+   "s2_only_because_fc_code_not_in_ss": 0.0,
+   "reo_by_property_code_only": 0.0,
+   "fc_by_property_code_only": 0.0,
+   "largest": [
+    [
+     "Lafayette Centre",
+     243.0,
+     "S1-ss"
+    ],
+    [
+     "1812 North Moore",
+     147.5,
+     "S2"
+    ],
+    [
+     "1100 First Street NE",
+     146.0,
+     "S2"
+    ],
+    [
+     "GSK R&D Centre",
+     138.0,
+     "S1-ss"
+    ],
+    [
+     "D.C. Office Portfolio",
+     103.0,
+     "S1-ss"
+    ]
+   ]
+  }
+ },
+ "outcomes": {
+  "NYC MF": {
+   "loans": 6,
+   "balance_musd": 109.1,
+   "pct_of_balance": {
+    "paid off": 100.0
+   },
+   "loans_by": {
+    "paid off": 6
+   }
+  },
+  "NYC NOO": {
+   "loans": 18,
+   "balance_musd": 510.1,
+   "pct_of_balance": {
+    "past due and unpaid": 47.4,
+    "paid off": 31.8,
+    "unknown": 20.8
+   },
+   "loans_by": {
+    "past due and unpaid": 6,
+    "paid off": 9,
+    "unknown": 3
+   }
+  },
+  "FL NOO": {
+   "loans": 12,
+   "balance_musd": 279.2,
+   "pct_of_balance": {
+    "paid off": 76.4,
+    "discounted": 10.6,
+    "past due and unpaid": 7.2,
+    "unknown": 5.8
+   },
+   "loans_by": {
+    "paid off": 7,
+    "discounted": 1,
+    "past due and unpaid": 2,
+    "unknown": 2
+   }
+  },
+  "CA MF": {
+   "loans": 2,
+   "balance_musd": 9.4,
+   "pct_of_balance": {
+    "paid off": 100.0
+   },
+   "loans_by": {
+    "paid off": 2
+   }
+  },
+  "CA NOO": {
+   "loans": 9,
+   "balance_musd": 225.1,
+   "pct_of_balance": {
+    "paid off": 51.6,
+    "past due and unpaid": 48.4
+   },
+   "loans_by": {
+    "past due and unpaid": 4,
+    "paid off": 5
+   }
+  },
+  "TX NOO": {
+   "loans": 2,
+   "balance_musd": 9.4,
+   "pct_of_balance": {
+    "past due and unpaid": 88.6,
+    "paid off": 11.4
+   },
+   "loans_by": {
+    "paid off": 1,
+    "past due and unpaid": 1
+   }
+  },
+  "DC NOO": {
+   "loans": 2,
+   "balance_musd": 83.8,
+   "pct_of_balance": {
+    "paid off": 58.2,
+    "past due and unpaid": 41.8
+   },
+   "loans_by": {
+    "past due and unpaid": 1,
+    "paid off": 1
+   }
+  },
+  "US MF": {
+   "loans": 16,
+   "balance_musd": 206.7,
+   "pct_of_balance": {
+    "paid off": 93.7,
+    "past due and unpaid": 6.3
+   },
+   "loans_by": {
+    "paid off": 15,
+    "past due and unpaid": 1
+   }
+  },
+  "US NOO": {
+   "loans": 81,
+   "balance_musd": 2438.4,
+   "pct_of_balance": {
+    "paid off": 44.7,
+    "past due and unpaid": 38.5,
+    "extended": 8.7,
+    "unknown": 6.3,
+    "discounted": 1.8
+   },
+   "loans_by": {
+    "past due and unpaid": 27,
+    "paid off": 40,
+    "discounted": 3,
+    "extended": 3,
+    "unknown": 8
+   }
+  },
+  "US NOO office": {
+   "loans": 30,
+   "balance_musd": 1329.5,
+   "pct_of_balance": {
+    "past due and unpaid": 53.6,
+    "paid off": 27.4,
+    "extended": 16.0,
+    "unknown": 3.0
+   },
+   "loans_by": {
+    "past due and unpaid": 14,
+    "paid off": 10,
+    "extended": 3,
+    "unknown": 3
+   }
+  },
+  "US NOO retail": {
+   "loans": 18,
+   "balance_musd": 392.7,
+   "pct_of_balance": {
+    "paid off": 86.4,
+    "past due and unpaid": 7.1,
+    "unknown": 4.1,
+    "discounted": 2.4
+   },
+   "loans_by": {
+    "paid off": 12,
+    "past due and unpaid": 3,
+    "discounted": 1,
+    "unknown": 2
+   }
+  },
+  "US NOO hotel": {
+   "loans": 12,
+   "balance_musd": 252.1,
+   "pct_of_balance": {
+    "paid off": 71.8,
+    "past due and unpaid": 26.3,
+    "discounted": 1.9
+   },
+   "loans_by": {
+    "paid off": 7,
+    "past due and unpaid": 4,
+    "discounted": 1
+   }
+  },
+  "US NOO other": {
+   "loans": 21,
+   "balance_musd": 464.1,
+   "pct_of_balance": {
+    "paid off": 44.5,
+    "past due and unpaid": 28.4,
+    "unknown": 20.7,
+    "discounted": 6.4
+   },
+   "loans_by": {
+    "paid off": 11,
+    "unknown": 3,
+    "past due and unpaid": 6,
+    "discounted": 1
+   }
+  }
+ },
+ "outcome_unknown_why": {
+  "row gone": 8
+ },
+ "refi_test": {
+  "NYC MF 2027": {
+   "due_musd": 785.3,
+   "tested_loans": 11,
+   "tested_musd": 534.5,
+   "fail_pct": 39.8
+  },
+  "NYC MF 2028": {
+   "due_musd": 741.3,
+   "tested_loans": 31,
+   "tested_musd": 623.6,
+   "fail_pct": 41.9
+  },
+  "NYC NOO 2027": {
+   "due_musd": 6906.5,
+   "tested_loans": 100,
+   "tested_musd": 6349.8,
+   "fail_pct": 69.9
+  },
+  "NYC NOO 2028": {
+   "due_musd": 5237.9,
+   "tested_loans": 128,
+   "tested_musd": 4593.5,
+   "fail_pct": 47.5
+  },
+  "FL MF 2027": {
+   "due_musd": 46.3,
+   "tested_loans": 7,
+   "tested_musd": 40.8,
+   "fail_pct": 57.2
+  },
+  "FL MF 2028": {
+   "due_musd": 188.0,
+   "tested_loans": 14,
+   "tested_musd": 179.5,
+   "fail_pct": 0.0
+  },
+  "FL NOO 2027": {
+   "due_musd": 815.6,
+   "tested_loans": 61,
+   "tested_musd": 740.1,
+   "fail_pct": 17.5
+  },
+  "FL NOO 2028": {
+   "due_musd": 2768.5,
+   "tested_loans": 79,
+   "tested_musd": 2634.3,
+   "fail_pct": 12.4
+  },
+  "CA MF 2027": {
+   "due_musd": 92.5,
+   "tested_loans": 9,
+   "tested_musd": 92.5,
+   "fail_pct": 54.8
+  },
+  "CA MF 2028": {
+   "due_musd": 471.0,
+   "tested_loans": 21,
+   "tested_musd": 471.0,
+   "fail_pct": 15.2
+  },
+  "CA NOO 2027": {
+   "due_musd": 6289.8,
+   "tested_loans": 244,
+   "tested_musd": 6110.4,
+   "fail_pct": 30.4
+  },
+  "CA NOO 2028": {
+   "due_musd": 5881.3,
+   "tested_loans": 217,
+   "tested_musd": 5484.2,
+   "fail_pct": 28.5
+  },
+  "TX MF 2027": {
+   "due_musd": 257.7,
+   "tested_loans": 17,
+   "tested_musd": 248.0,
+   "fail_pct": 6.6
+  },
+  "TX MF 2028": {
+   "due_musd": 366.6,
+   "tested_loans": 17,
+   "tested_musd": 256.6,
+   "fail_pct": 29.0
+  },
+  "TX NOO 2027": {
+   "due_musd": 1567.1,
+   "tested_loans": 95,
+   "tested_musd": 1491.0,
+   "fail_pct": 16.0
+  },
+  "TX NOO 2028": {
+   "due_musd": 1905.1,
+   "tested_loans": 103,
+   "tested_musd": 1771.7,
+   "fail_pct": 30.2
+  },
+  "DC MF 2027": {
+   "due_musd": 0.0,
+   "tested_loans": 0,
+   "tested_musd": 0.0,
+   "fail_pct": null
+  },
+  "DC MF 2028": {
+   "due_musd": 0.0,
+   "tested_loans": 0,
+   "tested_musd": 0.0,
+   "fail_pct": null
+  },
+  "DC NOO 2027": {
+   "due_musd": 1212.3,
+   "tested_loans": 26,
+   "tested_musd": 1001.6,
+   "fail_pct": 37.1
+  },
+  "DC NOO 2028": {
+   "due_musd": 1241.1,
+   "tested_loans": 29,
+   "tested_musd": 1134.2,
+   "fail_pct": 29.7
+  }
+ },
+ "new_rates_pct": {
+  "Office": [
+   15,
+   6.93
+  ],
+  "ALL": [
+   209,
+   6.69
+  ],
+  "Other": [
+   5,
+   6.41
+  ],
+  "Self storage": [
+   15,
+   6.18
+  ],
+  "Retail": [
+   23,
+   6.76
+  ],
+  "Mixed use": [
+   11,
+   7.17
+  ],
+  "Hotel": [
+   10,
+   7.67
+  ],
+  "Apartment": [
+   82,
+   6.49
+  ],
+  "Industrial": [
+   8,
+   6.89
+  ],
+  "Co-op": [
+   36,
+   6.48
+  ],
+  "Type not given": [
+   2,
+   4.68
+  ],
+  "Mixed portfolio": [
+   2,
+   6.91
+  ]
+ },
+ "asof": "2026-11-12"
+}
