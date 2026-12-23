@@ -30,7 +30,7 @@ April traded only in the 14:28 bar (157 lots); its 14:29 bar printed with zero v
 | 12/18 (last window print) | **115,001** (+1,661) | 20,001 above |
 | Seven prints, 11/6 to 12/18 | lowest 103,330 (11/6) | none below |
 
-Source: EIA's own data service (v2 API, series WDISTUS1), pulled 14:34 and 14:35 EST; the row names "psw01.xls or v2 API". WALTER's card 20261223-010 has the same rounded figure from Reuters. **EIA's release schedule could not be read:** www.eia.gov and ir.eia.gov both refused the browser-style request (HTTP 403, 14:34 EST), one try each, not retried. The API carried the week, so the report is out. Brier at 45%: 0.2025.
+Source: EIA's own data service (v2 API, series WDISTUS1), 14:34 and 14:35 EST, and EIA's release files `psw01.2.csv` and `psw02.2.csv`, 14:49 EST, digit match on every series; both files carry release date 2026-12-23. **Schedule:** EIA's schedule page refused this box (www.eia.gov, HTTP 403, 14:34 EST, one try); the 12/16 routine read it live and found no holiday exception for week 12/18. **Correction:** a first request to ir.eia.gov used a retired file name and got EIA's own 403 notice. That is not a stop, and the current files answered. Brier at 45%: 0.2025.
 
 **Lesson:** the seasonal base rate (11 of 22 years) said 50%; the build mechanism named at registration (runs above 95%, a falling crack) was right and deserved more than a 5-point discount.
 
@@ -40,11 +40,13 @@ Source: EIA's own data service (v2 API, series WDISTUS1), pulled 14:34 and 14:35
 | US reserve (SPR) | **259.447M** | −3.661M, tenth straight draw, new series low |
 | Cushing | 25.452M | +1.218M |
 | Gasoline | 227.221M | +0.877M |
-| Refinery use | 98.2% | +1.3 points |
+| Refinery use | 98.2% | +1.2 points (EIA's own change; +1.3 on rounded levels) |
 | Crude exports | 3.961 mb/d | −0.323 |
 | Distillate exports | 1.429 mb/d | −0.322 |
 | Pump price, 12/21 | $3.324 | −6.9 cents |
 | Gasoline demand, four-week, on the year | −0.796% | record only |
+
+Against five-year averages: crude level, gasoline 1% above, distillate **3% below** (5% a week earlier), so stocks are rebuilding from a thin base [EIA summary.txt].
 
 SPR series low: the 12/16 check put week 12/11 lowest since 8/20/1982; this print is lower still.
 
@@ -70,7 +72,7 @@ ICE's own Brent expiry page (ice.com/products/219, one ordinary request, 14:34 E
 
 **FALCON's two questions.** (a) *Second source for a December fall:* **none held.** What I hold points the other way or explains noise: SOMO rolled about 30M barrels from November into early December, with congestion and delays of up to two weeks expected (Reuters via Baird 11/30, read); November was 3.292 mb/d (Kpler, provisional); early counts are revised up. (b) *Does my loading assumption carry a reduction?* **No.** Iraqi loadings stay at the November level, flagged UNVERIFIED for December. A "limited" effect with no figure is not a number.
 
-**Sites, one ordinary browser-name try each, 14:34 EST, not retried:** oil.gov.iq, boc.oil.gov.iq (security-check page), somooil.gov.iq, ina.iq (403 challenge), seatrade-maritime.com (403 block page), sabq.org (403), alhurra.com (429), www.eia.gov, ir.eia.gov (403).
+**Sites, one ordinary browser-name try each, 14:34 EST, not retried:** oil.gov.iq, boc.oil.gov.iq (security-check page), somooil.gov.iq, ina.iq (403 challenge), seatrade-maritime.com (403 block page), sabq.org (403), alhurra.com (429), www.eia.gov (403).
 
 ## 5. Forward view (unscored)
 

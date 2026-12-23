@@ -16,7 +16,7 @@
 
 **What remains unknown:** barrels actually loaded in December. One unnamed security source told Al Jazeera that Iraq could not export today; the ministry denies it. No one gives a volume.
 
-**Also on record:** the US reserve fell to 259.447M (−3.661M, tenth straight draw, a new low for the weekly series). BRT-34 failed: distillate 115.001M, stocks building, which argues against a US diesel shortage.
+**Also on record:** the US reserve fell to 259.447M (−3.661M, tenth straight draw, a new low for the weekly series). BRT-34 failed: distillate 115.001M, stocks building, which argues against a US diesel shortage, though stocks are still 3% under the five-year average.
 
 **Rails:** BG-02 NOT MET and WQ-192 stands. BRENT opens no energy entry and proposes no card. "No card" is a complete answer.
 
