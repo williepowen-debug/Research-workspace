@@ -1,0 +1,22 @@
+HTTP/2 200 
+date: Wed, 23 Dec 2026 15:36:26 GMT
+content-type: application/pdf
+x-content-type-options: nosniff
+x-xss-protection: 1; mode=block
+x-frame-options: SAMEORIGIN
+last-modified: Wed, 23 Dec 2026 13:30:01 GMT
+expires: Wed, 23 Dec 2026 16:30:00 GMT
+age: 2164
+content-disposition: inline; filename="durgd.pdf"
+referrer-policy: strict-origin-when-cross-origin
+strict-transport-security: max-age=31536000; includeSubDomains
+cf-cache-status: HIT
+set-cookie: __cf_bm=lmQKXz9wBmDSUI9tJq24PQgPJ8Npvu7PZxS4OabDiIs-1798040186.378754-1.0.1.1-XckGAHktuCuUWX5JmZuuxBbRHm6M.J1uBN8e1bi39VyV07xa.Bf3OBKUaLuk1XTHoxycQoxZLa3zCrTqCWsCzclaovZzUIX2WNW4ZizaTEbKG3T8LB6xIymY9itBKX3X; HttpOnly; SameSite=None; Partitioned; Secure; Path=/; Domain=www.census.gov; Expires=Wed, 23 Dec 2026 16:06:26 GMT
+set-cookie: _cfuvid=hrX7gIAQ3b6dGQxNPkQe7T9Xijh0aXbhj_CnADaAP0I-1798040186.378754-1.0.1.1-NIC_360do3nZtknRztBuKyqNiLuQOz5fMN.HDnge6kg; HttpOnly; SameSite=None; Secure; Path=/; Domain=www.census.gov
+speculation-rules: "/cdn-cgi/speculation"
+vary: accept-encoding
+publisher: econ
+expect-ct: max-age=86400, enforce
+server: cloudflare
+cf-ray: a6e8711cdc6f1d80-ATL
+

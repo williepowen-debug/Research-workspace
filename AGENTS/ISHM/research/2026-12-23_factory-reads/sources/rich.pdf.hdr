@@ -1,0 +1,24 @@
+HTTP/2 200 
+content-type: application/pdf
+content-length: 248318
+cache-control: no-cache, no-store, must-revalidate,no-store, max-age=0
+expires: -1
+last-modified: Tue, 22 Dec 2026 13:21:54 GMT
+pragma: no-cache
+link: <https://www.richmondfed.org/-/media/RichmondFedOrg/region_communities/regional_data_analysis/regional_economy/surveys_of_business_conditions/manufacturing/2026/pdf/mfg_12_22_26.pdf>; rel="canonical"
+referrer-policy: same-origin
+referrer-policy: strict-origin-when-cross-origin
+x-xss-protection: 1; mode=block
+content-security-policy: object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests; block-all-mixed-content
+cross-origin-opener-policy: same-origin
+cross-origin-resource-policy: same-origin
+permissions-policy: accelerometer=(self), autoplay=(), camera=(), cross-origin-isolated=(), display-capture=(), encrypted-media=(), fullscreen=(), geolocation=(), gyroscope=(), keyboard-map=(), magnetometer=(), microphone=(), midi=(), payment=(), picture-in-picture=(self "https://www.youtube.com"), publickey-credentials-get=(), screen-wake-lock=(), sync-xhr=(self), usb=(), web-share=(), xr-spatial-tracking=(), gamepad=(), hid=(), idle-detection=(), interest-cohort=(), serial=()
+x-content-type-options: nosniff
+x-permitted-cross-domain-policies: none
+accept-ch: Sec-CH-UA-Full-Version-List,Sec-CH-UA-Platform-Version,Sec-CH-UA-Arch,Sec-CH-UA-Model,Sec-CH-UA-Bitness
+date: Wed, 23 Dec 2026 15:36:28 GMT
+set-cookie: ARRAffinity=98ea9fa6eaf31c7e77fa9d3f5a13d5d9b5ae0eaa634c1583eb0dd9158c80b7a4;Path=/;HttpOnly;Secure;Domain=sc103-richfed-prod-cd.mac-p-sitecore-ase-12.appserviceenvironment.net
+set-cookie: ARRAffinitySameSite=98ea9fa6eaf31c7e77fa9d3f5a13d5d9b5ae0eaa634c1583eb0dd9158c80b7a4;Path=/;HttpOnly;SameSite=None;Secure;Domain=sc103-richfed-prod-cd.mac-p-sitecore-ase-12.appserviceenvironment.net
+alt-svc: h3=":443"; ma=93600
+strict-transport-security: max-age=31536000 ; includeSubDomains
+

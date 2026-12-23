@@ -7,3 +7,4 @@ receipt_date	correction_id	action	note
 2026-11-30T03:53Z	COR-20261129-01	NO-OP	scope=ISHM carries no France GDP or recession figure, and KB-ISH-054 (HANS PMI relay) is unaffected; Card 001 read 11/29 night session, HANS owns France
 2026-12-03T15:43Z	COR-20261203-01	NO-OP	scope=ISHM logged no claims figure or mechanism from card 20261203-002 (LABOR's figures), so no ISHM surface carries the corrected sentence; 
 2026-12-16T15:07Z	COR-20261215-37	NO-OP	scope=ISHM found this correction. KB-ISH-100, the CATALYSTS January 13 row and the December 15 report already carry the issuer +10% on normal seasonality. KB-ISH-100 names the +6% to 7% only as the card figure that differs.; 
+2026-12-23T15:40Z	COR-20261217-11	NO-OP	scope=ISHM found this correction December 17. STATUS, KB-ISH-102 and PRINTS already carry computers +0.5% and name the -2.1% as the information-processing market group; 

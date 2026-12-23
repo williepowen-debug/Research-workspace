@@ -1,0 +1,39 @@
+HTTP/2 200 
+date: Wed, 23 Dec 2026 15:36:29 GMT
+content-type: text/html; charset=utf-8
+content-length: 58003
+etag: "1798035156"
+expires: Sun, 19 Nov 1978 05:00:00 GMT
+cache-control: max-age=60, public
+vary: Cookie,X-Consumer-ID
+x-powered-by: Code and Coffee
+x-drupal-dynamic-cache: MISS
+content-language: en
+x-content-type-options: nosniff
+x-frame-options: SAMEORIGIN
+x-generator: CMS
+x-consumer-id: 1731ed22-d600-4c04-96fa-525a467fad6a
+content-security-policy: report-uri /report-csp-violation
+x-content-security-policy: report-uri /report-csp-violation
+x-webkit-csp: report-uri /report-csp-violation
+x-xss-protection: 1; mode=block
+strict-transport-security: max-age=31536000; includeSubDomains; preload
+x-drupal-cache: HIT
+access-control-allow-origin: *
+last-modified: Wed, 23 Dec 2026 14:12:36 GMT
+x-backend: backend_director
+x-ttl: 60.000
+x-varnish: 22425758 22372763
+age: 13
+via: 1.1 varnish (Varnish/6.0)
+x-hits: 9
+x-ttl-remaining: 46.072
+x-grace: 10.000
+x-keep: 0.000
+x-uncacheable: false
+x-varnish-server: serv730d
+x-cache: CONFIG_NOCACHE
+x-cache-hits: 9
+x-azure-ref: 20261223T153629Z-16dcdff5d8fqv9wphC1MIA92g000000004ag00000000hmn3
+accept-ranges: bytes
+

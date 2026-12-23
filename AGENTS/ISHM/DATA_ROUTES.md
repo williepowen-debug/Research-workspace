@@ -81,3 +81,10 @@ Census September full M3 primary PDF is readable through web text, with Table 5 
 | ISM PDFs | `baby<YYYYMM>pmi.pdf` HTTP 404 for 12 tested months, December 2023–August 2026 | No PDF history route. ISM-authored PR Newswire monthly releases: ordinary GET HTTP 200 on December 2025 and January 2026, table in the HTML; each release needs its own URL from search |
 | Bellwether IR | GE, 3M, Caterpillar (investors.caterpillar.com), Emerson, Deere, Parker pages HTTP 200. Honeywell and Union Pacific HTTP 403; caterpillar.com events page 403 | Silence on a readable page means no date shown. A 403 means UNKNOWN, never unannounced. Deere's event section renders empty |
 | S&P release calendar | `pmi.spglobal.com/Public/Release/ReleaseDates` ordinary GET HTTP 200, November 6 20:39 ET, also on `www.`; copy saved at `research/2026-11-06_r1-successor/sources/` | Issuer dates for November 23 flash and December 1 final now PRIMARY; the calendar shows about four weeks ahead. Access has flipped before, so treat this as today's result only |
+
+## December 23, 2026 remeasurement
+
+| Route | Measured result | Consequence |
+|---|---|---|
+| Kansas City Fed | curl to `/surveys/manufacturing-survey/` failed on transport at 12:54 ET December 17 and 10:36 ET December 23 (HTTP/2 stream error, 0 bytes, no refusal page). It answered on November 25 | Not a stop. December composite recorded from NAM (`nam.org`, HTTP 200) as SECONDARY. The build record says WebFetch reached this site when curl did not; use that route first in January |
+| Census advance durables PDF, BEA `Section5All_xls.xlsx`, Richmond PDF and schedule page, ACT blog, ATA release | HTTP 200, one request each, 10:36 to 10:37 ET | Richmond's 2027 dates are on its business-surveys "about" page. Its web table shows a 3-month average; use the PDF single month |

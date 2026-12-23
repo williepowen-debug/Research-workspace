@@ -1,0 +1,117 @@
+            Regional Surveys of Business Activity
+            Fifth District Survey of Manufacturing Activity                                                       December 22, 2026
+            Fifth District Manufacturing Activity Was Mostly Flat in December
+
+            Fifth District manufacturing activity was                                     20             Manufacturing Activity
+            mostly flat in December, according to the most
+            recent survey from the Federal Reserve Bank                                   10
+            of Richmond. The composite manufacturing
+            index edged up to 4 in December from 3 in                                      0
+
+
+
+
+                                                                              Index, SA
+            November. Two of its component indexes
+            increased in December: shipments to 7 from 2                                  -10
+            and employment to 10 from 6. Meanwhile, new
+            orders fell to -3 from 2.                                                     -20
+
+            The future indexes for shipments and new                                      -30
+            orders increased further into positive territory                                Dec-21   Dec-22    Dec-23    Dec-24   Dec-25   Dec-26
+            and the expectations index for employment                                                Monthly            3-month moving average
+            increased to 18 in December from 13 in
+            November.                                                                     30                     Employment
+            The local business conditions index decreased
+                                                                                          20
+            from 4 in November to -1 in December.
+            Meanwhile, the future local business conditions
+                                                                              Index, SA
+
+
+
+
+                                                                                          10
+            index increased, from 15 to 20.
+                                                                                           0
+            The average growth rate of prices paid fell
+            notably from November to December while
+                                                                                          -10
+            growth in prices received remained flat. Firms
+            expected growth in both prices paid and prices                                -20
+            received to moderate somewhat over the next                                     Dec-21   Dec-22    Dec-23    Dec-24   Dec-25   Dec-26
+            12 months.
+                                                                                                     Monthly            3-month moving average
+
+
+                                            Price Trends                                  50                       Wages
+                      16
+                      14
+                                                                                          40
+                      12
+Percent Change, NSA
+
+
+
+
+                      10
+                                                                              Index, SA
+
+
+
+
+                                                                                          30
+                       8
+                       6                                                                  20
+                       4
+                       2                                                                  10
+                       0
+                      -2                                                                   0
+                       Dec-21   Dec-22   Dec-23   Dec-24   Dec-25    Dec-26                Dec-21    Dec-22    Dec-23    Dec-24   Dec-25   Dec-26
+
+                                  Prices Paid      Prices Received                                   Monthly            3-month moving average
+Regional Surveys of Business Activity
+Fifth District Survey of Manufacturing Activity                                                               December 22, 2026
+
+                                                 Business Activity Indexes1
+                                                                                                                                 2
+                                                              Current Conditions                           Expectations
+    Manufacturing Indicators                                Dec-26 Nov-26 Oct-26                     Dec-26 Nov-26    Oct-26
+        Fifth District Manufacturing Index
+                                                  3           4       3        -2                      --      --       --
+        Shipments                                               7            2           0              36          28                19
+        Volume of New Orders                                   -3            2          -8              39          27                22
+        Backlog of Orders                                     -14           -6         -21                9          7                7
+        Capacity Utilization                                   -6            0          -7              22          10                8
+        Vendor Lead Time                                      19           16          18               11          14                13
+        Local Business Conditions                              -1            4          -8              20          15                7
+        Capital Expenditures                                    1          -10         -12                0         -1                4
+        Finished Goods Inventories                             -5            4           4               -8         -3                3
+        Raw Materials Inventories                              -5            0          -2               -5         -3                -3
+        Equipment & Software Spending                          -3           -9          -8               -1          3                2
+        Services Expenditures                                  -8           -5         -19              -10         -9               -12
+
+    Employment
+        Number of Employees                                   10            6            3              18          13               8
+        Wages                                                 23           24           20              55          44               49
+        Availability of Skills Needed                         -12          -10          -7              -11         -6               -7
+
+    Price Trends4
+        Prices Paid                                           6.86        7.59         7.12            4.59        5.06          5.32
+        Prices Received                                       5.15        5.27         5.27            4.40        3.82          4.30
+
+    Technical Notes:
+    1   Each index equals the percentage of responding firms reporting increase minus the percentage reporting decrease. Results are
+        based on responses from 104-112 firms. All firms surveyed are located within the Fifth Federal Reserve District, which includes
+        the District of Columbia, Maryland, North Carolina, South Carolina, Virginia, and most of West Virginia. Data, excluding price
+        trends, are seasonally adjusted. Seasonal adjustment factors are recalculated every July and the entire series is revised to better
+        reflect current economic trends.
+    2   Expectations refer to the time period six months out from the survey period.
+    3   The manufacturing Index is a gauge of broad activity in the District's manufacturing sector. It is a composite index representing a
+        weighted average of the shipments (33 percent), new orders (40 percent) and employment (27 percent) indexes.
+
+    4   Current price changes are percentage changes over the last 12 months.
+        Expected price changes are expected changes over the next 12 months.
+
+    For more information contact Rich.RegionalSurveyTeam@rich.frb.org
+

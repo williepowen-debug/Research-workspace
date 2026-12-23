@@ -1,0 +1,371 @@
+Regional Surveys of Business Activity
+
+Fifth District Survey of Manufacturing Activity
+
+December 22, 2026
+
+Fifth District Manufacturing Activity Was Mostly Flat in December
+
+Fifth District manufacturing activity was 
+mostly flat in December, according to the most 
+recent survey from the Federal Reserve Bank 
+of Richmond. The composite manufacturing 
+index edged up to 4 in December from 3 in 
+November. Two of its component indexes 
+increased in December: shipments to 7 from 2 
+and employment to 10 from 6. Meanwhile, new 
+orders fell to -3 from 2. 
+
+The future indexes for shipments and new 
+orders increased further into positive territory 
+and the expectations index for employment 
+increased to 18 in December from 13 in 
+November.
+
+The local business conditions index decreased 
+from 4 in November to -1 in December. 
+Meanwhile, the future local business conditions 
+index increased, from 15 to 20. 
+
+The average growth rate of prices paid fell 
+notably from November to December while 
+growth in prices received remained flat. Firms 
+expected growth in both prices paid and prices 
+received to moderate somewhat over the next 
+12 months.
+
+A
+S
+
+,
+x
+e
+d
+n
+
+I
+
+A
+S
+
+,
+x
+e
+d
+n
+
+I
+
+Manufacturing Activity
+
+20
+
+10
+
+0
+
+-10
+
+-20
+
+-30
+
+Dec-21 Dec-22 Dec-23 Dec-24 Dec-25 Dec-26
+
+Monthly
+
+3-month moving average
+
+Employment
+
+30
+
+20
+
+10
+
+0
+
+-10
+
+-20
+
+Dec-21 Dec-22 Dec-23 Dec-24 Dec-25 Dec-26
+
+Monthly
+
+3-month moving average
+
+Price Trends
+
+16
+14
+12
+10
+8
+6
+4
+2
+0
+-2
+Dec-21 Dec-22 Dec-23 Dec-24 Dec-25 Dec-26
+
+A
+S
+N
+
+,
+e
+g
+n
+a
+h
+C
+
+t
+n
+e
+c
+r
+e
+P
+
+Wages
+
+50
+
+40
+
+30
+
+20
+
+10
+
+A
+S
+
+,
+x
+e
+d
+n
+
+I
+
+0
+Dec-21 Dec-22 Dec-23 Dec-24 Dec-25 Dec-26
+
+Prices Paid
+
+Prices Received
+
+Monthly
+
+3-month moving average
+
+ 
+ 
+ 
+ 
+ 
+Regional Surveys of Business Activity
+
+Fifth District Survey of Manufacturing Activity
+
+December 22, 2026
+
+ Business Activity Indexes1
+
+Manufacturing Indicators
+
+Fifth District Manufacturing Index3
+Shipments
+
+Volume of New Orders
+Backlog of Orders
+Capacity Utilization
+Vendor Lead Time
+Local Business Conditions
+Capital Expenditures
+Finished Goods Inventories
+Raw Materials Inventories 
+Equipment & Software Spending
+Services Expenditures
+
+Employment
+
+Number of Employees
+Wages
+Availability of Skills Needed
+
+Price Trends4
+Prices Paid
+Prices Received
+
+Technical Notes:
+
+Current Conditions
+Dec-26 Nov-26 Oct-26
+3
+
+-2
+
+4
+
+Expectations2
+Dec-26 Nov-26 Oct-26
+--
+
+--
+
+--
+
+7
+
+-3
+-14
+-6
+19
+-1
+1
+
+-5
+-5
+-3
+-8
+
+10
+23
+-12
+
+2
+
+2
+-6
+0
+16
+4
+-10
+
+4
+0
+-9
+-5
+
+6
+24
+-10
+
+0
+
+-8
+-21
+-7
+18
+-8
+-12
+
+4
+-2
+-8
+-19
+
+3
+20
+-7
+
+36
+
+39
+9
+22
+11
+20
+0
+-8
+-5
+-1
+-10
+
+18
+55
+-11
+
+28
+
+27
+7
+10
+14
+15
+-1
+-3
+-3
+3
+-9
+
+13
+44
+-6
+
+19
+
+22
+7
+8
+13
+7
+4
+3
+-3
+2
+-12
+
+8
+49
+-7
+
+6.86
+5.15
+
+7.59
+5.27
+
+7.12
+5.27
+
+4.59
+4.40
+
+5.06
+3.82
+
+5.32
+4.30
+
+1
+
+2
+
+3
+
+4
+
+Each index equals the percentage of responding firms reporting increase minus the percentage reporting decrease. Results are 
+based on responses from 104-112 firms. All firms surveyed are located within the Fifth Federal Reserve District, which includes 
+the District of Columbia, Maryland, North Carolina, South Carolina, Virginia, and most of West Virginia. Data, excluding price 
+trends, are seasonally adjusted. Seasonal adjustment factors are recalculated every July and the entire series is revised to better 
+reflect current economic trends.
+
+Expectations refer to the time period six months out from the survey period.
+
+The manufacturing Index is a gauge of broad activity in the District's manufacturing sector.  It is a composite index representing a 
+weighted average of the shipments (33 percent), new orders (40 percent) and employment (27 percent) indexes.
+
+Current price changes are percentage changes over the last 12 months.
+Expected price changes are expected changes over the next 12 months.
+
+For more information contact Rich.RegionalSurveyTeam@rich.frb.org
+
+

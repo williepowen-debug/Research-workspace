@@ -1,0 +1,28 @@
+HTTP/2 200 
+cache-control: must-revalidate, no-cache, private
+content-language: en
+content-type: text/html; charset=UTF-8
+expect-ct: max-age=86400
+expires: Sun, 19 Nov 1978 05:00:00 GMT
+feature-policy: 
+link: <https://www.trucking.org/news-insights/ata-truck-tonnage-index-rose-11-november>; rel="canonical"
+link: <https://www.trucking.org/news-insights/ata-truck-tonnage-index-rose-11-november>; rel="revision"
+server: nginx
+strict-transport-security: max-age=1000
+strict-transport-security: max-age=300
+x-content-type-options: nosniff
+x-drupal-dynamic-cache: UNCACHEABLE
+x-frame-options: SAMEORIGIN
+x-generator: Drupal 8 (https://www.drupal.org)
+x-pantheon-styx-hostname: styx-us-a-766cdc7884-g6hbd
+x-styx-req-id: bfaebdd0-fee6-11f1-9b25-2af75fe7147e
+x-ua-compatible: IE=edge
+age: 0
+accept-ranges: bytes
+via: 1.1 varnish, 1.1 varnish, 1.1 varnish, 1.1 varnish
+date: Wed, 23 Dec 2026 15:37:25 GMT
+x-served-by: cache-chi-kmdw8640078-CHI, cache-mia-kmia1760086-MIA, cache-mia-kmia1760094-MIA, cache-mia-kmia1760094-MIA
+x-cache: MISS, MISS, MISS, MISS
+x-cache-hits: 0, 0, 0, 0
+x-timer: S1798040244.654284,VS0,VE1421
+
