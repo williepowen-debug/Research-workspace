@@ -1,0 +1,4 @@
+Wed Dec 23 13:04:58 EST 2026
+HTTP 200 https://www.cambonds.com/category/insight/high-yield-weekly/ (one request, no challenge; not in PROME/registry/SITE_STOPS.md)
+Newest post listed: https://www.cambonds.com/2026/12/11/cam-high-yield-weekly-insight-2/
+No post for the week ended 12/18: PENDING, not zero.

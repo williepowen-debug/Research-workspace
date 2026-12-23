@@ -1,0 +1,40 @@
+[grade] corpus: 45 FRN row(s) EXCLUDED from the 2Y pool (floating-rate notes are not nominal 2Y)
+[grade] ⚠️ TA_WS returned 250 rows = AT CAP. Its date filter is inoperative; this feed is used for RECENT PRINTS ONLY, never for benchmarks.
+[grade] corpus: 360 rows through 2026-09-24 | +21 newer print(s) overlaid from TA_WS
+==============================================================================
+GRADE — 2026-12-23  4-Year 10-Month  91282CRR4  $24B  tips=True  reopening=True
+  BTC 2.62 | indirect 72.31% | direct 23.02% | dealer 4.68% | high yield 2.712
+  (percentages are of COMPETITIVE ACCEPTED = $23.848B)
+  ⚠️ TIPS — benchmarked only against prior TIPS of the same tenor.
+
+  ROLLING BENCHMARK AUDIT — 5-Year TIPS (displayed 2dp)
+    method : trailing-12 SAME-TENOR SAME-TIPS auctions, strictly prior,
+             % of COMPETITIVE ACCEPTED (PD+direct+indirect)
+    window : 2023-12-21 -> 2026-10-22   n=12
+    RAW ROLLING AUDIT: {'ind_min': 51.434667901752235, 'dlr_max': 25.416612997083114, 'btc_min': 2.1, 'p15': None, 'p15_reopen': None}
+    BTC        median    2.52 | mean    2.47 | min    2.10 | max    2.62
+    indirect%  median   70.61 | mean   69.01 | min   51.43 | max   79.14
+    dealer%    median    6.35 | mean    8.89 | min    2.33 | max   25.42
+
+    ⇒ COMPOSITION-FAILURE test : indirect < 51.43%  AND  dealer > 25.42%
+    ⇒ COVER-MARKER test        : BTC < 2.10 with composition intact
+    ⇒ I' (MATRIX_V2)           : NOT DEFINED FOR TIPS — registered spec excludes TIPS
+                                 (KB-BND-304; L410 decision 2026-10-01: tool brought to the spec).
+
+  LEG MARGINS vs ROLLING AUDIT (v1.1.4(e)):
+    BTC           2.62   vs median   +0.10   vs mean   +0.15
+    indirect%    72.31   vs median   +1.70   vs mean   +3.30
+    dealer%       4.68   vs median   -1.67   vs mean   -4.21
+  FROZEN BARS — /home/willi/Research-workspace/AGENTS/BOND/registry/auction_bars/2026-12-23_91282CRR4.json; frozen 2026-12-17; source: AGENTS/BOND/analysis/2026-12-17_due-row/grade_prefreeze_91282CRR4.txt (pre-print run 2026-12-17 12:54 ET, .venv python; reopening announced 12/17; no same-tenor auction before 2026-12-23, so trailing-12 cannot change); docket/CATALYSTS.tsv; PROME D:L1612
+  Governing published 2dp bars: {'ind_min': 51.43, 'dlr_max': 25.42, 'btc_min': 2.1, 'p15': None, 'p15_reopen': None, 'n': 12}
+
+  VERDICT
+    indirect below trailing-12 MIN ? NO  (72.31 vs 51.43, margin +20.88pp)
+    dealer  above trailing-12 MAX ? NO  (4.68 vs 25.42, margin -20.74pp)
+    BTC     below trailing-12 MIN ? NO  (2.62 vs 2.10, margin +0.52)
+
+  🟢 CLEAN — no cover marker, no composition failure, both legs inside their bars.
+
+  ⛔ NO TAIL IS COMPUTED OR REPORTED. TreasuryDirect publishes no when-issued yield;
+     a tail is unscoreable from primaries and may never fire a gate (retired 2026-07-28).
+==============================================================================

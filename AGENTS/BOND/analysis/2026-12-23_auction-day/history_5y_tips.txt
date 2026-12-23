@@ -1,0 +1,30 @@
+[grade] corpus: 360 rows through 2026-09-24 | +21 newer print(s) overlaid from TA_WS
+n prior 15 2023-04-20 to 2026-10-22
+btc 2.62 | t12 med 2.52 min 2.10 max 2.62 below 11/12 | all below 14/15 | reopenings med 2.55 n=7
+ind 72.31 | t12 med 70.61 min 51.43 max 79.14 below 6/12 | all below 6/15 | reopenings med 74.62 n=7
+dir 23.02 | t12 med 20.38 min 17.35 max 32.44 below 7/12 | all below 10/15 | reopenings med 18.82 n=7
+dlr 4.68 | t12 med 6.35 min 2.33 max 25.42 below 3/12 | all below 4/15 | reopenings med 5.43 n=7
+stop 2.712 prior max 2.44
+reopening minus original, indirect pp 2023-06-22 12.51
+reopening minus original, indirect pp 2023-12-21 2.42
+reopening minus original, indirect pp 2024-06-20 0.86
+reopening minus original, indirect pp 2024-12-19 -23.33
+reopening minus original, indirect pp 2025-06-17 10.45
+reopening minus original, indirect pp 2025-12-18 10.5
+reopening minus original, indirect pp 2026-06-18 3.98
+reopening minus original, indirect pp 2026-12-23 10.27
+2-Year n 35 indirect<trailing p15: 10 cover<min: 2 | last 6 [('2026-06-23', False, False), ('2026-07-27', False, False), ('2026-08-25', False, False), ('2026-09-22', False, False), ('2026-10-26', True, False), ('2026-11-23', True, False)]
+5-Year n 35 indirect<trailing p15: 11 cover<min: 6 | last 6 [('2026-06-24', False, False), ('2026-07-27', True, True), ('2026-08-26', False, False), ('2026-09-23', True, True), ('2026-10-27', False, False), ('2026-11-24', True, False)]
+7-Year n 35 indirect<trailing p15: 10 cover<min: 3 | last 6 [('2026-06-25', True, False), ('2026-07-28', False, False), ('2026-08-27', False, False), ('2026-09-24', True, False), ('2026-10-29', False, False), ('2026-11-25', False, False)]
+months with all three 35 no fire 15
+after 5Y TIPS 2024-04-18 78.3 [('2-Year', '2024-04-23', False), ('5-Year', '2024-04-24', False), ('7-Year', '2024-04-25', False)]
+after 5Y TIPS 2024-06-20 79.1 [('2-Year', '2024-06-25', False), ('5-Year', '2024-06-26', False), ('7-Year', '2024-06-27', False)]
+after 5Y TIPS 2024-10-24 74.8 [('2-Year', '2024-10-28', True), ('5-Year', '2024-10-28', False), ('7-Year', '2024-10-29', False)]
+after 5Y TIPS 2024-12-19 51.4 [('2-Year', '2024-12-23', False), ('5-Year', '2024-12-24', False), ('7-Year', '2024-12-26', False)]
+after 5Y TIPS 2025-04-17 64.2 [('2-Year', '2025-04-22', True), ('5-Year', '2025-04-23', True), ('7-Year', '2025-04-24', True)]
+after 5Y TIPS 2025-06-17 74.6 [('2-Year', '2025-06-24', True), ('5-Year', '2025-06-25', False), ('7-Year', '2025-06-26', False)]
+after 5Y TIPS 2025-10-23 62.1 [('2-Year', '2025-10-27', True), ('5-Year', '2025-10-27', False), ('7-Year', '2025-10-28', True)]
+after 5Y TIPS 2025-12-18 72.6 [('2-Year', '2025-12-22', True), ('5-Year', '2025-12-23', True), ('7-Year', '2025-12-24', False)]
+after 5Y TIPS 2026-04-23 64.6 [('2-Year', '2026-04-27', False), ('5-Year', '2026-04-27', False), ('7-Year', '2026-04-28', False)]
+after 5Y TIPS 2026-06-18 68.6 [('2-Year', '2026-06-23', False), ('5-Year', '2026-06-24', False), ('7-Year', '2026-06-25', True)]
+after 5Y TIPS 2026-10-22 62.0 [('2-Year', '2026-10-26', True), ('5-Year', '2026-10-27', False), ('7-Year', '2026-10-29', False)]

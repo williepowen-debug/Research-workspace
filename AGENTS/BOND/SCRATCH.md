@@ -1,6 +1,6 @@
-# BOND SCRATCH: 2026-12-23 WEDNESDAY, morning wake closed before the 13:00 ET sale (body from 12/22 end of day)
+# BOND SCRATCH: 2026-12-23 WEDNESDAY, third wake, after the 13:00 ET TIPS sale (body from 12/22 end of day)
 
-> STATE AT WRITING (2026-12-23 11:09 ET; levels as of 12/22, none moved): Composite **18/35** (unchanged). Clean-nominal counter **5**; auction health 3; HY function VX-BND-02 **4** (HY 357 [12/21], 7bp above the step-down line); credit-equity VX-BND-07 2; dealers VX-BND-04 2 (FR2004 long end $155.158B [as-of 12/09], a first build); VX-BND-13 3; VX-BND-17 1; VX-BND-19 3. Treasury par 12/22 2Y/10Y/30Y 4.85/5.02/5.41; real 10Y 2.86. OPEN predictions 2 (BND-35, 37). Position **FLAT**. THESIS v1.2.13, token unchanged.
+> STATE AT WRITING (2026-12-23 13:08 ET; levels as of 12/22): Composite **18/35** (unchanged). Clean-nominal counter **5**; auction health 3; HY function VX-BND-02 **4** (HY 358 [12/22], 8bp above the step-down line); credit-equity VX-BND-07 2; dealers VX-BND-04 2 (FR2004 long end $155.158B [as-of 12/09], a first build); VX-BND-13 3; VX-BND-17 1; VX-BND-19 3. Treasury par 12/22 2Y/10Y/30Y 4.85/5.02/5.41; real 10Y 2.86. OPEN predictions 2 (BND-35, 37). Position **FLAT**. THESIS v1.2.13, token unchanged.
 
 Prior SCRATCH (12/19): `git log -p -- AGENTS/BOND/SCRATCH.md`.
 
@@ -19,7 +19,16 @@ Prior SCRATCH (12/19): `git log -p -- AGENTS/BOND/SCRATCH.md`.
 - boot_recompute rc 1: the known DEALER_CAPACITY.md:64 historical line. docket_check rc 0. Corrections check 0.
 - No-op: NEXUS_BRIEF (no figure, threshold, send or wait in it changed), PREDICTIONS, VX, FLOW, THESIS, TRADE; token unchanged.
 
-## ADDENDUM 14:19 ET (Will's own window, booted 14:17 ET)
+## WAKE 3, 12/23 13:03 to 13:15 ET (PROME prome-ebe, fresh session)
+
+- DOCKET line 1740, 12/23 leg: 5Y TIPS-R `91282CRR4` REGISTERED CLEAN at 13:04 ET (KB-BND-730). No read-through to the 12/28 and 12/29 notes (`analysis/2026-12-23_auction-day/history_5y_tips.py`).
+- DOCKET line 1766: CAM read once, 13:04 ET: no count posted for the week to 12/18, not a zero; next look 12/28 (KB-BND-731).
+- CREED's corrected refinancing figures taken in (KB-BND-732); packet to processed; TERRY told, because my 12/23 note to it carried the old ones. Bank comparison unchanged, checked at CREED's cell script.
+- HY 12/22 358, thirteenth close above 350; no score moved.
+- boot_recompute rc 1: the known DEALER_CAPACITY.md:64 line, and two 33bp distances now fixed to 34. Inbox empty.
+- No-op: PREDICTIONS, FLOW, THESIS, TRADE; token unchanged. Promotion scan: no new lesson. Closeout standard tier.
+
+## ADDENDUM 14:19 ET (12/22; Will's own window, booted 14:17 ET)
 
 - 12/22 10–20Y buyback read: OFF-THE-RUN, eleven of eleven; $74.103B offered, second of 147 (KB-BND-714). Packet to RED, ledger row, note to PROME. Nothing else owed from today; the HY cell for 12/22 posts 12/23.
 - 14:26 ET, PROME's request: 20Y and 30Y ranges to 1/15 and 2/19 sent to TERRY (KB-BND-715). NEXUS_BRIEF no-op for this item; PROME's packet moved to processed.
@@ -29,7 +38,7 @@ Prior SCRATCH (12/19): `git log -p -- AGENTS/BOND/SCRATCH.md`.
 - 18:02 ET, refinancing thread (Will via PROME; BOND leads): own leg written, `analysis/2026-12-22_refi-thread/BOND_LEG.md`, tests fixed first in `PRECOMMIT_TESTS.md` (KB-BND-719 to 721). Correction told to Will: the evening's "little has broken" left out Optimum (KB-BND-698). SAM's two Japan notes logged (KB-BND-722); WALTER cards 018 and 023 read (KB-BND-723).
 - 18:19 ET: joined read of four desks to `PROME/inbox/` (KB-BND-724); company names to TERRY; docket row 2/10 added. 18:21 ET: NEXUS's join notes read, addendum packet sent to PROME, no odds changed.
 - 19:34 ET: company rate split done after PROME relayed Will asking for it; memo to `PROME/inbox/`, note to TERRY. Offered to Will, awaiting his word: REGINALD and CREED compare bank loans with securitized ones by type and region.
-- 19:37 ET: PROME's check notes accepted; correction sent. Like for like, the rate's share of failing CCC debt is 59%, close to property's 55%.
+- 19:37 ET: PROME's check notes accepted; correction sent. Like for like, the rate's share of failing CCC debt is 59%, close to property's 55% (56% corrected).
 - No score, gate, position or token change. Written: STATUS, TRADE, NEXUS_BRIEF, KB, VX-BND-16, docket carrier row, RECEIPT. No-op: PREDICTIONS, FLOW, THESIS.md beyond the buyback count.
 
 ## WHAT I DID (14:04 ET wake)
@@ -42,15 +51,14 @@ Prior SCRATCH (12/19): `git log -p -- AGENTS/BOND/SCRATCH.md`.
 
 ## NEXT (dated)
 
-- **Refinancing thread (KB-BND-719 to 725): first round delivered, comparison joined 12/23; next: CREED's re-run by 12/30, then 1/30 and 2/10 (docket). The 12/22 property figures (35.3%, 15.9%, 55%) carry an unmeasured, probably small error until then.** Plain result: weak borrowers struggle while strong ones refinance; odds to end-March 70 persists / 15 spreads / 15 relief.
-- **Company rate split, read WITH its correction:** debt due by 2029 at a 1.0 times line, 29 of 130 fail now and the rate adds 3. On CREED's method (all debt, 1.25 times) the rate's share of failing debt is 59% for CCC, 38% B, 4% BB, property 55%. CCC is 16 companies, Bausch Health $20B of $70B. Never repeat "the opposite of property". Files: `analysis/2026-12-22_refi-thread/`, start at `COMPANY_TEST_SPEC.md`; `company_split.py` reruns from the saved `company_fin.json`; fetch scripts carry scratch paths that need repointing.
+- **Refinancing thread (KB-BND-719 to 725): first round delivered, comparison joined 12/23; next: 1/30 and 2/10 (docket). CREED's corrected property figures (12/23): 36.2% fail at today's 7.20%, 15.9% at old rates, rate share 56% (KB-BND-732).** Plain result: weak borrowers struggle while strong ones refinance; odds to end-March 70 persists / 15 spreads / 15 relief.
+- **Company rate split, read WITH its correction:** debt due by 2029 at a 1.0 times line, 29 of 130 fail now and the rate adds 3. On CREED's method (all debt, 1.25 times) the rate's share of failing debt is 59% for CCC, 38% B, 4% BB, property 56%. CCC is 16 companies, Bausch Health $20B of $70B. Never repeat "the opposite of property". Files: `analysis/2026-12-22_refi-thread/`, start at `COMPANY_TEST_SPEC.md`; `company_split.py` reruns from the saved `company_fin.json`; fetch scripts carry scratch paths that need repointing.
 - **Bank against securitized comparison (DOCKET line 1838): JOINED 12/23, LOCAL TROUBLE as written, does not decide. Next: rewrite and refreeze the rule before December data is opened (docket 1/30). Never say "regional banks are coping" without this result.**
 - Idea, not started: trace who takes the loans repaid to banks.
 - 12/23 par close: grade the PCE-day odds (KB-BND-716: up 5bp+ 13%, inside 73%, down 14%; base 20Y 5.44, 30Y 5.41 [12/22]).
-- **Wed 12/23 13:00 ET: 5Y TIPS-R `91282CRR4` $24B on frozen bars (OLD 51.43 and 25.42, cover 2.10; no I′, not a counter auction).**
-- **HY closes for 12/22 and 12/23: two in a row at or below 350 = VX-BND-02 4 to 3, composite 17 (WQ-832 B).**
+- **HY closes for 12/23 and 12/24 (12/22 was 358): two in a row at or below 350 = VX-BND-02 4 to 3, composite 17 (WQ-832 B).**
 - **Thu 12/24 about 16:15 ET (may slip): FR2004 as-of 12/16. Above $155.158B = second build = VX-BND-04 2 to 3, composite +1.** Same day: PMMS, H.4.1. VX-BND-13 steps down to 2 about 12/24.
-- HY issuance for the week to 12/18: not posted at 10:43 ET 12/23; CAM may skip it. Look again at the next ordinary session.
+- HY issuance for the week to 12/18: not posted at 13:04 ET 12/23; CAM may skip it. Look again 12/28.
 - 12/28: 2Y and 5Y. 12/29: 7Y. 12/31: BND-35, BND-37; index rebalance. 1/6: 20–30Y buyback. 1/7: January bars.
 
 ## OPEN THREADS
