@@ -12,7 +12,7 @@
 
 **12/22: the cheap-tail alert has no measured edge either.** VIX rises 50% or more within 60 sessions after 60% of 35 past alerts, against 51 to 55% of comparable calm days. A modelled 45-day VIX call spread lost 44% of its premium on average and won 23% of the time. **Will ruled 12/22 (18:32 ET): keep it as information, and stop bringing it to him as a decision.** Option prices are modelled, samples are small. [Read](research/2026-12-22_cheap-tail/READ.md), KB-VIO-453.
 
-**12/22: none of seven tracked gauges reliably adds to the VIX level at one month** (SKEW, VVIX, MOVE, both curve ratios, oil volatility, correlation). They describe what is priced; they are not warnings. High SKEW was not followed by more VIX jumps (26% v 27%). One fragile lead: very low correlation. The convergence total has never been tested as a forecast. [Read](research/2026-12-22_gauges/READ.md), KB-VIO-454.
+**12/22: none of seven tracked gauges passed our test for a stable added one-month relationship beyond VIX** (SKEW, VVIX, MOVE, both curve ratios, oil volatility, correlation). No standalone warning is established; that is not proof they cannot warn, and combinations are untested. High SKEW was not followed by more VIX jumps (26% v 27%). One fragile lead: options pricing very low correlation (COR1M). **The convergence total's forecasting value is UNASSESSED:** on its present form it has only about 3 separate one-month windows. [Read](research/2026-12-22_gauges/READ.md), KB-VIO-454.
 
 **12/22, vendor and PROVISIONAL: an ordinary volatility day over a chip-stock drop.** S&P -0.42%, Nasdaq-100 -1.33%, SMH -4.74%; VIX +0.27 to 17.27, against a usual +0.38 for an S&P fall this size (-0.07 on all days). No signal. S&P 20-session realized volatility is down to 20.4, so VIX is no longer far under recent movement. [Read](research/2026-12-22_tape/READ.md), KB-VIO-451.
 
@@ -71,7 +71,7 @@
 
 ## CONVERGENCE MATRIX
 
-**Convergence Score: 26/50** (10 vectors × 5), scored on the 12/18 History closes and not re-scored since; the rows below keep their scoring dates.
+**Convergence Score: 26/50** (10 vectors × 5), scored on the 12/18 History closes and not re-scored since; the rows below keep their scoring dates. A description of conditions, **not a probability**, and not fully current: concentration was last read 11/27.
 
 | Vector | Score | Dated basis |
 |---|---|---|
@@ -101,7 +101,7 @@ Position truth is off-repo (Will and the broker), with the separately dated FORG
 2. **VIO-PRED-14** to 1/15, graded on History.
 3. **Expiry base rates** now exist (`expiry_base.py`). Proposing a written rule from them needs more than n = 8 for December at this VIX level.
 4. **Sources:** a second MOVE source is still missing (KB-VIO-432).
-5. **Audit of other signals against a fair comparison** (VIX +30% with calm credit; yen canary; HY spreads; the convergence total itself). Gauges done 12/22 (KB-VIO-454). Then **his three studies from 12/03, carried:** MOVE vs VIX catch-up; VIX round trip with the S&P 5%+ under its high; index vs single-name implied vol.
+5. **Audit of other signals against a fair comparison** (VIX +30% with calm credit; yen canary; HY spreads). Gauges done 12/22 (KB-VIO-454); convergence total stopped, history too short. Then **his three studies from 12/03, carried:** MOVE vs VIX catch-up; VIX round trip with the S&P 5%+ under its high; index vs single-name implied vol.
 6. **Known tool limits:** `backfill.py` run by hand intraday writes a blank-basis vendor row for today (the next boot settles it). JPY_VOL rows written live before 12/21 carry the vendor's one-session-late label; state CALM either way where checked. VIX_OPTIONS and MOVE have no official file, so missed sessions there stay missing.
 7. **Will-facing pages:** both refreshed 12/22 on the 12/21 official close.
 8. **Convergence re-score** on current closes: last done on 12/18.

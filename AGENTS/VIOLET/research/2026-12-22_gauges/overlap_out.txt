@@ -1,0 +1,4 @@
+ low COR1M, VIX +30%, all                       n=41 56% v 38%, one-sided p 0.004 (picks dropped per draw 0.0)
+ low COR1M, VIX +30%, since 2018                n=18 67% v 40%, one-sided p 0.008 (picks dropped per draw 0.0)
+ low 3M/VIX, S&P -5%, since 2018                n=19 42% v 21%, one-sided p 0.009 (picks dropped per draw 0.1)
+ high SKEW, S&P -5%, all                        n=46 4% v 17%, one-sided p 0.004 (picks dropped per draw 0.0)
