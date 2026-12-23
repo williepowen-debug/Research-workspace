@@ -1,0 +1,11 @@
+release	period	scheduled	source_row	outcome	evidence
+Window	-	2026-12-22T21:20Z to 2026-12-23T15:38:31Z	cutoff from LAST_COMPLETION	-	step 7i, Wed 12/23 boot, desktop
+BEA personal income and outlays, core PCE	November	2026-12-23 08:30 ET	HENRY calendar; DOCKET 1275	CARDED	SIG-W-20261223-003, read at BEA
+BEA GDP third estimate	Q3	2026-12-23 08:30 ET	HENRY calendar	CARDED (headline only; profits and deflators not read)	SIG-W-20261223-003
+Census advance durable goods	November	2026-12-23 08:30 ET	HENRY calendar; DOCKET 1724	CARDED (core capital goods not read)	SIG-W-20261223-003
+Census new-home sales	November	2026-12-23 10:00 ET	HENRY calendar; HOMER STATUS	CARDED; HOMER graded HOM-13 HIT	SIG-W-20261223-004
+Bank of Japan minutes	-	2026-12-22 evening ET	lane title	ROUTED, title only	SIG-W-20261223-007 row 10
+API weekly oil stocks	week to 12/18	2026-12-22 16:30 ET	search summary	ROUTED, page not read	SIG-W-20261223-008 row 1
+EIA weekly petroleum (Cushing; BRT-34 distillates)	week to 12/18	2026-12-23 10:30 ET	DOCKET BRT-34	UNKNOWN: not on api.eia.gov at 15:36Z; re-pull owed	SIG-W-20261223-008 row 1
+USDA ERS Food Price Outlook	December	2026-12-23	DOCKET 1269	OWNER ON IT: FERT live in PROME session	ORCH_LOG 12/23
+Vanke 22 MTN005 extension vote	-	2026-12-23 04:00 ET close	DOCKET (ZHAO)	UNKNOWN: no result found by one search; ZHAO wake this evening	web search 15:32Z

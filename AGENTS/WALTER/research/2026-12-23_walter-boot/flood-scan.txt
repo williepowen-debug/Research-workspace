@@ -1,0 +1,39 @@
+32 watched alert(s) live, 32 new or updated since the last mark
+FL | NEW | Flash Flood Warning | Gadsden, FL; Decatur, GA; Seminole, GA | 2026-12-23T10:26 | Alert | 2026-12-23T13:30:00-05:00 | 
+FL | NEW | Flash Flood Warning | Escambia, FL; Okaloosa, FL; Santa Rosa, FL | 2026-12-23T09:21 | Update | 2026-12-23T11:45:00-06:00 | 
+FL | NEW | Flash Flood Warning | Jackson, FL | 2026-12-23T09:39 | Alert | 2026-12-23T12:45:00-05:00 | 
+FL | NEW | Flash Flood Warning | Baldwin, AL; Escambia, FL; Santa Rosa, FL | 2026-12-23T08:29 | Update | 2026-12-23T09:45:00-06:00 | 
+FL | NEW | Flash Flood Warning | Covington, AL; Okaloosa, FL | 2026-12-23T08:22 | Update | 2026-12-23T10:15:00-06:00 | 
+FL | NEW | Flash Flood Warning | Calhoun, FL; Gadsden, FL; Jackson, FL; Liberty, FL; Decatur, GA; Miller, GA; Seminole, GA | 2026-12-23T09:18 | Alert | 2026-12-23T15:15:00-05:00 | 
+FL | NEW | Flash Flood Warning | Washington, FL | 2026-12-23T09:16 | Alert | 2026-12-23T12:15:00-05:00 | 
+FL | NEW | Flash Flood Warning | Walton, FL | 2026-12-23T08:47 | Alert | 2026-12-23T11:45:00-05:00 | 
+FL | NEW | Flood Warning | Okaloosa, FL | 2026-12-23T07:23 | Update | 2026-12-26T22:00:00-06:00 | 
+FL | NEW | Flood Warning | Covington, AL; Escambia, AL; Okaloosa, FL; Santa Rosa, FL | 2026-12-23T07:21 | Alert | 2026-12-25T09:00:00-06:00 | 
+FL | NEW | Flood Warning | Okaloosa, FL; Santa Rosa, FL | 2026-12-23T07:19 | Alert | 2026-12-25T04:00:00-06:00 | 
+FL | NEW | Flood Warning | Baldwin, AL; Escambia, FL | 2026-12-23T07:19 | Alert | 2026-12-25T03:00:00-06:00 | 
+FL | NEW | Flash Flood Warning | Okaloosa, FL; Santa Rosa, FL | 2026-12-23T06:57 | Alert | 2026-12-23T12:00:00-06:00 | 
+FL | NEW | Flash Flood Warning | Bay, FL; Holmes, FL; Jackson, FL; Washington, FL | 2026-12-23T07:40 | Alert | 2026-12-23T13:45:00-05:00 | 
+FL | NEW | Flash Flood Warning | Okaloosa, FL; Santa Rosa, FL | 2026-12-23T05:30 | Alert | 2026-12-23T10:30:00-06:00 | 
+FL | NEW | Flood Warning | Walton, FL | 2026-12-23T05:33 | Alert | 2026-12-25T06:00:00-05:00 | 
+FL | UPDATE | Flood Watch | Coffee; Dale; Henry; Geneva; Houston; North Walton; Central Walton; Holmes; Washington; Ja | 2026-12-23T02:13 | Update | 2026-12-24T19:00:00-05:00 | 
+FL | UPDATE | Flood Watch | Monroe; Conecuh; Butler; Crenshaw; Escambia; Covington; Mobile Inland; Baldwin Inland; Mob | 2026-12-23T00:43 | Update | 2026-12-24T00:00:00-06:00 | 
+FL | UPDATE | Flood Watch | Suwannee; Eastern Hamilton; Western Hamilton; Northern Columbia; Southeastern Columbia; So | 2026-12-23T00:53 | Update | 2026-12-24T10:00:00-05:00 | 
+FL | UPDATE | Flood Warning | Brevard, FL | 2026-12-22T21:52 | Update | None | 
+FL | UPDATE | Flood Warning | Seminole, FL | 2026-12-22T21:49 | Update | None | 
+FL | UPDATE | Flood Warning | Seminole, FL | 2026-12-22T21:45 | Update | None | 
+FL | UPDATE | Flood Warning | Lake, FL; Volusia, FL | 2026-12-22T21:43 | Update | None | RECORD
+FL | UPDATE | Flood Warning | Lake, FL; Volusia, FL | 2026-12-22T21:37 | Update | None | 
+FL | UPDATE | Flood Warning | Alachua, FL; Columbia, FL | 2026-12-22T21:30 | Update | 2026-12-24T07:00:00-05:00 | 
+FL | UPDATE | Flood Warning | DeSoto, FL | 2026-12-22T21:26 | Update | 2026-12-23T16:00:00-05:00 | 
+FL | UPDATE | Flood Warning | Sarasota, FL | 2026-12-22T21:26 | Update | 2026-12-23T13:00:00-05:00 | 
+CA | NEW | Coastal Flood Warning | Southern Monterey Bay and Big Sur Coast | 2026-12-23T04:45 | Update | 2026-12-26T15:00:00-08:00 | 
+CA | NEW | Coastal Flood Warning | San Francisco | 2026-12-23T04:45 | Update | 2026-12-26T15:00:00-08:00 | 
+CA | NEW | Coastal Flood Warning | North Bay Interior Valleys; San Francisco Bay Shoreline | 2026-12-23T04:45 | Update | 2026-12-26T15:00:00-08:00 | 
+CA | UPDATE | Coastal Flood Warning | San Diego County Coastal Areas; Orange County Coastal | 2026-12-23T01:18 | Update | 2026-12-25T15:00:00-08:00 | RECORD
+CA | UPDATE | Coastal Flood Warning | Northern Coastal Humboldt | 2026-12-22T19:28 | Update | 2026-12-23T12:00:00-08:00 | 
+5 registered line(s) live
+LINE |  | SNFF1 St. Johns River near Sanford | AEOLUS wake line: NWS impact table as read 2026-11-27 (water encroaches on Sanford Landing Apartments) | line 9.5 ft | obs 8.19 2026-12-23T14:30 | forecast max 8.3 2026-12-23T06:00 | not reached
+LINE |  | ASTF1 St. Johns River at Astor | AEOLUS homes flood: NWS impact table (water surrounds and enters homes on Riverview Drive and Claire Street) | line 4.5 ft | obs 4.04 2026-12-23T14:30 | forecast max 4.1 2026-12-23T06:00 | not reached
+LINE |  | COCF1 St. Johns River near Cocoa | AEOLUS homes flood: NWS impact table (water enters homes, Lake Poinsett, Silver Pines, Shakespeare Park) | line 17.2 ft | obs 16.55 2026-12-23T14:15 | forecast max 16.6 2026-12-23T06:00 | not reached
+LINE |  | SNFF1 St. Johns River near Sanford | CORAL wake line: Sanford Landing Apartments (water encroaches 9.5, enters 10.0; NWS impact table as read 2026-11-25 to 11-27; rows above 9.0 no longer published 2026-12-02 16:55 ET) | line 9.5 ft | obs 8.19 2026-12-23T14:30 | forecast max 8.3 2026-12-23T06:00 | not reached
+LINE |  | ASTF1 St. Johns River at Astor | CORAL wake line: homes flood (most low-lying homes uninhabitable; water enters homes on Riverview Drive and Claire Street; NWS impact table live 2026-12-02 16:55 ET) | line 4.5 ft | obs 4.04 2026-12-23T14:30 | forecast max 4.1 2026-12-23T06:00 | not reached

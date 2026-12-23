@@ -1,0 +1,49 @@
+{
+ "schema": 2,
+ "staged_at": 1798039848.2921748,
+ "items": [
+  {
+   "id": "2135420745711034777",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261223-007-Small-items-Dec-23-morning-USA-Rare-Earth-says-1.6B-federal-deal-could-default-Palm-Coast-layoffs-from-Amendment-3-Nvidia-chips-in-Iranian-drones-NYT-Capital-One-Cars.com-993M-Cuba-no-immediate-situation.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135425568057246110",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261223-007-Small-items-Dec-23-morning-USA-Rare-Earth-says-1.6B-federal-deal-could-default-Palm-Coast-layoffs-from-Amendment-3-Nvidia-chips-in-Iranian-drones-NYT-Capital-One-Cars.com-993M-Cuba-no-immediate-situation.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135448787003081114",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261223-007-Small-items-Dec-23-morning-USA-Rare-Earth-says-1.6B-federal-deal-could-default-Palm-Coast-layoffs-from-Amendment-3-Nvidia-chips-in-Iranian-drones-NYT-Capital-One-Cars.com-993M-Cuba-no-immediate-situation.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135485627076612482",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261223-007-Small-items-Dec-23-morning-USA-Rare-Earth-says-1.6B-federal-deal-could-default-Palm-Coast-layoffs-from-Amendment-3-Nvidia-chips-in-Iranian-drones-NYT-Capital-One-Cars.com-993M-Cuba-no-immediate-situation.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135485622412517518",
+   "disposition": "DUP",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261222-016-PJM-2029-30-capacity-auction-cleared-at-cap-337.83-and-16313-MW-short-more-than-double-last-auction-6831-reserve-margin-8.0-vs-20.4-target-WATT-14-and-WATT-15-HIT.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135494206630289786",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261223-007-Small-items-Dec-23-morning-USA-Rare-Earth-says-1.6B-federal-deal-could-default-Palm-Coast-layoffs-from-Amendment-3-Nvidia-chips-in-Iranian-drones-NYT-Capital-One-Cars.com-993M-Cuba-no-immediate-situation.md",
+   "ask_user": null
+  }
+ ],
+ "stage_id": "071620a2d46d4f53bc42c9eb513c62ac"
+}

@@ -1,0 +1,65 @@
+RESEARCH-INTAKE scan — 2026-12-23 15:30Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-23T11:37:10Z (0 missed weekday runs, 0 calendar days)
+  MED  feed newsweep status=degraded
+  OK   news search items saved: 140 (trailing median 124 over 10 batches)
+  OK   data/2026-12-23/news.json: 6 of 162 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+
+[news batches scanned — 1: 2026-12-23..2026-12-23]  (catch-up from last_marked_batch data/2026-12-22/news.json)
+
+[NEW breaches to ROUTE — 11]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  PRIORITY  ACTION -> REGINALD  [critical 8-K [regional_bank]]
+      EGBN 2026-12-22 ['5.02', '9.01']
+  PRIORITY  ACTION -> (per-item agents field)  [2 NEW_ALERT]
+      2 NEW_ALERT item(s) — read data/2026-12-23/news.json
+  ROUTINE   INFO   -> (per-item agents field)  [3 NEW_WATCH]
+      3 NEW_WATCH item(s) — read data/2026-12-23/news.json
+  PRIORITY  ACTION -> FLG  [WATCH_HIT [FLG:'rent freeze appeal']]
+      NYC Rent Freeze Helps Push Bronx Complex Toward Distressed Sale as Landlords Seek Appeal - Bushwick Daily
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 35 days before collection]]
+      Nvidia interim CEO Colette Kress has taken over one of the most consequential companies on the planet; those who know her say she's up to the task - Yahoo Finan
+  PRIORITY  ACTION -> VULCAN  [WATCH_HIT [VULCAN:'adds Entity List']]
+      US Commerce adds 47 firms to entity list, including Megaspeed affiliate - MLex
+  PRIORITY  ACTION -> HOMER  [WATCH_HIT [HOMER:'KB Home Reports Quarter']]
+      KB HOME REPORTS 2026 FOURTH QUARTER AND FULL YEAR RESULTS - www.marketscreener.com
+  PRIORITY  ACTION -> HOMER  [WATCH_HIT [HOMER:'KB Home Reports Quarter']]
+      KB HOME REPORTS 2026 FOURTH QUARTER AND FULL YEAR RESULTS - PR Newswire
+  PRIORITY  ACTION -> HOMER  [WATCH_HIT [HOMER:'KB Home Reports Quarter']]
+      KB Home Reports Fourth Quarter 2026 Revenues of $1.54 Billion and Diluted Earnings Per Share of $1.07 - Nasdaq
+  PRIORITY  ACTION -> HOMER  [WATCH_HIT [HOMER:'Lennar Reports']]
+      Lennar Reports Fourth Quarter and Fiscal 2026 Results - TradingView
+  PRIORITY  ACTION -> HOMER  [WATCH_HIT [HOMER:'KB Home Reports Quarter']]
+      KB Home Reports 2026 Results: Fourth-Quarter Revenue $1.54 Billion, EPS $1.07 - TradingView
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 4 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:b913740b3c36  1 row(s), 2026-12-23..2026-12-23
+      Hyundai Lands $1.3B Loan to Buy 20,000 GPUs - shattered.io
+      https://news.google.com/rss/articles/CBMijAFBVV95cUxOdk1RZno2cUxONVNoTUtoMklQWlhzZ3dBZ3B2cW1qSDFyaFFPUkZ4WndVd2M4SlQ1SGNUVlYzUkRGNTk0RFRzaG9xM0Zwc1lVMkFxN25WNllZUUZGOUs0TE1TbFF1Y3RpeUktTHRITV9pUG9oTkN3c1JjenFxUXk1b05Fa1FOTDlLcUJGTw?oc=5
+  gpu:be0cb28013ad  1 row(s), 2026-12-23..2026-12-23
+      Flop Testnet distributes first miner rewards, supports AI model deployment on Intel Gaudi 2 - WEEX
+      https://news.google.com/rss/articles/CBMi4gFBVV95cUxOT0lTdWllOVcxY2l3QUJKSkJ6RTh0ay1kU1d3NW0xSm92cjFzU3ZYU1pwcTRCRTQtdTI1X1dVb01tUVpQT1J2aVV1WEtlaW5vRW9ra3Q0RDZ5RDNtWG1fZkhxT1dENTZ0U2NCUldaYk5PQzcwZTJDU1VSX29PTHZMcHV1bm5SQ1lfVm1NZVE2YWNOMGZWR29Kc3FLYWpNdExSS2RRYlpzMU1qeGVKNjJ5S0V4aldpYWRmazl4X3FaRm92NUVPTGs4WWFuQUY3R191OGJQXzBuUU9FTWdnZUVjT0VB?oc=5
+  gpu:ec4bb8b408f0  1 row(s), 2026-12-23..2026-12-23
+      Nvidia’s credit downgrade tightens financing risks for neoclouds: analysis By Investing.com - Investing.com India
+      https://news.google.com/rss/articles/CBMizgFBVV95cUxNbldwd3hQWlZaSjNtZ0QtZGpWSjB3X2lBM2dPTTVNaTVSSWNXMHNfcy1NT2NBVFZ2cnNXQ1B5QlFfeWVtME5YdkdSV0sza2xGOEw0U0VUQ0xCSUo4eWdjNEFPWDVfdDEzejdrRHIwLWM2a3QxYmJnemNib054OFRIV1dTMEs1UzBPb0dsQlBSdEV0Z1ltV1pJUzFjMElManFRU0dDRE9XTG80M2xXZktDdW9zY3JUWXRxTGdvRVlDRXhXOGRxYkl4cUZKMnRfQQ?oc=5
+  gpu:53967e4e8f53  1 row(s), 2026-12-23..2026-12-23
+      Wire We Still Waiting | BAAJA and the Data Center Power Race - Enverus
+      https://news.google.com/rss/articles/CBMikgFBVV95cUxQV2pDZ3ZKQlVEVEhOOExRY0g5V0xxVkQ2cTFIRzFEbnJpT29YQ0YyUzJCT01YdUs1WHBGMUZXSV9uQ0xaUHZ3cHR6dVpqQ05xaDg2R0FQeksxREFHZ2JMX3dpZENuRHlHTTlNVXlkaUlXTTR1ZFppTmJQTWpyRVozb3JpOWJuMFktcTFIeTBfOTAxdw?oc=5
+
+[suppressed — still-true, already seen — 6]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=51.5 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.15 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=357.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=357bps [red] >280 X1-trigger reading (strictly abo)
+  edgar:MU_2026_12_17_2_02_9_01_  (MU 2026-12-17 ['2.02', '9.01'])
+  edgar:CCL_2026_12_18_2_02_9_01_  (CCL 2026-12-18 ['2.02', '9.01'])
+
+[batch fingerprints — 1]  (bound into the receipt below)
+  data/2026-12-23/news.json  29352286d83a
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-23/news.json --receipt fadb0dc77259

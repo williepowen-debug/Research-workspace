@@ -1,0 +1,45 @@
+X-BOOKMARK scan — Will's new bookmarks
+================================================================
+
+Fetched 6 new bookmark ID(s) in this scan segment; see the review/coverage receipt below.
+
+[media] 3 image(s) saved under /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache (gitignored; open them to read charts)
+
+[NEW bookmarks to ROUTE — 6]  source: x-bookmark  (Will-originated — do not kill on Novelty without reading the body)
+
+  1. 2135420745711034777  @HollyBullardFL  2026-12-22T17:02:34.000Z  [DIG: quote]
+     │ Mass Layoffs due to Amendment 3 in Palm Coast, a city that has been partially under water due to El Niño floods for over a month https://t.co/DoCEnGVGS1
+     ↳ QUOTING @FlaglerLive  2026-12-22T16:14:54.000Z  (2135408749317656854)
+       │ Palm Coast Offers $5,000 to $20,000 Buyouts to Employees Ahead of Expected Mass Layoffs Due to Amendment 3 https://t.co/rHQX6vAQP5
+       🔗 https://flaglerlive.com/palm-coast-buyouts/
+
+  2. 2135425568057246110  @Car_Free_USA  2026-12-22T17:21:44.000Z  [DIG: link, pointer]
+     │ Another municipal nightmare as the consequences of cutting Florida property taxes becomes more apparent.  https://t.co/7R9g7ubkiY
+     🔗 https://flaglerlive.com/palm-coast-buyouts/
+
+  3. 2135448787003081114  @PolymarketMoney  2026-12-22T18:54:00.000Z
+     │ BREAKING: USA Rare Earth warns it is at risk of defaulting on its $1.6B US government funding deal, per Bloomberg.
+
+  4. 2135485627076612482  @ask_the_grid  2026-12-22T21:20:23.000Z  [DIG: media]
+     │ Where did the supply go?  PJM says much of it went to buyers outside the auction. Some utilities secured more than their current obligations to serve new demand beyond PJM’s forecast.  Those extra MW don’t count toward the reported reserve margin. https://t.co/tfvh796gIJ
+     🖼  photo: https://pbs.twimg.com/media/HaLEoqVXQAAMyKK.png  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-23/2135485627076612482_1.png
+     ↳ IN REPLY TO @ask_the_grid  2026-12-22T21:20:22.000Z  (2135485624685645854)
+       │ The gap widened by 9,482 MW. How much of that came from a higher target?  Just 28%.  The other 72% came from the auction securing less capacity than it did in July. https://t.co/tceCo1Nkx2
+       🖼  photo: https://pbs.twimg.com/media/HaLEgQKWkAAXIVF.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-23/2135485627076612482_reply_to_1.jpg
+
+  5. 2135485622412517518  @ask_the_grid  2026-12-22T21:20:22.000Z  [DIG: media]
+     │ PJM wanted a 20.4% reserve margin. It secured 8%.  The grid operator expects to meet demand under normal conditions. The risk is what happens when demand spikes and plants go offline at the same time. https://t.co/7bVwbqeAqw
+     🖼  photo: https://pbs.twimg.com/media/HaLDginXwAApdTr.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-23/2135485622412517518_1.jpg
+     ↳ IN REPLY TO @ask_the_grid  2026-12-22T21:13:10.000Z  (2135483810796224564)
+       │ BREAKING: PJM’s capacity shortfall jumped from 6.8 GW in July to 16.3 GW today.  The largest U.S. grid operator secured 131,466 MW for 2029/30. Every zone hit the $337.83 per MW-day price cap.  That’s the fourth straight auction to hit the cap.
+
+  6. 2135494206630289786  @nytimes  2026-12-22T21:54:29.000Z  [DIG: link]
+     │ Nvidia chips were found this year in Iranian drones that were used to attack U.S. forces, as chip smuggling concerns rise. https://t.co/MvBeDcKPTo
+     🔗 https://www.nytimes.com/2026/12/22/technology/us-chips-iranian-drones.html?utm_source=twitter&utm_medium=social&utm_campaign=dhtwitter&utm_content=null&smid=%3Fsmtyp%3Dcur%26smid%3Dtw-nytimes
+
+
+Bookmark receipt — 2026-12-23T15:30:48Z
+Fetched 6 item(s); review is not yet recorded.
+Returned traversal complete through its recorded head check; this is not owner consumption or a remote snapshot guarantee.
+Latest head check: 2026-12-23T15:30:47Z
+After routing: create --review-template <new-file.json>, fill read states/dispositions, then --mark --review <file.json>.
