@@ -1,0 +1,7 @@
+Replay on real cards, read-only: desks that would have been sent the correction (reporter added by hand key, not shown)
+20261219-009 corrects 20261219-004 row ['14'] | inbox copies sent 14 | new list ['LIQUID'] | errors [] wide None
+20261220-009 corrects 20261214-006 row ['9'] | inbox copies sent 17 | new list ['CREED', 'REGINALD'] | errors [] wide None
+20261220-013 corrects 20261220-011 row ['1'] | inbox copies sent 12 | new list ['OZK', 'REGINALD'] | errors [] wide None
+20261220-014 corrects 20261220-011 row ['7'] | inbox copies sent 12 | new list ['CORAL', 'CREED', 'VULCAN', 'WATT'] | errors [] wide None
+20261222-020 corrects 20261220-017 row ['10'] | inbox copies sent 10 | new list ['HOMER'] | errors [] wide None
+total inbox copies 65 -> 10

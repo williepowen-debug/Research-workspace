@@ -1,0 +1,77 @@
+test_C10_non_string_cluster_is_an_ordinary_refusal (__main__.ClusterName.test_C10_non_string_cluster_is_an_ordinary_refusal) ... ok
+test_C1_valid_clusters_pass_and_write (__main__.ClusterName.test_C1_valid_clusters_pass_and_write) ... ok
+test_C2_unknown_names_refused (__main__.ClusterName.test_C2_unknown_names_refused) ... ok
+test_C3_mixed_batch_leaves_everything_unwritten (__main__.ClusterName.test_C3_mixed_batch_leaves_everything_unwritten) ... ok
+test_C4_missing_taxonomy_refuses_every_card (__main__.ClusterName.test_C4_missing_taxonomy_refuses_every_card) ... ok
+test_C5_empty_or_unparsed_taxonomy_refuses_every_card (__main__.ClusterName.test_C5_empty_or_unparsed_taxonomy_refuses_every_card) ... ok
+test_C6_unreadable_taxonomy_refuses (__main__.ClusterName.test_C6_unreadable_taxonomy_refuses) ... ok
+test_C7_plan_called_directly_with_empty_set_fails_closed (__main__.ClusterName.test_C7_plan_called_directly_with_empty_set_fails_closed) ... ok
+test_C8_root_override_is_respected (__main__.ClusterName.test_C8_root_override_is_respected) ... ok
+test_C9_live_taxonomy_has_the_five_correction_targets (__main__.ClusterName.test_C9_live_taxonomy_has_the_five_correction_targets) ... ok
+test_D10_check_mode_writes_nothing (__main__.Dispatch.test_D10_check_mode_writes_nothing) ... ok
+test_D11_post_write_body_check_catches_a_header_only_handoff (__main__.Dispatch.test_D11_post_write_body_check_catches_a_header_only_handoff) ... ok
+test_D12_wrong_weekday_refused_nothing_written (__main__.Dispatch.test_D12_wrong_weekday_refused_nothing_written) ... ok
+test_D13_right_weekday_passes (__main__.Dispatch.test_D13_right_weekday_passes) ... ok
+test_D14_override_with_reason_writes_and_records_it (__main__.Dispatch.test_D14_override_with_reason_writes_and_records_it) ... ok
+test_D15_override_without_a_reason_is_refused (__main__.Dispatch.test_D15_override_without_a_reason_is_refused) ... ok
+test_D16_doorbell_prompt_lists_action_without_a_row_and_never_refuses (__main__.Dispatch.test_D16_doorbell_prompt_lists_action_without_a_row_and_never_refuses) ... ok
+test_D17_doorbell_prompt_missing_log_says_unknown (__main__.Dispatch.test_D17_doorbell_prompt_missing_log_says_unknown) ... ok
+test_D18_correction_fields_reach_front_matter_and_index_parser (__main__.Dispatch.test_D18_correction_fields_reach_front_matter_and_index_parser) ... ok
+test_D19_correction_without_kill_strings_or_corrects_refused (__main__.Dispatch.test_D19_correction_without_kill_strings_or_corrects_refused) ... ok
+test_D1_card_handoffs_rows_and_bodies (__main__.Dispatch.test_D1_card_handoffs_rows_and_bodies) ... ok
+test_D20_non_correction_card_unchanged_and_commit_paths_printed (__main__.Dispatch.test_D20_non_correction_card_unchanged_and_commit_paths_printed) ... ok
+test_D2_pull_complete_and_board_only_rules_preserved (__main__.Dispatch.test_D2_pull_complete_and_board_only_rules_preserved) ... ok
+test_D3_prome_action_gets_a_packet_and_row (__main__.Dispatch.test_D3_prome_action_gets_a_packet_and_row) ... ok
+test_D4_cato_refused_on_either_line_and_nothing_written (__main__.Dispatch.test_D4_cato_refused_on_either_line_and_nothing_written) ... ok
+test_D4b_roster_dormant_retired_archive_refused_live_names_pass (__main__.Dispatch.test_D4b_roster_dormant_retired_archive_refused_live_names_pass) ... ok
+test_D4c_missing_or_headless_roster_fails_closed (__main__.Dispatch.test_D4c_missing_or_headless_roster_fails_closed) ... ok
+test_D5_missing_body_refused (__main__.Dispatch.test_D5_missing_body_refused) ... ok
+test_D6_shell_damaged_dollar_text_refused (__main__.Dispatch.test_D6_shell_damaged_dollar_text_refused) ... ok
+test_D7_terry_info_unknown_desk_duplicate_refused (__main__.Dispatch.test_D7_terry_info_unknown_desk_duplicate_refused) ... ok
+test_D8_one_bad_card_blocks_the_whole_batch (__main__.Dispatch.test_D8_one_bad_card_blocks_the_whole_batch) ... ok
+test_D9_existing_card_or_handoff_refused (__main__.Dispatch.test_D9_existing_card_or_handoff_refused) ... ok
+test_R10_refusals_write_nothing (__main__.RowCorrections.test_R10_refusals_write_nothing) ... ok
+test_R11_single_topic_correction_unchanged (__main__.RowCorrections.test_R11_single_topic_correction_unchanged) ... ok
+test_R12_mixed_small_items_and_single_topic (__main__.RowCorrections.test_R12_mixed_small_items_and_single_topic) ... ok
+test_R13_banner_on_corrected_card_does_not_break_the_read (__main__.RowCorrections.test_R13_banner_on_corrected_card_does_not_break_the_read) ... ok
+test_R1_row_held_by_one_desk (__main__.RowCorrections.test_R1_row_held_by_one_desk) ... ok
+test_R2_row_with_two_owners (__main__.RowCorrections.test_R2_row_with_two_owners) ... ok
+test_R3_action_recipient_of_corrected_card_included (__main__.RowCorrections.test_R3_action_recipient_of_corrected_card_included) ... ok
+test_R4_info_desk_with_whole_card_included (__main__.RowCorrections.test_R4_info_desk_with_whole_card_included) ... ok
+test_R5_card_from_before_slicing_goes_wide (__main__.RowCorrections.test_R5_card_from_before_slicing_goes_wide) ... ok
+test_R6_one_hand_made_copy_goes_wide (__main__.RowCorrections.test_R6_one_hand_made_copy_goes_wide) ... ok
+test_R7_two_rows_is_the_union (__main__.RowCorrections.test_R7_two_rows_is_the_union) ... ok
+test_R8_reporter_included_and_text_outside_table_is_wide (__main__.RowCorrections.test_R8_reporter_included_and_text_outside_table_is_wide) ... ok
+test_R9_text_outside_table_goes_to_everyone (__main__.RowCorrections.test_R9_text_outside_table_goes_to_everyone) ... ok
+test_S10_web_search_is_a_mark (__main__.SearchSummaryLabel.test_S10_web_search_is_a_mark)
+Second read item 7, taken: 'web search' / 'WebSearch' mark a line; beside a [P] they pass like other words. ... ok
+test_S11_honest_label_variants_pass (__main__.SearchSummaryLabel.test_S11_honest_label_variants_pass)
+Second read items 10 and 11, taken: hyphen, any space, 'yet', "wasn't", '[S] only' and 'S-only'. ... ok
+test_S1_unlabelled_search_summary_figure_refused_nothing_written (__main__.SearchSummaryLabel.test_S1_unlabelled_search_summary_figure_refused_nothing_written) ... ok
+test_S2_each_mark_form_refused (__main__.SearchSummaryLabel.test_S2_each_mark_form_refused) ... ok
+test_S3_labelled_line_passes (__main__.SearchSummaryLabel.test_S3_labelled_line_passes) ... ok
+test_S4_page_read_figure_and_figure_free_snippet_pass (__main__.SearchSummaryLabel.test_S4_page_read_figure_and_figure_free_snippet_pass) ... ok
+test_S5_date_counts_as_a_figure_and_title_is_checked (__main__.SearchSummaryLabel.test_S5_date_counts_as_a_figure_and_title_is_checked) ... ok
+test_S6_one_unlabelled_card_blocks_the_batch (__main__.SearchSummaryLabel.test_S6_one_unlabelled_card_blocks_the_batch) ... ok
+test_S7_ordinary_words_do_not_pass_an_unlabelled_line (__main__.SearchSummaryLabel.test_S7_ordinary_words_do_not_pass_an_unlabelled_line)
+PROME's reader on d5a1c523e0, blocking cases 1 to 4 (2026-12-10 18:57 ET). ... ok
+test_S8_mark_variants_and_table_first_cell_refused (__main__.SearchSummaryLabel.test_S8_mark_variants_and_table_first_cell_refused)
+Reader cautions 7 and 8, taken. ... ok
+test_S9_plural_s_and_word_marks_beside_P_pass (__main__.SearchSummaryLabel.test_S9_plural_s_and_word_marks_beside_P_pass)
+Reader cautions 9 (plural half), 10 and 11, taken; a ticker '(S)' stays a mark (declined). ... ok
+test_E10_crlf_body_refused_before_anything_is_written (__main__.SmallItems.test_E10_crlf_body_refused_before_anything_is_written) ... ok
+test_E11_blank_line_inside_owner_table_refused (__main__.SmallItems.test_E11_blank_line_inside_owner_table_refused) ... ok
+test_E1_each_owner_gets_header_slice_line_and_only_its_rows (__main__.SmallItems.test_E1_each_owner_gets_header_slice_line_and_only_its_rows) ... ok
+test_E2_row_for_two_owners_goes_to_both (__main__.SmallItems.test_E2_row_for_two_owners_goes_to_both) ... ok
+test_E3_combo_none_row_in_no_copy_and_on_board (__main__.SmallItems.test_E3_combo_none_row_in_no_copy_and_on_board) ... ok
+test_E4_action_recipient_gets_whole_card (__main__.SmallItems.test_E4_action_recipient_gets_whole_card) ... ok
+test_E5_union_of_copies_plus_none_rows_equals_board_rows (__main__.SmallItems.test_E5_union_of_copies_plus_none_rows_equals_board_rows) ... ok
+test_E6_ordinary_card_written_whole_to_every_recipient (__main__.SmallItems.test_E6_ordinary_card_written_whole_to_every_recipient) ... ok
+test_E7_owner_not_on_recipient_lines_refuses_the_batch (__main__.SmallItems.test_E7_owner_not_on_recipient_lines_refuses_the_batch) ... ok
+test_E8_unowned_row_and_missing_table_refuse (__main__.SmallItems.test_E8_unowned_row_and_missing_table_refuse) ... ok
+test_E9_desk_with_no_rows_gets_whole_card (__main__.SmallItems.test_E9_desk_with_no_rows_gets_whole_card) ... ok
+
+----------------------------------------------------------------------
+Ran 67 tests in 0.736s
+
+OK
