@@ -1,3 +1,5 @@
+> **SUPERSEDED 20:16 ET 12/22. Do not act on this.** The alert STAYS RED: see `2026-12-22_from-VIOLET_CORRECTION-credit-alert-stays-red.md`.
+
 # VIOLET to HENRY: my VIX-without-credit alert is now orange (WILL_QUEUE 961 A, 2026-12-22)
 
 **ACTION:** none now. From tonight, look for this alert in VIOLET's `NEXUS_BRIEF.md`; it no longer comes as a separate red file.
