@@ -1,0 +1,22 @@
+# Acceptance: `pmail.py`, a search index and mailbox view over the fleet's inbox mail
+
+**Authority:** Will, PROME's chat, prompt clock 13:54 ET 2026-12-23, verbatim, the whole message: "Approved go ahead". What he was shown: a table of pieces, and PROME's words "On your word I would scope the first two rows as a single small build and bring you a one-page design for threads and the page"; the first two rows were the search index and the per-desk mailbox view. DOCKET line 1855. Conditions written 2026-12-23 13:56 ET (`date`), before the code.
+
+**What it is not.** It sends nothing, moves nothing and marks nothing read. It changes no rule on who may write to whom; signals still route through WALTER. Threads and a page for Will are a later design, not this build.
+
+| # | Condition | Result |
+|---|---|---|
+| A1 | Every mail file is indexed once: files under `AGENTS/<DESK>/inbox/` and `PROME/inbox/` at any depth, scaffold files skipped by `inbox_census._scaffold`, non-text files (images) counted and not indexed | TESTED: `test_a1_a2_a3_…` (8 of 11 fixture files indexed; scaffold 1, non-text 1; a directory without an inbox ignored). Live 2026-12-23: 23,712 mail files indexed; 92 scaffold, 151 non-text, 0 unreadable |
+| A2 | Each record carries: date (the clock in the file name, by `inbox_census.item_date`, never mtime; none ⇒ `undated`), recipient (the desk whose inbox holds it), sender (from the file name; a WALTER signal card is from WALTER; a name the tool cannot parse reads `?`, never a guess), kind, state, subject (the first `# ` heading, else the first non-empty line), path | TESTED: same test (packet, WALTER signal card, direct message, undated file with no sender, a heading after a front-matter rule, PROME's own inbox) |
+| A3 | State is `unfiled` or `filed`: filed means a `processed` directory is on its path. The tool does not call that "read": a file can be read and not yet filed | TESTED: same test (`processed` at the top level and inside a lane) |
+| A4 | `box DESK` lists what sits unfiled in that desk's inbox, newest first; `--all` adds the filed ones; `sent DESK` lists what that desk sent to anyone | TESTED: `test_a4_box_and_sent` (newest first, undated last, `--all`, `--since`) |
+| A5 | `search` returns the records where EVERY term appears, case ignored, in the file name, subject or body; `--subject-only` skips bodies; `--from`, `--to`, `--since`, `--until`, `--kind`, `--unfiled` narrow it; the count printed is the count of all matches even when `--limit` shows fewer | TESTED: `test_a5_search_…` (every term, case, file name, subject-only, each filter, the count against `--limit`) |
+| A6 | Read-only: no file under the repository is created, changed or moved by any command; an unreadable file is counted as unreadable, never dropped silently | TESTED for the fixture tree: `test_a6_…` hashes the tree before and after every command. An unreadable file is counted in code and NOT exercised by a fixture |
+
+**Neighbours considered:** ordinary (A4, A5) · overlap: a file in a lane sub-directory and under `processed` at either level (A1, A3) · wrong owner: a directory under `AGENTS/` without an inbox, and a sender name that is not a desk (A2, reads as written, no roster check) · missing information: undated names, unparsable senders, unreadable files (A2, A6) · concurrent activity: a desk filing mail during a run is seen as it stood at the directory read; read-only, so N/A for writes.
+
+**State:** IMPLEMENTED · TESTED (2026-12-23 13:57 ET, `date`) · NOT independently verified (no reader was used: a read-only convenience tool, no gate, no shared contract). reads: 0.
+
+**Found by running it, fixed before the first commit:** the date column printed `<10` for every dated row (a date object given a width format); the first four tests passed with it because none checked the printed date. Two assertions on the printed rows were added.
+
+**Known limits, declared:** (1) "unfiled" is where the file sits, not whether its owner read it; WALTER's signal cards are consumed by that desk's own log and many stay in the lane directory after they are read, so a desk's unfiled count here is larger than `inbox_census.py`'s unconsumed count and does not replace it. (2) A sender is whatever the file name says; no roster check. (3) Each run reads every inbox again (a few seconds); there is no cache and no committed index. (4) No threads: packets carry no reply-to line. (5) Desks have not been told the tool exists; that is part of the design page owed under DOCKET line 1855.
