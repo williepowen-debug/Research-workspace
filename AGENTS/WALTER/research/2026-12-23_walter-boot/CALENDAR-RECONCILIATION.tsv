@@ -9,3 +9,4 @@ API weekly oil stocks	week to 12/18	2026-12-22 16:30 ET	search summary	ROUTED, p
 EIA weekly petroleum (Cushing; BRT-34 distillates)	week to 12/18	2026-12-23 10:30 ET	DOCKET BRT-34	UNKNOWN: not on api.eia.gov at 15:36Z; re-pull owed	SIG-W-20261223-008 row 1
 USDA ERS Food Price Outlook	December	2026-12-23	DOCKET 1269	OWNER ON IT: FERT live in PROME session	ORCH_LOG 12/23
 Vanke 22 MTN005 extension vote	-	2026-12-23 04:00 ET close	DOCKET (ZHAO)	UNKNOWN: no result found by one search; ZHAO wake this evening	web search 15:32Z
+DOL weekly jobless claims	week to 12/19	2026-12-23 08:30 ET (a day early; I had it as Thu 12/24)	LABOR packet to PROME 12/23	MISSED BY WALTER at boot; read by LABOR: 181,000, grade in progress; INFO fold to HENRY, CARL, RED owed on the next small-items card	PROME/inbox/2026-12-23_from-LABOR_kansas-claims-card.md

@@ -19,3 +19,5 @@
 **Gmail:** 25 threads read by a helper and moved to the trash; UKMTO 265 labelled and kept; 10 Sun Sentinel threads seen by subject and snippet only and left in the inbox. `Gmail coverage cutoff: 2026-12-23T15:16:06Z`.
 `Calendar coverage cutoff: 2026-12-23T15:38:31Z`
 **Follow-ups checked:** Fermi, no new 8-K since 12/07 (EDGAR); Florida emergency order, none found; S. 6088, no signature found; Forte, no update after 12/21 found; Moody's and Fitch on Nvidia, no move found; Cuba, no order; Basra, no new SOMO word found. **Not re-checked:** Jazan, Romania, Cook, OTTO's Bridgecrest and Stellantis flags.
+
+**Correction, 2026-12-23 10:48 ET:** step 7i missed the weekly jobless claims, released today 08:30 ET, a day early for the holiday. My brief told Will they come tomorrow. LABOR read 181,000 for the week ended 12/19 and says Texas, Georgia and Mississippi filing gaps leave it about 6,300 to 7,600 too low. Found by PROME and LABOR, not by me.
