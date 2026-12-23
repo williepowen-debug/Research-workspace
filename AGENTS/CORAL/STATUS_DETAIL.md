@@ -3073,6 +3073,8 @@ OpenFEMA: DR-4957 areas refreshed 12/19, Lake County public and household aid no
 
 **row:** | FIGA / insolvency | 1% assessment **ended 9/30**; no new FL insurer failure Aug–Sep (re-checked 10/1); takeout-carrier solvency = parent willingness to recapitalize, unobservable (§ R9). Full row → § AS0 | 🟡 |
 
+**header:** **Last Updated:** 2026-12-23 10:40 ET (Wed, **coral-1223**: PROME prome-ebe due-row wake, D:L1727). MSI #20 1-of-5, re-fire fails, national fall. Census V2026 revises the migration line up. Amendment 3 cuts corrected 12:40 ET: many places, not first in Palm Coast. No colour, gate or score moved. Prior header → STATUS_DETAIL § BB0.
+
 ### BB0. Rotated from STATUS 2026-12-23, verbatim (header · MSI · flooding · migration · labor · state fiscal · §A State · owed AC · 12/17 bottom line · next line)
 
 **header:** **Last Updated:** 2026-12-17 13:03 ET (Thu, **coral-1217**: PROME prome-8fb due-row wake, D:L1177 + D:L1404 piece 3). November report read: financing channel, no break. Condo building insurance now measured: easing, which counts against the cost-squeeze half. No colour, gate or score moved. Prior header → STATUS_DETAIL § BA0.

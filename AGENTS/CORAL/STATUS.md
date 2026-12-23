@@ -1,7 +1,7 @@
 # CORAL — Florida Real Estate Stress Monitor
 ## Comprehensive Florida Agent | 10 pillars (real estate · insurance · banks · migration · tourism · fiscal · labor · climate)
 
-**Last Updated:** 2026-12-23 10:40 ET (Wed, **coral-1223**: PROME prome-ebe due-row wake, D:L1727). MSI #20 1-of-5, re-fire fails, national fall. Census V2026 revises the migration line up. Amendment 3 cuts corrected 12:40 ET: many places, not first in Palm Coast. No colour, gate or score moved. Prior header → STATUS_DETAIL § BB0.
+**Last Updated:** 2026-12-23 13:04 ET (Wed, midday window, closed). Panhandle flood re-read; Amendment 3 cuts corrected: many places, not first in Palm Coast. MSI #20 1-of-5 (morning). No colour, gate or score moved. Prior header → § BC0.
 
 **File map:** **`STATUS.md`** = state, colours, levels, owed actions (boot-read whole) · **`STATUS_DETAIL.md`** = evidence, sources, vintages + rotated blocks verbatim (latest § BB) · **`archive/STATUS_SESSIONS_20260721-20260823.md`** = 7/17→8/23 narrative. **State disagreement ⇒ this file wins; provenance ⇒ `STATUS_DETAIL.md` wins; either is a defect.** · **`TRADE.md`** = FLAT (12/13) · **`tools/bkcy/`** = bankruptcy instrument.
 

@@ -1,7 +1,7 @@
 # CORAL — SCRATCH (ephemeral session handoff)
 
-**Session:** 2026-12-23 (Wed), coral-1223, PROME prome-ebe due-row wake (D:L1727), written 10:40 ET. Opus 5.6, Claude Code, in-session agent launched from `PROME/`.
-**Previous:** 2026-12-17 (Thu) coral-1217; its account is in this file's git history.
+**Session:** 2026-12-23 (Wed), midday window launched by Will, 12:14 to 13:04 ET, CLOSED OUT on his word. Opus 5.6, Claude Code, launched from `AGENTS/CORAL/`.
+**Previous:** same day 10:40 ET, coral-1223 (PROME due-row wake, D:L1727); its items are kept below.
 
 ## CHANGES SINCE 12/17 (what the world did)
 
@@ -10,17 +10,17 @@
 
 ## WHAT I DID
 
-1. MSI #20 graded: 1 of 5, re-fire fails, leg 🟠 (STATUS_DETAIL § BB1).
-2. Inbox 7 + 31 WALTER drained; KB ML-CORAL-255 to -267; five corrections receipted NO-OP.
-3. Read at source: Census V2026 file, Palm Coast article, OpenFEMA, FEMA flood take-up, river gauges.
-4. Charter: two stale "-93%" migration mentions replaced by a pointer (class C4, PROME verifies).
-5. Skipped: git pull (tree carries other desks' work); MEMORY and COVERAGE whole reads.
+1. Midday: SIG-W-20261223-009 acted; Blackwater near Baker confirmed at a 16.5 ft forecast; Fort Walton Beach area 6 to 9 in (STATUS_DETAIL § BB2 addendum, § BC1). No event row.
+2. Midday: CORRECTED my own "Palm Coast was the first Amendment 3 staff cut" (§ BC1; KB ML-CORAL-269). TERRY and PROME packeted; PROME applied it (its message, b3cc99292a). TERRY's read not confirmed.
+3. Midday: STATUS rotated (§ BC0); LESSONS rule extended.
+4. Morning: MSI #20 graded, 1 of 5 (§ BB1); inbox 7 + 31 drained; Census V2026 read; two charter mentions repointed.
 
 ## NEXT SESSION / OWED
 
 - **Wed 12/30:** MSI #21. **12/31:** CORAL-03 (OIR Isaias ≥ $800M), CORAL-04 (FEMA notice), SIRS, BKU Call Report.
-- **Next session, first:** Panhandle flood: any declaration (OpenFEMA), any gauge at major (Choctawhatchee crests 12/27–28), damage counts; **did homes flood below the Highway 4 bridge at Baker (Blackwater crest forecast 16.5 ft, 12/24 ~01:00 ET)**. Any one opens an event row.
+- **Next session, first:** Panhandle flood: any declaration (OpenFEMA), any gauge at major (Choctawhatchee crests 12/27–28), damage counts; and did homes flood at Baker (Blackwater forecast 16.5 ft, 12/24 ~01:00 ET) or around Fort Walton Beach. A declaration, a major-stage reading or 250 NFIP claims in a week opens an event row; home damage alone goes to KB.
 - **First January session:** FLOOD RE-SIZE 2 (Broward 12/17 check included); OLD-FILE RETIREMENT (charter step 18b).
+- **1/19/2027:** Palm Beach County budget retreat (rate +5.9% weighed).
 - **Thu 1/14/2027:** FL Realtors December; closes the Oct–Dec reading guide.
 - **2/16/2027 falsify grade:** criterion 4 evidence for condo building insurance (§ BA3); look for a second insurer first.
 - **By 3/13/2027:** re-date TRADE.md mark if still flat.
@@ -34,6 +34,5 @@
 
 ## MAIL STATE
 
-**12:15 ET 12/23, second session (Will-launched window, boot):** SIG-W-20261223-009 acted, `inbox/WALTER/` 0. Not a closeout; Update pass 12:40 ET on Will's ask: Amendment 3 "first" claim corrected in STATUS, KB, NEXUS_BRIEF; correction packets to TERRY and PROME.
-`inbox/` top-level 0 · `inbox/WALTER/` 0. Outbound: PROME memo; packets to TERRY, AEOLUS.
-Session-end checks 12/23: 1b orphan run · 1c consumer check on 22,517 → 63,565: 29 candidates, 0 certified stale, no packet (MARCO owns the figure) · 1c-bis not run (no LEDGER_GLOB file; KB updated) · 1d not applicable (no auto-memory) · 1e weekday check clean.
+`inbox/` 0 · `inbox/WALTER/` 0 at 13:04 ET. Outbound 12/23: PROME memo and correction; TERRY packet and correction; AEOLUS packet.
+Session-end checks 13:04 ET: 1b clean · 1c not run at midday (a claim was corrected, no figure superseded; holders packeted directly); morning run on 22,517 → 63,565: 29 candidates, 0 certified stale · 1c-bis nudge names FL_ENROLLMENT, FLOOD_EVENTS, PREDICTIONS: no data in them changed · 1d not applicable · 1e clean.
