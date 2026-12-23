@@ -2926,3 +2926,4 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-23T17:07:48Z	SIG-W-20261223-011	UKMTO	UKMTO 266 tanker struck south of Basra 12/23, crew safe, minor damage; Guards claim more mine hits, unconfirmed	PRIORITY	FALCON	BRENT,HANS,NEXUS,RED,PROME	0.9
 2026-12-23T17:07:48Z	SIG-W-20261223-012	WEB	PJM market monitor urges halt to new data center hookups after 16.3 GW gap; not binding	ROUTINE		WATT,VULCAN,NEXUS,RED,PROME	0.85
 2026-12-23T17:17:45Z	SIG-W-20261223-013	FALCON	Three tankers hit south of Basra 12/23, one reported on fire; Iraqi spokesman: exports affected to a limited degree; FALCON crude-stop odds held about 20%	PRIORITY		FALCON,BRENT,HANS,HAWK,NEXUS,RED,PROME	0.8
+2026-12-23T18:20:32Z	SIG-W-20261223-014	NWS	Lake Lorraine water up to several homes, 6-10 in; Shoal River near Mossy Head crest 19.1 ft moderate; no emergency	ROUTINE		CORAL,AEOLUS,REGINALD,PROME	0.95
