@@ -47,7 +47,7 @@ Will's word (PROME's chat, [CLOCK] ET 12/23, verbatim): "[HIS WORDS]". He read t
 
 WHAT THE SAMPLE SHOWS (your copies.tsv, re-cut by PROME by card type; check it before you change anything)
 - Correction cards (signal_type correction, or a non-empty corrects: line): 12 cards, 107 INFO copies, 99 read, 23 left a durable record (23%).
-- Every other single-topic card: at 1 to 6 desks 116 of 159 read copies left a durable record (72%); at 7 or more desks 70 of 87 (80%).
+- Every other single-topic card: at 1 to 6 desks 116 of 159 read copies left a durable record (73%); at 7 or more desks 70 of 87 (80%).
 - Small-items cards: 187 of 232 (81%).
 - So width is not the cause. The weak group in your 7-or-more table is correction cards. PROME does not recommend the 7-desk trim: it would cut copies that are used four times in five.
 - Why: BOARD_CONSUMPTION_SPEC section 3.2, small-items slices, condition (5): "A correction to a row reaches every recipient of the corrected card." Since slicing, most recipients never held the row. Four cases checked at the inbox copies: 20261219-009 (corrects 20261219-004 row 14), 20261220-009 (20261214-006 row 9), 20261220-013 (20261220-011 row 1), 20261222-020 (20261220-017 row 10). 53 correction copies went out; 6 desks had held the corrected row; no recipient held the whole card. Each of the others also owes a receipt for the register row, so the correction reaches them twice for a row they never had.
