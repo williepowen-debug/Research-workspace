@@ -1,0 +1,63 @@
+{
+ "schema": 2,
+ "staged_at": 1798066551.4954898,
+ "items": [
+  {
+   "id": "2135653714018885721",
+   "disposition": "NO-ACTION",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2135820822212419929",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261223-024-Will-request-ranked-list-of-Florida-cities-and-counties-with-both-flood-damage-and-Amendment-3-cuts-Palm-Coast-Walton-Brevard-Seminole-Volusia-Sanford-CORAL.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135744780692799512",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261223-026-Small-items-7-Dec-23-evening-Will-bookmarks-First-Brands-1.1B-bankruptcy-loan-nearly-gone-in-months-Starlink-slowed-in-Ukraine-Chevron-Permian-9pct-Florida-flight-delays.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135716818228515126",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261223-026-Small-items-7-Dec-23-evening-Will-bookmarks-First-Brands-1.1B-bankruptcy-loan-nearly-gone-in-months-Starlink-slowed-in-Ukraine-Chevron-Permian-9pct-Florida-flight-delays.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135841867870912558",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261223-025-US-says-China-trade-truce-extended-six-months-from-Jan-10-to-July-10-2027-China-not-yet-confirming-chip-export-bill-unsigned-CARL.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135787267449106758",
+   "disposition": "DUP",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261223-010-Small-items-3-Dec-23-midday-EIA-crude-up-0.8M-Cushing-up-1.2M-distillates-115M-jobless-claims-181K-a-day-early-core-capital-goods-orders-down-1.5pct.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135821661006164429",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261223-026-Small-items-7-Dec-23-evening-Will-bookmarks-First-Brands-1.1B-bankruptcy-loan-nearly-gone-in-months-Starlink-slowed-in-Ukraine-Chevron-Permian-9pct-Florida-flight-delays.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135789316928405523",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261223-026-Small-items-7-Dec-23-evening-Will-bookmarks-First-Brands-1.1B-bankruptcy-loan-nearly-gone-in-months-Starlink-slowed-in-Ukraine-Chevron-Permian-9pct-Florida-flight-delays.md",
+   "ask_user": null
+  }
+ ],
+ "stage_id": "97fde27b1916403a867acc66815684bb"
+}
