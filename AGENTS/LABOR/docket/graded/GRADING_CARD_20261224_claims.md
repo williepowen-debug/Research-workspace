@@ -149,3 +149,41 @@ Current **1,683,000** [w/e Dec 5]; `1,750,000 − 1,683,000 = 67,000` inside the
 ## §9 — GRADE (write at the print off this frozen card — never re-read a band)
 
 *Blank until print. Order: ① read §4's state-systems block · ② regenerate the four §4 quantities on the as-published vintage · ③ grade §2 · §5a · §5b · §5c · §5d separately · ④ write into `STATUS.md` · ⑤ `git mv` to `docket/graded/` and build the next card the same session (w/e Dec 26, Thu 12/31 on FRED's calendar). If no release posts: grade UNKNOWN and roll this card forward.*
+
+**Graded 2026-12-23 10:48 ET (`date`), LABOR, PROME wake prome-ebe (D:L1723).** DOL release published **Wed 2026-12-23 08:30 ET**, a day before the card's date. Retrieved 10:37 ET: `https://www.dol.gov/ui/data.pdf`, one request, `research-bot/1.0`, HTTP 200, 542,758 B, sha256 `f5e10cc345078336`. `--expect` 181,000 · 184,500 · 1,652,000 · 1,671,000 · 218,957 all FOUND. FRED had not posted the week. **Order kept:** state rules committed (`ff163ea032`) before the state table was opened; Kill B rule installed (`92a72b9891`) before this grade. **Both were written after I had seen the 181,000 headline.**
+
+**① State block, read first.** Texas 7,937 against 16,723 a year earlier (−52.5%); against last week's advance 7,309, +8.6%. Texas has not recovered. Nine AP-named states 46,117 against 39,234 last week (+17.5%) and 65,678 a year earlier (−29.8%). Rest of the country `172,840 / 198,888 − 1 = −13.1%` on the year (−13.8% last week): no change of pace. Starred: KS, ME (DOL), CT, MD (state). Mississippi entered as 0, unmarked. DOL text carries no outage note. Sizing: about 6,300 to 7,600 SA too low (caveat file §5).
+
+**② Four quantities, regenerated:** no retained week revised (191 / 181 / 195 / 181).
+- ΔMA `(181,000 − 191,000)/4 = −2,500` = DOL's "decrease of 2,500".
+- MA `(181,000 + 195,000 + 181,000 + 181,000)/4 = 738,000/4 = 184,500` = DOL.
+- T-01 bound `1,000,000 − 557,000 = 443,000`, unchanged.
+- R13-c minimum, 52 weeks w/e 2025-12-20 to 2026-12-12: 187,000 (w/e Dec 12), FRED IC4WSA.
+
+**③ Grades, each axis separately:**
+
+| Axis | Print | Cell | Assignment applied |
+|---|---|---|---|
+| §2 single print | **181,000** | **A** (4,000 under 185,000) | Kill B leg. Will ruled before the print, so his rule applies, below |
+| §5a T-01 | 181,000 | **T01-a** | does not fire; `250,000 − 184,500 = 65,500` away |
+| §5b v13 run | 181,000 | **V13-a** | w/e Dec 12 still 181,000 ⇒ run 4 → 5, record only |
+| §5c CC w/e Dec 12 | **1,652,000** | **CC-1** | w/e Dec 5 revised to 1,671,000 ⇒ run 4 → 5, record only. Second week inside the Texas outage; Mississippi is 0 here too |
+| §5d R13-c | MA 184,500 | **R13-b** | `184,500 / 187,000 = 0.9866` < 1.15, no action |
+
+**Score: no vector moves; 24/80.** T-02 is 119,000 away. Routing: band A, STATUS only.
+
+**④ Kill B under the installed rule (`docket/KILL_B_RULE.md`): 0 of 5.** The rule grades each week on its revised figure, so this release settles w/e Dec 12, not w/e Dec 19.
+
+| Week | Latest figure | Class | Count after |
+|---|---|---|---|
+| Nov 28 | 181,000 | not needed: the next week resets the run | |
+| Dec 5 | 195,000 | not LOW (above 185,000) | 0 |
+| Dec 12 | 181,000, not revised | **EXCLUDED.** (a) The Texas Workforce Commission said its benefits portal was offline, from between 12/04 and 12/05 with no return found (its statement relayed by CNBC 12/17; the state page itself came back empty to CYPHER). (b) Texas alone: `181,000 × (1 + 16,334 / 255,177) = 192,586 > 185,000` | **0** |
+| Dec 19 | 181,000, advance | not graded until the next report. On today's figure Texas alone gives `181,000 × (1 + 16,723 / 264,566) = 192,441`, so it would be excluded unless revised to 174,000 or less | pending |
+
+Other states that met (a) only add to `s`; none is needed for the Dec 12 result. **Earliest firing: Thu 2027-02-04**, if w/e Dec 26 to Jan 23 are all LOW; Thu 2027-01-28 only if w/e Dec 19 is revised low enough to count. **The frozen card's "2 → 3" and "1 → 2" counts are not used:** the card defers to Will's ruling.
+
+**⑤ What this does not say.** A low print with Texas at half its normal count is not labor-market strength. It is not evidence of rising layoffs either: outside the nine states the yearly pace barely moved.
+
+**Forward view, unscored (12/18):** I said about 174,000 to 190,000. 181,000 is inside.
+**Miss in my own dating:** FRED's calendar said 12/24 and was wrong. The card's "check from Wed 12/23" line is what covered it. The next card carries the same line.

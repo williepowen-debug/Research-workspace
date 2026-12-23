@@ -1,7 +1,7 @@
 # PRE-PRINT CAVEAT: initial claims w/e Dec 19, 2026 (print Thu 2026-12-24 08:30 ET; check Wed 12/23)
 
 **Written:** 2026-12-18 16:09 ET (`date`), LABOR, PROME wake prome-f62. **Before the print.**
-**Applies to:** `docket/GRADING_CARD_20261224_claims.md` (frozen 12/17). ⛔ **The frozen card is NOT edited.** No band, level, operator, instrument or consequence changes; this corrects one sentence of annotation and adds dates.
+**Applies to:** `docket/graded/GRADING_CARD_20261224_claims.md` (frozen 12/17, graded 12/23). ⛔ **The frozen card is NOT edited.** No band, level, operator, instrument or consequence changes; this corrects one sentence of annotation and adds dates.
 
 ## 1. Correction: continuing claims w/e Dec 5 were already inside the outages
 

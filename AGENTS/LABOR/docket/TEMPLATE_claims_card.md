@@ -25,7 +25,7 @@ Then fill the six variables below and run the pre-freeze check:
 | `MA_cur` | current 4-wk MA | `IC4WSA` newest — **must equal `(W1+W2+W3+W4)/4`; if it does not, one of your W values is a stale vintage — stop and reconcile before freezing** |
 | `R` | the week ROLLING OFF at the next print = **`W1`** | oldest of the four |
 | `CC_cur` | continuing claims, level + obs week | `CCSA` newest |
-| `n_kb` | Kill B count (`≤185,000` clean sessions, needs 5) | STATUS § KEY THRESHOLDS |
+| `n_kb` | Kill B count, graded only from `docket/KILL_B_RULE.md` on each week's REVISED figure | STATUS § EXIT RULES |
 | `n_v7` | vector-7 count (`CC <1,750,000` consecutive weeks, needs 4) | STATUS § KEY THRESHOLDS |
 | `n_v13` | vector-13 count (`<200,000` consecutive weeks, needs 4) | STATUS § CONVERGENCE MATRIX vector 13 |
 
@@ -68,7 +68,7 @@ Bands are keyed to `STATUS.md` § KEY THRESHOLDS. **They must PARTITION the axis
 <!-- partition-axis: column="Initial claims, single print" -->
 | Band | Initial claims, single print | Pre-committed assignment |
 |---|---|---|
-| **A** | ≤ 185,000 | **Kill B leg** — count `n_kb` → `n_kb+1` of 5 |
+| **A** | ≤ 185,000 | **No action.** Kill B is graded in its own table on the PRIOR week's revised figure (12/31 card §5e is the model) |
 | **B** | 186,000 – 229,000 | **NO ACTION** (drift band, `<230,000`) |
 | **C** | 230,000 – 250,000 | **Accelerating** — vector 13: 2 → 3 |
 | **D** | 251,000 – 300,000 | **ARM T-01 provisional** (confirm on a 2nd consecutive `>250,000`) |

@@ -216,3 +216,4 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-23 10:41 ET	2026-12-22_from-CYPHER_state-claims-systems-before-12-24	acted	INBOX_CYPHER	State list used in the caveat file s.4; Georgia added; CYPHER told. KB-LAB-323 combo:ui-systems
 2026-12-23 10:41 ET	2026-12-19_from-PROME_wq945-RULED-B-with-edits	deferred	INBOX_PROME	Read. Kill B amend-and-install stays on PROME DOCKET line 1723 per the 12/23 brief; carried in STATUS pickup item 0. Packet stays in inbox/ until installed.
 2026-12-23 10:42 ET	SIG-W-20261223-007	noted	INBOX_WALTER	Row 2, Palm Coast buyouts and expected layoffs: KB-LAB-329 combo:state-local, combo:florida. Arrived mid-session.
+2026-12-23 10:49 ET	2026-12-19_from-PROME_wq945-RULED-B-with-edits	acted	INBOX_PROME	Kill B rule amended and installed: docket/KILL_B_RULE.md (92a72b9891). Count 0 of 5. Closes the deferred row of 2026-12-23.
