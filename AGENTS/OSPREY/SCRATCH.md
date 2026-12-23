@@ -1,6 +1,6 @@
-# OSPREY SCRATCH — 2026-12-22 (Tue) · osprey-1731-fc5 · PROME prome-fc5 due-row wake (D:L1731)
+# OSPREY SCRATCH — 2026-12-22 (Tue) · evening session, Will's window, laptop · CLOSED
 
-*Rewritten in full at 2026-12-22 08:20 ET (from `date`). The 12/18 SCRATCH is in git history.*
+*Closeout 2026-12-22 22:25 ET (from `date`). The morning session's (osprey-1731-fc5) handoff is merged below.*
 
 ## CURRENT MARKS (one line)
 - Refineries/products **5** (leg A 3/14 from Ilsky 12/19, earliest **2027-01-02**; leg B NOT MET) · crude-export terminals **4** (11/30 from Ust-Luga 12/11; earliest stand-down 2027-01-10) · tankers **⚪1 KILLED 11/27** (77/21 from RIO 10/6) · refining: two lines, throughput and capacity (WQ-963 A) · Brent: BRENT's.
@@ -14,7 +14,7 @@
 
 - **Evening boot 20:56 ET (Will's window, laptop):** pull 0/0; checks 5a to 5b run; feed 27 rows, none a new oil strike; WQ-952 packet integrated (KB-416, KB-417). The evening feed run overwrote the morning's local candidate file, notes included; the morning dispositions were recovered later that evening (KB-418).
 
-- **Will's follow-up, 2026-12-22 22:07 ET (checkpoint; session stays open):** three records in `domain/energy-strikes/` (WQ955_IDENTITY_AND_OSP09, OWED52_BAND_PROPOSAL, OSP09_SWEEP_RECORD, all 2026-12-22) plus the feed evidence file; packet to PROME; KB-418…422. The morning notes WERE recoverable, from that session's transcript.
+- **Will's follow-up, evening:** WQ-955 and OSP-09 separated, six-row identity test, sweep evidence preserved, band proposal (KB-418…422; three records in `domain/energy-strikes/`, dated 2026-12-22). **Will ruled WQ-955 A and WQ-963 A, 22:13 ET;** encoded (KB-423, KB-424), PROME's record `PROME/proposals/2026-12-22_wq955-963-RULED.md`.
 
 ## NEXT SESSION (dated, future-verifiable)
 1. **~12/24:** Ilsky +5d; Kerch TES-Terminal-1 site; Bloomberg 4-wk to 12/20. First truce window 12/24–26.
@@ -24,7 +24,7 @@
 5. WQ-955 A and WQ-963 A RULED and encoded 12/22 (KB-423, KB-424). Apply the identity test to every new refinery strike. Desktop feed files: DOCKET line 1843. At the §5 re-read raise the charter kill baseline (~5.5–6M bpd, unsourced).
 
 ## OPEN THREADS / WATCHES
-- 🟠 Ryazan identity (rule silent). 🟠 Kerch 12/20 (would move C2 to 1/19). 🟡 Heat at Nizhnekamsk 12/20–21 on NASA FIRMS, no report found. 🟡 Kerch depot 6/21 and 6/23 unrowed. 🟡 FLOW.tsv data clock 11/06 (no pathway change).
+- 🟠 TANECO, Perm and Ryazan identity unresolved (matters to OSP-09 only). 🟠 Kerch 12/20 (would move C2 to 1/19). 🟡 Heat at Nizhnekamsk 12/20–21 on NASA FIRMS, no report found. 🟡 Kerch depot 6/21 and 6/23 unrowed. 🟡 FLOW.tsv data clock 11/06 (no pathway change).
 - FIRMS keeps 7 days: pull within a week of a strike.
 
 ## PREDICTIONS DUE / DECISIONS PENDING
@@ -34,4 +34,4 @@
 - No kill, re-arm or step fired: C1 leg A 3/14 and leg B not met · C2 11/30 · C3 killed, no qualifying tanker · theater clock not running · model-falsification no.
 
 ## MAIL STATE (one line per surface)
-- Inbox: clear (3 packets, 15 cards) · WALTER lane: clear · Sent: TERRY, DAEDALUS, HAWK, PROME memo.
+- Inbox: clear · WALTER lane: clear · Sent 12/22: TERRY, DAEDALUS ×2, HAWK, CARL, PROME ×3. BRENT and HAWK get the band change through the brief.
