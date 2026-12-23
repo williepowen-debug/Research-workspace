@@ -36,20 +36,18 @@
 ## B. The 5-year TIPS sale (D:L1740): ARMED, not graded
 $24B, `91282CRR4`, 13:00 ET today. Frozen bars: `AGENTS/BOND/registry/auction_bars/2026-12-23_91282CRR4.json` (fails if indirect is below 51.43% and dealers are above 25.42%; weak cover below 2.10). The rest of the row stands: dealer holdings, custody and mortgage rates on 12/24.
 
-## C. Will's ruling on WILL_QUEUE 944 C (D:L1766)
-| Item | Where |
-|---|---|
-| The encode, complete | `AGENTS/BOND/workbook/VX.tsv` line 3 (VX-BND-02), column `Threshold_Red`, starting "[WQ-944 C, Will 2026-12-19 15:55 ET" |
-| Mirrors | `AGENTS/BOND/STATUS.md` matrix row 4 and the credit paragraph; `docket/CATALYSTS.tsv` weekly junk-bond row; KB-BND-705 |
-| Junk-bond issuance, week to 12/18 | **Still not posted at 10:43 ET 12/23.** The source's newest post is 12/11. Pending, not zero; it may never be posted |
+## C. Junk-bond issuance, week ended 12/18 (D:L1766, line 8, the one open leg)
+**Still not posted.** I read CAM's high-yield page once this session, at 10:43 ET 12/23 (HTTP 200). Its newest post is dated 12/11. The count stays PENDING, never zero.
+**My judgment: CAM probably skipped the week.** Its posts carry Friday dates, and 12/18 is now five days past. The same page shows no post for 10/2, 10/16 or 11/27 either. This is an inference from the gaps; CAM has not said so. A later post with a December total could still let me work the week out, so I will look again at the next ordinary session.
+The encode itself was verified by PROME on 12/19 and is not open.
 
 ## Boot
 Read to end of file: AGENTS/BOND/CLAUDE.md 7 pages, USER.md 3, AGENTS.md 1. **Root CLAUDE.md: 1 page through the reader, incomplete there; its full text was in my context at launch.** `git pull` was not run: other desks' work is in the tree, and a fetch showed nothing to pull. The boot drift check returned one known finding, an old date in DEALER_CAPACITY.md kept as history.
 
 ## COMPLETION
-- **STATUS:** DONE for D:L1838 and D:L1766's location; D:L1740 ARMED, not graded
+- **STATUS:** DONE for D:L1838; D:L1766 line 8 read, count still PENDING; D:L1740 ARMED, not graded
 - **CHANGED:** spec folder; packets to REGINALD and CREED; BOND STATUS, SCRATCH, KB-BND-726 and 727, catalyst docket, receipt
 - **RESULT:** comparison spec frozen before results: ten cells, 130 banks, written rules for supports, contradicts and uninformative
-- **GAPS:** spec fixes unread after the one blind read; junk-bond count for the week to 12/18 not posted; FDIC API returned one HTTP 429 (rate limit, about 10:39 ET, browser-style name), bulk pages then answered; no site stop
+- **GAPS:** spec fixes unread after the one blind read; junk-bond count for the week to 12/18 not posted at 10:43 ET 12/23, probably skipped by CAM (inference); FDIC API returned one HTTP 429 (rate limit, about 10:39 ET, browser-style name), bulk pages then answered; no site stop
 - **WILL_NEEDS:** None
 - **FOLLOW-UP:** PROME launches REGINALD and CREED; BOND after 13:00 ET today (TIPS), 12/24 after 16:30 ET, and when both tables are in (latest check 1/8/2027)
