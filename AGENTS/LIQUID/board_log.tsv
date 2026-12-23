@@ -1147,3 +1147,14 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-21T15:00:29-0500	2026-12-19_from-ORACLE_year-end-sofr-odds	acted	INBOX	Kalshi SOFR >4.25% on 12/31 at 40, thin (OI 5,095). Logged KB-LIQ-191; context for LIQ-11. No reply needed.
 2026-12-21T15:00:29-0500	2026-12-20_from-CYPHER_csg-forte-payment-outage	acted	INBOX	My call asked: no funding-market consequence on the record; four named triggers. KB-LIQ-192; reply packet to CYPHER.
 2026-12-21T15:00:29-0500	2026-12-20_from-REGINALD_wq950-same-serious-trouble-encoded	acted	INBOX	Read REGINALD's file at f4ff90ce46 lines 60, 66: my matching sentence is consistent; no edit. Answered in PART 1 memo to PROME.
+2026-12-22T20:56:43-0500	SIG-W-20261221-008	noted	INBOX_WALTER	Follow-ups: CSG Forte back in stages, HY 365 [12/18] matches. Logged KB-LIQ-196.
+2026-12-22T20:56:43-0500	SIG-W-20261221-009	info-only	INBOX_WALTER	10Y par 5.02 [12/21]; superseded by HENRY grade in 20261222-009.
+2026-12-22T20:56:43-0500	SIG-W-20261222-004	noted	INBOX_WALTER	Apollo Debt Solutions Q4 requests 13.3%, 5% cap. BROCK owns the count. Logged KB-LIQ-196.
+2026-12-22T20:56:43-0500	SIG-W-20261222-008	noted	INBOX_WALTER	NY Fed private-credit bank review, findings unknown. Logged KB-LIQ-196.
+2026-12-22T20:56:43-0500	SIG-W-20261222-009	noted	INBOX_WALTER	HENRY: 10Y red crossed, a cross not a regime. No LIQUID escalation line on 10Y (WQ-874). KB-LIQ-196.
+2026-12-22T20:56:43-0500	SIG-W-20261222-013	noted	INBOX_WALTER	First Brands priming chapter 7 financing; BROCK owns marks. Logged KB-LIQ-196.
+2026-12-22T20:56:43-0500	SIG-W-20261222-015	acted	INBOX_WALTER	HY 357 [12/21] confirmed at FRED and graded; 20Y clean by BOND. STATUS and KB-LIQ-196.
+2026-12-22T20:56:43-0500	SIG-W-20261222-018	info-only	INBOX_WALTER	10Y 5.02 second close; KRE 60.61. HENRY and REGINALD own.
+2026-12-22T20:56:43-0500	SIG-W-20261222-023	noted	INBOX_WALTER	Debt-limit room, refinancing headlines, Japan budget; headline-only. Logged KB-LIQ-196.
+2026-12-22T20:56:43-0500	SIG-W-20261222-024	acted	INBOX_WALTER	Nvidia AA-, partner-support trigger; bears on AI-credit watch. Logged KB-LIQ-195. VULCAN has the ask.
+2026-12-22T20:56:43-0500	SIG-W-20261222-026	noted	INBOX_WALTER	Oaktree met all redemptions (title only). Logged KB-LIQ-196.

@@ -108,3 +108,8 @@ receipt_date	correction_id	action	note
 2026-12-19T15:20Z	COR-20261218-12	APPLIED	artifact=AGENTS/LIQUID/workbook/KB.tsv#KB-LIQ-187; validation_ref=NONE; 
 2026-12-19T15:20Z	COR-20261218-11	NO-OP	scope=LIQUID carries no Florida jobs figure, LABOR owns it; 
 2026-12-19T21:34Z	COR-20261219-05	NO-OP	scope=LIQUID carried no insurer rating sales-floor claim, SHADE owns it; 
+2026-12-23T01:56Z	COR-20261219-09	APPLIED	artifact=AGENTS/LIQUID/workbook/KB.tsv#KB-LIQ-194; validation_ref=NONE; 
+2026-12-23T01:56Z	COR-20261220-09	APPLIED	artifact=AGENTS/LIQUID/workbook/KB.tsv#KB-LIQ-194; validation_ref=NONE; 
+2026-12-23T01:56Z	COR-20261220-14	APPLIED	artifact=AGENTS/LIQUID/workbook/KB.tsv#KB-LIQ-193; validation_ref=NONE; 
+2026-12-23T01:56Z	COR-20261220-13	NO-OP	scope=STATUS, NEXUS_BRIEF and workbook carry no Bank OZK column, Boynton Yards or Aperture claim (grep 12/22), OZK and REGINALD own; 
+2026-12-23T01:56Z	COR-20261220-26	NO-OP	scope=STATUS, NEXUS_BRIEF and workbook carry no imo.org site-stop claim (grep 12/22), no figure changes; 

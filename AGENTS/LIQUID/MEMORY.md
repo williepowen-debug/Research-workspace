@@ -79,7 +79,7 @@
 
 ### NEXT SESSION
 
-**STATUS §3 is the list.** Tue 12/29 after 08:00 ET (DOCKET line 1749): refresh the §1 funding line first (all three legs, official pages named); 079 and LIQ-10 (12/28 SOFR); 076 (W2 as-of 12/16; W1 as-of 12/21 and 12/23 by `boot.py`, cross-check at publicreporting.cftc.gov; no W1 NOT MET is possible before 12/30); 069 cells 12/21 to 12/28. Finish the STATUS rotation to under 70% of the read cap. ORACLE's year-end SOFR odds are logged in KB-LIQ-191. Then Tue 1/05/2027: first new-basket junk cell, `index_exit.py` on SPHY before and after, LIQ-11. WQ-934/943: encode only after Will's word, with "funding review cleared" beside "funding call cleared". Save XCCC prices at each credit read: they are what the CCC question lacks.
+**STATUS §3 is the list.** Tue 12/29 after 08:00 ET (DOCKET line 1749): refresh the §1 funding line first (all three legs, official pages named); 079 and LIQ-10 (12/28 SOFR); 076 (W2 as-of 12/16; W1 as-of 12/21 and 12/23 by `boot.py`, cross-check at publicreporting.cftc.gov; no W1 NOT MET is possible before 12/30); 069 cells 12/21 to 12/28. Finish the STATUS rotation to under 70% of the read cap. ORACLE's year-end SOFR odds are logged in KB-LIQ-191. Then Tue 1/05/2027: first new-basket junk cell, `index_exit.py` on SPHY before and after, LIQ-11. WQ-934/943 is DONE (encoded in the charter 12/20; stale line corrected 12/22). TeraWulf bond read is added to the 12/29 list (PROME packet 12/22). Save XCCC prices at each credit read: they are what the CCC question lacks.
 
 ### EARLIER SESSION — 2026-12-09 11:19 ET (start 11:13 ET), PROME prome-e4 wake on D:L1527 (Tier 1, C6), desktop, Claude Code / Opus 5.5
 
