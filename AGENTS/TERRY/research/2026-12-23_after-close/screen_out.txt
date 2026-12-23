@@ -1,0 +1,26 @@
+2026-12-23 16:45 ET
+
+CLPR 2.95 prev 3.14 chg -6.05% mcap 125301136 sh 16157566 implSh 42474962 avgvol 67270
+
+LILA 10.77 prev 11.0 chg -2.09% mcap 2006451072 sh 36700000 implSh 186300000 avgvol 370666
+
+MPT 2.09 prev 2.06 chg 1.46% mcap 1230800896 sh 588900000 implSh 588900000 avgvol 20118419
+  2027-02-19 1.5P 0.03/0.14 width 129% OI 5 BE -34.9% IV 1.02
+  2027-02-19 2.0P 0.24/0.25 width 4% OI 0 BE -16.3% IV 0.88
+  2027-03-19 1.5P 0.12/0.15 width 22% OI 10451 BE -35.4% IV 1.03
+  2027-03-19 2.0P 0.25/0.42 width 51% OI 14010 BE -24.4% IV 0.96
+MPW ERR TypeError("unsupported operand type(s) for /: 'NoneType' and 'NoneType'")
+
+LDI 0.3386 prev 0.3531 chg -4.11% mcap 219883776 sh 234459586 implSh 649390938 avgvol 3069746
+
+JELD 0.59 prev 0.6079 chg -2.94% mcap 51197216 sh 86774941 implSh 86774941 avgvol 1393133
+  2027-04-16 0.5P 0.00/0.30 width 200% OI 130 BE -66.1% IV 1.63
+
+XRX 1.165 prev 1.25 chg -6.80% mcap 164210096 sh 140952877 implSh 140952877 avgvol 8701370
+  2027-04-16 1.0P 0.20/0.40 width 67% OI 11646 BE -48.5% IV 1.61
+
+HTZ 0.946 prev 0.9131 chg 3.60% mcap 338162624 sh 357465791 implSh 357465791 avgvol 18795077
+  2027-02-19 1.0P 0.12/0.28 width 80% OI 116 BE -23.9% IV 1.11
+  2027-03-19 1.0P 0.21/0.35 width 50% OI 5696 BE -31.3% IV 1.36
+
+TROX 1.84 prev 1.82 chg 1.10% mcap 293856576 sh 159704662 implSh 159704662 avgvol 3545901

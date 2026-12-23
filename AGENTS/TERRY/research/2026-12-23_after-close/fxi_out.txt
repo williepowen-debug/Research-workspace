@@ -1,0 +1,9 @@
+vol 0.170: P(close<=29.58)=0.183 P(<=30)=0.243 P(<=28)=0.043 value of 30P $28
+vol 0.203: P(close<=29.58)=0.228 P(<=30)=0.284 P(<=28)=0.077 value of 30P $41
+vol 0.250: P(close<=29.58)=0.278 P(<=30)=0.328 P(<=28)=0.127 value of 30P $61
+vol 0.300: P(close<=29.58)=0.319 P(<=30)=0.362 P(<=28)=0.176 value of 30P $83
+last bars {Timestamp('2026-12-17 00:00:00-0500', tz='America/New_York'): 30.43, Timestamp('2026-12-18 00:00:00-0500', tz='America/New_York'): 30.6, Timestamp('2026-12-21 00:00:00-0500', tz='America/New_York'): 30.89, Timestamp('2026-12-23 00:00:00-0500', tz='America/New_York'): 31.52}
+realized 21 0.195 63 0.195 (one of the returns spans 12/21-12/23)
+all since 2004-10-08 starts 5549 separate windows 146 finish<= -6.2%: 0.229 mean payoff $ 53.0
+since 2015 starts 2973 separate windows 78 finish<= -6.2%: 0.24 mean payoff $ 50.0
+vol-matched 2399 0.231 mean payoff $ 44.0

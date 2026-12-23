@@ -4,7 +4,11 @@
 Activity detail lives in commit messages, daytrading/JOURNAL.md, and `memory/auto/`.
 Keep this load-bearing: append a Durable Finding only when it survives the episode.
 
-## Current pickup — 2026-12-23 morning
+## Current pickup — 2026-12-23 after the close
+
+Claude Code, Opus 5.6, PROME prome-ffc spawn (D:L1831, laptop). **Done:** Horton card DEAD (WQ-958 B); 16 packets, no card; `LOOK-FXI-FEB30P-DEC23` listed, CAL-0037 0.25; BOND's seven names screened; view on the trade-finding session given (D:L1854). **Next:** STATUS ▶ NEXT; Vanke 12/24 and 12/28 for the FXI row, Gulf review 12/29. **Open with Will:** WAL Dec-18 $65 puts, disposition UNCONFIRMED. **Not done:** retirement assessment; PB-0012's news exits by hand. `setups/WORTH_A_LOOK.md` is near the read cap: move its closed Ghawar row out before the next long row.
+
+## Prior pickup — 2026-12-23 morning
 
 Claude Code, Opus 5.6, PROME prome-ebe spawn (D:L1835). **Done:** Horton re-priced (card § 0a, rec A at low conviction, NOT-FIRED, no order; row 958 with Will); February VIX re-price condition retired; ten packets, no new card. **Next:** after-close pass D:L1831, a fresh wake; re-mark the paper book then (this morning's marks are intraday). **Lessons (not yet durable):** the vendor's daily bars can skip yesterday, so take the prior close from the previous-close field and check its date; build a commit's inbox path list from files I moved, not from the shared index. Retirement assessment not done this session.
 

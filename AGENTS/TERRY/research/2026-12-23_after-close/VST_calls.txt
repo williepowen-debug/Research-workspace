@@ -1,0 +1,47 @@
+Wed Dec 23 16:43:51 EST 2026
+TERRY live option-chain fetch
+=============================
+Data only — no broker access, no execution recommendation.
+
+Underlying: VST  Spot: 147.92 (as-of 2026-12-23 16:43)
+Expiry: 2027-02-19  Type: call  Rows: 9
+Greeks (Delta/Theta): N/A — yfinance does not provide them.
+
+Strike   Mny%    T  Bid    Ask    Mark   Sprd%   IV%     Vol    OI     Flag      LastTrade
+-------  ------  -  -----  -----  -----  ------  ------  -----  -----  --------  ----------------
+ 130.00   -12.1  C  21.30  23.35  22.33    9.18   50.16     35   2695  DIRINC    2026-12-23 15:39
+ 135.00    -8.7  C  17.85  19.45  18.65    8.58   52.53    120   1415  DIRINC    2026-12-23 15:48
+ 140.00    -5.4  C  14.10  16.05  15.07   12.94   50.61      6    630  DIRINC    2026-12-23 14:58
+ 145.00    -2.0  C  11.45  12.15  11.80    5.93   45.29    483   1214  -         2026-12-23 15:59
+ 150.00     1.4  C   9.05  10.10   9.57   10.97   46.56    128    827  -         2026-12-23 15:49
+ 155.00     4.8  C   6.85   7.45   7.15    8.39   43.76    395    505  -         2026-12-23 15:58
+ 160.00     8.2  C   5.20   5.55   5.38    6.51   42.60     27    322  -         2026-12-23 15:41
+ 165.00    11.5  C   3.60   4.10   3.85   12.99   41.94    370    113  -         2026-12-23 15:57
+ 170.00    14.9  C   2.33   3.05   2.69   26.77   41.83     43    189  -         2026-12-23 15:48
+
+TERRY liquidity flags
+- Wide spread rows >15% of mark: 1
+- Thin OI rows <100 OI: 0
+
+TERRY quote sanity
+
+Freshness: freshest trade in set = 2026-12-23 15:59 (fetch 2026-12-23 16:43).
+
+⚠️  BID/ASK AGE IS UNKNOWN AND UNKNOWABLE FROM THIS FEED.
+   The spot above is Yahoo-declared real-time. The option bid/ask carries NO
+   timestamp and no delay flag, and is NOT proven contemporaneous with it.
+   ⛔ THESE ARE SCREENING MARKS, NOT FIRE-TIME MARKS. Take the price you
+      actually transact on from the BROKER chain. (2026-09-11: this tool read
+      ~10% high on the bid vs the broker, on the side being sold.)
+
+🔴 DIRINC — 11 row(s) moved OPPOSITE the printed spot since the last --no-cache pull:
+         80.0 C  spot -0.335 but mark +0.675  [prev pull 16:12:00]
+        100.0 C  spot -0.335 but mark +0.525  [prev pull 16:12:00]
+        105.0 C  spot -0.335 but mark +0.400  [prev pull 16:12:00]
+        110.0 C  spot -0.335 but mark +0.675  [prev pull 16:12:00]
+        115.0 C  spot -0.335 but mark +0.475  [prev pull 16:12:00]
+        120.0 C  spot -0.335 but mark +0.475  [prev pull 16:12:00]
+     Delta has a sign; this is the shape of a quote reflecting an OLDER market state.
+     ⚠️  ADVISORY, never fatal — an IV move can do this legitimately. It is evidence,
+        not proof, and a flag cannot recover the true bid. Go to the broker.
+Trade-card reminder: feed these into a fire card's LIVE-MARKS block; execution still requires Will approval.
