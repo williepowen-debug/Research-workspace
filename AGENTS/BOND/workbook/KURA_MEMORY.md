@@ -12,6 +12,7 @@ Last AUDIT: never
 
 | Run | Date | Type | Model | Window | Bytes read | Coverage of live rows | Queue rows opened | Report | BOND outcome (applied, reworded, declined; KURA errors found) |
 |---|---|---|---|---|---|---|---|---|---|
+| 1 | 2026-12-23 | AUDIT | Opus 5.6 | whole table at 202574278d | 387,184 (live rows) | 294 of 294 | 20 (BQ-0001 to BQ-0020) | `kura_runs/RUN_01_2026-12-23.md` | |
 
 ## CALIBRATION (BOND's standing rules)
 
@@ -19,6 +20,9 @@ Last AUDIT: never
 
 ## NEXT RUN HINTS
 
-1. Run 1 is an AUDIT. It has no window to harvest: do work items 3 and 6 first, then item 2 for corrections since 2026-10-01.
-2. At install (2026-12-23), 38 live rows were past their `Stale_By` date, all `CONFIRMED`. BOND's closeout step C2 names `ACTIVE` rows only, which may be why. Many are past results that need no date; some are not.
-3. At install, 294 rows were live (148 CONFIRMED, 146 ACTIVE), about 386,000 bytes in full.
+1. Check first whether BQ-0002 was ruled (first-published or revised dealer figures). If revised, KB-BND-683 also needs work.
+2. Open the correction packets run 1 listed but did not open; the names are in its "Not covered".
+3. Rows 691, 692, 695, 696, 718 pass Stale_By on 12/24, 356 on 12/27, and a larger group on 12/31.
+4. The "Uncertain" table in run 1 holds smaller fixes, 471 and 698 first.
+5. A withdrawal often sits in Notes while Fact keeps the old claim. Compare the two in every row.
+6. Print rows in parts under 25,000 bytes; larger output was cut.
