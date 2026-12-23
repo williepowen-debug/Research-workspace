@@ -1,0 +1,31 @@
+run 2026-12-23T10:41:20-05:00 T days 58
+DHI   prior 2026-12-21 128.23 | open 130.65 | 09:55 bar 130.60 | 10:10 130.35 | last 10:40 130.50 (+1.77%) | day hi 131.30 lo 130.18
+KBH   prior 2026-12-21 37.70 | open 39.01 | 09:55 bar 38.94 | 10:10 39.19 | last 10:40 39.59 (+5.01%) | day hi 39.92 lo 38.54
+LEN   prior 2026-12-21 62.88 | open 63.07 | 09:55 bar 62.65 | 10:10 62.58 | last 10:40 62.21 (-1.07%) | day hi 63.17 lo 62.15
+PHM   prior 2026-12-21 112.00 | open 113.28 | 09:55 bar 113.28 | 10:10 113.15 | last 10:40 113.01 (+0.90%) | day hi 113.56 lo 112.93
+XHB   prior 2026-12-21 94.93 | open 95.07 | 09:55 bar 95.03 | 10:10 94.90 | last 10:40 94.83 (-0.10%) | day hi 95.45 lo 94.74
+SPY   prior 2026-12-21 731.48 | open 728.51 | 09:55 bar 731.16 | 10:10 730.29 | last 10:40 729.22 (-0.31%) | day hi 731.57 lo 726.94
+^TNX  prior 2026-12-21 5.01 | open 5.02 | 09:55 bar 5.02 | 10:10 5.02 | last 09:25 5.02 (+0.28%) | day hi 5.04 lo 5.01
+IWM   prior 2026-12-21 267.59 | open 265.82 | 09:55 bar 266.26 | 10:10 265.20 | last 10:40 264.83 (-1.03%) | day hi 266.71 lo 264.57
+rv21 to prior close 34.3%
+105P bid 0.55 ask 1.30 mid 0.925 OI 6 vol 5.0 last trade 2026-12-18 20:42:51+00:00
+110P bid 1.15 ask 1.90 mid 1.525 OI 21 vol 5.0 last trade 2026-12-21 19:20:38+00:00
+115P bid 2.05 ask 2.55 mid 2.300 OI 18 vol 1.0 last trade 2026-12-23 14:38:35+00:00
+120P bid 2.95 ask 4.10 mid 3.525 OI 76 vol 20.0 last trade 2026-12-22 19:11:58+00:00
+125P bid 4.60 ask 5.80 mid 5.200 OI 43 vol 5.0 last trade 2026-12-21 19:06:07+00:00
+130P bid 6.60 ask 8.10 mid 7.350 OI 119 vol 11.0 last trade 2026-12-22 18:55:19+00:00
+spot 130.5 mid IV {105: 0.433, 110: 0.424, 115: 0.407, 120: 0.399, 125: 0.393, 130: 0.388}
+125/110 natural 4.65 mid 3.67 | P(<= 120.35) 0.316
+125/115 natural 3.75 mid 2.90 | P(<= 121.25) 0.333
+120/110 natural 2.95 mid 2.00 | P(<= 117.05) 0.260
+130/115 natural 6.05 mid 5.05 | P(<= 123.95) 0.383
+debit 3.75: BE 121.25 (-7.1%), option-implied P(close<=BE 2/19) 0.335, P(<=110) 0.167, max loss $376.30, max gain $1123.70
+debit 4.65: BE 120.35 (-7.8%), option-implied P(close<=BE 2/19) 0.318, P(<=110) 0.167, max loss $466.30, max gain $1033.70
+spread expected value, $/contract, by average-outcome shift and vol
+0.34 {'0%': 346, '-1%': 379, '-2%': 414, '-3%': 451, '-4%': 488} P(<=121.25) {'0%': 0.301, '-1%': 0.327, '-2%': 0.354, '-3%': 0.382, '-4%': 0.41}
+0.4 {'0%': 406, '-1%': 436, '-2%': 468, '-3%': 501, '-4%': 535} P(<=121.25) {'0%': 0.337, '-1%': 0.36, '-2%': 0.384, '-3%': 0.408, '-4%': 0.432}
+model spread (mid IVs) at DHI 128 4.25
+model spread (mid IVs) at DHI 130 3.79
+model spread (mid IVs) at DHI 132 3.36
+model spread (mid IVs) at DHI 134 2.96
+model spread (mid IVs) at DHI 136 2.6

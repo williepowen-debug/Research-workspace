@@ -1,0 +1,40 @@
+TERRY live option-chain fetch
+=============================
+Data only — no broker access, no execution recommendation.
+
+Underlying: DHI  Spot: 130.50 (as-of 2026-12-23 10:42)
+Expiry: 2027-02-19  Type: put  Rows: 8
+Greeks (Delta/Theta): N/A — yfinance does not provide them.
+
+Strike   Mny%    T  Bid    Ask    Mark   Sprd%   IV%     Vol    OI     Flag      LastTrade
+-------  ------  -  -----  -----  -----  ------  ------  -----  -----  --------  ----------------
+ 115.00   -11.9  P   2.05   2.55   2.30   21.74   40.89      1     18  -         2026-12-23 09:38
+ 120.00    -8.0  P   2.95   4.10   3.52   32.62   41.48     20     76  -         2026-12-22 14:11
+ 125.00    -4.2  P   4.60   5.80   5.20   23.08   40.37      5     43  -         2026-12-21 14:06
+ 130.00    -0.4  P   6.60   8.10   7.35   20.41   40.00     11    119  -         2026-12-22 13:55
+ 135.00     3.4  P   9.60  10.50  10.05    8.96   37.85      2    200  -         2026-12-22 15:34
+ 140.00     7.3  P  12.10  14.30  13.20   16.67   40.36      1    148  -         2026-12-21 10:02
+ 145.00    11.1  P  15.90  17.50  16.70    9.58   37.72      1     59  -         2026-12-17 09:30
+ 150.00    14.9  P  19.40  22.20  20.80   13.46   41.93      2     86  -         2026-12-21 10:48
+
+TERRY liquidity flags
+- Wide spread rows >15% of mark: 5
+- Thin OI rows <100 OI: 5
+
+TERRY quote sanity
+  ✓ no quote defects: no locked, crossed, dead or no-bid rows; strike monotonicity holds
+
+Freshness: freshest trade in set = 2026-12-23 09:39 (fetch 2026-12-23 10:42).
+
+⚠️  BID/ASK AGE IS UNKNOWN AND UNKNOWABLE FROM THIS FEED.
+   The spot above is Yahoo-declared real-time. The option bid/ask carries NO
+   timestamp and no delay flag, and is NOT proven contemporaneous with it.
+   ⛔ THESE ARE SCREENING MARKS, NOT FIRE-TIME MARKS. Take the price you
+      actually transact on from the BROKER chain. (2026-09-11: this tool read
+      ~10% high on the bid vs the broker, on the side being sold.)
+Trade-card reminder: feed these into a fire card's LIVE-MARKS block; execution still requires Will approval.
+
+TERRY leg gate (--legs)
+  ✓ usable       110.00 P  bid 1.15 / ask 1.90  [-]
+  ✓ usable       125.00 P  bid 4.60 / ask 5.80  [-]
+  ⇒ all requested legs carry usable two-sided quotes.
