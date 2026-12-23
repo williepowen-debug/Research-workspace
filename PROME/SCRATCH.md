@@ -42,7 +42,7 @@
 
 ## Open with Will
 <!-- WILLQ-VIEW BEGIN -->
-- **Pending Will (GENERATED from `PROME/WILL_QUEUE.md` § OPEN by `PROME/tools/willq_view.py` · as-of 2026-12-23 · 7 open, 0 blocked — dated first, blocked last; never hand-edit inside the markers):** WQ-951 (12/31) · WQ-967 (—) · WQ-966 (—) · WQ-956 (—) · WQ-941 (none; each day…) · WQ-858 (—) · WQ-728 (—)
+- **Pending Will (GENERATED from `PROME/WILL_QUEUE.md` § OPEN by `PROME/tools/willq_view.py` · as-of 2026-12-23 · 9 open, 0 blocked — dated first, blocked last; never hand-edit inside the markers):** WQ-951 (12/31) · WQ-975 (—) · WQ-974 (—) · WQ-967 (—) · WQ-966 (—) · WQ-956 (—) · WQ-941 (none; each day…) · WQ-858 (—) · WQ-728 (—)
 <!-- WILLQ-VIEW END -->
 - Parked (his hands): rows 941 (the PJM key, refused again since 12/18; the next password expiry is DOCKET line 1665), 858 (a Tricolor docket export for OTTO) and 728 (laptop memory cap). Row 907 (the Gmail trial) runs to 1/03; its end-of-trial review is D:L1783. Told Will, his to do, no prompt owed: delete the two token text files from his Windows Desktop and wipe the thumb drive. The line as it stood: `archive/SCRATCH_ROTATED_2026-12-22.md` § Block 8.
 
