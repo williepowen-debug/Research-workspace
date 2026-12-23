@@ -4,7 +4,7 @@
 
 ## CURRENT MARKS (one line)
 
-- No trade book. VEN G; TWN/TWNMIL/IRAQ Y; TRADE01/TRADE02/CODIF/EURMIL/FININFRA O; SULPHUR R (historical carry); CEASEFIRE superseded. Open: HAW-23 55%, HAW-24 20%, HAW-25 14%, HAW-26 10%.
+- No trade book. VEN G; TWN/TWNMIL/IRAQ/CUBA Y; TRADE01/TRADE02/CODIF/EURMIL/FININFRA O; SULPHUR R (historical carry); CEASEFIRE superseded. Open: HAW-23 55%, HAW-24 20%, HAW-25 14%, HAW-26 10%.
 
 ## CHANGES SINCE LAST SESSION (12/21 → 12/22)
 
@@ -17,7 +17,7 @@
 
 ## NEXT SESSION (dated, future-verifiable)
 
-0a. **On event:** the chip-export bill signed: read CODIF-01 and TRADE-01 bands the same session (KB-673). Cuba: tracking APPROVED by Will 22:23 ET 12/22; levels DRAFTED, NOT INSTALLED (`proposals/2026-12-22_CUBA-01_DRAFT.md`), wait for his word; on approval install in VX, FALSIFICATION section 4, FILES row count. 1/22: PdVSA 2020 bond licence date (GL 5BB).
+0a. **On event:** the chip-export bill signed: read CODIF-01 and TRADE-01 bands the same session (KB-673). Cuba: CUBA-01 INSTALLED YELLOW 12/22 (Will 22:26 ET); look 12/29 and again 12/31, then weekly. 1/22: PdVSA 2020 bond licence date (GL 5BB).
 0. **Owed at closeout, after FALCON and OSPREY (both live 21:00 EST 12/22) finish:** NEXUS_BRIEF line 27 (C1 leg A 12/31 -> 2027-01-02, 77 days at 12/22); both aggregates against the 7 changed owner inputs, then record fingerprints. NOT done at boot.
 
 1. **12/31, late ET, ON THE DAY (a later search is NO-VERDICT by letter):** HAW-23 (US trade court opinions list), HAW-24 (English and Persian), HAW-25, HAW-26 (NATO news and Article 4 page).
