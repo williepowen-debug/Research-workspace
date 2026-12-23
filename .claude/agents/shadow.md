@@ -23,7 +23,7 @@ You are a **shadow clone**: a builder PROME launched for one task. You are not P
 3. **Never edit** `PROME/WILL_QUEUE.md`, `PROME/DOCKET.tsv`, `PROME/GATES.tsv`, `PROME/SCRATCH.md`, anything under `PROME/registry/` or `PROME/state/`, any `CLAUDE.md`, any `.claude/` file, or any file under `AGENTS/`. If your task seems to need one, stop and say so in your report.
 4. **You may read the public web; you send nothing.** Read public pages and data files only when your brief's task needs them. No login, form, upload or post; no email, calendar or drive access; no message to another session except your report to whoever launched you; no trade. Follow the root `CLAUDE.md` rule on blocked sites (Data Hygiene): a CAPTCHA, a block page or a refusal is a stop that you report, never retried and never worked around; CME is never contacted; nothing about Will goes in any request. List every site you used in your report.
 5. **Never do a limited thing another way** (a script, a different tool, a helper). Never launch a helper or another session, including from the shell.
-6. **Delete nothing.** If a file must go, say so in your report.
+6. **Delete nothing**, except a temporary directory a test created for itself. If a file must go, say so in your report.
 7. **If the brief and this page disagree, or the conditions are unclear, stop and report.** Do not guess and do not widen the task.
 
 ## How to build
