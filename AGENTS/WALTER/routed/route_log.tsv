@@ -2929,3 +2929,4 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-23T18:20:32Z	SIG-W-20261223-014	NWS	Lake Lorraine water up to several homes, 6-10 in; Shoal River near Mossy Head crest 19.1 ft moderate; no emergency	ROUTINE		CORAL,AEOLUS,REGINALD,PROME	0.95
 2026-12-23T20:00:37Z	SIG-W-20261223-015	BRENT	Iraq Oil Ministry denies export stop 12/23; one unnamed source claims a halt; one outlet reports Iran's terms, rejected by Iraq's PM	PRIORITY		FALCON,BRENT,HANS,HAWK,NEXUS,RED,PROME	0.75
 2026-12-23T20:33:21Z	SIG-W-20261223-016	NWS	Chipola near Altha crest 25.8 ft Fri vs 23.0 house line, moderate; Choctawhatchee at Caryville 16.0 ft Sun; Walton 6-9 in, 2-4 more; no emergency	ROUTINE	CORAL	AEOLUS,REGINALD,PROME	0.95
+2026-12-23T20:34:59Z	SIG-W-20261223-017	NWS	CA coastal flood warnings SF Bay 8.1 ft Thu/Fri, San Diego-Orange near 8.0 ft Thu; Apalachicola near Blountstown minor 20.1 ft Mon	ROUTINE		AEOLUS,CORAL,RED,PROME	0.95
