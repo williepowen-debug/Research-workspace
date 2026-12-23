@@ -45,6 +45,9 @@
 
 - [2026-12-22] **An ex-dividend day can fake a price leg.** On 12/21 RSP closed −0.12% but +0.26% with its 0.807 dividend, so my broadening marker's "RSP down" leg would have been met by the dividend alone. KRE, KBE, KBWB, RSP, QQQ and SMH all went ex that day. On a quarterly ex-date read the dividend column before grading any fund-price leg, and say which basis the letter uses.
 
+- [2026-12-23] **When a data print lands, check the revised months before calling it soft.** November core PCE printed 0.2 (0.246), but September had moved from 0.317 to 0.353 and October from 0.293 to 0.313, so three-month annualised core is 3.7%. My letter grades the first print and says nothing about a later revision crossing 0.35: the next letter names that case.
+- [2026-12-23] **A vendor history can lose a whole session.** All 17 tickers lacked their 12/22 bar, so 'yesterday' was 12/21 and a one-day change spanned two. Take the prior close from the saved read, Nasdaq historical or FRED, and check the date of the previous row before any percent change.
+
 ## Findings
 
 - [2026-04-17] When oil shocks reverse on unilateral headlines, regional-bank beta (KRE, APO) gives back most of the AM rally by close — conviction bid is small vs beta bid.
@@ -64,7 +67,6 @@
 - [2026-10-29] **Carried from the rotated 10/29 session note:** VIX settle rule promoted to LESSONS [Data] 2026-11-16 (check Cboe `last_trade_time` ≥ 16:15); key any ledger edit on (metric, date), never metric alone, and `git diff --stat` before moving on; take every stamp from `date` (typed stamps drifted n=3 on 10/29).
 
 - [2026-12-09] **A scenario table's recognition column is read downstream as a kill condition.** My 12/08 branch A carried a dot test AND a wording tell ("keeps further firming"); TERRY's card took both as the kill, and on the day the Fed dropped guidance entirely, so the wording leg could never fire. Write any kill or cancel condition on its own line with its operator (AND/OR) and units; keep "how you'd recognise it" columns visibly separate. Corollary: a branch can fire on its definition while its predicted tape goes the other way (12/9: dots hawkish, 2Y −5bp): grade the definition and the tape separately.
-
 - *Three June findings (verify a trigger's condition and direction; resolve a "verify" flag yourself; promotion note) rotated verbatim 12/22 to `STATUS_COLD.md` § ROT-12/22d.*
 
 ## References
@@ -80,17 +82,19 @@
 
 ## Session Notes
 
-### CHANGES SINCE / LAST SESSION: Tue 2026-12-22 evening (laptop, PROME spawn prome-fc5, Claude Code, Opus 5.6); D:L1806, levels are the 12/22 close
+### CHANGES SINCE / LAST SESSION: Wed 2026-12-23 evening (laptop, PROME spawn prome-ffc, Claude Code, Opus 5.6); D:L1830, levels are the 12/23 close
 
-- **10-year 5.02 again (Treasury par): RED STANDS**, second close running. TERRY and WALTER packeted 16:12 ET. No `AGENTS/SIGNALS.md` row (no 10Y row in the send table). TERRY: no card on the 10-year.
-- **KRE 60.61, red NOT FIRED** (historical row pending). S&P 7,318.07 and VIX 17.35 vendor, PROVISIONAL. 12/21 finals: S&P 7,349.16, VIX 17.00 (not under 17), HY 357.
-- Treasury's par row was up by 16:05 ET; the vendor VIX settle carried its 16:15:01 stamp at 16:32 ET. A spawn that waits on a background timer is woken when it exits; tell PROME the time you will resume, or it reads you as stalled.
-- FRED chart host (fredgraph.csv) answered VIOLET 12/22 (SITE_STOPS), so it is open while it answers; HENRY used the keyed host (`fetch.py fred <series> --json`). `credit_monitor.py` not run.
+- **Core PCE +0.2% (0.246 unrounded), 3.4% y/y: NOT FIRED.** 10-year 5.03 (Treasury par): RED STANDS, third close. KRE 61.01, red NOT FIRED. TERRY packeted 16:36 ET; no WALTER signal (no new crossing).
+- **S&P 7,378.44 and VIX 15.68 are vendor, PROVISIONAL.** VIX under 17 and under 16 wait for the official close (16.99, 15.99 or lower). 12/22 finals: S&P 7,318.07, VIX 17.35, HY 358.
+- My "no edge in the 10-year" invalidator stays 1 of 2: over 5.0, but the S&P rose.
+- HEN-66 re-argued, unchanged at 0.75. First gamma read since the 12/18 expiry: positive, flip about 7,290 to 7,311 (vendor chain, UNPUBLISHED).
+- Treasury's par row was up by 16:34 ET; FRED's 12/22 cells were all up by then.
 
 ### NEXT SESSION
 
-1. **Core PCE Wed 12/23 08:30 ET:** published m/m 0.4 or higher FIRES; 0.3 or lower does not. Record the unrounded figure and y/y (3.34% expected by Wells Fargo, so 3.4% is close).
-2. **Wed 12/23 closes:** 10-year (5.00 or lower clears; over 5.0 with the S&P down completes my "no edge" invalidator, now 1 of 2; then tell TERRY); KRE against 60; VIX against 17. Thu 12/24 stocks close 13:00 and bonds 14:00 ET.
-3. **Cells dated 12/22:** FRED SP500, VIXCLS, HY, KRE's Nasdaq historical row. One-driver count 4 of 16 through 12/21; banks and AI both fell 12/22, so HY +2bp or more makes it 5 of 17. HEN-61 grades 12/31. HY and CCC cell dated 1/04/2027: take out the CSC index exit first (HY 8 to 19bp, CCC 60 to 230bp lower, not healing).
-4. **HEN-66:** payrolls Fri 1/08, core CPI Wed 1/13, branches in STATUS top block; a Cook removal (no date) also bears on it.
-5. Offered to Will, not asked for: why regional banks lag. READS mode questions (PROME 12/09), six rows, unanswered. Dashboard republish (same URL; not run since 12/09). Nvidia 10-Q Other income line.
+1. **Official 12/23 closes:** VIXCLS against 15.68 (grade the <17 and <16 steps), SP500 against 7,378.44, HY 12/23, KRE's Nasdaq historical row. Lift the PROVISIONAL labels.
+2. **Thu 12/24 and Mon 12/28 closes:** 10-year (5.00 or lower clears; over 5.0 with the S&P down completes the invalidator, then tell TERRY); KRE against 60; VIX against 15. Check that the vendor's 12/22 bar has returned before using any vendor history.
+3. HEN-61 grades Thu 12/31 (about 1%). One-driver count 4 of 18 through 12/23. HY and CCC cell dated 1/04/2027: take out the CSC index exit first (HY 8 to 19bp, CCC 60 to 230bp lower, not healing).
+4. **HEN-66:** payrolls Fri 1/08, core CPI Wed 1/13, branches in STATUS; FOMC minutes Wed 12/30; a Cook removal (no date) also bears on it.
+5. **Dashboard republish** (same URL): the page still shows the 12/09 close. Needs its own block of time: figures and prose are typed in `build_dashboard.py` and the template.
+6. Offered to Will, not asked for: why regional banks lag. READS mode questions (PROME 12/09), six rows, unanswered. Nvidia 10-Q Other income line.
