@@ -19,7 +19,7 @@
 - The PDF is page images: no text layer, read it by eye.
 - `git pull --rebase` refused (another session's staged files); HEAD equalled origin/master.
 - **History (Will's question):** `reports/2026-12-22_gse-mf-lateness-history.md`. **Lender comparison (Will's question):** `reports/2026-12-22_fannie-loss-sharing-lenders.md`; no second Arbor among listed names, Walker & Dunlop is the watch name (next look: Q4 report, ~late February, inferred). TERRY has both; REGINALD has the KeyCorp reserve line (19:35 ET).
-- **In progress (Will 19:34 ET, "do them in order"):** ① this paperwork, ② 12/23 10:00 ET new-home sales, ③ who holds the first-loss slices of Freddie's apartment bonds.
+- **Will 19:34 ET, "do them in order":** ① paperwork DONE; ③ Freddie first-loss holders DONE early, `reports/2026-12-22_freddie-first-loss-holders.md` (TERRY has it, with a correction: Freddie keeps the first loss on most new loans since 2025); ② 12/23 10:00 ET new-home sales is NEXT.
 - mises.org: HTTP 403, a stop for this session.
 
 ## Stops and gaps
