@@ -81,6 +81,8 @@ BUDGET_BYTES = int(READ_CAP_TOKENS * TARGET_UTILISATION * BYTES_PER_TOKEN)
 # The ceiling applies in EVERY mode wherever a desk charter is graded (PROME 2026-11-18, same basis: the
 # root sentence has no mode condition); no rotation band under it (a band would be a new number).
 CHARTER_CEILING_BYTES = 50_000
+# One pattern for both users: is_desk_charter() and the MEMBER EXCLUDED refusal of a desk charter.
+DESK_CHARTER_RE = re.compile(r"AGENTS/[A-Z][A-Z0-9_-]*/CLAUDE\.md")
 CHARTER_TAG = "desk charter, % shown is of the 50,000 B charter ceiling"
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -477,7 +479,7 @@ def excluded_members(row, members, base_root):
             full = os.path.normpath(os.path.join(base_root, rel))
             if full not in members:
                 raise ValueError(f"`{rel}` is not a current member of this CLASS row")
-            if re.fullmatch(r"AGENTS/[^/]+/CLAUDE\.md", rel):
+            if re.fullmatch(DESK_CHARTER_RE, rel):
                 raise ValueError(f"`{rel}` is a desk charter, graded at its own ceiling; it cannot be excluded")
             size = os.path.getsize(full)
             if size < BUDGET_BYTES:
@@ -892,9 +894,10 @@ def grade(b):
 
 
 def is_desk_charter(path):
-    """True only for `AGENTS/<NAME>/CLAUDE.md` (the root text's own words); never root, PROME or a sub-agent."""
+    """True only for `AGENTS/<NAME>/CLAUDE.md` (the root text's own words); never root, PROME or a sub-agent, and
+    never `AGENTS/_archive/` or a dot directory: a desk name starts with a capital letter (D:L1801 F7, 2026-12-23)."""
     rel = os.path.relpath(os.path.normpath(path), ROOT).replace(os.sep, "/")
-    return re.fullmatch(r"AGENTS/[^/]+/CLAUDE\.md", rel) is not None
+    return re.fullmatch(DESK_CHARTER_RE, rel) is not None
 
 
 def grade_charter(b):
@@ -1346,7 +1349,7 @@ def _fixture(tmp, rows, sizes=None):
 # So: EXPECTED is a CONSTANT compared against the count derived from the SAME if/else that sets
 # the verdict, and the mismatch is appended to the SAME failure list that drives rc. One number,
 # one verdict, no second accumulator to drift. Falsify it by deleting a check, never by trusting it.
-EXPECTED_LEGS = 143   # +4 H1–H4 charter heuristic (2026-10-22, bank-cluster review) · +6 at L538 (C12, 2026-10-02) · +13 at L530 owner notice (N1–N8, 2026-10-08) · +2 W1/W2 (N9–N10, 2026-10-08) · +6 CH1–CH6 desk-charter ceiling (WQ-701 A2, 2026-11-16) · +3 CH7–CH9 boundaries, gate order, default over-cap text (review 2026-11-18) · +3 CH10–CH12 any-mode ceiling, sub-agent stays (PROME 2026-11-18)
+EXPECTED_LEGS = 145   # +4 H1–H4 charter heuristic (2026-10-22, bank-cluster review) · +6 at L538 (C12, 2026-10-02) · +13 at L530 owner notice (N1–N8, 2026-10-08) · +2 W1/W2 (N9–N10, 2026-10-08) · +6 CH1–CH6 desk-charter ceiling (WQ-701 A2, 2026-11-16) · +3 CH7–CH9 boundaries, gate order, default over-cap text (review 2026-11-18) · +3 CH10–CH12 any-mode ceiling, sub-agent stays (PROME 2026-11-18)
 
 
 def selftest():
@@ -1896,6 +1899,22 @@ def selftest():
                 [is_desk_charter(os.path.join(ROOT, x)) for x in
                  ("AGENTS/KC/CLAUDE.md", "CLAUDE.md", "PROME/CLAUDE.md", "AGENTS/CARL/sub_agents/DOC/CLAUDE.md")],
                 [True, False, False, False])
+            chk("CH12 _archive, a dot directory and a lower-case name are not desks (D:L1801 F7)",
+                [is_desk_charter(os.path.join(ROOT, x)) for x in
+                 ("AGENTS/_archive/CLAUDE.md", "AGENTS/.claude/CLAUDE.md", "AGENTS/kc/CLAUDE.md")], [False] * 3)
+            def _file_mode(path, size):
+                open(path, "w").write("c" * size)
+                _b = io.StringIO()
+                with contextlib.redirect_stdout(_b):
+                    _rc = main(["x", path])
+                return _rc, "of ceiling" in _b.getvalue()
+            chk("CH13 FILE mode: a desk charter is graded at the ceiling (40,000 clean · 50,000 over · CAP over); "
+                "root CLAUDE.md and an ordinary file keep the budget (D:L1801 F6)",
+                [_file_mode(_kcc, 40_000), _file_mode(_kcc, CHARTER_CEILING_BYTES), _file_mode(_kcc, CAP_BYTES),
+                 _file_mode(_rootc, 40_000), _file_mode(os.path.join(t, "AGENTS", "KC", "NOTES.md"), 40_000)],
+                [(0, True), (1, True), (1, True), (1, False), (1, False)])
+            open(_rootc, "w").write("r" * 100)
+            os.remove(os.path.join(t, "AGENTS", "KC", "NOTES.md"))
             # ── ANY MODE (PROME 2026-11-18 on root's letter): a desk charter DECLARED whole is graded at the
             # ceiling in default mode too; a declared SUB-AGENT charter stays at the budget. Watched failing on
             # the 11/18 explicit-only file: CH10 fails there; CH11 passes on both (52,000 B is over either number).
@@ -2277,8 +2296,9 @@ def main(argv):
             b = os.path.getsize(p)
         except OSError as e:
             print(f"READ-CAP 2 CANNOT-EVALUATE: {p} ({e.__class__.__name__})"); return 2
-        mark, util, why = grade(b)
-        print(f"  {mark} {os.path.relpath(p, ROOT):<50}{b:>9,} B  {util:>5.0%} of budget  {why}")
+        charter = is_desk_charter(p)            # FILE mode grades a desk charter as --agent does (D:L1801 F6)
+        mark, util, why = grade_charter(b) if charter else grade(b)
+        print(f"  {mark} {os.path.relpath(p, ROOT):<50}{b:>9,} B  {util:>5.0%} of {'ceiling' if charter else 'budget'}  {why}")
         rc = max(rc, 1 if mark in ("🔴", "🟠") else 0)
     return rc
 
