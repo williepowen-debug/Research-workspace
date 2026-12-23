@@ -3,7 +3,7 @@
 **Status:** 🔴 B 1 / C 14 / D 85 HELD 12/22 (weekly review); convergence 43/50; ship losses 7. GATE-FALCON-001 leg 2 NOT MET, 110.8% on 12/21. Casualty indicator RED on the 30-day death rate (8 against 3), moves no mark. Ships now hit off Khor Fakkan, Sohar and in Basra's transfer area; no operator states a stop. Prior status: git history of this file.
 **Domain:** Iran/Gulf, Hormuz, Houthi/Red Sea and Iraq/PMF theater inputs.
 **Recent thesis pivot:** Crude-premium letter failed via route loss → composition still lacks demonstrated net barrel loss (September 28 / v3.0 October 1); v3.1 November 6 moves the live test to FAL-08, a STATED loss; no new pivot.
-**As of:** 2026-12-23 12:17 EST (`date`; card SIG-W-20261223-011, PROME prome-ebe) | STATUS commit: `4c60793e74` | Basra 12/23 only, evidence to 17:14Z 12/23; Al Shamal evidence to 15:45Z; weekly evidence cutoff still about 13:21Z 12/22
+**As of:** 2026-12-23 12:17 EST (`date`; card SIG-W-20261223-011, PROME prome-ebe) | STATUS commit: `e7ebd0140a` | Basra 12/23 only, evidence to 17:14Z 12/23; Al Shamal evidence to 15:45Z; weekly evidence cutoff still about 13:21Z 12/22
 
 ## CROSS-DOMAIN
 
