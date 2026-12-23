@@ -90,27 +90,27 @@ class PmailTests(unittest.TestCase):
         self.assertLess(box.index("SIG-W-20261222-021"), box.index("notes-without-a-date"))  # undated last
         self.assertIn("5 match(es)", run(root, "box", "BRENT", "--all"))
         sent = run(root, "sent", "FALCON")
-        self.assertIn("sent by FALCON · 2 match(es)", sent)
-        self.assertIn("1 match(es)", run(root, "sent", "FALCON", "--since", "2026-12-21"))
+        self.assertIn("sent by FALCON · 2 message(s) in 2 file(s)", sent)
+        self.assertIn("1 message(s) in 1 file(s)", run(root, "sent", "FALCON", "--since", "2026-12-21"))
 
     def test_a5_search_terms_filters_and_the_count(self):
         root = tree(self)
         out = run(root, "search", "tanker")
-        self.assertIn("3 match(es)", out)                       # two bodies and one card body
+        self.assertIn("3 message(s) in 3 file(s)", out)                       # two bodies and one card body
         self.assertIn("… Three tankers hit; loading continues.", out)
-        self.assertIn("  2026-12-22  WALTER → BRENT  [signal · unfiled]  SIG-W-20261222-021 — Gulf shipping", out)
-        self.assertIn("1 match(es)", run(root, "search", "TANKER", "kharg"))          # every term, case ignored
-        self.assertIn("0 match(es)", run(root, "search", "tanker", "--subject-only"))
-        self.assertIn("1 match(es)", run(root, "search", "rig", "count", "--subject-only"))
-        self.assertIn("1 match(es)", run(root, "search", "tanker", "--from", "walter"))
-        self.assertIn("2 match(es)", run(root, "search", "tanker", "--unfiled"))
-        self.assertIn("1 match(es)", run(root, "search", "tanker", "--until", "2026-12-21"))
-        self.assertIn("0 match(es)", run(root, "search", "tanker", "--to", "TERRY"))
-        self.assertIn("1 match(es)", run(root, "search", "tanker", "--kind", "signal"))
+        self.assertIn("  2026-12-22  WALTER → BRENT  [signal · unfiled · INFO]  SIG-W-20261222-021 — Gulf shipping", out)
+        self.assertIn("1 message(s) in 1 file(s)", run(root, "search", "TANKER", "kharg"))          # every term, case ignored
+        self.assertIn("0 message(s) in 0 file(s)", run(root, "search", "tanker", "--subject-only"))
+        self.assertIn("1 message(s) in 1 file(s)", run(root, "search", "rig", "count", "--subject-only"))
+        self.assertIn("1 message(s) in 1 file(s)", run(root, "search", "tanker", "--from", "walter"))
+        self.assertIn("2 message(s) in 2 file(s)", run(root, "search", "tanker", "--unfiled"))
+        self.assertIn("1 message(s) in 1 file(s)", run(root, "search", "tanker", "--until", "2026-12-21"))
+        self.assertIn("0 message(s) in 0 file(s)", run(root, "search", "tanker", "--to", "TERRY"))
+        self.assertIn("1 message(s) in 1 file(s)", run(root, "search", "tanker", "--kind", "signal"))
         limited = run(root, "search", "tanker", "--limit", "1")
-        self.assertIn("3 match(es), newest 1 shown", limited)
+        self.assertIn("3 message(s) in 3 file(s), 1 shown", limited)
         self.assertEqual(limited.count(".md\n"), 1)
-        self.assertIn("1 match(es)", run(root, "search", "wq958"))                     # file name counts
+        self.assertIn("1 message(s) in 1 file(s)", run(root, "search", "wq958"))                     # file name counts
 
     def test_a6_read_only_and_tsv(self):
         root = tree(self)
@@ -119,9 +119,83 @@ class PmailTests(unittest.TestCase):
             run(root, *argv)
         self.assertEqual(digest(root), before)
         tsv = run(root, "search", "sale", "--tsv").splitlines()
-        self.assertEqual(tsv[0], "date\tfrom\tto\tkind\tstate\tsubject\tpath")
+        self.assertEqual(tsv[0], "date\tfrom\tto\tkind\tstate\trole\tsubject\tpath")
         self.assertEqual(tsv[1].split("\t")[:5], ["2026-12-23", "BOND", "PROME", "packet", "filed"])
-        self.assertIn("8 mail file(s) indexed", run(root, "stats"))
+        self.assertIn("stats · 8 message(s) in 8 file(s)", run(root, "stats"))
+
+    # Second part (B1 to B5): copies collapse, roles, new, between
+    def more(self):
+        root = tree(self)
+        extra = {
+            "AGENTS/FALCON/inbox/WALTER/SIG-W-20261222-021.md": "# SIG-W-20261222-021 — Gulf shipping\nRole: ACTION\n\nUKMTO adds a tanker strike.\n",
+            "AGENTS/HAWK/inbox/WALTER/processed/SIG-W-20261222-021-handoff.md": "# SIG-W-20261222-021 — Gulf shipping\nRole: INFO\n\nUKMTO adds a tanker strike.\n",
+            "AGENTS/FALCON/inbox/2026-12-22_from-BRENT_question-on-loadings.md": "# BRENT -> FALCON: a question\n\n**ACTION FALCON:** say which terminal.\n",
+            "AGENTS/BRENT/inbox/2026-12-21_from-PROME_note.md": "# PROME -> BRENT: note\n\nACTION: none owed.\n",
+            "AGENTS/BRENT/inbox/2026-12-24_from-TERRY_ask.md": "# TERRY -> BRENT: ask\n\n**ACTION BRENT:** price the spread.\n",
+            "AGENTS/HAWK/inbox/2026-12-23_from-FALCON_basra-exports.md": "# Basra exports limited\n\nThree tankers hit; loading continues.\n",
+        }
+        for rel, text in extra.items():
+            f = root / rel
+            f.parent.mkdir(parents=True, exist_ok=True)
+            f.write_text(text, encoding="utf-8")
+        return root
+
+    def test_b1_copies_collapse_and_copies_flag(self):
+        root = self.more()
+        out = run(root, "search", "gulf", "shipping")
+        self.assertIn("1 message(s) in 3 file(s)", out)
+        self.assertIn("WALTER → BRENT, FALCON, HAWK  [signal · 3 copies, 2 unfiled · ACTION for FALCON]", out)
+        self.assertIn("3 match(es)", run(root, "search", "gulf", "shipping", "--copies"))
+        sent = run(root, "sent", "FALCON")
+        self.assertIn("2 message(s) in 3 file(s)", sent)                      # one packet in two inboxes is one message
+        self.assertIn("FALCON → BRENT, HAWK  [packet · 2 copies, 2 unfiled]", sent)
+        self.assertIn("1 message(s) in 1 file(s)", run(root, "search", "rig", "count"))   # a single copy is not merged
+
+    def test_b2_roles_action_first_and_filter(self):
+        root = self.more()
+        by = {r["path"]: r["role"] for r in pm.records(root)[0]}
+        self.assertEqual(by["AGENTS/BRENT/inbox/2026-12-24_from-TERRY_ask.md"], "ACTION")
+        self.assertEqual(by["AGENTS/BRENT/inbox/2026-12-21_from-PROME_note.md"], "")        # "ACTION: none owed" asks nothing
+        self.assertEqual(by["AGENTS/BRENT/inbox/2026-12-23_from-FALCON_basra-exports.md"], "")
+        self.assertEqual(by["AGENTS/BRENT/inbox/WALTER/SIG-W-20261222-021.md"], "INFO")
+        self.assertEqual(by["AGENTS/FALCON/inbox/WALTER/SIG-W-20261222-021.md"], "ACTION")
+        self.assertEqual(by["AGENTS/TERRY/inbox/MSG-PROME-20260714-001__ACTION__x.md"], "ACTION")
+        box = run(root, "box", "BRENT")
+        self.assertIn("[packet · unfiled · ACTION]  TERRY -> BRENT: ask", box)
+        root2 = self.more()
+        (root2 / "AGENTS/BRENT/inbox/2026-12-25_from-CORAL_fyi.md").write_text("# newer, no ask\n", encoding="utf-8")
+        box = run(root2, "box", "BRENT")
+        self.assertLess(box.index("TERRY -> BRENT: ask"), box.index("newer, no ask"))        # ACTION before a newer plain row
+        only = run(root, "box", "BRENT", "--action")
+        self.assertIn("1 match(es)", only)
+
+    def test_b3_new_since_given_date_and_unknown_commit(self):
+        root = self.more()
+        out = run(root, "new", "BRENT", "--since", "2026-12-22")
+        self.assertIn("new for BRENT, since 2026-12-22 (given) · 3 match(es)", out)
+        self.assertLess(out.index("TERRY -> BRENT: ask"), out.index("Basra exports limited"))
+        self.assertNotIn("PROME -> BRENT: note", out)                                        # dated 12/21
+        self.assertIn("no inbox by that name", run(root, "new", "NOBODY", "--since", "2026-12-01"))
+        old = pm.last_own_commit
+        try:
+            pm.last_own_commit = lambda desk: None
+            out = run(root, "new", "BRENT")
+            self.assertIn("last own commit UNKNOWN, so this is the whole unfiled inbox", out)
+            self.assertIn("notes-without-a-date", out)
+            pm.last_own_commit = lambda desk: "2026-12-23"
+            out = run(root, "new", "BRENT")
+            self.assertIn("dated on or after 2026-12-23, the day of BRENT's last own commit (day resolution", out)
+            self.assertIn("2 match(es)", out)
+        finally:
+            pm.last_own_commit = old
+
+    def test_b4_between_both_directions_oldest_first(self):
+        root = self.more()
+        out = run(root, "between", "falcon", "BRENT")
+        self.assertIn("between FALCON and BRENT, oldest first · 3 match(es)", out)
+        self.assertLess(out.index("Older note"), out.index("BRENT → FALCON"))
+        self.assertLess(out.index("BRENT → FALCON"), out.index("Basra exports limited"))
+        self.assertIn("  2026-12-22  BRENT → FALCON  [packet · unfiled · ACTION]  BRENT -> FALCON: a question", out)
 
 
 if __name__ == "__main__":
