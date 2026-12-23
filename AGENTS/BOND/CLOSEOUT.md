@@ -36,6 +36,12 @@ Before `/clear`, a machine switch, a long pause, or any session end. Run it at E
 
 **C1. STATUS.md.** Dashboard, matrix (re-sum the composite), gates, catalysts twin, positions, bottom line. Source tag on every value. Stay under 75% of the read cap; rotate, never raise.
 **C2. Workbook.** New facts → `workbook/KB.tsv`. Moved indicators → `VX.tsv`. Channel changes → `FLOW.tsv`. Flip ACTIVE rows past `Stale_By`.
+**C2b. KURA, when the boot line reads DUE (standard and heavy only; skip on a live event).** Do it before C12 and commit C2 first, so KURA sees your new rows.
+   1. Spawn one helper on Opus: "You are KURA at BOND. Run type: `AUDIT` or `HARVEST` (as the line says). Read `AGENTS/BOND/workbook/KURA.md` and follow it." Edit no workbook file while it runs.
+   2. Rule on every ask from the exact text in its report. Check the evidence before you apply; decline freely. Set `State`, `Closed` and `Disposition` in `KURA_QUEUE.tsv`.
+   3. In `KURA_MEMORY.md`: fill the outcome cell (applied, reworded, declined, KURA's own errors), set `Watermark:` to the commit it covered, and after an AUDIT set `Last AUDIT:` only if every live row was covered. Add a CALIBRATION line when a reason to decline will recur.
+   4. Rows closed more than 30 days ago move to `KURA_QUEUE_ARCHIVE.tsv`.
+   If there is no time, leave it due and say so in SCRATCH.
 **C3. Predictions.** Resolve every row flagged DUE at boot; never leave a row OPEN-but-stale. Register owed rows with a base rate.
 **C4. Thesis.** Thesis-level change → `thesis/THESIS.md` + `thesis/CHANGELOG.md`, version bumped in H1 and the Version field together. **Any change to a gate state, the position, the regime label or the version ⇒ update the `bond-state` token on STATUS, THESIS and TRADE in the same edit** (the token moves even when the thesis text does not).
 **C5. Catalysts.** `docket/CATALYSTS.tsv` is the source of truth: prune fired rows, add dated ones, mark outcomes. The STATUS twin keeps the same event set.
