@@ -34,6 +34,8 @@ A broader study over all months could still describe S&P volatility pricing. Tha
 | Volatility by company or sector (chips against the rest) | Scattered chain snapshots (CRWV, a few TERRY names); a few quotes for Apple and Amazon indices from a Cboe service that now refuses us | **Not supported** |
 | What single stocks then did, 2014 on | Vendor closes for today's S&P members only | **Falls short:** no record of past membership, so survivors flatter it |
 
+**Also checked, 20:08 ET (a fuller file search; verdict unchanged):** daily option chains for the KRE fund (KREW) and the QQQ fund (QUBE) since 12/02, and one TERRY snapshot of 18 tickers on 12/17. The two series are funds, not single stocks, and hold about three weeks.
+
 **Two limits on any study.** VIXEQ, VIX and COR1M are tied by arithmetic, so the VIXEQ/VIX ratio may be the low-correlation lead again under another name; the first check must be how much it differs from COR1M. And a gap between the two can close by single stocks calming as easily as by VIX rising.
 
 **What it could answer:** when single-stock volatility is high against VIX, which side moves to close the gap over the next month? **What it could not:** which stocks, or whether any option trade pays.
