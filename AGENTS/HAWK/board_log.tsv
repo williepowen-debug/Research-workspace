@@ -808,3 +808,8 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-22T13:16:38+00:00	SIG-W-20261222-002	noted	INBOX_WALTER	KB-HAWK-668; no HAWK mark moves; file uncommitted by WALTER at read time, left in place
 2026-12-22T13:16:38+00:00	SIG-W-20261222-003	noted	INBOX_WALTER	KB-HAWK-668; no HAWK mark moves; file uncommitted by WALTER at read time, left in place
 2026-12-22T13:17:00+00:00	SIG-W-20261222-005	noted	INBOX_WALTER	Poland PSE: KB-HAWK-669; Kansas is other desks'; file uncommitted by WALTER at read time, left in place
+2026-12-23T01:55:46+00:00	SIG-W-20261222-008	noted	INBOX_WALTER	titles only; ship-attack record line in KB-HAWK-670
+2026-12-23T01:55:46+00:00	SIG-W-20261222-012	noted	INBOX_WALTER	Iranian missile claim, unchecked; KB-HAWK-670
+2026-12-23T01:55:46+00:00	SIG-W-20261222-021	noted	INBOX_WALTER	KB-HAWK-670; IRAQ-01 YELLOW held; FALCON owns the hull question
+2026-12-23T01:55:46+00:00	SIG-W-20261222-022	noted	INBOX_WALTER	KB-HAWK-671; no Cuba vector exists; proposal raised to Will in chat
+2026-12-23T01:55:46+00:00	SIG-W-20261222-026	noted	INBOX_WALTER	titles only, three lines; KB-HAWK-670

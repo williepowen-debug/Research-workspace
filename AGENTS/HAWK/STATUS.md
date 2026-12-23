@@ -14,6 +14,8 @@
 | **Basra, Romania (KB-667)** | Basra Oil Company denies any halt (read secondhand). CNN 12/21: Romania has not invoked Article 4 |
 | **This morning (KB-668)** | Basra: two tankers hit; **ship-to-ship transfers suspended** per one unnamed security source; no word that crude loading stopped. An LNG tanker and a cargo ship hit off Khor Fakkan, UAE. IRGC claims a strike on a Patriot site in Kuwait; US officials (relayed) say US forces killed four in southern Iraq 12/21. IRAQ-01 YELLOW held |
 
+**Evening boot (20:55 EST, KB-670, KB-671):** no mark moved. Whether Basra crude is loading is still UNKNOWN: no company, SOMO or ministry word today. A further tanker strike near the terminal (09:36Z) was logged late; whether it is a third ship is FALCON's to say. FALCON and BRENT took the Ras Tanura item: disruption reported by two outlets, no barrels written down. **WQ-952 ruled A** (one search inside the window, the grade may follow): HAW-23 to HAW-26 keep their stricter terms, a search ON 12/31, and HAW-22 stays NO-VERDICT. Cuba: US strike planning reported by several outlets, no decision; HAWK has no Cuba row.
+
 **FORWARD VIEW to 12/31 (unscored):** a stated stop of 24 hours or more in CRUDE loading at Basra's terminals about 8%; IRAQ-01 to ORANGE about 6% (was 4% on 12/19). Expected instead: more ships hit, ship-to-ship transfers stopping and restarting, crude still loading, because the hits remain on ships in the transfer area and the operator has kept terminals running. Alternative: owners refuse Basra or a terminal is hit. Mind-changers: a SOMO, ministry or Basra Oil Company loading statement; several days without a hit.
 
 ## December 21 (Mon, due row D:L1772): no Article 4 request found; Romania now names Russia (KB-659..663)
@@ -82,7 +84,7 @@ Owner-dated pointers; the November 29 and December 1 table rotated verbatim to `
 
 | Item | Read 12/19 | Owner / limit |
 |---|---|---|
-| Russia | 5 / **4** / ⚪1 (C3 KILLED 11/27). C1 newest row Ryazan 12/17, leg A earliest 12/31; C2 from Ust-Luga 12/11, earliest stand-down 2027-01-10; exports 3.83 M bpd (4-wk to 12/13); refinery runs about 3.3 M bpd in early December | OSPREY 12/18 |
+| Russia | 5 / **4** / ⚪1 (C3 KILLED 11/27). C1 newest row Ilsky 12/19, leg A earliest 2027-01-02 (OSPREY 12/22); C2 from Ust-Luga 12/11, earliest stand-down 2027-01-10; exports 3.83 M bpd (4-wk to 12/13); refinery runs about 3.3 M bpd in early December; November 3.7 (Energy Aspects) or 3.2 (Kpler) | OSPREY 12/22; exports 12/18 |
 | Gulf production | Rung NOT FIRED; FAL-08 NOT FIRED; B 1 / C 14 / D 85. Ghawar 18 elevated nights in 20 observed, night 21 low; cause and crude effect UNKNOWN. Jizan power plant struck 12/16 (power, not crude) | FALCON 12/18; BRENT 12/19 |
 | Gulf route and loading | Middle East oil shipments about 23 mb/d in early December, near pre-war (Kpler via FALCON); ship counts through Hormuz are lower and on other bases, never mixed with it. Census 7 losses (LILAC not sunk, FALCON 12/20), IMO 171 / 27 as at 17 Dec; eight tankers hit in a day to 12/17 | FALCON, BRENT |
 | **Iraq loading** | Basrah loadings 3.2 mb/d in November; tankers hit 12/15 and 12/16; loading reported normal since (one official, undated page) | Hulls FALCON; volumes BRENT; IRAQ-01 HAWK |

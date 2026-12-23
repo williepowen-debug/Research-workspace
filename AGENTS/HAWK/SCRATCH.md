@@ -13,7 +13,11 @@
 - Basra ship-to-ship transfers suspended 12/22, crude loading not reported stopped; ships hit off Khor Fakkan (KB-668).
 - New site stops for PROME's list: adnoc.ae, en.nioc.ir. somooil.gov.iq still refuses.
 
+- **Evening boot (20:55 EST):** inbox drained (4 packets, 5 cards; KB-670, KB-671). STATUS Russia row moved to Ilsky 12/19.
+
 ## NEXT SESSION (dated, future-verifiable)
+
+0. **Owed at closeout, after FALCON and OSPREY (both live 21:00 EST 12/22) finish:** NEXUS_BRIEF line 27 (C1 leg A 12/31 -> 2027-01-02, 77 days at 12/22); both aggregates against the 7 changed owner inputs, then record fingerprints. NOT done at boot.
 
 1. **12/31, late ET, ON THE DAY (a later search is NO-VERDICT by letter):** HAW-23 (US trade court opinions list), HAW-24 (English and Persian), HAW-25, HAW-26 (NATO news and Article 4 page).
 2. **12/24 to 26, 12/31 to 1/2, 1/6 to 8:** truce windows (Western reaction mine). **By 12/29:** read K1 on the Hormuz leg with BRENT's settles before the quote goes stale. **12/30:** EURMIL native check (re-try presidency.ro and mae.ro once each), four November incursion rows owed.
@@ -32,7 +36,7 @@
 
 ## MAIL STATE (one line per surface)
 
-- Inbox: clear. WALTER lane: clear through SIG-W-20261221-008; SIG-W-20261222-001 to -003 and -005 logged, files to move once WALTER commits them. Outbox: none; packets to FALCON and BRENT 12/22.
+- Inbox: clear. WALTER lane: clear through SIG-W-20261221-008; 12/22 cards -001, -002, -003, -005, -008, -012, -021, -022, -026 logged and moved. Outbox: none; packets to FALCON and BRENT 12/22.
 
 ## PENDING PUSH / GIT (if any)
 
