@@ -1,6 +1,6 @@
-# BOND SCRATCH — 2026-12-22 TUESDAY DUE-ROW WAKE, spawned by PROME prome-fc5 (D:L1740, D:L1766)
+# BOND SCRATCH: 2026-12-22 TUESDAY, end of day 20:43 ET (Will's own window, after PROME's 14:04 ET due-row wake)
 
-> STATE AT WRITING (2026-12-22 16:11 ET): Composite **18/35** (unchanged). Clean-nominal counter **5**; auction health 3; HY function VX-BND-02 **4** (HY 357 [12/21], 7bp above the step-down line); credit-equity VX-BND-07 2; dealers VX-BND-04 2 (FR2004 long end $155.158B [as-of 12/09], a first build); VX-BND-13 3; VX-BND-17 1; VX-BND-19 3. Treasury par 12/22 2Y/10Y/30Y 4.85/5.02/5.41; real 10Y 2.86. OPEN predictions 2 (BND-35, 37). Position **FLAT**. THESIS v1.2.13, token unchanged.
+> STATE AT WRITING (2026-12-22 20:43 ET; no figure moved since 16:11 ET): Composite **18/35** (unchanged). Clean-nominal counter **5**; auction health 3; HY function VX-BND-02 **4** (HY 357 [12/21], 7bp above the step-down line); credit-equity VX-BND-07 2; dealers VX-BND-04 2 (FR2004 long end $155.158B [as-of 12/09], a first build); VX-BND-13 3; VX-BND-17 1; VX-BND-19 3. Treasury par 12/22 2Y/10Y/30Y 4.85/5.02/5.41; real 10Y 2.86. OPEN predictions 2 (BND-35, 37). Position **FLAT**. THESIS v1.2.13, token unchanged.
 
 Prior SCRATCH (12/19): `git log -p -- AGENTS/BOND/SCRATCH.md`.
 
@@ -27,7 +27,10 @@ Prior SCRATCH (12/19): `git log -p -- AGENTS/BOND/SCRATCH.md`.
 
 ## NEXT (dated)
 
-- **Refinancing thread: joined read delivered; next dated read 2/10 (docket). Company rate split DELIVERED 19:34 ET (KB-BND-725): 29 of 130 fail now, 3 on the rate alone.** Second idea: trace who takes the loans repaid to banks.
+- **Refinancing thread (KB-BND-719 to 725): all BOND work delivered; next dated read 2/10 (docket).** Plain result: weak borrowers struggle while strong ones refinance; odds to end-March 70 persists / 15 spreads / 15 relief.
+- **Company rate split, read WITH its correction:** debt due by 2029 at a 1.0 times line, 29 of 130 fail now and the rate adds 3. On CREED's method (all debt, 1.25 times) the rate's share of failing debt is 59% for CCC, 38% B, 4% BB, property 55%. CCC is 16 companies, Bausch Health $20B of $70B. Never repeat "the opposite of property". Files: `analysis/2026-12-22_refi-thread/`, start at `COMPANY_TEST_SPEC.md`; `company_split.py` reruns from the saved `company_fin.json`; fetch scripts carry scratch paths that need repointing.
+- **WAITING ON WILL (asked 3 times, closed out without an answer; do not start, ask once when he next raises banks):** may PROME set up REGINALD and CREED to compare banks' property loans with securitized ones by type and region, to see which banks look too calm. Best before bank results from mid-January.
+- Idea, not started: trace who takes the loans repaid to banks.
 - 12/23 par close: grade the PCE-day odds (KB-BND-716: up 5bp+ 13%, inside 73%, down 14%; base 20Y 5.44, 30Y 5.41 [12/22]).
 - **Wed 12/23 13:00 ET: 5Y TIPS-R `91282CRR4` $24B on frozen bars (OLD 51.43 and 25.42, cover 2.10; no I′, not a counter auction).**
 - **HY closes for 12/22 and 12/23: two in a row at or below 350 = VX-BND-02 4 to 3, composite 17 (WQ-832 B).**
@@ -44,9 +47,9 @@ Prior SCRATCH (12/19): `git log -p -- AGENTS/BOND/SCRATCH.md`.
 - rates_context.py takes FRED's DGS10 for the mortgage spread; on a Thursday before FRED posts it can be one close behind.
 - KB-BND-619 non-month-end repo-draw leg; true CDX and the pulled-deal census (GAP). Cause of the 12/16, 12/17 and 12/21 yield rises: not established.
 
-## CLOSEOUT (standard tier)
+## CLOSEOUT (standard tier, end of day 20:43 ET)
 
-C1 STATUS · C2 KB, VX 01/02/05/07/08/13/19; FLOW no-op (no channel confirmed) · C3 no-op (nothing due before 12/31) · C4 THESIS auction legs and a CHANGELOG index note; token no-op · C5 docket: 20Y-R row to `archive/2026-12-22_CATALYSTS_fired.tsv` · C6 TRADE auctions line · C7 this file · C8 RECEIPT, board_log · C9 no promotion · C11 NEXUS_BRIEF, last · C12 runner.
+C1 STATUS header restamped, body current as of 19:38 ET · C2 KB through 725; VX and FLOW no-op (no score or channel moved) · C3 no-op (BND-35 and 37 resolve by 12/31) · C4 no-op, token unchanged · C5 no-op, 2/10 row already in · C6 TRADE no-op · C7 this file · C8 RECEIPT current, board_log current · C9 one lesson to `MEMORY.md`, one old bullet moved to `archive/2026-12-22_MEMORY_pruned-bullets.md` · C11 NEXUS_BRIEF no-op (WQ-719 A) · C12 runner. The 14:04 ET wake's own closeout list is in git history.
 
 ## POSITION
 
@@ -54,4 +57,4 @@ FLAT on this thesis. BOND executes nothing; no expiry reminders.
 
 ## MAIL
 
-General inbox and WALTER lane read and filed. Packets out: TERRY, HENRY, DAEDALUS, PROME; RED and PROME in the addendum.
+General inbox and WALTER lane empty at close. Packets out today: TERRY, HENRY, DAEDALUS, RED, PROME (joined read, addendum, company split, correction). Nothing owed to any desk tonight.
