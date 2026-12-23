@@ -3,7 +3,7 @@
 **Status:** 🟠 — Ilsky refinery hit 12/18–19: the refinery channel cannot step down before 2027-01-02. November runs 3.7 M bpd. Marks unchanged 5 / 4 / ⚪1.
 **Domain:** Russia/Ukraine military and energy-infrastructure evidence (refineries, export terminals, tanker strikes); prices owned by BRENT; feeds BRENT direct, HAWK via this brief.
 **Recent thesis pivot:** C2 5 → 4 (11/25, Will's WQ-835 A) — Bloomberg exports held ≥3.9 two prints and no in-geography strike for 14 days.
-**As of:** 2026-12-22 22:08 ET (from `date`) (Will's follow-up; prior rewrite osprey-1731-fc5 08:20 ET) | STATUS commit: `dc84d8ec70`
+**As of:** 2026-12-22 22:14 ET (from `date`) (WQ-955 A and WQ-963 A encoded) | STATUS commit: `dcbbc9fb06`
 
 ---
 
@@ -13,8 +13,8 @@
 | To | Signal | Priority | Mechanism it triggers in recipient's domain |
 |----|--------|----------|---------------------------------------------|
 | **PROME** | **Refinery anchor now Ilsky 12/19, earliest step-down 2027-01-02; Ryazan identity unresolved; OSP-10 and OSP-13 CONFIRMED** (KB-409…414) | P2 | Memo 12/22. D:L914 cannot pass on 12/31. |
-| **BRENT** | **November refinery runs: Energy Aspects 3.7, Kpler 3.2 M bpd; crude output 8.48 M bpd (Bloomberg 12/21)** (KB-414, KB-415) | P3 | Via this brief. Products tightness, not a crude shortage; the oil read is yours. |
-| **HAWK** | **C1 leg A date 12/31 → 2027-01-02 (Ilsky). No qualifying tanker strike to 12/20 (77/21 from RIO 10/6 at 12/22)** (KB-411, KB-413) | P2 | Packet 12/22; your STATUS and brief carry the old anchor. |
+| **BRENT** | **November refinery runs: Energy Aspects 3.7, Kpler 3.2 M bpd; crude output 8.48 M bpd (Bloomberg 12/21). My ~30% offline band is RETIRED: use throughput 30–43% below a July norm, or capacity above 60% offline (S&P), never blended** (KB-414, KB-415, KB-424) | P3 | Via this brief. Products tightness, not a crude shortage; the oil read is yours. |
+| **HAWK** | **C1 leg A date 12/31 → 2027-01-02 (Ilsky). No qualifying tanker strike to 12/20 (77/21 from RIO 10/6 at 12/22)** (KB-411, KB-413). **New refinery strikes count only with the plant confirmed (WQ-955 A, KB-423)** | P2 | Packet 12/22; your STATUS and brief carry the old anchor. |
 | **TERRY** | **Ilsky and Ryazan tradeability read; no idea proposed** (KB-409…414) | P3 | Packet 12/22. Leans to products, no crude direction. |
 
 **WAITING FOR:**
@@ -23,7 +23,7 @@
 | Public sources | Kerch TES-Terminal-1: was an oil terminal hit 12/20 | before 2027-01-10 | One hedged channel so far | If confirmed, C2 stand-down moves 1/10 → 1/19 |
 | Kyiv / Moscow texts | Whether the truces cover refineries and ports | before 12/24 | Three windows inside the C2 clock | A kept, energy-inclusive truce moves C2 toward stand-down (against me) |
 | Palaemon | 21–27 Dec bulletin | ~12/28–29 | Time-indexed tanker check | A qualifying tanker hit re-arms C3 |
-| Public sources | December runs print | by 2027-01-31 | Grades OSP-14 | Band ~30% is stale: November runs are 30–43% below a July norm; capacity offline is a separate S&P figure, above 60% (OWED-52, Will-gated) |
+| Public sources | December runs print | by 2027-01-31 | Grades OSP-14 | Refreshes the throughput line (November 30–43% below a July norm); capacity offline is separate, S&P above 60% (WQ-963 A) |
 
 ---
 
