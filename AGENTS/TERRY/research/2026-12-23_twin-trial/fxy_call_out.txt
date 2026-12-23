@@ -1,0 +1,7 @@
+3 yen: FXY 57.66 (+1.89%): vol 8% 5d $9 vol 8% 12d $19 vol 8% 20d $28 vol 11% 5d $16 vol 11% 12d $31 vol 11% 20d $44
+4 yen: FXY 58.03 (+2.54%): vol 8% 5d $23 vol 8% 12d $35 vol 8% 20d $45 vol 11% 5d $31 vol 11% 12d $47 vol 11% 20d $61
+5 yen: FXY 58.40 (+3.19%): vol 8% 5d $47 vol 8% 12d $57 vol 8% 20d $66 vol 11% 5d $54 vol 11% 12d $69 vol 11% 20d $82
+operation odds 20%: a day worth $20 / $40 / $60 / $80 gives $4 / $8 / $12 / $16
+operation odds 25%: a day worth $20 / $40 / $60 / $80 gives $5 / $10 / $15 / $20
+operation odds 30%: a day worth $20 / $40 / $60 / $80 gives $6 / $12 / $18 / $24
+no operation, today:  vol 5% $1 vol 8% $6 vol 11% $16

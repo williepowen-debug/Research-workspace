@@ -4,7 +4,11 @@
 Activity detail lives in commit messages, daytrading/JOURNAL.md, and `memory/auto/`.
 Keep this load-bearing: append a Durable Finding only when it survives the episode.
 
-## Current pickup — 2026-12-23 after the close
+## Current pickup — 2026-12-23 18:09 ET, trade-twin trial case 1
+
+Claude Code, Opus 5.6, PROME prome-ffc spawn (D:L1854, laptop). **Done:** own candidates committed before the pages (2b1ab40917); ZHAO and SAM pages answered; FXI row weakened and its entry term replaced; yen row unchanged. **Next:** STATUS ▶ NEXT, as below. **Not done:** a full daily spread history (terms in the memo); no retirement assessment (same evening as the last one).
+
+## Prior pickup — 2026-12-23 after the close
 
 Claude Code, Opus 5.6, PROME prome-ffc spawn (D:L1831, laptop). **Done:** Horton card DEAD (WQ-958 B); 16 packets, no card; `LOOK-FXI-FEB30P-DEC23` listed, CAL-0037 0.25; BOND's seven names screened; view on the trade-finding session given (D:L1854). **Next:** STATUS ▶ NEXT; Vanke 12/24 and 12/28 for the FXI row, Gulf review 12/29. **Open with Will:** WAL Dec-18 $65 puts, disposition UNCONFIRMED. **Not done:** PB-0012's news exits by hand. **Retirement, partial:** 314 files dated over 60 days, 110 not named in my live docs; none moved, because the first 40 looked at are mostly evidence files inside folders a live note or card record cites; the rest need a file-by-file look. `setups/WORTH_A_LOOK.md` is near the read cap: move its closed Ghawar row out before the next long row.
 
