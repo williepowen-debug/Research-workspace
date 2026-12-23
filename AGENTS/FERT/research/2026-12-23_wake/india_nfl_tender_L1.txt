@@ -1,0 +1,24 @@
+Wed Dec 23 10:40:02 EST 2026
+SOURCE https://www.qcintel.com/ammonia/article/nfl-receives-urea-offers-close-to-previous-levels-report-79787.html (HTTP 200, 10:39 ET 2026-12-23; free teaser only, body paywalled)
+{'"datePublished":"2026-12-17T15:50:45+00:00"', '"dateModified":"2026-12-17T15:50:45+00:00"'}
+4206 417
+NFL receives urea offers close to previous levels: report Fertiliser Urea 17 Dec 2026 India's National Fertilizers Limited (NFL) has received offers of urea at $360.10/mt CFR east coast India and $364.50/mt CFR west coast India... Please Register or Sign in to
+
+SOURCE https://commoditynews.morgandowney.com/news/fertilizers (aggregator, HTTP 200, 10:38 ET)
+set()
+26610 1733
+India NFL urea tender closes at $360-365/t CFR, up $8/t, as sulfur collapses and Hormuz disruptions linger. India NFL urea tender closes at $360-365/t CFR Fertilizer Week / CRU India’s National Fertilizers Ltd closed its latest urea import tender with lowest bids at $360-365/t CFR, $8/t above prior levels. Attention shifts to whether Chinese suppliers will accept lower netbacks for prilled urea. The tender outcome sets a fresh benchmark amid volatile year-end pricing for the world’s top importer. Read → Monday, December 21, 2026 Full issue → What's moving · Hormuz disruptions and weak demand drive urea and sulfur prices lower amid easing Gulf supply squeeze. Iran war squeezes fertilizer supp
+
+set()
+26610 4261
+NFL gets urea offers near prior tender levels QC Intel / Quantum Ammonia Daily India’s National Fertilizers Ltd received offers for its 1.5 Mt urea tender at roughly $360.10/mt CFR east coast and $364.50/mt CFR west coast. Bids reflect continued global price softening after earlier spikes tied to Middle East disruptions; the tender closed after extensions amid expectations of Chinese volumes. Lower landed costs ease India’s subsidy burden and support affordability for rabi planting. Read → Gulf urea vessel backlog 
+
+SOURCE https://worldfertilizermarket.com/ headlines (HTTP 200, 10:37 ET)
+set()
+4732 2284
+23.12.2026 India’s NFL gets some acceptances of urea tender counteroffers, extends deadline again 23.12.2026 Fertiberia 
+
+SOURCE https://www.profercy.com/profercy-world-nitrogen-index (Week 50; HTTP 200)
+set()
+3576 797
+Week 50 – Indian tender highlights widening price gap across global urea markets Global urea markets have remained relatively subdued this week, with attention once again focused on India as National Fertilizers Limited (NFL) received competitive offers for January into February shipments. Most competitive offers are understood to be based on anticipated Chinese prilled shipments, with implied returns below domestic suppliers' pre-tender export targets. China remains the most likely source of significant volumes, with up to 1m. tonnes of prilled urea potentially available, although Russian participation and some shipments from the Middle East also remain possible. NFL counters are expected shortly. The tender has also highlighted the increasingly fragmented global market, with European granular values at a substantial premium to Indian prilled prices, while Brazilian and US granular values remain considerably closer. Elsewhere, Asian markets have been quieter. Chinese granular values have fallen by around $10pt or more, with offers reaching their lowest levels since recent trading activity, while Southeast Asian sales tenders attracted limited interest. In the west, African producers are in a more comfortable position following last week's wave of short-covering purchases for Europe, including Nigerian sales rising by around $10pt fob. Egyptian granular urea was also sold at higher levels late last week, although European buyers have so far been reluctant to follow offers towards replacement costs. Latin American activity has remained modest, with Brazilian granular values remaining flat on the week. Meanwhile, slower trading activity in the US has pushed Nola barge prices down to levels not seen since mid-August, highlighting continued weakness in demand. The Profercy Nitrogen Index fell just 0.5 points to 204.05. Sign Up For Your Free Trial Now! Provides you with ou
