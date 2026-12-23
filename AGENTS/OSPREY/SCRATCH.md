@@ -12,6 +12,8 @@
 - Boot: root CLAUDE.md (4 pages), AGENTS.md (1), USER.md (3), own charter (9), each to eof with boot_read.py; STATUS, SCRATCH, LESSONS read; PREDICTIONS header and open rows. SKIPPED: git pull (PROME's instruction, shared tree); VOCABULARIES and SCHEMA not re-read; war-risk outlets not canvassed.
 - Ryazan and Perm re-read (KB-409, KB-410); Ilsky rowed (KB-411); Kerch (KB-412); Palaemon, mark to 12/20 (KB-413); OSP-10 and OSP-13 CONFIRMED (KB-414); context (KB-415). THESIS §5 table replaced by a pointer. Two corrections receipted.
 
+- **Evening boot 20:56 ET (Will's window, laptop):** pull 0/0; checks 5a to 5b run; feed 27 rows, none a new oil strike; WQ-952 packet integrated (KB-416, KB-417). The evening feed run overwrote the morning's local candidate file, notes included; the morning dispositions survive only as KB-413 and the ledger header.
+
 ## NEXT SESSION (dated, future-verifiable)
 1. **~12/24:** Ilsky +5d; Kerch TES-Terminal-1 site; Bloomberg 4-wk to 12/20. First truce window 12/24–26.
 2. **By 12/27:** §5 re-read and combination review. **~12/28–29:** Palaemon 21–27 Dec.
@@ -29,4 +31,4 @@
 - No kill, re-arm or step fired: C1 leg A 3/14 and leg B not met · C2 11/30 · C3 killed, no qualifying tanker · theater clock not running · model-falsification no.
 
 ## MAIL STATE (one line per surface)
-- Inbox: clear (2 packets, 15 cards) · WALTER lane: clear · Sent: TERRY, DAEDALUS, HAWK, PROME memo.
+- Inbox: clear (3 packets, 15 cards) · WALTER lane: clear · Sent: TERRY, DAEDALUS, HAWK, PROME memo.

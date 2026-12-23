@@ -1,6 +1,7 @@
 # OSPREY STATUS
 **Last Updated:** 2026-12-22 (Tue) 08:20 ET (from `date`): osprey-1731-fc5, PROME prome-fc5 (D:L1731). **Marks unchanged: 5 / 4 / ⚪1. New refinery anchor Ilsky 12/19: leg A 3/14, earliest 2027-01-02. OSP-10 and OSP-13 CONFIRMED.**
-**Evidence:** KB-OSPREY-409…415 · `STRIKES.tsv` +3 rows (Ilsky, Kerch, Sinop) · feed 28/28 dispositioned · mark 12/13 → 12/20 BOUNDED · inbox 2 and WALTER 15 → 0.
+**Evening boot, 12/22 20:56 ET:** nothing new moved. OSP-09 in-window search logged under WQ-952 A (KB-416); "Ilsky 16 December" reports are the 11/16 strike misdated, no ledger gap; no refinery, terminal or tanker strike newer than Kerch 12/20 found.
+**Evidence:** KB-OSPREY-409…417 · `STRIKES.tsv` +3 rows (Ilsky, Kerch, Sinop) · feed 28/28 dispositioned · mark 12/13 → 12/20 BOUNDED · inbox 2 and WALTER 15 → 0.
 **History:** the 12/18 STATUS with its 12/17 and 12/18 blocks → `archive/STATUS_ROTATED_2026-12-22.md`; to 12/13 → `archive/STATUS_ROTATED_2026-12-17.md`.
 
 ## ACTIVE — 12/22 RE-READ (no mark, band, gate, level or letter moved)
@@ -46,7 +47,7 @@
 ## Predictions
 **Scoreboard 7 CONFIRMED / 5 FAILED / 2 OPEN.** Resolved history → `thesis/PREDICTIONS.tsv` and its archive.
 - **OSP-10 (90%) and OSP-13 (55%) CONFIRMED 12/22** on one print, so not two independent hits (KB-414).
-- **OSP-09** (a 14-day refinery gap by 12/31, 30%), grade ≥ 2027-01-04, NOT graded: Ilsky closes every later run. Only 12/04–12/17 is left, and it needs both Ryazan and Perm uncounted. **Unscored: about 5%.**
+- **OSP-09** (a 14-day refinery gap by 12/31, 30%), grade ≥ 2027-01-04, NOT graded: Ilsky closes every later run. Only 12/04–12/17 is left, and it needs both Ryazan and Perm uncounted. **Unscored: about 5%.** WQ-952 A: in-window search logged 12/22 (KB-416); the grade must also cover 12/23–12/31 and the row's own date-by-date sweep.
 - **OSP-14** (December under 3.50, 70%): waits on the December print. Kpler sees about 3.5 to 3.6. No re-mark.
 
 ## OWED REGISTER — every live obligation, dated
@@ -58,7 +59,7 @@
 |---|---|---|
 | **~12/24** | **+5d re-read: Ilsky 12/19** (units, halt); Kerch 12/20 site; Bloomberg 4-wk to 12/20 | Mine. |
 | **~12/28–29** | **Palaemon 21–27 Dec** | Mine. A qualifying tanker re-arms C3. |
-| **before 2027-01-04** | **Ryazan: does an unnamed-plant refinery hit count?** Rule text is silent; decides OSP-09 only | Will's, through PROME. No answer ⇒ the count stands. |
+| **before 2027-01-04** | **Ryazan: does an unnamed-plant refinery hit count?** Rule text is silent; decides OSP-09 only | **WQ-955, OPEN** (A recommended). Will's, through PROME. No answer ⇒ the count stands. |
 | **12/24–26 · 12/31–1/2 · 1/6–8** | **Truce windows (KB-404):** strikes dated inside a window; a text naming refineries or ports | Mine. |
 | **by 12/27** | **§5 EXIT RULES re-read; combination review** | Mine. |
 | **2027-01-02** | **C1 leg A earliest (14/14 from Ilsky 12/19); leg B must also be met** | Mine to grade; D:L914 (now 12/31) is PROME's to re-date. |
