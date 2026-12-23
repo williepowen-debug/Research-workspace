@@ -1,0 +1,46 @@
+region	state	fips	county
+DC	DC	11001	District of Columbia
+DC	MD	24017	Charles
+DC	MD	24021	Frederick
+DC	MD	24031	Montgomery
+DC	MD	24033	Prince George's
+DC	VA	51013	Arlington
+DC	VA	51043	Clarke
+DC	VA	51047	Culpeper
+DC	VA	51059	Fairfax
+DC	VA	51061	Fauquier
+DC	VA	51107	Loudoun
+DC	VA	51153	Prince William
+DC	VA	51157	Rappahannock
+DC	VA	51177	Spotsylvania
+DC	VA	51179	Stafford
+DC	VA	51187	Warren
+DC	VA	51510	Alexandria (City)
+DC	VA	51600	Fairfax (City)
+DC	VA	51610	Falls Church (City)
+DC	VA	51630	Fredericksburg (City)
+DC	VA	51683	Manassas (City)
+DC	VA	51685	Manassas Park (City)
+DC	WV	54037	Jefferson
+NYC	NJ	34003	Bergen
+NYC	NJ	34013	Essex
+NYC	NJ	34017	Hudson
+NYC	NJ	34019	Hunterdon
+NYC	NJ	34023	Middlesex
+NYC	NJ	34025	Monmouth
+NYC	NJ	34027	Morris
+NYC	NJ	34029	Ocean
+NYC	NJ	34031	Passaic
+NYC	NJ	34035	Somerset
+NYC	NJ	34037	Sussex
+NYC	NJ	34039	Union
+NYC	NY	36005	Bronx
+NYC	NY	36047	Kings
+NYC	NY	36059	Nassau
+NYC	NY	36061	New York
+NYC	NY	36079	Putnam
+NYC	NY	36081	Queens
+NYC	NY	36085	Richmond
+NYC	NY	36087	Rockland
+NYC	NY	36103	Suffolk
+NYC	NY	36119	Westchester

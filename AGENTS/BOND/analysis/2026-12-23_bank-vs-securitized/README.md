@@ -1,0 +1,2 @@
+# Bank loans against securitized loans (DOCKET line 1838)
+Start at `COMPARISON_SPEC.md`. Inputs: `roster.tsv`, `metro_counties.tsv`, built by `build_roster.py` from FDIC financials (9/30/2026, index of 11/19) and FDIC Summary of Deposits (6/30/2026, 75,859 branches), both read 10:37 to 10:42 ET 12/23. `fetch_sod.py <dir>` pulls the branch file. The financials query: api.fdic.gov/banks/financials, REPDTE 20260930, ASSET 1,000,000 to 250,000,000, fields CERT NAME STALP ASSET LNREMULT LNRENROT LNRECONS.
