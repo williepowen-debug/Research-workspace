@@ -1,0 +1,94 @@
+678 Counter({'LOGGED-RECORD': 384, 'LOGGED-ONLY': 179, 'UNREAD': 101, 'CITED-NO-LOG': 12, 'FILED-NO-TRACE': 2})
+-- desks
+1-3 52 {'LOGGED-ONLY': 10, 'LOGGED-RECORD': 30, 'UNREAD': 12}
+10+ 316 {'LOGGED-RECORD': 185, 'CITED-NO-LOG': 7, 'LOGGED-ONLY': 83, 'UNREAD': 40, 'FILED-NO-TRACE': 1}
+4-6 186 {'LOGGED-RECORD': 99, 'LOGGED-ONLY': 44, 'CITED-NO-LOG': 2, 'UNREAD': 41}
+7-9 124 {'LOGGED-RECORD': 70, 'LOGGED-ONLY': 42, 'UNREAD': 8, 'CITED-NO-LOG': 3, 'FILED-NO-TRACE': 1}
+-- kind
+single 404 {'LOGGED-RECORD': 201, 'LOGGED-ONLY': 135, 'CITED-NO-LOG': 8, 'FILED-NO-TRACE': 1, 'UNREAD': 59}
+small 274 {'LOGGED-RECORD': 183, 'UNREAD': 42, 'LOGGED-ONLY': 44, 'CITED-NO-LOG': 4, 'FILED-NO-TRACE': 1}
+-- desk
+AEOLUS 19 {'LOGGED-RECORD': 8, 'LOGGED-ONLY': 3, 'UNREAD': 8}
+BOND 22 {'LOGGED-RECORD': 20, 'LOGGED-ONLY': 2}
+BRENT 36 {'LOGGED-RECORD': 19, 'LOGGED-ONLY': 10, 'UNREAD': 7}
+BROCK 33 {'LOGGED-RECORD': 17, 'LOGGED-ONLY': 13, 'UNREAD': 3}
+CORAL 28 {'LOGGED-RECORD': 22, 'LOGGED-ONLY': 5, 'UNREAD': 1}
+CREED 26 {'LOGGED-RECORD': 16, 'LOGGED-ONLY': 10}
+CRUISE 9 {'LOGGED-RECORD': 5, 'LOGGED-ONLY': 1, 'UNREAD': 3}
+CYPHER 18 {'LOGGED-ONLY': 7, 'LOGGED-RECORD': 7, 'FILED-NO-TRACE': 1, 'UNREAD': 3}
+FALCON 18 {'LOGGED-RECORD': 14, 'LOGGED-ONLY': 3, 'UNREAD': 1}
+FERT 2 {'LOGGED-ONLY': 2}
+FLG 6 {'LOGGED-ONLY': 3, 'LOGGED-RECORD': 2, 'UNREAD': 1}
+GIBBS 8 {'LOGGED-RECORD': 3, 'LOGGED-ONLY': 4, 'UNREAD': 1}
+HANS 20 {'LOGGED-ONLY': 5, 'LOGGED-RECORD': 8, 'UNREAD': 7}
+HAWK 36 {'LOGGED-RECORD': 31, 'LOGGED-ONLY': 2, 'UNREAD': 3}
+HENRY 35 {'LOGGED-RECORD': 25, 'LOGGED-ONLY': 4, 'UNREAD': 6}
+HOMER 29 {'LOGGED-RECORD': 14, 'LOGGED-ONLY': 15}
+ISHM 4 {'LOGGED-RECORD': 3, 'UNREAD': 1}
+KREW 12 {'CITED-NO-LOG': 8, 'FILED-NO-TRACE': 1, 'UNREAD': 3}
+LABOR 17 {'LOGGED-ONLY': 3, 'LOGGED-RECORD': 13, 'UNREAD': 1}
+LIQUID 45 {'LOGGED-ONLY': 16, 'LOGGED-RECORD': 28, 'UNREAD': 1}
+MARCO 9 {'LOGGED-RECORD': 3, 'LOGGED-ONLY': 3, 'UNREAD': 3}
+MIDAS 7 {'LOGGED-RECORD': 5, 'UNREAD': 2}
+NEXUS 27 {'LOGGED-RECORD': 16, 'LOGGED-ONLY': 7, 'UNREAD': 4}
+ORACLE 5 {'CITED-NO-LOG': 1, 'UNREAD': 4}
+OSPREY 16 {'LOGGED-RECORD': 13, 'LOGGED-ONLY': 3}
+OTTO 9 {'LOGGED-ONLY': 2, 'LOGGED-RECORD': 4, 'UNREAD': 3}
+OZK 9 {'LOGGED-RECORD': 4, 'LOGGED-ONLY': 1, 'UNREAD': 4}
+QUBE 6 {'CITED-NO-LOG': 3, 'UNREAD': 3}
+REGINALD 43 {'LOGGED-RECORD': 29, 'LOGGED-ONLY': 12, 'UNREAD': 2}
+SAM 31 {'LOGGED-ONLY': 22, 'LOGGED-RECORD': 8, 'UNREAD': 1}
+SHADE 14 {'LOGGED-RECORD': 7, 'LOGGED-ONLY': 5, 'UNREAD': 2}
+VIOLET 3 {'LOGGED-RECORD': 3}
+VULCAN 33 {'LOGGED-RECORD': 25, 'LOGGED-ONLY': 7, 'UNREAD': 1}
+WAL 9 {'LOGGED-RECORD': 1, 'UNREAD': 8}
+WATT 23 {'LOGGED-RECORD': 11, 'LOGGED-ONLY': 5, 'UNREAD': 7}
+YURI 4 {'LOGGED-ONLY': 4}
+ZHAO 7 {'UNREAD': 7}
+-- day
+20261217 72 {'LOGGED-RECORD': 48, 'LOGGED-ONLY': 20, 'CITED-NO-LOG': 3, 'UNREAD': 1}
+20261218 99 {'LOGGED-RECORD': 67, 'LOGGED-ONLY': 24, 'CITED-NO-LOG': 5, 'UNREAD': 2, 'FILED-NO-TRACE': 1}
+20261219 57 {'LOGGED-ONLY': 28, 'LOGGED-RECORD': 29}
+20261220 190 {'LOGGED-RECORD': 110, 'LOGGED-ONLY': 70, 'UNREAD': 7, 'CITED-NO-LOG': 3}
+20261221 54 {'LOGGED-RECORD': 39, 'LOGGED-ONLY': 13, 'UNREAD': 2}
+20261222 138 {'LOGGED-RECORD': 75, 'UNREAD': 40, 'LOGGED-ONLY': 21, 'CITED-NO-LOG': 1, 'FILED-NO-TRACE': 1}
+20261223 68 {'UNREAD': 49, 'LOGGED-RECORD': 16, 'LOGGED-ONLY': 3}
+== sample LOGGED-RECORD
+20261220-002 HANS |  | Row 2 Serbia plant blasts, GRU attribution PRELIMINARY -> KB-HANS-283, combo:europe-operational-disruption; attribution is HAWK's
+20261217-013 SHADE |  | combo:cyber-life-insurer no insurer capital or funding effect stated.
+20261217-003 HENRY |  | Tanker count, Brent February up 3.2% intraday: reaches HENRY through oil and yields. FALCON and BRENT own. KB ML-HEN-327.
+20261222-008 BROCK |  | #1 #2 -> KB-BRK-658; #3 #4 #23 titles or VULCAN/LIQUID, no BROCK change
+20261220-005 MIDAS |  | Row 1 Los Bronces 10-day halt (about 4,500 t, relay): logged combo:copper-disruption (KB-MIDAS-367). Rows 2-7 and repeats outside MIDAS. No score moved.
+20261220-017 VULCAN |  | Row 8 Blackstone 75.1% of 13 AWS data centers, $5B at 7% cap, $2.5B mortgage debt (Trepp full text); Cameron County rejected SpaceX tax break; Palm Beach Project Tango. S5 and S3 context [KB-625].
+20261220-011 CORAL |  | data-center bans, corrected by -014 -> ML-CORAL-267
+20261221-004 HOMER | 2026-12-22T21:17Z | SIG-W-20261221-004 | INTEGRATED | WALTER | Row 17 (apartment deliveries, RealPage November concessions) to MULTIFAMILY; row 18 (SPS suit, VA bill) noted, blurbs only. No score, band or count moved.
+20261220-010 HOMER | 2026-12-22T21:17Z | SIG-W-20261220-010 | INTEGRATED | WALTER | Row 3 (2021-22 apartment coverage) added to KB-HOMER-044; row 15 (home equity) to KB-HOMER-049. No score, band or count moved.
+20261218-005 BOND |  | Q3 current account gap; names no Treasury buyer. KB-BND-704
+20261223-004 CORAL |  | HOMER grades; South line -> ML-CORAL-262
+20261218-010 HENRY |  | H.8 to 12/09, no run; REGINALD grades. Bears on the KRE lag: funding not shown as the cause, data stop 12/09. KB ML-HEN-333.
+== sample LOGGED-ONLY
+20261219-009 FLG |  | Correction of 20261219-004 row 14 (SpaceX debt, LIQUID's lane). Receipt COR-20261219-09 NO-OP.
+20261220-014 BROCK |  | data-center ban count: WATT/VULCAN
+20261217-004 BRENT |  | Iraq takes Jurf al-Sakhar; 181 drones seized. No link shown to the Basra tanker drones (WALTER says so). No SOMO loading word. FALCON's.
+20261219-006 LIQUID |  | Fitch cuts EquiTrust to BBB+ (reported). SHADE owns. Not sector-wide, no realized loss shown.
+20261222-004 SHADE |  | Apollo Debt Solutions Q4 requests 13.3%, 5% cap: BROCK owns the gate. SHADE link: AAIA is a creditor ($526.6M par notes at 12/31/2025), so slower redemptions neither add nor remove an insurer loss.
+20261220-014 SAM |  | Data-center bans check and correction: VULCAN/WATT lane. SAM carries no line.
+20261217-009 CYPHER |  | Chainalysis 2026 theft total including the Binance event already at CYB-INC-055; a statistic, no new event; no row moved
+20261218-005 SAM |  | US data. Foreigners added $668.2B of US assets in Q3, no split by buyer, so no Japan read.
+20261218-001 HANS |  | BoJ to 1.50 percent 7-2: SAM's ground (SAM-43). No HANS row moves; info only
+20261220-021 HOMER | 2026-12-22T21:17Z | SIG-W-20261220-021 | INFO-LOGGED | WALTER | Florida condo tax-value cap, title only; CORAL owns. No score, band or count moved.
+20261220-013 LIQUID |  | Bank OZK column check; OZK and REGINALD own. No LIQUID read.
+20261217-009 BRENT |  | Row 5 only: Cushing 24.234M week 12/11 matches TRACKER line 1 (4.234M above the 20M floor), already recorded by the 12/16 Wednesday routine. No new observation.
+== sample CITED-NO-LOG
+20261220-009 KREW | AGENTS/KREW/workbook/OBSERVATIONS.tsv
+20261220-017 KREW | AGENTS/KREW/workbook/OBSERVATIONS.tsv
+20261218-013 QUBE | AGENTS/QUBE/workbook/OBSERVATIONS.tsv
+20261218-010 KREW | AGENTS/KREW/workbook/OBSERVATIONS.tsv
+20261217-005 QUBE | AGENTS/QUBE/archive/INSTRUMENT_VIEW_history.md;AGENTS/QUBE/collection/stack/2026-12-17/EVENTS_VOTE.md;AGENTS/QUBE/workbook/OBSERVATIONS.tsv
+20261217-005 KREW | AGENTS/KREW/workbook/OBSERVATIONS.tsv
+20261218-014 ORACLE | AGENTS/ORACLE/workbook/KB.tsv
+20261218-009 KREW | AGENTS/KREW/workbook/OBSERVATIONS.tsv
+20261217-013 KREW | AGENTS/KREW/workbook/OBSERVATIONS.tsv
+20261218-003 KREW | AGENTS/KREW/workbook/OBSERVATIONS.tsv
+20261222-006 QUBE | AGENTS/QUBE/THESIS.md;AGENTS/QUBE/collection/stack/2026-12-22/EVENTS_VOTE.md;AGENTS/QUBE/workbook/OBSERVATIONS.tsv
+20261220-015 KREW | AGENTS/KREW/workbook/OBSERVATIONS.tsv
