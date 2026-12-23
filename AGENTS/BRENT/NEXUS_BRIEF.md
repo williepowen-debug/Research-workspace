@@ -4,7 +4,7 @@
 **Domain:** Oil/energy supply, demand, structure and transmission.
 **Thesis version:** v5.13; no new probability, threshold or capital authority.
 **Recent thesis pivot:** October 14 crude recovery separated from product scarcity; October 26 withdrew a single adjudicated Hormuz volume; November 4 records a paper repricing without a measured physical change (minor refinement, no version change).
-**As of:** 2026-12-23 14:45 EST for the 12/23 window, EIA week 12/18, Basra, ICE date and mail; 2026-12-19 21:33 EST for Ghawar; COT line as marked in its rows (MIXED-VINTAGE) | STATUS commit: BRENT's 12/23 commit
+**As of:** 2026-12-23 14:45 EST for the 12/23 window, EIA week 12/18, Basra, ICE date and mail; 15:31 EST for COT #21; 2026-12-19 21:33 EST for Ghawar; COT line as marked in its rows (MIXED-VINTAGE) | STATUS commit: BRENT's 12/23 commit
 **Scope — SCOPED-PARTIAL (2026-12-23 14:45 EST, PROME wake brent-window-ebe):** re-verified: Status line, the 12/23 SENDING row, the Iraq WAITING row, the 12/23 VIEW bullet, the BRT-34 calibration words (against STATUS NOW and the 12/23 note). Not re-verified: every other row. Prior lines → [archive](archive/NEXUS_BRIEF_2026-12-23_rotation.md).
 
 **Routines:** the first run on the new text (Wed 12/16 11:08 ET) read EIA's current files cleanly, all answered; one departure (it skipped its weekly log row, filed since by BRENT). Record: [note](research/2026-12-16_ghawar-night18/NOTE.md) §8.
@@ -79,7 +79,7 @@ Rotated 2026-12-11: SENDING rows 12/01 evening, 12/01 afternoon, 11/30 night, 11
 
 ## NEXT DECISION POINT
 
-**Ordered next steps with times: [SCRATCH](SCRATCH.md) § NEXT SESSION (the one list).** Key dates: Ghawar episode ended 12/19 (night 22); no further night count. COT #21 (as-of Mon 12/21) normally Wed 12/23 (#20: JOINT NOT-SPENT, 14th; managed money net SHORT 645). BRT-32 12/31 (BRT-34 FAILED 12/23). February Brent last trade 12/30 (ICE). F-a: crossed; next window read whenever April trades in it. MOMR about 14 January. EIA old weekly files retire 2027-01-13 (routine prompts moved 12/15). OPEC+ next production decision 6 June 2027 or earlier. Prior line → [archive](archive/NEXUS_BRIEF_2026-12-15_closeout_rotation.md).
+**Ordered next steps with times: [SCRATCH](SCRATCH.md) § NEXT SESSION (the one list).** Key dates: Ghawar episode ended 12/19 (night 22); no further night count. COT #21 (as-of Mon 12/21): JOINT NOT-SPENT, 15th; managed money net LONG 9,680; next listed release Wed 12/30. BRT-32 12/31 (BRT-34 FAILED 12/23). February Brent last trade 12/30 (ICE). F-a: crossed; next window read whenever April trades in it. MOMR about 14 January. EIA old weekly files retire 2027-01-13 (routine prompts moved 12/15). OPEC+ next production decision 6 June 2027 or earlier. Prior line → [archive](archive/NEXUS_BRIEF_2026-12-15_closeout_rotation.md).
 
 ## FORWARD CATALYSTS (next 2–4 weeks)
 

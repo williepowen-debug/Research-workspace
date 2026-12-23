@@ -1161,3 +1161,4 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-23 14:44:20 EST	2026-12-22_from-FALCON_basra-precedents-and-loadings-lead.md	acted	INBOX	ACTION answered: no second source held. Packet AGENTS/FALCON/inbox/2026-12-23_from-BRENT_basra-export-answers.md.
 2026-12-23 14:44:20 EST	2026-12-23_from-FALCON_basra-exports-limited-effect.md	acted	INBOX	ACTION answered: loading assumption carries no reduction. Same packet.
 2026-12-23 14:44:20 EST	2026-12-23_from-YURI_petrol-exchange-norm-and-window.md	noted	INBOX	Petrol norm logged on combo:diesel-buffer; no reply owed; no energy-site truce, no price view.
+2026-12-23 15:31:43 EST	SIG-W-20261223-015	noted	INBOX_WALTER	Carries this desk's own Basra sourcing back; nothing new. BG-02 stays NOT MET; Iran's reported terms already in the note, one outlet.

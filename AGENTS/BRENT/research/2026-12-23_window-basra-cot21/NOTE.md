@@ -86,3 +86,24 @@ ICE's own Brent expiry page (ice.com/products/219, one ordinary request, 14:34 E
 - **The alternative:** a hit on a loading berth or a laden crude tanker, or owners refusing Basra. Iraq's own ministry now warns that repeated attacks will cost exports.
 - **What would change my mind:** a stop stated by the Basra Oil Company or ministry with a length (up); the Amiri visit to Tehran producing an exemption for Iraqi oil (down).
 - **What I got wrong on 12/22:** 55% for a 95 print leaned on one day's momentum.
+
+## 6. COT #21, as-of Monday 12/21 (GATE-BRENT-COT-35B)
+
+Raw CFTC file `f_disagg.txt`, first print, one request at 15:31:00 EST 12/23, HTTP answered, in-row report date 2026-12-21, code 067651. Instrument output: [cot_grade.txt](cot_grade.txt).
+
+| Item | #21 (12/21) | #20 (12/16) | Change |
+|---|---|---|---|
+| Managed-money gross shorts | 140,520 | 143,632 | −3,112 |
+| Managed-money gross longs | 150,200 | 142,987 | +7,213 |
+| Net | +9,680 | −645 | +10,325 |
+| Open interest | 1,826,935 | 1,832,155 | −5,220 |
+| Shorts as share of open interest | 7.6916% | 7.8395% | −0.1479 point |
+
+| Leg | Test (frozen base 122,904.5) | Read | Result |
+|---|---|---|---|
+| A | ≤109,164 SPENT · 109,165 to 118,325 NO-VERDICT · ≥118,326 NOT-SPENT | 140,520 | NOT-SPENT, 22,194 above the floor |
+| B (gating) | ≤4.909% SPENT, unrounded | 7.691570855% | NOT-SPENT |
+
+**Joint verdict: NOT-SPENT**, fifteenth in a row (twice-weekly since 12/16, so the count is not comparable with the weekly ones). Consequence as registered: base-case sizing within cap; nothing changes. The band describes positioning and has never been shown to predict price. The positions predate Wednesday's price fall.
+
+**Next:** no Friday 12/25 release is on the CFTC list; the next listed is Wednesday 12/30. Which as-of date it carries was not read.

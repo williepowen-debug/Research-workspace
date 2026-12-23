@@ -1,0 +1,25 @@
+Wed Dec 23 15:31:00 EST 2026
+  COT-FUEL-35B — registered successor band (COT-FUEL incumbent is RETIRED)
+  source  : RAW https://www.cftc.gov/dea/newcot/f_disagg.txt
+  market  : WTI-PHYSICAL - NEW YORK MERCANTILE EXCHANGE  (matched by NAME; code spans a 2022 rename)
+  freshest report date IN-ROW: 2026-12-21  (expecting 2026-12-21)  code=067651
+
+  MM gross shorts :    140,520
+  MM gross longs  :    150,200
+  Open interest   :  1,826,935
+  OI-share        :     7.6916%
+
+  Leg A  shorts 140,520 vs bar 113,745 (deadband 109,165-118,325)  => NOT-SPENT
+  Leg B  OI-share 7.6916% vs bar 4.909%  [GATING]        => NOT-SPENT
+  Leg-A precedence (stated 2026-09-06, changes no grade ever taken): the DEADBAND is
+  decisive inside its range and 113,745 is its CENTRE, never a decision boundary —
+  <= 109,164 SPENT | 109,165..118,325 NO-VERDICT | >= 118,326 NOT-SPENT
+
+  === JOINT VERDICT: NOT-SPENT ===
+
+  context (NOT graded): base_8wk 122,904.5 · median_unit 9,160 FROZEN · distance to Leg-A bar +26,775 (+2.92 median units)
+  ⚠️  SIZING MODIFIER ONLY — never reuse as an ENTRY trigger without a fresh build.
+  ⚠️  NON-CLAIMS TRAVEL WITH THIS ROW: no out-of-sample test; n=0 genuine physical
+      reopenings; no price validation (a positioning DESCRIPTOR, never shown to predict).
+  ledger: appended 2026-12-21 to /home/willi/Research-workspace/AGENTS/BRENT/scripts/../workbook/COT_VINTAGES.tsv
+rc=0
