@@ -36,6 +36,6 @@ Margin is unmoved because the release has no incentive, buydown or margin figure
 
 ## Unknown, and against the read
 - First prints here move a lot: October was just cut by 69,000, September by 62,000. November could be revised up as well as down.
-- November 2025 (757,000) was a high base, so -25.8% flatters the fall; the three-month figure is safer.
+- November 2025 (757,000) was a high base, so -25.8% makes the fall look larger than it is; the three-month figure is safer.
 - Horton can take share from weaker builders: it did not visibly do so last quarter, but its scale and in-house mortgages make it possible.
 - Whether this is already in the price is yours. DHI was up on the day, near $130.7, about half an hour after the release (vendor, intraday).
