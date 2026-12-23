@@ -1285,3 +1285,14 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-22T16:13:56-05:00	2026-12-22_from-WALTER_three-recurring-releases-missing-from-ECON_CALENDAR	acted	INBOX_TOP	All three added to domain/ECON_CALENDAR.md; Philadelphia January date read at source: Tue 2027-01-26 08:30 ET.
 2026-12-22T16:13:56-05:00	2026-12-22_from-WATT_pjm-auction-results	noted	INBOX_TOP	Capacity price input 337.83 (+3.9%): small for AI free cash flow; larger cost is outside the auction and unpriced. No score. KB ML-HEN-341.
 2026-12-22T16:33:38-05:00	2026-12-22_from-VIOLET_official-vix-close-12-21	acted	INBOX_TOP	Cboe file 17.00 = FRED VIXCLS 17.00: 12/21 VIX line NOT FIRED, final. KB ML-HEN-339.
+2026-12-23T16:37:45-05:00	2026-12-22_from-VIOLET_credit-alert-now-orange	noted	INBOX_TOP	Superseded 20:16 ET 12/22 by the correction packet; nothing applied.
+2026-12-23T16:37:45-05:00	2026-12-22_from-VIOLET_CORRECTION-credit-alert-stays-red	acted	INBOX_TOP	Alert stays red; new wording read (VIX up over 30% in five sessions, HY no more than 25bp wider, both changes shown). HENRY STATUS and brief carried no orange text; no edit needed.
+2026-12-23T16:37:45-05:00	SIG-W-20261222-019	noted	INBOX_WALTER	PJM statement; WATT owns. KB ML-HEN-346.
+2026-12-23T16:37:45-05:00	SIG-W-20261222-022	noted	INBOX_WALTER	Cuba planning, no decision; no market move tied. KB ML-HEN-346.
+2026-12-23T16:37:45-05:00	SIG-W-20261222-023	noted	INBOX_WALTER	Row 6 buybacks announced $1.7T, combo row. KB ML-HEN-345.
+2026-12-23T16:37:45-05:00	SIG-W-20261222-024	noted	INBOX_WALTER	Nvidia AA-; VULCAN acts. KB ML-HEN-344.
+2026-12-23T16:37:45-05:00	SIG-W-20261223-003	acted	INBOX_WALTER	ACTION HENRY done: core PCE letter NOT FIRED (+0.2 published, +0.2458 unrounded), read at BEA. KB ML-HEN-342.
+2026-12-23T16:37:45-05:00	SIG-W-20261223-004	noted	INBOX_WALTER	New-home sales 562K; HOMER grades. KB ML-HEN-346.
+2026-12-23T16:37:45-05:00	SIG-W-20261223-010	noted	INBOX_WALTER	Claims 181K, core capital goods -1.5%. KB ML-HEN-346.
+2026-12-23T16:37:45-05:00	SIG-W-20261223-019	noted	INBOX_WALTER	TrendForce cut, SpaceX report; VULCAN acts. KB ML-HEN-344.
+2026-12-23T16:37:45-05:00	SIG-W-20261223-021	noted	INBOX_WALTER	Correction: HENRY carried no $1.25B a month figure; COR-20261223-21 NO-OP. KB ML-HEN-344.

@@ -1940,3 +1940,41 @@ Records: `research/2026-12-18_close/`, `research/2026-12-18_fred-cells/`.
 Expect the 10-year to stay within about 10bp of 5.0, not to break away. **Why:** it has sat 4.98 to 5.02 for three closes, and a 1 to 2bp margin is inside a normal day. **Alternative:** a weak 20-year sale today (13:00 ET, $13B; BOND grades) or core PCE over 0.3 Wed 12/23 carries it to 5.10 and up, and stocks and KRE feel it. **Worse:** two more closes over 5.0 with the S&P down, or KRE falling with no dividend. **Better:** a close at 4.90 or lower with stocks up. My 12/18 call "over 5.0 on at least one day, likelier than not" came in on the first session.
 ⚠️ **Index exit (LIQUID 12/18):** the HY and CCC cell dated 1/04/2027 drops by arithmetic; not healing (§ CREDIT).
 Record: `research/2026-12-22_1221-close/`.
+
+## ROT-12/23a — the § TUE 12/22 CLOSE block, verbatim from STATUS.md (12/23 evening)
+
+## TUE 12/22 CLOSE: 10-YEAR 5.02 AGAIN, RED STANDS; KRE 60.61, RED NOT FIRED; S&P NO BAND; VIX 17.35, NOT UNDER 17 (D:L1806; read 16:12 to 16:32 ET 12/22)
+
+| Line | 12/22 close [source] | Grade |
+|---|---|---|
+| **10-year** | **5.02 (0bp) [Treasury par CSV, 12/22/2026 row, official]** | **RED STANDS (over 5.0), second close running, 2bp over.** 37th close over 5.0 in 2026. Clears at 5.00 or lower |
+| 2Y / 5Y / 20Y / 30Y | 4.85 (−1) / 4.86 (0) / 5.44 (0) / 5.41 (0) [same; BOND's packet agrees] | 2Y red; 30Y orange, 9bp under 5.50 |
+| **KRE** | **60.61 (−0.15%) [vendor daily bar = Nasdaq 4:00 PM display, 16:32 ET]**; low 60.22; Nasdaq historical row not posted | **RED NOT FIRED, 0.61 over 60.** Orange stands. PROVISIONAL on the historical row; past revisions were a few cents |
+| **S&P 500** | **7,318.07 (−0.42%) [vendor daily bar], PROVISIONAL until FRED** | **No band:** 118.07 over 7,200; −6.41% from 7,818.93; under the 50-day (7,420) and 200-day (7,385) |
+| **VIX** | **17.35 [vendor, stamp 16:15:01 ET], PROVISIONAL until FRED** | **NOT FIRED** (0.36 above the first firing print, 16.99) |
+
+**12/21 official cells, now posted (FRED keyed host, 16:12 ET 12/22): both PROVISIONAL grades hold.** SP500 7,349.16, no band. **VIXCLS 17.00 = Cboe's own history file (VIOLET): NOT FIRED, final;** the 16.85 low is not a close. **HY 357 (−8)**, 37 over 320, 43 under 400; BB 210, B 399, CCC 1,342, CCC−BB 1,132. The broadening marker did not fire on 12/21; the one-driver count is **4 of 16** through 12/21 (credit narrowed). 12/22 waits for its HY cell: banks and the AI names both fell.
+
+**Read:** a chip-led down day, not a bank or rates day. SMH −4.74%, QQQ −1.30%, Oracle −2.41%; the average stock (RSP) −0.13%, KBE +0.07%, KRE −0.15%. The 10-year did not move with Brent up about 3.6% (NEXUS; BOND's real yield −1bp). The export-control bill is a candidate cause of the chip fall, from titles only (WALTER 20261222-006); not established.
+
+**My own invalidator, counted:** "two more closes over 5.0 with the S&P down" stands at **1 of 2**. Wed 12/23 could complete it. The weak-auction path did not happen (BOND: 20-year sale clean).
+
+**Forward view (DISCRETIONARY, unscored). History = moves from tonight's levels since 2010 (10-year), 2006 (KRE), 1990 (S&P, VIX), and since 2022.**
+
+| Event | Wed 12/23 | At least once by Thu 12/31 | History (Wed; window) |
+|---|---:|---:|---|
+| 10-year closes over 5.0 | about 58% | on 12/31 itself about 55% | 61 to 62%; 55 to 60% |
+| 10-year closes at 5.00 or lower | about 42% | about 68% | 38 to 39%; 68 to 70% |
+| 10-year closes at 5.10 or higher | about 6% | about 32% (was 35) | 7 to 12%; 39 to 50% |
+| KRE closes under 60 (needs −1.01%) | about 20% | about 54% | 19 to 26%; 55 to 61% |
+| VIX closes under 17 | about 40% | about 70% | 36 to 39%; 71 to 73%; 20 of 36 year-ends |
+| S&P closes under 7,037.04 | under 1% | about 13% | 0 to 1%; 8%, 18% at like volatility |
+
+**Core PCE Wed 08:30 ET.** Letter, as in October and November: BEA's published one-decimal m/m of **0.4 or higher FIRES; 0.3 or lower does not.** My odds: 0.4 or higher about 3%, 0.3 about 40%, 0.2 or lower about 57%. Basis: Cleveland Fed nowcast 0.25 (BOND's read 14:53 ET), Wells Fargo 0.23 and 3.34% y/y (search summary, page not opened), so 0.2 against 0.3 is a rounding coin-flip and 3.4% y/y is close. Judge the unrounded figure, not the headline tenth. **Expect** the 10-year within 5bp of 5.02. **Alternative:** 0.3 with 3.4% y/y pushes it toward 5.10 in thin trading. **Change my mind:** a 10-year close at 5.10, or KRE under 60 with the S&P down.
+⚠️ **Index exit (LIQUID 12/18):** the HY and CCC cell dated 1/04/2027 drops by arithmetic; not healing (§ CREDIT).
+Record: `research/2026-12-22_1222-close/`.
+
+## ROT-12/23b — session logs 12/22 (both), verbatim from STATUS.md (12/23 evening)
+
+- **Session Tue 12/22 morning (prome-fc5, henry-1759-fc5, laptop):** 12/21 closes graded; 10Y red to WALTER and TERRY; WALTER lane 2 → 0; corrections rc 0. Dashboard, gamma and `credit_monitor.py` NOT RUN (bounded session; the monitor uses the stopped chart host).
+- **Session Tue 12/22 evening (prome-fc5, henry-1806-fc5, laptop):** 12/22 closes and 12/21 official cells graded; packets to TERRY and WALTER 16:12 ET; inbox and WALTER lane to 0 (VIOLET's VIX packet included); three releases added to ECON_CALENDAR; corrections rc 0. Dashboard, gamma and `credit_monitor.py` NOT RUN.

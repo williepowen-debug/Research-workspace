@@ -1,0 +1,36 @@
+START 2026-12-23 16:34:12 ET
+KRE     2026-12-23 close 61.0100 | 12/22 row in vendor history: False | chg vs saved 12/22 60.61: +0.660% low 60.5600 high 61.0300 vol 9036458
+RSP     2026-12-23 close 216.0600 | 12/22 row in vendor history: False | chg vs saved 12/22 214.52: +0.718% low 214.6101 high 216.0600 vol 5974369
+SPY     2026-12-23 close 734.4400 | 12/22 row in vendor history: False | chg vs saved 12/22 728.7: +0.788% low 726.9500 high 734.8100 vol 32368488
+^GSPC   2026-12-23 close 7378.4399 | 12/22 row in vendor history: False | chg vs saved 12/22 7318.07: +0.825% low 7301.8198 high 7380.3101 vol 2125244000
+^VIX    2026-12-23 close 15.6800 | 12/22 row in vendor history: False | chg vs saved 12/22 17.35: -9.625% low 15.6800 high 17.5000 vol 0
+^VIX9D  2026-12-23 close 12.7500 | 12/22 row in vendor history: False | chg vs saved 12/22 15.0: -15.000% low 12.7000 high 15.8600 vol 0
+^VIX3M  2026-12-23 close 19.1600 | 12/22 row in vendor history: False | chg vs saved 12/22 20.13: -4.819% low 19.1600 high 20.3200 vol 0
+HYG     2026-12-23 close 76.2000 | 12/22 row in vendor history: False | chg vs saved 12/22 76.12: +0.105% low 76.0625 high 76.2000 vol 23312460
+JNK     2026-12-23 close 91.2500 | 12/22 row in vendor history: False | chg vs saved 12/22 91.11: +0.154% low 91.1000 high 91.2650 vol 1621592
+QQQ     2026-12-23 close 677.2600 | 12/22 row in vendor history: False | chg vs saved 12/22 669.19: +1.206% low 666.3950 high 677.7400 vol 29216811
+SMH     2026-12-23 close 451.6800 | 12/22 row in vendor history: False | chg vs saved 12/22 443.85: +1.764% low 436.9900 high 453.0300 vol 5774291
+ORCL    2026-12-23 close 117.8200 | 12/22 row in vendor history: False | chg vs saved 12/22 118.06: -0.203% low 115.6100 high 118.4900 vol 11775096
+KBE     2026-12-23 close 57.0200 | 12/22 row in vendor history: False | chg vs saved 12/22 56.7: +0.564% low 56.6300 high 57.0300 vol 1510936
+KBWB    2026-12-23 close 79.0800 | 12/22 row in vendor history: False | chg vs saved 12/22 78.6: +0.611% low 78.4250 high 79.1400 vol 3996277
+IWM     2026-12-23 close 266.7700 | 12/22 row in vendor history: False | chg vs saved 12/22 265.58: +0.448% low 264.5710 high 266.9800 vol 15214321
+LQD     2026-12-23 close 103.0300 | 12/22 row in vendor history: False | chg vs saved 12/22 102.92: +0.107% low 102.7250 high 103.0450 vol 15257858
+TLT     2026-12-23 close 79.8900 | 12/22 row in vendor history: False | chg vs saved 12/22 79.88: +0.013% low 79.6000 high 80.0600 vol 23417331
+VENDOR 2026-12-23 16:34:14 ET
+KRE 1m last bars:
+                                 High     Low      Close  Volume
+Datetime                                                       
+2026-12-23 15:57:00-05:00  60.994999  60.965  60.990002   66208
+2026-12-23 15:58:00-05:00  61.025002  60.980  61.025002  192975
+2026-12-23 15:59:00-05:00  61.029999  60.980  61.000000  345658
+KRE minutes with low < 60: 0 []
+KRE display 2026-12-23 16:34:15 ET {"marketStatus": "Global Trading Session", "primaryData": {"lastSalePrice": "$61.15", "netChange": "+0.14", "percentageChange": "+0.23%", "deltaIndicator": "up", "lastTradeTimestamp": "Dec 23, 2026 4:34 PM ET", "isRealTime": true, "bidPrice": "$61.00", "askPrice": "$61.15", "bidSize": "501", "askSize": "200", "volume": "9,036,463.718132", "currency": null}, "secondaryData": {"lastSalePrice": "$61.01", "netChange": "+0.40", "percentageChange": "+0.66%", "deltaIndicator": "up", "lastTradeTimestamp": "Closed at Dec 23, 2026 4:00 PM ET", "isRealTime": false, "bidPrice": "", "askPrice": "", "bidSize": "", "askSize": "", "volume": "", "currency": null}}
+KRE historical 2026-12-23 16:34:15 ET [{"date": "12/22/2026", "close": "60.61", "volume": "13,895,240", "open": "60.79", "high": "60.96", "low": "60.22"}, {"date": "12/21/2026", "close": "60.70", "volume": "19,399,710", "open": "60.80", "high": "60.97", "low": "60.03"}]
+RSP display 2026-12-23 16:34:15 ET {"marketStatus": "Global Trading Session", "primaryData": {"lastSalePrice": "$216.099", "netChange": "+0.039", "percentageChange": "+0.02%", "deltaIndicator": "up", "lastTradeTimestamp": "Dec 23, 2026 4:34 PM ET", "isRealTime": true, "bidPrice": "$213.97", "askPrice": "$216.60", "bidSize": "233", "askSize": "305", "volume": "5,998,788.633419", "currency": null}, "secondaryData": {"lastSalePrice": "$216.06", "netChange": "+1.54", "percentageChange": "+0.72%", "deltaIndicator": "up", "lastTradeTimestamp": "Closed at Dec 23, 2026 4:00 PM ET", "isRealTime": false, "bidPrice": "", "askPrice": "", "bidSize": "", "askSize": "", "volume": "", "currency": null}}
+RSP historical 2026-12-23 16:34:16 ET [{"date": "12/22/2026", "close": "214.52", "volume": "8,178,671", "open": "214.86", "high": "215.05", "low": "213.675"}, {"date": "12/21/2026", "close": "214.79", "volume": "9,870,710", "open": "214.805", "high": "215.10", "low": "213.68"}]
+SPY display 2026-12-23 16:34:16 ET {"marketStatus": "Global Trading Session", "primaryData": {"lastSalePrice": "$734.90", "netChange": "+0.46", "percentageChange": "+0.06%", "deltaIndicator": "up", "lastTradeTimestamp": "Dec 23, 2026 4:34 PM ET", "isRealTime": true, "bidPrice": "$734.88", "askPrice": "$734.94", "bidSize": "1400", "askSize": "627", "volume": "32,959,672.078690", "currency": null}, "secondaryData": {"lastSalePrice": "$734.44", "netChange": "+5.74", "percentageChange": "+0.79%", "deltaIndicator": "up", "lastTradeTimestamp": "Closed at Dec 23, 2026 4:00 PM ET", "isRealTime": false, "bidPrice": "", "askPrice": "", "bidSize": "", "askSize": "", "volume": "", "currency": null}}
+SPY historical 2026-12-23 16:34:16 ET [{"date": "12/22/2026", "close": "728.70", "volume": "42,676,570", "open": "728.90", "high": "729.06", "low": "724.55"}, {"date": "12/21/2026", "close": "731.48", "volume": "49,968,940", "open": "731.34", "high": "733.445", "low": "728.35"}]
+END 2026-12-23 16:34:16 ET
+VIX regularMarketTime 2026-12-23 16:15:01-05:00 15.68 previousClose 17.35
+SPX regularMarketTime 2026-12-23 16:31:24-05:00 7378.44 previousClose 7318.07
+KRE dividends [('2026-09-21', 0.412), ('2026-12-21', 0.472)]
