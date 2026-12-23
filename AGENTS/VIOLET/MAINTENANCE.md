@@ -21,6 +21,7 @@ Log material structural changes only — not routine content edits. Template ado
 6. **Thesis v4.2**; KB review (11 CONFIRMED, 39 STALE, 5 themes re-dated); CALENDAR, CANARY_MAP and this file rotated to `archive/`; outbox emptied; charter source rows.
 7. **Closeout guard:** checks run side by side, and `writeback_order_check.py` asks git once for all memos instead of twice per memo. Over 110s to about 6s; same verdicts.
 8. **`cheap_tail.py` is information only** (Will, 18:32 ET, option A): the vehicle menu and the PROME to WQ-row route are gone; legs, lines and ledger unchanged.
+9. **Charter outbound row reworded** (Will, 19:56 ET): "credit flat" replaced by the trigger's own terms, both changes always shown. Trigger, routing and priority unchanged.
 **Files touched:** `scripts/` (settle_ledgers, boot, cheap_tail, closeout_guard, writeback_order_check, fred_fetch, cftc_cot, jpy_vol, move, ovx, implied_corr, vix_options, _daily_log, tests/test_data_repairs_1222), all ledgers named above, the documents named above.
 **Boot-impact:** plus one stage, minus one. `boot.py` is safe to run whole again.
 **Lessons:** a resolver wired into boot needs its own end date. A source policy written in five files goes stale in four. A hit rate with no comparison passed every check we had, because no check asks "compared with what?"

@@ -23,6 +23,7 @@
 3. Post-expiry test through 12/24: moves over 1% count AGAINST expiry-amplified moves. Two of two under 1%.
 4. If cheap-tail completes (VIX 16 or less): note it on STATUS only. No packet, no ask (Will, 12/22).
 5. Re-score the convergence matrix (last scored on 12/18), concentration included: ask HENRY's surface (last read 11/27).
+6. Only after 1 to 5, and on Will's word: plan the index vs single-stock study. First check how far VIXEQ/VIX differs from COR1M (`research/2026-12-22_next-work/READ.md`).
 
 ## CARRY-FORWARD
 
@@ -31,6 +32,8 @@
 - Yahoo's VIX daily bar moves after 16:15 ET. Never grade on it.
 - The HY and CCC cells dated 1/04 fall on index arithmetic (HY about 8 to 19bp). Not relief; see STATUS Credit line.
 - `workbook/KB.tsv`: append in binary with CRLF. `regime_termination.py` rewrites a research file on every run: restore it from HEAD.
+- **My 12/18 re-price condition for TERRY was faulty** (a 20-session window keeps December's moves to 1/08); corrected by packet 12/22: count only sessions from 12/23.
+- Orange for the VIX +30% / HY 25bp row is proposed to Will, not applied.
 - Will has not answered the suggested plainer name "crash cover stays expensive".
 
 ## OPEN HYPOTHESES (unscored unless registered)

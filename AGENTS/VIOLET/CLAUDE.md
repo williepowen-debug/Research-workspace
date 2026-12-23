@@ -109,7 +109,7 @@ Read→write pairings: STATUS (read 1 → write 7), SCRATCH (read 2 → write 11
 
 | Condition | Target Agent | Priority |
 |-----------|-------------|----------|
-| VIX spikes >30% in 5 days with credit spreads flat (HY OAS 5-session change no wider than +25bp, first-published FRED, same 5 sessions as the VIX move) | HENRY, RED | 🔴 |
+| VIX up more than 30% over 5 sessions while HY spreads widen no more than 25bp (HY OAS, first-published FRED, same 5 sessions). Report both actual changes; never call it "credit flat" | HENRY, RED | 🔴 |
 | Term structure inverts (VIX > VIX3M) — **peak-marker broadcast** (v3.1/KB-VIO-034: marks vol peaks, not onsets) | LIQUID, HENRY | 🔴 |
 | VVIX > 120 (vol-of-vol stress) | RED, HENRY | 🟠 |
 | Credit spreads widen >50bps, VIX unmoved | HENRY, RED | 🟠 |

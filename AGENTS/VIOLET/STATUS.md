@@ -2,7 +2,7 @@
 
 **As of:** December 22, 2026 (Tuesday), after the close (Will's own window, laptop, Claude Code, Opus 5.6). **Official levels below are the 12/21 close, on Cboe History** (read 16:10 ET 12/22). 12/22 levels are vendor and PROVISIONAL. Prior text: `git log -p -- AGENTS/VIOLET/STATUS.md`.
 - **Close basis:** 12/16 to 12/21 are Cboe History, all six closes. VX settles 12/21 from the CFE file.
-- **Credit:** HY **357 [12/21]**, 365 [12/18]; CCC 13.42 [12/21] (FRED, read 12/22) [LIQUID owns]. **Index step ahead:** the first HY reading on the January basket (dated 1/04, published about 1/05) should fall about 8 to 19bp and CCC about 60 to 230bp because Optimum and others leave the index (LIQUID via SIG-W-20261218-012; the CCC range is wide because ICE's pricing of a defaulted bond is unverified). That is arithmetic, not relief: leave it out of the credit score, the credit-flat row and the HY 389 mind-changer from 1/04. No letter changed.
+- **Credit:** HY **357 [12/21]**, 365 [12/18]; CCC 13.42 [12/21] (FRED, read 12/22) [LIQUID owns]. **Index step ahead:** the first HY reading on the January basket (dated 1/04, published about 1/05) should fall about 8 to 19bp and CCC about 60 to 230bp because Optimum and others leave the index (LIQUID via SIG-W-20261218-012; the CCC range is wide because ICE's pricing of a defaulted bond is unverified). That is arithmetic, not relief: leave it out of the credit score, the VIX +30% / HY 25bp row and the HY 389 mind-changer from 1/04. No letter changed.
 - **Sources, repaired 12/22:** FRED by its keyed host, CFTC by its public reporting service, official closes from Cboe History by `settle_ledgers.py`. Not used: FRED's chart file, www.cftc.gov, Cboe's quote service, investing.com. MOVE is **yfinance only, UNCORROBORATED**.
 - **Last real data refresh:** 2026-12-22 (Cboe History, CFE settles, FRED HY and CCC through 12/21; CFTC report 12/16; vendor rows for 12/22). Thesis **v4.2.1**. Last KB-VIO-454.
 
@@ -54,7 +54,7 @@
 |---|---|---|
 | VIX regime line 30 (SETTLE) | FIRED 11/20 (35.89); **NOT re-fired** | |
 | VIX regime line 40 | **NOT FIRED** | |
-| VIX +30% in 5 days, credit flat | **NOT MET** (24.61 [12/14] → 17.00 [12/21]) | 🔴 HENRY, RED: no send. |
+| VIX up more than 30% over 5 sessions, HY widening no more than 25bp | **NOT MET** [12/14 to 12/21]: VIX **-30.9%** (24.61 → 17.00), HY **-28bp** (385 → 357) | 🔴 HENRY, RED: no send. |
 | VIX3M/VIX cash inversion | MET 12/10 only (0.9848); **1.1700** [12/21] | 🔴 LIQUID, HENRY as a peak-marker: sent 12/11. |
 | VVIX 120 daily | **NOT MET** (87.38 [12/21]) | |
 | Credit +50bp, VIX unmoved | **NOT MET** (HY 391 [12/15] → 357 [12/21], narrower) | |
@@ -101,7 +101,8 @@ Position truth is off-repo (Will and the broker), with the separately dated FORG
 2. **VIO-PRED-14** to 1/15, graded on History.
 3. **Expiry base rates** now exist (`expiry_base.py`). Proposing a written rule from them needs more than n = 8 for December at this VIX level.
 4. **Sources:** a second MOVE source is still missing (KB-VIO-432).
-5. **Audit of other signals against a fair comparison** (VIX +30% with calm credit; yen canary; HY spreads). Gauges done 12/22 (KB-VIO-454); convergence total stopped, history too short. Then **his three studies from 12/03, carried:** MOVE vs VIX catch-up; VIX round trip with the S&P 5%+ under its high; index vs single-name implied vol.
+5. **Will's three studies from 12/03.** First: **index vs single-stock implied vol**, data check done 12/22 ([READ](research/2026-12-22_next-work/READ.md)): VIXEQ since 2014 supports a market-wide question, not a by-company one. Then MOVE vs VIX catch-up; VIX round trip with the S&P 5%+ under its high.
+6. **Not queued:** a broad cheap-versus-expensive study (no TERRY decision it would change); a backtest of the VIX +30% / HY 25bp row (descriptive use); the convergence total (history too short).
 6. **Known tool limits:** `backfill.py` run by hand intraday writes a blank-basis vendor row for today (the next boot settles it). JPY_VOL rows written live before 12/21 carry the vendor's one-session-late label; state CALM either way where checked. VIX_OPTIONS and MOVE have no official file, so missed sessions there stay missing.
 7. **Will-facing pages:** both refreshed 12/22 on the 12/21 official close.
 8. **Convergence re-score** on current closes: last done on 12/18.
