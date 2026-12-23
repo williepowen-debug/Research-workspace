@@ -1,8 +1,16 @@
-# BOND SCRATCH: 2026-12-22 TUESDAY, end of day 20:43 ET (Will's own window, after PROME's 14:04 ET due-row wake)
+# BOND SCRATCH: 2026-12-23 WEDNESDAY, morning wake closed before the 13:00 ET sale (body from 12/22 end of day)
 
-> STATE AT WRITING (2026-12-22 20:43 ET; no figure moved since 16:11 ET): Composite **18/35** (unchanged). Clean-nominal counter **5**; auction health 3; HY function VX-BND-02 **4** (HY 357 [12/21], 7bp above the step-down line); credit-equity VX-BND-07 2; dealers VX-BND-04 2 (FR2004 long end $155.158B [as-of 12/09], a first build); VX-BND-13 3; VX-BND-17 1; VX-BND-19 3. Treasury par 12/22 2Y/10Y/30Y 4.85/5.02/5.41; real 10Y 2.86. OPEN predictions 2 (BND-35, 37). Position **FLAT**. THESIS v1.2.13, token unchanged.
+> STATE AT WRITING (2026-12-23 10:46 ET; levels as of 12/22, none moved): Composite **18/35** (unchanged). Clean-nominal counter **5**; auction health 3; HY function VX-BND-02 **4** (HY 357 [12/21], 7bp above the step-down line); credit-equity VX-BND-07 2; dealers VX-BND-04 2 (FR2004 long end $155.158B [as-of 12/09], a first build); VX-BND-13 3; VX-BND-17 1; VX-BND-19 3. Treasury par 12/22 2Y/10Y/30Y 4.85/5.02/5.41; real 10Y 2.86. OPEN predictions 2 (BND-35, 37). Position **FLAT**. THESIS v1.2.13, token unchanged.
 
 Prior SCRATCH (12/19): `git log -p -- AGENTS/BOND/SCRATCH.md`.
+
+## WAKE 12/23 10:34 ET (PROME prome-ebe, desktop)
+
+- DOCKET line 1838: comparison spec written, read once blind, frozen, sent to REGINALD and CREED (KB-BND-727). BOND saw balances and deposits only.
+- DOCKET line 1740: TIPS leg ARMED, not graded; PROME re-wakes after 13:00 ET. Command from `AGENTS/BOND/`: `python3 monitors/grade_auction.py --cusip 91282CRR4 --frozen-bars AGENTS/BOND/registry/auction_bars/2026-12-23_91282CRR4.json`.
+- DOCKET line 1766: encode of WILL_QUEUE 944 C is `workbook/VX.tsv` line 3, column Threshold_Red; HY count for the week to 12/18 not posted at 10:43 ET.
+- WALTER core PCE card read (KB-BND-726). FDIC API gave one HTTP 429 (rate limit) to fast paging; bulk pages answered.
+- Closeout: STATUS, KB, CATALYSTS, board_log, RECEIPT written. No-op: NEXUS_BRIEF (it carries no refinancing line), PREDICTIONS, VX, FLOW, THESIS, TRADE, MEMORY; token unchanged.
 
 ## ADDENDUM 14:19 ET (Will's own window, booted 14:17 ET)
 
@@ -27,15 +35,15 @@ Prior SCRATCH (12/19): `git log -p -- AGENTS/BOND/SCRATCH.md`.
 
 ## NEXT (dated)
 
-- **Refinancing thread (KB-BND-719 to 725): all BOND work delivered; next dated read 2/10 (docket).** Plain result: weak borrowers struggle while strong ones refinance; odds to end-March 70 persists / 15 spreads / 15 relief.
+- **Refinancing thread (KB-BND-719 to 725): first round delivered; next dated reads: the comparison join, then 2/10 (docket).** Plain result: weak borrowers struggle while strong ones refinance; odds to end-March 70 persists / 15 spreads / 15 relief.
 - **Company rate split, read WITH its correction:** debt due by 2029 at a 1.0 times line, 29 of 130 fail now and the rate adds 3. On CREED's method (all debt, 1.25 times) the rate's share of failing debt is 59% for CCC, 38% B, 4% BB, property 55%. CCC is 16 companies, Bausch Health $20B of $70B. Never repeat "the opposite of property". Files: `analysis/2026-12-22_refi-thread/`, start at `COMPANY_TEST_SPEC.md`; `company_split.py` reruns from the saved `company_fin.json`; fetch scripts carry scratch paths that need repointing.
-- **WAITING ON WILL (asked 3 times, closed out without an answer; do not start, ask once when he next raises banks):** may PROME set up REGINALD and CREED to compare banks' property loans with securitized ones by type and region, to see which banks look too calm. Best before bank results from mid-January.
+- **Bank against securitized comparison (DOCKET line 1838): spec frozen, `analysis/2026-12-23_bank-vs-securitized/COMPARISON_SPEC.md`. PROME launches REGINALD and CREED; BOND applies section 8 when both tables are in, then one joined memo. Do not change section 8.**
 - Idea, not started: trace who takes the loans repaid to banks.
 - 12/23 par close: grade the PCE-day odds (KB-BND-716: up 5bp+ 13%, inside 73%, down 14%; base 20Y 5.44, 30Y 5.41 [12/22]).
 - **Wed 12/23 13:00 ET: 5Y TIPS-R `91282CRR4` $24B on frozen bars (OLD 51.43 and 25.42, cover 2.10; no I′, not a counter auction).**
 - **HY closes for 12/22 and 12/23: two in a row at or below 350 = VX-BND-02 4 to 3, composite 17 (WQ-832 B).**
 - **Thu 12/24 about 16:15 ET (may slip): FR2004 as-of 12/16. Above $155.158B = second build = VX-BND-04 2 to 3, composite +1.** Same day: PMMS, H.4.1. VX-BND-13 steps down to 2 about 12/24.
-- HY issuance for the week to 12/18: CAM may skip it. Look again at the next ordinary session.
+- HY issuance for the week to 12/18: not posted at 10:43 ET 12/23; CAM may skip it. Look again at the next ordinary session.
 - 12/28: 2Y and 5Y. 12/29: 7Y. 12/31: BND-35, BND-37; index rebalance. 1/6: 20–30Y buyback. 1/7: January bars.
 
 ## OPEN THREADS
