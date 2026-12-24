@@ -12,7 +12,7 @@ Last AUDIT: never
 
 | Run | Date | Type | Model | Window | Bytes read | Coverage of live rows | Queue rows opened | Report | ORACLE outcome (applied, reworded, declined; KURA errors; worth the time?) |
 |---|---|---|---|---|---|---|---|---|---|
-| 01 | 2026-12-24 | AUDIT | Opus 5.6 | whole table at ff02f19231; corrections since 2026-10-01 | 224,796 (live rows) | 142 of 142, whole, in ten parts | 20 (ORQ-0001 to ORQ-0020) | `kura_runs/RUN_01_2026-12-24.md` | |
+| 01 | 2026-12-24 | AUDIT | Opus 5.6 | whole table at e104f1758c; corrections since 2026-10-01 | 224,796 (live rows) | 142 of 142, whole, in ten parts | 20 (ORQ-0001 to ORQ-0020) | `kura_runs/RUN_01_2026-12-24.md` | |
 
 ## CALIBRATION (ORACLE's standing rules)
 
@@ -20,7 +20,7 @@ Last AUDIT: never
 
 ## NEXT RUN HINTS
 
-1. Next run is a HARVEST from the watermark ORACLE sets (run 01 proposed `ff02f19231`). Read ORACLE's rulings on ORQ-0001 to 0020 first.
+1. Next run is a HARVEST from the watermark ORACLE sets (run 01 proposed `e104f1758c`). Read ORACLE's rulings on ORQ-0001 to 0020 first.
 2. About 20 pins end 12/31 and 26 live rows reach their review date by 1/05. Expect one batched ask; the desk sheet's rule (a dated reading does not expire) covers most of them.
 3. Check whether these were read: the 12/21 to 12/24 routine reads, SOFR for 12/31 (about 1/04), the January WTI ladder terms, the prediction-market bill (KB-ORC-245).
 4. Desk replies in `inbox/` often overturn a row within hours (HENRY's did on KB-ORC-248). Read `inbox/` and `inbox/processed/` against every row that names an open question to a desk.
