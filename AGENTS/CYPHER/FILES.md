@@ -19,6 +19,7 @@ Moved here VERBATIM from `CLAUDE.md` § FILES at 2026-10-29 13:58 EDT (read-cap 
 | `workbook/INCIDENTS.tsv` | The incident ledger; enums in its header; `Last_Checked` is each row's vintage |
 | `workbook/ESCALATION_WATCH.tsv` | Nine rows per wave; `State_As_Of` is each row's vintage |
 | `workbook/KB.tsv` | 13-col atomic-claim ledger (schema `AGENTS/FERT/workbook/SCHEMA.tsv`; enums `AGENTS/VOCABULARIES.tsv`; Group `CYBER` provisional until PROME registers it) |
+| `workbook/KURA.md` + `KURA_MEMORY.md`, `KURA_QUEUE.tsv`, `KURA_QUEUE_ARCHIVE.tsv`, `kura_runs/` | KURA, workbook librarian: proposes corrections to `KB.tsv`, never edits it. Desk sheet · state · open asks · closed asks · reports. |
 | `workbook/PREDICTIONS.tsv` | Falsifiable forecasts; Status enum in its header |
 | `workbook/EXIT_PROTOCOL.md` | Dated kill rail; its `Kill rail re-derived:` stamp is the vintage |
 | `docket/CATALYSTS.tsv` | Wake register in PROME's summons schema |
