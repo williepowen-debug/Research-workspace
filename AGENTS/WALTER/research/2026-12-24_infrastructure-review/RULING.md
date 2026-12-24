@@ -22,3 +22,7 @@
 | 4 | Finished proposal: `STARTUP-PROPOSAL.md`, waiting for Will. Nothing about boot reads has changed |
 | 5 | Doctor batched; two 12/23 cards relabelled and the dispatcher now refuses a CORRECTION title with another type; one sync commit per closeout (charter step 16) |
 | OTTO | Routed as SIG-W-20261224-009 |
+
+## Second ruling, 2026-12-24 14:06 ET
+
+Will, WALTER's window, verbatim, the whole message: "A". It answers the startup proposal (WILL_QUEUE 984): name the exact sections. Encoded 2026-12-24 14:06 ET.

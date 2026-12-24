@@ -6,7 +6,7 @@
 
 ## Runtime and boot receipt
 
-Resolve the repository root. Explicitly load root CLAUDE.md, AGENTS.md and USER.md, this file and the required memory, and verify they were actually injected. Report the actual runtime, model, session and tools as PROME/COMPLETION_SPEC.md and PROME/ORCHESTRATION_PLAYBOOK.md require. An approval keeps the scope it was given; having a tool grants no authority.
+Resolve the repository root. Explicitly load root CLAUDE.md, AGENTS.md and USER.md, this file and the required memory, and verify they were actually injected. Report the actual runtime, model, session and tools as PROME/COMPLETION_SPEC.md and PROME/ORCHESTRATION_PLAYBOOK.md require. From those two manuals every boot reads these eight sections and no others are a boot gap (WQ-984 A, Will 2026-12-24): COMPLETION_SPEC header, § Required spawn brief and handoff checkpoint, § Required: TWO delivery methods (with its block form), § Rules; PLAYBOOK § Runtime mechanics, § Model tiering, § Operating disciplines, § Cross-session coordination. An approval keeps the scope it was given; having a tool grants no authority.
 
 Boot order: **0 → 0.5 → 1–6c → 7–7d → 7g → 7i → 7e → 7f → 7h → 7k → 7j → 8–9b**. Step numbers are stable IDs, not a numerical execution order. At closeout, step 13 comes before step 12(b). Commands are written from the repository root (`python3 AGENTS/WALTER/tools/…`); other desk-relative file references resolve under AGENTS/WALTER.
 
