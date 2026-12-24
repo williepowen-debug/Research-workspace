@@ -3003,6 +3003,15 @@
         "2026-12-23"
       ],
       "closed": "2026-12-23T21:02:41Z"
+    },
+    "gpu:fb278e35e8ca": {
+      "title": "OpenAI's $750 Billion Bill Could Become a $105 Billion Problem for Nvidia - AOL.com",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed. AOL 12/17 article on OpenAI 750B bill and Nvidia 105B exposure; VULCAN holds the OpenAI-Nvidia chain",
+      "days": [
+        "2026-12-24"
+      ],
+      "closed": "2026-12-24T13:05:11Z"
     }
   }
 }

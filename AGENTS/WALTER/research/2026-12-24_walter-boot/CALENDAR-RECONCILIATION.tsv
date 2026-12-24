@@ -1,0 +1,7 @@
+release	period	scheduled	source_row	outcome	evidence
+Window	-	2026-12-23T21:15:36Z to 2026-12-24T13:06:29Z	cutoff from LAST_COMPLETION	-	step 7i, laptop
+US 08:30 ET releases	-	2026-12-24 08:30 ET	ECON_CALENDAR line 34, DOCKET	NONE SCHEDULED: claims were released 2026-12-23 (181,000)	AGENTS/HENRY/domain/ECON_CALENDAR.md; LABOR STATUS
+China-US truce, China confirmation	-	2026-12-24	card 20261223-025	CARDED: confirmed	SIG-W-20261224-002
+SKEW close	2026-12-23	evening	RED-FT-10	READ at Cboe: 154.80, third bar at or above 150 (150.70, 152.34); trigger already FIRED 10/14, so no new fire; RED grades	Cboe SKEW_History.csv, about 08:07 ET
+Vanke MTN005 vote notice	-	open since 2026-12-23	DOCKET (ZHAO)	UNKNOWN: one more search, no Dec 24 notice; a page describing a rejection matches Dec 2025	ZHAO session from 11:15 ET
+Freddie Mac mortgage rate; ChinaBond close; FR2004	-	later 2026-12-24	DOCKET	NOT YET DUE	-

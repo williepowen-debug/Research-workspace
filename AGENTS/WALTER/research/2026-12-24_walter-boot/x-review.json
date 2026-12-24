@@ -1,0 +1,63 @@
+{
+ "schema": 2,
+ "staged_at": 1798117188.4422712,
+ "items": [
+  {
+   "id": "2135728473788612692",
+   "disposition": "DUP",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261223-013-Three-tankers-hit-south-of-Basra-Dec-23-Floria-Wildebeest-Stella-one-reported-on-fire-Iraq-Defence-spokesman-exports-affected-to-a-limited-degree-continuing-FALCON-holds-stop-odds-20pct.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135919823939064263",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261224-001-Tanker-struck-at-anchor-north-of-Sohar-Oman-Dec-24-with-casualties-two-Indian-crew-missing-and-a-tug-hit-off-Shinas-Houthi-claims-on-Yanbu-and-Riyadh-refineries-unverified-FALCON.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135793380063920506",
+   "disposition": "DUP",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261223-015-Iraq-Oil-Ministry-denies-export-stop-Dec-23-one-unnamed-security-source-claims-no-oil-exported-today-and-one-outlet-says-Iran-ties-tanker-attacks-to-Baghdad-pressure-on-militias.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135919308878614794",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261224-001-Tanker-struck-at-anchor-north-of-Sohar-Oman-Dec-24-with-casualties-two-Indian-crew-missing-and-a-tug-hit-off-Shinas-Houthi-claims-on-Yanbu-and-Riyadh-refineries-unverified-FALCON.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135919283062677939",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261224-001-Tanker-struck-at-anchor-north-of-Sohar-Oman-Dec-24-with-casualties-two-Indian-crew-missing-and-a-tug-hit-off-Shinas-Houthi-claims-on-Yanbu-and-Riyadh-refineries-unverified-FALCON.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135919295867789706",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261224-001-Tanker-struck-at-anchor-north-of-Sohar-Oman-Dec-24-with-casualties-two-Indian-crew-missing-and-a-tug-hit-off-Shinas-Houthi-claims-on-Yanbu-and-Riyadh-refineries-unverified-FALCON.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135864718598209854",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261224-004-Small-items-Dec-24-morning-Los-Bronces-copper-mine-shut-with-no-end-date-Japan-bond-plan-168.5T-yen-steady-US-45B-LNG-to-Europe-before-Jan-1-Russian-ban-Paramus-Park-mall-for-sale-Burry-on-Oracle.md",
+   "ask_user": null
+  },
+  {
+   "id": "2135893608377078255",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261224-003-Florida-Panhandle-Dec-24-five-new-river-flood-warnings-Ochlockonee-40.7-ft-Monday-Choctawhatchee-near-Bruce-raised-to-19.8-ft-near-20-ft-homes-level-no-emergency-CORAL.md",
+   "ask_user": null
+  }
+ ],
+ "stage_id": "cf445f621566430f80f0ce98b23602db"
+}
