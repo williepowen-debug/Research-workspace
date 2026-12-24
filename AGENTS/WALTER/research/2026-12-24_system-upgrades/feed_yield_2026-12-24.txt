@@ -1,0 +1,76 @@
+failed the card-word test (own/other/n): ['BM-20261130-06(1.00/0.22/7)', 'BM-20261201-07(0.00/0.00/0)', 'BM-20261205-04(0.41/0.43/34)', 'BM-20261210-03(0.90/0.41/7)', 'BM-20261218-03(0.58/0.13/6)', 'BM-20261218-06(1.00/0.21/1)', 'BM-20261220-02(0.55/0.17/7)']
+batches joined 43 not joinable 11 | order tests passed 3 of 4
+EIA Today in Energy          read    8  carded   0  folded   0  dup   0  nothing    8
+shade-D5                     read    3  carded   0  folded   0  dup   0  nothing    3
+ai-training-pause            read    3  carded   0  folded   0  dup   0  nothing    3
+shade-D6                     read    2  carded   0  folded   0  dup   0  nothing    2
+funding-stress               read   62  carded   0  folded   1  dup   3  nothing   58
+labor-nfp                    read  117  carded   0  folded   2  dup  19  nothing   96
+megacap-leadership-event     read   43  carded   0  folded   1  dup  22  nothing   20
+position-banks               read   41  carded   0  folded   1  dup   1  nothing   39
+cruise-fundamentals          read   74  carded   1  folded   1  dup   3  nothing   69
+vol-regime                   read   80  carded   0  folded   3  dup   0  nothing   77
+cre-stress                   read  150  carded   0  folded   7  dup   1  nothing  142
+treasury-moves               read  184  carded   1  folded  10  dup  29  nothing  144
+housing                      read   91  carded   1  folded   5  dup  15  nothing   70
+homebuilder-earnings         read  127  carded   8  folded   1  dup  39  nothing   79
+shade-E2                     read   14  carded   0  folded   1  dup   0  nothing   13
+bdc-names                    read   13  carded   0  folded   1  dup   0  nothing   12
+metals                       read  116  carded   1  folded  11  dup   3  nothing  101
+china-asia-3                 read   99  carded   1  folded  10  dup  12  nothing   76
+gpu-obsolescence-4           read   36  carded   1  folded   3  dup   6  nothing   26
+shade-D4                     read   61  carded   5  folded   2  dup  16  nothing   38
+cruise-operators             read  260  carded   0  folded  31  dup  28  nothing  201
+stability-reports            read  101  carded   1  folded  12  dup  10  nothing   78
+eu-sovereign-spreads         read   21  carded   3  folded   0  dup   0  nothing   18
+russia-ukraine-energy        read   88  carded   2  folded  12  dup  17  nothing   57
+ttf-storage-gilts            read   91  carded   2  folded  13  dup   2  nothing   74
+flg-rent-freeze-litigation   read   47  carded   3  folded   5  dup  22  nothing   17
+bank-stress                  read   92  carded   0  folded  16  dup  36  nothing   40
+gulf-theater-2               read   90  carded   3  folded  13  dup  33  nothing   41
+position-pe                  read   39  carded   3  folded   4  dup   1  nothing   31
+shade-D1                     read   39  carded   2  folded   5  dup  16  nothing   16
+pe-insurance                 read   33  carded   1  folded   5  dup   1  nothing   26
+war-risk-insurance           read   43  carded   1  folded   7  dup   3  nothing   32
+russia-fuel-export-ban       read   48  carded   0  folded   9  dup  15  nothing   24
+BBC World                    read  347  carded  14  folded  52  dup  20  nothing  261
+pgm-producers                read   97  carded   0  folded  19  dup   4  nothing   74
+credit-spreads               read   77  carded   0  folded  16  dup   8  nothing   53
+shade-D3                     read   19  carded   1  folded   3  dup   8  nothing    7
+ai-financing                 read  104  carded   8  folded  14  dup  49  nothing   33
+shade-D2                     read   23  carded   2  folded   3  dup   6  nothing   12
+labor-layoffs                read  256  carded   5  folded  51  dup  27  nothing  173
+private-credit               read  214  carded   2  folded  46  dup  19  nothing  147
+climate-macro                read  230  carded   0  folded  52  dup  15  nothing  163
+BBC Business                 read  184  carded   5  folded  37  dup  15  nothing  127
+china-asia                   read   82  carded   4  folded  15  dup   1  nothing   62
+bank-vendor-incidents-core   read   42  carded   5  folded   5  dup   4  nothing   28
+gulf-theater                 read   91  carded   9  folded  13  dup   5  nothing   64
+china-asia-2                 read   93  carded   1  folded  22  dup   9  nothing   61
+japan-boj                    read  185  carded  10  folded  36  dup  32  nothing  107
+gpu-obsolescence-2           read   32  carded   1  folded   7  dup   7  nothing   17
+shade-E1                     read   16  carded   2  folded   2  dup   0  nothing   12
+ai-capex                     read  127  carded  12  folded  20  dup   3  nothing   92
+gas-supply                   read  199  carded   3  folded  48  dup  18  nothing  130
+consumer-stress              read   35  carded   1  folded   8  dup   3  nothing   23
+gulf-theater-3               read   98  carded  15  folded  11  dup  22  nothing   50
+memory-cycle                 read  212  carded   8  folded  49  dup  13  nothing  142
+florida                      read   85  carded   3  folded  20  dup   7  nothing   55
+diesel-export-policy         read   51  carded   3  folded  11  dup  12  nothing   25
+saudi-redsea                 read   51  carded   2  folded  12  dup   1  nothing   36
+oil-energy                   read   52  carded   6  folded   9  dup   6  nothing   31
+fertilizer                   read   10  carded   1  folded   2  dup   0  nothing    7
+memory-pricing               read   59  carded   4  folded  14  dup   7  nothing   34
+gpu-obsolescence-3           read   39  carded   3  folded   9  dup  17  nothing   10
+housing-2                    read   85  carded   3  folded  24  dup   7  nothing   51
+FT                           read  311  carded  36  folded  66  dup  23  nothing  186
+ecb-rate-decision            read   91  carded   8  folded  22  dup   2  nothing   59
+gpu-obsolescence-1           read   33  carded   5  folded   6  dup   1  nothing   21
+bank-vendor-incidents-msp    read   61  carded   3  folded  18  dup  13  nothing   27
+power-grid                   read  216  carded   7  folded  68  dup  55  nothing   86
+nano-banc                    read   10  carded   0  folded   4  dup   2  nothing    4
+gulf-theater-4               read  159  carded  46  folded  18  dup  65  nothing   30
+ai-dc-force-majeure          read    9  carded   0  folded   4  dup   0  nothing    5
+aramco-osp                   read   11  carded   1  folded   4  dup   2  nothing    4
+6412 {'NO-ACTION': 4152, 'DUP': 861, 'FOLD': 1032, 'KILL': 14, 'NOTE': 74, 'DISPATCH': 279}
+carded or folded titles the new filter would have removed: [] of 1311

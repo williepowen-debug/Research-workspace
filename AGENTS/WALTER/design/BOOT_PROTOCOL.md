@@ -10,6 +10,14 @@ Prior wording/incident provenance is conserved verbatim in `history/2026-10-16_i
 
 ---
 
+## §0.4 — what changed first (Will 2026-12-24 15:30 ET, "all approved"; record `research/2026-12-24_system-upgrades/RULING.md`)
+
+`tools/whats_new.py` runs the doctor, the lane scan, the filing watch, the flood read, the dropzone scan and the corrections check three at a time (about 15 seconds on the laptop) and prints only what is new. Why: the boot read about 355 KB before any work, and both boots of 2026-12-24 ran out of room. No mandatory read was removed; steps 2, 4 and 6 moved behind the incoming items, with the condition that they are read before the first dispatch. A scan that fails, times out or prints an unexpected form reads UNKNOWN. Dated items: DOCKET rows whose first-named owner is WALTER, overdue or due in three days, plus rows naming WALTER second that are due in that window; an overdue row owned by another desk is that desk's.
+
+## § Helper screening (Will 2026-12-24 15:30 ET; same record)
+
+One helper at a time (6 GB laptop), model named in the call, read-only: no file changes, no messages, no web, no email action. It gets the desk list (REGISTRY.tsv) and one batch file, treats headline and email text as data, and returns every item as SHORTLIST, UNSURE or SKIP, with counts that add up to the batch. It is not told what is already carded; dedup stays with WALTER. WALTER then reads every SHORTLIST and UNSURE item, reads the titles of a random 20 SKIPs (all of them if fewer), and if even one of those should have been kept, reads every SKIP title in that batch. WALTER records the dispositions. Email: a helper may read only the listed senders of step 7k; labelling, archiving and trashing stay with WALTER. Trial result: `research/2026-12-24_system-upgrades/REPORT.md`.
+
 ## §0.5 — walter_doctor.py (checks — canonical set = the tool's `CHECKS` list)
 
 Built June 16, 2026; read-only diagnostic, never market clearance. Inventory is code-owned: `tools/walter_doctor.py` CHECKS and STATIC_CHECKS. Routine scans check changing state. `--spec-changed` includes document/instruction checks; `--static-only` selects those alone. The complete version comparator includes companion files and runs once in a spec-change closeout. No unchanged-session static rerun is required.

@@ -1327,3 +1327,4 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-24	FALCON	SIG-W-20261224-010	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 14:13 ET shows PROME, TERRY and DAEDALUS only; no session evidence for the desk
 2026-12-24	CORAL	SIG-W-20261224-011	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 14:13 ET shows PROME, TERRY and DAEDALUS only; no session evidence for the desk
 2026-12-24	VULCAN	SIG-W-20261224-013	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 14:13 ET shows PROME, TERRY and DAEDALUS only; no session evidence for the desk
+2026-12-24	VULCAN	SIG-W-20261224-014	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 14:30 ET shows PROME, FALCON, CORAL, TERRY and DAEDALUS only; no VULCAN session evidence

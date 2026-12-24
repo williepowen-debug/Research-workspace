@@ -1,0 +1,27 @@
+--- a/scripts/newsweep_config.py
++++ b/scripts/newsweep_config.py
+@@ -223,7 +223,7 @@
+ 
+     # REGINALD domain — CRE / banks
+     {
+-        "query": '"commercial real estate" OR "CRE default" OR "office vacancy"',
++        "query": '("CMBS delinquency" OR "CMBS distress" OR "office foreclosure" OR "special servicing" OR "apartment loan" OR "CRE loans") when:7d',
+         "agents": ["REGINALD"],
+         "priority": "high",
+         "label": "cre-stress",
+@@ -774,6 +774,15 @@
+     r"(?i)\bAWS Lambda\b",
+     r"(?i)\bLambda (timeout|functions?|Managed Instances)\b",
+     r"(?i)\bVolta Peptides?\b",
++    # Sport, television and automated price pages (WALTER 2026-12-24: 45 of 2,893 December titles; none of 1,311 carded or folded titles matches).
++    r"(?i)^(?!.*\b(Cadillac|TWG|GM|Walter|Guggenheim)\b).* - Formula 1$",
++    r"(?i)\b(Bigg Boss|WFCC|Cricket Prediction Market)\b",
++    r"(?i)\bLive (Score|Stream Online)\b",
++    r"(?i)\bCelebrity Net Worth$",
++    r"(?i)\bPrice (January|February|March|April|May|June|July|August|September|October|November|December) \d+ \d{4} - Robinhood$",
++    r"(?i)\bMarket Cap – .* - TradingView$",
++    r"(?i)\bETF Holdings - Quiver Quantitative$",
++    r"(?i)\bTrue Worth: A Complete Analysis\b",
+ ]
+ 
+ # ---------------------------------------------------------------------------
