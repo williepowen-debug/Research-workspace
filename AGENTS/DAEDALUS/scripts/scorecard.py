@@ -48,7 +48,7 @@ sys.path.insert(0, os.path.join(ROOT, "scripts"))
 sys.path.insert(0, HERE)
 import orch_log                                   # strict ORCH_LOG schema helper (single owner of COLS)
 
-VERSION = "scorecard.py v1.4 (2026-11-16, done-form `Done YYYY-MM-DD … — RULED` second cell; v1.3 2026-10-01 head-position title verbs + inline-first + filename/negation guards; v1.2 2026-09-25 title-form stamps; v1.1 2026-09-04 L262 hot + archives)"
+VERSION = "scorecard.py v1.5 (2026-12-24, SR-1: a Date_Resolved cell that begins `before` is a bound, no date; every date pattern reads any 20xx year, v1.4 read 2026 only; v1.4 2026-11-16, done-form `Done YYYY-MM-DD … — RULED` second cell; v1.3 2026-10-01 head-position title verbs + inline-first + filename/negation guards; v1.2 2026-09-25 title-form stamps; v1.1 2026-09-04 L262 hot + archives)"
 DOCKET = os.path.join(ROOT, "PROME", "DOCKET.tsv")
 WQ = os.path.join(ROOT, "PROME", "WILL_QUEUE.md")
 CORR = os.path.join(ROOT, "AGENTS", "WALTER", "registry", "CORRECTIONS.tsv")
@@ -57,7 +57,8 @@ REGISTRY = os.path.join(AGENT, "scorecards", "LEDGERS.tsv")
 OUTDIR = os.path.join(AGENT, "scorecards")
 SERIES = os.path.join(OUTDIR, "SCORECARD.tsv")
 
-ISO = re.compile(r"(?<!\d)(2026-\d\d-\d\d)(?!\d)")   # not \b: `2026-09-03_wq…` filenames must match
+YEAR = r"20\d\d"   # v1.5: any 20xx year. v1.4 and earlier wrote 2026 into six patterns and would have read no 2027 date.
+ISO = re.compile(r"(?<!\d)(" + YEAR + r"-\d\d-\d\d)(?!\d)")   # not \b: `2026-09-03_wq…` filenames must match
 # "names a source": a commit hash, a repo path, a URL, a filing/docket identifier, a delivery path.
 SOURCE_RE = re.compile(r"\b[0-9a-f]{7,40}\b|(?:AGENTS|PROME|FORGE|KERNEL|BOARD|MESSAGING|memory|docs)/\S+"
                        r"|https?://|EDGAR|acc(?:ession)?\s*\d|\bUSDL-|\bDkt\b|\bBLS\b|\bFRED\b")
@@ -116,6 +117,25 @@ def parse_iso(s):
     return m.group(1) if m else None
 
 
+def top_desks(counter, n):
+    """v1.5: highest count first, ties by name, so a re-render prints the same line (most_common left ties in set order)."""
+    return sorted(counter.items(), key=lambda kv: (-kv[1], kv[0]))[:n]
+
+
+BOUND = re.compile(r"\s*before\b", re.I)
+
+
+def resolved_date(cell):
+    """The registered resolved-date CELL (v1.5, SR-1). A cell that begins `before` states a bound: the mover
+    (prediction_move.py) writes `before 2026-12-24 (date in Prediction, Outcome or Notes)` on a call closed
+    before the one form with no day on record. The day is unknown, never the bound's date, so the row reads
+    exactly as it did with an empty cell. Same test as PROME/tools/forecast_report.py `resolved_cell`.
+    Limits (reader, 12/24): only a cell that BEGINS `before` is a bound; `by …`, `on or before …`, `(before …)` still
+    read as the day they name, and `before the open 2026-12-22` would lose its day. The form puts the day first in
+    the cell and only the mover writes a bound, so neither case is on file in a registered ledger today."""
+    return None if BOUND.match(cell or "") else parse_iso(cell)
+
+
 # ---------------------------------------------------------------- inputs
 def tsv_rows(path):
     """(lineno, fields) for data rows; comment lines (#) and blanks skipped; header returned first."""
@@ -139,7 +159,7 @@ def col1_loops(start, end):
         if state.startswith("RESOLVED · hist→") or state.startswith("RESOLVED · hist"):
             tomb += 1
             continue
-        m = re.search(r"RESOLVED\s*(2026-\d\d-\d\d)", state)
+        m = re.search(r"RESOLVED\s*(" + YEAR + r"-\d\d-\d\d)", state)
         if not m or not in_window(m.group(1), start, end):
             continue
         rec = (ln, m.group(1), f[1][:70].strip(), f[2].strip())
@@ -162,14 +182,14 @@ def wq_rows():
 # never an inline stamp — plan-read F1); the verb may not be part of a filename/slug (`-RULED.md`) nor negated.
 VERBS = r"(RULED|DONE|RETRACTED|CORRECTED|REVERSED|WITHDRAWN|AMENDED)"
 NOT_PART = r"(?![-._][A-Za-z])"
-STAMP = re.compile(r"(?<![-_.])(?<!NOT )(?<!not )(?<!NEVER )(?<!never )\b" + VERBS + r"\b" + NOT_PART + r"[^0-9\n|]{0,14}(2026-\d\d-\d\d)")
+STAMP = re.compile(r"(?<![-_.])(?<!NOT )(?<!not )(?<!NEVER )(?<!never )\b" + VERBS + r"\b" + NOT_PART + r"[^0-9\n|]{0,14}(" + YEAR + r"-\d\d-\d\d)")
 DOCKET_REF = re.compile(r"DOCKET\s*(?:L|row\s*|row-)(\d+)|\bL(\d{2,3})\b(?=[^/]{0,3}(?:\)|,|;|\s|$))")
 
 
 TITLE_VERB = re.compile(r"\b" + VERBS + r"\b" + NOT_PART, re.I)
 # head position: right after the bold row number (`**349 WITHDRAWN`) or right after an em dash (`— RULED`)
 HEAD_VERB = re.compile(r"(?:^\s*\*\*\d+\s+|—\s+)" + VERBS + r"\b" + NOT_PART, re.I)
-ISO_LEAD = re.compile(r"\s*(2026-\d\d-\d\d)\b")
+ISO_LEAD = re.compile(r"\s*(" + YEAR + r"-\d\d-\d\d)\b")
 
 
 def title_form_stamp(text, notes=None):
@@ -203,10 +223,10 @@ def title_form_stamp(text, notes=None):
 # `| **682 — title** | Done 2026-11-13 11:37 ET — RULED A, … | RULED A — Will in PROME's chat … |` — which
 # neither v1.3 form reads (STAMP wants verb-before-date; the title cell carries no verb), so column 5 read 0
 # for 11/7–11/13 against a hand count of about 31 (runs/2026-11-16_SCORECARD_2026-11-13_DELIVERY.md).
-DONE_LEAD = re.compile(r"\s*\**Done\**\s+(2026-\d\d-\d\d)\b")
+DONE_LEAD = re.compile(r"\s*\**Done\**\s+(" + YEAR + r"-\d\d-\d\d)\b")
 # review R1 (2026-11-16): any dash (em, en, or a spaced hyphen), a gap up to 80 characters, an optional bold
 # verb; the head word runs to the first non-word character, so `RULED_note` is never read as RULED.
-DONE_FORM = re.compile(r"\s*\**Done\**\s+(2026-\d\d-\d\d)\b[^|]{0,80}?\s(?:—|–|-)\s+\**([A-Za-z][\w-]*)")
+DONE_FORM = re.compile(r"\s*\**Done\**\s+(" + YEAR + r"-\d\d-\d\d)\b[^|]{0,80}?\s(?:—|–|-)\s+\**([A-Za-z][\w-]*)")
 
 
 def done_form_stamp(text, notes=None):
@@ -331,7 +351,7 @@ def col2_forecasts(start, end):
             if b is None:
                 continue
             rec["terminal"] += 1
-            d = parse_iso(f2[di]) if di is not None else None
+            d = resolved_date(f2[di]) if di is not None else None
             tag = "COLUMN"
             if d is None and r["date_source"] == "INLINE-FIRST-ISO":
                 d, tag = parse_iso(f2[oi]), "INLINE-DATE"
@@ -570,7 +590,8 @@ def render(week_ending, orch_path=orch_log.LEDGER):
     P(f"- `author_days` = **{len(author_days)}** distinct (author-email, date): " + " · ".join(f"{a.split('@')[0]} {d}" for a, d in sorted(author_days)))
     P("  > git sees ONE human identity for nearly every desk here, so author_days ≈ calendar days with a commit. `desk_days` below reads the fleet's subject-prefix convention (`DESK:` / `DESK ->`) and is a supplementary count, not the spec's column.")
     dd = Counter(d for d, _ in desk_days)
-    P(f"- `desk_days` = **{len(desk_days)}** (desk-prefix × date) over {len(dd)} desks · top: " + " · ".join(f"{k} {v}" for k, v in dd.most_common(8)))
+    top = top_desks(dd, 8)
+    P(f"- `desk_days` = **{len(desk_days)}** (desk-prefix × date) over {len(dd)} desks · top: " + " · ".join(f"{k} {v}" for k, v in top))
     P(f"- `touches` = **{len(touches) if touches else 'NO-TOUCHES-LOGGED'}** ORCH_LOG TOUCH rows in window · per day: " + (" · ".join(f"{d} {c}" for d, c in sorted(Counter(r['date'] for r in touches).items())) or "—"))
 
     # ---- col 7-10
@@ -818,6 +839,78 @@ def selftest():
             chk(done_form_stamp("| **9 — x** | Done 2026-11-13 — RULED A | y |") == ("RULED", "2026-11-13"), "D1c: done form without a time")
     finally:
         WQ = saved
+    # (j) v1.5 — SR-1 E1–E6, the year rollover Y1–Y4 and the tie order T1 (runs/2026-12-24_SCORECARD_V1_5_REPAIR/RESULT.md).
+    #     E1, E3, E5, E6 and Y1–Y4 were watched FAILING on v1.4 first; E2 and E4 are controls and pass at both versions.
+    #     Column 2 on a synthetic registry (absolute paths: os.path.join keeps them).
+    global REGISTRY
+    saved_reg = REGISTRY
+    with tempfile.TemporaryDirectory() as td:
+        led, led2, reg = os.path.join(td, "P.tsv"), os.path.join(td, "Q.tsv"), os.path.join(td, "LEDGERS.tsv")
+        mark = "before 2026-12-24 (date in Prediction, Outcome or Notes)"
+        open(led, "w", encoding="utf-8").write(
+            "ID\tStatus\tDate_Resolved\tOutcome\n"
+            f"E-1\tCONFIRMED\t{mark}\tfired 2026-12-22 on the print\n"      # E1 the mover's marker
+            "E-2\tHIT\t2026-12-24\tx\n"                                      # E2 an ordinary exact date
+            f"E-3\tMISS\t  Before 2026-12-24 (x)\tx\n"                       # E3 leading space, capital B
+            "E-4\tHIT\t2026-12-20 (before the print)\tx\n"                   # E4 a date that is FOLLOWED by the word
+            "E-5\tOPEN\t\t\n"                                                 # control: open, never terminal
+            "Y-1\tHIT\t2027-01-04\tx\n")                                     # Y1 a 2027 day
+        open(led2, "w", encoding="utf-8").write(
+            "ID\tStatus\tDate_Resolved\tResult\n"
+            f"E-6\tHIT\t{mark}\tresolved 2026-12-23 at the close\n")         # E6 inline-first ledger: the marker = an empty cell
+        open(reg, "w", encoding="utf-8").write(
+            "# r\npath\tstatus_col\tdate_col\tdate_source\toutcome_col\tstatus\n"
+            f"{led}\tStatus\tDate_Resolved\tCOLUMN\tOutcome\tLIVE\n"
+            f"{led2}\tStatus\tDate_Resolved\tINLINE-FIRST-ISO\tResult\tLIVE\n")
+        REGISTRY = reg
+        try:
+            res, _nf, cannot = col2_forecasts("2026-12-18", "2026-12-24")
+            a, b = res[0], res[1]
+            inw = {x[0]: x[2] for x in a["in_window"]}
+            ns = [x[0] for x in a["date_not_seen"]]
+            chk(not cannot and a["terminal"] == 5, f"column 2 fixture read: 5 terminal rows, none refused (got {a['terminal']}, {cannot})")
+            chk("E-1" not in inw and "E-1" in ns, "E1 (SR-1): the mover's `before 2026-12-24 (…)` marker is NO date — not resolved 12/24, listed date NOT-SEEN")
+            chk(inw.get("E-2") == "2026-12-24", "E2: an ordinary exact 2026-12-24 still reads and counts")
+            chk("E-3" not in inw and "E-3" in ns, "E3: leading space and a capital `Before` are the same bound")
+            chk(inw.get("E-4") == "2026-12-20", "E4: a cell that BEGINS with a date reads that date, whatever words follow")
+            chk(ns == ["E-1", "E-3"], f"E5: a COLUMN-source ledger never falls back to the outcome cell for a marked row; the 2027 row is dated and simply outside this window (not-seen got {ns})")
+            chk([(x[0], x[2], x[3]) for x in b["in_window"]] == [("E-6", "2026-12-23", "INLINE-DATE")],
+                "E6: on an INLINE-FIRST-ISO ledger the marker behaves as an EMPTY cell — the outcome cell's date is used, labelled INLINE-DATE")
+            res, _nf, _c = col2_forecasts("2027-01-02", "2027-01-08")
+            chk([(x[0], x[2]) for x in res[0]["in_window"]] == [("Y-1", "2027-01-04")], "Y1: a 2027 resolved day is read and counted in its window")
+        finally:
+            REGISTRY = saved_reg
+    chk(parse_iso("see 2027-01-04_wq-RULED.md") == "2027-01-04" and parse_iso("1999-01-01") is None and parse_iso("12027-01-04") is None,
+        "Y2: parse_iso reads any 20xx day (filename form too), never a non-20xx year or a longer digit run")
+    with tempfile.TemporaryDirectory() as td:
+        dk = os.path.join(td, "D.tsv")
+        global DOCKET
+        saved_d = DOCKET
+        open(dk, "w", encoding="utf-8").write("id\twhat\towner\tstate\n"
+                                              "x\tloop a\tPROME\tRESOLVED 2027-01-05 (PROME 1a2b3c4d5)\n"
+                                              "x\tloop b\tPROME\tRESOLVED 2026-12-30 (PROME 1a2b3c4d5)\n")
+        DOCKET = dk
+        try:
+            r1, _n, _t = col1_loops("2027-01-02", "2027-01-08")
+            chk([x[1] for x in r1] == ["2027-01-05"], "Y3: a DOCKET row RESOLVED on a 2027 day is counted in its window, and the 2026 row is not")
+        finally:
+            DOCKET = saved_d
+    saved = WQ
+    with tempfile.TemporaryDirectory() as td:
+        WQ = os.path.join(td, "WQ.md")
+        open(WQ, "w", encoding="utf-8").write("\n".join([
+            "| **990 — x** | Done 2027-01-05 10:00 ET — RULED A | RULED A |",          # done form
+            "| **991 Y — RULED: yes** | 2027-01-06 (Will) | ✅ |",                     # title form
+            "| **992 — z** | 1/2 | **RULED 2027-01-07 09:00 ET — Will** |",            # inline stamp
+        ]) + "\n")
+        try:
+            r, _dn, _am, _p = col5_rulings("2027-01-02", "2027-01-08")
+            chk(sorted((n, d) for n, _l, d, _f in r) == [(990, "2027-01-05"), (991, "2027-01-06"), (992, "2027-01-07")],
+                "Y4: all three WILL_QUEUE ruling forms (done, title, inline) read a 2027 day")
+        finally:
+            WQ = saved
+    chk(top_desks(Counter({"ZED": 7, "ABE": 7, "MID": 6, "BOB": 7}), 3) == [("ABE", 7), ("BOB", 7), ("ZED", 7)],
+        "T1: the top-desks line orders by count, then name, whatever order the counts arrive in")
     print("SCORECARD SELFTEST " + ("✓ %d/%d" % (total - fails, total) if not fails else f"✗ {fails}/{total} FAILED"))
     return 1 if fails else 0
 

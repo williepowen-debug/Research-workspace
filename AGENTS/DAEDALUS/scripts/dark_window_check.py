@@ -63,6 +63,13 @@ def grade_date(cell):
     return dt.date.fromisoformat(m.group(1)) if m else iso(cell)
 
 
+def resolved_grade_date(cell):
+    """The registered resolved-date CELL (SR-1, 2026-12-24): a cell that begins `before` is the mover's bound
+    (`before 2026-12-24 (date in Prediction, Outcome or Notes)`), not a day. It reads as an empty cell did.
+    One definition of the bound: scorecard.BOUND."""
+    return None if scorecard.BOUND.match(cell or "") else grade_date(cell)
+
+
 def open_tests(registry, as_of, live_mode):
     """{desk: [row_id, …]}, cannot[(path, reason)], evaluated_count."""
     tests, cannot, evaluated = {}, [], 0
@@ -115,7 +122,7 @@ def open_tests(registry, as_of, live_mode):
             if live_mode:
                 is_open = not terminal
             else:
-                rd = grade_date(row[di]) if di is not None else None
+                rd = resolved_grade_date(row[di]) if di is not None else None
                 if rd is None and r["date_source"] == "INLINE-FIRST-ISO" and oi is not None:
                     rd = grade_date(row[oi])
                 is_open = (not terminal) or (rd is not None and rd > as_of)
@@ -241,7 +248,8 @@ def selftest():
                             "A-5\t2026-09-05\tMISS\t2026-09-12 (event) / 2026-09-20 (graded)\tx\n"
                             "A-6\tsoon\tOPEN\t\t\nA-7\tsoon\tHIT\t2026-09-01\tx\n"
                             "A-8\t2026-10-05\tOPEN\t\t\nA-9\t2026-09-06\tNEEDS_VERIFY\t\t\n"
-                            "A-10\t2026-09-07\tOPEN\n")
+                            "A-10\t2026-09-07\tOPEN\n"
+                            "A-11\t2026-09-08\tCONFIRMED\tbefore 2026-12-24 (date in Prediction, Outcome or Notes)\tx\n")
         open(lb, "w").write("ID\tDate_Made\tStatus\tDate_Resolved\tOutcome\nB-1\t2026-09-01\tHIT\t2026-09-10\tx\n")
         open(arch, "w").write("ID\tDate_Made\tStatus\tDate_Resolved\tOutcome\nB-9\t2026-09-01\tOPEN\t\t\n")
         gates = os.path.join(td, "GATES.tsv")
@@ -282,6 +290,11 @@ def selftest():
             rc4, out4 = assess(dt.date(2026, 9, 15), registry=reg, gates=gates, commit_dates=cd, today=today)
             chk(any("6 open row(s)" in l for l in line(out4, "AAA")) and "LOWER BOUND" in out4[0],
                 "X4 replay 9/15: A-5 open (GRADED 9/20 beats event 9/12) ⇒ 6 open; header says LOWER BOUND")
+
+            t9, _c9, _e9 = open_tests(reg, dt.date(2026, 9, 15), False)
+            chk("A-11" not in t9.get("AAA", []) and "A-5" in t9.get("AAA", []),
+                "SR-1 replay 9/15: a closed row whose Date_Resolved is the mover's `before 2026-12-24 (…)` bound has NO grade date and is not open "
+                f"(as with an empty cell); A-5, graded 9/20, still is (got {t9.get('AAA')})")
 
             def boom(d, s, u):
                 raise RuntimeError("git log failed rc=128")
