@@ -38,6 +38,17 @@
 
 `PROME/tools/spawn_list.py` · a new `PROME/tools/tests/test_spawn_list_covered_history.py` (fixtures are FROZEN strings copied into the test, never read from the live ledger) · a new `PROME/tools/tests/REPORT_spawn_list_covered_history_2026-12-23.md`. Nothing else.
 
+## Amendment after the first build pass (2026-12-23 20:15 ET, `date`; PROME, before the independent read)
+
+The builder stopped, correctly, on a conflict between H1 and H4 and returned it. Two conditions change. Nothing else does.
+
+| # | As amended | Why |
+|---|---|---|
+| H4 | Every existing test passes with ONE declared edit to an existing test: in `test_fixture_rows` of `test_spawn_list_covered_L368.py`, frozen lines 432 and 522 of the 10/30 fixture move from the suppressed set to the visible set, reason HISTORY | Both carry an annotation PROME appended on 10/29 at the END of a cell that already held a `Prior:` history. That annotation was current on 10/30. Its position is the same as the 11/17 miss, so no rule that reads position can keep it hidden and still show line 554. On today's ledger and on the 11/17 vintage no row suppressed for a current reason has that form (PROME's count: the rows suppressed after the fix are lines 140 and 198 on both) |
+| H6 | The history markers are the four literal forms the ledger uses, any case, an optional space before the colon: `was:`, `prior:`, `history:`, `superseded:`. One of them anywhere in the state cell before the annotation, inside prose or not, makes the annotation history and the row is shown. An unfamiliar marker word is NOT recognised | The first pass read a broad word list (old, earlier, original and others), which then needed a special case for lines 140 and 198 and a second pattern for restated states. PROME checked the four-form rule against the same three ledgers (the 10/30 fixture, the 11/17 vintage, today): identical outcome on every row, with no special case. The smaller rule is the one a reader can hold |
+
+**What this gives up, stated plainly:** a current annotation written AFTER a history marker no longer hides its row. The row shows, and PROME reads it before waking anyone, so the cost is a look, never a missed due row. From now on a current annotation is written at the FRONT of the state cell, where every re-dated state already goes.
+
 ## Completion note
 
 *(PROME writes this after the build and the read: IMPLEMENTED · TESTED · INDEPENDENTLY VERIFIED · STILL UNRESOLVED.)*
