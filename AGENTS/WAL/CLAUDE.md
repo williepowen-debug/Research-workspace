@@ -78,7 +78,7 @@ The canonical runtime contract is root `CLAUDE.md`, `PROME/COMPLETION_SPEC.md` a
 
 - [ ] **STATUS.md** — thresholds, matrix/exit-rule FIRED states, expected-signals rows; **sync BOTH price tokens — header price line AND the Buffer line must agree with the session's live pull.**
 - [ ] **THESIS.md + CHANGELOG.md** — thesis moved → CHANGELOG entry with version bump. **THESIS edit without CHANGELOG entry = incomplete.**
-- [ ] **workbook/PREDICTIONS.tsv** — grade/re-mark rows touched this session. **Every grading contract names this TSV leg explicitly** — prose surfaces saying "resolved" while the TSV reads OPEN is the PAT-053 failure mode.
+- [ ] **workbook/PREDICTIONS.tsv** — grade/re-mark rows touched this session. **Every grading contract names this TSV leg explicitly** — prose surfaces saying "resolved" while the TSV reads OPEN is the PAT-053 failure mode. Form (Will, 2026-12-23): twelve fixed columns; new calls close as HIT, MISS, NO-VERDICT, VOID or STUCK, older rows keep their words. At closeout run `python3 scripts/prediction_ledger.py WAL` from the repository root (rc 1 = a call is due or a cell is missing).
 - [ ] **workbook/KB.tsv** — add rows earned (KB-WAL-xxx continues the numbering); refresh its two-clock header (`Last real data refresh:` vs `Staleness sweep (no data):` — a hygiene pass must NOT launder the data clock, PAT-044).
 - [ ] **POSITIONS.md** — FROZEN 2026-11-29: do not re-copy positions into it; a gate-state pointer there follows its gate record. Positions → `FORGE/STATUS.md` (money fields are Will ground-truth; never fabricate P&L).
 - [ ] **INDEX.md mirror-sync** — thesis version / EV / PT / KB count tokens changed → refresh INDEX to match, or consciously note why not. Never silent drift.

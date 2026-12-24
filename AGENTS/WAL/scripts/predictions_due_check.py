@@ -39,7 +39,8 @@ LEDGER = os.path.normpath(os.path.join(HERE, '..', 'workbook', 'PREDICTIONS.tsv'
 # A row in one of these statuses is closed; Resolve_By is history, not a deadline.
 CLOSED = {'RESOLVED', 'RESOLVED-FAILED', 'RESOLVED-CONFIRMED', 'INVALIDATED',
           'RESOLVED-INVALIDATED',  # WAL-02's status since 10/19 (DAEDALUS 10/22 finding 3)
-          'RETIRED', 'VOID', 'SUPERSEDED'}
+          'RETIRED', 'VOID', 'SUPERSEDED',
+          'HIT', 'MISS', 'NO-VERDICT'}  # the one form's words (Will, 2026-12-23)
 
 
 def load(path):
@@ -69,7 +70,7 @@ def main():
 
     overdue, blank, ok, closed = [], [], [], []
     for r in rows:
-        pid = (r.get('Pred_ID') or '').strip()
+        pid = (r.get('ID') or r.get('Pred_ID') or '').strip()
         if not pid:
             continue
         status = (r.get('Status') or '').strip().upper()
