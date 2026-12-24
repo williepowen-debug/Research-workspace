@@ -12,7 +12,7 @@ Last AUDIT: never
 
 | Run | Date | Type | Model | Window | Bytes read | Coverage of live rows | Queue rows opened | Report | CREED outcome (applied, reworded, declined; KURA errors; worth the time?) |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 2026-12-24 | AUDIT | Opus 5.6 | whole table at 2ca8c51dbb | 241,415 (live rows) | 152 of 152 | 20 (CEQ-0001 to CEQ-0020) | `kura_runs/RUN_01_2026-12-24.md` | |
+| 1 | 2026-12-24 | AUDIT | Opus 5.6 | whole table at 2b0e64752d | 241,415 (live rows) | 152 of 152 | 20 (CEQ-0001 to CEQ-0020) | `kura_runs/RUN_01_2026-12-24.md` | |
 
 ## CALIBRATION (CREED's standing rules)
 
@@ -20,7 +20,7 @@ Last AUDIT: never
 
 ## NEXT RUN HINTS
 
-1. The next run is a HARVEST from the watermark CREED sets (proposed: 2ca8c51dbb). Check first whether CEQ-0001 and 0002 were ruled: the CREED-T-03 grade is about late February 2027.
+1. The next run is a HARVEST from the watermark CREED sets (proposed: 2b0e64752d). Check first whether CEQ-0001 and 0002 were ruled: the CREED-T-03 grade is about late February 2027.
 2. If CEQ-0020 was not applied, 19 rows show as expired from 2027-01-01. Twelve only need the date cleared; the other seven are listed in the ask.
 3. Rulings by Will are where rows fall behind: after each WQ ruling, search the table for "to Will", "proposal", "draft", "governs" and "stands until".
 4. Rows with `Stale_By` NA and an event in Notes ("re-verify at that event") are invisible to the expiry command. Search for that phrase.
