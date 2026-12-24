@@ -19,3 +19,21 @@
 **Gmail:** 10 threads: 8 opened, 2 Sun Sentinel seen by subject and snippet only and left in the inbox. UKMTO 1a2a70e3ac689710, 1a2a75278d2c7719, 1a2a7852a6b05110, 1a2a7ed50241a85e and Trepp 1a2a810cbb7dbf6a labelled, archived, kept. Trashed: 1a2a7bdff9d9d18d, 1a2a4b4e5c4c6c32, 1a2a815e9da36d7c.
 `Gmail coverage cutoff: 2026-12-24T13:00:27Z` for UKMTO, Trepp, Baker Hughes and Sun Sentinel; other listed senders to about 12:59Z.
 `Calendar coverage cutoff: 2026-12-24T13:06:29Z`
+
+---
+# Second boot, same session [d6262a], fresh context on Will's word, Thu 2026-12-24
+
+**Written:** 2026-12-24T15:08:56Z by `date`. **Runtime:** Claude Code, claude-opus-5-6, LAPTOP. One compaction mid-boot. **Verdict: PARTIAL.** Steps run; the gaps are reads inside steps.
+
+| Gap | Label | Data date |
+|---|---|---|
+| COMPLETION_SPEC, ORCHESTRATION_PLAYBOOK, CHECKLIST not re-read; REGISTRY, CREED, HANS and REGINALD rows, FORGE mirror, ORCH_INFLIGHT and owner heads read with lines cut | DEFERRED BY CHOICE | 12/24 |
+| France, Germany and UK 10-year yields, TTF, Cushing (last 25.452M, week ending 12/18) not re-pulled | NOT READ | 12/18 to 12/24 |
+| Farm bill text; signing-day reports of the SNAP date and E15 (search summaries only); Bloomberg on Japan retail bonds | NOT READ | 12/23 to 12/24 |
+| reads_check: READS-CAP UNKNOWN, WALTER's attestation is older than its boot protocol's last change | DEFERRED BY CHOICE | 12/24 |
+
+**Checks:** doctor 0 HIGH, 2 MED (RED and AEOLUS registry rows; fixed, eight rows refreshed from owner heads). Basis MATCH 26. Read cap and corrections rc 0. Inbox, DEWEY, dropzone, open REQ: 0. Lane: last collection 11:40:18Z, 0 new, newsweep feed degraded. Floods: 20 live, 0 new, no St. Johns line reached.
+**Thresholds:** no new fire. About 10:07 ET, vendor: VIX 15.28, S&P 500 7,428.05, KRE 61.26 (REG-T-01 needs a close under 60.00).
+**Card:** 20261224-008 (small items). **Batch:** BM-20261224-04, 10 of 10. Bookmark 2136081732260507709 folded and marked.
+**News since 08:37 ET, one search each:** AL TARF still two missing, no confirmed death found; S. 6088 no signature or veto found, and none on the White House list read about 10:07 ET. Vanke not searched (due from 11:15 ET).
+**Site refusal, one request, not retried:** easternherald.com (403 to the browser-style name). To PROME at closeout.

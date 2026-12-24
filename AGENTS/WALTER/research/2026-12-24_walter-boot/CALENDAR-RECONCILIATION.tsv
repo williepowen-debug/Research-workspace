@@ -5,3 +5,4 @@ China-US truce, China confirmation	-	2026-12-24	card 20261223-025	CARDED: confir
 SKEW close	2026-12-23	evening	RED-FT-10	READ at Cboe: 154.80, third bar at or above 150 (150.70, 152.34); trigger already FIRED 10/14, so no new fire; RED grades	Cboe SKEW_History.csv, about 08:07 ET
 Vanke MTN005 vote notice	-	open since 2026-12-23	DOCKET (ZHAO)	UNKNOWN: one more search, no Dec 24 notice; a page describing a rejection matches Dec 2025	ZHAO session from 11:15 ET
 Freddie Mac mortgage rate; ChinaBond close; FR2004	-	later 2026-12-24	DOCKET	NOT YET DUE	-
+Window	-	2026-12-24T13:06:29Z to 2026-12-24T15:08:56Z	second boot, fresh context	NONE SCHEDULED in the window; Vanke, Freddie Mac, FR2004 and the closes NOT YET DUE	ECON_CALENDAR line 34; DOCKET

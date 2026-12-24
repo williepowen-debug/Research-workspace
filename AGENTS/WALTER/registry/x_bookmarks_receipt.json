@@ -1,54 +1,25 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-24T13:05:11Z",
-  "items": 8,
+  "checked_at": "2026-12-24T15:08:22Z",
+  "items": 1,
   "scan": {
-    "checked_at": "2026-12-24T12:59:48Z",
-    "head_checked_at": "2026-12-24T12:59:47Z",
+    "checked_at": "2026-12-24T15:05:47Z",
+    "head_checked_at": "2026-12-24T15:05:46Z",
     "head_checked_this_run": true,
     "incomplete": false,
     "attempts": 3
   },
   "review_recorded": true,
   "read_counts": {
-    "fully_read": 8
+    "fully_read": 1
   },
   "dispositions": {
-    "DUP": 2,
-    "FOLD": 6
+    "FOLD": 1
   },
   "follow_ups": [
     {
-      "id": "2135728473788612692",
-      "ref": "BOARD/SIG-W-20261223-013-Three-tankers-hit-south-of-Basra-Dec-23-Floria-Wildebeest-Stella-one-reported-on-fire-Iraq-Defence-spokesman-exports-affected-to-a-limited-degree-continuing-FALCON-holds-stop-odds-20pct.md"
-    },
-    {
-      "id": "2135919823939064263",
-      "ref": "BOARD/SIG-W-20261224-001-Tanker-struck-at-anchor-north-of-Sohar-Oman-Dec-24-with-casualties-two-Indian-crew-missing-and-a-tug-hit-off-Shinas-Houthi-claims-on-Yanbu-and-Riyadh-refineries-unverified-FALCON.md"
-    },
-    {
-      "id": "2135793380063920506",
-      "ref": "BOARD/SIG-W-20261223-015-Iraq-Oil-Ministry-denies-export-stop-Dec-23-one-unnamed-security-source-claims-no-oil-exported-today-and-one-outlet-says-Iran-ties-tanker-attacks-to-Baghdad-pressure-on-militias.md"
-    },
-    {
-      "id": "2135919308878614794",
-      "ref": "BOARD/SIG-W-20261224-001-Tanker-struck-at-anchor-north-of-Sohar-Oman-Dec-24-with-casualties-two-Indian-crew-missing-and-a-tug-hit-off-Shinas-Houthi-claims-on-Yanbu-and-Riyadh-refineries-unverified-FALCON.md"
-    },
-    {
-      "id": "2135919283062677939",
-      "ref": "BOARD/SIG-W-20261224-001-Tanker-struck-at-anchor-north-of-Sohar-Oman-Dec-24-with-casualties-two-Indian-crew-missing-and-a-tug-hit-off-Shinas-Houthi-claims-on-Yanbu-and-Riyadh-refineries-unverified-FALCON.md"
-    },
-    {
-      "id": "2135919295867789706",
-      "ref": "BOARD/SIG-W-20261224-001-Tanker-struck-at-anchor-north-of-Sohar-Oman-Dec-24-with-casualties-two-Indian-crew-missing-and-a-tug-hit-off-Shinas-Houthi-claims-on-Yanbu-and-Riyadh-refineries-unverified-FALCON.md"
-    },
-    {
-      "id": "2135864718598209854",
-      "ref": "BOARD/SIG-W-20261224-004-Small-items-Dec-24-morning-Los-Bronces-copper-mine-shut-with-no-end-date-Japan-bond-plan-168.5T-yen-steady-US-45B-LNG-to-Europe-before-Jan-1-Russian-ban-Paramus-Park-mall-for-sale-Burry-on-Oracle.md"
-    },
-    {
-      "id": "2135893608377078255",
-      "ref": "BOARD/SIG-W-20261224-003-Florida-Panhandle-Dec-24-five-new-river-flood-warnings-Ochlockonee-40.7-ft-Monday-Choctawhatchee-near-Bruce-raised-to-19.8-ft-near-20-ft-homes-level-no-emergency-CORAL.md"
+      "id": "2136081732260507709",
+      "ref": "BOARD/SIG-W-20261224-008-Small-items-Dec-24-mid-morning-farm-bill-signed-Dec-23-with-reported-two-year-SNAP-state-cost-delay-and-year-round-E15-Japan-retail-bond-sales-to-double-KRE-and-WAL-option-prints-unverified-East-Coast-storm.md"
     }
   ],
   "requests": []
