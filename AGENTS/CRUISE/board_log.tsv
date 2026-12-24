@@ -82,3 +82,7 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-21T14:31:04Z	SIG-W-20261220-021	noted	INBOX_WALTER	CRUISE line row 8 (RCL private island cancels visits, 24-hour port block, title only): one search finds only the Labadee suspension, block unverified; not Gulf, VX-CRU-04 untouched (KB-CRU-312)
 2026-12-22T13:18:33Z	DAEDALUS-20261221-FALSIFICATION-7	acted	MANUAL	DAEDALUS packet, top-level inbox/: STATUS said CRU-11 open and frozen while graded FAILED 11/14. Wording corrected, exit-rules heading re-dated to 2026-12-18; DONE reply to AGENTS/DAEDALUS/inbox
 2026-12-22T13:19:18Z	SIG-W-20261222-008	noted	INBOX_WALTER	CRUISE line row 20 (RCL Port Everglades terminal deal to 2030, title only): KB-CRU-315 combo:florida-ports
+2026-12-24T13:37:10Z	DAEDALUS-20261223-PREDICTION-FORM	acted	MANUAL	DAEDALUS packet, top-level inbox/: CRU-13 Resolve_By MISSING -> 2027-03-15, from the row's own stated backstop
+2026-12-24T13:37:10Z	SIG-W-20261222-014	noted	INBOX_WALTER	Vacation plans 40.3% vs 45.0%: KB-CRU-316 combo:cruise-demand; no score moved
+2026-12-24T13:37:10Z	SIG-W-20261222-022	noted	INBOX_WALTER	Cuba strike planning, no order: KB-CRU-317 combo:caribbean-destinations; not Gulf, VX-CRU-04 untouched
+2026-12-24T13:37:10Z	SIG-W-20261223-007	noted	INBOX_WALTER	CRUISE line row 6 (Cuba, no 'immediate situation'): counterevidence folded into KB-CRU-317
