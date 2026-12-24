@@ -2,7 +2,7 @@
 
 A sub-agent a desk runs over its own fact table, `AGENTS/<DESK>/workbook/KB.tsv`. **Job:** find what is wrong, out of date or missing, and hand the desk exact text to apply. The desk decides.
 
-**Owner:** DAEDALUS. **Used by:** BOND, FALCON, HAWK, BROCK, OSPREY (installed 2026-12-23 on Will's word). SAM runs its own earlier version, `AGENTS/SAM/workbook/KURA.md`. Each desk's own sheet, `AGENTS/<DESK>/workbook/KURA.md`, holds its commands, sources and exceptions; where the two differ, the desk's sheet wins. **Re-check this brief** when three desks have ruled on a run.
+**Owner:** DAEDALUS. **Used by:** BOND, FALCON, HAWK, BROCK, OSPREY (installed 2026-12-23 on Will's word); OZK, AEOLUS, ORACLE, LABOR, CARL, ZHAO, VIOLET, CRUISE, CYPHER, CREED (installed 2026-12-24 on Will's word). SAM runs its own earlier version, `AGENTS/SAM/workbook/KURA.md`. Each desk's own sheet, `AGENTS/<DESK>/workbook/KURA.md`, holds its commands, sources and exceptions; where the two differ, the desk's sheet wins. **Re-check this brief** when three desks have ruled on a run.
 
 ## THE ONE RULE
 
