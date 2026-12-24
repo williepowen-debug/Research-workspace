@@ -21,3 +21,4 @@ receipt_date	correction_id	action	note
 2026-12-08T14:25Z	COR-20261205-08	NO-OP	scope=ZHAO carries no Citizens Property Insurance date, 0 hits in STATUS NEXUS_BRIEF CATALYSTS KB.tsv by grep 2026-12-08, KB-ZHAO-340 used card 007 row 11 only; 
 2026-12-08T14:25Z	COR-20261207-05	NO-OP	scope=ZHAO never carried the Tue House and Thu open Senate dates, 0 hits in STATUS NEXUS_BRIEF CATALYSTS KB.tsv by grep 2026-12-08, the corrected Thu 12/10 classified House hearing is what ZHAO logs; 
 2026-12-16T17:01Z	COR-20261215-35	NO-OP	scope=ZHAO never carried the 13.3B-of-16.5B link. Grep of STATUS, NEXUS_BRIEF and KB.tsv for Oracle and 13.3B returned 0 hits 2026-12-16 11:57 ET, before KB-ZHAO-382 was written with the corrected wording; 
+2026-12-24T16:37Z	COR-20261223-21	NO-OP	scope=INFO to ZHAO. No ZHAO file carried the 1.25B a month figure as its own, only WALTER cards under inbox/WALTER (grep of AGENTS/ZHAO md and tsv, 2026-12-24).; 
