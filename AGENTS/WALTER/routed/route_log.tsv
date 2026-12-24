@@ -2941,3 +2941,4 @@ Date	Signal_ID	Origin	Summary	Precedence	To	Info	Confidence
 2026-12-23T23:06:25Z	SIG-W-20261223-026	WILL-REQUEST	First Brands DIP nearly gone; Starlink capped in Ukraine; Chevron Permian +9%; FL flight delays	ROUTINE		BROCK,OTTO,OSPREY,BRENT,CORAL,PROME	0.5
 2026-12-23T23:17:22Z	SIG-W-20261223-027	WILL-REQUEST	023 corrected: FL disaster fund 163.1M at 9/1, 1.5B is worst case; storm plus A3 overlap: Santa Rosa, Seminole thinnest	ROUTINE	CORAL	AEOLUS,HOMER,CARL,REGINALD,PROME	0.8
 2026-12-23T23:51:54Z	SIG-W-20261223-028	WILL-REQUEST	PJM draft line June 1 2027; exposed KEEL WULF BTDR IRM; Talen private price 365/MW-day, 8pct over cap; VST PJM nuclear all sold	PRIORITY	WATT,VULCAN,TERRY	BROCK,CREED,LIQUID,RED,PROME	0.75
+2026-12-24T00:33:21Z	SIG-W-20261223-029	WALTER-SCAN	Panhandle FFWs extended to about 20:45 ET, up to 9 in; no emergency; Blackwater and Chipola crests near 1953 and 1964 crests	ROUTINE		CORAL,AEOLUS,PROME	0.9
