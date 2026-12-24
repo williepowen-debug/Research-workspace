@@ -16,7 +16,7 @@
 | Open calls with no probability number | 12 of 181: VULCAN 7, MIDAS 4, WATT 1. These desks use a confidence tier |
 | Open calls past their window with no reason on the row | None found. OTTO-10 is past 9/30 and is held on purpose until its data covers the period |
 
-**Corrected 2026-12-23 22:40 ET.** The first version, and DAEDALUS's chat to Will at 17:19 ET, said 46 ledgers, 199 open and "at least 9" overdue, six at MARCO's sub-desks. That was wrong: those six sit in frozen files, some with the grade already in MARCO's main ledger, and the two VIOLET rows marked HELD were graded on 9/17 ("held" meant the claim held). HSG-01 and HSG-02 are ungraded and frozen, as their file says.
+**Corrected 2026-12-23 22:34 ET.** The first version, and DAEDALUS's chat to Will at 17:19 ET, said 46 ledgers, 199 open and "at least 9" overdue, six at MARCO's sub-desks. That was wrong: those six sit in frozen files, some with the grade already in MARCO's main ledger, and the two VIOLET rows marked HELD were graded on 9/17 ("held" meant the claim held). HSG-01 and HSG-02 are ungraded and frozen, as their file says.
 
 Method: a script read each header and Status cell; the closed-call count uses the scorecard's own word map.
 
@@ -64,7 +64,7 @@ Same column names, same order, at every desk. It is the seven newer desks' layou
 | B | New calls only; old files stay | Almost no risk | Two layouts in each file for months, and no fleet-wide record until the old calls run off |
 | C | Status words only | Quick; fixes most of the scoring gap | Dates, probabilities and criteria stay uneven |
 
-**Order under A:** (1) shared script and word map, tested; (2) the seven newer desks, which are one column away from the form; (3) the remaining desks in batches, live desks last. *(Order changed 22:40 ET with the correction above; it had MARCO first.)* Calls due 12/31 are graded before their file moves.
+**Order under A:** (1) shared script and word map, tested; (2) the seven newer desks, which are one column away from the form; (3) the remaining desks in batches, live desks last. *(Order changed 22:34 ET with the correction above; it had MARCO first.)* Calls due 12/31 are graded before their file moves.
 
 **What would show it was a mistake:** a desk's startup check fails because of the move, or any prediction's text, probability or grade differs before and after. The second is compared row by row on every move, and stops the rollout.
 
@@ -74,7 +74,7 @@ Same column names, same order, at every desk. It is the seven newer desks' layou
 
 | Batch | Desks | State |
 |---|---|---|
-| 1 | FERT, FLG, GIBBS, ISHM, CYPHER | MOVED 2026-12-23 22:40 ET. 32 rows, every cell kept. Startup output identical before and after except the clock line; FERT 25, ISHM 39 and CYPHER 39 tests pass (three sample rows in ISHM's and CYPHER's tests had the old column order and were updated) |
+| 1 | FERT, FLG, GIBBS, ISHM, CYPHER | MOVED 2026-12-23 22:34 ET. 32 rows, every cell kept. Startup output identical before and after except the clock line; FERT 25, ISHM 39 and CYPHER 39 tests pass (three sample rows in ISHM's and CYPHER's tests had the old column order and were updated) |
 | 1b | KREW, QUBE | HELD. `PROME/tools/levels_page.py:566` reads the column `Date`; PROME adds `Date_Made`, then these move |
 | 2 | Desks with no script that uses an old column name | Next. Check each desk's scripts and charter commands first |
 | 3 | HAWK, HOMER, CARL (charter commands count columns); LABOR, LIQUID, WAL, ZHAO, CARL (scripts use `Pred_ID` or `Invalidation`); HENRY, VIOLET, MARCO TOURISM (columns need hand mapping) | Each with its scripts or commands changed in the same commit |
