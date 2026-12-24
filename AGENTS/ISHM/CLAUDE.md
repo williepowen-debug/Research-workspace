@@ -202,7 +202,7 @@ Rules:
 ## PREDICTIONS
 
 `workbook/PREDICTIONS.tsv` is **empty at build by design**: a seeded prediction would be the architect's forecast wearing the desk's name.
-- The Status enum is in its header (`OPEN | HIT | MISS | VOID | STUCK`, Class 3).
+- The Status enum is in its header (`OPEN | HIT | MISS | NO-VERDICT | VOID | STUCK`, Class 3). Form (Will, 2026-12-23): twelve fixed columns, `Resolution_Criteria` its own cell for new rows; run `python3 scripts/prediction_ledger.py ISHM` from the repository root at closeout (rc 1 = a call is due or a cell is missing).
 - Every row carries: confidence %, a hard `Resolve_By` date (boot.py keys on it), resolution on a **named print** (series, reference month, vintage), and `If_Falsified_Action` (a stance consequence — you have no book).
 - IDs are `ISH-NN`.
 - Re-marks follow WQ-112 (`FORGE/PREDICTION_DISCIPLINE.md`; cite, don't restate).

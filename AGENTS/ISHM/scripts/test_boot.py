@@ -146,14 +146,14 @@ class BootDrills(unittest.TestCase):
 
     def test_predictions_due(self):
         self.append("workbook/PREDICTIONS.tsv",
-                    "ISH-01\t2026-10-01\tISM below 50\t60%\t1m\t2026-10-20\tOPEN\t\t\tstance\t\n")
+                    "ISH-01\t2026-10-01\tISM below 50\t60%\t1m\t2026-10-20\tcriteria\tOPEN\t\t\tstance\t\n")
         rc, out = self.run_leg("predictions_due")
         self.assertEqual(rc, 1, out)
         self.assertIn("DUE: ISH-01", out)
 
     def test_predictions_unparsable(self):
         self.append("workbook/PREDICTIONS.tsv",
-                    "ISH-01\t2026-10-01\tx\t60%\t1m\tnext ISM\tOPEN\t\t\tstance\t\n")
+                    "ISH-01\t2026-10-01\tx\t60%\t1m\tnext ISM\tcriteria\tOPEN\t\t\tstance\t\n")
         rc, out = self.run_leg("predictions_due")
         self.assertEqual(rc, 1, out)
         self.assertIn("unparsable Resolve_By", out)
