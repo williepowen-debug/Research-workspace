@@ -1,0 +1,34 @@
+# Reader ledger: PMAIL Amendment 3, F1 to F5 (2026-12-24)
+
+Counts: WRONG 1, WEAK 6, AGREE 13. Scripts: `t.py`, `t2.py`, mail tree `tree/`, constructed logs `logs/`, all beside this file. Every "old" is HEAD's `inbox_census.py` with `known_desks` pointed at the real repository.
+
+| # | Grade | Fix | Exact input | Observed | Expected | Weight | Smallest fix | How |
+|---|---|---|---|---|---|---|---|---|
+| 1 | WRONG | F2 | BOND's inbox: `ACTION BOND: none. ACTION TERRY on the bond trade at the open: price it`. RED's inbox: `ACTION RED: none. ACTION TERRY, red flag on KRE: read it` | ACTION for BOND; ACTION for RED (HEAD: not action) | not action: the later label names TERRY only; "bond" and "red" are ordinary words | Consequential in kind (a desk told "none" reads ACTION); no live file is affected today (all 4 live lines counted by a later label name the desk in capitals) | in `_asks_later`, match the desk name in capitals only (`findall(r"[A-Za-z0-9_]+", label)`, no `.upper()`) | RAN (the proposed fix was tried on a scratch copy, see the note below) |
+| 2 | WEAK | F3 | `ASK PROME (ref: L12) re-date the row. Default: none` in PROME's inbox | not action; a real request is missed | ACTION. But the letter of F3 ("only that reading is used") gives this result | Consequential if it occurs; 0 live lines where the two readings disagree; HEAD never saw ASK, so nothing is lost against HEAD | declare as residue, or count when either reading asks unless the outer colon closes the label directly after the bracket | RAN |
+| 3 | WEAK | F2 | `ACTION BOND: none. ACTION TERRY (ref: L12) price the card. Default: none` in TERRY's inbox | not action | ACTION; same cause as row 2 (`r[-1]` only) | As row 2; HEAD also read not action | as row 2 | RAN |
+| 4 | WEAK | F2 | `ACTION BOND: none. ACTION TERRY will copy BOND when done: price it` in BOND's inbox | ACTION | Letter of F2 is met (BOND is in the label), but BOND is a remark, not an addressee | Cosmetic | declare as residue | RAN |
+| 5 | WEAK | F4 | `SAM: bond spread +5%` against `HAWK: red spread +5%` | no mark | differ: the subjects are about different things. The builder's report (item 6) declares names are removed "in any letter case" | Cosmetic; no live merged row changes if only capitals are removed | remove names in capitals only | RAN |
+| 6 | WEAK | F1 | One path, good-stamp row `ACTION`, then a later bad-stamp row with an empty role | role blank: the bad row erases ACTION | keep ACTION, or state it. "Later rows win" is applied literally | Cosmetic; no live path has both a good and a bad row, and no live bad row has a blank role | skip an undated row whose role is not ACTION or INFO | RAN |
+| 7 | WEAK | F1 | Stamp `0001-01-01T00:00:00Z` | `OverflowError` from `load_delivery` (HEAD: same error); `pmail.delivery_log` does not catch it, so pmail stops | treated as an unreadable stamp when the parameter is passed | Cosmetic; no live row | add `OverflowError` to the `except` in `pmail.delivery_log` | RAN |
+| 8 | AGREE | F1 | Live log, no parameter | equal to HEAD, order included: 11,199 paths | same | | | RAN |
+| 9 | AGREE | F1 | 12 constructed logs (bad, no time zone, date only, empty stamp, short rows, good then bad, bad then good, good-bad-good, blank role, blank path, extreme date, empty) plus a wrong header and 400 random logs | same return or same error as HEAD every time | same | | | RAN |
+| 10 | AGREE | F1 | `grep -rn load_delivery --include=*.py .` | only `pmail.py:82` passes the parameter, plus its own test (`test_pmail.py:272`); `inbox_census.py:311` does not | same | | | RAN |
+| 11 | AGREE | F1 | Live tree with the parameter | 414 undated rows; 411 lane files take a role from one (148 ACTION, 263 INFO), each shown as the log says; `stats` prints 414 | role used, count stated | | | RAN |
+| 12 | AGREE | F1 | `stats`, `stats --since`, `box`, `box --unlogged`, `new`, `between`, `box --tsv` on the live tree; `box` and `stats` on `tree/` | exit 0, no error text; pmail reads only the role, never the date | nothing breaks on the missing date | | | RAN |
+| 13 | AGREE | F1 | Good INFO then bad ACTION; bad ACTION then good INFO | ACTION; INFO. The later row wins whichever stamp is bad. Defensible: the file is append-ordered and HEAD's rule is already file order, not date order | later rows win | | | RAN |
+| 14 | AGREE | F2 | Both specification lines for BOND and TERRY; `ACTION all desks:`, `ACTION NEWDESK:`, `ACTION TERRY (note: none), HAWK:` for SAM, three labels in a row, `ACTION: none. ACTION TERRY: price it` for SAM, bold forms | counts only for named desks; no doubt | same | | | RAN |
+| 15 | AGREE | F2 | HANS file of 11/18 in TERRY's inbox | ACTION | ACTION | | | RAN |
+| 16 | AGREE | F2 | First label: `ACTION BOND and all desks: do` for HAWK; `ACTION SAM: read. ACTION BOND: none` for SAM | ACTION, ACTION: doubt still counts for a first label. The build before this fix is not in git, so "exactly as before" was checked by reading the code and against HEAD (no loss), not by running the earlier build | first label keeps its rules | | | RAN / READ |
+| 17 | AGREE | F3 | `**ASK PROME (ref: L12):** none` / `re-date the row`; nested `(a (b: c) d: e)`; `[ref: L12]` with a heading; `by 16:00 (ref: L12)`; `(at 9:30: before the open)`; `ASK: none`; `**ASK**: none`; `ASKS (two: a, b)`; `ASK 1) PROME`; `**ASK (TERRY: urgent):**`; unclosed `(ref: L12:** none` | the "none" forms are not action, the others are, for the right desk; the unclosed bracket counts by doubt | same | | | RAN |
+| 18 | AGREE | F4 | 15 pairs in `tree/`: sign, minus character, digit, punctuation, letter case, a sign after 300 characters, extra words, name order, spaces, possessive, empty | mark appears and is absent as the rule says in all but the `lower` pair (row 5). Punctuation around names counts: `SAM, HAWK: read` against `SAM: read` is marked, as F4 is written. Live: 221 marked rows, as the report says | same | | | RAN |
+| 19 | AGREE | all | 24,026 real mail files, HEAD against current | ACTION to not-ACTION: 0. Gained: 388 (387 by ASK, 1 the HANS file). Also 200,000 random lines, 147,577 ACTION under HEAD: 0 lost | 0 lost | | | RAN |
+| 20 | AGREE | F5 | The three suites; `git diff HEAD --stat -- PROME/tools/tests/test_owner_unconsumed.py` | 69 passed, 250 subtests passed; diff empty | same | | | RAN |
+
+- F1: MET
+- F2: NOT MET, narrowly (row 1: an ordinary lower-case word counts as the desk's name)
+- F3: MET as written (row 2 is a gap in the rule)
+- F4: MET (row 5 is a declared choice)
+- F5: tests pass and zero files lose ACTION. The step-three comparison was not rerun (that build is not in git).
+
+Note on row 1: with that one-line fix on a scratch copy, `test_action_forms.py` gave 27 passed, 2 skipped (the copy holds no mail). The real mail files were not rerun with it; the 4 live lines name their desk in capitals (READ).

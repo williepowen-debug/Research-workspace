@@ -90,6 +90,8 @@ def _asks(line):
 # `ACTION <DESK>: <ask>`, the producers' ordinary line (2026-12-23; tests/ACCEPTANCE_action_forms_2026-12-23.md).
 # The label is everything up to the first colon that is not inside a clock time (16:00).
 _LABELLED = _re.compile(r"ACTION\s((?:[^:]|(?<=\d):(?=\d))*):(.*)")
+# The same line with the word ASK or ASKS, plain, bold or a heading, its label possibly empty (`**ASK:**`, `ASK 1:`).
+_ASK_LABELLED = _re.compile(r"(?:\*\*|## )?ASKS?(?![A-Za-z0-9_])((?:[^:]|(?<=\d):(?=\d))*):(.*)")
 _JOINERS = {"AND", "OR", "FOR"}
 
 
@@ -115,29 +117,93 @@ def _addressees(label):
     return names
 
 
-def _asks_desk(line, desk):
-    """A line `ACTION <label>: <rest>` that asks something of `desk`. It is another desk's only when the label opens
-    with names, every one is a known desk, and `desk` is nowhere in the label. Any doubt counts."""
-    m = _LABELLED.match(line)
-    if not m or _NO_ASK.match(m.group(2).strip(" *")):
+def _past_brackets(s):
+    """(text outside () and [], index of the first colon outside them that is not in a clock time, or -1).
+    An unclosed bracket runs to the end of `s`."""
+    out, depth = [], 0
+    for i, c in enumerate(s):
+        if c in "([":
+            depth += 1
+        elif c in ")]" and depth:
+            depth -= 1
+            out.append(" ")
+        elif not depth:
+            if c == ":" and not (s[i - 1:i].isdigit() and s[i + 1:i + 2].isdigit()):
+                return "".join(out), i
+            out.append(c)
+    return "".join(out), -1
+
+
+def _label_asks(label, rest, desk):
+    if _NO_ASK.match(rest.strip(" *")):
         return False
-    if desk.upper() in _re.findall(r"[A-Z0-9_]+", m.group(1).upper()):
+    if desk.upper() in _re.findall(r"[A-Z0-9_]+", label.upper()):
         return True
-    names = _addressees(m.group(1))
-    return not names or not names <= known_desks()
+    names, known = _addressees(label), known_desks()
+    if not names or not names <= known:
+        return True
+    return any(w.upper() not in known | _JOINERS for w in _re.findall(r"[A-Za-z0-9_]+", _past_brackets(label)[0]))
+
+
+def _readings(line, form):
+    """[(label, rest)]: the label ending at the first colon, then, when that colon stands inside a bracketed remark
+    (`ACTION SAM (note: urgent), HAWK: ...`), the label ending at the first colon outside brackets."""
+    m = form.match(line)
+    if not m:
+        return []
+    tail = line[m.start(1):]
+    end = _past_brackets(tail)[1]
+    return [m.groups()] + ([(tail[:end], tail[end + 1:])] if end > len(m.group(1)) else [])
+
+
+def _asks_first(line, desk):
+    """A line `ACTION <label>: <rest>` that asks something of `desk`. It is another desk's only when the label opens
+    with names, every one is a known desk, every other word stands in brackets, and `desk` is nowhere in the label.
+    Any doubt counts. Either reading of the label counts: neither may lose an ask the other sees."""
+    return any(_label_asks(label, rest, desk) for label, rest in _readings(line, _LABELLED))
+
+
+def _asks_later(later, desk):
+    """An `ACTION <NAMES>: <rest>` further along a line: only for a desk its label names. Doubt never counts here."""
+    r = _readings(later, _LABELLED)
+    if not r or _NO_ASK.match(r[-1][1].strip(" *")):
+        return False
+    label = r[-1][0]
+    # The desk's name in capitals only: "the bond trade" in a later label does not name BOND (third read, row 1).
+    return desk.upper() in _re.findall(r"[A-Za-z0-9_]+", label) and bool(_addressees(label) & known_desks())
+
+
+def _asks_desk(line, desk):
+    """The label a line starts with, and each later `ACTION <NAMES>:` on a line that itself starts with an ACTION form
+    (`ACTION BOND: none required; ... ACTION TERRY: tradeability read`), one test per label. A later label must open
+    with a known desk; on any other line it is prose."""
+    if _asks_first(line, desk):
+        return True
+    if not (line.startswith(ACTION_FORMS) or _LABELLED.match(line)):
+        return False
+    return any(m.start() > len("## ") and _asks_later(line[m.start():], desk)
+               for m in _re.finditer(r"(?<![A-Za-z0-9_])ACTION\s", line))
+
+
+def _asks_ask(line, desk):
+    """A line in an ASK form that asks something of `desk`: whose it is follows the plain ACTION label's rule, for the
+    bold and heading forms too, but its label ends only at a colon outside brackets (an unclosed bracket: the first
+    colon). tests/ACCEPTANCE_pmail_followups_2026-12-24.md, R5 and F3."""
+    r = _readings(line, _ASK_LABELLED)
+    return bool(r) and _label_asks(*r[-1], desk)
 
 
 def action_typed(text, desk, lane, name=""):
     """A Direct Messaging file states its role in its name (`MSG-…__ACTION__…`, `__INFO__`), and the name wins.
     Top-level packet: a line starting with one of ACTION_FORMS in the first 4,000 bytes that asks for something, or
-    a line `ACTION <DESK>: <ask>` there that names this desk or leaves it in doubt whose it is.
+    a line `ACTION <DESK>: <ask>` or `ASK <DESK>: <ask>` there that names this desk or leaves it in doubt whose it is.
     Lane file (fallback when the delivery log lacks it): `Role: ACTION`, or front matter `action:` naming the desk."""
     role = _re.match(r"MSG-[A-Z0-9]+-\d{8}-\d+__([A-Z]+)__", name)
     if role:
         return role.group(1) == "ACTION"
     head = text[:4000]
     if not lane:
-        return any(_asks(line) or _asks_desk(line, desk) for line in head.splitlines())
+        return any(_asks(line) or _asks_desk(line, desk) or _asks_ask(line, desk) for line in head.splitlines())
     for line in head.splitlines()[:15]:
         if _re.match(r"Role:\s*ACTION\b", line):
             return True
@@ -146,8 +212,10 @@ def action_typed(text, desk, lane, name=""):
     return False
 
 
-def load_delivery(repo):
-    """{handoff_path: (ET date routed, ROLE)} from WALTER's delivery log; later rows win. Raises if unreadable."""
+def load_delivery(repo, undated=None):
+    """{handoff_path: (ET date routed, ROLE)} from WALTER's delivery log; later rows win. Raises if unreadable.
+    A row whose stamp cannot be read is left out, unless the caller passes a list as `undated`: then it is kept as
+    (None, ROLE) and its path is added to that list."""
     from zoneinfo import ZoneInfo
     et, out = ZoneInfo("America/New_York"), {}
     with open(_Path(repo) / "AGENTS/WALTER/routed/delivery_log.tsv", encoding="utf-8", errors="replace") as fh:
@@ -160,8 +228,11 @@ def load_delivery(repo):
             try:
                 stamp = _dt.datetime.fromisoformat(c[i_ts].replace("Z", "+00:00"))
             except ValueError:
-                continue
-            if stamp.tzinfo is None:
+                stamp = None
+            if stamp is None or stamp.tzinfo is None:
+                if undated is not None:
+                    undated.append(c[i_path])
+                    out[c[i_path]] = (None, c[i_role].strip().upper())
                 continue
             out[c[i_path]] = (stamp.astimezone(et).date(), c[i_role].strip().upper())
     return out

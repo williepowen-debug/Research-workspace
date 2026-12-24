@@ -1,5 +1,5 @@
 """pmail.py: index, mailbox view and search over inbox mail. Temporary trees only.
-Acceptance: PROME/tools/tests/ACCEPTANCE_pmail_index_2026-12-23.md.
+Acceptance: PROME/tools/tests/ACCEPTANCE_pmail_index_2026-12-23.md; class Followups: ACCEPTANCE_pmail_followups_2026-12-24.md.
 Run: PYTHONDONTWRITEBYTECODE=1 python3 -m unittest PROME/tools/tests/test_pmail.py
 """
 import contextlib
@@ -9,6 +9,7 @@ import io
 from pathlib import Path
 import tempfile
 import unittest
+from unittest import mock
 
 TOOLS = Path(__file__).resolve().parents[1]
 SPEC = importlib.util.spec_from_file_location("pmail", TOOLS / "pmail.py")
@@ -119,7 +120,7 @@ class PmailTests(unittest.TestCase):
             run(root, *argv)
         self.assertEqual(digest(root), before)
         tsv = run(root, "search", "sale", "--tsv").splitlines()
-        self.assertEqual(tsv[0], "date\tfrom\tto\tkind\tstate\trole\tsubject\tpath")
+        self.assertEqual(tsv[0], "date\tfrom\tto\tkind\tstate\trole\tsubject\tpath\tlogged")
         self.assertEqual(tsv[1].split("\t")[:5], ["2026-12-23", "BOND", "PROME", "packet", "filed"])
         self.assertIn("stats · 8 message(s) in 8 file(s)", run(root, "stats"))
 
@@ -192,10 +193,187 @@ class PmailTests(unittest.TestCase):
     def test_b4_between_both_directions_oldest_first(self):
         root = self.more()
         out = run(root, "between", "falcon", "BRENT")
-        self.assertIn("between FALCON and BRENT, oldest first · 3 match(es)", out)
+        self.assertIn("between FALCON and BRENT, oldest first · 3 message(s) in 3 file(s)", out)
         self.assertLess(out.index("Older note"), out.index("BRENT → FALCON"))
         self.assertLess(out.index("BRENT → FALCON"), out.index("Basra exports limited"))
         self.assertIn("  2026-12-22  BRENT → FALCON  [packet · unfiled · ACTION]  BRENT -> FALCON: a question", out)
+
+
+LOG = "AGENTS/WALTER/routed/delivery_log.tsv"
+LEGEND = "  filed = moved to processed · logged = the desk's board log names the card · neither means read"
+UNREAD = "delivery log unreadable: roles from file text"
+
+
+def put(root, rel, text):
+    f = root / rel
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_text(text, encoding="utf-8")
+
+
+def log_rows(root, *rows):
+    put(root, LOG, "timestamp_routed\trole\thandoff_path\n" + "".join(f"2026-12-22T15:00:00Z\t{role}\t{path}\n" for role, path in rows))
+
+
+class Followups(unittest.TestCase):
+    CARD = "WALTER/SIG-W-20261222-021.md"
+
+    def roles(self, root):
+        return {r["path"]: r["role"] for r in pm.records(root)[0]}
+
+    def test_r1_1_role_from_the_delivery_log(self):
+        root = tree(self)
+        top = "AGENTS/BRENT/inbox/2026-12-23_from-FALCON_basra-exports.md"
+        put(root, "AGENTS/HAWK/inbox/" + self.CARD, "# card\nRole: ACTION\n")
+        put(root, "AGENTS/SAM/inbox/" + self.CARD, "# card\nRole: ACTION\n")
+        put(root, "AGENTS/SAM/inbox/processed/WALTER/SIG-W-20261222-022.md", "# card\n")
+        log_rows(root, ("INFO", "AGENTS/BRENT/inbox/" + self.CARD), ("ACTION", "AGENTS/BRENT/inbox/" + self.CARD),   # later row wins
+                 ("ACTION", "AGENTS/BRENT/inbox/WALTER/SIG-W-20261201-003.md"),                                    # filed below the lane
+                 ("INFO", "AGENTS/SAM/inbox/WALTER/SIG-W-20261222-022.md"),                                        # filed above the lane
+                 ("INFO", "AGENTS/HAWK/inbox/" + self.CARD),
+                 ("ACTION", top), ("INFO", "AGENTS/TERRY/inbox/MSG-PROME-20260714-001__ACTION__x.md"))
+        by = self.roles(root)
+        self.assertEqual(by["AGENTS/BRENT/inbox/" + self.CARD], "ACTION")                                          # the text says INFO
+        self.assertEqual(by["AGENTS/BRENT/inbox/WALTER/processed/SIG-W-20261201-003.md"], "ACTION")
+        self.assertEqual(by["AGENTS/SAM/inbox/processed/WALTER/SIG-W-20261222-022.md"], "INFO")
+        self.assertEqual(by["AGENTS/HAWK/inbox/" + self.CARD], "INFO")                                             # the text says ACTION
+        self.assertEqual(by["AGENTS/SAM/inbox/" + self.CARD], "ACTION")                                            # no row of its own: text
+        self.assertEqual(by[top], "")                                                                              # R1.4
+        self.assertEqual(by["AGENTS/TERRY/inbox/MSG-PROME-20260714-001__ACTION__x.md"], "ACTION")
+        self.assertNotIn(UNREAD, run(root, "box", "BRENT"))
+
+    def test_r1_2_the_log_is_read_once(self):
+        root = tree(self)
+        log_rows(root)
+        with mock.patch.object(pm.ic, "load_delivery", wraps=pm.ic.load_delivery) as read:
+            run(root, "stats")
+        self.assertEqual(read.call_count, 1)
+
+    def test_r1_3_unreadable_log_is_said(self):
+        root = tree(self)
+        for text in (None, "", "wrong\tcolumns\n"):                       # absent, empty, not the log
+            if text is not None:
+                put(root, LOG, text)
+            for argv in (("box", "BRENT"), ("search", "tanker"), ("stats",), ("between", "FALCON", "BRENT")):
+                self.assertEqual(run(root, *argv).count(UNREAD), 1)
+            self.assertEqual(self.roles(root)["AGENTS/BRENT/inbox/" + self.CARD], "INFO")
+        err = io.StringIO()
+        with contextlib.redirect_stderr(err):
+            out = run(root, "box", "BRENT", "--tsv")
+        self.assertIn(UNREAD, err.getvalue())
+        self.assertNotIn(UNREAD, out)
+
+    def test_f1_a_row_with_a_bad_stamp_keeps_its_role(self):
+        root = tree(self)
+        card, old = "AGENTS/BRENT/inbox/" + self.CARD, "AGENTS/BRENT/inbox/WALTER/SIG-W-20261201-003.md"
+        put(root, LOG, "timestamp_routed\trole\thandoff_path\n"
+            f"2026-08-15T02:3xZ\tACTION\t{old}\n2026-12-22T15:00:00Z\tINFO\t{card}\n2026-12-22T15:00:00\taction\t{card}\n")
+        self.assertEqual(pm.ic.load_delivery(root), {card: (pm.dt.date(2026, 12, 22), "INFO")})      # every other caller: as before
+        bad = []
+        self.assertEqual(pm.ic.load_delivery(root, bad), {old: (None, "ACTION"), card: (None, "ACTION")})
+        self.assertEqual(bad, [old, card])
+        by = self.roles(root)
+        self.assertEqual((by[card], by["AGENTS/BRENT/inbox/WALTER/processed/SIG-W-20261201-003.md"]), ("ACTION", "ACTION"))
+        self.assertIn("delivery log: 2 row(s) with an unreadable time stamp", run(root, "stats"))
+        self.assertNotIn("time stamp", run(tree(self), "stats"))                                     # no log: said elsewhere
+
+    def test_f4_signs_count_as_a_difference(self):
+        root = tree(self)
+        for name, a, b in (("spread", "SAM: spread +5%", "HAWK: spread -5%"), ("same", "SAM:  spread +5%", "HAWK: spread +5%")):
+            put(root, f"AGENTS/SAM/inbox/2026-12-24_from-ZHAO_{name}.md", f"# {a}\n")
+            put(root, f"AGENTS/HAWK/inbox/2026-12-24_from-ZHAO_{name}.md", f"# {b}\n")
+        out = run(root, "sent", "ZHAO")
+        self.assertIn("[packet · 2 copies, 2 unfiled · subjects differ]  SAM: spread +5%", out)
+        self.assertEqual((out.count("2 copies"), out.count("subjects differ")), (2, 1))
+
+    def test_r2_1_between_merges_and_copies_flag(self):
+        root = tree(self)
+        put(root, "AGENTS/BRENT/inbox/processed/2026-12-23_from-FALCON_basra-exports.md", "# Basra exports limited\n")
+        out = run(root, "between", "FALCON", "BRENT")
+        self.assertIn("2 message(s) in 3 file(s)", out)
+        self.assertIn("FALCON → BRENT  [packet · 2 copies, 1 unfiled]", out)
+        self.assertIn("  2026-12-20  FALCON → BRENT  [packet · filed]  Older note", out)
+        every = run(root, "between", "FALCON", "BRENT", "--copies")
+        self.assertIn("3 match(es)", every)
+        self.assertEqual(every.count("basra-exports.md"), 2)
+
+    def test_r2_2_r2_3_r2_4_same_name_two_subjects(self):   # R2.2 as replaced by Amendment 1
+        root = tree(self)
+        name = "2026-12-23_from-FALCON_basra-exports.md"
+        put(root, "AGENTS/HAWK/inbox/" + name, "# Basra exports limited\n")
+        put(root, "AGENTS/SAM/inbox/" + name, "# A different packet\n")
+        put(root, "AGENTS/SAM/inbox/" + self.CARD, "# the same card under another heading\n")
+        out = run(root, "sent", "FALCON")
+        self.assertIn("2 message(s) in 4 file(s)", out)
+        self.assertIn("FALCON → BRENT, HAWK, SAM  [packet · 3 copies, 3 unfiled · subjects differ]", out)
+        self.assertIn(f"AGENTS/SAM/inbox/{name}  +2 more: --copies\n", out)
+        self.assertEqual(out.count("more: --copies"), 1)
+        cards = run(root, "sent", "WALTER", "--since", "2026-12-22")                                        # cards: by id, no mark
+        self.assertIn("1 message(s) in 2 file(s)", cards)
+        self.assertNotIn("subjects differ", cards)
+
+    def test_r2_2_desk_names_do_not_make_subjects_differ(self):
+        root = tree(self)
+        name = "2026-12-24_from-FALCON_review.md"
+        for desk in ("BRENT", "TERRY"):
+            put(root, f"AGENTS/{desk}/inbox/{name}", f"# FALCON → {desk} — oil review\n")
+        self.assertIn("FALCON → BRENT, TERRY  [packet · 2 copies, 2 unfiled]  FALCON", run(root, "sent", "FALCON"))
+        put(root, f"PROME/inbox/{name}", "# FALCON → PROME — oil review, second text\n")
+        self.assertIn("[packet · 3 copies, 3 unfiled · subjects differ]", run(root, "sent", "FALCON"))
+
+    def boards(self):
+        root = tree(self)
+        for desk in ("HAWK", "SAM", "TERRY"):
+            put(root, f"AGENTS/{desk}/inbox/{self.CARD}", "# SIG-W-20261222-021 — Gulf shipping\n")
+        put(root, "AGENTS/BRENT/inbox/WALTER/SIG-W-20261222-02.md", "# a shorter id\n")
+        put(root, "AGENTS/BRENT/board_log.tsv", "t\tsignal_id\nx\tSIG-W-20261222-021\nx\tSIG-W-20261201-003\n")
+        put(root, "AGENTS/HAWK/board/BOARD_LOG.tsv", "SIG-W-20261222-021\n")               # one directory down, capitals
+        put(root, "AGENTS/SAM/archive/board_log.tsv", "SIG-W-20261222-021\n")              # an archive
+        put(root, "AGENTS/SAM/research/old/board_log.tsv", "SIG-W-20261222-021\n")         # two directories down
+        return root
+
+    def test_r3_1_r3_2_logged_state(self):
+        root = self.boards()
+        by = {r["path"]: (r["state"], r["logged"], r["board"]) for r in pm.records(root)[0]}
+        self.assertEqual(by["AGENTS/BRENT/inbox/" + self.CARD], ("unfiled", True, True))
+        self.assertEqual(by["AGENTS/BRENT/inbox/WALTER/SIG-W-20261222-02.md"], ("unfiled", False, True))
+        self.assertEqual(by["AGENTS/BRENT/inbox/WALTER/processed/SIG-W-20261201-003.md"], ("filed", False, True))
+        self.assertEqual(by["AGENTS/HAWK/inbox/" + self.CARD], ("unfiled", True, True))
+        self.assertEqual(by["AGENTS/SAM/inbox/" + self.CARD], ("unfiled", False, False))
+        self.assertEqual(by["AGENTS/TERRY/inbox/" + self.CARD], ("unfiled", False, False))
+        self.assertIn("[signal · unfiled · logged · INFO]", run(root, "box", "BRENT"))
+        self.assertIn("[signal · 4 copies, 4 unfiled (2 logged)]", run(root, "search", "gulf"))
+        stats = run(root, "stats")
+        self.assertIn("BRENT 4 (1 logged)", stats)
+        self.assertIn("no board log found: 2 desk(s) with lane mail (SAM, TERRY)", stats)
+
+    def test_r3_3_unfiled_and_unlogged(self):
+        root = self.boards()
+        self.assertIn("4 match(es)", run(root, "box", "BRENT", "--unfiled"))
+        left = run(root, "box", "BRENT", "--all", "--unlogged")
+        self.assertIn("3 match(es)", left)
+        self.assertIn("Basra exports limited", left)                       # packets stay
+        self.assertNotIn("SIG-W-20261222-021", left)
+        self.assertNotIn("Older note", left)
+
+    def test_r3_4_legend_and_tsv_column(self):
+        root = self.boards()
+        log_rows(root)
+        for argv in (("box", "BRENT"), ("sent", "FALCON"), ("search", "tanker"), ("search", "tanker", "--copies"), ("stats",),
+                     ("new", "BRENT", "--since", "2026-12-01"), ("between", "FALCON", "BRENT")):
+            out = run(root, *argv)
+            self.assertEqual((out.splitlines()[-1], out.count(LEGEND)), (LEGEND, 1))
+        rows = [x.split("\t") for x in run(root, "box", "BRENT", "--tsv").splitlines()]
+        self.assertEqual((rows[0][-1], {len(x) for x in rows}), ("logged", {9}))
+        self.assertEqual({(x[4], x[8]) for x in rows[1:]}, {("unfiled", "yes"), ("unfiled", "")})
+
+    def test_r3_5_one_board_read_per_desk_and_nothing_written(self):
+        root = self.boards()
+        was = digest(root)
+        with mock.patch.object(pm, "board_cards", wraps=pm.board_cards) as read:
+            run(root, "stats")
+        self.assertEqual(sorted(c.args[0].name for c in read.call_args_list), ["BRENT", "HAWK", "SAM", "TERRY"])
+        run(root, "search", "tanker", "--unlogged")
+        self.assertEqual(digest(root), was)
 
 
 if __name__ == "__main__":

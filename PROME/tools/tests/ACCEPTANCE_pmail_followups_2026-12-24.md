@@ -64,7 +64,7 @@ Ordinary: R1.1, R2.1, R3.1, R4.1 to R4.3 · overlap: a lane file that is filed A
 
 Consequential: R4 changes a shared test that feeds a boot line. ONE independent reader, with counterexamples of its own, on the finished diff before any of it is called fixed. Read counts: `inbox_census` action test, read 2 of its episode (read 1 was 12/23); `pmail.py`, read 1.
 
-**State at the time of writing:** NOT IMPLEMENTED.
+**State at the time of writing:** NOT IMPLEMENTED. (Current state: § Completion note at the end.)
 
 ## Amendment 1, written before the second build step (2026-12-24 13:57 ET, `date`; PROME prome-a29)
 
@@ -107,3 +107,24 @@ The read: `PROME/reports/2026-12-24_reader-ledger_pmail/RESULT_LEDGER.md` (one O
 | F5 | all | Tests for F1 to F4. The three suites pass. Footprint again, read-only: against HEAD, files gaining ACTION and proof that ZERO lose it; and every file whose label differs between the step-three build and this one, by path |
 
 **Review.** F2 and F3 change what the action test means after the read, so ONE more read follows, bounded to this step's diff, with the reader's own counterexamples: the THIRD read of the action test's episode (12/23, today's, this one), which is the ceiling. Whatever that read leaves open is fixed only as declared residue or withheld; no fourth read without Will's word.
+
+## Completion note (2026-12-24 14:17 ET, `date`; PROME prome-a29)
+
+reads: `inbox_census` action test 3 of 3 (12/23; today's result read; today's fix read): the ceiling. `pmail.py` 2 (today's two). No further read without Will's named word.
+
+| State | What it covers |
+|---|---|
+| **IMPLEMENTED** | R1 to R5 and F1 to F5, by one shadow clone (Opus) in four steps from this file; its report: `REPORT_pmail_followups_2026-12-24.md`. Plus ONE line by PROME after the last read (below) |
+| **TESTED** | 69 tests in the three suites, run by PROME after every step and after its own line; `test_owner_unconsumed.py` unedited; three existing assertions changed, each named in the report. PROME's own old-against-new run on the live tree after the last line: 24,001 mail files, 0 lose ACTION, 388 gain it (387 by the ASK form, 1 by a later label), 3 of them unfiled (CATO 10/31, RAV 10/02, HAWK 12/24) |
+| **INDEPENDENTLY VERIFIED** | By two Opus readers with cases of their own (`PROME/reports/2026-12-24_reader-ledger_pmail/RESULT_LEDGER.md`: 4 WRONG, 11 WEAK, 21 AGREE; `FIX_LEDGER.md`: 1 WRONG, 6 WEAK, 13 AGREE). Verified: zero files lose ACTION (each reader's own run on every live file, and 200,000 random lines); R1.2 to R1.4, R2.1, R2.3 to R2.5, R3.1 to R3.6, R4.1, R4.2, R4.5, R4.6, R5.1, R5.3 to R5.5, F1, F3, F4; `load_delivery` without its new parameter returns what HEAD's returns (live log, 12 built logs, 400 random); the boot line's text is unchanged; the aged-ACTION count rises for CATO (17 to 18) and RAV (1 to 2) only |
+| **STILL UNRESOLVED / NOT VERIFIED** | **The last line is unreviewed.** The fix read found F2 not met: in a later label an ordinary lower-case word matched a desk's name (`ACTION BOND: none. ACTION TERRY on the bond trade at the open: price it` read ACTION for BOND; no live file). PROME changed one line of `_asks_later` to match the desk's name in capitals only, the fix the reader named and tried on a scratch copy, and added two cases to `test_f2_…`. That line was written after the final read: IMPLEMENTED and TESTED, never independently verified. Its failure direction is known: it can only make a later label count LESS, back toward HEAD's behaviour, and no packet that counted at HEAD depends on it. DOCKET line 1879 |
+
+**Declared residue, not fixed (dated 2026-12-24 14:17 ET; the readers' WEAK rows, by ledger and row).** None has a live unfiled case today.
+
+| Kind | Shapes |
+|---|---|
+| Requests still read as NO request | an answer that opens with "none" and then asks (R4.6; 330 live lines at most, upper bound) · a second addressee with no second ACTION word, `ACTION SAM: none; HAWK: re-read` (16 live lines, all filed) · `ASK SAM: none; ASK TERRY: read`, and ASK mixed with ACTION on one line (RESULT 7) · `ACTION BOND: none; ACTION ALL DESKS: re-check` (RESULT 8) · an unclosed bracket before a later name (RESULT 9) · an ASK or later-ACTION label with a bracketed remark and no colon until a later "Default: none" (FIX 2, 3) · a bare `## ASK` heading with no colon: 164 filed files, some of which ask nothing (builder's report, R5) · requests in bullets, quotes and mid-sentence (L7, unchanged) |
+| Text that reads as a request and is not | a first label with a date or "by Friday" after a known desk counts in every inbox holding a copy (RESULT 5; R4.2's letter) · `ASK HAWK, at your next session:` in another desk's inbox, `ASK OF TERRY:`, a numbered `ASK 1 (SAM):` (RESULT 6) · market wording such as `ASK 101.5 vs BID 101.2 at 16:00: …`, `ASK-SIDE liquidity thinned: …`, `**ASK** none. Source: …` (RESULT 10) · `**ASK — nothing to decide, one thing to track:**` (one filed packet) · a later label that names the desk only as a remark, `ACTION TERRY will copy BOND when done:` (FIX 4) |
+| The mail tool | the action test reads 4,000 characters while `pmail` reads 6,000 bytes and the boot line 8,000, so a request past a long run of multi-byte text can show in one and not the other (RESULT 11, older than this change, 0 live files) · one unreadable sub-directory hides a desk's board log (RESULT 12) · 5 delivery-log rows carry `processed/` in their own path and never match; one shows a different role (RESULT 13) · a tab in a FILE NAME breaks that TSV row (RESULT 15, older) · a later bad-stamp log row with an empty role erases an earlier ACTION for the same path (FIX 6, no live path) · a stamp of year 1 stops the tool, as it stops HEAD's loader (FIX 7, no live row) · `subjects differ` ignores letter case when removing desk names (FIX 5) · the `logged` mark has no live case today (0 of 113 unfiled cards) · searches take about 5.5 seconds against 3.7 before |
+
+**What the request filter is now.** `pmail.py --action` and the role word see the ACTION forms, the ASK forms, a later ACTION label that names the desk, and WALTER's delivery-log role for lane files. It is still NOT a complete work list: the first row of the residue table is what it misses. A desk still reads its whole inbox.
