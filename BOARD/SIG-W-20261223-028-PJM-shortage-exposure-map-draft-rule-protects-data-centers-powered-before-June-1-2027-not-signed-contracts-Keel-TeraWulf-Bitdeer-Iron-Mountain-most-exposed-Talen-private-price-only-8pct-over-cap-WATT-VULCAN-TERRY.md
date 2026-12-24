@@ -20,6 +20,8 @@ word_count: 934
 dispatch_note: "Will request 18:35 ET. Builds on 20261222-016, 20261222-019, 20261223-012."
 event_window: "open"
 ---
+> ⚠️ **CORRECTED 2026-12-24 → `SIG-W-20261224-005`:** TeraWulf's exposure is UNKNOWN (its Kentucky utility supplies itself outside the auction); Digital Realty's own remaining spend is $1.94B, not $3.2B (all partners); Keel puts both substations in 2027. Direction: WEAKENS the ranking below Keel. The June 1, 2027 line and Talen ownership HOLD (WATT).
+
 # PJM shortage, who is exposed: PJM's draft would protect data centers powered before June 1, 2027, not signed contracts; Keel, TeraWulf, Bitdeer and Iron Mountain rank highest; the one private power price found is only 8% over the auction cap
 
 # Who is exposed to PJM's power shortage: PJM's draft protects data centers by the date power flows, not by a signed contract. First pass, researched on Will's word (18:35 ET)

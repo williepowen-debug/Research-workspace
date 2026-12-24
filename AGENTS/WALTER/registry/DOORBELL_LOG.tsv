@@ -1321,3 +1321,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-23	TERRY	SIG-W-20261223-028	NONE	L1-UNKNOWN	NO	NA	NA	NA		Remote Control off; no session evidence read
 2026-12-24	FALCON	SIG-W-20261224-001	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 13:05Z shows PROME and DAEDALUS only; IN-FLIGHT row 12/20 is not liveness
 2026-12-24	CORAL	SIG-W-20261224-003	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 13:05Z shows PROME and DAEDALUS only; no CORAL session evidence
+2026-12-24	VULCAN	SIG-W-20261224-005	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 2026-12-24T13:13:12Z shows PROME and DAEDALUS only; WATT already sent this desk its own packet
+2026-12-24	TERRY	SIG-W-20261224-005	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 2026-12-24T13:13:12Z shows PROME and DAEDALUS only; WATT already sent this desk its own packet

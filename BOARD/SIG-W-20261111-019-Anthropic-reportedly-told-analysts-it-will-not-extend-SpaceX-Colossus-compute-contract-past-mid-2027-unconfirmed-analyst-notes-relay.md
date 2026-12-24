@@ -21,6 +21,8 @@ dispatch_note: "Will bookmark. Dup grep: SpaceX on 20261105-047 (Apollo GPU leas
 verify_research_verdict: "INDETERMINATE"
 event_window: "open"
 ---
+> ⚠️ **CORRECTED 2026-12-23 → `SIG-W-20261223-021`** (banner added 2026-12-24, missed that night): the $1.25B a month row is superseded. Anthropic's prospectus gives up to $120.5B into 2029, about $3.1B a month at full delivery. Direction: STRENGTHENS SpaceX's reliance on Anthropic's rent.
+
 # Anthropic reportedly told sell-side analysts it will not extend its SpaceX (Colossus) compute contract beyond mid-2027; source is analyst-meeting notes relayed on X, unconfirmed by either company; SpaceX's filed terms already allow 90-day cancellation after initial periods ending January and March 2027
 
 **The claim** (Will's bookmark: @liquidtrading, 12:28Z 11/11, "JUST IN: Anthropic says contract with SpaceX will not be extended beyond the middle of next year"). WALTER traced it: sell-side meeting notes posted by @jukan05 on Wednesday, relayed by Tesla North; **neither Anthropic nor SpaceX has confirmed it**. Not a company statement.
