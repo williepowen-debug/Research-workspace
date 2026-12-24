@@ -19,3 +19,4 @@ receipt_date	correction_id	action	note
 2026-12-22T21:08Z	COR-20261219-09	NO-OP	scope=WATT holds no SpaceX debt figure on any surface; 
 2026-12-22T21:08Z	COR-20261220-13	NO-OP	scope=WATT holds no Bank OZK figure on any surface; 
 2026-12-22T21:08Z	COR-20261220-14	APPLIED	artifact=AGENTS/WATT/workbook/KB.tsv#KB-WATT-290; validation_ref=NONE; 
+2026-12-24T13:06Z	COR-20261222-20	NO-OP	scope=no WATT surface cites the Fitch mortgage servicer line; 

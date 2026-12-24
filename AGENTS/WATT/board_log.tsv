@@ -225,3 +225,12 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-22T21:08:19Z	SIG-W-20261221-003	noted	INBOX_WALTER	Nscale Monarch frame collapse, unverified; VULCAN grades. KB-290.
 2026-12-22T21:08:19Z	SIG-W-20261222-005	info-only	INBOX_WALTER	Poland PSE website attack; no US grid channel.
 2026-12-22T21:08:19Z	SIG-W-20261222-008	acted	INBOX_WALTER	Rows 6, 7, 8, 13: PJM auction read at the primary, KB-286; rest logged KB-290.
+2026-12-24T13:06:28Z	SIG-W-20261222-016	noted	INBOX_WALTER	Auction result already read at the primary, KB-286/287.
+2026-12-24T13:06:28Z	SIG-W-20261222-019	noted	INBOX_WALTER	PJM statement; KB-296.
+2026-12-24T13:06:28Z	SIG-W-20261222-020	info-only	INBOX_WALTER	Fitch correction; no WATT surface cites it; COR-20261222-20 NO-OP.
+2026-12-24T13:06:28Z	SIG-W-20261222-023	noted	INBOX_WALTER	Vistra 12,529 MW, confirmed at 8-K; KB-296.
+2026-12-24T13:06:28Z	SIG-W-20261222-026	noted	INBOX_WALTER	ERCOT closures title only; X-energy feasibility; KB-296.
+2026-12-24T13:06:28Z	SIG-W-20261223-007	info-only	INBOX_WALTER	PJM row repeats KB-287 (set-aside capacity).
+2026-12-24T13:06:28Z	SIG-W-20261223-012	noted	INBOX_WALTER	Market monitor call, not binding; KB-296.
+2026-12-24T13:06:28Z	SIG-W-20261223-020	noted	INBOX_WALTER	Transformer shortfall and retail price; KB-296.
+2026-12-24T13:06:28Z	SIG-W-20261223-028	acted	INBOX_WALTER	June 1 line and Talen ownership confirmed; ranking checked; KB-292 to 295.
