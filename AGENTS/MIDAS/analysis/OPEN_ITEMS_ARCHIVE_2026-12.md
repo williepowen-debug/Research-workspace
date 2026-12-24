@@ -1,5 +1,12 @@
 # MIDAS open items, archive December 2026
 
+## Item 1, dates as written 12/21 (moved verbatim 2026-12-24 after they were done)
+
+1. **Next dates:**
+   - **Done Mon 12/21 (09:30 ET):** MIDAS-22 graded MISS, 345,150 t (item 6, KB-365); issuer GLD closes 333.99 (12/18) and 334.40 (11/27), the same as the vendor: the 11/27 → 12/18 test stays NOT MET (KB-366). Copper red at or below $5.552 at today's close (not graded this session).
+   - **Thu 12/24:** weekly contract-map review (PLF27 27,165 lots against PLJ27 15,286 on 12/18, 1.8x, down from 4.2x on 12/10; January's first notice is at month end, so a roll to PLJ27 is likely). **Gold window 12/04 → 12/25** (rule 3): Christmas has no close, so it reads as of 12/24, the watch's Friday-as-of practice; base real 2.90, GLD 346.91. State the hold's state (WQ-902 A); if it is off, that window counts (WQ-910 A).
+   - **Copper (rule 8, no latch), red at or below:** $5.552 (12/21), $5.488 (12/22), $5.512 (12/23), $5.496 (12/24), $5.392 (12/28), $5.368 (12/29). Re-read at each close this desk grades.
+
 ## Item 1a as written before the 12/16 close (moved verbatim 2026-12-16 after it was done)
 
 1a. **Wed 12/16, after the close, two lines that can fire (DOCKET L1671; cite it in the packet):**

@@ -2,6 +2,13 @@
 
 Session notes moved verbatim from `SCRATCH.md`, newest first.
 
+## Session of 2026-12-21 (moved 2026-12-24 16:18 ET by MIDAS)
+
+**Last session, December 21, from 09:26 ET (`date`; end = the closeout commit time; Claude Code, Opus 5.5; spawned by PROME prome-4f8, DOCKET L1713 and L1012):**
+- MIDAS-22 MISS: LME copper 345,150 t on 12/18 (Westmetall MIRROR, first retrieval 12/21) against 350,000 t (KB-365).
+- Issuer GLD closes 333.99 (12/18) and 334.40 (11/27) match the vendor: the 11/27 → 12/18 test stays NOT MET; trust +14.24 t on 12/18 (KB-366).
+- Inbox 1 of 1 filed (Los Bronces halt, combo:copper-disruption, KB-367). No close read; no score moved (13/20).
+
 ## Session of 2026-12-18 (moved 2026-12-21 09:30 ET by MIDAS)
 
 **Last session, December 18, from 17:02 ET (`date`; end = the closeout commit time; Claude Code, Opus 5.5; spawned by PROME prome-f62, label midas-wake-f62, DOCKET L1625):**

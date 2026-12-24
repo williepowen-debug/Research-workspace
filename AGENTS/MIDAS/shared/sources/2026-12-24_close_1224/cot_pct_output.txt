@@ -1,0 +1,8 @@
+as-of 2026-12-21 against the frozen references
+gold 45.8065 n 868 pct 84.45
+silver 10.4602 all n 872 pct 20.41
+silver 10.4602 2022+ n 246 pct 14.63
+platinum 1.3074 all n 872 pct 4.24
+platinum 1.3074 2022+ n 246 pct 8.54
+palladium -44.4309 all n 872 pct 8.72
+palladium -44.4309 2022+ n 246 pct 30.89

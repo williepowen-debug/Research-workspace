@@ -2,6 +2,29 @@
 
 Bottom lines and superseded STATUS text moved verbatim from `STATUS.md`, newest first.
 
+## Header and bottom lines of 2026-12-21 and 2026-12-18 (moved 2026-12-24 16:18 ET by MIDAS)
+
+**Updated 2026-12-21 09:30 ET (Monday, before the US open; no score re-read, no close graded): MIDAS-22 graded MISS, LME copper stock 345,150 t on 12/18 against the 350,000 t line (KB-365). The issuer's GLD archive confirms the 12/18 close at $333.99 and the 11/27 base at $334.40, so the gold test stays NOT MET; the same file shows the trust +14.24 t on 12/18 (KB-366). Scores unchanged, 13 of 20.**
+
+**Previous update 2026-12-18 17:09 ET (Friday after the close): every band re-read on the 12/18 closes. The three-week gold test 11/27 → 12/18 was NOT MET (real +5 bp, GLD $333.99 against $334.40; KB-356). Copper $5.47 is RED, I1 3, after one ORANGE close at 2 on 12/17 (KB-357). Total 13 of 20.** Futures prices are the 12/18 session's vendor daily bars read 17:03 ET (MIRROR, last trade, not exchange settlements; the vendor replaces them by the next session with settlement-window figures, KB-358). The one action list is `OPEN_ITEMS.md` § Open now.
+
+**December 21, 09:30 ET (Monday, before the US open):** The copper-stock forecast (MIDAS-22) missed: LME stocks were 345,150 t on 12/18, 4,850 t short of the 350,000 t line, so the November jump was a burst, not a run (we priced it at 35%). Stocks are still 48% above normal, half way to the +100% that would confirm a demand collapse. The gold fund's own figures confirm Friday's failed gold test ($333.99 against $334.40), and show the fund added 14.24 t of gold on Friday, the first inflow after weeks of outflows; one day is not a return. No score moved; the total stays 13 of 20. Next: the copper red line at today's close ($5.552) and Thursday's review.
+
+Intraday 09:29 ET, vendor quotes about 10 minutes late, changes against the vendor's prior-session figure (MIRROR, not graded): gold GCG27 $3,642.50 (−0.96%); silver SIH27 $42.54 (−1.38%); platinum PLF27 $1,316.10 (−0.34%); palladium PAH27 $914.00 (−0.47%); copper HGH27 about $5.497, quote unverified by the tool, under today's $5.552 red line (graded only at the close). Drivers: none sourced this morning.
+
+**December 18, 17:09 ET (Friday after the close):** Gold's three-week test failed by 41 cents: real yields rose 5 bp, but GLD closed at $333.99 against the $334.40 it had to beat. Gold's score stays 2, as it would have on a pass, because gold is under $4,050 with the real 10-year at 2.84%. Copper closed at $5.47, under the day's red line of $5.496, so it scores 3 and the total is 13 of 20. It scored 2 on Thursday at almost the same price: the three-month comparison is moving, not the market. LME stocks (+46%, 12/17) do not confirm a demand collapse (+100%). The gold fund lost another 3.78 t on 12/17, to 1,024.96 t, its lowest since 8/14, on a day gold rose: the holder has not come back. Next: MIDAS-22 and the issuer's GLD close on Mon 12/21; the next gold test ends on Christmas and reads 12/24.
+
+Gold: **GCG27 Feb2027 $3,675.50/oz [Dec18, MIRROR]**, −1.58% vs Dec17 ($3,734.60); GLD −2.00% on the week. Driver: firm dollar (106.44) and an expected January hike (wire summaries, not checked at source).
+Silver: **SIH27 Mar2027 $43.14/oz [Dec18, MIRROR]**, −1.33% vs Dec17 ($43.72). Driver: followed gold; GSR 85.31 on the March pair, yellow.
+Platinum: **PLF27 Jan2027 $1,321.40/oz [Dec18, MIRROR]**, +0.16% vs Dec17 ($1,319.30); April (PLJ27) $1,320.70. Driver: none sourced; Northam sale process and the Mimosa stake are ownership news, not supply (KB-363).
+Palladium: **PAH27 Mar2027 $925.00/oz [Dec18, MIRROR]**, +0.16% vs Dec17 ($923.50). Driver: none sourced; no supply news held.
+
+## THESIS.md § I1 paragraph of 2026-12-16 and § I2 paragraph of 2026-12-15 (moved 2026-12-24 by MIDAS)
+
+**Update, December 16 (12/16 closes, KB-352):** I1 was **3**, the first close under WQ-918 B. HGH27 $5.34: −21.01% over three months (base $6.76, 9/17), −16.58% vs the 200-day average, RED on the three-month measure. The price rose 0.4% on the day: 1 → 2 is the rule, 2 → 3 is the −20% line moving from $5.288 to $5.408. It moves on to $5.432 (12/17), $5.496 (12/18) and $5.552 (12/21), so a flat price stays red. LME 338,250 t (12/15), +45.0%, yellow: no confirmation of a demand collapse. China's November output, retail sales and investment came in under forecast (KB-339). The 12/15 paragraph is in `analysis/STATUS_ARCHIVE_2026-12.md`.
+
+**Update, December 15 (12/15 closes, KB-341):** I2 stays **4**: PPLT d200 −25.34%, PALL −30.44%, both red. No confirmed SA or Russia outage. COT (as-of 12/08): Pt 3.10%, Pd −44.75%.
+
 ## Header and bottom line of 2026-12-16 17:04 ET (moved 2026-12-18 17:09 ET by MIDAS)
 
 ⚠️ The 12/16 day changes below rest on 17:01 ET last trades; KB-358 corrects them.

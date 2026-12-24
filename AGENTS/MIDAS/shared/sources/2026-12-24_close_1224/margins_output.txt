@@ -1,0 +1,11 @@
+native-precision margins, Yahoo unadjusted, 12/24
+copper last 2026-12-24 5.513500213623047 63 back 2026-09-25 6.870500087738037 red line 5.49640007019043 chg % -19.751107732854322
+copper 60d daily sigma % 1.6906722671404792
+12/28 line native 5.390000152587891 needs % -2.239957490706268
+days in last 60 at or below that move 7
+PPLT 2026-12-24 12.510000228881836 sma200 15.6226 d200 % -19.924 red at or below 12.498 splits {Timestamp('2026-05-18 09:30:00-0400', tz='America/New_York'): 10.0}
+  last closes [11.97, 11.91, 12.2, 12.51]
+PALL 2026-12-24 16.860000610351562 sma200 22.8038 d200 % -26.065 red at or below 17.1038 splits {Timestamp('2026-05-18 09:30:00-0400', tz='America/New_York'): 5.0}
+  last closes [16.59, 16.4, 16.7, 16.86]
+SLV 2026-12-24 38.29999923706055 sma200 56.8714 d200 % -32.655 red at or below 45.526 splits {Timestamp('2008-07-24 09:30:00-0400', tz='America/New_York'): 10.0}
+  last closes [37.9, 37.42, 37.86, 38.3]

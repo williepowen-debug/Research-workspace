@@ -36,3 +36,6 @@ report_date	metal	code	open_interest	nc_long	nc_short	net_nc_long	net_over_oi_pc
 2026-12-16	silver	084691	112728	33868	20341	13527	11.9997	2026-12-18	MIDAS	KB-MIDAS-359: read at publicreporting.cftc.gov (6dca-aqww); CFTC twice weekly from 12/16; 23.74 pct frozen ref. Context only.
 2026-12-16	platinum	076651	103415	32336	30357	1979	1.9136	2026-12-18	MIDAS	KB-MIDAS-359: read at publicreporting.cftc.gov (6dca-aqww); CFTC twice weekly from 12/16; 4.82 pct frozen ref. Context only.
 2026-12-16	palladium	075651	29710	11448	24650	-13202	-44.4362	2026-12-18	MIDAS	KB-MIDAS-359: read at publicreporting.cftc.gov (6dca-aqww); CFTC twice weekly from 12/16; 8.72 pct frozen ref. Context only.
+2026-12-21	silver	084691	113162	32444	20607	11837	10.4602	2026-12-24	MIDAS	KB-MIDAS-372: read at www.cftc.gov (cot_metals.py); 20.41 pct frozen ref. Context only.
+2026-12-21	platinum	076651	94309	31883	30650	1233	1.3074	2026-12-24	MIDAS	KB-MIDAS-372: read at www.cftc.gov (cot_metals.py); 4.24 pct frozen ref. Context only.
+2026-12-21	palladium	075651	28802	11187	23984	-12797	-44.4309	2026-12-24	MIDAS	KB-MIDAS-372: read at www.cftc.gov (cot_metals.py); 8.72 pct frozen ref. Context only.

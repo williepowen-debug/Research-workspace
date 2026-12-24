@@ -141,8 +141,14 @@ ETF_PROXIES = {"GLD": "Gold ETF", "SLV": "Silver ETF", "CPER": "Copper ETF",
 #      SIH27 31,189 vs SIK27 2,667 · HGH27 28,290 vs HGK27 2,693 · PLF27 27,165 vs PLJ27
 #      15,286 (1.8x, was 4.2x on 12/10; stays, but January platinum's first notice is at
 #      month end, so expect PL -> PLJ27 on 12/24) · PAH27 4,702 vs PAM27 153 -> unchanged.
+#      REVIEW + ROLL 2026-12-24 (Yahoo volumes read 16:13 ET, after the 13:45 ET half-day close;
+#      12/22 and 12/23 repeat each other, rule 1): GCG27 61,849 vs GCJ27 5,869 · SIH27 25,240 vs
+#      SIK27 2,617 · HGH27 19,811 vs HGK27 1,941 · PAH27 3,005 vs PAM27 37 -> unchanged. PLF27
+#      18,067 vs PLJ27 12,604 (1.4x): January still leads on volume, but its first notice is
+#      12/31 and vendor open interest is 15,041 vs 59,709, so ROLLED PL -> PLJ27 before notice.
+#      The PL row is a quote only; no score, rule or forecast reads it.
 FRONT_MONTHS = {"GC=F": "GCG27.CMX", "SI=F": "SIH27.CMX", "HG=F": "HGH27.CMX",
-                "PL=F": "PLF27.NYM", "PA=F": "PAH27.NYM"}
+                "PL=F": "PLJ27.NYM", "PA=F": "PAH27.NYM"}
 # --- Gold/silver ratio pair (WQ-839 A, Will 2026-12-05 23:29 ET, PROME/WILL_QUEUE.md
 # § RECENTLY DONE): both legs on the March contracts, rolled whenever silver's busiest
 # month rolls (both legs move to silver's new lead month together, at the weekly
@@ -150,7 +156,7 @@ FRONT_MONTHS = {"GC=F": "GCG27.CMX", "SI=F": "SIH27.CMX", "HG=F": "HGH27.CMX",
 # the prior settled vendor row, never the newest row); the 85/90/95 lines unchanged.
 # February gold stays the $4,050 rule's contract (WQ-769 A); that is not this pair.
 GSR_PAIR = {"GC=F": "GCH27.CMX", "SI=F": "SIH27.CMX"}
-FRONT_MONTHS_REVIEW_ON = "2026-12-24"  # chosen weekly maintenance date, not an expiry
+FRONT_MONTHS_REVIEW_ON = "2026-12-31"  # chosen weekly maintenance date, not an expiry
 MAX_PRIOR_BAR_AGE_DAYS = 7  # source freshness bound, not a market alarm level
 # A pointer carrying under this share of the explicit month's volume is DYING.
 DYING_VOL_SHARE = 0.05

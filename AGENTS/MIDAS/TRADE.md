@@ -1,7 +1,7 @@
 # MIDAS — TRADE
 # LIVE ledger.
-Last real data refresh: 2026-12-18 (outlook-line table: the trust row, issuer tonnes through 12/17, and the dollar row, DXY vendor through 12/18; PRIMARY Treasury real 10Y through 12/15 in the other rows; the October 28 channel table below is history).
-Last attention check: 2026-12-18
+Last real data refresh: 2026-12-24 (outlook-line table: the trust row, issuer tonnes through 12/23, the dollar row, DXY vendor, and the rates row, PRIMARY Treasury, through 12/24; the October 28 channel table below is history).
+Last attention check: 2026-12-24
 Content reconciliation: 2026-11-30 key-file sweep (scores re-graded on the 11/27 closes, unchanged; the settlement-source line above corrected to Will's 11/29 rulings; the October research paragraphs and October 28 table below remain labelled history). Earlier: 2026-11-29 fix-now session (outlook lines refreshed, three-month lean NEUTRAL since 11/27, position paragraph FROZEN). Earlier: 2026-11-06 WQ-451 grade. Earlier: 2026-10-28 catch-up (Fed hold, close refresh, ICSG/First Quantum/BEA checks, WQ-522 retired); no new broker-position reconciliation.
 
 ## Current scope and status
@@ -12,7 +12,7 @@ The former July/August updates, superseded attribution bands and August "trigger
 
 ## Current research relevant to construction
 
-**Current (12/15):** the per-channel current state is in STATUS and at the top of each THESIS section; composite 11/20; no trade-shaped idea routed. The October paragraphs and table below are history, kept for the outlook-line context.
+**Current (12/24):** the per-channel current state is in STATUS and at the top of each THESIS section; composite 12/20; no trade-shaped idea routed. The October paragraphs and table below are history, kept for the outlook-line context.
 
 **October 28 catch-up:** [report](shared/research/2026-10-28_catch-up.md). Fed held 10/28 with two dissents for a hike; December hike still priced (MEDIA). Gold firmed and GLD's trust added metal, an early hint only. Copper's China-demand signals strengthened while First Quantum trades copper output for acid. Palladium made a 16-month fund low. **No trade-shaped idea, no registered trigger fire.** WQ-522's unregistered M1 successor draft is retired.
 
@@ -45,9 +45,9 @@ The October 20 outlook uses GLD $379.69 on October 19, with LOW-confidence ASSUM
 |---|---|---|
 | One-month downside: GLD close **< $360.71** | **CROSSED** at issuer closes $355.78 (October 30) and $359.26 (November 3), and below it again from November 12; issuer $322.87 on November 20, when the window closed | Window closed. MIDAS-11 HIT, graded 11/27 on the issuer 11/20 row (KB-292). A one-month line, so it withdrew no lean. |
 | One-month upside: GLD close **> $391.08** | Not crossed; window closed November 20 (issuer $322.87) | Window closed, not crossed. |
-| Three-month accumulation: trust **< 1,035.70 tonnes** | **CROSSED** November 20 at 1,034.43 tonnes (issuer); below the line at every issuer close since, highest 1,034.43, and 1,024.96 tonnes December 17, the lowest since August 14 | **Fired: the positive three-month lean is withdrawn to NEUTRAL** (KB-293, 11/27); TERRY sent the withdrawal 11/27. MIDAS-12 untouched. |
-| Three-month rates: real 10Y **≥ 3.00% on 5 consecutive Treasury prints** | PRIMARY high 2.95% (December 3); 2.77% December 15 | Not met; the lean is already neutral. |
-| Three-month dollar: DXY **≥ 105 on 5 consecutive closes** | **Five closes in a row:** 105.67, 105.51, 105.92, 105.72, 106.58 (December 10, 11, 14, 15, 16), vendor daily mirror read December 16 17:01 ET; still above 105 on December 17 and 18 (106.44) | **FIRED December 16 (KB-353).** The lean was already neutral (November 27), so no score, lean, forecast or position moves. Reported to PROME and TERRY December 16. |
+| Three-month accumulation: trust **< 1,035.70 tonnes** | **CROSSED** November 20 at 1,034.43 tonnes (issuer); below the line at every issuer close through December 17 (1,024.96, the lowest since August 14); back above it from December 18 (1,039.20) to December 23 (1,036.93) | **Fired: the positive three-month lean is withdrawn to NEUTRAL** (KB-293, 11/27); TERRY sent the withdrawal 11/27. No written rule restores the lean when the trust recovers; it stays NEUTRAL (KB-376). MIDAS-12 untouched. |
+| Three-month rates: real 10Y **≥ 3.00% on 5 consecutive Treasury prints** | PRIMARY high 2.95% (December 3); 2.87% December 24 | Not met; the lean is already neutral. |
+| Three-month dollar: DXY **≥ 105 on 5 consecutive closes** | **Five closes in a row:** 105.67, 105.51, 105.92, 105.72, 106.58 (December 10, 11, 14, 15, 16), vendor daily mirror read December 16 17:01 ET; still above 105 at every close through December 24 (106.06) | **FIRED December 16 (KB-353).** The lean was already neutral (November 27), so no score, lean, forecast or position moves. Reported to PROME and TERRY December 16. |
 | Three-month selling: a **second LIQUIDATION-class day by November 5 AND cumulative tonnes ≤ −20 since September 30** | Window closed November 5, not met: no second LIQUIDATION-class day (October 30 failed the tonnes leg) and −15.19 tonnes since September 30 | Graded at `gold/research/2026-11-06_WQ451-L1-grade.md`. |
 
 If any existing three-month invalidation fires, the standing action is to withdraw the positive lean to neutral and report to PROME/TERRY. **The accumulation line fired on November 20; the lean was withdrawn to NEUTRAL and reported on November 27.** This review does not grade an unobserved day or reanchor the outlook.

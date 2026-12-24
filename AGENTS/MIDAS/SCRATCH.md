@@ -1,13 +1,13 @@
 # MIDAS — SCRATCH
 
-**Pick up here:** the action list is `OPEN_ITEMS.md` § Open now (the only list since 2026-11-30). Next: **Thu 12/24 (DOCKET L1758), map review and the gold window read as of 12/24** (item 1); copper's red line at each close this desk grades. Current scores and rules: `STATUS.md` § Current state.
+**Pick up here:** the action list is `OPEN_ITEMS.md` § Open now (the only list since 2026-11-30). Next: **Mon 2027-01-04, on the 12/31 closes** (item 1: gold window, MIDAS-18/19, map review); copper's red line at each close this desk grades. Current scores and rules: `STATUS.md` § Current state.
 
-**Last session, December 21, from 09:26 ET (`date`; end = the closeout commit time; Claude Code, Opus 5.5; spawned by PROME prome-4f8, DOCKET L1713 and L1012):**
-- MIDAS-22 MISS: LME copper 345,150 t on 12/18 (Westmetall MIRROR, first retrieval 12/21) against 350,000 t (KB-365).
-- Issuer GLD closes 333.99 (12/18) and 334.40 (11/27) match the vendor: the 11/27 → 12/18 test stays NOT MET; trust +14.24 t on 12/18 (KB-366).
-- Inbox 1 of 1 filed (Los Bronces halt, combo:copper-disruption, KB-367). No close read; no score moved (13/20).
+**Last session, December 24, from 16:13 ET (`date`; end = the closeout commit time; Claude Code, Opus 5.6; spawned by PROME prome-a29, DOCKET L1758):**
+- Gold rail 12/04 → 12/25 NOT MET, both legs down (KB-368). Copper orange, I1 2; total 12/20 (KB-369). PPLT out of red by one cent, I2 still 4 (KB-370).
+- Platinum quote row rolled to April (PLJ27) before January's 12/31 first notice; January still led on volume (KB-371). COT as-of 12/21 read (KB-372).
+- Inbox 3 of 3 filed (KB-373 to KB-375). Packet to TERRY on Los Bronces and platinum.
 
-**Earlier session (12/18):** moved verbatim 2026-12-21 to `analysis/SCRATCH_ARCHIVE_2026-12.md`.
+**Earlier sessions (12/21, 12/18):** moved verbatim 2026-12-24 and 2026-12-21 to `analysis/SCRATCH_ARCHIVE_2026-12.md`.
 
 **Earlier sessions (12/16 twice, 12/15, 12/13):** moved verbatim 2026-12-18 to `analysis/SCRATCH_ARCHIVE_2026-12.md`.
 
