@@ -1,0 +1,78 @@
+{
+  "tier_a": [
+    {
+      "vendor": "Lambda",
+      "tier": "on_demand",
+      "gpu_model": "H100_SXM",
+      "unit": "USD_per_GPU_hour",
+      "price_basis": "spot",
+      "price": 4.59,
+      "vintage": "UNSPECIFIED",
+      "read_on": "2026-12-24",
+      "url": "https://lambda.ai/pricing",
+      "_note": "Instances pricing, 8x plan: NVIDIA HGX H100 80 GB $4.59/GPU-hr (spec 9.3). Re-read at slot 16:44 ET 12/24 after the 13:00 ET close (curl, browser-style client name, page sha256 f3fefbf6). No effective-date banner, so vintage UNSPECIFIED with read_on. 1-Click Clusters ($6.16 at 16 GPU) fail C3, not used."
+    },
+    {
+      "vendor": "CoreWeave",
+      "tier": "on_demand",
+      "gpu_model": "H100_SXM",
+      "unit": "USD_per_GPU_hour",
+      "price_basis": "spot",
+      "price": 8.07,
+      "vintage": "2026-12-24",
+      "url": "https://www.coreweave.com/pricing",
+      "num_gpus": 8,
+      "divisor": 8,
+      "node_price": 64.56,
+      "_note": "NVIDIA HGX H100 'On-Demand Price: $64.56 / Hour' -> /8 = $8.07. Re-read at slot 16:44 ET 12/24 after the 13:00 ET close (curl, browser-style client name, page sha256 d57d0466). Spot Price $22.24 per node not used. Vintage = read date."
+    },
+    {
+      "vendor": "Nebius",
+      "tier": "on_demand",
+      "gpu_model": "H100_SXM",
+      "unit": "USD_per_GPU_hour",
+      "price_basis": "spot",
+      "price": 4.5,
+      "vintage": "2026-12-24",
+      "url": "https://nebius.com/prices",
+      "_note": "NVIDIA HGX H100 on-demand $4.50 (preemptible 'from $0.79' not used). Re-read at slot 16:44 ET 12/24 after the 13:00 ET close (curl, browser-style client name, page sha256 3997d333). Vintage = read date."
+    },
+    {
+      "vendor": "Crusoe",
+      "tier": "on_demand",
+      "gpu_model": "H100_SXM",
+      "unit": "USD_per_GPU_hour",
+      "price_basis": "spot",
+      "price": 4.5,
+      "vintage": "2026-12-24",
+      "url": "https://crusoe.ai/cloud/pricing/",
+      "_note": "On-demand column, H100 80GB HGX $4.50 / GPU-hr, mapped by list order (B300 $9.90, B200 $8.50, H200 $5.40, H100 $4.50). Re-read at slot 16:44 ET 12/24 after the 13:00 ET close (curl, browser-style client name, page sha256 77bb252b). Managed-inference H100 $6.30 not used. Vintage = read date."
+    }
+  ],
+  "tier_d": [
+    {
+      "vendor": "SDH100RT",
+      "tier": "index",
+      "gpu_model": "H100_SXM",
+      "unit": "USD_per_GPU_hour",
+      "price_basis": "term_normalized",
+      "price": 3.17,
+      "segment": "neo-cloud",
+      "vintage": "2026-12-24",
+      "url": "https://www.silicondata.com/products/silicon-index/h100",
+      "_note": "Daily table row 'Dec 24, 2026 3.17', updated Dec 24, 2026 (3.19 at 12/18 and 12/23). Re-read at slot 16:44 ET 12/24 after the 13:00 ET close (curl, browser-style client name, page sha256 bda72768). The FAQ's $2.53 is stale text, not used."
+    },
+    {
+      "vendor": "OCPI-H100",
+      "tier": "index",
+      "gpu_model": "H100_SXM",
+      "unit": "USD_per_GPU_hour",
+      "price_basis": "term_normalized",
+      "price": 2.58,
+      "segment": "all",
+      "vintage": "2026-12-23",
+      "url": "https://data.ornn.com/preview",
+      "_note": "'$2.58 ... on the OCPI-H100 settle of December 23, 2026' (was $2.52 settled 12/17; $2.79 on 12/22). Read at data.ornn.com/markets/h100-sxm, same index. Re-read at slot 16:44 ET 12/24 after the 13:00 ET close (curl, browser-style client name, page sha256 c08642b0)."
+    }
+  ]
+}
