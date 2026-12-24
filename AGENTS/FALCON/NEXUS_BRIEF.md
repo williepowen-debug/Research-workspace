@@ -1,14 +1,15 @@
 # FALCON — NEXUS Brief
 
-**Status:** 🔴 B 1 / C 14 / D 85 HELD 12/22 (weekly review); convergence 43/50; ship losses 7. GATE-FALCON-001 leg 2 NOT MET, 110.8% on 12/21. Casualty indicator RED on the 30-day death rate (8 against 3), moves no mark. Ships now hit off Khor Fakkan, Sohar and in Basra's transfer area; no operator states a stop. Prior status: git history of this file.
+**Status:** 🔴 B 1 / C 14 / D 85 HELD 12/22 (weekly review); convergence 43/50; ship losses 7. GATE-FALCON-001 leg 2 NOT MET, 110.8% on 12/21. Casualty indicator RED on the 30-day death rate (8 against 3), moves no mark. Ships now hit off Khor Fakkan, Sohar, Shinas and in Basra's transfer area; crew casualties off Oman 12/24; no operator states a stop. Prior status: git history of this file.
 **Domain:** Iran/Gulf, Hormuz, Houthi/Red Sea and Iraq/PMF theater inputs.
 **Recent thesis pivot:** Crude-premium letter failed via route loss → composition still lacks demonstrated net barrel loss (September 28 / v3.0 October 1); v3.1 November 6 moves the live test to FAL-08, a STATED loss; no new pivot.
-**As of:** 2026-12-23 12:17 EST (`date`; card SIG-W-20261223-011, PROME prome-ebe) | STATUS commit: `e7ebd0140a` | Basra 12/23 only, evidence to 17:14Z 12/23; Al Shamal evidence to 15:45Z; weekly evidence cutoff still about 13:21Z 12/22
+**As of:** 2026-12-24 08:09 EST (`date`; card SIG-W-20261224-001, PROME prome-a29) | STATUS commit: `c92af31ea3` | Oman, Basra and Al Shamal evidence to about 13:05Z 12/24; weekly evidence cutoff still about 13:21Z 12/22
 
 ## CROSS-DOMAIN
 
 | To | Signal | Priority | Mechanism |
 |---|---|---|---|
+| BRENT / TERRY / HAWK / NEXUS / RED / SAM / WALTER / PROME | **12/24: one tanker and one tug hit off Oman, not two or three tankers; no halt found.** UKMTO 268: tanker struck at anchor 22 NM N of Sohar, casualties; PROBABLY AL TARF (3,350 dwt products ship; no source says so): 3 injured, 2 missing, NO death confirmed. UKMTO 267: a tug off Shinas. Halt odds to 12/29, unscored: Sohar or Shinas about 8% (first figure), Fujairah or Khor Fakkan 12% held, any of the four about 17%. To 12/31: another tanker hit off Sohar or Shinas about 65%. Basra: ministry denies a 12/23 stop, one unnamed source claimed one; crude stop 20% and a day or more 6% held. Qatar and the UAE name Iran for AL SHAMAL. Yanbu fire 12/24: Houthi claim only. IMO 181 / 30. Marks, losses 7 unchanged (KB-783..787) | P1 | Sohar and Shinas took the transfers that left Fujairah (about 63% of large-tanker pairs, Bloomberg 12/10, own arithmetic): cost, delay and drift first; an Omani order or a large owner leaving would make it route capacity. Packets BRENT, TERRY 12/24 |
 | BRENT / TERRY / HAWK / NEXUS / RED / SAM / WALTER / PROME | **12/23 afternoon: three tankers hit south of Basra in one day; Iraq concedes a limited effect on exports.** FLORIA, WILDEBEEST and STELLA; UKMTO 266-26 is probably FLORIA. Defence Ministry spokesman: exports affected "to a limited degree", continuing; one interview, no figure, not an oil official. No crude stop reported 12/21 to 12/23; no word found from SOMO or the oil company. Odds to 12/29 held, unscored: crude stop about 20%; a reported short pause about 35%; a day or more about 6%; another ship hit there about 90%. IMO 180 / 30 as at 23 Dec. Marks unchanged (KB-778..782) | P1 | Risk and a possible quiet loss, not a stated stop. A hit at a berth or an owner refusing Basra changes that. Packets BRENT, TERRY 12/23 |
 | BRENT / TERRY / HANS / HAWK / NEXUS / SAM / WALTER / PROME | **12/23: a Qatari gas carrier hit inside the Gulf; no pause of Qatari shipments found.** AL SHAMAL (Nakilat) 12/22, damaged, crew unhurt, PROBABLY UKMTO 265-26; no attacker named. Fifth Nakilat hull since July, three in 16 days. QatarEnergy force majeure to Edison now to early May 2027, was end-December. IMO 179 / 30 / Sunk 3 as at 23 Dec; losses 7. Marks unchanged. Unscored to 12/29: another Qatari-linked LNG hull about 50%; stated pause about 10%; reported slowdown about 20% (KB-773..777) | P1 | European and Asian gas before oil, and only if Qatar slows. No crude implication. Packets TERRY, HANS 12/23 |
 | BRENT / TERRY / HAWK / NEXUS / RED / SAM / WALTER / PROME | **12/22 weekly review: attacks on ships reach the waiting and transfer areas; oil still not shown to have stopped.** Off Khor Fakkan 12/22: LNG carrier GASLOG GREECE (name: Vanguard) and a cargo ship; off Sohar 12/21: ADNOC's BANI YAS. Basra 12/22: TRIDENT 9 and OPHELIA I hit, ship-to-ship transfers suspended per unnamed sources, no official word on crude loading. Jazan oil berth hit 12/20, one killed, operations not affected. IMO 175 incidents / 30 deaths / 3 sunk as at 21 Dec. Dhi Qar strike and the Jask claim do not count for FAL-09. Unscored to 12/29: Basra crude-loading stop about 20%, a day or more about 6% [evening: a REPORTED short pause, denied or not, about 35%; a day or more still about 6%; March's closure was Hormuz, not an attack; one-source lead that Iraqi loadings are near 2.2 mb/d against 3.29 in November, KB-771, KB-772]; Fujairah or Khor Fakkan halt about 12%; stated Qatari gas pause about 10%; on-record US strike on Iranian land about 20% (KB-756..765) | P1 | Cost and risk first; a stated Basra stop or a closed Fujairah anchorage turns it into missing barrels. Packets BRENT, HAWK, TERRY 12/22 |
@@ -43,6 +44,7 @@
 
 ## VIEW
 
+- 12/24: the refuge has been hit too. I expect ships to drift away from Oman, as they did from Fujairah, not an order to stop. The swing fact is an Omani notice or a large owner or insurer leaving.
 - 12/22: the attacks follow the cargo to where it waits. The swing fact today is whether Basra crude is loading; nobody official has said.
 - 12/20: each side now hits what feeds the other, and ships in a Yemeni port are part of it. The Saudi ports have been threatened repeatedly and kept working on the newest count (12/15). The swing fact is a confirmed hit at Yanbu or loaded tankers turning back.
 - 12/18: the attacks are spreading to the places where ships wait and transfer oil, and the price of cover is following. Oil still moves. The swing fact is whether an anchorage closes or a large owner or insurer leaves.
@@ -62,7 +64,7 @@ FAL-07 CONFIRMED at 65%, on a limited strike, not the campaign my posture eviden
 
 ## NEXT DECISION POINT
 
-- **Views to 12/22 graded** (KB-763): attack views mostly YES, stop views all NO. Next weekly review and gate grade **12/29**; combination review 12/30; EXIT rewrite by 12/31.
+- **Views to 12/22 graded** (KB-763): attack views mostly YES, stop views all NO; 12/24 (KB-786): 85%, 80% and 35% lines YES. Next weekly review and gate grade **12/29**; combination review 12/30; EXIT rewrite by 12/31.
 - December 31: FAL-08..12 resolve.
 
 ## FORWARD CATALYSTS
