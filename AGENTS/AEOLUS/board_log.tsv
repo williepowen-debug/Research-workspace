@@ -221,3 +221,24 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-21T09:30ET	SIG-W-20261220-008	acted	INBOX_WALTER	Row 9, FL warnings unchanged and CA coastal warning: re-read at source 12/21 (KB-AEO-429/430).
 2026-12-21T09:30ET	SIG-W-20261220-012	noted	INBOX_WALTER	Row 5, Broward schools storm damage 18M from 11/18-20 storms: CORAL's figure; nothing to reconcile.
 2026-12-21T09:32ET	SIG-W-20261221-004	acted	INBOX_WALTER	Row 19: Sanford 8.34, Astor 4.14, Cocoa 16.65 match my 13:15-13:30Z read (KB-AEO-429), one figure. Row 15: Ecuador El Nino floods toll 19 extends combo:el-nino-impacts (KB-AEO-431), title only; Christmas-travel storm noted, C3 context, no band. File left in inbox/WALTER: WALTER had not committed it at 09:3x ET, so not git mv'd; logged here so the next boot skips it.
+2026-12-24T09:46ET	SIG-W-20261221-010	noted	INBOX_WALTER	Rows 1, 3, 4: St. Johns lines clear, CA warnings; superseded by my 12/24 reads (KB-AEO-433/435).
+2026-12-24T09:46ET	SIG-W-20261222-007	noted	INBOX_WALTER	Panhandle flood watch; event followed in KB-AEO-435, CORAL owns.
+2026-12-24T09:46ET	SIG-W-20261222-008	noted	INBOX_WALTER	Row 13 Seattle storm outages logged, combo row KB-AEO-436.
+2026-12-24T09:46ET	SIG-W-20261222-025	noted	INBOX_WALTER	Superseded by later cards; KB-AEO-435.
+2026-12-24T09:46ET	SIG-W-20261223-002	noted	INBOX_WALTER	Panhandle flash floods; KB-AEO-435.
+2026-12-24T09:46ET	SIG-W-20261223-007	noted	INBOX_WALTER	Row 20 WMO El Nino, title only; KB-AEO-436.
+2026-12-24T09:46ET	SIG-W-20261223-009	noted	INBOX_WALTER	Superseded by later cards; KB-AEO-435.
+2026-12-24T09:46ET	SIG-W-20261223-014	noted	INBOX_WALTER	Superseded by later cards; KB-AEO-435.
+2026-12-24T09:46ET	SIG-W-20261223-016	noted	INBOX_WALTER	Chipola and Caryville crests; KB-AEO-435.
+2026-12-24T09:46ET	SIG-W-20261223-017	acted	INBOX_WALTER	CA tides: read at the gauges, SoCal record odds cut ~80% to ~5% unscored (KB-AEO-433).
+2026-12-24T09:46ET	SIG-W-20261223-020	acted	INBOX_WALTER	Row 1 North Coast major tidal flooding in KB-AEO-433; row 17 in KB-AEO-436.
+2026-12-24T09:46ET	SIG-W-20261223-022	noted	INBOX_WALTER	Bruce forecast, later raised; KB-AEO-435.
+2026-12-24T09:46ET	SIG-W-20261223-023	info-only	INBOX_WALTER	State disaster fund and aid deadline: CORAL. Corrected by 027 and 20261224-007; not used here.
+2026-12-24T09:46ET	SIG-W-20261223-024	info-only	INBOX_WALTER	Ask is CORAL.
+2026-12-24T09:46ET	SIG-W-20261223-027	info-only	INBOX_WALTER	CORRECTION of 023: no AEOLUS record used it; receipt NO-OP.
+2026-12-24T09:46ET	SIG-W-20261223-029	noted	INBOX_WALTER	Rain totals; KB-AEO-435.
+2026-12-24T09:46ET	SIG-W-20261224-003	acted	INBOX_WALTER	Bruce re-read at NWPS: 19.7 ft (KB-AEO-435).
+2026-12-24T09:46ET	SIG-W-20261224-007	acted	INBOX_WALTER	CORRECTION: homes flood from 16-17 ft; used in KB-AEO-435; receipt NO-OP.
+2026-12-24T09:46ET	2026-12-22_from-PROME_RULING-wq952-A-negative-resolution-search	acted	INBOX_DIRECT	In-window search logged on AEO-10 (KB-AEO-434). No other open row resolves on a non-event by 12/31.
+2026-12-24T09:46ET	2026-12-23_from-CORAL_panhandle-flood-cover	noted	INBOX_DIRECT	Cover shares in KB-AEO-435; figures agree.
+2026-12-24T09:46ET	2026-12-24_from-CORAL_panhandle-river-crests	noted	INBOX_DIRECT	One figure held; my Bruce view ~40% vs about even, not materially different, no reply (KB-AEO-435).

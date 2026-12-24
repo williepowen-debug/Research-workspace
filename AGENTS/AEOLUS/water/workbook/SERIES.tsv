@@ -1750,3 +1750,10 @@ date	instrument	value	unit	source	pulled_at	notes
 2026-12-21	kaub_stage_latest	148	cm	WSV-PEGELONLINE	2026-12-21 09:30 ET	instantaneous 15:15 CET 12/21; 5-day min 148; not a daily mean, not graded
 2026-12-20	mead_elevation	1041.89	ft	USBR-921	2026-12-21 09:30 ET	daily 12/20
 2026-12-20	powell_elevation	3541.93	ft	USBR-919	2026-12-21 09:30 ET	daily 12/20
+2026-12-23	mead_elevation	1042.10	ft	USBR-921	2026-12-24 09:46 ET	daily
+2026-12-22	powell_elevation	3541.92	ft	USBR-919	2026-12-24 09:46 ET	daily
+2026-12-23	kaub_daily_mean	149	cm	WSV-PEGELONLINE	2026-12-24 09:46 ET	unrounded 148.979, 96 readings
+2026-12-23	duisburg_daily_mean	327	cm	WSV-PEGELONLINE	2026-12-24 09:46 ET	unrounded 326.677, 96 readings
+2026-12-24	memphis_stage	10.96	ft	NWPS-MEMT1	2026-12-24 09:46 ET	13:00Z provisional
+2026-12-24	sanford_stage	8.12	ft	NWPS-SNFF1	2026-12-24 09:46 ET	13:30Z provisional
+2026-12-24	bruce_choctawhatchee_stage	10.42	ft	NWPS-BRUF1	2026-12-24 09:46 ET	13:45Z provisional; fc 19.7 on 12/27

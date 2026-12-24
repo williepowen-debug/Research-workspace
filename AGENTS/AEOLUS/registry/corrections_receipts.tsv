@@ -11,3 +11,5 @@ receipt_date	correction_id	action	note
 2026-12-10T14:06Z	COR-20261205-08	NO-OP	scope=AEOLUS used only rows 15 and 18 of card 20261205-007 (board_log 12/05), and the Citizens board date in row 3 is in no AEOLUS file (grep 12/10); Citizens is CORAL and SHADE's grade
 2026-12-15T16:48Z	COR-20261215-10	NO-OP	scope=AEOLUS never used the 33 ft High Springs flood stage from card 20261215-006, grep of AEOLUS md and tsv outside inbox finds it only in the board_log rows recording this correction; 
 2026-12-21T14:30Z	COR-20261219-09	NO-OP	scope=SpaceX debt row, no AEOLUS record cites it; card 20261219-009 read 2026-12-21
+2026-12-24T14:46Z	COR-20261223-27	NO-OP	scope=no AEOLUS record uses the 023 state disaster-fund figures (grep of md and tsv outside inbox, 12/24); 
+2026-12-24T14:47Z	COR-20261224-07	NO-OP	scope=no AEOLUS record used the 20 ft first-homes line or the Dec 26 aid deadline (grep 12/24), KB-AEO-435 written with the corrected 16 to 17 ft; 

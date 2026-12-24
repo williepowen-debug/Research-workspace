@@ -8,7 +8,17 @@
 **Maintain first-class tracking on MAJOR RIVER water shortages — especially where they affect SHIPPING / TRADE.** Will confirmed C6 water stays inside AEOLUS (no standalone agent for now) AND named the river→navigation→freight nexus as a priority. Coverage split: **C5 = river NAVIGATION→freight** (Rhine, Mississippi/Ohio; the "affects shipping/trade" leg; current score in STATUS); **C6 = water ALLOCATION** (Colorado reservoirs/shortage-tiers/hydropower). Keep a standing scan on the major navigable trade rivers: **Rhine, Mississippi/Ohio, Yangtze, Danube, Paraná** + Panama chokepoint. An empty river read is a gap to close (the #1 guard applies to this watch).
 *(August trade lines resolved 8/12 → `archive/SCRATCH_ARCHIVE_2026-11-23_august-trade-lines.md`. No live trade instruction stands here; TRADE.md row 1 = not armed.)*
 
-## 🔴 NEXT SESSION — START HERE (2026-12-21 09:31 ET, PROME wake D:L1732, session prome-4f8, Claude Code Opus 5.5)
+## 🔴 NEXT SESSION — START HERE (2026-12-24 09:47 ET, boot on Will's launch, Claude Code Opus 5.6)
+
+1. **After 12/25 (D:L1788, ~12/26):** grade the West Coast highs on complete-day data against the 12/21 odds as published (SoCal ~80%, SF ~15%, Arena Cove ~5%). Mid-event it looks like a miss (KB-433): I carried a one-week mean excess forward as if it would persist. Write that lesson at the grade.
+2. **12/30:** C3 window, `scripts/c3_winter_grade.py <cache dir>`. **12/31:** AEO-02 and AEO-10; AEO-10's in-window search is logged (min 1,037.16, KB-434), the closing read covers 12/23 through 12/31.
+3. **1/1:** Colorado band RED if unsigned (~97% unscored, KB-432): it also fires the C6 CONFIRM rule, not a →5 leg. Then watch the Arizona Legislature. Gatún; reinsurance renewal; Swiss Re preliminary not checked since 12/15.
+4. **~1/15:** January 24-Month Study. **~1/21:** CPC seasonal.
+5. Panhandle: CORAL owns; Bruce fc 19.7 vs major 20.0, crest 12/27–28 (KB-435). St. Johns clear.
+6. Not re-read 12/24: polar vortex (last 12/10), 30-day heating demand (window opens 12/30), Contargo, Danube, Paraná, Yangtze.
+Domains spawned: none.
+
+## (prior) NEXT SESSION — START HERE (2026-12-21 09:31 ET, PROME wake D:L1732, session prome-4f8, Claude Code Opus 5.5)
 
 1. **After 12/25:** grade the West Coast king-tide highs on complete-day CO-OPS data vs the standing highs (KB-430: SoCal new high ~80%, SF ~15%, Arena Cove ~5%, unscored). Script: `sources/2026-12-21_wake/westcoast_residual_dec24_rerun.py`; observed-max pull in the same folder.
 2. **12/30:** C3 winter window opens, `scripts/c3_winter_grade.py <cache dir>` each session. **12/31:** AEO-02 and AEO-10 (Mead 6.89 ft clear on 12/20).
