@@ -12,6 +12,7 @@ Last AUDIT: never
 
 | Run | Date | Type | Model | Window | Bytes read | Coverage of live rows | Queue rows opened | Report | FALCON outcome (applied, reworded, declined; KURA errors; worth the time?) |
 |---|---|---|---|---|---|---|---|---|---|
+| 1 | 2026-12-23 | AUDIT | Opus 5.6 | none (first run); corrections since 2026-10-01 | 453,488 live rows, plus desk files | 355 of 355 | 20 (FQ-0001 to FQ-0020) | `kura_runs/RUN_01_2026-12-23.md` | |
 
 ## CALIBRATION (FALCON's standing rules)
 
@@ -19,5 +20,9 @@ Last AUDIT: never
 
 ## NEXT RUN HINTS
 
-1. The first run is an AUDIT. It has no window to harvest: do work items 3 and 6 first, then item 2 for corrections since 2026-10-01.
-2. At install (2026-12-23): 355 live rows, 453,488 bytes; 220 past their `Stale_By` date. At BOND, 37 of 38 such rows only needed the date cleared.
+1. Run 1 covered every live row. The next run is a HARVEST from the watermark.
+2. When a desk row corrects an older one, search for the old wording: run 1 found the older row usually kept its old headline.
+3. Unscored views are graded provisionally, then finally a day later. Check that the first row was updated.
+4. A correcting row can itself be given Status CORRECTED and drop out of the live set (KB-750). Check for this.
+5. Not opened in run 1: about 65 processed packets since 10/01, and `VESSELS.tsv` and `STRIKES.tsv` row by row.
+6. Expired rows at FALCON are not like BOND's: of 220, 131 were finished records, 40 were readings since replaced, 22 described a changed situation and 27 fell under a topic ask.
