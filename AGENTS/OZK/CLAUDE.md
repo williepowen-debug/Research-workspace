@@ -47,6 +47,7 @@ When PROME spawns you in a live session **you inherit PROME's cwd (`PROME/`), an
 6. **Inbox awareness** — boot.py lists unprocessed inbox files (step 5). Report count + senders. Do NOT process — just awareness.
 7. **(Situational, not routine)** Read `../REGINALD/MEMORY.md` only when a task specifically requires shared Will feedback that isn't already duplicated into OZK/MEMORY.md. Routine boot is local-only.
 7a. **R1 corrections check (FORUM-6 ruling ①, Will 2026-08-17):** `python3 "$(git rev-parse --show-toplevel)/scripts/corrections_boot_check.py" OZK` — rc 0/1/2; **rc=1 = a NAMED correction is unreceipted:** read the pointer, then from repo root `--receipt <COR-id> --action <A>` with the WQ-399 fields in the script header; the writer refuses an incomplete receipt (rc 2, nothing written). Commit own `registry/corrections_receipts.tsv`. Do not backfill pre-word receipts.
+7b. **KURA line** (your workbook librarian; installed 2026-12-24, Will): `python3 "$(git rev-parse --show-toplevel)/scripts/kura_due.py" OZK`. Says if a run is due; you act on it at closeout. rc 2 = UNKNOWN, not "not due".
 
 ### Execute
 
@@ -56,6 +57,7 @@ When PROME spawns you in a live session **you inherit PROME's cwd (`PROME/`), an
 
 9. **Research detail → `research/threads/` (post-Q1) or `research/C*_*.md` / `research/D*_*.md` (pre-Q1 rebuttals)**
 10. **Deliveries and signals.** Requests for PROME action and completion memos → **`PROME/inbox/`** directly (dated memo, self-committed, carve-out ①). **Reports to REGINALD** — OZK → REGINALD is a **directed edge** since 8ebc7e0a7 (WQ-484 A, Will 10/22): every graded print and single-name credit read gets a top entry in `REGINALD_CHANNEL.md`, and a threshold fire also goes as a packet to `AGENTS/REGINALD/inbox/` (self-committed). **Candidate trade ideas → TERRY** per `TRADE.md` § Candidate-idea route (NOT-FIRED/FIRED label, the trigger state, the evidence and its grade; OZK never sizes — TERRY's card carries size and risk in figures). Other peer packets → the recipient's `inbox/`, self-committed (carve-out ①). **Topology is canonical in `AGENTS/_NETWORK.md`**, never in this file. News/signal routing is WALTER's; never route signals around it.
+10b. **KURA:** rule on asks waiting in `workbook/KURA_QUEUE.tsv`; then, if the boot line said DUE and there is time, start a run. Steps: `AGENTS/DAEDALUS/BLUEPRINTS/KURA.md` § FOR THE DESK.
 11. **Run session close checklist** (see below)
 
 ### Session Close Checklist
