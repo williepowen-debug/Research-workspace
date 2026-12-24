@@ -13,7 +13,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "scripts"))
-from prediction_ledger import COLUMNS, WORDS  # noqa: E402
+from prediction_ledger import COLUMNS, START  # noqa: E402
 
 ALIAS = {
     "ID": ["id", "pred_id"], "Date_Made": ["date_made", "date", "made", "made_date"],
@@ -78,6 +78,8 @@ def convert(text, in_prediction=False):
                 new["Resolve_By"] = tf if re.fullmatch(r"\d{4}-\d{2}-\d{2}", tf) else "MISSING"
             if not new["Resolution_Criteria"].strip():
                 new["Resolution_Criteria"] = "as written in Prediction and Notes" if in_prediction else "MISSING"
+        elif not new["Date_Resolved"].strip():
+            new["Date_Resolved"] = f"before {START} (date in Prediction, Outcome or Notes)"
         out.append("\t".join(new[c] for c in COLUMNS))
         pairs.append((r, [new[c] for c in COLUMNS]))
     # proof, on the written form re-read from text
@@ -89,7 +91,7 @@ def convert(text, in_prediction=False):
             cell = new[COLUMNS.index(c)]
             same = cell == old[k] or (c == "Status" and cell == f"OPEN (was {old[k].strip()})") \
                 or (c == "Notes" and cell.startswith(old[k])) \
-                or (not old[k].strip() and c in ("Resolve_By", "Resolution_Criteria"))
+                or (not old[k].strip() and c in ("Resolve_By", "Resolution_Criteria", "Date_Resolved"))
             if not same:
                 raise SystemExit(f"REFUSED: {old[mp['ID']]} {c} changed")
         for k in extra:

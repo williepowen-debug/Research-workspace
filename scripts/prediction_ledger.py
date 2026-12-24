@@ -65,6 +65,9 @@ def check(text, today):
             if iso(c["Date_Made"]) is None:
                 bad.append(f"{rid}: Date_Made has no exact date")
             continue
+        if c["Date_Resolved"].startswith(f"before {START}"):  # written only by the mover, 2026-12
+            legacy += word not in WORDS
+            continue
         when = iso(c["Date_Resolved"])
         if when is not None and when < date.fromisoformat(START):
             legacy += word not in WORDS
@@ -130,6 +133,8 @@ def selftest():
         ("new close, old word", head + "\n" + row(Status="CONFIRMED", Date_Resolved="2027-01-02", Outcome="x"), "OK", 0, 1),
         ("old close, old word", head + "\n" + row(Status="CONFIRMED", Date_Resolved="2026-08-02", Outcome="x"), "OK", 0, 0),
         ("closed, no outcome", head + "\n" + row(Status="HIT", Date_Resolved="2027-01-02"), "OK", 0, 1),
+        ("closed before the form, no date column", head + "\n" + row(Status="KILLED", Date_Resolved=f"before {START} (x)"), "OK", 0, 0),
+        ("closed, old word, no date", head + "\n" + row(Status="KILLED"), "OK", 0, 3),
         ("ID twice", head + "\n" + row() + "\n" + row(), "OK", 0, 1),
         ("short row", head + "\nX-2\tonly", "OK", 0, 1),
         ("old layout", "Pred_ID\tStatus\nA\tOPEN", "NOT-MOVED", 0, 0),

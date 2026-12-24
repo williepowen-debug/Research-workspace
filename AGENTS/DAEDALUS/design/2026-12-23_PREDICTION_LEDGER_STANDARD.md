@@ -77,10 +77,12 @@ Same column names, same order, at every desk. It is the seven newer desks' layou
 | 1 | FERT, FLG, GIBBS, ISHM, CYPHER | MOVED 2026-12-23 22:34 ET. 32 rows, every cell kept. Startup output identical before and after except the clock line; FERT 25, ISHM 39 and CYPHER 39 tests pass (three sample rows in ISHM's and CYPHER's tests had the old column order and were updated) |
 | 1b | KREW, QUBE | HELD. `PROME/tools/levels_page.py:566` reads the column `Date`; PROME adds `Date_Made`, then these move |
 | 2 | CRUISE, SHADE, HOMER, WAL, WATT | MOVED 2026-12-23 22:43 ET. 43 rows, every cell kept. HOMER's and WAL's due checks and the weekly scorecard's counts print the same before and after; WATT's and WAL's changed scripts were seen to flag a late call. Cells owed: CRUISE 1 date, SHADE 4 dates, WATT 1 probability (packets sent) |
-| 3 | HENRY, VIOLET, VULCAN, MARCO | Nothing due by 12/31 in the main ledgers; columns or scripts need work by hand. MARCO TOURISM has Q4 2026 calls: batch 4 |
-| 4 | Every other desk: each holds a call due about 12/31 | After those calls are graded. CREED's `Resolves_On` holds sources, not dates: map it to Resolution_Criteria by hand. Scripts or commands to change with the file: HAWK, CARL (commands count columns); LABOR, LIQUID, ZHAO, CARL, OTTO, MIDAS, BROCK, CREED (old column names) |
+| 3 | VIOLET, VULCAN | MOVED 2026-12-23 22:51 ET. 21 rows, every cell kept. VULCAN's startup, countdown, validator and memory-cycle view, and the fleet forecast report, print the same before and after; its changed scripts were seen to flag a late call and a missing label. Cells owed: VULCAN 7 probabilities (packet sent) |
+| 4 | Every other live desk: each holds a call due about 12/31 | After those calls are graded. HENRY's open rows keep their deadline in `Resolution_Date` (HEN-61 is due 12/31): map by hand. CREED's `Resolves_On` holds sources, not dates: map it to Resolution_Criteria by hand. Scripts or commands to change with the file: HAWK, CARL (commands count columns); LABOR, LIQUID, ZHAO, CARL, OTTO, MIDAS, BROCK, CREED, HENRY, MARCO (old column names) |
 
-**Broken promise, recorded:** the plan said calls due 12/31 are graded before their file moves. FERT-16 and CYP-03, 05, 06, 07, 08 were moved before that. Their cells are unchanged and both desks' checks pass. Batches 3 and 4 keep the rule.
+A ledger that had no resolved-date column gets "before 2026-12-24 (date in Prediction, Outcome or Notes)" on its closed rows; no date is made up.
+
+**Broken promise, recorded:** the plan said calls due 12/31 are graded before their file moves. FERT-16 and CYP-03, 05, 06, 07, 08 were moved before that. Their cells are unchanged and both desks' checks pass. Batch 3 held no such call, and batch 4 waits for the grades.
 
 **Step 4 (accuracy by desk) is WITHDRAWN by DAEDALUS** 2026-12-23 22:43 ET: Will ruled against it on row 973 the same evening. Row 978 closed with no change (class C3, PROME, 12/23).
 
