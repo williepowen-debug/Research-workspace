@@ -3,7 +3,7 @@
 # 'Tricolor Auction Recovery', which is matrix V2's src: cell. No further monthly row expected: Holman asks to end its engagement (Dkt 1523 para 39).
 # Last two rows come from Dkt 1523 Exhibit A-1 (every vehicle by date sold), not from a monthly application. NOVEMBER = vehicles dated November;
 # its fees total $266,712.09, the Twelfth application's request (Dkt 1517) to the cent. LATE-ADDED = 15 vehicles dated April (2), July (1) and
-# September (12) that the monthly applications did not carry, plus cent-level restatements; it brings the sum to the sworn final total.
+# September (12) that the monthly applications did not carry, plus cent-level restatements; it brings the sum to the sworn final total. The 12 for September are confirmed by Dkt 1538 p.2.
 # Moved 2026-12-01 (s052, DAEDALUS item 5) from research/2026-11-06_close-refresh/; rows unchanged.
 application_dkt	filed	period	vehicles_sold	net_sale_proceeds_usd	deficiency_vehicles	deficiency_usd	cum_vehicles	cum_net_proceeds_usd	pdf_sha256_12
 771	2026-02-10	2026-01-11 to 2026-01-31	336	2352611.45	19	6058.50	336	2352611.45	09442a59d90d

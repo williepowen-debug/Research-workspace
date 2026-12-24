@@ -24,7 +24,9 @@ Exhibit A-1 gives a sale date for every vehicle. `a1_monthly.py` read all 9,705 
 | Subtraction: final total less OTTO's ten rows | 623 | $2,121,614.08 | 88 | $66,721.90 |
 | Difference: vehicles dated April (2), July (1), September (12), plus restatements | 15 | $137,933.90 | 1 | $715.81 |
 
-**Cross-check:** administrative, title and deficiency fees on the 608 November vehicles total **$266,712.09**, exactly the Twelfth application's request (Dkt 1517; ¶21 p.7). So 608 is the set the Twelfth application billed. The amended Twelfth (Dkt 1529) adds $4,929.76; that it bills the 15 late-added vehicles is likely (INFERRED), not read.
+**Cross-check:** administrative, title and deficiency fees on the 608 November vehicles total **$266,712.09**, exactly the Twelfth application's request (Dkt 1517; ¶21 p.7). So 608 is the set the Twelfth application billed. The amended Twelfth (Dkt 1529, $271,641.85) adds $4,929.76 for **12 vehicles sold in September** that earlier applications left out (Dkt 1538 p.2 ¶1). That matches Exhibit A-1 twice: OTTO's September row is short by exactly 12 vehicles, and A-1's September fees ($384,683.14) exceed what the court awarded for September ($379,753.38, Dkt 1473) by exactly $4,929.76. *(Corrected the same morning: this line first guessed the supplement covered all 15 late-added vehicles. The other three, two dated April and one July, are not in it.)*
+
+**Dkt 1538 alone would not have given November:** its 9 pages, proposed order included (pp.5–9), carry the fee and the 12-vehicle count but no November vehicle count or proceeds. Dkt 1529 (no image on the site) and Dkt 1517 are not needed; either would only repeat a figure already read from the sworn exhibit.
 
 **Against the ten monthly rows** (ten, not eleven): January, March, May, June and August tie exactly; February and October are off by $4.00 and $0.05; April, July and September carry the 15 extra vehicles.
 
@@ -40,7 +42,7 @@ Exhibit A-1 gives a sale date for every vehicle. `a1_monthly.py` read all 9,705 
 
 **Recovery:** $65.21M over about $2B of debt is 3.3% before fees; about 3.1% after Holman's fees `[EST]` ($65,211,399.88 less $3,391,719.08, the fees excluding deficiencies already netted). Cash collected, not paid to creditors. "~3%" stands; 🔴🔴 stands (the downgrade needs a court-filed distribution or estimate at 15¢ or more for the ABS noteholders).
 
-## 4. What docket entries 1516 to 1539 settle (list text only; PDFs not read)
+## 4. What docket entries 1516 to 1539 settle (list text; of these only Dkt 1523 and 1538 read as PDFs)
 
 | Open item | Outcome | Entry |
 |---|---|---|
