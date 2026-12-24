@@ -1,0 +1,134 @@
+status {'CONF': 92, 'EST': 40, 'UNK': 8, 'EST*': 4, 'OPEN': 3}
+NEW confirmed                      n 92 cost    40285 pnl    4515 ret  11.2% win 41  45% avgW   583 avgL  -380 med   -80 PF 1.23 ex1   1774 ex3  -1988
+  QQQ                              n 75 cost    33374 pnl    2260 ret   6.8% win 31  41% avgW   625 avgL  -389 med   -97 PF 1.13 ex1   -481 ex3  -4243
+  non-QQQ                          n 17 cost     6912 pnl    2255 ret  32.6% win 10  59% avgW   451 avgL  -322 med   146 PF 2.00 ex1    708 ex3   -249
+  puts                             n 63 cost    31405 pnl    4408 ret  14.0% win 28  44% avgW   699 avgL  -433 med   -83 PF 1.29 ex1   1667 ex3  -2095
+  calls                            n 29 cost     8880 pnl     107 ret   1.2% win 13  45% avgW   333 avgL  -264 med   -55 PF 1.03 ex1  -1440 ex3  -2303
+  QQQ puts                         n 59 cost    30524 pnl    3816 ret  12.5% win 26  44% avgW   723 avgL  -454 med   -86 PF 1.25 ex1   1074 ex3  -2687
+  QQQ calls                        n 16 cost     2850 pnl   -1556 ret -54.6% win  5  31% avgW   116 avgL  -194 med  -116 PF 0.27 ex1  -1735 ex3  -1963
+  oil calls                        n 11 cost     4938 pnl    1978 ret  40.1% win  7  64% avgW   487 avgL  -357 med   146 PF 2.38 ex1    431 ex3   -432
+  0-1 day                          n 50 cost    15456 pnl   -2912 ret -18.8% win 16  32% avgW   395 avgL  -271 med  -112 PF 0.68 ex1  -4651 ex3  -6421
+  2-7 days                         n 33 cost    18066 pnl    3450 ret  19.1% win 19  58% avgW   651 avgL  -638 med   136 PF 1.39 ex1    709 ex3  -2166
+  8+ days                          n  9 cost     6763 pnl    3976 ret  58.8% win  6  67% avgW   866 avgL  -406 med   421 PF 4.27 ex1   1954 ex3    -35
+  cost<=500                        n 69 cost    18117 pnl    2334 ret  12.9% win 30  43% avgW   382 avgL  -234 med   -77 PF 1.26 ex1    749 ex3   -918
+  cost>500                         n 23 cost    22168 pnl    2182 ret   9.8% win 11  48% avgW  1131 avgL  -855 med  -121 PF 1.21 ex1   -560 ex3  -4321
+  Jul-Sep opened                   n 40 cost    17370 pnl   -8204 ret -47.2% win 11  28% avgW   331 avgL  -408 med  -142 PF 0.31 ex1  -9752 ex3 -10779
+  Oct-Dec opened                   n 52 cost    22916 pnl   12720 ret  55.5% win 30  58% avgW   675 avgL  -342 med   143 PF 2.69 ex1   9978 ex3   6217
+  QQQ put 0-1d                     n 33 cost    12514 pnl   -1265 ret -10.1% win 11  33% avgW   521 avgL  -318 med  -121 PF 0.82 ex1  -3004 ex3  -4774
+  QQQ put 2+d                      n 26 cost    18010 pnl    5081 ret  28.2% win 15  58% avgW   871 avgL  -725 med   213 PF 1.64 ex1   2340 ex3  -1268
+  lost 90%+                        n 44 cost    18422 pnl  -18475 ret-100.3% win  0   0% avgW   nan avgL  -420 med  -315 PF 0.00 ex1 -18464 ex3 -18328
+  Fid                              n 60 cost    32264 pnl    2996 ret   9.3% win 29  48% avgW   632 avgL  -495 med   -69 PF 1.20 ex1    255 ex3  -3352
+  RH                               n 32 cost     8021 pnl    1519 ret  18.9% win 12  38% avgW   463 avgL  -202 med   -82 PF 1.38 ex1   -220 ex3  -1990
+NEW conf+est                       n136 cost    54303 pnl   -4226 ret  -7.8% win 48  35% avgW   534 avgL  -339 med  -123 PF 0.86 ex1  -6967 ex3 -10729
+  QQQ                              n 94 cost    39984 pnl   -3568 ret  -8.9% win 31  33% avgW   625 avgL  -364 med  -134 PF 0.84 ex1  -6309 ex3 -10071
+  non-QQQ                          n 42 cost    14319 pnl    -658 ret  -4.6% win 17  40% avgW   368 avgL  -277 med   -87 PF 0.90 ex1  -2205 ex3  -3695
+  puts                             n 96 cost    42320 pnl   -1914 ret  -4.5% win 33  34% avgW   643 avgL  -367 med  -123 PF 0.92 ex1  -4656 ex3  -8417
+  calls                            n 40 cost    11983 pnl   -2312 ret -19.3% win 15  38% avgW   295 avgL  -270 med  -117 PF 0.66 ex1  -3859 ex3  -4722
+  QQQ puts                         n 76 cost    36481 pnl   -1417 ret  -3.9% win 26  34% avgW   723 avgL  -404 med  -131 PF 0.93 ex1  -4158 ex3  -7919
+  QQQ calls                        n 18 cost     3502 pnl   -2151 ret -61.4% win  5  28% avgW   116 avgL  -210 med  -140 PF 0.21 ex1  -2331 ex3  -2559
+  oil calls                        n 19 cost     7347 pnl     197 ret   2.7% win  9  47% avgW   390 avgL  -331 med  -100 PF 1.06 ex1  -1350 ex3  -2213
+  bank puts                        n 12 cost     3910 pnl    -822 ret -21.0% win  3  25% avgW   505 avgL  -260 med  -135 PF 0.65 ex1  -1797 ex3  -2336
+  0-1 day                          n 69 cost    20713 pnl   -6816 ret -32.9% win 19  28% avgW   340 avgL  -266 med  -128 PF 0.49 ex1  -8555 ex3 -10325
+  2-7 days                         n 41 cost    20894 pnl     919 ret   4.4% win 19  46% avgW   651 avgL  -521 med  -100 PF 1.08 ex1  -1823 ex3  -4698
+  8+ days                          n 26 cost    12696 pnl    1672 ret  13.2% win 10  38% avgW   680 avgL  -320 med  -100 PF 1.33 ex1   -351 ex3  -2873
+  cost<=500                        n103 cost    25585 pnl   -2732 ret -10.7% win 35  34% avgW   339 avgL  -215 med  -104 PF 0.81 ex1  -4317 ex3  -5984
+  cost>500                         n 33 cost    28717 pnl   -1494 ret  -5.2% win 13  39% avgW  1060 avgL  -764 med  -511 PF 0.90 ex1  -4235 ex3  -7996
+  Jul-Sep opened                   n 45 cost    18285 pnl   -9110 ret -49.8% win 11  24% avgW   331 avgL  -375 med  -134 PF 0.29 ex1 -10657 ex3 -11684
+  Oct-Dec opened                   n 91 cost    36018 pnl    4884 ret  13.6% win 37  41% avgW   595 avgL  -317 med  -109 PF 1.29 ex1   2142 ex3  -1619
+  QQQ put 0-1d                     n 47 cost    16457 pnl   -4779 ret -29.0% win 11  23% avgW   521 avgL  -292 med  -134 PF 0.55 ex1  -6518 ex3  -8288
+  QQQ put 2+d                      n 29 cost    20025 pnl    3363 ret  16.8% win 15  52% avgW   871 avgL  -693 med     2 PF 1.35 ex1    621 ex3  -2986
+  lost 90%+                        n 75 cost    27590 pnl  -27609 ret-100.1% win  0   0% avgW   nan avgL  -368 med  -260 PF 0.00 ex1 -27598 ex3 -27542
+  Fid                              n 82 cost    41562 pnl   -2183 ret  -5.3% win 33  40% avgW   599 avgL  -448 med  -134 PF 0.90 ex1  -4924 ex3  -8532
+  RH                               n 54 cost    12741 pnl   -2043 ret -16.0% win 15  28% avgW   391 avgL  -203 med  -110 PF 0.74 ex1  -3782 ex3  -5552
+OLD confirmed                      n 10 cost     5838 pnl   -4045 ret -69.3% win  2  20% avgW   316 avgL  -585 med  -332 PF 0.14 ex1  -4469 ex3  -4602
+OLD conf+est                       n 21 cost    10941 pnl   -9002 ret -82.3% win  2  10% avgW   316 avgL  -507 med  -392 PF 0.07 ex1  -9426 ex3  -9589
+         count      sum
+opened                 
+2026-07      7 -2875.99
+2026-08     12   204.10
+2026-09     26 -6437.79
+2026-10     46  6635.06
+2026-11     39 -1326.44
+2026-12      6  -425.00
+         opened ticker cp  strike      expiry     cost      pnl status
+16   2026-09-24    QQQ  P   730.0  2026-09-30  2486.63 -2280.86   CONF
+18   2026-09-30    QQQ  P   735.0  2026-10-05  1368.32 -1302.97   CONF
+52   2026-11-10    QQQ  P   668.0  2026-11-13  1053.33 -1053.33    EST
+2    2026-07-30    QQQ  P   680.0  2026-07-31  1013.99 -1005.48   CONF
+97   2026-09-18    USO  C   159.0  2026-09-30   921.33  -919.46   CONF
+19   2026-10-01    QQQ  P   740.0  2026-10-02   890.65  -886.90   CONF
+38   2026-10-23    QQQ  P   705.0  2026-10-26   861.33  -859.36   CONF
+3    2026-07-31    QQQ  P   687.0  2026-08-03   841.99  -839.18   CONF
+42   2026-11-02    QQQ  P   680.0  2026-11-06  1141.33   846.30   CONF
+35   2026-10-21    QQQ  P   720.0  2026-10-26   434.66   921.65   CONF
+131  2026-10-17    WAL  P    70.0  2026-12-18   551.33   974.67    EST
+86   2026-11-23    QQQ  P   650.0  2026-11-24   572.00  1025.00   CONF
+39   2026-10-26    QQQ  P   710.0  2026-10-30   661.66  1290.63   CONF
+94   2026-08-03    USO  C   135.0  2026-10-16  1421.33  1547.28   CONF
+41   2026-10-27    QQQ  P   715.0  2026-11-02   484.66  1584.63   CONF
+90   2026-11-24    QQQ  P   635.0  2026-11-25   501.00  1739.00   CONF
+20   2026-10-02    QQQ  P   740.0  2026-10-15  2122.65  2022.60   CONF
+40   2026-10-27    QQQ  P   711.0  2026-10-30   687.33  2741.27   CONF
+    ticker cp  strike      expiry   qty     cost  und_expiry      pnl
+47     QQQ  P   715.0  2026-08-31   1.0   193.24      716.76  -193.24
+48     QQQ  C   735.0  2026-10-16   1.0   252.66      709.80  -252.66
+49     QQQ  P   715.0  2026-10-15   1.0   192.66      728.00  -192.66
+50     QQQ  P   715.0  2026-10-20   1.0   200.66      717.63  -200.66
+51     QQQ  P   670.0  2026-11-10   2.0   303.33      674.76  -303.33
+52     QQQ  P   668.0  2026-11-13   2.0  1053.33      679.89 -1053.33
+53     QQQ  P   655.0  2026-11-18   1.0   572.66      659.51  -572.66
+54     QQQ  P   648.0  2026-11-19   1.0   767.66      645.04  -471.66
+55     QQQ  P   651.0  2026-11-05   1.0   430.00      647.05   -35.00
+56     QQQ  P   640.0  2026-11-06   1.0   524.00      656.10  -524.00
+57     QQQ  P   675.0  2026-11-10   1.0   244.76      674.76  -220.76
+58     QQQ  P   669.0  2026-11-10   1.0    41.00      674.76   -41.00
+59     QQQ  P   658.0  2026-12-01   1.0   392.00      670.01  -392.00
+60     QQQ  P   655.0  2026-12-01   1.0   281.00      670.01  -281.00
+61     QQQ  P   657.0  2026-12-02   1.0    54.00      666.26   -54.00
+62     QQQ  P   655.0  2026-12-03   1.0   125.00      672.16  -125.00
+63     QQQ  C   640.0  2026-12-11   1.0   400.00      640.57  -343.00
+111    USO  C   165.0  2026-10-28   1.0   335.66      166.57  -178.66
+112    USO  C   165.0  2026-10-30   1.0   293.16      168.83    89.84
+113    USO  C   170.0  2026-11-20   1.0   627.66      139.63  -627.66
+114    USO  C   172.0  2026-11-11   1.0   532.66      141.47  -532.66
+115    USO  C   148.0  2026-11-06   1.0   236.00      148.41  -195.00
+116    USO  C   139.0  2026-12-04   1.0   251.00      138.58  -251.00
+117    USO  C   145.0  2026-12-02   1.0    32.00      145.46    14.00
+118   NVDA  P   155.0  2026-11-18   1.0   395.66      150.96     8.34
+119   CRWV  P    41.0  2026-12-04   1.0   292.00       47.94  -292.00
+120   CRWV  P    44.5  2026-12-11   1.0   250.00       40.75   125.00
+121    GME  C    27.0  2026-12-18   2.0    42.00       21.43   -42.00
+122    KRE  P    67.0  2026-11-27   4.0   510.65       70.35  -510.65
+123    KRE  P    66.0  2026-11-20   3.0   133.99       68.32  -133.99
+124    KRE  P    70.0  2026-11-27   2.0   281.33       70.35  -281.33
+125    KRE  P    68.0  2026-11-27  10.0   726.63       70.35  -726.63
+126    KRE  P    71.5  2026-11-13   2.0   169.99       72.74  -169.99
+127    OZK  P    40.0  2026-11-20   4.0   322.65       47.93  -322.65
+128   ZION  P    62.5  2026-11-20   2.0   435.33       61.00  -135.33
+129    WAL  P    70.0  2026-11-20   1.0    40.00       67.90   170.00
+130    WAL  P    65.0  2026-12-18   4.0   682.65       62.37   369.35
+131    WAL  P    70.0  2026-12-18   2.0   551.33       62.37   974.67
+132    VLY  P    12.0  2026-12-18   1.0    15.66       12.05   -15.66
+133    CMG  P    28.0  2026-10-30   2.0   109.33       31.89  -109.33
+    ticker  strike      expiry     cost  und_expiry      pnl
+159    KRE    60.0  2026-12-18  1391.36       61.19 -1391.36
+160    APO    95.0  2026-12-18  1184.67      114.12 -1184.67
+161   HBAN    16.0  2026-10-16   191.34       15.27   -45.34
+162    WAL    65.0  2026-07-17   435.67       82.30  -435.67
+163    OZK    42.5  2026-07-17   203.35       52.01  -203.35
+164   ZION    57.5  2026-07-17   400.67       72.27  -400.67
+165    FLG    13.0  2026-07-17   286.02       14.90  -286.02
+166    CCL    25.0  2026-07-17   392.00       26.41  -392.00
+167    DIS    90.0  2026-07-17   398.00       97.67  -398.00
+168    AAL    10.0  2026-07-17    57.00       14.98   -57.00
+169    IWM   292.0  2026-07-17   163.00      294.04  -163.00
+    ticker cp  strike      expiry     cost                                       source
+136    QQQ  P   690.0  2026-11-20  1339.67  putwall second long leg; left before expiry
+137    DIA  P   509.0  2026-12-11   350.00                           left before expiry
+138    UNG  C    10.5  2026-12-24    55.00                               last seen 11/5
+139    QQQ  P   725.0  2026-10-16      NaN                     cost unseen; sold 769.32
+140    QQQ  C   712.0  2026-10-19      NaN                     cost unseen; sold 739.32
+141    QQQ  P   700.0  2026-10-21      NaN                      cost unseen; sold 91.34
+142    QQQ  P   680.0  2026-11-02      NaN                      cost unseen; sold 52.34
+143    QQQ  P   685.0  2026-11-05      NaN                    cost unseen; sold 1202.31
+QQQ hist check 2967.96
