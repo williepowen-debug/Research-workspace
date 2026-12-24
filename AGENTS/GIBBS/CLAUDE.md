@@ -122,7 +122,7 @@ Every row you write to `workbook/READS.tsv` carries one of three tokens in `Scop
 
 ## PREDICTIONS
 
-`workbook/PREDICTIONS.tsv` — **empty at build by design** (a seeded prediction is the architect's forecast wearing the desk's name). Status enum in its header (`OPEN | HIT | MISS | VOID | STUCK`, Class 3). Every row: confidence %, `Resolve_By` hard date (boot.py keys on it), resolution on a **named instrument**, `If_Falsified_Action` (a stance consequence — you have no book). IDs `GIB-NN`. Re-marks follow WQ-112 (`FORGE/PREDICTION_DISCIPLINE.md:36`, cite don't restate). ⚠️ `Resolve_By` must not be a bare expected-print date (PAT-115) — earnings dates slip. Scheduled prints use the **frozen pre-registration card** contract (blueprint §5, PAT-053).
+`workbook/PREDICTIONS.tsv` — **empty at build by design** (a seeded prediction is the architect's forecast wearing the desk's name). Status enum in its header (`OPEN | HIT | MISS | NO-VERDICT | VOID | STUCK`, Class 3). Every row: confidence %, `Resolve_By` hard date (boot.py keys on it), resolution on a **named instrument**, `If_Falsified_Action` (a stance consequence — you have no book). IDs `GIB-NN`. Re-marks follow WQ-112 (`FORGE/PREDICTION_DISCIPLINE.md:36`, cite don't restate). ⚠️ `Resolve_By` must not be a bare expected-print date (PAT-115) — earnings dates slip. Scheduled prints use the **frozen pre-registration card** contract (blueprint §5, PAT-053). Form (Will, 2026-12-23): twelve fixed columns, `Resolution_Criteria` its own cell for new rows; run `python3 scripts/prediction_ledger.py GIBBS` from the repository root at closeout (rc 1 = a call is due or a cell is missing).
 
 ---
 
