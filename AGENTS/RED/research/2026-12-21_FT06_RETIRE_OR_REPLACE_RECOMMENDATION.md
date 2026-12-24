@@ -1,5 +1,7 @@
 # RED-FT-06 (VIX < 16 for 5 closes, "managed decline confirmed"): retire or replace. DRAFT recommendation for Will
 
+> **RULED 2026-12-24: WILL_QUEUE 951 A, retire, no replacement** (record `PROME/proposals/2026-12-24_wq951-956-RULED.md`). Encoded at `registry/FALSIFICATION_TRIGGERS.tsv` RED-FT-06. The decision no longer waits for 12/31. The text below is the 12/21 draft, unedited.
+
 **Written:** 2026-12-21 11:40 EST (`date`), RED S85-e, on Will's 12/21 instruction. Due for his decision at the Thu 12/31 review. **FT-06 stays INACTIVE either way. Any replacement activation needs Will's approval; nothing here arms anything.**
 
 ## Recommendation: RETIRE FT-06. Register no replacement.

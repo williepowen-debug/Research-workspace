@@ -353,6 +353,11 @@ def section_triggers(prices, fred, verbose):
     print("\n② TRIGGER CHECK")
     print("   — registry (hard, WALTER auto-fire) —")
     for r in tsv(RED / "registry" / "FALSIFICATION_TRIGGERS.tsv"):
+        # S86 2026-12-24 (WILL_QUEUE 951 A): a RETIRED row stays in canon as the record but is
+        # never evaluated, or it would print FIRING whenever its old line is met.
+        if r["state"].startswith("RETIRED"):
+            print(f"   ⚫ {r['trigger_id']:<10} {r['metric']} {r['threshold_op']}{r['threshold_value']} s={r['sustain_window']:<2} RETIRED  not evaluated: {r['state'][8:60]}")
+            continue
         m = METRIC_MAP.get(r["metric"])
         if not m:
             print(f"   ⚪ {r['trigger_id']:<10} {r['metric']} — unmapped metric, manual check")

@@ -340,6 +340,9 @@ def main() -> int:
     print(f"{'id':<10} {'line':<24} {'recorded':>9} {'full(n)':>14} {'last120':>8} {'last60':>7}  drift")
     for r in rows(REGISTRY):
         tid, metric = r["trigger_id"], r["metric"]
+        if r["state"].startswith("RETIRED"):  # S86 (WILL_QUEUE 951 A): kept in canon, no drift flag
+            print(f"{tid:<10} RETIRED — not reviewed ({r['state'][8:60]})")
+            continue
         recorded = parse_recorded_rate(r.get("rolling_base_rate", ""))
         line = f"{metric} {r['threshold_op']} {r['threshold_value']} s={r['sustain_window']}"
         if metric == FT11_METRIC:

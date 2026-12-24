@@ -52,7 +52,7 @@
 - **Pre-catalyst decision frameworks BEFORE data arrives** (research/CATALYST_FRAMEWORK_APR2.md).
 - **Honor pre-registered falsification rules; don't argue with prior-self** — Apr 7 HY-OAS rule fired Apr 10; execute, don't re-derive.
 - **Pre-committed framework discipline pays** — Apr 18 WAL/OZK 3×3 → Apr 21 clean fire. Rules become ornamental if not honored. → `MEMORY_ARCHIVE.md`
-- **Pre-registered guards pay precisely when they feel pedantic** — the S16 VIX<16 DIET-guard ("do NOT auto-cut bear while DIET fires") looked like over-caution at VIX 15.8; three sessions later VIX +39% (S17, ML-RED-078). Falsifiers that cross DURING an active opposing signature need a guard clause written at pre-registration time.
+- **A guard that "paid" once is not a proven guard** (S86, ML-RED-366; replaces the S16 "guards pay" lesson, ML-RED-078). The June save (VIX 15.8, then +39%) is common after any low VIX: VIOLET counted 88% of coiled-spring fires against 85 to 91% with none. Still sound: write a falsifier's guard at registration, never at the crossing, and state how often the save happens without it.
 - *(Earned-discount regime-conditionality lesson promoted to auto-memory S17 → `finding_calibration_discount_regime_conditional`; loads at every boot.)*
 - **Pre-register against publication-confirmed cadence, not assumed bulk-release dates** — MI3 didn't print in the assumed 5/14-16 FFIEC window; always include a no-binary-fires fallback bin (ML-RED-064). → `MEMORY_ARCHIVE.md`
 - **Don't tie a vector's evidence to a single instrument** — V1 fired via 10-Q narrative ($99M walk-away), not the MI3 number; pre-register acceleration BY VECTOR with alt-routes (ML-RED-065). → `MEMORY_ARCHIVE.md`
@@ -66,7 +66,7 @@
 - **Channel-migration is normal, not thesis-abandonment** — bear transmits through whichever channel is active (PLUMBING→DURATION, LIQUID v2.0; ML-RED-072). → `MEMORY_ARCHIVE.md`
 - **A dead *explanation* doesn't kill a *predictive signature*** (S16, ML-RED-075, mirror of ML-RED-074) — when a borrowed mechanism dies, check if the source handed over a replacement before downgrading thesis direction. Audit RED's own prior conclusions with peer-grade rigor. → `MEMORY_ARCHIVE.md`
 - **When borrowing a mechanism, track whether the source still holds it** (S15, ML-RED-074) — gamma-suppression adopted then VIOLET-falsified; keep the observation, hold the mechanism loosely. → `MEMORY_ARCHIVE.md`
-- **VIX<16 falsifier is GUARDED** (S16) — sub-16 *while DIET coiled-spring fires* = loaded-spring suppression leg, not managed-decline; track VIX+DIET jointly. → `MEMORY_ARCHIVE.md`
+- **VIX<16 is no longer a RED falsifier** (FT-06 RETIRED 2026-12-24, WILL_QUEUE 951 A), and its coiled-spring guard is withdrawn: VIOLET found no edge in any case (12/22, ML-RED-366). A low VIX with SKEW rising is not evidence of a coming spike. S16 text → `MEMORY_ARCHIVE.md`
 - **Refuse to let screaming substance inflate confidence when paper rejects it AND the mechanism died** (S15) — substance that won't transmit is confidence-DOWN, not up. → `MEMORY_ARCHIVE.md`
 
 **Exit / position discipline**

@@ -5,6 +5,13 @@ Reverse-chronological log of **structural** changes to RED's docs, folders, sche
 ---
 
 
+## S86 — 2026-12-24 09:43 ET (from `date`; laptop, PROME-launched)
+
+- **Trigger:** Will's ruling, WILL_QUEUE 951 A (retire RED-FT-06, no replacement).
+- **What changed:** (1) `registry/FALSIFICATION_TRIGGERS.tsv` RED-FT-06 state RETIRED; row kept (12 rows, 11 active); SCAN regenerated. (2) `scripts/boot.py` and `scripts/base_rate_review.py`: a row whose state starts with RETIRED prints as retired and is not evaluated. Reason: both evaluated every row whatever its state, so FT-06 would have printed FIRING, or raised a drift flag, once VIX held under 16. `--candidate` still works on the same line. IMPLEMENTED and TESTED by the author on the live registry; not independently verified. (3) `workbook/SCHEMA.tsv` state domain gains RETIRED. (4) `registry/OUTCOME_SPEC.tsv` note only.
+- **Files:** as named, plus the S86 STATUS fold and the rotated vS85 brief in `reports/`.
+- **Boot impact:** §② prints FT-06 as RETIRED, not evaluated.
+
 ## S84 — 2026-12-19 10:25 ET (from `date`; desktop, Will-launched catch-up)
 
 - **Trigger:** DAEDALUS Production Review 12 packet (12/16); log size; CPI tree owed.

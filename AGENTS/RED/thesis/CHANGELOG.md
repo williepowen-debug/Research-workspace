@@ -4,6 +4,14 @@
 
 ---
 
+## S86 — 2026-12-24 09:43 ET (from `date`; laptop, PROME-launched, red-ft06-a29) — **NO HYPOTHESIS WEIGHT, CONFIDENCE OR PREDICTION MOVED. HOLD 72 · net-bear 68. One trigger retired on Will's ruling.**
+
+- **RED-FT-06:** UN-FIRED, not re-armed → **RETIRED** (WILL_QUEUE 951 A). Old view (S16 to S52): "VIX under 16 for five closes confirms managed decline." New view: "it held in 14 to 28% of recent windows, so it described the market rather than testing the thesis." Cost: no registered vol-side way remains for Managed to gain weight mechanically; overlap with FT-01 is partial (39 of 166 days). The calm side of the registry is now credit only.
+- **The S16 coiled-spring guard:** Old view: "VIX under 16 with SKEW rising is a loaded spring; the guard paid in June." New view: "no edge in any case (VIOLET 12/22); the June save was one hit of a common kind (ML-RED-366)."
+- **VX-RED-017:** Old view (S84): "Brent leg unresolved on Dated Brent." New view: "NOT MET (85.39 [12/16], 92.59 [12/17]); 35/65 unchanged." The vendor contract would have passed.
+- **FT-10:** SKEW 150.70, 152.34, 154.80 [12/21 to 12/23]. Not a second fire. **FT-02:** exit 0 of 3, HY 358 [12/22]. **FT-11:** four windows, no precondition. None moves a weight.
+- **Class 8 (KB-RED-121):** Old view: "matters if Cass and the finals also rise." New view: "both rose; the 2027-rules pre-buy still explains it equally well. One bull datum, no weight."
+
 ## S85 — 2026-12-21 09:3x ET (from `date`; desktop, Will-launched, catch-up) — **NO HYPOTHESIS WEIGHT MOVED. HOLD 72 · net-bear 68. One challenge resolved; no trigger state changed.**
 
 - **CHG-RED-054:** ACTIVE MODERATE → RESOLVED. Old view (S75): "both November legs out of the money, the direction RED argued; Dec legs live." New view: "3 of 4 legs RED's direction; WAL Dec-65 finished in the money (62.37 vs 65 [12/18]) on the 12/10 selloff's beta, a route RED's credit-only framing did not analyse (ML-RED-364)."

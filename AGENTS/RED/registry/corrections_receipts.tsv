@@ -174,3 +174,6 @@ receipt_date	correction_id	action	note
 2026-12-21T14:31Z	COR-20261220-13	NO-OP	scope=no RED surface cites the corrected figure (grep of STATUS, CALENDAR, NEXUS_BRIEF, workbook, docket at S85); 
 2026-12-21T14:31Z	COR-20261220-14	NO-OP	scope=no RED surface cites the corrected figure (grep of STATUS, CALENDAR, NEXUS_BRIEF, workbook, docket at S85); 
 2026-12-21T14:31Z	COR-20261220-26	NO-OP	scope=no RED surface cites the corrected figure (grep of STATUS, CALENDAR, NEXUS_BRIEF, workbook, docket at S85); 
+2026-12-24T14:44Z	COR-20261222-20	NO-OP	scope=no RED surface cites the corrected figure (grep of STATUS, CALENDAR, NEXUS_BRIEF, SCRATCH, MEMORY, workbook, docket at S86); 
+2026-12-24T14:44Z	COR-20261223-21	NO-OP	scope=no RED surface cites the corrected figure (grep of STATUS, CALENDAR, NEXUS_BRIEF, SCRATCH, MEMORY, workbook, docket at S86); 
+2026-12-24T14:44Z	COR-20261224-05	NO-OP	scope=no RED surface cites the corrected figure (grep of STATUS, CALENDAR, NEXUS_BRIEF, SCRATCH, MEMORY, workbook, docket at S86); 

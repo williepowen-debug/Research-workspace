@@ -1,21 +1,21 @@
 {
   "boot_step_range": "RED:0-9e",
-  "declared_on": "2026-12-15",
+  "declared_on": "2026-12-24",
   "desk": "RED",
   "hashes": {
     "AGENTS/RED/CLAUDE.md": "4a6ed58ed56de8c688c55ecad45fca26315e9199a4d0006089589c77e9853bb3",
-    "AGENTS/RED/scripts/base_rate_review.py": "17c67da97f29d272696b1660806a734b07f22eaad280e5d7bbfa1ef144089faf",
+    "AGENTS/RED/scripts/base_rate_review.py": "b6ffefff25dea7b1d8a0d3530b20b43518b0283edbe83e7323c7ae6b6877e204",
     "AGENTS/RED/scripts/basis_check.py": "c22af3735180995842d0a4d11f79c7b2bbd345ebe8be0cf4105bb0d6a66ce7ad",
-    "AGENTS/RED/scripts/boot.py": "b975ac861c1e5606029b952b5d4f6d6d050ec81074245870224cceb5179552d1",
+    "AGENTS/RED/scripts/boot.py": "e46a7c49a7d0d06ecf6326799d304e5ee1666557dc11b5899506a3f8c0948de2",
     "AGENTS/RED/scripts/closeout_check.py": "e52eedf28e57c497ae7aa2dc0eceb2d90796ccb0b219a6e1e2e63f3ce63ab47a",
     "AGENTS/RED/scripts/gen_trigger_scan.py": "e9d1fa7655e849d92890e6c109fd5c914944924c6f665ee92c5eb7e40ca29467",
     "AGENTS/RED/scripts/review_debt.py": "577b84a9c9f3a1e775a9ddf1129b4ad02414a08c173d94968497744271c8b72f",
     "AGENTS/RED/scripts/schema_check.py": "06caad6fc5fbec5d6a920470a90c30c881d14e3dac975948cc385ec06b1b095f",
     "AGENTS/RED/scripts/status_mirrors.py": "cb58ccc4f4d87a6aa5159fda2f376e76e1a685d078ef5235e91cfbd82c2f79e8",
-    "AGENTS/WALTER/design/BOARD_CONSUMPTION_SPEC.md": "fd5cbb1de244f82d287bb4fc5ddde789c18858e7835bf97ff3d7296c819a03a4",
+    "AGENTS/WALTER/design/BOARD_CONSUMPTION_SPEC.md": "448337a8c6bcc426efb7944095ae6072409a6827ec2d8b9d754a5a5b63fbb5b4",
     "CLAUDE.md": "205b16669a9c87aaaffa66ac75a8a234959af8b0a254ac2fbd001b7a82ab24f1",
     "FORGE/tools/market-data/fetch.py": "fce4cd1215edfcd5cc5d035b61e20ff1d6bdf34365d066f5f6699e27e3baed4a",
-    "scripts/corrections_boot_check.py": "a749691422abaa51afdf4c57f3f715910211e81e6312aa824c633e8782cf6d04",
+    "scripts/corrections_boot_check.py": "3936bae933ba23f774610bf0dbfe6a12bd82247401c786829217abf1dcd33f83",
     "scripts/ledger_staleness.py": "73e4280343e209e9bb08f8c5fda94cac75b8fcca8668358fe57d15254dd633f6"
   },
   "history": [
@@ -234,6 +234,16 @@
       "moved": [
         "AGENTS/RED/scripts/boot.py",
         "AGENTS/RED/scripts/schema_check.py"
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "note": "S86 2026-12-24: diffs read. boot.py and base_rate_review.py: RED's own RETIRED-row skip (WILL_QUEUE 951 A). BOARD_CONSUMPTION_SPEC v0.38 to v0.39 and corrections_boot_check.py (WQ-849 E, WQ-970): small-items slices and row corrections go to row holders; RED's receipt and log paths unchanged.",
+      "moved": [
+        "AGENTS/RED/scripts/base_rate_review.py",
+        "AGENTS/RED/scripts/boot.py",
+        "AGENTS/WALTER/design/BOARD_CONSUMPTION_SPEC.md",
+        "scripts/corrections_boot_check.py"
       ]
     }
   ],
