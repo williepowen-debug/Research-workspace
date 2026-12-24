@@ -12,6 +12,7 @@ Last AUDIT: never
 
 | Run | Date | Type | Model | Window | Bytes read | Coverage of live rows | Queue rows opened | Report | CRUISE outcome (applied, reworded, declined; KURA errors; worth the time?) |
 |---|---|---|---|---|---|---|---|---|---|
+| 01 | 2026-12-24 | AUDIT | Opus 5.6 | first run, whole table at 1d4a2a04b5 | 227,961 (live rows) | 202 of 202 | 18 (CRQ-0001 to 0018) | `kura_runs/RUN_01_2026-12-24.md` | |
 
 ## CALIBRATION (CRUISE's standing rules)
 
@@ -19,6 +20,11 @@ Last AUDIT: never
 
 ## NEXT RUN HINTS
 
-1. The first run is an AUDIT. It has no window to harvest: do work items 3 and 6 first, then item 2 for corrections since 2026-10-01.
-2. At install (2026-12-24): 202 live rows, 227,961 bytes; 39 past their `Stale_By` date. At BOND, 37 of 38 such rows only needed the date cleared.
-3. From the first five desks' rulings (12/24): put no date inside an inline tag in proposed text, because the desk applies it on another day. In an EXPIRE ask, name a newer row only if it answers the same question as the old one; if none does, say the row is stale with no replacement.
+1. Run 1 was the AUDIT. Next is a HARVEST from the watermark: check first that each ruled ask was applied as written.
+2. The common fault here: a ruling, grade or later print gets its own new row and the older row keeps its old state. For each new grade or ruling, search the live rows for the old score, conviction and count.
+3. Due soon: Disney offer read (2027-01-12), Carnival's 10-K (about late January; North America ticket prices, KB-CRU-138 and 304), Norwegian's Q4 print (by 2027-03-15; CRU-13, VX-CRU-05, the 11/17 revolver grade in KB-CRU-258).
+4. Price-tape rows and "date not announced" checks expire in batches. One current reading row replaces them all.
+5. Rows due 2027-01-31 are mostly Norwegian Q3 results (KB-CRU-208 to 211): clear the date on the reported figures, but expire the guidance when the Q4 print lands.
+6. Check ledger text as well as `STATUS.md`: in run 1 STATUS was right and `VX.tsv`, `PREDICTIONS.tsv` and `TRADE.md` lagged.
+7. Not opened in run 1: long cells of `VX.tsv`, graded prediction rows, most of `inbox/processed/` and `research/`.
+8. Put no date inside an inline tag in proposed text. In an EXPIRE ask, name a newer row only if it answers the same question; if none does, say "none".
