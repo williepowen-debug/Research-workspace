@@ -5,8 +5,12 @@ B 1 / C 14 / D 85 HELD; convergence 43/50; losses 7. FAL-08..12 OPEN to 12/31 (7
 
 ## AFTERNOON SESSION (2026-12-24 14:32 EST, launched by Will)
 - Card SIG-W-20261224-010 answered: VI-0175 (UKMTO 269), VI-0176 (GOLDEN EAGLE), KB-788..790. Basra odds held at 20 and 6; packet to BRENT.
-- **First next session:** did the Baghdad convoy run Fri 12/25, any clash (KB-789: 65% and 15%)? Any name for 269, any official word on GOLDEN EAGLE?
+- **First next session:** did the Baghdad convoy run Fri 12/25, any clash (KB-791: 65% and 20%)? Any name for 269, any official word on GOLDEN EAGLE?
 - Not done: the 12/23 views, facility sweep from 12/22, KURA asks.
+
+## EVENING CARDS (2026-12-24 16:44 EST)
+- SIG-W-20261224-018 and -019 answered: KB-791..793; packet to BRENT on the 6 to 4 mb/d figure. The blast is not the clash. Clash 20%, convoy 65%, Basra 20 and 6, Fujairah halt 14%, any of four 19%.
+- Watch: the investigation result; a named owner or insurer leaving Fujairah; a breakdown of Iraq's $700 million (would meet the 25% view).
 
 ## CHANGES SINCE LAST SESSION (12/23 12:16)
 - 12/24 off Oman: UKMTO 268 a tanker hit at anchor 22 NM N of Sohar with casualties; UKMTO 267 a tug hit off Shinas. AL TARF probably 268.
@@ -21,7 +25,7 @@ B 1 / C 14 / D 85 HELD; convergence 43/50; losses 7. FAL-08..12 OPEN to 12/31 (7
 ## NEXT SESSION (dated, future-verifiable)
 1. AL TARF: a 268 update, JMIC 126, the IMO table or the manager for name with hour or position; the two missing; hull state. If it is NOT 268, split VI-0173.
 2. Close the 12/23 views (LILAC 25%, Yanbu halt 5%, crude turning away from Bab 30%), then 12/25 and 12/27. Sweep facility day 12/22 onward.
-3. **Tue 12/29** weekly review, gate grade, Hormuz quote stale. Still open to 12/29: Basra stop 20%, a day or more 6%, halt at Fujairah or Khor Fakkan 12%, Sohar or Shinas 8%, Qatari pause 10%, another Qatari hull 50%, another ship near Basra after 12/23 90%, a figure on lost Iraqi exports 25%, US strike 20%, Saudi Red Sea port 45%, Yanbu 5%, US hostile death 4%, a ship lost 12%. The 72-hour quiet test cannot pass before 07:00Z Sun 12/27. **12/30** combination review.
+3. **Tue 12/29** weekly review, gate grade, Hormuz quote stale. Still open to 12/29: Basra stop 20%, a day or more 6%, halt at Fujairah or Khor Fakkan 14%, Sohar or Shinas 8%, Qatari pause 10%, another Qatari hull 50%, another ship near Basra after 12/23 90%, a figure on lost Iraqi exports 25%, US strike 20%, Saudi Red Sea port 45%, Yanbu 5%, US hostile death 4%, a ship lost 12%. The 72-hour quiet test cannot pass before 07:00Z Sun 12/27. **12/30** combination review.
 4. **12/31** FAL-08..12 dated searches late ET (WQ-952 A; FAL-11's in-window search is KB-756: FQ-0019(a) keeps it live, rule on it first), KB-786 views, EXIT rewrite with the three definition gaps, charter pass (TIMELINE row still says War Day 193).
 5. KURA: FQ-0005..0020 open. FQ-0012's date is now 16:34Z Sun 12/27, not 12/26.
 
