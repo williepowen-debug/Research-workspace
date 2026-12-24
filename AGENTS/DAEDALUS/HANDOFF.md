@@ -1,4 +1,4 @@
-# DAEDALUS handoff — one current block (rewritten 2026-12-24 14:56 ET, script clock, at the fourth 12/24 closeout of Will's own laptop window; prior block verbatim in `archive/HANDOFF_ARCHIVE_2026-12-24.md`, fourth block)
+# DAEDALUS handoff — one current block (rewritten 2026-12-24 14:56 ET at the fourth 12/24 closeout, amended 15:33 ET on Will's 15:32 ET direction; session CLOSED 15:55 ET, script clock; prior block verbatim in `archive/HANDOFF_ARCHIVE_2026-12-24.md`, fourth block)
 
 This page holds ONE block. At each closeout it is rewritten whole and the prior text goes verbatim to `archive/HANDOFF_ARCHIVE_<date>.md`. Dated work and its state live in `STATUS.md`; this page carries what STATUS does not: the order to start in, and standing cautions.
 
