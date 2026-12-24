@@ -131,8 +131,9 @@ class A5_legitimate_coverage_and_fixture(unittest.TestCase):
         visible = {800: "NOT-AN-ANNOTATION", 565: "NOT-AN-ANNOTATION", 734: "NOT-AN-ANNOTATION", 812: None,   # L812 carries a form-valid COVERED: clause naming PROME's wake elsewhere in the cell — visible either way
                    40: None, 263: None, 317: "SELF-SLATE", 490: "SELF-SLATE", 630: "SELF-SLATE",
                    440: "LAPSED 2026-10-25", 445: "LAPSED 2026-10-25",
+                   432: "HISTORY", 522: "HISTORY",   # annotation after a prior: marker; ACCEPTANCE_spawn_list_covered_history_2026-12-23.md, amended H4
                    517: "SELF-SLATE", 334: "SELF-SLATE"}   # L334: 'SLATED tonight, cap of 4 met' — PROME's closeout slate   # 'the hearing is read at the first PROME boot' — PROME's own read, the 9/11 class; wrongly listed as legitimate coverage in the acceptance draft
-        suppressed = {52, 140, 198, 264, 265, 406, 432, 522, 729, 793, 150}
+        suppressed = {52, 140, 198, 264, 265, 406, 729, 793, 150}
         for n, want in visible.items():
             s, r, cl = S.coverage(rows[n][3], rows[n][5], TODAY)
             self.assertFalse(s, f"L{n} must be visible; got {r}: {cl[:80]}")

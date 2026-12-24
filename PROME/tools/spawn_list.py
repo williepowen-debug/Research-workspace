@@ -82,6 +82,7 @@ COVERED_SELF = re.compile(r"COVERED:[^·|]*\bPROME\b[^·|]*\b(?:L0 SPAWN|SPAWN|S
 #   self-slate: the clause names PROME and a slate/spawn/wake word, either order — the driver's own job
 #   lapsed    : a promise date (sitting-YYYY-MM-DD, or by/to/until/through/before/at/on-after <date>) before
 #               today — the promise has passed; dates inside an "… ET)" parenthetical are stamps, not promises
+#   history   : the annotation sits in the state cell's HISTORY, not its current part (2026-12-23, see _in_history)
 #   covered   : everything else that is a form-valid annotation — suppressed, but PRINTED (render → covered_rows)
 _COV_FORM = re.compile(r"\bCOVERED\s*[:(](?![`'\"])")   # a quoted/backticked `COVERED:` is prose ABOUT the form (L368's own cell), not an annotation
 _COV_NEG = re.compile(r"\b(?:NOT|Not|never)\s+COVERED\b|\bUNCOVERED\b")
@@ -97,6 +98,18 @@ _COV_SELF = re.compile(
     r"|\b(?:next\s+)?PROME(?:[\u2019']s)?\s+(?:next\s+)?boots?\b", re.I)                             # PROME boot / next PROME boots / PROME's next boot
 _COV_STAMP = re.compile(r"\([^()]*\bET\b[^()]*\)")
 _COV_PROMISE = re.compile(r"sitting-(\d{4}-\d{2}-\d{2})|\b(?:by|to|until|through|before|at|on/after)\s+(\d{4}-\d{2}-\d{2}|\d{1,2}/\d{1,2})\b", re.I)
+
+# history (acceptance ACCEPTANCE_spawn_list_covered_history_2026-12-23.md, as amended): a state cell is written newest
+# first, so an annotation after one of these literal markers (was: · prior: · earlier: · history: · superseded:, each
+# optionally followed by state/cell/status) is an EARLIER state's and does not hide the row. Not read: "it stood:",
+# "dated state:", "before that:" (declared in the acceptance file); a current annotation goes at the FRONT of the cell.
+# "PRIOR STATE, verbatim:" is NOT a marker: DOCKET L140 and L198 quote a state that still stands and stay suppressed.
+_COV_HIST = re.compile(r"\b(?:was|prior|earlier|history|superseded)(?:\s+(?:state|cell|status))?\s*:", re.I)
+
+
+def _in_history(before: str) -> bool:
+    """`before` = the state cell up to its first annotation."""
+    return bool(_COV_HIST.search(before))
 
 
 def _promise_dates(clause: str, today):
@@ -126,7 +139,8 @@ def _promise_dates(clause: str, today):
 
 def coverage(state_cell: str, notes_cell: str, today=None):
     """(suppressed, reason, clause). reason ∈ {"", "NOT-AN-ANNOTATION", "NEGATED", "SELF-SLATE", "LAPSED <date>",
-    "COVERED"}; only "COVERED" suppresses. `today` defaults to the wall clock (callers on frozen vintages pass it)."""
+    "HISTORY", "COVERED"}; only "COVERED" suppresses. HISTORY = it would have suppressed, but it is an earlier state's
+    annotation; the notes cell is then not consulted, so this rule can only un-hide a row. `today` defaults to the wall clock (callers on frozen vintages pass it)."""
     today = today or dt.date.today()
     s = state_cell + " " + notes_cell
     m = _COV_FORM.search(s)
@@ -144,6 +158,8 @@ def coverage(state_cell: str, notes_cell: str, today=None):
     pd = _promise_dates(clause, today)
     if pd and max(pd) < today:
         return False, f"LAPSED {max(pd).isoformat()}", clause
+    if m.start() < len(state_cell) and _in_history(state_cell[:m.start()]):
+        return False, "HISTORY", clause
     return True, "COVERED", clause
 
 
