@@ -12,6 +12,7 @@ Last AUDIT: never
 
 | Run | Date | Type | Model | Window | Bytes read | Coverage of live rows | Queue rows opened | Report | CREED outcome (applied, reworded, declined; KURA errors; worth the time?) |
 |---|---|---|---|---|---|---|---|---|---|
+| 1 | 2026-12-24 | AUDIT | Opus 5.6 | whole table at 2ca8c51dbb | 241,415 (live rows) | 152 of 152 | 20 (CEQ-0001 to CEQ-0020) | `kura_runs/RUN_01_2026-12-24.md` | |
 
 ## CALIBRATION (CREED's standing rules)
 
@@ -19,6 +20,11 @@ Last AUDIT: never
 
 ## NEXT RUN HINTS
 
-1. The first run is an AUDIT. It has no window to harvest: do work items 3 and 6 first, then item 2 for corrections since 2026-10-01.
-2. At install (2026-12-24): 152 live rows, 241,415 bytes; 0 past their `Stale_By` date. At BOND, 37 of 38 such rows only needed the date cleared.
-3. From the first five desks' rulings (12/24): put no date inside an inline tag in proposed text, because the desk applies it on another day. In an EXPIRE ask, name a newer row only if it answers the same question as the old one; if none does, say the row is stale with no replacement.
+1. The next run is a HARVEST from the watermark CREED sets (proposed: 2ca8c51dbb). Check first whether CEQ-0001 and 0002 were ruled: the CREED-T-03 grade is about late February 2027.
+2. If CEQ-0020 was not applied, 19 rows show as expired from 2027-01-01. Twelve only need the date cleared; the other seven are listed in the ask.
+3. Rulings by Will are where rows fall behind: after each WQ ruling, search the table for "to Will", "proposal", "draft", "governs" and "stands until".
+4. Rows with `Stale_By` NA and an event in Notes ("re-verify at that event") are invisible to the expiry command. Search for that phrase.
+5. Re-run figures: when CREED re-runs a loan-tape screen, compare every number in the Fact with the new JSON, not only the headline one.
+6. RUN 01 did not look for unfiled facts and opened no outside source. The below-the-cut list in its report has small fixes and possible duplicates to re-check.
+7. Dated tests ahead: Trepp December delinquency about early January, December special servicing about mid-January (PRED-CREED-002), PRED-CREED-016 about 2027-02-05, Q4 lender prints in February (CREED-T-08b).
+8. Put no date inside an inline tag in proposed text: the desk applies it on another day.
