@@ -15,4 +15,4 @@
 
 **Investment implication:** none yet from any of the three. The rare earth item is a dated event risk (1/10), not a view on a price.
 
-Records: `AGENTS/ZHAO/workbook/KB.tsv` KB-ZHAO-399 to 402. VULCAN owns whether and when the bill becomes law.
+Records: `AGENTS/ZHAO/workbook/KB.tsv` KB-ZHAO-399 to 402. VULCAN owns whether and when the bill becomes law: its unscored view is 0.96 by 1/15, tenth day 1/01 (KB-VULCAN-643). The chip-tool curb itself comes by rule 150 days after signature, so Beijing may wait for that rather than for the signature.
