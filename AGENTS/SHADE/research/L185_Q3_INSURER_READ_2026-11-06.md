@@ -270,4 +270,17 @@ Not read: `2026 Asset Risk Stress Considerations` deck (fetched, unread), Apollo
 2. **Credit:** AHL mortgage 90+/non-accrual unpaid principal is ≤3.35% of mortgage holdings at 12/31/26.
 3. **Capital:** no downgrade of Athene or Delaware Life by S&P, Moody's, Fitch or AM Best, and no surplus restatement at either.
 
+> **AMENDMENT TO LEG 3, dated 2026-12-24 (written 09:39 ET). The 11/06 text above stays exactly as registered; from this date leg 3 is graded on the text below.**
+>
+> **Leg 3 as amended:** "no downgrade of Athene by S&P, Moody's, Fitch or AM Best, and no surplus restatement at Athene, from 2026-11-06 to the test date".
+>
+> **Why:** S&P cut Delaware Life on 2026-12-02 (A- to BBB+), so the leg as written could no longer be met whatever Athene did. The drafting error was SHADE's: the test asks about Athene, and the leg let another company's rating decide it.
+>
+> **Authority:** WILL_QUEUE 956, option A, ruled by Will 2026-12-24 (PROME's chat, 09:31 ET), verbatim: "WQ-956 A (rewrite F-SHADE-01 leg 3 to Athene only; preserve the original 11/06 wording with a dated amendment)." Record `PROME/proposals/2026-12-24_wq951-956-RULED.md`.
+>
+> **Cost, as Will was shown it:** this loosens the test after the fact and makes it easier, not harder, to withdraw the Athene claim on 2027-03-31.
+>
+> **Unchanged:** the thesis, the gate, the test date 2027-03-31, and legs 1 and 2.
+
+
 Records a test; moves no score, band, gate or threshold today. Delaware Life's rung ladder and its own pre-registered refutation stay separate.

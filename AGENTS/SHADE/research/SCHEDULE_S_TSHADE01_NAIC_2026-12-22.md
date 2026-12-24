@@ -123,6 +123,8 @@ All six bars are dated 2026-12-21 (`fetch.py price`, 08:15 ET; snapshot `L673_CL
 
 ## 8. F-SHADE-01 (DAEDALUS sweep 7)
 
+> **Superseded 2026-12-24:** Will adopted the replacement below (WILL_QUEUE 956 A). The test can fire again; the amended letter is `L185_Q3_INSURER_READ_2026-11-06.md` §11. Text below is as written 12/22.
+
 **Agreed: CANNOT-FIRE.** It needs all three legs at 2027-03-31, and leg 3 requires no downgrade of Athene **or Delaware Life**. S&P cut Delaware Life on 12/02. The defect is mine: the test asks whether the channel is live **for Athene** but let another company's rating decide.
 
 **What can still show me wrong today:** the Delaware Life refutation (probes close with no charges and a distributor resumes), and the W2 ordering test. Neither tests the Athene claim.

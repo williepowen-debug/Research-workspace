@@ -1,6 +1,6 @@
 # SHADE STATUS
 
-**Last Updated:** 2026-12-24T08:37-05:00 — PREDICTION DATES (PROME prome-a29): Resolve_By dates written on SHD-04 to SHD-07 from the rows' own text; inbox 6 → 0. No market read taken: every reading below is as of 12/22 (§0ar). No score, band, threshold, forecast odds or X1 state moved. Prior header → `git show 71c5b65fba:AGENTS/SHADE/STATUS.md`.
+**Last Updated:** 2026-12-24T09:39:29-05:00 — F-SHADE-01 LEG 3 AMENDED (Will, WILL_QUEUE 956 A; PROME prome-a29): the test of the Athene claim is live again. Athene's ratings checked today; no market read, so every other reading is as of 12/22 (§0ar). No score, band, threshold, forecast odds or X1 state moved. Prior header → `git show c2092d5bb6:AGENTS/SHADE/STATUS.md`.
 
 **Signal Status:** 🟠 **STRUCTURAL / LATENT INSURER-WRAPPER STRESS, ONE vector FIRING (Mark Walter's borrower network: Delaware Life, and since 12/19 EquiTrust).** 🆕 **12/18: AM Best cut Delaware Life, Clear Spring Life and Gainbridge to B++ / bbb+, under review negative; with S&P (12/2) and Fitch (12/9) all three agencies are at the BBB+ tier (§0aq).** SHD-03 HIT 12/2 (no regrade); basis change, score at maximum. **🆕 `T-SHADE-01` MET at the 12/21 close (§0ar); MET at 12/18, 12/15 (thin), 12/11 and 12/07; NOT MET at 12/14 and 12/04.** Dig executed 12/8: Athene's AAIA is an Apollo Debt Solutions creditor ($526.6M par notes, 12.83% of surplus at 12/31/2025), not an owner by name; no new dig on a repeat. X1 unchanged; the 10/10 owner fire stays PROVISIONAL. HY environment band RED: 371 [12/17], 365 [12/18] (LIQUID's series). Athene bought ~$2.4B of AI-linked paper in Q3 at AAIA (read 11/26). SHADE tests how insurers absorb, hide, finance or amplify fund stress; no cohort cascade proven. Full prior paragraph → archive 12-19.
 **⚠️ KB WARNING:** `domain/sources/` 01–08 are Mar'26 vintage — check `LAST_REVIEWED` before citing.
@@ -35,7 +35,7 @@
 | NAIC | content.naic.org challenged again 12/22 08:15 ET: adopted text and letters **not read** |
 | Group 1001, EquiTrust | Nothing new after 12/19. EquiTrust's Fitch cut still rests on one Bloomberg excerpt |
 | Brighthouse, Apollo mortgages | WALTER's chart is right; $95M is one early bucket (30 to 59 days, 1.5% of book), 60+ days +$11M. Apollo's $2,060M is Athene's own 10-Q, already read. SHD-04 unchanged. New: $750M bank loan committed 12/16 to refinance June 2027 notes |
-| **F-SHADE-01** | **CANNOT-FIRE since 12/02:** leg 3 needs no downgrade of Delaware Life. Letter: `research/L185_Q3_INSURER_READ_2026-11-06.md` §11. Replacement proposed to Will through PROME, not adopted. Live until then: Delaware Life's own refutation (guards below) and the W2 ordering test; neither tests the Athene claim |
+| **F-SHADE-01** | **LIVE under amended leg 3 (Will 12/24, WILL_QUEUE 956 A):** no Athene downgrade or surplus restatement, 11/06 to 2027-03-31. It could not fire 12/02 to 12/24. The amendment loosens the test after the fact. **Leg 3 at 12/24: not failed; none found** (agencies' own pages not read). Gate, date, legs 1 and 2 unchanged. Letter: `research/L185_Q3_INSURER_READ_2026-11-06.md` §11 |
 
 ## Rotated sections — pointers
 

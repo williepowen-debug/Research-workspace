@@ -1,10 +1,18 @@
 # SHADE SCRATCH — restart handoff
 
+## Wake — 2026-12-24 09:39 ET (PROME prome-a29, session shade-leg3-a29; bounded: F-SHADE-01 leg 3)
+
+- Leg 3 amended to Athene only at the letter (`research/L185_Q3_INSURER_READ_2026-11-06.md` §11), 11/06 text kept. Will, WILL_QUEUE 956 A. Test live again; date 2027-03-31.
+- Checked 12/24: no Athene downgrade or surplus restatement found since 11/06. Evidence: `PROME/inbox/2026-12-24_from-SHADE_fshade01-leg3-amended.md` (or `processed/`).
+- F-SHADE-01 has no row in `thesis/PREDICTIONS.tsv` and never had one; its homes are the letter, STATUS §0ar and DOCKET line 1070.
+- **At the 2027-03-31 grade:** re-run the leg 3 check from 12/24 forward. Athene Life Re's Q3 2026 statement was not posted 12/24.
+- Inbox 1 → 0. The 12/22 NEXT SESSION list still stands, item 3 now done.
+
 ## Wake — 2026-12-24 08:37 ET (PROME prome-a29, session shade-fields-a29; bounded: four prediction dates)
 
 - `thesis/PREDICTIONS.tsv`: Resolve_By dates written on SHD-04, 05, 06 (2027-03-31) and SHD-07 (2027-06-30), each from the row's own text; odds, wording and Status untouched. Form check now clean.
 - Inbox 6 → 0. Erie and Voya cyber incidents: no insurer capital or funding effect stated. COR-20261223-21 receipted NO-OP.
-- No market or filing read. F-SHADE-01 wording stays with Will (WILL_QUEUE 956, open). **The 12/22 NEXT SESSION list below is unchanged and still owed.**
+- No market or filing read. F-SHADE-01 wording was then with Will (ruled later that morning, entry above). **The 12/22 NEXT SESSION list below is unchanged and still owed.**
 - New lead, title only: Bob Iger and Josh Kushner to buy the Lakers from Walter's group (ABC News, SIG-W-20261223-020). Check price and use of proceeds at next wake.
 - Mail: `PROME/inbox/2026-12-24_from-SHADE_review-followthrough.md`.
 
@@ -20,7 +28,7 @@
 **NEXT SESSION, in order:**
 1. Delaware Life update page: first statement of the 12/31 share (SHD-05), swap settlement, the $1.2B approval, the purchase agreement.
 2. `T-SHADE-01` on the next completed close with LIQUID's newest HY cell. Quote raw and adjusted together.
-3. If Will rules on F-SHADE-01's leg 3, encode it and update the STATUS row.
+3. ✅ Done 12/24: F-SHADE-01 leg 3 encoded.
 4. NAIC adopted text and offshore-charge letters (content.naic.org refused 12/15, 12/19 and 12/22; one ordinary try per session). Question to settle from the text: is an unauthorized Bermuda reinsurer in scope?
 5. F&G YE2025 Schedule S (not found 12/22). FY2026 notes: is the letter of credit behind the $390.2M replaced?
 6. SHD-06: run the four named searches before any FALSE.
