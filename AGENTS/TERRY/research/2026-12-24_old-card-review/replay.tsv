@@ -1,0 +1,32 @@
+card	side	entry	S0	risk	end	hold	hold_exit	rules	rule_exit	peak	note
+DHI/PHM builder puts	bear	2026-07-20	144.79	340	expiry 138.02	358	358	358	hold	450	
+VLO diesel calls	bull	2026-07-30	311.71	475	live 365.52	495	345	495	hold	399	
+QQQ 645/620P fade	bear	2026-07-30	683.55	490	expiry 721.45	-490	-490	-335	kill 2026-08-04	-48	
+QQQ 680/670P V-fade	bear	2026-08-03	700.07	452	expiry 713.44	-452	-452	-314	kill 2026-08-04	-314	
+USO 125/130C arm	bull	2026-08-04	115.78	300	expiry 161.76	700	700	301	harvest 2026-10-01	301	
+KRE 65P add	bear	2026-09-30	69.44	402	expiry 61.19	741	741	-300	kill 2026-10-29	5	
+TLT 77P	bear	2026-10-02	77.48	490	expiry 80.34	-490	-490	-363	time 2026-11-18	19	
+QQQ 730/710P dated	bear	2026-10-02	749.58	490	expiry 677.90	1510	1510	620	harvest 2026-10-16	620	
+SPY 770/760P pre-CPI	bear	2026-10-12	778.1	262	expiry 727.39	738	738	108	time 2026-10-14	108	
+CRWV 65/60P rally fade	bear	2026-10-20	62.13	200	live 57.05	145	75	292	harvest 2026-10-22	292	 FIT-MISS 0.34
+IEF 90/92C	bull	2026-10-20	90.25	255	live 90.73	38	24	16	time 2026-12-04	25	
+FXY 58/60C	bull	2026-10-20	57.91	90	live 56.58	-82	-90	-10	kill 2026-11-11	4	
+RSP 215/225C	bull	2026-10-20	215.86	490	live 217.85	-60	-95	-194	kill 2026-11-20	54	 FIT-MISS 0.48
+OKTA 220/230C	bull	2026-10-22	201.33	340	expiry 191.46	-340	-340	-250	REC 11/26 review -200 to -300	82	
+USO 170/185C	bull	2026-10-22	162.51	460	live 136.02	-454	-460	-268	REC 11/26 review -255 to -280	34	
+MRNA 200/220C	bull	2026-10-23	200.1	770	expiry 221.72	1230	1230	-535	REC 11/26 review -300 to -770	-51	
+HYG 77/74P	bear	2026-10-23	77.05	400	live 76.37	-132	-172	-132	hold	96	
+ORCL 115/100P	bear	2026-10-23	126.16	440	expiry 120.46	-440	-440	586	REC 12/04 time stop; 12/11 audit +555 to +618	732	
+UNG 10/12C	bull	2026-11-05	9.27	250	live 10.13	12	0	33	REC 12/04 exit, 0.565 mid PB-0010	264	
+TLT 82/78P	bear	2026-11-02	81.73	290	live 79.67	147	136	8	REC 11/26 review -15 to +30	123	
+CF 125/135C	bull	2026-11-02	120.33	330	expiry 108.95	-330	-330	-258	REC 11/26 review -205 to -310	-16	
+HYG 76/73P	bear	2026-11-06	77.23	300	live 76.37	-242	-265	-242	hold	99	
+RSP 220/230C	bull	2026-11-05	216.87	375	expiry 215.04	-375	-375	-143	REC 11/26 review -130 to -155	78	
+QQQ 670/680C 200day	bull	2026-11-05	647.05	490	expiry 677.90	300	300	10	REC 11/26 review -25 to +45	-1	 FIT-MISS 1.00
+QQQ 640/650C capitulation	bull	2026-11-20	608.45	450	expiry 677.90	550	550	78	REC 12/11 screen +74 to +82 (credit exit may have fired about 11/27)	71	 FIT-MISS 0.81
+CRWV 40/30P AI financing	bear	2026-12-02	52.11	325	live 57.05	-231	-242	-231	hold	172	
+USO 145/160C Ghawar	bull	2026-12-07	135.47	300	live 136.02	-195	-202	-195	hold	112	
+QQQ 650/635P bounce	bear	2026-12-10	632.6	485	live 680.84	-351	-356	-268	REC 12/18 after-close worst side 2.17	396	 FIT-MISS 3.52
+KRE 62/58P follow	bear	2026-12-14	61.55	145	live 61.54	-50	-91	-50	hold	44	
+SMH 420/400P follow	bear	2026-12-22	443.85	450	live 448.65	-112	-165	-112	hold	-88	
+DHI 125/110P follow	bear	2026-12-23	131.24	375	live 131.49	-52	-120	-52	hold	-4	
