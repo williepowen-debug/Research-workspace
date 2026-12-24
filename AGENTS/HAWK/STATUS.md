@@ -2,6 +2,16 @@
 
 **Updated:** December 22, 2026 (Tue; closeout 22:34 EST from `date`). Evening session on Will's launch, Claude Code, Opus 5.6 (`claude-opus-5-6`); session id UNKNOWN. **CUBA-01 installed YELLOW on Will's word.** No other mark, band, gate or letter moved. Morning session same day: HAW-22 resolved NO-VERDICT (KB-665).
 
+## December 24 (Thu, boot intake 09:44 EST): two overtaken lines, no mark moved (KB-679..686)
+
+| Item | Read 12/24 |
+|---|---|
+| **US-China truce** | **Extended to 2027-07-10**: US 12/23, China's Commerce Ministry 12/24 (KB-680). This replaces the 1/10 deadline and the 7% lapse view below. No implementing notices located; the chip bill is unsigned and is now the event to watch. TRADE-01 ORANGE held |
+| **Finland** | F/A-18s shot down an unmanned object 12/23 that crossed from Russia; wreck found 12/24, type and launcher unknown. No Article 4 request found. EURMIL ORANGE held; HAW-26 not met (KB-679) |
+| **US strikes on Iran** | Trump 'thinking', 'nothing urgent', with a January decision remark. No odds moved; FALCON owns them. Open January watch (KB-681) |
+| **Gulf** | Three tankers hit off Basra 12/23; crew hurt and missing off Oman 12/24. Iraq's Oil Ministry denies a stoppage; Defence spokesman says a 'limited' effect. Combined oil read unchanged (KB-682) |
+| **Owed** | both aggregates (six owner inputs changed since the last pass); 21 KURA asks, HQ-0005 by 12/30 |
+
 ## December 22 (Tue, due row D:L1648): HAW-22 resolves NO-VERDICT (KB-665..668)
 
 | Item | Read 12/22 |
@@ -27,7 +37,7 @@
 | **Question** | Has Romania formally requested Article 4 consultations after the Sulina ship strikes (12/18) and the F-16 drone shootdown (12/19)? |
 | **Grade** | **UNRESOLVED at primary. NOT FOUND at search level.** No Romanian or NATO text names a request (KB-659) |
 | **Primaries read (09:26 to 09:31 EST)** | MApN press list (newest 19.12, page updated 21.12; no Article 4 title), MApN Nr. 417 (sabotage, no consultations), gov.ro list (newest 21.12, no match), NATO Article 4 page (still dated 23 Sep 2025, cannot testify for 2026). NATO news and transcript listings loaded with no items rendered; one new-format NATO URL 404 |
-| **Not read** | presidency.ro and mae.ro (also nato.mae.ro): **HTTP 503, a server error, not a block page, so not a site stop.** These are the pages most likely to carry a request; a request is not excluded |
+| **Not read** | presidency.ro and mae.ro (also nato.mae.ro): **HTTP 503.** CORRECTED 12/24 (KB-684): presidency.ro's 503 is a bot challenge, so that site IS a stop; mae.ro's type is unknown. These are the pages most likely to carry a request; a request is not excluded |
 | **Secondary** | AP via CBS (updated 12/20 19:31 EST): Dan's attribution and the shootdown, no Article 4 or NATO statement. HNGN 12/19: no formal request by Saturday morning. One aggregator says consultations: not adopted, no document |
 | **What is new** | **First time in 2026 Romania's head of state names Russia for strikes on ships in Romanian waters** ('Without a doubt ... Russian drones sent from the Crimean Peninsula'); the October and November waves were left unattributed (KB-660) |
 | **Marks** | **HAW-26 OPEN at 10%**, not due; the letter needs the dated NATO read 12/31 late ET. **EURMIL ORANGE held:** RED (a) not met as read; RED (c) not met (unmanned, over allied airspace; EUR-2026-024) |
@@ -124,7 +134,7 @@ Marks (re-swept 12/08: VEN, TWN, CODIF; FININFRA moved 12/19, WQ-930): VEN GREEN
 
 ## BOTTOM LINE
 
-**December 22:** the oil read is unchanged: attacks on ships are spreading and cover is dearer, but no crude is measured lost in either war. Two things could break that: nobody official has said whether Basra loaded today, and one weak source says Iraqi loadings are already down. New tonight: a Cuba row at YELLOW (US strike by 1/31 about 12%, unscored), and a China chip bill waiting for a signature 18 days before the trade truce runs out. HAW-22 ended ungraded because I missed its search window; the four 12/31 forecasts need their search that day. Single most important watch: a stated loading stop at Basra, Yanbu or Ras Tanura.
+**December 22:** the oil read is unchanged: attacks on ships are spreading and cover is dearer, but no crude is measured lost in either war. Two things could break that: nobody official has said whether Basra loaded today, and one weak source says Iraqi loadings are already down. New tonight: a Cuba row at YELLOW (US strike by 1/31 about 12%, unscored), and a China chip bill waiting for a signature (truce since extended to 2027-07-10; December 24 block). HAW-22 ended ungraded because I missed its search window; the four 12/31 forecasts need their search that day. Single most important watch: a stated loading stop at Basra, Yanbu or Ras Tanura.
 
 **December 21:** Romania has not been found asking NATO for Article 4 talks, but I could not read the two Romanian sites most likely to say so (both returned server errors), so the answer is 'not found', not 'no'. What did change: Romania's president now says outright that Russian drones hit three ships in Romanian waters. On the Gulf side nothing changes the oil read: attacks reached Jeddah's gas storage and the Iraqi approach, one tanker loss was withdrawn (LILAC did not sink), and no barrel is stated lost. Single most important watch: a death or a hit on Romanian soil, which would make a request likely.
 

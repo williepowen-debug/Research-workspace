@@ -21,7 +21,7 @@
 
 1. **12/29:** CUBA-01 look (weekly while YELLOW or higher). **By 12/29:** read K1 on the Hormuz leg with BRENT's settles before the quote goes stale.
 2. **12/31, late ET, ON THE DAY (a later search is NO-VERDICT by letter):** HAW-23 (US trade court opinions list), HAW-24 (English and Persian), HAW-25, HAW-26 (NATO news and Article 4 page). CUBA-01 again the same day.
-3. **12/24 to 26, 12/31 to 1/2, 1/6 to 8:** truce windows (Western reaction mine). **12/30:** EURMIL native check (re-try presidency.ro and mae.ro once each), four November incursion rows owed.
+3. **12/24 to 26, 12/31 to 1/2, 1/6 to 8:** truce windows (Western reaction mine). **12/30:** EURMIL native check (presidency.ro is a bot challenge, use AGERPRES or MApN instead; mae.ro one try), four November incursion rows owed.
 4. **On event:** chip-export bill signed: read CODIF-01 and TRADE-01 bands the same session. **1/9 to 1/10:** US-China clocks. **About 1/14:** OPEC December figures.
 5. **1/22:** VEN, TWN, CODIF backstop; PdVSA 2020 bond licence date (GL 5BB). **1/30:** IRAQ, FININFRA, SULPHUR, EURMIL backstop. **3/16:** first FININFRA step-down read. FLOW-21 Q4 prints Jan-Feb 2027. 94 KB rows past Stale_By: at sessions with room.
 
