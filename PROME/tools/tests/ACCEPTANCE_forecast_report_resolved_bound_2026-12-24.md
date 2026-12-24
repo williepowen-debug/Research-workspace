@@ -52,3 +52,6 @@ VIOLET filled all thirteen rows (commit `090642674f`; memo `PROME/inbox/processe
 - Running the mover on the VULCAN or WATT archives would lose the date now read from their Outcome cells. The validator skips archive paths; nobody is about to do it.
 - `PROME/reports/2026-11-05_forecast-timing/timing_check.py` (a dated one-off) reads the cell the old way and would misread if re-run. Not run, not changed.
 - The search for other consumers was by pattern; a script that reads the cell by position could be missed.
+
+## Receipt, 2026-12-24 09:26 ET (`date`): the two readers outside this file are repaired by their owner
+DAEDALUS's commit `67d673fc37` makes `scorecard.py` (v1.5) and `dark_window_check.py` read a cell that begins "before" as no date, the same test as `resolved_cell` here, and widens the scorecard's six 2026-only date patterns to any 20xx year. Run by PROME at that commit: both self-tests pass (44 of 44, 16 of 16) and DAEDALUS's `runs/2026-12-24_SCORECARD_V1_5_REPAIR/closure_test.py` returns 0. This closes items (1) and (2) under STILL UNRESOLVED above. The form now defines the cell (DAEDALUS's design file § Readings of the form): the day the outcome became knowable, never a guessed day; VIOLET is restating its cells to that reading.
