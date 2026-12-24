@@ -12,7 +12,7 @@
 
 1. **After 12/25 (D:L1788, ~12/26):** grade the West Coast highs on complete-day data against the 12/21 odds as published (SoCal ~80%, SF ~15%, Arena Cove ~5%). Mid-event it looks like a miss (KB-433): I carried a one-week mean excess forward as if it would persist. Write that lesson at the grade.
 2. **12/30:** C3 window, `scripts/c3_winter_grade.py <cache dir>`. **12/31:** AEO-10; its in-window search is logged (min 1,037.16, KB-434), the closing read covers 12/23 through 12/31.
-3. **1/1:** Colorado band RED if unsigned (~97% unscored, KB-432): it also fires the C6 CONFIRM rule, not a →5 leg. Then watch the Arizona Legislature. Gatún; reinsurance renewal; Swiss Re preliminary not checked since 12/15.
+3. **1/1:** Colorado band RED if unsigned (~97% unscored, KB-432): it also fires the C6 CONFIRM rule, not a →5 leg. Then watch the Arizona Legislature. Gatún; reinsurance renewal; Swiss Re preliminary ✅ $90bn (KB-437).
 4. **~1/15:** January 24-Month Study. **~1/21:** CPC seasonal.
 5. Panhandle: CORAL owns; Bruce fc 19.7 vs major 20.0, crest 12/27–28 (KB-435). St. Johns clear.
 6. Yangtze source timed out 3 times 12/24 (last read 12/16).
