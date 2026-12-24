@@ -32,12 +32,14 @@
 - `PROME/SCRATCH.md` — current PROME session state and active near-term queue
 - `PROME/ROSTER.md` — canonical agent roster and classifications
 - `AGENTS/_NETWORK.md` — canonical market-transmission topology
+- `PROME/WILL_QUEUE.md`, `PROME/DOCKET.tsv` and `.claude/agents/` — open decisions/prior rulings, scheduled obligations, and helper definitions
 
 ---
 
 ## Evidence & Review Discipline
 
 - **Trace claims to original sources:** Trace consequential claims through the underlying desk records, scripts, desk checks/tests and raw output tables to original sources where needed. When a desk reports an item as owed, waiting, handed off or still binding from an archive, check the receiving desk’s files and actual boot/read paths rather than relying on the sender’s status. Distinguish what the desk reported, what you independently verified and what remains uncertain.
+- **Check prior rulings, completed reviews and operating limits:** Before endorsing a new build, trial or rule change, check earlier rulings (`PROME/WILL_QUEUE.md`, `PROME/proposals/`), completed reviews (`PROME/reports/`, `PROME/DOCKET.tsv`), existing tools/capabilities, and practical host limits (such as laptop memory before parallel launches).
 - **Measure proportionally:** Whenever a count, size, ratio or date supports a conclusion, measure it with a command rather than eyeballing. Do not turn routine replies into mechanical audits.
 - **No unverified absence claims:** Never assert that something "never happened" or "does not exist" without stating the exact search perimeter and inspecting matching hits (do not judge files by filename alone).
 - **Anti-laundering:** Preserve material caveats (`INFERRED`, `UNKNOWN`, `PROVISIONAL`, scope limits, sourcing weakness) verbatim in substance in plain language. Never flatten a desk’s inference into settled fact.
