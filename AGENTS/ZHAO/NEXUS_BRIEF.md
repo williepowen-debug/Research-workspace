@@ -1,9 +1,9 @@
 # ZHAO — NEXUS Brief
 
-**Status:** 🟠 **29/60 ELEVATED (unchanged since 11/06), one closing price from 30.** ★ **12/23 — for NEXUS:** (1) **Weak local-government spread 115.1bp (12/23, ChinaBond primary), over the desk's 100bp ORANGE line since 12/17;** since 12/16 the LGFV yield rose 21.1bp and the government yield 3.4bp, so weak paper is being sold. A 12/24 close over 100bp takes V4 2→3 (KB-386). (2) **Vanke 22 MTN005 vote closed 12/23; result NOT FOUND at 16:08 ET** (KB-384). No cross-default clause found between the two notes; they are tied by a promised equal share of repayment (KB-385). (3) **Beijing threatened countermeasures to the US export bill on 12/22; nothing published** (KB-388). (4) **China fined two Japanese-owned plants about RMB 445M and 73.6M for unlicensed gallium exports, 12/23** (KB-389). (5) October TIC stands: China −$12.3B, holdings $558.7B (KB-373). 12/16 status → `archive/STATUS_COLD_20261223.md`.
+**Status:** 🟠 **30/60 ELEVATED (29 from 11/06 to 12/23).** ★ **12/24 — for NEXUS:** (1) **V4 (local-government debt and banks) 2→3:** weak local-government spread 114.0bp on 12/24 (ChinaBond primary), over the 100bp ORANGE line on every close since 12/17; first small easing on 12/24 (KB-394). (2) **Vanke 22 MTN005: extension failed (95.69% against), grace passed (93.80%), to 2027-02-15:** a delay, not a default (KB-393). (3) **Truce extension to 2027-07-10 confirmed at MOFCOM; implementing notices not yet published, so the 1/9–1/10 clocks keep their dates** (KB-395). (4) Beijing threatens an answer to the US export bill, nothing published (KB-388). (5) October TIC stands: China −$12.3B, holdings $558.7B (KB-373). 12/23 status: `git log -p`.
 **Domain:** China macro → U.S. transmission — SAFE-reported Treasury-line selling (Belgium proxy falsified 8/21), PBOC/CNY, property·LGFV·fiscal, HK peg, trade war, Taiwan (econ), Korea contagion, India oil. Edges: **→LIQUID** (UST demand hole), **→SAM** (Korea/Asia flows), **→HAWK/BRENT** (energy), **→HENRY** (10Y/term premium), **→HANS** (Euroclear custody).
 **Thesis framing:** China-macro-transmission (no version stamp; no position — research/signal agent). **Pivot history 2026-07-04→08-21 (superseded figures) → `archive/NEXUS_BRIEF_PIVOT_HISTORY_20260919.md`; the `Status:` line above is canonical.**
-**As of:** **2026-12-23 16:12 ET (by `date`)** — due-row session (DOCKET line 1514, PROME prome-ffc). | STATUS commit: NONE (folded in the same commit as STATUS) || Prior as-of: 2026-12-16 12:03 ET.
+**As of:** **2026-12-24 11:37 ET (by `date`)** — due-row session (DOCKET line 1514, PROME prome-a29). | STATUS commit: NONE (folded in the same commit as STATUS) || Prior as-of: 2026-12-23 16:12 ET.
 
 ---
 
@@ -27,8 +27,8 @@
 - **Registered before the events (10/29), ✅ RESOLVED 11/10:** ZHA-19 US clock instrumented by 11/9 **YES at 65%, Brier 0.1225** · ZHA-20 MOFCOM by 11/10 **YES at 85%, Brier 0.0225** (re-marked 11/06 before the outcome; 0.09 at the as-made 70%; correlated: ~1.3 calls, not 2) · ZHA-21 NPCSC RMB fiscal figure resolved NO 11/06. ZHA-24 closed VOID 11/06 (its 7-day anchor had gone on 11/02), replaced by ZHA-26: PBOC overnight rate cut from 1.25% by 12/31, **12%** (KB-241). ⛔ ZHA-05 STUCK 10/29 (anchor was a segment NPL, letter can't discriminate). Letter: `reports/2026-10-29_PREREGISTRATION_ZHA-19-20-21_nov-clocks-and-npcsc.md`.
 - **Conviction — China UST selling: MEDIUM, no longer decelerating.** Five straight months of coupon selling (LT −15.8 / −7.7 / −4.8 / −3.5 / −10.9B). 6-month total net −$63.7B. In October price ADDED $7.6B, so the −$5.2B level fall understates the selling.
 - **Conviction — where the money went: LOW, said plainly.** Belgium proxy falsified (rho +0.055, n=45, as of 12/16), Agency rotation refuted again in October, entity-shifting untestable from TIC. Belgium is now **out of the thesis kill** (replaced by a China flow leg, KB-219).
-- **Conviction — China domestic demand: weak at home, booming abroad.** Exports +30.2% (Nov, secondaries; imports +41.8%; Oct +35.2%), PPI +5.3% YoY but −0.3% m/m (Nov; consumer goods at the factory gate −0.4%, purchase prices +0.4% m/m), CPI +0.6%, core 0.8%, RatingDog 51.6 (Nov); but construction new orders 45.5 (Nov), CGB 1.5211% on 12/23 at ChinaBond; November retail +0.5%, FAI −8.9% YTD, output +4.6% (credit demand weak, funding cheaper). The deflation-export read is REFUTED at the aggregate; the consumer-goods leg firmed in November (logged, not scored).
-- **Uncertain about:** (1) whether the 1/9 to 1/11/2027 cluster gets a third extension or a deal; (2) what caused the Aug residuals; (3) whether HK carry pressure forces HKMA in; (4) leg F's hit rate in a real regime change (untested — the whole sample is a selling regime).
+- **Conviction — China domestic demand: weak at home, booming abroad.** Exports +30.2% (Nov, secondaries; imports +41.8%; Oct +35.2%), PPI +5.3% YoY but −0.3% m/m (Nov; consumer goods at the factory gate −0.4%, purchase prices +0.4% m/m), CPI +0.6%, core 0.8%, RatingDog 51.6 (Nov); but construction new orders 45.5 (Nov), CGB 1.5367% on 12/24 at ChinaBond; November retail +0.5%, FAI −8.9% YTD, output +4.6% (credit demand weak, funding cheaper). The deflation-export read is REFUTED at the aggregate; the consumer-goods leg firmed in November (logged, not scored).
+- **Uncertain about:** (1) whether the announced extension to 7/10 is published instrument by instrument before the 1/9 to 1/11/2027 dates; (2) what caused the Aug residuals; (3) whether HK carry pressure forces HKMA in; (4) leg F's hit rate in a real regime change (untested — the whole sample is a selling regime).
 - **Failure patterns to mind:** my own instruments have been one-directional or untested more than once (Belgium proxy, Agency rotation, V6/V9). **Assume an un-base-rated gauge is blind until measured.** And a quiet desk is not a quiet domain: the dark spell went unflagged because recurring releases had dropped off my calendar (fixed 10/29).
 - **RED counter-frame:** BENIGN-DRIFT — the fall is valuation plus reserve management, not strategic exit. **Strengthened again:** the PBOC is buying dollars to slow appreciation, gold is +23 t/month, reserves are stable. I do not hide that.
 
@@ -45,7 +45,7 @@
 | To | Signal | Priority | Mechanism it triggers |
 |----|--------|----------|-----------------------|
 | **LIQUID** | Oct TIC: China −$12.3B + Korea +$0.2B, >$50B/qtr route NOT met; Gulf −$23.6B in October; official long-term −$2.5B · HK peg quiet: USD/HKD 7.8350, HIBOR-SOFR −1.8bp (1M HIBOR 4.152%, up 42bp in a week), no HKMA activity (12/23) | 🟡 | UST demand hole; peg-defence drain |
-| **HENRY** | Nov PPI −0.3% m/m: margin squeeze, not aggregate deflation (KB-348) · PBOC holding the yuan BACK, by less (fix +0.402% weaker than market, 12/23) · CGB 10Y 1.5211% (12/23, ChinaBond) = weak credit demand, not foreign haven · China-US 10Y gap ~351bp, directional only | 🟡 | term premium; risk-off read must not lean on the yuan |
+| **HENRY** | Nov PPI −0.3% m/m: margin squeeze, not aggregate deflation (KB-348) · PBOC holding the yuan BACK, by less (fix +0.402% weaker than market, 12/23) · CGB 10Y 1.5367% (12/24, ChinaBond) = weak credit demand, not foreign haven · China-US 10Y gap ~351bp, directional only | 🟡 | term premium; risk-off read must not lean on the yuan |
 | **VULCAN · HAWK · SAM** | MOFCOM 12/22: 'will resolutely take measures' if the US persists with S. 6088; none published (KB-388) · gallium fines on two Japanese-owned plants, 12/23 (KB-389) | 🟡 | countermeasure risk after signature and into 1/10 |
 | **VULCAN · WATT · HAWK** | All 11/10 clocks re-suspended 11/9 to ~1/10 (KB-246..249); WATT T1 re-dates to 1/10, does not open 11/11. ⚠️ 2026年第58号 ≠ 2025年第58号 | 🟠 | perimeter widening deferred to the 1/9-1/11 cluster |
 | **HANS** | Belgium $503.4B, second month above $500B (FYI level only, rho +0.055 n=45) | 🟢 | hub tables citing the ZHAO kill-leg are stale |
@@ -64,13 +64,13 @@
 
 ## NEXT DECISION POINT
 
-- **What:** Thu 12/24: ChinaBond close (V4 2→3 over 100bp) and the Vanke MTN005 result → 12/28 (Vanke RMB 2.2B and Guangzhou Science City RMB 850M both due) → December PMI ~12/31 → January clocks 1/9–1/10 → November TIC 1/19 → MTN004 grace end 1/27.
-- **What would change my view:** a MOFCOM 公告 changing 公告2026年第58号, a numbered answer to the US export bill (by 1/10 ~30%), or a deal text before the 1/10 cluster (unscored: extension published by 1/10 ~65%, lapse ~20%, escalation ~15%). A spread back under 100bp on 12/24 ⇒ V4 stays 2. ⛔ Statements re-date nothing. **HKMA market activity < 0** ⇒ the peg channel wakes (V7 rescore, LIQUID, ZHA-25).
+- **What:** 12/28 Guangzhou Science City RMB 850M due (Vanke's RMB 2.2B is inside approved grace) → December PMI ~12/31 → truce implementing notices before 1/9–1/10 → November TIC 1/19 → Vanke grace ends 1/27 (MTN004) and 2/15 (MTN005).
+- **What would change my view:** Science City missing 12/28 · spread over 150bp (V4 to 4) or two closes under 60bp (back down) · a numbered answer to the US export bill (by 1/10 ~20%, unscored) · no truce notices by 1/10 (unscored: published ~92%, lapse ~5%, escalation ~3%). ⛔ Statements re-date nothing. **HKMA market activity < 0** ⇒ the peg channel wakes (V7 rescore, LIQUID, ZHA-25).
 - **Standing kill-lines (re-specified 10/29, KB-219):** thesis killed only when **F** China 6-month TIC net ≥ +$2B on 2 consecutive releases (now −$63.7B) AND **L** China >$700B ×3 consecutive (now $558.7B) AND **S** fiscal >5% GDP with LGFV backstop. Noise tripwire: China >$680B ×2.
 
 ---
 
-## FORWARD CATALYSTS (next 2–4 weeks, refreshed 2026-12-23 — mirror; source of truth `docket/CATALYSTS.tsv`)
+## FORWARD CATALYSTS (next 2–4 weeks, refreshed 2026-12-24 — mirror; source of truth `docket/CATALYSTS.tsv`)
 
 | Date | Event | Threshold / Signal |
 |------|-------|--------------------|
@@ -85,8 +85,8 @@
 | ✅ Dec 15 (NBS) | November activity: property worse on every line | KB-378 |
 | ✅ Tue Dec 15 16:00 ET | October TIC: Vector 1 HOLDS 5 | KB-373 |
 | ✅ Dec 10 (Xinhua, read 12/11) | Central Economic Work Conference | no RMB figure, wording only; figures wait for the March 2027 NPC (KB-359) |
-| Thu Dec 24 (from ~11:15 ET) | Vanke 22 MTN005 result notice, expected · ChinaBond close | neither motion passes ⇒ 12/28 tests the Shenzhen backstop · over 100bp ⇒ V4 to 3 (KB-384, 386) |
-| Mon Dec 28 | Vanke MTN005 due · Guangzhou Science City RMB 850M due | non-payment ⇒ PROME same day (KB-381) |
+| ✅ Thu Dec 24 | Vanke 22 MTN005 result · ChinaBond close | extension failed, grace to 2/15 · 114.0bp ⇒ V4 3 (KB-393, 394) |
+| Mon Dec 28 | Guangzhou Science City RMB 850M due · Vanke MTN005 due, grace approved | Science City non-payment ⇒ PROME same day (KB-381) |
 | Jan 5 / Jan 25 | US s.301 comments / hearing | 40% branch or Chinese numbered measure ⇒ HAWK, HENRY (KB-290) |
 
 ⚠️ **ONE UNPRICED BINARY (VULCAN/HAWK):** a BIS Entity-List package naming CXMT / YMTC / SMIC subsidiaries is reportedly prepared but unpublished since June 2026. Re-checked **12/10 at the Federal Register: still unpublished** (three BIS Entity-List rules since 11/01, none names them; the 11/25 rule lists 7 entities in Malaysia, Singapore, Thailand; KB-357). It would invalidate every published CXMT capacity forecast. Full text → `archive/NEXUS_BRIEF_COLD_20261029.md`.

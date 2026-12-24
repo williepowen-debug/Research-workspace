@@ -185,3 +185,6 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-23T21:11:37Z	SIG-W-20261223-007	noted	INBOX_WALTER	Row 1: USA Rare Earth, search summary only. KB-ZHAO-392, combo:export-control.
 2026-12-23T21:11:37Z	SIG-W-20261223-019	info-only	INBOX_WALTER	AI servers and SpaceX: VULCAN's; no ZHAO vector.
 2026-12-23T21:11:37Z	SIG-W-20261223-020	noted	INBOX_WALTER	Row 13: idle AI computing, title only. KB-ZHAO-392.
+2026-12-24T16:37:00Z	SIG-W-20261223-021	info-only	INBOX_WALTER	Correction; no ZHAO file carried $1.25B. VULCAN and BROCK own it. KB-ZHAO-397.
+2026-12-24T16:37:00Z	SIG-W-20261223-025	noted	INBOX_WALTER	Truce extension, US side. KB-ZHAO-395.
+2026-12-24T16:37:00Z	SIG-W-20261224-002	noted	INBOX_WALTER	Confirmed at the MOFCOM page itself; implementing notices still to come. KB-ZHAO-395.
