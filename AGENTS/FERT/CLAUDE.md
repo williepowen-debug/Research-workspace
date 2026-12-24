@@ -131,7 +131,7 @@ Rules: **(a)** never compare across benchmarks without saying so; **(b)** DTN re
 
 ## PREDICTIONS
 
-`workbook/PREDICTIONS.tsv` — header carries the canonical Status enum (`OPEN/HIT/MISS/VOID/STUCK`, STATE_VOCABULARY Class 3; nuance in parentheticals, narrative in Outcome/Notes). Every row: confidence %, `Resolve_By` hard date (YYYY-MM-DD — the boot scan keys on it), resolution criteria on a named instrument, and an if-falsified action (position/stance consequence). Due-detection is mechanized (boot.py); you grade, write Status/Outcome and the post-mortem; never leave OPEN-but-stale. Resolved rows get post-mortems; failure patterns feed back as rules. Prediction IDs: FERT-XX.
+`workbook/PREDICTIONS.tsv` — header carries the canonical Status enum (`OPEN/HIT/MISS/NO-VERDICT/VOID/STUCK`, STATE_VOCABULARY Class 3; nuance in parentheticals, narrative in Outcome/Notes). Every row: confidence %, `Resolve_By` hard date (YYYY-MM-DD — the boot scan keys on it), resolution criteria on a named instrument, and an if-falsified action (position/stance consequence). Due-detection is mechanized (boot.py); you grade, write Status/Outcome and the post-mortem; never leave OPEN-but-stale. Resolved rows get post-mortems; failure patterns feed back as rules. Prediction IDs: FERT-XX. Form (Will, 2026-12-23): twelve fixed columns, `Resolution_Criteria` its own cell for new rows; run `python3 scripts/prediction_ledger.py FERT` from the repository root at closeout (rc 1 = a call is due or a cell is missing).
 
 ---
 
