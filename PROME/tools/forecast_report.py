@@ -130,6 +130,12 @@ def parse_iso(s):
         return None
 
 
+def resolved_cell(s):
+    """The Date_Resolved CELL. A cell that begins 'before' states a bound (the mover writes 'before 2026-12-24 (date in
+    Prediction, Outcome or Notes)' for a call closed before the form): the day is unknown, never the bound's date."""
+    return None if re.match(r"\s*before\b", s or "", re.I) else parse_iso(s)
+
+
 def full_dates(s):
     """Full dates only (YYYY-MM-DD, M/D/YY, M/D/YYYY). No lower bound is applied: the caller compares, never Date_Made."""
     out = set()
@@ -257,7 +263,7 @@ def read_all(bucket, lines=None):
             out.append({"desk": desk, "id": c[0].strip(), "status": st, "outcome": o, "conf": g(icf),
                         "pred": g(ipr), "made": g(imd), "bucket": b or "OPEN", "basis": basis,
                         "p": prob(g(icf), g(ipr)), "first": first_call(g(icf)), "path": path, "kind": kind,
-                        "resolved": parse_iso(g(idt)) if idt is not None else parse_iso(o)})
+                        "resolved": resolved_cell(g(idt)) if idt is not None else parse_iso(o)})
             if lines is not None:
                 lines.append(ln)
     return out, defects
@@ -353,7 +359,7 @@ def file_history(path, sc, oc, bucket, dc="Date_Resolved", dsrc="COLUMN"):
             if not rid:
                 continue
             b = classify(g(ist), g(iout), bucket)[0]
-            res = parse_iso(g(idt)) if idt is not None else parse_iso(g(iout))   # the registry's date rule, applied to this version
+            res = resolved_cell(g(idt)) if idt is not None else parse_iso(g(iout))   # the registry's date rule, applied to this version
             dec = is_decided(b, g(ist), res)
             h.setdefault(rid, []).append((ct, day, prob(g(icf), g(ipr)), dec, oldest_was(g(icf)), g(imd), norm_text(g(ipr)), res if dec else None))
     cat.stdin.close(); cat.wait()
@@ -671,6 +677,12 @@ def selftest():
         if is_decided(b, st) != want: bad.append(("is_decided", b, st))
     for b, st, res, want in (("UNMAPPED", "LIKELY MISSED", D(4), True), ("UNMAPPED", "LIKELY MISSED", None, False), ("UNMAPPED", "STUCK", None, False), ("UNMAPPED", "KILLED", D(2), True), (None, "OPEN", D(2), False)):
         if is_decided(b, st, res) != want: bad.append(("is_decided with a resolved date", st, res))
+    bounds = [("before 2026-12-24 (date in Prediction, Outcome or Notes)", None), ("Before 2026-12-24 (x)", None), (" before 2026-12-24", None), ("", None),
+              ("2026-12-11", dt.date(2026, 12, 11)), ("2026-12-11 (before the close)", dt.date(2026, 12, 11)), ("RESOLVED 2026-12-11", dt.date(2026, 12, 11)),
+              ("beforehand 2026-12-11", dt.date(2026, 12, 11))]
+    for cell, want in bounds:   # SR-1: the mover's bound in Date_Resolved is an unknown day, never the bound's date
+        if resolved_cell(cell) != want: bad.append(("resolved_cell", cell, resolved_cell(cell)))
+    if is_decided("UNMAPPED", "KILLED", resolved_cell(bounds[0][0])): bad.append("an unmapped historical word beside the mover's bound is not decided by the bound")
     X = lambda ct, day, p, dec, res: (ct, D(day), p, dec, None, "2026-11-01", "call text", res)
     z9 = [X(1, 9, .6, is_decided("UNMAPPED", "LIKELY MISSED", D(4)), D(4)), X(2, 12, .6, True, D(4))]
     if timing(z9, .6, D(4))["cls"] != "BORN-DECIDED": bad.append("a final status outside the map, dated, first record: BORN-DECIDED")
@@ -713,7 +725,7 @@ def selftest():
     if "**4 call(s)** across 2 desk(s): A: A-1, A-4, A-6 · B: B-2." not in ub or "1 row(s) with no probability have no committed version" not in ub: bad.append("no-probability section text")
     if "**0 call(s)** across 0 desk(s): none." not in render([R("A", "A-2", .6)], [], urec, None): bad.append("no-probability section says none")
     if "with no probability, by desk\n\n**SKIPPED (--no-history)" not in body: bad.append("no-probability section skipped without history")
-    print("selftest", "FAIL " + str(bad) if bad else "PASS", len(cases) + 3 + len(tc) + 30 + len(forms))
+    print("selftest", "FAIL " + str(bad) if bad else "PASS", len(cases) + 3 + len(tc) + 30 + len(forms) + len(bounds) + 1)
     return 1 if bad else 0
 
 
