@@ -12,6 +12,7 @@ Last AUDIT: never
 
 | Run | Date | Type | Model | Window | Bytes read | Coverage of live rows | Queue rows opened | Report | OZK outcome (applied, reworded, declined; KURA errors; worth the time?) |
 |---|---|---|---|---|---|---|---|---|---|
+| 1 | 2026-12-24 | AUDIT | Opus 5.6 | whole table (unchanged since 2f80febeb2) | 183,441 (live rows) | 259 of 259 | 20 (OZQ-0001 to OZQ-0020) | kura_runs/RUN_01_2026-12-24.md | |
 
 ## CALIBRATION (OZK's standing rules)
 
@@ -19,6 +20,11 @@ Last AUDIT: never
 
 ## NEXT RUN HINTS
 
-1. The first run is an AUDIT. It has no window to harvest: do work items 3 and 6 first, then item 2 for corrections since 2026-10-01.
-2. At install (2026-12-24): 259 live rows, 183,441 bytes; 158 past their `Stale_By` date. At BOND, 37 of 38 such rows only needed the date cleared.
-3. From the first five desks' rulings (12/24): put no date inside an inline tag in proposed text, because the desk applies it on another day. In an EXPIRE ask, name a newer row only if it answers the same question as the old one; if none does, say the row is stale with no replacement.
+1. Next run: harvest from the watermark OZK sets. First check which of OZQ-0001 to 0020 OZK ruled on; ask nothing again that was declined.
+2. The Q4 print (about 2027-01-19) decides OZK-02, 03, 09, 11 and 12, the Baltimore note sale and THESIS invalidation 7. Run after it, not before.
+3. Management Comments Figure 14 (property mix): the labels are rotated and plain text extraction shifts them by one category. Read them by page position; each group is percent, dollars, name, and the nine must sum to about 100%.
+4. This table's usual fault is a correction logged in one row's Notes while the headline and sister rows keep the old figure. Search the old value across all live rows.
+5. Q4 2025 loss figures: 1.18% is the quarter, 0.50% the year; $50.6M and $172.5M are provisions, not charge-offs.
+6. Not yet checked at source: market, geography, peer and sell-side rows; Gleason's stake (KB-041 against KB-145).
+7. Not yet read: WEAKNESSES, TODO, IQHQ_PLAYBOOK, SEVEN_CREDIT_DEEP_DIVE, most threads and processed packets.
+8. pdftotext is not installed; pdfminer in `.venv` works. Some `Stale_By` cells are text ("Q3'26 print"), which the desk sheet's expiry command does not catch.
