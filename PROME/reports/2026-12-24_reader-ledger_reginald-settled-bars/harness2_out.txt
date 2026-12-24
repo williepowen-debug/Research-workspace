@@ -1,0 +1,20 @@
+MISMATCH want 2 new 0 old 0 | C33 default, next session run Mon 12/28/2026, Yahoo lacks 12/11 (oldest of the 10 sessions pulled)
+ok       want 0 new 0 old 0 | C34 control: same run, clean
+ok       want 2 new 2 old 0 | C35 default 12/28, Yahoo lacks 12/14 (second oldest)
+ok       want 2 new 2 old 0 | C36 default 12/24 (13 pulled), Yahoo lacks 12/10, the oldest of the last 10
+smallest --days alarming on clean data if Nasdaq honours limit=60: 79
+single Yahoo gap sweep, default --days 10: 407 runs, 13 exit 0:
+   run 2026-12-01 gap 2026-11-16
+   run 2026-12-07 gap 2026-11-20
+   run 2026-12-08 gap 2026-11-23
+   run 2026-12-28 gap 2026-12-11
+   run 2026-12-29 gap 2026-12-14
+   run 2027-01-04 gap 2026-12-18
+   run 2027-01-05 gap 2026-12-21
+   run 2027-01-06 gap 2026-12-21
+   run 2027-01-11 gap 2026-12-28
+   run 2027-01-12 gap 2026-12-28
+   run 2027-01-19 gap 2027-01-04
+   run 2027-01-25 gap 2027-01-08
+   run 2027-01-26 gap 2027-01-11
+thresholds.get_settled at 12/23 08:30, 12/22 dropped for SPY, KRE and WAL: {'KRE': (datetime.date(2026, 12, 21), 60.7), 'WAL': (datetime.date(2026, 12, 21), 62.88)}

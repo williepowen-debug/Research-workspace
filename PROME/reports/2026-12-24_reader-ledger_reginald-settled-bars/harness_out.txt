@@ -1,0 +1,223 @@
+ok       want 0 new 0 old 0 | C01 clean, same sessions
+ok       want 2 new 2 old 0 | C02 reproduction: Yahoo lacks 12/22
+      KRE settled closes (yfinance daily bars, NaN + today's bar excluded) vs Nasdaq historical:
+        2026-12-09  60.00   nasdaq     60.0   agree
+        2026-12-10  60.13   nasdaq    60.13   agree
+        2026-12-11  60.26   nasdaq    60.26   agree
+        2026-12-14  60.65   nasdaq    60.65   agree
+        2026-12-15  60.78   nasdaq    60.78   agree
+        2026-12-16  60.91   nasdaq    60.91   agree
+        2026-12-17  61.04   nasdaq    61.04   agree
+        2026-12-18  61.17   nasdaq    61.17   agree
+        2026-12-21  61.56   nasdaq    61.56   agree
+        2026-12-23  61.82   nasdaq    61.82   agree
+        2026-12-22  MISSING on Yahoo; nasdaq 61.69 — one route only; name it in any grade
+      
+ok       want 2 new 2 old 0 | C03 Yahoo lacks LAST settled day 12/23
+ok       want 2 new 2 old 0 | C04 Nasdaq lacks last day 12/23
+ok       want 2 new 2 old 0 | C05 Nasdaq lacks 12/22
+      KRE settled closes (yfinance daily bars, NaN + today's bar excluded) vs Nasdaq historical:
+        2026-12-10  60.13   nasdaq    60.13   agree
+        2026-12-11  60.26   nasdaq    60.26   agree
+        2026-12-14  60.65   nasdaq    60.65   agree
+        2026-12-15  60.78   nasdaq    60.78   agree
+        2026-12-16  60.91   nasdaq    60.91   agree
+        2026-12-17  61.04   nasdaq    61.04   agree
+        2026-12-18  61.17   nasdaq    61.17   agree
+        2026-12-21  61.56   nasdaq    61.56   agree
+        2026-12-22  61.69   nasdaq      n/a   —
+        2026-12-23  61.82   nasdaq    61.82   agree
+      
+ok       want 2 new 2 old 0 | C06 different days: Yahoo lacks 12/21, Nasdaq lacks 12/22
+ok       want 2 new 2 old 2 | C07 real disagreement 12/22 by 1 cent
+      KRE settled closes (yfinance daily bars, NaN + today's bar excluded) vs Nasdaq historical:
+        2026-12-10  60.13   nasdaq    60.13   agree
+        2026-12-11  60.26   nasdaq    60.26   agree
+        2026-12-14  60.65   nasdaq    60.65   agree
+        2026-12-15  60.78   nasdaq    60.78   agree
+        2026-12-16  60.91   nasdaq    60.91   agree
+        2026-12-17  61.04   nasdaq    61.04   agree
+        2026-12-18  61.17   nasdaq    61.17   agree
+        2026-12-21  61.56   nasdaq    61.56   agree
+        2026-12-22  61.69   nasdaq     61.7   DISAGREE (61.70)
+        2026-12-23  61.82   nasdaq    61.82   agree
+      
+ok       want 2 new 2 old 0 | C08 Yahoo NaN on 12/22
+ok       want 2 new 2 old 2 | C09 Yahoo zero on 12/22
+ok       want 2 new 2 old 2 | C10 Nasdaq close 'N/A' on 12/22
+ok       want 2 new 2 old 2 | C11 Yahoo raises
+ok       want 2 new 2 old 2 | C12 Nasdaq raises
+ok       want 2 new 2 old 2 | C13 Nasdaq empty
+ok       want 2 new 2 old 0 | C14 Yahoo empty
+ok       want 2 new 2 old 0 | C15 12/25 row on Yahoo only (run 12/28)
+ok       want 2 new 2 old 0 | C16 12/25 row on Nasdaq only (run 12/28)
+ok       want 2 new 2 old 0 | C17 12/24 half day missing on Yahoo (run 12/28)
+ok       want 0 new 0 old 0 | C18 clean, UTC-labelled Yahoo index
+MISMATCH want 2 new 0 old 0 | C19 Yahoo returns only its last 3 bars, Nasdaq full
+      KRE settled closes (yfinance daily bars, NaN + today's bar excluded) vs Nasdaq historical:
+        2026-12-21  61.56   nasdaq    61.56   agree
+        2026-12-22  61.69   nasdaq    61.69   agree
+        2026-12-23  61.82   nasdaq    61.82   agree
+      
+MISMATCH want 2 new 0 old 0 | C20 Yahoo returns ONE bar, Nasdaq full
+      KRE settled closes (yfinance daily bars, NaN + today's bar excluded) vs Nasdaq historical:
+        2026-12-23  61.82   nasdaq    61.82   agree
+      
+MISMATCH want 2 new 0 old 0 | C21 default days, run Mon 1/04/2027, Yahoo lacks 12/18 (one of only 9 sessions pulled)
+      KRE settled closes (yfinance daily bars, NaN + today's bar excluded) vs Nasdaq historical:
+        2026-12-21  61.56   nasdaq    61.56   agree
+        2026-12-22  61.69   nasdaq    61.69   agree
+        2026-12-23  61.82   nasdaq    61.82   agree
+        2026-12-24  61.95   nasdaq    61.95   agree
+        2026-12-28  60.26   nasdaq    60.26   agree
+        2026-12-29  60.39   nasdaq    60.39   agree
+        2026-12-30  60.52   nasdaq    60.52   agree
+        2026-12-31  60.65   nasdaq    60.65   agree
+      
+ok       want 2 new 2 old 0 | C22 control: same run date, Nasdaq lacks 12/18
+MISMATCH want 2 new 0 old 0 | C23 default days, 1/04/2027, Yahoo NaN on 12/18
+      KRE settled closes (yfinance daily bars, NaN + today's bar excluded) vs Nasdaq historical:
+        2026-12-21  61.56   nasdaq    61.56   agree
+        2026-12-22  61.69   nasdaq    61.69   agree
+        2026-12-23  61.82   nasdaq    61.82   agree
+        2026-12-24  61.95   nasdaq    61.95   agree
+        2026-12-28  60.26   nasdaq    60.26   agree
+        2026-12-29  60.39   nasdaq    60.39   agree
+        2026-12-30  60.52   nasdaq    60.52   agree
+        2026-12-31  60.65   nasdaq    60.65   agree
+        2026-12-18  NOT GRADED — Close is NaN — incomplete bar
+      
+MISMATCH want 2 new 0 old 0 | C24 --days 30, Yahoo lacks oldest pulled session 11/17
+      KRE settled closes (yfinance daily bars, NaN + today's bar excluded) vs Nasdaq historical:
+        2026-11-18  61.69   nasdaq    61.69   agree
+        2026-11-19  61.82   nasdaq    61.82   agree
+        2026-11-20  61.95   nasdaq    61.95   agree
+        2026-11-23  60.13   nasdaq    60.13   agree
+        2026-11-24  60.26   nasdaq    60.26   agree
+        2026-11-25  60.39   nasdaq    60.39   agree
+        2026-11-27  60.65   nasdaq    60.65   agree
+        2026-11-30  61.04   nasdaq    61.04   agree
+        2026-12-01  61.17   nasdaq    61.17   agree
+        2026-12-02  61.30   nasdaq     61.3   agree
+        2026-12-03  61.43   nasdaq    61.43   agree
+        2026-12-04  61.56   nasdaq    61.56   agree
+        2026-12-07  61.95   nasdaq    61.95   agree
+        2026-12-08  62.08   nasdaq    62.08   agree
+        2026-12-09  60.00   nasdaq     60.0   agree
+        2026-12-10  60.13   nasdaq    60.13   agree
+        2026-12-11  60.26   nasdaq    60.26   agree
+        2026-12-14  60.65   nasdaq    60.65   agree
+        2026-12-15  60.78   nasdaq    60.78   agree
+        2026-12-16  60.91   nasdaq    60.91   agree
+        2026-12-17  61.04   nasdaq    61.04   agree
+        2026-12-18  61.17   nasdaq    61.17   agree
+        2026-12-21  61.56   nasdaq    61.56   agree
+        2026-12-22  61.69   nasdaq    61.69   agree
+        2026-12-23  61.82   nasdaq    61.82   agree
+      
+ok       want 0 new 0 old 0 | C25 --days 30 clean
+MISMATCH want 2 new 0 old 0 | C26 --days 0, Yahoo lacks 12/22
+      KRE settled closes (yfinance daily bars, NaN + today's bar excluded) vs Nasdaq historical:
+      
+ok       want 2 new 2 old 0 | C27 --days 1, Yahoo lacks 12/23
+ok       want 0 new 0 old 0 | C28 --days 1, Yahoo lacks 12/22 (outside a 1-day span)
+MISMATCH want 0 new 2 old 0 | C29 --days 90 clean (Nasdaq limit=60)
+      KRE settled closes (yfinance daily bars, NaN + today's bar excluded) vs Nasdaq historical:
+        2026-09-18  60.39   nasdaq      n/a   —
+        2026-09-21  60.78   nasdaq      n/a   —
+        2026-09-22  60.91   nasdaq      n/a   —
+        2026-09-23  61.04   nasdaq      n/a   —
+        2026-09-24  61.17   nasdaq      n/a   —
+        2026-09-25  61.30   nasdaq      n/a   —
+        2026-09-28  61.69   nasdaq      n/a   —
+        2026-09-29  61.82   nasdaq      n/a   —
+        2026-09-30  61.95   nasdaq    61.95   agree
+        2026-10-01  62.08   nasdaq    62.08   agree
+        2026-10-02  60.00   nasdaq     60.0   agree
+        2026-10-05  60.39   nasdaq    60.39   agree
+        2026-10-06  60.52   nasdaq    60.52   agree
+        2026-10-07  60.65   nasdaq    60.65   agree
+        2026-10-08  60.78   nasdaq    60.78   agree
+        2026-10-09  60.91   nasdaq    60.91   agree
+        2026-10-12  61.30   nasdaq     61.3   agree
+        2026-10-13  61.43   nasdaq    61.43   agree
+        2026-10-14  61.56   nasdaq    61.56   agree
+        2026-10-15  61.69   nasdaq    61.69   agree
+        2026-10-16  61.82   nasdaq    61.82   agree
+        2026-10-19  60.00   nasdaq     60.0   agree
+        2026-10-20  60.13   nasdaq    60.13   agree
+        2026-10-21  60.26   nasdaq    60.26   agree
+        2026-10-22  60.39   nasdaq    60.39   agree
+        2026-10-23  60.52   nasdaq    60.52   agree
+        2026-10-26  60.91   nasdaq    60.91   agree
+        2026-10-27  61.04   nasdaq    61.04   agree
+        2026-10-28  61.17   nasdaq    61.17   agree
+        2026-10-29  61.30   nasdaq     61.3   agree
+        2026-10-30  61.43   nasdaq    61.43   agree
+        2026-11-02  61.82   nasdaq    61.82   agree
+        2026-11-03  61.95   nasdaq    61.95   agree
+        2026-11-04  62.08   nasdaq    62.08   agree
+        2026-11-05  60.00   nasdaq     60.0   agree
+        2026-11-06  60.13   nasdaq    60.13   agree
+        2026-11-09  60.52   nasdaq    60.52   agree
+        2026-11-10  60.65   nasdaq    60.65   agree
+        2026-11-11  60.78   nasdaq    60.78   agree
+        2026-11-12  60.91   nasdaq    60.91   agree
+        2026-11-13  61.04   nasdaq    61.04   agree
+        2026-11-16  61.43   nasdaq    61.43   agree
+        2026-11-17  61.56   nasdaq    61.56   agree
+        2026-11-18  61.69   nasdaq    61.69   agree
+        2026-11-19  61.82   nasdaq    61.82   agree
+        2026-11-20  61.95   nasdaq    61.95   agree
+        2026-11-23  60.13   nasdaq    60.13   agree
+        2026-11-24  60.26   nasdaq    60.26   agree
+        2026-11-25  60.39   nasdaq    60.39   agree
+        2026-11-27  60.65   nasdaq    60.65   agree
+        2026-11-30  61.04   nasdaq    61.04   agree
+        2026-12-01  61.17   nasdaq    61.17   agree
+        2026-12-02  61.30   nasdaq     61.3   agree
+        2026-12-03  61.43   nasdaq    61.43   agree
+        2026-12-04  61.56   nasdaq    61.56   agree
+        2026-12-07  61.95   nasdaq    61.95   agree
+        2026-12-08  62.08   nasdaq    62.08   agree
+        2026-12-09  60.00   nasdaq     60.0   agree
+        2026-12-10  60.13   nasdaq    60.13   agree
+        2026-12-11  60.26   nasdaq    60.26   agree
+        2026-12-14  60.65   nasdaq    60.65   agree
+        2026-12-15  60.78   nasdaq    60.78   agree
+        2026-12-16  60.91   nasdaq    60.91   agree
+        2026-12-17  61.04   nasdaq    61.04   agree
+        2026-12-18  61.17   nasdaq    61.17   agree
+        2026-12-21  61.56   nasdaq    61.56   agree
+        2026-12-22  61.69   nasdaq    61.69   agree
+        2026-12-23  61.82   nasdaq    61.82   agree
+      
+MISMATCH want 2 new 0 old 0 | C30 evening 12/23: Nasdaq has 12/23, Yahoo has no 12/23 row
+      KRE settled closes (yfinance daily bars, NaN + today's bar excluded) vs Nasdaq historical:
+        2026-12-09  60.00   nasdaq     60.0   agree
+        2026-12-10  60.13   nasdaq    60.13   agree
+        2026-12-11  60.26   nasdaq    60.26   agree
+        2026-12-14  60.65   nasdaq    60.65   agree
+        2026-12-15  60.78   nasdaq    60.78   agree
+        2026-12-16  60.91   nasdaq    60.91   agree
+        2026-12-17  61.04   nasdaq    61.04   agree
+        2026-12-18  61.17   nasdaq    61.17   agree
+        2026-12-21  61.56   nasdaq    61.56   agree
+        2026-12-22  61.69   nasdaq    61.69   agree
+      
+MISMATCH want 2 new 0 old 0 | C31 two symbols 'KRE WAL'
+      KRE settled closes (yfinance daily bars, NaN + today's bar excluded) vs Nasdaq historical:
+        2026-12-10  60.13   nasdaq    60.13   agree
+        2026-12-11  60.26   nasdaq    60.26   agree
+        2026-12-14  60.65   nasdaq    60.65   agree
+        2026-12-15  60.78   nasdaq    60.78   agree
+        2026-12-16  60.91   nasdaq    60.91   agree
+        2026-12-17  61.04   nasdaq    61.04   agree
+        2026-12-18  61.17   nasdaq    61.17   agree
+        2026-12-21  61.56   nasdaq    61.56   agree
+        2026-12-22  61.69   nasdaq    61.69   agree
+        2026-12-23  61.82   nasdaq    61.82   agree
+      
+ok       want 0 new 0 old 0 | C32 '--days 10 KRE' order
+default run dates pulling <=10 sessions: ['2026-12-01:10', '2026-12-07:10', '2026-12-08:10', '2026-12-28:10', '2026-12-29:10', '2027-01-04:9', '2027-01-05:9', '2027-01-06:10', '2027-01-11:9', '2027-01-12:10', '2027-01-19:10', '2027-01-25:10', '2027-01-26:10']
+smallest --days whose pull is <= days sessions (run 12/24): 18
