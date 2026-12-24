@@ -12,7 +12,7 @@
 
 **Gmail trial (WQ-907, step 7k, runs to Sun 2027-01-03):** kept, never trashed: UKMTO, Trepp (therundown@trepp.com), Baker Hughes rig count. Sender list: research/2026-12-04_walter-c7/GMAIL-FEED-PLAN.md § Addendum 4 and its updates.
 
-Gmail coverage cutoff: 2026-12-24T15:02:12Z (UKMTO searched again to 15:08Z: nothing after 268). Nine alerts and newsletters read, folded or closed on batch BM-20261224-04, labelled and trashed; Sun Sentinel high-school sports 1a2a82383ccfcdf1 seen by subject only and left.
+Gmail coverage cutoff: 2026-12-24T15:02:12Z (UKMTO searched again to 15:08Z: nothing after 268). Nine alerts and newsletters read, folded or closed on batch BM-20261224-04, labelled and trashed; Sun Sentinel high-school sports 1a2a82383ccfcdf1, 1a2a4d8e16d221a4, 1a2a4b856da8f7c4 and seven of 12/23 seen by subject and snippet only and left in the inbox.
 
 Calendar coverage cutoff: 2026-12-24T15:08:56Z (step 7i; research/2026-12-24_walter-boot/CALENDAR-RECONCILIATION.tsv).
 
