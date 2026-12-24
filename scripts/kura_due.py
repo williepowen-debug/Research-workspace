@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
-"""Print one line: is a KURA (workbook librarian) run due at a desk? Read-only.
+"""Print two lines: is a KURA (workbook librarian) run due at a desk, and what KURA is. Read-only.
 
 Usage: kura_due.py DESK | kura_due.py --selftest
-Reads AGENTS/<DESK>/workbook/KURA_MEMORY.md. AUDIT is due when none is recorded,
-or 30+ days after the last one. HARVEST is due 7+ days after the watermark if a
-source changed. rc 0 = line printed (due or not); rc 2 = UNKNOWN, which is not
-"not due". Owner: DAEDALUS. Brief: AGENTS/DAEDALUS/BLUEPRINTS/KURA.md.
+Reads AGENTS/<DESK>/workbook/KURA_MEMORY.md and KURA_QUEUE.tsv. AUDIT is due when
+none is recorded, or 30+ days after the last one; a whole AUDIT in the RUN LEDGER
+counts even before the desk sets Last AUDIT. HARVEST is due 7+ days after the
+watermark if a source changed. Also prints the OPEN asks and what KURA is.
+rc 0 = lines printed (due or not); rc 2 = UNKNOWN, which is not "not due".
+Owner: DAEDALUS. Brief: AGENTS/DAEDALUS/BLUEPRINTS/KURA.md.
 """
 import re
 import subprocess
@@ -16,6 +18,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = ["workbook/KB.tsv", "STATUS.md", "thesis", "trade", "docket", "analysis",
            "research", "catchups", "domain", "inbox"]
+ABOUT = ("      KURA is your helper for workbook/KB.tsv: it finds wrong, stale or missing facts and proposes exact "
+         "text; you rule on each ask. How and when: AGENTS/DAEDALUS/BLUEPRINTS/KURA.md § FOR THE DESK")
+# A whole audit: "AUDIT", or the half that completes one. "AUDIT, first half" does not count.
+AUDIT_RUN = re.compile(r"^\|\s*\d+\s*\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*AUDIT(?:, second half)?\s*\|", re.M)
 
 
 def count_commits(desk, commit):
@@ -25,14 +31,25 @@ def count_commits(desk, commit):
     return int(out.stdout.strip())
 
 
-def due_line(text, today, counter):
+def open_asks(queue):
+    """Count asks whose State starts with OPEN; None if there is no State column."""
+    rows = [r.split("\t") for r in queue.splitlines() if r.strip()]
+    if not rows or "State" not in rows[0]:
+        return None
+    c = rows[0].index("State")
+    return sum(len(r) > c and r[c].strip().startswith("OPEN") for r in rows[1:])
+
+
+def due_line(text, today, counter, asks=0):
     w = re.search(r"^Watermark: (\d{4}-\d{2}-\d{2}) ([0-9a-f]{7,40})\b", text, re.M)
     a = re.search(r"^Last AUDIT: (never|\d{4}-\d{2}-\d{2})\b", text, re.M)
     if not w or not a:
         return 2, "KURA: UNKNOWN, Watermark or Last AUDIT line missing from workbook/KURA_MEMORY.md"
     try:
         since = (today - date.fromisoformat(w[1])).days
-        audit = None if a[1] == "never" else (today - date.fromisoformat(a[1])).days
+        done = [d for d in AUDIT_RUN.findall(text) + [a[1]] if d != "never"]
+        last = max(done) if done else "never"
+        audit = None if last == "never" else (today - date.fromisoformat(last)).days
         commits = counter(w[2])
     except (ValueError, OSError, subprocess.SubprocessError) as exc:
         return 2, f"KURA: UNKNOWN, {type(exc).__name__}: {exc}"
@@ -43,7 +60,8 @@ def due_line(text, today, counter):
     else:
         state = "not due"
     return 0, (f"KURA: {state} | {since} days and {commits} source commits since watermark {w[1]} ({w[2]}) | "
-               f"last AUDIT {a[1]} | asks waiting are in workbook/KURA_QUEUE.tsv; rule on them before a new run")
+               f"last AUDIT {last} | " + ("open asks UNKNOWN, no State column in" if asks is None else f"{asks} open asks in")
+               + " workbook/KURA_QUEUE.tsv" + ("; rule on them before a new run" if asks else ""))
 
 
 def selftest():
@@ -60,6 +78,10 @@ def selftest():
         ("harvest at 7 days", t("2027-01-13", "2027-01-10"), lambda c: 1, 0, "HARVEST DUE"),
         ("harvest at 6 days", t("2027-01-14", "2027-01-10"), lambda c: 9, 0, "not due"),
         ("7 days, no commit", t("2027-01-13", "2027-01-10"), lambda c: 0, 0, "not due"),
+        ("audit run, not yet ruled", t("2027-01-19", "never") + "| 1 | 2027-01-19 | AUDIT | x |\n", lambda c: 0, 0, "not due"),
+        ("first half only", t("2027-01-19", "never") + "| 1 | 2027-01-19 | AUDIT, first half | x |\n", lambda c: 0, 0, "AUDIT DUE"),
+        ("both halves", t("2027-01-19", "never") + "| 2 | 2027-01-19 | AUDIT, second half | x |\n", lambda c: 0, 0, "not due"),
+        ("old audit run", t("2027-01-19", "never") + "| 1 | 2026-12-21 | AUDIT | x |\n", lambda c: 0, 0, "AUDIT DUE"),
         ("git fails", t("2027-01-13", "2027-01-10"), broken, 2, "UNKNOWN"),
         ("no watermark", "Last AUDIT: never\n", lambda c: 0, 2, "UNKNOWN"),
         ("impossible date", t("2027-02-31", "never"), lambda c: 0, 2, "UNKNOWN"),
@@ -70,7 +92,14 @@ def selftest():
         ok = got_rc == rc and f"KURA: {want}" in line
         bad += not ok
         print(("ok   " if ok else "FAIL ") + name)
-    print(f"[kura_due selftest] {len(cases) - bad}/{len(cases)}")
+    counts = [("two open", "QID\tState\nA\tOPEN\nB\tAPPLIED\nC\tOPEN (x)\n", 2), ("none open", "QID\tState\nA\tAPPLIED\n", 0),
+              ("no State column", "QID\tAsk\nA\tOPEN\n", None)]
+    for name, queue, want in counts:
+        ok = open_asks(queue) == want
+        bad += not ok
+        print(("ok   " if ok else "FAIL ") + name)
+    total = len(cases) + len(counts)
+    print(f"[kura_due selftest] {total - bad}/{total}")
     return 1 if bad else 0
 
 
@@ -82,10 +111,13 @@ if __name__ == "__main__":
         print("KURA: UNKNOWN, usage: kura_due.py DESK")
         sys.exit(2)
     try:
-        body = (ROOT / "AGENTS" / args[0] / "workbook" / "KURA_MEMORY.md").read_text(encoding="utf-8")
+        book = ROOT / "AGENTS" / args[0] / "workbook"
+        body = (book / "KURA_MEMORY.md").read_text(encoding="utf-8")
+        waiting = open_asks((book / "KURA_QUEUE.tsv").read_text(encoding="utf-8"))
     except OSError as exc:
         print(f"KURA: UNKNOWN, cannot read the state file: {exc}")
         sys.exit(2)
-    code, msg = due_line(body, date.today(), lambda c: count_commits(args[0], c))
+    code, msg = due_line(body, date.today(), lambda c: count_commits(args[0], c), waiting)
     print(msg)
+    print(ABOUT)
     sys.exit(code)
