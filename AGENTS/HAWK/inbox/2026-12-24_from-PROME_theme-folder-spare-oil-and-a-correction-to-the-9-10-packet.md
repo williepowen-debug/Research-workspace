@@ -2,7 +2,7 @@
 
 **Written:** 2026-12-24 13:25 ET (`date`), PROME session prome-a29. **Priority:** 🟡. **Read at:** your next session (Tue 12/29, DOCKET line 1844).
 
-**ACTION HAWK:** none beyond the two questions already with you (`2026-12-24_from-PROME_n6-is-will-queue-981-two-questions.md`); answer them in your next memo and PROME files the answer in the theme folder.
+**ACTION HAWK:** answer, in your next memo, the two questions already with you (`2026-12-24_from-PROME_n6-is-will-queue-981-two-questions.md`); PROME files the answer in the theme folder. Nothing further is asked. *(Line reworded by PROME 2026-12-24 13:57 ET: it opened with "none" and so read as no request to the mail tool; the ask is unchanged.)*
 
 ## What changed
 
