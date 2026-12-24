@@ -1,6 +1,6 @@
 # KRE expected moves: the scorecard
 
-**Rebuilt 2026-12-23 16:34 ET from `workbook/EXPECTED_MOVES.tsv` by `expected_move.py`; never edited by hand. The ledger is the record; if the two differ, the ledger wins.** Rules: `collection/expected_move/README.md`.
+**Rebuilt 2026-12-24 16:31 ET from `workbook/EXPECTED_MOVES.tsv` by `expected_move.py`; never edited by hand. The ledger is the record; if the two differ, the ledger wins.** Rules: `collection/expected_move/README.md`.
 
 **How to read it.** Each evening, after the close, KREW writes a range for KRE's next close (and on the week's last session, for the next week's last close) from each source. Every range is one standard deviation wide, so an honest range holds the close about **2 times in 3 (68.3%)**. A source that holds far more often draws its ranges too wide; far less often, too narrow. **No source is judged before 20 graded days (12 weeks for weekly ranges)**, and even then only when its share is outside what chance allows. Under that it reads TOO FEW TO SAY. KRE lists options for Fridays only, so most daily options ranges are scaled down from the Friday straddle, which spreads an event day's risk over quiet days; those rows are scored apart. Descriptive only: a range is never a gate, a trigger or a trade instruction.
 
@@ -9,10 +9,11 @@
 | Horizon | Source | Held / graded | Share | Typical move, in range widths (honest 0.80) | Score (lower is better) | Reading |
 |---|---|---|---|---|---|---|
 | DAY | options market (at-the-money straddle) | 4 of 5 | 80% | 0.66 | 3.30 | TOO FEW TO SAY, 5 of 20 |
-| DAY | KRE's last 20 days of moves | 6 of 11 | 55% | 1.06 | 4.37 | TOO FEW TO SAY, 11 of 20 |
-| DAY | KRE's last year of moves | 6 of 11 | 55% | 0.86 | 4.09 | TOO FEW TO SAY, 11 of 20 |
-| WEEK | KRE's last 20 days of moves | 1 of 1 | 100% | 0.91 | 4.72 | TOO FEW TO SAY, 1 of 12 |
-| WEEK | KRE's last year of moves | 1 of 1 | 100% | 0.76 | 5.68 | TOO FEW TO SAY, 1 of 12 |
+| DAY | KRE's last 20 days of moves | 7 of 12 | 58% | 1.05 | 4.18 | TOO FEW TO SAY, 12 of 20 |
+| DAY | KRE's last year of moves | 7 of 12 | 58% | 0.85 | 3.97 | TOO FEW TO SAY, 12 of 20 |
+| WEEK | options market (at-the-money straddle) | 1 of 1 | 100% | 0.22 | 5.12 | TOO FEW TO SAY, 1 of 12 |
+| WEEK | KRE's last 20 days of moves | 2 of 2 | 100% | 0.57 | 4.70 | TOO FEW TO SAY, 2 of 12 |
+| WEEK | KRE's last year of moves | 2 of 2 | 100% | 0.49 | 5.41 | TOO FEW TO SAY, 2 of 12 |
 
 Typical move: the average size of the actual move in the range's own half-widths (an honest range averages 0.80; well under means the range was wide, well over means narrow). Score: the range's width plus a penalty for each miss (interval score). **The Score column covers each source's own days, which differ (no options range on a day without a usable quote), so it ranks nothing; the ranking is the head-to-head below, on the same days.**
 
@@ -24,15 +25,23 @@ Which source draws the better ranges, compared on the days both were graded. Gap
 |---|---|---|---|---|
 | DAY | options market (at-the-money straddle) vs KRE's last 20 days of moves | 5 | -0.52 | TOO FEW TO SAY (5 of 40); gap NOT READ |
 | DAY | options market (at-the-money straddle) vs KRE's last year of moves | 5 | -0.36 | TOO FEW TO SAY (5 of 40); gap NOT READ |
-| DAY | KRE's last 20 days of moves vs KRE's last year of moves | 11 | +0.27 | TOO FEW TO SAY (11 of 40); gap NOT READ |
-| WEEK | KRE's last 20 days of moves vs KRE's last year of moves | 1 | -0.96 | TOO FEW TO SAY (1 of 20); gap NOT READ |
+| DAY | KRE's last 20 days of moves vs KRE's last year of moves | 12 | +0.21 | TOO FEW TO SAY (12 of 40); gap NOT READ |
+| WEEK | options market (at-the-money straddle) vs KRE's last 20 days of moves | 1 | +0.44 | TOO FEW TO SAY (1 of 20); gap NOT READ |
+| WEEK | options market (at-the-money straddle) vs KRE's last year of moves | 1 | -0.01 | TOO FEW TO SAY (1 of 20); gap NOT READ |
+| WEEK | KRE's last 20 days of moves vs KRE's last year of moves | 2 | -0.71 | TOO FEW TO SAY (2 of 20); gap NOT READ |
 
 Options range, DAY, against KRE's last year of moves on the same days: 5 days scaled from a later expiry (mean gap -0.36), 0 from an expiry on the target date (mean gap none); TOO FEW TO SAY (20 each).
+Options range, WEEK, against KRE's last year of moves on the same days: 0 days scaled from a later expiry (mean gap none), 1 from an expiry on the target date (mean gap -0.01); TOO FEW TO SAY (20 each).
 
 ## Day by day
 
 | Target close | Base close → close | Move | Source | Range | Result |
 |---|---|---|---|---|---|
+| 2026-12-24 WEEK | 61.19 → 61.54 | +0.57% (+0.22 sd) | options market (at-the-money straddle) | 59.62–62.76 (±2.56%) | INSIDE |
+| 2026-12-24 WEEK | 61.19 → 61.54 | +0.57% (+0.22 sd) | KRE's last year of moves | 59.62–62.76 (±2.57%) | INSIDE |
+| 2026-12-24 WEEK | 61.19 → 61.54 | +0.57% (+0.24 sd) | KRE's last 20 days of moves | 59.76–62.62 (±2.34%) | INSIDE |
+| 2026-12-24 DAY | 61.01 → 61.54 | +0.87% (+0.68 sd) | KRE's last year of moves | 60.23–61.79 (±1.28%) | INSIDE |
+| 2026-12-24 DAY | 61.01 → 61.54 | +0.87% (+0.83 sd) | KRE's last 20 days of moves | 60.37–61.65 (±1.04%) | INSIDE |
 | 2026-12-23 DAY | 60.61 → 61.01 | +0.66% (+0.52 sd) | options market (at-the-money straddle) | 59.84–61.38 (±1.27%) | INSIDE |
 | 2026-12-23 DAY | 60.61 → 61.01 | +0.66% (+0.51 sd) | KRE's last year of moves | 59.83–61.39 (±1.28%) | INSIDE |
 | 2026-12-23 DAY | 60.61 → 61.01 | +0.66% (+0.65 sd) | KRE's last 20 days of moves | 59.99–61.23 (±1.02%) | INSIDE |
@@ -67,10 +76,9 @@ Options range, DAY, against KRE's last year of moves on the same days: 5 days sc
 
 | Target close | Horizon | Source | Range | Written |
 |---|---|---|---|---|
-| 2026-12-24 | WEEK | options market (at-the-money straddle) | 59.62–62.76 (±2.56%) from 61.19 | 2026-12-18 16:30 ET |
-| 2026-12-24 | WEEK | KRE's last 20 days of moves | 59.76–62.62 (±2.34%) from 61.19 | 2026-12-18 16:30 ET |
-| 2026-12-24 | WEEK | KRE's last year of moves | 59.62–62.76 (±2.57%) from 61.19 | 2026-12-18 16:30 ET |
-| 2026-12-24 | DAY | KRE's last 20 days of moves | 60.37–61.65 (±1.04%) from 61.01 | 2026-12-23 16:34 ET |
-| 2026-12-24 | DAY | KRE's last year of moves | 60.23–61.79 (±1.28%) from 61.01 | 2026-12-23 16:34 ET |
+| 2026-12-28 | DAY | KRE's last 20 days of moves | 60.87–62.21 (±1.09%) from 61.54 | 2026-12-24 16:31 ET |
+| 2026-12-28 | DAY | KRE's last year of moves | 60.75–62.33 (±1.28%) from 61.54 | 2026-12-24 16:31 ET |
+| 2026-12-31 | WEEK | KRE's last 20 days of moves | 60.20–62.88 (±2.17%) from 61.54 | 2026-12-24 16:31 ET |
+| 2026-12-31 | WEEK | KRE's last year of moves | 59.96–63.12 (±2.57%) from 61.54 | 2026-12-24 16:31 ET |
 
-Options ranges not written because no quote met the rules (8): EM-KRW-0001 DAY base 2026-12-08; EM-KRW-0006 DAY base 2026-12-09; EM-KRW-0011 DAY base 2026-12-10; EM-KRW-0016 DAY base 2026-12-11; EM-KRW-0019 WEEK base 2026-12-11; EM-KRW-0030 DAY base 2026-12-15; EM-KRW-0041 DAY base 2026-12-17; EM-KRW-0069 DAY base 2026-12-23.
+Options ranges not written because no quote met the rules (10): EM-KRW-0001 DAY base 2026-12-08; EM-KRW-0006 DAY base 2026-12-09; EM-KRW-0011 DAY base 2026-12-10; EM-KRW-0016 DAY base 2026-12-11; EM-KRW-0019 WEEK base 2026-12-11; EM-KRW-0030 DAY base 2026-12-15; EM-KRW-0041 DAY base 2026-12-17; EM-KRW-0069 DAY base 2026-12-23; EM-KRW-0077 DAY base 2026-12-24; EM-KRW-0080 WEEK base 2026-12-24.

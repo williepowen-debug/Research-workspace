@@ -515,4 +515,5 @@ date,call_vol,put_vol,total,put_call_vol_ratio,source
 2026-12-18,58513,79732,138245,1.363,"OCC volume query (primary), symbol KRE, cleared quantity summed over exchanges and account types / 2 (both sides counted)"
 2026-12-21,25661,81163,106824,3.163,"OCC volume query (primary), symbol KRE, cleared quantity summed over exchanges and account types / 2 (both sides counted)"
 2026-12-22,28577,43929,72506,1.537,"OCC volume query (primary), symbol KRE, cleared quantity summed over exchanges and account types / 2 (both sides counted)"
-2026-12-23,21413,50780,72193,2.371,Yahoo chain via yfinance (one vendor): sum of volume on lines whose last trade was this session; end of day; folder 2026-12-23
+2026-12-23,21686,52676,74362,2.429,"OCC volume query (primary), symbol KRE, cleared quantity summed over exchanges and account types / 2 (both sides counted)"
+2026-12-24,9448,16557,26005,1.752,Yahoo chain via yfinance (one vendor): sum of volume on lines whose last trade was this session; end of day; folder 2026-12-24

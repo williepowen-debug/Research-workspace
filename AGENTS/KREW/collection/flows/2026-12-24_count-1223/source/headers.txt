@@ -1,0 +1,22 @@
+HTTP/2 200 
+content-length: 30262
+content-type: application/vnd.openxmlformats-officedocument.spreadsheetml.sheet
+last-modified: Thu, 24 Dec 2026 11:13:17 GMT
+etag: "0x8DF61AEE9109FD6"
+x-ms-access-tier: Hot
+x-ms-access-tier-inferred: true
+access-control-allow-origin: *
+accept-ranges: bytes
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+x-vhost: ssmp
+content-security-policy: img-src 'self' data: https:; font-src 'self' data: https:; connect-src 'self' https:; frame-src 'self' https:; frame-ancestors 'self' https://myfunds.ssga.com.au https://web.seahorse.globallink.com https://webapi.seahorse.globallink.com https://secure.globallink.com https://my.globallink.com https://link.globallink.com; object-src 'self';
+x-served-by: cache-mia-kmia1760079-MIA
+x-timer: S1798113357.582046,VS0,VS0,VE133
+cache-control: public, private, no-cache, no-store, must-revalidate
+date: Thu, 24 Dec 2026 21:20:11 GMT
+set-cookie: akas_id=4051A010B345815F8990684437B521B1CF344A4806833BD29C7A4A287BC17623; path=/; secure; HttpOnly
+strict-transport-security: max-age=86400
+testing-akamai-edgescape-headers: Georegion=251; Country_Code=US; City=NORTHPALMBEACH; Lat=26.8566; Long=-80.0556; Areacode=561; Zip=33408; Net=att
+set-cookie: ssmpuc=1770b7e99faa4cf189824afc8ee0ccaa; path=/; domain=.www.ssga.com; Secure
+
