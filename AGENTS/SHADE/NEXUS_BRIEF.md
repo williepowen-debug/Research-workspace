@@ -2,8 +2,8 @@
 
 **Status:** 🟠 Structural/latent insurer-wrapper stress; evidence remains partial.
 **Domain:** PE-owned insurer assets, statutory capital, reinsurance and funding transmission.
-**As of:** 2026-12-22T08:23-05:00 | **STATUS commit:** `71c5b65fba` (PROME prome-fc5 wake, DOCKET line 1643). Record `research/SCHEDULE_S_TSHADE01_NAIC_2026-12-22.md`.
-**Fold:** LAST canonical write after the final STATUS write of this session (schema Amendment 10). Changed: Lincoln and F&G offshore figures, `T-SHADE-01`, falsifier state. No threshold or score changed.
+**As of:** 2026-12-24T09:39-05:00 | **STATUS commit:** `3244ac2c80` (falsifier state only; market and filing reads are as of 12/22, record `research/SCHEDULE_S_TSHADE01_NAIC_2026-12-22.md`).
+**Fold:** LAST canonical write after the final STATUS write of this session (schema Amendment 10). Changed 12/24: falsifier state only. No threshold or score changed.
 
 | To | Signal | Priority | Mechanism / boundary |
 |---|---|---|---|
@@ -32,7 +32,7 @@
 
 **Assessment:** research pass COMPLETE; evidence PARTIAL. Primary exposure map strengthens structural concern while correcting overstatement; current liquidity crisis, illiquidity breach and cohort cascade unproven. Vector#1 remains FIRING on one borrower network (Delaware Life, EquiTrust); composite20/30 unchanged. ClearSpring same-group restatement is not independent cohort confirmation. KKR corporate220BAUM includes62Bsidecars; Aspida/AEL/Kuvare statutory/price verification limits retained.
 
-**Overturners:** completed independently valued unaffiliated exchanges/resumedbankdistribution/stablepost-pause netflows weaken pressure; regulatedlife capital losses/collateralshortfall/guaranteecalls/independentcohort deterioration establish currently unproven transmission. These are research assessment tests, separate from F-SHADE-01, the registered thesis falsifier, which is CANNOT-FIRE since 12/02 (leg 3); replacement with Will through PROME.
+**Overturners:** completed independently valued unaffiliated exchanges/resumedbankdistribution/stablepost-pause netflows weaken pressure; regulatedlife capital losses/collateralshortfall/guaranteecalls/independentcohort deterioration establish currently unproven transmission. These are research assessment tests, separate from F-SHADE-01, the registered thesis falsifier, which is LIVE again since 12/24 under an amended leg 3 naming Athene only (Will, WILL_QUEUE 956 A; test date 2027-03-31).
 
 **`T-SHADE-01`: MET at the 12/21 close (read 12/22), no new dig.** HY 365 [12/18]. 9/24 → 12/21 raw: wrappers −4.99%, managers +2.92% ⇒ WQ-756 A branch; dividend-adjusted −1.36% vs +3.76%, margin narrowing, managers' gain is Ares alone. Earlier: MET 12/18, 12/15 (thin), 12/11, 12/07; NOT MET 12/14, 12/04, 11/27, 11/25. Earlier detail and the SoftBank line → archive below.
 
