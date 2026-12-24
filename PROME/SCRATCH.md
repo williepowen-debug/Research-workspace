@@ -28,7 +28,7 @@
 
 ## Open with Will
 <!-- WILLQ-VIEW BEGIN -->
-- **Pending Will (GENERATED from `PROME/WILL_QUEUE.md` § OPEN by `PROME/tools/willq_view.py` · as-of 2026-12-24 · 5 open, 0 blocked — dated first, blocked last; never hand-edit inside the markers):** WQ-975 (—) · WQ-966 (—) · WQ-941 (none; each day…) · WQ-858 (—) · WQ-728 (—)
+- **Pending Will (GENERATED from `PROME/WILL_QUEUE.md` § OPEN by `PROME/tools/willq_view.py` · as-of 2026-12-24 · 3 open, 0 blocked — dated first, blocked last; never hand-edit inside the markers):** WQ-966 (—) · WQ-941 (none; each day…) · WQ-728 (—)
 <!-- WILLQ-VIEW END -->
 - Parked (his hands): rows 941 (the PJM key, refused again since 12/18; the next password expiry is DOCKET line 1665), 858 (a Tricolor docket export for OTTO), 728 (laptop memory cap), 966 (three Gmail labels and filters) and 975 (a Tricolor export, registered 12/23). Row 907 (the Gmail trial) runs to 1/03; its end-of-trial review is D:L1783.
 
