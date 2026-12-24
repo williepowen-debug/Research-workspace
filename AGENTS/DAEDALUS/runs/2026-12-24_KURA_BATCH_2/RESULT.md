@@ -12,16 +12,16 @@ This is later than his 14:04 ET direction (`../2026-12-24_KURA_FIRST_VERDICTS/WI
 
 | Desk | Live rows at install | Bytes | Past `Stale_By` | Install commit | Ask prefix |
 |---|---:|---:|---:|---|---|
-| OZK | 259 | 183,441 | 158 | 5be2eb16c5 | OZQ |
-| AEOLUS | 278 | 397,799 | 107 | bf2804d5df | AEQ |
-| ORACLE | 142 | 224,796 | 83 | c2c07875a8 | ORQ |
-| LABOR | 232 | 222,863 | 76 | aade70c75c | LBQ |
-| CARL | 324 | 326,721 | 74 | 38fadc7c55 | CAQ |
-| ZHAO | 231 | 271,816 | 51 | ef4dd3fd28 | ZHQ |
-| VIOLET | 230 | 431,398 | 20 | 4e9d6e67e6 | VIQ |
-| CRUISE | 202 | 227,961 | 39 | 90954ef6c8 | CRQ |
-| CYPHER | 187 | 133,213 | 49 | 1d80588f9b | CYQ |
-| CREED | 152 | 241,415 | 0 | 2ca8c51dbb | CEQ |
+| OZK | 259 | 183,441 | 158 | 3daeb8a659 | OZQ |
+| AEOLUS | 278 | 397,799 | 107 | 4f132403f6 | AEQ |
+| ORACLE | 142 | 224,796 | 83 | d0332c673e | ORQ |
+| LABOR | 232 | 222,863 | 76 | 0f9c1d6803 | LBQ |
+| CARL | 324 | 326,721 | 74 | e38af9ec3a | CAQ |
+| ZHAO | 231 | 271,816 | 51 | 8b4a485dc7 | ZHQ |
+| VIOLET | 230 | 431,398 | 20 | 16d92117dc | VIQ |
+| CRUISE | 202 | 227,961 | 39 | 9617232a69 | CRQ |
+| CYPHER | 187 | 133,213 | 49 | 2de06f4d33 | CYQ |
+| CREED | 152 | 241,415 | 0 | 2b0e64752d | CEQ |
 
 **BRENT, the eleventh desk on the list Will chose, is NOT installed.** Its `workbook/KB.tsv` carries a banner, "FROZEN 2026-07-01, NOT MAINTAINED", and names STATUS, the thesis files and the demand tracker as canonical. KURA checks a live fact table; there is none there. DAEDALUS's option text counted BRENT's 141 rows as live from the Status column alone and did not read the banner. Will is told in chat.
 
@@ -39,7 +39,7 @@ This is later than his 14:04 ET direction (`../2026-12-24_KURA_FIRST_VERDICTS/WI
 
 One Opus helper per desk, at most three at a time, launched by DAEDALUS with the brief's own prompt. Results below as they land.
 
-- CREED: DONE 14:31 ET. 20 asks (17 CORRECT, 2 EXPIRE, 1 ESCALATION), 152 of 152 live rows; targeting check 28 of 28; run 11e5ab0eeb, packet a1c3d89244. Read at source by DAEDALUS: CEQ-0001, 0003, 0010. Dated: CEQ-0020 before 12/31.
+- CREED: DONE 14:31 ET. 20 asks (17 CORRECT, 2 EXPIRE, 1 ESCALATION), 152 of 152 live rows; targeting check 28 of 28; run b14e7bcce2, packet c586ddc1bc. Read at source by DAEDALUS: CEQ-0001, 0003, 0010. Dated: CEQ-0020 before 12/31.
 - ZHAO: DONE 14:33 ET. 20 asks (8 CORRECT, 5 MONITOR, 3 EXPIRE, 1 each ESCALATION, REGRADE, ADD, XREF), 231 of 231 live rows; targeting check 54 of 54 read by DAEDALUS's script (KURA's own script reports 124). Read at source by DAEDALUS: ZHQ-0001, 0003. Dated: ZHQ-0001 before the 12/28 close; ZHQ-0002 before 12/31.
 - VIOLET: DONE 14:35 ET. 20 asks (17 CORRECT, 1 ESCALATION, 1 EXPIRE, 1 XREF), 230 of 230 live rows; targeting check 122 of 122. Read at source by DAEDALUS: VIQ-0001. Dated: VIQ-0001 to 0004 at the 12/28 boot; VIQ-0001 touches GATE-LIQ-076 leg W3 (LIQUID grades; window ends 12/31).
 
@@ -76,3 +76,5 @@ The first three helpers ran in one session and so shared one scratch folder. VIO
 **One due-line repair made on the way:** CARL's helper wrote `RUN_01` in the ledger's Run cell and `scripts/kura_due.py` read only a bare number, so CARL's boot line still said AUDIT DUE after a whole audit. The script now reads both; selftest 18 of 18, with the label form shown on a counted case and on a first-half case that must stay due.
 
 **Held for the shared brief's own re-check, not changed today:** no date inside an inline tag; an EXPIRE successor answers the same question; a private scratch folder when helpers run together; one fixed report form (ten helpers produced four).
+
+**Commit IDs in this file were corrected after the push (2026-12-24 14:59 ET).** Other desks' `git pull --rebase` rewrote DAEDALUS's unpushed commits several times during the batch, so IDs written before the push no longer existed on the shared branch. All 10 install, 10 run and 10 packet commits are on origin (counted by subject). Six desk reports (AEOLUS, ORACLE, CARL, VIOLET, CYPHER, CREED) had proposed a watermark by such an ID; each was corrected in place to the surviving ID, with a note at the foot of the report. A desk that had copied the old ID into its `Watermark:` line would have got UNKNOWN from its due line on the other machine.
