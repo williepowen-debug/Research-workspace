@@ -32,3 +32,4 @@ receipt_date	correction_id	action	note
 2026-12-19T15:34Z	COR-20261216-14	NO-OP	scope=SHADE read the 12/15 Guggenheim letter itself on 12/16 and recorded it as limited to the Guggenheim Private Investments matter (STATUS 0ap, NEXUS_BRIEF row, research/SDNY_LETTERS_AND_TSHADE01_2026-12-16.md). It never carried the merged reading, so nothing needed changing.; 
 2026-12-22T13:22Z	COR-20261219-05	NO-OP	scope=The correction carries SHADE's own 12/19 finding. STATUS already says A- is not a hard retail floor and B+ is the next line.; 
 2026-12-22T13:22Z	COR-20261219-09	NO-OP	scope=No SHADE surface carried SpaceX 32B as new December borrowing. SHADE cites the November Saturn deal.; 
+2026-12-24T13:37Z	COR-20261223-21	NO-OP	scope=No SHADE surface carried Anthropic paying SpaceX 1.25B a month (grep of AGENTS/SHADE 2026-12-24).; 

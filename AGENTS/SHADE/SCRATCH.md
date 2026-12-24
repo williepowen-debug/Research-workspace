@@ -1,5 +1,13 @@
 # SHADE SCRATCH — restart handoff
 
+## Wake — 2026-12-24 08:37 ET (PROME prome-a29, session shade-fields-a29; bounded: four prediction dates)
+
+- `thesis/PREDICTIONS.tsv`: Resolve_By dates written on SHD-04, 05, 06 (2027-03-31) and SHD-07 (2027-06-30), each from the row's own text; odds, wording and Status untouched. Form check now clean.
+- Inbox 6 → 0. Erie and Voya cyber incidents: no insurer capital or funding effect stated. COR-20261223-21 receipted NO-OP.
+- No market or filing read. F-SHADE-01 wording stays with Will (WILL_QUEUE 956, open). **The 12/22 NEXT SESSION list below is unchanged and still owed.**
+- New lead, title only: Bob Iger and Josh Kushner to buy the Lakers from Walter's group (ABC News, SIG-W-20261223-020). Check price and use of proceeds at next wake.
+- Mail: `PROME/inbox/2026-12-24_from-SHADE_review-followthrough.md`.
+
 ## Wake — 2026-12-22 about 08:14 ET to 08:23 ET (PROME prome-fc5, DOCKET line 1643; Claude Code, Opus 5.6; SEC calls through `scripts/sec_contact.py`; no pull)
 
 **WHAT I DID** (record `research/SCHEDULE_S_TSHADE01_NAIC_2026-12-22.md`; STATUS §0ar):
@@ -46,8 +54,8 @@ The bounded consequential-gap research pass is **COMPLETE; underlying evidence P
 | ✅ D:L1570 (WQ-875 B) | Delivered 12/9; follow-ups are the 2027-02-26 and 2027-03-01 rows in STATUS §6 |
 | 2027-03-31 / SHD-04 | AM Best on Brighthouse Life (cut below A at 20%); DOCKET line 1515 |
 | 2027-03-31 / SHD-05 | Delaware Life affiliated share ≤25.0% at 12/31/2026 (20%, registered 12/13); DOCKET line 1638 |
-| 2027-03-31 / SHD-06 | Walter or TWG criminal resolution or charges made public (40%, registered 12/16); DOCKET row to be added by PROME |
-| 2027-06-30 / SHD-07 | AM Best cuts Delaware Life below B++ (25%, registered 12/19); DOCKET row to be added by PROME |
+| 2027-03-31 / SHD-06 | Walter or TWG criminal resolution or charges made public (40%, registered 12/16); DOCKET line 1712 |
+| 2027-06-30 / SHD-07 | AM Best cuts Delaware Life below B++ (25%, registered 12/19); DOCKET line 1762 |
 | ~2027-03-01 / FY2026 annuals | DLIC post-pause year; AAIA Sch D Pt 1: Saturn notes, VCI balances, SVF II designations, 3.B migration; AGL AI and data-center lines; ER scan; Schedule B by county |
 
 All eight foundational March notes remain stale-marked. Do not change governing definitions, thresholds, grades, prediction confidences or trade permissions without their required authority.
