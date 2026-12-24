@@ -25,7 +25,7 @@ import sys
 from datetime import datetime, timedelta
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from settled_bars import ET, settled_closes, yf_closes
+from settled_bars import ET, nasdaq_closes, settled_closes, yf_closes
 
 try:
     import yfinance as yf
@@ -55,7 +55,7 @@ REGISTERED = [
     ("REG-T-01", "KRE", 60.0, "Acute regional stress"),
     ("REG-T-02", "WAL", 78.0, "WAL price stress; cause not pre-attributed"),
 ]
-CALENDAR_REF = "SPY"  # its last settled bar is the date every registered ticker must also have
+CALENDAR_REF = "SPY"  # its last settled date on Yahoo AND on Nasdaq is the date every registered ticker must also have
 
 # Additional tickers to quote for context (no threshold, just display)
 CONTEXT_TICKERS = ["SPY", "IWM", "^VIX", "^TNX", "TLT"]
@@ -83,17 +83,27 @@ def get_prices(symbols):
     return prices
 
 
-def get_settled(now=None):
-    """{ticker: (date, close to the cent)} from settled bars only. A ticker without the reference date is left out."""
+def get_settled(now=None, yahoo_route=yf_closes, nasdaq_route=nasdaq_closes):
+    """{ticker: (date, close to the cent)} from settled bars only. A ticker without the reference date is left out.
+    The reference date is confirmed on Nasdaq (repair 2026-12-24, reader finding F8): on 12/23/2026 Yahoo had dropped
+    the 12/22 bars of SPY, KRE and WAL together, so 12/21 read as the latest session. No Nasdaq answer = no reference."""
     now = now or datetime.now(ET)
     start = (now.date() - timedelta(days=14)).isoformat()
     last = {}
     for sym in [CALENDAR_REF] + [r[1] for r in REGISTERED]:
         try:
-            s, _ = settled_closes(yf_closes(sym, start), now)
+            s, _ = settled_closes(yahoo_route(sym, start), now)
             last[sym] = (s.index[-1].date(), round(float(s.iloc[-1]), 2))
         except Exception as e:  # noqa: BLE001
             print(f"  {sym}: no settled bar ({type(e).__name__})")
+    try:
+        ref2 = max(d for d in nasdaq_route(CALENDAR_REF, start, now.date().isoformat()) if d < now.date())
+    except Exception as e:  # noqa: BLE001
+        print(f"  {CALENDAR_REF}: Nasdaq did not confirm the latest session ({type(e).__name__}); registered rows ungraded. Yahoo alone: {last}")
+        return {}
+    if CALENDAR_REF in last and last[CALENDAR_REF][0] != ref2:
+        print(f"  {CALENDAR_REF}: Yahoo's last settled bar is {last[CALENDAR_REF][0]}, Nasdaq's is {ref2}; registered rows ungraded")
+        return {}
     return drop_lagging(last)
 
 
@@ -185,11 +195,30 @@ def selftest():
     ok = row[4] == "WARNING" and [(x[0], x[1]) for x in live if x[3] == "BREACHED"] == [("KRE", 65.0)]
     bad += not ok
     print(f"  {'PASS' if ok else 'FAIL'}  live 59.88 over settled 60.24 does not fire REG-T-01")
+    # get_settled itself, routes replaced, clock 12/23/2026 08:30 ET
+    import pandas as pd
+    now = datetime(2026, 12, 23, 8, 30, tzinfo=ET)
+    full = [datetime(2026, 12, n).date() for n in (18, 21, 22)]
+
+    def settled(y_days, n_days):
+        def nq(t, a, b):
+            if n_days is None:
+                raise OSError("down")
+            return {x: 1.0 for x in n_days}
+        return get_settled(now, lambda t, a: pd.Series([60.7] * len(y_days), index=pd.to_datetime(y_days)), nq)
+    extra = [("both routes on 12/22 -> graded on 12/22", settled(full, full), {"KRE": (full[2], 60.7), "WAL": (full[2], 60.7)}),
+             ("Yahoo dropped 12/22 for every ticker -> ungraded", settled(full[:2], full), {}),
+             ("Nasdaq down -> ungraded", settled(full, None), {}),
+             ("Nasdaq behind Yahoo -> ungraded", settled(full, full[:2]), {})]
+    for name, got, want in extra:
+        ok = got == want
+        bad += not ok
+        print(f"  {'PASS' if ok else 'FAIL'}  {name}")
     # a registered level must never reappear as a live-quote row
     ok = not any(t[0] == r[1] and t[2] == r[2] for t in THRESHOLDS for r in REGISTERED)
     bad += not ok
     print(f"  {'PASS' if ok else 'FAIL'}  no registered level is also a live-quote row")
-    print(f"  selftest: {len(cases) + 2 - bad}/{len(cases) + 2} pass")
+    print(f"  selftest: {len(cases) + len(extra) + 2 - bad}/{len(cases) + len(extra) + 2} pass")
     return 0 if bad == 0 else 2
 
 
