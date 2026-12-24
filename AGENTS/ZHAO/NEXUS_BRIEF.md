@@ -1,9 +1,9 @@
 # ZHAO — NEXUS Brief
 
-**Status:** 🟠 **30/60 ELEVATED (29 from 11/06 to 12/23).** ★ **12/24 — for NEXUS:** (1) **V4 (local-government debt and banks) 2→3:** weak local-government spread 114.0bp on 12/24 (ChinaBond primary), over the 100bp ORANGE line on every close since 12/17; first small easing on 12/24 (KB-394). (2) **Vanke 22 MTN005: extension failed (95.69% against), grace passed (93.80%), to 2027-02-15:** a delay, not a default (KB-393). (3) **Truce extension to 2027-07-10 confirmed at MOFCOM; implementing notices not yet published, so the 1/9–1/10 clocks keep their dates** (KB-395). (4) Beijing threatens an answer to the US export bill, nothing published (KB-388). (5) October TIC stands: China −$12.3B, holdings $558.7B (KB-373). 12/23 status: `git log -p`.
+**Status:** 🟠 **30/60 ELEVATED (29 from 11/06 to 12/23).** ★ **12/24 — for NEXUS:** (1) **V4 (local-government debt and banks) 2→3:** weak local-government spread 114.0bp on 12/24 (ChinaBond primary), over the 100bp ORANGE line on every close since 12/17; first small easing on 12/24 (KB-394). (2) **Vanke 22 MTN005: extension failed (95.69% against), grace passed (93.80%), to 2027-02-15:** a delay, not a default (KB-393). (3) **Truce extension to 2027-07-10 confirmed at MOFCOM; implementing notices not yet published, so the 1/9–1/10 clocks keep their dates** (KB-395). (4) Beijing says it will counter if the US export bill is put into effect; nothing published; a rare earth curb is one outlet's report, undecided (KB-399). A US official says the truce extension leaves out export controls (KB-400). (5) October TIC stands: China −$12.3B, holdings $558.7B (KB-373). 12/23 status: `git log -p`.
 **Domain:** China macro → U.S. transmission — SAFE-reported Treasury-line selling (Belgium proxy falsified 8/21), PBOC/CNY, property·LGFV·fiscal, HK peg, trade war, Taiwan (econ), Korea contagion, India oil. Edges: **→LIQUID** (UST demand hole), **→SAM** (Korea/Asia flows), **→HAWK/BRENT** (energy), **→HENRY** (10Y/term premium), **→HANS** (Euroclear custody).
 **Thesis framing:** China-macro-transmission (no version stamp; no position — research/signal agent). **Pivot history 2026-07-04→08-21 (superseded figures) → `archive/NEXUS_BRIEF_PIVOT_HISTORY_20260919.md`; the `Status:` line above is canonical.**
-**As of:** **2026-12-24 11:37 ET (by `date`)** — due-row session (DOCKET line 1514, PROME prome-a29). | STATUS commit: NONE (folded in the same commit as STATUS) || Prior as-of: 2026-12-23 16:12 ET.
+**As of:** **2026-12-24 16:46 ET (by `date`)** — card 021 session (PROME prome-a29). | STATUS commit: NONE (folded in the same commit as STATUS) || Prior as-of: 2026-12-24 11:37 ET.
 
 ---
 
@@ -46,7 +46,7 @@
 |----|--------|----------|-----------------------|
 | **LIQUID** | Oct TIC: China −$12.3B + Korea +$0.2B, >$50B/qtr route NOT met; Gulf −$23.6B in October; official long-term −$2.5B · HK peg quiet: USD/HKD 7.8350, HIBOR-SOFR −1.8bp (1M HIBOR 4.152%, up 42bp in a week), no HKMA activity (12/23) | 🟡 | UST demand hole; peg-defence drain |
 | **HENRY** | Nov PPI −0.3% m/m: margin squeeze, not aggregate deflation (KB-348) · PBOC holding the yuan BACK, by less (fix +0.402% weaker than market, 12/23) · CGB 10Y 1.5367% (12/24, ChinaBond) = weak credit demand, not foreign haven · China-US 10Y gap ~351bp, directional only | 🟡 | term premium; risk-off read must not lean on the yuan |
-| **VULCAN · HAWK · SAM** | MOFCOM 12/22: 'will resolutely take measures' if the US persists with S. 6088; none published (KB-388) · gallium fines on two Japanese-owned plants, 12/23 (KB-389) | 🟡 | countermeasure risk after signature and into 1/10 |
+| **VULCAN · HAWK · SAM** | MOFCOM 12/22: 'will resolutely take measures' if the US persists with S. 6088; Foreign Ministry 12/24: 'will resolutely counter' if it is implemented; none published (KB-388, 399); numbered measure by 1/10 ~25%, unscored · gallium fines on two Japanese-owned plants, 12/23 (KB-389) | 🟡 | countermeasure risk after signature and into 1/10 |
 | **VULCAN · WATT · HAWK** | All 11/10 clocks re-suspended 11/9 to ~1/10 (KB-246..249); WATT T1 re-dates to 1/10, does not open 11/11. ⚠️ 2026年第58号 ≠ 2025年第58号 | 🟠 | perimeter widening deferred to the 1/9-1/11 cluster |
 | **HANS** | Belgium $503.4B, second month above $500B (FYI level only, rho +0.055 n=45) | 🟢 | hub tables citing the ZHAO kill-leg are stale |
 | **MIDAS** | PBOC gold +0.64 Moz ≈ 19.9 t in Nov, 25th straight month (Oct +0.83 Moz; secondaries relaying SAFE, KB-344) | 🟡 | WQ-451 L3-SAFE leg |
@@ -65,7 +65,7 @@
 ## NEXT DECISION POINT
 
 - **What:** 12/28 Guangzhou Science City RMB 850M due (Vanke's RMB 2.2B is inside approved grace) → December PMI ~12/31 → truce implementing notices before 1/9–1/10 → November TIC 1/19 → Vanke grace ends 1/27 (MTN004) and 2/15 (MTN005).
-- **What would change my view:** Science City missing 12/28 · spread over 150bp (V4 to 4) or two closes under 60bp (back down) · a numbered answer to the US export bill (by 1/10 ~20%, unscored) · no truce notices by 1/10 (unscored: published ~92%, lapse ~5%, escalation ~3%). ⛔ Statements re-date nothing. **HKMA market activity < 0** ⇒ the peg channel wakes (V7 rescore, LIQUID, ZHA-25).
+- **What would change my view:** Science City missing 12/28 · one close over 150bp (V4 to 4, KB-402) or two closes under 60bp (back down) · a numbered answer to the US export bill (by 1/10 ~25%, unscored) · China's rare earth suspension not renewed by 1/10 (unscored: renewed in full ~86%, lapse ~9%, partial or tougher ~5%). ⛔ Statements re-date nothing. **HKMA market activity < 0** ⇒ the peg channel wakes (V7 rescore, LIQUID, ZHA-25).
 - **Standing kill-lines (re-specified 10/29, KB-219):** thesis killed only when **F** China 6-month TIC net ≥ +$2B on 2 consecutive releases (now −$63.7B) AND **L** China >$700B ×3 consecutive (now $558.7B) AND **S** fiscal >5% GDP with LGFV backstop. Noise tripwire: China >$680B ×2.
 
 ---
