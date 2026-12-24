@@ -48,7 +48,7 @@ Same column names, same order, at every desk. It is the seven newer desks' layou
 1. **Register:** all fields filled before the outcome is known; the date goes to PROME's docket (already ruled, WQ-596).
 2. **At startup:** one shared script lists open calls past Resolve_By, replacing the separate due-date code desks have now.
 3. **Grade:** on the words as written, with the source; a "did not happen" grade records the search (already ruled).
-4. **Score:** the weekly scorecard shows each desk's record and whether its probabilities were too high or too low. A desk with few graded calls shows the count and no rating.
+4. *(WITHDRAWN 12/23, see § Rollout.)* **Score:** the weekly scorecard shows each desk's record and whether its probabilities were too high or too low. A desk with few graded calls shows the count and no rating.
 
 ## What does not change
 
@@ -82,6 +82,6 @@ Same column names, same order, at every desk. It is the seven newer desks' layou
 
 **Broken promise, recorded:** the plan said calls due 12/31 are graded before their file moves. FERT-16 and CYP-03, 05, 06, 07, 08 were moved before that. Their cells are unchanged and both desks' checks pass. Batches 3 and 4 keep the rule.
 
-**Step 4 (accuracy by desk) is WITHDRAWN by DAEDALUS** 2026-12-23 22:43 ET: Will ruled against it on row 973 the same evening. Row 978 asks him to confirm.
+**Step 4 (accuracy by desk) is WITHDRAWN by DAEDALUS** 2026-12-23 22:43 ET: Will ruled against it on row 973 the same evening. Row 978 closed with no change (class C3, PROME, 12/23).
 
 **Known limits:** in a moved file, "as written in Prediction and Notes" in Resolution_Criteria means the source is named there; it is written only where the open calls were read. Elsewhere the mover writes MISSING, and the check lists it for the owner. The scorecard's list of ledgers (`scorecards/LEDGERS.tsv`) names columns by header and must be updated for any desk whose status, date or outcome column is renamed (BROCK, HENRY, MIDAS, OTTO, VULCAN, WATT, VIOLET).
