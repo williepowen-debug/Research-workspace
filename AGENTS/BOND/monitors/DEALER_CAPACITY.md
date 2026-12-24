@@ -103,6 +103,8 @@ Prior: **Two consecutive builds on the named instrument (long-end TOTAL): +$2.02
 > ⚠️ **INSTRUMENT NAMED 2026-08-18 — the upgrade trigger was a threshold FAMILY, not a threshold.** The registered condition *"→3 on a fresh long-end high **or two consecutive weekly builds**"* never said **which series**. On **11–21Y it FIRED** (+0.8 then +0.3 on 7/22 and 7/29) **and the very next print (−0.9) unfired it.** On **long-end TOTAL** it never fired (one build, then −9.3). **The instrument is hereby LONG-END TOTAL**, on grounds independent of which way it points: that is what this monitor's headline and the vector's evidence cell have always cited, the 11–21Y builds are sub-1% noise (+1.3%, +0.5%), and the most recent print contradicts them. ⚠️ **Note the direction: firing the upgrade would have STRENGTHENED BOND's own bear thesis, and BOND declined it.** (`finding_unnamed_instrument_makes_a_threshold_a_family`.)
 > ⚠️ **This is also n=2 on revert-speed** — a trigger that fires and un-fires on consecutive weekly prints, alongside `VX-BND-01` round-tripping 2→3→2 in 11 hours on 7/28. **Queued with the v1.1.4 base-rating work, not fixed here** (`KB-BND-099`).
 
+> **VINTAGE WRITTEN BESIDE THE RULE 2026-12-24 (KURA ask BQ-0002, KB-BND-733):** the two-build leg reads each weekly long-end total AS FIRST PUBLISHED, at both ends of each weekly change; a later revision is noted and never re-grades a closed count. ⚠️ `fr2004_fetch.py` prints the LIVE file, revisions included, so its w/w column is not the grade when a past week was restated: run `python3 analysis/2026-12-24_fr2004-vintage/vintage_check.py` from `AGENTS/BOND/`, which prints both.
+
 
 | Trigger | Action |
 |---|---|

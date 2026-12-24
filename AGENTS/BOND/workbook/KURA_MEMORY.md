@@ -6,13 +6,13 @@ KURA appends to RUN LEDGER and rewrites NEXT RUN HINTS. BOND writes everything e
 ## WATERMARK
 
 Watermark: 2026-12-23 202574278d (starting point set at install; nothing before it has been checked by KURA)
-Last AUDIT: never
+Last AUDIT: 2026-12-23
 
 ## RUN LEDGER
 
 | Run | Date | Type | Model | Window | Bytes read | Coverage of live rows | Queue rows opened | Report | BOND outcome (applied, reworded, declined; KURA errors found) |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 2026-12-23 | AUDIT | Opus 5.6 | whole table at 202574278d | 387,184 (live rows) | 294 of 294 | 20 (BQ-0001 to BQ-0020) | `kura_runs/RUN_01_2026-12-23.md` | |
+| 1 | 2026-12-23 | AUDIT | Opus 5.6 | whole table at 202574278d | 387,184 (live rows) | 294 of 294 | 20 (BQ-0001 to BQ-0020) | `kura_runs/RUN_01_2026-12-23.md` | PARTIAL, 12/24: 8 ruled (BQ-0002 to 0005, 0012 to 0015): 5 applied as written, 3 reworded, 0 declined, 0 KURA errors found; 12 open. Worth the time: BQ-0002 settled which figures a scoring rule reads before the print that could move it. |
 
 ## CALIBRATION (BOND's standing rules)
 

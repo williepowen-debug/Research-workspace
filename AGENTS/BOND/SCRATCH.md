@@ -1,8 +1,16 @@
-# BOND SCRATCH: 2026-12-23 WEDNESDAY, third wake, after the 13:00 ET TIPS sale (body from 12/22 end of day)
+# BOND SCRATCH: 2026-12-24 THURSDAY morning, KURA asks (body from 12/22 and 12/23)
 
-> STATE AT WRITING (2026-12-23 13:08 ET; levels as of 12/22): Composite **18/35** (unchanged). Clean-nominal counter **5**; auction health 3; HY function VX-BND-02 **4** (HY 358 [12/22], 8bp above the step-down line); credit-equity VX-BND-07 2; dealers VX-BND-04 2 (FR2004 long end $155.158B [as-of 12/09], a first build); VX-BND-13 3; VX-BND-17 1; VX-BND-19 3. Treasury par 12/22 2Y/10Y/30Y 4.85/5.02/5.41; real 10Y 2.86. OPEN predictions 2 (BND-35, 37). Position **FLAT**. THESIS v1.2.13, token unchanged.
+> STATE AT WRITING (2026-12-24 08:42 ET; levels as of 12/22): Composite **18/35** (unchanged). Clean-nominal counter **5**; auction health 3; HY function VX-BND-02 **4** (HY 358 [12/22], 8bp above the step-down line); credit-equity VX-BND-07 2; dealers VX-BND-04 2 (FR2004 long end $155.158B [as-of 12/09], a first build); VX-BND-13 3; VX-BND-17 1; VX-BND-19 3. Treasury par 12/22 2Y/10Y/30Y 4.85/5.02/5.41; real 10Y 2.86. OPEN predictions 2 (BND-35, 37). Position **FLAT**. THESIS v1.2.13, token unchanged.
 
 Prior SCRATCH (12/19): `git log -p -- AGENTS/BOND/SCRATCH.md`.
+
+## WAKE 12/24 MORNING (PROME prome-a29, laptop; written 2026-12-24 08:42 ET)
+
+- **BQ-0002 ruled: VX-BND-04 reads FR2004 AS FIRST PUBLISHED** (KB-BND-733; beside the rule in VX.tsv and `monitors/DEALER_CAPACITY.md`). The record settled it; no level, operator, instrument or consequence changed.
+- KURA run 1: 8 of 20 asks ruled (BQ-0002 to 0005, 0012 to 0015), 12 open. No KURA run is due.
+- The as-of 12/16 print, PMMS, H.4.1, custody and the 12/23 closes were NOT read here: they belong to the DOCKET line 1740 wake.
+- No-op: NEXUS_BRIEF, PREDICTIONS, FLOW, THESIS, TRADE, MEMORY; token unchanged.
+- WALTER 20261224-004 read (KB-BND-734); DAEDALUS's packet filed to processed.
 
 ## WAKE 12/23 10:34 ET (PROME prome-ebe, desktop)
 
@@ -57,9 +65,11 @@ Prior SCRATCH (12/19): `git log -p -- AGENTS/BOND/SCRATCH.md`.
 - Idea, not started: trace who takes the loans repaid to banks.
 - 12/23 par close: grade the PCE-day odds (KB-BND-716: up 5bp+ 13%, inside 73%, down 14%; base 20Y 5.44, 30Y 5.41 [12/22]).
 - **HY closes for 12/23 and 12/24 (12/22 was 358): two in a row at or below 350 = VX-BND-02 4 to 3, composite 17 (WQ-832 B).**
-- **Thu 12/24 about 16:15 ET (may slip): FR2004 as-of 12/16. Above $155.158B = second build = VX-BND-04 2 to 3, composite +1.** Same day: PMMS, H.4.1. VX-BND-13 steps down to 2 about 12/24.
+- **Thu 12/24 about 16:15 ET (may slip): FR2004 as-of 12/16. Above $155.158B = second build = VX-BND-04 2 to 3, composite +1.** Both figures AS FIRST PUBLISHED. Run `python3 analysis/2026-12-24_fr2004-vintage/vintage_check.py` from `AGENTS/BOND/`; grade on its "first" column, never the live w/w that `fr2004_fetch.py` prints. If 12/02 or 12/09 was restated, report the live reading beside the grade. Same day: PMMS, H.4.1. VX-BND-13 steps down to 2 about 12/24.
 - HY issuance for the week to 12/18: not posted at 13:04 ET 12/23; CAM may skip it. Look again 12/28.
 - 12/28: 2Y and 5Y. 12/29: 7Y. 12/31: BND-35, BND-37; index rebalance. 1/6: 20–30Y buyback. 1/7: January bars.
+
+- **KURA: 12 asks open** (BQ-0001, 0006 to 0011, 0016 to 0020), none touching a grade, score or gate due by 12/31; next standard session.
 
 ## OPEN THREADS
 
