@@ -1,5 +1,7 @@
 # FALCON STATUS
 
+**Afternoon update, 2026-12-24 14:32 EST (card SIG-W-20261224-010; no mark, loss count or gate changed):** two more ships hit on 12/24. UKMTO 269: a tanker attacked 19 NM northeast of Khasab while leaving Hormuz, crew safe. GOLDEN EAGLE: hit by a drone off Basra at dawn, unnamed security sources only, cargo reports conflict (KB-788). **Baghdad:** Kataib Hezbollah reportedly plans a 2,000-vehicle convoy Friday evening 12/25 (one newspaper, unnamed sources). A deadly clash would barely move my Basra odds: a stop 20% to about 22%, a day or more 6% to about 7%. Unscored: convoy goes ahead about 65%; deadly clash by 12/29 about 15% (KB-789).
+
 **Oman, 2026-12-24 08:08 EST (card SIG-W-20261224-001; no mark, loss count or gate changed):** two ship events off Oman on 12/24, ONE of them a tanker hit. UKMTO 268 (07:00Z): a tanker struck at anchor 22 NM north of Sohar, casualties. UKMTO 267 (05:00Z, off Shinas): a tug was struck, not its tanker. AL TARF (3,350 dwt) is PROBABLY 268 (about 95%, no source says so) and not a third ship: 3 crew injured, 2 missing, **no death confirmed** (KB-784). Halt odds to 12/29, unscored: Fujairah or Khor Fakkan 12%, unchanged; Sohar or Shinas about 8%, first figure; any of the four about 17% (KB-786).
 
 **Basra, as of 12/24:** the Oil Ministry denied any export stop on 12/23; one unnamed source told Al Jazeera Iraq could not export that day. That meets my "reported short pause, denied or not" view (35%): **YES**. Crude stop about 20% and a day or more about 6% stay open. The reported Iranian terms are denied by al-Amiri, the man said to have carried them (KB-783).
@@ -14,7 +16,7 @@
 
 | State | Disposition / evidence date |
 |---|---|
-| B / C / D | **1 / 14 / 85 HELD 12/22, weekly review (KB-764).** D->C needs 72 hours two-sided quiet: failed again 12/21 to 12/24, not before 07:00Z Sun 12/27. C->B needs a dated framework: none. D 85->92 needs a counting source naming an IN-class production hit: none (tankers, terminals, berths, pumping stations, refineries, gas and power plants are OUT). Next weekly **12/29**. Seven ceiling vectors limit sensitivity |
+| B / C / D | **1 / 14 / 85 HELD 12/22, weekly review (KB-764).** D->C needs 72 hours two-sided quiet: failed again 12/21 to 12/24, not before 16:34Z Sun 12/27 (KB-788). C->B needs a dated framework: none. D 85->92 needs a counting source naming an IN-class production hit: none (tankers, terminals, berths, pumping stations, refineries, gas and power plants are OUT). Next weekly **12/29**. Seven ceiling vectors limit sensitivity |
 | D75->85 | FIRED September 28 on FAL-05 route(c); immutable letter in EXIT_PROTOCOL archive. Cannot fire twice |
 | Production rung D 85->92 | REGISTERED October 1, WQ-355; ARMED, NOT FIRED. OUT by letter: refineries, terminals, ports, gas plants, power plants, distribution, hulls, heat. IN: a counting source naming a GOSP, stabilisation unit or field gathering hit. ANALYSIS_2026-12-08.md |
 | Yanbu | **No hit, no loading change found to 12/24; Houthi refinery claim 12/24 unverified (KB-787).** A Saudi Red Sea port was hit: Jazan's oil berth 12/20 (KB-757). Yanbu is about 2.5 mb/d October via Red Sea, a conditional size, not a forecast; no dated December loading figure. BRT-32 is BRENT's |
@@ -58,7 +60,7 @@ Scores retained; no vector crossed its threshold column 12/22.
 | Energy tape |5| Brent February $94.17, +3.9%, vendor 08:20 ET 12/22, not a settlement; cause not established. BRENT's owner fade test last run 11/4 (NOT MET) | Registered owner fade test, BRENT input | December 22 (vendor) |
 | Gulf production/bypass |5| No production-class hit; facility sweep to 12/21 (KB-757); bypass last print 12/18, HOLDING | Registered production rung needs IN-class facility/source | December 22 (KB-757) |
 | Diplomacy |3| No US-Iran talks per CTP-ISW 12/21; no text | Dated executed framework →2; actual breakdown event →4 | December 22 (KB-764) |
-| Shipping/insurance |5| Census 7; IMO 181 / 30 as at 24 Dec (KB-785); tanker hit at anchor N of Sohar with casualties 12/24 (KB-784); three off Basra 12/23 (KB-778); Hormuz war risk about 7% (KB-734) | At ceiling; no mine attribution inferred | December 24 (KB-784) |
+| Shipping/insurance |5| Census 7; IMO 181 / 30 as at 24 Dec (KB-785); tanker hit at anchor N of Sohar with casualties 12/24 (KB-784); two more ships 12/24 (KB-788); three off Basra 12/23 (KB-778); Hormuz war risk about 7% (KB-734) | At ceiling; no mine attribution inferred | December 24 (KB-784) |
 | Cyber/data |2| No in-theater incident found (11/29 scoped search; coverage, not proof) | Operator-confirmed in-theater incident | November 29 |
 | Macro/credit |3| Owner context, PROME dashboard pull 08:52 ET 12/15: VIX 23.66, HY OAS 380 bp [12/11, FRED] | HENRY/LIQUID owner input | December 15 (PROME pull) |
 | Bab al-Mandeb |5| Leg 2 110.8% on 12/21, NOT MET (KB-760). LILAC unclaimed. Tanker hit alongside Jizan terminal 12/20 (KB-757) | At ceiling; apply gate letter, not secondary totals | December 22 (KB-760) |
