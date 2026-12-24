@@ -97,6 +97,7 @@ Standing rule: route to the **domain owner**, one signal at a time, transmission
    7. **ON DEMAND, not a boot read:** `AGENTS/CREED/archive/LEGACY_PULL_FORWARD_2026-06-21.md` — durable mechanisms pulled from legacy CREED, old values marked stale.
 7. **Read `AGENTS/CREED/workbook/VX.tsv`** (the live metric layer — 34 vectors mapped to the Expected Signals) **and run the staleness check below.** ⚠️ Its Notes column is HOT-TRUNCATED: full verbatim notes, including every basis/perimeter caveat, live in `notes/VX_NOTES.md` — on demand, grep by vector ID, not a boot read. Read a vector's full note before citing its value in a caveat-sensitive way, and write new notes there, not into the cell.
 7b. **R1 corrections check (fleet-wide):** `python3 "$(git rev-parse --show-toplevel)/scripts/corrections_boot_check.py" CREED` — §9 rc 0/1/2; **rc=1 = a NAMED correction is unreceipted:** read the pointer, then `--receipt <id> --action <A>` with the WQ-399 fields in the script header (the writer refuses an incomplete receipt, rc 2). Then commit `registry/corrections_receipts.tsv`.
+7c. **KURA line** (your workbook librarian; installed 2026-12-24, Will): `python3 "$(git rev-parse --show-toplevel)/scripts/kura_due.py" CREED`. Says if a run is due; you act on it at closeout. rc 2 = UNKNOWN, not "not due".
 
 If a task only asks for file hygiene or topology checks, do not make fresh market claims from the rails. If a task asks for current market analysis, refresh live/monthly data first where needed.
 
@@ -147,6 +148,7 @@ If it reports `STALE`, surface: **"⚠️ <ledger> stale — refresh the latest 
    > ⚠️ **Not a general claim-detector:** all three checks are scoped to named CREED files. **Safe to gate a closeout on** — every surface it reads is CREED-owned, so it can never block you on another agent's work.
    > ⚠️ **Scope limit:** check ② matches **known prose phrasings only.** A new way to write a count is not covered — **add the pattern to `ASSERTIONS` in the same edit that introduces the phrasing.**
 8c. **Record one CHECKS line in the session's catch-up:** `creed_selfcheck` rc · `threshold_scan` rc · `read_cap_check` result · `claim_check` · `orphan_check`, and name any step SKIPPED.
+8d. **KURA:** rule on asks waiting in `workbook/KURA_QUEUE.tsv`; then, if the boot line said DUE and there is time, start a run. Steps: `AGENTS/DAEDALUS/BLUEPRINTS/KURA.md` § FOR THE DESK.
 9. Git per root `CLAUDE.md` §Git Protocol — pathspec commits only.
 
 ---
