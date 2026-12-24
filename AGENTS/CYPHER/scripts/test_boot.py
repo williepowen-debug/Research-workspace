@@ -445,7 +445,7 @@ class BootDrills(unittest.TestCase):
     def test_prediction_due(self):
         d = self.clean_copy()
         p = d / "workbook" / "PREDICTIONS.tsv"
-        p.write_text(p.read_text(encoding="utf-8") + "CYP-01\t2026-10-23\tTest row\t50%\t1w\t2026-10-30\tOPEN\t\t\t\t\n", encoding="utf-8")
+        p.write_text(p.read_text(encoding="utf-8") + "CYP-01\t2026-10-23\tTest row\t50%\t1w\t2026-10-30\tcriteria\tOPEN\t\t\t\t\n", encoding="utf-8")
         self.assertBoot(d, 1, "DUE: CYP-01", today="2026-10-31")
 
 
