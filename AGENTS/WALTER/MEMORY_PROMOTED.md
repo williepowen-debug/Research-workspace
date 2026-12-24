@@ -721,3 +721,7 @@ December 20 Sunday evening (Opus 5.5, LAPTOP, Will's own window [f895c5]): (1) *
 
 December 20 Sunday (Opus 5.5, DESKTOP, Will's own window [387fb6]): **For an X login, run `.venv/bin/python3 AGENTS/WALTER/tools/x_authorize_short.py` and give Will http://localhost:8724/x, never the long link:** the long one failed twice (likely altered in terminal copying), the short one worked at once. Confirm from the tool's rc and a real scan; the browser's 'authorization received' page appears before the token step.
 December 21 Monday (Opus 5.5, DESKTOP, Will's own window [612e4a]): **Before calling a carried item a mis-carry, grep the BOARD for its last card:** the Fermi watch was Will's own (card 20261211-006) and had simply fallen off LAST_COMPLETION; WALTER first told Will it was an old note.
+
+## Rotation 2026-12-24T21:19:01Z
+
+December 22 Tuesday (Opus 5.6, LAPTOP; the 12/19 and 12/20 evening notes rotated verbatim to MEMORY_PROMOTED.md § Rotation 2026-12-22T23:20:19Z): (1) **Pull the news lane again before telling Will where things stand in the afternoon.** S&P's Nvidia cut was public before 12:52 ET and sat unseen until the 18:17 ET scan. (2) **Take a card's commit list from the dispatcher's output, not from `git status`:** status shows a new folder as one line, and two QUBE handoffs were left out. (3) A relay's headline verb on a rating ('downgraded') is checked against the owner's record before it goes on a card (correction 20261222-020).
