@@ -16,8 +16,9 @@ Version history for `thesis/THESIS.md`. Newest first. Bump rules: **major (X.0)*
 | 11/09 | BND-33 TRUE | 3Y indirect 55.48 below I′ 57.44 | PREDICTIONS |
 | 11/25 | BND-34 TRUE | HY 352 [11/19] | PREDICTIONS |
 | 12/17 | BND-36 NO-VERDICT | FR2004 $155.158B, inside the band | PREDICTIONS |
+| 12/24 | VX-BND-04 two-build leg MET (existing rule, first-published figures) | Dealer score 2 → 3, composite 18 → 19: FR2004 $160.531B [as-of 12/16] | VX-BND-04, KB-BND-735 |
 
-No version bump: none changes the thesis argument, a channel, the kill, the regime or the position. The composite these rules govern is 18/35.
+No version bump: none changes the thesis argument, a channel, the kill, the regime or the position. The composite these rules govern is 19/35 since 12/24 (18/35 when this note was written).
 
 ---
 

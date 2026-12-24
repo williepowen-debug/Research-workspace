@@ -1,7 +1,7 @@
 # BOND Monitor — Dealer Capacity / Absorption
 
 **Owner:** BOND
-**Last Updated:** 2026-12-05 — latest read as-of 11/25 (read 12/3, KB-BND-641, 642) is the first body line below; dated history follows it (prior: as-of 11/18: $139.9B, −10.5, KB-BND-604; week of 11/11: $150.4B, −0.3, KB-BND-598; week of 11/4 below; next as-of 12/2 due about 12/10, a second build fires the VX-BND-04 upgrade leg). Full pre-refresh record: `domain/sources/2026-10-05_monitors_DEALER_CAPACITY.md_pre-live-refresh`.
+**Last Updated:** 2026-12-24 — the latest read is under § Current Read; dated history follows it. Full pre-refresh record: `domain/sources/2026-10-05_monitors_DEALER_CAPACITY.md_pre-live-refresh`.
 
 > ## ✅ RESOLVED 2026-07-28 — it was never an access problem
 >
@@ -59,9 +59,11 @@
 | Basis trade leverage | CFTC/SEC/Fed reports / market research | Monthly/event | Hidden duration/funding fragility |
 | SOFR/repo pressure | LIQUID | Daily | Funding consequence, not BOND-owned |
 
-## Current Read — 2026-12-17 (as-of 12/09; the lines below it are history, prior: read)
+## Current Read — 2026-12-24 (as-of 12/16; the lines below it are history, prior: read)
 
-PRIMARY NY Fed, series break SBN2024, as-of 2026-12-09 (read 12/17 16:35 ET, API 3dp): long-end total $155.158B (+$6.248B w/w from $148.910B [12/02]); 7–11Y $36.207B (+3.298), 11–21Y $72.057B (+1.406), >21Y $46.894B (+1.544); 3–6Y $52.034B (+1.470). A first build after a fall: VX-BND-04's two-build leg NOT MET, held 2. Highest since as-of 7/29, $20.6B under the 2/25 record. Discriminator: stock rising beside three clean December auctions (indirect 70–73%) = absorption without a composition failure; not proof of warehousing. Predates the 12/15 refunding settlement. BND-36 NO-VERDICT. Next: as-of 12/16, about 12/24. KB-BND-695.
+PRIMARY NY Fed, series break SBN2024, as-of 2026-12-16 (first published and read 12/24 16:19 ET, API 3dp): long-end total $160.531B (+$5.373B w/w from $155.158B); 7–11Y $36.426B (+0.219), 11–21Y $73.706B (+1.649), >21Y $50.399B (+3.505); 3–6Y $48.664B (−3.370). **A SECOND consecutive build on first-published figures: VX-BND-04's upgrade leg MET, 2 → 3, composite 18 → 19.** Highest since as-of 7/08, $15.208B under the 2/25 record; red leg not met. Discriminator: stock rising beside four clean December nominal sales = absorption without a composition failure; not proof of warehousing. As-of date is one day after the 12/15 refunding settlement. The last two-build trigger (10/14) reversed on the next print. Next: as-of 12/23, about 12/31. KB-BND-735.
+
+Prior: PRIMARY NY Fed, series break SBN2024, as-of 2026-12-09 (read 12/17 16:35 ET, API 3dp): long-end total $155.158B (+$6.248B w/w from $148.910B [12/02]); 7–11Y $36.207B (+3.298), 11–21Y $72.057B (+1.406), >21Y $46.894B (+1.544); 3–6Y $52.034B (+1.470). A first build after a fall: VX-BND-04's two-build leg NOT MET, held 2. Highest since as-of 7/29, $20.6B under the 2/25 record. Discriminator: stock rising beside three clean December auctions (indirect 70–73%) = absorption without a composition failure; not proof of warehousing. Predates the 12/15 refunding settlement. BND-36 NO-VERDICT. KB-BND-695.
 
 Prior: PRIMARY NY Fed, series break SBN2024, as-of 2026-12-02 (read 12/11 11:15 ET via fr2004_fetch): long-end total $148.9B (−$4.9B w/w from $153.8B [11/25]); 7–11Y $32.9B (−0.6), 11–21Y $70.7B (−2.8), >21Y $45.4B (−1.5); 11–21Y + >21Y $116.1B (−4.2); 3–6Y $50.564B (+1.514, WALTER 3dp). No second build: VX-BND-04's upgrade leg (two consecutive weekly builds) NOT MET on either reading of long-end TOTAL; held 2 (KB-BND-675). Discriminator: falling inventory WITH firm indirect demand (3Y 12/7, 10Y-R 12/8, 30Y-R 12/10 clean at 70–73% indirect) = BENIGN distribution, not forced de-risking. BND-36 needs ≥$156.8B at as-of 12/9 (+$7.9B in one week).
 

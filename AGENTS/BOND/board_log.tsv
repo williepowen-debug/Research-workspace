@@ -232,3 +232,6 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-22T18:03:08-05:00	SIG-W-20261222-023	noted	INBOX_WALTER	debt-limit room, Japan budget, $2.1T headline logged; KB-BND-723
 2026-12-23T10:46:02-05:00	SIG-W-20261223-003	noted	INBOX_WALTER	core PCE 0.2% m/m, 3.4% y/y; no hot print; KB-BND-726
 2026-12-24T08:42:50-05:00	SIG-W-20261224-004	noted	INBOX_WALTER	Japan bond plan reported steady at 168.5T yen, page not read; KB-BND-734
+2026-12-24T16:35:07-05:00	SIG-W-20261224-008	noted	INBOX_WALTER	Japan retail bond sales reported to double, headlines only; KB-BND-738
+2026-12-24T16:35:07-05:00	SIG-W-20261224-012	noted	INBOX_WALTER	PMMS 7.21, spread 218bp; Europe quotes; KB-BND-737, 738
+2026-12-24T16:35:07-05:00	SIG-W-20261224-016	acted	INBOX_WALTER	graded at NY Fed: second build, VX-BND-04 2 to 3, composite 19; KB-BND-735
