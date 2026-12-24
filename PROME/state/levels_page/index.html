@@ -806,16 +806,20 @@
     const relAt = (r) => r.rel / relv[0].rel * 100;
     if (relOn) {  // the fund against its comparison fund, on the same dates, set to 100 at the left edge
       const RH = 104, rt = 24, rb = 8, lastR = relv[relv.length - 1];
+      const relEnd = relAt(lastR).toFixed(1), late = +lastR.d < +last.d;  // late: the line stops before the last close, so its end number carries its own date
+      const endLabs = [fDay, d3.utcFormat('%-m/%-d')].map((f) => relEnd + ' · ' + f(lastR.d));  // the short date where the full one does not fit
+      const endLab = !late ? relEnd : endLabs.find((s) => measure(s, 'lv-lab') <= mr - 14) || endLabs[1];
+      const endX = !late ? W - mr + 10 : Math.max(0, Math.min(W - mr + 10, W - 4 - measure(endLab, 'lv-lab')));
       const ry = d3.scaleLinear().domain(d3.extent(relv, relAt)).nice(3).range([RH - rb, rt]);
       const rTicks = ry.ticks(3);
       const rs = d3.create('svg').attr('class', 'lv-svg lv-relsvg').attr('width', W).attr('height', RH).attr('viewBox', '0 0 ' + W + ' ' + RH).attr('role', 'img')
-        .attr('aria-label', (S.rel_name || 'The fund against its comparison fund') + ', dividends included, 100 at the start of this window; ' + relAt(lastR).toFixed(1) + ' at the last close');
+        .attr('aria-label', (S.rel_name || 'The fund against its comparison fund') + ', dividends included, 100 at the start of this window; ' + relEnd + (late ? ' on ' + fDay(lastR.d) : ' at the last close'));
       rs.append('g').selectAll('line').data(rTicks).join('line').attr('class', 'lv-grid').attr('x1', ml).attr('x2', W - mr).attr('y1', (v) => ry(v)).attr('y2', (v) => ry(v));
       rs.append('g').attr('class', 'lv-axis').attr('transform', 'translate(' + ml + ',0)')
         .call(d3.axisLeft(ry).tickValues(rTicks).tickSize(0).tickPadding(6)).select('.domain').remove();
       rs.append('path').attr('class', 'lv-rel').attr('d', d3.line().x((r) => x(r.d)).y((r) => ry(relAt(r)))(relv));
       rs.append('circle').attr('class', 'lv-reldot').attr('r', 2.8).attr('cx', x(lastR.d)).attr('cy', ry(relAt(lastR)));
-      rs.append('text').attr('class', 'lv-lab').attr('x', W - mr + 10).attr('y', ry(relAt(lastR))).attr('dy', '0.32em').text(relAt(lastR).toFixed(1));
+      rs.append('text').attr('class', 'lv-lab').attr('x', endX).attr('y', ry(relAt(lastR))).attr('dy', '0.32em').text(endLab);
       rs.append('text').attr('class', 'lv-lab').attr('x', ml).attr('y', 12).text((S.rel_name || 'Against the comparison fund') + (W < 520 ? '' : ' · 100 at the start of this window'));
       tip.after(rs.node());
     } else if (S.rel_note) {

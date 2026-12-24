@@ -56,3 +56,33 @@ Both versions import `yfinance` themselves or through one function, so a stand-i
 ## Limits
 
 A pulled row with a blank close on a date the desk file also lacks is dropped without a message: neither source prices it, which is outside this repair. A write that fails part way (a full disk) can still leave some files new and some old.
+
+## The patch (E1 to E4), 2026-12-23 20:59 ET
+
+**State: IMPLEMENTED and TESTED by its builder, not independently checked.** Changed: `levels_page.py`, the relative line's end label and accessible label in `index.html`, 13 new tests. None of the 21 earlier tests was edited. No vendor pull was made.
+This replaces two statements above: a date blank in the pull that the desk file also lacks now REFUSES (Limits), and the chart no longer says "at the last close" when its relative line stops earlier.
+
+| # | State | Shown by |
+|---|---|---|
+| E1 (a) | TESTED | `test_e1a_e2a_a_pulled_date_without_a_valid_close_is_filled_and_named` |
+| E1 (b) | TESTED | `test_e1b_e2a_e2b_a_known_date_the_desk_file_cannot_price_refuses` |
+| E1 (c) | TESTED | `test_e1c_second_to_last_date_blank_in_the_pull_and_absent_from_the_desk_file_refuses`, which also shows the code before the patch writing the two-session change |
+| E1 (d) | TESTED | `test_e1d_blank_dates_count_toward_the_cap_with_every_other_missing_date` |
+| E1 (e) | TESTED | `test_e1e_a_blank_date_older_than_the_window` |
+| E1, neighbours | TESTED | `test_e1_a_blank_row_after_the_settled_cut_is_left_out`, `test_e1_a_blank_date_and_a_conflict_are_both_reported` |
+| E2 (a) | TESTED | the E1 (a), (b) and (e) tests, each run with NaN, 0 and a negative close |
+| E2 (b) | TESTED | `test_e2b_a_desk_close_of_zero_or_below_is_never_a_fill` |
+| E2 (c) | TESTED | `test_e2c_a_desk_close_of_zero_or_below_beside_a_valid_pulled_close_is_counted_not_compared` |
+| E2 (d) | TESTED | `test_e2d_offline_refuses_a_close_of_zero_or_below` |
+| E3, earlier date | TESTED | `test_e3_earlier_date_is_shown_beside_the_number_and_in_the_label`, `test_e3_the_dated_number_stays_inside_the_chart_at_every_width`, in headless Chrome in the rig's stand-in host |
+| E3, same date | TESTED | `test_e3_same_date_the_lower_chart_is_what_it_was`: the lower chart's whole markup equals that of the page before the patch (58ff7def6a), at two widths |
+| E4 | TESTED and CHECKED by command | 34 of 34 tests; `--selftest` exit 0, unedited; rig 906 of 906 on the committed folder; the D1 test passes unedited |
+
+In the earlier-date case the line's end reads, for example, `98.8 · Dec 21, 2026`; where the label column is too narrow for that, `98.8 · 12/21`. The accessible label always ends with the full date: `98.8 on Dec 21, 2026`.
+
+| Case the conditions left open | Chosen |
+|---|---|
+| A vendor row with a blank close on a day the market was shut | Refuses unless the desk file prices it: every pulled date is a known date |
+| The desk file holds one date twice, once at 0 or below and once blank | One date with no valid close, as two blanks are today; 0 beside a valid close still refuses as two different closes |
+| The page note on a fill that came from a blank bar | Its words are unchanged ("had no bar"), which is loose: the vendor had a bar without a valid close |
+| The printed count of desk rows with a zero close | The existing words, "no readable close" |

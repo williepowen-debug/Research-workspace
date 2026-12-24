@@ -104,7 +104,7 @@ def days(dates):
 
 
 def read_desk_closes(ticker):
-    """The desk's running price file as a Series of closes by date, NaN where the Close is blank or not a number.
+    """The desk's running price file as a Series of closes by date, NaN where the Close is blank, not a number, zero or negative.
     Opened for reading only. Raises Refused when the file cannot serve as a reference."""
     k = DESKS[ticker]; where = f"{ticker}: {k['desk']}'s price file {k['saved']}"
     try:
@@ -113,6 +113,7 @@ def read_desk_closes(ticker):
         raise Refused(f"{where} is missing, cannot be read, or has no Date and Close columns ({type(e).__name__}: {e})")
     d = pd.DataFrame({"date": pd.to_datetime(raw["Date"].str.strip(), format="%Y-%m-%d", errors="coerce"),
                       "close": pd.to_numeric(raw["Close"], errors="coerce").replace([float("inf"), float("-inf")], float("nan"))})
+    d["close"] = d["close"].where(d["close"] > 0)  # zero or below is not a price: handled as a blank from here on
     if d["date"].isna().any():
         raise Refused(f"{where} has {int(d['date'].isna().sum())} row(s) whose Date is not YYYY-MM-DD")
     d = d.drop_duplicates()  # the same date with the same close, twice, is one date
@@ -123,7 +124,8 @@ def read_desk_closes(ticker):
 
 
 def read_pull(ticker):
-    """The fresh pull as a frame of Close and Adj by date. A row with a blank Close is dropped: the pull does not hold that date."""
+    """The fresh pull as a frame of Close and Adj by date. A row whose Close is blank, zero or negative keeps its
+    date with a blank Close: the date is known, and check_and_fill prices it from the desk's file or refuses."""
     hint = " --offline builds from the desk's own saved prices instead, unchecked, and the page then says so."
     try:
         h = pull_bars(ticker)
@@ -135,30 +137,34 @@ def read_pull(ticker):
         raise Refused(f"{ticker}: the fresh pull returned only {len(df)} rows (more than 250 are needed)." + hint)
     if df.index.has_duplicates:
         raise Refused(f"{ticker}: the fresh pull holds a date more than once: {days(df.index[df.index.duplicated()].unique())}." + hint)
-    return df.dropna(subset=["Close"]).sort_index()
+    closes = df["Close"].dropna()
+    df.loc[closes.index[closes <= 0], "Close"] = float("nan")
+    return df.sort_index()
 
 
 def check_and_fill(ticker, df, desk):
     """The fresh pull `df` against the desk's closes, both already cut to settled dates. Returns (df, filled dates).
-    Every finding is gathered before it refuses. It settles no conflict and makes no adjusted price: a filled row's Adj is blank."""
+    To fill: each date in the desk file's window the pull has no close for, and each date the pull itself holds without one,
+    however old. Every finding is gathered before it refuses. It settles no conflict and makes no adjusted price: a filled row's Adj is blank."""
     k = DESKS[ticker]
     if len(desk) < WINDOW:
         raise Refused(f"{ticker}: {k['desk']}'s price file {k['saved']} holds {len(desk)} dates through the last settled one; {WINDOW} are needed to check a fresh pull")
     ref = desk.tail(WINDOW); found = []
-    both = ref.index.intersection(df.index); missing = ref.index.difference(df.index)
+    known = df.index; df = df.dropna(subset=["Close"])
+    both = ref.index.intersection(df.index); missing = ref.index.union(known).difference(df.index)
     gap = (df["Close"].reindex(both) - ref.reindex(both)).abs()
     off = gap.index[gap > MAX_DIFF + 1e-6]
     if len(off):
         found.append(f"{ticker}: CONFLICT, for the owning desk {k['desk']} ({k['saved']}): {len(off)} close(s) differ by more than ${MAX_DIFF:.2f}. Neither value was chosen.\n"
                      + "\n".join(f"    {d.date()}  fresh pull {df.at[d, 'Close']:.4f}  {k['desk']} file {ref[d]:.4f}  difference {gap[d]:.4f}" for d in off))
     if len(missing) > MAX_FILL:
-        found.append(f"{ticker}: the fresh pull is missing {len(missing)} dates {k['desk']}'s file holds; at most {MAX_FILL} may be filled, so none was filled: {days(missing)}")
+        found.append(f"{ticker}: the fresh pull is missing {len(missing)} dates, or a valid close for them; at most {MAX_FILL} may be filled from {k['desk']}'s file, so none was filled: {days(missing)}")
     elif len(missing) and len(off):
-        found.append(f"{ticker}: the fresh pull is also missing {len(missing)} date(s) {k['desk']}'s file holds: {days(missing)}")
+        found.append(f"{ticker}: the fresh pull is also missing {len(missing)} date(s), or a valid close for them: {days(missing)}")
     blank = ref.index[ref.isna()]
-    unpriced = blank.intersection(missing)
+    fill = desk.reindex(missing); unpriced = fill.index[fill.isna()]
     if len(unpriced):
-        found.append(f"{ticker}: no price in the fresh pull or in {k['desk']}'s file for a date that file holds: {days(unpriced)}")
+        found.append(f"{ticker}: no price in the fresh pull or in {k['desk']}'s file for a date one of them holds: {days(unpriced)}")
     if found:
         raise Refused("\n  ".join(found))
     if len(blank):
@@ -168,7 +174,7 @@ def check_and_fill(ticker, df, desk):
         print(f"  {ticker}: {len(extra)} date(s) in the fresh pull are not in {k['desk']}'s file and were not compared: {days(extra)}")
     if len(missing):
         df = df.reindex(df.index.union(missing)).sort_index()
-        df.loc[missing, "Close"] = ref[missing]
+        df.loc[missing, "Close"] = fill
     return df, missing
 
 

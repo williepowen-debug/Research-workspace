@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Tests for the levels page's missing-day repair. Contract: ACCEPTANCE_levels_page_missing_day_2026-12-23.md (D1 to D12).
+"""Tests for the levels page's missing-day repair. Contract: ACCEPTANCE_levels_page_missing_day_2026-12-23.md (D1 to D12, and the patch's E1 to E4).
 
 No network: a stand-in `yfinance` module serves frames the test made, to the present code and to the code before the
 repair alike. The clock is fixed. Ledgers, desk price files and output folders are fixtures in a temporary folder.
@@ -14,6 +14,7 @@ import pandas as pd
 REPO = next(p for p in pathlib.Path(__file__).resolve().parents if (p / ".git").exists())
 TOOL = REPO / "PROME/tools/levels_page.py"
 BEFORE = "53a8f6fa0a"  # the last commit of levels_page.py before this repair
+REPAIR = "58ff7def6a"  # the repair as first committed, before the patch of the same evening (E1 to E3)
 DESK = {"KRE": ("KREW", "AGENTS/KREW/collection/prices/KRE.csv"), "QQQ": ("QUBE", "AGENTS/QUBE/collection/prices/QQQ.csv")}
 PEER = {"KRE": "KBWB", "QQQ": "SMH"}
 NOW = real_dt.datetime(2026, 12, 23, 17, 0)
@@ -351,6 +352,162 @@ class Rendered(Base):
         for t in ("qqq", "kre"):  # directly under the status line; the class hides an empty one
             self.assertRegex(page, rf'id="status-{t}"(?:(?!</p>).)*</p>\s*<p class="lv-note lv-opt" id="sourcenote-{t}"')
         self.assertIn(".lv-opt:empty{display:none}", page)
+
+
+class KnownDates(Base):
+    """E1 and E2. A blank, zero or negative close leaves its date known: priced from the desk's file, or the build refuses."""
+    BAD = (float("nan"), 0.0, -61.25)
+
+    def blank(self, t, *positions, value=float("nan")):
+        for i in positions:
+            self.pulls[t].loc[at(i), "Close"] = value
+
+    def desk_without(self, t, *positions):
+        gone = {iso(i) for i in positions}; self.desk_file(t, [r for r in self.desk_rows(t) if r[0] not in gone])
+
+    def reset(self):
+        self.pulls = {k: bars(k) for k in FULL}
+        for t in DESK:
+            self.desk_file(t, [(d.date().isoformat(), repr(float(c))) for d, c in FULL[t].items()])
+
+    def test_e1a_e2a_a_pulled_date_without_a_valid_close_is_filled_and_named(self):
+        for t in DESK:
+            for value in self.BAD:
+                for i in (-1, -2, -150):
+                    with self.subTest(fund=t, close=value, position=i):
+                        self.reset(); self.blank(t, i, value=value); self.builds()
+                        s, w = self.summary(t), self.summary(t, self.complete())
+                        self.assertEqual([s[k] for k in ("last_date", "last_close", "chg_pct")], [w[k] for k in ("last_date", "last_close", "chg_pct")])
+                        self.assertIn(f"{iso(i)} close {FULL[t].iloc[i]:.2f}", s["source_note"])
+                        cut = lambda out: [{k: r[k] for k in ("date", "close", "sma20", "sma50", "sma200")} for r in self.rows(f"prices_{t.lower()}.csv", out)]
+                        self.assertEqual(cut(self.out), cut(self.complete()))
+                        self.assertEqual({r["date"]: r["rel"] for r in self.rows(f"prices_{t.lower()}.csv")}[iso(i)], "")
+
+    def test_e1b_e2a_e2b_a_known_date_the_desk_file_cannot_price_refuses(self):
+        for t, (desk, _) in DESK.items():
+            for value in self.BAD:
+                for held in (None, "", "n/a", "0", "-61.25"):  # the desk file lacks the date, or holds it with no valid close
+                    with self.subTest(fund=t, pulled=value, desk_file=held):
+                        self.reset(); self.blank(t, -40, value=value)
+                        if held is None:
+                            self.desk_without(t, -40)
+                        else:
+                            self.desk_change(t, -40, held)
+                        self.refuses(f"{t}: no price in the fresh pull or in {desk}'s file", iso(-40))
+
+    def test_e1c_second_to_last_date_blank_in_the_pull_and_absent_from_the_desk_file_refuses(self):
+        """The counterexample: the code before the patch builds it, with a one-day change that spans two sessions."""
+        self.blank("KRE", -2); self.desk_without("KRE", -2)
+        src = subprocess.run(["git", "-C", str(REPO), "show", f"{REPAIR}:PROME/tools/levels_page.py"], capture_output=True, text=True, check=True).stdout
+        old = self.tmp / "old"; code, said = self.run_tool(mod=load_module(src, "levels_page_repair"), out=old); self.assertEqual(code, 0, said)
+        c = FULL["KRE"]; self.assertEqual(self.summary("KRE", old)["chg_pct"], f"{(c.iloc[-1] / c.iloc[-3] - 1) * 100:+.2f}")
+        self.assertNotEqual(self.summary("KRE", old)["chg_pct"], self.summary("KRE", self.complete())["chg_pct"])
+        self.refuses("KRE", iso(-2))
+
+    def test_e1d_blank_dates_count_toward_the_cap_with_every_other_missing_date(self):
+        self.blank("KRE", -2, -3, -4); self.builds(); self.assertIn("3 trading days", self.summary("KRE")["source_note"])
+        self.drop("KRE", -150); self.refuses("missing 4 dates", *(iso(i) for i in (-2, -3, -4, -150)))
+        self.reset(); self.blank("KRE", -2, -3, -4, -5); self.desk_without("KRE", -5)
+        self.refuses("missing 4 dates", "no price in the fresh pull or in KREW's file for a date one of them holds: " + iso(-5))
+
+    def test_e1e_a_blank_date_older_than_the_window(self):
+        old = WINDOW0 - 2
+        for value in self.BAD:
+            with self.subTest(close=value):
+                self.reset(); self.blank("KRE", old, value=value); self.builds()
+                self.assertIn(f"{iso(old)} close {FULL['KRE'].iloc[old]:.2f}", self.summary("KRE")["source_note"])
+                self.assertEqual([r["close"] for r in self.rows("prices_kre.csv")], [r["close"] for r in self.rows("prices_kre.csv", self.complete())])
+                self.drop("KRE", -2, -3, -4); self.refuses("missing 4 dates", iso(old))
+                self.reset(); self.blank("KRE", old, value=value); self.desk_change("KRE", old, "0"); self.refuses("no price", iso(old))
+                self.desk_without("KRE", old); self.refuses("no price", iso(old))
+
+    def test_e1_a_blank_row_after_the_settled_cut_is_left_out(self):
+        for value in self.BAD:
+            late = self.pulls["KRE"].iloc[[-1]].copy(); late["Close"] = value; late.index = late.index + pd.Timedelta(days=1)
+            with self.subTest(close=value):
+                self.pulls["KRE"] = pd.concat([bars("KRE"), late]); self.builds(); s = self.summary("KRE")
+                self.assertEqual((s["last_date"], s["source_note"]), ("2026-12-23", ""))
+
+    def test_e1_a_blank_date_and_a_conflict_are_both_reported(self):
+        self.blank("KRE", -2); self.pulls["KRE"].loc[at(-9), "Close"] += 0.02
+        self.refuses("CONFLICT", iso(-9), "also missing 1 date(s)", iso(-2))
+
+    def test_e2b_a_desk_close_of_zero_or_below_is_never_a_fill(self):
+        for t, (desk, _) in DESK.items():
+            for bad in ("0", "0.0", "-61.25"):
+                for i in (-1, -2, -150):
+                    with self.subTest(fund=t, close=bad, position=i):
+                        self.reset(); self.drop(t, i); self.desk_change(t, i, bad); self.refuses(f"in {desk}'s file", iso(i))
+
+    def test_e2c_a_desk_close_of_zero_or_below_beside_a_valid_pulled_close_is_counted_not_compared(self):
+        self.desk_change("KRE", -2, "0"); self.desk_change("KRE", -9, "-61.25"); self.desk_change("KRE", -20, ""); said = self.builds()
+        self.assertIn(f"3 row(s) of KREW's file have no readable close and were not compared: {iso(-20)}, {iso(-9)}, {iso(-2)}", said)
+        self.assertNotIn("CONFLICT", said); self.assertEqual(self.files(), self.files(self.complete()))
+
+    def test_e2d_offline_refuses_a_close_of_zero_or_below(self):
+        for t in DESK:
+            for bad in ("0", "-61.25"):
+                for n in (-1, -2, WINDOW0):
+                    with self.subTest(fund=t, close=bad, position=n):
+                        self.reset(); self.desk_change(t, n, bad); code, said = self.run_tool("--offline")
+                        self.assertNotEqual(code, 0); self.assertIn("REFUSED", said); self.assertIn(iso(n), said); self.assertFalse(self.out.exists())
+
+
+class RelativeEnd(Base):
+    """E3, in headless Chrome like D11. The page before the patch is drawn from the same files for comparison."""
+    def setUp(self):
+        super().setUp()
+        spec = importlib.util.spec_from_file_location("levels_page_rig", REPO / "PROME/tools/tests/levels_page_rig.py")
+        self.rig = importlib.util.module_from_spec(spec); spec.loader.exec_module(self.rig)
+        temp = pathlib.Path(f"/mnt/c/Users/{os.environ.get('USER', 'user')}/AppData/Local/Temp"); d3 = temp / "lvtest/d3.min.js"
+        if not self.rig.chrome_path() or not d3.exists():
+            self.skipTest("no Chrome, or the rig has not yet put d3 in its work folder")
+        self.work = pathlib.Path(tempfile.mkdtemp(prefix="lvend-", dir=temp)); self.addCleanup(shutil.rmtree, self.work, ignore_errors=True)
+        shutil.copyfile(d3, self.work / "d3.min.js")
+
+    def lower(self, width=1163, before=False):
+        """The lower chart as drawn, by fund: (its whole markup, the text at the line's end, the accessible label)."""
+        page = None
+        if before:
+            page = self.tmp / "before.html"
+            page.write_bytes(subprocess.run(["git", "-C", str(REPO), "show", f"{REPAIR}:PROME/state/levels_page/index.html"], capture_output=True, check=True).stdout)
+        self.rig.build_harness(self.out, self.work, page)
+        dom = subprocess.run([self.rig.chrome_path(), "--headless=new", "--disable-gpu", "--no-first-run", "--window-size=1300,900", "--virtual-time-budget=4000", "--dump-dom",
+                              self.rig.as_url(self.work, "harness.html", f"widths={width}&shot={width}")], capture_output=True, text=True, timeout=120).stdout
+        self.assertIn('id="lv-results"', dom, "the page was not drawn"); got = {}
+        for t in DESK:
+            svg = re.search(rf'id="chart-{t.lower()}".*?(<svg class="lv-svg lv-relsvg".*?</svg>)', dom, re.S)[1]
+            got[t] = (svg, html.unescape(re.findall(r'<text class="lv-lab"[^>]*>(.*?)</text>', svg)[-2]), html.unescape(re.search(r'aria-label="([^"]*)"', svg)[1]))
+        return got
+
+    def end_value(self, t):
+        rel = [float(r["rel"]) for r in self.rows(f"prices_{t.lower()}.csv")[-252:] if r["rel"]]
+        return f"{rel[-1] / rel[0] * 100:.1f}"
+
+    def test_e3_same_date_the_lower_chart_is_what_it_was(self):
+        self.drop("QQQ", -2); self.builds()  # a filled date in the middle is still a line that ends on the last close
+        for width in (1163, 320):
+            now, was = self.lower(width), self.lower(width, before=True)
+            for t in DESK:
+                with self.subTest(fund=t, width=width):
+                    self.assertEqual(now[t], was[t]); v = self.end_value(t)
+                    self.assertEqual(now[t][1], v); self.assertTrue(now[t][2].endswith(f"; {v} at the last close"), now[t][2])
+
+    def test_e3_earlier_date_is_shown_beside_the_number_and_in_the_label(self):
+        for name in ("final date filled", "comparison fund lacks the final date"):
+            self.pulls = {k: bars(k) for k in FULL}; self.drop("KRE" if name.startswith("final") else "KBWB", -1); self.builds()
+            self.assertEqual(self.summary("KRE")["last_date"], "2026-12-23"); v = self.end_value("KRE")
+            was = self.lower(before=True)["KRE"]; self.assertEqual(was[1], v); self.assertIn("at the last close", was[2])  # the fault, before the patch
+            for width, date in ((1163, "Dec 22, 2026"), (320, "12/22")):
+                with self.subTest(case=name, width=width):
+                    got = self.lower(width); self.assertEqual(got["KRE"][1], f"{v} · {date}")
+                    self.assertTrue(got["KRE"][2].endswith(f"; {v} on Dec 22, 2026"), got["KRE"][2]); self.assertNotIn("at the last close", got["KRE"][2])
+                    self.assertTrue(got["QQQ"][2].endswith("at the last close"))
+
+    def test_e3_the_dated_number_stays_inside_the_chart_at_every_width(self):
+        self.drop("KRE", -1); self.drop("QQQ", -1); self.builds(); self.rig.build_harness(self.out, self.work)
+        res = self.rig.load(self.rig.chrome_path(), self.work, ""); self.assertIsNotNone(res); tally = self.rig.Tally()
+        self.rig.check_grid(tally, res, "dated end", {}); self.assertEqual((tally.bad, res["faults"]), ([], [])); self.assertEqual(len(res["grid"]), 24)
 
 
 if __name__ == "__main__":

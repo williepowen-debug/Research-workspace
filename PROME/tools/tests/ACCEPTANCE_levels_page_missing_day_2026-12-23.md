@@ -77,3 +77,20 @@ Same rules as above: no network in tests, a fixed clock, fixture desk files, "re
 
 **Files the builder may change for the patch:** `PROME/tools/levels_page.py` · `PROME/state/levels_page/index.html` (the relative line's end label and its accessible label, nothing else) · `PROME/tools/tests/test_levels_page_missing_day.py` · `PROME/tools/tests/REPORT_levels_page_missing_day_2026-12-23.md` (a dated section added). All other residue stays as declared. No desk file is touched.
 
+## Completion note for the patch (2026-12-23 21:04 ET, `date`; PROME prome-ffc)
+
+reads: 3, the ceiling for this episode and the last (plan; result; this patch's read, authorized by Will by name at 20:53 ET; one Opus reader with its own counterexamples; ledger `PROME/proposals/2026-12-23_wq976-FINAL-READ-LEDGER.md`). Nothing was edited after the read. No further repair or read starts on this episode without Will's word.
+
+| State | What it covers |
+|---|---|
+| IMPLEMENTED | E1: a pulled date on or before the cut with no valid close is kept and is filled from the desk file (counted, named) or the build refuses. E2: a close of zero or below is not a price in either source, offline included. E3: the relative line's end number and accessible label carry the line's own date when it ends before the last close |
+| TESTED | 34 tests (the 21 earlier ones unedited, 13 new), E3 rendered in headless Chrome; `--selftest` unedited; rig 906 of 906 on the committed folder. No vendor pull and no evening override were used for the patch |
+| INDEPENDENTLY VERIFIED | Verdict: the three items are met with previously passing behaviour preserved, and nothing found should stop the page being built with this code. 0 wrong · 5 weak · 16 hold. The main counterexample (second-to-last date blank in the pull and absent from the desk file) refuses; the code before the patch wrote plus 1.66% where the truth was plus 1.81%. With equal dates the rendered page has zero differences from the code before the patch at three widths. D1 still holds |
+| STILL UNRESOLVED | The five limits below and the earlier residue (items 2 to 5, 7 and 8 of the first completion note; items 1 and 6 are closed by E1 and E3 for the cases they name). NOT DONE: no valid current page has been built or published with this code; that is 12/24, 16:30 to 20:00 ET, no evening override (DOCKET line 1832) |
+
+**Declared residue of the final read (five weak findings, not fixed):** (1) if the vendor returns a row with a blank close for a day the market was shut and the desk file has no row for it, the build refuses BOTH funds on every run while that row persists; nothing is written and the refusal names the date; offline still builds. (2) The page note says the pull "had no bar" for a date whose bar was there with a blank, zero or negative close. (3) An infinite pulled close still builds if the desk file lacks that date, as before the patch. (4) A zero or negative ADJUSTED close could distort the relative line only, as before the patch. (5) `--offline` drops invalid desk closes older than the last 495 dates without a message.
+
+**Still outside the repair (Will's condition 7):** a date NEITHER source knows about at all.
+
+**How the patch went:** brief of about 40 lines plus E1 to E4; one run of about five minutes; no stop, no rework, no PROME edit.
+
