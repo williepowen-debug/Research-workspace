@@ -127,7 +127,7 @@ Rules: **(a)** never compare a ratio across sources without saying whether the d
 
 ## PREDICTIONS
 
-`workbook/PREDICTIONS.tsv` — Status enum in its header (`OPEN | HIT | MISS | VOID | STUCK`, STATE_VOCABULARY Class 3). Every row: confidence %, `Resolve_By` hard date (YYYY-MM-DD — boot.py keys on it), resolution criteria on a **named instrument**, and an **if-falsified action** (position/stance consequence). Prediction IDs: `FLG-NN`.
+`workbook/PREDICTIONS.tsv` — Status enum in its header (`OPEN | HIT | MISS | NO-VERDICT | VOID | STUCK`, STATE_VOCABULARY Class 3). Every row: confidence %, `Resolve_By` hard date (YYYY-MM-DD — boot.py keys on it), resolution criteria on a **named instrument**, and an **if-falsified action** (position/stance consequence). Prediction IDs: `FLG-NN`. Form (Will, 2026-12-23): twelve fixed columns, `Resolution_Criteria` its own cell for new rows; run `python3 scripts/prediction_ledger.py FLG` from the repository root at closeout (rc 1 = a call is due or a cell is missing).
 
 ⚠️ **`Resolve_By` must not be a bare expected-event date** (PAT-115). A Call Report or 10-Q date slips; a resolver anchored to it inherits the slip and *looks* dated while it is not. Anchor to a hard calendar date, or carry the slip rule on the row.
 
