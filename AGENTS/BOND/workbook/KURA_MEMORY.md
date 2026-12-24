@@ -1,6 +1,6 @@
 # KURA MEMORY (BOND)
 
-State file for BOND's workbook librarian. Brief: `KURA.md`. Open work: `KURA_QUEUE.tsv`. Reports: `kura_runs/`.
+State file for BOND's workbook librarian. Brief: `AGENTS/DAEDALUS/BLUEPRINTS/KURA.md`; desk sheet: `KURA.md`. Open work: `KURA_QUEUE.tsv`. Reports: `kura_runs/`.
 KURA appends to RUN LEDGER and rewrites NEXT RUN HINTS. BOND writes everything else.
 
 ## WATERMARK
