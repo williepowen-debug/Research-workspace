@@ -81,12 +81,13 @@ The successor regime to the 2007 Interim Guidelines — governs Lake Powell + La
 | **2026-12-21** | End of the 11/23 NWPS Memphis run (−7.8 ft) | C5 | forecast | compare, no grade |
 | **2026-12-22 → 25** | King tides (Coastal Commission 12/23–25; NorCal also 12/22). SF astronomical 7.18 ft MLLW on 12/24 vs 7.02 on 11/25; **re-read 12/15: excess has shrunk to ~+0.8 at high tide ≈ 8.0 before any storm, record 8.66 (KB-410; was ~+1.2 and 8.4, KB-328)** | C4 | confirmed (CO-OPS predictions, KB-313) | alerts + gauges |
 | **2026-12-30** | C3 winter band window opens (to 02-28) | C3 | confirmed (KB-195) | `scripts/c3_winter_grade.py` each session |
-| **2026-12-31** | AEO-02, AEO-10 resolve · last day new ICS may be created without a deal (§5.4) | ENSO · C6 | confirmed | grade |
+| **2026-12-31** | AEO-10 resolves (AEO-02 moved to the NDJ print, WQ-980 A) · last day new ICS may be created without a deal (§5.4) | ENSO · C6 | confirmed | grade |
 | **🔴 2027-01-01** | Lower Basin agreement unexecuted ⇒ C6 agreement band RED (§5.3.A.3) · Jan-1 reinsurance renewals · **Gatún level = AEO-12's next test** | C6 · C1 · C5 | confirmed | three reads |
 | **~2027-01-05** | RONI OND first print | ENSO | estimated | grade AEO-17 (NO-VERDICT only if no OND row by 01-20) |
 | **2027-01-07 · ~01-11** | CAP board · Arizona legislature convenes | C6 | confirmed (CAP) · derived | Arizona approval is required (A.R.S. §45-106) |
 | **2027-01-12 · 02-10 · 03-10 · 04-09 · 05-12** | WASDE | C2 | confirmed (USDA) | both C2 bands; AEO-13 resolves 5/12; archive the PSD zip |
 | **2027-01-15 · 03-01 · 03-15 · 04-30** | AEO-03 · AEO-08 · AEO-07 · AEO-12 resolve | C1 · C3 · C5 | registered | grade |
+| **~2027-02-05 (backstop 02-20)** | AEO-02 grade: first "NDJ 2026" row in oni.ascii.txt | ENSO | print estimated · backstop registered (WQ-980 A) | grade on first print |
 | **~late Feb 2027** | SA CEC first 2027 forecast | C2 | estimated | AEO-13 lead read |
 | **~2027-03-10 (backstop 04/15)** | AEO-19 grade: Florida Dec–Feb rain vs 9.78 in, first NCEI climdiv release with Feb 2027 | C4 · ENSO | registered 11/24 (WQ-741 A) | grade on first release; packet CORAL |
 | **2027-07-15 → 08-31** | Summer cooling band window (first possible reading 7/15) | C3 | confirmed (charter, WQ-924 A) | grade daily windows; contribution ends after 8/31 |

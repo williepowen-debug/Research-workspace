@@ -11,13 +11,13 @@
 ## 🔴 NEXT SESSION — START HERE (2026-12-24 09:47 ET, boot on Will's launch, Claude Code Opus 5.6)
 
 1. **After 12/25 (D:L1788, ~12/26):** grade the West Coast highs on complete-day data against the 12/21 odds as published (SoCal ~80%, SF ~15%, Arena Cove ~5%). Mid-event it looks like a miss (KB-433): I carried a one-week mean excess forward as if it would persist. Write that lesson at the grade.
-2. **12/30:** C3 window, `scripts/c3_winter_grade.py <cache dir>`. **12/31:** AEO-02 and AEO-10; AEO-10's in-window search is logged (min 1,037.16, KB-434), the closing read covers 12/23 through 12/31.
+2. **12/30:** C3 window, `scripts/c3_winter_grade.py <cache dir>`. **12/31:** AEO-10; its in-window search is logged (min 1,037.16, KB-434), the closing read covers 12/23 through 12/31.
 3. **1/1:** Colorado band RED if unsigned (~97% unscored, KB-432): it also fires the C6 CONFIRM rule, not a →5 leg. Then watch the Arizona Legislature. Gatún; reinsurance renewal; Swiss Re preliminary not checked since 12/15.
 4. **~1/15:** January 24-Month Study. **~1/21:** CPC seasonal.
 5. Panhandle: CORAL owns; Bruce fc 19.7 vs major 20.0, crest 12/27–28 (KB-435). St. Johns clear.
 6. Yangtze source timed out 3 times 12/24 (last read 12/16).
 Domains spawned 2026-12-24 10:50 ET on Will's word: water, regime, hurricane (reinsurance); KB-437…441. Not spawned: wildfire (PL 1), seismic (no event).
-7. **AEO-02 date defect:** ruling needed before 12/31 (PROME packet 12/24, KB-441). Do not grade it 12/31. **AEO-03:** Guy Carpenter index 12/30 to ~1/6, also search "Marsh Re". Vortex re-read before 1/8.
+7. **AEO-02 RE-DATED 12/24 (WQ-980 A):** grade at the first "NDJ 2026" row of oni.ascii.txt, early February, backstop 2/20 (D:L1871). Not on 12/31. **AEO-03:** Guy Carpenter index 12/30 to ~1/6, also search "Marsh Re". Vortex re-read before 1/8.
 
 ## (prior) NEXT SESSION — START HERE (2026-12-21 09:31 ET, PROME wake D:L1732, session prome-4f8, Claude Code Opus 5.5)
 
