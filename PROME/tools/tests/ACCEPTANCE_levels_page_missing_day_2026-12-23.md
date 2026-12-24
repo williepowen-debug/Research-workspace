@@ -63,3 +63,17 @@ A date missing from both sources. Independent confirmation of any close. The cap
 **Also open, found by the builder:** a write failing part way (a full disk) could leave new and old files mixed; the rig writes its harness page to its default work folder outside the scratch area.
 
 **How the build went (Will asked):** the plan read cost one round of four wording fixes by PROME before the build. Brief of about 45 lines plus the record and this file; one run of about seven minutes; no stop, no rework, no PROME edit to the code.
+
+## Patch conditions E1 to E3 (written 2026-12-23 20:54 ET, `date`, before the patch; Will 20:53 ET, verbatim in the record)
+
+Same rules as above: no network in tests, a fixed clock, fixture desk files, "refuses" means non-zero exit, the reason printed, the output folder byte for byte as it was.
+
+| # | Condition |
+|---|---|
+| E1 | **A known date is never dropped.** A pulled date on or before the settled cut whose close is blank or NaN stays a known date through validation. (a) The desk file holds a valid close for it: it is filled, counted toward the cap of three, and named in `source_note`. (b) The desk file lacks the date, or holds it with no valid close: the build REFUSES before any write and names the date. (c) The reader's counterexample: the second-to-last date blank in the pull and absent from the desk file: refuses (before the patch it wrote a wrong one-day change). (d) Three blank pulled dates the desk file can price plus one more missing date: four in all, refuses. (e) A blank pulled date older than the window that the desk file can price: filled and counted; one it cannot price: refuses. A pulled row dated AFTER the settled cut is still left out as today |
+| E2 | **Zero and negative closes are not prices.** (a) A pulled close of 0 or below is treated as a blank pulled close (E1 applies). (b) A desk-file close of 0 or below is never used as a fill: where a fill needs it, the build refuses and names the date. (c) A desk-file close of 0 or below on a date the pull holds with a valid close: the build goes on, prints the count with the blank reference rows, and runs no conflict check on that date. (d) `--offline`: a close of 0 or below inside the last 495 desk dates refuses, as a blank does |
+| E3 | **The relative line's end says its own date.** When the last relative value's date is earlier than the last price close's date: the number drawn at the line's end is followed by that date, and the chart's accessible label gives the value "on" that date and does not contain the words "at the last close". When the two dates are equal: the end number and the label are exactly what they are before the patch |
+| E4 | **Nothing that passed stops passing.** The 21 existing tests of `test_levels_page_missing_day.py` pass; a test may be edited only where E1 or E2 changes the required outcome of that exact case, and each such edit is listed in the report with its reason. `--selftest` passes unedited. The rig passes 906 of 906 on the committed folder. D1's byte-identity on complete inputs still holds |
+
+**Files the builder may change for the patch:** `PROME/tools/levels_page.py` · `PROME/state/levels_page/index.html` (the relative line's end label and its accessible label, nothing else) · `PROME/tools/tests/test_levels_page_missing_day.py` · `PROME/tools/tests/REPORT_levels_page_missing_day_2026-12-23.md` (a dated section added). All other residue stays as declared. No desk file is touched.
+
