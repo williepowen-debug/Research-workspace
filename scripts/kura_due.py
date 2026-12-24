@@ -21,7 +21,8 @@ SOURCES = ["workbook/KB.tsv", "STATUS.md", "thesis", "trade", "docket", "analysi
 ABOUT = ("      KURA is your helper for workbook/KB.tsv: it finds wrong, stale or missing facts and proposes exact "
          "text; you rule on each ask. How and when: AGENTS/DAEDALUS/BLUEPRINTS/KURA.md § FOR THE DESK")
 # A whole audit: "AUDIT", or the half that completes one. "AUDIT, first half" does not count.
-AUDIT_RUN = re.compile(r"^\|\s*\d+\s*\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*AUDIT(?:, second half)?\s*\|", re.M)
+# The Run cell is a number, or the report's own label ("RUN_01"): CARL's first run wrote the label (2026-12-24).
+AUDIT_RUN = re.compile(r"^\|\s*(?:RUN[_ ]?)?\d+\s*\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*AUDIT(?:, second half)?\s*\|", re.M)
 
 
 def count_commits(desk, commit):
@@ -80,6 +81,8 @@ def selftest():
         ("7 days, no commit", t("2027-01-13", "2027-01-10"), lambda c: 0, 0, "not due"),
         ("audit run, not yet ruled", t("2027-01-19", "never") + "| 1 | 2027-01-19 | AUDIT | x |\n", lambda c: 0, 0, "not due"),
         ("first half only", t("2027-01-19", "never") + "| 1 | 2027-01-19 | AUDIT, first half | x |\n", lambda c: 0, 0, "AUDIT DUE"),
+        ("run cell written as the report label", t("2027-01-19", "never") + "| RUN_01 | 2027-01-19 | AUDIT | x |\n", lambda c: 0, 0, "not due"),
+        ("label form, first half only", t("2027-01-19", "never") + "| RUN_01 | 2027-01-19 | AUDIT, first half | x |\n", lambda c: 0, 0, "AUDIT DUE"),
         ("both halves", t("2027-01-19", "never") + "| 2 | 2027-01-19 | AUDIT, second half | x |\n", lambda c: 0, 0, "not due"),
         ("old audit run", t("2027-01-19", "never") + "| 1 | 2026-12-21 | AUDIT | x |\n", lambda c: 0, 0, "AUDIT DUE"),
         ("git fails", t("2027-01-13", "2027-01-10"), broken, 2, "UNKNOWN"),
