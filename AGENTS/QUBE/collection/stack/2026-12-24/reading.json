@@ -1,0 +1,59 @@
+{
+ "asof": "2026-12-24",
+ "qqq_close": 680.84,
+ "depth_vs_252_high": -0.1038,
+ "price": {
+  "family": "DOWN",
+  "trend": "DOWN",
+  "close": 680.84,
+  "sma200": 688.55,
+  "sma50": 672.84,
+  "sma50_10ago": 690.73,
+  "leadership": "DOWN",
+  "adj_sessions_filled": [],
+  "smh_qqq_vs_50d": -0.0676,
+  "smh_qqq_20d": -0.0103,
+  "flows": "NEUTRAL",
+  "vol_down_over_up_20d": 0.994
+ },
+ "positioning_vol": {
+  "family": "UP",
+  "gamma": "POSITIVE",
+  "gamma_src": "collection/positioning/2026-12-24_close/ (QUBE run 16:32 ET, free-chain proxy, sign only)",
+  "vix_asof": "2026-12-24",
+  "vix": 14.82,
+  "vix3m": 18.71,
+  "vix3m_over_vix": 1.262
+ },
+ "credit": {
+  "family": "NEUTRAL",
+  "hy_oas_bp": 355.0,
+  "hy_asof": "2026-12-23",
+  "hy_10obs_change_bp": -10.0,
+  "hy_10obs_ago": "2026-12-09",
+  "ten_year": 5.02,
+  "ten_asof": "2026-12-22"
+ },
+ "events": {
+  "family": "NEUTRAL",
+  "src": "VULCAN Micron MIXED 2026-12-17 16:53 ET, 5 sessions back; export bill NO GRADE until law; vote fixed 62f82d37d9"
+ },
+ "votes": {
+  "PRICE": "DOWN",
+  "POSITIONING_VOL": "UP",
+  "CREDIT": "NEUTRAL",
+  "EVENTS": "NEUTRAL"
+ },
+ "stack": "1 of 4 DOWN, 1 of 4 UP",
+ "state": "NONE",
+ "prev_state_used": "NONE",
+ "prev_state_source": "2026-12-23",
+ "fire": false,
+ "baseline": {
+  "bucket": "10-15",
+  "n_days": 844,
+  "share_down": 0.342,
+  "share_up": 0.658,
+  "median_21d": 0.0252
+ }
+}

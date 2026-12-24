@@ -1,6 +1,6 @@
 # QQQ expected moves: the scorecard
 
-**Rebuilt 2026-12-23 16:34 ET from `workbook/EXPECTED_MOVES.tsv` by `expected_move.py`; never edited by hand. The ledger is the record; if the two differ, the ledger wins.** Rules: `collection/expected_move/README.md`.
+**Rebuilt 2026-12-24 16:31 ET from `workbook/EXPECTED_MOVES.tsv` by `expected_move.py`; never edited by hand. The ledger is the record; if the two differ, the ledger wins.** Rules: `collection/expected_move/README.md`.
 
 **How to read it.** Each evening, after the close, QUBE writes a range for the next close from each source. Every range is one standard deviation wide, so an honest range holds the next close about **2 days in 3 (68.3%)**. A source that holds far more often is drawing its ranges too wide; far less often, too narrow. **No source is judged before 20 graded days (12 weeks for weekly ranges)**, and even then only when its share is outside what chance allows. Under that, it reads TOO FEW TO SAY. **Expect TOO FEW TO SAY, or NOT DISTINGUISHABLE, for a long time, and do not read it as the ranges being fine:** at 20 days the test catches a range that is really too narrow (holds 55%) about 1 time in 4, and one really too wide (holds 80%) about 1 time in 14; at 60 days, under half. **The Score column compares the sources against each other** (narrow ranges rewarded, misses penalised), **but it is slow too**: on QQQ's own history it needs about 40 days before a gap points reliably one way (Score reading rule v1, head to head below). **Sources graded on the same day share one move:** three sources holding on one day is one day of evidence, not three. Descriptive only: a range is never a gate, a trigger or a trade instruction.
 
@@ -8,14 +8,14 @@
 
 | Horizon | Source | Held / graded | Share | Typical move, in range widths (honest 0.80) | Score (lower is better) | Reading |
 |---|---|---|---|---|---|---|
-| DAY | options market (at-the-money straddle) | 7 of 12 | 58% | 0.90 | 5.68 | TOO FEW TO SAY, 12 of 20 |
-| DAY | Nasdaq-100 volatility index (^VXN) | 8 of 10 | 80% | 0.94 | 6.08 | TOO FEW TO SAY, 10 of 20 |
-| DAY | QQQ's last 20 days of moves | 10 of 12 | 83% | 0.61 | 6.44 | TOO FEW TO SAY, 12 of 20 |
-| DAY | QQQ's last year of moves | 8 of 12 | 67% | 1.03 | 5.75 | TOO FEW TO SAY, 12 of 20 |
-| WEEK | options market (at-the-money straddle) | 0 of 1 | 0% | 1.35 | 18.19 | TOO FEW TO SAY, 1 of 12 |
-| WEEK | Nasdaq-100 volatility index (^VXN) | 0 of 1 | 0% | 1.33 | 17.96 | TOO FEW TO SAY, 1 of 12 |
-| WEEK | QQQ's last 20 days of moves | 1 of 1 | 100% | 0.99 | 11.78 | TOO FEW TO SAY, 1 of 12 |
-| WEEK | QQQ's last year of moves | 0 of 1 | 0% | 1.72 | 22.20 | TOO FEW TO SAY, 1 of 12 |
+| DAY | options market (at-the-money straddle) | 8 of 13 | 62% | 0.89 | 5.35 | TOO FEW TO SAY, 13 of 20 |
+| DAY | Nasdaq-100 volatility index (^VXN) | 9 of 11 | 82% | 0.89 | 5.77 | TOO FEW TO SAY, 11 of 20 |
+| DAY | QQQ's last 20 days of moves | 11 of 13 | 85% | 0.59 | 6.23 | TOO FEW TO SAY, 13 of 20 |
+| DAY | QQQ's last year of moves | 9 of 13 | 69% | 0.98 | 5.54 | TOO FEW TO SAY, 13 of 20 |
+| WEEK | options market (at-the-money straddle) | 1 of 2 | 50% | 0.78 | 11.25 | TOO FEW TO SAY, 2 of 12 |
+| WEEK | Nasdaq-100 volatility index (^VXN) | 1 of 2 | 50% | 0.74 | 11.94 | TOO FEW TO SAY, 2 of 12 |
+| WEEK | QQQ's last 20 days of moves | 2 of 2 | 100% | 0.54 | 11.44 | TOO FEW TO SAY, 2 of 12 |
+| WEEK | QQQ's last year of moves | 1 of 2 | 50% | 0.93 | 14.18 | TOO FEW TO SAY, 2 of 12 |
 
 ### Head to head (Score reading rule v1)
 
@@ -23,18 +23,18 @@ Which source draws the better ranges, compared on the same days. Gap = first sou
 
 | Horizon | Pair | Common days | Mean gap (pts) | Reading |
 |---|---|---|---|---|
-| DAY | options market (at-the-money straddle) vs Nasdaq-100 volatility index (^VXN) | 10 | -0.01 | TOO FEW TO SAY (10 of 40); gap NOT READ |
-| DAY | options market (at-the-money straddle) vs QQQ's last 20 days of moves | 12 | -0.76 | TOO FEW TO SAY (12 of 40); gap NOT READ |
-| DAY | options market (at-the-money straddle) vs QQQ's last year of moves | 12 | -0.07 | TOO FEW TO SAY (12 of 40); gap NOT READ |
-| DAY | Nasdaq-100 volatility index (^VXN) vs QQQ's last 20 days of moves | 10 | -0.59 | TOO FEW TO SAY (10 of 40); gap NOT READ |
-| DAY | Nasdaq-100 volatility index (^VXN) vs QQQ's last year of moves | 10 | -0.22 | TOO FEW TO SAY (10 of 40); gap NOT READ |
-| DAY | QQQ's last 20 days of moves vs QQQ's last year of moves | 12 | +0.69 | TOO FEW TO SAY (12 of 40); gap NOT READ |
-| WEEK | options market (at-the-money straddle) vs Nasdaq-100 volatility index (^VXN) | 1 | +0.24 | TOO FEW TO SAY (1 of 20); gap NOT READ |
-| WEEK | options market (at-the-money straddle) vs QQQ's last 20 days of moves | 1 | +6.42 | TOO FEW TO SAY (1 of 20); gap NOT READ |
-| WEEK | options market (at-the-money straddle) vs QQQ's last year of moves | 1 | -4.01 | TOO FEW TO SAY (1 of 20); gap NOT READ |
-| WEEK | Nasdaq-100 volatility index (^VXN) vs QQQ's last 20 days of moves | 1 | +6.18 | TOO FEW TO SAY (1 of 20); gap NOT READ |
-| WEEK | Nasdaq-100 volatility index (^VXN) vs QQQ's last year of moves | 1 | -4.25 | TOO FEW TO SAY (1 of 20); gap NOT READ |
-| WEEK | QQQ's last 20 days of moves vs QQQ's last year of moves | 1 | -10.43 | TOO FEW TO SAY (1 of 20); gap NOT READ |
+| DAY | options market (at-the-money straddle) vs Nasdaq-100 volatility index (^VXN) | 11 | -0.12 | TOO FEW TO SAY (11 of 40); gap NOT READ |
+| DAY | options market (at-the-money straddle) vs QQQ's last 20 days of moves | 13 | -0.88 | TOO FEW TO SAY (13 of 40); gap NOT READ |
+| DAY | options market (at-the-money straddle) vs QQQ's last year of moves | 13 | -0.19 | TOO FEW TO SAY (13 of 40); gap NOT READ |
+| DAY | Nasdaq-100 volatility index (^VXN) vs QQQ's last 20 days of moves | 11 | -0.63 | TOO FEW TO SAY (11 of 40); gap NOT READ |
+| DAY | Nasdaq-100 volatility index (^VXN) vs QQQ's last year of moves | 11 | -0.24 | TOO FEW TO SAY (11 of 40); gap NOT READ |
+| DAY | QQQ's last 20 days of moves vs QQQ's last year of moves | 13 | +0.68 | TOO FEW TO SAY (13 of 40); gap NOT READ |
+| WEEK | options market (at-the-money straddle) vs Nasdaq-100 volatility index (^VXN) | 2 | -0.69 | TOO FEW TO SAY (2 of 20); gap NOT READ |
+| WEEK | options market (at-the-money straddle) vs QQQ's last 20 days of moves | 2 | -0.19 | TOO FEW TO SAY (2 of 20); gap NOT READ |
+| WEEK | options market (at-the-money straddle) vs QQQ's last year of moves | 2 | -2.93 | TOO FEW TO SAY (2 of 20); gap NOT READ |
+| WEEK | Nasdaq-100 volatility index (^VXN) vs QQQ's last 20 days of moves | 2 | +0.50 | TOO FEW TO SAY (2 of 20); gap NOT READ |
+| WEEK | Nasdaq-100 volatility index (^VXN) vs QQQ's last year of moves | 2 | -2.24 | TOO FEW TO SAY (2 of 20); gap NOT READ |
+| WEEK | QQQ's last 20 days of moves vs QQQ's last year of moves | 2 | -2.74 | TOO FEW TO SAY (2 of 20); gap NOT READ |
 
 Typical move: the average size of the actual move, measured in the range's own half-widths (an honest range averages 0.80; well under means the range was wide, well over means narrow). Score: the range's width plus a penalty for each miss (interval score; ranks sources, coverage alone cannot).
 
@@ -42,6 +42,14 @@ Typical move: the average size of the actual move, measured in the range's own h
 
 | Target close | Base close → close | Move | Source | Range | Result |
 |---|---|---|---|---|---|
+| 2026-12-24 WEEK | 677.90 → 680.84 | +0.43% (+0.15 sd) | Nasdaq-100 volatility index (^VXN) | 657.80–698.00 (±2.96%) | INSIDE |
+| 2026-12-24 WEEK | 677.90 → 680.84 | +0.43% (+0.20 sd) | options market (at-the-money straddle) | 663.30–692.50 (±2.15%) | INSIDE |
+| 2026-12-24 WEEK | 677.90 → 680.84 | +0.43% (+0.14 sd) | QQQ's last year of moves | 657.04–698.76 (±3.08%) | INSIDE |
+| 2026-12-24 WEEK | 677.90 → 680.84 | +0.43% (+0.08 sd) | QQQ's last 20 days of moves | 640.24–715.56 (±5.55%) | INSIDE |
+| 2026-12-24 DAY | 677.26 → 680.84 | +0.53% (+0.40 sd) | Nasdaq-100 volatility index (^VXN) | 668.27–686.25 (±1.33%) | INSIDE |
+| 2026-12-24 DAY | 677.26 → 680.84 | +0.53% (+0.75 sd) | options market (at-the-money straddle) | 672.48–682.04 (±0.71%) | INSIDE |
+| 2026-12-24 DAY | 677.26 → 680.84 | +0.53% (+0.34 sd) | QQQ's last year of moves | 666.84–687.68 (±1.54%) | INSIDE |
+| 2026-12-24 DAY | 677.26 → 680.84 | +0.53% (+0.29 sd) | QQQ's last 20 days of moves | 664.71–689.81 (±1.85%) | INSIDE |
 | 2026-12-23 DAY | 669.19 → 677.26 | +1.21% (+0.81 sd) | Nasdaq-100 volatility index (^VXN) | 659.19–679.19 (±1.49%) | INSIDE |
 | 2026-12-23 DAY | 669.19 → 677.26 | +1.21% (+1.05 sd) | options market (at-the-money straddle) | 661.47–676.91 (±1.15%) | OUTSIDE-UP |
 | 2026-12-23 DAY | 669.19 → 677.26 | +1.21% (+0.79 sd) | QQQ's last year of moves | 658.91–679.47 (±1.54%) | INSIDE |
@@ -97,13 +105,13 @@ Typical move: the average size of the actual move, measured in the range's own h
 
 | Target close | Horizon | Source | Range | Written |
 |---|---|---|---|---|
-| 2026-12-24 | WEEK | options market (at-the-money straddle) | 663.30–692.50 (±2.15%) from 677.90 | 2026-12-18 16:30 ET |
-| 2026-12-24 | WEEK | Nasdaq-100 volatility index (^VXN) | 657.80–698.00 (±2.96%) from 677.90 | 2026-12-18 16:30 ET |
-| 2026-12-24 | WEEK | QQQ's last 20 days of moves | 640.24–715.56 (±5.55%) from 677.90 | 2026-12-18 16:30 ET |
-| 2026-12-24 | WEEK | QQQ's last year of moves | 657.04–698.76 (±3.08%) from 677.90 | 2026-12-18 16:30 ET |
-| 2026-12-24 | DAY | options market (at-the-money straddle) | 672.48–682.04 (±0.71%) from 677.26 | 2026-12-23 16:34 ET |
-| 2026-12-24 | DAY | Nasdaq-100 volatility index (^VXN) | 668.27–686.25 (±1.33%) from 677.26 | 2026-12-23 16:34 ET |
-| 2026-12-24 | DAY | QQQ's last 20 days of moves | 664.71–689.81 (±1.85%) from 677.26 | 2026-12-23 16:34 ET |
-| 2026-12-24 | DAY | QQQ's last year of moves | 666.84–687.68 (±1.54%) from 677.26 | 2026-12-23 16:34 ET |
+| 2026-12-28 | DAY | options market (at-the-money straddle) | 674.99–686.69 (±0.86%) from 680.84 | 2026-12-24 16:31 ET |
+| 2026-12-28 | DAY | Nasdaq-100 volatility index (^VXN) | 672.20–689.48 (±1.27%) from 680.84 | 2026-12-24 16:31 ET |
+| 2026-12-28 | DAY | QQQ's last 20 days of moves | 668.31–693.37 (±1.84%) from 680.84 | 2026-12-24 16:31 ET |
+| 2026-12-28 | DAY | QQQ's last year of moves | 670.37–691.31 (±1.54%) from 680.84 | 2026-12-24 16:31 ET |
+| 2026-12-31 | WEEK | options market (at-the-money straddle) | 667.87–693.81 (±1.90%) from 680.84 | 2026-12-24 16:31 ET |
+| 2026-12-31 | WEEK | Nasdaq-100 volatility index (^VXN) | 663.56–698.12 (±2.54%) from 680.84 | 2026-12-24 16:31 ET |
+| 2026-12-31 | WEEK | QQQ's last 20 days of moves | 655.78–705.90 (±3.68%) from 680.84 | 2026-12-24 16:31 ET |
+| 2026-12-31 | WEEK | QQQ's last year of moves | 659.90–701.78 (±3.08%) from 680.84 | 2026-12-24 16:31 ET |
 
 Ranges not written because an input had not posted: EM-QUB-0002 DAY VXN base 2026-12-07; EM-QUB-0011 DAY VXN base 2026-12-08.

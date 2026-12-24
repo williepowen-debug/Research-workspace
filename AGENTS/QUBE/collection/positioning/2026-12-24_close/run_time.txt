@@ -1,0 +1,5 @@
+spot 680.84 (12/24 regular-session close, half day, 13:00 ET; Yahoo daily bar, settled by routine.py 16:31 ET)
+cfd9cc9993
+277503f0f99aa30f70feedee4a144acd0f6047fbb87673c10a05dae14ced39c7  AGENTS/HENRY/scripts/gamma_flip.py
+chain: Yahoo (yfinance), pulled after the 12/24 close; open interest = OCC's prior-session figure (12/23 trading), not verified per contract; Cboe not contacted. QUBE's read, not HENRY's; free-tier proxy, flip and sign only
+Thu Dec 24 16:32:09 EST 2026
