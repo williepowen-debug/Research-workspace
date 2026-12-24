@@ -15,8 +15,9 @@
 3. **1/1:** Colorado band RED if unsigned (~97% unscored, KB-432): it also fires the C6 CONFIRM rule, not a →5 leg. Then watch the Arizona Legislature. Gatún; reinsurance renewal; Swiss Re preliminary not checked since 12/15.
 4. **~1/15:** January 24-Month Study. **~1/21:** CPC seasonal.
 5. Panhandle: CORAL owns; Bruce fc 19.7 vs major 20.0, crest 12/27–28 (KB-435). St. Johns clear.
-6. Not re-read 12/24: polar vortex (last 12/10), 30-day heating demand (window opens 12/30), Contargo, Danube, Paraná, Yangtze.
-Domains spawned: none.
+6. Yangtze source timed out 3 times 12/24 (last read 12/16).
+Domains spawned 2026-12-24 10:50 ET on Will's word: water, regime, hurricane (reinsurance); KB-437…441. Not spawned: wildfire (PL 1), seismic (no event).
+7. **AEO-02 date defect:** ruling needed before 12/31 (PROME packet 12/24, KB-441). Do not grade it 12/31. **AEO-03:** Guy Carpenter index 12/30 to ~1/6, also search "Marsh Re". Vortex re-read before 1/8.
 
 ## (prior) NEXT SESSION — START HERE (2026-12-21 09:31 ET, PROME wake D:L1732, session prome-4f8, Claude Code Opus 5.5)
 

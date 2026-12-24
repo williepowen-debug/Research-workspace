@@ -155,3 +155,22 @@ date	instrument	value	unit	source	pulled_at	notes
 2026-12-09	nino34_weekly	3.6	degC	CPC-wksst9120	2026-12-15 11:47 ET	week centred 09DEC; Nino-3 4.8, Nino-1+2 6.4, Nino-4 1.4. KB-AEO-408
 2026-07-31	iod_dmi_monthly	0.539	degC	PSL-dmi.had	2026-12-15 17:26 ET	July 2026, HadISST1.1; newest value in a file created 2026-10-26, lags months. KB-AEO-416
 2026-12-16	nino34_weekly	3.6	degC	CPC-wksst9120	2026-12-24 09:47 ET	week centred 16DEC; Nino-3 4.9, Nino-1+2 6.0, Nino-4 1.4. KB-AEO-434
+2026-12-22	hdd_30d_midatl	-18.9	pct_vs_1991-2020	CPC-DD-POP-HDD	2026-12-24 10:42 ET	obs 706 norm 870.2 HDD; window ends this date; derived 1991-2020 normal; report only
+2026-12-22	hdd_30d_enc	-14.9	pct_vs_1991-2020	CPC-DD-POP-HDD	2026-12-24 10:42 ET	obs 830 norm 975.8 HDD; window ends this date; derived 1991-2020 normal; report only
+2026-12-22	hdd_7d_conus	-8.0	pct_vs_1991-2020	CPC-DD-POP-HDD	2026-12-24 10:42 ET	obs 166 norm 180.4 HDD; window ends this date; derived 1991-2020 normal; report only
+2026-12-09	nino3_weekly	4.8	degC	CPC-wksst9120.for	2026-12-24 10:42 ET	week centred 09DEC2026; file Last-Modified 24 Dec 2026 07:00 GMT; Nino-3.4 row already logged by AEOLUS
+2026-12-09	nino4_weekly	1.4	degC	CPC-wksst9120.for	2026-12-24 10:42 ET	week centred 09DEC2026; file Last-Modified 24 Dec 2026 07:00 GMT; Nino-3.4 row already logged by AEOLUS
+2026-12-09	nino12_weekly	6.4	degC	CPC-wksst9120.for	2026-12-24 10:42 ET	week centred 09DEC2026; file Last-Modified 24 Dec 2026 07:00 GMT; Nino-3.4 row already logged by AEOLUS
+2026-12-16	nino3_weekly	4.9	degC	CPC-wksst9120.for	2026-12-24 10:42 ET	week centred 16DEC2026; file Last-Modified 24 Dec 2026 07:00 GMT; Nino-3.4 row already logged by AEOLUS
+2026-12-16	nino4_weekly	1.4	degC	CPC-wksst9120.for	2026-12-24 10:42 ET	week centred 16DEC2026; file Last-Modified 24 Dec 2026 07:00 GMT; Nino-3.4 row already logged by AEOLUS
+2026-12-16	nino12_weekly	6.0	degC	CPC-wksst9120.for	2026-12-24 10:42 ET	week centred 16DEC2026; file Last-Modified 24 Dec 2026 07:00 GMT; Nino-3.4 row already logged by AEOLUS
+2026-12-15	u10_60n_gfs_anl_00z	42.37	m/s	NOMADS-GFS-0p25-anl	2026-12-24 10:42 ET	zonal mean exact 60N, 1,440 lon
+2026-12-16	u10_60n_gfs_anl_00z	44.44	m/s	NOMADS-GFS-0p25-anl	2026-12-24 10:42 ET	zonal mean exact 60N, 1,440 lon
+2026-12-17	u10_60n_gfs_anl_00z	49.23	m/s	NOMADS-GFS-0p25-anl	2026-12-24 10:42 ET	zonal mean exact 60N, 1,440 lon
+2026-12-18	u10_60n_gfs_anl_00z	51.37	m/s	NOMADS-GFS-0p25-anl	2026-12-24 10:42 ET	zonal mean exact 60N, 1,440 lon
+2026-12-19	u10_60n_gfs_anl_00z	50.71	m/s	NOMADS-GFS-0p25-anl	2026-12-24 10:42 ET	zonal mean exact 60N, 1,440 lon
+2026-12-20	u10_60n_gfs_anl_00z	47.05	m/s	NOMADS-GFS-0p25-anl	2026-12-24 10:42 ET	zonal mean exact 60N, 1,440 lon
+2026-12-21	u10_60n_gfs_anl_00z	45.53	m/s	NOMADS-GFS-0p25-anl	2026-12-24 10:42 ET	zonal mean exact 60N, 1,440 lon
+2026-12-22	u10_60n_gfs_anl_00z	42.90	m/s	NOMADS-GFS-0p25-anl	2026-12-24 10:42 ET	zonal mean exact 60N, 1,440 lon
+2026-12-23	u10_60n_gfs_anl_00z	43.56	m/s	NOMADS-GFS-0p25-anl	2026-12-24 10:42 ET	zonal mean exact 60N, 1,440 lon
+2026-12-24	u10_60n_gfs_anl_00z	46.93	m/s	NOMADS-GFS-0p25-anl	2026-12-24 10:42 ET	zonal mean exact 60N, 1,440 lon; 30 hPa +26.91; 06Z .anl +46.90; sha256 6a7405b13211ad0e

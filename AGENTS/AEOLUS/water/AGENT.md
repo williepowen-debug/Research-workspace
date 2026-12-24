@@ -45,7 +45,7 @@
 | `yichang_q` / `hankou_q` / `datong_q` | m3_s | `CJH-<STATION>-Q` | Yangtze discharge |
 | `three_gorges_level` | m | `CJH-SANXIA` | reservoir level |
 | `budapest_stage` / `baja_stage` / `mohacs_stage` | cm | `OVF-<STATION>` | Danube; **local datum, negatives normal** |
-| `rosario_stage` / `santafe_stage` / `corrientes_stage` | m | `UNL-FICH-<STATION>` | Paraná; **Rosario = the grain-export gauge** |
+| `rosario_stage` / `santafe_stage` / `corrientes_stage` | m | `INA-34` for Rosario (FICH retired 2026-12-15) | Paraná; **Rosario = the grain-export gauge** |
 | `panama_transits` | count | `ACP-MONTHLY-OPS-SUMMARY` | **oceangoing transits daily average** — NOT arrivals; monthly |
 | `memphis_stage` | ft | `NOAA-NWPS-MEMT1` | hourly → record **daily mean, UTC calendar day** (canonical, KB-AEO-159); state the basis |
 | `vicksburg_stage` / `cairo_stage` | ft | `NOAA-NWPS-VCKM6` / `NOAA-NWPS-CIRI2` | **approved 2026-09-28**; IDs from the NWPS gauge listing (KB-AEO-159). Report a reference plane only if NWPS publishes one |
@@ -116,11 +116,7 @@ gaps:                <instruments not pulled + the exact error text>
 
 ⚠️ **`gaps` is not an admission of failure — it is a required output.** A silent gap is worse than a reported one. **Report a failed pull rather than a worked-around one, every time.**
 
-## OPEN QUESTIONS AEOLUS WANTS PROGRESS ON
+## OPEN QUESTIONS
 
-*(Re-cut 2026-09-28. The 8/13 list is spent: ① the Powell all-time-low watch RESOLVED 8/15 (AEO-06 HIT) · ② the 24-Month-Study error base rate was done 8/27 and re-done at September vintage 9/18 (KB-097/142) · ③ Danube and Paraná now have reads; Yangtze remains the gap · ④ Panama is instrumented at ACP primaries.)*
-
-1. **Mead vs 1,035 through 12/31 (AEO-10, 55%)** — the realised track and the October/November 24-Month Studies are what resolve it. Report every daily value; no extrapolation without the driver (Powell releases).
-2. **C5 →5 re-scope (deadline 9/30)** — confirm the WSV/BfG `GlW` definition (Kaub 77 / Duisburg 227) and whether any multi-year daily series is reachable; the ~31-day PEGELONLINE retention is the wall.
-3. **Mississippi autumn low-water window (Sep–Nov)** — daily-mean basis only (UTC day, KB-159); Vicksburg/Cairo IDs **resolved 9/28 (`VCKM6` / `CIRI2`)** — pull them; St. Louis reference plane still open. ⛔ **No Mississippi threshold is graded** until the basis is a structural column (standing rule 2026-09-18, water DOSSIER § STANDING RULES) — report levels only. *(Reconciled 2026-10-21, DAEDALUS refresh items 5–6.)*
-4. **Yangtze** — still no read under the standing Will river directive.
+*(Re-cut 2026-12-24.)* They live in `DOSSIER.md` and the spawn prompt, never here. Standing: Yangtze is a Will river directive. ⛔ No Mississippi threshold is graded (rule 2026-09-18): levels only.
+**Names:** write `kaub_stage`, `duisburg_ruhrort_stage`, `mead_elev`, `powell_elev`. The ledger also holds `kaub_daily_mean`, `duisburg_daily_mean`, `mead_elevation`, `powell_elevation` from AEOLUS's direct reads: query both.

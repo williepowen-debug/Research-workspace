@@ -40,6 +40,20 @@ Multi-season persistence, not current conditions.
 **NRCS SNOTEL / National Water and Climate Center** ✅ page reachable 8/13 (225 KB)
 `https://www.nrcs.usda.gov/resources/data-and-reports/sno-tel-and-snow-course-data-and-products`
 Interactive basin reports: `https://nwcc-apps.sc.egov.usda.gov/imap`
+**Pull command, run 2026-12-24 (NRCS AWDB REST, HTTP 200): Upper Colorado, HUC 14, % of 1991-2020 median, same stations in both sums:**
+```bash
+B=https://wcc.sc.egov.usda.gov/awdbRestApi/services/v1; D1=2026-12-10; D2=2026-12-24
+S=$(curl -s "$B/stations?hucs=14*&stationTriplets=*:*:SNTL&elements=WTEQ&activeOnly=true" | python3 -I -c "import json,sys;print(','.join(x['stationTriplet'] for x in json.load(sys.stdin)))")
+curl -s -G "$B/data" --data-urlencode "stationTriplets=$S" -d elements=WTEQ -d duration=DAILY -d beginDate=$D1 -d endDate=$D2 -d centralTendencyType=MEDIAN | python3 -I -c "
+import json,sys,collections
+a=collections.defaultdict(lambda:[0,0,0])
+for s in json.load(sys.stdin):
+  for e in s['data']:
+    for v in e['values']:
+      if v.get('value') is not None and v.get('median') is not None: x=a[v['date']];x[0]+=v['value'];x[1]+=v['median'];x[2]+=1
+for d,x in sorted(a.items()): print(d,x[2],'stations',round(100*x[0]/x[1],1),'%')"
+```
+Cross-check, NRCS's own regional series (inches, median column included; unmatched station sets, so it read 87.1 when this read 82.7): `https://nwcc-apps.sc.egov.usda.gov/awdb/basin-plots/POR/WTEQ/assocHUC2/14_Upper_Colorado_Region.json`
 Read **Apr-1 basin % of median**. ⚠️ Near-zero Jun–Sep — not a gap. 🔑 Powell's basin = UPPER Colorado (weak ENSO signal).
 
 ---

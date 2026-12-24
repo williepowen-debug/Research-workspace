@@ -1,34 +1,49 @@
 # AEOLUS · HURRICANE — RUN REPORT (most recent run only)
 
-run_date: 2026-12-10 16:54 ET (worker spawn by AEOLUS, season-close dossier refresh; data cutoff: CurrentStorms/btk/TCR index/CSU/CPC pulled 2026-12-10 16:5x ET)
+run_date: 2026-12-24 10:42 ET (worker spawn by AEOLUS; loss leg and January 1, 2027 renewal; storms not re-pulled)
 
-observations_added:  2 rows to SERIES.tsv (nhc_atlantic_active 0; ace 19.5325 final) and 1 header-line refresh date change · 8 rows to LOG.tsv · 0 rows to STORMS.tsv (no storm after Josephine). All stamps from `date`.
+**The published evidence SUPPORTS US rates at or below +5%. Every numeric expectation opened is a fall, and the newest is the steepest: 15-20% risk-adjusted (KBW, reported 12/21 and 12/23). No January 2027 result or index was found, so this is expectation, not a print. None of the opened expectations gives a US-only figure.**
+
+observations_added:  0 rows to SERIES.tsv (no loss-leg instrument is in this folder's vocabulary), 6 to LOG.tsv, 0 to STORMS.tsv. DOSSIER.md rewritten as one current account; the prior file is verbatim in hurricane/archive/DOSSIER_2026-12-10_vintage.md.
 
 threshold_state (reported, not graded):
-- Gulf/FL system: none; no Atlantic system of any kind since Josephine (10/22). Last TWO 7 PM EST 11/30: formation not expected; routine TWOs resume 2027-05-15. NOT-FIRED.
-- ACE 19.5325 final (own b-deck compute, matches AEOLUS 12/02) = 15.93% of full-season normal 122.5842. Yellow 134.8 −115.27 · Orange 159.4 −139.87 · Red 183.9 −164.37. NOT-FIRED, season closed.
-- AEO-01 line ACE <110.3257: 90.79 below it. Hurricanes 1 vs leg-2 line ≤7: margin 6. Counts 10 NS / 1 H / 1 MH.
-- C1 upgrade letter (Gulf/FL major landfall ≥96 kt): Isaias 90 kt, 6 kt short. Not fired; season closed.
-- Loss leg (separate): relayed from AEOLUS KB, nothing pulled. Isaias $1-4.5bn; Gallagher Re 9M ~$92bn ~71.9% of 10-yr (secondary); Aon 9M $91bn; Swiss Re 2026 preliminary not out. Cat-bond spread: artemis.bm STOPPED, last 4.57% [9/25].
+- AEO-03, US ROL at or below +5%: no print. Opened expectations run −10% to −20%, 15 to 25 points below the line, but KBW's is risk-adjusted while the index is not, and none is US-only.
+- ROL Yellow +5% / Orange +15% / Red +25%: no print. NOT-FIRED.
+- Cat tally Yellow at or above 110% of 10-year average: Swiss Re full-year 2026 preliminary 73.8%, 36.2 points below. NOT-FIRED.
+- Single insured event above $10bn: none in 2026 per Swiss Re. NOT-FIRED.
+- Gulf/FL system and ACE: season closed; carried from 12/10 (ACE 19.5325), not re-pulled.
 
-changes (since the 11/05 vintage):
-- Season closed 11/30; last scheduled TWO issued; NHC archive confirms no later special TWO.
-- CSU final verification 11/19: ACE 20 (16% of 123, 2nd-lowest since 1966), fewest hurricanes since 1925; April/June forecasts over-forecast by CSU's own words; two-week series 4 of 6 below-normal as forecast.
-- NEW 12/10: CSU special qualitative 2027 discussion: "high likelihood of an above-normal season", record-warm MDR, strong El Niño expected gone by Aug-Oct. No numbers; first numeric forecast 2027-04-08.
-- NHC TCRs: 5 of 10 FINAL (Arthur, Bertha, Cristobal, Dolly, Josephine); Edouard, Fay, Gonzalo, Hanna, Isaias pending. NHC summary shows ACE 20.4, U.S. damage $1,100M (Arthur + Bertha only).
-- NOAA CPC page unchanged since 8/6 (75% below-normal; still "2 named storms thus far").
+changes:
+- 1/1/2027 pricing. No separate Florida or US January figure was found.
+  - KBW: −15% to −20%, risk-adjusted, region not split; 5-10 points steeper than in September. Artemis 12/21, Royal Gazette 12/23. SECONDARY.
+  - Morningstar DBRS: at least −10%. Insurance Business 12/11. SECONDARY.
+  - Autonomous: −10% to −15%. Global Re, updated 12/03. SECONDARY.
+  - TD Cowen: upper layers −20% or more, 8-15% ROL layers about mid-teens (one participant). Option Beast blog 12/13. SECONDARY, weak.
+- Resolving instrument: Guy Carpenter US Property Catastrophe Rate-on-Line Index, raw, not risk-adjusted. All values and briefing dates PRIMARY:
+  - 1/1/2024: +5.25%; briefing 12/28/2023; index out in January 2024, exact day not established.
+  - 1/1/2025: −6.2%; briefing 12/30/2024; index reported 1/06/2025.
+  - 1/1/2026: −12%; briefing 12/29/2025; index reported 12/30/2025.
+- Loss tally: Swiss Re full-year 2026 preliminary $90bn, −26% against its $122bn 10-year average. PRIMARY, 12/16. Prior figure was Gallagher Re's nine months at 71.9%. No full-year total found from Aon, Gallagher Re, Munich Re, Verisk or KCC.
+- Late losses: no industry insured-loss estimate found for the Panhandle floods, the Seattle snowstorm or the California December storm and tides.
+- Evidence against softening (it bears on the size of the fall and later years; none points to a rise now):
+  - Few firm quotes and a late renewal; attachment points generally holding (KBW, 12/21).
+  - Munich Re has cut capacity on some property-cat programmes (Business Insurance, 9/08).
+  - AM Best warned in September of a "breaking point" after a third year of double-digit cuts (Royal Gazette, 12/23).
+  - The US index did rise 5.25% at 1/1/2024, above a +5% line.
+  - No trapped collateral and no upward repricing of loss-hit programmes was found.
 
 proposed_findings (PROPOSALS only; AEOLUS adjudicates):
-- P1 · CSU issued a December 2027 outlook after stopping them in 2021, citing an unusually confident above-normal signal (record-warm MDR + El Niño fade). Source: CSU 2026-12.pdf, 12/10. Qualitative, 8 months out; no numbers until 4/08/2027. Candidate KB row plus a dated CALENDAR line (2027-04-08).
-- P2 · CSU's own verification calls 2026 ACE 20 (2nd-lowest since 1966) and fewest hurricanes since 1925; independent corroboration of the 12/02 AEO-01 grade from a primary issuer. Source: CSU 2026-11.pdf.
-- P3 · Isaias TCR still unposted (as of 12/10); a revised peak or ACE would be history, not a re-grade of the 90 kt landfall letter. Watch NHC TCR index; Isaias TCR damage figure is the first primary loss number for the storm.
-- P4 · Owed worker proposals (status only, none implemented): old P2 (ACE ratio) is OVERTAKEN by season close; IEM AFOS still open and now less needed; P6 NHC TWOAT archive re-verified (index HTTP 200, 183,811 B, last issuance 202611302309) but not yet in SOURCES.md. STATUS row 13 due before 2027-05-15.
-- P5 · SOURCES.md candidates: CSU post-season/special PDFs (Forecast/2026-11.pdf, 2026-12.pdf) and NHC TCR index (data/tcr/index.php?season=2026&basin=atl) as verified commands.
+- P1: Swiss Re full-year 2026 preliminary: $90bn, 73.8% of its 10-year average, no event above $10bn. Source: Swiss Re press release 12/16. If a series row is wanted, `ytd_global_insured_natcat_pct_10yr` belongs to wildfire/ and is keyed to Gallagher Re, so the publisher change needs a ruling or label.
+- P2: 1/1/2027 expectations steepened to −15% to −20% risk-adjusted. Sources: Artemis 12/21, Royal Gazette 12/23. Both report the same KBW note, so count it once.
+- P3: AEO-03 grading notes, before the print: (a) Guy Carpenter now trades as Marsh Re, so the index may be renamed; (b) the briefing press release did not carry the US index figure in any of the three years, and in 2025 the figure was reported a week later, so check the report, chart and renewal hub before calling NO-VERDICT; (c) the January figure is labelled preliminary.
+- P4: SOURCES.md: change artemis.bm from stopped for good to open (HTTP 200 today, WQ-897 A), and add the Swiss Re and Guy Carpenter primary pages. Not edited by this worker.
 
 gaps:
-- TSR 2027 outlook UNREAD: tropicalstormrisk.com/docs/ returned HTTP 403, 287 B, to the default curl client (off-list probe by this worker, a lapse: not in SOURCES.md). Not retried; WQ-847 B allows one logged browser-style try, AEOLUS to rule.
-- No loss-leg primary pulled (artemis.bm stopped; Swiss Re/Gallagher primaries unresolved per SOURCES.md; all loss figures relayed from AEOLUS KB).
-- No NOAA post-season summary located on the CPC page (not a SOURCES.md command).
-- CSU's two-week 10/14 final window table prints a middle tercile 1-8 vs text 1-7 (carried from 10/21); not re-examined.
-- ACE cross-reads CSU 20 / NHC 20.4 vs computed 19.5325 are rounding/basis differences, not reconciled.
-- No grades, no fires, no resolutions, no packets, no git. Files changed (all in AGENTS/AEOLUS/hurricane/): DOSSIER.md, workbook/SERIES.tsv, workbook/LOG.tsv, RUN_REPORT.md. Downloads in the scratchpad hurricane_refresh/. LF endings and column counts checked (LOG 6, SERIES 7).
+- Cat-bond spread NOT re-read: this run was capped at one artemis.bm request and it went to the KBW article. Last opened read 4.57% [9/25]. Unopened search text says 4.33% at 10/30, with a slight rise in the last week of November data.
+- reinsurancene.ws: HTTP 403, "Just a moment... Enable JavaScript and cookies to continue". Stopped. Two requests went out in one batch, so the second was sent before the first refusal was read. Its report that Hannover Re sees no easing of price cuts at 1/1 is therefore search text only and is not used above.
+- theinsurer.com: HTTP 401, "Please enable JS and disable any ad blocker". Stopped.
+- preventionweb.net: HTTP 403, "Security check Enable JavaScript and cookies to continue - Managed Challenge". Stopped; the Swiss Re primary replaced it.
+- guycarp.com: two guessed addresses returned HTTP 404 (insights/renewal-resource-center.html and a 2026 chart PDF name); the correct links were then taken from the site's own pages.
+- KBW, DBRS, Autonomous and TD Cowen notes were read only through press reports. Not found: any 1/1/2027 publication from Gallagher Re, Howden or Aon. The Marsh Re September outlook PDF was keyword-searched, not read in full; it names continued property rate softening.
+- Late-loss searches run: "insured loss estimate December 2026 Florida Panhandle flood OR Seattle snowstorm OR California storm KCC Verisk"; "Florida Panhandle flooding December 2026 insured losses estimate"; "Florida Panhandle flash flood Pensacola December 2026 rainfall damage homes flooded insurance claims"; "Seattle snowstorm December 20 2026 insured losses damage estimate"; "Washington state snowstorm OR windstorm December 2026 insured losses Aon OR Gallagher Re OR KCC weekly cat report"; "California king tides storm December 2026 insured loss estimate coastal flooding"; "Verisk OR KCC OR PERILS insured loss estimate December 2026 storm flood winter event".
+- NHC, CSU, NOAA and ACE instruments not pulled: outside this run's scope.
