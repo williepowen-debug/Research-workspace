@@ -76,7 +76,12 @@ Same column names, same order, at every desk. It is the seven newer desks' layou
 |---|---|---|
 | 1 | FERT, FLG, GIBBS, ISHM, CYPHER | MOVED 2026-12-23 22:34 ET. 32 rows, every cell kept. Startup output identical before and after except the clock line; FERT 25, ISHM 39 and CYPHER 39 tests pass (three sample rows in ISHM's and CYPHER's tests had the old column order and were updated) |
 | 1b | KREW, QUBE | HELD. `PROME/tools/levels_page.py:566` reads the column `Date`; PROME adds `Date_Made`, then these move |
-| 2 | Desks with no script that uses an old column name | Next. Check each desk's scripts and charter commands first |
-| 3 | HAWK, HOMER, CARL (charter commands count columns); LABOR, LIQUID, WAL, ZHAO, CARL (scripts use `Pred_ID` or `Invalidation`); HENRY, VIOLET, MARCO TOURISM (columns need hand mapping) | Each with its scripts or commands changed in the same commit |
+| 2 | CRUISE, SHADE, HOMER, WAL, WATT | MOVED 2026-12-23 22:43 ET. 43 rows, every cell kept. HOMER's and WAL's due checks and the weekly scorecard's counts print the same before and after; WATT's and WAL's changed scripts were seen to flag a late call. Cells owed: CRUISE 1 date, SHADE 4 dates, WATT 1 probability (packets sent) |
+| 3 | HENRY, VIOLET, VULCAN, MARCO | Nothing due by 12/31 in the main ledgers; columns or scripts need work by hand. MARCO TOURISM has Q4 2026 calls: batch 4 |
+| 4 | Every other desk: each holds a call due about 12/31 | After those calls are graded. CREED's `Resolves_On` holds sources, not dates: map it to Resolution_Criteria by hand. Scripts or commands to change with the file: HAWK, CARL (commands count columns); LABOR, LIQUID, ZHAO, CARL, OTTO, MIDAS, BROCK, CREED (old column names) |
+
+**Broken promise, recorded:** the plan said calls due 12/31 are graded before their file moves. FERT-16 and CYP-03, 05, 06, 07, 08 were moved before that. Their cells are unchanged and both desks' checks pass. Batches 3 and 4 keep the rule.
+
+**Step 4 (accuracy by desk) is WITHDRAWN by DAEDALUS** 2026-12-23 22:43 ET: Will ruled against it on row 973 the same evening. Row 978 asks him to confirm.
 
 **Known limits:** in a moved file, "as written in Prediction and Notes" in Resolution_Criteria means the source is named there; it is written only where the open calls were read. Elsewhere the mover writes MISSING, and the check lists it for the owner. The scorecard's list of ledgers (`scorecards/LEDGERS.tsv`) names columns by header and must be updated for any desk whose status, date or outcome column is renamed (BROCK, HENRY, MIDAS, OTTO, VULCAN, WATT, VIOLET).
