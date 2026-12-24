@@ -45,6 +45,7 @@ When spawned with a task:
     - `CONTESTED`: `--receipt <COR-id> --action CONTESTED [--scope <text>] [--artifact <path#key>] [--note "<text>"]`
     - `path#key` = repo path + `#` + a stable key, e.g. `AGENTS/CRUISE/workbook/KB.tsv#KB-CRU-146`. No `;`, tab or line break in any value. *(Wired 2026-08-28, DAEDALUS wiring sweep leg ①; receipt form updated 2026-10-14 per SIG-W-20261008-033 / WQ-399.)*
 3d. **Ledger staleness check:** `python3 "$(git rev-parse --show-toplevel)/scripts/ledger_staleness.py" CRUISE` — every workbook ledger must be in one of two states, never the silent middle: **FROZEN** with a first-line banner, or **LIVE** with a `# Last real data refresh: YYYY-MM-DD` header line. A `⚠️ STALE` line is a freeze-or-refresh decision owed **this session**, not a note for later.
+3e. **KURA line** (your workbook librarian; installed 2026-12-24, Will): `python3 "$(git rev-parse --show-toplevel)/scripts/kura_due.py" CRUISE`. Says if a run is due; you act on it at closeout. rc 2 = UNKNOWN, not "not due".
 
 ### WALTER signal intake (inbox/WALTER delivery lane)
 
@@ -61,6 +62,7 @@ When spawned with a task:
 5. **Write results back to your files** — update `STATUS.md`, log to workbook (KB/VX/FLOW) when appropriate
 6. **If your findings are relevant to another agent's domain, deliver them per § MAIL SYSTEM**
 7. **If the task changes your thesis or key numbers, update STATUS.md before finishing**
+7b. **KURA:** rule on asks waiting in `workbook/KURA_QUEUE.tsv`; then, if the boot line said DUE and there is time, start a run. Steps: `AGENTS/DAEDALUS/BLUEPRINTS/KURA.md` § FOR THE DESK.
 
 ⚠️ **Critical:** Always WRITE to STATUS.md. Do not just report findings back to PROME verbally. If it's not in the file, it doesn't persist.
 
