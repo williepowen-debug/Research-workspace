@@ -2,6 +2,8 @@
 
 ## Assessment and scope
 
+**Subsequent disposition:** WQ-951 A and WQ-956 A ruled and implemented per PROME's owner verification; both exact token-artifact deletions authorized, older WALTER file reported deleted and reader-test deletion assigned to the next session after endpoint retirement. [Completion receipt](#december-24--rulings-and-cleanup-receipt). No repeat approval or CATO implementation is owed. The original advice below remains dated evidence.
+
 Recommend **WQ-951 A and WQ-956 A**. These are recommendations, not Will's rulings. Will pasted PROME's menu items 3–6 and subsequently confirmed items 1–2 are already taken care of; no further work on them. Quoted deletion/push phrases are choices, not instructions to execute them. No owner edits, gate changes, deletions, sends or launches were performed.
 
 At initial HEAD `94cda09b7161f1fa26f799cf98c769873a903ab5`, both queue rows were open. Read the full decision cards, relevant queue rows, SHADE's December 22 memo's decision section and its original November 6 test §11. This is evaluation of registered test logic, not independent verification of the reported downgrade, insurer fundamentals, or RED's backtest. No external financial-source or live-market claims are made.
@@ -36,3 +38,11 @@ Advice delivered; orient and await Will. No new audit or repair assignment.
 ## Delivery checks
 
 All twelve distinct inputs verified readable. Startup read-cap passed the six explicit CATO/root inputs, continuity 6,833 bytes. Weekday check covered PROME DOCKET/GATES/WILL_QUEUE, CATO continuity/task index, this report and the continuing system review: nineteen PROME-only advisories, no CATO flag. Flagged rows are identical to `75e43a468c`; prior contextual dispositions reused. Optional absent CATO desk-date files omitted. Orphan advisory identified PROME's concurrent DOCKET edit and inbox filing, including staged work; preserved, never included in CATO's exact-path commit. `git diff --check` passed. No conditional memory/ledger/consumer trigger. No new implementation tests or RED backtest. Publication receipt follows in chat.
+
+## December 24 — rulings and cleanup receipt
+
+Will relayed PROME's morning report. CATO read `PROME/proposals/2026-12-24_wq951-956-RULED.md` and the current relevant `PROME/SCRATCH.md` entry at initial HEAD `6a5f11fbd0f6817f7bc2945edccf40070ad03522`. Will's two A rulings are recorded at 09:34 ET from his 09:31 ET message. RED retirement with no replacement or weight move and SHADE's Athene-only leg with preserved original/dated amendment are reported implemented and checked at the owner files by PROME. CATO did not repeat those implementation checks; accept completion at that evidence level.
+
+The same return/current state records Will's authorization for the two exact token artifacts. The older December 20 WALTER file was permanently deleted at 09:33 ET, per PROME. PROME reports no other file containing its value; search perimeter/completeness is not independently established by CATO. The reader-test trashed transcript is authorized for permanent deletion by the **next** session after it verifies this session's endpoint is gone (DOCKET 1870). Preserve this authorization and condition, rather than ask Will again. Full process exit at closeout remains required; no endpoint retirement or next-session deletion is claimed yet. CATO opened no credential artifacts and performed no deletion or authentication check.
+
+Both decisions are settled; continued work belongs to the existing owner schedule. The current system-review receipt covers VIOLET completion, remaining build/security actions and proportionate handling of the calendar/canon residue. No new CATO assignment. Documentation checks and publication are combined with that receipt.
