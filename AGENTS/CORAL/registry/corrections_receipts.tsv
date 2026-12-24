@@ -25,3 +25,4 @@ receipt_date	correction_id	action	note
 2026-12-23T15:38Z	COR-20261220-14	NO-OP	scope=CORAL surfaces grepped 2026-12-23 (STATUS, NEXUS_BRIEF, COVERAGE, THESIS, KB, VX): corrected claim never carried, nothing to change; 
 2026-12-23T15:38Z	COR-20261222-20	NO-OP	scope=CORAL surfaces grepped 2026-12-23 (STATUS, NEXUS_BRIEF, COVERAGE, THESIS, KB, VX): corrected claim never carried, nothing to change; 
 2026-12-24T13:44Z	COR-20261223-27	APPLIED	artifact=AGENTS/CORAL/STATUS_DETAIL.md#BD3; artifact=AGENTS/CORAL/workbook/KB.tsv#ML-CORAL-275; validation_ref=NONE; 6.5M never carried here; 163.1M already on record; list re-ranked at BD2
+2026-12-24T19:29Z	COR-20261224-07	NO-OP	scope=CORAL found both errors. STATUS, STATUS_DETAIL BD1 and BD3, KB ML-CORAL-274 already carry the corrected values, nothing to change; 

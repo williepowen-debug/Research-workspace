@@ -3002,9 +3002,37 @@ Miami-Dade condo, HOMER's read of the same release: 13.1 months (Oct 12.7), 788 
 
 **next line:** **Next (dates → `CALENDAR.md`; boot.py lists every open row by urgency):** **12/17** FL Realtors Nov re-check + D:L1404 piece 3 · **12/23** MSI #20 · **12/31** SIRS, CORAL-03 and -04 · **1/1** Citizens flood mandate · **first January session** FLOOD RE-SIZE 2 · **1/14** FL Realtors Dec. Full line → § AZ0.
 
+## BE. 2026-12-24 (Thu, 14:26 ET on) — CORAL desk session with Will: boot, WALTER 007, 008, 011, 012 — evidence
+
+### BE1. Panhandle rivers, afternoon re-read (NWPS gauge metadata and `stageflow`, 14:27 ET; NWS warnings on api.weather.gov; provisional). Supersedes § BD1's levels; § BD1's impact lines stand
+| Gauge | Observed (ET 12/24) | Forecast crest | Issued | NWS major | Change since 08:39 |
+|---|---|---|---|---:|---|
+| **Shoal near Mossy Head (MHDF1; Walton)** | **none since 12.63 at 11:30 12/23** | **21.93, 13:00 today** (NWPS); 21.8 "this afternoon" (NWS warning 14:15 ET, "changed from Moderate to Major") | 14:06 12/24 | **20** | 18.91 → 21.93. At 20 numerous Plantation Lane residences flood; at 22 nearly all. History: 25.65 (Sept 2020), 24.73 (1989) |
+| **Shoal near Crestview (CRVF1; Okaloosa)** | 9.23, 13:15 | **13.0, 19:00 Fri 12/25** | 13:49 | 15 | 11.8 → 13.0. 12 south-bank homes isolated; 13 homes begin; 14 Trevor Court area; 15 water in Trevor Court |
+| Choctawhatchee near Bruce (BRUF1) | 10.67, 13:45 | 19.7, 19:00 Sat 12/26 | 08:41 | 20.0 | 19.8 → 19.7 |
+| Choctawhatchee at Caryville (CARF1) | 13.79, 13:00 | 17.9, 19:00 Fri | 08:41 | 20 | 17.0 → 17.9; 18 several structures |
+| Ochlockonee near Concord (CONF1) | 34.92, 13:45 | 41.4, 13:00 Sun 12/27 | 10:50 | 44 | 40.7 → 41.4 |
+| Ochlockonee near Havana (HVNF1) | 22.46, 13:15 | 30.5, 13:00 Mon 12/28 | 10:50 | 35 | new; 31 residences miles downstream near US-90; 33 water approaches structures |
+| Ochlockonee near Bloxham (BLXF1) | 18.22, 13:15 | 21.6 at 07:00 Tue 12/29 = END of the forecast | 10:50 | 27 | new; 24 trailers begin |
+| Chipola near Altha (ALTF1) | 19.7, 13:00 | 26.0 at 07:00 Tue 12/29 = END of the forecast | 10:12 | 30 | 25.8 → 26.0 |
+| Blackwater near Baker (BAKF1) | 16.0, 13:00 | crested 16.06, 10:45 today | 07:53 | 24 | crest in |
+| Apalachicola near Blountstown / Woodruff | 15.49 / 58.13 | 21.5 Mon / 64.0 Sun | 10:12 | 26 / 74 | minor |
+
+**Rule check (FLOOD_EVENTS.md § 1):** (a) OpenFEMA newest Florida declaration still DR-4957 (11/26; query 14:27 ET). (b) No gauge in the Panhandle box (185 listed) OBSERVES major at 14:27 ET. Mossy Head is FORECAST major on a silent gauge: a forecast is not an observation, so **no event row**, and the silence is not evidence it stayed below 20. If NWS or USGS later publishes a crest at or above 20.0 for it, that is the observation and the row FL-FLOOD-2026-12 opens. (c) NFIP file not re-read this session.
+**WALTER -011's ask, answered:** Crestview, Havana and Bloxham need NO registered line; § 1(b) already opens a row at each one's NWS major stage (15, 35, 27). They are recorded here, not in FL-FLOOD-2026-11, which is a different storm in different counties.
+**Two crests are not capped yet:** Altha and Bloxham are still rising where the forecast ends (Tue 12/29), so the 12/28 read cannot close them.
+**Not established:** any count of flooded homes; why the gauge is silent; the actual Mossy Head crest.
+
+### BE0. Rotated from STATUS 2026-12-24 afternoon, verbatim
+**header:** **Last Updated:** 2026-12-24 08:43 ET (Thu, PROME follow-up on the Panhandle floods). Bruce and Ochlockonee crests added, no event row, no new line; storm-plus-tax-cut list built. No colour, gate or score moved. Prior header → § BD0.
+
+**coastal row:** | Coastal flooding + fall rain | Ledger `workbook/FLOOD_EVENTS.tsv`: FL-FLOOD-2026-11 OPEN, last sized 12/10 (**~6,400 homes (3,300–10,700), ~$0.4B ($0.13–1.1B)**, one figure with AEOLUS); St. Johns easing, no line near (12/24). **Panhandle WATCH, no event row (NWPS 08:39 ET 12/24): Choctawhatchee near Bruce fc 19.8 ft Sat 12/26 to Mon; 20.0 observed = NWS major = opens a row (existing rule); some homes flood from 16–17 ft.** Ochlockonee near Concord fc 40.7 Sun–Mon (road closes 38.5, homes 44). Blackwater at Baker 15.93, fc 16.0. No declaration, no home count. Flood cover on homes: Okaloosa 10.1%, Walton 15.8%, Washington 0.9% (FEMA 11/18). Evidence § BD1 | 🟡 |
+
+**bottom line:** **12/24 (Panhandle floods):** the rivers now carry the storm; crests run Friday to Monday. A few homes near Bruce flood on the forecast as it stands; whether the river reaches 20.0 ft decides only whether CORAL opens an event row. **It does not reach insurers, banks or bonds on anything found:** rural river homes, little flood cover, no declaration, no damage count; what Wednesday's flash flood did around Fort Walton Beach is still UNKNOWN. Forward (unscored, to Mon 12/28): Bruce observed at or above 20.0 ft ~50%; Concord at 44 ~3%; a declaration naming a Panhandle county for this storm by 1/31/2027 ~20% (unchanged).
+
 ## BD. 2026-12-24 (Thu, from 08:38 ET) — coral-floods-a29: PROME prome-a29 follow-up on WALTER SIG-W-20261224-003; inbox 1 top-level + 12 WALTER — evidence
 
-### BD1. Panhandle rivers (NWPS per-gauge `stageflow` and flood metadata, read 08:39 ET 12/24; NWS Tallahassee and Mobile warnings and the Tallahassee forecast discussion of 05:50 ET; all provisional)
+### BD1. [LEVELS SUPERSEDED 12/24 14:27 ET → § BE1] Panhandle rivers (NWPS per-gauge `stageflow` and flood metadata, read 08:39 ET 12/24; NWS Tallahassee and Mobile warnings and the Tallahassee forecast discussion of 05:50 ET; all provisional)
 Times ET. "Issued" is the forecast's own issue time.
 | Gauge | Observed | Forecast crest | Issued | NWS major | What the NWS impact table says |
 |---|---|---|---|---:|---|

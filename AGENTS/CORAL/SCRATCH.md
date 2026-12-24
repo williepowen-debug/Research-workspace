@@ -3,6 +3,12 @@
 **Session:** 2026-12-24 (Thu), coral-floods-a29, PROME prome-a29 follow-up on SIG-W-20261224-003, 08:38 ET to 08:44 ET. Opus 5.6, Claude Code, launched from `PROME/`.
 **Previous:** 2026-12-23, coral-1223 and Will's midday window (MSI #20; Amendment 3 correction).
 
+## AFTERNOON UPDATE, 2026-12-24 14:26 to 14:29 ET (desk session with Will; Opus 5.6, Claude Code, launched from `AGENTS/CORAL/`; session still OPEN)
+
+- NWS raised the Shoal River near Mossy Head to MAJOR (~21.8 ft, major 20) at 14:15 ET; gauge silent since 11:30 ET 12/23, so not observed and no event row. Crestview 13.0 Fri. Levels → STATUS_DETAIL § BE1 (supersedes the figures below).
+- Drained WALTER 007, 008, 011, 012; receipted COR-20261224-07; answered 011 (no new lines); packet to WALTER. 1c not run (forecast levels, one desk told directly).
+- Added owed: a published Mossy Head crest; Altha and Bloxham again Wed 12/30 (both still rising at the forecast's end, 12/29). Not pushed: push at closeout.
+
 ## CHANGES SINCE 12/23 (what the world did)
 
 - The Panhandle rain moved into the rivers; crests Friday to Monday. Bruce forecast 19.8 ft, NWS major 20.0. No declaration, no home count.
