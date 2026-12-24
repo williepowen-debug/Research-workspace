@@ -1,37 +1,37 @@
-# FALCON SCRATCH — 2026-12-23 12:16 EST (`date` at write; second bounded card session of 12/23, PROME spawn prome-ebe, Claude Code, Opus 5.6, desktop)
+# FALCON SCRATCH — 2026-12-24 08:08 EST (`date` at write; bounded card session, PROME spawn falcon-sohar-a29, Claude Code, Opus 5.6, laptop)
 
 ## CURRENT MARKS (one line)
-B 1 / C 14 / D 85 HELD; convergence 43/50; losses 7. FAL-08..12 OPEN to 12/31 (75 / 40 / 12 / 20 / 10%). GATE-FALCON-001 LIVE: leg 2 NOT MET, 110.8% on 12/21 (no newer grade; next 12/29). Casualty indicator RED (rate-step), moves no mark. No settle clock live (step 12b no-op). Brent is BRENT's.
+B 1 / C 14 / D 85 HELD; convergence 43/50; losses 7. FAL-08..12 OPEN to 12/31 (75 / 40 / 12 / 20 / 10%). GATE-FALCON-001 LIVE: leg 2 NOT MET, 110.8% on 12/21 (next grade 12/29). Casualty indicator RED (8 against 3), moves no mark. No settle clock live (step 12b no-op). Brent is BRENT's.
 
-## CHANGES SINCE LAST SESSION (12/23 10:47)
-- Three tankers hit south of Basra 12/23: FLORIA 10:45Z, WILDEBEEST 12:00Z, STELLA 15:36Z. UKMTO 266-26 is a new ship, probably FLORIA (10:48Z).
-- Iraq's Defence Ministry spokesman: exports affected "to a limited degree", continuing. No figure.
-- IMO table: 180 / 30 as at 23 Dec, AL SHAMAL row present, no position.
+## CHANGES SINCE LAST SESSION (12/23 12:16)
+- 12/24 off Oman: UKMTO 268 a tanker hit at anchor 22 NM N of Sohar with casualties; UKMTO 267 a tug hit off Shinas. AL TARF probably 268.
+- Iraq's Oil Ministry denied a 12/23 export stop; one unnamed source said otherwise. Al-Amiri denies carrying Iranian terms.
+- Qatar and the UAE blame Iran for AL SHAMAL. IMO 181 / 30 as at 24 Dec.
 
 ## WHAT I DID THIS SESSION
-- KB-778..782; VI-0170..0172; card 011 logged. Basra odds held (20 / 35 / 6%). Packets: BRENT, TERRY. Memo to PROME.
-- Falsification check: no EXIT trigger fired. Transit and bypass scripts run (no change). Not run: weekly review and gate grade (12/29), Kharg, war-risk checks, the 12/22 facility sweep day (mark stays 12/21).
+- KB-783..787; VI-0173, VI-0174; CAS-054; four KURA asks ruled (FQ-0001..0004). Views graded YES: 85% (Gulf of Oman side), 80% (Iraqi approaches), 35% (reported Basra pause).
+- Packets: TERRY, BRENT, DAEDALUS. Memo to PROME. Falsification check: no EXIT trigger fired. Transit and bypass scripts run, no change.
+- Not run: weekly review and gate grade, Kharg, facility sweep from 12/22 (mark stays 12/21), the 12/23 views.
 
 ## NEXT SESSION (dated, future-verifiable)
-1. Close the 12/23 views (LILAC, Yanbu halt, crude turning away from Bab), then 12/25 and 12/27. Sweep facility day 12/22 onward.
-2. A UKMTO warning for WILDEBEEST or STELLA (WALTER is checking for a 267). Will's mail approval names WALTER, so FALCON does not open the mailbox; ask WALTER.
-3. Basra: SOMO, ministry or oil company on crude loading; the size of the "limited" effect; whether ship-to-ship work restarted; a second source for about 2.2 mb/d.
-4. **Tue 12/29** weekly review, gate grade, Hormuz quote stale, KB-765 / KB-771 / KB-777 / KB-780 views. KB-765's 80% on the Iraqi approaches had its condition met 12/23. KB-765 20% and KB-771 35% on Basra are different bars; grade each by its words. The 72-hour quiet test cannot pass before 15:36Z Sat 12/26. **12/30** combination review.
-5. **12/31** FAL-08..12 dated searches late ET (WQ-952 A; FAL-11's in-window search is KB-756, save a copy of the IMO table), EXIT rewrite with the three definition gaps, charter pass (TIMELINE row still says War Day 193).
+1. AL TARF: a 268 update, JMIC 126, the IMO table or the manager for name with hour or position; the two missing; hull state. If it is NOT 268, split VI-0173.
+2. Close the 12/23 views (LILAC 25%, Yanbu halt 5%, crude turning away from Bab 30%), then 12/25 and 12/27. Sweep facility day 12/22 onward.
+3. **Tue 12/29** weekly review, gate grade, Hormuz quote stale. Still open to 12/29: Basra stop 20%, a day or more 6%, halt at Fujairah or Khor Fakkan 12%, Sohar or Shinas 8%, Qatari pause 10%, another Qatari hull 50%, another ship near Basra after 12/23 90%, a figure on lost Iraqi exports 25%, US strike 20%, Saudi Red Sea port 45%, Yanbu 5%, US hostile death 4%, a ship lost 12%. The 72-hour quiet test cannot pass before 07:00Z Sun 12/27. **12/30** combination review.
+4. **12/31** FAL-08..12 dated searches late ET (WQ-952 A; FAL-11's in-window search is KB-756: FQ-0019(a) keeps it live, rule on it first), KB-786 views, EXIT rewrite with the three definition gaps, charter pass (TIMELINE row still says War Day 193).
+5. KURA: FQ-0005..0020 open. FQ-0012's date is now 07:00Z Sun 12/27, not 12/26.
 
 ## OPEN THREADS / WATCHES
-- 🔴 Basra: a berth or mooring hit, an owner or insurer refusing. STELLA for a loss. A Qatari pause or slowdown. Saudi word on Uthmaniyah.
-- 🔴 GASLOG GREECE: charterer, cargo, Qatari link. FORTUNE GAS crew. AL SHAMAL: position, laden or empty.
-- 🔴 LILAC; Yanbu; Ras Isa names (ANAYA or AMINA, RUHA GAS or MEER GAS).
-- 🟡 LPG tanker said hit in Hormuz 12/21 (Indian minister, one extract): find a name or drop it.
-- 🟡 Name for UKMTO 260. Whether CHANG AN is 259.
-- 🟡 CAS-032: a third Jordan death is not confirmed; before the anchor either way.
+- 🔴 An Omani notice, or an owner or insurer leaving Sohar or Shinas. Basra: a berth hit, an owner refusing. Yanbu: Saudi word on the 12/24 refinery claim.
+- 🔴 LILAC; STELLA and AL TARF for a loss; a Qatari pause.
+- 🟡 UKMTO 260 name (JMIC: one dead, one injured; may be the CAS-052 worker, not added). Whether CHANG AN is 259.
+- 🟡 GATE-FALCON-001 leg 2 exclusion: two readings returned to PROME; letter unchanged.
+- 🟡 UKMTO text comes from WALTER only; FALCON does not open the mailbox.
 
 ## PREDICTIONS DUE / DECISIONS PENDING
-None due before 12/31. No Will decision pending from this desk.
+None due before 12/31. Gate wording is PROME's to take to Will.
 
 ## MAIL STATE (one line per surface)
-Inbox 0, WALTER 0 at the close. Replies awaited: BRENT (12/22 and 12/23 packets), TERRY, WALTER (any UKMTO 267).
+Inbox 0, WALTER 0 at the close.
 
 ## PENDING PUSH / GIT (if any)
-Pushed at close; receipt in the closeout message.
+Committed locally; PROME pushes.

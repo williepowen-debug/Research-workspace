@@ -561,3 +561,8 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-23T10:47:13-05:00	SIG-W-20261223-001	acted	WALTER	Al Shamal rowed as VI-0168, PROBABLY UKMTO 265-26 (12:30Z in the PDF); Qatari-hull view graded YES; no mark moves. KB-773, KB-776, KB-777.
 2026-12-23T10:47:13-05:00	SIG-W-20261223-007	info-only	WALTER	Iraq and Sanaa rows logged by theme, titles or summaries only. KB-774.
 2026-12-23T12:15:40-05:00	SIG-W-20261223-011	acted	WALTER	266 is a NEW ship, probably one of FLORIA, WILDEBEEST or STELLA (three hit 12/23), which one not established; Basra odds held. KB-778..780.
+2026-12-24T08:08:09-05:00	SIG-W-20261224-001	acted	WALTER	268 counted as one tanker hit, 267 as a tug hit; AL TARF PROBABLY 268, not a third ship; no death confirmed; halt odds Oman side about 8%, UAE side 12% held. KB-784..787.
+2026-12-24T08:08:09-05:00	SIG-W-20261224-004	info-only	WALTER	Iranian mine, MQ-9 and drone-boat claims logged, claim only. KB-787.
+2026-12-24T08:08:09-05:00	SIG-W-20261223-013	info-only	WALTER	Own sourcing; UKMTO 266 probably FLORIA already in KB-782.
+2026-12-24T08:08:09-05:00	SIG-W-20261223-015	acted	WALTER	Ministry denial and the one unnamed report rowed; 35% reported-pause view graded YES; Shafaq terms since denied by al-Amiri. KB-783, KB-786.
+2026-12-24T08:08:09-05:00	SIG-W-20261223-020	info-only	WALTER	Rows 19 and 20 logged by theme. KB-787.

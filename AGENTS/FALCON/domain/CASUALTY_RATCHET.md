@@ -15,7 +15,11 @@
 | 🟢 **GREEN** | 30 days with zero confirmed killed in scope | same |
 **Revision policy:** bands change only through PROME to Will with the ledger evidence; the ledger itself is append-only (corrections as new rows with pointers). **Scope exclusions (registered):** Iranian military/IRGC combatants; Israel-front casualties (HAWK's); claim-only counts from Iranian or Houthi media without a second route.
 
-## 3. Current computed grade — 2026-12-23
+## 3. Current computed grade — 2026-12-24
+
+**RED on the rate-step, unchanged.** 30 days 11/25-12/24: 8 killed, 45 injured; prior 30 days 10/26-11/24: 3 killed, 22 injured (killed 2.7 times). AL TARF adds 3 injured and 2 missing, no confirmed death (CAS-054); if both missing are confirmed dead it is 10 against 3. Class-step NOT MET. KB-FALCON-784.
+
+**Prior grade 2026-12-23:**
 
 **RED on the rate-step, unchanged.** 30 days 11/24-12/23: 8 killed, 53 injured; prior 30 days 10/25-11/23: 3 killed, 13 injured. Al Shamal: no casualties. Class-step NOT MET. KB-FALCON-776.
 

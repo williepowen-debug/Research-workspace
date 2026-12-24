@@ -12,7 +12,7 @@ Last AUDIT: never
 
 | Run | Date | Type | Model | Window | Bytes read | Coverage of live rows | Queue rows opened | Report | FALCON outcome (applied, reworded, declined; KURA errors; worth the time?) |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 2026-12-23 | AUDIT | Opus 5.6 | none (first run); corrections since 2026-10-01 | 453,488 live rows, plus desk files | 355 of 355 | 20 (FQ-0001 to FQ-0020) | `kura_runs/RUN_01_2026-12-23.md` | |
+| 1 | 2026-12-23 | AUDIT | Opus 5.6 | none (first run); corrections since 2026-10-01 | 453,488 live rows, plus desk files | 355 of 355 | 20 (FQ-0001 to FQ-0020) | `kura_runs/RUN_01_2026-12-23.md` | PARTIAL, 2026-12-24: 4 of 20 ruled (FQ-0001 to 0004), 3 applied, 1 ruled YES; no KURA error found in the four; worth the time. 16 open |
 
 ## CALIBRATION (FALCON's standing rules)
 
