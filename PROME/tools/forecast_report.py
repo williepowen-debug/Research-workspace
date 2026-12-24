@@ -6,6 +6,8 @@ Reuses DAEDALUS's ledger registry (scorecards/LEDGERS.tsv) and status map (score
 so one mapping serves both surfaces. Desks missing from that registry are listed in EXTRA.
 
   python3 PROME/tools/forecast_report.py [--write PATH] [--no-history] [--sample N --seed S --sample-out PATH] [--selftest]
+  python3 PROME/tools/forecast_report.py --list NAME     the source rows behind one count the report prints (--list help: the names).
+                                                         Read-only; no desk filter, no per-desk figure, no rate.
 
 Timing and first-logged probability (2026-11-17, acceptance file
 PROME/tools/tests/ACCEPTANCE_forecast_report_timing_archives_2026-11-17.md) come from each row's GIT RECORD:
@@ -140,11 +142,25 @@ def full_dates(s):
     return out
 
 
+def is_ledger_line(l):
+    return bool(l.strip()) and not l.startswith("#")
+
+
 def split_ledger(text):
-    L = [l for l in text.splitlines() if l.strip() and not l.startswith("#")]
+    L = [l for l in text.splitlines() if is_ledger_line(l)]
     if not L:
         return [], []
     return [h.strip() for h in L[0].split("\t")], [l.split("\t") for l in L[1:]]
+
+
+def row_lines(text):
+    """File line number of each row split_ledger returns, in the same order (the header is dropped, as there)."""
+    out, n = [], 1
+    for l in text.splitlines(keepends=True):
+        if is_ledger_line(l):
+            out.append(n)
+        n += l.count("\n")                            # a break that is not a newline does not move an editor's line number
+    return out[1:]
 
 
 def classify(st, o, bucket):
@@ -158,8 +174,13 @@ def classify(st, o, bucket):
     return b, basis
 
 
-def norm_rows(path):
-    return split_ledger(open(os.path.join(ROOT, path), encoding="utf8", errors="replace").read())
+def norm_rows(path, lines=None):
+    """(header, rows). lines: a list to fill with each row's file line number, from the same read."""
+    with open(os.path.join(ROOT, path), encoding="utf8", errors="replace") as f:
+        text = f.read()
+    if lines is not None:
+        lines.extend(row_lines(text))
+    return split_ledger(text)
 
 
 def owner_events(path):
@@ -194,14 +215,17 @@ def col(hdr, name, *alts):
     return None
 
 
-def read_all(bucket):
+def read_all(bucket, lines=None):
+    """(rows, defects). lines: a list to fill with each returned row's file line number; kept out of the row itself,
+    which --sample writes whole."""
     out, defects = [], []
     seen = {}
     for path, sc, oc, dc, dsrc, kind in registry_full():
         if not os.path.exists(os.path.join(ROOT, path)):
             defects.append((path, "missing file"))
             continue
-        hdr, rows = norm_rows(path)
+        at = []
+        hdr, rows = norm_rows(path, at)
         if not hdr:
             continue
         ist = col(hdr, sc, "status", "state")
@@ -215,7 +239,7 @@ def read_all(bucket):
             continue
         desk = path.split("/")[1]
         stated = owner_events(path)
-        for c in rows:
+        for c, ln in zip(rows, at):
             g = lambda i: c[i].strip() if i is not None and i < len(c) else ""
             if not c[0].strip():
                 continue
@@ -234,6 +258,8 @@ def read_all(bucket):
                         "pred": g(ipr), "made": g(imd), "bucket": b or "OPEN", "basis": basis,
                         "p": prob(g(icf), g(ipr)), "first": first_call(g(icf)), "path": path, "kind": kind,
                         "resolved": parse_iso(g(idt)) if idt is not None else parse_iso(o)})
+            if lines is not None:
+                lines.append(ln)
     return out, defects
 
 
@@ -439,12 +465,65 @@ def unquantified(rows, rec, first_seen=None):
     return listed, undated
 
 
+# The tests behind the report's counts. render() and --list both call these; there is no second copy of a rule.
+CALL = ("HIT", "MISS")
+BANDS = ((0, .3, "Under 30%", "under-30"), (.3, .5, "30–49%", "30-49"), (.5, .7, "50–69%", "50-69"),
+         (.7, .9, "70–89%", "70-89"), (.9, 1.01, "90%+", "90-plus"))   # low bound in, high bound out
+
+
+def in_class(r, *classes):
+    return r["bucket"] in classes
+
+
+def has_prob(r):
+    return r["p"] is not None
+
+
+def in_band(r, lo, hi):
+    return lo <= r["p"] < hi
+
+
+def decided_calls(rows):
+    return [r for r in rows if in_class(r, *CALL)]
+
+
+def scored_calls(rows):
+    return [r for r in decided_calls(rows) if has_prob(r)]
+
+
+def listings():
+    """{name: rows -> the rows behind that count}. Existing counts of the report only."""
+    out = {b.lower(): (lambda rows, b=b: [r for r in rows if in_class(r, b)])
+           for b in ("OPEN", "PARTIAL", "NO-VERDICT", "ANNULLED", "RESOLVED-UNTYPED", "UNMAPPED")}
+    out["decided"] = decided_calls
+    out["scored"] = scored_calls
+    out["no-probability"] = lambda rows: [r for r in decided_calls(rows) if not has_prob(r)]
+    for lo, hi, _lab, name in BANDS:
+        out[name] = lambda rows, lo=lo, hi=hi: [r for r in scored_calls(rows) if in_band(r, lo, hi)]
+    return out
+
+
+LIST_COLS = ("desk", "id", "file", "line", "status", "class", "probability_cell", "probability_read", "resolved", "prediction_first_120")
+
+
+def render_list(name, rows, lines):
+    """One '#' line, one header line, then a tab-separated line per row: by resolved date (none last), desk, row ID."""
+    line_of = {id(r): n for r, n in zip(rows, lines)}
+    hit = sorted(listings()[name](rows), key=lambda r: (r["resolved"] is None, r["resolved"] or dt.date.max, r["desk"], r["id"]))
+    cell = lambda x: re.sub(r"[\t\r\n\v\f\x1c-\x1e\x85\u2028\u2029]", " ", str(x))
+    P = [f"# {name}: {len(hit)} rows, as of {dt.datetime.now():%Y-%m-%d}", "\t".join(LIST_COLS)]
+    for r in hit:
+        P.append("\t".join(cell(x) for x in (r["desk"], r["id"], r["path"], line_of[id(r)], r["status"], r["bucket"], r["conf"],
+                                             f"{r['p']:.10g}" if has_prob(r) else "", r["resolved"] or "", r["pred"][:120])))
+    return "\n".join(P)
+
+
 def render(rows, defects, rec=None, unread=None):
     P = []
     now = dt.datetime.now().strftime("%Y-%m-%d")
-    cnt = lambda b: sum(1 for r in rows if r["bucket"] == b)
-    dec = [r for r in rows if r["bucket"] in ("HIT", "MISS")]
-    sc = [r for r in dec if r["p"] is not None]
+    cnt = lambda b: sum(1 for r in rows if in_class(r, b))
+    dec = decided_calls(rows)
+    sc = scored_calls(rows)
     P.append(f"**Rows read:** {len(rows)} across {len({r['desk'] for r in rows})} desks, as of {now}. "
              f"Open {cnt('OPEN')} · HIT {cnt('HIT')} · MISS {cnt('MISS')} · PARTIAL {cnt('PARTIAL')} · NO-VERDICT {cnt('NO-VERDICT')} · "
              f"ANNULLED {cnt('ANNULLED')} · RESOLVED-UNTYPED {cnt('RESOLVED-UNTYPED')} · UNMAPPED {cnt('UNMAPPED')}.")
@@ -477,8 +556,8 @@ def render(rows, defects, rec=None, unread=None):
         own = [r for r in sc if r["basis"] == "owner-convention"]
         P.append(f"**Disclosures:** {len(mids)} probability range(s) converted to a midpoint ({', '.join(r['id'] for r in mids) or 'none'}); {len(own)} scored rows take the event outcome from a later owner clarification, not from an independently verified outcome.")
         P.append("\n| Stated | Calls | Mean stated | Came true | 95% interval |\n|---|---:|---:|---:|---|")
-        for lo, hi, lab in ((0, .3, "Under 30%"), (.3, .5, "30–49%"), (.5, .7, "50–69%"), (.7, .9, "70–89%"), (.9, 1.01, "90%+")):
-            s = [r for r in sc if lo <= r["p"] < hi]
+        for lo, hi, lab, _name in BANDS:
+            s = [r for r in sc if in_band(r, lo, hi)]
             y = sum(r["bucket"] == "HIT" for r in s)
             a, b = wilson(y, len(s))
             ms = sum(r["p"] for r in s) / len(s) if s else 0
@@ -534,8 +613,8 @@ def render(rows, defects, rec=None, unread=None):
     P.append("| Desk | Rows | Open | Decided | With a % | No-verdict | Annulled | Partial | Untyped or unmapped |\n|---|---:|---:|---:|---:|---:|---:|---:|---:|")
     for d in sorted({r["desk"] for r in rows}):
         R = [r for r in rows if r["desk"] == d]
-        c = lambda *bs: sum(1 for r in R if r["bucket"] in bs)
-        P.append(f"| {d} | {len(R)} | {c('OPEN')} | {c('HIT','MISS')} | {sum(1 for r in R if r['bucket'] in ('HIT','MISS') and r['p'] is not None)} | {c('NO-VERDICT')} | {c('ANNULLED')} | {c('PARTIAL')} | {c('RESOLVED-UNTYPED','UNMAPPED')} |")
+        c = lambda *bs: sum(1 for r in R if in_class(r, *bs))
+        P.append(f"| {d} | {len(R)} | {c('OPEN')} | {len(decided_calls(R))} | {len(scored_calls(R))} | {c('NO-VERDICT')} | {c('ANNULLED')} | {c('PARTIAL')} | {c('RESOLVED-UNTYPED','UNMAPPED')} |")
     return "\n".join(P) + "\n"
 
 
@@ -643,9 +722,25 @@ def main():
     ap.add_argument("--write"); ap.add_argument("--sample", type=int); ap.add_argument("--seed", type=int, default=619)
     ap.add_argument("--sample-out"); ap.add_argument("--selftest", action="store_true")
     ap.add_argument("--no-history", action="store_true", help="skip the git record: no timing table, no first-logged score")
+    ap.add_argument("--list", metavar="NAME", help="print the source rows behind one count of the report and exit; --list help prints the names")
     a = ap.parse_args()
     if a.selftest:
         return selftest()
+    if a.list is not None:
+        if a.write is not None or a.sample is not None or a.sample_out is not None:
+            print("--list writes nothing and cannot be combined with --write, --sample or --sample-out; nothing was read or written", file=sys.stderr)
+            return 2
+        if a.list == "help":
+            print("\n".join(listings()))
+            return 0
+        if a.list not in listings():
+            print(f"unknown --list name: {a.list!r}. The names:\n" + "\n".join(listings()), file=sys.stderr)
+            return 2
+        sys.dont_write_bytecode = True                # loading the status map would otherwise leave a __pycache__ file
+        lines = []
+        rows, _ = read_all(load_bucket(), lines)
+        print(render_list(a.list, rows, lines))
+        return 0
     bucket = load_bucket()
     rows, defects = read_all(bucket)
     rec = None if a.no_history else git_records(bucket)
