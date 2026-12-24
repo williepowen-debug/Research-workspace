@@ -12,7 +12,7 @@ Last AUDIT: never
 
 | Run | Date | Type | Model | Window | Bytes read | Coverage of live rows | Queue rows opened | Report | AEOLUS outcome (applied, reworded, declined; KURA errors; worth the time?) |
 |---|---|---|---|---|---|---|---|---|---|
-| 01 | 2026-12-24 | AUDIT | Opus 5.6 | first run, whole table at b6f0e5a119 | 397,799 (live rows) | 278 of 278 | 20 (AEQ-0001 to 0020) | `kura_runs/RUN_01_2026-12-24.md` | |
+| 01 | 2026-12-24 | AUDIT | Opus 5.6 | first run, whole table at dc5d4cfd58 | 397,799 (live rows) | 278 of 278 | 20 (AEQ-0001 to 0020) | `kura_runs/RUN_01_2026-12-24.md` | |
 
 ## CALIBRATION (AEOLUS's standing rules)
 
