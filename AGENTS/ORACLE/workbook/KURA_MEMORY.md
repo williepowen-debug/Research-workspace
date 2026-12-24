@@ -12,6 +12,7 @@ Last AUDIT: never
 
 | Run | Date | Type | Model | Window | Bytes read | Coverage of live rows | Queue rows opened | Report | ORACLE outcome (applied, reworded, declined; KURA errors; worth the time?) |
 |---|---|---|---|---|---|---|---|---|---|
+| 01 | 2026-12-24 | AUDIT | Opus 5.6 | whole table at ff02f19231; corrections since 2026-10-01 | 224,796 (live rows) | 142 of 142, whole, in ten parts | 20 (ORQ-0001 to ORQ-0020) | `kura_runs/RUN_01_2026-12-24.md` | |
 
 ## CALIBRATION (ORACLE's standing rules)
 
@@ -19,6 +20,11 @@ Last AUDIT: never
 
 ## NEXT RUN HINTS
 
-1. The first run is an AUDIT. It has no window to harvest: do work items 3 and 6 first, then item 2 for corrections since 2026-10-01.
-2. At install (2026-12-24): 142 live rows, 224,796 bytes; 83 past their `Stale_By` date. At BOND, 37 of 38 such rows only needed the date cleared.
-3. From the first five desks' rulings (12/24): put no date inside an inline tag in proposed text, because the desk applies it on another day. In an EXPIRE ask, name a newer row only if it answers the same question as the old one; if none does, say the row is stale with no replacement.
+1. Next run is a HARVEST from the watermark ORACLE sets (run 01 proposed `ff02f19231`). Read ORACLE's rulings on ORQ-0001 to 0020 first.
+2. About 20 pins end 12/31 and 26 live rows reach their review date by 1/05. Expect one batched ask; the desk sheet's rule (a dated reading does not expire) covers most of them.
+3. Check whether these were read: the 12/21 to 12/24 routine reads, SOFR for 12/31 (about 1/04), the January WTI ladder terms, the prediction-market bill (KB-ORC-245).
+4. Desk replies in `inbox/` often overturn a row within hours (HENRY's did on KB-ORC-248). Read `inbox/` and `inbox/processed/` against every row that names an open question to a desk.
+5. A row that says "Supersedes X" does not mean X was marked. Script it: list X's Status for every such phrase.
+6. Many Fact fields hold CSV-style doubled quotes. Pick old text that avoids them.
+7. Rows with an empty `Stale_By` never show in the expired list; check them by reading.
+8. Put no date inside an inline tag in proposed text. In an EXPIRE ask, name a newer row only if it answers the same question.
