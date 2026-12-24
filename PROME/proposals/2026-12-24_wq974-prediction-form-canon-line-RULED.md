@@ -41,7 +41,7 @@ Where each part comes from. The first sentence is DAEDALUS's requested line with
 
 ## 5. Reads (count inside the Review budget; ceiling three)
 
-reads: 2 (the plan read and the result read); a third, the ceiling, is asked because the fix after the result read changes how wide the exception is.
+reads: 3 of 3, the ceiling (the plan read, the result read, and one more because the fix after the result read changed how wide the exception is). No further read without Will's named word.
 
 **Read 1, the plan read, 2026-12-24 about 08:05 ET:** a blind reader on Sonnet read version 1 of this record. 24 claims: 18 held, 4 weak, 2 wrong. Its two answers: version 1 contradicted no existing rule of § Registration; and a desk reading only the bullet COULD still reach a wrong result. The two wrongs, both fixed in version 2:
 - Version 1 said new calls use the twelve columns and, in the same bullet, that an unmoved ledger keeps its own columns: a desk with an unmoved ledger could not obey both and might re-column its own file. Version 2 says what such a desk does.
@@ -56,6 +56,16 @@ PROME read both lines at the files, and OTTO's `predictions_due.py` line 89 and 
 
 Version 3 widens DAEDALUS's exception from "counts" and "sees its count break" to "read, count or check" and "unsure". The principle is DAEDALUS's own (its answer of 08:07 ET: a desk whose script reads the old words keeps them until the move); the wider wording and the four added names are PROME's, from the result read, and DAEDALUS has not seen them (it closed out at about 08:07 ET; packet in `AGENTS/DAEDALUS/inbox/`).
 
+**Read 3, the last, 2026-12-24 about 08:12 ET:** a third blind reader on Sonnet, bounded to the rewritten exception sentences, with its own test desks. Both failures the rewrite was for are CLOSED (BOND keeps TRUE and FALSE, which its lint accepts; BROCK keeps RESOLVED and CONFIRMED, which its self-check recognises). The rewritten sentences contradict nothing else in the bullet or in § Registration. It found no failure path at an unmoved desk that applies the sentences. One wrong, at a desk whose ledger HAS moved, and three weak (section 6):
+- VULCAN (moved 12/23): `AGENTS/VULCAN/scripts/catalyst_countdown.py` line 86, `CLOSED_STATUS`, has no NO-VERDICT. A call VULCAN closes NO-VERDICT, as the form requires, would be re-listed by that script as recently fired until it leaves the window: a loud false listing, not a silent drop. PROME read line 86 at the file. The reader's judgment, which PROME shares: the fix belongs in the script, not in the bullet.
+
+## 5b. Disposition at the ceiling (2026-12-24 08:13 ET, `date`)
+
+- **The bullet is committed as version 3.** Its rule is the one Will ruled (the form and its six words) with DAEDALUS's two answers and an exception widened to protect desk scripts. No fix was made after read 3; nothing in the committed text is unread.
+- **States, kept apart:** IMPLEMENTED (one bullet in the canon file) · READ three times, the last read finding both targeted failures closed · NOT clean: one wrong stands, in VULCAN's script, routed to DAEDALUS and VULCAN by packet, not fixed · the weak flags below are declared, not fixed.
+- **Why it is not withheld:** the standing wrong is a script that mislists a correctly worded call, loudly, at one desk; it does not make the bullet tell any desk a wrong word. The alternative, no canon line while about forty calls resolve on 12/31, leaves every desk without the rule.
+- **Owed to DAEDALUS (packet `AGENTS/DAEDALUS/inbox/2026-12-24_from-PROME_canon-line-in-and-reader-findings.md`):** it has not seen version 3's wider exception or the four added names; its design file § Rollout still carries its own narrower wording. If DAEDALUS disagrees with the widening, that is a new change to this bullet and takes its own review.
+
 ## 6. Declared residue (the four weak flags of read 1, not fixed)
 
 - The canon file's line 38 names an "Invalidation column", which the twelve-column form does not have, and its line 52 uses the word CONFIRMED, which is not one of the six. Neither line is in § Registration and neither is edited here. DAEDALUS agreed to leave them (its message of 08:07 ET 12/24). A reader of the whole file meets both vocabularies.
@@ -66,3 +76,6 @@ Version 3 widens DAEDALUS's exception from "counts" and "sees its count break" t
 - From read 2, weak, not fixed: neither the bullet nor the form says which word a PARTIAL or MIXED result takes. `AGENTS/DAEDALUS/BLUEPRINTS/STATE_VOCABULARY.md` Class 3 answers part of it (nuance rides a parenthetical after HIT or MISS); the bullet does not point there.
 - From read 2, weak, not fixed: "closed before 2026-12-24" does not say whether it means the resolution date or the day the grade is written. The checker uses `Date_Resolved`.
 - The reader's script search was by pattern, as DAEDALUS's was: more desks than the six named may have a script that reads the old words. The "unsure" sentence is the cover for them.
+- From read 3, weak, not fixed: CREED (`creed_selfcheck.py` lines 135 to 136 count only RESOLVED) and RED are unmoved, have a script that reads the old words, and are NOT in the named list. The general sentence covers them only if the desk looks or is in doubt.
+- From read 3, weak, not fixed: a desk whose scripts only filter on OPEN (HENRY, LIQUID and others) cannot tell from the bullet whether that counts as reading "the old status words". Nothing breaks either way, but two such desks could choose different words.
+- From read 3, weak, not fixed: the bullet does not say what happens at the move to an old word written under the exception after 12/24. The design file says such rows print as form defects until the owner restates them.
