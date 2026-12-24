@@ -1171,3 +1171,6 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-24 14:14:20 EST	SIG-W-20261224-004	info-only	INBOX_WALTER	US LNG to Europe, ambassador's estimate; HANS owns.
 2026-12-24 14:14:20 EST	SIG-W-20261224-006	noted	INBOX_WALTER	Trump 'thinking' about strikes; HAWK grades; used in the forward view.
 2026-12-24 14:14:20 EST	SIG-W-20261224-008	noted	INBOX_WALTER	Year-round E15, reported, logged on combo:us-fuel-policy; bill text not read.
+2026-12-24 14:44:01 EST	2026-12-24_from-FALCON_golden-eagle-counted-baghdad.md	acted	INBOX	Cargo conflict and UKMTO 269 into note and STATUS; odds agree. Filed by a wildcard move in b69c14eef4 seconds before it was read; read and logged after.
+2026-12-24 14:44:01 EST	SIG-W-20261224-010	noted	INBOX_WALTER	UKMTO 269, GOLDEN EAGLE (own find), Baghdad convoy 12/25 into note and SCRATCH. Filed in b69c14eef4 before reading; read after.
+2026-12-24 14:44:01 EST	SIG-W-20261224-012	noted	INBOX_WALTER	Fujairah stocks logged on combo:gulf-access-cost. Filed in b69c14eef4 before reading; read after.

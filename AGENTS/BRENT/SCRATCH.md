@@ -10,14 +10,14 @@ Full text of the prior handoff → [archive](archive/SCRATCH_2026-12-24_before.m
 ## WHAT I DID THIS SESSION
 - Note `research/2026-12-24_halfday-window-basra/NOTE.md`: hours, the one pull, Basra, spare-capacity answer, forward view.
 - WQ-969 A encoded (SCHEDULED_RUNS, RULINGS). Five COMBO WATCH rows and the 3/31 row updated.
-- Packets: FALCON, WALTER, PROME memo. None to TERRY (nothing changes the 12/23 one). Mail 9 to 0.
+- Packets: FALCON, WALTER, PROME memo. None to TERRY (nothing changes the 12/23 one). Mail 12 to 0 (three arrived mid-session).
 - `boot.py` 14:10 EST rc 2, five FINDINGS: pre-existing, except the pinned Brent quote was stale on the half day. Not fixed.
 
 ## NEXT SESSION (the ONE ordered list; NEXUS and STATUS point here)
 1. **Daily windows on BZG27, Mon 12/28 and Tue 12/29 (regular hours, ICE notice read 12/24): one pull at 14:42 ET or later** (`research/2026-12-01_settle-window/window_vwap.py`, bars 14:28 and 14:29). Only line 10 and line 11's contango flag can change state.
 2. **COT #22: next listed CFTC release Wed 12/30, 15:30 ET** (none listed for Fri 12/25; as-of date not read, so take `--expect` from the in-row date): `cot_grade.py`. Shorts down 22,195 or more = joint NO-VERDICT. The Friday 12/25 routine should find no new observation.
 3. **WPSR week 12/25, Wed 12/30 10:30 ET (schedule page read by the 12/24 Thursday routine, no exception):** read `ir.eia.gov/wpsr/psw01.2.csv`, `psw02.2.csv` and `summary.txt` (follow the redirect; never the retired `table*.csv`), with the v2 API as the cross-check. No BRENT prediction hangs on it.
-4. **Basra:** a Basra Oil Company or SOMO statement, any December volume, the ship-to-ship restart, the result of al-Amiri's Tehran visit (his office denies the reported terms), an official word on GOLDEN EAGLE (12/24). A stated crude stop of 24 hours or more is tested against BG-02 first. Shafaq (shafaq.com, Arabic and English) answered and carried the ministry; the four official sites are stops.
+4. **Basra:** a Basra Oil Company or SOMO statement, any December volume, the ship-to-ship restart, the result of al-Amiri's Tehran visit (his office denies the reported terms), an official word on GOLDEN EAGLE (12/24), and whether Friday 12/25's reported Baghdad convoy led to fighting at Basra or the ports. A stated crude stop of 24 hours or more is tested against BG-02 first. Shafaq (shafaq.com, Arabic and English) answered and carried the ministry; the four official sites are stops.
 5. **Red Sea and Saudi sites:** BRT-32 (Yanbu halt) window ends Thu 12/31: **a second dated search on or near 12/31**, logged in `thesis/prediction_notes/BRT-32.md` (WQ-952 A); a Saudi statement on pumping station No. 5; LILAC only if cargo shown aboard.
 6. **12/30: February's last trade (ICE page, read 12/23). The pin switches to BZH27 after it** (PROME re-pins the dashboard, DOCKET 1461); line 11 becomes BZH27−BZK27.
 7. **Gulf of Oman:** a stated loading halt at Khor Fakkan or Fujairah would change the view.
@@ -43,7 +43,7 @@ Full text of the prior handoff → [archive](archive/SCRATCH_2026-12-24_before.m
 - None. Nothing armed (BG-02 NOT MET, WQ-192 stands). Position record: FORGE/STATUS (PROME).
 
 ## MAIL STATE
-- Inbox and WALTER lane: clear (9 in: 3 top-level, 6 WALTER; 9 logged, 9 filed). Outbox: clear. Sent 12/24: FALCON, WALTER, PROME memo.
+- Inbox and WALTER lane: clear (12 in: 4 top-level, 8 WALTER; 12 logged, 12 filed). Outbox: clear. Sent 12/24: FALCON, WALTER, PROME memo.
 
 ## WORKBOOK HEALTH
 - STATUS and NEXUS sizes: `PROME/tools/measure.py` (under the 32,550 B cap).

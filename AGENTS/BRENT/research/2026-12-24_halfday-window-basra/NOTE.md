@@ -15,7 +15,7 @@ One pull, 14:42:08 EST ([window-pull.json](window-pull.json)): no 14:28 or 14:29
 | Brent Apr BZJ27 | 12:55 ET | 85.75 | 41 |
 
 - These are context, not a window read, not a settlement, and not the same minute on all three, so no spread is taken from them.
-- **The vendor's bars stop at 13:00 ET, before both the exchange's 13:28 settlement period and its close.** The market did trade later: the same vendor's WTI quote seen at boot was stamped 13:44:59 ET (80.93). That gap is the vendor's, and no 12/24 settlement was read.
+- **The vendor's bars stop at 13:00 ET, before both the exchange's 13:28 settlement period and its close.** The market did trade later: the same vendor's WTI quote seen at boot was stamped 13:44:59 ET (80.93), and WALTER read February Brent at 90.24 about 13:35 ET (card 20261224-010). That gap is the vendor's, and no 12/24 settlement was read.
 
 | Line | State after today |
 |---|---|
@@ -29,10 +29,12 @@ One pull, 14:42:08 EST ([window-pull.json](window-pull.json)): no 14:28 or 14:29
 
 | Label | What | By whom | Limit |
 |---|---|---|---|
-| **REPORTED, new** | A drone hit the tanker GOLDEN EAGLE in the waiting area at dawn 12/24 | Unnamed security sources to Shafaq (08:57Z) and 964media (12:08 Iraq time), both pages read | No official, UKMTO or damage report found. 964: carrying "black oil" (read here as fuel oil, unconfirmed); fourth hit in 24 hours, tenth in a week |
+| **REPORTED, new** | A drone hit the tanker GOLDEN EAGLE in the waiting area at dawn 12/24 | Unnamed security sources to Shafaq (08:57Z) and 964media (12:08 Iraq time), both pages read | No official, UKMTO or damage report found. 964: carrying "black oil" (fuel oil); Kurdistan24 says crude, no source named [FALCON], so the cargo is NOT settled; fourth hit in 24 hours, tenth in a week |
 | **OFFICIAL, 12/23** | About 300,000 barrels a day move from Basra toward Baniyas and Ceyhan; more attacks will raise freight, insurance demands and cut net revenue | Deputy oil minister Izzat Sabir, on television; read at 964media 749646 and two relays of Baghdad Today | Not a loading figure for the Gulf terminals; no period given |
 | Repeat, not new | TASS (dated 12/24, stamped 23:41Z 12/23) carries the ministry's 12/23 denial from Shafaq | | Same single statement |
 | **NOT FOUND** | Any statement dated 12/24 by the ministry, Basra Oil Company or SOMO; any December loading volume; the ship-to-ship restart | | Five searches, Arabic and English, 14:10 to 14:13 EST. Not proof of absence |
+
+**Added 14:43 EST from late mail:** FALCON counts GOLDEN EAGLE once, as a relayed hit (KB-788). UKMTO 269, 16:34Z: a tanker attacked 19 NM northeast of Khasab leaving Hormuz, crew safe, no name. One newspaper reports a Kataib Hezbollah convoy through Baghdad planned for Friday evening 12/25; no reported tie to oil sites; FALCON's Basra odds barely move (day or more: 6%, or 7% if fighting kills people). Fujairah product stocks 11.056M barrels, week to 12/21, down 24% after a 26% build [Platts via WALTER 20261224-012].
 
 **Correction to 12/23:** the reported Iranian terms to Hadi al-Amiri are now DENIED: his office calls them "pure fabrication and lies" [964media 12/24, read by FALCON].
 
@@ -79,5 +81,6 @@ One pull, 14:42:08 EST ([window-pull.json](window-pull.json)): no 14:28 or 14:29
 - **Why unchanged:** another attack day brought no stated stop and no price rise. The waiting-area hits raise cost before they cut barrels.
 - **The alternative:** buyers or owners refuse Basra. The deputy minister now names that channel himself.
 - **What would change my mind:** a stop with a length, a hit on a berth or loading buoy, or an owner withdrawal (up); two quiet days (down).
+- **Dated risk:** the reported Baghdad convoy, Friday evening 12/25, while the market is closed. Fighting at Basra or the ports would raise the 7%.
 - **Thin market:** 12/25 is closed; news over the weekend is first priced when trading reopens.
 - **Trade read:** supports no investment implication; WAIT stands, nothing armed. No packet to TERRY: nothing here changes the 12/23 one.
