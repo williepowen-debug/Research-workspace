@@ -1329,3 +1329,6 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-24	VULCAN	SIG-W-20261224-013	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 14:13 ET shows PROME, TERRY and DAEDALUS only; no session evidence for the desk
 2026-12-24	VULCAN	SIG-W-20261224-014	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 14:30 ET shows PROME, FALCON, CORAL, TERRY and DAEDALUS only; no VULCAN session evidence
 2026-12-24	BOND	SIG-W-20261224-016	DOCKET:1740 (BOND wake after 16:30 ET 12/24)	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 15:39 ET shows no BOND session; PROME already holds a BOND wake for this release on DOCKET line 1740; PROME messaged
+2026-12-24	BRENT	SIG-W-20261224-019	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 16:35 ET shows PROME, FALCON, TERRY, CORAL and DAEDALUS only; no BRENT session evidence; on the wake list sent to PROME (DOCKET-none;card-deadline-12/28)
+2026-12-24	VULCAN	SIG-W-20261224-021	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 16:35 ET shows PROME, FALCON, TERRY, CORAL and DAEDALUS only; no VULCAN session evidence; on the wake list sent to PROME (card-deadline-12/28-open)
+2026-12-24	ZHAO	SIG-W-20261224-021	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 16:35 ET shows PROME, FALCON, TERRY, CORAL and DAEDALUS only; no ZHAO session evidence; on the wake list sent to PROME (card-deadline-12/28-open)

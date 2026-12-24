@@ -8,21 +8,23 @@
 
 **Machine:** `git pull --rebase` after the dirty-tree check; run `hostname`. Never stash, commit or resolve another desk's tree. For a new X login run `.venv/bin/python3 AGENTS/WALTER/tools/x_authorize_short.py` and give Will http://localhost:8724/x.
 
-**Sweep state:** last card **20261224-017**; the next card takes the next day's date. Research-Intake read and marked through data/2026-12-24/news.json (collected 19:09Z). X bookmarks marked (scan 12:59Z). Inbox 0; dropzone 0. Filing watch: 15 filings closed, none open (15:35 ET). Floods marked at this closeout.
+**Sweep state:** last card **20261224-021** (third boot, 16:33 ET 12/24); stamp the next card from `date`. Research-Intake read and marked through data/2026-12-24/news.json (collected 19:09Z). X bookmarks marked (scan 21:35Z, 15 items). Inbox 0; dropzone 0. Filing watch: 15 filings closed, none open (15:35 ET). Floods marked at this closeout.
 
 **Gmail trial (WQ-907, step 7k, runs to Sun 2027-01-03):** kept, never trashed: UKMTO, Trepp (therundown@trepp.com), Baker Hughes rig count. Sender list: research/2026-12-04_walter-c7/GMAIL-FEED-PLAN.md § Addendum 4 and its updates.
 
-Gmail coverage cutoff: 2026-12-24T15:02:12Z (UKMTO searched again to 15:08Z: nothing after 268). Nine alerts and newsletters read, folded or closed on batch BM-20261224-04, labelled and trashed; Sun Sentinel high-school sports 1a2a82383ccfcdf1, 1a2a4d8e16d221a4, 1a2a4b856da8f7c4 and seven of 12/23 seen by subject and snippet only and left in the inbox.
+Gmail coverage cutoff: 2026-12-24T21:35:00Z (nothing after UKMTO 269; six more Sun Sentinel items seen by snippet only). Before it, to 15:02Z: Nine alerts and newsletters read, folded or closed on batch BM-20261224-04, labelled and trashed; Sun Sentinel high-school sports 1a2a82383ccfcdf1, 1a2a4d8e16d221a4, 1a2a4b856da8f7c4 and seven of 12/23 seen by subject and snippet only and left in the inbox.
 
-Calendar coverage cutoff: 2026-12-24T21:20:00Z (step 7i; research/2026-12-24_walter-boot/CALENDAR-RECONCILIATION.tsv).
+Calendar coverage cutoff: 2026-12-24T21:40:00Z (step 7i; research/2026-12-24_walter-boot/CALENDAR-RECONCILIATION.tsv).
 
 **Open watches:**
-- **Not read at close:** H.4.1 custody (16:30 ET 12/24, BOND), Vanke 22 MTN005 vote notice (ZHAO), 12/24 TTF, SKEW, Treasury par, the date of the HY 355 reading.
-- **Dealer holdings (016):** 160.531B as of 12/16 against 155.158B. BOND grades VX-BND-04; PROME holds the wake (DOCKET 1740).
+- **Not read at close:** H.4.1 custody (16:30 ET 12/24, BOND), Vanke 22 MTN005 vote notice (ZHAO), 12/24 TTF. **Since read:** HY 355 is dated 12/23; Treasury 10-year par 5.04 [12/24]; SKEW 152.37 [12/24, Yahoo mirror only].
+- **Dealer holdings (016):** 160.531B as of 12/16 against 155.158B. BOND graded it 12/24 (VX-BND-04 2 to 3, composite 19).
 - **UKMTO 270 or later:** tell PROME; also tell it if a death is officially confirmed or an owner or Oman halts the Sohar or Shinas anchorages. A sinking, a mine on a hull or an attack on a US ship goes FLASH. FALCON: one tanker and one tug hit; AL TARF probably 268, not settled; halt odds off Sohar or Shinas about 8%.
 - **Trump on Iran (006):** HAWK moved no odds, open January watch, no date named. FALCON: on-record US strike on Iranian land about 20% to 12/29.
-- **S. 6088, the chip bill:** unsigned in anything read by 08:37 ET. A signature or veto goes to VULCAN and ZHAO.
+- **S. 6088, the chip bill (021):** Trump told NBC 12/24 he will sign it; not signed in anything read by 16:40 ET. A signature or veto goes to VULCAN and ZHAO.
 - **Panhandle floods (003, 007, 011; CORAL owns):** Shoal near Mossy Head forecast major, crest about 21.8 ft 12/24 afternoon (homes on Plantation Lane flood at 22), gauge silent since 11:30 ET 12/23, no observed crest. Shoal near Crestview forecast 13.0 ft Friday evening (homes begin to flood). Bruce 19.7 ft Saturday (homes from 16 to 17). CORAL wants any published crest (20 ft or more opens FL-FLOOD-2026-12), flooded-home count or emergency order.
+- **Jurf al-Sakhar (018):** two Kataib Hezbollah vehicles exploded 12/24, five or more dead; US official denies a role; cause unknown. An official finding goes to FALCON.
+- **Fujairah (019):** some owners refusing calls (Lloyd's List). A named large owner, or a second source for transfers falling 6 to 4 mb/d, goes to FALCON, BRENT and PROME.
 - **Baghdad:** Kataib Hezbollah convoy reported for Friday evening local; FALCON: a clash barely moves its Basra stop odds (20% to 12/29).
 - **Basra:** a volume, a berth hit, owners refusing. **Fermi:** latest filing a Form 4 of 12/21; financing deadline 12/31. **Florida:** a fee ban or a flood declaration; one search each, nothing found.
 
@@ -35,7 +37,7 @@ Calendar coverage cutoff: 2026-12-24T21:20:00Z (step 7i; research/2026-12-24_wal
 **WQ-970, row corrections: LIVE since 12/23 evening (BOARD_CONSUMPTION_SPEC v0.39).** A correction to a small-items card needs `corrects_rows`, `outside_text`, `reported_by` and `register`, with `info: []`; the tool fills the list and writes the register row. First real use not yet seen: the 12/24 corrections were to single-topic cards. **Next:** re-run count.py on the week of 1/04 (or the first full week live) with PROME's two added lines (DOCKET line 1857); report by 1/12. Expected saving is about 19 to 27 copies from five past corrections, not 10.
 
 0. **Route to TERRY if seen (TERRY 12/24 15:42 ET, note 2517463ef7, no trade today on cards 013 to 015):** Broadcom's lessee is named and its credit is weakening; a rating firm counts the guarantee caps or moves Broadcom's rating; VULCAN gives a dated downside call; the lessee starts paying Broadcom rent in convertible notes. **To PROME:** a collection before 12/30 showing Japan's final bond plan differs from 168.5T yen (moves SAM's wake earlier). **Next collection:** first under the new news-search config (1db6b17); check what the junk filter and cre-stress dropped.
-1. **ACTION handoffs still in the owner's inbox (16:25 ET):** BOND 20261224-016, VULCAN 20261224-013 and -014 (Mon 12/28 is fine), CARL 20261223-025 (China has since confirmed: 20261224-002), FLG 20261223-006. Moved is not proof of a grade. CATO 20261019-012 is Will's own.
+1. **ACTION handoffs still in the owner's inbox (16:25 ET):** FALCON 20261224-018 and -019, BRENT 20261224-019, VULCAN 20261224-013, -014 and -021, ZHAO 20261224-021, CARL 20261223-025 (China has since confirmed: 20261224-002), FLG 20261223-006. Moved is not proof of a grade. CATO 20261019-012 is Will's own.
 2. **OZK:** CREED corrected case 024 on 12/21: the Q3 Boston foreclosure is 808 Windsor St (CASE-203). Aperture Phase I ($422M) still unverified (OZK).
 3. **Iran follow-ups (FALCON owns):** UKMTO 253 and 254 matches; which day the four-tanker mine claims belong to (12/7, 12/16, 12/22 wordings are near-identical); Navig8 Prestige JKB; UKMTO 263's position (PDF not opened).
 4. **Card follow-ups:** S&P on Brighthouse and the Bermuda figures (unverified); Dr. Oz's filing date (SHADE); the 507 data-center count (not at its source); the JPMorgan note's date; Mercury's domestic-wire restore date; Culp and sibling dockets; Mizner Park's recorded mortgage; EIA October distillate exports.

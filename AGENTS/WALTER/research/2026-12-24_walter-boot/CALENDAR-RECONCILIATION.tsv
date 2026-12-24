@@ -11,3 +11,4 @@ Window	-	2026-12-24T15:08:56Z to 2026-12-24T21:20:00Z	third pass, full closeout	
 NY Fed FR2004	as of 2026-12-16	about 16:15 ET 12/24	DOCKET 1740	CARDED 20261224-016 to BOND: 160.531B against 155.158B	markets.newyorkfed.org API, 16:18 ET
 Vanke 22 MTN005 vote; ChinaBond close	-	2026-12-24	ZHAO	OWNER SESSION RUN 11:37 ET (local-government spread 114.0bp); Vanke notice not checked by WALTER, UNKNOWN here	AGENTS/ZHAO/STATUS.md header
 H.4.1 (custody)	as of 2026-12-23	16:30 ET 12/24	DOCKET 1740	NOT YET DUE at the cutoff	-
+WINDOW	21:20:00Z to 2026-12-24T21:40:00Z	12/24	DOCKET 12/24 to 12/28	H.4.1 as of 12/23 NOT POSTED at 21:35Z (page still December 17); no other scheduled release found in the window	federalreserve.gov h41 current page, one request
