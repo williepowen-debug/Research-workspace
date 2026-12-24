@@ -20,6 +20,8 @@ word_count: 418
 dispatch_note: "Will request. Adds to 20261223-016 and 20261223-022."
 event_window: "open"
 ---
+> ⚠️ **CORRECTED 2026-12-24 → `SIG-W-20261224-007`:** row 5: the January 9 household-aid deadline covers all eight counties, not Escambia only (OpenFEMA, read by CORAL). Direction: WEAKENS.
+
 > ⚠️ **CORRECTED 2026-12-23 → `SIG-W-20261223-027`** (banner added 2026-12-24, missed that night): the fund held $163.1M on Sept 1, 2026, after a transfer; $6.5M was June 30 only. The $1.5B deficit is the agency's worst case. Direction: WEAKENS.
 
 # Florida's state disaster fund was down to $6.5 million at June 30 with a $1.5 billion deficit projected by June 2027; Isaias household-aid deadline is Dec 26, extended to Jan 9 for Escambia, as the Panhandle floods

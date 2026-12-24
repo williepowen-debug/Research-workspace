@@ -20,6 +20,8 @@ word_count: 295
 dispatch_note: "PRIORITY: bears on renewed-strike odds. Found by the 08:37 ET overnight search; the collected headlines end 23:57Z Dec 23."
 event_window: "open"
 ---
+> ⚠️ **NOTE 2026-12-24:** the $89.89 Brent figure was the vendor's last 5-minute bar, stamped 23:55 ET Dec 23, not an 08:37 ET price. February Brent was $89.82 at 09:11 ET Dec 24. The reading holds.
+
 # Trump said Dec 23 he is thinking about resuming strikes on Iran but nothing urgent; asked about a January decision he said we're going to make a decision if they don't virtually surrender
 
 # Trump on Dec 23: "thinking" about renewed strikes on Iran, "nothing urgent. Nothing quick." A January decision is now being discussed in public

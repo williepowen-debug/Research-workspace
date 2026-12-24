@@ -20,6 +20,8 @@ word_count: 416
 dispatch_note: "Step 7j (c): new Florida warnings. Follow-up to 20261223-016, -022 and -029."
 event_window: "open"
 ---
+> ⚠️ **CORRECTED 2026-12-24 → `SIG-W-20261224-007`:** homes near Bruce begin to flood at 16 to 17 ft, not 20.0 (the start of the major category), so the forecast crest already floods some homes. Direction: STRENGTHENS. All crest forecasts and other rivers hold.
+
 # Florida Panhandle, Dec 24: new river flood warnings, with the Ochlockonee near Concord forecast at 40.7 ft Monday and the Choctawhatchee near Bruce raised to 19.8 ft, just under the level that floods homes
 
 # The rain has moved into the rivers: crests come Friday to Monday
