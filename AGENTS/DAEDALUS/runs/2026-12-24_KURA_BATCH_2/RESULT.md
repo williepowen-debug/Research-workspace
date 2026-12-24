@@ -33,7 +33,7 @@ This is later than his 14:04 ET direction (`../2026-12-24_KURA_FIRST_VERDICTS/WI
 
 **Checked after the install, at every desk (14:24 ET):** the boot line prints "KURA: AUDIT DUE"; the sheet's live-rows command returns the row count in the table above, every row with the desk's field count (13; CARL 15; CREED 14); `scripts/read_cap_check.py --agent <DESK>` rc 0; the largest charter, AEOLUS, is 49,479 B against the 50,000 B ceiling. None of the ten had a live session (process list) and PROME holds their launches until the done packet (its message of 14:23 ET).
 
-**One judgment to say plainly:** each new desk's `KURA_MEMORY.md` starts with a run hint carrying the two lessons from the first five desks (no date inside an inline tag; an EXPIRE successor answers the same question, and a row with no replacement is stated as a gap). Will's 14:04 direction holds those two notes for the shared brief's re-check; the shared brief is unchanged. The hints are desk-local and the desk may remove them.
+**One judgment to say plainly:** each new desk's `KURA_MEMORY.md` starts with a run hint carrying the two lessons (state, Will 12/24 15:32 ET: local hints IMPLEMENTED, shared-brief amendment DEFERRED) from the first five desks (no date inside an inline tag; an EXPIRE successor answers the same question, and a row with no replacement is stated as a gap). Will's 14:04 direction holds those two notes for the shared brief's re-check; the shared brief is unchanged. The hints are desk-local and the desk may remove them.
 
 ## First audits
 
@@ -53,7 +53,7 @@ The first three helpers ran in one session and so shared one scratch folder. VIO
 - AEOLUS: DONE 14:43 ET. 20 asks (16 CORRECT, 3 EXPIRE, 1 REGRADE), 278 of 278 live rows; targeting check 64 of 64. Read at source by DAEDALUS: AEQ-0001. Dated: AEQ-0001 before 2027-01-01; AEQ-0002 to 0006 before 2027-01-12.
 - CARL: DONE 14:47 ET. 20 asks (12 CORRECT, 2 MONITOR, 2 ESCALATION, 2 EXPIRE, 1 XREF, 1 REGRADE), 324 of 324 live rows; targeting check 154 of 154. Read at source by DAEDALUS: CAQ-0001. Dated: CAQ-0001, 0005 before 12/30; CAQ-0003, 0004 before 12/31; CAQ-0002 before 1/8. CAQ-0006 names a TERRY-dated watch with no read on file.
 - ORACLE: DONE 14:49 ET. 20 asks (15 CORRECT, 2 EXPIRE, 1 MONITOR, 1 ESCALATION, 1 REGRADE), 142 of 142 live rows; targeting check 170 of 170. Read at source by DAEDALUS: ORQ-0001. Dated: ORQ-0001, 0002, 0003, 0006 before 12/31; ORQ-0004 before the January pins. ORQ-0002 asks the desk whether LIQUID needs a packet (SOFR above 4.25% at year-end, 54 to 83 on a small book).
-- OZK: DONE 14:53 ET. 20 asks (15 CORRECT, 2 ADD, 2 EXPIRE, 1 ESCALATION), 259 of 259 live rows; targeting check 96 of 96. Read at the source PDFs by DAEDALUS: OZQ-0001 (Q1 26 problem-category share 26.5%, not 29.6%; labels by position in Figure 14) and the 1.18% / 0.50% sentence of OZQ-0003. Dated: the Q4 print, about 2027-01-19 (OZK-02 25%, OZK-03 55%, OZK-12 45%); OZQ-0020 asks which series grades OZK-03 (P-OZK-5, Will and PROME).
+- OZK: DONE 14:53 ET. 20 asks (15 CORRECT, 2 ADD, 2 EXPIRE, 1 ESCALATION), 259 of 259 live rows; targeting check 96 of 96. Read at the source PDFs by DAEDALUS: OZQ-0001 (at Q1 26 the share of RESG total commitment, unfunded included, in office, life science, land and hotel is 26.5%, not 29.6%; labels by position in Figure 14; this is a commitment mix, not a share of impaired or problem loans) and the sentence of OZQ-0003 that gives the annualized net charge-off ratio as 1.18% for Q4 2025 and 0.50% for full-year 2025. Dated: the Q4 print, about 2027-01-19 (OZK-02 25%, OZK-03 55%, OZK-12 45%); OZQ-0020 asks which series grades OZK-03 (P-OZK-5, Will and PROME).
 - CRUISE: DONE 14:54 ET. 18 asks (11 CORRECT, 3 EXPIRE, 2 ESCALATION, 1 XREF, 1 REGRADE), 202 of 202 live rows; targeting check 55 of 55. Read at source by DAEDALUS: CRQ-0004. Dated: none before year-end; CRQ-0001, 0002 by Norwegian's Q4 print, 2027-03-15.
 
 ## Result, all ten desks (written 14:55 ET)
@@ -63,7 +63,7 @@ The first three helpers ran in one session and so shared one scratch folder. VIO
 | Desks installed and first-audited | 10 |
 | Live rows read whole by the helpers (their own report) | 2,237 of 2,237 |
 | Asks filed | 198: CORRECT 138, EXPIRE 25, ESCALATION 12, MONITOR 9, REGRADE 6, XREF 5, ADD 3 |
-| Quoted old texts DAEDALUS's script found exactly once in the field named | 969 of 969 that it could read; at ZHAO it read 54 of the 124 KURA's own script reports |
+| Quoted old texts DAEDALUS's script found exactly once in the field named | 969 of 969 that it could read. PARTIAL at ZHAO: 54 checked against 124 KURA's own script reports, so 70 there rest on KURA's check alone |
 | Asks DAEDALUS read at the desk's or the source's files | 14 (one in part); each held on the point read |
 | Asks a desk has ruled on | 0 |
 | `KB.tsv` files changed | 0 |
@@ -78,3 +78,7 @@ The first three helpers ran in one session and so shared one scratch folder. VIO
 **Held for the shared brief's own re-check, not changed today:** no date inside an inline tag; an EXPIRE successor answers the same question; a private scratch folder when helpers run together; one fixed report form (ten helpers produced four).
 
 **Commit IDs in this file were corrected after the push (2026-12-24 14:59 ET).** Other desks' `git pull --rebase` rewrote DAEDALUS's unpushed commits several times during the batch, so IDs written before the push no longer existed on the shared branch. All 10 install, 10 run and 10 packet commits are on origin (counted by subject). Six desk reports (AEOLUS, ORACLE, CARL, VIOLET, CYPHER, CREED) had proposed a watermark by such an ID; each was corrected in place to the surviving ID, with a note at the foot of the report. A desk that had copied the old ID into its `Watermark:` line would have got UNKNOWN from its due line on the other machine.
+
+## Will's direction on this report (2026-12-24 15:32 ET; whole at `WILL_DIRECTION_2026-12-24_1532.md`)
+
+Local starting hints stay: local hints IMPLEMENTED, shared-brief amendment DEFERRED. Four notes go to the shared brief's scheduled re-check: no date inside an inline tag; an EXPIRE successor answers the same question; a private scratch folder per helper; a single report form. OZK's figures are named exactly above. The targeting check's partial coverage at ZHAO stays visible. No proposal for the remaining desks until owner dispositions are in and Run 2's incremental value and cost can be read. Written 15:33 ET.
