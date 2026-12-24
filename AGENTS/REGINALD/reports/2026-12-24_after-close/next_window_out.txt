@@ -1,0 +1,12 @@
+2026-12-24 16:20:48 ET
+ZIONP -0.193
+WAL-PA -0.085
+OZKAP -0.991
+VLYPO 1.144
+VLYPP 0.59
+CFG-PE -0.418
+HBANL 0.401
+HBANM -1.335
+TFC-PR 0.823
+base 12/22, two sessions, mean -0.0070% n=9
+short interest 11/30 to 12/15, 14 banks: median 7.0%, up 13 of 14

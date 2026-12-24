@@ -1,0 +1,43 @@
+Thu Dec 24 16:20:50 EST 2026
+  PASS  kept 2 excluded 1  evening: today's bar NaN -> excluded
+  PASS  kept 2 excluded 1  intraday: today's bar has a value -> still excluded
+  PASS  kept 1 excluded 2  earlier NaN bar -> excluded
+  PASS  kept 2 excluded 0  all settled -> nothing excluded
+  PASS  clean -> 0
+  PASS  clean, 100 days asked, too few came back -> 2
+  PASS  clean, 30 days -> 0
+  PASS  12/22 reproduction, latest day gone on Yahoo -> 2
+  PASS  gap in the middle -> 2
+  PASS  reader's F1: gap at the old end, 12/11 seen 12/28 -> 2
+  PASS  Yahoo returns one bar only -> 2
+  PASS  NaN at the old end -> 2
+  PASS  gap on Nasdaq -> 2
+  PASS  one cent apart -> 2
+  PASS  Nasdaq down -> 2
+  PASS  today on Nasdaq only, evening -> 0 and said so
+  PASS  --days 0 -> 2
+  PASS  two tickers -> 2
+  PASS  --days before the ticker -> 0
+  PASS  sweep: single-day gaps that exit 0 = 0
+SETTLED-BARS SELFTEST PASS: 20/20
+  PASS  clean -> 0  (got 0, want 0)
+  PASS  KRE settled 59.99 -> 1  (got 1, want 1)
+  PASS  KRE settled exactly 60.00 is not under 60 -> 0  (got 0, want 0)
+  PASS  KRE settled bar missing -> 2  (got 2, want 2)
+  PASS  KRE settled bar one session behind SPY -> 2  (got 2, want 2)
+  PASS  no SPY reference bar -> 2  (got 2, want 2)
+  PASS  Brent 120.01 > 120 -> 1  (got 1, want 1)
+  PASS  WAL settled exactly 78 is not < 78 -> 0  (got 0, want 0)
+  PASS  OZK missing -> 2  (got 2, want 2)
+  PASS  breach + missing -> 2 (fail closed)  (got 2, want 2)
+  PASS  no prices -> 2  (got 2, want 2)
+  PASS  live 59.88 over settled 60.24 does not fire REG-T-01
+  SPY: Yahoo's last settled bar is 2026-12-21, Nasdaq's is 2026-12-22; registered rows ungraded
+  SPY: Nasdaq did not confirm the latest session (OSError); registered rows ungraded. Yahoo alone: {'SPY': (datetime.date(2026, 12, 22), 60.7), 'KRE': (datetime.date(2026, 12, 22), 60.7), 'WAL': (datetime.date(2026, 12, 22), 60.7)}
+  SPY: Yahoo's last settled bar is 2026-12-22, Nasdaq's is 2026-12-21; registered rows ungraded
+  PASS  both routes on 12/22 -> graded on 12/22
+  PASS  Yahoo dropped 12/22 for every ticker -> ungraded
+  PASS  Nasdaq down -> ungraded
+  PASS  Nasdaq behind Yahoo -> ungraded
+  PASS  no registered level is also a live-quote row
+  selftest: 17/17 pass

@@ -1,0 +1,17 @@
+read 2026-12-24 16:19:36 ET
+KRE 12/15 HTTP 200 rows 1
+KRE   11/30 89801762  12/15 103524635  chg +15.3%  days to cover 3.56
+FLG   11/30 46778936  12/15 54162280  chg +15.8%  days to cover 6.73
+EGBN  11/30 3237754  12/15 3471883  chg +7.2%  days to cover 9.32
+AMTB  11/30 2184004  12/15 2333478  chg +6.8%  days to cover 6.35
+VLY   11/30 53206833  12/15 55300242  chg +3.9%  days to cover 5.93
+OZK   11/30 17709938  12/15 18052297  chg +1.9%  days to cover 11.36
+WAL   11/30 4938329  12/15 5086420  chg +3.0%  days to cover 3.41
+SSB   11/30 3270406  12/15 3698319  chg +13.1%  days to cover 3.21
+BKU   11/30 4186559  12/15 4488648  chg +7.2%  days to cover 4.69
+SBCF  11/30 4696930  12/15 5170895  chg +10.1%  days to cover 5.75
+ZION  11/30 5638324  12/15 6639431  chg +17.8%  days to cover 3
+MTB   11/30 5495183  12/15 5544174  chg +0.9%  days to cover 5.2
+CUBI  11/30 2733832  12/15 2821051  chg +3.2%  days to cover 4.97
+CFG   11/30 16928912  12/15 16726440  chg -1.2%  days to cover 3.29
+HBAN  11/30 55293039  12/15 70213637  chg +27.0%  days to cover 1.97

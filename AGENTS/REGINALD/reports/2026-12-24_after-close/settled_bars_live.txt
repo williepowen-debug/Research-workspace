@@ -1,0 +1,56 @@
+Thu Dec 24 16:19:16 EST 2026
+KRE settled closes, last 10 sessions on either route: Yahoo daily bar vs Nasdaq historical:
+  2026-12-10    63.75   nasdaq    63.75   agree
+  2026-12-11    62.54   nasdaq    62.54   agree
+  2026-12-14    61.55   nasdaq    61.55   agree
+  2026-12-15    60.24   nasdaq    60.24   agree
+  2026-12-16    60.54   nasdaq    60.54   agree
+  2026-12-17    61.33   nasdaq    61.33   agree
+  2026-12-18    61.19   nasdaq    61.19   agree
+  2026-12-21    60.70   nasdaq    60.70   agree
+  2026-12-22    60.61   nasdaq    60.61   agree
+  2026-12-23    61.01   nasdaq    61.01   agree
+  2026-12-24  NOT GRADED — today's bar (61.54) — not settled; today is never settled here
+rc 0
+Thu Dec 24 16:19:17 EST 2026
+WAL settled closes, last 10 sessions on either route: Yahoo daily bar vs Nasdaq historical:
+  2026-12-10    63.02   nasdaq    63.02   agree
+  2026-12-11    61.65   nasdaq    61.65   agree
+  2026-12-14    61.19   nasdaq    61.19   agree
+  2026-12-15    59.53   nasdaq    59.53   agree
+  2026-12-16    60.75   nasdaq    60.75   agree
+  2026-12-17    62.31   nasdaq    62.31   agree
+  2026-12-18    62.37   nasdaq    62.37   agree
+  2026-12-21    62.88   nasdaq    62.88   agree
+  2026-12-22    62.27   nasdaq    62.27   agree
+  2026-12-23    62.76   nasdaq    62.76   agree
+  2026-12-24  NOT GRADED — today's bar (63.94) — not settled; today is never settled here
+rc 0
+Thu Dec 24 16:19:19 EST 2026
+HBANL settled closes, last 10 sessions on either route: Yahoo daily bar vs Nasdaq historical:
+  2026-12-10    24.63   nasdaq    24.63   agree
+  2026-12-11    24.25   nasdaq    24.25   agree
+  2026-12-14    23.99   nasdaq    23.99   agree
+  2026-12-15    23.82   nasdaq    23.82   agree
+  2026-12-16    24.54   nasdaq    24.54   agree
+  2026-12-17    24.47   nasdaq    24.47   agree
+  2026-12-18    24.58   nasdaq    24.58   agree
+  2026-12-21    24.95   nasdaq    24.95   agree
+  2026-12-22    24.91   nasdaq    24.91   agree
+  2026-12-23    24.98   nasdaq    24.98   agree
+  2026-12-24  NOT GRADED — today's bar (25.01) — not settled; today is never settled here
+rc 0
+Thu Dec 24 16:19:20 EST 2026
+OZKAP settled closes, last 10 sessions on either route: Yahoo daily bar vs Nasdaq historical:
+  2026-12-10    14.46   nasdaq    14.46   agree
+  2026-12-11    14.47   nasdaq    14.47   agree
+  2026-12-14    14.33   nasdaq    14.33   agree
+  2026-12-15    14.35   nasdaq    14.35   agree
+  2026-12-16    14.23   nasdaq    14.23   agree
+  2026-12-17    14.15   nasdaq    14.15   agree
+  2026-12-18    14.11   nasdaq    14.11   agree
+  2026-12-21    14.08   nasdaq    14.08   agree
+  2026-12-22    14.13   nasdaq    14.13   agree
+  2026-12-23    14.02   nasdaq    14.02   agree
+  2026-12-24  NOT GRADED — today's bar (13.99) — not settled; today is never settled here
+rc 0
