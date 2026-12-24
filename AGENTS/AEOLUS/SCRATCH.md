@@ -8,7 +8,7 @@
 **Maintain first-class tracking on MAJOR RIVER water shortages — especially where they affect SHIPPING / TRADE.** Will confirmed C6 water stays inside AEOLUS (no standalone agent for now) AND named the river→navigation→freight nexus as a priority. Coverage split: **C5 = river NAVIGATION→freight** (Rhine, Mississippi/Ohio; the "affects shipping/trade" leg; current score in STATUS); **C6 = water ALLOCATION** (Colorado reservoirs/shortage-tiers/hydropower). Keep a standing scan on the major navigable trade rivers: **Rhine, Mississippi/Ohio, Yangtze, Danube, Paraná** + Panama chokepoint. An empty river read is a gap to close (the #1 guard applies to this watch).
 *(August trade lines resolved 8/12 → `archive/SCRATCH_ARCHIVE_2026-11-23_august-trade-lines.md`. No live trade instruction stands here; TRADE.md row 1 = not armed.)*
 
-## 🔴 NEXT SESSION — START HERE (2026-12-24 09:47 ET, boot on Will's launch, Claude Code Opus 5.6)
+## 🔴 NEXT SESSION — START HERE (CLOSED 2026-12-24 11:29 ET on Will's word; boot, three workers, WQ-980 A encoded; Claude Code Opus 5.6)
 
 1. **After 12/25 (D:L1788, ~12/26):** grade the West Coast highs on complete-day data against the 12/21 odds as published (SoCal ~80%, SF ~15%, Arena Cove ~5%). Mid-event it looks like a miss (KB-433): I carried a one-week mean excess forward as if it would persist. Write that lesson at the grade.
 2. **12/30:** C3 window, `scripts/c3_winter_grade.py <cache dir>`. **12/31:** AEO-10; its in-window search is logged (min 1,037.16, KB-434), the closing read covers 12/23 through 12/31.
