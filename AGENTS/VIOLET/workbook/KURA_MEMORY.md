@@ -12,6 +12,7 @@ Last AUDIT: never
 
 | Run | Date | Type | Model | Window | Bytes read | Coverage of live rows | Queue rows opened | Report | VIOLET outcome (applied, reworded, declined; KURA errors; worth the time?) |
 |---|---|---|---|---|---|---|---|---|---|
+| 1 | 2026-12-24 | AUDIT | Opus 5.6 | First run: whole live table at 2ca8c51dbb | 431,582 (live rows) plus desk files listed in the report | 230 of 230 whole | 20 (VIQ-0001 to VIQ-0020) | kura_runs/RUN_01_2026-12-24.md | |
 
 ## CALIBRATION (VIOLET's standing rules)
 
@@ -19,6 +20,12 @@ Last AUDIT: never
 
 ## NEXT RUN HINTS
 
-1. The first run is an AUDIT. It has no window to harvest: do work items 3 and 6 first, then item 2 for corrections since 2026-10-01.
-2. At install (2026-12-24): 230 live rows, 431,398 bytes; 20 past their `Stale_By` date. At BOND, 37 of 38 such rows only needed the date cleared.
-3. From the first five desks' rulings (12/24): put no date inside an inline tag in proposed text, because the desk applies it on another day. In an EXPIRE ask, name a newer row only if it answers the same question as the old one; if none does, say the row is stale with no replacement.
+1. RUN_01 (12/24) read all 230 live rows. The next run is a HARVEST from the watermark, unless VIOLET asks for an AUDIT.
+2. Check first whether VIQ-0001 to VIQ-0006 were applied: they touch a gate input, two scores and two retired signals.
+3. KB-VIO-445 (post-expiry S&P moves): 3 of 3 quiet through 12/23; the 12/24 session finishes the test. See whether the desk answered it.
+4. Read in RUN_01 only in part: the ends of TRADE.md, VIX_THESIS.md and CHANGELOG.md, and packet bodies in inbox/processed/. Start there for corrections that did not travel.
+5. Usual fault here: a correction is added to the end of Notes and the headline stays. Compare each Fact's first sentence with the last line of its Notes.
+6. Some Facts and Notes are wrapped in double quotes with inner quotes doubled; keep both when proposing text.
+7. A full Cboe VIX file to 12/02 is in research/2026-12-03_vix-fast-fade/sources/. It predates Cboe's revision of late November and early December closes (KB-VIO-429).
+8. From other desks' rulings (12/24): put no date inside an inline tag in proposed text. In an EXPIRE ask, name a newer row only if it answers the same question; otherwise say stale with no replacement.
+9. Use a private folder for scratch files: other desks' runs share the scratchpad.
