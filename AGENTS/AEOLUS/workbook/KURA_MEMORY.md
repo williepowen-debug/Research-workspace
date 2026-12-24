@@ -12,6 +12,7 @@ Last AUDIT: never
 
 | Run | Date | Type | Model | Window | Bytes read | Coverage of live rows | Queue rows opened | Report | AEOLUS outcome (applied, reworded, declined; KURA errors; worth the time?) |
 |---|---|---|---|---|---|---|---|---|---|
+| 01 | 2026-12-24 | AUDIT | Opus 5.6 | first run, whole table at b6f0e5a119 | 397,799 (live rows) | 278 of 278 | 20 (AEQ-0001 to 0020) | `kura_runs/RUN_01_2026-12-24.md` | |
 
 ## CALIBRATION (AEOLUS's standing rules)
 
@@ -19,6 +20,10 @@ Last AUDIT: never
 
 ## NEXT RUN HINTS
 
-1. The first run is an AUDIT. It has no window to harvest: do work items 3 and 6 first, then item 2 for corrections since 2026-10-01.
-2. At install (2026-12-24): 278 live rows, 397,799 bytes; 107 past their `Stale_By` date. At BOND, 37 of 38 such rows only needed the date cleared.
-3. From the first five desks' rulings (12/24): put no date inside an inline tag in proposed text, because the desk applies it on another day. In an EXPIRE ask, name a newer row only if it answers the same question as the old one; if none does, say the row is stale with no replacement.
+1. Run 1 was the AUDIT. Next is a HARVEST from the watermark: check first that each ruled ask was applied as written.
+2. Most errors here have one cause: a ruling or correction gets its own new row, and the older row keeps its old headline. For each new RULING, CORRECTION or "Supersedes" row, open the rows it names.
+3. Many rows put the headline in Entity and the detail in Fact; some do the reverse. Check which field holds the text before quoting it.
+4. Due soon: C6 band and Gatun level (2027-01-01), AEO-17 print (early January), WASDE (about 01-12), AEO-03 and the January 24-Month Study (01-15), AEO-02 (early February). Each will leave older rows behind.
+5. Most weather rows (St. Johns, Memphis, tides) carry a review date about a week out, so they expire in batches. Clear the date on an observed peak; mark a forecast STALE.
+6. Not opened in run 1: most `sources/` files, `VX.tsv` before 2026-08-21, the first half of `CLAUDE.md`.
+7. Put no date inside an inline tag in proposed text. In an EXPIRE ask, name a newer row only if it answers the same question; if none does, say "no replacement".
