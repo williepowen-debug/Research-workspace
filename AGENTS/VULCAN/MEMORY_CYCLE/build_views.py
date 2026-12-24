@@ -49,9 +49,16 @@ with open(out, "w", encoding="utf-8", newline="") as f:
     w.writerow(hdr + ["source_file", "match"]); w.writerows(facts)
 print(f"S2_FACTS.tsv: {len(facts)} rows ({sum(r[-1]=='channel-S2' for r in facts)} channel-S2, {sum(r[-1]=='keyword' for r in facts)} keyword) from {', '.join(src)}")
 
+FORM = {"id": "ID", "made": "Date_Made", "prediction": "Prediction", "resolve_date": "Resolve_By", "status": "Status",
+        "conf_tier": "Confidence", "if_falsified": "If_Falsified_Action", "criteria": "Resolution_Criteria", "resolution": "Outcome"}
 preds, src, hdr = [], [], None
 for p in sorted(glob.glob(os.path.join(V, "archive", "PREDICTIONS_RESOLVED_*.tsv"))) + [os.path.join(V, "workbook", "PREDICTIONS.tsv")]:
     h, b = rows(p); hdr = hdr or h
+    if "channel" not in h:  # live file, on the one form since 2026-12-23: channel and anchor sit in Notes
+        note = lambda r, k: (re.search(rf"\[{k}\] (\S+)", r[h.index("Notes")]) or ["", ""])[1]
+        b = [[note(r, c) if c in ("channel", "anchor_type") else r[h.index(FORM[c])] if c in FORM else "" for c in hdr]
+             for r in b if len(r) == len(h)]
+        h = hdr
     ci = h.index("channel")
     rel = os.path.relpath(p, V)
     sel = [r + [rel] for r in b if len(r) > ci and "S2" in r[ci]]

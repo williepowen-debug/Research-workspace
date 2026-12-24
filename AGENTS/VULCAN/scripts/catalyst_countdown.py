@@ -301,7 +301,7 @@ def collect(today, want_neighbours=True):
             if not rb:
                 continue
             d = _parse(rb)
-            pid = _pick(r, "id", "Pred_ID") or "?"
+            pid = _pick(r, "id", "Pred_ID", "ID") or "?"
             if not d:
                 warn.append(f"🔴 UNPARSEABLE resolve date on {pid}: {rb!r}")
                 continue
@@ -309,6 +309,9 @@ def collect(today, want_neighbours=True):
             if st.upper().startswith(CLOSED_STATUS):
                 continue
             anchor = _pick(r, "anchor_type", "Anchor_Type")
+            if not anchor:  # the one form (Will, 2026-12-23) keeps it in Notes as "[anchor_type] word"
+                m = re.search(r"\[anchor_type\] (\w+)", _pick(r, "Notes"))
+                anchor = m[1] if m else ""
             if anchor and anchor not in ANCHOR_ENUM:
                 warn.append(f"🟠 anchor_type {anchor!r} outside the declared enum {sorted(ANCHOR_ENUM)} — {pid}")
             if not anchor:

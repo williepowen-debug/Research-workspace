@@ -129,7 +129,7 @@ def predictions_due():
         with PREDICTIONS.open(encoding="utf-8") as f:
             reader = csv.DictReader(f, delimiter="\t")
             cols = {c.lower(): c for c in (reader.fieldnames or [])}
-            dcol = cols.get("resolve_date") or cols.get("resolves") or cols.get("resolve")
+            dcol = cols.get("resolve_by") or cols.get("resolve_date") or cols.get("resolves") or cols.get("resolve")
             scol = cols.get("status")
             if not dcol or not scol:
                 return 0, []

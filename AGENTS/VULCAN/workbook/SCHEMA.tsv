@@ -25,17 +25,18 @@ FLOW.tsv	to	String		Yes	Downstream node
 FLOW.tsv	state	String		Yes	⚠️ FREE PROSE, NOT AN ENUM despite the name. ⚠️ FLOW HAS NO date/as_of COLUMN, so a cell cannot signal its own staleness — a superseded figure must carry an INLINE never-use guard in the cell or it is not guarded at all
 FLOW.tsv	routes_to	String	Agent names, comma-separated	Yes	Which desks consume this pathway
 FLOW.tsv	as_of	Date	YYYY-MM-DD	Yes	Vintage of the `state` cell — the date it was last SUBSTANTIVELY updated. ⚠️ ADDED 2026-08-21: FLOW had NO date column for its whole life, so no row could signal its own staleness and nothing in the file would ever look old. Its own FL-VULCAN-01 cell had admitted this in prose. Adding the column immediately exposed FL-VULCAN-04 carrying a 40-day-old TSMC figure. ⚠️ Update this WHENEVER `state` changes — a fresh stamp over a stale body CERTIFIES it, which is worse than no stamp.
-PREDICTIONS.tsv	id	String	VULCAN-NN	Yes	Prediction id
-PREDICTIONS.tsv	made	Date	YYYY-MM-DD	Yes	Date registered
-PREDICTIONS.tsv	channel	Enum	S1|S2|S3|S4|S5	Yes	Channel under test
-PREDICTIONS.tsv	prediction	String		Yes	The falsifiable claim, in the LETTER it will be graded on
-PREDICTIONS.tsv	resolve_date	Date	YYYY-MM-DD	Yes	Date by which it resolves. ⚠️ Fleet-canonical name is `Resolve_By` (ZHAO); this desk keeps `resolve_date` pending the 2026-08-28 ruling — same concept, a second column would be duplicate state
-PREDICTIONS.tsv	anchor_type	Enum	calendar|publication|market|mixed	Yes	What the resolve date's GRADEABILITY is anchored to, i.e. WHAT CAN SLIP. `publication` = a third party must publish before this can be graded
-PREDICTIONS.tsv	status	Enum	OPEN|HIT|MISS|HIT-NOFIRE|MISS-DOWNGRADE|FALSIFIED|VOID	Yes	⚠️ ONE TOKEN — a Status reading `OPEN — GRADED 7/16` matches no filter and hides the row
-PREDICTIONS.tsv	conf_tier	Enum	EMPIRICAL|PROVISIONAL|ASSUMPTION	Yes	Confidence at registration. Never edited after grading
-PREDICTIONS.tsv	if_falsified	String		Yes	The action owed if this fails — decided IN ADVANCE
-PREDICTIONS.tsv	criteria	String		Yes	Resolution rule. ⚠️ Never re-worded to make a row pass [L-11(b)]
-PREDICTIONS.tsv	resolution	String		No	Outcome + post-mortem. FROZEN once written — a graded row is a calibration artifact
+PREDICTIONS.tsv	ID	String	VULCAN-NN	Yes	Prediction id
+PREDICTIONS.tsv	Date_Made	Date	YYYY-MM-DD	Yes	Date registered
+PREDICTIONS.tsv	Prediction	String		Yes	The falsifiable claim, in the LETTER it will be graded on
+PREDICTIONS.tsv	Confidence	String		Yes	Probability first, dated (e.g. 35% [2026-12-28]); the tier word may follow. Rows from before 2026-12-24 may carry only the tier. A graded row is never edited
+PREDICTIONS.tsv	Timeframe	String		No	The window in words
+PREDICTIONS.tsv	Resolve_By	Date	YYYY-MM-DD	Yes	Date by which it resolves (was resolve_date until 2026-12-23)
+PREDICTIONS.tsv	Resolution_Criteria	String		Yes	Resolution rule. ⚠️ Never re-worded to make a row pass [L-11(b)]
+PREDICTIONS.tsv	Status	Enum	OPEN|HIT|MISS|NO-VERDICT|VOID|STUCK	Yes	⚠️ ONE TOKEN — a Status reading `OPEN — GRADED 7/16` matches no filter and hides the row
+PREDICTIONS.tsv	Date_Resolved	String	YYYY-MM-DD	No	Date graded
+PREDICTIONS.tsv	Outcome	String		No	Outcome + post-mortem. FROZEN once written — a graded row is a calibration artifact
+PREDICTIONS.tsv	If_Falsified_Action	String		Yes	The action owed if this fails — decided IN ADVANCE
+PREDICTIONS.tsv	Notes	String		Yes	Everything else. Two labels are read by scripts and are required on every row: "[channel] S1" to S5 = Channel under test; "[anchor_type] calendar|publication|market|mixed" = What the resolve date's GRADEABILITY is anchored to, i.e. WHAT CAN SLIP. `publication` = a third party must publish before this can be graded
 S2_SERIES.tsv	asof_utc	Timestamp	ISO-8601 Z	Yes	Run timestamp — the CONTENT vintage boot.py leg 3 reads (never mtime)
 S2_SERIES.tsv	trade_date	Date	YYYY-MM-DD	Yes	Equity session the cross-section prices
 S2_SERIES.tsv	ddr5_spot_avg	Float		Yes	DDR5 spot session average, USD. `ERR:` prefix on failure — never blank, never carried forward
