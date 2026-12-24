@@ -9,6 +9,13 @@
 - Drained WALTER 007, 008, 011, 012; receipted COR-20261224-07; answered 011 (no new lines); packet to WALTER. 1c not run (forecast levels, one desk told directly).
 - Added owed: a published Mossy Head crest; Altha and Bloxham again Wed 12/30 (both still rising at the forecast's end, 12/29). Not pushed: push at closeout.
 
+## EVENING UPDATE, 2026-12-24 16:54 to 16:58 ET (Will: "make sure we are caught up with everything"; session still OPEN)
+
+- Swept floods, condo, insurance, Amendment 3, banks, housing, labor. Evidence § BF; KB ML-CORAL-280 to -284. Concord raised to 43.9 ft (major 44, Sun 12/27 01:00).
+- Corrected own errors: "no rating action found" (Moody's affirmed Jacksonville) and Hernando −29 (over 50).
+- Drained WALTER 020. Packet to WALTER on Concord.
+- Owed: Moody's release at source; rule 61B-22.005 current text; Concord peak by Sun 12/27 (read Mon 12/28). Closeout checks and push still to run.
+
 ## CHANGES SINCE 12/23 (what the world did)
 
 - The Panhandle rain moved into the rivers; crests Friday to Monday. Bruce forecast 19.8 ft, NWS major 20.0. No declaration, no home count.

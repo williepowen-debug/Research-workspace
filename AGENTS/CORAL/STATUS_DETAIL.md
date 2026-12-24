@@ -3002,9 +3002,53 @@ Miami-Dade condo, HOMER's read of the same release: 13.1 months (Oct 12.7), 788 
 
 **next line:** **Next (dates → `CALENDAR.md`; boot.py lists every open row by urgency):** **12/17** FL Realtors Nov re-check + D:L1404 piece 3 · **12/23** MSI #20 · **12/31** SIRS, CORAL-03 and -04 · **1/1** Citizens flood mandate · **first January session** FLOOD RE-SIZE 2 · **1/14** FL Realtors Dec. Full line → § AZ0.
 
+## BF. 2026-12-24 (Thu, 16:54 ET on) — CORAL desk session: Will's Florida news catch-up — evidence
+
+### BF1. Panhandle rivers (NWPS gauge metadata and `stageflow`, 16:54 ET; NWS Tallahassee warnings 16:18 ET; provisional). Supersedes § BE1's levels for the Ochlockonee; the rest unchanged
+
+| Gauge | Observed | Forecast max | NWS major | Change from § BE1 |
+|---|---|---|---|---|
+| Ochlockonee nr Concord | 35.30 (15:45) | **43.9 Sun 12/27 01:00** (issued 16:13) | 44, homes flood along CR 12 | was 41.4 |
+| Ochlockonee nr Havana | 22.73 | 32.3 Sun 13:00 | 35; structures approached at 33 | was 30.5 |
+| Ochlockonee nr Bloxham | 18.56 | 23.7 Mon 13:00 | 27; unelevated homes from 23 | was 21.6, now crests inside the forecast |
+| Shoal nr Mossy Head | none since 12.63, 11:30 12/23 (USGS 02368500 also returns no data) | 21.93 Thu 13:00 | 20 | same, crest UNKNOWN |
+| Shoal nr Crestview | 9.96 | 13.0 Fri 19:00 | 15; homes begin 13 | same |
+| Choctawhatchee nr Bruce | 10.79 | 19.7 Sat 19:00 | 20.0 | same |
+| Choctawhatchee at Caryville | 14.47 | 17.9 Fri 19:00 | 20 | same |
+| Chipola nr Altha | 19.85 | 26.0 Tue 07:00, end of forecast | 30; homes from 23 | same |
+| Apalachicola nr Blountstown | 16.06 | 21.5 Mon | 26 | not in § BE1's text |
+
+No gauge of 185 in the box observes major ⇒ no event row (FLOOD_EVENTS § 1b). NWS says Concord "approaches the flood of record"; NWPS lists 45.71 (2008) as the record and 44.71 (2009), 43.1 (2013) after it. OpenFEMA 16:54 ET: newest Florida declaration still DR-4957 (11/26). Rescue: two people from a vehicle, Lake Ella Road, Dorcas, Okaloosa, ~20:00 Wed (WJHG 12/24); no home damage reported. Three searches: no evacuation order, shelter or home count found (weak evidence).
+
+### BF2. Local government money
+
+- **CORRECTION to CORAL's "no rating action found" (12/17, 12/23):** Moody's affirmed Jacksonville's Aa2 (special revenue and Better Jacksonville bonds), reported 12/04 (The Florida Press, page read; Florida Politics original returned 402; Moody's release NOT read, action date and outlook NOT stated; one search found no second page). Downgrade trigger named: cash and fund balance falling out of line with Aa medians. Still no downgrade or outlook cut found.
+- Fitch: comment only; will look harder at the governments under most pressure and wants more cash held. Sarasota and Manatee keep its top rating; Sarasota met Moody's in November, no outcome reported (Suncoast Searchlight 12/04). Fitch and S&P (June, September) warn of weaker credit quality (Florida TaxWatch 12/03).
+- **Fees:** special assessments or fees came up in 139 of 897 meetings of 103 local governments since 11/03; 24 municipalities adopted intent resolutions, 7 refused or pulled them; the resolution must pass before 1/01 (News Service of Florida 12/21). Titusville voted no; Cocoa Beach 5-0 yes; Pinellas and Hillsborough pulled back. An assessment is not a property-value tax, so the homestead exemption does not shield an owner: condo owners included (CORAL inference).
+- **Jobs (Newsweek 12/24, read):** Hernando preliminary budget cuts **over 50** posts; the −29 CORAL carried is its library (14) and parks (15) subset. Clearwater 134 weighed; Oviedo ~71 of ~320; Manatee 134 and Sarasota ~250 vacancies frozen; Osceola ~$92M of projects postponed.
+- Limits on new fees: DeSantis says leaders agree; Senate and House leaders put it in the March session (Orlando Sentinel 12/08).
+
+### BF3. Read and not moving anything
+
+- South Florida mass-layoff notices 2026: 7,573 workers, Spirit 4,118 of them (South Florida Business Journal via CiberCuba 12/19); the article's own Spirit site figures sum lower (3,261). No prior-year regional figure.
+- Bank deals: OptimumBank to buy Florida Bancshares (First National Bank of Pasco), $13.5M cash plus 1,423,445 shares, 12/17; Atlanticus to buy Axiom Bancshares, Orlando, at book, $87.2M at 9/30 (search summary). No credit content.
+- Homeowner cover shrinking to actual cash value: attorneys' view, no count (FOX 13 12/23).
+- Reserve rule 61B-22.005 amended effective 10/04/2026, funding to match the latest SIRS: a vendor's account (FPAT 10/08). The one legal copy read is an older text (history ends 2002) ⇒ NOT CONFIRMED.
+- Condo buildings: one search for a December evacuation, receivership or bankruptcy returned only 2021–22 items: search-poor, not a clean negative.
+
+### BF0. Rotated from STATUS 2026-12-24 evening, verbatim
+
+**header:** **Last Updated:** 2026-12-24 14:28 ET (Thu, desk session, WALTER drain). Mossy Head raised to major with a silent gauge; Crestview homes in the forecast; no event row, no new line. No colour, gate or score moved. Prior header → § BE0.
+
+**flooding row:** | Coastal flooding + fall rain | Ledger `workbook/FLOOD_EVENTS.tsv`: FL-FLOOD-2026-11 OPEN, last sized 12/10 (**~6,400 homes (3,300–10,700), ~$0.4B ($0.13–1.1B)**, one figure with AEOLUS); St. Johns easing, no line near (12/24). **Panhandle WATCH, no event row (NWPS 14:27 ET 12/24; NWS 14:15): Shoal near Mossy Head raised to MAJOR, crest ~21.8 ft this afternoon (major 20; nearly all Plantation Lane homes flood at 22), but its gauge has been silent since 11:30 12/23, so no major stage is OBSERVED.** Shoal at Crestview fc 13.0 Fri (homes begin); Choctawhatchee near Bruce fc 19.7 Sat (major 20.0; some homes from 16–17), Caryville 17.9 Fri; Ochlockonee near Concord fc 41.4 Sun (homes 44); Chipola near Altha 26.0 Tue, still rising at forecast end. No declaration, no home count. Flood cover on homes: Okaloosa 10.1%, Walton 15.8%, Washington 0.9% (FEMA 11/18). Evidence § BE1 | 🟡 |
+
+**state fiscal row:** | **State fiscal (9)** | **Amendment 3 certified 11/17, ~62% yes, as reported (secondaries; state hosts a stop).** Local revenue (REC 7/10): **−$4.93B FY27-28 · −$11.83B recurring**. County commissions, first year: Brevard **−$67.6M** · Seminole **−$75.1M** · Volusia **−$91.4M**, about double when recurring. **Vote rule (s.200.065(5)(a), PRIMARY): a rate reset to last year's dollars needs a simple majority; growth above needs two-thirds or more (INFERRED for this exemption)** ⇒ tax shift to non-homestead condos (~$270–320 a year) as likely as cuts. Draft bills carry no fee ban; Legislature 3/2/2027. **Local cuts in many places, some done, some only proposed, some before the vote (Newsweek 12/18; reworded 12/24, § BD4):** done: Miami Shores 155 → 148, Wakulla −24 by attrition, Sumter closing 2 libraries; proposed: Osceola 100–150 posts, Hernando −29, Palm Beach County rate +5.9%; Palm Coast buyouts offered. **Storm plus tax cut: Santa Rosa, Volusia, Seminole most exposed, yet dry Marion is thinner (loss 254% of its cushion): the tax cut is the driver, § BD2.** No rating action found (12/17). Donalds (R) governor from 1/5/2027. Evidence § BA2; prior row → § BA0 | 🟠 |
+
+**bottom line:** **12/24 (Panhandle floods, afternoon):** the worst spot is now the Shoal River near Mossy Head (Walton): NWS forecasts major flooding there this afternoon, and nobody can read the gauge. Homes near Crestview join the forecast for Friday evening; crests run to Tuesday 12/29 or later. **It does not reach insurers, banks or bonds on anything found:** rural river homes, little flood cover, no declaration, no damage count; what Wednesday's flash flood did around Fort Walton Beach is still UNKNOWN. Forward (unscored): Mossy Head confirmed at or above 20 ft once a gauge record or NWS/USGS crest is published ~80%; Bruce observed at or above 20.0 by Mon 12/28 ~50%; Concord at 44 ~5% (was ~3%); a declaration naming a Panhandle county for this storm by 1/31/2027 ~20% (unchanged).
+
 ## BE. 2026-12-24 (Thu, 14:26 ET on) — CORAL desk session with Will: boot, WALTER 007, 008, 011, 012 — evidence
 
-### BE1. Panhandle rivers, afternoon re-read (NWPS gauge metadata and `stageflow`, 14:27 ET; NWS warnings on api.weather.gov; provisional). Supersedes § BD1's levels; § BD1's impact lines stand
+### BE1. [OCHLOCKONEE LEVELS SUPERSEDED 16:54 ET → § BF1] Panhandle rivers, afternoon re-read (NWPS gauge metadata and `stageflow`, 14:27 ET; NWS warnings on api.weather.gov; provisional). Supersedes § BD1's levels; § BD1's impact lines stand
 | Gauge | Observed (ET 12/24) | Forecast crest | Issued | NWS major | Change since 08:39 |
 |---|---|---|---|---:|---|
 | **Shoal near Mossy Head (MHDF1; Walton)** | **none since 12.63 at 11:30 12/23** | **21.93, 13:00 today** (NWPS); 21.8 "this afternoon" (NWS warning 14:15 ET, "changed from Moderate to Major") | 14:06 12/24 | **20** | 18.91 → 21.93. At 20 numerous Plantation Lane residences flood; at 22 nearly all. History: 25.65 (Sept 2020), 24.73 (1989) |
