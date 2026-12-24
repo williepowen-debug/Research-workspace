@@ -83,7 +83,9 @@ PAST_RETENTION_MIN = 10
 PAST_RETENTION_MAX = 120
 DATE_CLASS_ENUM = {"confirmed", "external", "estimated", "modeled"}
 ANCHOR_ENUM = {"calendar", "publication", "market", "mixed"}
-CLOSED_STATUS = ("HIT", "MISS", "RESOLVED", "CONFIRMED", "FALSIFIED", "VOID")
+# Closed words of the one prediction form (HIT, MISS, NO-VERDICT, VOID) plus the older words this desk used.
+# STUCK is deliberately absent: that call is not closed, so it stays listed until it is graded or voided.
+CLOSED_STATUS = ("HIT", "MISS", "NO-VERDICT", "RESOLVED", "CONFIRMED", "FALSIFIED", "VOID")
 # Terminal STATE tokens on rows OTHER desks own (PROME DOCKET state cell; neighbours' status /
 # state / priority cells). ADDED 2026-10-15: both legs ignored state, so resolved rows re-surfaced
 # every boot as "RECENTLY FIRED — SWEEP NOW" (4 of 6 on 10/15) — noise on the one leg the charter
