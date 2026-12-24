@@ -3,7 +3,7 @@
 
 *How stress moves through the Florida system to regional bank balance sheets.*
 
-Last real data refresh: 2026-10-29 (coral-1029pm — added the federal disaster-cost-shift pathway below with today's state; the earlier pathways are mechanism text dated in place, last reviewed 2026-07-21; live levels → STATUS.md).
+Last real data refresh: 2026-12-24 (federal disaster-cost pathway only; before that 2026-10-29: coral-1029pm — added the federal disaster-cost-shift pathway below with today's state; the earlier pathways are mechanism text dated in place, last reviewed 2026-07-21; live levels → STATUS.md).
 
 ---
 
@@ -451,5 +451,6 @@ Federal posture: states carry more of disaster cost (POLITICO 10/20, PRESS-ORIGI
 
 **Does NOT touch:** Citizens or FHCF claims-paying (FEMA pays no insured loss). FHCF Oct 2026: $22.26B vs $17B; 2027-28 $24.13B absent a covered event.
 **State 10/29:** first live test = Isaias, **DR-4955-FL approved 10/27 — PA A–G in all 15 requested counties, IA in none of 8, HM not designated, cost share unpublished** (OpenFEMA 10/29 18:54Z; no Federal Register notice). ⚠️ The IA gap is not evidence of the posture: FEMA's ordinary factors predict the same result when uninsured home damage is small (insured FL ~$582M at 10/15).
+**State 12/24:** household aid was later added in all 8 counties (deadline 1/09/2027) and the federal share is 75.00% on the projects obligated. State fund $163.1M at 9/1, a further $240M transfer before the commission 9/11; the $1.5B deficit by 6/2027 is a worst case; state reserves ~$16.2B ⇒ slow help, not an empty state. Storm-hit counties are not thinner than dry ones against Amendment 3 (STATUS_DETAIL § BD2, BD3).
 **Speed:** policy-paced (Hamilton: changes "in the next six months", 10/20). **Status:** fiscal amplifier on the cost stack, NOT a bank-bridge leg. **Watch:** DR-4955 FR notice (cost share), any IA amendment, 11/3 ballot (Amendment 3; HJR 5019 BSF cap 10%→25%), weekly FEMA FR notices to ~4/20/27. Full exposure table → `research/2026-10-21_L784_fema-cost-shift-florida.md` §§ 3, 7, 8.
 

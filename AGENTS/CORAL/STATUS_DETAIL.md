@@ -3002,6 +3002,66 @@ Miami-Dade condo, HOMER's read of the same release: 13.1 months (Oct 12.7), 788 
 
 **next line:** **Next (dates → `CALENDAR.md`; boot.py lists every open row by urgency):** **12/17** FL Realtors Nov re-check + D:L1404 piece 3 · **12/23** MSI #20 · **12/31** SIRS, CORAL-03 and -04 · **1/1** Citizens flood mandate · **first January session** FLOOD RE-SIZE 2 · **1/14** FL Realtors Dec. Full line → § AZ0.
 
+## BD. 2026-12-24 (Thu, from 08:38 ET) — coral-floods-a29: PROME prome-a29 follow-up on WALTER SIG-W-20261224-003; inbox 1 top-level + 12 WALTER — evidence
+
+### BD1. Panhandle rivers (NWPS per-gauge `stageflow` and flood metadata, read 08:39 ET 12/24; NWS Tallahassee and Mobile warnings and the Tallahassee forecast discussion of 05:50 ET; all provisional)
+Times ET. "Issued" is the forecast's own issue time.
+| Gauge | Observed | Forecast crest | Issued | NWS major | What the NWS impact table says |
+|---|---|---|---|---:|---|
+| **Choctawhatchee near Bruce (BRUF1; Walton, Washington)** | 10.38, 07:45 12/24 | **19.8, from 19:00 Sat 12/26, flat into Mon 12/28; 19.4 at 19:00 Mon** | 20:29 12/23 | **20.0** | 16 to 17: homes not elevated begin to flood · 18: more, plus "a few residences" · **19: several on BH Reddick Road, access severely restricted** · 20: multiple there, and Choctaw Road (Washington) begins · 21 to 22: spreads |
+| **Ochlockonee near Concord (CONF1; Gadsden, Leon)** | 34.0, 07:45 12/24 | 36.9 early Fri 12/25, dip to 36.1, then **40.7 from 13:00 Sun 12/27 to early Mon** | 21:37 12/23 | 44.0 | 36: access to homes on the Leon side restricted · 38.5: County Highway 12 may close · **44: homes flood** |
+| Choctawhatchee at Caryville | 12.41, 08:00 | 17.0, 01:00 Fri, holding to Sun | 20:29 12/23 | 20 | 17: water reaches CR-179; 18: several structures |
+| Chipola near Altha | 19.34, 08:00 | 25.8, 07:00 Fri; second rise to 25.3 by Mon | 20:33 12/23 | 30 | 23: houses and mobile homes begin. Record 33.55 (1926); 26.61 in Sept 2020, so not near a record |
+| Blackwater near Baker | **15.93, 08:00** | **16.0, 13:00 today (was 16.5)** | 07:53 12/24 | 24 | 16.0: some residential flooding. Came in lower and later than the 12/23 forecast |
+| Shoal near Mossy Head | **no reading since 12.63 at 11:30 12/23 on NWPS** (NWS cites 14.2 at 14:15) | 18.91, 06:00 today | 19:23 12/23 | 20 | 18: Plantation Lane homes cut off, Dallas Drive residences flooded. **Outcome UNKNOWN: gauge not reporting** |
+| Shoal near Crestview | 8.75, 07:15 | 11.8, 19:00 Fri (was 10.3) | 07:53 12/24 | 15 | 10.0 trailers and one home; 11.0 threatens Trevor Court (§ BB2) |
+| Apalachicola near Blountstown | 14.13, 08:15 | 21.4, Mon | 20:33 12/23 | 26 | boat ramp at 20 |
+
+St. Johns: Sanford 8.12 (07:30; fc 7.8 by 12/30), Astor 3.99 (fc max 4.2 Fri), Cocoa 16.49 (fc 16.2). None near a registered line.
+**Card reading corrected:** WALTER -003 calls 20.0 ft at Bruce "the level that floods homes". The table starts home flooding at 16 to 17 ft, so the 19.8 forecast already floods some homes. 20.0 is the NWS major stage.
+**Does Bruce need a registered line at 20.0? NO.** FLOOD_EVENTS.md § 1(b) already opens an event row when any Florida NWS gauge OBSERVES major stage; at Bruce that is 20.0. A second line at the same level adds nothing. NWPS keeps the observed series, so the 12/28 session can read the peak after the fact.
+**Which side of 20.0 (CORAL's inference, n=5 paired crests from the two gauges' own NWS lists, Caryville to Bruce):** 2020 15.91 to 19.85 · 1975 18.4 to 21.48 · 1998 19.63 to 22.61 · 1990 21.16 to 22.88 · 1994 23.85 to 26.76. Interpolating at the 17.0 forecast gives about 20.6. Against: 2020 was Hurricane Sally, with heavy rain on the lower river; NWS forecasters know this history; no more than 0.1 to 0.75 inch is forecast today, then dry, then under 0.25 inch Sunday. ⇒ about even odds of an observed 20.0.
+**Rule check:** no Panhandle gauge at major; OpenFEMA newest Florida declaration still DR-4957 (11/26); NFIP file still 11/16, 1,157 claims; Governor's executive-order page (read 08:4x ET) lists nothing newer than 12/21 and no order for this storm (EO 26-260 of 12/04 extends the Isaias emergency). ⇒ **no event row.** Not proof that no county has declared. Two searches found no count of damaged homes.
+**Weather:** 6 to 12 inches fell across the Panhandle, SE Alabama and SW Georgia (NWS). Lower to middle 20s F forecast Christmas night into Saturday, a hard freeze on flooded homes.
+
+### BD2. Storm damage and Amendment 3 together: CORAL's list for Will (request SIG-W-20261223-024; WALTER first pass -027 and its reports A and B)
+**Answer: no, on this measure the overlap places are not thinner than dry counties. The tax cut explains nearly all of the lasting gap; storms add a one-time cash bill.**
+| Test: first-year loss (REC 7/10) as share of unassigned general fund, 9/30/2025 audits | Share |
+|---|---:|
+| **Dry: Marion** ($78.3M against $30.8M, 8.2% of general fund spending) | **254%** |
+| **Dry: Alachua** ($50.7M against $57.9M, 24.69% of revenue) | 88% |
+| Seminole / Santa Rosa / Okaloosa / Brevard | 91% / 84% / 83% / 64% |
+Marion and Alachua audits read by CORAL (flauditor.gov, PDF pp. 23 and 32; 16 and 25); Brevard's $105.76M confirmed at p. 22; the rest WALTER's. Two dry counties, picked by WALTER's helper for size, are not a sample. ⚠️ REC counts all county levies and dependent districts, the balance is the general fund only, so every share is overstated; "unassigned" is a classification choice (Marion's total general fund balance is $111.2M).
+
+| Rank | Place | Storm bill to the government (date) | First-year / recurring loss, REC | Cushion | Steps taken | Unreimbursed |
+|---:|---|---|---|---|---|---|
+| 1 | **Santa Rosa** | Isaias debris over $100M (12/09, press) | $25.7M / $53.0M (own: $22M) | $30.4M audited; administrator says $25M | $9M cut, 23 vacant posts gone (Sept, before the vote) | $29.2M federal obligated 11/20 on a $39.0M project; not received at 12/09; since then UNKNOWN |
+| 2 | **Volusia** | November floods: >1,700 homes and businesses, ~$40.5M estimate (11/30, private and preliminary); county's own bill UNKNOWN | $91.4M / $201.1M (own general fund: $59.3M) | **$63.9M total general fund reserves** (emergency reserve $27.2M) | sheriff hiring freeze | UNKNOWN; public-assistance obligations 0 |
+| 3 | **Seminole** | 600 to 700 homes; early view tens of millions for roads and drainage plus $10M to $15M parks (12/11, press) | $75.1M / $172.3M (own general fund: ~$40M) | $82.3M (19.7%) | none decided | obligations 0 |
+| 4 | **Palm Bay** | at least $16M (11/24, third-party summary) | $22.1M / $44.5M | $40.0M at 9/30/**2024** | vehicle and capital freeze | obligations 0 |
+| 5 | **Okaloosa** | $5M to $7M debris paid (12/09); over $15M county property (10/14); this flood UNKNOWN | $19.1M / $33.7M (own: $15.4M) | $22.9M; 15.4% unrestricted against a 17% policy | hiring freeze ordered June, status unclear | none in the federal file |
+| 6 | **Brevard** | $0.9M drawn so far; total UNKNOWN | $67.6M / $146.8M | $105.8M (27.8%) | none decided | obligations 0 |
+| 7 | **Palm Coast** | emergency 11/20; no flooded home confirmed | $12.4M / $28.4M | $24.0M; proposed budget plans $13.8M | buyouts, 20% cut ordered | UNKNOWN |
+
+**Changed from WALTER's order:** Volusia above Seminole (on the counties' own general fund figures its loss is 93% of ALL reserves; Seminole's is 49% of unassigned); Okaloosa added. **Lower concern:** Walton ($58.4M, 79%), Sanford ($39.6M; Ian marina gap ~$11.8M). **Thin, no cuts found, now in this flood:** Jackson ($2.8M against $3.8M), Holmes ($0 unassigned), Washington (mostly not cash). Order is CORAL's judgment, not a score. No default, rating cut or bank link found (WALTER's searches; none run by CORAL today).
+**Settled today:** ✅ **Santa Rosa's half-cent sales tax was renewed** to 12/31/2031 (Florida Department of Revenue TIP 26A01-25, 11/20/2026, PRIMARY); about $14M to $16M a year that does not lapse on 12/31 (WEAR 9/09); infrastructure use only. ✅ **DR-4955 public assistance:** 5 projects, $146.1M, $109.6M federal; newest obligation 12/16 is a $41,207 fire-district roof, so no second Santa Rosa debris award (OpenFEMA refresh 12/17).
+
+### BD3. State disaster fund and the Isaias aid deadline (SIG-W-20261223-023, -027)
+- **Fund:** $163.1M at 9/1 was already on CORAL's path (KB ML-CORAL-142; NEXUS). The $6.5M was never carried here. Added: a further $240M transfer before the commission 9/11 (approved per CBS, via WALTER); the $1.5B deficit is the agency's worst case. State reserves ~$16.2B. Balance since 9/1 UNKNOWN. It stays on the path as slow help, not an insolvent state. WALTER read the 9/11 packet; CORAL did not re-read it.
+- **✅ Deadline 1/09/2027 covers ALL EIGHT household-aid counties:** Bay, Escambia, Gulf, Holmes, Okaloosa, Santa Rosa, Walton, Washington (OpenFEMA `lastIAFilingDate`, refresh 12/22, PRIMARY). Santa Rosa's page still showed 12/26 on 12/23. It covers Isaias damage only.
+
+### BD4. PROME/CATO wording point: accepted
+"Cuts are statewide" is withdrawn as too strong. The Newsweek roundup shows cuts done in some places and only proposed or warned in others (§ BC1), and some predate the 11/03 vote, so it does not show statewide cuts caused by Amendment 3. "Palm Coast was not first" stands. The 85% forecast is withdrawn because its event (buyouts or layoffs, tied to Amendment 3) was never defined tightly enough to grade, not because it had plainly happened.
+
+### BD0. Rotated from STATUS 2026-12-24, verbatim
+**header:** **Last Updated:** 2026-12-23 13:04 ET (Wed, midday window, closed). Panhandle flood re-read; Amendment 3 cuts corrected: many places, not first in Palm Coast. MSI #20 1-of-5 (morning). No colour, gate or score moved. Prior header → § BC0.
+
+**coastal row:** | Coastal flooding + fall rain | Ledger `workbook/FLOOD_EVENTS.tsv`: FL-FLOOD-2026-11 OPEN, last sized 12/10 (**~6,400 homes (3,300–10,700), ~$0.4B ($0.13–1.1B)**, one figure with AEOLUS). St. Johns easing (NWPS 14:15–14:30Z 12/23): Sanford 8.19 (line 9.5) · Astor 4.04 (4.5) · Cocoa 16.55 (17.2). **Panhandle flash flooding under way 12/23** (five 'considerable' warnings, to 6 in): **6–9 in near Fort Walton Beach; Blackwater at Baker fc 16.5 ft tonight (16.0 floods some homes)**, Shoal at Crestview 10.3 12/25 (10.0 trailers), Choctawhatchee fc moderate 12/27–28; no gauge at major there, no declaration ⇒ **no new event row yet**. Flood cover on homes: Okaloosa 10.1%, Walton 15.8%, Washington 0.9%, Jackson 0.5% (FEMA 11/18). Evidence § BB2 | 🟡 |
+
+**bottom line:** **12/23 (due-row wake):** the weekly seller gauge failed to re-fire again (1 of 5), and nearly every US metro fell with it, so it says nothing specific about Florida. Two facts moved the wider picture, in opposite directions. Domestic migration into Florida more than doubled to +63,565; what collapsed is immigration (−88.9%), so "residents are leaving" is the wrong story for weak demand. And the property-tax cut is already cutting local jobs and services in many places (CORRECTED 12/23: Palm Coast was not the first), which is services and jobs, not a bank or bond loss. **The bank half is unchanged: a named address (Popular first), no loss seen.** Forward (unscored): MSI re-fire confirmed by 2/28/2027 ~4% (was ~7%); a declaration naming a Panhandle county for this storm by 1/31/2027 ~20%; the ~85% on another city cutting staff is WITHDRAWN, it had already happened; Popular Q4 clean ~85% (late Jan). ⛔ No loss, bank or price conclusion. Prior line → § BB0.
+
+**next line:** **Next (dates → `CALENDAR.md`; boot.py lists every open row by urgency):** **12/30** MSI #21 · **12/31** SIRS, BKU Call Report, CORAL-03 and -04 · **1/1** Citizens flood mandate · **first January session** FLOOD RE-SIZE 2 (add the Panhandle check) · **1/14** FL Realtors Dec · **late Jan** Popular Q4 · **2/16** falsify grade. Full line → § BB0.
+
 ## BB. 2026-12-23 (Wed, from 10:35 ET) — coral-1223: PROME prome-ebe due-row wake on D:L1727 (GATE-CORAL-MSI-01 reading #20); inbox 7 top-level + 31 WALTER — evidence
 
 ### BB1. Parcl MSI reading #20 (session 200 at 15:36:37Z 12/23, browser-style client name; tile build 20261223T100906Z; bundles 20261223T101224Z)

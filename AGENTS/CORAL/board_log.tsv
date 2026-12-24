@@ -370,3 +370,15 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-23T10:40:04-05:00	SIG-W-20261223-004	noted	INBOX_WALTER	HOMER grades; South line -> ML-CORAL-262
 2026-12-23T10:40:04-05:00	SIG-W-20261223-007	acted	INBOX_WALTER	Palm Coast read at source -> ML-CORAL-259
 2026-12-23T12:15:27-05:00	SIG-W-20261223-009	acted	INBOX_WALTER	Blackwater 16.5 ft confirmed at NWPS and NWS; homes in reach, no count; no event row; STATUS_DETAIL BB2 addendum -> ML-CORAL-268
+2026-12-24T08:44:32-05:00	SIG-W-20261223-014	noted	INBOX_WALTER	Lake Lorraine water toward homes -> ML-CORAL-271
+2026-12-24T08:44:32-05:00	SIG-W-20261223-016	acted	INBOX_WALTER	Blackwater read: 15.93, fc 16.0; Mossy Head gauge silent; Chipola crest is Fri, read 12/28; no home count -> STATUS_DETAIL BD1
+2026-12-24T08:44:32-05:00	SIG-W-20261223-017	noted	INBOX_WALTER	Apalachicola at Blountstown fc 21.4 Mon, minor -> BD1
+2026-12-24T08:44:32-05:00	SIG-W-20261223-020	noted	INBOX_WALTER	Nightingale Manor foreclosure -> ML-CORAL-276
+2026-12-24T08:44:32-05:00	SIG-W-20261223-022	noted	INBOX_WALTER	Bruce superseded by 20261224-003 -> BD1
+2026-12-24T08:44:32-05:00	SIG-W-20261223-023	acted	INBOX_WALTER	corrected by -027; Jan 9 deadline covers all 8 counties (OpenFEMA) -> BD3, ML-CORAL-274
+2026-12-24T08:44:32-05:00	SIG-W-20261223-024	acted	INBOX_WALTER	ranked list built, dry-county test run -> BD2, ML-CORAL-272
+2026-12-24T08:44:32-05:00	SIG-W-20261223-026	noted	INBOX_WALTER	flight delays -> ML-CORAL-271
+2026-12-24T08:44:32-05:00	SIG-W-20261223-027	acted	INBOX_WALTER	list owned and re-ranked; Santa Rosa sales tax renewed, FEMA receipt UNKNOWN -> BD2, ML-CORAL-273, -275; COR-20261223-27 receipted
+2026-12-24T08:44:32-05:00	SIG-W-20261223-029	noted	INBOX_WALTER	Chipola and Blackwater records checked: neither near -> BD1
+2026-12-24T08:44:32-05:00	SIG-W-20261224-003	acted	INBOX_WALTER	both crests read at NWPS and logged; no new line at 20.0 (already NWS major, FLOOD_EVENTS 1b); homes flood from 16-17 ft, not 20 -> BD1, ML-CORAL-271
+2026-12-24T08:44:32-05:00	SIG-W-20261224-004	noted	INBOX_WALTER	Clearwater, Oviedo proposals -> ML-CORAL-276
