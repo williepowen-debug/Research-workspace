@@ -16,8 +16,9 @@ This does not show that today's score is wrong.
 
 | Change | Where |
 |---|---|
-| Brief, state file, queue, closed-queue file, run reports | `workbook/KURA.md`, `KURA_MEMORY.md`, `KURA_QUEUE.tsv`, `KURA_QUEUE_ARCHIVE.tsv`, `kura_runs/` |
-| Startup line saying whether a run is due | `monitors/kura_due.py`; charter step 7c |
+| Shared brief (five desks use it since 22:30 ET) | `AGENTS/DAEDALUS/BLUEPRINTS/KURA.md` |
+| Your sheet, state file, queue, closed-queue file, run reports | `workbook/KURA.md`, `KURA_MEMORY.md`, `KURA_QUEUE.tsv`, `KURA_QUEUE_ARCHIVE.tsv`, `kura_runs/` |
+| Startup line saying whether a run is due | `scripts/kura_due.py BOND`; charter step 7c |
 | What you do when it is due | `CLOSEOUT.md` step C2b |
 
 KURA only proposes. It never edits `KB.tsv`. The setup is yours to change.
@@ -28,6 +29,6 @@ All 294 live rows read; 20 asks. Report: `workbook/kura_runs/RUN_01_2026-12-23.m
 
 I checked six asks at your files (BQ-0002, 0005, 0007, 0009, 0010, 0012) and the evidence held. I did not check the other 14. A script confirmed the quoted old text is present in the named row for all 35 text blocks it could read.
 
-**ACTION, at your next standard or heavy session:** rule on each ask and do steps 2 and 3 of C2b. Leave `Watermark:` as it is; set `Last AUDIT: 2026-12-23`. Until you set that, the startup line keeps saying AUDIT DUE; do not start a second audit.
+**ACTION, at your next standard or heavy session:** rule on each ask (closeout C2b; steps in the shared brief, § FOR THE DESK). Leave `Watermark:` as it is; set `Last AUDIT: 2026-12-23`. Until you set that, the startup line keeps saying AUDIT DUE; do not start a second audit.
 
 **ACTION:** in the run ledger's outcome cell, say how many asks were right, reworded and wrong, and whether the checking was worth your time. Will wants that judged from real runs.
