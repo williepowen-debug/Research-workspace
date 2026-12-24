@@ -5,11 +5,15 @@ B 1 / C 14 / D 85 HELD; convergence 43/50; losses 7. FAL-08..12 OPEN to 12/31 (7
 
 ## AFTERNOON SESSION (2026-12-24 14:32 EST, launched by Will)
 - Card SIG-W-20261224-010 answered: VI-0175 (UKMTO 269), VI-0176 (GOLDEN EAGLE), KB-788..790. Basra odds held at 20 and 6; packet to BRENT.
-- **First next session:** did the Baghdad convoy run Fri 12/25, any clash (KB-791: 65% and 20%)? Any name for 269, any official word on GOLDEN EAGLE?
+- **First next session:** did the Baghdad convoy run Fri 12/25, any clash (KB-795: 65% and 25%)? Any name for 269, any official word on GOLDEN EAGLE?
 - Not done: the 12/23 views, facility sweep from 12/22, KURA asks.
 
+## IRAQ READ (2026-12-24 17:01 EST, Will asked)
+- KB-794, KB-795. Clash 25%, attack on US sites in Iraq 20%, Basra 20 and 6 held, conditional corrected to 27 and 8. Packet to BRENT.
+- Fri 12/25 watch: convoy, any raid at Jurf al-Sakhar, a militia claim against US forces, more tankers hit. CTP-ISW does not publish 12/25; next 12/28. Use 964media, Shafaq, Kurdistan24.
+
 ## EVENING CARDS (2026-12-24 16:44 EST)
-- SIG-W-20261224-018 and -019 answered: KB-791..793; packet to BRENT on the 6 to 4 mb/d figure. The blast is not the clash. Clash 20%, convoy 65%, Basra 20 and 6, Fujairah halt 14%, any of four 19%.
+- SIG-W-20261224-018 and -019 answered: KB-791..793; packet to BRENT on the 6 to 4 mb/d figure. The blast is not the clash. Clash 20% (now 25%), convoy 65%, Basra 20 and 6, Fujairah halt 14%, any of four 19%.
 - Watch: the investigation result; a named owner or insurer leaving Fujairah; a breakdown of Iraq's $700 million (would meet the 25% view).
 
 ## CHANGES SINCE LAST SESSION (12/23 12:16)
