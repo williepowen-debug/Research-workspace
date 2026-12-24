@@ -56,3 +56,7 @@
 ## [2026-12-22] I scheduled a forecast's required search for its resolve date, one day after the search window closed
 **What happened:** HAW-22's letter allowed CONFIRMED only with a final search between 12/15 and 12/21. My SCRATCH put that search on 12/22 at four sessions inside the window (12/15, 12/16, 12/19, 12/21), repeating the letter's dates in the same line. No candidate was found on 12/22, and the row still ended NO-VERDICT.
 **Rule:** the NEXT SESSION entry for a forecast carries the search's own last allowed date, not the resolve date. If a session falls inside a search window, run the search in that session. HAW-23..26 need theirs ON 2026-12-31, late ET.
+
+## [2026-12-24] I classed a refusal by its status code, and asked a refusing site five times in one command
+**What happened:** (1) On 12/21 I logged presidency.ro's 503 as "a server error, not a site stop". The page body was a bot challenge, so it was a stop. (2) On 12/24 one loop asked www.eia.gov for five files; all five returned 403. BRENT's SCRATCH had recorded the same refusal on 12/23. The rule allows one try.
+**Rule:** read the body of an error page before classing it. Before a scripted download, search the owner desk's SCRATCH for that host, request ONE file, and continue only if it answers.

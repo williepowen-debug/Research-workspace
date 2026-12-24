@@ -8,10 +8,10 @@
 >
 > **Purpose:** one page that answers, for every live claim this desk owns, **"what would have to be observed for this to be WRONG, by when, measured with what instrument."** Content spec inherited from the frozen `workbook/EXIT_PROTOCOL.md` §F4 (FLOW-19 kill criteria · FLOW-20 fire criteria · the transit-decomposition falsifier · per-row dormant-book promotion gates).
 >
-> ⚠️ **THIS SURFACE IS DERIVED AND THEREFORE ROTS AT THE CADENCE OF ITS REGENERATION, NOT ON ITS OWN** (`LESSONS.md` 2026-07-25 item 2). **Refreshed: 2026-12-22, CUBA row added and IRAQ read only (HAW-22 closed NO-VERDICT)** (prior 12-19, 12-16, 12-15, 12-05, 12-04, 12-01, 11-29, 11-27, 11-26, 11-20, 11-18, 11-11, 11-09, 11-06, 10-29, 10-25, 10-10, 09-28, 09-18, 09-16). **October21 (catch-up after 11 dark days, plus three PROME passes; no mark/band/letter moved; rows re-read this pass: §1 reading, §4 VEN/TWN/TWNMIL/IRAQ mark cell/TRADE-02/CODIF, §6 not re-read):**
+> ⚠️ **THIS SURFACE IS DERIVED AND THEREFORE ROTS AT THE CADENCE OF ITS REGENERATION, NOT ON ITS OWN** (`LESSONS.md` 2026-07-25 item 2). **Refreshed: 2026-12-24, N6, K1, K2 and IRAQ read only** (prior 12-22, 12-19, 12-16, 12-15, 12-05, 12-04, 12-01, 11-29, 11-27, 11-26, 11-20, 11-18, 11-11, 11-09, 11-06, 10-29, 10-25, 10-10, 09-28, 09-18, 09-16). **October21 (catch-up after 11 dark days, plus three PROME passes; no mark/band/letter moved; rows re-read this pass: §1 reading, §4 VEN/TWN/TWNMIL/IRAQ mark cell/TRADE-02/CODIF, §6 not re-read):**
 > - FLOW-HAWK-19 decoupling holds on the VOLUME basis. Kpler ~14 mb/d through Hormuz in the week to 10/18 is 82% of pre-war; PortWatch 4/88 is an AIS lower bound, never a volume (KB-HAWK-450). K1 is not tested at settles (BRENT owns them).
 > - OSPREY C3 limb 2 for the RIO window graded NOT SATISFIED (KB-HAWK-449; WQ-470 RULED A).
-> - N6: September DECAY, October EXTENSION (KB-HAWK-448).
+> - N6: September DECAY, October EXTENSION (KB-HAWK-448). **November and December: CANNOT-FIRE, EIA workbook refused; the December reading on another basis is below both anchors (KB-HAWK-687, 12/24).**
 > - TRADE-02: S338 stacks on 232 from 9/15 (KB-HAWK-447).
 > - HAW-22 print 10/11–10/21: no candidate (KB-HAWK-441).
 > - HAW-20 pre-assessment flags the S338 Part B scope cut for the 10/31 grade (KB-HAWK-451).
@@ -21,6 +21,8 @@
 >
 > **What this surface is NOT:** it is not a forecast, not a mark, and not a trade rail. Every gate below is a *test*, and several are deliberately hard to fire. A falsifier that cannot fire is worthless — where I judge one to be near-unfireable I say so on the row rather than letting it stand as false comfort.
 
+> **December 24 review (11:32 EST; K1, K2, IRAQ, N6 re-read; registered tests unchanged; KB-HAWK-687, -688; no mark, band or letter moved):** K2 no nearer: Iraq's Oil Ministry denies an export stop and BRENT carries no reduction. K1: no new quote since Hormuz about 7% (12/18); readable with BRENT's settles to 12/29. N6 could not be graded for two vintages.
+>
 > **December 19 clarification encode (16:57 EST; only the FININFRA row re-read; KB-HAWK-656, -657):** Will clarified WQ-930: location is not a test, and precautionary remote work or silence is not attack-caused disruption. The 12/09 Kingdom Tower hit now qualifies and the 90-day clock runs from it; the review date (2027-03-16) and the mark are unchanged. No other row, mark or letter moved.
 >
 > **December 19 ruling encode (16:24 EST; only the FININFRA row re-read; KB-HAWK-647, -648):** Will ruled WQ-930 A with guardrails. FININFRA-01 moves YELLOW to ORANGE, gains a headquarters limb and its first written step-down; the WQ-320 cloud rule and RED are unchanged. No other row, mark or letter moved.
