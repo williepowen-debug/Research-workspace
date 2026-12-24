@@ -15,6 +15,8 @@
 - Re-scored convergence: 25/50. Calendar re-populated with the FOMC minutes of 12/30.
 - Packet to TERRY: no investment implication.
 
+- **12/24 morning, separate short session (PROME, violet-dates-a29):** `Date_Resolved` filled on all 13 closed rows of `workbook/PREDICTIONS.tsv` with the day the grade was recorded; the deciding close is in Notes. No market read was taken. New closes use the six words and `YYYY-MM-DD` in that cell.
+
 ## NEXT SESSION (Mon 12/28 after the close)
 
 1. Run `boot.py`: it writes the 12/23 and 12/24 official rows. Certify KB-VIO-455 (VIX, VVIX, VIX9D, VIX3M).
