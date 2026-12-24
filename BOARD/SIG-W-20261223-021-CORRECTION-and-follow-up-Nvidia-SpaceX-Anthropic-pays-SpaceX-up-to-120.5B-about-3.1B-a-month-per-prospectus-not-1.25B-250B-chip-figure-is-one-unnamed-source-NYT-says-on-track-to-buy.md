@@ -8,7 +8,10 @@ origin: ["Nvidia", "SpaceX", "Anthropic", "New York Times"]
 action: ["VULCAN", "BROCK"]
 info: ["LIQUID", "SAM", "SHADE", "ZHAO", "HENRY", "RED", "PROME"]
 precedence: "PRIORITY"
-signal_type: "event"
+signal_type: "correction"
+corrects: ["SIG-W-20261111-019"]
+corrects_direction: "STRENGTHENS SpaceX's reliance on Anthropic's rent: larger than carded; the January and March 2027 dates and 90-day exit HOLD"
+kill_strings: ["$1.25bn a month for three years through May 2029"]
 confidence: 0.9
 confidence_language: "confirmed: filing rows; reported: the $250B, one unnamed person, no second independent source found"
 resources: 1

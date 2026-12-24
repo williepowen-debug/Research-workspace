@@ -28,6 +28,8 @@ Refusals (nothing is written for ANY card in the batch if one card is refused):
   * TERRY on the INFO line (TERRY is BOARD-only; Rule 10)
   * a correction card without corrects (SIG-W ids, not its own) or without kill_strings (a non-empty list; use
     ["NONE — <why>"] when there is no literal), or a correction field also given in extra_fm
+  * a card whose title or slug says CORRECTION, CORRECTS or CORRECTED (capitals) with another signal_type (Will
+    2026-12-24; 20261223-021 and -027 went out as "event", so the index never marked the cards they corrected)
   * a correction to a small-items card (WQ-970, Will 2026-12-23) without corrects_rows ({SIG id: [row labels] or
     "all"}), outside_text ({SIG id: "carries it" | "does not carry it"} for each card whose rows are named:
     does its title, filename or text outside the table make the wrong claim in any words? every slice held those),
@@ -185,6 +187,8 @@ def correction_problems(card):
             out.append("a correction card needs corrects: [the SIG-W id(s) it corrects]")
         if not ks:
             out.append("a correction card needs kill_strings (FORMAT_SPEC v0.22; gen_board_index refuses without it)")
+    elif re.search(r"\bCORRECT(?:ION|S|ED)\b", f"{card.get('title', '')} {card.get('slug', '')}".replace("-", " ")):
+        out.append(f'the title or slug says CORRECTION but signal_type is "{card.get("signal_type")}"; use "correction"')
     return out
 
 

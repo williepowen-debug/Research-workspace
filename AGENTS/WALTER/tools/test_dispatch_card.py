@@ -287,6 +287,15 @@ class Dispatch(Base):
             self.assertIn(frag, out)
         self.assertEqual(list((self.root / "BOARD").glob("*.md")), [])
 
+    def test_D19b_correction_title_with_another_type_refused(self):
+        for kw in ({"title": "CORRECTION of 20991230-001: loan of $2.6B"}, {"slug": "CORRECTION-and-follow-up x"}):
+            rc, out = self.run_cards([card(**kw)])
+            self.assertEqual(rc, 2, out)
+            self.assertIn("signal_type", out)
+            self.assertEqual(list((self.root / "BOARD").glob("*.md")), [])
+        rc, out = self.run_cards([card(title="Stocks enter a market correction, down 10%")])
+        self.assertEqual(rc, 0, out)
+
     def test_D20_non_correction_card_unchanged_and_commit_paths_printed(self):
         rc, out = self.run_cards([card()])
         self.assertEqual(rc, 0, out)

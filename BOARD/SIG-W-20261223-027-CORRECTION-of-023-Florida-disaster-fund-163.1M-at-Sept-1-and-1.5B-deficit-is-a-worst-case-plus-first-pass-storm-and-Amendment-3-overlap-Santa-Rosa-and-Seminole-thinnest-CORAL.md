@@ -8,7 +8,10 @@ origin: ["Florida Legislature", "Florida Auditor General", "WEAR", "CBS Miami"]
 action: ["CORAL"]
 info: ["AEOLUS", "HOMER", "CARL", "REGINALD", "PROME"]
 precedence: "ROUTINE"
-signal_type: "event"
+signal_type: "correction"
+corrects: ["SIG-W-20261223-023"]
+corrects_direction: "WEAKENS: the state cushion is less thin than carded"
+kill_strings: ["$1.5 billion deficit projected", "held $6.5 million"]
 confidence: 0.8
 confidence_language: "state fund and top two balances read at primary; other rows one helper read; ranking is WALTER's judgment"
 resources: 1

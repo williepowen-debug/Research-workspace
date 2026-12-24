@@ -1,4 +1,6 @@
-# WALTER Threshold Scan v0.59
+# WALTER Threshold Scan v0.60
+
+*v0.60 (2026-12-24): version lockstep with CHECKLIST v0.60 (exact-label and consequence step); scan behavior unchanged.*
 
 *v0.59 (2026-12-10): version lockstep with CHECKLIST v0.59 (WQ-849 D, PRIORITY row); scan behavior unchanged.*
 

@@ -10,7 +10,7 @@ for f in glob.glob('BOARD/SIG-W-202611*.md')+glob.glob('BOARD/SIG-W-202612*.md')
     i=re.match(r'BOARD/(SIG-W-\d+-\d+)',f).group(1)
     if i not in ids: continue
     t=open(f,errors='replace').read(); fm=t.split('\n---',1)[0]
-    g=lambda k:(re.search(rf'^{k}:\s*(.*)$',fm,re.M) or [0,''])[1].strip()
+    g=lambda k:(re.search(rf'^{k}:\s*(.*)$',fm,re.M) or [0,''])[1].strip().strip('"')
     typ[g('signal_type').split('#')[0].strip()]+=1; cl[g('cluster').split('#')[0].strip()]+=1; size.append(len(t))
     if g('signal_type').startswith('correction'): corr.append((i,g('corrects')[:90]))
 print('type',typ.most_common()); print('cluster',cl.most_common(12)); size.sort(); print('card bytes median',size[len(size)//2],'max',size[-1])
@@ -21,7 +21,7 @@ print('corrections',len(corr))
 days=collections.Counter(x['Date'][:10] for x in r); print('days with cards',len(days),'max',days.most_common(3))
 h=collections.Counter((int(x['Date'][11:13])-5)%24 for x in r if len(x['Date'])>13); print('ET hour',sorted(h.items()))
 b=rd('AGENTS/WALTER/registry/BATCH_MANIFEST.tsv') if 0 else [l.rstrip('\n').split('\t') for l in open('AGENTS/WALTER/registry/BATCH_MANIFEST.tsv') if l.startswith('BM-')]
-b=[x for x in b if x[1][:10]>='2026-11-26']; S=collections.defaultdict(collections.Counter)
+b=[x for x in b if '2026-11-26'<=x[1][:10]<='2026-12-24']; S=collections.defaultdict(collections.Counter)
 for x in b:
     s=x[2].lower(); k='X bookmarks' if 'bookmark' in s else 'Gmail' if ('gmail' in s or 'email' in s or 'newsletter' in s) else 'Intake titles' if ('intake' in s or 'news.json' in s or 'titles' in s) else 'other'
     S[k]['batches']+=1

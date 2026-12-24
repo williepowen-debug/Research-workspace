@@ -611,6 +611,30 @@ def _origin_ref():
     return None
 
 
+_SYNC_SNAPSHOT = None      # set by main() for one doctor run; None = every path gets the exact query
+
+
+def _sync_snapshot():
+    """(dirty_paths, ahead_paths) for all of AGENTS/ in two git calls, or None on ANY git failure.
+
+    Added 2026-12-24 (Will: batch the doctor's git calls); the per-path form ran about 670 processes a run.
+    The ahead set is a superset (`-m` lists merge paths too): being in either set only sends that path to
+    the exact per-path query below, so the snapshot can never produce a wrong 'uncommitted' or 'ahead'.
+    """
+    def names(*args):
+        try:
+            r = subprocess.run(["git", "-C", str(REPO), *args], capture_output=True, text=True, timeout=60)
+        except (OSError, subprocess.SubprocessError):
+            return None
+        return r.stdout.split("\0") if r.returncode == 0 else None
+    status = names("status", "--porcelain", "-z", "--untracked-files=all", "--no-renames", "--", "AGENTS")
+    ahead = names("log", "-m", "-z", "--format=", "--name-only", "--no-renames", "HEAD",
+                  "--not", "--remotes=origin", "--", "AGENTS")
+    if status is None or ahead is None:
+        return None
+    return {e[3:] for e in status if e}, {e.strip("\n") for e in ahead if e.strip("\n")}
+
+
 def _sync_state(relpath: str, origin_ref) -> str:
     """READ-ONLY git derivation of a handoff's delivery/sync state (requirement B).
     Returns: 'uncommitted' / 'ahead' (committed, not on origin) / 'on_origin' /
@@ -629,7 +653,13 @@ def _sync_state(relpath: str, origin_ref) -> str:
     UNKNOWN all the way through to the final report.
     `[[finding_lenient_parser_reports_unparseable_as_a_behavior]]`
     `[[finding_loosening_a_check_to_kill_a_false_alarm_inverts_the_failure_direction]]`
+
+    Within a doctor run the snapshot may answer 'on_origin' only: both batched git calls succeeded, the
+    origin ref exists, and the path is in neither set. Everything else takes the exact query.
     """
+    if (_SYNC_SNAPSHOT is not None and origin_ref is not None and relpath.startswith("AGENTS/")
+            and not any(relpath in paths for paths in _SYNC_SNAPSHOT)):
+        return "on_origin"
     try:
         st = subprocess.run(["git", "-C", str(REPO), "status", "--porcelain", "--",
                              relpath], capture_output=True, text=True, timeout=10)
@@ -2872,6 +2902,8 @@ def main() -> int:
     print(f"WALTER doctor — {TODAY.isoformat()}")
     print("=" * 72)
     attn = 0
+    global _SYNC_SNAPSHOT
+    _SYNC_SNAPSHOT = _sync_snapshot()
     for name, fn in selected:
         try:
             findings = fn()
