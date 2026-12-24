@@ -6,3 +6,4 @@ SKEW close	2026-12-23	evening	RED-FT-10	READ at Cboe: 154.80, third bar at or ab
 Vanke MTN005 vote notice	-	open since 2026-12-23	DOCKET (ZHAO)	UNKNOWN: one more search, no Dec 24 notice; a page describing a rejection matches Dec 2025	ZHAO session from 11:15 ET
 Freddie Mac mortgage rate; ChinaBond close; FR2004	-	later 2026-12-24	DOCKET	NOT YET DUE	-
 Window	-	2026-12-24T13:06:29Z to 2026-12-24T15:08:56Z	second boot, fresh context	NONE SCHEDULED in the window; Vanke, Freddie Mac, FR2004 and the closes NOT YET DUE	ECON_CALENDAR line 34; DOCKET
+Freddie Mac PMMS	2026-12-24	released 12:00 ET	DOCKET; HOMER	READ at issuer (page and CSV, FRED agrees): 30-year 7.21% (7.15% on 12/17), 15-year 6.59% (6.55%). No new HOMER line; to be folded on the closeout small-items card (HOMER, BOND)	freddiemac.com/pmms, read 2026-12-24T18:36:52Z

@@ -19,6 +19,6 @@
 | 1 | Encoded: CHECKLIST v0.60, own-conclusion check. Untested. Corrections carry a `cause:` mark to 2027-01-07 |
 | 2 | No change to routing width. WQ-970's January count stands (DOCKET line 1857) |
 | 3 | Encoded: charter step 7e(a), 4 hours, with the queued-or-running check. PROME's verification pending. No run started today under it |
-| 4 | First draft: `STARTUP-PROPOSAL-DRAFT.md`. Nothing about boot reads has changed |
+| 4 | Finished proposal: `STARTUP-PROPOSAL.md`, waiting for Will. Nothing about boot reads has changed |
 | 5 | Doctor batched; two 12/23 cards relabelled and the dispatcher now refuses a CORRECTION title with another type; one sync commit per closeout (charter step 16) |
 | OTTO | Routed as SIG-W-20261224-009 |

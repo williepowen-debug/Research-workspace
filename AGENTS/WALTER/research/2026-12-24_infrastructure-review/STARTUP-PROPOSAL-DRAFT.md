@@ -1,6 +1,6 @@
 # Lighter startup: first draft for WALTER and PROME
 
-**Written:** 2026-12-24 13:27 ET, WALTER. **State: DRAFT, not for approval yet.** Will approved drafting only (`RULING.md` item 4). No boot read has changed.
+**Written:** 2026-12-24 13:27 ET, WALTER. **State: SUPERSEDED by `STARTUP-PROPOSAL.md`; PROME found the rule table below incomplete (54 rules missed, 3 verdicts too generous).** Was: DRAFT, not for approval yet. Will approved drafting only (`RULING.md` item 4). No boot read has changed.
 
 ## What the record requires today
 
