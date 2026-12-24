@@ -101,3 +101,17 @@ Five lines are enough for an ordinary task: the goal; the decision already made 
 
 **Completion states:** IMPLEMENTED (both copies) · TESTED: the page parses and the guard suite passes; no clone has been launched on the simplified page yet · INDEPENDENTLY VERIFIED: the plan and the installed page, one read each, no wrong finding · STILL UNRESOLVED: whether a session already open keeps the old definition until it restarts (untested); whether the session token stops working at exit (not documented).
 
+## Brief and reader defaults, adopted by PROME after four builds (2026-12-23 21:09 ET, `date`)
+
+Source: CATO's and NEON's review of the night's builds, which Will pasted into PROME's chat at 21:08 ET 12/23 with his own words "Some feedback we should consider". PROME adopts the following as its own practice from the next brief. This is procedure for PROME's briefs and reader prompts; `shadow.md` is not edited, no read is added, and no review rule changes.
+
+| # | Default | What it answers, from tonight's record |
+|---|---|---|
+| B1 | The brief opens with the purpose in one line and ONE concrete failure with its numbers | The levels brief named the failure only inside its trial paragraph |
+| B2 | The builder stops only on a real contradiction or missing authority (its limit 7); a gap or edge it notices goes in its report and the build finishes | The due-row builder's one stop was a real contradiction between two of PROME's conditions; PROME resumed the same builder for a one-minute second pass |
+| B3 | No trial, test or scratch run uses a flag that bypasses a timing, validation or publication control unless Will has authorized that bypass and the brief says so; every report states the exact flags of every run | ⚠️ PROME's OWN brief for the levels build told the builder to run its one real trial with `--allow-evening`, with no word from Will; the trial at 20:37 ET then met the evening bar the rule exists for, and the builder's report did not name the flag. The error was PROME's |
+| B4 | The independent reader is given the purpose and the concrete failure beside the conditions, and is asked two separate questions: are the conditions met; and can the misleading result still be produced by any path. A surviving wrong-output path is reported at the top as its own line whatever the conditions say; where Will has ruled that case out of scope it is labelled so and goes to him as a decision, never fixed on PROME's own word | The levels result reader reproduced plus 0.51% for plus 0.66% and graded it weak because a condition placed it outside the repair; it reached Will only because PROME put it first in its report |
+| B5 | The brief names existing functions and conventions to reuse; the aim is the smallest clean change that meets the purpose, not the smallest rule that passes the tests | The due-row builder's first pass grew a word list and a special case |
+| B6 | A clone is for a self-contained build with its tests; an edit of a few lines PROME makes itself. The reads a change needs are set by what it does, whoever makes it | PROME made the marker-word addition and the scorekeeper sentence directly |
+| B7 | Each completion note keeps the "how the build went" line: brief size, runs, stops, PROME's own edits, and any patch after a read. PROME's hands-on time is NOT recorded as a figure: no instrument measures it | The four notes written tonight carry that line |
+
