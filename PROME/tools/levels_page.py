@@ -563,7 +563,7 @@ def build_calls(today, notes=None):
             text = (r.get("Prediction") or "").strip()
             m = re.search(r"(AT OR ABOVE|AT OR BELOW|ABOVE|BELOW)\s+\$?(\d+(?:\.\d+)?)", text)
             mark, mark_date = call_mark(r.get("Confidence", ""))
-            rows.append({"id": r["ID"], "ticker": t, "desk": c["desk"], "registered": r.get("Date", ""),
+            rows.append({"id": r["ID"], "ticker": t, "desk": c["desk"], "registered": r.get("Date_Made") or r.get("Date", ""),
                          "resolve_by": iso_head(r.get("Resolve_By", "")), "confidence": r.get("Confidence", ""),
                          "level": m[2] if m else "", "side": m[1].lower() if m else "",
                          "status": (r.get("Status") or "").strip(), "call": text.split(". Series:")[0][:240],
