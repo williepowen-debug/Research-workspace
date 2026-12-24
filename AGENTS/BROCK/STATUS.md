@@ -1,6 +1,6 @@
 # BROCK — STATUS
 
-**Updated:** 2026-12-22T18:16-05:00 — refinancing thread for Will under BOND (D:L1833; KB-BRK-652 to 658); whole inbox drained. No score moved. Prior: 2026-12-21T09:36-05:00. Narrative → `catchups/2026-12-22.md`.
+**Updated:** 2026-12-24T08:41-05:00 — KURA asks ruled (10 of 24); Cliffwater fills at primary, not counted in the gate. No score moved. Prior: 2026-12-22T18:16-05:00. Narrative → `catchups/2026-12-24.md`.
 
 ---
 
@@ -19,7 +19,7 @@
 | **by 12/31** | **WQ-952 A:** in-window searches LOGGED 12/22 for BRK-18/25/26/37. **Owed at grading:** 12/23-12/31, BRK-18's unanswered query, two SEC releases for BRK-26. | rows' own letters bind |
 | next OTF declaration | **OTF Q3 READ 11/04 (KB-BRK-422):** NII $0.29 vs base $0.35 = 0.83x; base re-declared, NO cut; spillover $0.35/sh. Non-accrual 0.6→1.8% cost, 0.1→1.1% FV. | Forced-cut read stays open: a cut is the event |
 | Feb 2027 | BCRED Q4 final dollars (letter fn 6). BRK-32 RESOLVED TRUE (KB-BRK-605/606) | — |
-| 12/31 | 12/31: **BRK-25** (count 2) · **BRK-26** (55%) · ~~BRK-34~~ RESOLVED TRUE 12/04 (Brier 0.49) · **BRK-35** KMDM 20% · **BRK-37** 25% · 4/15/27 **BRK-38** 55% | EXIT §4; letters in PREDICTIONS |
+| 12/31 | 12/31: **BRK-04** NO-VERDICT, measure never named (WQ-162) · **BRK-16** · **BRK-25** (count 2) · **BRK-26** (55%) · ~~BRK-34~~ RESOLVED TRUE 12/04 (Brier 0.49) · **BRK-35** KMDM 20% · **BRK-37** 25% · 4/15/27 **BRK-38** 55% | EXIT §4; letters in PREDICTIONS |
 | — | **VX-BRK-008 (Fitch PCDR TTM, WQ-916 A): November 5.8%, from 6.2% October = ORANGE unchanged (KB-BRK-647, Global Finance 12/18, SECONDARY).** The fall is roll-off: events rose to 8 from 6. Bands unchanged; measurement change, not a loan improvement. VX-BRK-020 sustain count: recommend NO CHANGE (C3-eligible). VX-BRK-017 ORANGE since 11/26 | Re-read on Fitch's December figure (~mid-January, INFERRED). Matrix 'Default rates' does not read the cell |
 | Will | **OTIC REGISTERED 10/15 (WQ-403):** R >45.0% / S structural, grades from Q4-2026 (offer expires 12/31; final ~1/26/2027 INFERRED, CATALYSTS); Q3 39% tendered at primary, never graded (KB-BRK-551); review 2027-04-30. **R2 FIRED ×3; population unchanged.** W1 strict-vs-functional: my leg NOT FOUND (KB-BRK-313). | **WQ-834 A (Will 12/05) ENCODED:** dollars-only offer ⇒ S(ii) UNMEASURED (letter §3); R2: an issuer-stated proration % governs (register line 3). Q4 offer states 5.00% (KB-BRK-551): not engaged. |
 | **2027-01-11** | **GATE-BRK-R2 (FIRED ×3 from 12/04: North Haven, OCIC, BCRED; latched) review HELD 12/07 (P17: nothing new since 12/04), next 2027-01-11** (register FIRE RECORD #3; Monroe run 2 → 0 on a full Q4 fill, KB-BRK-566; satisfaction basis RULED 12/05, WQ-834 A, register line 3) · D:L1071 read 11/24 → catch-up 12/15 § Rotated; next IREN reads 12/28 and 12/31 (D:L1072) · ⚠️ **Radiant court-source gap** carried, unworked 10/31 | — |
@@ -32,7 +32,7 @@
 |---|---|---|
 | 8/13 · **no expiry** | **FORUM-5 W2**: gated recognition before/same print as the non-gated channel for that event ⇒ RETRACTION | Primary wording recovered 10/14: FORUM-5 synthesis L135, via SHADE 10/10. R2 proration fires are liquidity events, not matched recognition. Check every boot. |
 | 8/13 | **DOCKET L186 — FORUM-5 deferrals**, read 12/05: (1) CCC/BB base rate DONE (KB-BRK-439); the BROCK↔SHADE reconcile has no use left after W3's 11/30 grade (KB-BRK-555) · (2) no-print RATIO registration WAITS on W1's denominator, not mine to supply · (3) BCRED Q2 10-Q DONE 8/28 (KB-BRK-222). Ask PROME: close (1) and (3), keep (2) | mine; told PROME 12/05 |
-| 9/3 | Verify the remaining **PRESS-sourced** `PC_REDEMPTION_REGISTER` cells at primary; **CCLFX demand ~17.0** names a document, not a line item | One bounded source pass completed 10/14; satisfaction UNKNOWN. Next: the 9/30 semiannual report on release (Nov–Dec expected), not endless searches. |
+| 9/3 | **Cliffwater (CCLFX): fills FOUND at primary** (N-CSRS 12/07, KB-BRK-589): 29.34% [5/29 offer], 31.28% [8/31], issuer-stated. NOT COUNTED in GATE-BRK-R2 (FIRED ×3, unchanged): the ruled letter says NOT MEASURABLE | Wording to Will via PROME 12/24 (would be run 2, not a fire). Q4 figure ~June 2027 (INFERRED). Other PRESS cells: verify as sources appear |
 | 9/3 | OCIC Q2 paid in **non-interest-bearing promissory notes** ($955.0M) — same class as BCRED's IOU mechanic; base rate not established. **11/09: ADS Q3 paid the same way, $698.3M (KB-BRK-467) — third vehicle · 11/29: OTIC Q3 and its Q4 offer too (KB-BRK-551) — fourth** | flagged, not graded |
 | 8/7 | **4th-public-div-cut trigger: re-base or retire** (RED's reframe accepted 8/7) | owed to RED |
 | 11/12 | **WQ-678 Changelist B** (DAEDALUS packet, optional trims C48–C58 to CLAUDE.md): A9 applied, C55 applied 11/12; C48–C54, C56–C58 DEFERRED to the next non-bounded session (due-row wake) | mine, apply or decline each |
@@ -107,4 +107,4 @@
 
 ## BOTTOM LINE
 
-**12/22 18:16 ET (refinancing thread):** No score moved; convergence **58/70**. The near maturity wall was mostly moved, not cleared: 2027 loans at the same 112 lenders fell from $40.2B to $21.0B in a year, and the wall is 2028 ($67.2B). Short extensions are marked near 82% of cost: slow damage in a weak tail. PIK is 7.14% of income pooled, down, but the median lender rose to 5.6%. CION owes $327.5M of its own unsecured debt in 2027. Apollo's ADS is at run 2 of 3 on GATE-BRK-R2 (FIRED ×3). Watch: Car-Mart bids 12/29, Cable One, ARCC ~2/3, WhiteHorse bridge 3/1.
+**12/24 08:41 ET (KURA asks):** No score moved; convergence **58/70**. Cliffwater, the largest interval fund here, filled 29% and 31% of what holders asked to sell in May and August, by its own filing; the redemption gate does not count it until Will rules on the wording. BRK-04 cannot be graded on 12/31: I never named its measure. The slow-damage read of 12/22 stands (2028 loan wall $67.2B; Apollo's ADS at run 2 of 3). Watch: Car-Mart bids 12/29, Cable One, IREN 12/31, ARCC ~2/3, WhiteHorse bridge 3/1.

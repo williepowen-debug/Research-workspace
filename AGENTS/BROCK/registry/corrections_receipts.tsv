@@ -76,3 +76,5 @@ receipt_date	correction_id	action	note
 2026-12-21T14:38Z	COR-20261220-09	NO-OP	scope=corrected card row not held in any BROCK record (STATUS, KB, VX, CATALYSTS checked 12/21), owner desk carries it; 
 2026-12-21T14:38Z	COR-20261220-13	NO-OP	scope=corrected card row not held in any BROCK record (STATUS, KB, VX, CATALYSTS checked 12/21), owner desk carries it; 
 2026-12-21T14:38Z	COR-20261220-14	NO-OP	scope=corrected card row not held in any BROCK record (STATUS, KB, VX, CATALYSTS checked 12/21), owner desk carries it; 
+2026-12-24T13:41Z	COR-20261224-05	NO-OP	scope=no BROCK record uses the PJM exposure rows corrected (repo grep 2026-12-24); 
+2026-12-24T13:41Z	COR-20261223-21	NO-OP	scope=the corrected $1.25B a month figure is in no BROCK record (repo grep 2026-12-24), new facts filed at KB-BRK-659; 

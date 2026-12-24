@@ -689,3 +689,14 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-22T18:16-05:00	2026-12-22_from-GIBBS_sloos-large-bank-ndfi-column	acted	INBOX_DIRECT	KB-BRK-432 by-size split
 2026-12-22T18:16-05:00	2026-12-22_from-PROME_RULING-wq952-A-negative-resolution-search	acted	INBOX_DIRECT	in-window searches logged BRK-18/25/26/37
 2026-12-22T18:16-05:00	2026-12-22_from-PROME_nexus-brief-gap-brightspeed	acted	INBOX_DIRECT	NEXUS brief Brightspeed and ADS rows
+2026-12-24T08:41-05:00	SIG-W-20261222-024	noted	INBOX_WALTER	Nvidia AA- -> KB-BRK-659 #1; VULCAN owns
+2026-12-24T08:41-05:00	SIG-W-20261222-026	noted	INBOX_WALTER	Oaktree, Gatto titles -> KB-BRK-659 #6 #7
+2026-12-24T08:41-05:00	SIG-W-20261223-008	noted	INBOX_WALTER	Nvidia 2031 notes, Morningstar outlook -> KB-BRK-659 #1 #5
+2026-12-24T08:41-05:00	SIG-W-20261223-020	noted	INBOX_WALTER	2028 maturities, miners at 10% (titles) -> KB-BRK-659 #3 #4
+2026-12-24T08:41-05:00	SIG-W-20261223-021	acted	INBOX_WALTER	ACTION answered: read of Apollo GPU notes unchanged, rent owed regardless of tenants -> KB-BRK-659 #2
+2026-12-24T08:41-05:00	SIG-W-20261223-026	noted	INBOX_WALTER	First Brands loan nearly gone (post, unopened) -> KB-BRK-659 #8
+2026-12-24T08:41-05:00	SIG-W-20261223-028	info-only	INBOX_WALTER	PJM exposure map; no BROCK action; read with correction 20261224-005
+2026-12-24T08:41-05:00	SIG-W-20261224-004	noted	INBOX_WALTER	Burry on Oracle, opinion -> KB-BRK-659 #9
+2026-12-24T08:41-05:00	SIG-W-20261224-005	info-only	INBOX_WALTER	correction of 028; no BROCK row used the wrong figures
+2026-12-24T08:41-05:00	2026-12-23_from-DAEDALUS_kura-installed-24-asks-three-before-12-31	acted	INBOX_DIRECT	10 of 24 ruled; 14 open in KURA_QUEUE.tsv
+2026-12-24T08:41-05:00	2026-12-23_from-VULCAN_nvidia-guarantee-rating-terms	noted	INBOX_DIRECT	KB-BRK-659 #1; no loan document of mine names Nvidia rating

@@ -12,8 +12,8 @@ Last AUDIT: never
 
 | Run | Date | Type | Model | Window | Bytes read | Coverage of live rows | Queue rows opened | Report | BROCK outcome (applied, reworded, declined; KURA errors; worth the time?) |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 2026-12-23 | AUDIT, first half | Opus 5.6 | none (first run) | 306,081 for the rows judged, 97,129 for the index of the rest | 323 of 323 live rows up to KB-BRK-440, whole. KB-BRK-441 and up NOT audited: the AUDIT is not complete until run 2 | 12 (RQ-0001 to RQ-0012) | `kura_runs/RUN_01_2026-12-23.md` | |
-| 2 | 2026-12-23 | AUDIT, second half | Opus 5.6 | none | 322,947 | 207 of 207 live rows from KB-BRK-441, whole. Runs 1 and 2 together covered every live row (530 of 530) at c83eabc5bf | 12 (RQ-0013 to RQ-0024) | `kura_runs/RUN_02_2026-12-23.md` | |
+| 1 | 2026-12-23 | AUDIT, first half | Opus 5.6 | none (first run) | 306,081 for the rows judged, 97,129 for the index of the rest | 323 of 323 live rows up to KB-BRK-440, whole. KB-BRK-441 and up NOT audited: the AUDIT is not complete until run 2 | 12 (RQ-0001 to RQ-0012) | `kura_runs/RUN_01_2026-12-23.md` | PARTIAL 2026-12-24: 5 applied (2 to 6), 1 deferred (1), 0 declined, 0 reworded; 6 open. No KURA error found. Worth the time: it found the Cliffwater fills missing from the register |
+| 2 | 2026-12-23 | AUDIT, second half | Opus 5.6 | none | 322,947 | 207 of 207 live rows from KB-BRK-441, whole. Runs 1 and 2 together covered every live row (530 of 530) at c83eabc5bf | 12 (RQ-0013 to RQ-0024) | `kura_runs/RUN_02_2026-12-23.md` | PARTIAL 2026-12-24: 4 applied (13 to 16), 0 declined, 0 reworded; 8 open. No KURA error found |
 
 ## CALIBRATION (BROCK's standing rules)
 

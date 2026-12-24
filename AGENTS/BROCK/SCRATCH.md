@@ -1,9 +1,9 @@
-# BROCK SCRATCH — 2026-12-22 handoff (refinancing thread under PROME prome-fc5, written 2026-12-22T18:16-05:00 from `date`, laptop)
+# BROCK SCRATCH — 2026-12-24 handoff (KURA asks, PROME prome-a29, written 2026-12-24T08:41-05:00 from `date`, laptop)
 
-Lowest authority: STATUS wins on any disagreement. Narrative: `catchups/2026-12-22.md`. No score moved.
+Lowest authority: STATUS wins on any disagreement. Narrative: `catchups/2026-12-24.md`. No score moved.
 
 **Next moves:**
-1. **By 12/31 (WQ-952 A):** rerun BRK-18's "GPU"+"annualized failure" query; open SBB Research (LR-26703), Backward Hat (LR-26694) for BRK-26 (links on the release pages are not in the page source); CABO feed for BRK-37; script `research/2026-12-22_refi-wall/scripts/srch.py`. Grade from those plus 12/23-12/31. Also 12/31: BRK-04/16/35.
+1. **By 12/31 (WQ-952 A):** rerun BRK-18's "GPU"+"annualized failure" query; open SBB Research (LR-26703), Backward Hat (LR-26694) for BRK-26 (links on the release pages are not in the page source); CABO feed for BRK-37; script `research/2026-12-22_refi-wall/scripts/srch.py`. Grade from those plus 12/23-12/31. Also 12/31: BRK-16/35; BRK-04 is NO-VERDICT (measure never named). **KURA: 14 asks open** (RQ-0007 to 0012, 0017 to 0024); RQ-0018 has the unread Hertz and IREN reads, due with 12/28 to 12/31.
 2. **Cable One:** feed from the 12/11 16:20 ET 8-K; nothing newer at 18:12 ET 12/22. 30-close average (`research/2026-12-21_due-rows/cabo30.py`); NYSE plan ~12/28.
 3. **Car-Mart:** bids 8 am 12/29, auction 1/4 only on a second qualified bid, hearing 1/7; 10-Q not filed 12/22.
 4. **Refinancing thread:** BOND joins. ARCC ~2/3, FSK ~2/25, WHF bridge 3/1, CION 4/27. Not done: strip syndicated loans from the wall; JV rows checked by name only.
