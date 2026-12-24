@@ -15,7 +15,7 @@
 - Re-scored convergence: 25/50. Calendar re-populated with the FOMC minutes of 12/30.
 - Packet to TERRY: no investment implication.
 
-- **12/24 morning, separate short session (PROME, violet-dates-a29):** `Date_Resolved` filled on all 13 closed rows of `workbook/PREDICTIONS.tsv` with the day the grade was recorded; the deciding close is in Notes. No market read was taken. New closes use the six words and `YYYY-MM-DD` in that cell.
+- **12/24 morning, two short sessions (PROME, violet-dates-a29 and violet-swap-a29):** `Date_Resolved` on all 13 closed rows of `workbook/PREDICTIONS.tsv` now holds the day the deciding outcome became knowable (the close, the end of the window, or the day the premise failed), as Will ruled 12/24; the day graded is in Notes. Definition: `AGENTS/DAEDALUS/design/2026-12-23_PREDICTION_LEDGER_STANDARD.md` § Readings of the form, items 1 and 2. No market read was taken. New closes use the six words and `YYYY-MM-DD` in that cell.
 
 ## NEXT SESSION (Mon 12/28 after the close)
 
