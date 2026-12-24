@@ -23,3 +23,5 @@ metadata:
 - **Google-News titles end in " - Outlet"**, so outlet words count toward a phrase.
 - Test every phrase on `AGENTS/WALTER/tools/watch_for_harness.py` — lane history AND `--live "<subject query>"` where the lane never fetches the subject (a lane-only 0 is UNINFORMATIVE). Headlines say "confirm", not "confirmed": `yen intervention confirmed` scored **0 hits across the whole 7/30–8/3 joint intervention**. Applies to every desk writing WQ-295 R3 terms. [[finding_scan_keyed_on_naming_reads_local_form_as_absence]]
 
+
+**A push to RESEARCH-INTAKE while a collection run is in progress DISCARDS that run's batch (2026-12-24, n=1).** PROME pushed a config edit (`1db6b17`) at about 15:40 ET; the scheduled run 51663163595 (20:39Z) was mid-run, its own push was then refused, and the afternoon batch was lost (WALTER found it; `gh run list` shows the run `failure`). **How to apply:** before pushing to that repo, run `gh run list --limit 3` in `~/Research-Intake` and wait if a `collect` run is `in_progress` or due within a few minutes (scheduled runs landed near 11:35Z and 20:40Z that week); after a lost run, WALTER (the lane's owner) decides whether to re-dispatch.

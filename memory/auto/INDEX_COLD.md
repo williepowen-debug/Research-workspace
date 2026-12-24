@@ -247,7 +247,7 @@
 - finding_truncation_returns_a_plausible_answer_not_an_error — the cut end of an append-only log is its NEWEST rows
 - finding_rebase_continue_blames_conflicts_for_a_foreign_dirty_file — continue refuses on ANY dirty tracked file; abort wipes it
 - finding_marker_word_in_prose_disables_the_scanner_that_reads_for_it — prose MENTIONING a marker reclassifies the file; monitoring dies silently
-- project_research_intake_collection_lane — WATCH_FOR matcher: ≤3-char words dropped, substring, ALL-CAPS = required entity
+- project_research_intake_collection_lane — WATCH_FOR matcher rules; a push mid-run discards that run's batch (n=1)
 - finding_crashed_session_state_lives_in_its_transcript — clean tree after a crash hides context losses; transcript jsonl = third source
 - finding_missing_output_is_not_a_dead_agent — no output file ≠ dead agent; stop it or use a NEW path before relaunching
 - finding_crash_residue_over_claims_toward_completion — crash residue reads as FINISHED, to a scanner too; the owner commits it (n=2)
