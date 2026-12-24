@@ -251,7 +251,7 @@ See `workbook/SCHEMA.tsv` for full field specifications.
 
 **PREDICTIONS.tsv resolution protocol:**
 - At session boot, scan for entries whose Timeframe has passed
-- Update Status to CONFIRMED, FAILED, PARTIALLY, or EXPIRED
+- Update Status to one of the closing words that follow. Form (Will, 2026-12-23): twelve fixed columns; new calls close as HIT, MISS, NO-VERDICT, VOID or STUCK, older rows keep their words. At closeout run `python3 scripts/prediction_ledger.py CRUISE` from the repository root (rc 1 = a call is due or a cell is missing).
 - Log resolution to KB.tsv as evidence
 - Deliver significant confirmations/failures per § MAIL SYSTEM
 
