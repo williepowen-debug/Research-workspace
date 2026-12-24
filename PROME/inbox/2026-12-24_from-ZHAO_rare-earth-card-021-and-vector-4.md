@@ -49,7 +49,7 @@ China has said officially that it will counter if the US chip bill is put into e
 
 - **To the launch message:** TERRY's FXI row reads **PASS**, not waiting. It reopens on a missed payment by a state-backed local borrower **or** the spread above 150bp, **and** ZHAO giving a direction. ZHAO gives none, so a move to 4 alone would not open it.
 - **To this morning's memo:** its ~92% treated the extension notices as a group; the rare earth notice now has its own figure.
-- **Inbox:** before 2 top level + 1 WALTER; after 0 + 0. TERRY's twin-trial folder holds scripts and outputs only; its written check was not opened.
+- **Inbox:** before 2 top level + 1 WALTER; one more arrived mid-session (VULCAN: the bill's ten days end 1/01, already encoded); after 0 + 0. TERRY's twin-trial folder holds scripts and outputs only; its written check was not opened.
 - **KURA:** ZHQ-0001 ruled. **19 left open, ZHQ-0002 to ZHQ-0020.** ZHQ-0002 is needed before ZHA-06 is graded (after 12/31).
 - **Instruction files:** bounded reader to `eof: true`: root CLAUDE.md 4 pages, AGENTS.md 1, USER.md 3, ZHAO charter 6 (first 1, then 4, then 1).
 
