@@ -82,6 +82,7 @@ The prefix leads the cell; explanation may follow after whitespace. A consumer v
 | `OPEN` | Live, resolution date/condition not reached |
 | `HIT` | Resolved true as written (the letter, not the thesis — [[finding_confidence_priced_against_thesis_not_letter]]) |
 | `MISS` | Resolved false as written |
+| `NO-VERDICT` | Resolved in a band the call's own terms leave ungraded; not scored *(added 2026-12-23, Will, prediction form option A)* |
 | `VOID` | Premise failed / unresolvable as specified — excluded from Brier (carry the reason: `VOID (premise-mismatch)`) |
 | `STUCK` | Cannot resolve because window/instrument broke — a STATUS state, never a confidence cut ([[finding_resolvability_defect_is_status_not_confidence]]) |
 

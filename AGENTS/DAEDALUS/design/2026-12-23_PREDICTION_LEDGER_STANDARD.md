@@ -1,22 +1,24 @@
 # One form for every desk's predictions (proposal)
 
-**Written:** 2026-12-23 17:19 ET, DAEDALUS. **State:** PROPOSED. No desk's file, script or rule has changed.
-**Asked by:** Will, DAEDALUS's chat, 2026-12-23 17:16 ET, verbatim: "I think we also need to standardize our preidctions process amongst the agents". This is direction to do the work; the changes to other desks' files below need his approval.
+**Written:** 2026-12-23 17:19 ET, DAEDALUS. **State:** OPTION A RULED by Will, DAEDALUS's chat, 2026-12-23 22:29 ET, verbatim: "predictions A based on your recommendation". Rollout record: § Rollout, at the end.
+**Asked by:** Will, DAEDALUS's chat, 2026-12-23 17:16 ET, verbatim: "I think we also need to standardize our preidctions process amongst the agents". This is direction to do the work.
 
 ## What exists today (measured 2026-12-23, every tracked live PREDICTIONS.tsv, copies and archives excluded)
 
 | Measure | Count |
 |---|---|
-| Live ledgers, including 5 of CARL's sub-desks and 5 of MARCO's | 46 |
+| Live ledgers (four of MARCO's sub-desk ledgers are FROZEN since 10/10 and are excluded) | 41 |
 | Different column layouts | 21 |
 | Different words in the Status column | 71 |
-| Calls on file: open / closed | 199 / 497 |
-| Closed calls whose Status word does not say right or wrong to the weekly scorecard | 138 of 497 (90 say only "RESOLVED", 48 use a word it does not know). The answer is usually in the Outcome text |
-| Open calls with no exact date in the date field | 78 of 199 (some name the date in the text) |
-| Open calls with no probability number | 14 of 199: VULCAN 7, MIDAS 4, VIOLET 2, WATT 1. These desks use a confidence tier or mark the call unscored |
-| Open calls whose own window has clearly ended | At least 9: six at MARCO's sub-desks (BDR-02, HSG-01, HSG-02, MIG-01, MIG-02, MIG-03), OTTO-10, and two at VIOLET marked HELD |
+| Calls on file: open / closed | 181 / 496 |
+| Closed calls whose Status word does not say right or wrong to the weekly scorecard | 139 of 496. The answer is usually in the Outcome text |
+| Open calls with no exact date in the date field | 64 of 181 (some name the date in the text) |
+| Open calls with no probability number | 12 of 181: VULCAN 7, MIDAS 4, WATT 1. These desks use a confidence tier |
+| Open calls past their window with no reason on the row | None found. OTTO-10 is past 9/30 and is held on purpose until its data covers the period |
 
-Method: a script read each header and Status cell; the closed-call count uses the scorecard's own word map. I read the overdue rows' date and status fields, not the desks' reasons. Whether any VIOLET hold is deliberate is not checked.
+**Corrected 2026-12-23 22:40 ET.** The first version, and DAEDALUS's chat to Will at 17:19 ET, said 46 ledgers, 199 open and "at least 9" overdue, six at MARCO's sub-desks. That was wrong: those six sit in frozen files, some with the grade already in MARCO's main ledger, and the two VIOLET rows marked HELD were graded on 9/17 ("held" meant the claim held). HSG-01 and HSG-02 are ungraded and frozen, as their file says.
+
+Method: a script read each header and Status cell; the closed-call count uses the scorecard's own word map.
 
 **The rules are not the gap.** `FORGE/PREDICTION_DISCIPLINE.md` already says how to write, re-mark and grade a call, and `BLUEPRINTS/STATE_VOCABULARY.md` Class 3 already names five status words. Seven newer desks (FERT, FLG, GIBBS, ISHM, KREW, QUBE, CYPHER) already share one layout. The older desks never moved to it. So this proposal adds no new rulebook; it finishes the form.
 
@@ -62,6 +64,19 @@ Same column names, same order, at every desk. It is the seven newer desks' layou
 | B | New calls only; old files stay | Almost no risk | Two layouts in each file for months, and no fleet-wide record until the old calls run off |
 | C | Status words only | Quick; fixes most of the scoring gap | Dates, probabilities and criteria stay uneven |
 
-**Order under A:** (1) shared script and word map, tested; (2) MARCO and its sub-desks, where most overdue calls are; (3) the remaining desks in batches, live desks last. Calls due 12/31 are graded before their file moves.
+**Order under A:** (1) shared script and word map, tested; (2) the seven newer desks, which are one column away from the form; (3) the remaining desks in batches, live desks last. *(Order changed 22:40 ET with the correction above; it had MARCO first.)* Calls due 12/31 are graded before their file moves.
 
 **What would show it was a mistake:** a desk's startup check fails because of the move, or any prediction's text, probability or grade differs before and after. The second is compared row by row on every move, and stops the rollout.
+
+## Rollout
+
+**Tools:** `scripts/prediction_ledger.py` (read-only check, 18 self-tests) and `AGENTS/DAEDALUS/scripts/prediction_move.py` (moves one file, refuses if any cell would change). `NO-VERDICT` is in `BLUEPRINTS/STATE_VOCABULARY.md` Class 3.
+
+| Batch | Desks | State |
+|---|---|---|
+| 1 | FERT, FLG, GIBBS, ISHM, CYPHER | MOVED 2026-12-23 22:40 ET. 32 rows, every cell kept. Startup output identical before and after except the clock line; FERT 25, ISHM 39 and CYPHER 39 tests pass (three sample rows in ISHM's and CYPHER's tests had the old column order and were updated) |
+| 1b | KREW, QUBE | HELD. `PROME/tools/levels_page.py:566` reads the column `Date`; PROME adds `Date_Made`, then these move |
+| 2 | Desks with no script that uses an old column name | Next. Check each desk's scripts and charter commands first |
+| 3 | HAWK, HOMER, CARL (charter commands count columns); LABOR, LIQUID, WAL, ZHAO, CARL (scripts use `Pred_ID` or `Invalidation`); HENRY, VIOLET, MARCO TOURISM (columns need hand mapping) | Each with its scripts or commands changed in the same commit |
+
+**Known limits:** in a moved file, "as written in Prediction and Notes" in Resolution_Criteria means the source is named there; it is written only where the open calls were read. Elsewhere the mover writes MISSING, and the check lists it for the owner. The scorecard's list of ledgers (`scorecards/LEDGERS.tsv`) names columns by header and must be updated for any desk whose status, date or outcome column is renamed (BROCK, HENRY, MIDAS, OTTO, VULCAN, WATT, VIOLET).
