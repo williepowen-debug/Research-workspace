@@ -5,6 +5,8 @@
 
 **Update 2026-12-23 10:45 ET (desktop, D:L1843, KB-425):** the desktop held the missing files. 14 are committed byte-identical in `feed/osp09_desktop_copies_2026-12-23/` (runs 11/06 to 12/18; `SHA256SUMS` there). No feed run, no new disposition, no grade. The table below is brought up to date; the 12/22 wording is in git (`dc84d8ec70`).
 
+**Update 2026-12-24 (D:L1808):** the daily queries for 11/29 to 12/17 are DONE (19 of 19 days), with a substitute time-indexed list and the missing row notes → `feed/OSP09_DAILY_SWEEP_2026-12-24.md`, `feed/OSP09_ROW_NOTES_2026-12-24.tsv`. The table "What the registered sweep still lacks" is brought up to date; text above it describes the state on 12/22 and 12/23. Not a grade.
+
 ## Coverage by run
 
 | Run | Rows | Row-level notes | What is committed | Dates the logged searches cover |
@@ -39,11 +41,11 @@
 
 | Required by the row | State |
 |---|---|
-| `strike_feed.py` runs covering the run | **Runs exist** for 12/04–12/17, with row-level notes for all but the 12/11 run. No news item dated 12/14 in any of them |
-| Name-free EN and RU query for **every day** of the run | **Not shown.** Past searches were mostly date ranges. No surviving record shows one EN and one RU query for each day |
-| One time-indexed list (Reuters factbox or Kyiv Independent roundup) | **Not done** |
+| `strike_feed.py` runs covering the run | **Runs exist** for 12/04–12/17, with row-level notes; those for 12/11 were written 12/24 from titles. No news item dated 12/14 in any run file; 12/14 is covered by the 12/24 searches |
+| Name-free EN and RU query for **every day** of the run | **Done 12/24**, 19 of 19 days. Weak on quiet days: many English results did not change with the date |
+| One time-indexed list (Reuters factbox or Kyiv Independent roundup) | **Substitute done 12/24** (WarHistory day pages). No December edition of either named type found |
 | WQ-952 A: a dated search inside the window | **Done** 12/22 (KB-416) |
-| 12/23–12/31 | **Not yet possible** |
+| 12/18–12/31 | Cannot hold a 14-day run ending by 12/31 (Ilsky 12/19). No daily pairs needed for the grade |
 
-**Plan:** run the missing daily queries and the time-indexed list by 12/31, for 11/29–12/17 (11/29–12/03 is included because the TANECO hit is itself weakly confirmed). They will carry the date they are actually run. They will not be presented as December 4–17 notes.
+**Plan (done 12/24):** run the missing daily queries and the time-indexed list by 12/31, for 11/29–12/17 (11/29–12/03 is included because the TANECO hit is itself weakly confirmed). They will carry the date they are actually run. They will not be presented as December 4–17 notes.
 **Safeguard, no tool change:** before a second same-day feed run, copy that day's `FEED_CANDIDATES` file into a dated evidence file here.
