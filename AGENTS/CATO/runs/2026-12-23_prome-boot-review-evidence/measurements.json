@@ -1,0 +1,112 @@
+{
+  "reviewed_revision": "5aaa39c021",
+  "source_transcript": "/home/willi/.claude/projects/-home-willi-Research-workspace-PROME/33d5563b-a037-41a4-9ff9-cc6660afe03a.jsonl",
+  "scope": "Public tool-use metadata and returned bounded-reader text in the pickup interval only; no private reasoning or full transcript copied. Counts deduplicate tool-use IDs.",
+  "prompt_at": "2026-12-24T02:23:09.209Z",
+  "final_report_at": "2026-12-24T02:30:53.963Z",
+  "elapsed_seconds": 464.754,
+  "tool_calls": 74,
+  "tool_counts": {
+    "Skill": 1,
+    "Bash": 72,
+    "ListAgents": 1
+  },
+  "bounded_read_calls": 26,
+  "bounded_read_text_bytes": 128108,
+  "first_bounded_call": "2026-12-24T02:23:18.081Z",
+  "last_bounded_call": "2026-12-24T02:25:37.421Z",
+  "refresh": {
+    "invoked_at": "2026-12-24T02:24:10.138Z",
+    "result_at": "2026-12-24T02:24:38.413Z",
+    "elapsed_seconds": 28.275
+  },
+  "surfaces": [
+    {
+      "path": "PROME/BOOT_MODULES.md",
+      "section": "Resume after a restart (WQ-526, 2026-10-26)",
+      "received_text_bytes": 5087,
+      "observed_pages": 1,
+      "calculated_pages_6000": 1,
+      "hypothetical_pages_20000": 1
+    },
+    {
+      "path": "PROME/BOOT_MODULES.md",
+      "section": "Runtime disclosure",
+      "received_text_bytes": 751,
+      "observed_pages": 1,
+      "calculated_pages_6000": 1,
+      "hypothetical_pages_20000": 1
+    },
+    {
+      "path": "PROME/BOOT.md",
+      "section": "full",
+      "received_text_bytes": 23157,
+      "observed_pages": 4,
+      "calculated_pages_6000": 4,
+      "hypothetical_pages_20000": 2
+    },
+    {
+      "path": "USER.md",
+      "section": "full",
+      "received_text_bytes": 15380,
+      "observed_pages": 3,
+      "calculated_pages_6000": 3,
+      "hypothetical_pages_20000": 1
+    },
+    {
+      "path": "PROME/SCRATCH.md",
+      "section": "full",
+      "received_text_bytes": 44583,
+      "observed_pages": 8,
+      "calculated_pages_6000": 8,
+      "hypothetical_pages_20000": 3
+    },
+    {
+      "path": "PROME/CLOSEOUT.md",
+      "section": "Restart checkpoint \u2014 Bounce extension (WQ-526, 2026-10-26)",
+      "received_text_bytes": 3830,
+      "observed_pages": 1,
+      "calculated_pages_6000": 1,
+      "hypothetical_pages_20000": 1
+    },
+    {
+      "path": "PROME/BOOT_MODULES.md",
+      "section": "Repeat boot",
+      "received_text_bytes": 1614,
+      "observed_pages": 1,
+      "calculated_pages_6000": 1,
+      "hypothetical_pages_20000": 1
+    },
+    {
+      "path": "PROME/STATUS.md",
+      "section": "full",
+      "received_text_bytes": 14814,
+      "observed_pages": 3,
+      "calculated_pages_6000": 3,
+      "hypothetical_pages_20000": 1
+    },
+    {
+      "path": "/tmp/prome-boot-ffc895d1/refresh-y8q10b1p/gate.txt",
+      "section": "full",
+      "received_text_bytes": 6961,
+      "observed_pages": 2,
+      "calculated_pages_6000": 2,
+      "hypothetical_pages_20000": 1
+    },
+    {
+      "path": "PROME/state/CALENDAR.md",
+      "section": "full",
+      "received_text_bytes": 11931,
+      "observed_pages": 2,
+      "calculated_pages_6000": 2,
+      "hypothetical_pages_20000": 1
+    }
+  ],
+  "hypothetical_total_pages_20000": 13,
+  "limits": [
+    "20 KB calculation reproduces current reader character and escaped UTF-8 text limits; JSON envelope is additional. It is not an actual Claude harness transport test.",
+    "Transcript tool results establish recorded returned text, not comprehension.",
+    "Not a complete audit of all required reads, runtime discovery, source correctness or afternoon full boot.",
+    "Other plain/scoped reads and injected context are outside the bounded-read byte sum."
+  ]
+}

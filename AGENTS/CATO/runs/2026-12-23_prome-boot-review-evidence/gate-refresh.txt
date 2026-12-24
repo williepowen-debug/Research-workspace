@@ -1,0 +1,53 @@
+
+======================================================================
+  PROME GATE · REFRESH · ✅ PASS (8 blocking / 0 action owed / 11 advisory)
+======================================================================
+  ✅ [BLOCKING] position_agreement: rc=0
+       full output: /tmp/prome-boot-ffc895d1/refresh-y8q10b1p/checks/00-position-agreement.txt
+  ✅ [BLOCKING] board_scan: rc=0
+       full output: /tmp/prome-boot-ffc895d1/refresh-y8q10b1p/checks/01-board-scan.txt
+  ✅ [action  ] exempt-desk BOARD gap (§3.5 pull-complete desks vs their ledgers): rc=0
+       full output: /tmp/prome-boot-ffc895d1/refresh-y8q10b1p/checks/02-exempt-desk-board-gap-3-5-pull-complete-desks-vs-their-ledgers-.txt
+  ✅ [action  ] PROME/inbox drained (every unfiled file, BOOT step 6): empty (every packet filed to processed/)
+  ⚠️  [advisory] R1 corrections check (FORUM-6 ①): rc=1 ·        COR-20261223-27 [LIVE] 2026-12-23 -> read BOARD/SIG-W-20261223-027-CORRECTION-of-023-Florida-disaster-f
+       full output: /tmp/prome-boot-ffc895d1/refresh-y8q10b1p/checks/04-r1-corrections-check-forum-6-.txt
+       → rc=1 = a NAMED correction is unreceipted: read the pointer, then `scripts/corrections_boot_check.py PROME --receipt <id> --action <A>` + the WQ-399 fields (APPLIED: --artifact <path#key> --validation-ref <path#key|NONE> · NO-OP: --scope <text> · DEFERRED: --review YYYY-MM-DD) and commit PROME/registry/corrections_receipts.tsv
+  ✅ [BLOCKING] GATES fired-unexecuted: none
+  ✅ [BLOCKING] GATES token vocabulary: 20 rows all lead with enumerated tokens
+  ✅ [BLOCKING] GATES review_by passed — LIVE INSTRUMENT rows: no live INSTRUMENT row past its review date
+  ✅ [advisory] GATES upkeep (consumed_by · JUDGEMENT review_by · INSTRUMENT last_checked): every LIVE row has a live consumer or NONE, no JUDGEMENT row is past review, every INSTRUMENT row carries a last_checked
+  ✅ [BLOCKING] GATES gate-citability (WQ-250 ③, L417): 0 hits over 20 files · condition cells: 0 · 18 of 18 LIVE rows' letters read
+  ✅ [BLOCKING] DOCKET buried state token (row invisible to the canonical reader): every row containing PENDING leads with a state token
+  ✅ [action  ] WILL_QUEUE fresh + nothing due/passed/aging: stamp current; nothing due today, passed, aging or misfiled
+  ✅ [advisory] aged waits (WQ-221): ⛔-waits rows whose blocker is dark ≥7d: no ⛔-waits row has a blocker dark ≥7d without a dated deliverable
+  ✅ [advisory] owner-unconsumed (S1): desks dark ≥7d holding unread inbox items: none — searched 46 desks · 248 items · 24 scaffold file(s) skipped · 0 excluded by a due: date · 2 special or dormant desk(s) with aged items not named (python3 PROME/tools/inbox_census.py <DESK>) · outside the roster perimeter, aged items: YEYOU 3
+  ✅ [advisory] boot-read tables: no over-celled rows: rc=0
+       full output: /tmp/prome-boot-ffc895d1/refresh-y8q10b1p/checks/14-boot-read-tables-no-over-celled-rows.txt
+  ⚠️  [advisory] done rows: parser-independent short-row + rulings-reach-ledger (WQ-417 P1): rc=1 · ❌ DONE-ROWS 1 finding(s) over 217 done / 8 open / 747 archived row(s) — fix the ROW; a row the parsers cannot 
+       ↳ ❌ DONE-ROWS WQ-? UNPARSED (/home/willi/Research-workspace/PROME/WILL_QUEUE.md:72) — a `|` line in § RECENTLY DONE the De… [preview]
+       ↳ ⚠️  DONE-ROWS advisories: VERBATIM-LOST ×3 · VERDICT-DASH ×9 (run without --quiet for the rows)
+       ↳ ❌ DONE-ROWS 1 finding(s) over 217 done / 8 open / 747 archived row(s) — fix the ROW; a row the parsers cannot see is a r… [preview]
+       full output: /tmp/prome-boot-ffc895d1/refresh-y8q10b1p/checks/15-done-rows-parser-independent-short-row-rulings-reach-ledger-wq-417-p1-.txt
+       → fix the ROW (three cells: title | done | record) and re-sync the ledger; rc=2 = file or heading missing
+  ✅ [BLOCKING] .claude/{agents,skills} root↔PROME parity: 12 agent/skill definition(s) identical
+  ⚠️  [advisory] desk catalyst summons (BD-02): CYPHER 2026-12-24 [P2] CYP-03 resolution search window opens (closes (in 1d) · VULCAN 2026-12-24 [P1] GPU-rental panel reading 16 — cadence extensi (in 1d) · VULCAN 2026-12-24 [P1] mag7.py POST-CLOSE reading — pre-committed Fr (in 1d)
+       full output: /tmp/prome-boot-ffc895d1/refresh-y8q10b1p/checks/17-desk-catalyst-summons-bd-02-.txt
+       → WQ-184 L0 applies: a due desk-ledger row with a dark owner is a Tier-1 spawn (ListAgents first) — never grade on the owner's behalf; registry = SUMMONS_LEDGERS above
+  ✅ [advisory] spawn list — L0 due-row candidates (WQ-184) + slate: rc=0 · as-of 2026-12-23 · horizon +0d · 0 row(s): DARK 0 · ACTIVE 0 · lands-ahead 0 · PROME 0 · WILL 0 · slate PROME/state/SPAWN_SLATE.md regenerated
+       full output: /tmp/prome-boot-ffc895d1/refresh-y8q10b1p/checks/18-spawn-list-l0-due-row-candidates-wq-184-slate.txt
+  ⚠️  [advisory] declared read budgets: rc=1 · declared PROME perimeter · charter_mode=injected · assessed=1 · reads=6 · over_budget=1 · over_cap=0 · manifest_defects=0 · advisories=1 · generated_flagged=0 · rotation_due=1 · active_decisions_over_budget=0 — rotation due (READ_CAP.md rule 5)
+       ↳ ⚠️  READ-CAP 1 [PROME]: 1 boot-mandated read(s) over budget, 0 over the CAP itself. Remedy = two-state rotation (move da… [preview]
+       full output: /tmp/prome-boot-ffc895d1/refresh-y8q10b1p/checks/19-declared-read-budgets.txt
+       → READ_CAP.md · PROME/registry/READS.tsv · full output names affected reads
+  ✅ [advisory] auto-memory length (scripts/check_memory_length.sh — the root step-1d script): rc=0 · MEMORY.md: 24 lines (12% of 200), 18830 bytes (73% of 25600) — boot-load cap
+       full output: /tmp/prome-boot-ffc895d1/refresh-y8q10b1p/checks/20-auto-memory-length-scripts-check-memory-length-sh-the-root-step-1d-scr.txt
+  ⚠️  [advisory] Decisions app replies (the app's own --check, DOCKET line 1595): rc=1 · 1 card error(s), first: WQ-974: No options card. Read the full wording before writing a response.
+       full output: /tmp/prome-boot-ffc895d1/refresh-y8q10b1p/checks/21-decisions-app-replies-the-app-s-own-check-docket-line-1595-.txt
+       → REPLIES OFF after PROME changed a pinned file ⇒ PROME re-pins PROME/decisions/app-acceptance.json and names it in the closeout report as a PROCESS change; a fault in the app itself ⇒ packet to CATO; the gate edits nothing
+  ------------------------------------------------------------------
+  CAPABILITIES — never gate unrelated work; reported every run until RESTORED
+  ✅ [AVAILABLE  ] machine credentials (env_doctor): present (NOT authenticated — the point of use is the authority)
+       full output: /tmp/prome-boot-ffc895d1/refresh-y8q10b1p/checks/cap-machine-credentials-env-doctor-.txt
+======================================================================
+  ✅ all blocking gates pass — advisories above are judgment calls, read them.
+
