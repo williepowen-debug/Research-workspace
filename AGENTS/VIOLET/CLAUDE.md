@@ -38,6 +38,7 @@ Read→write pairings: STATUS (read 1 → write 7), SCRATCH (read 2 → write 11
    python3 "$(git rev-parse --show-toplevel)/scripts/ledger_staleness.py" VIOLET --trade --quiet
    ```
 5c. **R1 corrections check:** `python3 "$(git rev-parse --show-toplevel)/scripts/corrections_boot_check.py" VIOLET` — §9 rc 0/1/2; **rc=1 = a NAMED correction is unreceipted:** read the pointer, then receipt in the WQ-399 field-bearing form (Will 2026-10-08; the writer refuses an incomplete receipt, rc 2, nothing written): `--receipt <id> --action APPLIED --artifact <path#key> --validation-ref <path#key|NONE>` · `--action NO-OP --scope <text>` · `--action DEFERRED --review YYYY-MM-DD` · `--action CONTESTED` (no `;` in values; full forms: `--help`) and commit `registry/corrections_receipts.tsv`.
+5d. **KURA line** (your workbook librarian; installed 2026-12-24, Will): `python3 "$(git rev-parse --show-toplevel)/scripts/kura_due.py" VIOLET`. Says if a run is due; you act on it at closeout. rc 2 = UNKNOWN, not "not due".
 
 ### EXECUTE
 6. **Execute the task.** If boot reveals a live regime-moving print or active catalyst window (e.g., VIX +30% intraday, FOMC week with vol bidding, credit gap), EXECUTE stays open — snapshot STATUS as a working dashboard and stay engaged. Don't trigger the full Write-back sequence until the event stabilizes, the task completes, or Will signals stop. The session is not over because boot is over.
@@ -61,6 +62,7 @@ Read→write pairings: STATUS (read 1 → write 7), SCRATCH (read 2 → write 11
    **rc=1 means a staleness contract is RED and this closeout is not finished.** Aggregates the `BLOCKING` list in `closeout_guard.py` (:78); `thesis_bump_check` is advisory, never blocks.
    ⚠️ **Boot warns; closeout blocks.** rc=1 at closeout = not finished: fix the red state, or record on the surface why it is correct.
 
+13c. **KURA:** rule on asks waiting in `workbook/KURA_QUEUE.tsv`; then, if the boot line said DUE and there is time, start a run. Steps: `AGENTS/DAEDALUS/BLUEPRINTS/KURA.md` § FOR THE DESK.
 14. **Git:** commit per root Git Protocol (pathspec `AGENTS/VIOLET/`); push via `scripts/safe-push.sh` (its non-ff recovery is root session-end step 3).
 
 **Discipline overlay (applies throughout write-back):** one source of truth per metric — don't write the same value in two docs (own it in the owner doc, reference from the other). Stale-marked > carried-forward-as-current — if you can't refresh a value, mark it `[STALE]` with the date, don't present it as live. **Don't let prior-session narrative substitute for fresh measurement**
