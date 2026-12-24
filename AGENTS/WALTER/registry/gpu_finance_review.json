@@ -3012,6 +3012,42 @@
         "2026-12-24"
       ],
       "closed": "2026-12-24T13:05:11Z"
+    },
+    "gpu:46857e78db91": {
+      "title": "CoreWeave: Why I'm Turning Bullish After Selling Everything (Rating Upgrade) - Seeking Alpha",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: CoreWeave rating opinion",
+      "days": [
+        "2026-12-24"
+      ],
+      "closed": "2026-12-24T19:14:15Z"
+    },
+    "gpu:1ab4b19b9c95": {
+      "title": "AI’s $1 Trillion Debt Binge Will Force Rates to Rise Ever-Higher - Bloomberg.com",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: AI debt and rates opinion",
+      "days": [
+        "2026-12-24"
+      ],
+      "closed": "2026-12-24T19:14:16Z"
+    },
+    "gpu:ff9d9f9a11d1": {
+      "title": "AVGO Stock Rises as Broadcom Backs OpenAI Chip Financing - FinanceFeeds",
+      "disposition": "DISPATCH",
+      "ref": "SIG-W-20261224-013",
+      "days": [
+        "2026-12-24"
+      ],
+      "closed": "2026-12-24T19:14:16Z"
+    },
+    "gpu:15ca50c6e19c": {
+      "title": "Broadcom Faces China Chip Limits After House Vote - JournalArta",
+      "disposition": "DUP",
+      "ref": "SIG-W-20261224-002",
+      "days": [
+        "2026-12-24"
+      ],
+      "closed": "2026-12-24T19:14:17Z"
     }
   }
 }
