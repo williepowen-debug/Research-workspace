@@ -36,6 +36,7 @@ Each channel is a standing causal line, not a topic. If a channel has no current
    `... AEOLUS --receipt <COR-id> --action DEFERRED --review YYYY-MM-DD [--scope <text>] [--note "<text>"]`
    `... AEOLUS --receipt <COR-id> --action CONTESTED [--scope <text>] [--artifact <path#key>] [--note "<text>"]`
    (`path#key` = repo path + `#` + stable key, e.g. `AGENTS/AEOLUS/workbook/KB.tsv#KB-AEO-167`; no `;`/tab/newline in values.) Then commit `registry/corrections_receipts.tsv`. *(Wired 2026-08-28, DAEDALUS wiring sweep leg ①, batch Will-approved in-session. Field-less form replaced 2026-10-09 per SIG-W-20261008-033.)*
+6b-2. **KURA line:** `python3 "$(git rev-parse --show-toplevel)/scripts/kura_due.py" AEOLUS` (rc 2 = UNKNOWN).
 6c. 🔴 **DARK-WINDOW EVENT SCAN — added 2026-09-18, and it exists because a registered trigger fired while I was not looking.**
 **If the gap since the last session exceeds the shortest persistence window of any registered trigger, scan the WHOLE gap for a qualifying run — not merely the current state.**
 > *(The 9/10–12 incident that created this step, and why the trigger itself was not at fault: moved verbatim to `archive/CHARTER_HISTORY_2026-11-19.md` §1.)*
@@ -81,6 +82,7 @@ python3 "$(git rev-parse --show-toplevel)/AGENTS/AEOLUS/scripts/domain_log_check
 3. **Writeback `NEXUS_BRIEF.md`** — curated cross-agent sync. **Rewrite and commit NEXUS_BRIEF.md at closeout only when a figure, threshold, or cross-desk send or wait in it changed; otherwise leave it untouched, with no As-of or pin refresh (NEXUS schema section 4.1, WQ-719 A). If the pin check reports your brief's pin as PIN-UNRESOLVED, correct the pin to your STATUS HEAD at that closeout and commit the brief with no other change and no new As-of (NEXUS schema section 4.1, WQ-721 A).** `outbox/` only for 🔴 crisis (async). *(Prior "every closeout" line: `archive/CHARTER_HISTORY_2026-11-19.md` §7.)*
    > **⏱️ ORDERING (NEXUS schema Amendment 10, ratified 2026-07-31 Will-approved; propagated to me by PROME 8/4, adopted 8/12): the brief fold is the session's LAST write-back — after your final STATUS write, immediately before git commit.** Checkable form: the brief's commit timestamp ≥ your last STATUS commit timestamp. **Refreshing the brief early and then continuing to work is the fleet's dominant content-stale mechanism** — the 7/31 audit found 5-of-5 stale briefs *had* refreshed and then kept working; zero had skipped it. Only the ordering constraint closes it. Schema questions → NEXUS, not PROME.
 4. **Continuity** — append a dated note to `SCRATCH.md` (next-session pickup); add any new durable lesson to `LESSONS.md`.
+4b. **KURA:** rule on asks in `workbook/KURA_QUEUE.tsv`; if boot said DUE, start a run. Steps: `AGENTS/DAEDALUS/BLUEPRINTS/KURA.md` § FOR THE DESK.
 5. **Git** — commit own files per root CLAUDE.md §Git Protocol (pathspec `AGENTS/AEOLUS/`) + auto-push via `scripts/safe-push.sh` (ff-gated; non-ff → root §Git Protocol session-end step 3, overlap check first; never force). (See GIT PROTOCOL below.)
 
 > **Boot↔Closeout symmetry:** what you read at boot (SCRATCH, STATUS, PREDICTIONS), you write back at closeout. The anti-rot force.
