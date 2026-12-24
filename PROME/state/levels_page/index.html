@@ -132,6 +132,7 @@
       <div class="lv-tile"><div class="lv-tl">Nearest recorded level below</div><div class="lv-tilebody dash-skeleton" data-draw="dn-qqq" data-source="levels_qqq">—</div></div>
     </div>
     <p class="lv-status" id="status-qqq"><span class="lv-st-item">Prices through <span class="lv-st-v dash-skeleton" data-draw="thru-qqq" data-source="summary" data-field="last_date" data-where="ticker=QQQ">—</span></span><span class="lv-st-item">Status updated <span class="lv-st-v dash-skeleton" data-draw="stdate-qqq" data-source="summary" data-field="odds_dated" data-where="ticker=QQQ">—</span></span><span class="lv-odds dash-skeleton" data-draw="odds-qqq" data-source="summary" data-field="odds_state" data-where="ticker=QQQ">—</span></p>
+    <p class="lv-note lv-opt" id="sourcenote-qqq" data-draw="sourcenote-qqq" data-source="summary" data-field="source_note" data-where="ticker=QQQ"></p>
     <p class="lv-note lv-opt" id="oddsnote-qqq" data-draw="oddsnote-qqq" data-source="summary" data-field="odds_note" data-where="ticker=QQQ"></p>
     <p class="lv-view dash-skeleton" id="view-qqq" data-draw="view-qqq" data-source="summary" data-field="view" data-where="ticker=QQQ">—</p>
     <p class="lv-next" id="next-qqq"><b>Next dates:</b> <span class="lv-nextv dash-skeleton" data-draw="next-qqq" data-source="events summary">—</span> Today and the next two weeks are in the dates table near the foot of the page.</p>
@@ -199,6 +200,7 @@
       <div class="lv-tile"><div class="lv-tl">Nearest recorded level below</div><div class="lv-tilebody dash-skeleton" data-draw="dn-kre" data-source="levels_kre">—</div></div>
     </div>
     <p class="lv-status" id="status-kre"><span class="lv-st-item">Prices through <span class="lv-st-v dash-skeleton" data-draw="thru-kre" data-source="summary" data-field="last_date" data-where="ticker=KRE">—</span></span><span class="lv-st-item">Status updated <span class="lv-st-v dash-skeleton" data-draw="stdate-kre" data-source="summary" data-field="odds_dated" data-where="ticker=KRE">—</span></span><span class="lv-odds dash-skeleton" data-draw="odds-kre" data-source="summary" data-field="odds_state" data-where="ticker=KRE">—</span></p>
+    <p class="lv-note lv-opt" id="sourcenote-kre" data-draw="sourcenote-kre" data-source="summary" data-field="source_note" data-where="ticker=KRE"></p>
     <p class="lv-note lv-opt" id="oddsnote-kre" data-draw="oddsnote-kre" data-source="summary" data-field="odds_note" data-where="ticker=KRE"></p>
     <p class="lv-view dash-skeleton" id="view-kre" data-draw="view-kre" data-source="summary" data-field="view" data-where="ticker=KRE">—</p>
     <p class="lv-next" id="next-kre"><b>Next dates:</b> <span class="lv-nextv dash-skeleton" data-draw="next-kre" data-source="events summary">—</span> Today and the next two weeks are in the dates table near the foot of the page.</p>
@@ -859,6 +861,7 @@
     stat('thru-' + t, T, 'last_date', day);
     statusDate('stdate-' + t, T);
     odds('odds-' + t, T);
+    note('sourcenote-' + t, T, 'source_note');
     note('oddsnote-' + t, T, 'odds_note');
     tile('in-' + t, t, (rows) => rows.filter((r) => r.position === 'inside'));
     tile('up-' + t, t, (rows) => rows.filter((r) => r.position === 'above price').slice(-1));

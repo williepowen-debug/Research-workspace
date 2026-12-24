@@ -28,10 +28,15 @@ Dates: the files hold market dates from 14 days back and PENDING desk grades fro
 knows today's New York date) can show a passed market date as recent history and a passed grade as overdue.
 
 Run from the repository root:  .venv/bin/python -I PROME/tools/levels_page.py [--offline] [--allow-evening] [--out DIR] [--selftest]
-  --offline  use the desks' saved price files instead of a fresh pull (they may end a session or two earlier;
-             the relative line is then left out)
+  --offline  build from the desks' own running price files instead of a fresh pull (they may end a session or two
+             earlier; the relative line is then left out, and the page says it was not checked against a fresh pull)
   --out DIR  write the files to DIR instead of PROME/state/levels_page/ (for checking a build without touching the
              files that mirror what is published)
+A normal build (WILL_QUEUE 976 A, Will 2026-12-23) checks each fund's fresh pull against the desk's running price file
+over the 495 most recent dates in that file: it fills at most three dates the pull lacks and says so on the page, and
+it REFUSES (exit 2, nothing written for either fund) when more are missing, when a close differs by more than a cent,
+or when the pull or the desk file cannot be used. It never swaps in the saved file for a failed pull. A date missing
+from BOTH is not detected, and the desk files are earlier captures from the same vendor, not a second source.
 Writes CSV files to PROME/state/levels_page/ and prints one line per file. It publishes nothing. To republish,
 PROME uploads the seven CSV files to the artifact as assets and points each dataset at its new file address
 (the page itself, PROME/state/levels_page/index.html, changes only when the drawing changes). Prices are as of the last settled close in the file, never live
@@ -43,12 +48,15 @@ import pandas as pd
 ROOT = next(p for p in pathlib.Path(__file__).resolve().parents if (p / ".git").exists())
 OUT = ROOT / "PROME/state/levels_page"
 DESKS = {
-    "QQQ": {"desk": "QUBE", "saved": "AGENTS/QUBE/collection/2026-12-02_A1_price-history/sources/yahoo_QQQ.csv",
+    "QQQ": {"desk": "QUBE", "saved": "AGENTS/QUBE/collection/prices/QQQ.csv",
             "peer": "SMH", "rel": "peer/fund", "rel_name": "Chips (SMH) against QQQ"},
-    "KRE": {"desk": "KREW", "saved": "AGENTS/KREW/collection/volatility/source/KRE_ohlc.csv",
+    "KRE": {"desk": "KREW", "saved": "AGENTS/KREW/collection/prices/KRE.csv",
             "peer": "KBWB", "rel": "fund/peer", "rel_name": "KRE against the large banks (KBWB)"},
 }
 NEAR = 0.005        # markings within 0.5% of each other are one area: the ledgers' own "within 0.5% of a level" tolerance
+WINDOW = 495        # the desk file's most recent dates a fresh pull is checked against (a two-year pull holds about 502)
+MAX_FILL = 3        # missing dates filled per fund per build: Will's number (WILL_QUEUE 976, condition 2)
+MAX_DIFF = 0.01     # dollars two closes for one date may differ by (condition 4)
 PROVISIONAL = 10    # a turn with fewer than 10 sessions after it is provisional: the ledgers' selection rule
 OPS = {"<": "under", "<=": "at or under", ">": "over", ">=": "at or over"}
 DRAWABLE = {"high", "low", "zone", "gap", "average", "trend line"}
@@ -81,26 +89,117 @@ def evening_refusal(now, offline, allow):
             "the last close against the official 16:00 close.")
 
 
+class Refused(Exception):
+    """One fund's prices cannot be used. The text names the fund and every finding; the build then writes nothing."""
+
+
+def pull_bars(ticker):
+    """The vendor's two years of daily bars, unadjusted Close and Adj Close. The one place this script goes to the network."""
+    import yfinance as yf
+    return yf.Ticker(ticker).history(period="2y", auto_adjust=False)
+
+
+def days(dates):
+    return ", ".join(d.date().isoformat() for d in dates)
+
+
+def read_desk_closes(ticker):
+    """The desk's running price file as a Series of closes by date, NaN where the Close is blank or not a number.
+    Opened for reading only. Raises Refused when the file cannot serve as a reference."""
+    k = DESKS[ticker]; where = f"{ticker}: {k['desk']}'s price file {k['saved']}"
+    try:
+        raw = pd.read_csv(ROOT / k["saved"], usecols=["Date", "Close"], dtype=str, index_col=False)
+    except (OSError, ValueError) as e:  # missing, unreadable, or without the two columns
+        raise Refused(f"{where} is missing, cannot be read, or has no Date and Close columns ({type(e).__name__}: {e})")
+    d = pd.DataFrame({"date": pd.to_datetime(raw["Date"].str.strip(), format="%Y-%m-%d", errors="coerce"),
+                      "close": pd.to_numeric(raw["Close"], errors="coerce").replace([float("inf"), float("-inf")], float("nan"))})
+    if d["date"].isna().any():
+        raise Refused(f"{where} has {int(d['date'].isna().sum())} row(s) whose Date is not YYYY-MM-DD")
+    d = d.drop_duplicates()  # the same date with the same close, twice, is one date
+    twice = d.loc[d["date"].duplicated(), "date"].drop_duplicates().sort_values()
+    if len(twice):
+        raise Refused(f"{where} holds a date more than once with different closes: {days(twice)}")
+    return d.set_index("date")["close"].sort_index()
+
+
+def read_pull(ticker):
+    """The fresh pull as a frame of Close and Adj by date. A row with a blank Close is dropped: the pull does not hold that date."""
+    hint = " --offline builds from the desk's own saved prices instead, unchecked, and the page then says so."
+    try:
+        h = pull_bars(ticker)
+        df = h[["Close", "Adj Close"]].rename(columns={"Adj Close": "Adj"}).copy()
+        df.index = pd.to_datetime(df.index.date)
+    except Exception as e:
+        raise Refused(f"{ticker}: the fresh pull failed or cannot be read ({type(e).__name__}: {e})." + hint)
+    if len(df) <= 250:
+        raise Refused(f"{ticker}: the fresh pull returned only {len(df)} rows (more than 250 are needed)." + hint)
+    if df.index.has_duplicates:
+        raise Refused(f"{ticker}: the fresh pull holds a date more than once: {days(df.index[df.index.duplicated()].unique())}." + hint)
+    return df.dropna(subset=["Close"]).sort_index()
+
+
+def check_and_fill(ticker, df, desk):
+    """The fresh pull `df` against the desk's closes, both already cut to settled dates. Returns (df, filled dates).
+    Every finding is gathered before it refuses. It settles no conflict and makes no adjusted price: a filled row's Adj is blank."""
+    k = DESKS[ticker]
+    if len(desk) < WINDOW:
+        raise Refused(f"{ticker}: {k['desk']}'s price file {k['saved']} holds {len(desk)} dates through the last settled one; {WINDOW} are needed to check a fresh pull")
+    ref = desk.tail(WINDOW); found = []
+    both = ref.index.intersection(df.index); missing = ref.index.difference(df.index)
+    gap = (df["Close"].reindex(both) - ref.reindex(both)).abs()
+    off = gap.index[gap > MAX_DIFF + 1e-6]
+    if len(off):
+        found.append(f"{ticker}: CONFLICT, for the owning desk {k['desk']} ({k['saved']}): {len(off)} close(s) differ by more than ${MAX_DIFF:.2f}. Neither value was chosen.\n"
+                     + "\n".join(f"    {d.date()}  fresh pull {df.at[d, 'Close']:.4f}  {k['desk']} file {ref[d]:.4f}  difference {gap[d]:.4f}" for d in off))
+    if len(missing) > MAX_FILL:
+        found.append(f"{ticker}: the fresh pull is missing {len(missing)} dates {k['desk']}'s file holds; at most {MAX_FILL} may be filled, so none was filled: {days(missing)}")
+    elif len(missing) and len(off):
+        found.append(f"{ticker}: the fresh pull is also missing {len(missing)} date(s) {k['desk']}'s file holds: {days(missing)}")
+    blank = ref.index[ref.isna()]
+    unpriced = blank.intersection(missing)
+    if len(unpriced):
+        found.append(f"{ticker}: no price in the fresh pull or in {k['desk']}'s file for a date that file holds: {days(unpriced)}")
+    if found:
+        raise Refused("\n  ".join(found))
+    if len(blank):
+        print(f"  {ticker}: {len(blank)} row(s) of {k['desk']}'s file have no readable close and were not compared: {days(blank)}")
+    extra = df.index[df.index >= ref.index[0]].difference(ref.index)
+    if len(extra):
+        print(f"  {ticker}: {len(extra)} date(s) in the fresh pull are not in {k['desk']}'s file and were not compared: {days(extra)}")
+    if len(missing):
+        df = df.reindex(df.index.union(missing)).sort_index()
+        df.loc[missing, "Close"] = ref[missing]
+    return df, missing
+
+
 def load_prices(ticker, offline, cut):
-    src = "saved desk file"
-    df = None
-    if not offline:
-        try:
-            import yfinance as yf
-            h = yf.Ticker(ticker).history(period="2y", auto_adjust=False)
-            if len(h) > 250:
-                df = h[["Close", "Adj Close"]].rename(columns={"Adj Close": "Adj"}).copy()
-                df.index = pd.to_datetime(df.index.date); src = "Yahoo daily bars, fresh pull"
-        except Exception as e:  # fall back, and say so
-            print(f"  ! {ticker}: fresh pull failed ({type(e).__name__}); using the saved desk file", file=sys.stderr)
-    if df is None:
-        s = pd.read_csv(ROOT / DESKS[ticker]["saved"], index_col=0, parse_dates=True)
-        df = s[["Close"]].copy(); df.index = pd.to_datetime(pd.to_datetime(df.index, utc=True).date)
-    df = df.dropna(subset=["Close"])
-    df = df[df.index.date <= cut]
+    """(prices with averages, source text, note for the page). Raises Refused; a failed pull never becomes a saved file."""
+    k = DESKS[ticker]; note = ""
+    if offline:
+        desk = read_desk_closes(ticker); desk = desk[desk.index.date <= cut]
+        blank = desk.index[desk.isna()]
+        if len(blank.intersection(desk.tail(WINDOW).index)):
+            raise Refused(f"{ticker}: {k['desk']}'s price file {k['saved']} holds dates with no readable close: {days(blank.intersection(desk.tail(WINDOW).index))}")
+        df = desk.dropna().to_frame("Close")
+        if len(df) < 2:
+            raise Refused(f"{ticker}: {k['desk']}'s price file {k['saved']} holds fewer than two settled closes")
+        src = "saved desk file, offline build, not checked against a fresh pull"
+        note = f"Built offline from {k['desk']}'s own saved prices ({k['saved']}). These prices were not checked against a fresh pull."
+    else:
+        df = read_pull(ticker); df = df[df.index.date <= cut]
+        desk = read_desk_closes(ticker)
+        df, filled = check_and_fill(ticker, df, desk[desk.index.date <= cut])
+        src = "Yahoo daily bars, fresh pull"
+        if len(filled):
+            one = len(filled) == 1
+            src += f"; filled from {k['desk']}'s price file: {days(filled)}"
+            note = (f"The fresh price pull had no bar for {len(filled)} trading day{'' if one else 's'}, filled here from {k['desk']}'s own price file ({k['saved']}): "
+                    + "; ".join(f"{d.date()} close {df.at[d, 'Close']:.2f}" for d in filled)
+                    + ". That file holds the desk's own earlier captures of the same vendor's bars, not a second source. "
+                    + f"The relative line has no value on {'that date' if one else 'those dates'}, because the file has no dividend-adjusted price.")
     for w in (20, 50, 200):
         df[f"sma{w}"] = df["Close"].rolling(w).mean()
-    return df.tail(505).copy(), src
+    return df.tail(505).copy(), src, note
 
 
 def add_relative(ticker, df, offline):
@@ -109,8 +208,7 @@ def add_relative(ticker, df, offline):
     if offline or "Adj" not in df:
         return "The relative line is left out of this build: it needs a fresh price pull."
     try:
-        import yfinance as yf
-        h = yf.Ticker(k["peer"]).history(period="2y", auto_adjust=False)
+        h = pull_bars(k["peer"])
         p = h["Adj Close"].copy(); p.index = pd.to_datetime(p.index.date); p = p.reindex(df.index)
         df["rel"] = df["Adj"] / p if k["rel"] == "fund/peer" else p / df["Adj"]
     except Exception as e:
@@ -662,8 +760,16 @@ def main():
     summary, notes = [], {}
     LCOLS = ["id", "ticker", "owner", "owner_kind", "kind", "level", "lo", "hi", "position", "dist_pct", "why", "updates", "status", "touches",
              "area", "area_n", "fold", "drawn", "anchors", "desk_note", "line_x1", "line_y1", "dist_abs", "state_note", "caveat"]
+    loaded, refused, files = {}, [], []  # both funds are loaded and checked, then everything is built, before the first file is written
     for t in DESKS:
-        px, src = load_prices(t, a.offline, cut)
+        try:
+            loaded[t] = load_prices(t, a.offline, cut)
+        except Refused as e:
+            refused.append(str(e))
+    if refused:
+        print("levels_page: REFUSED. No file was written, for either fund.\n  " + "\n  ".join(refused)); sys.exit(2)
+    for t in DESKS:
+        px, src, source_note = loaded[t]
         rel_note = add_relative(t, px, a.offline)
         levels, last_close, last_date, others_note, areas = build_levels(t, px)
         desk = DESKS[t]["desk"]
@@ -687,18 +793,20 @@ def main():
                         "cal": cal_said.get(t, ""), "rel_name": DESKS[t]["rel_name"], "rel_note": rel_note,
                         "price_source": src, "built": now.strftime("%Y-%m-%d %H:%M ET"),
                         "view_dated": page_line_date(desk), "odds_state": o_state, "odds_dated": o_dated, "odds_note": o_note,
-                        "exdiv_note": notes[t][0], "cal_updated": cal_dates.get(t, "")})
+                        "exdiv_note": notes[t][0], "cal_updated": cal_dates.get(t, ""), "source_note": source_note})
         prows = [{"date": d.date().isoformat(), "close": f"{r.Close:.2f}",
                   "sma20": "" if pd.isna(r.sma20) else f"{r.sma20:.2f}", "sma50": "" if pd.isna(r.sma50) else f"{r.sma50:.2f}",
                   "sma200": "" if pd.isna(r.sma200) else f"{r.sma200:.2f}", "rel": "" if pd.isna(r.rel) else f"{r.rel:.5f}"} for d, r in px.iterrows()]
-        write(f"prices_{t.lower()}.csv", prows, ["date", "close", "sma20", "sma50", "sma200", "rel"])
-        write(f"levels_{t.lower()}.csv", levels, LCOLS)
+        files.append((f"prices_{t.lower()}.csv", prows, ["date", "close", "sma20", "sma50", "sma200", "rel"]))
+        files.append((f"levels_{t.lower()}.csv", levels, LCOLS))
         print(f"  {t}: closes through {last_date.date()} ({src}); last close {last_close:.2f}; {areas}; {sum(1 for l in levels if l['owner_kind'] == 'other')} other-desk lines; "
               f"odds state {o_state}{' dated ' + o_dated if o_dated else ''}; ex-dividend note on {sum(1 for l in levels if l['caveat'])} level(s)")
-    write("summary.csv", summary, list(summary[0].keys()))
-    write("calls.csv", build_calls(today, notes), ["id", "ticker", "desk", "registered", "resolve_by", "confidence", "level", "side", "status", "call",
-                                                   "mark", "mark_date", "caveat"])
-    write("events.csv", events, ["key", "date", "ticker", "desk", "what", "docket_line", "kind", "effect", "source"])
+    files.append(("summary.csv", summary, list(summary[0].keys())))
+    files.append(("calls.csv", build_calls(today, notes), ["id", "ticker", "desk", "registered", "resolve_by", "confidence", "level", "side", "status", "call",
+                                                          "mark", "mark_date", "caveat"]))
+    files.append(("events.csv", events, ["key", "date", "ticker", "desk", "what", "docket_line", "kind", "effect", "source"]))
+    for f in files:
+        write(*f)
 
 if __name__ == "__main__":
     main()

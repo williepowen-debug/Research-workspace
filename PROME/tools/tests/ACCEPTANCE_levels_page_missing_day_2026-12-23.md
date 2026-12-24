@@ -41,4 +41,25 @@ A date missing from both sources. Independent confirmation of any close. The cap
 
 ## Completion note
 
-*(PROME writes this after the build and the result read: IMPLEMENTED · TESTED · INDEPENDENTLY VERIFIED · STILL UNRESOLVED.)*
+**2026-12-23 20:45 ET (`date`), PROME prome-ffc.** reads: 2 (the plan read before any edit, ledger `PROME/proposals/2026-12-23_wq976-PLAN-READ-LEDGER.md`; the result read on the finished code, one Opus reader with its own counterexamples, ledger `PROME/proposals/2026-12-23_wq976-RESULT-READ-LEDGER.md`). Nothing was edited after the result read.
+
+| State | What it covers |
+|---|---|
+| IMPLEMENTED | Plan steps P1 to P10 in `levels_page.py`; one optional `source_note` paragraph per fund and one script line in `index.html`. The rig was not edited |
+| TESTED | 21 new tests (no network; a fixed clock); `--selftest` passes with no check edited; the rig passes 906 of 906 on the committed folder and on the builder's trial folder. One real-data trial by the builder at 20:37 ET, to a scratch folder, with the evening refusal overridden by `--allow-evening`: one date filled per fund, one-day change KRE +0.66% and QQQ +1.21% (the desks' own figures). That trial is not a valid publishable build |
+| INDEPENDENTLY VERIFIED | Verdict: may be called fixed to Will's seven conditions and D1 to D12. 0 wrong · 8 weak · 16 hold. The D1 byte-identity claim reproduced; the author's tests caught all nine faults the reader put into the tool; desk fixture files unchanged by a build |
+| STILL UNRESOLVED | The residue below. NOT DONE: no valid current page has been built or published with this code (see DOCKET line 1832) |
+
+**Declared residue (eight weak findings, not fixed):**
+1. ⚠️ **The original wrong number can still be produced when BOTH sources lack the day.** A date blank in the pull and absent from the desk file builds silently: the reader reproduced plus 0.51% where the truth was plus 0.66%. This is the case Will's condition 7 puts outside the repair. It is why PROME's hand check against the desks' closes stays part of every rebuild.
+2. A desk-file close of 0 would be accepted as a fill and enter the averages.
+3. A desk file up to about 10 sessions stale still builds; the unchecked recent dates are only printed.
+4. Dates older than the window are not checked; a 2025 average could differ by about a cent.
+5. A non-numeric close in the PULL crashes without naming the fund; nothing is written.
+6. When the FINAL date is a filled date, the relative line, its dot and its end number stop one session early, and the chart's screen-reader text still says "at the last close".
+7. A filled date in the middle: the relative line is drawn straight across it with no visible gap; the note under the status line is the only tell.
+8. The builder's report does not say its 20:37 ET trial used `--allow-evening`.
+
+**Also open, found by the builder:** a write failing part way (a full disk) could leave new and old files mixed; the rig writes its harness page to its default work folder outside the scratch area.
+
+**How the build went (Will asked):** the plan read cost one round of four wording fixes by PROME before the build. Brief of about 45 lines plus the record and this file; one run of about seven minutes; no stop, no rework, no PROME edit to the code.
