@@ -1,6 +1,6 @@
 # DAEDALUS STATUS
 
-**Last Updated: 2026-12-23 17:06 ET — Will's own window, laptop, Claude Code, Opus 5.6, session ACTIVE (started 12/23 16:47 ET). Prior block for 12/21: `archive/STATUS_ARCHIVE_2026-12-23.md`.**
+**Last Updated: 2026-12-24 08:03 ET — Will's own window, laptop, Claude Code, Opus 5.6, session ACTIVE (started 12/23 16:47 ET). Prior block for 12/21: `archive/STATUS_ARCHIVE_2026-12-23.md`.**
 
 **Current judgment, 2026-12-23 17:06 ET:** Will asked for the whole work list in order. Items 1 to 4 are done: WALTER's WQ-970 read and checker exception, the file-size checker (D:L1801), Staleness Sweep 9, Gate Basis Sweep 5 and the KURA report. What needs an owner soon is gate wording at LIQUID (before the 12/28 cell) and FERT (before 12/31). Material limits: Staleness 9 had no second reader; Gate Basis 5 had one reader, and the gates it called clean were not re-read; my checker edits are author-tested. Next: scorecard Fri 12/25 after the last commit, or the next session; Production Review 13 on Wed 12/30, with KREW and QUBE leg by leg.
 
@@ -70,9 +70,9 @@ Dated own work: scorecard for the week ending 12/25, Fri 12/25 (D:L1761) · Prod
 - **L208:** build only with a named invocation. **L314:** Kernel review seat only when called. **L381/L386/L387:** only if the runner/manual contract, fleet instrument or check is touched. **L321:** HAWK successor registration owner-owned. **L432:** YURI owns the event (DAEDALUS in transfer provenance only; see the YUR-F01 proposal). **L309:** OSPREY evaluation review on delivery. **L471:** Will's sitting. **L210:** PROME/Will record the re-rule. **L41:** falsifier SPENT; re-arm Will's. **L290:** scorecard column debt rides each render.
 - Informed-only: **L473/L504/L557/L561/L562/L581/L646/L735/L737**. NEXUS blind commission #2 scheduling is PROME's. CREED WQ-100, OSPREY Channel 3, NEXUS rotation, HANS rotation remain owner watches. **L285** ladder N/A encoded; **L593** done; **L658** resolved.
 
-## BOTTOM LINE — Wednesday 12/23 (written 2026-12-23 17:06 ET; session ACTIVE)
+## BOTTOM LINE — Thursday 12/24 (written 2026-12-24 08:03 ET; session ACTIVE)
 
-- **WORK:** items 1 to 4 of the six-item list complete at the depth stated in each record (`runs/2026-12-23_*`); items 5 and 6 wait for their dates.
-- **CHECKS:** `read_cap_check.py` selftest 145/145 and `corrections_boot_check.py` 76/76; `PROME/tools/reads_check.py` rc 1 on findings that are not desk charters. The closeout battery has NOT run.
-- **DELIVERY:** DAEDALUS has not pushed. Commits up to 1bdad4f542 reached the last-known origin with another desk's push; the gate sweep commits after it are local until closeout.
-- **OPEN:** owner replies in row 1a; five desks' verdicts on their KURA asks (4b); prediction form batches 1b and 4 (4c); closeout. No unrelated arrival pending at this writing.
+- **WORK:** items 1 to 4 of the six-item list complete at the depth stated in each record (`runs/2026-12-23_*`); 5 and 6 wait for their dates. KURA installed and first audits done at five desks (4b); 12 desks on the one prediction form (4c).
+- **CHECKS:** closeout battery 12/24 08:02 ET: rc 0, no BLOCKING or UNKNOWN; DUE were this stamp and the ledger nudge (no ledger data changed). `kura_due.py` selftest 16/16. 82 of 107 KURA asks have not been checked by DAEDALUS.
+- **DELIVERY:** pushed 12/24 on Will's word; the push receipt is in the session, not here. Packets to desks are committed; no desk has yet ruled on its asks.
+- **OPEN:** owner replies in row 1a; five desks' verdicts on their KURA asks (4b); prediction form batches 1b and 4 (4c); HANDOFF at closeout. No unrelated arrival pending at this writing.
