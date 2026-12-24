@@ -11,7 +11,7 @@ VIX complex, term structure, tail pricing and credit-to-vol transmission. **Revi
 | NEXUS_BRIEF.md | Cross-domain synthesis; folded after final STATUS write |
 | MEMORY.md | Durable lessons; historical session trajectory is cold under archive/ |
 | CALENDAR.md / workbook/CATALYSTS.tsv | Human/machine twins of future catalysts |
-| workbook/PREDICTIONS.tsv | Index of registered tests, resolved and pending; original letter and dated grade govern |
+| workbook/PREDICTIONS.tsv | Index of registered tests, resolved and pending; original letter and dated grade govern. One form (Will, 2026-12-23): check with `python3 scripts/prediction_ledger.py VIOLET` from the repository root |
 | TRADE.md | Recorded positions and historical registrations; TERRY owns new construction |
 | CANARY_MAP.md | Durable instruments, owner boundaries and threshold references; current values in STATUS |
 | SIGNAL_INTAKE.md | Durable news subscription; no live quote copies |
