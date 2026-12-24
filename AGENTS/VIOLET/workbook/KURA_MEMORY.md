@@ -12,7 +12,7 @@ Last AUDIT: never
 
 | Run | Date | Type | Model | Window | Bytes read | Coverage of live rows | Queue rows opened | Report | VIOLET outcome (applied, reworded, declined; KURA errors; worth the time?) |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 2026-12-24 | AUDIT | Opus 5.6 | First run: whole live table at 2ca8c51dbb | 431,582 (live rows) plus desk files listed in the report | 230 of 230 whole | 20 (VIQ-0001 to VIQ-0020) | kura_runs/RUN_01_2026-12-24.md | |
+| 1 | 2026-12-24 | AUDIT | Opus 5.6 | First run: whole live table at 2b0e64752d | 431,582 (live rows) plus desk files listed in the report | 230 of 230 whole | 20 (VIQ-0001 to VIQ-0020) | kura_runs/RUN_01_2026-12-24.md | |
 
 ## CALIBRATION (VIOLET's standing rules)
 
