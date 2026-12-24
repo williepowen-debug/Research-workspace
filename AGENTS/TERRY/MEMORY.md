@@ -4,7 +4,11 @@
 Activity detail lives in commit messages, daytrading/JOURNAL.md, and `memory/auto/`.
 Keep this load-bearing: append a Durable Finding only when it survives the episode.
 
-## Current pickup — 2026-12-23 18:09 ET, trade-twin trial case 1
+## Current pickup — 2026-12-24 13:21 ET, 12/24 catch-up on Will's word
+
+Claude Code, Opus 5.6, Will's window (laptop). **Done:** puts-on-the-bounce quick look (no card, two WAIT rows); six packets, no card; FXI idea PASS; VST WAIT, weaker; stale signals, WAL card record and PB-0012 news exits cleared. **Next:** STATUS ▶ NEXT, Mon 12/28 after the close. **Open with Will:** WAL Dec-18 $65 puts, disposition unconfirmed. **Not done:** retirement assessment.
+
+## Prior pickup — 2026-12-23 18:09 ET, trade-twin trial case 1
 
 Claude Code, Opus 5.6, PROME prome-ffc spawn (D:L1854, laptop). **Done:** own candidates committed before the pages (2b1ab40917); ZHAO and SAM pages answered; FXI row weakened and its entry term replaced; yen row unchanged. **Next:** STATUS ▶ NEXT, as below. **Not done:** a full daily spread history (terms in the memo); no retirement assessment (same evening as the last one).
 

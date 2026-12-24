@@ -1,11 +1,13 @@
 # MANAGEMENT CARD — WAL Dec-18-2026 $65P ×4 (Fidelity) — into the Q3 print
 
+> **RECORD CLOSED 2026-12-24 13:21 ET (TERRY).** **Terry verdict:** CLOSED — the contract expired 12/18/2026. WAL closed $62.37 that day, $2.63 in the money. **What happened to the ×4 is UNCONFIRMED:** Will, 2026-12-22, verbatim "the puts sold automatically I think". No price, date or fill is booked; it is booked only from his broker capture. If they were instead held through expiry, automatic exercise would leave short 400 WAL at $65.
+
 > **IDENTIFIER NOTE 2026-11-18 (TERRY, PROME packet 2026-11-17 on Will's 20:35 ET word):** the RED challenge this card cites as CHG-RED-052 is **CHG-RED-054** in RED's register (RED renumbered it; source `../inbox/processed/2026-10-14_from-RED_basis-note-accepted-id-054.md`). Identifier only: no level, size, grade or disposition changes.
 
 > **REFUTER NOTE 2026-11-06 10:12 EST (TERRY, book re-grade):** REGINALD `TRADE.md` § 4 lists LABOR's bull-side kill as a refuter for any bank put; it FIRED 11/6 (freeze-thaw v2) and is met. A hiring read, not a layoffs read; REGINALD's bank claim is CRE recognition and no REGINALD score keys on it. No term changes. No hold, sell or roll view (USER.md). Full read: `../research/2026-11-06_regrade/NOTE.md`.
 
 **Id:** `MGMT-WAL65P-DEC18`
-**Terry verdict:** CONDITIONAL — reference only under Will's October20 lighter-management instruction; prior sell proposal is not an active push or renewed authority. No new order/roll.
+**Terry verdict:** CLOSED (2026-12-24, record only; see the first block). Earlier: reference only under Will's October20 lighter-management instruction; prior sell proposal is not an active push or renewed authority. No new order/roll.
 
 ## October20 operator instruction and earnings context — 2026-10-20T11:59:53.683072-04:00
 
