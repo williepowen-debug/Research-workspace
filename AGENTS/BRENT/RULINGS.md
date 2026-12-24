@@ -11,6 +11,10 @@
 > ⚠️ **This file has no length cap and needs none — it is cold. But it must never acquire an instruction.** If you find yourself writing "always do X" here, X belongs in `CLAUDE.md` or `TRADE.md`.
 
 
+## R-2026-12-23-WQ-969 — the Thursday cloud task's six account connectors removed (Will 2026-12-23 16:14 ET, PROME chat, verbatim "969 A"; record PROME/proposals/2026-12-23_wq969-RULED.md)
+
+WHY: the task reads public EIA files and never used Gmail, Docs, Drive, Quartr, Remote or Canva; an unattended run should not hold access it does not need. The API ignored an empty list on 10/02 and 10/28; the flag `clear_mcp_connections` worked. Closes WQ-533 (d). State lives in `SCHEDULED_RUNS.md`.
+
 ## R-2026-12-22-WQ-952 — a forecast resolving on something NOT happening needs one dated search inside its window (Will 2026-12-22 10:29 ET, PROME chat, relayed; record PROME/proposals/2026-12-22_wq952-RULED.md)
 
 WHY: the 9/03 rule (WQ-172, FORGE/PREDICTION_DISCIPLINE.md) was read two ways: whether the search or the grade must fall inside the window. Will ruled the search; the grade may come later and must cover the remaining days, and each row keeps its original search dates and evidence terms. At BRENT it binds BRT-32 (first in-window search 2026-12-22, `thesis/prediction_notes/BRT-32.md`) and, if it ever starts its clock, BRT-07. BRT-34 settles on a named EIA print, so it is not in this class. The operating letter stays in PREDICTION_DISCIPLINE and the BRT-32 note.
