@@ -1,0 +1,7 @@
+date	event	what_it_settles	who_reads	source	status
+12/29	FALCON's weekly review; HAWK's next session	War marks; HAWK's answers to PROME's two questions on N6	FALCON, HAWK	PROME/DOCKET.tsv:1809, :1844; AGENTS/HAWK/inbox/2026-12-24_from-PROME_n6-is-will-queue-981-two-questions.md:7	PENDING
+12/31	Two registered forecasts end	Yanbu stop (BRT-32); a stated Gulf crude loss (FAL-08)	BRENT, FALCON	PROME/DOCKET.tsv:992, :1004	PENDING
+1/12/2027	EIA's January forecast; also the date the operator's decision (row 981) is needed by	Whether the return still sits in May	HAWK, BRENT	AGENTS/BRENT/research/2026-12-17_ghawar-night20/NOTE.md:68; PROME/proposals/wq981-app-options.md:37	PENDING
+About 1/14/2027 (date modeled, not published)	OPEC's January report	December output, and OPEC's own 2027 balance	BRENT, HAWK	AGENTS/BRENT/docket/CATALYSTS.tsv:15	PENDING
+3/31/2027	OPEC+ capacity audit talks due to finish	The paper ceilings for 2027, not real barrels	BRENT, HAWK	AGENTS/BRENT/docket/CATALYSTS.tsv:16	PENDING
+6/6/2027, or earlier	OPEC+ ministers' meeting	Required output for the next period	BRENT, HAWK, TERRY	AGENTS/BRENT/docket/CATALYSTS.tsv:17	PENDING

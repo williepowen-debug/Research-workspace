@@ -30,3 +30,15 @@ This file is the common part of every launch brief today. The launch message add
 - **No sub-agents** (this laptop has 5.9 GB of memory in all).
 - **Do not pull and do not push;** PROME pushes for everyone. Will's own windows are open in this checkout today (DAEDALUS on Claude Code, CATO on Codex) and PROME started WALTER's: their files may show as modified or staged; leave them alone, commit only your own files by exact path, and read `git diff --cached --name-only` before each commit.
 - **This brief is the closeout ask.** Your final message holds the COMPLETION block, your commit shas, and the statement that you closed out (nothing unsaved, no uncommitted paths of yours, no further work pending), push step skipped.
+
+## Theme folders (added 2026-12-24 13:25 ET; Will 2026-12-24, `PROME/themes/README.md` rule 3)
+
+PROME keeps one folder per story that crosses desks. They give you no new duty. If you hold something on one of these, add a short note to your memo, with your own file and line; PROME files it in the folder. Only PROME writes there.
+
+| Theme | Folder | Its question, in one line |
+|---|---|---|
+| Disney (ACTIVE) | `PROME/themes/disney/` | Are the US parks and ESPN holding profit growth through price rises their payers will stop accepting before the market expects? |
+| Ellison (ACTIVE) | `PROME/themes/ellison/` | Is the financing of the AI buildout moving onto pledged personal and holding-company balance sheets, and does stress pass between Oracle's credit and Skydance's? |
+| Carvana trusts and auto credit (ACTIVE) | `PROME/themes/carvana-auto-credit/` | Is the missing November reporting of 32 Carvana-linked loan trusts clerical, or the first sign of a changed number, and are the loans underneath carrying unrecognised losses? |
+| No spare oil (ACTIVE) | `PROME/themes/spare-oil/` | How long does the world run with almost no spare crude production, and what would end that period? |
+| ASCL, biotech and healthcare (DORMANT) | `PROME/themes/ascl/` | by name only |

@@ -1,0 +1,17 @@
+date	event	what_it_settles	who_reads	source	status
+Mon 12/28	Legal deadline, 19 Carvana trusts (modeled)	A miss, late notice or restatement sends same-day packets to TERRY and WALTER	OTTO	`AGENTS/OTTO/docket/CATALYSTS.tsv:28`	PENDING
+Mon 12/28	First Brands hearing on more time to contest claims	Routine; logged, not scored	OTTO	`AGENTS/OTTO/docket/CATALYSTS.tsv:27`	PENDING
+Tue 12/29	OTTO's next wake: the 19 trusts, the Equifax lending report, the Tricolor trial-delay ruling	First answer on the silence	OTTO	`PROME/DOCKET.tsv:560`	PENDING
+Tue 12/29	Car-Mart rival bids due (secondary source)	Whether there is an auction on 1/04	BROCK	`AGENTS/BROCK/STATUS.md:12`	PENDING
+Wed 12/30	Legal deadline, 13 Bridgecrest trusts (modeled)	Whether the silence becomes a missed deadline	OTTO	`AGENTS/OTTO/STATUS.md:81`	PENDING
+Wed 12/30	Exeter's November reports (modeled)	Whether one 2022 deal's losses reach 29.0% (OTTO-34); CARL's own grade	OTTO, CARL	`AGENTS/OTTO/docket/CATALYSTS.tsv:33`, `AGENTS/CARL/docket/CATALYSTS.tsv:6`	PENDING
+Thu 12/31	OTTO's second wake: Bridgecrest and year-end grades	Whether Bridgecrest's late loans improved on the year	OTTO	`PROME/DOCKET.tsv:1820`	PENDING
+1/07/2027	Car-Mart sale and plan hearing	Buyer, and who services its loan trusts	BROCK, OTTO	`PROME/DOCKET.tsv:1792`	PENDING
+1/07/2027	Objections due on First Brands' new financing, up to $200M, repaid ahead of existing lenders	Who is first in line for what is recovered	OTTO, BROCK	`AGENTS/OTTO/STATUS.md:88`	PENDING
+1/08/2027	Used-car price index for December (modeled)	Value of repossessed cars	OTTO, CARL	`AGENTS/OTTO/docket/CATALYSTS.tsv:40`	PENDING
+1/15/2027	December reports, Santander and Bridgecrest (modeled)	Whether filing returns to its usual day	OTTO, CARL	`AGENTS/OTTO/docket/CATALYSTS.tsv:41`	PENDING
+1/15 to 1/30/2027	Bridgecrest's next bond sale (modeled)	Whether it can still raise money, and at what price	OTTO, REGINALD	`AGENTS/OTTO/docket/CATALYSTS.tsv:42`	PENDING
+1/22/2027	Ally's fourth-quarter results	Car-loan losses at a buyer of Carvana loans ($2.0B in the third quarter)	OTTO, CARL, REGINALD	`AGENTS/OTTO/docket/CATALYSTS.tsv:43`, `AGENTS/OTTO/research/2026-10-28_carvana-q3/READOUT.md:52`	PENDING
+1/25/2027	Tricolor founder Daniel Chu's trial, "as last set"	New names or testimony; the delay ruling is not public	OTTO	`AGENTS/OTTO/STATUS.md:90`	PENDING
+1/31/2027	Last day to claim Tricolor's auction cash	Who shares the money	OTTO	`AGENTS/OTTO/STATUS.md:92`	PENDING
+5/03/2027	First Brands founder's trial	Testimony on how the fraud worked	OTTO, BROCK	`AGENTS/OTTO/docket/CATALYSTS.tsv:55`	PENDING
