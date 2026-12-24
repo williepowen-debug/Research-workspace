@@ -1,39 +1,34 @@
-# OSPREY SCRATCH — 2026-12-22 (Tue) · evening session, Will's window, laptop · CLOSED
+# OSPREY SCRATCH — 2026-12-24 (Thu) · osprey-sweep-a29, PROME prome-a29, laptop · CLOSED
 
-*Closeout 2026-12-22 22:25 ET (from `date`). The morning session's (osprey-1731-fc5) handoff is merged below.*
-
-**Added 2026-12-23 10:45 ET (short desktop session, PROME prome-ebe):** desktop feed files committed as OSP-09 evidence (KB-425, D:L1843); WALTER 20261223-007 logged. No feed run, no fetch. Feed runs on the desktop are now safe. Not booted in full: pull skipped (0/0, shared tree), checks 5a to 5b not run.
+*Closeout 2026-12-24 08:11 ET (from `date`). The 12/22 and 12/23 handoff is in git history of this file.*
 
 ## CURRENT MARKS (one line)
-- Refineries/products **5** (leg A 3/14 from Ilsky 12/19, earliest **2027-01-02**; leg B NOT MET) · crude-export terminals **4** (11/30 from Ust-Luga 12/11; earliest stand-down 2027-01-10) · tankers **⚪1 KILLED 11/27** (77/21 from RIO 10/6) · refining: two lines, throughput and capacity (WQ-963 A) · Brent: BRENT's.
+- Refineries/products **5** (leg A 5/14 from Ilsky 12/19, earliest **2027-01-02**; leg B NOT MET) · crude-export terminals **4** (13/30 from Ust-Luga 12/11; earliest stand-down 2027-01-10) · tankers **⚪1 KILLED 11/27** (79/21 from RIO 10/6) · refining: two lines, throughput and capacity · Brent: BRENT's.
 
-## CHANGES SINCE LAST SESSION (12/18 15:50 ET → 12/22)
-- Ilsky refinery hit 12/18–19. Possible Kerch oil-terminal fire 12/20 (one channel). Crimean Bridge rail line out. November runs: Energy Aspects 3.7, Kpler 3.2 M bpd.
+## CHANGES SINCE LAST SESSION (12/23 → 12/24)
+- First truce window opened 16:01 ET 12/23. December runs estimates point up (Kpler ~3.4, Energy Aspects projects 4.2). No new strike on a Russian oil asset found.
 
 ## WHAT I DID THIS SESSION
-- Boot: root CLAUDE.md (4 pages), AGENTS.md (1), USER.md (3), own charter (9), each to eof with boot_read.py; STATUS, SCRATCH, LESSONS read; PREDICTIONS header and open rows. SKIPPED: git pull (PROME's instruction, shared tree); VOCABULARIES and SCHEMA not re-read; war-risk outlets not canvassed.
-- Ryazan and Perm re-read (KB-409, KB-410); Ilsky rowed (KB-411); Kerch (KB-412); Palaemon, mark to 12/20 (KB-413); OSP-10 and OSP-13 CONFIRMED (KB-414); context (KB-415). THESIS §5 table replaced by a pointer. Two corrections receipted.
-
-- **Evening boot 20:56 ET (Will's window, laptop):** pull 0/0; checks 5a to 5b run; feed 27 rows, none a new oil strike; WQ-952 packet integrated (KB-416, KB-417). The evening feed run overwrote the morning's local candidate file, notes included; the morning dispositions were recovered later that evening (KB-418).
-
-- **Will's follow-up, evening:** WQ-955 and OSP-09 separated, six-row identity test, sweep evidence preserved, band proposal (KB-418…422; three records in `domain/energy-strikes/`, dated 2026-12-22). **Will ruled WQ-955 A and WQ-963 A, 22:13 ET;** encoded (KB-423, KB-424), PROME's record `PROME/proposals/2026-12-22_wq955-963-RULED.md`.
+- Boot: root CLAUDE.md (4 pages), AGENTS.md (1), USER.md (3), own charter (9), each to eof. SKIPPED: git pull and push (PROME's instruction).
+- OSP-09 daily sweep 19/19 days and row notes (KB-426, KB-427). OSP-14 re-marked 70% → 15% (KB-428, KB-429). Kerch, Ilsky, Nizhnekamsk re-reads (KB-430, KB-431). Combination review (KB-432). EXIT RULES re-read (KB-433). Gate wording reply (KB-434). Drain (KB-435). KURA 6 of 22 ruled. Feed 25 rows, none a new strike. Swept-complete mark NOT advanced (Palaemon 21–27 Dec unpublished).
 
 ## NEXT SESSION (dated, future-verifiable)
-1. **~12/24:** Ilsky +5d; Kerch TES-Terminal-1 site; Bloomberg 4-wk to 12/20. First truce window 12/24–26.
-2. **By 12/27:** §5 re-read and combination review. **~12/28–29:** Palaemon 21–27 Dec.
-3. **2027-01-02:** C1 leg A earliest. **01-04:** OSP-09. **01-10:** C2 kill grade after a mechanism-level sweep. **01-18:** GATE-OSPREY-001.
-4. **By 12/31:** OSP-09 sweep (daily EN and RU queries 11/29–12/17, one time-indexed list, then 12/23–12/31); start with 12/14. ⛔ Copy the day's FEED_CANDIDATES before any second same-day feed run.
-5. WQ-955 A and WQ-963 A RULED and encoded 12/22 (KB-423, KB-424). Apply the identity test to every new refinery strike. Desktop feed files: DONE 12/23, KB-425. At the §5 re-read raise the charter kill baseline (~5.5–6M bpd, unsourced).
+1. **After 16:01 ET Fri 12/25:** did a refinery or port strike land inside window 1? Windows 2 and 3 end 16:01 ET 1/01 and 1/07.
+2. **~12/28–29:** Palaemon 21–27 Dec; then the swept-complete mark.
+3. **2027-01-02:** C1 leg A earliest; Ilsky ~14-day re-read.
+4. **≥ 2027-01-04:** OSP-09 grade. Open the later Exilenova+ TANECO post first; re-check Perm and Ryazan.
+5. **Before 2027-01-10:** Kerch 12/20 re-read, mechanism-level terminal sweep, KURA OQ-0009, then the C2 kill grade. **01-18:** GATE-OSPREY-001.
+6. KURA: 16 asks open. ⛔ Copy the day's FEED_CANDIDATES before any second same-day feed run.
 
 ## OPEN THREADS / WATCHES
-- 🟠 TANECO, Perm and Ryazan identity unresolved (matters to OSP-09 only). 🟠 Kerch 12/20 (would move C2 to 1/19). 🟡 Heat at Nizhnekamsk 12/20–21 on NASA FIRMS, no report found. 🟡 Kerch depot 6/21 and 6/23 unrowed. 🟡 FLOW.tsv data clock 11/06 (no pathway change).
+- 🟠 TANECO, Perm and Ryazan identity unresolved (OSP-09 only). 🟠 Kerch 12/20 (would move C2 to 1/19). 🟡 Nizhnekamsk heat looks like flaring (KB-431). 🟡 Kerch depot 6/21 and 6/23 unrowed. 🟡 FLOW.tsv data clock 11/06.
 - FIRMS keeps 7 days: pull within a week of a strike.
 
 ## PREDICTIONS DUE / DECISIONS PENDING
-- OSP-09 ≥ 2027-01-04 (points to NO-VERDICT, not graded); OSP-14 on the December print. Nothing pending with Will.
+- OSP-09 ≥ 2027-01-04 (points to NO-VERDICT, not graded); OSP-14 (15%) on the December print. With Will via PROME: gate wording (a) and (c); the C1 kill baseline.
 
-## §12 FALSIFICATION CHECK (12/22)
-- No kill, re-arm or step fired: C1 leg A 3/14 and leg B not met · C2 11/30 · C3 killed, no qualifying tanker · theater clock not running · model-falsification no.
+## §12 FALSIFICATION CHECK (12/24)
+- No kill, re-arm or step fired · theater clock not running · model-falsification no.
 
 ## MAIL STATE (one line per surface)
-- Inbox: clear · WALTER lane: clear · Sent 12/22: TERRY, DAEDALUS ×2, HAWK, CARL, PROME ×3. BRENT and HAWK get the band change through the brief.
+- Inbox: clear · WALTER lane: clear · Sent 12/24: TERRY, DAEDALUS, PROME.

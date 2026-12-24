@@ -313,3 +313,7 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-22T13:20Z	SIG-W-20261222-005	logged	WALTER	Row 1 PSE cyberattack: grid systems not compromised per the operator; Plock/Orlen cyber is CYPHER's; no strike, no channel. KB-415 (f).
 2026-12-22T13:20Z	SIG-W-20261222-008	logged	WALTER	Row 11 Novak on diesel exports: stance, no new ban, title only; KB-415 (e). Ilsky imagery already in KB-411.
 2026-12-23T15:45Z	SIG-W-20261223-007	logged	WALTER	Row 9: Russian strikes kill at least 10 in Ukraine before the truce (BBC, title only). Russian attacker, no Russian oil asset; no channel or clock touched. Truce windows already held, KB-404.
+2026-12-24T13:10Z	SIG-W-20261223-018	logged	WALTER	Finland shoots down an unmanned object; origin not established. HAWK's action. No channel. KB-435.
+2026-12-24T13:10Z	SIG-W-20261223-020	logged	WALTER	Row 18: Russian strikes kill at least 14 before the truce (title only). No Russian oil asset. KB-432.
+2026-12-24T13:10Z	SIG-W-20261223-026	logged	WALTER	Row 2: Starlink speeds capped in Ukraine (post citing WSJ). No channel. KB-435.
+2026-12-24T13:10Z	SIG-W-20261224-004	logged	WALTER	Row 4: ask to run the truce into January; Kremlin answer unclear. combo:settlement-brake, KB-432.

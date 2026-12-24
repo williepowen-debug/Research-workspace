@@ -5,14 +5,14 @@ KURA appends to RUN LEDGER and rewrites NEXT RUN HINTS. OSPREY writes everything
 
 ## WATERMARK
 
-Watermark: 2026-12-23 de9dd41779 (starting point set at install; nothing before it has been checked by KURA)
-Last AUDIT: never
+Watermark: 2026-12-23 b1db091187 (run 1, per its report)
+Last AUDIT: 2026-12-23
 
 ## RUN LEDGER
 
 | Run | Date | Type | Model | Window | Bytes read | Coverage of live rows | Queue rows opened | Report | OSPREY outcome (applied, reworded, declined; KURA errors; worth the time?) |
 |---|---|---|---|---|---|---|---|---|---|
-| 1 | 2026-12-23 | AUDIT | Opus 5.6 (`claude-opus-5-6`) | none (first run) | 360,724 (live KB rows) | 275 of 275 | 22 (OQ-0001 to OQ-0022) | `kura_runs/RUN_01_2026-12-23.md` | |
+| 1 | 2026-12-23 | AUDIT | Opus 5.6 (`claude-opus-5-6`) | none (first run) | 360,724 (live KB rows) | 275 of 275 | 22 (OQ-0001 to OQ-0022) | `kura_runs/RUN_01_2026-12-23.md` | PARTIAL at 2026-12-24: 6 ruled (4 applied as written or by a re-mark, 2 reworded, 0 declined), 16 open. No KURA error found in the 6. Worth it: OQ-0002 exposed a forecast resting on the wrong compiler |
 
 ## CALIBRATION (OSPREY's standing rules)
 
