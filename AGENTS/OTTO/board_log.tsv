@@ -138,3 +138,11 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-22T13:19:41Z	SIG-W-20261221-006	logged	WALTER	Row 3 (RV makers) into ML-470; not scored. s067.
 2026-12-22T13:19:41Z	SIG-W-20261221-008	logged	WALTER	Row 2 (Stellantis) into ML-469; condition not met. s067.
 2026-12-22T13:20:09Z	SIG-W-20261222-008	logged	WALTER	Arrived mid-session. Row 14 checked at the New York Fed workbook: 5.66% confirmed, series high since 2003 (ML-472). Stock, not flow; not scored. s067.
+2026-12-24T15:42:46Z	2026-12-24_from-PROME_tricolor-export	integrated	PROME	Files copied, hashes match; read whole (ML-474 to 476). s068.
+2026-12-24T15:42:46Z	2026-12-23_from-DAEDALUS_holman-november-row-date-passed	integrated	DAEDALUS	Outcome written; answered by packet. No prediction row existed; the item was the CATALYSTS 11/30 row. s068.
+2026-12-24T15:42:46Z	2026-12-22_from-PROME_RULING-wq952-A	integrated	PROME	OTTO-07, -12, -31, -33 each hold an in-window search (12/01; -33 also 12/24); final looks 12/31 cover the days since. OTTO-33 note added; no terms changed. s068.
+2026-12-24T15:42:46Z	SIG-W-20261222-012	logged	WALTER	Row 1 into ML-477; not scored. s068.
+2026-12-24T15:42:46Z	SIG-W-20261222-014	logged	WALTER	Car-buying plans into ML-478; not scored. s068.
+2026-12-24T15:42:46Z	SIG-W-20261223-007	logged	WALTER	Row 5 into ML-479; not scored. s068.
+2026-12-24T15:42:46Z	SIG-W-20261223-020	logged	WALTER	Row 15 into ML-479, unverified; not scored. s068.
+2026-12-24T15:42:46Z	SIG-W-20261223-026	logged	WALTER	Row 1 into ML-480; BROCK owns the marks. s068.

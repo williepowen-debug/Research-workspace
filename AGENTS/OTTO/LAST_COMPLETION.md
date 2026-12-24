@@ -1,3 +1,11 @@
+## COMPLETION — OTTO — 2026-12-24 10:33 to 10:42 ET (s068, Claude Code, Opus 5.6) — PROME wake, Will's Tricolor export
+STATUS: DONE.
+CHANGED: HOLMAN_MONTHLY (two rows, series complete); STATUS (s067 to cold §45); CATALYSTS (four rows annotated, three added); PREDICTIONS OTTO-33 note; THESIS one figure; ML-474 to 480; MEMORY; NEXUS_BRIEF; board_log 8 rows, 8 packets to processed/; manual/ README, two files and a .gitignore; research/2026-12-24_tricolor-export/; packets to WALTER, DAEDALUS, PROME.
+RESULT: Tricolor auction final at 9,705 vehicles and $65,211,399.88 net, 34 unsold; November 608 and $1,983,680.18 by sale date. Mediation ordered 12/14; Chu D&O hearing continued to 1/27/2027; Proceeds Bar Date 1/31/2027. No score, grade or forecast moved.
+GAPS (skipped controls): git pull and push not run (brief); WINTERKORN not run (ran 12/22; no sub-agents); price snapshot not run (no price used); memory-index check N/A; CHANGELOG and MAINTENANCE untouched (no view or structure moved). Docket entries read as list text; only Dkt 1523 and 1408 as PDFs. Dkt 1523 not committed: it names about 9,700 borrowers and the repository is public.
+WILL_NEEDS: none. WILL_QUEUE 858 and 975 can close.
+FOLLOW-UP: inbox 0 and 0. Tue 12/29: Carvana trusts' deadline, Equifax, Chu ruling, FB 12/28 hearing · Thu 12/31: Bridgecrest (by eye), EART, year-end grades (OTTO-33 final look covers 12/24 to 12/31). Next Tricolor export after 1/31. Owed: CATALYSTS under 32,550 B by 12/31.
+
 ## COMPLETION — OTTO — 2026-12-22 08:14 to 08:24 ET (s067, Claude Code, Opus 5.6) — PROME wake, DOCKET line 560
 STATUS: PARTIAL. Every item checked; Bridgecrest and OTTO-10 ungraded because their sources are not out; the Chu ruling is not public.
 CHANGED: STATUS (s066 to cold §44); PREDICTIONS OTTO-10 note; ML-466 to 473; CATALYSTS and archive (WINTERKORN run, plus OTTO's five rows); WINTERKORN_MEMORY; LESSONS; MEMORY; NEXUS_BRIEF; board_log 8 rows, 8 packets to processed/; 2 corrections receipts; research/2026-12-22_due-row/; packets to WALTER (2), TERRY, PROME.
@@ -5,11 +13,3 @@ RESULT: 0 of 32 Carvana-linked trusts have a November report (71 of 71 on time b
 GAPS (skipped controls): git pull not run (other sessions' files; origin level at 08:15 ET); panel_10d.py not run (nothing to read); price snapshot limited to CVNA; memory-index check N/A; CHANGELOG and MAINTENANCE untouched (no view or structure moved); Dkt 4262 read in summary and by search, not every page.
 WILL_NEEDS: none new; WILL_QUEUE 858 stands (Tricolor docket export from entry 1516, plus the entry 1408 PDF).
 FOLLOW-UP: inbox 0 and 0. Tue 12/29: Carvana trusts' deadline (12/28), Equifax, Chu ruling, FB 12/28 hearing · Thu 12/31: Bridgecrest (by eye, loss sum by hand), EART, year-end grades · 1/7 FB objections. Owed: CATALYSTS under 32,550 B by 12/31 (95 KB now).
-
-## COMPLETION — OTTO — 2026-12-17 13:04 ET on (s066, Claude Code, Opus 5.5) — PROME wake, DOCKET lines 560 and 1677: reader batch, Bridgecrest, OTTO-10
-STATUS: PARTIAL. Reader batch and pool-factor change IMPLEMENTED and TESTED by OTTO, NOT independently verified; Bridgecrest and OTTO-10 ungraded because the sources are not out.
-CHANGED: scripts/panel_10d.py (0e13b43adb batch; bf2cce7d8f pool factor); PANEL_10D (ten anl_pct cells −0.01) and schema; research/2026-12-17_reader-batch/, research/2026-12-17_stellantis-suppliers/; sign-repair runner and scanner; THESIS, THESIS_HISTORY and CHANGELOG (C2, C3, C8); STATUS (pointer, three-read lead; s065 to cold §43); ML-460 to 465; CATALYSTS (four rows annotated, BLAST re-dated 12/22); LESSONS; MAINTENANCE; MEMORY; NEXUS_BRIEF; board_log 3 rows, 3 packets to processed/; packets to WALTER, TERRY, CARL, PROME.
-RESULT: second read's findings 1 to 4 fixed, 5, 7, 9 also taken, 6 and 8 accepted as limits; 690 figures unchanged by the batch. Bridgecrest November not on EDGAR 13:15 ET 12/17; Equifax -dec-2026 404. Chu conference held 12/16, text not public. No score, grade or forecast moved.
-GAPS (skipped controls): git pull not run (tree carries BOND's and PROME's files; origin held nothing this tree lacked at the fetch); the 12/22 Equifax second name form not tried (brief allowed one request); CourtListener API not used, feeds only; prediction grades not due; memory-index check N/A (no fleet memory written).
-WILL_NEEDS: none new; WILL_QUEUE 858 (Tricolor docket export from entry 1516, plus the entry 1408 PDF) stands.
-FOLLOW-UP: inbox 0 and 0. Third and last read of 0e13b43adb (PROME assigns) · Mon 12/21 FB report · Tue 12/22 Bridgecrest, Equifax, Chu text, FB Dkt 3669, WINTERKORN · ~12/30 EART · 12/31 grades. Owed: CATALYSTS under 32,550 B by 12/31.

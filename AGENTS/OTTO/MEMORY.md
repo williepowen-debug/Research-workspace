@@ -1,6 +1,6 @@
 # OTTO MEMORY
 
-**Updated:** 2026-12-22, s067. Boot navigation and continuity; live metrics belong to STATUS/workbooks. Mistake patterns live in boot-read `LESSONS.md`. Prior memory preserved byte-for-byte in `archive/MEMORY_2026-10-19_pre-s031.md`; old entries are history, not pending work.
+**Updated:** 2026-12-24, s068. Boot navigation and continuity; live metrics belong to STATUS/workbooks. Mistake patterns live in boot-read `LESSONS.md`. Prior memory preserved byte-for-byte in `archive/MEMORY_2026-10-19_pre-s031.md`; old entries are history, not pending work.
 
 ## Desk boundaries
 - OTTO owns auto-fraud mechanisms, collateral evidence and identification of exposed counterparties. REGINALD owns bank sizing; BROCK owns CRMT financing grades and BDC marks; TERRY constructs trades and Will decides.
@@ -30,7 +30,8 @@
 - SHELF_ACTIVITY is FROZEN only since s054 (cadence line reworded as the script's re-run rule); `--nudge` no longer flags it. `workbook/LEDGER_GLOB` (s054) puts `docket/CATALYSTS.tsv` in the age check.
 - **Blocked 12/01 (s054), stopped, never work around:** CourtListener docket HTML pages and HTML search (CloudFront 403); its per-docket RSS feeds and storage.courtlistener.com RECAP PDFs worked that night. NYSCEF (Cloudflare challenge). Law360 (403). **SEC www.sec.gov Archives 403 followed a placeholder contact in OTTO's research brief: give subagents the repo's configured SEC User-Agent (as in `scripts/panel_10d.py`), never invent one.**
 
-- Tricolor auction instrument: Holman files a sworn monthly application by the 10th (¶13: vehicles sold, net sale proceeds); trustee's quarterly Form 1 has asset 52. Ledger `workbook/HOLMAN_MONTHLY.tsv`; PDFs arrive via Will (see the Verita BLOCKS bullet). Running pdfminer over a Holman PDF whole stalls on the vehicle exhibit, so cap `maxpages=9` or Read the page range.
+- Tricolor auction: FINISHED, ledger complete (Dkt 1523). The one number still owed is the trustee's year-end report (car proceeds received should show about $65.2M). Long PDFs: use `pymupdf` (in `.venv`), `page.get_text(sort=True)`, 126 pages in seconds; pdfminer stalls on vehicle exhibits.
+- **This repository is PUBLIC on GitHub.** Never commit a court file that names borrowers; Dkt 1523 stays on disk under a `.gitignore` in its folder, and only nameless totals are committed.
 - James memo endorsements can sit in an encoded font: `(cid:N)` decodes as chr(N+29). `pypdfium2` is not in `.venv`; the Read tool renders PDF pages. `shelf_halt_monitor.py` can exceed 60 s under EFTS limits; give it 180 s.
 
 - NY Fed HHDC workbook map (Q3-2026 file): p.3 balances by type; p.8 auto originations by riskscore (<620 bucket is NOT OTTO-10's Equifax share); p.12 share of balance 90+ by type; p.14 flow into 90+ by type, rounded; p.26 auto flow into 90+ by age with an 'all' column, four-quarter sum, full precision, from 2000 Q1 (2009 Q2 peak 3.48%: read the whole column before writing "series high", ML-415). CARL saves the file under `AGENTS/CARL/research/<date>_HHDC_prep/raw/`; a card's cited path can be wrong, so `find` before calling a source missing.
@@ -40,18 +41,17 @@
 
 - **SEC contact (WQ-600 A, moved 12/07 s058):** `scripts/panel_10d.py` and `scripts/shelf_halt_monitor.py` read the contact from the shared helper `scripts/sec_contact.py` (repo root; value in the gitignored `FORGE/tools/market-data/.env`); never print it. One test request 12/07 returned HTTP 200. The four 10/19 research scripts (`research/2026-10-19_quickwins/fetch_mtb.py`, `research/2026-10-19_L708/primary_evidence.py`, `.../collect_sources.py`, `research/2026-10-19_readiness/collect.py`) still hard-code the old address: dated records, left as they are, never run as they stand. EDGAR is no longer held.
 
-## LAST SESSION — s067, Tue 2026-12-22 08:14 ET on (Claude Code, Opus 5.6; PROME wake, DOCKET line 560)
-- **Carvana-linked trusts:** 0 of 32 November 10-Ds on file (ML-466). Scripts in `research/2026-12-22_due-row/`: `sibling_check.py` (SEC daily form index, whole family in one pass, last month as control), `habit.py`, `carvana_trusts.py`. The EDGAR full-text search failed its control that morning. TERRY and WALTER have packets.
-- Equifax 404 under both names (ML-467). Chu's second delay motion read in ECF 217 (ML-468); the API's `is_available` flag shows which RECAP PDFs can be opened when a feed shows a label only.
-- First Brands Dkt 4262 (ML-473). NY Fed 5.66% stock confirmed at source (ML-472). WINTERKORN run 08:17 to 08:22. No score moved.
-- A glob move swept in a card that had just arrived, unread: move inbox files by exact name.
+## LAST SESSION — s068, Thu 2026-12-24 10:33 ET on (Claude Code, Opus 5.6; PROME wake, session otto-tricolor-a29)
+- Will's export (Dkt 1516 to 1539) and two PDFs read. Auction final: 9,705 vehicles, $65.21M net, 34 left; November 608 and $1.98M from Exhibit A-1's sale dates (ML-474). Mediation ordered 12/14; Chu D&O final hearing 1/27/2027 (ML-475); bar date 1/31/2027 (ML-476).
+- No Holman row exists in PREDICTIONS; the item past its date was the CATALYSTS 11/30 row, now resolved.
+- Scripts: `research/2026-12-24_tricolor-export/a1_monthly.py`, `a1_checks.py`. No score moved.
 
-## SESSION BEFORE — s066, 2026-12-17: reader batch `0e13b43adb` and pool factor `bf2cce7d8f`; the third and LAST read says HOLDS WITH LIMITS. Reader closed: no repair without Will; every new filing's figures are read by eye at the exhibit line, whatever the exit code.
+## SESSION BEFORE — s067, 2026-12-22: 0 of 32 Carvana-linked trusts had a November 10-D (ML-466; `research/2026-12-22_due-row/sibling_check.py` reads the SEC daily form index with last month as control); Equifax 404 (ML-467); Chu's second delay motion (ML-468; the API's `is_available` flag shows which RECAP PDFs open); First Brands Dkt 4262 (ML-473). Panel reader closed at three reads: every new filing's figures are read by eye. Move inbox files by exact name, never a glob.
 
 ## NEXT SESSION — keep last
-0. **Inbox:** census first; 0 and 0 at s067's close. Will owes the Tricolor export from Dkt 1516 on, plus the Dkt 1408 PDF (WILL_QUEUE 858): without it the 12/10 mediation, the 12/16 D&O hearing and Holman's November application stay ungraded.
+0. **Inbox:** census first; 0 and 0 at s068's close. Tricolor docket is current through Dkt 1539 (12/23); ask Will for the next export after 1/31 (bond 1/05, D&O 1/27, bar date 1/31).
 1. **Tue 12/29:** rerun `sibling_check.py` with new dates (Carvana trusts due about 12/28) · Equifax `-dec-2026` AND `-december-2026` · Chu: three feeds plus the API for ECF 216, 218 and the 12/16 text · FB 12/28 hearing, Dkt 3669, Dkt 4262 objections.
 2. **Thu 12/31:** Bridgecrest (due about 12/30): `panel_10d.py --dry-run --only BLAST`, compare labels with October, read each figure by eye, check net loss equals the change in cumulative loss, then grade the CARVANA leg · EART November (OTTO-34; Exeter same-age pairs) · year-end grades (OTTO-33 at 15%: if FALSIFIED, V3's downgrade trigger fires).
 3. **If a deadline passes unmet, or a late notice or restatement appears:** packets to TERRY and WALTER the same day.
-4. **Dated:** 1/7 FB objections and Car-Mart hearing (BROCK) · 1/8 Manheim · 1/22 ALLY · 1/25 Chu.
+4. **Dated:** 1/27 Chu D&O hearing and 1/31 bar date (Will's export) · 1/7 FB objections and Car-Mart hearing (BROCK) · 1/8 Manheim · 1/22 ALLY · 1/25 Chu.
 5. **Owed:** CATALYSTS under 32,550 B by 12/31 · D2 THESIS restructure 2027-01-08 · B1 2027-01-31 · combo:supplier-volume review 2027-01-15 · charter residue (Law360/Kroll pointers).

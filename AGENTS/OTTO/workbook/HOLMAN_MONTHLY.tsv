@@ -1,6 +1,9 @@
-# Status: LIVE ledger. Last real data refresh: 2026-11-06 (Holman Eleventh application, Dkt 1494, period 10/1-10/31).
+# Status: LIVE ledger, SERIES COMPLETE. Last real data refresh: 2026-12-24 (Holman final application, Dkt 1523, filed 12/04, sales through 11/25).
 # Holman's sworn monthly auction applications, Tricolor Ch.7; one row per application, summed by hand. Feeds STATUS dashboard row
-# 'Tricolor Auction Recovery', which is matrix V2's src: cell. Next row: the Twelfth (November) application, about 12/07 to 12/10.
+# 'Tricolor Auction Recovery', which is matrix V2's src: cell. No further monthly row expected: Holman asks to end its engagement (Dkt 1523 para 39).
+# Last two rows come from Dkt 1523 Exhibit A-1 (every vehicle by date sold), not from a monthly application. NOVEMBER = vehicles dated November;
+# its fees total $266,712.09, the Twelfth application's request (Dkt 1517) to the cent. LATE-ADDED = 15 vehicles dated April (2), July (1) and
+# September (12) that the monthly applications did not carry, plus cent-level restatements; it brings the sum to the sworn final total.
 # Moved 2026-12-01 (s052, DAEDALUS item 5) from research/2026-11-06_close-refresh/; rows unchanged.
 application_dkt	filed	period	vehicles_sold	net_sale_proceeds_usd	deficiency_vehicles	deficiency_usd	cum_vehicles	cum_net_proceeds_usd	pdf_sha256_12
 771	2026-02-10	2026-01-11 to 2026-01-31	336	2352611.45	19	6058.50	336	2352611.45	09442a59d90d
@@ -13,3 +16,5 @@ application_dkt	filed	period	vehicles_sold	net_sale_proceeds_usd	deficiency_vehi
 1434	2026-09-09	2026-08-01 to 2026-08-31	192	951354.96	12	4443.80	7219	48106155.62	fcd033fefe3c
 1462	2026-10-09	2026-09-01 to 2026-09-30	1029	8210990.60	60	26037.38	8248	56317146.22	bc30b86b4184
 1494	2026-11-06	2026-10-01 to 2026-10-31	834	6772639.58	62	21946.46	9082	63089785.80	172154693c6b
+1523 Ex. A-1	2026-12-04	2026-11-01 to 2026-11-30	608	1983680.18	87	66006.09	9690	65073465.98	6144de6c44f5
+1523 Ex. A-1	2026-12-04	LATE-ADDED, dated 2026-04 to 2026-09	15	137933.90	1	715.81	9705	65211399.88	6144de6c44f5
