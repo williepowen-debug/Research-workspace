@@ -160,6 +160,13 @@
 > - 🔑 **The chain is broken by construction:** this challenge's DISMISS leg needs the move to be a *demand shock not already discounted*, and it was chained to CH-016's discriminator — which SAM graded on 9/3 **⚪ NO-VERDICT, branch (iii) UNREACHABLE BY CONSTRUCTION** (SAM memo `outbox/2026-09-03_to-PROME_L122-…`). **RED's own 8/27 rule governs: an attribution instrument must be registered BEFORE the window, never adopted inside it — so RED does NOT re-spec the attribution leg now.**
 > **Status: OPEN — interim NO-VERDICT.** 🔒 **PRE-WRITTEN FINAL RULE (horizon = the letter's "through 2026" → MOF close 2026-12-30):** **CONFIRMED** if the MOF 30Y close on 2026-12-30 is ≤ the exact June-forward level (computed at the MOF primary before that date and written here first); **DISMISSED** only if above it AND a driver attribution registered by SAM *before* the grade date names an undiscounted demand shock; **otherwise NO-VERDICT**, written as such. *Ask to SAM (packeted, not a demand on its registry): does SAM hold or plan any attribution read before year-end?*
 
+> 🔒 **JUNE-FORWARD LEVEL WRITTEN HERE FIRST, 2026-12-24 09:40 ET (RED S86), as the 9/25 final rule requires. F = 3.826%.** Entry made by RED on PROME's 12/21 answer (this block only).
+> - **Basis:** the 30-year forward starting half a year after the MOF 2026-06-26 curve row (30Y 3.759, 40Y 3.694), semi-annual compounding, straight-line between published tenors. The method was committed before the number was computed (c9afe86646, 12/21). Working and MOF source notes: `AGENTS/RED/research/2026-12-21_CH012_JUNE_FORWARD_METHOD.md`.
+> - **Limits of the figure:** MOF publishes constant-maturity yields to maturity read off a spline, not par yields; RED uses them as stand-ins for par yields. Other constructions give 3.824 to 3.828. The coupon effect at the 30Y point was not measured bond by bond and is believed small.
+> - **Comparator:** the MOF 30Y on the row dated **2026-12-30**, three decimals. At or below 3.826 counts as "≤".
+> - **Rule, unchanged from 9/25:** CONFIRMED if that close is ≤ 3.826; DISMISSED only if it is above 3.826 AND a driver attribution registered by SAM before the grade date names an undiscounted demand shock; otherwise NO-VERDICT.
+> - **Not graded today.** SAM's packet of 12/22 says no such attribution is registered and none will be before 12/30, and gives MOF 30Y 3.977 [12/21], 15.1bp above F. If both still hold on 12/30, the result is NO-VERDICT.
+
 ## CH-013 — Load-bearing evidence is thin: ¥201B is single-month/single-source; GPIF is an admitted gap
 **Target:** `JGB_SUPPLY_DEMAND_THESIS.md` LEG 3 ("lifers turned net SELLERS ~¥201B May 2026") + OPEN GAP (GPIF stance unverified) + the unverified Uchida quote in LEG 1.
 **Axis:** Evidence
