@@ -4,6 +4,8 @@
 
 **Diagnosis.** § 1b already required a WAIT to say what it waits for (12/11). It did not require a drop date, and several rows (CRWV, FSK, FXI, SMH, VST) waited for a desk to call a share price, which those desks do not normally do. Those waits could not come true.
 
+**Not the first time.** Will said the same to PROME on 12/11 ("for months now we have resisted placing more trades"; `memory/auto/feedback_surface_promising_ideas_then_grade_them.md`). The rule text changed that day and the waits continued.
+
 **Changed.** (1) the best trade is always shown, with a plain take-it or pass; (2) a WAIT needs an observable price or event, a drop date and the cost of waiting; (3) no waiting for a desk's share-price call. **Not changed:** Will approves every trade, $500 default, X1, energy STAND DOWN, day colour, loss defined first.
 
 **List cleared:** 16 rows to 7: two candidates for Monday, five waits with drop dates, nine off (seven PASS, two already rejected by Will).
