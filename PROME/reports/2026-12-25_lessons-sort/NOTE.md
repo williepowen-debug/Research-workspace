@@ -131,3 +131,31 @@ I said clock slips "fell from 13 file amendments in the first week to 1 in Decem
 **PROME's reading (INFERRED, not tested):** a change of posture, not a switch. It began with the 9/26 reform, became concrete in the week of 10/5 (CATO holding PROME to the reform, the charter cut, the closeout declaration), and was confirmed by Will's words of 10/28 and 10/31. The system did roughly what he asked. Two side effects were not chosen by anyone: the loaded index froze as a September snapshot, and the step from one error to a named kind of error stopped being taken.
 
 **One candidate not tested, and the only one that would reach every Claude desk at once:** the Claude Code program's own built-in memory instructions. Today they name four kinds of memory (user, feedback, project, reference), not "finding", and tell the agent to save only what is durable. If that wording tightened in early October it would produce exactly this shift. The session files on the laptop begin in November, so it cannot be dated here; the desktop's session files from late September and mid-October would show it.
+
+## 7. The untested candidate from section 6, tested as far as this laptop allows (2026-12-25 16:16 ET)
+
+Will asked what "the program's own built-in instructions" means and whether it can be checked. Result: the part of the candidate that said "save only what is durable" is ruled out as a fleet-wide cause; the rest stays untested and probably cannot be tested from our own files.
+
+**What the instructions are.** Every Claude Code session is handed a block of text by the program before it reads any file of ours. One section is headed Memory. It is the program's, not the repo's: its sentences are inside the program file (`~/.local/share/claude/versions/2.1.358`), and no file in the repo contains them (VERIFIED, `git grep`). Session files on this laptop record the block as an `attachment` record (VERIFIED on 276 session files).
+
+**Two pieces, which section 6 blurred into one.**
+
+| Piece | What it says | Who receives it (laptop, 11/24 to 12/25) | Where it lives |
+|---|---|---|---|
+| Memory section | four kinds: user, feedback, project, reference; do not save what the repo already records or what only matters to this conversation | every session with a model: Opus 5.5 96 of 96, Opus 5.6 24 of 24, Fable 5.2 59 of 59 | inside the program file |
+| Add-on | "Save only what is applicable and durable"; no record of completed work | Fable 5.2 only: 59 of 59; Opus 0 of 120 | NOT inside the program file (SEARCH-NOT-FOUND for two of its sentences), so it arrives another way and can change without a program update |
+
+By launch folder: PROME 43 of 58 sessions carry the add-on; desks 16 of 214.
+
+**What this settles.**
+- The add-on cannot be why WALTER, DAEDALUS, SAM and BOND stopped: desks on Opus do not receive it. It does reach PROME today. Whether PROME's October model (Fable 5.1) received it is UNKNOWN.
+- "Lesson is not one of the four kinds" explains little by itself: the fleet wrote 226 files declared `type: finding` from June to September, a kind the program does not list. The last is dated 9/30; October and November have none, December one. After 10/5, 6 of 6 new `finding_`-named files are declared `feedback` (in September about half were). Suggestive, thin (six files).
+- The program's change list (`~/.claude/cache/changelog.md`, versions 2.1.270 to 2.1.300; the desktop ran 2.1.289 on 10/3, CATO `839fb4e39`) has no entry that changes what to save. Two entries touch memory writing from a subfolder launch (2.1.283 unblocked it; 2.1.285 concerns switching the feature on) and neither points toward less writing. A change list does not record every wording change, so this is SEARCH-NOT-FOUND, not absence.
+
+**What the sessions said at the time (daily notes).** When a session declined to write a lesson it gave the same reason from 9/1 on: the error is an instance of an existing lesson (9/1, 10/1, 10/8, 10/11, 10/23, 10/29). None cites the program. What changed is the next step: through September an instance was added to the existing file; from 10/1 the notes say "none was extended". Three PROME closeouts in a row (9/30, 10/1, 10/2) were the Light tier, which skips the memory step, with candidates named and not written. Commits naming a Light closeout, PROME: September 4, October 23, November 1. WALTER: 7, 25, 36.
+
+**Correction to section 6.** It said the desktop's session files from late September and mid-October would show the wording. Probably not: no retention setting is present, the oldest session file here is dated 11/25 and today is 12/25, which matches the program's 30-day cleanup (INFERRED from the dates; the desktop was not checked). If so, those files are gone on both machines, and the October wording cannot be recovered from our records.
+
+**Standing of the candidate after this:** add-on, ruled out for the desks; Memory section wording in October, UNKNOWN and likely unrecoverable; the record's own account (reform, Light closeouts under usage limits, "instance of an existing lesson, not extended") needs no change in the program to explain the fall.
+
+Limits: laptop only; 99 of the 276 session files show no model and carry neither piece (not examined further); counts of the add-on are by a search for one of its sentences.
