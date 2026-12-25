@@ -113,14 +113,14 @@ WQ-970: LIVE, see RESUME. WQ-849 G LANDED 12/21 on Will's go (13:36 ET, research
   },
   {
    "commit": "50a7c29ef8",
-   "state": "pending",
+   "state": "published",
    "note": "card 20261225-002"
   }
  ],
  "delivery": {
   "signal_date": "20261225",
   "total": 8,
-  "delivered": 0
+  "delivered": 8
  },
  "owner_review": {
   "scope": "manual evidence review; no automatic completion",
