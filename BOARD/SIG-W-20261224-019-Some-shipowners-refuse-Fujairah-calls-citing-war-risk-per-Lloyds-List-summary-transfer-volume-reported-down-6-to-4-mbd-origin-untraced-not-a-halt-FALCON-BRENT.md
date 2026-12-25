@@ -20,6 +20,8 @@ word_count: 391
 dispatch_note: "PRIORITY leg 2: FALCON lists an owner withdrawing as an upward trigger (KB-765, KB-786). Pairs 20261224-018."
 event_window: "open"
 ---
+> ⚠️ **CORRECTED 2026-12-25 → `SIG-W-20261225-001`:** the fall in oil transfers from about 6 to 4 million barrels a day happened earlier in December, covers the whole Gulf of Oman, and had bounced back by December 19; it is not evidence of damage from this week's attacks. Direction: WEAKENS. The Fujairah refusals and the no-halt finding hold.
+
 # Some shipowners are refusing to call at Fujairah, citing war risk (Lloyd's List summary); one aggregator puts oil transfers there and nearby down from about 6 to 4 million barrels a day, origin not traced; not a halt
 
 # Some owners are turning down Fujairah calls, and the disputes over who pays have begun
