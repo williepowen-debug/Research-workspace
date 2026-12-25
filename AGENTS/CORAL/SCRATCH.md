@@ -16,6 +16,11 @@
 - Drained WALTER 020. Packet to WALTER on Concord.
 - Owed: Moody's release at source; rule 61B-22.005 current text; Concord peak by Sun 12/27 (read Mon 12/28). Closeout checks and push still to run.
 
+## FRIDAY UPDATE, 2026-12-25 11:37 ET (WALTER card SIG-W-20261225-002; session still OPEN)
+
+- Rivers re-read at source; Pinetta forecast major Tue 12/29 (83.6). Ledger watch note, § BG, KB ML-CORAL-285, calendar 12/28 and 12/30 updated. No registered line for Pinetta or Marianna; reply sent. This supersedes the crest list under NEXT SESSION below: Pinetta >= 83 observed also opens FL-FLOOD-2026-12.
+- Not done: loss, home-count and evacuation search for Madison, Hamilton, Jackson, Calhoun. 12/24 commits are on origin.
+
 ## CHANGES SINCE 12/23 (what the world did)
 
 - The Panhandle rain moved into the rivers; crests Friday to Monday. Bruce forecast 19.8 ft, NWS major 20.0. No declaration, no home count.

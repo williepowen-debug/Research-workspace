@@ -3002,9 +3002,37 @@ Miami-Dade condo, HOMER's read of the same release: 13.1 months (Oct 12.7), 788 
 
 **next line:** **Next (dates → `CALENDAR.md`; boot.py lists every open row by urgency):** **12/17** FL Realtors Nov re-check + D:L1404 piece 3 · **12/23** MSI #20 · **12/31** SIRS, CORAL-03 and -04 · **1/1** Citizens flood mandate · **first January session** FLOOD RE-SIZE 2 · **1/14** FL Realtors Dec. Full line → § AZ0.
 
+## BG. 2026-12-25 (Fri), WALTER card SIG-W-20261225-002: rivers move east (written 2026-12-25 11:37 ET)
+
+### BG1 — Gauges read at source by CORAL (NWPS API, 11:35 to 11:36 ET 12/25; supersedes BF1 forecasts)
+
+| Gauge (county) | Observed | Forecast crest (issued) | NWS stages and homes |
+|---|---|---|---|
+| **PINF1 Withlacoochee near Pinetta (Madison, Hamilton)** | 61.29 at 10:30 | **83.6 Tue 12/29 13:00, still 83.6 at the forecast's end 12/30 07:00 (08:16)** | major 83 (significant impacts to structures); homes 81; multiple structures 80; record 87.84 (2009), 83.80 (2013) |
+| MALF1 Chipola at Marianna (Jackson) | 17.68 at 11:00 | 23.9 Sun 12/27 13:00 (10:12) | major 26 (numerous homes); Angela Drive homes surrounded 23; record 27 (1975); 24 in 1994 |
+| ALTF1 Chipola near Altha (Calhoun) | 20.44 at 10:00 | 28.6 Tue 12/29 13:00 (10:12); was 26.0 | major 30; houses and mobile homes from 23 |
+| CONF1 Ochlockonee near Concord (Leon, Gadsden) | 38.85 at 10:45 | 42.2 Sun 01:00 (08:16); was 43.9 | major 44 |
+| HVNF1 near Havana · BLXF1 near Bloxham | 24.43 · 20.32 | 31.2 Sun 19:00 · 22.3 Mon 13:00; were 32.3 · 23.7 | major 35 · 27 |
+| BRUF1 Choctawhatchee near Bruce · CARF1 Caryville | 12.96 · 15.65 | 19 Sun 13:00 · 16.2 Sat 07:00; were 19.7 · 17.9 | major 20 (homes from 19) · 20 (structures 18) |
+| CRVF1 Shoal near Crestview | 12.70 at 10:15; peak 12.89 at 06:00 | falling | homes begin 13; major 15 |
+| MHDF1 Shoal near Mossy Head | none since 11:30 12/23 | 21.93 for Thu 12/24 (issued 14:06 12/24) | major 20: crest UNKNOWN |
+| MACF1 St. Marys near Macclenny (Baker) | 14.19 | 15.1 Sun 01:00 | major 19 |
+
+- **All 841 gauges in the Florida box:** observed major only on the St. Johns (Astor, DeLand, above Lake Harney, Sanford), already in FL-FLOOD-2026-11. Upstream of Pinetta, Georgia gauges at Quitman and above Valdosta are also forecast major, which supports the Pinetta forecast.
+- **No event row:** Pinetta is a forecast, not an observation (FLOOD_EVENTS.md § 1b). OpenFEMA newest Florida declaration is still DR-4957 (11/26). Losses, home counts and evacuation orders NOT searched 12/25. Flood cover for Madison and Hamilton not pulled.
+- **Registered lines, answer to WALTER: neither.** Major stage already opens an event row, and CORAL reads both on 12/28 and 12/30. A Pinetta line at 83 would match its present forecast at every run and say nothing new. Limit: `flood_alerts.py` matches registered lines only, so an observed major stage at an unregistered gauge between those reads is seen only if someone reads the NWS warnings.
+
+### BG0 — Rotated from STATUS.md, verbatim
+
+**Last Updated:** 2026-12-24 16:58 ET (Thu, desk session, Will's news catch-up). Ochlockonee near Concord raised to 43.9 ft, 0.1 under major; Moody's affirmed Jacksonville (corrects "no rating action found"). No colour, gate or score moved. Prior header → § BF0.
+
+| Coastal flooding + fall rain | Ledger `workbook/FLOOD_EVENTS.tsv`: FL-FLOOD-2026-11 OPEN, last sized 12/10 (**~6,400 homes (3,300–10,700), ~$0.4B ($0.13–1.1B)**, one figure with AEOLUS); St. Johns easing, no line near (12/24). **Panhandle WATCH, no event row (NWPS 16:54 ET 12/24): no gauge observes major. Ochlockonee near Concord raised to fc 43.9 Sun (major and homes 44; was 41.4)**, Havana 32.3 Sun, Bloxham 23.7 Mon (homes from 23). Shoal near Mossy Head: NWS MAJOR ~21.8 this afternoon (major 20), gauge silent since 11:30 12/23, crest UNKNOWN; at Crestview 9.96, fc 13.0 Fri (homes begin). Choctawhatchee near Bruce fc 19.7 Sat (major 20.0), Caryville 17.9 Fri; Chipola near Altha 26.0 Tue, still rising. No declaration, no home count; one vehicle rescue (Okaloosa). Flood cover on homes: Okaloosa 10.1%, Walton 15.8%, Washington 0.9% (FEMA 11/18). Evidence § BF1 | 🟡 |
+
+**12/24 (Will's news catch-up, evening):** the flood worry has spread east: the Ochlockonee near Concord (Leon and Gadsden) is now forecast at 43.9 ft Sunday, a tenth under the level where homes along County Road 12 flood. Mossy Head's crest is still unread. **It does not reach insurers, banks or bonds on anything found:** rural river homes, little flood cover, no declaration, no damage count; Wednesday's flash flood damage around Fort Walton Beach is still UNKNOWN. Forward (unscored): Mossy Head confirmed at or above 20 ft once a crest is published ~80%; Bruce observed at or above 20.0 by Mon 12/28 ~50%; Concord at 44 ~45% (was ~5%); a declaration naming a Panhandle county for this storm by 1/31/2027 ~20% (unchanged).
+
 ## BF. 2026-12-24 (Thu, 16:54 ET on) — CORAL desk session: Will's Florida news catch-up — evidence
 
-### BF1. Panhandle rivers (NWPS gauge metadata and `stageflow`, 16:54 ET; NWS Tallahassee warnings 16:18 ET; provisional). Supersedes § BE1's levels for the Ochlockonee; the rest unchanged
+### BF1. [LEVELS SUPERSEDED 12/25 11:36 ET → § BG1] Panhandle rivers (NWPS gauge metadata and `stageflow`, 16:54 ET; NWS Tallahassee warnings 16:18 ET; provisional). Supersedes § BE1's levels for the Ochlockonee; the rest unchanged
 
 | Gauge | Observed | Forecast max | NWS major | Change from § BE1 |
 |---|---|---|---|---|
