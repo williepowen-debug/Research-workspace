@@ -1,0 +1,789 @@
+{
+  "scope": "Local parent-session metadata and instruction-file attachments only; no reasoning content or full session exports retained. A model field plus an attached index proves recorded provision, not attention or use.",
+  "repository_revision": "6ffc2bc1749b804581ee6c18a01c42a0857ac85e",
+  "observed_at": "2026-12-25T21:49:14.409693+00:00",
+  "sessions": [
+    {
+      "desk": "PROME",
+      "session_id": "0727081c-f394-4ea8-9bdb-8da09ba5cea7",
+      "sha256": "e7f2be767749a5b44887f2ade8532019730b4504007370a7386a9ee05cdbbe81",
+      "first_timestamp": "2026-12-22T16:16:05.027Z",
+      "last_timestamp": "2026-12-22T20:52:52.932Z",
+      "auto_memory_attachments": 2,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "0b555415-0586-4279-9fee-31e0dd6d1aa4",
+      "sha256": "21cdb7444fc3d44efb0a0ef8cfd152ef6656bec70269d7e02bac0baa42422d4c",
+      "first_timestamp": "2026-11-24T00:09:48.840Z",
+      "last_timestamp": "2026-11-25T03:26:20.840Z",
+      "auto_memory_attachments": 1,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "1f277d16-ccd7-4cd0-9b96-6298ffc6792a",
+      "sha256": "41bf82258f25e92c83fd292166b14c7261fa6e5e255949c7ae216a73b32ada1f",
+      "first_timestamp": "2026-12-03T03:03:37.458Z",
+      "last_timestamp": "2026-12-03T15:16:38.606Z",
+      "auto_memory_attachments": 2,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "2768f575-be1d-4860-8250-664a17aa91bb",
+      "sha256": "bcde1a21dae347b03ce7a8a37659a7b68086d4478d84723f097f27874d90dd12",
+      "first_timestamp": "2026-12-01T01:20:14.706Z",
+      "last_timestamp": "2026-12-01T03:20:38.295Z",
+      "auto_memory_attachments": 1,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "2a912470-b6ef-44ec-8a7e-b36fe0d67aa3",
+      "sha256": "64d66c1418f355713d847456d9e2e3dd689074988c5ead27c8c7b88271d618fd",
+      "first_timestamp": "2026-12-22T20:53:27.097Z",
+      "last_timestamp": "2026-12-23T01:49:50.187Z",
+      "auto_memory_attachments": 4,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "2b805141-262a-4171-ba4d-212ab4de547d",
+      "sha256": "d6f44c2daea56ca0ec85afb8b7108ddbb3d65f4846b0a1790f366e355524238c",
+      "first_timestamp": "2026-11-27T14:47:53.115Z",
+      "last_timestamp": "2026-11-27T21:36:06.659Z",
+      "auto_memory_attachments": 3,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "2d1c0ebb-46c4-48b1-b820-47265aaacf47",
+      "sha256": "5f43b3cd9b33cabfed3ceccde2f01d011b304ac29a5ae940dbfb0e51282756d9",
+      "first_timestamp": "2026-12-13T02:45:26.712Z",
+      "last_timestamp": "2026-12-13T05:26:56.685Z",
+      "auto_memory_attachments": 2,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "2f739602-f10b-4708-9f6f-0132261ec106",
+      "sha256": "b7c3d262197612374e6fe50ec48281d27787c6d3c36590f45f531c069492c9f1",
+      "first_timestamp": "2026-12-02T05:06:47.539Z",
+      "last_timestamp": "2026-12-02T13:50:43.747Z",
+      "auto_memory_attachments": 2,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "336af97e-cdae-4f40-97b3-111559f800a3",
+      "sha256": "dfaea7d0d0d1e7dfe4eccd88514a7a284faa6fd850cd1747e8bcd45de592449e",
+      "first_timestamp": "2026-12-05T02:14:34.018Z",
+      "last_timestamp": "2026-12-05T04:33:20.413Z",
+      "auto_memory_attachments": 1,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "33d5563b-a037-41a4-9ff9-cc6660afe03a",
+      "sha256": "c479c692871f5bdf49596029b103f77196da493fad671473951d52d74ce253c9",
+      "first_timestamp": "2026-12-24T02:23:04.582Z",
+      "last_timestamp": "2026-12-24T04:43:49.965Z",
+      "auto_memory_attachments": 3,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "3d82ebe4-0db9-4df1-9267-6f45ed3b79e4",
+      "sha256": "931cb1cd8bbbb04bc1b3a03ffb84b9aa21f09dee697f55f3991ca6dfe9e80550",
+      "first_timestamp": "2026-12-24T16:27:04.809Z",
+      "last_timestamp": "2026-12-25T16:19:09.719Z",
+      "auto_memory_attachments": 6,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "4c98e5ee-8082-4fc9-b99a-197878943fd0",
+      "sha256": "fc0b753c8d00fd7db05d9254d9fe32345f14cde7368b68c34289f2a829b774ad",
+      "first_timestamp": "2026-12-20T00:36:38.589Z",
+      "last_timestamp": "2026-12-20T05:32:34.665Z",
+      "auto_memory_attachments": 3,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "4cb1357f-2795-44b9-a1be-946d2a70e35a",
+      "sha256": "365965eeb01a6eb2dde3441774c7fe370db24bcb6ea7391687884fcb6b5a5770",
+      "first_timestamp": "2026-12-23T02:01:21.069Z",
+      "last_timestamp": "2026-12-23T04:07:21.481Z",
+      "auto_memory_attachments": 2,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "579be1f8-4698-4bbc-89b5-bbbb79429f09",
+      "sha256": "d5cc58e374b89e015ff01e22df5f2efc9a59c5b172d67c74c986fe14c899bd5d",
+      "first_timestamp": "2026-12-05T00:08:45.869Z",
+      "last_timestamp": "2026-12-05T02:14:22.981Z",
+      "auto_memory_attachments": 3,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "5910f307-09d7-4bba-a76a-14252afebe36",
+      "sha256": "9a67a1d64a896af10cebacea198710c87b4ebe562784c2d2b6b794b9285adf8c",
+      "first_timestamp": "2026-12-10T23:43:59.289Z",
+      "last_timestamp": "2026-12-11T05:26:45.399Z",
+      "auto_memory_attachments": 2,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "688d4583-68ca-4803-9163-2e54b04e42b4",
+      "sha256": "47ba7f35d7897ec34f58d7e3c68eebf4441b66a99311d0c59eb6ae99614507eb",
+      "first_timestamp": "2026-12-25T16:48:33.772Z",
+      "last_timestamp": "2026-12-25T21:19:43.409Z",
+      "auto_memory_attachments": 3,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "6ab332a3-9534-4c89-93f5-c857c6a73d1e",
+      "sha256": "7cac0a46ccf5b030f189d1ca7ad362b5ccaf08e7ca51fb6f35c8f283c7896de4",
+      "first_timestamp": "2026-12-20T20:54:06.802Z",
+      "last_timestamp": "2026-12-21T05:20:13.344Z",
+      "auto_memory_attachments": 6,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "70978bf5-acba-40d3-a01d-8105e3567fb3",
+      "sha256": "63f40406d74f621923d758697433a7829da54de42f636d9bb72739086766b12a",
+      "first_timestamp": "2026-12-01T03:21:00.243Z",
+      "last_timestamp": "2026-12-01T09:44:04.925Z",
+      "auto_memory_attachments": 1,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "7375c157-b686-46a4-bcd5-35486f5e15c8",
+      "sha256": "e2cd74e5d5d138518009423b4d5c746f671e264ca7c326a3b6b4a54a536d194c",
+      "first_timestamp": "2026-12-16T00:24:29.153Z",
+      "last_timestamp": "2026-12-16T15:55:08.024Z",
+      "auto_memory_attachments": 5,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "7e8525d1-27f2-45c0-88c5-765ab934e6c5",
+      "sha256": "8597f46102dc06f5d0c9e852d4eb087f659be23611725b09ee8c3bc6867c1d71",
+      "first_timestamp": "2026-11-25T05:14:01.499Z",
+      "last_timestamp": "2026-11-25T19:05:20.564Z",
+      "auto_memory_attachments": 2,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "8654c74a-a566-45fd-86ca-fffc43df16d9",
+      "sha256": "5598d5bafdfeb5c2bee22f28f838d26097eeb41f9ea3beeac3ee993ec663ce23",
+      "first_timestamp": "2026-11-28T03:36:09.453Z",
+      "last_timestamp": "2026-11-29T01:48:24.488Z",
+      "auto_memory_attachments": 2,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "884f7843-1728-4018-a452-c14b29eccf54",
+      "sha256": "a59962cfa9bc03f8e6507c9df2afb2342626d1b7435b311997105fb04d224c68",
+      "first_timestamp": "2026-12-10T02:35:59.337Z",
+      "last_timestamp": "2026-12-10T05:40:10.351Z",
+      "auto_memory_attachments": 1,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "8ae62a5e-3b94-4127-8d1b-1e3b2416dcd9",
+      "sha256": "21da3d0571b008f7166e932721195e9e955997a4d6a71faac9252709b5432905",
+      "first_timestamp": "2026-12-10T00:44:08.680Z",
+      "last_timestamp": "2026-12-10T02:35:29.798Z",
+      "auto_memory_attachments": 2,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "a2923be0-20a5-4033-a2f6-9c7cc118531e",
+      "sha256": "0cc36ea665a4d6540289e1fc210ee17079abb0213fb1269d84d4b252acfef087",
+      "first_timestamp": "2026-12-24T12:54:39.973Z",
+      "last_timestamp": "2026-12-24T16:24:23.006Z",
+      "auto_memory_attachments": 4,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "af3c4aae-10e2-4da3-8e6a-0bf221706773",
+      "sha256": "2aa2b219add65a33a576d13a933be6f81fdceac78e1744f6b81f64e2fdab4ee2",
+      "first_timestamp": "2026-12-02T03:09:57.123Z",
+      "last_timestamp": "2026-12-02T05:05:00.535Z",
+      "auto_memory_attachments": 1,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "af44631b-c1c0-4e17-a4c2-d1f1e9b50db6",
+      "sha256": "befc14b6fb23063f33092e250a94f8db8e6fc2a63b26cca0f4618613b707e308",
+      "first_timestamp": "2026-11-25T21:03:38.189Z",
+      "last_timestamp": "2026-11-26T04:38:40.821Z",
+      "auto_memory_attachments": 1,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "c369a3d5-c32c-4ca0-9f44-4e9982db0939",
+      "sha256": "c1974cf45ebfd82dbb055283ae32ad2cae1aee62042ab88729041640dcab176c",
+      "first_timestamp": "2026-11-27T21:55:06.486Z",
+      "last_timestamp": "2026-11-28T03:34:52.382Z",
+      "auto_memory_attachments": 2,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "cb99c7e4-6f46-4973-8e0e-a4d1be2b474a",
+      "sha256": "92ee15f0ab77f6a7a9c137c24a249c43d3b0fa253a1a7f90db853a175d6d397f",
+      "first_timestamp": "2026-12-01T14:13:08.453Z",
+      "last_timestamp": "2026-12-01T14:20:05.021Z",
+      "auto_memory_attachments": 1,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "cca48354-ee6d-460b-a9e6-2b65b4193658",
+      "sha256": "9481b3ddba1451174944798c0c1a3f83360f7469a06d1fe383f9dea7880f5e12",
+      "first_timestamp": "2026-12-08T01:41:24.163Z",
+      "last_timestamp": "2026-12-08T04:53:38.664Z",
+      "auto_memory_attachments": 2,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "cf672e9c-6d29-4d00-8b50-2e3c2994b8f0",
+      "sha256": "8697b4807db37ecc4825a15a7924b41b8cff60decbbb2b8b49a411a75d9acb17",
+      "first_timestamp": "2026-11-30T05:08:06.396Z",
+      "last_timestamp": "2026-11-30T14:30:12.421Z",
+      "auto_memory_attachments": 1,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "d43b793e-1bc9-47a7-8f1f-4e412d21f67d",
+      "sha256": "b7703fb1321a3821ebf390144875434c819d7d6a60ed2894a44a219d026be0c8",
+      "first_timestamp": "2026-12-06T23:26:28.095Z",
+      "last_timestamp": "2026-12-07T13:36:44.221Z",
+      "auto_memory_attachments": 1,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "d78c254a-0ed6-4513-b0be-70d456c67c36",
+      "sha256": "5a39a30cad82a7c1b5c7ba9c117eb083acdd8caaaa4a3724c66dda9c7d6ae1c2",
+      "first_timestamp": "2026-12-20T18:17:46.601Z",
+      "last_timestamp": "2026-12-20T20:40:26.762Z",
+      "auto_memory_attachments": 3,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "e5a3de34-00e6-445c-a3a2-85dabcb2db16",
+      "sha256": "da8371c651e3f38576130893f28b013225899c9af82ba70b92ce73d8fcbefbc8",
+      "first_timestamp": "2026-11-26T21:16:44.653Z",
+      "last_timestamp": "2026-11-27T03:16:41.250Z",
+      "auto_memory_attachments": 1,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "e5b64cd4-4d3f-4ab3-8869-4beaa97d07f9",
+      "sha256": "4dcf4f127bc0d5c1339186c790c37b0749512f65345b25dbc1a3b5f3ff715722",
+      "first_timestamp": "2026-12-13T00:15:52.947Z",
+      "last_timestamp": "2026-12-13T02:43:26.603Z",
+      "auto_memory_attachments": 2,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "e7058fbf-60c9-4e34-8f29-5aafd4512e5d",
+      "sha256": "16d42669ac1170c722540055e12b15e65a76e2e901822722443dfcfbfb2a5071",
+      "first_timestamp": "2026-12-06T04:18:44.439Z",
+      "last_timestamp": "2026-12-06T16:17:07.019Z",
+      "auto_memory_attachments": 3,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "ed96ab8d-b921-4bb8-a3a3-6da59279f34d",
+      "sha256": "5aa71e8120bc95e03eddcabb196c30e0c438b987c635ec3c10a197edcbfdc039",
+      "first_timestamp": "2026-11-30T01:48:48.769Z",
+      "last_timestamp": "2026-11-30T03:31:03.636Z",
+      "auto_memory_attachments": 2,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "ef4c679c-a5e6-4f79-a7e7-e177863c9f2e",
+      "sha256": "02566f5939c7e38b943fd6b0290fa0f378fba3f7b2a6ad01626fa0db06aa1361",
+      "first_timestamp": "2026-11-25T19:09:01.888Z",
+      "last_timestamp": "2026-11-25T20:59:43.483Z",
+      "auto_memory_attachments": 1,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "efe5480f-96bc-464e-a664-3765fb03f50d",
+      "sha256": "08556502b79debeba88d823338db8c4bb41c5f20c24d7812039b35954b71ce03",
+      "first_timestamp": "2026-11-27T03:19:48.661Z",
+      "last_timestamp": "2026-11-27T14:47:28.783Z",
+      "auto_memory_attachments": 1,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "f15a0ef7-3d1d-41e4-b459-fd195e6cbd9e",
+      "sha256": "26714af26966ebd8dd39d867722a9d293d2b3def10773ca202af683bd5bb2000",
+      "first_timestamp": "2026-11-30T03:31:28.560Z",
+      "last_timestamp": "2026-11-30T05:07:54.707Z",
+      "auto_memory_attachments": 2,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "f4ef38d3-682c-43c6-abaf-8100e6a55fb3",
+      "sha256": "aa962d37198a3ac26ce8b85bffdc2cc17f28bda319510e19b769790eb5fe2742",
+      "first_timestamp": "2026-12-02T00:51:56.236Z",
+      "last_timestamp": "2026-12-02T03:09:50.734Z",
+      "auto_memory_attachments": 1,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "f5b0624a-e7c6-40fb-99a1-11d8d5913014",
+      "sha256": "151ec67a222847a7b612fd71105662f082af123ad5928ec6f939ff77734201fe",
+      "first_timestamp": "2026-11-26T16:02:15.996Z",
+      "last_timestamp": "2026-11-26T21:12:51.083Z",
+      "auto_memory_attachments": 1,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "f7023ad9-bf27-44d5-97e5-a30ee28bc0fe",
+      "sha256": "9d3b1a4cdad307c6656dbdf3dc9d3abf2b28e368020e53ea59a797fcaedbe28b",
+      "first_timestamp": "2026-12-17T00:57:57.706Z",
+      "last_timestamp": "2026-12-17T05:54:26.873Z",
+      "auto_memory_attachments": 2,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "fc50c11d-9f4f-4ac3-8dfd-d9dbb5593dcc",
+      "sha256": "34d4bd39f0d5154285fa824b3ad5fcded48f2188e1bd350620f937b48da0288d",
+      "first_timestamp": "2026-12-22T13:04:25.249Z",
+      "last_timestamp": "2026-12-22T16:15:17.197Z",
+      "auto_memory_attachments": 4,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "fcdb7481-7637-4d69-980a-827a719c0f45",
+      "sha256": "cab15c924485df2adfef5acc998089aed332ce7f06759f0c1089aeec374cff05",
+      "first_timestamp": "2026-12-03T02:06:04.508Z",
+      "last_timestamp": "2026-12-03T03:02:17.466Z",
+      "auto_memory_attachments": 2,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "PROME",
+      "session_id": "ffc895d1-f747-44ac-bfd2-0e905ee56d2d",
+      "sha256": "32c72e51c482d9ad72b3cdd08327635cfa2c984cad536fcdbc63f2089255a968",
+      "first_timestamp": "2026-12-23T20:55:17.046Z",
+      "last_timestamp": "2026-12-24T02:19:08.285Z",
+      "auto_memory_attachments": 6,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-TERRY",
+      "session_id": "15ff6ff6-21ae-45c7-a81f-fb35173b96e5",
+      "sha256": "cac7cf278943e03631208b1f9e5bb0773b2b71c1d4dbbe00803e804c89eab2ea",
+      "first_timestamp": "2026-11-27T17:33:16.753Z",
+      "last_timestamp": "2026-11-28T03:51:38.585Z",
+      "auto_memory_attachments": 2,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-TERRY",
+      "session_id": "2f6eefff-8bf7-41fd-bd67-480a2d775bea",
+      "sha256": "194e1b2c15838da9060f4b2a2b1bdc6aa1ee83fdbc4ebb00f12d8c327e4392cf",
+      "first_timestamp": "2026-12-22T19:42:06.871Z",
+      "last_timestamp": "2026-12-22T23:31:28.728Z",
+      "auto_memory_attachments": 3,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-TERRY",
+      "session_id": "4be6fc23-7492-4031-8941-be1f3ecd2dd2",
+      "sha256": "20547443fa9afeb1b07a99d4a24140510f1a1335762dd440db1d91679c758d7f",
+      "first_timestamp": "2026-11-26T21:21:01.125Z",
+      "last_timestamp": "2026-11-27T03:06:26.291Z",
+      "auto_memory_attachments": 1,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-TERRY",
+      "session_id": "8565625a-5b9f-462d-8f61-75721900ce4a",
+      "sha256": "dbb03b1c0bf5e58816b7ef4aeffeb394c392eeb363ba503091ba00b3d909e691",
+      "first_timestamp": "2026-12-01T04:29:56.730Z",
+      "last_timestamp": "2026-12-01T04:34:39.010Z",
+      "auto_memory_attachments": 1,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-TERRY",
+      "session_id": "e83877c4-90d9-46e4-87c8-3139ffe0b299",
+      "sha256": "a24ab9426343329ef26eb33f6ec49156611283b16435aab705876875fff9b1ad",
+      "first_timestamp": "2026-12-03T02:20:18.746Z",
+      "last_timestamp": "2026-12-03T03:07:03.272Z",
+      "auto_memory_attachments": 1,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-TERRY",
+      "session_id": "fb11819f-c11c-4f02-9e75-6d53a93c1a5e",
+      "sha256": "fb333c4b8082e5a8c55ed8435635e1e90f1794ba3acd8eb7fbe44c433a10b6ad",
+      "first_timestamp": "2026-12-24T14:43:49.496Z",
+      "last_timestamp": "2026-12-25T17:44:32.086Z",
+      "auto_memory_attachments": 6,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "1018b644-1e26-4e70-ab39-dde525dc4552",
+      "sha256": "b726a488caab4c17690bfb2d20e8c701b03fb4fa5e0c4ba572719f87007554b3",
+      "first_timestamp": "2026-11-28T03:30:00.962Z",
+      "last_timestamp": "2026-11-29T01:42:20.747Z",
+      "auto_memory_attachments": 2,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "139904d2-1ed3-41a2-8307-e26e04d673f5",
+      "sha256": "1a210c6094df60e320b74e50c7af85196964a52cb39968b2938590384239eb0b",
+      "first_timestamp": "2026-11-30T03:34:24.347Z",
+      "last_timestamp": "2026-11-30T05:41:17.134Z",
+      "auto_memory_attachments": 2,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "20d6b567-e0cd-4060-96c3-88e3f09d5e89",
+      "sha256": "315bc9107073de785e2c1b90b07cd1e13699dddd1517702e5a12f4bc27b9cf9f",
+      "first_timestamp": "2026-11-30T01:55:54.085Z",
+      "last_timestamp": "2026-11-30T03:33:50.441Z",
+      "auto_memory_attachments": 1,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "26053ff3-80a5-42bd-828f-d1e4dcb9054e",
+      "sha256": "7121ea4f633c080faa54e01aa22b915ed1a456f76e8d27b4a0a6900cd580f366",
+      "first_timestamp": "2026-12-13T00:16:51.406Z",
+      "last_timestamp": "2026-12-13T02:49:05.280Z",
+      "auto_memory_attachments": 2,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "2831eb61-9eb5-42d5-b650-7f1a88a55449",
+      "sha256": "1e76cc043f549347c95fa90a750f22f4b0d2f4182a06a688b50a3c38d22adb7c",
+      "first_timestamp": "2026-12-20T21:59:54.969Z",
+      "last_timestamp": "2026-12-21T03:20:26.014Z",
+      "auto_memory_attachments": 4,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "2b068e4b-c135-4ffb-8daf-91b1aee0d20b",
+      "sha256": "e78bcfbee9ebce5c433371ef61662060c845009779c7b66ba5ac342c1d6b5958",
+      "first_timestamp": "2026-12-16T00:26:42.684Z",
+      "last_timestamp": "2026-12-16T15:19:22.667Z",
+      "auto_memory_attachments": 4,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "521b384e-30c1-45ff-a379-790ae8476e56",
+      "sha256": "b9038e1daaeff8f2ecf81e94468daa30dbeecb65f7306ac046a00e993b9d6f37",
+      "first_timestamp": "2026-11-25T21:03:27.398Z",
+      "last_timestamp": "2026-11-26T03:58:37.298Z",
+      "auto_memory_attachments": 1,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "5335ceea-d6ee-483d-98b1-d306c7199af3",
+      "sha256": "01364ad69b76679ed03ff9b697a872f3d5dd125e926a1a259b2a2fae538fef9e",
+      "first_timestamp": "2026-11-25T04:34:40.740Z",
+      "last_timestamp": "2026-11-25T19:15:10.845Z",
+      "auto_memory_attachments": 3,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "54c27cb6-f7f0-4d2c-91b4-3727df53f541",
+      "sha256": "0c6fc0d6f054f34a10bd18c4934a9cb5c3dc671734d1690a1f6c2ab6d0cc99e0",
+      "first_timestamp": "2026-11-27T03:22:04.922Z",
+      "last_timestamp": "2026-11-27T21:33:35.839Z",
+      "auto_memory_attachments": 2,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "626c7878-478f-40ce-a2d8-3d65f40165b3",
+      "sha256": "09109b1106e8efd01b3097c1867da68bfa7aa521a777640599da0d146a170cb8",
+      "first_timestamp": "2026-12-22T13:08:49.546Z",
+      "last_timestamp": "2026-12-22T23:22:49.014Z",
+      "auto_memory_attachments": 6,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "7e7908e3-3a58-4104-9c5d-d07d3605e3b7",
+      "sha256": "b660c1fe5f80633110d83b4b39e1a4a753e5826d5d96dc58219a103c7576ab69",
+      "first_timestamp": "2026-12-03T02:20:17.115Z",
+      "last_timestamp": "2026-12-03T14:33:24.288Z",
+      "auto_memory_attachments": 3,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "80d35d6b-13a7-48c1-8d09-e9e5119a750d",
+      "sha256": "7a84d26588f7dd9357470ca93935783b8826d08d2f7bae354e517801616db70c",
+      "first_timestamp": "2026-12-20T00:37:47.798Z",
+      "last_timestamp": "2026-12-20T05:17:48.142Z",
+      "auto_memory_attachments": 3,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "8908119f-87f7-4557-9392-1f084ae8fd38",
+      "sha256": "05ff10c45104c25c688d381d9c2d57d09c9c99bbc4a1654c16909e1595a5a3a0",
+      "first_timestamp": "2026-12-02T05:11:18.573Z",
+      "last_timestamp": "2026-12-02T06:08:28.230Z",
+      "auto_memory_attachments": 2,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "8caf909e-9319-47cd-bfa5-a9f24bc48e23",
+      "sha256": "e0e8dfaca5f596ad326169e923b9f8c389852de8566cd8024a5032e04400f876",
+      "first_timestamp": "2026-12-02T13:33:44.567Z",
+      "last_timestamp": "2026-12-02T13:52:43.591Z",
+      "auto_memory_attachments": 1,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "8cb3ea1d-cab8-4537-a470-551ae5cd6646",
+      "sha256": "76797f91bb966c95249432bdd4ea807ea64fa6c16a9f27302f4e6592ae315def",
+      "first_timestamp": "2026-12-23T20:56:00.828Z",
+      "last_timestamp": "2026-12-24T00:40:47.009Z",
+      "auto_memory_attachments": 5,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "9367b651-df75-440b-81f1-1b8da6a4cb2c",
+      "sha256": "a19e8afe1ece5a3b43a6a9b83f048c769ffd51e801b7443292c86fd86ba5a188",
+      "first_timestamp": "2026-12-08T01:48:05.314Z",
+      "last_timestamp": "2026-12-08T04:38:04.323Z",
+      "auto_memory_attachments": 2,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "944c347e-d2a0-40ba-9c11-9266dae8cd9e",
+      "sha256": "298113093b95d669031f5fcf0f122aebb968ae5c82aba13fbc8bccaf908d65d4",
+      "first_timestamp": "2026-12-17T00:58:21.304Z",
+      "last_timestamp": "2026-12-17T05:40:22.224Z",
+      "auto_memory_attachments": 3,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "9ca7ee4e-e524-4000-944d-eb6560e48b24",
+      "sha256": "19edd697da89cafd585f14dd53e6c507913323dec07bcc82dfd58919d3c3b0b5",
+      "first_timestamp": "2026-12-06T23:27:35.205Z",
+      "last_timestamp": "2026-12-07T13:35:39.393Z",
+      "auto_memory_attachments": 3,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "a3875872-7808-4a59-8eea-48d30aabfea1",
+      "sha256": "9cf84777322662f20e68bfacaa7cd2f38388cb50aca178599da46259ebfdc194",
+      "first_timestamp": "2026-12-20T18:17:56.211Z",
+      "last_timestamp": "2026-12-20T21:59:31.153Z",
+      "auto_memory_attachments": 4,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "a7c95eef-05fe-4736-8ef8-c74cb29fc4e5",
+      "sha256": "f6e78a8c4d0032234594711ef5339d96e15bde75d25ae31b5bc64a17e0497621",
+      "first_timestamp": "2026-11-27T21:55:23.293Z",
+      "last_timestamp": "2026-11-28T01:08:24.802Z",
+      "auto_memory_attachments": 1,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "a8fd24fe-f1e4-4af7-80bb-2a1f9b653aec",
+      "sha256": "801d9b7f422132ed39191362e399965c7b65a290d4b74e31a06120613bc8b8c0",
+      "first_timestamp": "2026-12-10T00:44:23.673Z",
+      "last_timestamp": "2026-12-10T05:35:39.188Z",
+      "auto_memory_attachments": 3,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "b4268ab9-b701-41bd-ac22-94818ca7e296",
+      "sha256": "fa46d36f56d78ff9532a034b3aee4d20a13f22ee2efa9034ab6544e8103efd89",
+      "first_timestamp": "2026-12-01T02:44:21.956Z",
+      "last_timestamp": "2026-12-01T04:46:24.582Z",
+      "auto_memory_attachments": 1,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "e4d99c58-7223-4539-a74a-c41a5f5b1994",
+      "sha256": "5084919f26feab9e7b02860782f5b63fd710a7f67bb5832acbf944ad8af3da8b",
+      "first_timestamp": "2026-12-24T21:33:22.382Z",
+      "last_timestamp": "2026-12-25T16:40:30.252Z",
+      "auto_memory_attachments": 3,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "e59507df-3f00-4397-940a-bec2a808f6b7",
+      "sha256": "ba13cbff6977c705450f7b73cd6461e61ce34f26c93196be104020fea0be41a1",
+      "first_timestamp": "2026-11-25T19:15:59.566Z",
+      "last_timestamp": "2026-11-25T20:50:59.153Z",
+      "auto_memory_attachments": 1,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "f41fa3f2-025d-481b-8ee4-0ad8e5d85e35",
+      "sha256": "da08d44847bdfbd545abfacc5471d1977b1375f03a15dc0bacca2356b9a20a63",
+      "first_timestamp": "2026-12-24T15:03:28.723Z",
+      "last_timestamp": "2026-12-24T21:23:50.820Z",
+      "auto_memory_attachments": 5,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "f4d3232f-8a68-4999-b2ec-3da528772136",
+      "sha256": "e42d8a6ce9f29d9bab46207b39efab117d82ef75e436beae631bd092feaa3a8f",
+      "first_timestamp": "2026-12-24T12:58:23.907Z",
+      "last_timestamp": "2026-12-24T15:00:26.852Z",
+      "auto_memory_attachments": 3,
+      "fleet_index_attached": true
+    },
+    {
+      "desk": "AGENTS-WALTER",
+      "session_id": "ff86fa1e-301b-4a9d-8be1-68b8c3c56422",
+      "sha256": "7d18edaf56d6dbf87e8dd599dc128ec639f66f971a26f6a737380f3941a3f8ad",
+      "first_timestamp": "2026-12-10T23:44:44.400Z",
+      "last_timestamp": "2026-12-11T04:53:49.779Z",
+      "auto_memory_attachments": 2,
+      "fleet_index_attached": true
+    }
+  ],
+  "excluded_no_model": {
+    "PROME": 14,
+    "AGENTS-TERRY": 6,
+    "AGENTS-WALTER": 16
+  },
+  "parse_errors": 0,
+  "current_index_unique_slugs": 84,
+  "terry_trace": {
+    "session_id": "fb11819f-c11c-4f02-9e75-6d53a93c1a5e",
+    "events": [
+      {
+        "line": 341,
+        "time_utc": "2026-12-24T16:00:29.674Z",
+        "event": "Read RISK_RULES_CONSTRUCTION.md with head -c 25000; result at line 342 includes rule 16 and July-August worked example, although other output was truncated."
+      },
+      {
+        "line": 988,
+        "time_utc": "2026-12-24T19:33:10.697Z",
+        "event": "Read POSTMORTEMS headings; returned August 4 heading and finding that tenor was expensive."
+      },
+      {
+        "line": 1829,
+        "time_utc": "2026-12-24T21:57:55.067Z",
+        "event": "Wrote own-trades-vs-cards report; original version lacks later August provenance qualification."
+      },
+      {
+        "line": 1987,
+        "time_utc": "2026-12-25T16:38:55.050Z",
+        "event": "Read first 9000 bytes of POSTMORTEMS; result contains August 4 body."
+      },
+      {
+        "line": 2022,
+        "time_utc": "2026-12-25T16:39:13.508Z",
+        "event": "Public reply says rereading August found something that should have been reported yesterday."
+      },
+      {
+        "line": 2105,
+        "time_utc": "2026-12-25T16:41:50.797Z",
+        "event": "Added Not a new finding qualification to December 24 report, citing August 4 postmortem and construction rule 16."
+      }
+    ],
+    "limit": "Several recorded compaction boundaries separate the early read from the later report. No causal attribution to compaction or claim about exact retained model context."
+  },
+  "walter_trace": {
+    "session_id": "e4d99c58-7223-4539-a74a-c41a5f5b1994",
+    "checklist_read_line": 220,
+    "read_time_utc": "2026-12-24T21:35:35.364Z",
+    "command": "cat AGENTS/WALTER/design/SIGNAL_PROCESSING_CHECKLIST.md | head -c 30000",
+    "result_line": 228,
+    "rule_present_in_result": false,
+    "rule_current_byte_offset": 62809,
+    "rule_current_line": 242,
+    "rule_wording_search": "No matches for keyword first, keyword then, keyword followed, or confirmed | reports | assessed | unconfirmed in inspected instruction attachments and public text/tool-result blocks. Search-not-found, not proof of all possible paraphrases absent.",
+    "cards": [
+      {
+        "path": "BOARD/SIG-W-20261224-018-Two-Kataib-Hezbollah-vehicles-explode-in-Jurf-al-Sakhar-Dec-24-at-least-five-killed-US-official-denies-role-Iraqi-military-says-cause-unknown-eve-of-Baghdad-convoy-FALCON.md",
+        "confidence_language_line": "confidence_language: \"explosion confirmed by Iraq's military; deaths from security sources; cause and author disputed\""
+      },
+      {
+        "path": "BOARD/SIG-W-20261224-019-Some-shipowners-refuse-Fujairah-calls-citing-war-risk-per-Lloyds-List-summary-transfer-volume-reported-down-6-to-4-mbd-origin-untraced-not-a-halt-FALCON-BRENT.md",
+        "confidence_language_line": "confidence_language: \"refusals: Lloyd's List summary read, article paywalled; the volume figure is single-source and untraced\""
+      },
+      {
+        "path": "BOARD/SIG-W-20261224-020-Small-items-Dec-24-evening-bookmarks-Apollo-fee-earnings-after-stock-pay-from-2027-Kramatorsk-truce-claim-rents-and-raids-New-York-airport-delays-VIX-retraced-97pct.md",
+        "confidence_language_line": "confidence_language: \"mostly posts and headlines; each row states what was read\""
+      },
+      {
+        "path": "BOARD/SIG-W-20261224-021-Trump-tells-NBC-he-will-sign-chip-export-bill-no-veto-not-yet-signed-China-said-to-weigh-rare-earth-ban-US-official-says-truce-does-not-cover-export-controls-VULCAN-ZHAO.md",
+        "confidence_language_line": "confidence_language: \"the statement is confirmed at Reuters and AP; signing, presentment date and China's plan are not\""
+      },
+      {
+        "path": "BOARD/SIG-W-20261225-001-CORRECTION-of-20261224-019-Gulf-of-Oman-oil-transfer-drop-6-to-4-mbd-was-earlier-in-December-and-had-bounced-back-by-Dec-19-refusals-hold-BRENT.md",
+        "confidence_language_line": "confidence_language: \"timing and rebound read in one article quoting Reuters; Reuters original not found; the level is contested\""
+      },
+      {
+        "path": "BOARD/SIG-W-20261225-002-Florida-rivers-Dec-25-Withlacoochee-near-Pinetta-forecast-major-83.6-ft-Tuesday-Chipola-Altha-raised-to-28.6-Marianna-new-23.9-Concord-lowered-42.2-Crestview-peaked-12.9-CORAL.md",
+        "confidence_language_line": "confidence_language: \"forecasts and gauge readings read at the Weather Service; effects are its impact tables, not observed damage\""
+      }
+    ]
+  }
+}
