@@ -100,6 +100,7 @@
 **Mistake (2026-12-08, caught by a reviewer Will relayed):** at the CALENDAR prune I wrote that the 11/03 reserve-fund result was in no fleet file, and recorded ~59.3% yes from one press outlet. CORAL had read the state's page on 11/06 and written "Amendment 1 (BSF cap) failed 40.9%". My git grep searched "HJR 5019" and "Budget Stabilization Fund … pass/fail" and never "Amendment 1". The press figure then replaced a primary one.
 **Rule:** before writing "not recorded" or "first time", search every name the object goes by (ballot number, bill number, plain name, ticker or docket number) and the figure itself. An absence found by one name is not an absence. When a new secondary figure disagrees with an older one, look for the older one's source before replacing it.
 **n=2 (2026-12-23):** CORAL published "first Florida city staff cuts: Palm Coast" to STATUS, NEXUS, TERRY, PROME and Will. No source said "first"; a 12/18 roundup listed earlier ones. **"First", "only" and "none yet" are absence claims: run one search for earlier cases before publishing, or write "the first in CORAL's record".**
+**n=3 (2026-12-24):** "no rating action found" on Amendment 3 was published 12/17 and 12/23 (TERRY on 12/23); a Moody's affirmation of Jacksonville had been in the press since 12/04. TERRY's reopen condition was keyed to it. **An affirmation is a rating action: search the agency plus the issuer's name, not the bad outcome.**
 
 ---
 
