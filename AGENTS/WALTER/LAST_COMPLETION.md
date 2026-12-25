@@ -10,7 +10,7 @@
 
 **Machine:** `git pull --rebase` after the dirty-tree check; run `hostname`. Never stash, commit or resolve another desk's tree. For a new X login run `.venv/bin/python3 AGENTS/WALTER/tools/x_authorize_short.py` and give Will http://localhost:8724/x.
 
-**Sweep state:** last card **20261225-004**; stamp the next card from `date`. X bookmarks marked (scan 22:53Z 12/25). Inbox 0; dropzone 0. Filing watch run 12/25 evening, 0 open. Floods read and marked 17:57 ET 12/25.
+**Sweep state:** last card **20261225-007**; stamp the next card from `date`. X bookmarks marked (scan 22:53Z 12/25). Inbox 0; dropzone 0. Filing watch run 12/25 evening, 0 open. Floods read and marked 17:57 ET 12/25.
 
 **Gmail trial (WQ-907, step 7k, runs to Sun 2027-01-03):** kept, never trashed: UKMTO, Trepp (therundown@trepp.com), Baker Hughes rig count. Sender list: research/2026-12-04_walter-c7/GMAIL-FEED-PLAN.md § Addendum 4 and its updates.
 
@@ -21,7 +21,7 @@ Calendar coverage cutoff: 2026-12-25T22:53:00Z (research/2026-12-25_evening-boot
 **Open watches:**
 - **Not read at close:** H.4.1 custody (16:30 ET 12/24, BOND), Vanke 22 MTN005 vote notice (ZHAO), 12/24 TTF. **Since read:** HY 355 is dated 12/23; Treasury 10-year par 5.04 [12/24]; SKEW 152.37 [12/24, Yahoo mirror only].
 - **Dealer holdings (016):** 160.531B as of 12/16 against 155.158B. BOND graded it 12/24 (VX-BND-04 2 to 3, composite 19).
-- **UKMTO 270 seen (20261225-003, FALCON to answer by 12/29); 271 or later:** tell PROME; also tell it if a death is officially confirmed or an owner or Oman halts the Sohar or Shinas anchorages. A sinking, a mine on a hull or an attack on a US ship goes FLASH. FALCON: one tanker and one tug hit; AL TARF probably 268, not settled; halt odds off Sohar or Shinas about 8%.
+- **UKMTO 270 seen (20261225-003 and -005, FALCON to answer by 12/29; HAWK holds -006 on Cuba); 271 or later:** tell PROME; also tell it if a death is officially confirmed or an owner or Oman halts the Sohar or Shinas anchorages. A sinking, a mine on a hull or an attack on a US ship goes FLASH. FALCON: one tanker and one tug hit; AL TARF probably 268, not settled; halt odds off Sohar or Shinas about 8%.
 - **Trump on Iran (006):** HAWK moved no odds, open January watch, no date named. FALCON: on-record US strike on Iranian land about 20% to 12/29.
 - **S. 6088, the chip bill (021):** presented to the president 12/21 (VULCAN, govinfo); his ten days end **Fri 2027-01-01** by VULCAN's count. Trump told NBC 12/24 he will sign. Last checked 12/24 16:40 ET: not signed. The signing, a veto message or a final adjournment goes to VULCAN the day it is seen, and to ZHAO.
 - **Florida rivers (20261225-002; CORAL owns; read 11:31 ET 12/25):** Withlacoochee near Pinetta 83.6 ft Tue, major (83.0); Chipola near Altha 28.6 ft Tue, at Marianna 23.9 ft Sun (homes surrounded at 23); Concord 42.2 ft Sun (major 44.0; **observed 44.0 or any county order goes to CORAL**); Bruce 19.0 ft Sun. Crestview peaked 12.9 ft, 0.1 under the homes level. Mossy Head gauge still silent: a published crest (20 ft or more opens FL-FLOOD-2026-12), flooded-home count or emergency order goes to CORAL.

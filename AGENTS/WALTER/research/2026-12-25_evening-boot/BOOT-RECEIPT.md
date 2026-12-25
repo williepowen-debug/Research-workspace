@@ -21,3 +21,11 @@
 **Site refusals:** none new.
 `Gmail coverage cutoff: 2026-12-25T22:50:00Z`
 `Calendar coverage cutoff: 2026-12-25T22:53:00Z`
+
+---
+# Second look, same session, on Will's word ("see what else you can find", 18:36 ET)
+
+**Written:** 2026-12-25T23:38:32Z by `date`. **Cards:** 20261225-005 (FALCON, PRIORITY), -006 (HAWK, PRIORITY), -007 (ROUTINE). Thirteen searches; pages read are named on the cards.
+**Gaps closed:** Nebius (SEC list read: latest 6-K 2026-11-12). Bank OZK: one web search, nothing dated December; its own filings not opened.
+**Still open:** H.4.1 as of 12/23 not posted; Baghdad convoy UNKNOWN after three searches; UKMTO 270's ship has no confirmed name.
+**Site refusal, one request, not retried:** today.lorientlejour.com (403 to the browser-style name). To PROME.
