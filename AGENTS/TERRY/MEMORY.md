@@ -4,21 +4,17 @@
 Activity detail lives in commit messages, daytrading/JOURNAL.md, and `memory/auto/`.
 Keep this load-bearing: append a Durable Finding only when it survives the episode.
 
-## Current pickup — 2026-12-24 13:21 ET, 12/24 catch-up on Will's word
+## Current pickup — 2026-12-25 11:41 ET, full closeout on Will's word
 
-Claude Code, Opus 5.6, Will's window (laptop). **Done:** puts-on-the-bounce quick look (no card, two WAIT rows); six packets, no card; FXI idea PASS; VST WAIT, weaker; stale signals, WAL card record and PB-0012 news exits cleared. **Next:** STATUS ▶ NEXT, Mon 12/28 after the close. **Open with Will:** WAL Dec-18 $65 puts, disposition unconfirmed. **Old-card review (Will 14:33 ET):** `research/2026-12-24_old-card-review/NOTE.md`; it supersedes the 12/11 audit's cost-of-waiting totals. No rule changed. Offered to Will, unanswered: close the Fed and HYG cards. **Housekeeping, same afternoon:** this file, `SIGNALS.tsv` and `SETUPS.tsv` rotated. **Retirement assessment DONE 12/24:** 317 files untouched for over 60 days outside the archives; 85 not named in a live doc; 11 moved to `archive/`. The rest stay: their research folders are cited by live records or other desks. **Next rotation due:** `RISK_RULES.md` (190 B to its trigger) and `RISK_RULES_CONSTRUCTION.md` (234 B) at their next edit.
+Claude Code, Opus 5.6, Will's window (laptop), 12/24 to 12/25. **Done since the 12/24 catch-up:** housekeeping; old-card review; Fed and HYG cards SHELVED; `setups/LOOKBACK.md`; supplier guarantees, no card; Will's own trades against the cards; an essay (`essays/`); eight packets, no card. **Next:** STATUS ▶ NEXT, Mon 12/28 after the close. **Open with Will:** WAL $65 puts capture; the longer-version-beside-it question. **Lessons (not yet durable):** search `POSTMORTEMS.md` and the rules before calling a pattern new; when quoting a result by ticker, include his own lines, not only the card's. **Retirement:** assessed 12/24, not repeated.
+
+## Prior pickup — 2026-12-24 13:21 ET, 12/24 catch-up on Will's word
+
+Claude Code, Opus 5.6, Will's window (laptop). **Done:** puts-on-the-bounce quick look (no card, two WAIT rows); six packets, no card; FXI idea PASS; VST WAIT, weaker; stale signals, WAL card record and PB-0012 news exits cleared. **Next:** STATUS ▶ NEXT, Mon 12/28 after the close. **Open with Will:** WAL Dec-18 $65 puts, disposition unconfirmed. **Old-card review (Will 14:33 ET):** `research/2026-12-24_old-card-review/NOTE.md`; it supersedes the 12/11 audit's cost-of-waiting totals. No rule changed. Fed and HYG cards since SHELVED on his word. **Housekeeping, same afternoon:** this file, `SIGNALS.tsv` and `SETUPS.tsv` rotated. **Retirement assessment DONE 12/24:** 317 files untouched for over 60 days outside the archives; 85 not named in a live doc; 11 moved to `archive/`. The rest stay: their research folders are cited by live records or other desks. **Next rotation due:** `RISK_RULES.md` (190 B to its trigger) and `RISK_RULES_CONSTRUCTION.md` (234 B) at their next edit.
 
 ## Prior pickup — 2026-12-23 18:09 ET, trade-twin trial case 1
 
 Claude Code, Opus 5.6, PROME prome-ffc spawn (D:L1854, laptop). **Done:** own candidates committed before the pages (2b1ab40917); ZHAO and SAM pages answered; FXI row weakened and its entry term replaced; yen row unchanged. **Next:** STATUS ▶ NEXT, as below. **Not done:** a full daily spread history (terms in the memo); no retirement assessment (same evening as the last one).
-
-## Prior pickup — 2026-12-23 after the close
-
-Claude Code, Opus 5.6, PROME prome-ffc spawn (D:L1831, laptop). **Done:** Horton card DEAD (WQ-958 B); 16 packets, no card; `LOOK-FXI-FEB30P-DEC23` listed, CAL-0037 0.25; BOND's seven names screened; view on the trade-finding session given (D:L1854). **Next:** STATUS ▶ NEXT; Vanke 12/24 and 12/28 for the FXI row, Gulf review 12/29. **Open with Will:** WAL Dec-18 $65 puts, disposition UNCONFIRMED. **Not done:** PB-0012's news exits by hand. **Retirement, partial:** 314 files dated over 60 days, 110 not named in my live docs; none moved, because the first 40 looked at are mostly evidence files inside folders a live note or card record cites; the rest need a file-by-file look. `setups/WORTH_A_LOOK.md` is near the read cap: move its closed Ghawar row out before the next long row.
-
-## Prior pickup — 2026-12-23 morning
-
-Claude Code, Opus 5.6, PROME prome-ebe spawn (D:L1835). **Done:** Horton re-priced (card § 0a, rec A at low conviction, NOT-FIRED, no order; row 958 with Will); February VIX re-price condition retired; ten packets, no new card. **Next:** after-close pass D:L1831, a fresh wake; re-mark the paper book then (this morning's marks are intraday). **Lessons (not yet durable):** the vendor's daily bars can skip yesterday, so take the prior close from the previous-close field and check its date; build a commit's inbox path list from files I moved, not from the shared index. Retirement assessment not done this session.
 
 ## Lessons not yet promoted (kept when the pickups were rotated 2026-12-24; full text in the archive file)
 
