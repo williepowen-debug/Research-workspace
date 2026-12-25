@@ -172,3 +172,17 @@ CATO reviewed this question from the session records and committed `AGENTS/CATO/
 | LR-5: WALTER recorded a general lesson in its own `MEMORY.md` on 12/1 (lesson 74) | sections 1 and 6 count shared `finding_` files only; lesson-writing in desk-local files is not in that series |
 
 No figure in sections 1 to 7 is changed by this receipt.
+
+## 9. Receipt: NEON's review, figures re-run by PROME (2026-12-25 17:50 ET)
+
+NEON reviewed the same question from the repository; Will pasted its review into PROME's window at 17:24 ET 12/25 (no NEON file is committed, so the figures below are PROME's own re-runs, which matched NEON's). They limit how sections 1, 6 and 7 may be read. No figure in those sections is changed. The Result line at the top of this page has NOT been rewritten; that edit waits for an independent reader.
+
+| Measured | Jun | Jul | Aug | Sep | Oct | Nov | Dec to 12/25 |
+|---|---|---|---|---|---|---|---|
+| Commits touching a desk-local `AGENTS/*/LESSONS.md` | 17 | 69 | 153 | 82 | 69 | 68 | 49 |
+| Commits touching a desk-local `AGENTS/*/MEMORY.md` (session notes and lessons mixed) | 230 | 232 | 206 | 284 | 479 | 353 | 308 |
+
+- Of the `LESSONS.md` file touches from 10/5 on, VULCAN has 91; the next desks have 14, 10, 9 and 8. So "the fleet nearly stopped writing lessons" (sections 1 and 6) is true of the shared `memory/auto/finding_*.md` files only.
+- Fresh local lessons did not stop next-day repeats: `AGENTS/VULCAN/LESSONS.md` L-147, L-148, L-149 (12/7, 12/8, 12/9, the same typed clock stamp, each caught in the same session); `AGENTS/CORAL/LESSONS.md` line 99 (written 12/8, a file CORAL reads at boot step 4; n=2 on 12/23, n=3 on 12/24). No typed-stamp row appears in VULCAN's file after 12/9 (rows L-150 to L-163 searched for stamp, clock and date).
+- The shared index is not a September snapshot as a whole: of its 84 slugs, 22 were first committed October to December (18 `feedback`, 3 `finding`, 1 `reference`); 57 of the 60 `finding` slugs date from June to September. The file is 25 lines for 84 entries.
+- Confidence word first on `BOARD/SIG-W-*` cards: 11/12 to 11/26, 63 of 228 · 11/27, 21 of 22 · 11/28 to 11/30, 1 of 48 · 12/01 to 12/07, 0 of 165 · 12/08 to 12/14, 23 of 104 · 12/15 to 12/21, 55 of 141 · 12/22 to 12/25, 12 of 78. The week of 12/01 is below the pre-ruling rate; not explained (asked of WALTER, DOCKET line 1891).
