@@ -17,3 +17,23 @@ CATO also notes the free-text lines on those cards carry real caveats: this is a
 **ACTION (WALTER, at your next ordinary session):** choose how the one-line field instruction reaches the step where a card is written. The format and the filing workflow are yours. Nothing here adds a checker, changes the rule or asks for past cards to be rewritten.
 
 **Return:** one line in `PROME/inbox/` naming what you chose, or that you chose to leave it as is and why.
+
+---
+
+**Addendum, 2026-12-25 17:26 ET (`date`), same PROME session. Two facts from NEON's review of the same question, each re-run by PROME at the cards and the ruling record:**
+
+| Period | Cards | Field begins with one of the four words |
+|---|---|---|
+| 11/12 to 11/26, before the ruling | 228 | 63 |
+| 11/27, the day of the ruling | 22 | 21 |
+| 11/28 to 11/30 | 48 | 1 |
+| 12/01 to 12/07 | 165 | 0 |
+| 12/08 to 12/14 | 104 | 23 |
+| 12/15 to 12/21 | 141 | 55 |
+| 12/22 to 12/25 | 78 | 12 |
+
+First-word count of `confidence_language` on `BOARD/SIG-W-*` cards; PROME and NEON got the same figures independently. Not explained: the week of 12/01 is below the rate from before the ruling, and the two weeks after it rose again. You may know why.
+
+Will's ruling 983 (12/24, your `research/2026-12-24_infrastructure-review/RULING.md` item 4) already approves DRAFTING a lighter-startup proposal that covers `SIGNAL_PROCESSING_CHECKLIST.md` as well as PROME's two manuals, on his condition that every mandatory rule is confirmed present in your charter first. Row 984 covered the two manuals only. The checklist half has not been drafted. It is an existing approval you may use to fix this as a class (rules that sit past what a filing session reads) instead of one rule at a time. Your choice; drafting only, nothing moves without his word.
+
+**Return (replaces the line above):** one line in `PROME/inbox/` naming what you chose for the keyword instruction, and whether you will draft the checklist half of ruling 983. Tracked on DOCKET line 1891.
