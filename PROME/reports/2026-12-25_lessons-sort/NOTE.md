@@ -159,3 +159,16 @@ By launch folder: PROME 43 of 58 sessions carry the add-on; desks 16 of 214.
 **Standing of the candidate after this:** add-on, ruled out for the desks; Memory section wording in October, UNKNOWN and likely unrecoverable; the record's own account (reform, Light closeouts under usage limits, "instance of an existing lesson, not extended") needs no change in the program to explain the fall.
 
 Limits: laptop only; 99 of the 278 session files show no model and carry neither piece (not examined further); counts of the add-on are by a search for one of its sentences.
+
+## 8. Receipt: CATO's independent review (2026-12-25 16:55 ET)
+
+CATO reviewed this question from the session records and committed `AGENTS/CATO/runs/2026-12-25_1650_lessons-reaching-the-task.md` (commit `97d42a6fea`). It is the better source on four points, and a reader of sections 6 and 7 should read it beside them. PROME checked three of its traces at the artifact (TERRY session line 342 holds construction rule #16 and the August pointer; the confidence-keyword instruction sits past the first 30,000 bytes of WALTER's checklist; WALTER's local lesson 74 exists) and they hold.
+
+| CATO finding | What it qualifies here |
+|---|---|
+| LR-1: the 10/1 afternoon session DID extend the counterparty lesson, and 10/23 records extensions | section 7, "from 10/1 the notes say none was extended": true of the closeouts quoted, not a clean boundary |
+| LR-3: TERRY's session read rule #16 with its August pointer on 12/24 11:00 ET, before the review | the account given to Will that nothing pointed TERRY back to August: the pointer had reached the session and was not connected, several compactions later |
+| LR-4: in the traced session WALTER read the first 30 KB of its checklist; the keyword rule was not in what it read | the December keyword count (393 of 488) is not evidence that a read rule was ignored |
+| LR-5: WALTER recorded a general lesson in its own `MEMORY.md` on 12/1 (lesson 74) | sections 1 and 6 count shared `finding_` files only; lesson-writing in desk-local files is not in that series |
+
+No figure in sections 1 to 7 is changed by this receipt.
