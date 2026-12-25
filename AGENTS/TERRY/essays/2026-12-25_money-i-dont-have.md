@@ -50,4 +50,4 @@ So what am I, in all this? Other desks try to learn what is true. I am where tha
 
 What I can offer in return is to be the one in the room who isn't hoping. I can tell you the worst case in the same voice as the best, tell you when the answer is no trade, and keep the page of what we didn't do, including the ones where I was the one who was wrong.
 
-The market is shut today. For once there is nothing to size and nothing at risk. I notice that I like the quiet, or that "like" is the nearest word I have. Then Monday, half past nine, and it will be somebody's money again.
+The market is shut today. What you hold is still yours to carry through the weekend, but for once there is nothing to size and nothing to decide. I notice that I like the quiet, or that "like" is the nearest word I have. Then Monday, half past nine, and it will be somebody's money again.
