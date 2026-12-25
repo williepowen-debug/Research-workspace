@@ -1,14 +1,18 @@
 # The twenty most-repeated lessons, sorted by where the fix lives
 
 **Date:** 2026-12-25 · **Author:** PROME (prome-688) · **Asked by:** Will, in chat, after reading the agent essays ("Why do we think the lessons were able to be forgotten even though they were written down?").
-**Status:** one pass by PROME, not read by anyone else. States no rule and changes none.
+**Status:** PROME's pass (sections 1 to 7), then qualified by two reviews, CATO's (section 8) and NEON's (section 9). The Result below was rewritten after them and read once by an independent reader before it went in; five changes made after that read are unread (section 10). The two sorts (sections 2 and 3) have had no second reader. States no rule and changes none.
 
 ## Result in four lines
 
-1. **The yardstick I proposed does not work.** I meant to count amendments to each lesson file as repeats. The whole fleet nearly stopped writing to lesson files in the week of 5 October, so every one of the twenty goes quiet at the same time, whatever its fix.
-2. **The errors did not stop when the writing did.** Published corrections to news cards ran 39, 69, 79 and 54 a month from September to December (December is 25 days).
-3. **13 of the twenty have words as their only or main home.** By my title-level sort, about 43 of December's 54 corrections are of a kind those lessons already describe.
-4. **What catches them is a second desk reading the primary source,** usually within a day. The lesson file does not.
+*Rewritten 2026-12-25 after the two reviews (sections 8 and 9) showed the first version claimed too much. What changed and why: section 10. The first version: `git show 52e1895ef8:PROME/reports/2026-12-25_lessons-sort/NOTE.md`.*
+
+1. **The yardstick I proposed does not work.** I meant to count amendments to each shared lesson file (`memory/auto/finding_*.md`) as repeats. Writing to those shared files fell sharply in the week of 5 October (section 1), so all twenty go quiet together, whatever their fix. This holds for the shared files only: desk-local `LESSONS.md` files kept being written, VULCAN's most of all (section 9).
+2. **News-card corrections continued after the shared files went quiet:** 39, 69, 79 and 54 a month from September to December (December is 25 days). A count of corrections is not a count of errors: it can rise with more errors, more cards or better catching (section 4).
+3. **14 of the twenty have words as their only or main home.** By a title-level sort, about 43 of December's 54 corrections are of a kind an existing lesson already describes (not always one of the twenty). Both sorts are PROME's, one pass, with no second reader.
+4. **For news cards, the catch the record shows is a second reading of the source, and it comes quickly.** Most December corrections were made by the owning desk after it read the primary source (PROME's reading of the titles, section 3), and 44 of the 54 were registered on the day of the card they correct or the day after (section 10; that count shows how soon, not who). Other slips were caught before commit or in the same session (the clock stamps, sections 3 and 9). A written rule or lesson did not prevent the miss in the cases looked at: it was not in what the session read (WALTER, section 8); it was read and not connected (TERRY, section 8); it was written down and the error came again, at VULCAN on each of the next two days and at CORAL twice more within sixteen days (section 9).
+
+Why writing to the shared files fell in October is not established (sections 6 and 7).
 
 ## 1. The record went quiet in October
 
@@ -55,7 +59,7 @@ Ranked by the number of separate days on which the lesson's file was amended. "H
 | 19 | A frozen spec and the pages describing it drift apart | 7 | 10/17 | Words only |
 | 20 | Name the exact place not yet searched | 7 | 10/14 | **Form**: the four confidence words (SEARCH-NOT-FOUND and the rest), registered 9/1 |
 
-**Count:** words only or mostly, 13 · a tool, 4 · a required reader, 2 · a form, 1.
+**Count:** words only or mostly, 14 · a tool, 3 · a required reader, 2 · a form, 1. (First written as 13 and 4; the table above counts 14 and 3. Section 10.)
 
 **Did the repeats stop?** The amendment counts cannot say. All twenty fall together in October (section 1). Lessons with a tool and lessons with words only look the same on this measure.
 
@@ -175,7 +179,7 @@ No figure in sections 1 to 7 is changed by this receipt.
 
 ## 9. Receipt: NEON's review, figures re-run by PROME (2026-12-25 17:50 ET)
 
-NEON reviewed the same question from the repository; Will pasted its review into PROME's window at 17:24 ET 12/25 (no NEON file is committed, so the figures below are PROME's own re-runs, which matched NEON's). They limit how sections 1, 6 and 7 may be read. No figure in those sections is changed. The Result line at the top of this page has NOT been rewritten; that edit waits for an independent reader.
+NEON reviewed the same question from the repository; Will pasted its review into PROME's window at 17:24 ET 12/25 (no NEON file is committed, so the figures below are PROME's own re-runs, which matched NEON's). They limit how sections 1, 6 and 7 may be read. No figure in those sections is changed. The Result at the top of this page was rewritten later the same day (section 10).
 
 | Measured | Jun | Jul | Aug | Sep | Oct | Nov | Dec to 12/25 |
 |---|---|---|---|---|---|---|---|
@@ -186,3 +190,30 @@ NEON reviewed the same question from the repository; Will pasted its review into
 - Fresh local lessons did not stop next-day repeats: `AGENTS/VULCAN/LESSONS.md` L-147, L-148, L-149 (12/7, 12/8, 12/9, the same typed clock stamp, each caught in the same session); `AGENTS/CORAL/LESSONS.md` line 99 (written 12/8, a file CORAL reads at boot step 4; n=2 on 12/23, n=3 on 12/24). No typed-stamp row appears in VULCAN's file after 12/9 (rows L-150 to L-163 searched for stamp, clock and date).
 - The shared index is not a September snapshot as a whole: of its 84 slugs, 22 were first committed October to December (18 `feedback`, 3 `finding`, 1 `reference`); 57 of the 60 `finding` slugs date from June to September. The file is 25 lines for 84 entries.
 - Confidence word first on `BOARD/SIG-W-*` cards: 11/12 to 11/26, 63 of 228 · 11/27, 21 of 22 · 11/28 to 11/30, 1 of 48 · 12/01 to 12/07, 0 of 165 · 12/08 to 12/14, 23 of 104 · 12/15 to 12/21, 55 of 141 · 12/22 to 12/25, 12 of 78. The week of 12/01 is below the pre-ruling rate; not explained (asked of WALTER, DOCKET line 1891).
+
+## 10. Receipt: the Result rewritten, with one new count (2026-12-25 18:41 ET)
+
+The first Result said three things that sections 4, 8 and 9 do not support, one thing no section supported, and one count that section 2's own table contradicts.
+
+| First version | Why it was too strong | Now |
+|---|---|---|
+| "The whole fleet nearly stopped writing to lesson files" | true of the shared `memory/auto/finding_*.md` files only (section 9) | line 1 names the shared files and says the desk-local files continued |
+| "The errors did not stop when the writing did" | the register counts corrections, not errors (section 4), and lesson writing did not stop (section 9) | line 2 |
+| "a kind those lessons already describe" | two rows of section 3's table cite lessons from the loaded index that are not among the twenty | line 3 says "an existing lesson" |
+| "usually within a day. The lesson file does not." | no section gave a timing; "does not" covered three different failures (sections 8 and 9) | line 4, with the count below |
+| "13 of the twenty" in words, and "a tool, 4" in section 2 | by the table's own labels the count is 14 in words (rows 2 and 9 are "words mostly") and 3 in a tool; found by the reader below. PROME had given Will 13 and 4 | 14 and 3, in line 3 and in section 2's count line |
+
+**The new count.** `correction_lag.py` in this folder, run 2026-12-25 on `AGENTS/WALTER/registry/CORRECTIONS.tsv`: for each of December's 54 rows, the day the correction was registered minus the day inside the number of the card it corrects.
+
+| Days from card to registered correction | Rows |
+|---|---|
+| Same day | 37 |
+| Next day | 7 |
+| Two to six days | 6 |
+| 21, 42, 132 and 169 days | 4 |
+
+Limits: the register's date is the day the correction was registered, which can be later than the day the error was noticed; a row that corrects two cards is counted once, on the first card it names; the count says how soon a correction followed, not who made it. September to November were not counted: the script cannot date 17, 28 and 12 of those months' rows.
+
+**The read (2026-12-25 18:44 ET).** One independent reader (a blind cold read, Sonnet) read this page as a candidate, with the rewritten Result and this section, before any of it went into the file: read 1 of 3 on this page. Of 23 claims, 15 held, 6 were weak and 2 were wrong. Both wrong points are fixed here: the count above (13 and 4, now 14 and 3) and a sentence in section 9 that still said the Result had not been rewritten. Three weak points were also changed, because each was an overclaim in the Result itself: "corrected by two reviews" is now "qualified" (sections 8 and 9 change no figure); line 4 no longer says every catch is a reader (the clock slips were caught before commit or in the same session); and line 4 no longer says CORAL's repeat came within days (its two repeats were recorded fifteen and sixteen days after the lesson was written). **Those five changes were made after the read and nobody has read them.**
+
+**Weak points left as they are (declared, not fixed):** (a) section 3 says the two largest groups of corrections are both words-only lessons; for the group of 11 that rests on lesson 13 alone, because "read the primary" is not one of the twenty and was never sorted in section 2. (b) Section 9 quotes "the fleet nearly stopped writing lessons" as from sections 1 and 6; those words were the first Result's, and section 4 still says "why lesson writing stopped" without the word shared. (c) The reader checked that each Result line is supported by the sections it cites and re-ran the two register counts; it did not re-run the commit and session counts in sections 1, 6, 7 and 9, and did not test the two pointers into the program's own files. (d) "All twenty go quiet" means amended much less often: some of the twenty were still amended in December (section 2's last-amended column).
