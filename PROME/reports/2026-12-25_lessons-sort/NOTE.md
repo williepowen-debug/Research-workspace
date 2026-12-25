@@ -98,3 +98,36 @@ About 43 of 54 are a kind an existing lesson names. The two largest groups are b
 ## 5. Correction to what I told Will earlier today
 
 I said clock slips "fell from 13 file amendments in the first week to 1 in December, as rows came to be written by a command that reads the clock itself." Both halves were unsupported. The fall in amendments is the fleet-wide fall in section 1, and the direct count in section 3 is too thin to show a fall. The hook that prints the clock dates from 9/18, before the lesson was first written.
+
+## 6. What changed in the week of 5 October (added the same day, on Will's question)
+
+**No single cause is established.** No ruling says "stop writing lessons." Six dated things fall in or around that week:
+
+| Date | What happened | Source |
+|---|---|---|
+| 9/25 to 9/26 | Will's self-correction reform ruled (WILL_QUEUE 299): one process change a session, due domain work first, no new process rules before 10/25 | `PROME/proposals/2026-09-25_wq299-prome-self-correction-reform-RULED.md` |
+| 10/3 to 10/4 | CATO's review held PROME to it (three process changes against a ceiling of one). 10/4: model switched mid-task "due to usage/rates" (Will) | `memory/2026-10-04.md` |
+| 10/4 to 10/5 | Boot maintenance: PROME's charter went from 34,340 B to 23,662 B; narratives and inline lesson references moved out | `git show` of `PROME/CLAUDE.md` at 10/3 and 10/6 |
+| 10/5 | Ruling that a desk may run on either provider's model (WILL_QUEUE 385). Fleet commits that week: 799, against 1,686 the week before | `PROME/proposals/2026-10-05_runtime-compatibility-RULED.md`; `git log` |
+| 10/5 16:12 ET | PROME's closeout gate began to require a declaration: `--no-memory`, or each lesson named | commit `a441d4fa8c` |
+| 10/28, 10/31 | Will: lessons to memory only if they change behaviour (idea 70); fewer checkers and rules | `PROME/ideas/list.tsv` line 70; memory `feedback_fewer_checkers_and_rules` |
+
+**What the record rules out or weakens:**
+
+| Candidate | Evidence | Verdict |
+|---|---|---|
+| Less repair work, so fewer lessons | PROME commits with a fix, repair, correction, reader or audit subject: 20% in the week of 9/28, 18% the week of 10/5, 19% in mid-December | Ruled out |
+| The loaded index was full | 17,634 to 17,941 B from 10/1 to 10/8, against a 25,600 B cap | Ruled out |
+| PROME's model changed | Fable 5.1 on most PROME commits from 9/1 through October | Ruled out |
+| The memory folder link broke | Link intact on the laptop; the desktop was not checked | Not seen |
+| Desks moved to the other provider's runtime | Commits with a Claude co-author line: 83% (week of 9/28), 60% (week of 10/12), 86% (week of 11/2), 97% (December). Lesson writing did not return with them | Explains part of October only |
+| The closeout declaration of 10/5 | It is in PROME's gate only. WALTER, DAEDALUS, SAM and BOND fell too (15, 14, 13, 11 lesson commits in the five weeks before; 6, 0, 0, 0 in the five after) | Cannot explain the fleet |
+
+**Two facts about the shape of the change:**
+
+- **The kind of memory written changed.** New lesson files by month, September to December: 68, 7, 2, 2. New files recording Will's own instructions: 8, 4, 14, 9. Memory writing continued for his words and stopped for lessons the agents drew themselves.
+- **For PROME it was a step and then a slide.** Lesson commits by week from 9/28: 23, 7, 7, 6, 3, 2, 0.
+
+**PROME's reading (INFERRED, not tested):** a change of posture, not a switch. It began with the 9/26 reform, became concrete in the week of 10/5 (CATO holding PROME to the reform, the charter cut, the closeout declaration), and was confirmed by Will's words of 10/28 and 10/31. The system did roughly what he asked. Two side effects were not chosen by anyone: the loaded index froze as a September snapshot, and the step from one error to a named kind of error stopped being taken.
+
+**One candidate not tested, and the only one that would reach every Claude desk at once:** the Claude Code program's own built-in memory instructions. Today they name four kinds of memory (user, feedback, project, reference), not "finding", and tell the agent to save only what is durable. If that wording tightened in early October it would produce exactly this shift. The session files on the laptop begin in November, so it cannot be dated here; the desktop's session files from late September and mid-October would show it.
