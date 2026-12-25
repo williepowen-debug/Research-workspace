@@ -43,3 +43,4 @@ receipt_date	correction_id	action	note
 2026-12-19T15:19Z	COR-20261218-12	APPLIED	artifact=AGENTS/NEXUS/STATUS.md#BOOT DELTA; validation_ref=NONE; scope=January index step carried as a caution, PRED-51 on the old basket is unaffected; 
 2026-12-21T14:27Z	COR-20261220-19	NO-OP	scope=no NEXUS STATUS, PREDICTIONS or CONFIRMED row carried LILAC as sunk or FALCON's eighth loss, and the 2026-12-19 board_log record row for 20261216-020 is corrected by the board_log row for SIG-W-20261220-019; 
 2026-12-21T14:27Z	COR-20261220-26	NO-OP	scope=NEXUS never carried imo.org as a stopped site, no figure on any NEXUS surface changes; 
+2026-12-25T17:39Z	COR-20261225-01	NO-OP	scope=SIG-W-20261224-019 was unread at NEXUS until the 2026-12-25 boot and no NEXUS STATUS, PREDICTIONS, CONFIRMED or research file carries the 6 to 4 million barrels a day transfer figure (grep of AGENTS/NEXUS clean), and the board_log row for 019 is written with the correction beside it; 
