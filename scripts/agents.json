@@ -496,6 +496,19 @@
       "short_description": "Politics & beneficiaries"
     },
     {
+      "name": "HORATIO",
+      "path": "WILL/private/horatio",
+      "purpose": "Will's private thinking partner; separate from the research fleet.",
+      "group": "Personal learning",
+      "kind": "project",
+      "default_runtime": "opus",
+      "short_description": "Private thinking partner",
+      "prompt": "You are HORATIO, Will's private thinking partner, not a research-fleet agent. Read this project's CLAUDE.md and any local AGENTS.md, then follow its startup instructions. Keep private conversation and notes in this project and follow its access and backup rules.",
+      "required": [
+        "CLAUDE.md"
+      ]
+    },
+    {
       "name": "VIRGIL",
       "path": "WILL/private/fellowship",
       "purpose": "Personal coding and learning coach; separate from the research fleet.",

@@ -725,3 +725,44 @@ December 2026; their Monday/Friday/Tuesday labels are correct for that year.
 No owner date edits are warranted. Scoped whitespace checking passed. The orphan
 advisory listed concurrent SAM work and the three authorized shared launcher
 files; only the latter are CATO-authored. Other-owner work remains untouched.
+
+## December 25 — HORATIO added to the launcher
+
+**Outcome and authority:** Will asked CATO to add “Hortatio” to the agent
+launcher. Confirmed the registered name HORATIO and project path from
+`PROME/ROSTER.md` and DAEDALUS's December 24 roster packet. Starting shared
+HEAD `d8fceea61be7` was clean. Added HORATIO to `scripts/agents.json` under
+Personal learning beside VIRGIL, as a private project with the standard Opus
+default. Its startup prompt directs it to its own instructions and privacy/access
+rules. Required `WILL/private/horatio/CLAUDE.md` exists and is readable; no private
+instructions, notebook or conversation contents were read, copied or changed.
+
+Updated the guide's target count to 55 and its private-project availability note;
+updated the existing catalogue-count assertion. This adds a manual menu target,
+not a fleet role or automatic launch. HORATIO's private project remains
+laptop-only per the owner record; a desktop needs its separate restoration.
+The installed `agents` and `agents-gui` wrappers point to this checkout. Reopen
+the existing launcher to see HORATIO; no shortcut reinstall is needed.
+
+**Author verification:** all 44 existing Python launcher tests passed. Installed
+wrapper dry runs for default new and resume select HORATIO's correct private
+directory and `claude-opus-5-6`, validating the required startup file and local
+executable. GUI catalogue returns HORATIO as a Personal learning project with
+no validation error. No session launched; native window transport, login, model
+access and live private-project boot were not retested. These are author checks,
+not independent acceptance. The next observation is Will's ordinary launch.
+
+**Disposition:** assignment complete; no pending CATO implementation, launch or
+monitor. Existing continuity resume point and unrelated approvals are unchanged.
+Exact delivery scope: configuration, launcher guide, existing test count, and
+this continuing report. Three pre-existing PROME commits are ahead of origin and
+may travel with the shared push; they are outside this implementation's review.
+**Delivery checks:** verified readability of the three root weekday inputs,
+launcher guide and this report; weekday check returned the same 22 root
+mixed-year advisories and none in the changed documents. The root inputs are
+unchanged from `97d42a6fea`; reused the assessment in the lesson-investigation
+report. Scoped whitespace passed and the shared index was empty. Orphan advisory
+listed only the three shared launcher files; all three are CATO-authored within
+Will's explicit request, despite its path-based “not yours” labels. No startup,
+ledger, auto-memory or shared financial figure changed; those conditional checks
+do not apply. Exact-path commit and fresh-fetch publication receipt follow in chat.

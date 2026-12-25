@@ -311,14 +311,17 @@ new model choices and history format. Agent terminal sessions can remain open.
   New and resumed sessions launch without Telegram channel flags.
 - CARL's specialists use their nested folders. Project folders and startup files
   are checked; the launcher never creates missing desks or substitutes another.
-- The configuration contains 54 launch targets, including KREW and QUBE
+- The configuration contains 55 launch targets, including KREW and QUBE
   (Markets & instruments), CYPHER (Industry & technology), YURI
-  (Politics & conflicts), and VIRGIL
+  (Politics & conflicts), and HORATIO and VIRGIL
   (Personal learning). ARCHITECT, CAREER and ZION remain removed from the menu;
   their folders and saved sessions are untouched. Legacy reference is absent.
+  HORATIO is Will's private thinking partner at `WILL/private/horatio/`;
   VIRGIL needs its private project at `WILL/private/fellowship/` on each machine.
-  That folder is gitignored: syncing the launcher does not install or transfer
-  VIRGIL's instructions, learning history or conversations. A fresh project starts
+  These folders are gitignored: syncing the launcher does not install or transfer
+  either project's instructions, history or conversations. HORATIO's project is
+  currently laptop-only; restore it separately before using it on the desktop.
+  A fresh project starts
   with **Start**; **Resume** only selects conversations available on that machine.
   Reopen the app after configuration changes to load the updated list.
   It is a personal menu, not a new fleet roster, schedule,
