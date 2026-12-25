@@ -136,7 +136,7 @@ I said clock slips "fell from 13 file amendments in the first week to 1 in Decem
 
 Will asked what "the program's own built-in instructions" means and whether it can be checked. Result: the part of the candidate that said "save only what is durable" is ruled out as a fleet-wide cause; the rest stays untested and probably cannot be tested from our own files.
 
-**What the instructions are.** Every Claude Code session is handed a block of text by the program before it reads any file of ours. One section is headed Memory. It is the program's, not the repo's: its sentences are inside the program file (`~/.local/share/claude/versions/2.1.358`), and no file in the repo contains them (VERIFIED, `git grep`). Session files on this laptop record the block as an `attachment` record (VERIFIED on 276 session files).
+**What the instructions are.** Every Claude Code session is handed a block of text by the program before it reads any file of ours. One section is headed Memory. It is the program's, not the repo's: its sentences are inside the program file (`~/.local/share/claude/versions/2.1.358`), and no file in the repo contains them (VERIFIED, `git grep`). Session files on this laptop record the block as an `attachment` record (VERIFIED on 278 session files, this session excluded).
 
 **Two pieces, which section 6 blurred into one.**
 
@@ -158,4 +158,4 @@ By launch folder: PROME 43 of 58 sessions carry the add-on; desks 16 of 214.
 
 **Standing of the candidate after this:** add-on, ruled out for the desks; Memory section wording in October, UNKNOWN and likely unrecoverable; the record's own account (reform, Light closeouts under usage limits, "instance of an existing lesson, not extended") needs no change in the program to explain the fall.
 
-Limits: laptop only; 99 of the 276 session files show no model and carry neither piece (not examined further); counts of the add-on are by a search for one of its sentences.
+Limits: laptop only; 99 of the 278 session files show no model and carry neither piece (not examined further); counts of the add-on are by a search for one of its sentences.
