@@ -1,0 +1,10 @@
+QQQ 660/640P   S  680.84 bid/ask 4.80/4.86 2.30/2.34 nat  2.56 mid  2.51 iv  20% cost   257 value@TERRY   238 net   -19 (-7%) | value@options   340 net    83 P_opt(event) 0.23 vs 0.17
+QQQ 650/630P   S  680.84 bid/ask 3.32/3.39 1.72/1.74 nat  1.67 mid  1.62 iv  21% cost   168 value@TERRY   467 net   299 (+177%) | value@options   239 net    71 P_opt(event) 0.15 vs 0.28
+QQQ 630/610P   S  680.84 bid/ask 6.68/6.74 4.67/4.70 nat  2.07 mid  2.02 iv  24% cost   208 value@TERRY   351 net   142 (+68%) | value@options   327 net   119 P_opt(event) 0.19 vs 0.2
+CRWV 50/40P    S   57.05 bid/ask 3.75/4.00 1.22/1.37 nat  2.78 mid  2.58 iv  83% cost   279 value@TERRY   298 net    19 (+7%) | value@options   283 net     4 P_opt(event) 0.33 vs 0.35
+ORCL 115/105P  S  120.04 bid/ask 6.90/7.15 3.55/3.65 nat  3.60 mid  3.43 iv  52% cost   361 value@TERRY   310 net   -51 (-14%) | value@options   364 net     3 P_opt(event) 0.39 vs 0.33
+HYG 75/65P     S   76.37 bid/ask 0.17/0.23 0.01/0.05 nat  0.22 mid  0.17 iv   7% cost    23 value@TERRY    19 net    -4 (-19%) | value@options    20 net    -3 P_opt(event) 0.14 vs 0.13
+FXI 30P        S   31.77 bid/ask 0.31/0.35 0.00/0.00 nat  0.35 mid  0.33 iv  21% cost    36 value@TERRY    47 net    11 (+31%) | value@options    33 net    -2 P_opt(event) 0.19 vs 0.25
+VST 155/165C   S  148.74 bid/ask 6.75/7.20 3.80/4.15 nat  3.40 mid  3.00 iv  39% cost   341 value@TERRY   314 net   -28 (-8%) | value@options   307 net   -34 P_opt(event) 0.32 vs 0.33
+FSK 9.80P      S   11.07 bid/ask 0.15/0.80 0.00/0.00 nat  0.80 mid  0.48 iv  39% cost    81 value@TERRY    67 net   -14 (-17%) | value@options    48 net   -32 P_opt(event) 0.22 vs 0.3
+DIS 120/110P   S  136.27 bid/ask 5.15/5.65 3.00/3.45 nat  2.65 mid  2.18 iv  30% cost   266 value@TERRY   386 net   119 (+45%) | value@options   261 net    -5 P_opt(event) 0.27 vs 0.4

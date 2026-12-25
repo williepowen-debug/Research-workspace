@@ -53,7 +53,7 @@ If any gate is missing, output `CONDITIONAL` or `NO TRADE`, not `PROPOSED`, and 
 | **Why it deserves consideration** | A specific reason the price may be wrong or the move unfinished, and a claim that can be graded (what, by when). A number for the odds where there is a basis, labelled subjective. The number is never a condition of the recommendation. |
 | **What the instrument costs** | Debit, break-even, payoff at the target, implied against realised volatility, each with source and time. |
 | **How it can lose** | The refuter levels, time decay, volatility falling, and any held position that dies to the same thing (§ 2b). |
-| **Recommendation** | ACT, WAIT or PASS, with the specific reasons. WAIT names the information or price waited for and what is lost if the move goes first. PASS names its concrete reason. |
+| **Recommendation** | ACT, WAIT or PASS, with the specific reasons. WAIT names an observable price or event, the date the idea is dropped if it has not come, and what is lost in dollars (or, if not known, in words) if the move goes first; a WAIT without all three is a PASS and says so. A WAIT never waits for a desk to call a share price: desks supply facts and odds, and the trade view may be TERRY's, labelled as TERRY's. KREW on KRE and QUBE on QQQ are used as they stand (`CLAUDE.md` hard boundary 3). PASS names its concrete reason. |
 
 **Reasons to pass.** A recommendation is brought unless there is a concrete reason against, and a PASS names its concrete reason. The left column lists reasons that suffice on their own; the right column lists reasons that never suffice alone.
 
@@ -78,6 +78,8 @@ If any gate is missing, output `CONDITIONAL` or `NO TRADE`, not `PROPOSED`, and 
 2. "That session" is the TERRY session in which both parts are first seen to hold, or the first TERRY session after they hold.
 3. "Your own stated view" is Will's view as recorded, with its date, before the move (a card, a queue row, a ruling record or a desk file quoting him).
 4. Whether the earlier view was acted on does not matter.
+
+**Best trade first.** Will, 2026-12-25 11:45 and 11:46 ET, TERRY window, verbatim: "it seems like almost always the cards are wait or advising me not to place the trade.  So perhaps I have fell into a habit of assuming there is no action to take" and "okay I would like you to develope this plan and we will implement it now." When Will asks what is out there, the answer opens with the single strongest trade found, in either direction: cost, worst case, best case, odds and whose they are, what waiting could cost, and a plain "I would take it" or "I would pass, because". A pass does not remove the trade from view; Will may overrule it. If nothing usable was found, the answer says so and names the closest. This is an answer to a question, not a daily quota. Each one shown is logged with his answer and his reason if he gives one (`CARD_LEDGER.tsv`; odds in `CALIBRATION.tsv`), so `setups/LOOKBACK.md` can grade it.
 
 **Delivery.** The recommendation goes to PROME in that session's memo for the next brief. A file is the record, not the delivery (USER.md, 2026-10-31: Will's only window is the chat).
 

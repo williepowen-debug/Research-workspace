@@ -1,0 +1,9 @@
+QQQ 660/640P      cost  257 rv21  29% | all n 2747 sep 196 avg   236 (0.92x) paid>cost 0.15 | matched n  734 sep 71 avg   400 (1.56x) paid>cost 0.24 | halves 171/301
+QQQ 650/630P      cost  168 rv21  29% | all n 2747 sep 196 avg   156 (0.93x) paid>cost 0.11 | matched n  734 sep 71 avg   290 (1.72x) paid>cost 0.19 | halves 110/202
+QQQ 630/610P Feb  cost  208 rv21  29% | all n 2723 sep  71 avg   139 (0.67x) paid>cost 0.08 | matched n  723 sep 35 avg   239 (1.15x) paid>cost 0.14 | halves 71/209
+CRWV 50/40P       cost  279 rv21 103% | all n  401 sep  10 avg   328 (1.18x) paid>cost 0.36 | matched n  266 sep 10 avg   236 (0.85x) paid>cost 0.27 | halves nan/328
+ORCL 115/105P     cost  361 rv21  64% | all n 2723 sep  71 avg   160 (0.44x) paid>cost 0.17 | matched n  362 sep 16 avg   407 (1.13x) paid>cost 0.42 | halves 58/266
+HYG 75/65P        cost   23 rv21   3% | all n 2723 sep  71 avg    27 (1.18x) paid>cost 0.12 | matched n  863 sep 39 avg    14 (0.61x) paid>cost 0.09 | halves 24/31
+FXI 30P           cost   36 rv21  18% | all n 2723 sep  71 avg    34 (0.94x) paid>cost 0.20 | matched n 1283 sep 50 avg    25 (0.70x) paid>cost 0.17 | halves 21/48
+VST 155/165C      cost  341 rv21  44% | all n 2532 sep  66 avg   362 (1.06x) paid>cost 0.39 | matched n  732 sep 34 avg   316 (0.93x) paid>cost 0.34 | halves 283/432
+DIS 120/110P      cost  266 rv21  22% | all n 2578 sep  14 avg   169 (0.64x) paid>cost 0.19 | matched n  973 sep 14 avg   162 (0.61x) paid>cost 0.18 | halves 100/249

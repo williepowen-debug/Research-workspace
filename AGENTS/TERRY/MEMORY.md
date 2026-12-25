@@ -6,7 +6,7 @@ Keep this load-bearing: append a Durable Finding only when it survives the episo
 
 ## Current pickup — 2026-12-25 11:41 ET, full closeout on Will's word
 
-Claude Code, Opus 5.6, Will's window (laptop), 12/24 to 12/25. **Done since the 12/24 catch-up:** housekeeping; old-card review; Fed and HYG cards SHELVED; `setups/LOOKBACK.md`; supplier guarantees, no card; Will's own trades against the cards; an essay (`essays/`); eight packets, no card. **Next:** STATUS ▶ NEXT, Mon 12/28 after the close. **Open with Will:** WAL $65 puts capture; the longer-version-beside-it question. **Lessons (not yet durable):** search `POSTMORTEMS.md` and the rules before calling a pattern new; when quoting a result by ticker, include his own lines, not only the card's. **Retirement:** assessed 12/24, not repeated.
+Claude Code, Opus 5.6, Will's window (laptop), 12/24 to 12/25. **Done since the 12/24 catch-up:** housekeeping; old-card review; Fed and HYG cards SHELVED; `setups/LOOKBACK.md`; supplier guarantees, no card; Will's own trades against the cards; an essay (`essays/`); eight packets, no card. **Next:** Mon 12/28 after the open, the one best trade for Will (STATUS, first bullet), then after the close. **Open with Will:** WAL $65 puts capture; the longer-version-beside-it question. **Lessons (not yet durable):** search `POSTMORTEMS.md` and the rules before calling a pattern new; when quoting a result by ticker, include his own lines, not only the card's. **Retirement:** assessed 12/24, not repeated.
 
 ## Prior pickup — 2026-12-24 13:21 ET, 12/24 catch-up on Will's word
 

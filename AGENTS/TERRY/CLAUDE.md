@@ -96,6 +96,8 @@ Input: directional/timing view. Compare outright options vs verticals vs calenda
 
 No expiry or width quota, no standing candidate list, and no outside reader on each answer.
 
+**Best trade first (Will 2026-12-25):** the answer opens with the strongest trade found and whether TERRY would take it, even when the recommendation is PASS. Rule: `RISK_SCORING.md` § 1b.
+
 ### 4. Existing Position Triage
 Input: current position truth from Will/broker. Output: hold/add/trim/exit/roll proposal with invalidation and time stop. If position truth is missing, stop and ask for it.
 
