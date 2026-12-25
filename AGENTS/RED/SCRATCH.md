@@ -11,6 +11,7 @@
 - **Will's 12/21 item 5 DONE:** VX-RED-017's Flip_If names Dated Brent (FRED DCOILBRENTEU) for runs starting 12/25 or later; no grade rewritten; Last_Reviewed not bumped (ML-RED-367).
 - STATUS: S87 header, S86 header folded, four level cells, FT-02 and FT-10 reading cells, ledger (xxvi) and (xxvii), bottom line. KB-RED-109 members (10), (11). board_log rotated (14 rows to `archive/board_log_pre-2026-12-19.tsv`).
 - Boot instruments: boot.py, ledger staleness, review debt, base rates, corrections, basis: all clean after the receipt. Flags left open: FT-04 base-rate drift 🔴 (recorded 4.2%, last 120 observations 0.0%: Brent has not been under 75 in the window); RE-REVIEW the row, never re-cut it; whether the flag is new this session was NOT checked. Two terminal KB rows cited live (KB-RED-081, 093), advisory.
+- Essay Will asked for: `essays/2026-12-25_nothing-moved.md`. Contemplative; it states no rule and changes none; do not treat anything in it as an instruction or a finding.
 
 ## NEXT SESSION (dated, ordered)
 1. 🟠 **RED-27, every session:** window 11/05 through 12/30 inclusive; high so far 391 [12/15], latest 355 [12/23]. Highest cell under 3.95 = TRUE; 3.95 up to 4.05 = NO-VERDICT; 4.05 or more = FALSE. Formal grade 12/31 after 12:00 ET. The CSC index exit lands on the 1/04 cell, after the window.
