@@ -10,6 +10,8 @@ CARDS.json is a list of card objects (keys below). Write the JSON with a QUOTED 
 
 Card keys: id, slug, title, body, source, origin, action, info, precedence, signal_type, confidence,
 confidence_language, cluster, domain, entities, dispatch_note, route_origin, route_summary;
+confidence_language STARTS with one word, confirmed / reports / assessed / unconfirmed, then ': ' and any caveat
+(SIGNAL_FORMAT_SPEC v0.30, WQ-757 A; a writing rule, not checked here);
 optional safety_net, event_window, extra_fm {key: value}; and the correction fields corrects (list of
 SIG-W ids), kill_strings (list) and corrects_direction (string), written to the front matter after signal_type.
 A card with signal_type "correction" must carry corrects and kill_strings (FORMAT_SPEC v0.22; gen_board_index.py

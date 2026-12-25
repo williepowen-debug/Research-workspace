@@ -1,0 +1,35 @@
+X-BOOKMARK scan — Will's new bookmarks
+================================================================
+
+Fetched 6 new bookmark ID(s) in this scan segment; see the review/coverage receipt below.
+
+[media] 1 image(s) saved under /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache (gitignored; open them to read charts)
+
+[NEW bookmarks to ROUTE — 6]  source: x-bookmark  (Will-originated — do not kill on Novelty without reading the body)
+
+  1. 2136356771535167664  @mardehaym  2026-12-25T07:02:00.000Z
+     │ Brain dump of what I'm seeing across Fortune 500 AI builds right now:  - Enterprise execs are happy to standardize on one cloud stack like in-account Bedrock or Azure OpenAI as long as it clears InfoSec and moves a real P&L metric. What they actually want in an FDE engagement is someone to build the production harness and upskill their internal engineering org so their team can own it after handoff.  - Half the AI startups on earth are partnering with Big 4 consultancies and global SIs just to get past enterprise procurement. Then the engagement stalls at the Architecture Review Board because nobody wired PrivateLink inference, Okta or Entra ID On-Behalf-Of tokens, or inline PII tokenization before signing the SOW.  - Generic vector-search RAG is hitting a wall on complex enterprise workflows. The teams getting persistent agents to hold up in production are using just-in-time retrieval over an AST code graph and a domain knowledge graph, pulling only the exact slice of schemas and business rules needed mid-run.  - Platform engineering teams are done letting 40 business units file separate vendor security reviews for third-party integrations. The winning pattern is one internal, versioned MCP tool registry with audited, read-only-first connectors to SAP, Salesforce, ServiceNow, and Snowflake, enforced by unit-tested allowlists at the SDK layer.  - The real shift right now is headless background agents keeping enterprise operational state fresh off webhooks, tickets, and inboun…
+
+  2. 2136419698929520965  @business  2026-12-25T11:12:03.000Z  [DIG: link, pointer]
+     │ Finland says the unmanned missile its airforce shot down in its airspace on Wednesday was “highly likely” Russian https://t.co/VvXiYptwvR
+     🔗 https://www.bloomberg.com/news/articles/2026-12-25/stubb-says-finland-shot-down-a-likely-russian-missile-this-week?taid=6b2e4f83a19a8700019d0f18&utm_campaign=trueanthem&utm_content=business&utm_medium=social&utm_source=twitter  ⛔ STOP-LISTED (SITE_STOPS: Bloomberg): headline only, do not fetch
+
+  3. 2136443475977703892  @visegrad24  2026-12-25T12:46:32.000Z  [DIG: media]
+     │ BREAKING:  The Russian Kh-101 cruise missile shot down over Finland on Dec. 23rd was flying toward Finland’s largest ammunition depot in Haapajärvi. The missile was 3.5 minutes from hitting its target  Map via @auonsson https://t.co/NDYQ8i2iH6
+     🖼  photo: https://pbs.twimg.com/media/HaYsBFkWkAAyptb.jpg  → saved /home/willi/Research-workspace/AGENTS/WALTER/research/x-media/.cache/2026-12-25/2136443475977703892_1.jpg
+
+  4. 2135763894199050439  @NewsFromGoogle  2026-12-23T15:46:07.000Z
+     │ Our most helpful tips and prompts from 2026, all in one place. ↓   Explore step-by-step ways to use @GeminiApp, @GoogleMaps, @GoogleChrome, @GooglePhotos, and Search, including tracking flight prices, organizing your chats and files seamlessly, and more. https://t.co/iwyyIrfYfO
+
+  5. 2136115233475465623  @cirnosad  2026-12-24T15:02:13.000Z
+     │ I'm pre-announcing an alternative "positional encoding" (it's a terrible term) that I cannot share the details of, for the purpose of priority. This single technique is enough to destroy Dario so I'm holding back until after Christmas. If you discover it please keep it to yourself.
+
+  6. 2136196433393168831  @OilHeadlineNews  2026-12-24T20:24:52.000Z
+     │ Lawsuit claims McClendon son, energy entities owe $13.9M
+
+
+Bookmark receipt — 2026-12-25T22:53:09Z
+Fetched 6 item(s); review is not yet recorded.
+Returned traversal complete through its recorded head check; this is not owner consumption or a remote snapshot guarantee.
+Latest head check: 2026-12-25T22:53:08Z
+After routing: create --review-template <new-file.json>, fill read states/dispositions, then --mark --review <file.json>.

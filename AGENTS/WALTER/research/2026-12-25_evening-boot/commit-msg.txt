@@ -1,0 +1,8 @@
+WALTER -> FALCON, SAM, PROME and others: cards 20261225-003 and -004, evening boot
+
+003 PRIORITY to FALCON: UKMTO 270, tanker hit 66 nm NE of Jubail; Ras Isa strike.
+004 ROUTINE: Japan bond plan, Tokyo prices, BOJ schedule, small items.
+Boot receipt PARTIAL; four batches closed; two inbox packets consumed;
+confidence words named in the card tool help text; packet to PROME.
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>

@@ -1,0 +1,49 @@
+{
+ "schema": 2,
+ "staged_at": 1798239189.4248095,
+ "items": [
+  {
+   "id": "2136356771535167664",
+   "disposition": "NO-ACTION",
+   "read_state": "partly_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2136419698929520965",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261225-004-Small-items-Dec-25-evening-Japan-bond-plan-final-long-bond-sales-unchanged-Tokyo-inflation-3.1pct-Vanke-mall-unit-buyer-talks-Pallas-Capital-suspends-withdrawals-Nebius-Israel.md",
+   "ask_user": null
+  },
+  {
+   "id": "2136443475977703892",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2135763894199050439",
+   "disposition": "NO-ACTION",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2136115233475465623",
+   "disposition": "NO-ACTION",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2136196433393168831",
+   "disposition": "FOLD",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261225-004-Small-items-Dec-25-evening-Japan-bond-plan-final-long-bond-sales-unchanged-Tokyo-inflation-3.1pct-Vanke-mall-unit-buyer-talks-Pallas-Capital-suspends-withdrawals-Nebius-Israel.md",
+   "ask_user": null
+  }
+ ],
+ "stage_id": "f6c0004159c648888d34c3707758fb2c"
+}

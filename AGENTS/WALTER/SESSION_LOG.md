@@ -1,3 +1,7 @@
+## 2026-12-25T22:58:51Z light-closeout — full deferred: evening boot PARTIAL, WALTER LAPTOP, Opus 5.6, [f1f314]
+
+Cards 20261225-003 and -004; four batches closed (280 items); receipt research/2026-12-25_evening-boot/BOOT-RECEIPT.md. STATUS not re-cut.
+
 ## 2026-12-25T16:33:33Z TIER 2 FULL CLOSEOUT — WALTER LAPTOP, Opus 5.6, window [d6262a], Will's word ("Okay lets close out here WALTER", 11:31 ET 12/25)
 
 Continues the 16:33 ET 12/24 boot (PARTIAL; cards 20261224-018 to -021; third section of research/2026-12-24_walter-boot/BOOT-RECEIPT.md). 12/25: an essay Will asked for (essays/2026-12-25_what-i-let-go-by.md, 47b8e8bd86); checking it showed that FALCON had answered card 019 in its own files at 16:44 ET 12/24 and WALTER had not looked. Correction 20261225-001 on Will's word. 28 flood warnings read, carded as 20261225-002. CORAL and VULCAN packets filed.

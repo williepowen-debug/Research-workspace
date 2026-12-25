@@ -1,0 +1,63 @@
+RESEARCH-INTAKE scan — 2026-12-25 22:52Z
+================================================================
+
+[health]
+  OK   last_run 2026-12-25T20:35:42Z (0 missed weekday runs, 0 calendar days)
+  MED  feed newsweep status=degraded
+  OK   news search items saved: 100 (trailing median 124 over 10 batches)
+  OK   data/2026-12-25/news.json@36a4a9e5d681: 0 of 147 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  OK   data/2026-12-25/news.json: 4 of 109 flagged rows dated more than 7 days before collection, 0 with no readable date (collector flag; titles still read)
+  MED  1 version(s) replaced by a later same-day run, read from lane history: data/2026-12-25/news.json@36a4a9e5d681; read their ordinary headlines too
+
+[news batches scanned — 2: 2026-12-25..2026-12-25]  (catch-up from last_marked_batch data/2026-12-24/news.json)
+
+[NEW breaches to ROUTE — 7]  (onset; push per §3, tag source: RESEARCH-INTAKE)
+  ROUTINE   INFO   -> (per-item agents field)  [1 NEW_WATCH]
+      1 NEW_WATCH item(s) — read data/2026-12-25/news.json@36a4a9e5d681
+  ROUTINE   INFO   -> CRUISE  [DEVELOPMENT [known entity Norwegian Cruise + escalation qualifier]]
+      Norwegian Cruise Line passenger arrested in Miami, accused of stealing $23,000 Rolex - CBS News
+  PRIORITY  ACTION -> BRENT  [WATCH_HIT [BRENT:'Trump diesel export'; BRENT:'US diesel export']]
+      Trump rules out US diesel export ban - DD News
+  PRIORITY  ACTION -> CYPHER  [WATCH_HIT [CYPHER:'ConnectWise breach']]
+      Ivanti and ConnectWise App Breaches: Who Rotates Secrets and How Long Entra Logs Last - Windows Forum
+  ROUTINE   INFO   -> (per-item agents field)  [2 NEW_WATCH]
+      2 NEW_WATCH item(s) — read data/2026-12-25/news.json
+  ROUTINE   INFO   -> HENRY,BRENT,SAM  [DEVELOPMENT [known entity Hormuz + escalation qualifier]]
+      Strait of Hormuz blockade hands oil traders record payday - Le Monde.fr
+  PRIORITY  ACTION -> HENRY  [WATCH_HIT [HENRY:'Nvidia interim CEO'] [STALE: pubDate 43 days before collection]]
+      Nvidia names Colette Kress interim CEO after Jensen Huang exit - Bizwomen - The Business Journals
+
+[CRUISE_CAPITAL_REVIEW — 0 open]  (ROUTINE human review, never auto-dispatch; read the source, date the event, check BOARD/EDGAR/CRUISE overlap)
+  (none open)
+
+[GPU_FINANCE_REVIEW — 5 open]  (ROUTINE human review of GPU depreciation / collateral / GPU-backed loan / residual-value headlines, owners VULCAN and BROCK; never auto-dispatch; screen by BOOT_PROTOCOL 7e(g2): material = read the source, date the event, check BOARD and owner KB; title-screened = NOTE 'TITLE ONLY; source not reviewed'; then --gpu-disposition)
+  gpu:01e49734251a  1 row(s), 2026-12-25..2026-12-25
+      US-China AI race accelerates: How can China's chips break through? - Longbridge
+      https://news.google.com/rss/articles/CBMiU0FVX3lxTFBsdjVGSmx3Y01KelZBNnBQUzd0aVExcFkwZDNheUlqcjdkM2RZeXBla2VQclRybUdPVDdxaW5mVGFUbHprNG8wYXhVREpab1FyTXpr?oc=5
+  gpu:8dea326714cd  1 row(s), 2026-12-25..2026-12-25
+      SharonAI Unit Signs $400 Million Secured GPU Loan Facility - Minichart
+      https://news.google.com/rss/articles/CBMi1gFBVV95cUxNQnEyaWw2bGp6U1NUa3Jnd2ctM2Z2S0VDNFRCVlo2Qlh0RElaVFNUUFhJd09zZG9rLVhsSmd1SXE3cXAxdHpDdUtIQ3FzUE03X091VXRlY3B4VFJsWnB2dDhTUjVHanowWVppUkltakdFckF2RUVQczhmbnp1OWNhS2pBTFJhaTRjZUhIakFkREVEb3VoY18xM0t1Q3Y3N1pLMHhaTkY3cF9nTlNaZXpUWEtfYWhxeHJCLWxuaVBQQzNPdUEwZU44M0NKQTFCNkNPcjZBR2h3?oc=5
+  gpu:608c8361d236  1 row(s), 2026-12-25..2026-12-25
+      AI Financing Risks: Valuation, Credit, and Refinancing | EI Blog - CFA Institute Research and Policy Center
+      https://news.google.com/rss/articles/CBMinwFBVV95cUxOWmlXbGhPZExoZjNTZFZXcExhTzJqTE00Ry1jUXJ2XzBsSDNnLTktTGJMSU5xTVZvMjV1Y1RVSTgyd1Q2RGVHQm93R2oyNC1CSjdobVBBZHFqNXk0TmlZWDBxckp4TFM5YlY0cWIzWV81MmdydUs5LUxJVlJxbThuZ2xPaFBBOFVaeHlEMHJRb2tTZkw4Qllxc3l0VVR3dHc?oc=5
+  gpu:4514b4b6dfca  1 row(s), 2026-12-25..2026-12-25
+      Israel Signs a $777 Million Nebius AI Deal Without Saying How Much Computing It Buys - CTOL Digital Solutions
+      https://news.google.com/rss/articles/CBMiogFBVV95cUxNd01IYzdyUjZ3cUV4ZzM0cUNmdlVkWUhJUF9yd0FlcWlrS1d3cUxncHliSzRDZFdlbFJGTlI5TW9iVnRuM1RwUnpwdUMtbkRhbHFybXdUTVQ2a1RVSUZqVUVkTWoxazhVUFROaklNV1EteVJCQk84ckJ4YUxsVGhrRFM2RTgzWFZsYWYtVVJQSWdNcmFQOElRZC02dzZTT0JMQXc?oc=5
+  gpu:f963ae4ec88a  1 row(s), 2026-12-25..2026-12-25
+      Michael Burry Buys Broadcom (AVGO) After Exiting Nvidia: The $42B and $63B Anthropic Contradiction - theoptimist.news
+      https://news.google.com/rss/articles/CBMiY0FVX3lxTFBjblI0Yml6M1d5ajZ4OW53R0d3ME96cFQ0alNHakdTUTBvX0tPX3ItTExfazBVaFRBVUxZbkg0SktHVU9ybnpuaXpjVTM2eU1lU3B5WDFoaUZkdU00SEYwQVdCMA?oc=5
+
+[suppressed — still-true, already seen — 6]  (do NOT re-push)
+  fred:UMCSENT:orange  (UMCSENT UMich sentiment=51.5 [orange])
+  fred:MORTGAGE30US:red  (MORTGAGE30US 30yr mortgage rate %=7.21 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS bps=355.0 [red])
+  fred:BAMLH0A0HYM2:red  (BAMLH0A0HYM2 HY OAS=355bps [red] >280 X1-trigger reading (strictly abo)
+  edgar:EGBN_2026_12_22_5_02_9_01_  (EGBN 2026-12-22 ['5.02', '9.01'])
+  edgar:CCL_2026_12_18_2_02_9_01_  (CCL 2026-12-18 ['2.02', '9.01'])
+
+[batch fingerprints — 2]  (bound into the receipt below)
+  data/2026-12-25/news.json@36a4a9e5d681  36a4a9e5d681
+  data/2026-12-25/news.json  37c469c0e976
+
+After the 7e(d) to 7e(h) dispositions, run (from the repository root):
+  python3 AGENTS/WALTER/tools/intake_scan.py --mark --through data/2026-12-25/news.json --receipt 32c55c0cd16f

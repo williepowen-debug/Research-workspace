@@ -4,30 +4,30 @@
 
 ## RESUME (do these first)
 
-**Do first: the news gap.** Nothing in Research-Intake after the 19:09Z 12/24 batch has been read. One scheduled collection succeeded at 11:36Z 12/25 and is waiting unread; the 20:39Z 12/24 run failed (push refused). US markets closed 12/25, open Mon 12/28.
+**Updated by the evening boot, 2026-12-25T22:58:51Z (research/2026-12-25_evening-boot/BOOT-RECEIPT.md, PARTIAL).** The news gap is closed: Research-Intake is read and marked through data/2026-12-25/news.json (collected 20:35Z). The rest of this file is the 16:33Z closeout unless a line says otherwise.
 
 **Then read the replies.** Before sending new cards, read what desks wrote back on the last ACTION cards, in their own files. WALTER's own trial, offered to Will 12/25, one week from the next boot, no new rule: on 12/25 a day-old FALCON answer showed card 019 was wrong.
 
 **Machine:** `git pull --rebase` after the dirty-tree check; run `hostname`. Never stash, commit or resolve another desk's tree. For a new X login run `.venv/bin/python3 AGENTS/WALTER/tools/x_authorize_short.py` and give Will http://localhost:8724/x.
 
-**Sweep state:** last card **20261225-002**; stamp the next card from `date`. Research-Intake read and marked through data/2026-12-24/news.json (collected 19:09Z). X bookmarks marked (scan 21:35Z 12/24). Inbox 0; dropzone 0. Filing watch last run 12/24 evening. Floods read and marked 11:33 ET 12/25.
+**Sweep state:** last card **20261225-004**; stamp the next card from `date`. X bookmarks marked (scan 22:53Z 12/25). Inbox 0; dropzone 0. Filing watch run 12/25 evening, 0 open. Floods read and marked 17:57 ET 12/25.
 
 **Gmail trial (WQ-907, step 7k, runs to Sun 2027-01-03):** kept, never trashed: UKMTO, Trepp (therundown@trepp.com), Baker Hughes rig count. Sender list: research/2026-12-04_walter-c7/GMAIL-FEED-PLAN.md § Addendum 4 and its updates.
 
-Gmail coverage cutoff: 2026-12-24T21:35:00Z. No email read on 12/25. Six Sun Sentinel items of 12/24 seen by snippet only and left in the inbox.
+Gmail coverage cutoff: 2026-12-25T22:50:00Z. Six Sun Sentinel items of 12/25 and six of 12/24 seen by snippet only and left in the inbox.
 
-Calendar coverage cutoff: 2026-12-24T21:40:00Z (step 7i not run on 12/25; research/2026-12-24_walter-boot/CALENDAR-RECONCILIATION.tsv).
+Calendar coverage cutoff: 2026-12-25T22:53:00Z (research/2026-12-25_evening-boot/CALENDAR-RECONCILIATION.tsv; H.4.1 custody as of 12/23 still owed to BOND).
 
 **Open watches:**
 - **Not read at close:** H.4.1 custody (16:30 ET 12/24, BOND), Vanke 22 MTN005 vote notice (ZHAO), 12/24 TTF. **Since read:** HY 355 is dated 12/23; Treasury 10-year par 5.04 [12/24]; SKEW 152.37 [12/24, Yahoo mirror only].
 - **Dealer holdings (016):** 160.531B as of 12/16 against 155.158B. BOND graded it 12/24 (VX-BND-04 2 to 3, composite 19).
-- **UKMTO 270 or later:** tell PROME; also tell it if a death is officially confirmed or an owner or Oman halts the Sohar or Shinas anchorages. A sinking, a mine on a hull or an attack on a US ship goes FLASH. FALCON: one tanker and one tug hit; AL TARF probably 268, not settled; halt odds off Sohar or Shinas about 8%.
+- **UKMTO 270 seen (20261225-003, FALCON to answer by 12/29); 271 or later:** tell PROME; also tell it if a death is officially confirmed or an owner or Oman halts the Sohar or Shinas anchorages. A sinking, a mine on a hull or an attack on a US ship goes FLASH. FALCON: one tanker and one tug hit; AL TARF probably 268, not settled; halt odds off Sohar or Shinas about 8%.
 - **Trump on Iran (006):** HAWK moved no odds, open January watch, no date named. FALCON: on-record US strike on Iranian land about 20% to 12/29.
 - **S. 6088, the chip bill (021):** presented to the president 12/21 (VULCAN, govinfo); his ten days end **Fri 2027-01-01** by VULCAN's count. Trump told NBC 12/24 he will sign. Last checked 12/24 16:40 ET: not signed. The signing, a veto message or a final adjournment goes to VULCAN the day it is seen, and to ZHAO.
 - **Florida rivers (20261225-002; CORAL owns; read 11:31 ET 12/25):** Withlacoochee near Pinetta 83.6 ft Tue, major (83.0); Chipola near Altha 28.6 ft Tue, at Marianna 23.9 ft Sun (homes surrounded at 23); Concord 42.2 ft Sun (major 44.0; **observed 44.0 or any county order goes to CORAL**); Bruce 19.0 ft Sun. Crestview peaked 12.9 ft, 0.1 under the homes level. Mossy Head gauge still silent: a published crest (20 ft or more opens FL-FLOOD-2026-12), flooded-home count or emergency order goes to CORAL.
 - **Iraq (018; FALCON answered):** the 12/24 explosion is not counted as the clash. Standoff live; deadly clash about 25% to 12/29; Basra crude stop 20%, about 27% if a clash comes. An official finding on the blast goes to FALCON.
 - **Fujairah (019, corrected by 20261225-001):** some owners refusing calls (Lloyd's List). The 6 to 4 mb/d fall was earlier in December and had bounced back; no volume reading after 12/22 found. FALCON halt odds about 14% to 12/29. A NAMED large owner or insurer stopping calls, or transfers down after 12/22, goes to FALCON, BRENT and PROME.
-- **Baghdad:** Kataib Hezbollah convoy reported for Friday evening 12/25; outcome not read.
+- **Baghdad:** Kataib Hezbollah convoy planned for Friday evening 12/25; two searches found no report that it ran: UNKNOWN.
 - **Basra:** a volume, a berth hit, owners refusing. **Fermi:** latest filing a Form 4 of 12/21; financing deadline 12/31. **Florida:** a fee ban or a flood declaration; one search each, nothing found.
 
 **Dated ahead:** Russia-Ukraine truce window ends 16:01 ET 12/25. **Fri 12/25:** Japan's budget and bond plan (SAM). **Sun 12/27:** Iran full sweep (anchor 2026-12-20T22:51:53Z). **Mon 12/28:** 2- and 5-year auctions; Vanke MTN005 due; TeraWulf notes; Bridgecrest 10-D about 12/28. **Tue 12/29:** 7-year auction. **About 12/30:** WATT's unverified PJM prices age out (row 941). **12/31:** Google's exit right on its SpaceX contract; corrections baseline row for the week from 12/24. **Sun 2027-01-03:** Gmail trial decision. **1/04 and 1/11:** Brightspeed hearings. **1/06:** Fermi's Texas nuclear grant deadline. **1/08:** AHS Schedule D (DEWEY); after it, retirement review. **1/09:** Isaias aid deadline, all eight counties. **PJM:** 1/12 and 1/20 meetings, ISO-NE order 1/13, backstop ruling asked by 1/29, draft filing about end January, June 1 2027 the service line. **1/31:** FFIEC token.

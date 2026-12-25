@@ -1,0 +1,8 @@
+release	period	scheduled	source_row	outcome	evidence
+WINDOW	-	2026-12-24T21:40:00Z to 2026-12-25T22:53:00Z	cutoff from LAST_COMPLETION	US markets closed 12/25; next US release Mon 12/28 08:30 ET	AGENTS/HENRY/domain/ECON_CALENDAR.md
+H.4.1 (custody)	as of 2026-12-23	16:30 ET 12/24	DOCKET 1740	NOT POSTED at the evening boot read: page still showed the December 17 release; not re-read since	federalreserve.gov h41 current page
+Japan FY2027 budget and bond plan	FY2027	2026-12-25	LAST_COMPLETION dated list	CARDED 20261225-004 row 1 to SAM, BOND: 168.5T calendar base unchanged	mof.go.jp plan files dated 2026-12-25
+Tokyo consumer prices	December 2026	2026-12-25	search	CARDED 20261225-004 row 2 to SAM: 3.1% ex-fresh; ministry release not opened	Tokyo Shimbun page
+BOJ bond purchase schedule	January to March 2027	2026-12-25	search	CARDED 20261225-004 row 11 to SAM, BOND: 2.10T yen a month, from 2.30T	boj.or.jp mpr261225a.pdf, mpr260930a.pdf
+Vanke 22 MTN005 vote	-	2026-12-23 vote close	ZHAO	COMPLETED BY OWNER: extension refused, grace to 2/15	ZHAO KB-393
+CFTC COT	-	none on 12/25	BRENT	NONE SCHEDULED; next Wed 12/30	PROME/inbox/2026-12-25_from-BRENT_friday-routine-flags.md

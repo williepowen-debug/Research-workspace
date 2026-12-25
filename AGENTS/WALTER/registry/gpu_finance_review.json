@@ -3048,6 +3048,51 @@
         "2026-12-24"
       ],
       "closed": "2026-12-24T19:14:17Z"
+    },
+    "gpu:01e49734251a": {
+      "title": "US-China AI race accelerates: How can China's chips break through? - Longbridge",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed",
+      "days": [
+        "2026-12-25"
+      ],
+      "closed": "2026-12-25T22:57:04Z"
+    },
+    "gpu:608c8361d236": {
+      "title": "AI Financing Risks: Valuation, Credit, and Refinancing | EI Blog - CFA Institute Research and Policy Center",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed",
+      "days": [
+        "2026-12-25"
+      ],
+      "closed": "2026-12-25T22:57:05Z"
+    },
+    "gpu:f963ae4ec88a": {
+      "title": "Michael Burry Buys Broadcom (AVGO) After Exiting Nvidia: The $42B and $63B Anthropic Contradiction - theoptimist.news",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed",
+      "days": [
+        "2026-12-25"
+      ],
+      "closed": "2026-12-25T22:57:06Z"
+    },
+    "gpu:8dea326714cd": {
+      "title": "SharonAI Unit Signs $400 Million Secured GPU Loan Facility - Minichart",
+      "disposition": "DUP",
+      "ref": "SIG-W-20261218-006",
+      "days": [
+        "2026-12-25"
+      ],
+      "closed": "2026-12-25T22:57:06Z"
+    },
+    "gpu:4514b4b6dfca": {
+      "title": "Israel Signs a $777 Million Nebius AI Deal Without Saying How Much Computing It Buys - CTOL Digital Solutions",
+      "disposition": "FOLD",
+      "ref": "SIG-W-20261225-004",
+      "days": [
+        "2026-12-25"
+      ],
+      "closed": "2026-12-25T22:57:07Z"
     }
   }
 }

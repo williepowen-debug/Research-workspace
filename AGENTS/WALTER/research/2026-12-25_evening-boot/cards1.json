@@ -1,0 +1,87 @@
+[
+ {
+  "id": "SIG-W-20261225-003",
+  "slug": "Tanker-hit-66-nm-northeast-of-Jubail-Dec-25-UKMTO-270-crew-safe-fuel-ship-struck-at-Ras-Isa-Houthis-say-two-killed-Kuwait-says-Dec-24-drones-came-from-Iraq-FALCON",
+  "title": "Tanker hit 66 nautical miles northeast of Jubail on Dec 25 (UKMTO 270), crew safe; fuel ship struck at Ras Isa the same day; Kuwait says Dec 24 drones came from Iraq",
+  "body": "# A tanker was hit in the northern Gulf off Jubail on Dec 25, away from this week's Basra and Oman attacks\n\n**Four events, one theater. None is a stated stop of Gulf oil exports.**\n\n| Event | What is established | Basis |\n|---|---|---|\n| **Tanker hit off Jubail** | UKMTO warning **270**: at 12:30 UTC Dec 25 a tanker was struck by an unknown projectile **66 nautical miles northeast of Al Jubail, Saudi Arabia**. Fire put out, all crew safe, no pollution reported. **Vessel, flag, cargo and attacker not given; the report came from a third party** | UKMTO email, read whole [P] |\n| **Ship hit at Ras Isa, Yemen** | An air attack hit a vessel trying to unload **fuel** at the Houthi-held port on Dec 25 (two Yemeni military sources to Reuters). Houthi TV says a Saudi attack killed 2 and wounded 10, a preliminary count. The coalition did not comment on the ship and says it takes precautions for civilians. Damage unclear | Reuters text at Devdiscourse and Middle East Eye, both read [P] |\n| **Drones at Kuwait from Iraq** | Kuwait's foreign ministry said on Dec 25 that the Thursday evening (Dec 24) drone attacks came **from Iraqi territory**, by \"various factions, militias and armed groups\", and reserves its right to respond. No damage stated on the page | ABC News live page, read [P] |\n| **Iraq's count of its losses** | Government spokesman (Dec 24): tanker attacks cost Iraq **$700 million** (no breakdown), 13 drones used, all launched from outside Iraq; a delegation goes to Tehran within two days. He did not name Iran as the attacker | Iran International, read [P] |\n\n- **This updates FALCON's 11:36 ET note,** which found no ship hit dated Dec 25. UKMTO sent warning 270 at 09:56 ET, so it had been issued but was not in what FALCON saw.\n- **UKMTO weekly overview (Dec 25, data to Dec 23):** 176 Hormuz transits confirmed in 7 days (92 out, 84 in), about 80% under the level before the war; the US reports 245 it assisted, about 70% of them confirmed. UKMTO calls its figures a minimum and says **earlier reports are not directly comparable**, so read no trend into 176.\n- **Not found:** any report that Kataib Hezbollah's Friday evening convoy in Baghdad ran, was stopped or led to a clash (two searches and one Iraqi outlet's front page, about 19:00 ET). That is UNKNOWN, not quiet.\n\n**So what:** this week's tanker attacks now reach the Saudi side of the northern Gulf, and a second strike at Ras Isa in a week follows the Houthi threat to hit Saudi Red Sea ports. **Would weaken this:** the ship proving to be bound to or from Iraq, which would make it part of the existing Basra pattern.\n\n**ACTION FALCON:** log UKMTO 270 and the Ras Isa strike; say whether a hit off Jubail moves your odds on another Saudi Red Sea port hit (about 45%) or a stated Gulf-ally crude loss. By your next session, and before the Dec 29 weekly review.\n",
+  "source": "UKMTO warning 270 and weekly overview No. 21 by email, 2026-12-25; Reuters text at Devdiscourse and Middle East Eye; ABC News; Iran International; pages read 2026-12-25 evening ET",
+  "origin": [
+   "UKMTO",
+   "Reuters",
+   "ABC News",
+   "Iran International"
+  ],
+  "action": [
+   "FALCON"
+  ],
+  "info": [
+   "BRENT",
+   "HAWK",
+   "RED",
+   "PROME"
+  ],
+  "precedence": "PRIORITY",
+  "signal_type": "event",
+  "confidence": 0.88,
+  "confidence_language": "reports: UKMTO relays a third party for 270; the Ras Isa attacker and toll are claims",
+  "cluster": "IRAN_HORMUZ",
+  "domain": "GEOPOL_ENERGY",
+  "entities": [
+   "UKMTO 270",
+   "Al Jubail",
+   "Ras Isa",
+   "Kuwait",
+   "Kataib Hezbollah"
+  ],
+  "safety_net": "clear",
+  "event_window": "open",
+  "dispatch_note": "PRIORITY: outside this week's Basra and Oman clusters; FALCON's 12/25 note found no ship hit that day. FALCON and BRENT heads read first (one-week trial).",
+  "route_origin": "UKMTO-EMAIL",
+  "route_summary": "UKMTO 270: tanker hit 66 NM NE of Jubail 12:30Z 12/25, fire out, crew safe; fuel ship hit at Ras Isa; Kuwait blames Iraq-launched drones; convoy outcome UNKNOWN"
+ },
+ {
+  "id": "SIG-W-20261225-004",
+  "slug": "Small-items-Dec-25-evening-Japan-bond-plan-final-long-bond-sales-unchanged-Tokyo-inflation-3.1pct-Vanke-mall-unit-buyer-talks-Pallas-Capital-suspends-withdrawals-Nebius-Israel",
+  "title": "Small items, Dec 25 evening: Japan's final bond plan keeps long-bond sales unchanged; Tokyo inflation 3.1%; buyer talks for Vanke's mall unit; Australian lender Pallas suspends some withdrawals; Nebius and Israel",
+  "body": "# Small items, Dec 25 evening: Japan's bond plan and Tokyo inflation lead\n\n**Nothing here fires a registered line. The most useful: Japan kept long-bond sales unchanged and Tokyo inflation rose back over 3%.**\n\n| # | Item | Figure and basis | Owner |\n|---|---|---|---|\n| 1 | Japan's final bond plan for the year from April 2027 | Sales at regular auctions **168.5T yen, unchanged**, as in the Dec 24 report. **20-, 30- and 40-year sales all unchanged** (8.4T, 7.2T, 1.8T): neither the increase SAM was watching for nor the cut Reuters had reported as possible. 2-year down 2.4T to 31.2T, bills up. All bonds including refunding 189.0T (+8.3T); households 15.5T (+9.6T). New bonds 39.5T. Finance Ministry plan and highlights files, read [P] | SAM, BOND |\n| 2 | Tokyo consumer prices, December | **3.1%** on the year without fresh food, from 2.8% in November; first reading over 3% since June 2025. Energy +12.9%. Tokyo Shimbun, page read [P]; the ministry's own release not opened | SAM |\n| 3 | China on the US chip bill, Dec 25 | The Commerce Ministry warned of \"chaos\" in supply chains and \"decisive countermeasures\" if Trump signs (reported, page not read: search summary of Axios). **No signing found.** Update to 20261224-021 | ZHAO, VULCAN |\n| 4 | Vanke's shopping mall unit | PAG-backed Newland is in talks to form a fund to buy it, about 25B yuan ($3.7B); it would be one of Vanke's largest sales. Bloomberg via Mingtiandi, page read [P]. Talks, not a deal | ZHAO |\n| 5 | Pallas Capital, Australia | Property lender has reportedly suspended some fund withdrawals and is in rescue talks with PAG worth nearly A$200M; about 40 funds were exposed to a builder that failed in August owing about A$3.4B. Alternative Credit Investor, Dec 22, page read [P], citing Australian press | BROCK |\n| 6 | Israel and Nebius | Six-year deal, 2.6B shekels (about $780M), service from November 2027 from data centers abroad. **Number of chips and user prices not disclosed.** Calcalist, page read [P] | VULCAN, BROCK |\n| 7 | Seattle apartment tower | Weidner paid $96.3M, 26% below the prior sale (Connect CRE headline in Will's email; article not read) | CREED |\n| 8 | Phoenix office, 2800 Tower | 20 stories sold Dec 23 for $24.25M (Business Journals, email snippet; article not read) | CREED |\n| 9 | Finland's downed object | Finland now says \"highly likely\" a Russian cruise missile (Bloomberg and FT headlines, articles not read). **A post says it was 3.5 minutes from an ammunition depot: unverified.** Update to 20261223-018 | HAWK, OSPREY |\n| 10 | California coast | Coastal flood warnings extended: San Francisco, the Bay shoreline and Monterey to 3 p.m. PT Dec 26 (Weather Service). Florida rivers unchanged from 20261225-002: no observed major stage at Pinetta (61.8 ft) or Marianna (20.2 ft) about 5 p.m. ET | AEOLUS, CORAL |\n| 11 | Bank of Japan bond buying, January to March | About **2.10T yen a month, down from 2.30T** in October to December. Over 25 years unchanged at 150B; 10 to 25 years cut to 150B from 170B. Schedules dated Dec 25 and Sept 30, read [P]. The step size was not checked against the Bank's published taper path | SAM, BOND |\n\n**Killed as old news:** \"Trump rules out US diesel export ban\" (DD News, stamped Dec 24) is the statement of Oct 2 to 3; \"Nvidia names Colette Kress interim CEO\" is 43 days old.\n\n**Titles only, source not read:** Russian oil exports by the Arctic route jump (OSPREY, BRENT). Private-credit redemptions ease while loan stress rises (BROCK). Lawsuit says McClendon's son and energy entities owe $13.9M.\n\nNo ask. Tags: combo:SAM/japan-bonds; combo:ZHAO/vanke; combo:BROCK/private-credit; combo:VULCAN/ai-compute-contracts; combo:CREED/repriced-sales; combo:AEOLUS/coastal-flood.\n",
+  "source": "Japan Finance Ministry plan files; Tokyo Shimbun; Mingtiandi; Alternative Credit Investor; Calcalist; NWS; Research-Intake batches 2026-12-25; Gmail listed senders; X bookmarks",
+  "origin": [
+   "Japan MOF",
+   "RESEARCH-INTAKE"
+  ],
+  "action": [],
+  "info": [
+   "SAM",
+   "BOND",
+   "ZHAO",
+   "VULCAN",
+   "BROCK",
+   "CREED",
+   "HAWK",
+   "OSPREY",
+   "AEOLUS",
+   "CORAL",
+   "BRENT",
+   "RED",
+   "PROME"
+  ],
+  "precedence": "ROUTINE",
+  "signal_type": "event",
+  "confidence": 0.8,
+  "confidence_language": "reports: rows 1 and 10 official; 2, 4, 5 and 6 pages read; 3, 7, 8 and 9 summary, snippet or headline only",
+  "cluster": "MISC",
+  "domain": "MULTI",
+  "entities": [
+   "Japan MOF",
+   "Vanke",
+   "Pallas Capital",
+   "Nebius",
+   "S. 6088"
+  ],
+  "safety_net": "clear",
+  "event_window": "open",
+  "dispatch_note": "Small-items card (WQ-622 A).",
+  "route_origin": "RESEARCH-INTAKE",
+  "route_summary": "Japan FY2027 plan 168.5T calendar base, 20/30/40y unchanged; Tokyo core CPI 3.1%; Vanke mall unit talks; Pallas gates; Nebius-Israel; floods"
+ }
+]

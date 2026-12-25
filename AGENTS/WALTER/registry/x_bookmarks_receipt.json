@@ -1,83 +1,31 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-24T21:39:01Z",
-  "items": 15,
+  "checked_at": "2026-12-25T22:58:22Z",
+  "items": 6,
   "scan": {
-    "checked_at": "2026-12-24T21:35:21Z",
-    "head_checked_at": "2026-12-24T21:35:20Z",
+    "checked_at": "2026-12-25T22:53:09Z",
+    "head_checked_at": "2026-12-25T22:53:08Z",
     "head_checked_this_run": true,
     "incomplete": false,
     "attempts": 3
   },
   "review_recorded": true,
   "read_counts": {
-    "fully_read": 15
+    "partly_read": 3,
+    "fully_read": 3
   },
   "dispositions": {
-    "FOLD": 8,
-    "DISPATCH": 2,
-    "DUP": 5
+    "NO-ACTION": 3,
+    "FOLD": 3
   },
   "follow_ups": [
     {
-      "id": "2135708730918355306",
-      "ref": "BOARD/SIG-W-20261224-019-Some-shipowners-refuse-Fujairah-calls-citing-war-risk-per-Lloyds-List-summary-transfer-volume-reported-down-6-to-4-mbd-origin-untraced-not-a-halt-FALCON-BRENT.md"
+      "id": "2136419698929520965",
+      "ref": "BOARD/SIG-W-20261225-004-Small-items-Dec-25-evening-Japan-bond-plan-final-long-bond-sales-unchanged-Tokyo-inflation-3.1pct-Vanke-mall-unit-buyer-talks-Pallas-Capital-suspends-withdrawals-Nebius-Israel.md"
     },
     {
-      "id": "2136066778228813883",
-      "ref": "BOARD/SIG-W-20261224-019-Some-shipowners-refuse-Fujairah-calls-citing-war-risk-per-Lloyds-List-summary-transfer-volume-reported-down-6-to-4-mbd-origin-untraced-not-a-halt-FALCON-BRENT.md"
-    },
-    {
-      "id": "2136167462173589825",
-      "ref": "BOARD/SIG-W-20261224-018-Two-Kataib-Hezbollah-vehicles-explode-in-Jurf-al-Sakhar-Dec-24-at-least-five-killed-US-official-denies-role-Iraqi-military-says-cause-unknown-eve-of-Baghdad-convoy-FALCON.md"
-    },
-    {
-      "id": "2136129019619795396",
-      "ref": "BOARD/SIG-W-20261222-004-Apollo-Debt-Solutions-BDC-Q4-requests-13.3pct-capped-at-5pct-fourth-straight-quarter-over-the-limit-down-from-14.7pct-fills-about-38pct-BROCK-R2.md"
-    },
-    {
-      "id": "2136139961661583777",
-      "ref": "BOARD/SIG-W-20261224-020-Small-items-Dec-24-evening-bookmarks-Apollo-fee-earnings-after-stock-pay-from-2027-Kramatorsk-truce-claim-rents-and-raids-New-York-airport-delays-VIX-retraced-97pct.md"
-    },
-    {
-      "id": "2136128221263360038",
-      "ref": "BOARD/SIG-W-20261224-001-Tanker-struck-at-anchor-north-of-Sohar-Oman-Dec-24-with-casualties-two-Indian-crew-missing-and-a-tug-hit-off-Shinas-Houthi-claims-on-Yanbu-and-Riyadh-refineries-unverified-FALCON.md"
-    },
-    {
-      "id": "2136132083030307016",
-      "ref": "BOARD/SIG-W-20261224-020-Small-items-Dec-24-evening-bookmarks-Apollo-fee-earnings-after-stock-pay-from-2027-Kramatorsk-truce-claim-rents-and-raids-New-York-airport-delays-VIX-retraced-97pct.md"
-    },
-    {
-      "id": "2136132554696581169",
-      "ref": "BOARD/SIG-W-20261224-001-Tanker-struck-at-anchor-north-of-Sohar-Oman-Dec-24-with-casualties-two-Indian-crew-missing-and-a-tug-hit-off-Shinas-Houthi-claims-on-Yanbu-and-Riyadh-refineries-unverified-FALCON.md"
-    },
-    {
-      "id": "2136076001419661399",
-      "ref": "BOARD/SIG-W-20261224-020-Small-items-Dec-24-evening-bookmarks-Apollo-fee-earnings-after-stock-pay-from-2027-Kramatorsk-truce-claim-rents-and-raids-New-York-airport-delays-VIX-retraced-97pct.md"
-    },
-    {
-      "id": "2136118707340341397",
-      "ref": "BOARD/SIG-W-20261224-020-Small-items-Dec-24-evening-bookmarks-Apollo-fee-earnings-after-stock-pay-from-2027-Kramatorsk-truce-claim-rents-and-raids-New-York-airport-delays-VIX-retraced-97pct.md"
-    },
-    {
-      "id": "2135872458741964898",
-      "ref": "BOARD/SIG-W-20261223-013-Three-tankers-hit-south-of-Basra-Dec-23-Floria-Wildebeest-Stella-one-reported-on-fire-Iraq-Defence-spokesman-exports-affected-to-a-limited-degree-continuing-FALCON-holds-stop-odds-20pct.md"
-    },
-    {
-      "id": "2136089021637881857",
-      "ref": "BOARD/SIG-W-20261224-020-Small-items-Dec-24-evening-bookmarks-Apollo-fee-earnings-after-stock-pay-from-2027-Kramatorsk-truce-claim-rents-and-raids-New-York-airport-delays-VIX-retraced-97pct.md"
-    },
-    {
-      "id": "2135782499661860969",
-      "ref": "BOARD/SIG-W-20261224-020-Small-items-Dec-24-evening-bookmarks-Apollo-fee-earnings-after-stock-pay-from-2027-Kramatorsk-truce-claim-rents-and-raids-New-York-airport-delays-VIX-retraced-97pct.md"
-    },
-    {
-      "id": "2136107529344036888",
-      "ref": "BOARD/SIG-W-20261224-008-Small-items-Dec-24-mid-morning-farm-bill-signed-Dec-23-with-reported-two-year-SNAP-state-cost-delay-and-year-round-E15-Japan-retail-bond-sales-to-double-KRE-and-WAL-option-prints-unverified-East-Coast-storm.md"
-    },
-    {
-      "id": "2136064301970424151",
-      "ref": "BOARD/SIG-W-20261224-020-Small-items-Dec-24-evening-bookmarks-Apollo-fee-earnings-after-stock-pay-from-2027-Kramatorsk-truce-claim-rents-and-raids-New-York-airport-delays-VIX-retraced-97pct.md"
+      "id": "2136196433393168831",
+      "ref": "BOARD/SIG-W-20261225-004-Small-items-Dec-25-evening-Japan-bond-plan-final-long-bond-sales-unchanged-Tokyo-inflation-3.1pct-Vanke-mall-unit-buyer-talks-Pallas-Capital-suspends-withdrawals-Nebius-Israel.md"
     }
   ],
   "requests": []
