@@ -177,3 +177,4 @@ receipt_date	correction_id	action	note
 2026-12-24T14:44Z	COR-20261222-20	NO-OP	scope=no RED surface cites the corrected figure (grep of STATUS, CALENDAR, NEXUS_BRIEF, SCRATCH, MEMORY, workbook, docket at S86); 
 2026-12-24T14:44Z	COR-20261223-21	NO-OP	scope=no RED surface cites the corrected figure (grep of STATUS, CALENDAR, NEXUS_BRIEF, SCRATCH, MEMORY, workbook, docket at S86); 
 2026-12-24T14:44Z	COR-20261224-05	NO-OP	scope=no RED surface cites the corrected figure (grep of STATUS, CALENDAR, NEXUS_BRIEF, SCRATCH, MEMORY, workbook, docket at S86); 
+2026-12-25T17:40Z	COR-20261225-01	NO-OP	scope=RED never consumed card 20261224-019 before its correction (S86 closed 09:45 ET 12/24, the card came later) and no RED surface cites the 6 to 4 million figure (grep of AGENTS/RED md and tsv files at S87); 
