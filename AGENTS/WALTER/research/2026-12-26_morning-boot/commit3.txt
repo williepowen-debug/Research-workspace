@@ -1,0 +1,6 @@
+WALTER: boot receipt Sat 12/26, calendar reconciliation, registry row
+
+PARTIAL; Baghdad check after 15:00Z still owed. AEOLUS registry row
+refreshed from its STATUS header. No card in this commit.
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
