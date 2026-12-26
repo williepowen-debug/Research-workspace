@@ -1,3 +1,11 @@
+## 2026-12-26T04:50:14Z TIER 2 FULL CLOSEOUT — WALTER LAPTOP, Opus 5.6, window [f1f314], Will's word ("lets close out here", 23:48 ET 12/25)
+
+Will-launched evening boot (PARTIAL), then "see what else you can find": cards 20261225-003 to -011. FALCON and BRENT both answered the same night through PROME. Corrections of WALTER's own cards: 009 (of 003, which called the Jubail hit a spread to new water; four earlier hits were in FALCON's ledger) and 011 (of 008, which carried a relayed Kpler rise that Kpler's own page does not show). Both errors were also said to Will in chat and corrected there.
+
+**Rotated verbatim from STATUS.md at 2026-12-26T04:50:14Z:**
+
+**December 25 Friday, late morning (LAPTOP, Opus 5.6, same window as 12/24; 2026-12-25T16:33:33Z):** no new boot; markets closed. Cards 20261225-001 and -002 (PRIORITY 1, ROUTINE 1; 1 correction; 0 cluster_mediating; 0 kills). **001 corrects 20261224-019: the fall in Gulf of Oman oil transfers (6 to 4 mb/d) was earlier in December and had bounced back by 12/19; the Fujairah refusals stand** (BRENT, by 12/28). **002: the Withlacoochee near Pinetta is forecast at major flood stage Tuesday (83.6 ft); Chipola near Altha 28.6 ft Tuesday; no record forecast** (CORAL). Third boot of 12/24 (16:33 ET) added cards 20261224-018 to -021, 21 on that day. **News since 14:09 ET 12/24 has not been read**, apart from email, bookmarks and searches to 16:40 ET 12/24.
+
 ## 2026-12-25T22:58:51Z light-closeout — full deferred: evening boot PARTIAL, WALTER LAPTOP, Opus 5.6, [f1f314]
 
 Cards 20261225-003 and -004; four batches closed (280 items); receipt research/2026-12-25_evening-boot/BOOT-RECEIPT.md. STATUS not re-cut.

@@ -1,9 +1,11 @@
 # WALTER STATUS
-**Updated:** 2026-12-25T16:33:33Z — WALTER (LAPTOP WilliePOwen; window [d6262a]; Claude Code, Opus 5.6 claude-opus-5-6) **Tier 2 FULL closeout**, Will's word 11:31 ET 12/25. Prior full: 2026-12-24T21:19:01Z. Duties: LAST_COMPLETION.md § RESUME.
+**Updated:** 2026-12-26T04:50:14Z — WALTER (LAPTOP WilliePOwen; window [f1f314]; Claude Code, Opus 5.6 claude-opus-5-6) **Tier 2 FULL closeout**, Will's word 23:48 ET 12/25. Prior full: 2026-12-25T16:33:33Z. Duties: LAST_COMPLETION.md § RESUME.
 
 ## BOTTOM LINE
 
-**December 25 Friday, late morning (LAPTOP, Opus 5.6, same window as 12/24; 2026-12-25T16:33:33Z):** no new boot; markets closed. Cards 20261225-001 and -002 (PRIORITY 1, ROUTINE 1; 1 correction; 0 cluster_mediating; 0 kills). **001 corrects 20261224-019: the fall in Gulf of Oman oil transfers (6 to 4 mb/d) was earlier in December and had bounced back by 12/19; the Fujairah refusals stand** (BRENT, by 12/28). **002: the Withlacoochee near Pinetta is forecast at major flood stage Tuesday (83.6 ft); Chipola near Altha 28.6 ft Tuesday; no record forecast** (CORAL). Third boot of 12/24 (16:33 ET) added cards 20261224-018 to -021, 21 on that day. **News since 14:09 ET 12/24 has not been read**, apart from email, bookmarks and searches to 16:40 ET 12/24.
+**December 25 Friday, evening boot to night (LAPTOP, Opus 5.6; 2026-12-26T04:50:14Z):** boot PARTIAL (research/2026-12-25_evening-boot/BOOT-RECEIPT.md). Markets closed; no new line fired on the 12/24 closes. Cards 20261225-003 to -011; the whole day is 11 (PRIORITY 7, ROUTINE 4; 3 corrections; 0 cluster_mediating; 0 kills). **008 and 011: Saudi crude loadings read lower in early December on Kpler's own page (about 5.18 mb/d against 6.36 in November); the full month and Iraq's direction are UNKNOWN; BG-02 NOT MET (BRENT).** **003, 005, 009: a tanker was hit off Jubail, in water already hit four times since October; Kataib Hezbollah claims an attack on a US base in Kuwait, unconfirmed. FALCON moved no odds.** **006: Trump gives "the next couple of weeks" to decide on Cuba (HAWK).** **010: river crests raised, Withlacoochee near Pinetta 84.3 ft Tuesday, major (CORAL).**
+
+December 25 late-morning paragraph rotated verbatim to SESSION_LOG.md at 2026-12-26T04:50:14Z.
 
 December 24 whole-day paragraph rotated verbatim to SESSION_LOG.md at 2026-12-25T16:33:33Z.
 
@@ -60,7 +62,7 @@ Signal/news routing and receiving-layer readiness. Domain agents own evidence, g
 
 ## NETWORK AWARENESS
 
-Closeout 2026-12-25T16:33:33Z: REGISTRY step 13 refreshed 7 rows from owner headers or commits (CORAL, DAEDALUS, FALCON, PROME, VULCAN, WALTER, ZHAO); Status cells unchanged. Windows open on this machine at 11:19 ET: PROME (closed out 10:53 ET), FALCON, TERRY, CORAL, DAEDALUS. Every other desk is UNKNOWN, not DARK. Unfiled ACTION handoffs: LAST_COMPLETION.md item 1.
+Closeout 2026-12-26T04:50:14Z: REGISTRY step 13 refreshed 5 rows from owner headers (BRENT, DAEDALUS, FALCON, PROME, WALTER); RED, CORAL and TERRY were refreshed at the evening boot; Status cells unchanged. Windows listed on this machine about 22:25 ET: PROME (closed out 23:06 ET), NEXUS, HORATIO, RED. BRENT and FALCON answered cards after that. Every other desk is UNKNOWN, not DARK. Unfiled ACTION handoffs: LAST_COMPLETION.md item 1.
 
 ## Active LIAISON channels
 
