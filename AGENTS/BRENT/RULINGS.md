@@ -11,6 +11,10 @@
 > ⚠️ **This file has no length cap and needs none — it is cold. But it must never acquire an instruction.** If you find yourself writing "always do X" here, X belongs in `CLAUDE.md` or `TRADE.md`.
 
 
+## R-2026-12-24-WQ-981 — BRENT supplies EIA's spare-capacity number to HAWK each month; HAWK keeps the test (Will 2026-12-24 16:28 ET, PROME chat, verbatim "BRENT supplies the number, HAWK keeps the test"; then chose "Check first (Recommended)"; record PROME/proposals/2026-12-24_wq981-RULED.md)
+
+WHY: EIA's data service would replace the workbook as the source for HAWK's N6, but only after one check that the two match to the decimal for the same month's forecast. Will downloads the workbook (WILL_QUEUE 986). Until the check passes N6 stays as written. The working steps live in `SCRATCH.md` § NEXT SESSION.
+
 ## R-2026-12-23-WQ-969 — the Thursday cloud task's six account connectors removed (Will 2026-12-23 16:14 ET, PROME chat, verbatim "969 A"; record PROME/proposals/2026-12-23_wq969-RULED.md)
 
 WHY: the task reads public EIA files and never used Gmail, Docs, Drive, Quartr, Remote or Canva; an unattended run should not hold access it does not need. The API ignored an empty list on 10/02 and 10/28; the flag `clear_mcp_connections` worked. Closes WQ-533 (d). State lives in `SCHEDULED_RUNS.md`.

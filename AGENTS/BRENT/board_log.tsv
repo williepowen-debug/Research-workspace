@@ -1174,3 +1174,16 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-24 14:44:01 EST	2026-12-24_from-FALCON_golden-eagle-counted-baghdad.md	acted	INBOX	Cargo conflict and UKMTO 269 into note and STATUS; odds agree. Filed by a wildcard move in b69c14eef4 seconds before it was read; read and logged after.
 2026-12-24 14:44:01 EST	SIG-W-20261224-010	noted	INBOX_WALTER	UKMTO 269, GOLDEN EAGLE (own find), Baghdad convoy 12/25 into note and SCRATCH. Filed in b69c14eef4 before reading; read after.
 2026-12-24 14:44:01 EST	SIG-W-20261224-012	noted	INBOX_WALTER	Fujairah stocks logged on combo:gulf-access-cost. Filed in b69c14eef4 before reading; read after.
+2026-12-25 22:37:22 EST	SIG-W-20261225-008	acted	INBOX_WALTER	Answered: December UNKNOWN for both; Saudi early December lower on Kpler own page; BG-02 NOT MET. research/2026-12-25_december-exports-bg02/NOTE.md
+2026-12-25 22:37:22 EST	SIG-W-20261225-009	noted	INBOX_WALTER	Correction of -003: Jubail is a repeat, not a spread; logged that way on combo:gulf-access-cost.
+2026-12-25 22:37:22 EST	SIG-W-20261225-003	noted	INBOX_WALTER	Read with -009. UKMTO 270 and the $700 million Iraqi loss logged on combo:gulf-access-cost.
+2026-12-25 22:37:22 EST	SIG-W-20261224-019	acted	INBOX_WALTER	Trace request replaced by 20261225-001; Fujairah refusals logged, no halt.
+2026-12-25 22:37:22 EST	SIG-W-20261225-001	acted	INBOX_WALTER	6 to 4 mb/d rejected as this week flow. No transfer volume dated after 12/22 found.
+2026-12-25 22:37:22 EST	SIG-W-20261224-018	info-only	INBOX_WALTER	Jurf al-Sakhar blast; FALCON grades; no pipeline damage or loading change reported.
+2026-12-25 22:37:22 EST	SIG-W-20261225-004	info-only	INBOX_WALTER	Small items; Russian Arctic exports title only, not read.
+2026-12-25 22:37:22 EST	SIG-W-20261225-005	info-only	INBOX_WALTER	Kuwait base claim and mine claims, claim only; FALCON grades.
+2026-12-25 22:37:22 EST	SIG-W-20261225-006	info-only	INBOX_WALTER	Cuba statement; HAWK owns.
+2026-12-25 22:37:22 EST	SIG-W-20261225-007	noted	INBOX_WALTER	CREA energy-shock bill about $680B, relay, includes forecasts; context only.
+2026-12-25 22:37:22 EST	2026-12-24_from-FALCON_gulf-of-oman-transfer-figure-traced.md	acted	INBOX	Used: figure rejected as current flow, same finding as SIG-W-20261225-001.
+2026-12-25 22:37:22 EST	2026-12-24_from-FALCON_iraq-standoff-basra-conditional-corrected.md	noted	INBOX	FALCON conditional now about 27% and 8%; BRENT carries no copy of the old figures in a live surface.
+2026-12-25 22:37:22 EST	2026-12-24_from-PROME_RULING-wq981-you-supply-the-spare-capacity-number.md	deferred	INBOX	Ruling encoded in RULINGS; work waits for Will workbook (WILL_QUEUE 986); steps in SCRATCH item 14.
