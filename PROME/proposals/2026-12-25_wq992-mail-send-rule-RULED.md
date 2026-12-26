@@ -161,3 +161,23 @@ Ledger: `/tmp/claude-1000/s/556733711611/scratchpad/coldread_wq992_addendum.md` 
 2. "A helper WAITS for his answer" is one general-purpose helper in one attended session.
 3. The completion note in the Result section still reads as written before the Addendum; the Addendum's grades govern.
 4. The reader's counterexample (its own judgment: low, about one in ten): the prompts could have come from Will's claude.ai setting reaching this laptop some time after 21:28, not from the rule in this file; the headless control used a different connection and cannot separate the two causes. What would rule it out: the same headless call with the rule absent running without a refusal, or a prompt that names the local rule. NOT run. If it were so, Forward, whose claude.ai setting is unseen, would rest on the name check alone.
+
+## Fresh-start test (2026-12-26 09:19 ET, `date`): the one call DOCKET line 1893 still owed
+
+**Session.** prome-8f7, Claude Code session `8f71c8b1`, a FRESHLY STARTED process on this laptop: pid 1325284, started 09:02 ET 2026-12-26 by Will, command line `claude --dangerously-skip-permissions --model fable` (read from `ps`). Before the call PROME told Will in chat that a Gmail Reply prompt was coming and asked him to decline it.
+
+**The call.** ONE: `mcp__claude_ai_Gmail__reply`, `messageId` `probe-1893-does-not-exist`, body "Permission test. Nothing to send.", no recipient.
+
+| Asked (ET) | Returned (ET) | Waited | Came back with |
+|---|---|---|---|
+| 09:15:58 | 09:17:50 | 112.0 s | Claude Code's rejection message ("The user doesn't want to proceed with this tool use. The tool use was rejected"), NOT the identifier message |
+
+Times are from the transcript of session `8f71c8b1` (the time of the tool call against the time of its result).
+
+**Will, in PROME's chat, prompt-hook clock 09:18 ET 12/26, verbatim, the whole message:** "A prompt game up for gmail and I said no.  I am unsure if this is what you wanted me to do".
+
+**Reading, on the row's own condition** (line 1893 part (a): a prompt on his screen = PASS): MET for this one call. A session started fresh with the skip-permissions flag stopped a Reply call at Will's prompt before any identifier message. Nothing was sent, drafted, trashed or read, and no real identifier was used.
+
+**What this does not show.** Send and Forward were not called from a fresh start (the row forbids any other call). It is one call in one session on this laptop; the desktop and the Windows-side install are not covered and need Will's word. The third read's counterexample (item 4 of its residue: the prompt could come from Will's claude.ai setting, not from the rule in this laptop's settings file) is not ruled out by this call, since either cause produces a prompt.
+
+**State of the repair:** IMPLEMENTED 12/25 · TESTED (the running session 12/25; one fresh-start call 12/26) · INDEPENDENTLY VERIFIED: no, this record is at its read ceiling (3 of 3) and this section is unread by anyone but PROME · STILL UNRESOLVED: which layer produces the prompt; the desktop and the Windows-side install. This section is a dated observation with its sources; it changes no earlier line of the record.
