@@ -47,6 +47,8 @@ None of the row's triggers was found. **Ship:** no official name, flag, cargo or
 
 **For PROME:** any figure given to Will on 12/25 for Basra (20%, 6%; 13%, 4% by Monday) or Fujairah (14%; 9%) is replaced by section 1.
 
+**Boot reads:** desk charter 8 pages, USER.md 3, AGENTS.md 1, each to `eof: true`; root CLAUDE.md taken as read because the runtime loaded it whole.
+
 ## COMPLETION — FALCON — 2026-12-26
 STATUS: ✅ DONE (bounded scope)
 CHANGED: AGENTS/FALCON/{STATUS, SCRATCH, LESSONS, NEXUS_BRIEF}.md, board_log.tsv, workbook/KB.tsv (KB-801..804), reports/2026-12-25_jubail-supply-read.md (addendum 2), two script state files, 3 cards filed; packets to TERRY, BRENT, WALTER; this memo
