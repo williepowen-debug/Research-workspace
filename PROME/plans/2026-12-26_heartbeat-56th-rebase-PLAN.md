@@ -215,3 +215,82 @@ The other ship hits of 12/24 and 12/25 (Sohar, Shinas, Khasab, Ras Isa, GOLDEN E
 - Live page: `HEARTBEAT.md  25221 B (wc -c)  66 lines (wc -l)  crc32 3116342650  crc32-no-final-nl 3592618842`
 - Ceiling from the brief: 22,700 B.
 - Channel paragraphs (bytes, by `build.py`): 1 Energy 1504 B · 2 Rates / funding / labor 898 B · 3 Credit 846 B · 4 Japan / China / carry 799 B · 5 Equity-vol 817 B · 6 AI capex 801 B · 7 Banks / Florida / war / cyber 1047 B · 8 Metals / housing / food 679 B.
+
+## Plan read (blind; read 1 of this episode)
+
+Written by PROME (session prome-8f7) at 2026-12-26 10:31 ET (`date`). Reader: a cold reader on Sonnet, label hb56-planread-8f7, given the candidate, the demotion file and this plan as committed at `e04df1198d`, and the owners' memos and ledgers. Its ledger, unedited: `PROME/plans/2026-12-26_heartbeat-56th-PLAN-READ-LEDGER.md`. Its count: 231 claim groups checked, 202 right, 24 weak, 5 wrong. Kill-on-sight: no bar gone (4 moved word for word, 9 reworded), the four looser entries each have their dated owner evidence, the four retired clauses each rest on a dated event. Structure: 9 of 9. It did not check: the web, cold §KOS.21 and §KOS.21-A2, channel byte sizes, every calendar row field by field.
+
+**Wrong, all five checked by PROME at the owner's file before any edit, all five fixed on the candidate (one edit each):**
+
+| # | The candidate said | The source says (checked at) | Now reads |
+|---|---|---|---|
+| X1 | "no lost barrel is measured" (channel 1) | HAWK withdrew "no measured loss" (12/26 memo, line 63); FALCON superseded "not lost barrels": "whether they are lost or only delayed is not known" (12/25 addendum, line 38) | "whether any barrels are lost, or only delayed, is not known" |
+| X2 | the index-exit figures with no caveat (channel 3) | LIQUID: "call it an illustrative range, not bounds; ICE's treatment is unknown" (12/22 memo, line 5) | the figures, then "(an illustrative range, not bounds; ICE's treatment is unknown)" |
+| X3 | QUBE's exit "two high-yield cells at 365 or more" (channel 5) | "two high-yield cells in a row at 365 bp or higher … From the 1/04 cell, LIQUID's 8 to 19 bp index-exit effect is added back first" (QUBE 12/22 memo, line 18; STATUS line 15) | "in a row", and the add-back from the 1/04 cell |
+| X4 | "LIQUID reads credit as healed with stocks [12/22]" | the statement is its 12/18 memo's; the 12/22 memo does not say it | "[12/18]" |
+| X5 | "a KRE close under $60 (HENRY, REGINALD)" as what would change the read | HENRY: "KRE under 60 with the S&P down and yields flat" (STATUS line 41); REGINALD's list (STATUS line 23) has no KRE close; under $60 is its trigger REG-T-01 | HENRY's condition as HENRY wrote it; the close under $60 as REG-T-01's trigger |
+
+PROME's replacement for X1 uses FALCON's words, not the reader's suggested sentence. For X4 PROME kept the date only (the reader's "on the 12/17 cell" was not checked).
+
+**Three weak points fixed as well, and why each is not left as residue:**
+
+- W8, a wrong date: "casualty indicator RED [12/25]". FALCON's 12/25 memo does not restate it; FALCON's STATUS dates the change 12/22. Now "unchanged [12/25], casualty indicator RED [12/22]".
+- W5, the owner's own caveat on the direction of its grade: FALCON wrote of its Basra line "A broader reader would say it is already met. I rule on it at the 12/29 grade" (12/26 memo, line 25). The candidate carried only "not graded as met". Added in FALCON's words. Not added: that the article's body was closed to FALCON.
+- W1, one word: Vanke's grace period "PASSED" (ZHAO's word for the holders' vote) reads as expired. Now "APPROVED".
+
+**Declared residue, the other 21 weak points, NOT fixed (numbers are the ledger's):**
+
+- W1, the rest: the page does not say Vanke's second note falls due Mon 12/28 (ZHAO: not paying is covered by the grace period; DOCKET line 1703).
+- W2: "HENRY's 10-year red; QUB-03 … all resolve 12/31" reads as if the red line resolves; it is a standing line.
+- W3: HENRY's "normal for such up days" was a judgment on the 12/17 move only.
+- W4: the KRE block says four desks; three have odds of their own and NEXUS reports the others, which the block says in its own words.
+- W6: the Jubail 7% has no owner, date or "unscored" beside it (FALCON 12/25, unscored); the 3% by Monday's open is not on the page.
+- W7: "neither confirmed nor refuted since" has no as-of time; FALCON's last look was 15:17Z 12/26, which the same paragraph states.
+- W9: the page does not say what Kataib Hezbollah's stated hour was for.
+- W10: Brent $90.80 is one of two vendor values for 12/24 (BRENT read 90.18 at 13:00 ET).
+- W11: "BOND 19/35, FLAT": the score rose from 18; FLAT is BOND's own position word.
+- W12: "MIDAS 12/20" and "CRUISE 8/20" are scores that look like dates.
+- W13: condition (e) on Cuba is paraphrased; the binding words are in `AGENTS/HAWK/inbox/2026-12-26_from-PROME_RULING-wq994-fifth-orange-trigger.md` and queue row 994.
+- W14: HAWK's "straight to a strike" warning and its odds were written before condition (e) existed.
+- W15: "a Kyiv power plant was hit" is WALTER's title; its body says Russia says it hit one.
+- W16: the H.8 figures are one week's change.
+- W17: "the first to cover 12/10 to 12/15" is true of the H.8; the reader finds the H.4.1 of 12/17 already ran to 12/16 (carried from the fifty-fifth base; not checked by PROME).
+- W18: REG-39's window is countable again "if the bars stay" (REGINALD).
+- W19: the gasoline print is cited to DOCKET line 1018; the fuel-score row is line 1899.
+- W20: the FOMC minutes of Wed 12/30 are not on the near-term calendar.
+- W21: "none is open with Will" is true of the queue; OSPREY's gate wording (before 1/18) and FALCON's are HELD for one batch on DOCKET line 1863 and have no queue row yet.
+- W22: BRENT's 60% is for Gulf CRUDE exports on a source BRENT accepts.
+- W23: the demotion file's reason for entry [3] says the grace period "passed"; same ambiguity; that file is unchanged since the read.
+- W24: the Pinetta crest forecast has no issue time (AEOLUS read it 12/26; it moved 83.6 to 84.3 ft in a day).
+
+The reader's two counterexamples (a line likely stale by Monday: the undated "since" and the Pinetta forecast; a line likely misread: Vanke's "PASSED" and the two scores that look like dates) are W7, W24, W1 and W12 above.
+
+## Result read (blind; read 2 of this episode) and completion note
+
+Written by PROME (session prome-8f7) at 2026-12-26 10:36 ET (`date`). Reader: a second cold reader on Sonnet, label hb56-resultread-8f7, given the installed page before commit. Its ledger, unedited: `PROME/plans/2026-12-26_heartbeat-56th-RESULT-READ-LEDGER.md`.
+
+**Install integrity, 8 of 8 right:** the snapshot is the replaced page byte for byte; the candidate is byte-identical to the page; the cold file is its committed bytes, one blank line and the demotion file, nothing else; the page is under the rotation stop; the Book line equals the tool's output; file pointers and every named cold section exist (headings checked, not contents). No statement of the page's own size or time; no expiry reminder; no sell or roll prompt.
+
+**The eight changes made after the plan read:** seven right at their sources. **One wrong, in PROME's own rewrite (R1):** "(HENRY 12/23)" stood behind two conditions, and the S&P close under 7,037.04 is HENRY's of 12/18 (`PROME/inbox/processed/2026-12-18_from-HENRY_close-kre-spx.md` line 54), not of 12/23 (`…2026-12-23_from-HENRY_after-close.md` line 35). PROME read both lines and applied the reader's words: "an S&P close under 7,037.04 (HENRY 12/18), or KRE under $60 with the S&P down and yields flat (HENRY 12/23)". This is the one edit a result read may force. It changes no rule's meaning, so no further read is owed; it is UNREVIEWED.
+
+**Five Kill-on-sight entries of the reader's choice** (January venues and HENRY's 0.75; Vanke's grace dates; KRE not under $60; Baghdad; the Carvana trusts): right at the owners' files. None of the eight changes asserts anything that paragraph bars.
+
+**Declared residue from this read, six weak points, NOT fixed:**
+
+- RW1, the one that matters most on Monday: the two KRE-under-$60 conditions in "What would change the read" carry no dividend add-back. HENRY's 12/18 wording was "KRE's close plus dividend under 60". The bar itself IS on the page, in Kill-on-sight (a close under $60 from 12/21 is not fresh bank stress before the dividend is added back). The reader also names a possible second ex-dividend date on 12/31; PROME has not checked that.
+- RW2: "all three reviewed 12/29" means due for review on 12/29.
+- RW3: "a fourth close over 5.0" is the fourth in a row, not the fourth ever.
+- RW4: "losses (7)" in channel 1 means ships.
+- RW5: "Plan/read record above" in the Cadence section points at this file by the Base paragraph's path, not at anything above it.
+- RW6: "(now 1.26)" for VIX3M/VIX has no date (QUBE's STATUS, the 12/24 close).
+
+**The "Measured size" section above was the writer's, before the reads.** The page and the candidate have changed nine times since (eight after the plan read, one after this read). Take sizes from `python3 PROME/tools/measure.py HEARTBEAT.md`, never from that section.
+
+**Reads on this episode: 2 of 3** (the plan read and the result read; both independent; no third is owed).
+
+**Completion note, four states:**
+
+- IMPLEMENTED: the fifty-sixth base is installed; the fifty-fifth is preserved verbatim; four Kill-on-sight entries are in cold §KOS.22 and the changes are listed in cold §KOS.22-H.
+- TESTED: the writer's own scripts (Kill-on-sight conservation: 13 old entries all accounted for, 0 fails); PROME's install script (refuses on any byte mismatch); `scripts/read_cap_check.py --agent PROME`.
+- INDEPENDENTLY VERIFIED: the draft by the plan read (231 claim groups); the install, the eight changes and five Kill-on-sight entries by the result read. NOT independently verified: edit R1 above; the contents of the older cold sections; most Kill-on-sight parentheses beyond the nine or so the two readers and PROME opened; most figures in channels 4, 6 and 8 at the second read; anything on the web.
+- STILL UNRESOLVED: the 21 and 6 declared weak points above; the writer's own declared residue and NOT ESTABLISHED list; the two channel paragraphs over their size target (1 Energy, 7 Banks). The amendments row (DOCKET, successor of line 1760) carries the cheap owner checks.
