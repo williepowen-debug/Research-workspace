@@ -79,11 +79,12 @@ The successor regime to the 2007 Interim Guidelines — governs Lake Powell + La
 | **2026-12-17** | CPC seasonal outlook (JFM) | C3 · C4 | confirmed (CPC) | ✅ read 12/17 (KB-423); next ~2027-01-21 |
 | ~~2026-12-20~~ | **SUPERSEDED 11/24 (WQ-743 A): AEO-17 now reads at the first OND print, NO-VERDICT backstop 2027-01-20.** Old text: ⚠️ **AEO-17 registered cutoff.** The instrument (RONI OND) is expected **~early January 2027** (KB-285, estimated: the file prints about 5 days after a season ends), so on the letter no row by 12/20 = NO-VERDICT. The earlier "~12/7" expectation was wrong | ENSO | cutoff registered · print estimated | **unresolved discrepancy; D:L1205 governs; registered terms unchanged here** |
 | **2026-12-21** | End of the 11/23 NWPS Memphis run (−7.8 ft) | C5 | forecast | compare, no grade |
-| **2026-12-22 → 25** | King tides (Coastal Commission 12/23–25; NorCal also 12/22). SF astronomical 7.18 ft MLLW on 12/24 vs 7.02 on 11/25; **re-read 12/15: excess has shrunk to ~+0.8 at high tide ≈ 8.0 before any storm, record 8.66 (KB-410; was ~+1.2 and 8.4, KB-328)** | C4 | confirmed (CO-OPS predictions, KB-313) | alerts + gauges |
+| **2026-12-22 → 25** | ✅ GRADED 12/26, PROVISIONAL: no new high at any of six gauges (KB-443) | C4 | done | — |
 | **2026-12-30** | C3 winter band window opens (to 02-28) | C3 | confirmed (KB-195) | `scripts/c3_winter_grade.py` each session |
 | **2026-12-31** | AEO-10 resolves (AEO-02 moved to the NDJ print, WQ-980 A) · last day new ICS may be created without a deal (§5.4) | ENSO · C6 | confirmed | grade |
 | **🔴 2027-01-01** | Lower Basin agreement unexecuted ⇒ C6 agreement band RED (§5.3.A.3) · Jan-1 reinsurance renewals · **Gatún level = AEO-12's next test** | C6 · C1 · C5 | confirmed | three reads |
 | **~2027-01-05** | RONI OND first print | ENSO | estimated | grade AEO-17 (NO-VERDICT only if no OND row by 01-20) |
+| **~2027-01-15** (backstop 02-01) | December tide data verified by NOAA (monthly, no date given): final grade of the 12/23–25 highs | C4 | estimated | rerun `sources/2026-12-26_wake/tide_grade.py`; grade when the flags read v |
 | **2027-01-07 · ~01-11** | CAP board · Arizona legislature convenes | C6 | confirmed (CAP) · derived | Arizona approval is required (A.R.S. §45-106) |
 | **2027-01-12 · 02-10 · 03-10 · 04-09 · 05-12** | WASDE | C2 | confirmed (USDA) | both C2 bands; AEO-13 resolves 5/12; archive the PSD zip |
 | **2027-01-15 · 03-01 · 03-15 · 04-30** | AEO-03 · AEO-08 · AEO-07 · AEO-12 resolve | C1 · C3 · C5 | registered | grade |

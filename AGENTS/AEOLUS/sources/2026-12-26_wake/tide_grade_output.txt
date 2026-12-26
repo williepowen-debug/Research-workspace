@@ -1,0 +1,55 @@
+read 2026-12-26T14:21:48+00:00
+
+San Diego 9410170 standing 8.654 | q flags {'p': 1263} | last obs 2026-12-26 06:12 | high_low: {'message': 'No data was found. This product may not be offered at this station at the requested time.'} | hourly_height: {'message': 'No data was found. This product may not be offered at this station at the requested time.'}
+  predicted highs 12/25: [('09:17', '7.399'), ('23:05', '4.259')]
+  2026-12-21 n=240/240 max 8.093 at 06:24 LST (pred then 6.697, excess +1.40; day mean excess +1.24; 30-min mean 8.034; f=0,0,0,0 s=0.026) vs standing -0.561
+  2026-12-22 n=240/240 max 8.077 at 06:24 LST (pred then 7.061, excess +1.02; day mean excess +0.93; 30-min mean 8.013; f=1,0,0,0 s=0.049) vs standing -0.577
+  2026-12-23 n=240/240 max 8.280 at 07:30 LST (pred then 7.448, excess +0.83; day mean excess +0.74; 30-min mean 8.235; f=0,0,0,0 s=0.023) vs standing -0.374
+  2026-12-24 n=240/240 max 8.306 at 08:36 LST (pred then 7.553, excess +0.75; day mean excess +0.73; 30-min mean 8.265; f=1,0,0,1 s=0.03) vs standing -0.348
+  2026-12-25 n=240/240 max 8.365 at 09:06 LST (pred then 7.387, excess +0.98; day mean excess +0.85; 30-min mean 8.312; f=0,0,0,1 s=0.02) vs standing -0.289
+  2026-12-26 n=63/240 max 4.901 at 00:00 LST (pred then 4.046, excess +0.85; day mean excess +0.82; 30-min mean 4.873; f=0,0,0,0 s=0.03) vs standing -3.753
+
+La Jolla 9410230 standing 8.114 | q flags {'p': 1263} | last obs 2026-12-26 06:12 | high_low: {'message': 'No data was found. This product may not be offered at this station at the requested time.'} | hourly_height: {'message': 'No data was found. This product may not be offered at this station at the requested time.'}
+  predicted highs 12/25: [('09:11', '6.951'), ('23:09', '3.902')]
+  2026-12-21 n=240/240 max 7.540 at 05:54 LST (pred then 6.255, excess +1.29; day mean excess +1.13; 30-min mean 7.484; f=1,0,0,0 s=0.771) vs standing -0.574
+  2026-12-22 n=240/240 max 7.583 at 06:42 LST (pred then 6.698, excess +0.88; day mean excess +0.83; 30-min mean 7.530; f=1,0,0,0 s=1.676) vs standing -0.531
+  2026-12-23 n=234/240 max 7.753 at 07:24 LST (pred then 6.987, excess +0.77; day mean excess +0.67; 30-min mean 7.718; f=0,0,0,0 s=0.751) vs standing -0.361
+  2026-12-24 n=200/240 max 7.777 at 08:24 LST (pred then 7.098, excess +0.68; day mean excess +0.69; 30-min mean 7.751; f=0,0,0,0 s=0.2) vs standing -0.337
+  2026-12-25 n=204/240 max 7.825 at 09:06 LST (pred then 6.948, excess +0.88; day mean excess +0.84; 30-min mean 7.812; f=0,0,0,0 s=0.148) vs standing -0.289
+  2026-12-26 n=63/240 max 4.597 at 00:00 LST (pred then 3.736, excess +0.86; day mean excess +0.83; 30-min mean 4.565; f=0,0,0,0 s=0.318) vs standing -3.517
+
+Los Angeles 9410660 standing 8.194 | q flags {'p': 1263} | last obs 2026-12-26 06:12 | high_low: {'message': 'No data was found. This product may not be offered at this station at the requested time.'} | hourly_height: {'message': 'No data was found. This product may not be offered at this station at the requested time.'}
+  predicted highs 12/25: [('09:16', '7.134'), ('23:17', '4.058')]
+  2026-12-21 n=240/240 max 7.656 at 06:00 LST (pred then 6.491, excess +1.17; day mean excess +1.10; 30-min mean 7.627; f=0,0,0,0 s=0.121) vs standing -0.538
+  2026-12-22 n=240/240 max 7.626 at 06:42 LST (pred then 6.915, excess +0.71; day mean excess +0.74; 30-min mean 7.601; f=1,0,0,0 s=0.131) vs standing -0.568
+  2026-12-23 n=240/240 max 7.862 at 07:42 LST (pred then 7.213, excess +0.65; day mean excess +0.62; 30-min mean 7.842; f=1,0,0,0 s=0.092) vs standing -0.332
+  2026-12-24 n=240/240 max 7.833 at 08:18 LST (pred then 7.288, excess +0.54; day mean excess +0.60; 30-min mean 7.805; f=0,0,0,0 s=0.108) vs standing -0.361
+  2026-12-25 n=240/240 max 7.869 at 09:12 LST (pred then 7.132, excess +0.74; day mean excess +0.73; 30-min mean 7.841; f=0,0,0,0 s=0.138) vs standing -0.325
+  2026-12-26 n=63/240 max 4.611 at 00:00 LST (pred then 3.936, excess +0.67; day mean excess +0.71; 30-min mean 4.626; f=0,0,0,0 s=0.121) vs standing -3.583
+
+Santa Barbara 9411340 standing 8.209 | q flags {'p': 1263} | last obs 2026-12-26 06:12 | high_low: {'message': 'No data was found. This product may not be offered at this station at the requested time.'} | hourly_height: {'message': 'No data was found. This product may not be offered at this station at the requested time.'}
+  predicted highs 12/25: [('09:35', '6.984'), ('23:43', '3.925')]
+  2026-12-21 n=240/240 max 7.661 at 06:12 LST (pred then 6.407, excess +1.25; day mean excess +1.05; 30-min mean 7.521; f=0,0,0,0 s=0.089) vs standing -0.548
+  2026-12-22 n=240/240 max 7.726 at 07:06 LST (pred then 6.834, excess +0.89; day mean excess +0.77; 30-min mean 7.647; f=0,0,0,0 s=0.085) vs standing -0.483
+  2026-12-23 n=240/240 max 7.900 at 07:54 LST (pred then 7.103, excess +0.80; day mean excess +0.67; 30-min mean 7.791; f=0,0,0,0 s=0.138) vs standing -0.309
+  2026-12-24 n=240/240 max 7.917 at 09:06 LST (pred then 7.128, excess +0.79; day mean excess +0.68; 30-min mean 7.814; f=0,0,0,0 s=0.167) vs standing -0.292
+  2026-12-25 n=240/240 max 7.933 at 09:18 LST (pred then 6.956, excess +0.98; day mean excess +0.81; 30-min mean 7.795; f=1,0,0,0 s=0.108) vs standing -0.276
+  2026-12-26 n=63/240 max 4.744 at 00:30 LST (pred then 3.791, excess +0.95; day mean excess +0.81; 30-min mean 4.625; f=0,0,0,0 s=0.066) vs standing -3.465
+
+San Francisco 9414290 standing 8.663 | q flags {'p': 1263} | last obs 2026-12-26 06:12 | high_low: {'message': 'No data was found. This product may not be offered at this station at the requested time.'} | hourly_height: {'message': 'No data was found. This product may not be offered at this station at the requested time.'}
+  predicted highs 12/25: [('01:05', '5.055'), ('11:30', '7.077')]
+  2026-12-21 n=240/240 max 7.747 at 08:12 LST (pred then 6.713, excess +1.03; day mean excess +0.82; 30-min mean 7.711; f=1,0,0,0 s=0.39) vs standing -0.916
+  2026-12-22 n=240/240 max 7.642 at 08:54 LST (pred then 7.006, excess +0.64; day mean excess +0.41; 30-min mean 7.611; f=0,0,0,0 s=0.21) vs standing -1.021
+  2026-12-23 n=240/240 max 7.806 at 10:06 LST (pred then 7.157, excess +0.65; day mean excess +0.39; 30-min mean 7.779; f=0,0,0,0 s=0.144) vs standing -0.857
+  2026-12-24 n=240/240 max 7.967 at 10:48 LST (pred then 7.221, excess +0.75; day mean excess +0.69; 30-min mean 7.943; f=0,0,0,0 s=0.22) vs standing -0.696
+  2026-12-25 n=240/240 max 8.075 at 11:24 LST (pred then 7.073, excess +1.00; day mean excess +0.82; 30-min mean 8.042; f=1,0,0,0 s=0.361) vs standing -0.588
+  2026-12-26 n=63/240 max 6.163 at 02:12 LST (pred then 5.102, excess +1.06; day mean excess +1.05; 30-min mean 6.143; f=0,0,0,0 s=0.279) vs standing -2.500
+
+Arena Cove 9416841 standing 9.216 | q flags {'p': 1262} | last obs 2026-12-26 06:06 | high_low: {'message': 'No data was found. This product may not be offered at this station at the requested time.'} | hourly_height: {'message': 'No data was found. This product may not be offered at this station at the requested time.'}
+  predicted highs 12/25: [('00:26', '4.951'), ('10:54', '7.469')]
+  2026-12-21 n=240/240 max 8.012 at 07:06 LST (pred then 6.921, excess +1.09; day mean excess +0.90; 30-min mean 7.915; f=1,0,0,0 s=0.62) vs standing -1.204
+  2026-12-22 n=240/240 max 7.802 at 08:12 LST (pred then 7.318, excess +0.48; day mean excess +0.40; 30-min mean 7.726; f=1,0,0,0 s=0.394) vs standing -1.414
+  2026-12-23 n=240/240 max 7.933 at 09:06 LST (pred then 7.552, excess +0.38; day mean excess +0.39; 30-min mean 7.881; f=0,0,0,0 s=0.2) vs standing -1.283
+  2026-12-24 n=240/240 max 8.556 at 10:06 LST (pred then 7.617, excess +0.94; day mean excess +0.87; 30-min mean 8.476; f=0,0,0,0 s=0.709) vs standing -0.660
+  2026-12-25 n=240/240 max 8.406 at 10:48 LST (pred then 7.465, excess +0.94; day mean excess +0.91; 30-min mean 8.337; f=1,0,0,0 s=0.472) vs standing -0.810
+  2026-12-26 n=62/240 max 6.335 at 01:36 LST (pred then 5.072, excess +1.26; day mean excess +1.34; 30-min mean 6.300; f=1,0,0,0 s=0.295) vs standing -2.881

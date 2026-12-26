@@ -8,7 +8,17 @@
 **Maintain first-class tracking on MAJOR RIVER water shortages — especially where they affect SHIPPING / TRADE.** Will confirmed C6 water stays inside AEOLUS (no standalone agent for now) AND named the river→navigation→freight nexus as a priority. Coverage split: **C5 = river NAVIGATION→freight** (Rhine, Mississippi/Ohio; the "affects shipping/trade" leg; current score in STATUS); **C6 = water ALLOCATION** (Colorado reservoirs/shortage-tiers/hydropower). Keep a standing scan on the major navigable trade rivers: **Rhine, Mississippi/Ohio, Yangtze, Danube, Paraná** + Panama chokepoint. An empty river read is a gap to close (the #1 guard applies to this watch).
 *(August trade lines resolved 8/12 → `archive/SCRATCH_ARCHIVE_2026-11-23_august-trade-lines.md`. No live trade instruction stands here; TRADE.md row 1 = not armed.)*
 
-## 🔴 NEXT SESSION — START HERE (CLOSED 2026-12-24 11:29 ET on Will's word; boot, three workers, WQ-980 A encoded; Claude Code Opus 5.6)
+## 🔴 NEXT SESSION — START HERE (2026-12-26 09:25 ET, PROME wake D:L1788, session prome-8f7, Claude Code Opus 5.6)
+
+1. **12/30:** C3 window, `scripts/c3_winter_grade.py <cache dir>`. **12/31:** AEO-10 closing read, 12/24 through 12/31 (search through 12/23 logged, min 1,037.16, KB-434). AEO-02 is NOT due then (WQ-980 A).
+2. **1/1:** Colorado band RED if unsigned (~97% unscored, KB-432): fires the C6 CONFIRM rule, not a →5 leg. Then the Arizona Legislature. Gatún; reinsurance renewal (search "Marsh Re" too).
+3. **KURA:** rule on AEQ-0002 and 0006 at that session, 0003 to 0005 by 1/12, the other 13 at a full session. 0001 and 0011 done.
+4. **~1/5:** AEO-17 (RONI OND). **Before 1/8:** vortex re-read. **~1/15:** January 24-Month Study AND the final tide grade on verified data (rerun `sources/2026-12-26_wake/tide_grade.py`; flags must read v; backstop 2/1). **~1/21:** CPC seasonal.
+5. Tide method: read L-54 before any "level + recent excess" odds. Arena Cove standing high is 9.029, not 9.216 (KB-444).
+6. St. Johns falling, no line near. Pinetta crest Tue 12/29 is CORAL's.
+Domains spawned: none (reads done directly; no sub-agents allowed).
+
+## (prior) NEXT SESSION — START HERE (CLOSED 2026-12-24 11:29 ET on Will's word; boot, three workers, WQ-980 A encoded; Claude Code Opus 5.6)
 
 1. **After 12/25 (D:L1788, ~12/26):** grade the West Coast highs on complete-day data against the 12/21 odds as published (SoCal ~80%, SF ~15%, Arena Cove ~5%). Mid-event it looks like a miss (KB-433): I carried a one-week mean excess forward as if it would persist. Write that lesson at the grade.
 2. **12/30:** C3 window, `scripts/c3_winter_grade.py <cache dir>`. **12/31:** AEO-10; its in-window search is logged (min 1,037.16, KB-434), the closing read covers 12/23 through 12/31.
@@ -49,17 +59,8 @@ Domains spawned: none (reads done directly; logs in water/ and regime/).
 6. Closed 2026-12-15 18:10 ET on Will's word. Mail drained. Florida: Peace at Arcadia fc 12.6 Fri vs 13.0, St. Marys 15.5 Thu (KB-420, CORAL's).
 Domains spawned: none (reads done directly; logs in water/, regime/, hurricane/, wildfire/).
 
-## (prior) NEXT SESSION — START HERE (2026-12-15 11:48 ET, boot and recover, Will's launch, Claude Code Opus 5.5)
-
-1. **December 24-Month Study:** not posted 11:50 ET 12/15 (KB-407). Read the title page: lc 24mo.pdf is dated 12/15 but is the July study. Then re-grade C6 leg 2 and AEO-10. CPC JFM outlook Thu 12/17 (D:L1647 wakes AEOLUS that day).
-2. **St. Johns:** Sanford 8.74 / DeLand 6.37 / Astor 4.29 [15:30Z 12/15], fc max 9.0 / 6.5 / 4.4, Cocoa 17.1; no line forecast (KB-405). PROME re-reads Wed 12/16 (D:L1651). Wake lines unchanged: Sanford 9.5 forecast or observed, a warning naming an apartment or condo. Unscored view Sanford 9.5 by 12/28 ~15%; raise it on a forecast above 9.0 or new weekend rain.
-3. **Colorado agreement:** unsigned; band RED at 1/1/27. Watch for an execution announcement, Arizona Legislature (~1/11), *Nevada v. Burgum*.
-4. West Coast residual by 12/22 (king tides 12/23–25). C3 winter window opens 12/30. AEO-02 and AEO-10 grade 12/31. Swiss Re preliminary ~mid-Dec (not checked 12/15).
-5. **"DAEDALUS exit-leg re-key" is CLOSED, stop carrying it:** pass-through retired (WQ-891), the other two kept as written (WQ-892 A).
-6. Still carried: hurricane #13; water #19; CDD re-spec (before 5/1/27).
-Domains spawned this session: none (reads done directly; logs in water/, regime/, seismic/). Kilauea back to YELLOW 12/14: S-5 exited.
-
 ### ⬇️ ROTATED — history lives in `archive/`
+- `archive/SCRATCH_ARCHIVE_2026-12-26_12-15-morning-block.md` — the 12/15 11:48 pickup block, verbatim (rotated 12/26).
 - `archive/SCRATCH_ARCHIVE_2026-12-21_12-13-block.md` — the 12/13 pickup block, verbatim (rotated 12/21).
 - `archive/SCRATCH_ARCHIVE_2026-12-17_12-11-block.md` — the 12/11 pickup block, verbatim (rotated 12/17).
 - `archive/SCRATCH_ARCHIVE_2026-12-15b_12-10-evening-blocks.md` — the 12/10 17:0x and 16:0x pickup blocks, verbatim (rotated 12/15 evening).
