@@ -24,3 +24,10 @@
 **ACTION handoffs still in owners' inboxes:** HAWK 20261225-006, CORAL 20261225-010, CARL 20261223-025, FLG 20261223-006.
 `Gmail coverage cutoff: 2026-12-26T14:27:00Z`
 `Calendar coverage cutoff: 2026-12-26T14:32:00Z`
+
+---
+# After the boot, same session
+
+**Baghdad check, 15:02Z to 15:12Z:** no attack found (four front pages, four searches). Card 20261226-004 (PRIORITY, FALCON); PROME told by message at about 15:13Z. This closes the Baghdad gap above only to 15:12Z.
+**WILL_QUEUE 994:** Will ruled A in this window, prompt clock 10:02 ET. Record: PROME/inbox packet, commit cf0dd4bc06. Live watch item from today: special-operations aircraft or assault troops on a US ship within 50 nautical miles of Cuba, not at or heading to Guantanamo, plus a US statement or two major outlets on their own sourcing that the force is meant for a possible Cuba operation. Met: card IMMEDIATE.
+**CREED handoff for 003:** the `case:` line is on the BOARD file only; the handoff form carries no frontmatter, so nothing is added there.
