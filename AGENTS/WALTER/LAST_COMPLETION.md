@@ -10,9 +10,9 @@
 
 **Machine:** `git pull --rebase` after the dirty-tree check; run `hostname`. Never stash, commit or resolve another desk's tree. For a new X login run `.venv/bin/python3 AGENTS/WALTER/tools/x_authorize_short.py` and give Will http://localhost:8724/x.
 
-**Owed answer (2026-12-25 late evening):** BRENT on 20261225-008, which December export figure it carries for Saudi Arabia and Iraq (Vortexa down, Kpler up), before Mon 12/28 09:30 ET. Watch: a name, cargo or destination for the UKMTO 270 ship (FALCON). FALCON answered 003 and 005, all odds held.
+**Owed answers (2026-12-25 late evening):** BRENT answered 20261225-008 (December UNKNOWN; BG-02 NOT MET). FALCON and TERRY on 20261225-011, before Mon 12/28 09:30 ET; PROME will name BRENT's read in TERRY's Monday brief and check FALCON's read pre-open. Watch: a name, cargo or destination for the UKMTO 270 ship (FALCON). FALCON answered 003 and 005, all odds held.
 
-**Sweep state:** last card **20261225-010**; stamp the next card from `date`. X bookmarks marked (scan 22:53Z 12/25). Inbox 0; dropzone 0. Filing watch run 12/25 evening, 0 open. Floods read and marked about 22:50 ET 12/25.
+**Sweep state:** last card **20261225-011**; stamp the next card from `date`. X bookmarks marked (scan 22:53Z 12/25). Inbox 0; dropzone 0. Filing watch run 12/25 evening, 0 open. Floods read and marked about 22:50 ET 12/25.
 
 **Gmail trial (WQ-907, step 7k, runs to Sun 2027-01-03):** kept, never trashed: UKMTO, Trepp (therundown@trepp.com), Baker Hughes rig count. Sender list: research/2026-12-04_walter-c7/GMAIL-FEED-PLAN.md § Addendum 4 and its updates.
 

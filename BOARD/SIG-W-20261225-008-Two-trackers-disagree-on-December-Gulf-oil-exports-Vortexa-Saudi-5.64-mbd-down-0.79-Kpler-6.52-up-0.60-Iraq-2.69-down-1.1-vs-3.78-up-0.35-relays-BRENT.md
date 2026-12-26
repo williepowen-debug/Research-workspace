@@ -20,6 +20,8 @@ word_count: 427
 dispatch_note: "PRIORITY: wanted before the Dec 28 open; FALCON and PROME asked for the route. BRENT STATUS read first."
 event_window: "open"
 ---
+> ⚠️ **CORRECTED 2026-12-25 → `SIG-W-20261225-011`:** Kpler's own page has Saudi crude loadings DOWN in early December, about 5.18 million barrels a day against 6.36 in November; the relayed 6.52 is unreconciled. Direction: WEAKENS the Saudi conflict, toward a fall. Iraq and the full month stay UNKNOWN.
+
 # Two ship trackers disagree on the direction of December Gulf oil exports: Vortexa has Saudi Arabia and Iraq down, Kpler has both up
 
 # Vortexa says Gulf oil exports fell in early December; Kpler says Saudi, UAE and Iraqi exports rose. The conflict is not settled
