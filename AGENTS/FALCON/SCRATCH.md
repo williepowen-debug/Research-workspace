@@ -5,10 +5,10 @@ B 1 / C 14 / D 85 HELD; convergence 43/50; losses 7. FAL-08..12 OPEN to 12/31 (7
 
 ## CHANGES SINCE LAST SESSION
 - UKMTO 270: tanker hit 66 NM NE of Jubail 12:30Z 12/25; ship, cargo, attacker unknown. Ship hit at Ras Isa the same day. Kataib Hezbollah claims the 12/24 attack on a US base in Kuwait (KB-796).
-- December exports: Vortexa and Kpler point opposite ways for Saudi Arabia and Iraq (KB-797).
+- December exports: Saudi loadings lower in early December on Kpler's own page, all at Ras Tanura, cause unclear; Iraq UNKNOWN (KB-800, corrects KB-797). No odds moved; addendum on the Jubail read.
 
 ## WHAT I DID THIS SESSION
-- Answered Will's question: Jubail moves no supply odds (KB-798, KB-799; reports/2026-12-25_jubail-supply-read.md). Cards 20261225-003 and -005 consumed. VI-0177, VI-0178 rowed. Packets to PROME and WALTER.
+- Answered Will's question: Jubail moves no supply odds (KB-798, KB-799; reports/2026-12-25_jubail-supply-read.md). Cards 20261225-003, -005, -008, -009, -011 consumed. VI-0177, VI-0178 rowed. Packets to PROME and WALTER.
 - NOT DONE (kept to one question): 12/23 and 12/25 views, facility sweep from 12/22, KURA asks, IMO re-fetch, NEXUS_BRIEF (no figure in it changed). PortWatch re-pull: no new print.
 
 ## NEXT SESSION (dated, future-verifiable)
@@ -22,7 +22,7 @@ B 1 / C 14 / D 85 HELD; convergence 43/50; losses 7. FAL-08..12 OPEN to 12/31 (7
 8. NEXUS_BRIEF is at 85% of its byte budget: rotate at its next write (12/29).
 
 ## OPEN THREADS / WATCHES
-- 🔴 Any dated read of Ras Tanura or Ju'aymah loading after 12/25; a name, cargo or destination for the UKMTO 270 ship; which December tracker holds (BRENT).
+- 🔴 Any dated read of Ras Tanura or Ju'aymah loading after 12/25; a name, cargo or destination for the UKMTO 270 ship; the full-month December figure (BRENT).
 - 🔴 A raid at Jurf al-Sakhar or a retaliation that draws in US forces. Basra: a berth hit, an owner refusing.
 - 🔴 An Omani notice; a NAMED large owner or insurer leaving Fujairah, Sohar or Shinas. LILAC; STELLA and AL TARF for a loss; a Qatari pause. Yanbu: Saudi word on the 12/24 refinery claim.
 - 🟡 A breakdown of Iraq's $700 million (would meet the 25% view). The 12/24 blast inquiry.

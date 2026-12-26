@@ -574,3 +574,6 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-25T11:36:33-05:00	SIG-W-20261225-001	noted	WALTER	Correction of 20261224-019, built on KB-792; FALCON figures already on the corrected basis. Halt odds 14% and 19% unchanged.
 2026-12-25T22:23:28-05:00	SIG-W-20261225-003	acted	WALTER	Jubail moves no supply odds: FAL-08 75%, Basra 20%/6%, Fujairah 14% held; Saudi Red Sea port 45% held. New unscored Saudi Gulf loading line 3%/7%. VI-0177, VI-0178, KB-796..799.
 2026-12-25T22:23:28-05:00	SIG-W-20261225-005	acted	WALTER	Clash 25%, Basra 20%, US service member killed 4% held; claim meets the clash up-trigger, offset by time passed. Mine claim not rowed. KB-796, KB-799.
+2026-12-25T22:44:27-05:00	SIG-W-20261225-008	noted	WALTER	Built on KB-797; superseded by -011 for Saudi Arabia. Iraq direction UNKNOWN.
+2026-12-25T22:44:27-05:00	SIG-W-20261225-009	noted	WALTER	FALCON's own finding, returned; read already says four earlier hits. No change.
+2026-12-25T22:44:27-05:00	SIG-W-20261225-011	acted	WALTER	Read corrected by dated addendum; no odds move, each line checked against its definition. KB-800.
