@@ -1340,3 +1340,5 @@ date	desk	sig_id	referent	gate	doorbelled	disposition	yield_at_doorbell	drained	
 2026-12-25	CORAL	SIG-W-20261225-010	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents late evening 12/25 shows PROME, NEXUS, HORATIO and RED only; ROUTINE, Concord crest forecast 12/26 afternoon, no wake asked
 2026-12-25	FALCON	SIG-W-20261225-011	NONE	L1-UNKNOWN	NO	NA	NA	NA		no live FALCON window in ListAgents late evening 12/25; PROME checks FALCON read pre-open 12/28 (DOCKET line 1895) and asked for no wake
 2026-12-25	TERRY	SIG-W-20261225-011	NONE	L1-UNKNOWN	NO	NA	NA	NA		BOARD-only, no handoff; no live TERRY window in ListAgents late evening 12/25; PROME names BRENT read in TERRY Monday brief, no wake asked
+2026-12-26	FALCON	SIG-W-20261226-001	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 14:27Z 12/26 shows PROME only (Remote Control off); threat hour 15:00Z today; wake list sent to PROME
+2026-12-26	HAWK	SIG-W-20261226-002	NONE	L1-UNKNOWN	NO	NA	NA	NA		ListAgents 14:27Z 12/26 shows PROME only (Remote Control off); FAA window ends 02:00Z 12/27; wake list sent to PROME
