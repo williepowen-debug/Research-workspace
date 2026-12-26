@@ -29,3 +29,8 @@
 **Gaps closed:** Nebius (SEC list read: latest 6-K 2026-11-12). Bank OZK: one web search, nothing dated December; its own filings not opened.
 **Still open:** H.4.1 as of 12/23 not posted; Baghdad convoy UNKNOWN after three searches; UKMTO 270's ship has no confirmed name.
 **Site refusal, one request, not retried:** today.lorientlejour.com (403 to the browser-style name). To PROME.
+
+---
+# FALCON's reply, same session
+
+**Written:** 2026-12-26T03:26:43Z by `date`. FALCON's packet read whole. **Cards:** 20261225-008 (BRENT, PRIORITY, tracker conflict on December exports; three relay pages read), -009 (correction of WALTER's own 003, R1 row COR-20261225-02, banner on 003). FALCON held every supply odd.

@@ -20,6 +20,8 @@ word_count: 517
 dispatch_note: "PRIORITY: outside this week's Basra and Oman clusters; FALCON's 12/25 note found no ship hit that day. FALCON and BRENT heads read first (one-week trial)."
 event_window: "open"
 ---
+> ⚠️ **CORRECTED 2026-12-25 → `SIG-W-20261225-009`:** this hit is not a spread to new water. Four tankers were hit off Jubail and Khafji between October 16 and December 16. Direction: WEAKENS. UKMTO 270, Ras Isa and Kuwait facts hold.
+
 # Tanker hit 66 nautical miles northeast of Jubail on Dec 25 (UKMTO 270), crew safe; fuel ship struck at Ras Isa the same day; Kuwait says Dec 24 drones came from Iraq
 
 # A tanker was hit in the northern Gulf off Jubail on Dec 25, away from this week's Basra and Oman attacks

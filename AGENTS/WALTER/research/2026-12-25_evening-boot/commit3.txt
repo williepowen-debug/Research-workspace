@@ -1,0 +1,6 @@
+WALTER -> BRENT: December export trackers conflict; correction of 20261225-003 (Jubail)
+
+Cards 20261225-008 and -009, handoffs to BRENT, FALCON, HAWK; FALCON packet consumed.
+R1 row COR-20261225-02 and banner on 003.
+
+Co-Authored-By: Claude Opus 5.6 <noreply@anthropic.com>
