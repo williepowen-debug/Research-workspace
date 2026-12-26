@@ -1,20 +1,26 @@
 # HAWK STATUS
 
-**Updated:** December 24, 2026 (Thu; closeout 11:32 EST from `date`). Session on Will's launch and his word to work through the updates; Claude Code, Opus 5.6 (`claude-opus-5-6`); session id UNKNOWN. **No mark, band, gate or letter moved.**
+**Updated:** December 26, 2026 (Sat; 09:35 EST from `date`). PROME prome-8f7's launch (DOCKET line 1844, looked at early); Claude Code, Opus 5.6 (`claude-opus-5-6`). **No mark, band, gate or letter moved.**
 
-## December 24 (Thu): two summaries reconciled, fact table corrected, no mark moved (KB-679..688)
+## December 26 (Sat): Cuba looked at early, YELLOW held (KB-689..692)
 
-| Item | Read 12/24 |
-|---|---|
-| **US-China truce** | **Extended to 2027-07-10**: US 12/23, China's Commerce Ministry 12/24 (KB-680). Replaces the 1/10 deadline and the 7% lapse view. No implementing notices located, so the 1/9 to 1/10 instruments stand until they are; the chip bill is unsigned and is now the event to watch. TRADE-01 ORANGE held |
-| **Finland** | F/A-18s shot down an unmanned object 12/23 that crossed from Russia; wreck found 12/24, type and launcher unknown. No Article 4 request found. EURMIL ORANGE held; HAW-26 not met (KB-679) |
-| **US strikes on Iran** | Trump 'thinking', 'nothing urgent', with a January decision remark. No odds moved; FALCON owns them. Open January watch (KB-681) |
-| **Gulf** | Three tankers hit off Basra 12/23; one off Sohar 12/24, 3 injured and 2 missing. Iraq's Oil Ministry denies a stoppage; a Defence spokesman says a 'limited' effect, no volume. BRENT finds no second source for the 2.2 mb/d loading lead and carries no reduction (KB-688) |
-| **Russia** | No new refinery strike since 12/19; December refinery runs recovering, about 3.4 M bpd first half from 3.2 in November (Kpler, one relay; OSPREY) |
-| **Spare-capacity test (N6)** | **Not gradeable for November or December:** EIA's workbook refused (403). On EIA's data service the December forecast is 1.77 mb/d for April to June 2027 against anchors 2.38 and 2.35: still almost no spare capacity through March, little changed from October. Indicative only (KB-687) |
-| **Fact table** | 21 librarian asks ruled: 18 as proposed, 3 reworded, none declined; 283 field edits. Three rows remain past date by choice (KB-252, -343, -429) |
+| CUBA-01 trigger | Grade | Fact and source |
+|---|---|---|
+| (a) carrier or amphibious group, linked to Cuba | **NOT MET** | The ship filmed 12/24 about 12 km off northern Cuba is one expeditionary sea base. Every carrier and deployed amphibious group was elsewhere on 12/21 (TWZ tracker, read; USNI refused) |
+| (b) FAA security bar, or ordered embassy departure | **NOT MET** | FAA page dated 12/09, read 12/26: no Cuba bar. The reroute covers flights into South Florida. No US departure order found; State's page refused |
+| (c) public demand with a date | **NOT MET** | Trump 12/24, 'over the next couple of weeks we'll figure it out': his own window, to about 1/7, not a demand |
+| (d) US-Cuban fire | **NOT MET** | None found, search level |
+| RED | **NOT MET** | No strike, no announced order found |
 
-**FORWARD VIEW to 12/31 (unscored, unchanged from 12/22):** a stated stop of 24 hours or more in CRUDE loading at Basra about 8% (FALCON about 6%, BRENT about 7%, both to 12/29); IRAQ-01 to ORANGE about 6%. Expected instead: more ships hit, crude still loading, because every hit so far is on ships, not terminals. Alternative: owners refuse Basra or a terminal is hit. Mind-changers: a SOMO, ministry or Basra Oil Company volume; several days without a hit. Formal Article 4 request about 7% (HAW-26 stays registered at 10%). Cuba to 1/31: ORANGE about 30%, US strike about 12% (KB-677).
+- **Blind spot (question to Will through PROME, 12/26):** the row watches for a large fleet. A raid could be launched from this sea base, Florida and Guantanamo with no ORANGE trigger first, so YELLOW could go straight to RED.
+- **Unscored to 1/31:** ORANGE or higher about 35% (was 30%); US strike about 15% (was 12%); strike by 1/7 about 5%. Up on Trump's stated window and raid-type helicopters at sea near Cuba. Held down by officials saying not imminent, Rubio's reported caution, and no fleet. Next movers up: a dated demand, an embassy order, a Cuba airspace bar. Down: a deal, or the exercise ending with the ship gone.
+- **The FAA reroute** (ends 21:00 ET 12/26 unless extended) moves nothing either way: renewed since about 12/17, overlapping Trump's Mar-a-Lago stay to 1/3. It would matter if it outlasts that stay, or if a notice names Cuban airspace on security grounds: that is ORANGE (b).
+- **Cross-war:** both deployed carriers are in the Arabian Sea on Iran, so a carrier off Cuba means one leaving port in Norfolk or a thinner Gulf force (INFERRED).
+- **Oil:** no stated loss, but early-December Saudi loadings read lower on two trackers (KB-692).
+
+**FORWARD VIEW to 12/31 (unscored, held from 12/22):** a stated stop of 24 hours or more in crude loading at Basra about 8%; IRAQ-01 to ORANGE about 6%. Formal Article 4 request about 7% (HAW-26 stays registered at 10%).
+
+**December 24 header and block** (truce to 2027-07-10, Finland, N6 not gradeable; KB-679..688) rotated verbatim to `archive/STATUS_ROTATED_2026-12-26.md` § Block 1 (2578 B, crc32 3501527105).
 
 **December 22 block (HAW-22 NO-VERDICT, WQ-952 A, CUBA-01 installed, evening sweep; KB-665..678)** rotated verbatim to `archive/STATUS_ROTATED_2026-12-24.md` § Block 3 (3540 B, crc32 3267456908).
 
@@ -34,7 +40,7 @@
 
 ---
 
-**Standing sections** (decisions table, current read, trade line, dormant book, deferred), current read, war-risk, dormant and deferred lines updated 12/24; trade line stands as written 12/19:
+**Standing sections** (decisions table, current read, trade line, dormant book, deferred), current read, war-risk, dormant and deferred lines updated 12/24; trade line stands as written 12/19; 12/26 changes are named in their rows:
 
 ## Decisions and thresholds (top)
 
@@ -53,26 +59,26 @@
 | YUR-004 / WQ-622 | YUR-004 consumer read null (KB-487). WQ-622 combo logging live; logging is not scoring. |
 
 
-## Reconciliation, December 24 — current read (KB-630..688)
+## Reconciliation, December 26 — current read (KB-630..692)
 
 Owner-dated pointers; the November 29 and December 1 table rotated verbatim to `archive/STATUS_ROTATED_2026-12-15.md` § Block 3 (3528 B, crc32 2685645944).
 
 | Item | Read, dated in the owner column | Owner / limit |
 |---|---|---|
-| Russia | 5 / **4** / ⚪1 (C3 KILLED 11/27). C1 newest row Ilsky 12/19, leg A earliest 2027-01-02; C2 from Ust-Luga 12/11, earliest stand-down 2027-01-10; exports 3.83 M bpd (4-wk to 12/13); refinery runs about 3.4 M bpd first half of December, from 3.2 in November (Kpler, one relay, before Ryazan and Ilsky). First truce window open to 16:01 ET 12/25 | OSPREY 12/24 |
+| Russia | 5 / **4** / ⚪1 (C3 KILLED 11/27). C1 newest row Ilsky 12/19, leg A earliest 2027-01-02; C2 from Ust-Luga 12/11, earliest stand-down 2027-01-10; exports 3.83 M bpd (4-wk to 12/13); refinery runs about 3.4 M bpd first half of December, from 3.2 in November (Kpler, one relay, before Ryazan and Ilsky). First truce ended 16:01 ET 12/25; strikes on Kyiv resumed that evening (WALTER 12/26) | OSPREY 12/24 |
 | Gulf production | Rung NOT FIRED; FAL-08 NOT FIRED; B 1 / C 14 / D 85. Ghawar flaring episode ended (last elevated night 12/16); cause and crude effect UNKNOWN. Stated Saudi capacity reductions from April: 600 kbpd, not barrels to market | FALCON 12/24; BRENT 12/23 |
-| Gulf route and loading | Middle East oil shipments about 23 mb/d in early December, near pre-war (Kpler via FALCON); ship counts through Hormuz are lower and on other bases, never mixed with it. Census 7 losses, IMO 181 / 30 as at 24 Dec | FALCON 12/24, BRENT |
-| **Iraq loading** | Basrah loadings 3.2 mb/d in November; tankers hit 12/15, 12/16 and 12/20 to 12/23. Oil Ministry denies any export stop; no volume from anyone. The 2.2 mb/d lead stays one weak source; BRENT carries no reduction | Hulls FALCON 12/24; volumes BRENT 12/23; IRAQ-01 HAWK |
+| Gulf route and loading | Middle East oil shipments about 23 mb/d in early December, near pre-war (Kpler via FALCON); ship counts through Hormuz are lower and on other bases, never mixed with it. Census 7 losses, IMO 181 / 30 as at 24 Dec. Tankers hit off Khasab 12/24 and Jubail 12/25; some owners refuse Fujairah calls | FALCON 12/25, BRENT |
+| **Iraq loading** | Basrah loadings 3.2 mb/d in November; tankers hit 12/15, 12/16 and 12/20 to 12/23. Oil Ministry denies any export stop; no volume from anyone. December level UNKNOWN: trackers conflict (Vortexa 2.69, a Kpler relay 3.78) | Hulls FALCON 12/24; volumes BRENT 12/25; IRAQ-01 HAWK |
 | Saudi Red Sea | Jazan port and refinery hit 11/25 to 11/26 (confirmed); Houthi claims of 12/12, 12/15 and 12/18 on pipeline, refinery and gas sites unconfirmed; LILAC struck at the southern exit 12/16, not sunk (FALCON 12/20), attacker not established; no stated Yanbu loading loss | FALCON |
-| Saudi supply | November UP on OPEC's independent output estimate and on supply to market; DOWN on Saudi's own production figure, EIA and Bloomberg | BRENT (KB-630) |
+| Saudi supply | **Early December loadings LOWER: about 5.18 mb/d against 6.36 in November (Kpler's own page), cause not established; month UNKNOWN (BRENT 12/25).** November UP on OPEC's independent output estimate and on supply to market; DOWN on Saudi's own production figure, EIA and Bloomberg | BRENT (KB-630) |
 | Odds | Read ORACLE's brief; none carried here | ORACLE |
-| NATO edge | No Article 4 request found (12/24, search level); UNRESOLVED at primary (presidency.ro is a bot challenge, mae.ro 503). Finland shot down an unmanned object 12/23, origin unknown (KB-679); Romania's president names Russia for the 12/18 Sulina strikes (KB-660) | HAWK; EURMIL ORANGE held |
+| NATO edge | No Article 4 request found (12/24, search level); UNRESOLVED at primary (presidency.ro is a bot challenge, mae.ro 503). Finland calls the object downed 12/23 'highly likely' a Russian cruise missile (headline level, KB-690); Romania's president names Russia for the 12/18 Sulina strikes (KB-660) | HAWK; EURMIL ORANGE held |
 
-**Double-count check:** current text in `domain/energy-strikes/CROSS_WAR_SUMMARY.md` (12/24 pass).
+**Double-count check:** current text in `domain/energy-strikes/CROSS_WAR_SUMMARY.md` (12/26 pass).
 
-**Combined oil-risk read (12/24):** no measured net crude loss in either war; the lead that Iraqi loadings are down is unconfirmed (BRENT 12/23). Russia's loss is refining capacity; the Gulf's is route, waiting areas and cost. **The price now carries a risk premium: BRENT reads the 12/16 to 12/18 rise as tanker hits with no barrel lost.** Insurer willingness is measured on one leg only (Hormuz, about 7%): cover is dearer but still sold.
+**Combined oil-risk read (12/26):** no stated crude loss in either war; Saudi loadings read lower in early December, cause and full month UNKNOWN; Iraq's direction UNKNOWN (BRENT 12/25). Russia's loss is refining capacity; the Gulf's is route, waiting areas and cost. **The price now carries a risk premium: BRENT reads the 12/16 to 12/18 rise as tanker hits with no barrel lost.** Insurer willingness is measured on one leg only (Hormuz, about 7%): cover is dearer but still sold.
 
-**War-risk aggregate (12/24 pass):** Hormuz about 7% (12/18), FRESH to 12/29 (FALCON), and older than the Basra and Sohar hits. Southern Red Sea and Yanbu 91 days old, Bab 154, Black Sea 76 / 79: all STALE or CANNOT-FIRE. Matched ratio UNKNOWN: never divide the fresh leg by a stale one.
+**War-risk aggregate (12/26 pass):** Hormuz about 7% (12/18), FRESH to 12/29 (FALCON), and older than the Basra, Sohar and Jubail hits. Southern Red Sea and Yanbu 93 days old, Bab 156, Black Sea 78 / 81: all STALE or CANNOT-FIRE. Matched ratio UNKNOWN: never divide the fresh leg by a stale one.
 
 **What would falsify the decoupling read next:** (1) a Saudi ministry, Aramco or SPA statement of capacity offline at a production or processing site (FALCON's D 85→92 rung, FAL-08); Ghawar heat is a cue to look, not a fire. (2) A stated Yanbu loading stop, or Ras Tanura's halt confirmed and lasting while Hormuz runs at about a third of pre-war. (3) Dated Brent re-opening a premium over the front future (BRENT's). (4) A dated Gulf hull quote stepping up with no price response (K1). (5) December agency prints showing Saudi November supply falling back: **GRADED 12/15, NOT MET** (KB-630): OPEC's independent output estimate and Saudi's supply-to-market figure both rose, no cause on record. The condition is spent: it named the November prints only. No successor is registered; December's figures (about 14 January) are read under (1), a stated loss. **Iraq is not on this list (KB-645): a stated multi-day Basra stop would break the reading in plain words, and I would say so.**
 
@@ -91,13 +97,15 @@ Marks (re-swept 12/08: VEN, TWN, CODIF; FININFRA moved 12/19, WQ-930): VEN GREEN
 
 ## Deferred, with why
 
-- **N6 grade for November and December 2026:** needs a readable EIA workbook, or a ruling that the data service is an acceptable basis (KB-687). January forecast due about 1/12.
+- **N6 grade for November and December 2026:** ruled 12/24 (WILL_QUEUE 981, KB-691): BRENT supplies the number after one check against the workbook Will downloads (986). If OPEC's full level is now 2.35, the 2.38 anchor cannot be reached and the test goes back to Will. January forecast due about 1/12.
 - **Catalyst residuals:** Qatar seller notice; Canada annex count (TIFF) and Gazette dates; HAW01/04/05 provenance; EU legal annex (EUR-Lex refuses automated access); equipment stocks; Article 4/5 primaries; SOMO November export report (site 403); four November incursion rows (13, 14, 16, 23 Nov) owed by 12/30; Syria/Russia base transition still UNKNOWN (KB-579, next look 1/30).
 - **Other carried debt:** VEN posture; CPC durability; GL135; a working CIT opinions route; FALSIFICATION and CROSS_WAR_SUMMARY rotations DONE 12/01 (verbatim to `archive/`, KB-577); INCURSIONS Finnish rows (known gap) and its 2026-09-18 coverage mark.
 
 ## BOTTOM LINE
 
-**December 24:** the oil read is unchanged: more ships are being hit and cover costs more, but no crude is measured lost in either war, and the one lead that Iraqi loadings had fallen has not been confirmed. What changed since December 22: the US-China truce now runs to July 10, 2027; Russian refining is recovering while Gulf shipping risk rises; Finland shot down an unidentified object from Russia. Known unknown: the spare-capacity test could not be graded because EIA's site refused. Single most important watch: a stated loading stop at Basra, Yanbu or Ras Tanura.
+**December 26:** Cuba stays at YELLOW. A US sea base with raid-type helicopters is closer than before and Trump has given himself until about January 7, but no carrier or amphibious group, airspace bar, embassy order, dated demand or shot was found. I put a US strike by January 31 at about 15%. Known unknown: the Navy's, Southern Command's and State's own pages refuse this machine, and the row could miss a raid mounted without a fleet. On oil, no loss is stated in either war, but Saudi loadings read lower in early December and nobody has established why. Single most important watch: a dated US demand on Havana or an order to embassy staff to leave.
+
+**December 24 bottom line** rotated verbatim to `archive/STATUS_ROTATED_2026-12-26.md` § Block 2 (573 B, crc32 770920767).
 
 **December 22 and 21 bottom lines** rotated verbatim to `archive/STATUS_ROTATED_2026-12-24.md` § Block 6 (1268 B, crc32 2859460084).
 

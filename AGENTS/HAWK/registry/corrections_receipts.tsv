@@ -61,3 +61,6 @@ receipt_date	correction_id	action	note
 2026-12-16T16:58Z	COR-20261215-36	NO-OP	scope=HAWK carried no CVE number or patch date, only that no bank victim is named, which stands; 
 2026-12-21T14:32Z	COR-20261220-19	APPLIED	artifact=AGENTS/HAWK/workbook/KB.tsv#KB-HAWK-661; validation_ref=AGENTS/HAWK/domain/energy-strikes/CROSS_WAR_SUMMARY.md#owner-pass-2026-12-21; 
 2026-12-21T14:32Z	COR-20261220-26	NO-OP	scope=HAWK carries no imo.org stop claim and its IMO figures are FALCON's own reads; 
+2026-12-26T14:35Z	COR-20261225-02	APPLIED	artifact=AGENTS/HAWK/domain/energy-strikes/CROSS_WAR_SUMMARY.md#owner-pass-2026-12-26; validation_ref=AGENTS/HAWK/workbook/KB.tsv#KB-HAWK-692; 
+2026-12-26T14:35Z	COR-20261225-03	APPLIED	artifact=AGENTS/HAWK/workbook/KB.tsv#KB-HAWK-692; validation_ref=AGENTS/HAWK/domain/energy-strikes/CROSS_WAR_SUMMARY.md#owner-pass-2026-12-26; 
+2026-12-26T14:36Z	COR-20261225-01	NO-OP	scope=HAWK carried no 6 to 4 mb/d transfer figure in STATUS or brief or KB or aggregates before the correction; 

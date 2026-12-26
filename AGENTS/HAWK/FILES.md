@@ -152,3 +152,5 @@ December 15 session (reconciled against the tree 12/15): `archive/STATUS_ROTATED
 December 22 session: `research/2026-12-22_HAW-22_GRADE.md` (HAW-22 NO-VERDICT grade record) and `archive/STATUS_ROTATED_2026-12-22.md` (December 19 ruling-install block).
 
 December 22 addition (dated proposals class): `proposals/2026-12-22_CUBA-01_DRAFT.md` holds draft warning levels for a Cuba row; APPROVED by Will and INSTALLED 2026-12-22 as VX-HAWK-CUBA-01 (VX now 12 rows). `archive/WAR_RISK_PASSES_ROTATED_2026-12-22.md`: rotated war-risk passes of 12/04 to 12/08, historical.
+
+December 26 session: `archive/STATUS_ROTATED_2026-12-26.md` (the 12/24 STATUS header, block and bottom line moved verbatim; historical, never cite as current). Existing archived-STATUS class.

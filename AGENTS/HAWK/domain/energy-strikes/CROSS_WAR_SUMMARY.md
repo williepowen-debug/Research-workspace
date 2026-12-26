@@ -1,5 +1,12 @@
 # Cross-war energy-strike aggregate — HAWK, derived
 
+**Owner pass applied: 2026-12-26 09:35 EST (`date` at the edit), HAWK on PROME prome-8f7's launch.** Read as diffs since HAWK's 12/24 record: FALCON VESSELS (12/25 22:23 EST, +VI-0175 to VI-0178), brief (12/24 17:01 EST) and Jubail read (12/25); BRENT brief (12/25 lines on December exports). OSPREY unchanged since 12/24.
+
+- **Russia (OSPREY 12/24):** 5 / 4 / ⚪1 unchanged. The first truce ended 16:01 ET 12/25 and strikes on Kyiv resumed about an hour later (WALTER card 20261226-003); any refinery or port hit after it is OSPREY's to row.
+- **Gulf (FALCON 12/24 to 12/25):** B 1 / C 14 / D 85 HELD; losses 7. New: UKMTO 269 off Khasab, GOLDEN EAGLE off Basra (relayed), UKMTO 270 off Jubail (the fifth hit in that water since 10/16, not a spread), Ras Isa (candidate). Some owners refuse Fujairah calls (Lloyd's List summary, no names).
+- **Reconciliation delta:** **no STATED crude loss in either war, but early-December Saudi loadings read lower on two trackers:** Kpler's own page about 5.18 mb/d against 6.36 in November, Vortexa by relay down 0.79. Cause not established; BRENT carries Saudi Arabia and Iraq UNKNOWN for the month. This replaces the plain 'no measured loss' wording. Baghdad: a hit on the US embassy would raise the odds of US strikes in Iraq, and FALCON links the militia standoff to the tanker attacks off Basra.
+- **Double-count check:** Kpler and Vortexa measure the same Saudi barrels: one fall, not two, never summed. A Ras Tanura fall partly offset at Yanbu is a reroute for that part. The 6 to 4 mb/d fall in Gulf of Oman transfers was earlier in December and had bounced back by 12/19: not a loss and not carried. Shafaq's unnamed ship of 12/24 is probably GOLDEN EAGLE: one row.
+
 **Owner pass applied: 2026-12-24 11:31 EST (`date` at the edit), HAWK on Will's word.** Read as diffs since HAWK's 12/22 22:34 record: OSPREY STRIKES (one header correction, no new row) and brief (12/24 08:11 ET); FALCON VESSELS (12/24 08:08 EST) and brief (08:09 EST), STRIKES unchanged; BRENT brief (12/23 14:45 EST).
 
 - **Russia (OSPREY 12/24):** 5 / 4 / ⚪1 unchanged. No new refinery strike since Ilsky 12/19; C1 leg A earliest 2027-01-02, C2 earliest stand-down 2027-01-10. December refinery runs are recovering: Kpler about 3.4 M bpd in the first half from 3.2 in November (one relay, before the Ryazan and Ilsky hits). Crude exports 3.83 M bpd (4 weeks to 12/13). First truce window open to 16:01 ET 12/25; both sides report breaches.
