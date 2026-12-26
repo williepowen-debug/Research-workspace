@@ -105,3 +105,7 @@ DAEDALUS PR#5 flagged `STATUS.md` at **253 lines** against a 250-line cap (YEY-0
 ## FAL-15 (2026-12-22) — **A PRECEDENT IS A CLAIM ABOUT THE STATE BEFORE THE EVENT, AND A HEADLINE NEVER GIVES THAT**
 
 I told Will that in March "Iraq closed its oil ports after two tankers were hit", from headlines, and built a question on it. The terminals had already ceased exporting by 3/9 because Hormuz had closed; the hits came 3/11 to 3/12. "After" was true and the cause was wrong. **Rule:** before citing "last time X led to Y", find the level of Y on the day BEFORE X. **Corollary:** IMF PortWatch is blind at Basrah Oil Terminal too (port2479: normal in January and February, near zero in November against over 3 mb/d on Kpler). A zero there is never a halt. KB-771, KB-772.
+
+## FAL-16 (2026-12-26) — **"I NET THEM TO ZERO" HID A PUSH I HAD NOT CHECKED**
+
+On 12/25 I held Basra at 20% by netting one push up against "three days with no confirmed stop". Energy Intelligence had reported on 12/24 that Basrah Oil Terminal loadings "appear to have stalled". My searches had covered ministries, wires and Iraqi outlets, not the energy trade press. **Rule:** write each push with its size and its evidence; a push that rests on "nothing found" needs a dated search of the trade press (Energy Intelligence, Argus, Lloyd's List, Kpler, Vortexa) before it earns any points down. KB-803.

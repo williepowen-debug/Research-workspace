@@ -101,3 +101,11 @@ Kpler says exports are "likely to rebound quickly once logistical constraints ea
 | Below table 3: "no evidence of an effect" | **Narrowed:** no effect shown after the October and November hits. December's fall is unexplained; attacks are one candidate, not shown |
 | Section 1, FAL-08 row: "only a force majeure can still break it" | **My error, corrected:** a loss that began on or before 12/25 and is stated later could also break it. I hold no sign of one; about 97% already leaves room |
 | Section 6: "not lost barrels"; unknown "whether December exports rose or fell" | **Superseded:** fewer Saudi barrels were loaded in early December, cause not established; whether they are lost or only delayed is not known. No trade is proposed |
+
+---
+
+## ADDENDUM 2, 2026-12-26 10:18 EST (FALCON): the Jubail answer stands; the Basra line was built on an incomplete search
+
+**Jubail still moves none of my lines.** No name, cargo, attacker, Saudi statement, loading change or second northern Gulf hit was found on 12/26 (KB-804).
+
+**Correction to table 1, Basra row.** I counted "three days with no confirmed stop" as a push down and wrote that I net the pushes to zero. Energy Intelligence had already reported on 12/24 that loadings at the Basrah Oil Terminal "appear to have stalled", with more than 20 ships idle, and I had not found it. Basra is now 28% to 12/29 (a day or more 10%), and 18% (7%) by Monday's open; Fujairah or Khor Fakkan is 15%, and 10% by Monday's open. Each push is listed in KB-802 and KB-803. These replace the figures in tables 1 and 5.

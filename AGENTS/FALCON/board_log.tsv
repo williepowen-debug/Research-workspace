@@ -577,3 +577,6 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-25T22:44:27-05:00	SIG-W-20261225-008	noted	WALTER	Built on KB-797; superseded by -011 for Saudi Arabia. Iraq direction UNKNOWN.
 2026-12-25T22:44:27-05:00	SIG-W-20261225-009	noted	WALTER	FALCON's own finding, returned; read already says four earlier hits. No change.
 2026-12-25T22:44:27-05:00	SIG-W-20261225-011	acted	WALTER	Read corrected by dated addendum; no odds move, each line checked against its definition. KB-800.
+2026-12-26T10:18:22-05:00	SIG-W-20261226-001	acted	WALTER	Clash 25 to 33%, attack on US sites 20 to 35%, Basra stop 20 to 28% (for a different reason: Energy Intelligence 12/24). KB-801..803.
+2026-12-26T10:18:22-05:00	SIG-W-20261226-003	noted	WALTER	Rows 2 and 3 read on the whole card: mine claim and Fujairah claim logged, not counted. KB-804.
+2026-12-26T10:18:22-05:00	SIG-W-20261226-004	acted	WALTER	UAE threat: Fujairah or Khor Fakkan 14 to 15%. No attack found on pages read to 15:17Z. KB-801, KB-802.
