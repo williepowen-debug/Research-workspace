@@ -139,3 +139,19 @@ b. Clauses 17.06 and 17.07 move as written. Read together they leave open whethe
 c. Clause 19.02 carries a dated remark (51 rows appended without a flag). It moves as written.
 d. The reading of "the November notes" above is PROME's.
 e. Part B's split of the review tally is by the stated rule; the entries are not listed one by one here.
+
+## Plan read (one blind read, Sonnet, ended about 22:24 ET 2026-12-25): FIVE FAILS, NOT YET FIXED. DO NOT EXECUTE THIS PLAN AS WRITTEN
+
+Recorded 2026-12-25 22:26 ET (`date`). Ledger, whole: `PROME/proposals/2026-12-25_now-page-rules-PLAN-READ-LEDGER.md`. Score 17 of 30 claims sound, 8 weak, 5 fail. Q1 NO, Q2 YES. **What held:** all seven COMES OFF clauses stand, whole, at the places this plan names, so none would be lost that way today; ten of ten pointers tested resolve.
+
+**The five fails, in the reader's terms. Each is repaired IN THIS RECORD at the start of the edit sitting (`PROME/DOCKET.tsv` line 1894), before any edit to the page, `PROME/STATUS.md` or `USER.md`. None was repaired on 12/25: two correction rounds that day had tripped the late-session rule.**
+
+| # | Fail | What the repair must do |
+|---|---|---|
+| 1 | Clause 17.01 loses its lead-in "LIMITS IN FORCE (they do not end with the session)." at the destination, and the receiving section is headed "standing, binding this session", so the moved limits could read as this-session only | Carry the lead-in to the destination word for word |
+| 2 | The new block's heading says "Will's words are named in each"; several moved lines name no word of his and are PROME's own conduct | Change the heading so it does not attribute PROME's lines to Will |
+| 3 | Part B rotates "Next, in order", item 1 as a finished closeout, but that item still carries two unresolved points (whether the session token printed on 12/23 expired; WALTER's window, which is Will's to close) | Give each point a home, or keep it on the page, before the item rotates |
+| 4 | Part B's keep-rule for the review tally would rotate entries that are limits: "the 939 charter text, two of three, none further (Will)", the "two of two" entries, and "the refresh on line 1760 is that episode's last read" | List the tally entry by entry with a disposition for each (declared weak point e); every entry that states a cap or a word of Will's stays |
+| 5 | Invariant 4 ("every clause that leaves the page is in the archive block") disagrees with the plan's table, which archives only the clauses that come off or retire | Make the two agree |
+
+The eight weak items and the reader's counterexamples are in the ledger and go into a declared-residue block when the fails are repaired. Reads so far on this record: 1 (this plan read). The result read follows the edit sitting.
