@@ -572,3 +572,5 @@ timestamp_read	signal_id	disposition	source	notes
 2026-12-24T16:44:00-05:00	SIG-W-20261224-018	acted	WALTER	Not the deadly clash: no source says Iraqi forces fought them. Clash odds 15% to about 20%; convoy 65% and Basra 20% / 6% held (KB-791).
 2026-12-24T16:44:00-05:00	SIG-W-20261224-019	acted	WALTER	Owner-withdrawing words met by the letter, weakly, nobody named. Fujairah or Khor Fakkan halt 12% to about 14%, any of four about 19%. The 6 to 4 mb/d fall is from earlier in December and had bounced back by 12/18 (KB-792).
 2026-12-25T11:36:33-05:00	SIG-W-20261225-001	noted	WALTER	Correction of 20261224-019, built on KB-792; FALCON figures already on the corrected basis. Halt odds 14% and 19% unchanged.
+2026-12-25T22:23:28-05:00	SIG-W-20261225-003	acted	WALTER	Jubail moves no supply odds: FAL-08 75%, Basra 20%/6%, Fujairah 14% held; Saudi Red Sea port 45% held. New unscored Saudi Gulf loading line 3%/7%. VI-0177, VI-0178, KB-796..799.
+2026-12-25T22:23:28-05:00	SIG-W-20261225-005	acted	WALTER	Clash 25%, Basra 20%, US service member killed 4% held; claim meets the clash up-trigger, offset by time passed. Mine claim not rowed. KB-796, KB-799.
