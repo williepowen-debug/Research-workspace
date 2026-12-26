@@ -1,31 +1,53 @@
 {
   "kind": "marked",
-  "checked_at": "2026-12-25T22:58:22Z",
-  "items": 6,
+  "checked_at": "2026-12-26T14:30:34Z",
+  "items": 10,
   "scan": {
-    "checked_at": "2026-12-25T22:53:09Z",
-    "head_checked_at": "2026-12-25T22:53:08Z",
+    "checked_at": "2026-12-26T14:25:24Z",
+    "head_checked_at": "2026-12-26T14:25:24Z",
     "head_checked_this_run": true,
     "incomplete": false,
     "attempts": 3
   },
   "review_recorded": true,
   "read_counts": {
-    "partly_read": 3,
-    "fully_read": 3
+    "fully_read": 8,
+    "partly_read": 2
   },
   "dispositions": {
-    "NO-ACTION": 3,
-    "FOLD": 3
+    "NO-ACTION": 2,
+    "FOLD": 1,
+    "DISPATCH": 6,
+    "DUP": 1
   },
   "follow_ups": [
     {
-      "id": "2136419698929520965",
-      "ref": "BOARD/SIG-W-20261225-004-Small-items-Dec-25-evening-Japan-bond-plan-final-long-bond-sales-unchanged-Tokyo-inflation-3.1pct-Vanke-mall-unit-buyer-talks-Pallas-Capital-suspends-withdrawals-Nebius-Israel.md"
+      "id": "2136550556600856927",
+      "ref": "BOARD/SIG-W-20261226-003-Small-items-Dec-26-morning-Kyiv-power-plant-hit-after-truce-ends-Iran-claims-four-tankers-hit-mines-Ecuador-Esmeraldas-refinery-shut-X-Phoenix-foreclosure-WhiteFiber-200M.md"
     },
     {
-      "id": "2136196433393168831",
-      "ref": "BOARD/SIG-W-20261225-004-Small-items-Dec-25-evening-Japan-bond-plan-final-long-bond-sales-unchanged-Tokyo-inflation-3.1pct-Vanke-mall-unit-buyer-talks-Pallas-Capital-suspends-withdrawals-Nebius-Israel.md"
+      "id": "2136609142748205226",
+      "ref": "BOARD/SIG-W-20261226-002-Cuba-US-special-operations-ship-filmed-7-miles-off-coast-Dec-24-tankers-to-Florida-Miami-reroute-likely-Mar-a-Lago-no-order-or-strike-HAWK.md"
+    },
+    {
+      "id": "2136630677772902534",
+      "ref": "BOARD/SIG-W-20261226-002-Cuba-US-special-operations-ship-filmed-7-miles-off-coast-Dec-24-tankers-to-Florida-Miami-reroute-likely-Mar-a-Lago-no-order-or-strike-HAWK.md"
+    },
+    {
+      "id": "2136633129691419126",
+      "ref": "BOARD/SIG-W-20261226-002-Cuba-US-special-operations-ship-filmed-7-miles-off-coast-Dec-24-tankers-to-Florida-Miami-reroute-likely-Mar-a-Lago-no-order-or-strike-HAWK.md"
+    },
+    {
+      "id": "2136622139864224243",
+      "ref": "BOARD/SIG-W-20261226-002-Cuba-US-special-operations-ship-filmed-7-miles-off-coast-Dec-24-tankers-to-Florida-Miami-reroute-likely-Mar-a-Lago-no-order-or-strike-HAWK.md"
+    },
+    {
+      "id": "2136571560794505624",
+      "ref": "BOARD/SIG-W-20261226-002-Cuba-US-special-operations-ship-filmed-7-miles-off-coast-Dec-24-tankers-to-Florida-Miami-reroute-likely-Mar-a-Lago-no-order-or-strike-HAWK.md"
+    },
+    {
+      "id": "2136625564333023669",
+      "ref": "BOARD/SIG-W-20261226-002-Cuba-US-special-operations-ship-filmed-7-miles-off-coast-Dec-24-tankers-to-Florida-Miami-reroute-likely-Mar-a-Lago-no-order-or-strike-HAWK.md"
     }
   ],
   "requests": []

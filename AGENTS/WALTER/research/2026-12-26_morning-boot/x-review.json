@@ -1,0 +1,77 @@
+{
+ "schema": 2,
+ "staged_at": 1798295125.3460495,
+ "items": [
+  {
+   "id": "2136529407447802077",
+   "disposition": "NO-ACTION",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2136550556600856927",
+   "disposition": "FOLD",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261226-003-Small-items-Dec-26-morning-Kyiv-power-plant-hit-after-truce-ends-Iran-claims-four-tankers-hit-mines-Ecuador-Esmeraldas-refinery-shut-X-Phoenix-foreclosure-WhiteFiber-200M.md",
+   "ask_user": null
+  },
+  {
+   "id": "2136609142748205226",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261226-002-Cuba-US-special-operations-ship-filmed-7-miles-off-coast-Dec-24-tankers-to-Florida-Miami-reroute-likely-Mar-a-Lago-no-order-or-strike-HAWK.md",
+   "ask_user": null
+  },
+  {
+   "id": "2136630677772902534",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261226-002-Cuba-US-special-operations-ship-filmed-7-miles-off-coast-Dec-24-tankers-to-Florida-Miami-reroute-likely-Mar-a-Lago-no-order-or-strike-HAWK.md",
+   "ask_user": null
+  },
+  {
+   "id": "2136633129691419126",
+   "disposition": "DISPATCH",
+   "read_state": "partly_read",
+   "follow_up": "BOARD/SIG-W-20261226-002-Cuba-US-special-operations-ship-filmed-7-miles-off-coast-Dec-24-tankers-to-Florida-Miami-reroute-likely-Mar-a-Lago-no-order-or-strike-HAWK.md",
+   "ask_user": null
+  },
+  {
+   "id": "2136622139864224243",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261226-002-Cuba-US-special-operations-ship-filmed-7-miles-off-coast-Dec-24-tankers-to-Florida-Miami-reroute-likely-Mar-a-Lago-no-order-or-strike-HAWK.md",
+   "ask_user": null
+  },
+  {
+   "id": "2136571560794505624",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261226-002-Cuba-US-special-operations-ship-filmed-7-miles-off-coast-Dec-24-tankers-to-Florida-Miami-reroute-likely-Mar-a-Lago-no-order-or-strike-HAWK.md",
+   "ask_user": null
+  },
+  {
+   "id": "2136488847928078785",
+   "disposition": "DUP",
+   "read_state": "fully_read",
+   "follow_up": null,
+   "ask_user": null
+  },
+  {
+   "id": "2136625564333023669",
+   "disposition": "DISPATCH",
+   "read_state": "fully_read",
+   "follow_up": "BOARD/SIG-W-20261226-002-Cuba-US-special-operations-ship-filmed-7-miles-off-coast-Dec-24-tankers-to-Florida-Miami-reroute-likely-Mar-a-Lago-no-order-or-strike-HAWK.md",
+   "ask_user": null
+  },
+  {
+   "id": "2136528670713926020",
+   "disposition": "NO-ACTION",
+   "read_state": "partly_read",
+   "follow_up": null,
+   "ask_user": null
+  }
+ ],
+ "stage_id": "a86a55a083b24499b2f022c60706df26"
+}

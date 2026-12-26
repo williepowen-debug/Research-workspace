@@ -3093,6 +3093,24 @@
         "2026-12-25"
       ],
       "closed": "2026-12-25T22:57:07Z"
+    },
+    "gpu:27e6712a1a83": {
+      "title": "Did the New US Chip Rule Make GPU Rental Cheaper? - Howl.link",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: GPU rental blog",
+      "days": [
+        "2026-12-26"
+      ],
+      "closed": "2026-12-26T14:30:34Z"
+    },
+    "gpu:178edf3dd95d": {
+      "title": "Sundar Pichai and Mark Zuckerberg Are Spending $125 Billion. Broadcom Is Collecting a Big Share of It - 24/7 Wall St.",
+      "disposition": "NOTE",
+      "ref": "TITLE ONLY; source not reviewed: Broadcom capex commentary",
+      "days": [
+        "2026-12-26"
+      ],
+      "closed": "2026-12-26T14:30:35Z"
     }
   }
 }
