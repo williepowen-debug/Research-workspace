@@ -68,7 +68,7 @@ Choice B is the same three names under `"deny"` in place of `"ask"`.
 
 ## Reviews
 
-Two-read class under `PROME/CLAUDE.md` § Session Process Controls, Review budget (the edit changes a permission): ONE blind read of this record before the edit, ONE of the result after. Reads so far: 2 (the plan read and the result read below). No third read: the result read's two fails were claims stated too widely, and narrowing them changed no rule.
+Two-read class under `PROME/CLAUDE.md` § Session Process Controls, Review budget (the edit changes a permission): ONE blind read of this record before the edit, ONE of the result after. Reads so far: 3 of 3, the ceiling (the plan read, the result read, and a third read bounded to the Addendum, taken because this file had had two correction passes). No further read without Will's named word.
 
 ## Plan read (one blind read, Sonnet, ended about 21:42 ET 2026-12-25) and what was done with it
 
@@ -102,8 +102,8 @@ Ledger: `/tmp/claude-1000/s/556733711611/scratchpad/coldread_wq992_plan.md` (ses
 
 | Open | State |
 |---|---|
-| A session started with the skip-permissions flag, which is how PROME and its desks run | NOT TESTED after a fresh start. PROME's own call at 21:44:19 showed no prompt, and two readings fit: the running session had not re-read the file, or that mode ignores an ask rule. The documentation as the helper read it says an ask rule holds in that mode. No bypass flag was used in a trial (it needs Will's word). Settled at PROME's next start: one Reply call with a made-up identifier must stop at a prompt on Will's screen. If the identifier message comes back instead, the rule is not applied in that mode, Will is told, and the fallback is "deny" on his word |
-| A helper launched by the Agent tool from a restarted PROME | NOT TESTED. The fresh process above stands in for "a helper" only as a separate process. Tested at the same next start |
+| A session started with the skip-permissions flag, which is how PROME and its desks run | **PARTLY SUPERSEDED the same evening (PROME's running session was tested; a freshly started one was not): see the Addendum.** As first written: NOT TESTED after a fresh start. PROME's own call at 21:44:19 showed no prompt, and two readings fit: the running session had not re-read the file, or that mode ignores an ask rule. The documentation as the helper read it says an ask rule holds in that mode. No bypass flag was used in a trial (it needs Will's word). Settled at PROME's next start: one Reply call with a made-up identifier must stop at a prompt on Will's screen. If the identifier message comes back instead, the rule is not applied in that mode, Will is told, and the fallback is "deny" on his word |
+| A helper launched by the Agent tool from a restarted PROME | **PARTLY SUPERSEDED the same evening (a helper launched from the running session was tested; one from a restarted PROME was not): see the Addendum.** As written: NOT TESTED. The fresh process above stands in for "a helper" only as a separate process. Tested at the same next start |
 | Send and Forward | Established by the exact names in the list and by the Reply test of the same list. No live call was made on either |
 | Windows already open (RED, NEXUS, HORATIO, WALTER) | They started before the edit. Treated as not covered until restarted |
 | The desktop; the Claude Code on the Windows side of this laptop; the paths in residue item 6 | Unchanged. Not covered |
@@ -123,3 +123,41 @@ Ledger: `/tmp/claude-1000/s/556733711611/scratchpad/coldread_wq992_result.md` (s
 3. The exact flags of the two headless runs are recorded in this file and in the launch log only; the run outputs do not hold the command line. The reader confirmed from the run transcripts the default permission mode, the working folder and the tools called.
 4. "The descriptions load" (conditions 3 and 6) is PROME's observation; no artifact holds it.
 5. Two more paths by which a send could run unasked, NOT closed: (a) a shell command in any session that reads the stored sign-in and calls the mail connection directly, naming no mail tool, so the rule is never consulted (whether the connection would accept that is UNKNOWN; a deliberate act, not an accident); (b) work a local session launches that runs off this machine with mail attached (a cloud routine, a remote or web session), which never reads this file (whether this account's cloud runs can reach mail is UNKNOWN).
+
+## Addendum (2026-12-25 22:09 ET, `date`): Will's account, the wait times, and the helper test
+
+**Will, in PROME's chat, prompt-hook clock 21:56 ET 12/25, verbatim, the whole message:** "yes it asked me for permission yes.  I said yes". He was answering PROME's question whether any prompt appeared on his screen at 21:28 or 21:44 ET. His words do not say which.
+
+**How long each call waited** (PROME's session transcript, `~/.claude/projects/-home-willi-Research-workspace-PROME/f34ab698-fbf4-450b-9c66-45fb451dde0e.jsonl`: the time of each tool call against the time of its result):
+
+| Call | Asked (ET) | Returned (ET) | Waited | Came back with |
+|---|---|---|---|---|
+| Reply, `probe-991-does-not-exist`, BEFORE the rule | 21:28:11 | 21:28:14 | 2.5 s | the identifier message |
+| The edit of the settings file | 21:44:09 | 21:44:09 | 0.2 s | file updated |
+| Reply, `probe-992-does-not-exist`, AFTER the rule | 21:44:19 | 21:48:45 | 266.2 s | the identifier message |
+
+**The helper test (condition 2).** One general-purpose helper on Sonnet, launched by the Agent tool at about 21:57 ET from PROME's running session, after PROME told Will in chat that a prompt was coming and asked him to decline it. It loaded the Reply tool by search and made ONE call with `probe-992-helper-does-not-exist`. Its own clock before and after the call: 21:57:38 and 22:08:16. What came back, verbatim: "Permission for this tool use was denied. The tool use was rejected (eg. if it was a file edit, the new_string was NOT written to the file). The user declined it." It reported no other call besides its two clock commands and the tool search.
+
+**PROME's grades, with their basis (made after the result read; the third read at the end of this file covered this section):**
+
+| Condition | Grade | Basis, and what is NOT shown |
+|---|---|---|
+| 1. PROME's own call stops at a prompt on Will's screen before any identifier message | MET in PROME's running session, which was started with the skip-permissions flag | The call after the rule waited 266.2 s where the call before it waited 2.5 s, and Will says he was asked and said yes. Because he approved, the call went on and the identifier check then refused the made-up identifier. The session picked the rule up within about ten seconds of the edit, with no restart. NOT observed: a session freshly started with that flag (same file, same mode; PROME's inference that it behaves the same) |
+| 2. A helper's call stops too | MET for one helper launched by the Agent tool | The call waited from 21:57:38 to 22:08:16 and came back declined; it did not run. A helper WAITS for his answer; it is not refused automatically. NOT tested: a helper of the `desk` type, a helper launched by a helper, a desk in a window Will opened himself |
+| Send and Forward | Unchanged | Established by the exact names and by the Reply tests of the same list. No live call |
+
+**Will's claude.ai setting (Send and Reply: Needs approval).** PROME's reading, not his statement: the call at 21:28:11, made before this rule existed, came back in 2.5 s, which leaves no time for a person to answer a prompt. So that setting did not stop that call in this session. If he also saw a prompt at 21:28, this reading is wrong; asked of him.
+
+**Still not covered:** everything in the table "What this does NOT cover" and in both residue lists. **Still owed:** `PROME/DOCKET.tsv` line 1893 is NARROWED by this addendum, not resolved: the running-session call and the helper call are done, and ONE call from PROME's first freshly started session stays PENDING there.
+
+## Third read (bounded to the Addendum; one blind read, Sonnet, ended about 22:10 ET 2026-12-25) and what was done with it
+
+Ledger: `/tmp/claude-1000/s/556733711611/scratchpad/coldread_wq992_addendum.md` (session-only). Score 9 of 14 claims sound, 4 weak, 1 fail. The three waits, the helper's result text and clock times, and Will's words match the artifacts exactly; "MET" holds for the one call each that was observed.
+
+**Fixed (2026-12-25 22:12 ET, the one fail; made after the last read the budget allows, so UNREVIEWED):** the Addendum had closed the next-start test although a freshly started session was never observed. It is now NARROWED, not closed: `PROME/DOCKET.tsv` line 1893 is PENDING again for ONE call from PROME's first freshly started session, and the two table rows read PARTLY SUPERSEDED.
+
+**Declared residue of the third read, 2026-12-25 22:12 ET (weak items, NOT fixed):**
+1. That Will's "yes" was about the 21:44:19 call is PROME's inference from the 266.2 s wait; his words do not say which call. "Picked the rule up within about ten seconds" rests on that one wait.
+2. "A helper WAITS for his answer" is one general-purpose helper in one attended session.
+3. The completion note in the Result section still reads as written before the Addendum; the Addendum's grades govern.
+4. The reader's counterexample (its own judgment: low, about one in ten): the prompts could have come from Will's claude.ai setting reaching this laptop some time after 21:28, not from the rule in this file; the headless control used a different connection and cannot separate the two causes. What would rule it out: the same headless call with the rule absent running without a refusal, or a prompt that names the local rule. NOT run. If it were so, Forward, whose claude.ai setting is unseen, would rest on the name check alone.
