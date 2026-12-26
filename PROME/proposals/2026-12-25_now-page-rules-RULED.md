@@ -1,6 +1,6 @@
-# PROME's working page: where each standing rule goes (PROPOSAL)
+# PROME's working page: where each standing rule goes (RULED A)
 
-**Status: PROPOSAL. Nothing has moved.** Written 2026-12-25 20:11 ET by PROME (session prome-688) on Will's word. It waits for his yes (WILL_QUEUE 990). No independent reader has read it. Page text is quoted from `PROME/SCRATCH.md` as of commit `eb1ad530dd`; clause numbers are that file's line number, then the clause's place in the line.
+**RULED A (go as shown).** Will, in PROME's chat, prompt-hook clock 22:15 ET Fri 2026-12-25, verbatim, the first line of his message: "990 A. You read the November notes correctly." So the reading of "the November notes" below is confirmed by him and weak point d is closed. This file was `…-PROPOSAL.md` until his word. **Status at his word: nothing has moved.** The plan is read once by an independent reader; the edit sitting and the result read are the first act of the next PROME session (`PROME/DOCKET.tsv` line 1894). As first written: Written 2026-12-25 20:11 ET by PROME (session prome-688) on Will's word. It waits for his yes (WILL_QUEUE 990). No independent reader has read it. Page text is quoted from `PROME/SCRATCH.md` as of commit `eb1ad530dd`; clause numbers are that file's line number, then the clause's place in the line.
 
 **Will's word (PROME's chat, 2026-12-25 19:57 ET, prompt clock), verbatim:** *"Go: write the plan, every line with its new home, verbatim moves, and show me before anything moves. Retire the November notes."*
 
